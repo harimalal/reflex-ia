@@ -1,0 +1,70 @@
+---
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog'))
+  .filter(p => p.data.format === 'blog')
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 6);
+
+const year = new Date().getFullYear();
+---
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reflex IA — L'IA accessible à tous</title>
+  <meta name="description" content="Reflex IA : tests honnêtes, comparatifs terrain et recommandations tranchées sur les outils IA pour indépendants et petites structures." />
+  <link rel="canonical" href="https://reflexe-ia.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/visual.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <header style="padding:80px 0 64px;border-bottom:2px solid var(--ink);">
+      <span class="badge">Média IA Indépendant</span>
+      <h1 style="margin-top:24px;">Reflex <em style="color:var(--accent);font-style:italic;">IA</em></h1>
+      <p class="hero-sub">
+        Tests honnêtes, comparatifs terrain, recommandations tranchées.<br />
+        Pour indépendants et petites structures.
+      </p>
+      <a href="/blog" class="btn btn-ink" style="margin-top:16px;">Lire les articles</a>
+    </header>
+
+    <main style="padding:64px 0;">
+      {posts.length > 0 && (
+        <>
+          <div class="section-label">Derniers articles</div>
+          <div class="features-grid">
+            {posts.map(post => (
+              <a href={`/blog/${post.data.permalink ?? post.slug}`} style="text-decoration:none;color:inherit;">
+                <div class="feature-card">
+                  <div style="font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;">
+                    {post.data.format}
+                  </div>
+                  <div class="feature-title">{post.data.title}</div>
+                  <p class="feature-desc">{post.data.description}</p>
+                  <div style="font-size:12px;color:#888;margin-top:12px;">
+                    {new Intl.DateTimeFormat('fr-FR').format(post.data.date)}
+                  </div>
+                </div>
+              </a>
+            ))}
+          </div>
+          <div style="margin-top:32px;text-align:center;">
+            <a href="/blog" class="btn btn-outline">Voir tous les articles</a>
+          </div>
+        </>
+      )}
+    </main>
+
+    <footer>
+      <p>© {year} Reflex IA</p>
+      <p><a href="https://reflexe-ia.com">reflexe-ia.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>

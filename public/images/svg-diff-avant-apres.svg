@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <defs><style><![CDATA[
+    @import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap');
+    text { font-family: 'DM Sans', system-ui, sans-serif; }
+    .title { font-family: 'Bitter', Georgia, serif; font-weight: 700; }
+    .serif { font-family: 'Bitter', Georgia, serif; }
+  ]]></style></defs>
+  <rect width="1200" height="700" fill="#faf8f5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#c8522a"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#1a1612" font-size="22" font-weight="700" font-family="Georgia,serif">Avant / Après — Session 01</text>
+  <text x="600" y="70" text-anchor="middle" fill="#8a8480" font-size="12">Ce qui a changé dans le système Hubix · 2026-04-21</text>
+
+  <line x1="600" y1="86" x2="600" y2="664" stroke="#e5e0d8" stroke-width="1" stroke-dasharray="6,4"/>
+
+  <!-- LEFT: AVANT -->
+  <text x="300" y="102" text-anchor="middle" fill="#8a8480" font-size="14" font-weight="700">AVANT</text>
+
+  <rect x="50" y="116" width="500" height="52" rx="8" fill="#fff" stroke="#e5e0d8" stroke-width="1.5"/>
+  <text x="66" y="139" fill="#4a4540" font-size="12" font-weight="600">CLAUDE.md</text>
+  <text x="66" y="156" fill="#8a8480" font-size="11">Ordre de lecture : AUDIENCE.md → SKILL.md → formats</text>
+
+  <rect x="50" y="180" width="500" height="210" rx="8" fill="#fff" stroke="#e5e0d8" stroke-width="1.5"/>
+  <text x="66" y="203" fill="#4a4540" font-size="12" font-weight="600">SYSTEM/</text>
+  <rect x="66" y="212" width="468" height="30" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="82" y="231" fill="#8a8480" font-size="11">AUDIENCE.md — personas</text>
+  <rect x="66" y="250" width="468" height="30" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="82" y="269" fill="#8a8480" font-size="11">SKILL.md — pipeline (qualité basique)</text>
+  <rect x="66" y="288" width="468" height="30" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="82" y="307" fill="#8a8480" font-size="11">BLOG.md — checklist simple (12 items)</text>
+  <rect x="66" y="326" width="468" height="52" rx="5" fill="#faeaea" stroke="#b83030" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="82" y="347" fill="#b83030" font-size="11">STYLE.md — absent</text>
+  <text x="82" y="365" fill="#b83030" font-size="10">Anti-patterns IA · Voix éditoriale · Tests humains → manquants</text>
+
+  <rect x="50" y="404" width="500" height="80" rx="8" fill="#fff" stroke="#e5e0d8" stroke-width="1.5"/>
+  <text x="66" y="428" fill="#4a4540" font-size="12" font-weight="600">SOURCES/</text>
+  <text x="66" y="449" fill="#8a8480" font-size="11">briefs/ · data/ · email/ · social/</text>
+  <rect x="66" y="456" width="468" height="22" rx="5" fill="#faeaea" stroke="#b83030" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="82" y="471" fill="#b83030" font-size="10">journal/ → absent</text>
+
+  <rect x="50" y="500" width="500" height="60" rx="8" fill="#faeaea" stroke="#b83030" stroke-width="1"/>
+  <text x="300" y="522" text-anchor="middle" fill="#b83030" font-size="12" font-weight="600">Risque</text>
+  <text x="300" y="542" text-anchor="middle" fill="#4a4540" font-size="11">Contenu produit sans filtre anti-IA</text>
+  <text x="300" y="558" text-anchor="middle" fill="#4a4540" font-size="11">→ livrable correct mais stylistiquement IA</text>
+
+  <!-- RIGHT: APRÈS -->
+  <text x="900" y="102" text-anchor="middle" fill="#2a8a4a" font-size="14" font-weight="700">APRÈS</text>
+
+  <rect x="650" y="116" width="500" height="52" rx="8" fill="#fff" stroke="#2a8a4a" stroke-width="1.5"/>
+  <text x="666" y="139" fill="#1a1612" font-size="12" font-weight="600">CLAUDE.md</text>
+  <text x="666" y="156" fill="#4a4540" font-size="11">Ordre : AUDIENCE → <tspan font-weight="700" fill="#2a8a4a">STYLE.md ←</tspan> → SKILL → formats</text>
+  <rect x="1076" y="118" width="68" height="18" rx="4" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="1"/>
+  <text x="1110" y="131" text-anchor="middle" fill="#2a8a4a" font-size="9" font-weight="700">modifié ✓</text>
+
+  <rect x="650" y="180" width="500" height="210" rx="8" fill="#fff" stroke="#2a6cc8" stroke-width="1.5"/>
+  <text x="666" y="203" fill="#1a1612" font-size="12" font-weight="600">SYSTEM/</text>
+  <rect x="666" y="212" width="468" height="30" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="682" y="231" fill="#8a8480" font-size="11">AUDIENCE.md — personas (inchangé)</text>
+  <rect x="666" y="250" width="468" height="30" rx="5" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="2"/>
+  <text x="682" y="269" fill="#2a8a4a" font-size="11" font-weight="600">STYLE.md ← créé</text>
+  <text x="1116" y="269" text-anchor="end" fill="#2a8a4a" font-size="10">anti-IA · voix · 5 tests</text>
+  <rect x="666" y="288" width="468" height="30" rx="5" fill="#e8f0f5" stroke="#2a6cc8" stroke-width="1.5"/>
+  <text x="682" y="307" fill="#4a4540" font-size="11">SKILL.md — <tspan fill="#2a6cc8" font-weight="600">+ SEO avancé + réf. STYLE.md</tspan></text>
+  <rect x="666" y="326" width="468" height="52" rx="5" fill="#e8f0f5" stroke="#2a6cc8" stroke-width="1.5"/>
+  <text x="682" y="347" fill="#4a4540" font-size="11">BLOG.md — checklist <tspan fill="#2a6cc8" font-weight="600">étendue (23 items)</tspan></text>
+  <text x="682" y="365" fill="#8a8480" font-size="10">+ featured snippets · densité · maillage · dashboard SEO</text>
+
+  <rect x="650" y="404" width="500" height="80" rx="8" fill="#fff" stroke="#2a8a4a" stroke-width="1.5"/>
+  <text x="666" y="428" fill="#1a1612" font-size="12" font-weight="600">SOURCES/</text>
+  <text x="666" y="449" fill="#8a8480" font-size="11">briefs/ · data/ · email/ · social/</text>
+  <rect x="666" y="456" width="468" height="22" rx="5" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="1.5"/>
+  <text x="682" y="471" fill="#2a8a4a" font-size="10" font-weight="600">journal/2026-04-21/ ← créé · log + 4 SVG</text>
+
+  <rect x="650" y="500" width="500" height="60" rx="8" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="1.5"/>
+  <text x="900" y="522" text-anchor="middle" fill="#2a8a4a" font-size="12" font-weight="600">Résultat</text>
+  <text x="900" y="542" text-anchor="middle" fill="#4a4540" font-size="11">Chaque livrable passe désormais par un filtre</text>
+  <text x="900" y="558" text-anchor="middle" fill="#4a4540" font-size="11">stylistique avant de sortir du système</text>
+
+  <!-- Stats -->
+  <rect x="160" y="590" width="880" height="84" rx="10" fill="#fff" stroke="#e5e0d8" stroke-width="1.5"/>
+  <text x="600" y="614" text-anchor="middle" fill="#4a4540" font-size="11" font-weight="600">Session 01 en chiffres</text>
+
+  <text x="280" y="644" text-anchor="middle" fill="#c8522a" font-size="28" font-weight="700" font-family="Georgia,serif">1</text>
+  <text x="280" y="662" text-anchor="middle" fill="#8a8480" font-size="10">fichier créé</text>
+
+  <text x="430" y="644" text-anchor="middle" fill="#2a6cc8" font-size="28" font-weight="700" font-family="Georgia,serif">3</text>
+  <text x="430" y="662" text-anchor="middle" fill="#8a8480" font-size="10">fichiers enrichis</text>
+
+  <text x="600" y="644" text-anchor="middle" fill="#2a8a4a" font-size="28" font-weight="700" font-family="Georgia,serif">10</text>
+  <text x="600" y="662" text-anchor="middle" fill="#8a8480" font-size="10">anti-patterns IA</text>
+
+  <text x="770" y="644" text-anchor="middle" fill="#b8860b" font-size="28" font-weight="700" font-family="Georgia,serif">5</text>
+  <text x="770" y="662" text-anchor="middle" fill="#8a8480" font-size="10">tests humains</text>
+
+  <text x="920" y="644" text-anchor="middle" fill="#c8522a" font-size="28" font-weight="700" font-family="Georgia,serif">23</text>
+  <text x="920" y="662" text-anchor="middle" fill="#8a8480" font-size="10">items checklist BLOG</text>
+</svg>

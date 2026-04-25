@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs><style><![CDATA[
+    @import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap');
+    text { font-family: 'DM Sans', system-ui, sans-serif; }
+    .title { font-family: 'Bitter', Georgia, serif; font-weight: 700; }
+    .serif { font-family: 'Bitter', Georgia, serif; }
+  ]]></style></defs>
+  <rect width="1200" height="720" fill="#faf8f5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#c8522a"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#1a1612" font-size="22" font-weight="700" font-family="Georgia,serif">Architecture Hubix — Système de production de contenu</text>
+  <text x="600" y="70" text-anchor="middle" fill="#8a8480" font-size="12">Session 01 · 2026-04-21</text>
+
+  <!-- CLAUDE.md entry -->
+  <rect x="420" y="88" width="360" height="56" rx="8" fill="#fff" stroke="#c8522a" stroke-width="2"/>
+  <text x="600" y="111" text-anchor="middle" fill="#c8522a" font-size="13" font-weight="700" font-family="Georgia,serif">CLAUDE.md</text>
+  <text x="600" y="131" text-anchor="middle" fill="#4a4540" font-size="11">Point d'entrée · Orchestrateur · Règles absolues</text>
+
+  <!-- Arrow -->
+  <line x1="600" y1="144" x2="600" y2="166" stroke="#e5e0d8" stroke-width="2"/>
+  <polygon points="594,163 606,163 600,170" fill="#e5e0d8"/>
+
+  <!-- SYSTEM block -->
+  <rect x="70" y="172" width="780" height="290" rx="10" fill="#fff" stroke="#2a6cc8" stroke-width="1.5"/>
+  <rect x="70" y="172" width="780" height="4" rx="4" fill="#2a6cc8"/>
+  <text x="460" y="197" text-anchor="middle" fill="#2a6cc8" font-size="12" font-weight="600" letter-spacing="1">SYSTEM /</text>
+
+  <!-- AUDIENCE.md -->
+  <rect x="92" y="208" width="188" height="70" rx="6" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="186" y="230" text-anchor="middle" fill="#4a4540" font-size="11" font-weight="600">AUDIENCE.md</text>
+  <text x="186" y="248" text-anchor="middle" fill="#8a8480" font-size="10">3 personas Hubix</text>
+  <text x="186" y="264" text-anchor="middle" fill="#8a8480" font-size="10">Règles éditoriales</text>
+  <text x="92" y="208" dx="5" dy="13" fill="#8a8480" font-size="9">① lire en 1er</text>
+
+  <!-- Arrow -->
+  <line x1="280" y1="243" x2="304" y2="243" stroke="#2a6cc8" stroke-width="1.5"/>
+  <polygon points="301,238 310,243 301,248" fill="#2a6cc8"/>
+
+  <!-- STYLE.md — NEW -->
+  <rect x="304" y="208" width="188" height="70" rx="6" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="2"/>
+  <text x="398" y="230" text-anchor="middle" fill="#2a8a4a" font-size="11" font-weight="700">STYLE.md</text>
+  <text x="398" y="248" text-anchor="middle" fill="#4a4540" font-size="10">Anti-patterns IA</text>
+  <text x="398" y="264" text-anchor="middle" fill="#4a4540" font-size="10">Voix Hubix · 5 tests</text>
+  <rect x="448" y="210" width="38" height="15" rx="3" fill="#2a8a4a"/>
+  <text x="467" y="221" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">NEW</text>
+  <text x="304" y="208" dx="5" dy="13" fill="#8a8480" font-size="9">② lire en 2e</text>
+
+  <!-- Arrow -->
+  <line x1="492" y1="243" x2="516" y2="243" stroke="#2a6cc8" stroke-width="1.5"/>
+  <polygon points="513,238 522,243 513,248" fill="#2a6cc8"/>
+
+  <!-- SKILL.md -->
+  <rect x="516" y="208" width="188" height="70" rx="6" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="610" y="230" text-anchor="middle" fill="#4a4540" font-size="11" font-weight="600">SKILL.md</text>
+  <text x="610" y="248" text-anchor="middle" fill="#8a8480" font-size="10">Pipeline source → livrable</text>
+  <text x="610" y="264" text-anchor="middle" fill="#8a8480" font-size="10">Options · Multi-format</text>
+  <text x="516" y="208" dx="5" dy="13" fill="#8a8480" font-size="9">③ orchestration</text>
+
+  <!-- Formats row label -->
+  <text x="460" y="310" text-anchor="middle" fill="#8a8480" font-size="11" font-weight="600">10 FORMATS</text>
+
+  <!-- Format pills -->
+  <rect x="92" y="320" width="66" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="125" y="336" text-anchor="middle" fill="#4a4540" font-size="10">BLOG ✦</text>
+  <rect x="166" y="320" width="78" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="205" y="336" text-anchor="middle" fill="#4a4540" font-size="10">CAROUSEL</text>
+  <rect x="252" y="320" width="72" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="288" y="336" text-anchor="middle" fill="#4a4540" font-size="10">LANDING</text>
+  <rect x="332" y="320" width="90" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="377" y="336" text-anchor="middle" fill="#4a4540" font-size="10">NEWSLETTER</text>
+  <rect x="430" y="320" width="66" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="463" y="336" text-anchor="middle" fill="#4a4540" font-size="10">THREAD</text>
+  <rect x="504" y="320" width="60" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="534" y="336" text-anchor="middle" fill="#4a4540" font-size="10">VIDEO</text>
+  <rect x="572" y="320" width="80" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="612" y="336" text-anchor="middle" fill="#4a4540" font-size="10">CASESTUDY</text>
+  <rect x="660" y="320" width="70" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="695" y="336" text-anchor="middle" fill="#4a4540" font-size="10">COMPARE</text>
+  <rect x="738" y="320" width="62" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="769" y="336" text-anchor="middle" fill="#4a4540" font-size="10">LISTING</text>
+  <rect x="808" y="320" width="30" height="24" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="823" y="336" text-anchor="middle" fill="#4a4540" font-size="10">ADS</text>
+  <text x="250" y="368" fill="#8a8480" font-size="10">✦ BLOG enrichi cette session — checklist 23 pts + dashboard SEO</text>
+
+  <!-- REFERENCES -->
+  <rect x="888" y="172" width="242" height="136" rx="10" fill="#fff" stroke="#b8860b" stroke-width="1.5"/>
+  <rect x="888" y="172" width="242" height="4" rx="4" fill="#b8860b"/>
+  <text x="1009" y="197" text-anchor="middle" fill="#b8860b" font-size="12" font-weight="600" letter-spacing="1">REFERENCES /</text>
+  <text x="1009" y="218" text-anchor="middle" fill="#8a8480" font-size="11">charte-principale.html</text>
+  <text x="1009" y="236" text-anchor="middle" fill="#8a8480" font-size="11">charte-logicram.html</text>
+  <text x="1009" y="254" text-anchor="middle" fill="#8a8480" font-size="11">style-editorial.css</text>
+  <text x="1009" y="272" text-anchor="middle" fill="#8a8480" font-size="11">style-visual.css · examples/</text>
+  <text x="1009" y="296" text-anchor="middle" fill="#8a8480" font-size="10">Bitter + DM Sans · Cream palette</text>
+
+  <!-- SOURCES -->
+  <rect x="70" y="494" width="360" height="176" rx="10" fill="#fff" stroke="#2a8a4a" stroke-width="1.5"/>
+  <rect x="70" y="494" width="360" height="4" rx="4" fill="#2a8a4a"/>
+  <text x="250" y="519" text-anchor="middle" fill="#2a8a4a" font-size="12" font-weight="600" letter-spacing="1">SOURCES /</text>
+  <text x="250" y="540" text-anchor="middle" fill="#8a8480" font-size="11">briefs/ · data/ · email/ · social/</text>
+  <rect x="100" y="550" width="300" height="44" rx="6" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="1.5"/>
+  <text x="250" y="570" text-anchor="middle" fill="#2a8a4a" font-size="12" font-weight="600">journal/</text>
+  <text x="250" y="586" text-anchor="middle" fill="#4a4540" font-size="10">Logs · SVG · Build in public</text>
+  <rect x="212" y="552" width="34" height="14" rx="3" fill="#2a8a4a"/>
+  <text x="229" y="562" text-anchor="middle" fill="#fff" font-size="9" font-weight="700">NEW</text>
+  <text x="250" y="648" text-anchor="middle" fill="#8a8480" font-size="10">HTML · PDF · MD · CSV · URL · Verbatims</text>
+
+  <!-- Arrow SOURCES to OUTPUT -->
+  <line x1="430" y1="580" x2="490" y2="580" stroke="#2a8a4a" stroke-width="2"/>
+  <polygon points="487,574 498,580 487,586" fill="#2a8a4a"/>
+
+  <!-- OUTPUT -->
+  <rect x="498" y="494" width="370" height="176" rx="10" fill="#fff" stroke="#c8522a" stroke-width="1.5"/>
+  <rect x="498" y="494" width="370" height="4" rx="4" fill="#c8522a"/>
+  <text x="683" y="519" text-anchor="middle" fill="#c8522a" font-size="12" font-weight="600" letter-spacing="1">OUTPUT /</text>
+
+  <rect x="520" y="532" width="100" height="44" rx="6" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="570" y="552" text-anchor="middle" fill="#4a4540" font-size="11">cms/</text>
+  <text x="570" y="568" text-anchor="middle" fill="#8a8480" font-size="9">articles blog</text>
+
+  <rect x="630" y="532" width="100" height="44" rx="6" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="680" y="552" text-anchor="middle" fill="#4a4540" font-size="11">email/</text>
+  <text x="680" y="568" text-anchor="middle" fill="#8a8480" font-size="9">newsletters</text>
+
+  <rect x="740" y="532" width="110" height="44" rx="6" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="795" y="552" text-anchor="middle" fill="#4a4540" font-size="11">social/</text>
+  <text x="795" y="568" text-anchor="middle" fill="#8a8480" font-size="9">threads · carousels</text>
+
+  <text x="683" y="610" text-anchor="middle" fill="#8a8480" font-size="11">Fichiers .md · Frontmatter YAML</text>
+  <text x="683" y="628" text-anchor="middle" fill="#8a8480" font-size="11">Publication-ready · Import CMS direct</text>
+  <text x="683" y="652" text-anchor="middle" fill="#c8522a" font-size="10">CONTENT-LOG.md — registre de tous les livrables</text>
+
+  <!-- Legend -->
+  <rect x="888" y="494" width="242" height="176" rx="10" fill="#fff" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="1009" y="520" text-anchor="middle" fill="#4a4540" font-size="11" font-weight="600">Légende</text>
+  <rect x="908" y="534" width="10" height="10" rx="2" fill="#2a6cc8"/><text x="926" y="543" fill="#8a8480" font-size="10">Règles système</text>
+  <rect x="908" y="554" width="10" height="10" rx="2" fill="#2a8a4a"/><text x="926" y="563" fill="#8a8480" font-size="10">Flux de données</text>
+  <rect x="908" y="574" width="10" height="10" rx="2" fill="#c8522a"/><text x="926" y="583" fill="#8a8480" font-size="10">Livrables finaux</text>
+  <rect x="908" y="594" width="10" height="10" rx="2" fill="#b8860b"/><text x="926" y="603" fill="#8a8480" font-size="10">Références visuelles</text>
+  <rect x="908" y="614" width="10" height="10" rx="2" fill="#2a8a4a"/><text x="926" y="623" fill="#8a8480" font-size="10">Ajout cette session</text>
+  <text x="1009" y="656" text-anchor="middle" fill="#e5e0d8" font-size="10">hubix.fr</text>
+</svg>

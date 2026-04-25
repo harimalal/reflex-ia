@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+  <defs><style><![CDATA[
+    @import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,400&family=DM+Sans:wght@400;500;600&display=swap');
+    text { font-family: 'DM Sans', system-ui, sans-serif; }
+    .title { font-family: 'Bitter', Georgia, serif; font-weight: 700; }
+    .serif { font-family: 'Bitter', Georgia, serif; }
+  ]]></style></defs>
+  <rect width="1200" height="620" fill="#faf8f5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#c8522a"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#1a1612" font-size="22" font-weight="700" font-family="Georgia,serif">Pipeline de production — Source → Livrable</text>
+  <text x="600" y="68" text-anchor="middle" fill="#8a8480" font-size="12">Hubix Content System · Session 01</text>
+
+  <!-- Step 1: SOURCE -->
+  <rect x="30" y="94" width="188" height="420" rx="10" fill="#fff" stroke="#2a8a4a" stroke-width="1.5"/>
+  <rect x="30" y="94" width="188" height="4" rx="4" fill="#2a8a4a"/>
+  <text x="124" y="119" text-anchor="middle" fill="#2a8a4a" font-size="12" font-weight="600">① SOURCE</text>
+
+  <rect x="46" y="130" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="124" y="148" text-anchor="middle" fill="#8a8480" font-size="10">App web .html</text>
+  <rect x="46" y="165" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="124" y="183" text-anchor="middle" fill="#8a8480" font-size="10">URL live</text>
+  <rect x="46" y="200" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="124" y="218" text-anchor="middle" fill="#8a8480" font-size="10">Brief / PDF / MD</text>
+  <rect x="46" y="235" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="124" y="253" text-anchor="middle" fill="#8a8480" font-size="10">Données CSV</text>
+  <rect x="46" y="270" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="124" y="288" text-anchor="middle" fill="#8a8480" font-size="10">Verbatims clients</text>
+  <rect x="46" y="305" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="124" y="323" text-anchor="middle" fill="#8a8480" font-size="10">Changelog</text>
+  <rect x="46" y="340" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="124" y="358" text-anchor="middle" fill="#8a8480" font-size="10">Concurrents</text>
+  <rect x="46" y="375" width="156" height="28" rx="5" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="1.5"/>
+  <text x="124" y="393" text-anchor="middle" fill="#2a8a4a" font-size="10" font-weight="600">Journal de session ✦</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="218" y1="304" x2="242" y2="304" stroke="#2a6cc8" stroke-width="2"/>
+  <polygon points="239,298 250,304 239,310" fill="#2a6cc8"/>
+
+  <!-- Step 2: ANALYSE -->
+  <rect x="250" y="94" width="188" height="420" rx="10" fill="#fff" stroke="#2a6cc8" stroke-width="1.5"/>
+  <rect x="250" y="94" width="188" height="4" rx="4" fill="#2a6cc8"/>
+  <text x="344" y="119" text-anchor="middle" fill="#2a6cc8" font-size="12" font-weight="600">② ANALYSE</text>
+
+  <text x="344" y="148" text-anchor="middle" fill="#8a8480" font-size="10" font-weight="600">AUDIENCE.md</text>
+  <rect x="266" y="156" width="156" height="62" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="344" y="175" text-anchor="middle" fill="#8a8480" font-size="10">Filtrer via les 3 profils</text>
+  <text x="344" y="191" text-anchor="middle" fill="#8a8480" font-size="10">Curieux Submergé</text>
+  <text x="344" y="207" text-anchor="middle" fill="#8a8480" font-size="10">Indépendant · Builder</text>
+
+  <text x="344" y="244" text-anchor="middle" fill="#8a8480" font-size="10" font-weight="600">Produit</text>
+  <rect x="266" y="250" width="156" height="82" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="344" y="268" text-anchor="middle" fill="#8a8480" font-size="10">Utilité en 1 phrase</text>
+  <text x="344" y="284" text-anchor="middle" fill="#8a8480" font-size="10">Problème résolu</text>
+  <text x="344" y="300" text-anchor="middle" fill="#8a8480" font-size="10">Features → Bénéfices</text>
+  <text x="344" y="316" text-anchor="middle" fill="#8a8480" font-size="10">Alternative principale</text>
+
+  <text x="344" y="354" text-anchor="middle" fill="#8a8480" font-size="10" font-weight="600">SEO (si applicable)</text>
+  <rect x="266" y="360" width="156" height="62" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="344" y="378" text-anchor="middle" fill="#8a8480" font-size="10">Mot-clé principal + LSI</text>
+  <text x="344" y="394" text-anchor="middle" fill="#8a8480" font-size="10">Intention de recherche</text>
+  <text x="344" y="410" text-anchor="middle" fill="#8a8480" font-size="10">Opportunités snippets</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="438" y1="304" x2="462" y2="304" stroke="#2a6cc8" stroke-width="2"/>
+  <polygon points="459,298 470,304 459,310" fill="#2a6cc8"/>
+
+  <!-- Step 3: FORMAT -->
+  <rect x="470" y="94" width="188" height="420" rx="10" fill="#fff" stroke="#b8860b" stroke-width="1.5"/>
+  <rect x="470" y="94" width="188" height="4" rx="4" fill="#b8860b"/>
+  <text x="564" y="119" text-anchor="middle" fill="#b8860b" font-size="12" font-weight="600">③ FORMAT</text>
+  <text x="564" y="143" text-anchor="middle" fill="#8a8480" font-size="10">SKILL.md → menu si ambigu</text>
+
+  <rect x="486" y="152" width="156" height="30" rx="5" fill="#e8f0f5" stroke="#2a6cc8" stroke-width="1.5"/>
+  <text x="564" y="171" text-anchor="middle" fill="#2a6cc8" font-size="11" font-weight="600">BLOG</text>
+  <rect x="486" y="190" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="564" y="208" text-anchor="middle" fill="#8a8480" font-size="11">CAROUSEL</text>
+  <rect x="486" y="226" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="564" y="244" text-anchor="middle" fill="#8a8480" font-size="11">LANDING</text>
+  <rect x="486" y="262" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="564" y="280" text-anchor="middle" fill="#8a8480" font-size="11">NEWSLETTER</text>
+  <rect x="486" y="298" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="564" y="316" text-anchor="middle" fill="#8a8480" font-size="11">THREAD</text>
+  <rect x="486" y="334" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="564" y="352" text-anchor="middle" fill="#8a8480" font-size="11">VIDEO · CASESTUDY</text>
+  <rect x="486" y="370" width="156" height="28" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="564" y="388" text-anchor="middle" fill="#8a8480" font-size="11">COMPARE · LISTING · ADS</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="658" y1="304" x2="682" y2="304" stroke="#2a6cc8" stroke-width="2"/>
+  <polygon points="679,298 690,304 679,310" fill="#2a6cc8"/>
+
+  <!-- Step 4: RÉDACTION -->
+  <rect x="690" y="94" width="188" height="420" rx="10" fill="#fff" stroke="#c8522a" stroke-width="1.5"/>
+  <rect x="690" y="94" width="188" height="4" rx="4" fill="#c8522a"/>
+  <text x="784" y="119" text-anchor="middle" fill="#c8522a" font-size="12" font-weight="600">④ RÉDACTION</text>
+  <text x="784" y="141" text-anchor="middle" fill="#8a8480" font-size="10">STYLE.md actif phrase par phrase</text>
+
+  <rect x="706" y="150" width="156" height="50" rx="5" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="1"/>
+  <text x="784" y="169" text-anchor="middle" fill="#2a8a4a" font-size="11" font-weight="600">Anti-patterns IA</text>
+  <text x="784" y="187" text-anchor="middle" fill="#8a8480" font-size="10">10 catégories</text>
+
+  <rect x="706" y="208" width="156" height="50" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="784" y="227" text-anchor="middle" fill="#4a4540" font-size="11">Voix Hubix</text>
+  <text x="784" y="245" text-anchor="middle" fill="#8a8480" font-size="10">Direct · Concret · Tranché</text>
+
+  <rect x="706" y="266" width="156" height="50" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="784" y="285" text-anchor="middle" fill="#4a4540" font-size="11">SEO on-page</text>
+  <text x="784" y="303" text-anchor="middle" fill="#8a8480" font-size="10">Densité 1–2% · Snippets</text>
+
+  <rect x="706" y="324" width="156" height="50" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="784" y="343" text-anchor="middle" fill="#4a4540" font-size="11">5 tests humains</text>
+  <text x="784" y="361" text-anchor="middle" fill="#8a8480" font-size="10">1ère phrase · Spécif. · Humain</text>
+
+  <!-- Arrow 4→5 -->
+  <line x1="878" y1="304" x2="902" y2="304" stroke="#2a6cc8" stroke-width="2"/>
+  <polygon points="899,298 910,304 899,310" fill="#2a6cc8"/>
+
+  <!-- Step 5: LIVRABLE -->
+  <rect x="910" y="94" width="258" height="420" rx="10" fill="#fff" stroke="#c8522a" stroke-width="1.5"/>
+  <rect x="910" y="94" width="258" height="4" rx="4" fill="#c8522a"/>
+  <text x="1039" y="119" text-anchor="middle" fill="#c8522a" font-size="12" font-weight="600">⑤ LIVRABLE</text>
+  <text x="1039" y="140" text-anchor="middle" fill="#8a8480" font-size="10">OUTPUT/ · .md + frontmatter YAML</text>
+
+  <rect x="926" y="152" width="226" height="60" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="1039" y="173" text-anchor="middle" fill="#4a4540" font-size="11" font-weight="600">Contenu complet</text>
+  <text x="1039" y="191" text-anchor="middle" fill="#8a8480" font-size="10">Article · Email · Thread · Script</text>
+  <text x="1039" y="205" text-anchor="middle" fill="#8a8480" font-size="10">Frontmatter YAML ready</text>
+
+  <rect x="926" y="222" width="226" height="60" rx="5" fill="#e8f0f5" stroke="#2a6cc8" stroke-width="1"/>
+  <text x="1039" y="243" text-anchor="middle" fill="#2a6cc8" font-size="11" font-weight="600">Dashboard SEO (BLOG)</text>
+  <text x="1039" y="261" text-anchor="middle" fill="#8a8480" font-size="10">Title ×2 · Meta · Schema</text>
+  <text x="1039" y="277" text-anchor="middle" fill="#8a8480" font-size="10">Snippets · Maillage ×3</text>
+
+  <rect x="926" y="292" width="226" height="50" rx="5" fill="#faf8f5" stroke="#e5e0d8" stroke-width="1"/>
+  <text x="1039" y="313" text-anchor="middle" fill="#4a4540" font-size="11" font-weight="600">Charte CSS appliquée</text>
+  <text x="1039" y="331" text-anchor="middle" fill="#8a8480" font-size="10">editorial.css ou visual.css</text>
+
+  <rect x="926" y="352" width="226" height="50" rx="5" fill="#e8f5ee" stroke="#2a8a4a" stroke-width="1"/>
+  <text x="1039" y="373" text-anchor="middle" fill="#2a8a4a" font-size="11" font-weight="600">Journal enrichi</text>
+  <text x="1039" y="391" text-anchor="middle" fill="#8a8480" font-size="10">SVG · Angles · Chiffres</text>
+
+  <!-- Bottom note -->
+  <rect x="30" y="534" width="1140" height="56" rx="8" fill="#f5ede8" stroke="#c8522a" stroke-width="1"/>
+  <text x="600" y="556" text-anchor="middle" fill="#c8522a" font-size="11" font-weight="600">Journal de session = source directe pour BLOG, THREAD, NEWSLETTER</text>
+  <text x="600" y="574" text-anchor="middle" fill="#4a4540" font-size="11">Même pipeline · Même qualité · Les SVG illustrent chaque étape de production</text>
+</svg>

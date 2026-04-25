@@ -1,0 +1,106 @@
+---
+import '../styles/editorial.css';
+import '../styles/visual.css';
+
+interface Props {
+  title: string;
+  description: string;
+  date: Date;
+  charte?: 'editorial' | 'visual';
+  author?: string;
+  format?: string;
+  tags?: string[];
+  canonical?: string;
+  categorie?: string;
+  slug?: string;
+}
+
+const {
+  title,
+  description,
+  date,
+  charte = 'editorial',
+  author = 'Reflex IA',
+  format = 'blog',
+  tags = [],
+  canonical,
+  categorie,
+} = Astro.props;
+
+const isEditorial = charte === 'editorial';
+
+const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+}).format(new Date(date));
+
+const year = new Date().getFullYear();
+---
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title} — Reflex IA</title>
+  <meta name="description" content={description} />
+  {canonical && <link rel="canonical" href={canonical} />}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  {isEditorial ? (
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  ) : (
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  )}
+</head>
+<body class={isEditorial ? 'charte-editorial' : 'charte-visual'}>
+
+  {isEditorial && <div class="reading-bar" id="rb"></div>}
+
+  {isEditorial ? (
+    <div class="site-wrapper">
+      <article>
+        <header class="article-header">
+          <div class="article-meta">
+            <span class="meta-tag">{format.toUpperCase()}</span>
+            {categorie && <span class="meta-tag" style="background:var(--accent-soft);color:var(--accent)">{categorie}</span>}
+            <span class="meta-info">{dateFormatted} · {author}</span>
+          </div>
+          <h1>{title}</h1>
+          <p class="article-intro">{description}</p>
+        </header>
+
+        <slot />
+
+        <footer class="article-footer">
+          {tags.length > 0 && <p class="keywords">{tags.join(' · ')}</p>}
+          <p style="font-size:13px;color:var(--ink-muted);margin-top:16px">
+            © {year} Reflex IA ·
+            <a href="https://reflexe-ia.com">reflexe-ia.com</a>
+          </p>
+        </footer>
+      </article>
+    </div>
+  ) : (
+    <div class="page-wrapper">
+      <slot />
+      <footer>
+        <p>© {year} Reflex IA</p>
+        <p><a href="https://reflexe-ia.com">reflexe-ia.com</a></p>
+      </footer>
+    </div>
+  )}
+
+  {isEditorial && (
+    <script>
+      const rb = document.getElementById('rb');
+      window.addEventListener('scroll', () => {
+        if (!rb) return;
+        const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+        rb.style.width = Math.min(pct, 100) + '%';
+      });
+    </script>
+  )}
+</body>
+</html>
