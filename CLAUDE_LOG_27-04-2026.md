@@ -52,3 +52,57 @@
 - [ ] Mettre à jour `canonical` dans tous les articles
 - [ ] Tester sur mobile
 - [x] Article comparatif Google Opal vs AWS PartyRock — déployé 27-04-2026
+
+---
+
+## Session DEV — Homepage redesign
+
+**Mode :** DEV  
+**Durée estimée :** ~30 min  
+**Statut :** ✅ Déployé · Commit `e7b9d27`
+
+### Ce qui a été fait
+
+**Tagline header**
+- `BaseLayout.astro` : `L'IA pour tous, l'IA facile.` → `Outils · Agents · Systèmes IA`
+
+**Section "À la une"**
+- `index.astro` : hero générique supprimé, remplacé par section dynamique "À la une"
+- Affiche toujours le dernier article publié (`allPosts[0]`, trié par date desc)
+- Format : catégorie · date · durée → titre → description → `[Lire l'article →]`
+
+**Table articles — nouvelles colonnes**
+- Colonne **Sujet** ajoutée (entre Type et Article) : max 2 mots, spécifique
+  - Outils IA → nom de l'outil (ex: Gamma App, OpenClaw)
+  - Comparatifs → catégorie (ex: Hébergeur web, CMS blog)
+  - Tutoriels → nom du tuto (ex: Blog IA)
+  - Build in public → sujet (ex: Pipeline 5 min, Système IA)
+- Champ `sujet` ajouté au schéma Astro (`config.ts`) et dans 8 frontmatters
+
+**Enrichissement de chaque ligne**
+- Hook 1-2 lignes sous le titre (champ `description`)
+- Icône visuelle colorée par catégorie (⚙ ⊞ ◎ ◈)
+- Flèche de navigation `→` en fin de row (accent color au hover)
+
+**Scores**
+- `.at-score` et `.verdict-score` : `font-weight:900 Bitter` → `font-weight:400 DM Sans`
+
+### Fichiers modifiés
+
+| Fichier | Changement |
+|---------|-----------|
+| `src/layouts/BaseLayout.astro` | Tagline |
+| `src/content/config.ts` | Champ `sujet` |
+| `src/pages/index.astro` | Réécriture complète |
+| `src/styles/global.css` | Styles `.a-la-une`, `.home-table`, `.at-hook`, `.at-icon`, `.at-arrow` |
+| 8 fichiers `.md` | Frontmatter `sujet` |
+
+### Backlog mis à jour
+
+- [x] Tagline header changée
+- [x] Section "À la une" dynamique
+- [x] Colonne sujet + enrichissement lignes
+- [ ] Design homepage final (E / F) → `index.astro` header visuel
+- [ ] Domaine `reflexe-ia.com`
+- [ ] Canonical tous articles
+- [ ] Test mobile
