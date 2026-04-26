@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 
 const posts = (await getCollection('blog'))
-  .filter(p => p.data.format === 'blog')
+  .filter(p => p.id.startsWith('blog_'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 6);
 
@@ -15,56 +15,71 @@ const year = new Date().getFullYear();
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Reflex IA — L'IA accessible à tous</title>
-  <meta name="description" content="Reflex IA : tests honnêtes, comparatifs terrain et recommandations tranchées sur les outils IA pour indépendants et petites structures." />
+  <meta name="description" content="Tests honnêtes, comparatifs terrain et recommandations tranchées sur les outils IA pour indépendants et petites structures." />
   <link rel="canonical" href="https://reflexe-ia.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles/editorial.css" />
 </head>
 <body>
-  <div class="page-wrapper">
+  <div class="site-wrapper">
 
-    <header style="padding:80px 0 64px;border-bottom:2px solid var(--ink);">
-      <span class="badge">Média IA Indépendant</span>
-      <h1 style="margin-top:24px;">Reflex <em style="color:var(--accent);font-style:italic;">IA</em></h1>
-      <p class="hero-sub">
+    <header class="article-header">
+      <div class="article-meta">
+        <span class="meta-tag">Média IA Indépendant</span>
+        <span class="meta-info">reflexe-ia.com</span>
+      </div>
+      <h1 style="font-family:'Bitter',serif;font-size:clamp(32px,6vw,56px);font-weight:700;line-height:1.1;letter-spacing:-.02em;margin-bottom:20px;">
+        Reflex <em>IA</em>
+      </h1>
+      <p class="article-intro">
         Tests honnêtes, comparatifs terrain, recommandations tranchées.<br />
-        Pour indépendants et petites structures.
+        Pour indépendants et petites structures qui veulent utiliser l'IA sans se faire avoir.
       </p>
-      <a href="/blog" class="btn btn-ink" style="margin-top:16px;">Lire les articles</a>
+      <div style="padding-top:20px;border-top:1px solid var(--border);">
+        <a href="/blog" style="display:inline-block;background:var(--ink);color:var(--cream);font-size:14px;font-weight:600;padding:12px 28px;border-radius:4px;text-decoration:none;letter-spacing:.02em;">
+          Lire les articles →
+        </a>
+      </div>
     </header>
 
-    <main style="padding:64px 0;">
-      {posts.length > 0 && (
-        <>
-          <div class="section-label">Derniers articles</div>
-          <div class="features-grid">
-            {posts.map(post => (
-              <a href={`/blog/${post.data.permalink ?? post.slug}`} style="text-decoration:none;color:inherit;">
-                <div class="feature-card">
-                  <div style="font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;">
-                    {post.data.format}
-                  </div>
-                  <div class="feature-title">{post.data.title}</div>
-                  <p class="feature-desc">{post.data.description}</p>
-                  <div style="font-size:12px;color:#888;margin-top:12px;">
-                    {new Intl.DateTimeFormat('fr-FR').format(post.data.date)}
-                  </div>
-                </div>
+    {posts.length > 0 && (
+      <main>
+        <h2 style="font-family:'Bitter',serif;font-size:20px;font-weight:700;margin:0 0 28px;border:none;padding:0;letter-spacing:-.01em;">
+          Derniers articles
+        </h2>
+        {posts.map(post => (
+          <article style="padding:24px 0;border-bottom:1px solid var(--border);">
+            <div class="article-meta" style="margin-bottom:10px;">
+              <span class="meta-tag">{post.data.format}</span>
+              {post.data.categorie && <span class="meta-info">{post.data.categorie}</span>}
+              <span class="meta-info">
+                {new Intl.DateTimeFormat('fr-FR', { year:'numeric', month:'long', day:'numeric' }).format(post.data.date)}
+              </span>
+            </div>
+            <h3 style="font-family:'Bitter',serif;font-size:20px;font-weight:700;margin:0 0 8px;line-height:1.3;">
+              <a href={`/blog/${post.data.permalink ?? post.slug}`} style="color:var(--ink);text-decoration:none;">
+                {post.data.title}
               </a>
-            ))}
-          </div>
-          <div style="margin-top:32px;text-align:center;">
-            <a href="/blog" class="btn btn-outline">Voir tous les articles</a>
-          </div>
-        </>
-      )}
-    </main>
+            </h3>
+            <p style="color:var(--ink-soft);font-size:15px;margin:0;line-height:1.6;">{post.data.description}</p>
+          </article>
+        ))}
+        <div style="padding:32px 0;">
+          <a href="/blog" style="color:var(--accent-2);font-size:14px;font-weight:600;text-decoration:underline;">
+            Voir tous les articles →
+          </a>
+        </div>
+      </main>
+    )}
 
-    <footer>
-      <p>© {year} Reflex IA</p>
-      <p><a href="https://reflexe-ia.com">reflexe-ia.com</a></p>
+    <footer class="article-footer">
+      <p style="font-size:13px;color:var(--ink-muted)">
+        © {year} Reflex IA · <a href="https://reflexe-ia.com">reflexe-ia.com</a>
+      </p>
     </footer>
+
   </div>
 </body>
 </html>
