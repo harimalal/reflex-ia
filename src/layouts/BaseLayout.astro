@@ -1,0 +1,85 @@
+---
+import { getCollection } from 'astro:content';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonical?: string;
+  activeNav?: string; // 'accueil' | 'outils-ia' | 'comparatifs' | 'tutoriels' | 'build-in-public'
+}
+
+const { title, description = 'Tests honnêtes, comparatifs terrain et recommandations tranchées sur les outils IA.', canonical, activeNav } = Astro.props;
+
+const allPosts = (await getCollection('blog'))
+  .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'));
+
+const counts: Record<string, number> = {
+  'Outils IA':      allPosts.filter(p => p.data.categorie === 'Outils IA').length,
+  'Comparatifs':    allPosts.filter(p => p.data.categorie === 'Comparatifs').length,
+  'Tutoriels':      allPosts.filter(p => p.data.categorie === 'Tutoriels').length,
+  'Build in public':allPosts.filter(p => p.data.categorie === 'Build in public').length,
+};
+
+const path = Astro.url.pathname;
+const isActive = (nav: string) => {
+  if (activeNav) return activeNav === nav;
+  if (nav === 'accueil') return path === '/';
+  return path === `/${nav}`;
+};
+---
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title} — Reflex IA</title>
+  <meta name="description" content={description} />
+  {canonical && <link rel="canonical" href={canonical} />}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles/global.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a href="/" class="logo-group">
+    <div class="logo-mark">R</div>
+    <div class="logo-text">
+      <div class="logo">REFLEX <em>IA</em></div>
+      <div class="logo-tagline">L'IA pour tous, l'IA facile.</div>
+    </div>
+  </a>
+
+  <nav class="header-nav">
+    <a href="/" class={`hn-link${isActive('accueil') ? ' active' : ''}`}>Accueil</a>
+    <a href="/outils-ia" class={`hn-link${isActive('outils-ia') ? ' active' : ''}`}>
+      Outils IA <span class="hn-count">{counts['Outils IA']}</span>
+    </a>
+    <a href="/comparatifs" class={`hn-link${isActive('comparatifs') ? ' active' : ''}`}>
+      Comparatifs <span class="hn-count">{counts['Comparatifs']}</span>
+    </a>
+    <a href="/tutoriels" class={`hn-link${isActive('tutoriels') ? ' active' : ''}`}>
+      Tutoriels <span class="hn-count">{counts['Tutoriels']}</span>
+    </a>
+    <a href="/build-in-public" class={`hn-link${isActive('build-in-public') ? ' active' : ''}`}>
+      Build in public <span class="hn-count">{counts['Build in public']}</span>
+    </a>
+  </nav>
+
+  <div class="ht-right">
+    <a href="#newsletter" class="pill-btn">Newsletter →</a>
+  </div>
+</header>
+
+<slot />
+
+<footer class="site-footer">
+  <a href="/" class="footer-logo">Reflex <em>IA</em></a>
+  <div class="footer-note">Tests honnêtes · Comparatifs terrain · Recommandations tranchées</div>
+  <div class="footer-note">© {new Date().getFullYear()} · reflexe-ia.com</div>
+</footer>
+
+</body>
+</html>

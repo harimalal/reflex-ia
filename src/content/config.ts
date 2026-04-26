@@ -13,6 +13,14 @@ const blog = defineCollection({
     tags: z.array(z.string()).default([]),
     canonical: z.string().optional().transform(v => v || undefined),
     author: z.string().default('Reflex IA'),
+    readingTime: z.string().optional(),
+    score: z.number().optional(),
+    verdict: z.string().optional(),
+    verdictBox: z.object({
+      pourQui: z.string(),
+      fort: z.string(),
+      faible: z.string(),
+    }).optional(),
   }),
 });
 

@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflex IA — Option F : Blocs</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1612;
+  --cream: #faf8f5;
+  --white: #ffffff;
+  --surface: #f2ede5;
+  --accent: #c8522a;
+  --accent-light: rgba(200,82,42,.1);
+  --muted: #8a8480;
+  --border: #ddd8cf;
+  --shadow: 0 2px 12px rgba(26,22,18,.08);
+  --shadow-md: 0 4px 24px rgba(26,22,18,.12);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.option-badge {
+  position: fixed; top: 16px; right: 16px;
+  background: var(--accent); color: white;
+  font-size: 11px; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 2px; z-index: 100;
+}
+
+/* HEADER */
+.site-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: var(--shadow);
+}
+
+.logo {
+  font-family: 'Bitter', serif;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -.03em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-mark {
+  width: 32px; height: 32px;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: white;
+  font-style: italic;
+  font-weight: 900;
+}
+.logo em { color: var(--accent); font-style: italic; }
+
+.header-nav {
+  display: flex;
+  gap: 4px;
+}
+.header-nav a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background .15s, color .15s;
+}
+.header-nav a:hover { background: var(--surface); color: var(--ink); }
+.header-nav a.active { background: var(--accent-light); color: var(--accent); font-weight: 600; }
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pill-badge {
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+/* BENTO GRID */
+.bento-wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px;
+}
+
+/* PAGE TITLE */
+.page-title-block {
+  margin-bottom: 28px;
+}
+.page-eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.page-heading {
+  font-family: 'Bitter', serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.page-heading::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* BENTO GRID LAYOUT */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: auto;
+  gap: 16px;
+}
+
+/* BLOC COMMUN */
+.bloc {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.bloc-inner {
+  padding: 28px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HERO BLOC */
+.bloc-hero {
+  grid-column: 1 / 8;
+  grid-row: 1 / 2;
+}
+
+.bloc-hero .bloc-inner {
+  padding: 36px;
+}
+
+.bloc-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-light);
+  border: 1px solid rgba(200,82,42,.2);
+  padding: 4px 10px;
+  border-radius: 3px;
+  margin-bottom: 16px;
+}
+
+.hero-headline {
+  font-family: 'Bitter', serif;
+  font-size: clamp(22px, 2.5vw, 34px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -.02em;
+  margin-bottom: 14px;
+  flex: 1;
+}
+.hero-headline em { font-style: italic; color: var(--accent); }
+
+.hero-deck {
+  font-size: 14.5px;
+  color: #4a4540;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.bloc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-top: auto;
+}
+
+.bloc-meta {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: .03em;
+}
+
+.read-btn {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-decoration: none;
+  padding: 9px 20px;
+  border-radius: 4px;
+  transition: background .15s;
+}
+.read-btn:hover { background: var(--accent); }
+
+/* STATS BLOC */
+.bloc-stats {
+  grid-column: 8 / 10;
+  grid-row: 1 / 2;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.stats-inner {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+.stat-item {}
+.stat-num {
+  font-family: 'Bitter', serif;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.04em;
+  color: var(--cream);
+}
+.stat-num.accent { color: var(--accent); }
+.stat-lbl {
+  font-size: 11px;
+  color: rgba(250,248,245,.5);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* CREDO BLOC */
+.bloc-credo {
+  grid-column: 10 / 13;
+  grid-row: 1 / 2;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.credo-inner {
+  padding: 28px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.credo-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.6);
+  margin-bottom: 16px;
+}
+
+.credo-text {
+  font-family: 'Bitter', serif;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: italic;
+  color: white;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.credo-bottom {
+  font-size: 12px;
+  color: rgba(255,255,255,.7);
+  margin-top: 20px;
+  letter-spacing: .04em;
+}
+
+/* ROW 2 ARTICLES */
+.bloc-article-md {
+  grid-column: span 4;
+}
+
+.art-img-zone {
+  height: 6px;
+  background: var(--accent);
+  margin: -1px -1px 0;
+  border-radius: 5px 5px 0 0;
+}
+
+.art-tag-sm {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+  display: block;
+}
+
+.art-headline-md {
+  font-family: 'Bitter', serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  margin-bottom: 10px;
+  flex: 1;
+}
+
+.art-deck-sm {
+  font-size: 13px;
+  color: #5a5550;
+  line-height: 1.65;
+  margin-bottom: 16px;
+}
+
+.art-link {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  margin-top: auto;
+}
+.art-link::after { content: ' →'; }
+
+/* ROW 3 */
+.bloc-list {
+  grid-column: 1 / 5;
+}
+
+.list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+.list-item:last-child { border-bottom: none; }
+.list-num {
+  font-family: 'Bitter', serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--border);
+  min-width: 32px;
+  line-height: 1;
+}
+.list-body {}
+.list-title {
+  font-family: 'Bitter', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  margin-bottom: 3px;
+}
+.list-cat {
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.bloc-featured-2 {
+  grid-column: 5 / 10;
+  background: var(--ink);
+}
+
+.dark-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.dark-headline {
+  font-family: 'Bitter', serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  color: var(--cream);
+  margin-bottom: 12px;
+  flex: 1;
+}
+
+.dark-deck {
+  font-size: 13.5px;
+  color: rgba(250,248,245,.6);
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.dark-link {
+  display: inline-block;
+  border: 1px solid rgba(200,82,42,.5);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 9px 20px;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background .15s, color .15s;
+  margin-top: auto;
+}
+.dark-link:hover { background: var(--accent); color: white; border-color: var(--accent); }
+
+.bloc-newsletter {
+  grid-column: 10 / 13;
+}
+
+.nl-title {
+  font-family: 'Bitter', serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.nl-sub {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.nl-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nl-input {
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  background: var(--cream);
+  border-radius: 4px;
+  outline: none;
+  color: var(--ink);
+}
+.nl-input:focus { border-color: var(--accent); }
+
+.nl-submit {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 11px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: opacity .15s;
+}
+.nl-submit:hover { opacity: .9; }
+
+/* FOOTER */
+.site-footer {
+  background: var(--white);
+  border-top: 1px solid var(--border);
+  padding: 24px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo {
+  font-family: 'Bitter', serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.footer-logo em { color: var(--accent); font-style: italic; }
+.footer-note { font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<div class="option-badge">Option F — Blocs</div>
+
+<header class="site-header">
+  <div class="logo">
+    <div class="logo-mark">IA</div>
+    Reflex <em>IA</em>
+  </div>
+  <nav class="header-nav">
+    <a href="#" class="active">Accueil</a>
+    <a href="#">Outils IA</a>
+    <a href="#">Comparatifs</a>
+    <a href="#">Tutoriels</a>
+    <a href="#">Build in public</a>
+  </nav>
+  <div class="header-right">
+    <a href="#" class="pill-badge">Newsletter →</a>
+  </div>
+</header>
+
+<div class="bento-wrapper">
+  <div class="page-title-block">
+    <div class="page-eyebrow">Média IA indépendant</div>
+    <div class="page-heading">Dernières analyses &amp; comparatifs</div>
+  </div>
+
+  <div class="bento">
+
+    <!-- HERO -->
+    <div class="bloc bloc-hero">
+      <div class="bloc-inner">
+        <span class="bloc-tag">Outils IA · Analyse terrain</span>
+        <h1 class="hero-headline">OpenClaw : ce que personne ne te dit <em>avant</em> de l'installer</h1>
+        <p class="hero-deck">Coûts réels, incidents documentés, pour qui c'est fait — tout ce qu'il faut savoir sur l'agent IA autonome le plus puissant du marché open-source avant de lui donner les clés de ta machine.</p>
+        <div class="bloc-footer">
+          <div class="bloc-meta">24 avril 2026 · 12 min de lecture</div>
+          <a href="#" class="read-btn">Lire l'analyse →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="bloc bloc-stats">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <div class="stat-num accent">13</div>
+          <div class="stat-lbl">Articles publiés</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">5</div>
+          <div class="stat-lbl">Comparatifs</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-lbl">Indépendant</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CREDO -->
+    <div class="bloc bloc-credo">
+      <div class="credo-inner">
+        <div class="credo-title">Notre promesse</div>
+        <div class="credo-text">"Tests honnêtes. Comparatifs terrain. Recommandations tranchées."</div>
+        <div class="credo-bottom">Pour indépendants &amp; petites structures</div>
+      </div>
+    </div>
+
+    <!-- ARTICLE MD 1 -->
+    <div class="bloc bloc-article-md">
+      <div class="art-img-zone"></div>
+      <div class="bloc-inner">
+        <span class="art-tag-sm">Tutoriels · Build in public</span>
+        <div class="art-headline-md">Mon système de production de contenu IA — 6 fichiers, 10 formats</div>
+        <div class="art-deck-sm">Architecture complète : personas, voix éditoriale, anti-patterns IA.</div>
+        <a href="#" class="art-link">Lire</a>
+      </div>
+    </div>
+
+    <!-- ARTICLE MD 2 -->
+    <div class="bloc bloc-article-md">
+      <div class="art-img-zone" style="background:#8a6a42"></div>
+      <div class="bloc-inner">
+        <span class="art-tag-sm">Comparatifs</span>
+        <div class="art-headline-md">WordPress vs Ghost vs Site Statique en 2026</div>
+        <div class="art-deck-sm">Prix réels, gestion Markdown, SEO, affiliation. Verdict par profil.</div>
+        <a href="#" class="art-link">Lire</a>
+      </div>
+    </div>
+
+    <!-- ARTICLE MD 3 -->
+    <div class="bloc bloc-article-md">
+      <div class="art-img-zone" style="background:#5a7a5a"></div>
+      <div class="bloc-inner">
+        <span class="art-tag-sm">Outils IA</span>
+        <div class="art-headline-md">Gamma App : présentation pro en 60 secondes</div>
+        <div class="art-deck-sm">Fonctionnalités testées, tarifs comparés, verdict honnête.</div>
+        <a href="#" class="art-link">Lire</a>
+      </div>
+    </div>
+
+    <!-- LIST PLUS LUS -->
+    <div class="bloc bloc-list">
+      <div class="bloc-inner">
+        <div style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px;">Les + lus</div>
+        <div class="list-item">
+          <div class="list-num">1</div>
+          <div class="list-body">
+            <div class="list-title">OpenClaw : ce que personne ne te dit</div>
+            <div class="list-cat">Outils IA</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="list-num">2</div>
+          <div class="list-body">
+            <div class="list-title">WordPress vs Ghost vs SSG</div>
+            <div class="list-cat">Comparatifs</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="list-num">3</div>
+          <div class="list-body">
+            <div class="list-title">Blog IA gratuit en 2026</div>
+            <div class="list-cat">Tutoriels</div>
+          </div>
+        </div>
+        <div class="list-item">
+          <div class="list-num">4</div>
+          <div class="list-body">
+            <div class="list-title">Pipeline de contenu IA — le système</div>
+            <div class="list-cat">Build in public</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ARTICLE DARK -->
+    <div class="bloc bloc-featured-2">
+      <div class="bloc-inner">
+        <span class="dark-tag">Tutoriels</span>
+        <div class="dark-headline">Mon blog IA automatisé et totalement gratuit (2026)</div>
+        <div class="dark-deck">GitHub + SSG + Cloudflare Pages. Architecture complète, zéro coût d'hébergement. Déployé en 30 minutes.</div>
+        <a href="#" class="dark-link">Voir l'architecture →</a>
+      </div>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="bloc bloc-newsletter">
+      <div class="bloc-inner">
+        <div class="nl-title">La newsletter hebdo</div>
+        <div class="nl-sub">Un résumé des meilleures analyses IA directement dans ta boîte.</div>
+        <div class="nl-form">
+          <input type="email" class="nl-input" placeholder="ton@email.com" />
+          <button class="nl-submit">S'abonner gratuitement</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-logo">Reflex <em>IA</em></div>
+  <div class="footer-note">Tests honnêtes · Comparatifs terrain · Recommandations tranchées</div>
+  <div class="footer-note">© 2026 · reflexe-ia.com</div>
+</footer>
+
+</body>
+</html>

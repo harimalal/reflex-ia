@@ -8,6 +8,7 @@ date: 2026-04-08
 canonical: https://votre-site.com/blog/wordpress-vs-ghost-vs-ssg-blog-ia-2026
 categorie: Comparatifs
 tags: [WordPress, Ghost, SSG, CMS, Blog, Affiliation]
+readingTime: "10 min"
 ---
 
 # WordPress vs Ghost vs Site Statique : lequel choisir pour un blog IA en 2026 ?

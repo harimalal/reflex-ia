@@ -1,65 +1,62 @@
 ---
 import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Sidebar from '../../components/Sidebar.astro';
 
-const posts = (await getCollection('blog'))
-  .filter(p => p.id.startsWith('blog_'))
+const allPosts = (await getCollection('blog'))
+  .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
-const year = new Date().getFullYear();
+const dateStr = (d: Date) =>
+  new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
+
+const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}`;
 ---
 
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog — Reflex IA</title>
-  <meta name="description" content="Tous les articles, comparatifs et analyses de Reflex IA sur les outils IA." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles/editorial.css" />
-</head>
-<body>
-  <div class="site-wrapper">
+<BaseLayout
+  title="Blog — Tous les articles Reflex IA"
+  description="Tous les articles, comparatifs et analyses de Reflex IA sur les outils IA."
+>
 
-    <header class="article-header">
-      <div class="article-meta">
-        <span class="meta-tag">Blog</span>
-        <span class="meta-info">{posts.length} articles</span>
+  <div class="content">
+    <main class="main">
+
+      <div class="breadcrumb">
+        <a href="/" class="bc-link">Accueil</a>
+        <span class="bc-sep">›</span>
+        <span class="bc-current">Tous les articles</span>
       </div>
-      <h1>Tous les articles</h1>
-      <p class="article-intro" style="font-size:16px;">
-        Tests, comparatifs et analyses sur les outils IA. Sans filtre marketing.
-      </p>
-    </header>
 
-    <main>
-      {posts.map(post => (
-        <article style="padding:28px 0;border-bottom:1px solid var(--border);">
-          <div class="article-meta" style="margin-bottom:10px;">
-            <span class="meta-tag">{post.data.format}</span>
-            {post.data.categorie && <span class="meta-info">{post.data.categorie}</span>}
-            <span class="meta-info">
-              {new Intl.DateTimeFormat('fr-FR', { year:'numeric', month:'long', day:'numeric' }).format(post.data.date)}
-            </span>
-          </div>
-          <h2 style="font-family:'Bitter',serif;font-size:22px;font-weight:700;margin:0 0 8px;border:none;padding:0;line-height:1.3;">
-            <a href={`/blog/${post.data.permalink ?? post.slug}`} style="color:var(--ink);text-decoration:none;">
-              {post.data.title}
-            </a>
-          </h2>
-          <p style="color:var(--ink-soft);font-size:15px;margin:0;line-height:1.6;">{post.data.description}</p>
-        </article>
-      ))}
+      <div class="article-table">
+        <div class="at-header">
+          <span>{allPosts.length} article{allPosts.length > 1 ? 's' : ''}</span>
+          <span>tous formats confondus</span>
+        </div>
+
+        {allPosts.map(p => (
+          <a href={articleUrl(p)} class="at-row">
+            <div class="at-tag-col">
+              <span class="at-tag">{p.data.categorie}</span>
+            </div>
+            <div class="at-main-col">
+              <div class="at-title">{p.data.title}</div>
+              <div class="at-meta">
+                {dateStr(p.data.date)}
+                {p.data.readingTime ? ` · ${p.data.readingTime} de lecture` : ''}
+              </div>
+            </div>
+            {p.data.score !== undefined && (
+              <div class="at-score-col">
+                <div class="at-score">{p.data.score}<span>/10</span></div>
+              </div>
+            )}
+          </a>
+        ))}
+      </div>
+
     </main>
 
-    <footer class="article-footer">
-      <p style="font-size:13px;color:var(--ink-muted)">
-        © {year} Reflex IA · <a href="https://reflexe-ia.com">reflexe-ia.com</a>
-      </p>
-    </footer>
-
+    <Sidebar />
   </div>
-</body>
-</html>
+
+</BaseLayout>

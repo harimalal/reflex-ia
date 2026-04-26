@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflex IA — Option L v2 : Tableau</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1612;
+  --cream: #faf8f5;
+  --white: #ffffff;
+  --sand: #f2ead8;
+  --sand-2: #e8e0cc;
+  --accent: #c8522a;
+  --accent-light: rgba(200,82,42,.1);
+  --accent-pale: rgba(200,82,42,.1);
+  --muted: #8a8480;
+  --border: #ddd8cf;
+  --shadow: 0 1px 4px rgba(26,22,18,.08);
+  --shadow-md: 0 2px 12px rgba(26,22,18,.1);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--sand); color:var(--ink); font-family:'DM Sans',sans-serif; }
+
+.option-badge { position:fixed;top:16px;right:16px;background:var(--accent);color:white;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:2px;z-index:100; }
+
+/* ═══════════════════════════════════
+   HEADER — bande unique
+═══════════════════════════════════ */
+.site-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 0 40px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+/* Logo groupe : carré R + texte + tagline */
+.logo-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  margin-right: 32px;
+}
+
+.logo-mark {
+  width: 46px; height: 46px;
+  background: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Bitter', serif;
+  font-size: 28px;
+  color: white;
+  font-weight: 900;
+  flex-shrink: 0;
+  letter-spacing: -.02em;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.logo {
+  font-family: 'Bitter', serif;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -.03em;
+  white-space: nowrap;
+  line-height: 1.1;
+}
+.logo em { color:var(--accent);font-style:italic; }
+
+.logo-tagline {
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: .04em;
+  white-space: nowrap;
+  font-style: italic;
+}
+
+/* NAV centrée */
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  flex: 1;
+}
+
+.hn-link {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 7px 13px;
+  border-radius: 4px;
+  transition: background .15s, color .15s;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hn-link:hover { background: var(--sand); color: var(--ink); }
+.hn-link.active { background: var(--accent-light); color: var(--accent); font-weight: 600; }
+
+/* Badge compteur articles */
+.hn-count {
+  font-size: 10px;
+  font-weight: 700;
+  background: var(--sand-2);
+  color: var(--muted);
+  padding: 1px 6px;
+  border-radius: 10px;
+  letter-spacing: 0;
+}
+.hn-link.active .hn-count {
+  background: rgba(200,82,42,.15);
+  color: var(--accent);
+}
+.hn-link:hover .hn-count {
+  background: var(--border);
+  color: var(--ink);
+}
+
+/* Bouton seul à droite */
+.ht-right {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.hn-spacer { flex:1; }
+
+/* Bouton pill (style F) */
+.pill-btn {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .15s;
+}
+.pill-btn:hover { background: var(--accent); }
+
+/* ═══════════════════════════════════
+   LAYOUT CONTENT
+═══════════════════════════════════ */
+.content {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 0;
+}
+
+.main { border-right: 1px solid var(--border); }
+
+/* ═══════════════════════════════════
+   HERO ARTICLE
+═══════════════════════════════════ */
+.hero-article {
+  background: var(--white);
+  padding: 44px 48px;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 40px;
+  align-items: start;
+}
+
+.ha-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-pale);
+  border: 1px solid rgba(200,82,42,.2);
+  padding: 4px 10px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.ha-title {
+  font-family: 'Bitter', serif;
+  font-size: clamp(26px, 2.8vw, 38px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  margin-bottom: 14px;
+}
+.ha-title em { font-style:italic;color:var(--accent); }
+
+.ha-deck {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #4a4540;
+  margin-bottom: 24px;
+}
+
+.ha-footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ha-btn {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 11px 26px;
+  border-radius: 3px;
+  transition: background .15s;
+}
+.ha-btn:hover { background: var(--accent); }
+
+.ha-btn-ghost {
+  display: inline-block;
+  border: 1.5px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 3px;
+  transition: border-color .15s, color .15s;
+}
+.ha-btn-ghost:hover { border-color: var(--ink); color: var(--ink); }
+
+.ha-meta { font-size:12px;color:var(--muted);letter-spacing:.04em; }
+
+.ha-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ha-score-block {
+  background: var(--sand);
+  border: 1px solid var(--border);
+  padding: 16px;
+  text-align: center;
+}
+.ha-score-label { font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px; }
+.ha-score-val {
+  font-family: 'Bitter', serif;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.04em;
+  color: var(--accent);
+}
+.ha-score-sub { font-size:10px;color:var(--muted);margin-top:4px;letter-spacing:.08em; }
+
+.ha-verdict {
+  background: var(--sand);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  padding: 14px;
+}
+.ha-verdict-label { font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px; }
+.ha-verdict-text { font-size:12.5px;color:#3d3830;line-height:1.55;font-style:italic; }
+
+/* ═══════════════════════════════════
+   TABLE ARTICLES
+═══════════════════════════════════ */
+.articles-header {
+  display: grid;
+  grid-template-columns: 100px 1fr 140px 80px 60px;
+  gap: 16px;
+  padding: 10px 48px;
+  background: var(--sand-2);
+  border-bottom: 1px solid var(--border);
+}
+.col-head {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.article-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 140px 80px 60px;
+  gap: 16px;
+  padding: 18px 48px;
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+  align-items: center;
+  cursor: pointer;
+  transition: background .12s;
+}
+.article-row:nth-child(even) { background: var(--cream); }
+.article-row:hover { background: var(--accent-pale); }
+
+.row-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  text-align: center;
+  border: 1px solid;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+.row-title {
+  font-family: 'Bitter', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  margin-bottom: 3px;
+}
+.row-desc { font-size:12px;color:var(--muted);line-height:1.45; }
+.row-cat { font-size:12px;color:var(--muted);letter-spacing:.04em; }
+.row-date { font-size:12px;color:var(--muted);letter-spacing:.04em; }
+.row-time {
+  font-family: 'Bitter', serif;
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--border);
+  letter-spacing: -.02em;
+  text-align: right;
+}
+
+.table-footer {
+  padding: 16px 48px;
+  background: var(--sand-2);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.tf-info { font-size:12px;color:var(--muted);letter-spacing:.04em; }
+.tf-link {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--cream);
+  background: var(--ink);
+  text-decoration: none;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 9px 20px;
+  border-radius: 3px;
+  transition: background .15s;
+}
+.tf-link:hover { background: var(--accent); }
+
+/* ═══════════════════════════════════
+   SIDEBAR
+═══════════════════════════════════ */
+.sidebar {
+  padding: 32px 28px;
+  background: var(--white);
+  border-left: 1px solid var(--border);
+}
+
+.sb-section { margin-bottom: 32px; }
+.sb-title {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+/* NEWSLETTER BLOC NOIR (en premier, remplace verdicts) */
+.nl-block {
+  background: var(--ink);
+  padding: 22px;
+}
+.nl-title {
+  font-family: 'Bitter', serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--cream);
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+.nl-sub {
+  font-size: 12px;
+  color: rgba(250,248,245,.55);
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+.nl-input {
+  width: 100%;
+  border: 1px solid rgba(255,255,255,.15);
+  background: rgba(255,255,255,.06);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  outline: none;
+}
+.nl-input::placeholder { color: rgba(250,248,245,.35); }
+.nl-input:focus { border-color: var(--accent); }
+.nl-btn {
+  width: 100%;
+  background: var(--accent);
+  color: white;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 11px;
+  cursor: pointer;
+  transition: opacity .15s;
+}
+.nl-btn:hover { opacity: .9; }
+.nl-note {
+  font-size: 10px;
+  color: rgba(250,248,245,.3);
+  margin-top: 10px;
+  letter-spacing: .04em;
+  text-align: center;
+}
+
+/* VERDICTS OUTILS (sans barres) */
+.verdict-card {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+.verdict-card:last-child { border-bottom: none; }
+
+.verdict-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+.verdict-tool {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--ink);
+}
+.verdict-score {
+  font-family: 'Bitter', serif;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--accent);
+  letter-spacing: -.02em;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.verdict-score span {
+  font-size: 10px;
+  font-weight: 400;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--muted);
+  letter-spacing: .06em;
+}
+.verdict-note {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.55;
+  font-style: italic;
+}
+
+/* ═══════════════════════════════════
+   FOOTER
+═══════════════════════════════════ */
+.site-footer {
+  background: var(--ink);
+  padding: 20px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-logo { font-family:'Bitter',serif;font-size:16px;font-weight:900;color:var(--cream); }
+.footer-logo em { color:var(--accent);font-style:italic; }
+.footer-note { font-size:11px;color:rgba(250,248,245,.4);letter-spacing:.04em; }
+</style>
+</head>
+<body>
+
+<div class="option-badge">Option L v2</div>
+
+<!-- HEADER BANDE UNIQUE -->
+<header class="site-header">
+  <div class="logo-group">
+    <div class="logo-mark">R</div>
+    <div class="logo-text">
+      <div class="logo">REFLEX <em>IA</em></div>
+      <div class="logo-tagline">L'IA pour tous, l'IA facile.</div>
+    </div>
+  </div>
+
+  <nav class="header-nav">
+    <a href="#" class="hn-link active">Accueil</a>
+    <a href="#" class="hn-link">Outils IA <span class="hn-count">5</span></a>
+    <a href="#" class="hn-link">Comparatifs <span class="hn-count">3</span></a>
+    <a href="#" class="hn-link">Tutoriels <span class="hn-count">4</span></a>
+    <a href="#" class="hn-link">Build in public <span class="hn-count">1</span></a>
+  </nav>
+
+  <div class="ht-right">
+    <a href="#" class="pill-btn">Newsletter →</a>
+  </div>
+</header>
+
+<div class="content">
+  <main class="main">
+
+    <!-- HERO -->
+    <div class="hero-article">
+      <div>
+        <div class="ha-tag">Outils IA · Analyse terrain</div>
+        <h1 class="ha-title">OpenClaw : ce que personne ne te dit <em>avant</em> de l'installer</h1>
+        <p class="ha-deck">Coûts réels, incidents documentés, pour qui c'est fait — tout ce qu'il faut savoir sur l'agent IA autonome open-source le plus puissant avant de lui donner les clés de ta machine.</p>
+        <div class="ha-footer">
+          <a href="#" class="ha-btn">Lire l'analyse →</a>
+          <a href="#" class="ha-btn-ghost">Voir tous les articles</a>
+          <div class="ha-meta">24 avril 2026 · 12 min</div>
+        </div>
+      </div>
+      <div class="ha-right">
+        <div class="ha-score-block">
+          <div class="ha-score-label">Note terrain</div>
+          <div class="ha-score-val">7.1</div>
+          <div class="ha-score-sub">/10 · Test Reflex IA</div>
+        </div>
+        <div class="ha-verdict">
+          <div class="ha-verdict-label">Verdict</div>
+          <div class="ha-verdict-text">"Puissant si tu maîtrises les risques. Dangereux sinon."</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABLE -->
+    <div class="articles-header">
+      <div class="col-head">Catégorie</div>
+      <div class="col-head">Article</div>
+      <div class="col-head">Format</div>
+      <div class="col-head">Date</div>
+      <div class="col-head" style="text-align:right">Durée</div>
+    </div>
+
+    <div class="article-row">
+      <div class="row-badge" style="color:#5a6a9a;border-color:rgba(90,106,154,.3);background:rgba(90,106,154,.08)">Build in public</div>
+      <div class="row-content">
+        <div class="row-title">Mon système de production de contenu IA — 6 fichiers, 10 formats, zéro variabilité</div>
+        <div class="row-desc">Personas, voix éditoriale, anti-patterns IA : architecture complète d'un système qui publie sans perdre en qualité.</div>
+      </div>
+      <div class="row-cat">Build in public</div>
+      <div class="row-date">22 avr. 2026</div>
+      <div class="row-time">9</div>
+    </div>
+
+    <div class="article-row">
+      <div class="row-badge" style="color:#8a6a42;border-color:rgba(138,106,66,.3);background:rgba(138,106,66,.08)">Comparatifs</div>
+      <div class="row-content">
+        <div class="row-title">WordPress vs Ghost vs Site Statique — lequel choisir pour un blog IA en 2026 ?</div>
+        <div class="row-desc">Prix réels, gestion du Markdown, SEO, affiliation. Comparatif terrain avec verdict par profil.</div>
+      </div>
+      <div class="row-cat">Comparatif</div>
+      <div class="row-date">8 avr. 2026</div>
+      <div class="row-time">10</div>
+    </div>
+
+    <div class="article-row">
+      <div class="row-badge" style="color:var(--accent);border-color:rgba(200,82,42,.3);background:rgba(200,82,42,.08)">Outils IA</div>
+      <div class="row-content">
+        <div class="row-title">Gamma App : créer des présentations pro avec l'IA en moins de 60 secondes</div>
+        <div class="row-desc">Fonctionnalités, tarifs, comparatif PowerPoint — 70 millions d'utilisateurs ont arrêté de souffrir devant des slides vides.</div>
+      </div>
+      <div class="row-cat">Test terrain</div>
+      <div class="row-date">8 avr. 2026</div>
+      <div class="row-time">7</div>
+    </div>
+
+    <div class="article-row">
+      <div class="row-badge" style="color:#4a7a5a;border-color:rgba(74,122,90,.3);background:rgba(74,122,90,.08)">Tutoriels</div>
+      <div class="row-content">
+        <div class="row-title">Mon système de blog IA automatisé et totalement gratuit (2026)</div>
+        <div class="row-desc">GitHub + Astro + Cloudflare Pages. Architecture complète, zéro coût d'hébergement, déploiement en 27 secondes.</div>
+      </div>
+      <div class="row-cat">Guide complet</div>
+      <div class="row-date">8 avr. 2026</div>
+      <div class="row-time">9</div>
+    </div>
+
+    <div class="table-footer">
+      <div class="tf-info">5 articles publiés</div>
+      <a href="#" class="tf-link">Voir tous les articles →</a>
+    </div>
+
+  </main>
+
+  <aside class="sidebar">
+
+    <!-- NEWSLETTER EN PREMIER (remplace verdicts) -->
+    <div class="sb-section">
+      <div class="sb-title">Newsletter</div>
+      <div class="nl-block">
+        <div class="nl-sub" style="color:white;font-size:13.5px;line-height:1.55;margin-bottom:18px;">Les outils et systèmes IA les plus simples et les plus efficaces dans ta boite mail.</div>
+        <input type="email" class="nl-input" placeholder="ton@email.com" />
+        <button class="nl-btn">S'abonner gratuitement</button>
+        <div class="nl-note">Désinscription en 1 clic · Zéro spam</div>
+      </div>
+    </div>
+
+    <!-- VERDICTS OUTILS -->
+    <div class="sb-section">
+      <div class="sb-title">TOP IA DU MOMENT</div>
+
+      <div class="verdict-card">
+        <div class="verdict-header">
+          <div class="verdict-tool">Gamma App</div>
+          <div class="verdict-score">8.2<span>/10</span></div>
+        </div>
+        <div class="verdict-note">Excellent pour présenter vite. Faible pour le contrôle précis du design.</div>
+      </div>
+
+      <div class="verdict-card">
+        <div class="verdict-header">
+          <div class="verdict-tool">OpenClaw</div>
+          <div class="verdict-score">7.1<span>/10</span></div>
+        </div>
+        <div class="verdict-note">Puissant si tu maîtrises les risques. Dangereux pour les autres.</div>
+      </div>
+
+      <div class="verdict-card">
+        <div class="verdict-header">
+          <div class="verdict-tool">Ghost CMS</div>
+          <div class="verdict-score">7.6<span>/10</span></div>
+        </div>
+        <div class="verdict-note">Meilleur compromis blog IA avec monétisation intégrée.</div>
+      </div>
+
+      <div class="verdict-card">
+        <div class="verdict-header">
+          <div class="verdict-tool">Perplexity</div>
+          <div class="verdict-score">8.4<span>/10</span></div>
+        </div>
+        <div class="verdict-note">Référence pour la recherche avec sources. Coût maîtrisé.</div>
+      </div>
+
+    </div>
+
+  </aside>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-logo">Reflex <em>IA</em></div>
+  <div class="footer-note">Tests honnêtes · Comparatifs terrain · Recommandations tranchées</div>
+  <div class="footer-note">© 2026 · reflexe-ia.com</div>
+</footer>
+
+</body>
+</html>

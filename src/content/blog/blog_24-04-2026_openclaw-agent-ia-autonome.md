@@ -9,6 +9,13 @@ categorie: "Outils IA"
 tags: ["OpenClaw", "agent IA", "automatisation", "open-source"]
 canonical: ""
 author: "Reflex IA"
+readingTime: "12 min"
+score: 7.1
+verdict: "Puissant si tu maîtrises les risques. Dangereux sinon. À réserver aux profils techniques."
+verdictBox:
+  pourQui: "Devs et power users — pas les débutants"
+  fort: "Autonomie complète · Open-source"
+  faible: "Coûts API non plafonnés · Risques réels"
 ---
 
 # OpenClaw : ce que personne ne te dit avant de l'installer

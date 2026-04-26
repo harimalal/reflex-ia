@@ -1,86 +1,142 @@
 ---
+import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import BaseLayout from './BaseLayout.astro';
+import Sidebar from '../components/Sidebar.astro';
 
 interface Props {
-  title: string;
-  description: string;
-  date: Date;
-  author?: string;
-  format?: string;
-  tags?: string[];
-  canonical?: string;
-  categorie?: string;
-  permalink?: string;
-  charte?: string;
+  post: CollectionEntry<'blog'>;
 }
 
-const {
-  title,
-  description,
-  date,
-  author = 'Reflex IA',
-  format = 'blog',
-  tags = [],
-  canonical,
-  categorie,
-} = Astro.props;
+const { post } = Astro.props;
+const { title, description, date, categorie, score, verdict, verdictBox, readingTime, canonical, permalink } = post.data;
 
-const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
-  year: 'numeric',
-  month: 'long',
-  day: 'numeric',
-}).format(new Date(date));
+// Calculer prev / next (triés par date décroissante)
+const allPosts = (await getCollection('blog'))
+  .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
-const year = new Date().getFullYear();
+const idx = allPosts.findIndex(p => p.id === post.id);
+const nextPost = idx > 0 ? allPosts[idx - 1] : null;        // plus récent
+const prevPost = idx < allPosts.length - 1 ? allPosts[idx + 1] : null; // plus ancien
+
+const dateFormatted = new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'long', year:'numeric' }).format(new Date(date));
+
+// Slug de catégorie pour activeNav
+const catSlug = (categorie ?? '').toLowerCase().replace(/\s+/g, '-').replace(/é/g, 'e');
+
+const articleUrl = (p: CollectionEntry<'blog'>) => `/blog/${p.data.permalink ?? p.slug}`;
 ---
 
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title} — Reflex IA</title>
-  <meta name="description" content={description} />
-  {canonical && <link rel="canonical" href={canonical} />}
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles/editorial.css" />
-</head>
-<body>
+<BaseLayout title={title} description={description} canonical={canonical} activeNav={catSlug}>
 
   <div class="reading-bar" id="rb"></div>
 
-  <div class="site-wrapper">
-    <article>
-      <header class="article-header">
-        <div class="article-meta">
-          <span class="meta-tag">{format.toUpperCase()}</span>
-          {categorie && <span class="meta-tag" style="background:var(--accent-soft);color:var(--accent)">{categorie}</span>}
-          <span class="meta-info">{dateFormatted} · {author}</span>
+  <div class="content">
+    <main class="main">
+
+      <!-- BREADCRUMB -->
+      <div class="breadcrumb">
+        <a href="/" class="bc-link">Accueil</a>
+        <span class="bc-sep">›</span>
+        {categorie && (
+          <>
+            <a href={`/${catSlug}`} class="bc-link">{categorie}</a>
+            <span class="bc-sep">›</span>
+          </>
+        )}
+        <span class="bc-current">{title.length > 60 ? title.substring(0, 57) + '…' : title}</span>
+      </div>
+
+      <!-- EN-TÊTE ARTICLE -->
+      <div class="article-header">
+        <div class="ah-tag">{categorie ?? 'Article'}{readingTime ? ` · ${readingTime} de lecture` : ''}</div>
+        <h1 class="ah-title">{title}</h1>
+        <p class="ah-deck">{description}</p>
+        <div class="ah-meta">
+          <div class="ah-meta-item">{dateFormatted}</div>
+          {readingTime && <><div class="ah-meta-sep"></div><div class="ah-meta-item">{readingTime} de lecture</div></>}
+          {score !== undefined && (
+            <div class="ah-score-inline" style="margin-left:auto">
+              <div class="ah-score-label">Note terrain</div>
+              <div style="display:flex;align-items:baseline;gap:3px">
+                <div class="ah-score-val">{score}</div>
+                <div class="ah-score-denom">/10</div>
+              </div>
+            </div>
+          )}
         </div>
-        <h1>{title}</h1>
-        <p class="article-intro">{description}</p>
-      </header>
+      </div>
 
-      <slot />
+      <!-- VERDICT BOX (uniquement si verdictBox présent) -->
+      {verdictBox && (
+        <div class="verdict-box">
+          <div class="verdict-box-label">VERDICT REFLEX IA</div>
+          <div class="vb-item">
+            <div class="vb-item-label">Pour qui</div>
+            <div class="vb-item-val">{verdictBox.pourQui}</div>
+          </div>
+          <div class="vb-item">
+            <div class="vb-item-label">Point fort</div>
+            <div class="vb-item-val good">{verdictBox.fort}</div>
+          </div>
+          <div class="vb-item">
+            <div class="vb-item-label">Point faible</div>
+            <div class="vb-item-val bad">{verdictBox.faible}</div>
+          </div>
+        </div>
+      )}
 
-      <footer class="article-footer">
-        {tags.length > 0 && <p class="keywords">{tags.join(' · ')}</p>}
-        <p style="font-size:13px;color:var(--ink-muted);margin-top:16px">
-          © {year} Reflex IA ·
-          <a href="https://reflexe-ia.com">reflexe-ia.com</a>
-        </p>
-      </footer>
-    </article>
+      <!-- CONTENU MARKDOWN COMPLET -->
+      <div class="article-body">
+        <slot />
+
+        <!-- SCORE BLOC FINAL (uniquement si score présent) -->
+        {score !== undefined && verdict && (
+          <div class="score-block-inline">
+            <div class="sbi-score">
+              <div class="sbi-val">{score}</div>
+              <div class="sbi-denom">/10</div>
+            </div>
+            <div class="sbi-divider"></div>
+            <div>
+              <div class="sbi-label">Verdict Reflex IA</div>
+              <div class="sbi-verdict">"{verdict}"</div>
+            </div>
+          </div>
+        )}
+
+        <!-- NAVIGATION PREV / NEXT -->
+        {(prevPost || nextPost) && (
+          <div class="article-cta">
+            {prevPost && (
+              <a href={articleUrl(prevPost)} class="cta-prev">
+                <div class="cta-dir">← Article précédent</div>
+                <div class="cta-title">{prevPost.data.title}</div>
+              </a>
+            )}
+            {nextPost && (
+              <a href={articleUrl(nextPost)} class="cta-next">
+                <div class="cta-dir">Article suivant →</div>
+                <div class="cta-title">{nextPost.data.title}</div>
+              </a>
+            )}
+          </div>
+        )}
+      </div>
+
+    </main>
+
+    <Sidebar currentPostId={post.id} currentCategorie={categorie} />
   </div>
 
-  <script>
-    const rb = document.getElementById('rb');
-    window.addEventListener('scroll', () => {
-      if (!rb) return;
-      const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
-      rb.style.width = Math.min(pct, 100) + '%';
-    });
-  </script>
-</body>
-</html>
+</BaseLayout>
+
+<script>
+  const rb = document.getElementById('rb');
+  window.addEventListener('scroll', () => {
+    if (!rb) return;
+    const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+    rb.style.width = Math.min(pct, 100) + '%';
+  });
+</script>

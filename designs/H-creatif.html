@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflex IA — Option H : Créatif</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1612;
+  --cream: #faf8f5;
+  --cream-warm: #f2ead8;
+  --accent: #c8522a;
+  --accent-pale: rgba(200,82,42,.12);
+  --muted: #8a8480;
+  --border: #ddd8cf;
+  --gold: #b8922a;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.option-badge {
+  position: fixed; top: 16px; right: 16px;
+  background: var(--accent); color: white;
+  font-size: 11px; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 2px; z-index: 100;
+}
+
+/* HEADER ASYMÉTRIQUE */
+.site-header {
+  padding: 24px 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.logo {
+  font-family: 'Bitter', serif;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -.02em;
+}
+.logo em { color: var(--accent); font-style: italic; }
+
+.logo-sub {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--border);
+}
+.header-nav a {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 9px 18px;
+  border-right: 1px solid var(--border);
+  transition: background .15s, color .15s;
+}
+.header-nav a:last-child { border-right: none; }
+.header-nav a:hover { background: var(--ink); color: var(--cream); }
+.header-nav a.active { background: var(--accent); color: white; }
+
+/* HERO CRÉATIF — grand titre diagonal */
+.hero {
+  padding: 0 56px;
+  padding-top: 0;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Ligne déco diagonale */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%;
+  width: 1px; height: 100%;
+  background: var(--border);
+  transform: rotate(8deg) translateX(-50%);
+  transform-origin: top center;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 5fr 4fr;
+  gap: 0;
+  position: relative;
+}
+
+.hero-main {
+  padding: 64px 64px 64px 0;
+  border-right: 1px solid transparent;
+}
+
+/* KICKER */
+.kicker-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.kicker-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-pale);
+  border: 1px solid rgba(200,82,42,.25);
+  padding: 5px 12px;
+}
+.kicker-sep {
+  width: 1px; height: 16px;
+  background: var(--border);
+}
+.kicker-date {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .08em;
+}
+
+/* GRAND TITRE */
+.mega-title {
+  font-family: 'Bitter', serif;
+  font-size: clamp(38px, 5vw, 68px);
+  font-weight: 900;
+  line-height: .98;
+  letter-spacing: -.04em;
+  margin-bottom: 28px;
+}
+.mega-title em {
+  font-style: italic;
+  color: var(--accent);
+  display: block;
+}
+
+.hero-deck {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #4a4540;
+  max-width: 54ch;
+  margin-bottom: 36px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-ink {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-decoration: none;
+  padding: 14px 32px;
+}
+
+.btn-ghost {
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: .04em;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-ghost::after { content: '↓'; font-size: 16px; }
+
+/* HERO SIDE */
+.hero-side {
+  padding: 64px 0 64px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* MANIFESTE vertical */
+.manifeste-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 36px;
+}
+
+.manifeste-label {
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  position: absolute;
+  left: 56px;
+  top: 50%;
+  transform: rotate(180deg) translateY(50%);
+}
+
+.manifeste-quote {
+  font-family: 'Bitter', serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--ink);
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid var(--accent);
+}
+
+.mini-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.mini-art {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.mini-art:last-child { border-bottom: none; padding-bottom: 0; }
+
+.mini-dot {
+  width: 6px; height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  margin-top: 7px;
+  flex-shrink: 0;
+}
+
+.mini-title {
+  font-family: 'Bitter', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  margin-bottom: 3px;
+}
+.mini-cat {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* SECTION GRILLE CREATIVE */
+.creative-section {
+  padding: 0 56px;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-bar {
+  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0;
+}
+.bar-label {
+  font-family: 'Bitter', serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.bar-line { flex: 1; height: 1px; background: var(--border); }
+.bar-link { font-size: 11px; color: var(--accent); font-weight: 700; text-decoration: none; letter-spacing: .06em; }
+
+/* GRILLE ASYMÉTRIQUE */
+.asym-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 0;
+}
+
+.asym-card {
+  padding: 36px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+.asym-card:last-child, .asym-card:nth-child(3) { border-right: none; }
+.asym-card:nth-child(4), .asym-card:nth-child(5) { border-bottom: none; }
+
+.asym-card.tall {
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+}
+
+.asym-card.accent-bg {
+  background: var(--accent);
+}
+
+.card-cat {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+  display: block;
+}
+.asym-card.accent-bg .card-cat {
+  color: rgba(255,255,255,.7);
+}
+
+.card-title {
+  font-family: 'Bitter', serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.02em;
+  margin-bottom: 10px;
+}
+.asym-card.tall .card-title {
+  font-size: clamp(22px, 2vw, 28px);
+  flex: 1;
+}
+.asym-card.accent-bg .card-title {
+  color: white;
+}
+
+.card-deck {
+  font-size: 13.5px;
+  color: #5a5550;
+  line-height: 1.65;
+}
+.asym-card.accent-bg .card-deck {
+  color: rgba(255,255,255,.8);
+}
+
+.card-link {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  text-decoration: none;
+  margin-top: 16px;
+}
+.asym-card.accent-bg .card-link { color: white; border-bottom: 1px solid rgba(255,255,255,.4); }
+.card-link::after { content: ' →'; }
+
+/* CORNER DECO */
+.corner-deco {
+  position: absolute;
+  top: 0; right: 0;
+  font-family: 'Bitter', serif;
+  font-size: 72px;
+  font-weight: 900;
+  font-style: italic;
+  color: var(--cream-warm);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+.asym-card.accent-bg .corner-deco {
+  color: rgba(0,0,0,.08);
+}
+
+/* SIGNATURE SECTION */
+.signature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 2px solid var(--ink);
+}
+
+.sig-left {
+  padding: 56px;
+  border-right: 1px solid var(--border);
+}
+
+.sig-headline {
+  font-family: 'Bitter', serif;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  margin-bottom: 24px;
+}
+
+.sig-sub {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 32px;
+  max-width: 44ch;
+}
+
+.sig-btn {
+  display: inline-block;
+  border: 2px solid var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 14px 36px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: background .2s, color .2s;
+}
+.sig-btn:hover { background: var(--ink); color: var(--cream); }
+
+.sig-right {
+  padding: 56px;
+  background: var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sig-promise {
+  font-family: 'Bitter', serif;
+  font-size: 14px;
+  font-style: italic;
+  color: rgba(250,248,245,.5);
+  letter-spacing: .04em;
+  margin-bottom: 32px;
+}
+
+.promise-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.promise-item:last-child { border-bottom: none; }
+
+.promise-icon {
+  font-family: 'Bitter', serif;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--accent);
+  min-width: 28px;
+}
+
+.promise-text {
+  font-size: 14px;
+  color: rgba(250,248,245,.8);
+  line-height: 1.55;
+}
+.promise-text strong {
+  display: block;
+  color: var(--cream);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+/* FOOTER */
+.site-footer {
+  background: var(--cream);
+  border-top: 1px solid var(--border);
+  padding: 28px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-logo {
+  font-family: 'Bitter', serif;
+  font-size: 16px;
+  font-weight: 900;
+}
+.footer-logo em { color: var(--accent); font-style: italic; }
+.footer-note { font-size: 11px; color: var(--muted); letter-spacing: .04em; }
+</style>
+</head>
+<body>
+
+<div class="option-badge">Option H — Créatif</div>
+
+<header class="site-header">
+  <div>
+    <div class="logo">Reflex <em>IA</em></div>
+    <div class="logo-sub">Média IA indépendant</div>
+  </div>
+  <nav class="header-nav">
+    <a href="#" class="active">Accueil</a>
+    <a href="#">Outils IA</a>
+    <a href="#">Comparatifs</a>
+    <a href="#">Tutoriels</a>
+    <a href="#">Build in public</a>
+    <a href="#">Newsletter</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-main">
+      <div class="kicker-row">
+        <span class="kicker-tag">Analyse terrain</span>
+        <div class="kicker-sep"></div>
+        <span class="kicker-date">24 avril 2026</span>
+      </div>
+      <h1 class="mega-title">
+        OpenClaw :<br />
+        ce que personne<br />
+        ne te dit
+        <em>avant.</em>
+      </h1>
+      <p class="hero-deck">
+        Coûts réels, incidents documentés, pour qui c'est fait — tout ce qu'il faut savoir sur l'agent IA autonome le plus puissant du marché open-source avant de lui donner les clés de ta machine.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn-ink">Lire l'analyse →</a>
+        <a href="#articles" class="btn-ghost">Tous les articles</a>
+      </div>
+    </div>
+
+    <div class="hero-side">
+      <div class="manifeste-block">
+        <div class="manifeste-quote">
+          "Tests honnêtes. Comparatifs terrain. Recommandations tranchées. Pour indépendants et petites structures qui veulent utiliser l'IA sans se faire avoir."
+        </div>
+      </div>
+      <div class="mini-articles">
+        <div class="mini-art">
+          <div class="mini-dot"></div>
+          <div>
+            <div class="mini-title">Système de contenu IA — 6 fichiers, 10 formats</div>
+            <div class="mini-cat">Tutoriels · Build in public</div>
+          </div>
+        </div>
+        <div class="mini-art">
+          <div class="mini-dot"></div>
+          <div>
+            <div class="mini-title">WordPress vs Ghost vs Site Statique en 2026</div>
+            <div class="mini-cat">Comparatifs</div>
+          </div>
+        </div>
+        <div class="mini-art">
+          <div class="mini-dot"></div>
+          <div>
+            <div class="mini-title">Blog IA automatisé et gratuit — pipeline complet</div>
+            <div class="mini-cat">Tutoriels</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GRILLE CRÉATIVE -->
+<section class="creative-section" id="articles">
+  <div class="section-bar">
+    <span class="bar-label">Derniers articles</span>
+    <div class="bar-line"></div>
+    <a href="#" class="bar-link">Voir tout →</a>
+  </div>
+  <div class="asym-grid">
+    <div class="asym-card tall">
+      <div class="corner-deco">01</div>
+      <span class="card-cat">Outils IA</span>
+      <div class="card-title">Gamma App : créer des présentations pro avec l'IA en 60 secondes</div>
+      <div class="card-deck">Fonctionnalités testées en conditions réelles, tarifs comparés, verdict honnête vs PowerPoint. Ce qui marche. Ce qui ne marche pas.</div>
+      <a href="#" class="card-link">Lire l'article</a>
+    </div>
+    <div class="asym-card accent-bg">
+      <div class="corner-deco">02</div>
+      <span class="card-cat">Tutoriels</span>
+      <div class="card-title">Blog IA automatisé et gratuit (2026)</div>
+      <div class="card-deck">GitHub + Cloudflare Pages. Zéro coût.</div>
+      <a href="#" class="card-link">Lire</a>
+    </div>
+    <div class="asym-card">
+      <div class="corner-deco">03</div>
+      <span class="card-cat">Build in public</span>
+      <div class="card-title">Pipeline de contenu IA — le calcul long terme</div>
+      <div class="card-deck">1 semaine = 10 semaines de routine.</div>
+      <a href="#" class="card-link">Lire</a>
+    </div>
+    <div class="asym-card" style="border-bottom:none;">
+      <span class="card-cat">Comparatifs</span>
+      <div class="card-title">Claude vs GPT-4o pour l'écriture longue</div>
+      <div class="card-deck">Cohérence, voix, longueur. Test terrain.</div>
+    </div>
+    <div class="asym-card" style="border-bottom:none;border-right:none;">
+      <span class="card-cat">Outils IA</span>
+      <div class="card-title">Perplexity vs ChatGPT pour la recherche</div>
+      <div class="card-deck">Sources, précision, coût par requête.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION SIGNATURE -->
+<div class="signature">
+  <div class="sig-left">
+    <div class="sig-headline">L'IA sans le bruit marketing.</div>
+    <p class="sig-sub">
+      Tests honnêtes, comparatifs terrain, recommandations tranchées pour indépendants et petites structures.
+    </p>
+    <a href="#" class="sig-btn">Parcourir tous les articles</a>
+  </div>
+  <div class="sig-right">
+    <div class="sig-promise">La promesse Reflex IA</div>
+    <div class="promise-item">
+      <div class="promise-icon">01</div>
+      <div class="promise-text">
+        <strong>Tests terrain réels</strong>
+        Chaque outil est testé en conditions de travail réelles, pas sur des demos.
+      </div>
+    </div>
+    <div class="promise-item">
+      <div class="promise-icon">02</div>
+      <div class="promise-text">
+        <strong>Comparatifs honnêtes</strong>
+        On dit ce qui ne marche pas. Même si l'outil est populaire.
+      </div>
+    </div>
+    <div class="promise-item">
+      <div class="promise-icon">03</div>
+      <div class="promise-text">
+        <strong>Recommandations tranchées</strong>
+        Pas de "ça dépend". Un verdict clair par profil d'usage.
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-logo">Reflex <em>IA</em></div>
+  <div class="footer-note">Tests honnêtes · Comparatifs terrain · Recommandations tranchées</div>
+  <div class="footer-note">© 2026 · reflexe-ia.com</div>
+</footer>
+
+</body>
+</html>

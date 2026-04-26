@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflex IA — Option B : Manifeste</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1612;
+  --cream: #faf8f5;
+  --accent: #c8522a;
+  --muted: #8a8480;
+  --border: #d8d3cb;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+/* OPTION BADGE */
+.option-badge {
+  position: fixed; top: 16px; right: 16px;
+  background: var(--accent); color: white;
+  font-size: 11px; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 2px; z-index: 100;
+}
+
+/* HERO MANIFESTE */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 72px;
+  border-bottom: 3px solid var(--ink);
+  position: relative;
+}
+
+.hero-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 48px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.hero-label::after {
+  content: '';
+  display: inline-block;
+  width: 48px;
+  height: 1px;
+  background: var(--accent);
+}
+
+.hero-title {
+  font-family: 'Bitter', serif;
+  font-size: clamp(56px, 8vw, 112px);
+  font-weight: 900;
+  line-height: .95;
+  letter-spacing: -.04em;
+  margin-bottom: 48px;
+  max-width: 16ch;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.hero-statement {
+  font-family: 'Bitter', serif;
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.5;
+  max-width: 60ch;
+  color: #4a4540;
+  margin-bottom: 56px;
+  border-left: 3px solid var(--accent);
+  padding-left: 24px;
+}
+
+.hero-cta {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.cta-primary {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 16px 40px;
+  border: 2px solid var(--ink);
+  transition: all .2s;
+}
+.cta-primary:hover {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.cta-secondary {
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: .04em;
+}
+
+/* HERO STATS ROW */
+.stats-row {
+  position: absolute;
+  bottom: 48px;
+  right: 72px;
+  display: flex;
+  gap: 48px;
+  align-items: flex-end;
+}
+.stat {
+  text-align: right;
+}
+.stat-number {
+  font-family: 'Bitter', serif;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.03em;
+}
+.stat-label {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* ARTICLES SECTION */
+.articles-section {
+  padding: 0 72px;
+}
+
+.pinned-article {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 0;
+  border-bottom: 2px solid var(--ink);
+  padding: 72px 0;
+  align-items: start;
+}
+
+.pinned-left {
+  padding-right: 64px;
+  border-right: 1px solid var(--border);
+}
+
+.pinned-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 24px;
+  display: block;
+}
+
+.pinned-title {
+  font-family: 'Bitter', serif;
+  font-size: clamp(32px, 3.5vw, 48px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -.03em;
+  margin-bottom: 24px;
+}
+.pinned-title em { font-style: italic; color: var(--accent); }
+
+.pinned-deck {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4a4540;
+  margin-bottom: 32px;
+  max-width: 52ch;
+}
+
+.read-link {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 2px;
+  transition: color .15s, border-color .15s;
+}
+.read-link:hover { color: var(--accent); border-color: var(--accent); }
+
+.pinned-meta {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: .06em;
+  margin-top: 24px;
+}
+
+.pinned-right {
+  padding-left: 64px;
+}
+
+.secondary-article {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border);
+}
+.secondary-article:last-child { border-bottom: none; }
+
+.sec-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+  display: block;
+}
+
+.sec-title {
+  font-family: 'Bitter', serif;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  margin-bottom: 8px;
+}
+
+.sec-deck {
+  font-size: 14px;
+  color: #5a5550;
+  line-height: 1.6;
+}
+
+/* GRID */
+.grid-section {
+  border-bottom: 2px solid var(--ink);
+}
+
+.grid-header {
+  padding: 20px 72px;
+  border-bottom: 1px solid var(--border);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.grid-section-name {
+  font-family: 'Bitter', serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.grid-line { flex: 1; height: 1px; background: var(--border); }
+.grid-more { font-size: 11px; color: var(--accent); font-weight: 600; letter-spacing: .08em; text-decoration: none; }
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0 72px;
+}
+
+.grid-card {
+  padding: 36px 32px 36px 0;
+  border-right: 1px solid var(--border);
+}
+.grid-card:last-child { padding-right: 0; border-right: none; }
+.grid-card:not(:first-child) { padding-left: 32px; }
+
+.card-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+  display: block;
+}
+
+.card-title {
+  font-family: 'Bitter', serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  margin-bottom: 10px;
+}
+
+.card-deck { font-size: 13px; color: #5a5550; line-height: 1.6; }
+
+/* FOOTER */
+.site-footer {
+  padding: 40px 72px;
+  border-top: 3px solid var(--ink);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+}
+
+.footer-logo {
+  font-family: 'Bitter', serif;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: -.02em;
+}
+.footer-logo em { color: var(--accent); font-style: italic; }
+
+.footer-credo {
+  font-family: 'Bitter', serif;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.footer-note {
+  font-size: 11px;
+  color: var(--muted);
+  text-align: right;
+  letter-spacing: .04em;
+}
+</style>
+</head>
+<body>
+
+<div class="option-badge">Option B — Manifeste</div>
+
+<!-- HERO PLEIN ECRAN -->
+<section class="hero">
+  <div class="hero-label">Média IA Indépendant</div>
+  <h1 class="hero-title">Reflex <em>IA</em></h1>
+  <p class="hero-statement">
+    "On teste vraiment. On compare honnêtement.<br />
+    On dit ce qui marche — et ce qui ne marche pas."
+  </p>
+  <div class="hero-cta">
+    <a href="#" class="cta-primary">Lire les articles</a>
+    <span class="cta-secondary">13 analyses publiées · Gratuit</span>
+  </div>
+  <div class="stats-row">
+    <div class="stat">
+      <div class="stat-number" style="color:var(--accent)">13</div>
+      <div class="stat-label">Articles</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">5</div>
+      <div class="stat-label">Comparatifs</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">100%</div>
+      <div class="stat-label">Indépendant</div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLE EN VEDETTE -->
+<div class="articles-section">
+  <div class="pinned-article">
+    <div class="pinned-left">
+      <span class="pinned-tag">Outils IA · Analyse terrain</span>
+      <h2 class="pinned-title">OpenClaw : ce que personne ne te dit <em>avant</em> de l'installer</h2>
+      <p class="pinned-deck">
+        Coûts réels, incidents documentés, pour qui c'est fait — tout ce qu'il faut savoir sur l'agent IA autonome le plus puissant du marché open-source avant de lui donner les clés de ta machine.
+      </p>
+      <a href="#" class="read-link">Lire l'analyse complète</a>
+      <div class="pinned-meta">24 avril 2026 · 12 min de lecture</div>
+    </div>
+    <div class="pinned-right">
+      <div class="secondary-article">
+        <span class="sec-tag">Tutoriels · Build in public</span>
+        <div class="sec-title">Mon système de production de contenu IA — 6 fichiers, 10 formats</div>
+        <div class="sec-deck">Architecture complète : personas, voix éditoriale, anti-patterns IA.</div>
+      </div>
+      <div class="secondary-article">
+        <span class="sec-tag">Comparatifs</span>
+        <div class="sec-title">WordPress vs Ghost vs Site Statique en 2026</div>
+        <div class="sec-deck">Prix réels, Markdown, SEO, affiliation. Verdict par profil.</div>
+      </div>
+      <div class="secondary-article">
+        <span class="sec-tag">Tutoriels</span>
+        <div class="sec-title">Mon blog IA automatisé et gratuit — GitHub + Cloudflare Pages</div>
+        <div class="sec-deck">Zéro coût, pipeline complet, déployé en 30 minutes.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GRILLE 4 COLONNES -->
+<div class="grid-section">
+  <div class="grid-header">
+    <span class="grid-section-name">Derniers articles</span>
+    <div class="grid-line"></div>
+    <a href="#" class="grid-more">Voir tout →</a>
+  </div>
+  <div class="article-grid">
+    <div class="grid-card">
+      <span class="card-tag">Outils IA</span>
+      <div class="card-title">Gamma App : présentation pro en 60 secondes</div>
+      <div class="card-deck">Fonctionnalités, tarifs, comparatif PowerPoint.</div>
+    </div>
+    <div class="grid-card">
+      <span class="card-tag">Build in public</span>
+      <div class="card-title">Pipeline de contenu : 6 fichiers, zéro variabilité</div>
+      <div class="card-deck">Le calcul long terme d'un système plutôt qu'une routine.</div>
+    </div>
+    <div class="grid-card">
+      <span class="card-tag">Outils IA</span>
+      <div class="card-title">Perplexity vs ChatGPT pour la recherche réelle</div>
+      <div class="card-deck">Cas d'usage testés, sources, coût par requête.</div>
+    </div>
+    <div class="grid-card">
+      <span class="card-tag">Comparatifs</span>
+      <div class="card-title">Claude vs GPT-4o pour l'écriture longue</div>
+      <div class="card-deck">Cohérence, voix, longueur. Test en conditions réelles.</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-logo">Reflex <em>IA</em></div>
+  <div class="footer-credo">"Tests honnêtes. Comparatifs terrain.<br />Recommandations tranchées."</div>
+  <div class="footer-note">© 2026 · reflexe-ia.com</div>
+</footer>
+
+</body>
+</html>

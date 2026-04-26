@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflex IA — Option J : Fiches</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1612;
+  --cream: #faf8f5;
+  --paper: #f4ede0;
+  --paper-2: #ede5d2;
+  --white: #ffffff;
+  --accent: #c8522a;
+  --cat-1: #c8522a;   /* Outils IA */
+  --cat-2: #8a6a42;   /* Comparatifs */
+  --cat-3: #4a7a5a;   /* Tutoriels */
+  --cat-4: #5a6a9a;   /* Build in public */
+  --muted: #8a8480;
+  --border: #d8d0be;
+  --shadow: 0 2px 8px rgba(26,22,18,.1);
+  --shadow-lg: 0 6px 24px rgba(26,22,18,.15);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--paper); color:var(--ink); font-family:'DM Sans',sans-serif; min-height:100vh; }
+
+.option-badge { position:fixed;top:16px;right:16px;background:var(--accent);color:white;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:2px;z-index:100; }
+
+/* HEADER */
+.site-header {
+  background: var(--white);
+  border-bottom: 2px solid var(--ink);
+  padding: 0 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  box-shadow: var(--shadow);
+}
+
+.logo-group {}
+.logo { font-family:'Bitter',serif;font-size:22px;font-weight:900;letter-spacing:-.03em; }
+.logo em { color:var(--accent);font-style:italic; }
+.logo-tag { font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:1px; }
+
+.header-tabs {
+  display: flex;
+  height: 100%;
+  gap: 0;
+}
+.htab {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-decoration: none;
+  padding: 0 22px;
+  border-left: 1px solid var(--border);
+  color: var(--muted);
+  border-bottom: 3px solid transparent;
+  transition: color .15s, border-color .15s, background .15s;
+}
+.htab:hover { color: var(--ink); background: var(--paper); }
+.htab.active { color: var(--ink); border-bottom-color: var(--accent); font-weight: 700; }
+.htab.cat-1.active { border-bottom-color: var(--cat-1); }
+.htab.cat-2.active { border-bottom-color: var(--cat-2); }
+.htab.cat-3.active { border-bottom-color: var(--cat-3); }
+.htab.cat-4.active { border-bottom-color: var(--cat-4); }
+
+.header-cta {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 3px;
+}
+
+/* PAGE WRAPPER */
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 48px;
+}
+
+/* SECTION LABEL */
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.sl-name {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.sl-line { flex:1; height:1px; background:var(--border); }
+.sl-count { font-size:11px;color:var(--muted); }
+
+/* FEATURED FICHE */
+.fiche-featured {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--cat-1);
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  overflow: hidden;
+}
+
+.ff-main {
+  padding: 40px;
+  border-right: 1px solid var(--border);
+}
+
+.ff-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--cat-1);
+  background: rgba(200,82,42,.08);
+  border: 1px solid rgba(200,82,42,.2);
+  padding: 4px 10px;
+  margin-bottom: 18px;
+}
+
+.ff-title {
+  font-family: 'Bitter', serif;
+  font-size: clamp(24px, 2.5vw, 36px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  margin-bottom: 16px;
+}
+.ff-title em { font-style:italic; color:var(--cat-1); }
+
+.ff-deck {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #4a4540;
+  margin-bottom: 28px;
+}
+
+.ff-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.ff-meta { font-size:12px;color:var(--muted);letter-spacing:.04em; }
+
+.ff-btn {
+  display: inline-block;
+  background: var(--cat-1);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 10px 24px;
+}
+
+.ff-aside {
+  padding: 32px;
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.ff-aside-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.mini-fiche {
+  padding: 16px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.mini-fiche:last-child { border-bottom: none; }
+
+.mf-tag {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  display: block;
+}
+.mf-title {
+  font-family: 'Bitter', serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  margin-bottom: 4px;
+}
+.mf-deck { font-size:12.5px;color:var(--muted);line-height:1.55; }
+.mf-time { font-size:11px;color:var(--muted);margin-top:5px;font-style:italic; }
+
+/* FICHES GRID */
+.fiches-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 48px;
+}
+
+.fiche {
+  background: var(--white);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow .2s, transform .2s;
+  cursor: pointer;
+}
+.fiche:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.fiche-color-bar {
+  height: 4px;
+}
+
+.fiche-body { padding: 24px; flex:1; display:flex; flex-direction:column; }
+
+.fiche-cat {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.fiche-title {
+  font-family: 'Bitter', serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  margin-bottom: 10px;
+  flex: 1;
+}
+
+.fiche-deck {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 16px;
+}
+
+.fiche-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.fiche-date { font-size:11px;color:var(--muted);font-style:italic;letter-spacing:.04em; }
+.fiche-read {
+  font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
+}
+
+/* SECTION STATS */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 48px;
+  padding: 28px 32px;
+  background: var(--ink);
+}
+
+.stat-box {
+  text-align: center;
+}
+.stat-val {
+  font-family: 'Bitter', serif;
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -.04em;
+  line-height: 1;
+  color: var(--cream);
+  margin-bottom: 4px;
+}
+.stat-val.accent { color: var(--accent); }
+.stat-key { font-size:10px;color:rgba(250,248,245,.4);letter-spacing:.14em;text-transform:uppercase; }
+
+/* FOOTER */
+.site-footer {
+  padding: 24px 48px;
+  border-top: 2px solid var(--ink);
+  background: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-logo { font-family:'Bitter',serif;font-size:16px;font-weight:900; }
+.footer-logo em { color:var(--accent);font-style:italic; }
+.footer-note { font-size:11px;color:var(--muted); }
+</style>
+</head>
+<body>
+
+<div class="option-badge">Option J — Fiches</div>
+
+<header class="site-header">
+  <div class="logo-group">
+    <div class="logo">Reflex <em>IA</em></div>
+    <div class="logo-tag">Média IA indépendant</div>
+  </div>
+  <div class="header-tabs">
+    <a href="#" class="htab active">Tous</a>
+    <a href="#" class="htab cat-1">Outils IA</a>
+    <a href="#" class="htab cat-2">Comparatifs</a>
+    <a href="#" class="htab cat-3">Tutoriels</a>
+    <a href="#" class="htab cat-4">Build in public</a>
+  </div>
+  <a href="#" class="header-cta">Newsletter →</a>
+</header>
+
+<div class="page">
+
+  <!-- FICHE FEATURED -->
+  <div class="section-label">
+    <span class="sl-name">À la une</span>
+    <div class="sl-line"></div>
+    <span class="sl-count">Dernière analyse</span>
+  </div>
+
+  <div class="fiche-featured">
+    <div class="ff-main">
+      <div class="ff-tag">Outils IA · Analyse terrain</div>
+      <h1 class="ff-title">OpenClaw : ce que personne ne te dit <em>avant</em> de l'installer</h1>
+      <p class="ff-deck">Coûts réels, incidents documentés, pour qui c'est fait — tout ce qu'il faut savoir sur l'agent IA autonome le plus puissant du marché open-source avant de lui donner les clés de ta machine.</p>
+      <div class="ff-bottom">
+        <div class="ff-meta">24 avril 2026 · 12 min de lecture · Reflex IA</div>
+        <a href="#" class="ff-btn">Lire l'analyse →</a>
+      </div>
+    </div>
+    <div class="ff-aside">
+      <div class="ff-aside-title">Sur le même sujet</div>
+      <div class="mini-fiche">
+        <span class="mf-tag" style="color:var(--cat-2)">Comparatifs</span>
+        <div class="mf-title">WordPress vs Ghost vs Site Statique</div>
+        <div class="mf-deck">Choisir sa plateforme blog pour un projet IA en 2026.</div>
+        <div class="mf-time">18 avril · 10 min</div>
+      </div>
+      <div class="mini-fiche">
+        <span class="mf-tag" style="color:var(--cat-3)">Tutoriels</span>
+        <div class="mf-title">Blog IA automatisé et gratuit</div>
+        <div class="mf-deck">Pipeline GitHub + Cloudflare Pages, zéro coût.</div>
+        <div class="mf-time">8 avril · 9 min</div>
+      </div>
+      <div class="mini-fiche">
+        <span class="mf-tag" style="color:var(--cat-4)">Build in public</span>
+        <div class="mf-title">Système de contenu IA — 6 fichiers</div>
+        <div class="mf-deck">Architecture complète. Calcul long terme.</div>
+        <div class="mf-time">22 avril · 8 min</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-row">
+    <div class="stat-box">
+      <div class="stat-val accent">13</div>
+      <div class="stat-key">Articles publiés</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-val">5</div>
+      <div class="stat-key">Comparatifs terrain</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-val">4</div>
+      <div class="stat-key">Tutoriels complets</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-val">100%</div>
+      <div class="stat-key">Indépendant</div>
+    </div>
+  </div>
+
+  <!-- FICHES GRID -->
+  <div class="section-label">
+    <span class="sl-name">Derniers articles</span>
+    <div class="sl-line"></div>
+    <a href="#" style="font-size:11px;color:var(--accent);font-weight:700;text-decoration:none;letter-spacing:.08em;">Voir tout →</a>
+  </div>
+
+  <div class="fiches-grid">
+    <div class="fiche">
+      <div class="fiche-color-bar" style="background:var(--cat-1)"></div>
+      <div class="fiche-body">
+        <span class="fiche-cat" style="color:var(--cat-1)">Outils IA</span>
+        <div class="fiche-title">Gamma App : présentation pro en 60 secondes — vraiment ?</div>
+        <div class="fiche-deck">Fonctionnalités testées, tarifs comparés, verdict honnête vs PowerPoint.</div>
+        <div class="fiche-footer">
+          <div class="fiche-date">11 avril 2026</div>
+          <a href="#" class="fiche-read" style="color:var(--cat-1)">Lire →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="fiche">
+      <div class="fiche-color-bar" style="background:var(--cat-3)"></div>
+      <div class="fiche-body">
+        <span class="fiche-cat" style="color:var(--cat-3)">Tutoriels</span>
+        <div class="fiche-title">Mon blog IA automatisé et totalement gratuit (2026)</div>
+        <div class="fiche-deck">GitHub + SSG + Cloudflare Pages. Architecture complète.</div>
+        <div class="fiche-footer">
+          <div class="fiche-date">8 avril 2026</div>
+          <a href="#" class="fiche-read" style="color:var(--cat-3)">Lire →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="fiche">
+      <div class="fiche-color-bar" style="background:var(--cat-4)"></div>
+      <div class="fiche-body">
+        <span class="fiche-cat" style="color:var(--cat-4)">Build in public</span>
+        <div class="fiche-title">Pipeline de contenu IA — le calcul long terme</div>
+        <div class="fiche-deck">1 semaine de système = 10 semaines de routine sans variabilité.</div>
+        <div class="fiche-footer">
+          <div class="fiche-date">5 avril 2026</div>
+          <a href="#" class="fiche-read" style="color:var(--cat-4)">Lire →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-logo">Reflex <em>IA</em></div>
+  <div class="footer-note">Tests honnêtes · Comparatifs terrain · Recommandations tranchées</div>
+  <div class="footer-note">© 2026 · reflexe-ia.com</div>
+</footer>
+
+</body>
+</html>

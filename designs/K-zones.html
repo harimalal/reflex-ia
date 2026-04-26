@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflex IA — Option K : Zones</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1612;
+  --cream: #faf8f5;
+  --zone-a: #1a1612;      /* zone header — noir */
+  --zone-b: #faf8f5;      /* zone hero — crème */
+  --zone-c: #f0e8d8;      /* zone grille — papier */
+  --zone-d: #2a2724;      /* zone signature — charbon */
+  --accent: #c8522a;
+  --muted: #8a8480;
+  --border: #ddd8cf;
+  --border-light: rgba(255,255,255,.1);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { background:var(--cream); color:var(--ink); font-family:'DM Sans',sans-serif; }
+
+.option-badge { position:fixed;top:16px;right:16px;background:var(--accent);color:white;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:2px;z-index:100; }
+
+/* ════ ZONE A — HEADER ════ */
+.zone-header {
+  background: var(--zone-a);
+  padding: 0 56px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0;
+  height: 60px;
+  border-bottom: 3px solid var(--accent);
+}
+
+.zh-logo {
+  font-family: 'Bitter', serif;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--cream);
+  letter-spacing: -.02em;
+  padding-right: 40px;
+  border-right: 1px solid rgba(255,255,255,.1);
+}
+.zh-logo em { color:var(--accent);font-style:italic; }
+
+.zh-nav {
+  display: flex;
+  height: 100%;
+  padding: 0 24px;
+}
+.zh-nav a {
+  display: flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: rgba(250,248,245,.5);
+  text-decoration: none;
+  padding: 0 18px;
+  border-right: 1px solid rgba(255,255,255,.06);
+  transition: color .15s, background .15s;
+}
+.zh-nav a:first-child { border-left: 1px solid rgba(255,255,255,.06); }
+.zh-nav a:hover { color: var(--cream); background: rgba(255,255,255,.04); }
+.zh-nav a.active { color: var(--accent); }
+
+.zh-right {
+  padding-left: 40px;
+  border-left: 1px solid rgba(255,255,255,.1);
+}
+.zh-cta {
+  display: inline-block;
+  border: 1px solid rgba(200,82,42,.5);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 8px 18px;
+  text-decoration: none;
+  transition: background .15s;
+}
+.zh-cta:hover { background: var(--accent); color: white; border-color: var(--accent); }
+
+/* ════ ZONE B — HERO ════ */
+.zone-hero {
+  background: var(--zone-b);
+  padding: 56px;
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 56px;
+  align-items: start;
+  border-bottom: 1px solid var(--border);
+}
+
+.zh2-main {}
+
+.zh2-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.eyebrow-pill {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(200,82,42,.1);
+  border: 1px solid rgba(200,82,42,.2);
+  padding: 4px 12px;
+}
+.eyebrow-date {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: .06em;
+}
+
+.zh2-title {
+  font-family: 'Bitter', serif;
+  font-size: clamp(30px, 3.2vw, 46px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -.03em;
+  margin-bottom: 18px;
+}
+.zh2-title em { font-style:italic;color:var(--accent); }
+
+.zh2-deck {
+  font-size: 15.5px;
+  color: #4a4540;
+  line-height: 1.75;
+  margin-bottom: 32px;
+  max-width: 58ch;
+}
+
+.zh2-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.zh2-btn {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 14px 32px;
+  transition: background .15s;
+}
+.zh2-btn:hover { background: var(--accent); }
+.zh2-meta { font-size:12px;color:var(--muted); }
+
+/* SIDE LIST */
+.zh2-side {
+  border-left: 1px solid var(--border);
+  padding-left: 40px;
+}
+
+.side-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.sh-line { flex:1;height:1px;background:var(--border); }
+.sh-label { font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted); }
+
+.side-article {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+.side-article:last-child { border-bottom: none; }
+
+.sa-num {
+  font-family: 'Bitter', serif;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--border);
+  line-height: 1.1;
+}
+
+.sa-tag { font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:5px;display:block; }
+.sa-title { font-family:'Bitter',serif;font-size:15px;font-weight:700;line-height:1.3;letter-spacing:-.01em;margin-bottom:4px; }
+.sa-time { font-size:11px;color:var(--muted);font-style:italic; }
+
+/* ════ ZONE C — GRILLE ════ */
+.zone-grid {
+  background: var(--zone-c);
+  padding: 40px 56px;
+  border-bottom: 1px solid var(--border);
+}
+
+.zc-header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.zc-line { height:1px;background:var(--border); }
+.zc-label {
+  font-family: 'Bitter', serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.zc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.zc-card {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-right: none;
+  padding: 28px;
+}
+.zc-card:last-child { border-right: 1px solid var(--border); }
+
+.zcc-tag { font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;display:block; }
+.zcc-title { font-family:'Bitter',serif;font-size:17px;font-weight:700;line-height:1.3;letter-spacing:-.01em;margin-bottom:8px; }
+.zcc-deck { font-size:13px;color:var(--muted);line-height:1.65;margin-bottom:14px; }
+.zcc-foot { display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:12px; }
+.zcc-date { font-size:11px;color:var(--muted);font-style:italic; }
+.zcc-link { font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none; }
+.zcc-link::after { content:' →'; }
+
+/* ════ ZONE D — SIGNATURE ════ */
+.zone-sig {
+  background: var(--zone-d);
+  padding: 56px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+}
+
+.zd-col {
+  padding: 0 40px 0 0;
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+.zd-col:last-child { border-right: none; padding-right: 0; }
+.zd-col:not(:first-child) { padding-left: 40px; }
+
+.zd-label { font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(250,248,245,.3);margin-bottom:18px; }
+
+.zd-logo { font-family:'Bitter',serif;font-size:28px;font-weight:900;color:var(--cream);letter-spacing:-.03em;margin-bottom:10px; }
+.zd-logo em { color:var(--accent);font-style:italic; }
+.zd-tagline { font-family:'Bitter',serif;font-size:14px;font-style:italic;color:rgba(250,248,245,.5);line-height:1.5; }
+
+.promise-list { display:flex;flex-direction:column;gap:12px; }
+.pl-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  color: rgba(250,248,245,.7);
+  line-height: 1.5;
+}
+.pl-check { color:var(--accent);font-size:14px;min-width:16px;margin-top:1px; }
+
+.zd-note { font-size:12px;color:rgba(250,248,245,.4);line-height:1.6;margin-bottom:20px; }
+.zd-copy { font-size:11px;color:rgba(250,248,245,.25);letter-spacing:.08em; }
+</style>
+</head>
+<body>
+
+<div class="option-badge">Option K — Zones</div>
+
+<!-- ZONE A -->
+<header class="zone-header">
+  <div class="zh-logo">Reflex <em>IA</em></div>
+  <nav class="zh-nav">
+    <a href="#" class="active">Accueil</a>
+    <a href="#">Outils IA</a>
+    <a href="#">Comparatifs</a>
+    <a href="#">Tutoriels</a>
+    <a href="#">Build in public</a>
+  </nav>
+  <div class="zh-right">
+    <a href="#" class="zh-cta">Newsletter</a>
+  </div>
+</header>
+
+<!-- ZONE B -->
+<section class="zone-hero">
+  <div class="zh2-main">
+    <div class="zh2-eyebrow">
+      <div class="eyebrow-pill">Analyse terrain</div>
+      <span class="eyebrow-date">24 avril 2026</span>
+    </div>
+    <h1 class="zh2-title">OpenClaw : ce que personne ne te dit <em>avant</em> de l'installer</h1>
+    <p class="zh2-deck">Coûts réels, incidents documentés, pour qui c'est fait — tout ce qu'il faut savoir sur l'agent IA autonome le plus puissant du marché open-source avant de lui donner les clés de ta machine.</p>
+    <div class="zh2-actions">
+      <a href="#" class="zh2-btn">Lire l'analyse →</a>
+      <div class="zh2-meta">12 min · Reflex IA</div>
+    </div>
+  </div>
+  <div class="zh2-side">
+    <div class="side-header">
+      <div class="sh-label">Cette semaine</div>
+      <div class="sh-line"></div>
+    </div>
+    <div class="side-article">
+      <div class="sa-num">2</div>
+      <div>
+        <span class="sa-tag">Tutoriels</span>
+        <div class="sa-title">Système de contenu IA — 6 fichiers, 10 formats</div>
+        <div class="sa-time">22 avril · 8 min</div>
+      </div>
+    </div>
+    <div class="side-article">
+      <div class="sa-num">3</div>
+      <div>
+        <span class="sa-tag">Comparatifs</span>
+        <div class="sa-title">WordPress vs Ghost vs Site Statique</div>
+        <div class="sa-time">18 avril · 10 min</div>
+      </div>
+    </div>
+    <div class="side-article">
+      <div class="sa-num">4</div>
+      <div>
+        <span class="sa-tag">Tutoriels</span>
+        <div class="sa-title">Blog IA automatisé et gratuit</div>
+        <div class="sa-time">8 avril · 9 min</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONE C -->
+<section class="zone-grid">
+  <div class="zc-header">
+    <div class="zc-line"></div>
+    <div class="zc-label">Derniers articles</div>
+    <div class="zc-line"></div>
+  </div>
+  <div class="zc-grid">
+    <div class="zc-card">
+      <span class="zcc-tag">Outils IA</span>
+      <div class="zcc-title">Gamma App — présentation pro en 60 sec</div>
+      <div class="zcc-deck">Fonctionnalités, tarifs, verdict vs PowerPoint.</div>
+      <div class="zcc-foot">
+        <div class="zcc-date">11 avr.</div>
+        <a href="#" class="zcc-link">Lire</a>
+      </div>
+    </div>
+    <div class="zc-card">
+      <span class="zcc-tag" style="color:#8a6a42">Comparatifs</span>
+      <div class="zcc-title">Claude vs GPT-4o pour l'écriture longue</div>
+      <div class="zcc-deck">Cohérence, voix, longueur. Test terrain réel.</div>
+      <div class="zcc-foot">
+        <div class="zcc-date">1 avr.</div>
+        <a href="#" class="zcc-link" style="color:#8a6a42">Lire</a>
+      </div>
+    </div>
+    <div class="zc-card">
+      <span class="zcc-tag" style="color:#4a7a5a">Tutoriels</span>
+      <div class="zcc-title">Blog IA automatisé et gratuit (2026)</div>
+      <div class="zcc-deck">GitHub + Cloudflare Pages. Architecture complète.</div>
+      <div class="zcc-foot">
+        <div class="zcc-date">8 avr.</div>
+        <a href="#" class="zcc-link" style="color:#4a7a5a">Lire</a>
+      </div>
+    </div>
+    <div class="zc-card">
+      <span class="zcc-tag" style="color:#5a6a9a">Build in public</span>
+      <div class="zcc-title">Pipeline contenu IA — le calcul long terme</div>
+      <div class="zcc-deck">1 semaine de système = 10 semaines de routine.</div>
+      <div class="zcc-foot">
+        <div class="zcc-date">5 avr.</div>
+        <a href="#" class="zcc-link" style="color:#5a6a9a">Lire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZONE D -->
+<footer class="zone-sig">
+  <div class="zd-col">
+    <div class="zd-label">Le média</div>
+    <div class="zd-logo">Reflex <em>IA</em></div>
+    <div class="zd-tagline">"Tests honnêtes. Comparatifs terrain. Recommandations tranchées."</div>
+  </div>
+  <div class="zd-col">
+    <div class="zd-label">Notre promesse</div>
+    <div class="promise-list">
+      <div class="pl-item"><span class="pl-check">→</span> Tests en conditions réelles, jamais sur des démos</div>
+      <div class="pl-item"><span class="pl-check">→</span> On dit ce qui ne marche pas, même si c'est populaire</div>
+      <div class="pl-item"><span class="pl-check">→</span> Un verdict clair par profil d'usage, pas de "ça dépend"</div>
+      <div class="pl-item"><span class="pl-check">→</span> Zéro pub, zéro affiliation non déclarée</div>
+    </div>
+  </div>
+  <div class="zd-col">
+    <div class="zd-label">À propos</div>
+    <div class="zd-note">Reflex IA est un média indépendant dédié aux outils IA pour indépendants et petites structures. Créé en 2026.</div>
+    <div class="zd-copy">© 2026 · reflexe-ia.com</div>
+  </div>
+</footer>
+
+</body>
+</html>

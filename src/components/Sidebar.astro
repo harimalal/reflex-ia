@@ -1,0 +1,74 @@
+---
+import { getCollection } from 'astro:content';
+
+interface Props {
+  currentPostId?: string;
+  currentCategorie?: string;
+}
+
+const { currentPostId, currentCategorie } = Astro.props;
+
+const allPosts = (await getCollection('blog'))
+  .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+// Articles recommandés : même catégorie en priorité, puis les plus récents
+const sameCat = allPosts.filter(p => p.id !== currentPostId && p.data.categorie === currentCategorie);
+const others  = allPosts.filter(p => p.id !== currentPostId && p.data.categorie !== currentCategorie);
+const rec = [...sameCat, ...others].slice(0, 3);
+
+const dateStr = (d: Date) => new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
+
+// TOP IA DU MOMENT — données statiques centralisées ici
+const topIA = [
+  { tool:'Perplexity',score:8.4, note:'Référence pour la recherche avec sources. Coût maîtrisé.', url:'/outils-ia' },
+  { tool:'Gamma App', score:8.2, note:'Excellent pour présenter vite. Faible pour le contrôle précis.', url:'/blog/gamma-app-avis-outil-presentation-ia-2026' },
+  { tool:'Ghost CMS', score:7.6, note:'Meilleur compromis blog IA avec monétisation intégrée.', url:'/outils-ia' },
+  { tool:'OpenClaw',  score:7.1, note:'Puissant si tu maîtrises les risques. Dangereux pour les autres.', url:'/blog/openclaw-agent-ia-autonome' },
+];
+---
+
+<aside class="sidebar">
+
+  <!-- NEWSLETTER -->
+  <div class="sb-section" id="newsletter">
+    <div class="sb-title">Newsletter</div>
+    <div class="nl-block">
+      <div class="nl-sub" style="color:white;font-size:13.5px;line-height:1.55;margin-bottom:16px;">
+        Les outils et systèmes IA les plus simples et les plus efficaces dans ta boite mail.
+      </div>
+      <input type="email" class="nl-input" placeholder="ton@email.com" />
+      <button class="nl-btn">S'abonner gratuitement</button>
+      <div class="nl-note">Désinscription en 1 clic · Zéro spam</div>
+    </div>
+  </div>
+
+  <!-- TOP IA DU MOMENT -->
+  <div class="sb-section">
+    <div class="sb-title">TOP IA DU MOMENT</div>
+    {topIA.map(t => (
+      <a href={t.url} class="verdict-card">
+        <div class="verdict-header">
+          <div class="verdict-tool">{t.tool}</div>
+          <div class="verdict-score">{t.score}<span>/10</span></div>
+        </div>
+        <div class="verdict-note">{t.note}</div>
+      </a>
+    ))}
+  </div>
+
+  <!-- ARTICLES RECOMMANDÉS (seulement si on est sur une page article) -->
+  {rec.length > 0 && (
+    <div class="sb-section">
+      <div class="sb-title">Articles recommandés</div>
+      {rec.map(p => (
+        <a href={`/blog/${p.data.permalink ?? p.slug}`} class="rec-article">
+          <div class="rec-tag">{p.data.categorie}</div>
+          <div class="rec-title">{p.data.title}</div>
+          <div class="rec-meta">{dateStr(p.data.date)}{p.data.readingTime ? ` · ${p.data.readingTime}` : ''}</div>
+        </a>
+      ))}
+    </div>
+  )}
+
+</aside>
