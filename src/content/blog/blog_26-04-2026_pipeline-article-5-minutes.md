@@ -23,7 +23,7 @@ readingTime: "8 min"
 
 Je tape deux mots dans le terminal. Pas une commande npm. Pas un login. Juste : "content". Puis "reflex ia".
 
-Cinq minutes plus tard, un article de 2 100 mots est live sur Cloudflare Pages. Audité sur quatre dimensions. Deux graphiques SVG inline générés selon la charte graphique exacte du site. Une version brouillon envoyée sur mon Gmail pour relecture mobile. Tout ça sans avoir ouvert WordPress, Notion, Google Docs, ou le dashboard Cloudflare une seule fois.
+Cinq minutes plus tard, un article de 2 100 mots est en ligne sur Cloudflare Pages. Audité sur quatre dimensions. Deux graphiques vectoriels intégrés directement dans la page (SVG inline), générés selon la palette de couleurs exacte du site. Une version brouillon envoyée sur mon Gmail pour relecture sur téléphone. Tout ça sans avoir ouvert WordPress, Notion, Google Docs, ou le tableau de bord Cloudflare une seule fois.
 
 Ce n'était pas un test. C'était le premier exemple live de mon pipeline de production de contenu pour Reflex IA. Voilà exactement ce qui s'est passé.
 
@@ -37,7 +37,7 @@ Le 26 avril, j'ai voulu tester pour de vrai. Pas un article de démo. Un article
 
 Résultat : du prompt initial au lien live, cinq minutes.
 
-> **[Lire l'article publié →](/comparatif-hebergeur-web-2026)**
+> **[Lire l'article publié →](/blog/comparatif-hebergeur-web-2026)**
 > OVHcloud vs Hostinger vs o2switch — comparatif 2026, 7 hébergeurs, verdict par profil.
 
 ---
@@ -52,7 +52,7 @@ Le prompt fait 400 mots. Il m'a pris dix minutes.
 
 C'est là que l'intelligence s'est concentrée. Le reste — la mise en forme, l'optimisation SEO, les graphiques, le déploiement — c'est de la plomberie. De la bonne plomberie, bien construite, mais de la plomberie.
 
-DeepSeek R1 a travaillé en mode réflexion pendant plusieurs minutes, puis livré un fichier de recherche structuré de plusieurs milliers de mots : tableaux comparatifs, données Trustpilot, prix réels, parts de marché, cas d'usage détaillés. J'ai sauvegardé ce fichier au format `.md` et je l'ai déposé dans un seul dossier : `CONTENT_ENGINE/INPUT/`.
+DeepSeek R1 a travaillé en mode réflexion pendant plusieurs minutes, puis livré un fichier de recherche structuré de plusieurs milliers de mots : tableaux comparatifs, données Trustpilot, prix réels, parts de marché, cas d'usage détaillés. J'ai sauvegardé ce fichier au format texte structuré (`.md`, Markdown) et je l'ai déposé dans un seul dossier : `CONTENT_ENGINE/INPUT/`.
 
 C'est là que le pipeline a pris le relais.
 
@@ -225,7 +225,19 @@ C'est là que le pipeline a pris le relais.
 | **Cloudflare Pages** | Déploiement automatique sur git push | ⑪ |
 | **Gmail MCP** | Envoi du brouillon HTML mobile | ⑨ |
 
-Le CONTENT_ENGINE est le cerveau du pipeline. Ce n'est pas un logiciel — c'est un système de fichiers Markdown : un CERVEAU.md par projet (audience, palette SVG, frontmatter, catégories), des fichiers MOTEUR (SKILL.md, BLOG.md, COMPARE.md, AUDIT.md, STYLE.md). Claude Code lit ces fichiers, les combine, et suit les règles à la lettre.
+**DeepSeek R1 Reflection** — Une IA de recherche accessible gratuitement sur son interface web. On lui soumet un sujet et un angle de travail. Elle passe plusieurs minutes à raisonner, puis livre un fichier de recherche structuré : tableaux, données chiffrées, cas d'usage. C'est l'équivalent d'un documentaliste qui remet sa synthèse avant que la rédaction commence.
+
+**CONTENT_ENGINE** — Ce n'est pas un logiciel. C'est un système de fichiers texte (Markdown) : un fichier de configuration par projet (CERVEAU.md) qui décrit l'audience, la palette visuelle et les règles éditoriales, plus des fichiers de production (SKILL, COMPARE, AUDIT, STYLE) qui définissent comment écrire, structurer et vérifier chaque article. Claude Code lit ces fichiers et les applique à la lettre.
+
+**Claude Code (Sonnet 4.6)** — L'assistant IA qui fait tourner l'ensemble du pipeline depuis la ligne de commande (terminal). Il lit les fichiers de configuration, produit l'article, lance l'audit, corrige les erreurs détectées, prépare l'email et déclenche le déploiement — sans interface graphique, sans clic, sans aucun menu à naviguer.
+
+**Astro 4 + Content Collections** — Astro est un générateur de site statique. On lui donne des fichiers texte Markdown (.md) ; il les transforme en pages HTML prêtes à afficher dans un navigateur. Content Collections est son système intégré pour organiser et valider ces fichiers. Résultat : un site ultra-rapide, sans base de données, sans serveur à maintenir.
+
+**GitHub** — Le coffre-fort du code. Chaque modification du site est sauvegardée ici avec son historique complet. C'est aussi lui qui déclenche le déploiement automatique : dès qu'on envoie une mise à jour vers le dépôt (git push), Cloudflare Pages le détecte et reconstruit le site.
+
+**Cloudflare Pages** — L'hébergeur du site, gratuit jusqu'à 500 publications par mois. Il surveille GitHub en permanence. Dès qu'une modification arrive, il reconstruit l'intégralité du site en moins d'une minute et le met en ligne sur son réseau mondial. Aucune intervention manuelle.
+
+**Gmail MCP** — MCP (Model Context Protocol) est le protocole qui permet à Claude Code de communiquer avec des applications extérieures. Gmail MCP lui donne accès à la boîte mail. Concrètement : Claude Code crée un brouillon d'email formaté pour téléphone et l'envoie directement dans Gmail — sans ouvrir Gmail, sans clic, sans copier-coller.
 
 > **[Lire comment fonctionne le CONTENT_ENGINE →](/build-in-public)**
 > Architecture, fichiers, règles de production — la documentation complète.
@@ -275,7 +287,7 @@ Le CONTENT_ENGINE est le cerveau du pipeline. Ce n'est pas un logiciel — c'est
 <figcaption>De la source au déploiement : 5 minutes, 2 100 mots, 9/10 SEO. La ligne du bas est celle qui compte : 3 mots humains après le prompt pour déclencher l'ensemble de la chaîne.</figcaption>
 </figure>
 
-Une précision honnête sur les tokens : ce chiffre est une estimation. Je n'ai pas instrumenté le pipeline pour capturer le détail exact des appels API. Les ~18 000 tokens de contexte correspondent à la somme des 5 fichiers de configuration (CERVEAU, SKILL, COMPARE, AUDIT, STYLE) + le fichier source DeepSeek. Le monitoring précis est sur la liste des prochaines améliorations du pipeline.
+Cinq minutes entre le terminal et le lien en ligne — hors les 10 minutes de réflexion du prompt. 2 100 mots produits : un comparatif complet, 7 hébergeurs, tableau, verdict par profil, FAQ en 5 questions. Un rédacteur y passerait 2 à 3 heures. L'optimisation pour Google (SEO on-page) ressort à 9/10 : 10 critères vérifiés automatiquement — présence du mot-clé dans le titre principal (H1) et dans les 100 premiers mots, densité entre 1 et 2 %, description affichée dans les résultats de recherche (meta description) de moins de 155 caractères, liens de navigation dans la page (ancres) fonctionnels, hiérarchie des titres cohérente (H1/H2/H3). L'optimisation pour les IA citantes comme ChatGPT ou Perplexity (GEO) atteint 6/6 : chaque section commence par une réponse directe, chaque donnée est attribuée à une source, chaque paragraphe se comprend hors contexte — c'est ce qui permet à ces outils de citer l'article dans leurs réponses. Les ~18 000 unités de traitement du texte (tokens) de contexte correspondent aux 5 fichiers de configuration plus le fichier source DeepSeek, soit environ 70 pages A4 de texte ingéré avant d'écrire une seule ligne. Précision honnête : ce chiffre est une estimation — le suivi précis des appels est sur la liste des prochaines améliorations. Le déploiement : 40 secondes entre l'envoi vers le dépôt de code (git push) et l'article visible en ligne.
 
 ---
 
@@ -287,13 +299,13 @@ Sept hébergeurs comparés sur cinq critères : performances TTFB mesurées, pri
 
 La source de l'article — le fichier de recherche DeepSeek — contenait des données brutes Trustpilot, des tableaux de prix, des notes sectorielles, des cas d'usage par métier. Le pipeline a :
 - Réorganisé selon la structure COMPARE.md (intro → tableau rapide → critères → pour-qui → verdict → FAQ)
-- Généré deux SVG inline selon la palette exacte de Reflex IA (#1a1612, #c8522a, #4a7a5a…)
-- Vérifié la densité de mot-clé, les ancres, la meta description
+- Généré deux graphiques vectoriels intégrés dans la page (SVG inline) selon la palette de couleurs exacte de Reflex IA
+- Vérifié la densité du mot-clé, les liens de navigation internes (ancres), la description affichée dans Google (meta description)
 - Corrigé deux occurrences de voix passive détectées à l'audit
 - Envoyé la version HTML mobile sur Gmail pour relecture
 
-> **[Lire l'article →](/comparatif-hebergeur-web-2026)**
-> 7 hébergeurs · 2 100 mots · verdict tranché · live depuis le 26-04-2026
+> **[Lire l'article →](/blog/comparatif-hebergeur-web-2026)**
+> 7 hébergeurs · 2 100 mots · verdict tranché · en ligne depuis le 26-04-2026
 
 ---
 
@@ -313,7 +325,7 @@ La vraie limite ? La qualité du prompt initial. Si la recherche DeepSeek est su
 
 ### Peut-on utiliser ce pipeline sans coder ? {#faq-sans-coder}
 
-Pas dans sa forme actuelle. Il faut être à l'aise avec un terminal, des fichiers Markdown, et les bases de Git. Rien de très technique — pas de code à écrire — mais une familiarité minimale avec la ligne de commande est nécessaire. Une version plus accessible (interface web ou workflow n8n) est sur la roadmap.
+Pas dans sa forme actuelle. Il faut être à l'aise avec une ligne de commande (terminal), des fichiers texte structurés (Markdown), et les bases de la gestion de versions (Git). Rien de très technique — pas de code à écrire — mais une familiarité minimale avec le terminal est nécessaire. Une version plus accessible (interface web ou outil d'automatisation no-code comme n8n) est sur la liste des prochaines évolutions (roadmap).
 
 ### DeepSeek R1 est-il indispensable pour la phase de recherche ? {#faq-deepseek}
 
@@ -321,11 +333,11 @@ Non. N'importe quel modèle capable de produire une recherche structurée convie
 
 ### L'article est-il vraiment optimisé SEO ou juste "assez bon" ? {#faq-qualite-seo}
 
-L'audit automatique mesure des critères factuels vérifiables : présence du mot-clé dans le H1, dans les 100 premiers mots, densité entre 1 et 2 %, meta description ≤ 155 caractères, ancres fonctionnelles, structure Hn logique. Ce n'est pas une garantie de classement — c'est une garantie que les bases techniques sont présentes. Le reste dépend de la qualité du contenu, de l'autorité du domaine, et des backlinks.
+L'audit automatique mesure des critères factuels vérifiables : présence du mot-clé dans le titre principal (H1), dans les 100 premiers mots, densité entre 1 et 2 %, description affichée dans Google (meta description) de 155 caractères maximum, liens de navigation internes (ancres) fonctionnels, hiérarchie des titres cohérente (H1/H2/H3). Ce n'est pas une garantie de classement — c'est une garantie que les bases techniques sont présentes. Le reste dépend de la qualité du contenu, de l'autorité du domaine, et des liens entrants depuis d'autres sites (backlinks).
 
 ### Combien coûte ce pipeline à faire tourner ? {#faq-cout}
 
-Le coût principal est Claude Code (abonnement mensuel). DeepSeek R1 est gratuit sur son interface web. Cloudflare Pages est gratuit jusqu'à 500 builds par mois. GitHub est gratuit. Le coût marginal par article est donc quasi nul une fois le pipeline en place.
+Le coût principal est Claude Code (abonnement mensuel). DeepSeek R1 est gratuit sur son interface web. Cloudflare Pages est gratuit jusqu'à 500 déploiements par mois. GitHub est gratuit. Le coût par article est donc quasi nul une fois le pipeline en place.
 
 ### Est-ce que tu vas documenter comment construire ce pipeline ? {#faq-documentation}
 
