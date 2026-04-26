@@ -206,75 +206,28 @@ Le contenu que tu produis avec ce type de système n'est pas "du contenu IA". C'
 
 ---
 
-## FAQ
+## FAQ {#faq}
 
-**Qu'est-ce qu'un système de production de contenu IA ?**
+### Qu'est-ce qu'un système de production de contenu IA ?
+
 C'est une architecture de fichiers de règles qui définit à qui on parle, comment on écrit, quels formats on produit et avec quels standards de qualité — de façon à transformer n'importe quelle source en livrable cohérent, quel que soit le jour ou le format demandé. Ce n'est pas un prompt sauvegardé. C'est une infrastructure éditoriale.
 
-**Combien de temps faut-il pour construire un tel système ?**
+### Combien de temps faut-il pour construire un tel système ?
+
 La construction initiale prend entre 4 et 8 heures selon la complexité des formats et la précision des personas. Le retour sur investissement commence au 4e ou 5e article produit. À partir de là, chaque article produit en ~1h30 au lieu de ~4h, avec une qualité constante.
 
-**Est-ce que ce système fonctionne pour un solo ou une petite équipe ?**
+### Est-ce que ce système fonctionne pour un solo ou une petite équipe ?
+
 Il est conçu pour le solo en premier. Un indépendant peut maintenir une cadence de 2 articles par semaine avec ce système sans y consacrer plus de 3h hebdomadaires. Pour une équipe, le système devient une documentation partagée — chaque membre produit avec les mêmes règles.
 
-**Comment éviter que le contenu sonne "généré par une IA" ?**
+### Comment éviter que le contenu sonne "généré par une IA" ?
+
 En imposant un filtre anti-patterns obligatoire avant chaque livraison. Ce filtre liste les formulations interdites (ouvertures génériques, superlatifs creux, transitions mécaniques) et impose 5 tests de validation. Sans ce filtre, le contenu peut être structurellement correct et stylistiquement transparent. Avec ce filtre, chaque texte passe une vérification que la plupart des rédacteurs humains ne font pas aussi systématiquement.
 
-**Faut-il des compétences techniques pour mettre en place ce système ?**
+### Faut-il des compétences techniques pour mettre en place ce système ?
+
 Non. Le système Reflex IA est entièrement en fichiers Markdown et YAML. Aucun code, aucun outil tiers payant, aucune base de données. Si tu sais créer un dossier et écrire dans un fichier texte, tu peux construire ce système.
 
 ---
 
-```json
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "headline": "Mon système de production de contenu IA — 6 fichiers, 10 formats, zéro variabilité de qualité",
-      "description": "J'ai passé une semaine à construire un système avant d'écrire la moindre ligne. Architecture complète : personas, voix éditoriale, anti-patterns IA, pipeline et calcul long terme.",
-      "datePublished": "2026-04-22",
-      "author": { "@type": "Organization", "name": "Reflex IA" },
-      "publisher": { "@type": "Organization", "name": "Reflex IA" }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Qu'est-ce qu'un système de production de contenu IA ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Une architecture de fichiers de règles qui définit à qui on parle, comment on écrit, quels formats on produit et avec quels standards de qualité — de façon à transformer n'importe quelle source en livrable cohérent." }
-        },
-        {
-          "@type": "Question",
-          "name": "Combien de temps faut-il pour construire un tel système ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Entre 4 et 8 heures pour la construction initiale. Le retour sur investissement commence au 4e ou 5e article produit." }
-        },
-        {
-          "@type": "Question",
-          "name": "Comment éviter que le contenu sonne généré par une IA ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "En imposant un filtre anti-patterns obligatoire avant chaque livraison : liste des formulations interdites et 5 tests de validation systématiques." }
-        }
-      ]
-    }
-  ]
-}
-```
-
----
-
-<!-- SEO DASHBOARD
-Mot-clé principal     : système de production de contenu IA
-Mots-clés secondaires : pipeline contenu IA · produire contenu IA · anti-patterns IA rédaction · automatisation contenu blog
-Intention             : informationnel
-Longueur              : ~2 400 mots
-Densité mot-clé       : ~1,4%
-Title tag v1 (CTR)    : "J'ai passé une semaine sans publier pour produire 10× plus vite — voici le système"
-Title tag v2 (exact)  : "Système de production de contenu IA : 6 fichiers, 10 formats, qualité constante"
-Meta description      : J'ai passé une semaine à construire un système avant d'écrire la moindre ligne. Architecture complète : personas, voix éditoriale, anti-patterns IA, pipeline. Le calcul long terme qui change tout.
-Slug URL              : systeme-production-contenu-ia-pipeline
-Schema markup         : Article + FAQPage
-Featured snippets     : "Qu'est-ce qu'un système de production de contenu IA ?" (paragraphe définition) · Liste des 6 fichiers (liste numérotée) · Tableau anti-patterns IA
-Maillage interne      : "tester Gamma App" → 2026-04-08_blog-gamma-app-presentation-ia · "automatiser ton blog" → 2026-04-08_blog-systeme-blog-ia-automatise-gratuit · "choisir ton CMS" → 2026-04-08_compare-wordpress-ghost-ssg-blog-ia
-Articles complémentaires : "Les 3 personas Reflex IA — comment définir son audience avant de produire" · "Anti-patterns IA : les 47 formulations qui trahissent une génération automatique" · "Build in public semaine 1 — ce qu'on ne voit pas dans un article bien écrit"
--->
+*Article publié le 22 avril 2026 — Basé sur la construction réelle du système Reflex IA, documentée session par session.*

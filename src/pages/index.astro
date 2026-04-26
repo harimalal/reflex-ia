@@ -43,7 +43,7 @@ const catSlug = (c: string) => c.toLowerCase().replace(/\s+/g, '-').replace(/é/
         {allPosts.map(p => (
           <a href={articleUrl(p)} class="at-row">
             <div class="at-tag-col">
-              <span class="at-tag">{p.data.categorie}</span>
+              <span class="at-tag" data-cat={p.data.categorie}>{p.data.categorie}</span>
             </div>
             <div class="at-main-col">
               <div class="at-title">{p.data.title}</div>

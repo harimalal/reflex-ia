@@ -89,7 +89,7 @@ a { text-decoration:none; color:inherit; }
   display:grid; grid-template-columns:1fr 300px;
   max-width:1200px; margin:0 auto;
 }
-.main { border-right:1px solid var(--border); background:var(--white); }
+.main { border-right:1px solid var(--border); background:var(--white); min-width:0; }
 
 /* ═══ PAGE HEADER (catégories / articles) ═══ */
 .page-header {
@@ -281,7 +281,11 @@ a { text-decoration:none; color:inherit; }
 .vb-item-val.bad { color:var(--accent); font-weight:600; }
 
 /* ═══ ARTICLE BODY ═══ */
-.article-body { padding:36px 48px 56px; }
+.article-body { padding:36px 48px 56px; overflow-x:hidden; }
+.article-body img { max-width:100%; height:auto; display:block; }
+.article-body h2,
+.article-body h3,
+.article-body h4 { scroll-margin-top:88px; }
 .article-body h2 {
   font-family:'Bitter',serif; font-size:22px; font-weight:900;
   letter-spacing:-.02em; margin:44px 0 14px;
@@ -581,3 +585,9 @@ a { text-decoration:none; color:inherit; }
   padding:40px 48px; font-size:14px; color:var(--muted);
   font-style:italic; text-align:center;
 }
+
+/* ─── COULEURS PAR CATÉGORIE ─── */
+.at-tag[data-cat="Outils IA"]      { color:var(--accent); background:var(--accent-pale); border-color:rgba(200,82,42,.2); }
+.at-tag[data-cat="Comparatifs"]    { color:var(--blue); background:rgba(90,106,154,.08); border-color:rgba(90,106,154,.25); }
+.at-tag[data-cat="Tutoriels"]      { color:var(--brown); background:rgba(138,106,66,.08); border-color:rgba(138,106,66,.25); }
+.at-tag[data-cat="Build in public"]{ color:var(--green); background:rgba(74,122,90,.08); border-color:rgba(74,122,90,.25); }

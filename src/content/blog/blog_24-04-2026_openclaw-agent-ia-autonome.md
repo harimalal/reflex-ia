@@ -202,19 +202,24 @@ Make et Zapier automatisent des séquences d'actions prédéfinies. OpenClaw pre
 
 ## FAQ {#faq}
 
-**Qu'est-ce qu'OpenClaw ?**
+### Qu'est-ce qu'OpenClaw ?
+
 OpenClaw est un agent IA autonome open-source (licence MIT) qui tourne en continu sur une machine pour exécuter des tâches complexes sans intervention humaine. Il se connecte à des LLM externes (OpenAI, Anthropic, Gemini, Ollama) et dispose d'un accès à ton système de fichiers, à un navigateur, à des APIs tierces et à plus de 5 700 plugins communautaires.
 
-**OpenClaw est-il vraiment gratuit ?**
+### OpenClaw est-il vraiment gratuit ?
+
 Le logiciel est gratuit. Mais tu paies l'infrastructure (VPS : 5–60 €/mois) et les API LLM (6 € à plus de 1 000 €/mois selon ton usage). Un usage léger coûte environ 11–33 €/mois. Un usage intensif peut dépasser 300 dollars par jour. Depuis avril 2026, Claude (Anthropic) ne propose plus de forfait plafonné pour OpenClaw — uniquement la facturation à l'usage.
 
-**Faut-il être développeur pour utiliser OpenClaw ?**
+### Faut-il être développeur pour utiliser OpenClaw ?
+
 Oui, dans la pratique. OpenClaw nécessite un serveur Linux, une configuration via fichiers `.env` et `.json`, des clés API actives, et une capacité à déboguer quand une mise à jour casse quelque chose. Les concepteurs eux-mêmes le décrivent comme "un framework pour développeurs". Ce n'est pas un outil grand public.
 
-**OpenClaw est-il sécurisé ?**
+### OpenClaw est-il sécurisé ?
+
 C'est la question à ne pas esquiver. Des incidents réels ont été documentés : vulnérabilité CVE-2026-25253 (135 000+ instances exposées), plugins malveillants dans l'écosystème officiel (12–20 % selon l'étude ClawHavoc), injection de prompt indirecte ayant conduit au transfert non autorisé de 25 000 dollars. OpenClaw peut être utilisé de façon sécurisée, mais cela demande une architecture dédiée et des accès strictement limités.
 
-**Quelle est la différence entre OpenClaw et un simple chatbot IA ?**
+### Quelle est la différence entre OpenClaw et un simple chatbot IA ?
+
 Un chatbot répond à tes questions dans une interface. OpenClaw agit de façon autonome sur ton système — envoie des emails, publie du contenu, modifie des fichiers, exécute du code — sans que tu sois présent. Il a une mémoire persistante entre les sessions et peut orchestrer plusieurs agents spécialisés qui travaillent en parallèle.
 
 ---

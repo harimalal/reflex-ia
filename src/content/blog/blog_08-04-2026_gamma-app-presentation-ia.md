@@ -204,19 +204,24 @@ Le second regret concerne la personnalisation fine : on ne peut pas définir une
 
 ## FAQ {#faq}
 
-**Gamma est-il vraiment gratuit ?**
+### Gamma est-il vraiment gratuit ?
+
 Oui. Gamma propose un plan gratuit avec 400 crédits IA — suffisant pour créer une dizaine de présentations complètes. Ces crédits ne se rechargent pas mensuellement, mais ils permettent de tester l'ensemble des fonctionnalités core avant de passer à un plan payant. Le plan payant le plus accessible est à 8 $/mois (facturation annuelle).
 
-**Peut-on exporter une présentation Gamma en PowerPoint ?**
+### Peut-on exporter une présentation Gamma en PowerPoint ?
+
 Oui, l'export PPTX est disponible sur tous les plans. Cependant, il peut entraîner des problèmes de mise en forme sur les slides complexes : substitution de polices, décalages de dimensions, effondrement de certains éléments. Pour limiter ces effets, il est conseillé de passer les cartes en mode "Traditionnel" avant l'export et de prévoir une vérification manuelle.
 
-**Gamma est-il adapté à une utilisation en équipe ?**
+### Gamma est-il adapté à une utilisation en équipe ?
+
 Oui. Gamma permet la collaboration en temps réel sur un même document, comme Google Docs. Les plans Pro et Ultra ajoutent le tracking d'engagement (temps passé par slide, clics) et des options de branding personnalisé, ce qui en fait un outil sérieux pour les équipes marketing et commerciales.
 
-**Gamma peut-il générer des images sans outil externe ?**
+### Gamma peut-il générer des images sans outil externe ?
+
 Oui. Gamma intègre un générateur d'images IA directement dans l'éditeur. Le modèle Nano Banana est disponible sur tous les plans, et des modèles plus avancés (consommant 20 à 70 crédits par image) sont accessibles sur les plans payants. Les générations avec les modèles standards sont entièrement gratuites.
 
-**Quelle est la différence entre Gamma et Canva pour les présentations ?**
+### Quelle est la différence entre Gamma et Canva pour les présentations ?
+
 Canva est avant tout un outil de design graphique avec une fonctionnalité de slides. Gamma est conçu nativement pour la création IA de présentations, documents et pages web. Gamma excelle dans la vitesse de génération et la cohérence automatique du design ; Canva offre davantage de liberté créative sur la mise en page et les éléments graphiques. Pour créer une présentation soignée sans compétences design, Gamma est plus rapide. Pour personnaliser chaque pixel, Canva reste plus flexible.
 
 ---
