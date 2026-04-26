@@ -5,6 +5,7 @@ permalink: comparatif-hebergeur-web-2026
 date: 2026-04-26
 categorie: "Comparatifs"
 tags: ["hébergeur web", "OVHcloud", "Hostinger", "o2switch", "comparatif hébergeur 2026"]
+sujet: "Hébergeur web"
 readingTime: "10 min"
 ---
 

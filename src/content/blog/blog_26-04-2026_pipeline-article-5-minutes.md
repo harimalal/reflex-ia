@@ -5,6 +5,7 @@ permalink: systeme-ia-article-seo-5-minutes-automatique-gratuit-claude-code
 date: 2026-04-26
 categorie: "Build in public"
 tags: ["systeme IA", "build in public","Claude Code", "SEO automatisé", "Cloudflare Pages", "CONTENT_ENGINE"]
+sujet: "Pipeline 5 min"
 readingTime: "8 min"
 ---
 

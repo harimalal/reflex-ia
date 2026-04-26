@@ -9,6 +9,7 @@ categorie: "Outils IA"
 tags: ["OpenClaw", "agent IA", "automatisation", "open-source"]
 canonical: ""
 author: "Reflex IA"
+sujet: "OpenClaw"
 readingTime: "12 min"
 score: 7.1
 verdict: "Puissant si tu maîtrises les risques. Dangereux sinon. À réserver aux profils techniques."

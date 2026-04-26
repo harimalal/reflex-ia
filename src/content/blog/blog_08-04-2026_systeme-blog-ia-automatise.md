@@ -8,6 +8,7 @@ date: 2026-04-08
 canonical: https://votre-site.com/blog/systeme-blog-ia-automatise-gratuit-2026
 categorie: Tutoriels
 tags: [Automatisation, IA, Blog, GitHub, Cloudflare, SSG]
+sujet: "Blog IA"
 readingTime: "9 min"
 ---
 

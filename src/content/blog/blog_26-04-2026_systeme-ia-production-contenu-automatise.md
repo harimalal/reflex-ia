@@ -5,6 +5,7 @@ permalink: systeme-ia-automatiser-production-contenu-qualite
 date: 2026-04-26
 categorie: "Build in public"
 tags: ["système IA", "production de contenu", "automatisation", "pipeline IA", "build in public", "CONTENT_ENGINE"]
+sujet: "Système IA"
 readingTime: "15 min"
 ---
 

@@ -9,6 +9,7 @@ categorie: "Outils IA"
 tags: ["Gamma", "présentation IA", "PowerPoint", "outils IA"]
 canonical: "https://reflexe-ia.com/blog/gamma-app-avis-outil-presentation-ia-2026"
 author: "Reflex IA"
+sujet: "Gamma App"
 readingTime: "7 min"
 score: 8.2
 verdict: "Excellent pour présenter vite. Si tu as besoin d'un contrôle pixel-perfect du design, reste sur Canva ou PowerPoint."

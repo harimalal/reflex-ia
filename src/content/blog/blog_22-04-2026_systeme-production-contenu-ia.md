@@ -10,6 +10,7 @@ tags: [système, IA, production de contenu, pipeline, SEO, automatisation, build
 canonical: ""
 author: Reflex IA
 schema: Article + FAQPage
+sujet: "Contenu IA"
 readingTime: 9 min
 ---
 

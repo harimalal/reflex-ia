@@ -8,6 +8,7 @@ date: 2026-04-08
 canonical: https://votre-site.com/blog/wordpress-vs-ghost-vs-ssg-blog-ia-2026
 categorie: Comparatifs
 tags: [WordPress, Ghost, SSG, CMS, Blog, Affiliation]
+sujet: "CMS blog"
 readingTime: "10 min"
 ---
 

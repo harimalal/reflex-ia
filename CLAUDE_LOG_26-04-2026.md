@@ -144,6 +144,56 @@ REFLEX IA/
 
 ---
 
+## Session 3 — Déploiement, workflow contenu, livraison distante
+
+**Mode :** DEV · CSS · Workflow  
+**Durée estimée :** ~3h  
+**Statut :** ✅ Complété
+
+### Ce qui a été fait
+
+**CSS en production**
+- Fix : `import '../styles/global.css'` dans BaseLayout frontmatter (vs `<link>` statique)
+- Suppression de `public/styles/global.css` — plus de doublon
+- Vite bundle le CSS avec hash — fonctionne en production
+
+**Fixes CSS article**
+- `scroll-margin-top: 88px` sur h2/h3/h4 → ancres sommaire ne cachent plus sous le header
+- `min-width: 0` sur `.main` → fin de l'overflow CSS Grid
+- `overflow-x: hidden` sur `.article-body`
+- `h1:first-child { display:none }` → suppression du H1 en double
+
+**Fixes contenu (3 articles)**
+- FAQ format converti : `**gras**` → `### Question` dans openclaw, gamma, systeme-production
+- JSON-LD visible supprimé de systeme-production-contenu
+- Styles ajoutés : sommaire box, FAQ encadrée, tables markdown, couleurs par catégorie
+
+**remark-heading-id**
+- Installé + configuré dans `astro.config.mjs`
+- Résout le bug `id="sommaire-sommaire"` → `id="sommaire"` correct
+
+**CONTENT_ENGINE Reflex IA**
+- Créé `PROJETS/REFLEX_IA/CERVEAU.md` : frontmatter, palette SVG, règles, déploiement
+- Mis à jour SKILL.md, BLOG.md, COMPARE.md pour SVG inline + workflow Reflex IA
+
+**Workflow livraison distante**
+- Gmail MCP testé : crée des brouillons uniquement (pas d'envoi)
+- Dossier Google Drive "REFLEXIA" créé
+- 2 brouillons créés pour openclaw + systeme-production
+
+### Fixes appliqués
+
+| Problème | Solution |
+|----------|----------|
+| CSS absent en prod | `import` dans frontmatter Astro |
+| Ancres décalées | `scroll-margin-top: 88px` |
+| Overflow article | `min-width: 0` sur `.main` |
+| FAQ non stylisée | Conversion `**gras**` → `### heading` |
+| JSON-LD visible | Supprimé du body article |
+| `id` doublés | remark-heading-id installé |
+
+---
+
 ## Backlog complet (toutes sessions)
 
 - [ ] Valider le design homepage (E / F / L ou combinaison)
@@ -151,7 +201,9 @@ REFLEX IA/
 - [ ] Prendre le domaine `reflexe-ia.com`
 - [ ] Brancher domaine → Cloudflare Pages
 - [ ] Mettre à jour `canonical` dans tous les articles
-- [ ] Mettre à jour OUTPUT dans CONTENT_ENGINE → `REFLEX IA/src/content/blog/`
 - [ ] Tester sur mobile
+- [x] Mettre à jour OUTPUT dans CONTENT_ENGINE → `REFLEX IA/src/content/blog/`
 - [ ] Écrire article "12 maquettes, 1 décision" (build in public)
 - [ ] Écrire article "Déployer Astro sur Cloudflare Pages"
+- [ ] Écrire article "4 bugs CSS corrigés en production"
+- [ ] Tester workflow complet : source → article → déploiement live

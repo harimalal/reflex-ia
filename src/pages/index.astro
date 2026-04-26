@@ -7,17 +7,27 @@ const allPosts = (await getCollection('blog'))
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
+const featured = allPosts[0];
+
 const dateStr = (d: Date) =>
   new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
 
 const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}`;
 
-const catSlug = (c: string) => c.toLowerCase().replace(/\s+/g, '-').replace(/é/g, 'e');
+const catIcon = (cat: string) => {
+  const icons: Record<string, string> = {
+    'Outils IA':       '⚙',
+    'Comparatifs':     '⊞',
+    'Tutoriels':       '◎',
+    'Build in public': '◈',
+  };
+  return icons[cat] ?? '◦';
+};
 ---
 
 <BaseLayout
   title="Reflex IA — Tests honnêtes sur les outils IA"
-  description="Tests honnêtes, comparatifs terrain et recommandations tranchées sur les outils IA. Pour indépendants et petites structures."
+  description="Tests terrain, comparatifs honnêtes et systèmes IA qui fonctionnent vraiment. Pour indépendants et petites structures."
   canonical="https://reflexe-ia.com"
   activeNav="accueil"
 >
@@ -25,19 +35,31 @@ const catSlug = (c: string) => c.toLowerCase().replace(/\s+/g, '-').replace(/é/
   <div class="content">
     <main class="main">
 
-      <!-- HERO -->
-      <div class="hero">
-        <div class="hero-tag">Média IA indépendant</div>
-        <h1 class="hero-title">L'IA pour ceux qui font,<br />pas pour ceux qui regardent.</h1>
-        <p class="hero-sub">Tests terrain, comparatifs honnêtes, systèmes qui fonctionnent vraiment.<br />Pas de jargon. Pas de hype. Juste ce qui marche.</p>
-        <a href="#articles" class="hero-cta">Voir les articles →</a>
-      </div>
+      <!-- À LA UNE -->
+      {featured && (
+        <div class="a-la-une">
+          <span class="une-kicker">À la une</span>
+          <div class="une-header">
+            <span class="une-cat" data-cat={featured.data.categorie}>{featured.data.categorie}</span>
+            <span class="une-meta">
+              {dateStr(featured.data.date)}{featured.data.readingTime ? ` · ${featured.data.readingTime}` : ''}
+            </span>
+          </div>
+          <h1 class="une-title">{featured.data.title}</h1>
+          <p class="une-deck">{featured.data.description}</p>
+          <div class="une-footer">
+            <a href={articleUrl(featured)} class="une-btn">Lire l'article →</a>
+          </div>
+        </div>
+      )}
 
       <!-- TABLE ARTICLES -->
-      <div id="articles" class="article-table">
-        <div class="at-header">
-          <span>{allPosts.length} article{allPosts.length > 1 ? 's' : ''} publiés</span>
-          <span>dernière mise à jour : {dateStr(allPosts[0]?.data.date ?? new Date())}</span>
+      <div id="articles" class="article-table home-table">
+        <div class="at-col-header">
+          <span class="ach">Type</span>
+          <span class="ach">Sujet</span>
+          <span class="ach">Article</span>
+          <span class="ach ach-right">Note</span>
         </div>
 
         {allPosts.map(p => (
@@ -45,11 +67,20 @@ const catSlug = (c: string) => c.toLowerCase().replace(/\s+/g, '-').replace(/é/
             <div class="at-tag-col">
               <span class="at-tag" data-cat={p.data.categorie}>{p.data.categorie}</span>
             </div>
+            <div class="at-sujet-col">
+              <span class="at-sujet">{p.data.sujet ?? '—'}</span>
+            </div>
             <div class="at-main-col">
               <div class="at-title">{p.data.title}</div>
-              <div class="at-meta">
-                {dateStr(p.data.date)}
-                {p.data.readingTime ? ` · ${p.data.readingTime} de lecture` : ''}
+              {p.data.description && (
+                <div class="at-hook">{p.data.description}</div>
+              )}
+              <div class="at-row-foot">
+                <span class="at-icon" data-cat={p.data.categorie}>{catIcon(p.data.categorie)}</span>
+                <span class="at-meta">
+                  {dateStr(p.data.date)}{p.data.readingTime ? ` · ${p.data.readingTime} de lecture` : ''}
+                </span>
+                <span class="at-arrow">→</span>
               </div>
             </div>
             {p.data.score !== undefined && (
