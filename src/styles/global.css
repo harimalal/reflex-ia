@@ -447,7 +447,6 @@ a { text-decoration:none; color:inherit; }
   padding:28px 22px; background:var(--white);
   border-left:1px solid var(--border);
   position:sticky; top:72px; align-self:start;
-  max-height:calc(100vh - 72px); overflow-y:auto;
 }
 .sb-section { margin-bottom:28px; }
 .sb-title {

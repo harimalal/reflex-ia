@@ -9,7 +9,7 @@ interface Props {
   activeNav?: string; // 'accueil' | 'outils-ia' | 'comparatifs' | 'tutoriels' | 'build-in-public'
 }
 
-const { title, description = 'Tests honnêtes, comparatifs terrain et recommandations tranchées sur les outils IA.', canonical, activeNav } = Astro.props;
+const { title, description = 'Outils IA, automatisations et systèmes IA simples pour des résultats concrets.', canonical, activeNav } = Astro.props;
 
 const allPosts = (await getCollection('blog'))
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'));
@@ -77,8 +77,8 @@ const isActive = (nav: string) => {
 
 <footer class="site-footer">
   <a href="/" class="footer-logo">Reflex <em>IA</em></a>
-  <div class="footer-note">Tests honnêtes · Comparatifs terrain · Recommandations tranchées</div>
-  <div class="footer-note">© {new Date().getFullYear()} · reflexe-ia.com</div>
+  <div class="footer-note">Des outils et des systèmes IA simples, pour tous, pour des résultats concrets.</div>
+  <div class="footer-note">Toi à la conception · L'IA toute l'exécution · © {new Date().getFullYear()}</div>
 </footer>
 
 </body>

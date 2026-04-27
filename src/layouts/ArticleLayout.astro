@@ -50,7 +50,7 @@ const articleUrl = (p: CollectionEntry<'blog'>) => `/blog/${p.data.permalink ?? 
 
       <!-- EN-TÊTE ARTICLE -->
       <div class="article-header">
-        <div class="ah-tag">{categorie ?? 'Article'}{readingTime ? ` · ${readingTime} de lecture` : ''}</div>
+        <div class="ah-tag">{categorie ?? 'Article'}</div>
         <h1 class="ah-title">{title}</h1>
         <p class="ah-deck">{description}</p>
         <div class="ah-meta">

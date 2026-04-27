@@ -8,86 +8,85 @@ const allPosts = (await getCollection('blog'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 const featured = allPosts[0];
+const rest = allPosts.slice(1);
 
 const dateStr = (d: Date) =>
   new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
 
 const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}`;
 
-const catIcon = (cat: string) => {
-  const icons: Record<string, string> = {
-    'Outils IA':       '⚙',
-    'Comparatifs':     '⊞',
-    'Tutoriels':       '◎',
-    'Build in public': '◈',
+const catClass = (cat: string) => {
+  const map: Record<string, string> = {
+    'Outils IA':       'outils',
+    'Comparatifs':     'compare',
+    'Tutoriels':       'tuto',
+    'Build in public': 'bip',
   };
-  return icons[cat] ?? '◦';
+  return map[cat] ?? '';
 };
 ---
 
 <BaseLayout
   title="Reflex IA — Tests honnêtes sur les outils IA"
-  description="Tests terrain, comparatifs honnêtes et systèmes IA qui fonctionnent vraiment. Pour indépendants et petites structures."
+  description="Outils IA, automatisations et systèmes IA simples pour des résultats concrets."
   canonical="https://reflexe-ia.com"
   activeNav="accueil"
 >
 
   <div class="content">
-    <main class="main">
+    <main class="main hp-main">
+
+      <!-- HEADER -->
+      <div class="hp-header">
+        <span class="hp-label">Articles récents</span>
+        <a href="/blog" class="hp-btn-all">Tous les articles →</a>
+      </div>
 
       <!-- À LA UNE -->
       {featured && (
-        <div class="a-la-une">
-          <span class="une-kicker">À la une</span>
-          <div class="une-header">
-            <span class="une-cat" data-cat={featured.data.categorie}>{featured.data.categorie}</span>
-            <span class="une-meta">
-              {dateStr(featured.data.date)}{featured.data.readingTime ? ` · ${featured.data.readingTime}` : ''}
-            </span>
+        <a href={articleUrl(featured)} class={`hp-featured ${catClass(featured.data.categorie)}`}>
+          <div class="hp-feat-left">
+            <div class="hp-tag-row">
+              <span class="hp-tag" data-cat={featured.data.categorie}>{featured.data.categorie}</span>
+              {featured.data.sujet && <span class="hp-sujet">· {featured.data.sujet}</span>}
+            </div>
+            <h2 class="hp-feat-title">{featured.data.title}</h2>
+            <p class="hp-feat-hook">{featured.data.description}</p>
+            <div class="hp-feat-foot">
+              <span class="hp-meta">
+                {dateStr(featured.data.date)}{featured.data.readingTime ? ` · ${featured.data.readingTime} de lecture` : ''}
+              </span>
+            </div>
           </div>
-          <h1 class="une-title">{featured.data.title}</h1>
-          <p class="une-deck">{featured.data.description}</p>
-          <div class="une-footer">
-            <a href={articleUrl(featured)} class="une-btn">Lire l'article →</a>
-          </div>
-        </div>
+          {featured.data.score !== undefined && (
+            <div class="hp-feat-right">
+              <div class="hp-score-label">Note</div>
+              <div class="hp-score-val">{featured.data.score}<span>/10</span></div>
+              <div class="hp-score-sub">Score terrain</div>
+            </div>
+          )}
+        </a>
       )}
 
-      <!-- TABLE ARTICLES -->
-      <div id="articles" class="article-table home-table">
-        <div class="at-col-header">
-          <span class="ach">Type</span>
-          <span class="ach">Sujet</span>
-          <span class="ach">Article</span>
-          <span class="ach ach-right">Note</span>
-        </div>
-
-        {allPosts.map(p => (
-          <a href={articleUrl(p)} class="at-row">
-            <div class="at-tag-col">
-              <span class="at-tag" data-cat={p.data.categorie}>{p.data.categorie}</span>
+      <!-- GRILLE CARTES -->
+      <div class="hp-grid">
+        {rest.map(p => (
+          <a href={articleUrl(p)} class={`hp-card ${catClass(p.data.categorie)}`}>
+            <div class="hp-card-top">
+              <span class="hp-tag" data-cat={p.data.categorie}>{p.data.categorie}</span>
+              {p.data.sujet && <span class="hp-sujet">· {p.data.sujet}</span>}
             </div>
-            <div class="at-sujet-col">
-              <span class="at-sujet">{p.data.sujet ?? '—'}</span>
+            <h3 class="hp-card-title">{p.data.title}</h3>
+            {p.data.description && <p class="hp-card-hook">{p.data.description}</p>}
+            <div class="hp-card-foot">
+              <span class="hp-meta">
+                {dateStr(p.data.date)}{p.data.readingTime ? ` · ${p.data.readingTime}` : ''}
+              </span>
+              {p.data.score !== undefined
+                ? <span class="hp-score">{p.data.score}<span>/10</span></span>
+                : <span class="hp-arrow">→</span>
+              }
             </div>
-            <div class="at-main-col">
-              <div class="at-title">{p.data.title}</div>
-              {p.data.description && (
-                <div class="at-hook">{p.data.description}</div>
-              )}
-              <div class="at-row-foot">
-                <span class="at-icon" data-cat={p.data.categorie}>{catIcon(p.data.categorie)}</span>
-                <span class="at-meta">
-                  {dateStr(p.data.date)}{p.data.readingTime ? ` · ${p.data.readingTime} de lecture` : ''}
-                </span>
-                <span class="at-arrow">→</span>
-              </div>
-            </div>
-            {p.data.score !== undefined && (
-              <div class="at-score-col">
-                <div class="at-score">{p.data.score}<span>/10</span></div>
-              </div>
-            )}
           </a>
         ))}
       </div>
@@ -98,3 +97,226 @@ const catIcon = (cat: string) => {
   </div>
 
 </BaseLayout>
+
+<style>
+/* ── FOND BEIGE HOMEPAGE ── */
+.hp-main {
+  background: var(--sand);
+}
+:global(.hp-main ~ aside.sidebar) {
+  background: var(--sand);
+  border-left: none;
+}
+
+/* ── HEADER ── */
+.hp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 32px 18px;
+}
+.hp-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hp-btn-all {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 3px;
+  transition: color .15s, border-color .15s;
+}
+.hp-btn-all:hover { color: var(--ink); border-color: var(--ink); }
+
+/* ── FEATURED ── */
+.hp-featured {
+  display: grid;
+  grid-template-columns: 1fr 130px;
+  gap: 32px;
+  align-items: center;
+  margin: 0 20px 16px;
+  padding: 28px 32px;
+  background: var(--white);
+  border: 1px solid rgba(200,82,42,.25);
+  border-top: 3px solid var(--accent);
+  cursor: pointer;
+  transition: box-shadow .15s;
+}
+.hp-featured.compare { border-top-color: var(--blue); }
+.hp-featured.tuto    { border-top-color: var(--brown); }
+.hp-featured.bip     { border-top-color: var(--green); }
+.hp-featured:hover   { box-shadow: 0 4px 20px rgba(26,22,18,.1); }
+
+.hp-feat-left { display: flex; flex-direction: column; gap: 12px; }
+
+.hp-tag-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.hp-tag {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border: 1px solid;
+  display: inline-block;
+  white-space: nowrap;
+}
+.hp-tag[data-cat="Outils IA"]       { color: var(--accent); background: rgba(200,82,42,.07); border-color: rgba(200,82,42,.2); }
+.hp-tag[data-cat="Comparatifs"]     { color: var(--blue);   background: rgba(90,106,154,.08); border-color: rgba(90,106,154,.25); }
+.hp-tag[data-cat="Tutoriels"]       { color: var(--brown);  background: rgba(138,106,66,.08); border-color: rgba(138,106,66,.25); }
+.hp-tag[data-cat="Build in public"] { color: var(--green);  background: rgba(74,122,90,.08);  border-color: rgba(74,122,90,.25); }
+
+.hp-sujet {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hp-feat-title {
+  font-family: 'Bitter', serif;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+.hp-featured:hover .hp-feat-title { color: var(--accent); }
+
+.hp-feat-hook {
+  font-size: 13.5px;
+  color: #4a4540;
+  line-height: 1.65;
+}
+
+.hp-feat-foot {
+  padding-top: 12px;
+  border-top: 1px solid rgba(200,82,42,.15);
+}
+.hp-meta { font-size: 11px; color: var(--muted); letter-spacing: .03em; }
+
+.hp-feat-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+.hp-score-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.hp-score-val {
+  font-family: 'Bitter', serif;
+  font-size: 52px;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+.hp-score-val span { font-size: 18px; color: var(--muted); }
+.hp-score-sub { font-size: 10px; color: var(--muted); letter-spacing: .06em; }
+
+/* ── GRILLE ── */
+.hp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  padding: 0 20px 36px;
+}
+
+.hp-card {
+  background: var(--white);
+  border: 1px solid rgba(200,82,42,.2);
+  border-top: 3px solid var(--border);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  cursor: pointer;
+  transition: box-shadow .15s;
+}
+.hp-card:hover { box-shadow: 0 4px 14px rgba(26,22,18,.09); }
+.hp-card.outils  { border-top-color: var(--accent); }
+.hp-card.compare { border-top-color: var(--blue); }
+.hp-card.tuto    { border-top-color: var(--brown); }
+.hp-card.bip     { border-top-color: var(--green); }
+
+.hp-card-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.hp-card-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.hp-card:hover .hp-card-title { color: var(--accent); }
+
+.hp-card-hook {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.55;
+  flex: 1;
+  margin-bottom: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hp-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid rgba(200,82,42,.15);
+  margin-top: auto;
+}
+
+.hp-score {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--accent);
+}
+.hp-score span { font-size: 10px; color: var(--muted); }
+.hp-arrow { font-size: 13px; color: var(--border); }
+.hp-card:hover .hp-arrow { color: var(--accent); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .hp-header { padding: 18px 16px 14px; }
+  .hp-featured {
+    grid-template-columns: 1fr;
+    margin: 0 12px 14px;
+    padding: 20px;
+    gap: 14px;
+  }
+  .hp-feat-right { display: none; }
+  .hp-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 0 12px 28px;
+  }
+}
+@media (max-width: 480px) {
+  .hp-grid { grid-template-columns: 1fr; }
+}
+</style>
