@@ -647,3 +647,93 @@ a { text-decoration:none; color:inherit; }
 .at-tag[data-cat="Comparatifs"]    { color:var(--blue); background:rgba(90,106,154,.08); border-color:rgba(90,106,154,.25); }
 .at-tag[data-cat="Tutoriels"]      { color:var(--brown); background:rgba(138,106,66,.08); border-color:rgba(138,106,66,.25); }
 .at-tag[data-cat="Build in public"]{ color:var(--green); background:rgba(74,122,90,.08); border-color:rgba(74,122,90,.25); }
+
+/* ═══ RESPONSIVE MOBILE ═══ */
+@media (max-width: 768px) {
+
+  /* ─── Header ─── */
+  .site-header { padding: 0 16px; }
+  .logo-group { margin-right: 0; }
+  .logo { font-size: 22px; }
+  .logo-mark { width: 36px; height: 36px; font-size: 22px; }
+  .logo-tagline { display: none; }
+  .header-nav { display: none; }
+  .ht-right { display: none; }
+
+  /* ─── Layout principal ─── */
+  .content { grid-template-columns: 1fr; }
+  .main { border-right: none; }
+  .sidebar {
+    position: static;
+    max-height: none;
+    border-left: none;
+    border-top: 2px solid var(--border);
+  }
+
+  /* ─── À la une ─── */
+  .a-la-une { padding: 28px 20px; }
+  .une-title { font-size: clamp(22px, 6vw, 30px); max-width: 100%; }
+  .une-deck { font-size: 14px; max-width: 100%; }
+
+  /* ─── Table homepage (4 colonnes → 2) ─── */
+  .at-col-header { display: none; }
+  .home-table .at-row {
+    grid-template-columns: auto 1fr;
+    padding: 14px 20px;
+    gap: 12px;
+    align-items: start;
+  }
+  .at-sujet-col { display: none; }
+  .home-table .at-score-col { display: none; }
+
+  /* ─── Table catégories (3 colonnes → 2) ─── */
+  .at-row {
+    grid-template-columns: auto 1fr;
+    padding: 14px 20px;
+    gap: 12px;
+  }
+  .at-score-col { display: none; }
+  .at-header { padding: 10px 20px; }
+  .at-empty { padding: 28px 20px; }
+
+  /* ─── Page header ─── */
+  .page-header { padding: 24px 20px 18px; }
+  .ph-title { font-size: 24px; }
+
+  /* ─── Hero article ─── */
+  .hero-article { grid-template-columns: 1fr; padding: 24px 20px; gap: 20px; }
+  .ha-title { font-size: clamp(22px, 6vw, 30px); }
+  .ha-right { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+
+  /* ─── Articles (header table old-style) ─── */
+  .articles-header { display: none; }
+  .article-row {
+    grid-template-columns: auto 1fr;
+    padding: 14px 20px;
+    gap: 12px;
+  }
+
+  /* ─── Article layout ─── */
+  .breadcrumb { padding: 10px 20px; }
+  .article-header { padding: 24px 20px 18px; }
+  .ah-title { max-width: 100%; }
+  .ah-deck { max-width: 100%; font-size: 14px; }
+  .ah-score-inline { margin-left: 0; margin-top: 8px; }
+  .article-body { padding: 22px 20px 40px; }
+  .article-body h2 { font-size: 19px; }
+  .article-body p { font-size: 15px; }
+
+  /* ─── Verdict box ─── */
+  .verdict-box { margin: 20px 20px; grid-template-columns: 1fr; gap: 14px; }
+
+  /* ─── Score inline ─── */
+  .score-block-inline { flex-direction: column; gap: 16px; padding: 20px; }
+  .sbi-divider { display: none; }
+
+  /* ─── CTA article ─── */
+  .article-cta { flex-direction: column; }
+  .cta-next { text-align: left; }
+
+  /* ─── Footer ─── */
+  .site-footer { flex-direction: column; gap: 8px; padding: 20px; text-align: center; }
+}
