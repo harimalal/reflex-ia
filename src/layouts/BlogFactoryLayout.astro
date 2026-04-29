@@ -1,0 +1,123 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import '../styles/blog-factory.css';
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+}
+
+const { post } = Astro.props;
+const {
+  title,
+  description,
+  date,
+  keywords = [],
+  author = 'Reflex IA',
+  canonical,
+  permalink,
+  categorie,
+  kicker,
+  standfirst,
+} = post.data;
+
+const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
+  day: 'numeric', month: 'long', year: 'numeric'
+}).format(new Date(date));
+
+const slug = permalink ?? post.slug;
+const canonicalUrl = canonical ?? `https://reflexia.com/blog/${slug}`;
+
+// Calcul temps de lecture
+const wordCount = post.body?.split(/\s+/).length ?? 0;
+const readingMin = Math.max(1, Math.round(wordCount / 200));
+
+// JSON-LD Article + FAQPage
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "datePublished": new Date(date).toISOString().split('T')[0],
+  "dateModified": new Date(date).toISOString().split('T')[0],
+  "author": { "@type": "Person", "name": author },
+  "publisher": { "@type": "Organization", "name": "Reflex IA" },
+  "url": canonicalUrl,
+};
+---
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
+  <link rel="canonical" href={canonicalUrl} />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body class="bf-body">
+
+  <!-- Barre de progression -->
+  <div class="bf-reading-bar">
+    <div class="bf-reading-fill" id="readingFill"></div>
+  </div>
+
+  <!-- Header article -->
+  <header class="bf-article-header">
+    <div class="bf-container">
+      {kicker && <div class="kicker">{kicker}</div>}
+      <h1>{title}</h1>
+      {standfirst && <p class="standfirst">{standfirst}</p>}
+      <div class="meta">
+        <div>{dateFormatted}</div>
+        <div class="meta-dot">·</div>
+        <div>{readingMin} min de lecture</div>
+        {categorie && (
+          <>
+            <div class="meta-dot">·</div>
+            <div class="meta-tag">{categorie}</div>
+          </>
+        )}
+        {author !== 'Reflex IA' && (
+          <>
+            <div class="meta-dot">·</div>
+            <div>{author}</div>
+          </>
+        )}
+      </div>
+    </div>
+  </header>
+
+  <!-- Corps de l'article -->
+  <div class="bf-article-body">
+    <div class="bf-container">
+      <slot />
+    </div>
+  </div>
+
+  <!-- Footer article -->
+  <footer class="bf-article-footer">
+    <div class="bf-container">
+      <strong>Reflex IA</strong> — Outils IA, automatisations et systèmes simples.<br />
+      <a href="/blog" style="color:#6C5CE7;text-decoration:none;">← Retour au blog</a>
+      &nbsp;·&nbsp;
+      <a href="/" style="color:#888;text-decoration:none;">Accueil</a>
+    </div>
+  </footer>
+
+  <script>
+    const fill = document.getElementById('readingFill');
+    window.addEventListener('scroll', () => {
+      if (!fill) return;
+      const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+      fill.style.width = Math.min(pct, 100) + '%';
+    });
+  </script>
+
+</body>
+</html>

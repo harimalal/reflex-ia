@@ -14,6 +14,14 @@ const blog = defineCollection({
     canonical: z.string().optional().transform(v => v || undefined),
     author: z.string().default('Reflex IA'),
     sujet: z.string().optional(),
+    // BLOG_FACTORY fields (charte: 'visual')
+    // Accepte string CSV (anciens articles) ou array (BLOG_FACTORY)
+    keywords: z.preprocess(
+      v => typeof v === 'string' ? v.split(',').map((s: string) => s.trim()).filter(Boolean) : v,
+      z.array(z.string()).default([])
+    ),
+    kicker: z.string().optional(),
+    standfirst: z.string().optional(),
     readingTime: z.string().optional(),
     score: z.number().optional(),
     verdict: z.string().optional(),
