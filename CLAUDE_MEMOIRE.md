@@ -5,8 +5,8 @@
 ---
 
 ## État actuel
-**Dernière session :** 2 mai 2026 (session 4)
-**Statut :** En cours — Landing page créée, domaine corrigé, canonicals en place
+**Dernière session :** 2 mai 2026 (session 5)
+**Statut :** En cours — Refonte complète du design appliqué sur tout le site
 
 ---
 
@@ -74,6 +74,7 @@
 
 | Date | Résumé | Décisions | Suite |
 |------|--------|-----------|-------|
+| 02-05-2026 (s5) | Refonte design complète: BaseLayout nouveau header REFLEX·IA, index.astro = design PDF exact (hero 2 col + carte comparatif + 9 catégories + articles grille), [categorie].astro + blog/index.astro en grille cards colorées | Design PDF comme référence unique | Vérifier articles individuels BlogFactoryLayout + ArticleLayout |
 | 02-05-2026 | Landing page colorée : 8 catégories + articles récents + CTA final. Domaine `reflexi-ai.com` corrigé. Canonicals mis à jour (17 articles). Page /manifeste créée. Build ✅ 25 pages. | Landing page = screenshot design (coloré, animations, 8 catégories, articles grid). Domaine live ✅. Navigation header à vérifier. | Vérifier live Cloudflare · Header nav · Article 5 min pipeline |
 | 30-04-2026 | Intégration BLOG_FACTORY dans Astro : BlogFactoryLayout.astro + blog-factory.css + ASTRO_BRIDGE complet. Build ✅ 22 pages. | BLOG_FACTORY = seul système pour articles blog. charte: visual = BlogFactoryLayout. CONTENT_FACTORY pour les autres formats. | Supprimer NOUVEAU SYSTEM BLOG/ · Domaine · Brancher Cloudflare |
 | 27-04-2026 | Homepage redesign : tagline, à la une, colonne sujet, hook+icône+flèche, scores normal | Design E-bureau retenu comme base | Domaine + canonical + design header |
