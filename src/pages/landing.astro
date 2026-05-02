@@ -1,123 +1,118 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const allPosts = (await getCollection('blog'))
+  .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
+  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
+  .slice(0, 6);
 ---
 
 <BaseLayout
-  title="Landing"
-  description="Outils IA, automatisations et systèmes IA simples pour des résultats concrets."
+  title="Reflex IA — Outils et systèmes IA simples"
+  description="L'IA simple. Pour tout le monde. Pas que pour les geeks."
   canonical="https://reflex-ia.com/landing"
-  activeNav="landing"
 >
   <main class="landing">
+    <!-- HERO -->
     <section class="hero">
       <div class="container">
         <div class="hero-content">
-          <h1>L'IA simple.</h1>
-          <p class="hero-subtitle">Pour tout le monde.</p>
-          <p class="hero-description">Pas que pour les geeks.</p>
+          <h1 class="hero-title">L'IA simple.</h1>
+          <h2 class="hero-subtitle">Pour tout le monde.</h2>
+          <h3 class="hero-desc">Pas que pour les geeks.</h3>
+
           <p class="hero-text">Reflex IA teste, compare et décortique les outils d'intelligence artificielle et les systèmes IA qu'on peut vraiment utiliser. Concrètement. Simplement. Avec ou sans code.</p>
-          <div class="hero-ctas">
-            <a href="/comparatifs" class="btn btn-primary">Voir le dernier comparatif</a>
-            <a href="/manifeste" class="btn btn-secondary">Rejoins la conversation</a>
+
+          <div class="hero-buttons">
+            <a href="/comparatifs" class="btn btn-dark">Voir le dernier comparatif</a>
+            <a href="/manifeste" class="btn btn-light">Rejoins la conversation</a>
           </div>
-          <div class="badges">
-            <span class="badge badge-1"></span>
-            <span class="badge badge-2"></span>
-            <span class="badge badge-3"></span>
-            <span class="badge badge-4"></span>
-            <span class="badge badge-5"></span>
-            <p class="badge-text">9 articles ce mois-ci · 142 outils testés</p>
+
+          <div class="hero-stats">
+            <div class="stat-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-teal"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="dot dot-purple"></span>
+            </div>
+            <p class="stat-text">9 articles ce mois-ci · 142 outils testés</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="categories">
+    <!-- CATEGORIES -->
+    <section class="categories-section">
       <div class="container">
-        <h2>Explorer par catégorie</h2>
-        <p class="section-desc">8 catégories, des centaines d'outils et plus de 100 articles</p>
+        <h2 class="section-title">Explorer par catégorie</h2>
+        <p class="section-subtitle">8 catégories, des centaines d'outils et plus de 100 articles</p>
+
         <div class="categories-grid">
-          <a href="/outils-ia" class="category-card cat-1">
-            <div class="cat-icon">🛠️</div>
-            <h3>Outils IA</h3>
+          <a href="/outils-ia" class="cat-card cat-dark">
+            <span class="cat-emoji">🛠️</span>
+            <span class="cat-name">Outils IA</span>
           </a>
-          <a href="/tutoriels" class="category-card cat-2">
-            <div class="cat-icon">📚</div>
-            <h3>Tutoriels</h3>
+          <a href="/comparatifs" class="cat-card cat-red">
+            <span class="cat-emoji">⚖️</span>
+            <span class="cat-name">Comparatifs</span>
           </a>
-          <a href="/comparatifs" class="category-card cat-3">
-            <div class="cat-icon">⚖️</div>
-            <h3>Comparatifs</h3>
+          <a href="/tutoriels" class="cat-card cat-teal">
+            <span class="cat-emoji">📚</span>
+            <span class="cat-name">Tutoriels</span>
           </a>
-          <a href="/build-in-public" class="category-card cat-4">
-            <div class="cat-icon">🚀</div>
-            <h3>Build in public</h3>
+          <a href="/build-in-public" class="cat-card cat-yellow">
+            <span class="cat-emoji">🚀</span>
+            <span class="cat-name">Build in public</span>
           </a>
-          <a href="/manifeste" class="category-card cat-5">
-            <div class="cat-icon">📢</div>
-            <h3>Manifeste</h3>
+          <a href="/manifeste" class="cat-card cat-green">
+            <span class="cat-emoji">📢</span>
+            <span class="cat-name">Manifeste</span>
           </a>
-          <a href="/blog" class="category-card cat-6">
-            <div class="cat-icon">📝</div>
-            <h3>Blog</h3>
+          <a href="/blog" class="cat-card cat-blue">
+            <span class="cat-emoji">📝</span>
+            <span class="cat-name">Articles</span>
           </a>
-          <a href="/blog" class="category-card cat-7">
-            <div class="cat-icon">💡</div>
-            <h3>Actualités</h3>
+          <a href="/blog" class="cat-card cat-orange">
+            <span class="cat-emoji">⚡</span>
+            <span class="cat-name">Actualités</span>
           </a>
-          <a href="/blog" class="category-card cat-8">
-            <div class="cat-icon">🎯</div>
-            <h3>Ressources</h3>
+          <a href="/blog" class="cat-card cat-purple">
+            <span class="cat-emoji">🎯</span>
+            <span class="cat-name">Ressources</span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="recent-articles">
+    <!-- FEATURED ARTICLES -->
+    <section class="articles-section">
       <div class="container">
-        <h2>Articles récents</h2>
+        <h2 class="section-title">Articles récents</h2>
+
         <div class="articles-grid">
-          <a href="/blog" class="article-card">
-            <div class="article-visual visual-1"></div>
-            <h3>Les meilleurs outils IA de création pour les geeks.</h3>
-            <p>10 articles · Outils IA</p>
-          </a>
-          <a href="/blog" class="article-card">
-            <div class="article-visual visual-2"></div>
-            <h3>Comment ChatGPT et Claude s'affrontent vraiment</h3>
-            <p>Comparatif · 5 min</p>
-          </a>
-          <a href="/blog" class="article-card">
-            <div class="article-visual visual-3"></div>
-            <h3>J'ai arrêté de publier pour publier 10x plus</h3>
-            <p>Build in public · Thread</p>
-          </a>
-          <a href="/blog" class="article-card">
-            <div class="article-visual visual-4"></div>
-            <h3>Laisser le bot en contrôle (3/5) :  Agents autonomes</h3>
-            <p>Systèmes IA · Article</p>
-          </a>
-          <a href="/blog" class="article-card">
-            <div class="article-visual visual-5"></div>
-            <h3>Les 5 agents IA qui changeront votre vie pro</h3>
-            <p>Outils IA · Newsletter</p>
-          </a>
-          <a href="/blog" class="article-card">
-            <div class="article-visual visual-6"></div>
-            <h3>10 modèles d'outils à la fin de ses 700 articles</h3>
-            <p>Tutoriel · 12 min</p>
-          </a>
+          {allPosts.map((post, idx) => (
+            <a href={`/blog/${post.data.permalink}`} class={`article-card card-${(idx % 6) + 1}`}>
+              <div class="article-visual"></div>
+              <div class="article-content">
+                <h3>{post.data.title}</h3>
+                <p class="article-meta">{post.data.categorie} · {post.data.format || 'Article'}</p>
+              </div>
+            </a>
+          ))}
         </div>
       </div>
     </section>
 
-    <section class="cta-final">
+    <!-- CTA FINAL -->
+    <section class="cta-section">
       <div class="container">
-        <h2>Je crois au début.</h2>
-        <p class="final-tagline">Et à la transformation simple.</p>
-        <div class="final-ctas">
-          <a href="/manifeste" class="btn btn-primary btn-large">Lire le manifeste</a>
-          <a href="/blog" class="btn btn-secondary btn-large">Rejoins les francs</a>
+        <h2 class="cta-title">Je crois au début.</h2>
+        <p class="cta-subtitle">Et à la transformation simple.</p>
+        <div class="cta-buttons">
+          <a href="/manifeste" class="btn btn-dark">Lire le manifeste</a>
+          <a href="/blog" class="btn btn-light">Rejoins les francs</a>
         </div>
       </div>
     </section>
@@ -131,43 +126,42 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .container {
       max-width: 1200px;
       margin: 0 auto;
+      padding: 0 40px;
     }
 
     /* HERO */
     .hero {
-      padding: 80px 40px;
+      padding: 120px 0;
       background: white;
+      border-bottom: 1px solid rgba(200, 82, 42, 0.1);
     }
 
-    .hero-content {
-      max-width: 700px;
-    }
-
-    .hero h1 {
+    .hero-title {
       font-family: 'Bitter', serif;
-      font-size: clamp(48px, 7vw, 80px);
+      font-size: clamp(48px, 8vw, 96px);
       font-weight: 900;
-      line-height: 1.1;
-      margin-bottom: 16px;
+      line-height: 1;
+      margin-bottom: 8px;
       color: var(--ink);
+      letter-spacing: -0.02em;
     }
 
     .hero-subtitle {
       font-family: 'Bitter', serif;
-      font-size: clamp(32px, 5vw, 56px);
+      font-size: clamp(36px, 6vw, 72px);
       font-weight: 400;
       font-style: italic;
       color: #a366cc;
-      line-height: 1.2;
+      line-height: 1.1;
       margin-bottom: 8px;
     }
 
-    .hero-description {
+    .hero-desc {
       font-family: 'Bitter', serif;
-      font-size: clamp(32px, 5vw, 56px);
+      font-size: clamp(36px, 6vw, 72px);
       font-weight: 900;
       color: var(--ink);
-      line-height: 1.2;
+      line-height: 1.1;
       margin-bottom: 32px;
     }
 
@@ -176,14 +170,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       font-size: 16px;
       line-height: 1.7;
       color: #6a6360;
-      margin-bottom: 32px;
-      max-width: 600px;
+      max-width: 680px;
+      margin-bottom: 40px;
     }
 
-    .hero-ctas {
+    .hero-buttons {
       display: flex;
       gap: 16px;
-      margin-bottom: 48px;
+      margin-bottom: 60px;
       flex-wrap: wrap;
     }
 
@@ -191,90 +185,89 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 28px;
+      padding: 13px 32px;
       font-family: 'DM Sans', sans-serif;
       font-size: 14px;
       font-weight: 600;
-      letter-spacing: 0.05em;
       text-decoration: none;
       border-radius: 6px;
       transition: all 0.3s ease;
-      cursor: pointer;
       border: none;
+      cursor: pointer;
     }
 
-    .btn-primary {
+    .btn-dark {
       background: var(--ink);
       color: white;
     }
 
-    .btn-primary:hover {
+    .btn-dark:hover {
       background: var(--accent);
+      transform: translateY(-2px);
     }
 
-    .btn-secondary {
+    .btn-light {
       background: white;
       color: var(--ink);
       border: 2px solid var(--ink);
     }
 
-    .btn-secondary:hover {
+    .btn-light:hover {
       background: var(--ink);
       color: white;
     }
 
-    .btn-large {
-      padding: 14px 32px;
-      font-size: 15px;
-    }
-
-    .badges {
+    .hero-stats {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
     }
 
-    .badge {
-      width: 24px;
-      height: 24px;
+    .stat-dots {
+      display: flex;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 20px;
+      height: 20px;
       border-radius: 50%;
       display: inline-block;
     }
 
-    .badge-1 { background: #FF6B6B; }
-    .badge-2 { background: #4ECDC4; }
-    .badge-3 { background: #FFE66D; }
-    .badge-4 { background: #95E1D3; }
-    .badge-5 { background: #C7CEEA; }
+    .dot-red { background: #FF6B6B; }
+    .dot-teal { background: #4ECDC4; }
+    .dot-yellow { background: #FFE66D; }
+    .dot-green { background: #95E1D3; }
+    .dot-purple { background: #C7CEEA; }
 
-    .badge-text {
+    .stat-text {
       font-family: 'DM Sans', sans-serif;
       font-size: 13px;
       color: #8a8480;
-      margin-left: 8px;
     }
 
     /* CATEGORIES */
-    .categories {
-      padding: 80px 40px;
+    .categories-section {
+      padding: 100px 0;
       background: var(--cream);
     }
 
-    .categories h2 {
+    .section-title {
       font-family: 'Bitter', serif;
       font-size: clamp(36px, 5vw, 56px);
       font-weight: 900;
       text-align: center;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
       color: var(--ink);
     }
 
-    .section-desc {
+    .section-subtitle {
       text-align: center;
       font-family: 'DM Sans', sans-serif;
-      font-size: 15px;
+      font-size: 14px;
       color: #8a8480;
-      margin-bottom: 48px;
+      margin-bottom: 56px;
     }
 
     .categories-grid {
@@ -283,58 +276,48 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       gap: 16px;
     }
 
-    .category-card {
-      padding: 32px 24px;
+    .cat-card {
+      padding: 36px 20px;
       border-radius: 8px;
       text-decoration: none;
-      transition: all 0.3s ease;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      text-align: center;
       gap: 12px;
       min-height: 140px;
+      transition: all 0.3s ease;
+      cursor: pointer;
     }
 
-    .category-card h3 {
+    .cat-emoji {
+      font-size: 40px;
+    }
+
+    .cat-name {
       font-family: 'DM Sans', sans-serif;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 600;
-      color: white;
-      margin: 0;
+      text-align: center;
     }
 
-    .cat-icon {
-      font-size: 36px;
-    }
+    .cat-dark { background: #1a1612; color: white; }
+    .cat-red { background: #FF6B6B; color: white; }
+    .cat-teal { background: #4ECDC4; color: white; }
+    .cat-yellow { background: #FFE66D; color: #1a1612; }
+    .cat-green { background: #95E1D3; color: #1a1612; }
+    .cat-blue { background: #6B9EFF; color: white; }
+    .cat-orange { background: #FFB347; color: white; }
+    .cat-purple { background: #C7CEEA; color: #1a1612; }
 
-    .cat-1 { background: #1a1612; color: white; }
-    .cat-2 { background: #FF6B6B; color: white; }
-    .cat-3 { background: #4ECDC4; color: white; }
-    .cat-4 { background: #FFE66D; color: #1a1612; }
-    .cat-5 { background: #95E1D3; color: #1a1612; }
-    .cat-6 { background: #C7CEEA; color: #1a1612; }
-    .cat-7 { background: #FFB347; color: white; }
-    .cat-8 { background: #98D8C8; color: #1a1612; }
-
-    .category-card:hover {
+    .cat-card:hover {
       transform: translateY(-4px);
     }
 
     /* ARTICLES */
-    .recent-articles {
-      padding: 80px 40px;
+    .articles-section {
+      padding: 100px 0;
       background: white;
-    }
-
-    .recent-articles h2 {
-      font-family: 'Bitter', serif;
-      font-size: clamp(36px, 5vw, 56px);
-      font-weight: 900;
-      text-align: center;
-      margin-bottom: 48px;
-      color: var(--ink);
     }
 
     .articles-grid {
@@ -350,10 +333,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       transition: all 0.3s ease;
       display: flex;
       flex-direction: column;
-    }
-
-    .article-card:hover {
-      transform: translateY(-4px);
+      height: 100%;
+      cursor: pointer;
     }
 
     .article-visual {
@@ -362,38 +343,49 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       border-radius: 8px 8px 0 0;
     }
 
-    .visual-1 { background: linear-gradient(135deg, #A78BFA 0%, #8B5CF6 100%); }
-    .visual-2 { background: linear-gradient(135deg, #2D2D44 0%, #1F1F2E 100%); }
-    .visual-3 { background: linear-gradient(135deg, #FF6B6B 0%, #FF5252 100%); }
-    .visual-4 { background: linear-gradient(135deg, #FF7B54 0%, #FF6347 100%); }
-    .visual-5 { background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%); }
-    .visual-6 { background: linear-gradient(135deg, #00C853 0%, #00BFA5 100%); }
+    .card-1 .article-visual { background: linear-gradient(135deg, #A78BFA 0%, #8B5CF6 100%); }
+    .card-2 .article-visual { background: linear-gradient(135deg, #2D2D44 0%, #1F1F2E 100%); }
+    .card-3 .article-visual { background: linear-gradient(135deg, #FF6B6B 0%, #FF5252 100%); }
+    .card-4 .article-visual { background: linear-gradient(135deg, #FF7B54 0%, #FF6347 100%); }
+    .card-5 .article-visual { background: linear-gradient(135deg, #FF1493 0%, #FF69B4 100%); }
+    .card-6 .article-visual { background: linear-gradient(135deg, #00C853 0%, #00BFA5 100%); }
+
+    .article-content {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
 
     .article-card h3 {
       font-family: 'Bitter', serif;
       font-size: 18px;
       font-weight: 700;
       line-height: 1.4;
-      margin: 16px;
       color: var(--ink);
       margin-bottom: 8px;
     }
 
-    .article-card p {
+    .article-meta {
       font-family: 'DM Sans', sans-serif;
-      font-size: 13px;
+      font-size: 12px;
       color: #8a8480;
-      margin: 0 16px 16px 16px;
+      margin: 0;
+    }
+
+    .article-card:hover {
+      transform: translateY(-4px);
     }
 
     /* CTA FINAL */
-    .cta-final {
-      padding: 80px 40px;
+    .cta-section {
+      padding: 100px 0;
       background: var(--sand);
       text-align: center;
+      border-top: 1px solid rgba(200, 82, 42, 0.1);
     }
 
-    .cta-final h2 {
+    .cta-title {
       font-family: 'Bitter', serif;
       font-size: clamp(36px, 5vw, 56px);
       font-weight: 900;
@@ -401,14 +393,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       color: var(--ink);
     }
 
-    .final-tagline {
+    .cta-subtitle {
       font-family: 'DM Sans', sans-serif;
-      font-size: 18px;
+      font-size: 16px;
       color: #8a8480;
       margin-bottom: 40px;
     }
 
-    .final-ctas {
+    .cta-buttons {
       display: flex;
       justify-content: center;
       gap: 16px;
@@ -417,11 +409,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     /* RESPONSIVE */
     @media (max-width: 768px) {
-      .hero {
-        padding: 60px 20px;
+      .container {
+        padding: 0 20px;
       }
 
-      .hero h1 {
+      .hero {
+        padding: 80px 0;
+      }
+
+      .hero-title {
         font-size: 36px;
       }
 
@@ -429,11 +425,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         font-size: 28px;
       }
 
-      .hero-description {
+      .hero-desc {
         font-size: 28px;
       }
 
-      .hero-ctas {
+      .hero-buttons {
         flex-direction: column;
       }
 
@@ -441,12 +437,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         width: 100%;
       }
 
-      .categories {
-        padding: 60px 20px;
-      }
-
-      .categories h2 {
-        font-size: 28px;
+      .categories-section {
+        padding: 60px 0;
       }
 
       .categories-grid {
@@ -454,24 +446,30 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         gap: 12px;
       }
 
-      .recent-articles {
-        padding: 60px 20px;
+      .cat-card {
+        padding: 24px 16px;
+        min-height: 120px;
       }
 
-      .recent-articles h2 {
-        font-size: 28px;
+      .cat-emoji {
+        font-size: 32px;
+      }
+
+      .articles-section {
+        padding: 60px 0;
       }
 
       .articles-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
       }
 
-      .cta-final {
-        padding: 60px 20px;
+      .cta-section {
+        padding: 60px 0;
       }
 
-      .cta-final h2 {
-        font-size: 28px;
+      .cta-buttons {
+        flex-direction: column;
       }
     }
   </style>
