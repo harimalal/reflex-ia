@@ -7,7 +7,8 @@ Mise à jour complète de la structure du projet Reflex IA. Correction domaine, 
 
 ### 1. ✅ Correction domaine Astro
 - **Fichier**: `astro.config.mjs`
-- **Changement**: `reflexe-ia.com` → `reflexi-ai.com`
+- **Changement initial**: `reflexe-ia.com` → `reflexi-ai.com` (ERREUR)
+- **Correction finale**: `reflexi-ai.com` → `reflex-ia.com` (BON)
 - **Impact**: Canonicals et sitemap utilisent maintenant le bon domaine
 
 ### 2. ✅ Création page /manifeste
@@ -22,8 +23,9 @@ Mise à jour complète de la structure du projet Reflex IA. Correction domaine, 
 
 ### 4. ✅ Mise à jour canonicals
 - **Fichiers**: 17 articles dans `src/content/blog/`
-- **Pattern**: `https://reflexi-ai.com/blog/{permalink}`
+- **Pattern**: `https://reflex-ia.com/blog/{permalink}` (corrigé)
 - **Méthode**: Script Python pour extraction permalink + remplacement
+- **Correction**: Correction domaine de reflexi-ai.com vers reflex-ia.com
 
 ### 5. ✅ Création landing page
 - **Fichier**: `src/pages/landing.astro`

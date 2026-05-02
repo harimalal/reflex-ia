@@ -62,6 +62,7 @@
 ## Contexte continu (évite de répéter)
 - Charte graphique : --sand (#f2ead8), --accent (#c8522a), --ink (#1a1612), --cream (#faf8f5), --white (#fff)
 - Fonts du site : Bitter 700/900 (titres) + DM Sans 300/400/600 (corps)
+- **Domaine**: reflex-ia.com (acheté et DNS configuré)
 - Positionnement validé : "Toi à la conception, l'IA toute l'exécution" — outils + automatisations + apps + agence
 - Hook intro : "L'IA va vite. Les opportunités sont énormes. Mais avec elle, le bruit aussi..."
 - 2 audiences : indépendants/créateurs + équipes/entreprises
