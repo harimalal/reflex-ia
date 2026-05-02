@@ -7,7 +7,7 @@ charte: visual
 format: carousel
 categorie: "Outils IA"
 tags: ["openclaw", "agent-ia", "securite", "risques", "automatisation"]
-canonical: "https://reflexi-ai.com/blog/carousel-openclaw-risques-caches"
+canonical: "https://reflex-ia.com/blog/carousel-openclaw-risques-caches"
 author: "Reflex IA"
 ---
 

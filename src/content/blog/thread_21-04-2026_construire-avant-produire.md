@@ -7,7 +7,7 @@ charte: visual
 format: thread
 categorie: build-in-public
 tags: [système, automatisation, contenu, IA, build-in-public]
-canonical: "https://reflexi-ai.com/blog/thread-system-value"
+canonical: "https://reflex-ia.com/blog/thread-system-value"
 author: Reflex IA
 plateforme: x
 longueur: standard
