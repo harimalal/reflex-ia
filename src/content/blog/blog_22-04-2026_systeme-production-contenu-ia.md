@@ -7,7 +7,7 @@ charte: editorial
 format: blog
 categorie: Build in public
 tags: [système, IA, production de contenu, pipeline, SEO, automatisation, build-in-public]
-canonical: ""
+canonical: "https://reflexi-ai.com/blog/systeme-production-contenu-ia-pipeline"
 author: Reflex IA
 schema: Article + FAQPage
 sujet: "Contenu IA"

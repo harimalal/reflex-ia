@@ -7,7 +7,7 @@ charte: visual
 format: carousel
 categorie: build-in-public
 tags: [système, automatisation, contenu, IA, build-in-public]
-canonical: ""
+canonical: "https://reflexi-ai.com/blog/carousel-system-value"
 author: Reflex IA
 plateforme: instagram, linkedin
 slides: 9

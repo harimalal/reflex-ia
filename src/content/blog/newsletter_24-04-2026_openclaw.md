@@ -7,7 +7,7 @@ charte: editorial
 format: newsletter
 categorie: "Outils IA"
 tags: ["OpenClaw", "agent IA", "automatisation", "open-source", "LLM"]
-canonical: ""
+canonical: "https://reflexi-ai.com/blog/newsletter-openclaw-agent-ia-autonome"
 author: "Reflex IA"
 ---
 

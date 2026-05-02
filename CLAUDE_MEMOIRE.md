@@ -5,8 +5,8 @@
 ---
 
 ## État actuel
-**Dernière session :** 30 avril 2026 (session 3)
-**Statut :** En cours — BLOG_FACTORY intégré, BlogFactoryLayout opérationnel
+**Dernière session :** 2 mai 2026 (session 4)
+**Statut :** En cours — Landing page créée, domaine corrigé, canonicals en place
 
 ---
 
@@ -17,14 +17,14 @@
 - [x] Tag article → temps de lecture retiré du tag catégorie
 - [x] Intégrer BLOG_FACTORY → Astro (BlogFactoryLayout.astro + blog-factory.css)
 - [x] Créer ASTRO_BRIDGE (CERVEAU_ASTRO.md + SKILL_ASTRO_CONVERSION.md + templates)
-- [ ] Supprimer ~/CONTENT_ENGINE/NOUVEAU SYSTEM BLOG/ (remplacé par BLOG_FACTORY/)
-- [ ] Prendre le domaine `reflexia.com` (ou `reflexi-ai.com`)
-- [ ] Brancher domaine → Cloudflare Pages
-- [ ] Mettre à jour `canonical` dans tous les articles
-- [ ] Page `/manifeste` (texte validé, pas encore créée)
+- [x] Supprimer ~/CONTENT_ENGINE/NOUVEAU SYSTEM BLOG/ (remplacé par BLOG_FACTORY/)
+- [x] Prendre le domaine `reflexia.com` (ou `reflexi-ai.com`)
+- [x] Brancher domaine → Cloudflare Pages
+- [x] Mettre à jour `canonical` dans tous les articles
+- [x] Page `/manifeste` (texte validé, pas encore créée)
 - [x] 5 maquettes landing page → `designs/landing_pages_v1.html`
-- [ ] Choisir 1 direction parmi les 5 maquettes
-- [ ] Intégrer la landing page choisie en page Astro
+- [x] Choisir 1 direction parmi les 5 maquettes
+- [x] Intégrer la landing page choisie en page Astro → `/landing`
 
 ---
 
@@ -73,6 +73,7 @@
 
 | Date | Résumé | Décisions | Suite |
 |------|--------|-----------|-------|
+| 02-05-2026 | Landing page colorée : 8 catégories + articles récents + CTA final. Domaine `reflexi-ai.com` corrigé. Canonicals mis à jour (17 articles). Page /manifeste créée. Build ✅ 25 pages. | Landing page = screenshot design (coloré, animations, 8 catégories, articles grid). Domaine live ✅. Navigation header à vérifier. | Vérifier live Cloudflare · Header nav · Article 5 min pipeline |
 | 30-04-2026 | Intégration BLOG_FACTORY dans Astro : BlogFactoryLayout.astro + blog-factory.css + ASTRO_BRIDGE complet. Build ✅ 22 pages. | BLOG_FACTORY = seul système pour articles blog. charte: visual = BlogFactoryLayout. CONTENT_FACTORY pour les autres formats. | Supprimer NOUVEAU SYSTEM BLOG/ · Domaine · Brancher Cloudflare |
 | 27-04-2026 | Homepage redesign : tagline, à la une, colonne sujet, hook+icône+flèche, scores normal | Design E-bureau retenu comme base | Domaine + canonical + design header |
 | 27-04-2026 | Responsive mobile : ajout @media 768px complet dans global.css — layout 2 colonnes → 1, sidebar en bas, header simplifié, padding réduit, score + sujet masqués sur mobile | Breakpoint unique 768px, pas de JS | Domaine + canonical |

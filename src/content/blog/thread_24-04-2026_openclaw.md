@@ -7,7 +7,7 @@ charte: editorial
 format: thread
 categorie: "Outils IA"
 tags: ["OpenClaw", "agent IA", "automatisation", "open-source", "TypeScript"]
-canonical: ""
+canonical: "https://reflexi-ai.com/blog/thread-openclaw-agent-ia-autonome"
 author: "Reflex IA"
 ---
 
