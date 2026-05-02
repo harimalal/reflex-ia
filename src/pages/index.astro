@@ -1,322 +1,290 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Sidebar from '../components/Sidebar.astro';
 
 const allPosts = (await getCollection('blog'))
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
-const featured = allPosts[0];
-const rest = allPosts.slice(1);
+const featured    = allPosts[0];
+const featuredTxt = allPosts[1];
+const sidebar     = allPosts.slice(2, 5);
+const grid        = allPosts.slice(5, 11);
 
-const dateStr = (d: Date) =>
-  new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
+function fmtDate(d: Date | string) {
+  return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
+}
 
-const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}`;
-
-const catClass = (cat: string) => {
-  const map: Record<string, string> = {
-    'Outils IA':       'outils',
-    'Comparatifs':     'compare',
-    'Tutoriels':       'tuto',
-    'Build in public': 'bip',
-  };
-  return map[cat] ?? '';
-};
+const gradients = [
+  'linear-gradient(135deg,#6C63FF 0%,#3B1FBF 100%)',
+  'linear-gradient(135deg,#00C9C8 0%,#0096B7 100%)',
+  'linear-gradient(135deg,#FF6B6B 0%,#C0392B 100%)',
+  'linear-gradient(135deg,#FF9A3C 0%,#E05A00 100%)',
+  'linear-gradient(135deg,#2D2D44 0%,#111 100%)',
+  'linear-gradient(135deg,#43E97B 0%,#38F9D7 100%)',
+];
 ---
 
 <BaseLayout
-  title="Reflex IA — Tests honnêtes sur les outils IA"
-  description="Outils IA, automatisations et systèmes IA simples pour des résultats concrets."
-  canonical="https://reflexe-ia.com"
+  title="Des outils et systèmes IA pour tout le monde"
+  description="Reflex IA analyse, évalue, compare et décortique tous les outils IA. Comparatifs, tutoriels, cas d'usages, analyses et recommandations."
+  canonical="https://reflex-ia.com/"
   activeNav="accueil"
 >
 
-  <div class="content">
-    <main class="main hp-main">
-
-      <!-- HEADER -->
-      <div class="hp-header">
-        <span class="hp-label">Articles récents</span>
-        <a href="/blog" class="hp-btn-all">Tous les articles →</a>
+<!-- HERO -->
+<section class="hero">
+  <div class="hw">
+    <div class="hl">
+      <span class="h-badge">Mis à jour chaque semaine · 110+ outils testés</span>
+      <h1 class="h-title">Des outils et<br>systèmes IA<br><em class="h-em">pour tout le monde</em></h1>
+      <p class="h-hook">Trouves la bonne solution IA pour ton quotidien</p>
+      <p class="h-desc">Reflex IA analyse, évalue, compare et décortique tous les outils IA.<br>Comparatifs, tutoriels, cas d'usages, analyses et recommandations.</p>
+      <div class="h-btns">
+        <a href="/comparatifs" class="hb-dark">Voir le dernier comparatif →</a>
+        <a href="#newsletter"  class="hb-out">Recevoir la newsletter</a>
       </div>
+      <div class="h-stats">
+        <div class="h-dots">
+          <span class="hd" style="background:#FF6B6B"></span>
+          <span class="hd" style="background:#4ECDC4"></span>
+          <span class="hd" style="background:#FECA57"></span>
+          <span class="hd" style="background:#6C63FF"></span>
+        </div>
+        <span class="h-subs">4 200+ abonnés à la newsletter</span>
+      </div>
+    </div>
 
-      <!-- À LA UNE -->
-      {featured && (
-        <a href={articleUrl(featured)} class={`hp-featured ${catClass(featured.data.categorie)}`}>
-          <div class="hp-feat-left">
-            <div class="hp-tag-row">
-              <span class="hp-tag" data-cat={featured.data.categorie}>{featured.data.categorie}</span>
-              {featured.data.sujet && <span class="hp-sujet">· {featured.data.sujet}</span>}
-            </div>
-            <h2 class="hp-feat-title">{featured.data.title}</h2>
-            <p class="hp-feat-hook">{featured.data.description}</p>
-            <div class="hp-feat-foot">
-              <span class="hp-meta">
-                {dateStr(featured.data.date)}{featured.data.readingTime ? ` · ${featured.data.readingTime} de lecture` : ''}
-              </span>
-            </div>
+    <div class="hr">
+      <div class="hcard">
+        <div class="hc-top">
+          <div>
+            <p class="hc-lbl">COMPARATIF #047</p>
+            <p class="hc-ttl">Outils IA — création contenu</p>
           </div>
-          {featured.data.score !== undefined && (
-            <div class="hp-feat-right">
-              <div class="hp-score-label">Note</div>
-              <div class="hp-score-val">{featured.data.score}<span>/10</span></div>
-              <div class="hp-score-sub">Score terrain</div>
-            </div>
-          )}
+          <span class="hc-badge">★ TOP READ</span>
+        </div>
+        <ul class="hc-list">
+          <li class="hc-item">
+            <span class="hc-rank" style="background:#FF6B6B">1</span>
+            <span class="hc-ico" style="background:#FF6B6B20;color:#FF6B6B">Ca</span>
+            <span class="hc-name">Canva</span>
+            <div class="hc-bw"><div class="hc-bar" style="width:90%"></div></div>
+            <span class="hc-sc">18/20</span>
+          </li>
+          <li class="hc-item">
+            <span class="hc-rank" style="background:#4ECDC4">2</span>
+            <span class="hc-ico" style="background:#4ECDC420;color:#4ECDC4">Ga</span>
+            <span class="hc-name">Gamma</span>
+            <div class="hc-bw"><div class="hc-bar" style="width:80%"></div></div>
+            <span class="hc-sc">16/20</span>
+          </li>
+          <li class="hc-item">
+            <span class="hc-rank" style="background:#6C63FF">3</span>
+            <span class="hc-ico" style="background:#6C63FF20;color:#6C63FF">Vi</span>
+            <span class="hc-name">Visme</span>
+            <div class="hc-bw"><div class="hc-bar" style="width:75%"></div></div>
+            <span class="hc-sc">15/20</span>
+          </li>
+          <li class="hc-item">
+            <span class="hc-rank" style="background:#FECA57;color:#111">4</span>
+            <span class="hc-ico" style="background:#FECA5720;color:#B8860B">Re</span>
+            <span class="hc-name">RelayThat</span>
+            <div class="hc-bw"><div class="hc-bar" style="width:65%"></div></div>
+            <span class="hc-sc">13/20</span>
+          </li>
+        </ul>
+        <div class="hc-foot">
+          <span>+ 12 autres outils analysés</span>
+          <a href="/comparatifs" class="hc-lnk">Lire →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="cats">
+  <div class="sw">
+    <h2 class="s-title">Explore par catégorie</h2>
+    <div class="cat-row">
+      <a href="/blog"      class="cpill cp-dark"><span>★</span>  <b>Tout</b>                <small>9 articles</small></a>
+      <a href="/blog"      class="cpill">        <span>✍️</span> <b>Rédaction</b>           <small>18 articles</small></a>
+      <a href="/blog"      class="cpill">        <span>🌐</span> <b>Création de sites</b>   <small>12 articles</small></a>
+      <a href="/blog"      class="cpill">        <span>🎨</span> <b>Création de contenu</b> <small>24 articles</small></a>
+      <a href="/outils-ia" class="cpill">        <span>⚙️</span> <b>Automatisation</b>      <small>15 articles</small></a>
+      <a href="/outils-ia" class="cpill">        <span>⌘</span>  <b>Claude Code & dev</b>   <small>9 articles</small></a>
+      <a href="/blog"      class="cpill">        <span>🤖</span> <b>Agents IA</b>            <small>11 articles</small></a>
+      <a href="/blog"      class="cpill">        <span>◈</span>  <b>Systèmes IA</b>          <small>7 articles</small></a>
+      <a href="/blog"      class="cpill">        <span>⚡</span> <b>Productivité</b>         <small>14 articles</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="arts">
+  <div class="sw">
+    <h2 class="s-title">Articles récents</h2>
+    <p class="s-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</p>
+
+    <div class="row1">
+      {featured && (
+        <a href={`/blog/${featured.data.permalink}`} class="af">
+          <div class="af-img" style={`background:${gradients[0]}`}>
+            <span class="af-une">★ À LA UNE</span>
+          </div>
+          <div class="af-tags">
+            {(featured.data.tags || []).slice(0,3).map((t: string) => <span class="tag">{t}</span>)}
+            <span class="tag">+13</span>
+          </div>
         </a>
       )}
 
-      <!-- GRILLE CARTES -->
-      <div class="hp-grid">
-        {rest.map(p => (
-          <a href={articleUrl(p)} class={`hp-card ${catClass(p.data.categorie)}`}>
-            <div class="hp-card-top">
-              <span class="hp-tag" data-cat={p.data.categorie}>{p.data.categorie}</span>
-              {p.data.sujet && <span class="hp-sujet">· {p.data.sujet}</span>}
-            </div>
-            <h3 class="hp-card-title">{p.data.title}</h3>
-            {p.data.description && <p class="hp-card-hook">{p.data.description}</p>}
-            <div class="hp-card-foot">
-              <span class="hp-meta">
-                {dateStr(p.data.date)}{p.data.readingTime ? ` · ${p.data.readingTime}` : ''}
-              </span>
-              {p.data.score !== undefined
-                ? <span class="hp-score">{p.data.score}<span>/10</span></span>
-                : <span class="hp-arrow">→</span>
-              }
-            </div>
-          </a>
-        ))}
+      {featuredTxt && (
+        <div class="at">
+          <span class="art-type">{featuredTxt.data.categorie?.toUpperCase()} · 8 min · {fmtDate(featuredTxt.data.date)}</span>
+          <h3 class="at-title">{featuredTxt.data.title}</h3>
+          <p class="at-desc">{featuredTxt.data.description}</p>
+          <a href={`/blog/${featuredTxt.data.permalink}`} class="at-cta">Lire le comparatif →</a>
+        </div>
+      )}
+
+      <div class="asb">
+        {sidebar.map((post, i) => {
+          const badges = [
+            { label:'🆕 Nouveau',        bg:'#E8FDF4', c:'#2E7D32' },
+            { label:'⭐ Sponsorisé non', bg:'#F0EFFE', c:'#6C63FF' },
+            { label:'🔥 Tendance',        bg:'#FFF0F0', c:'#C0392B' },
+          ];
+          const b = badges[i] ?? badges[0];
+          return (
+            <a href={`/blog/${post.data.permalink}`} class="am">
+              <div class="am-img" style={`background:${gradients[(i+1)%gradients.length]}`}>
+                <span class="am-badge" style={`background:${b.bg};color:${b.c}`}>{b.label}</span>
+              </div>
+              <div class="am-body">
+                <span class="art-type">{post.data.categorie?.toUpperCase()} · 6 min</span>
+                <p class="am-title">{post.data.title}</p>
+                <p class="am-desc">{post.data.description?.slice(0,80)}…</p>
+              </div>
+            </a>
+          );
+        })}
       </div>
+    </div>
 
-    </main>
-
-    <Sidebar />
+    <div class="row2">
+      {grid.slice(0,6).map((post, i) => (
+        <a href={`/blog/${post.data.permalink}`} class="agc">
+          <div class="agc-img" style={`background:${gradients[i%gradients.length]}`}>
+            <div class="agc-tags">
+              {(post.data.tags || []).slice(0,3).map((t: string) => <span class="tgsm">{t}</span>)}
+            </div>
+          </div>
+          <div class="agc-body">
+            <span class="art-type">{post.data.format?.toUpperCase() || 'ARTICLE'} · {fmtDate(post.data.date)}</span>
+            <h4 class="agc-title">{post.data.title}</h4>
+            <p class="agc-desc">{post.data.description?.slice(0,100)}…</p>
+          </div>
+        </a>
+      ))}
+    </div>
   </div>
+</section>
 
 </BaseLayout>
 
 <style>
-/* ── FOND BEIGE HOMEPAGE ── */
-.hp-main {
-  background: var(--sand);
-}
-:global(.hp-main ~ aside.sidebar) {
-  background: var(--sand);
-  border-left: none;
-}
+  .hero { padding:80px 0 60px; background:#fff; border-bottom:1px solid #eee; }
+  .hw { max-width:1200px; margin:0 auto; padding:0 32px; display:grid; grid-template-columns:1fr 420px; gap:80px; align-items:center; }
+  .h-badge { display:inline-flex; background:#E8F5E9; color:#2E7D32; font-size:12px; font-weight:600; padding:6px 14px; border-radius:20px; margin-bottom:24px; }
+  .h-title { font-family:'Bitter',serif; font-size:clamp(40px,5vw,68px); font-weight:900; line-height:1.05; letter-spacing:-.03em; margin-bottom:20px; color:#111; }
+  .h-em { font-style:italic; color:#a366cc; display:block; }
+  .h-hook { font-size:16px; font-weight:600; color:#111; margin-bottom:12px; }
+  .h-desc { font-size:15px; color:#666; line-height:1.65; margin-bottom:32px; max-width:520px; }
+  .h-btns { display:flex; gap:12px; margin-bottom:32px; flex-wrap:wrap; }
+  .hb-dark { background:#111; color:#fff; padding:12px 28px; border-radius:8px; font-size:14px; font-weight:600; transition:background .2s; }
+  .hb-dark:hover { background:#c8522a; }
+  .hb-out { background:#fff; color:#111; padding:12px 28px; border-radius:8px; font-size:14px; font-weight:600; border:2px solid #111; transition:all .2s; }
+  .hb-out:hover { background:#111; color:#fff; }
+  .h-stats { display:flex; align-items:center; gap:12px; }
+  .h-dots { display:flex; gap:6px; }
+  .hd { width:22px; height:22px; border-radius:50%; display:inline-block; }
+  .h-subs { font-size:13px; color:#888; }
 
-/* ── HEADER ── */
-.hp-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 24px 32px 18px;
-}
-.hp-label {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.hp-btn-all {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  border: 1px solid var(--border);
-  padding: 6px 14px;
-  border-radius: 3px;
-  transition: color .15s, border-color .15s;
-}
-.hp-btn-all:hover { color: var(--ink); border-color: var(--ink); }
+  .hcard { background:#fff; border:1px solid #e8e8e8; border-radius:16px; padding:24px; box-shadow:0 4px 24px rgba(0,0,0,.08); }
+  .hc-top { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px; gap:12px; }
+  .hc-lbl { font-size:11px; font-weight:700; color:#888; letter-spacing:.1em; text-transform:uppercase; margin-bottom:4px; }
+  .hc-ttl { font-size:15px; font-weight:700; color:#111; }
+  .hc-badge { background:#E8F5E9; color:#2E7D32; font-size:11px; font-weight:700; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+  .hc-list { list-style:none; display:flex; flex-direction:column; gap:12px; margin-bottom:16px; }
+  .hc-item { display:flex; align-items:center; gap:10px; }
+  .hc-rank { width:22px; height:22px; border-radius:50%; font-size:11px; font-weight:700; color:#fff; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .hc-ico { width:28px; height:28px; border-radius:6px; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .hc-name { font-size:13px; font-weight:500; flex:1; }
+  .hc-bw { flex:1; height:4px; background:#f0f0f0; border-radius:2px; overflow:hidden; }
+  .hc-bar { height:100%; background:#FF9A3C; border-radius:2px; }
+  .hc-sc { font-size:12px; font-weight:700; white-space:nowrap; }
+  .hc-foot { display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f0f0f0; font-size:12px; color:#888; }
+  .hc-lnk { color:#c8522a; font-weight:600; font-size:13px; }
 
-/* ── FEATURED ── */
-.hp-featured {
-  display: grid;
-  grid-template-columns: 1fr 130px;
-  gap: 32px;
-  align-items: center;
-  margin: 0 20px 16px;
-  padding: 28px 32px;
-  background: var(--white);
-  border: 1px solid rgba(200,82,42,.25);
-  border-top: 3px solid var(--accent);
-  cursor: pointer;
-  transition: box-shadow .15s;
-}
-.hp-featured.compare { border-top-color: var(--blue); }
-.hp-featured.tuto    { border-top-color: var(--brown); }
-.hp-featured.bip     { border-top-color: var(--green); }
-.hp-featured:hover   { box-shadow: 0 4px 20px rgba(26,22,18,.1); }
+  .cats { padding:56px 0; background:#faf9f7; border-bottom:1px solid #eee; }
+  .sw { max-width:1200px; margin:0 auto; padding:0 32px; }
+  .s-title { font-family:'Bitter',serif; font-size:28px; font-weight:900; text-align:center; margin-bottom:32px; color:#111; }
+  .s-sub { text-align:center; font-size:14px; color:#888; margin-top:-20px; margin-bottom:36px; }
+  .cat-row { display:flex; gap:10px; overflow-x:auto; padding-bottom:4px; }
+  .cat-row::-webkit-scrollbar { height:4px; }
+  .cat-row::-webkit-scrollbar-thumb { background:#ddd; border-radius:2px; }
+  .cpill { display:flex; flex-direction:column; align-items:center; gap:5px; padding:14px 18px; background:#fff; border:1px solid #e8e8e8; border-radius:10px; min-width:100px; text-align:center; transition:all .2s; flex-shrink:0; cursor:pointer; }
+  .cpill:hover { border-color:#c8522a; transform:translateY(-2px); }
+  .cpill span { font-size:20px; }
+  .cpill b { font-size:11px; font-weight:600; color:#111; line-height:1.3; }
+  .cpill small { font-size:10px; color:#888; }
+  .cp-dark { background:#111 !important; border-color:#111 !important; }
+  .cp-dark b, .cp-dark span { color:#fff; }
+  .cp-dark small { color:#aaa; }
 
-.hp-feat-left { display: flex; flex-direction: column; gap: 12px; }
+  .arts { padding:80px 0; background:#fff; }
+  .row1 { display:grid; grid-template-columns:260px 1fr 260px; gap:24px; margin-bottom:32px; }
+  .af { display:flex; flex-direction:column; gap:12px; }
+  .af-img { height:300px; border-radius:12px; position:relative; }
+  .af-une { position:absolute; top:16px; left:16px; background:rgba(0,0,0,.7); color:#fff; font-size:11px; font-weight:700; padding:4px 10px; border-radius:4px; }
+  .af-tags { display:flex; gap:6px; flex-wrap:wrap; }
+  .tag { background:#f0f0f0; color:#444; font-size:11px; font-weight:600; padding:3px 10px; border-radius:4px; }
+  .at { display:flex; flex-direction:column; justify-content:center; padding:16px 0; }
+  .art-type { font-size:11px; font-weight:700; color:#888; letter-spacing:.1em; text-transform:uppercase; margin-bottom:12px; display:block; }
+  .at-title { font-family:'Bitter',serif; font-size:28px; font-weight:900; line-height:1.15; color:#111; margin-bottom:16px; }
+  .at-desc { font-size:14px; color:#666; line-height:1.65; margin-bottom:20px; }
+  .at-cta { font-size:14px; font-weight:600; color:#c8522a; }
+  .asb { display:flex; flex-direction:column; gap:16px; }
+  .am { display:flex; flex-direction:column; gap:8px; }
+  .am-img { height:86px; border-radius:8px; position:relative; }
+  .am-badge { position:absolute; top:8px; left:8px; font-size:10px; font-weight:700; padding:3px 8px; border-radius:4px; }
+  .am-body { display:flex; flex-direction:column; gap:3px; }
+  .am-title { font-family:'Bitter',serif; font-size:13px; font-weight:700; color:#111; line-height:1.3; }
+  .am-desc { font-size:11px; color:#888; line-height:1.4; }
+  .row2 { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .agc { background:#fff; border:1px solid #eee; border-radius:12px; overflow:hidden; transition:all .2s; display:flex; flex-direction:column; }
+  .agc:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(0,0,0,.08); }
+  .agc-img { height:180px; position:relative; padding:12px; display:flex; align-items:flex-end; }
+  .agc-tags { display:flex; gap:6px; flex-wrap:wrap; }
+  .tgsm { background:rgba(255,255,255,.25); color:#fff; font-size:10px; font-weight:700; padding:2px 8px; border-radius:4px; backdrop-filter:blur(4px); }
+  .agc-body { padding:16px; flex:1; display:flex; flex-direction:column; gap:6px; }
+  .agc-title { font-family:'Bitter',serif; font-size:16px; font-weight:700; color:#111; line-height:1.35; }
+  .agc:hover .agc-title { color:#c8522a; }
+  .agc-desc { font-size:13px; color:#777; line-height:1.5; }
 
-.hp-tag-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.hp-tag {
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  padding: 3px 9px;
-  border: 1px solid;
-  display: inline-block;
-  white-space: nowrap;
-}
-.hp-tag[data-cat="Outils IA"]       { color: var(--accent); background: rgba(200,82,42,.07); border-color: rgba(200,82,42,.2); }
-.hp-tag[data-cat="Comparatifs"]     { color: var(--blue);   background: rgba(90,106,154,.08); border-color: rgba(90,106,154,.25); }
-.hp-tag[data-cat="Tutoriels"]       { color: var(--brown);  background: rgba(138,106,66,.08); border-color: rgba(138,106,66,.25); }
-.hp-tag[data-cat="Build in public"] { color: var(--green);  background: rgba(74,122,90,.08);  border-color: rgba(74,122,90,.25); }
-
-.hp-sujet {
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.hp-feat-title {
-  font-family: 'Bitter', serif;
-  font-size: 22px;
-  font-weight: 900;
-  line-height: 1.15;
-  letter-spacing: -.02em;
-  color: var(--ink);
-}
-.hp-featured:hover .hp-feat-title { color: var(--accent); }
-
-.hp-feat-hook {
-  font-size: 13.5px;
-  color: #4a4540;
-  line-height: 1.65;
-}
-
-.hp-feat-foot {
-  padding-top: 12px;
-  border-top: 1px solid rgba(200,82,42,.15);
-}
-.hp-meta { font-size: 11px; color: var(--muted); letter-spacing: .03em; }
-
-.hp-feat-right {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px;
-}
-.hp-score-label {
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.hp-score-val {
-  font-family: 'Bitter', serif;
-  font-size: 52px;
-  font-weight: 900;
-  color: var(--accent);
-  line-height: 1;
-  letter-spacing: -.04em;
-}
-.hp-score-val span { font-size: 18px; color: var(--muted); }
-.hp-score-sub { font-size: 10px; color: var(--muted); letter-spacing: .06em; }
-
-/* ── GRILLE ── */
-.hp-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 10px;
-  padding: 0 20px 36px;
-}
-
-.hp-card {
-  background: var(--white);
-  border: 1px solid rgba(200,82,42,.2);
-  border-top: 3px solid var(--border);
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  cursor: pointer;
-  transition: box-shadow .15s;
-}
-.hp-card:hover { box-shadow: 0 4px 14px rgba(26,22,18,.09); }
-.hp-card.outils  { border-top-color: var(--accent); }
-.hp-card.compare { border-top-color: var(--blue); }
-.hp-card.tuto    { border-top-color: var(--brown); }
-.hp-card.bip     { border-top-color: var(--green); }
-
-.hp-card-top {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 12px;
-}
-
-.hp-card-title {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 14.5px;
-  font-weight: 600;
-  line-height: 1.3;
-  color: var(--ink);
-  margin-bottom: 10px;
-}
-.hp-card:hover .hp-card-title { color: var(--accent); }
-
-.hp-card-hook {
-  font-size: 12px;
-  color: var(--muted);
-  line-height: 1.55;
-  flex: 1;
-  margin-bottom: 14px;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.hp-card-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-top: 12px;
-  border-top: 1px solid rgba(200,82,42,.15);
-  margin-top: auto;
-}
-
-.hp-score {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 15px;
-  font-weight: 400;
-  color: var(--accent);
-}
-.hp-score span { font-size: 10px; color: var(--muted); }
-.hp-arrow { font-size: 13px; color: var(--border); }
-.hp-card:hover .hp-arrow { color: var(--accent); }
-
-/* ── RESPONSIVE ── */
-@media (max-width: 768px) {
-  .hp-header { padding: 18px 16px 14px; }
-  .hp-featured {
-    grid-template-columns: 1fr;
-    margin: 0 12px 14px;
-    padding: 20px;
-    gap: 14px;
+  @media (max-width:900px) {
+    .hw { grid-template-columns:1fr; }
+    .hr { display:none; }
+    .row1 { grid-template-columns:1fr; }
+    .asb { display:none; }
+    .row2 { grid-template-columns:1fr 1fr; }
   }
-  .hp-feat-right { display: none; }
-  .hp-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    padding: 0 12px 28px;
+  @media (max-width:600px) {
+    .hw, .sw { padding:0 16px; }
+    .h-btns { flex-direction:column; }
+    .hb-dark, .hb-out { width:100%; text-align:center; }
+    .row2 { grid-template-columns:1fr; }
   }
-}
-@media (max-width: 480px) {
-  .hp-grid { grid-template-columns: 1fr; }
-}
 </style>

@@ -1,11 +1,19 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import Sidebar from '../../components/Sidebar.astro';
 
 const allPosts = (await getCollection('blog'))
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const gradients = [
+  'linear-gradient(135deg,#6C63FF 0%,#3B1FBF 100%)',
+  'linear-gradient(135deg,#FF6B6B 0%,#C0392B 100%)',
+  'linear-gradient(135deg,#00C9C8 0%,#0096B7 100%)',
+  'linear-gradient(135deg,#FF9A3C 0%,#E05A00 100%)',
+  'linear-gradient(135deg,#2D2D44 0%,#111 100%)',
+  'linear-gradient(135deg,#43E97B 0%,#38F9D7 100%)',
+];
 
 const dateStr = (d: Date) =>
   new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
@@ -14,49 +22,30 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
 ---
 
 <BaseLayout
-  title="Blog — Tous les articles Reflex IA"
-  description="Tous les articles, comparatifs et analyses de Reflex IA sur les outils IA."
+  title="Tous les articles — Reflex IA"
+  description="Comparatifs, tutoriels, analyses et recommandations sur les outils IA."
 >
+  <div class="page-wrap">
+    <h1 class="page-heading">Articles récents</h1>
+    <p class="page-sub">{allPosts.length} articles · Comparatifs, tutoriels, cas d'usages, analyses</p>
 
-  <div class="content">
-    <main class="main">
-
-      <div class="breadcrumb">
-        <a href="/" class="bc-link">Accueil</a>
-        <span class="bc-sep">›</span>
-        <span class="bc-current">Tous les articles</span>
-      </div>
-
-      <div class="article-table">
-        <div class="at-header">
-          <span>{allPosts.length} article{allPosts.length > 1 ? 's' : ''}</span>
-          <span>tous formats confondus</span>
-        </div>
-
-        {allPosts.map(p => (
-          <a href={articleUrl(p)} class="at-row">
-            <div class="at-tag-col">
-              <span class="at-tag" data-cat={p.data.categorie}>{p.data.categorie}</span>
-            </div>
-            <div class="at-main-col">
-              <div class="at-title">{p.data.title}</div>
-              <div class="at-meta">
-                {dateStr(p.data.date)}
-                {p.data.readingTime ? ` · ${p.data.readingTime} de lecture` : ''}
-              </div>
-            </div>
-            {p.data.score !== undefined && (
-              <div class="at-score-col">
-                <div class="at-score">{p.data.score}<span>/10</span></div>
-              </div>
-            )}
-          </a>
-        ))}
-      </div>
-
-    </main>
-
-    <Sidebar />
+    <div class="articles-grid-new">
+      {allPosts.map((post, i) => (
+        <a href={articleUrl(post)} class="agn-card">
+          <div class="agn-img" style={`background:${gradients[i % gradients.length]}`}>
+            <span class="agn-tag">{post.data.categorie}</span>
+          </div>
+          <div class="agn-body">
+            <span class="agn-meta">
+              {post.data.format?.toUpperCase() || 'ARTICLE'}
+              {post.data.readingTime ? ` · ${post.data.readingTime}` : ''}
+            </span>
+            <h2 class="agn-title">{post.data.title}</h2>
+            {post.data.description && <p class="agn-desc">{post.data.description.slice(0, 100)}…</p>}
+            <span class="agn-date">{dateStr(post.data.date)}</span>
+          </div>
+        </a>
+      ))}
+    </div>
   </div>
-
 </BaseLayout>

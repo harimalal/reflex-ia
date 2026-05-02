@@ -6,10 +6,10 @@ interface Props {
   title: string;
   description?: string;
   canonical?: string;
-  activeNav?: string; // 'accueil' | 'outils-ia' | 'comparatifs' | 'tutoriels' | 'build-in-public'
+  activeNav?: string;
 }
 
-const { title, description = 'Outils IA, automatisations et systèmes IA simples pour des résultats concrets.', canonical, activeNav } = Astro.props;
+const { title, description = 'Reflex IA analyse, évalue, compare et décortique tous les outils IA.', canonical, activeNav } = Astro.props;
 
 const allPosts = (await getCollection('blog'))
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'));
@@ -25,7 +25,7 @@ const path = Astro.url.pathname;
 const isActive = (nav: string) => {
   if (activeNav) return activeNav === nav;
   if (nav === 'accueil') return path === '/';
-  return path === `/${nav}`;
+  return path.startsWith(`/${nav}`);
 };
 ---
 
@@ -39,46 +39,59 @@ const isActive = (nav: string) => {
   {canonical && <link rel="canonical" href={canonical} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 </head>
 <body>
 
 <header class="site-header">
-  <a href="/" class="logo-group">
-    <div class="logo-mark">R</div>
-    <div class="logo-text">
-      <div class="logo">REFLEX <em>IA</em></div>
-      <div class="logo-tagline">Outils · Agents · Systèmes IA</div>
-    </div>
-  </a>
-
-  <nav class="header-nav">
-    <a href="/" class={`hn-link${isActive('accueil') ? ' active' : ''}`}>Accueil</a>
-    <a href="/outils-ia" class={`hn-link${isActive('outils-ia') ? ' active' : ''}`}>
-      Outils IA <span class="hn-count">{counts['Outils IA']}</span>
-    </a>
-    <a href="/comparatifs" class={`hn-link${isActive('comparatifs') ? ' active' : ''}`}>
-      Comparatifs <span class="hn-count">{counts['Comparatifs']}</span>
-    </a>
-    <a href="/tutoriels" class={`hn-link${isActive('tutoriels') ? ' active' : ''}`}>
-      Tutoriels <span class="hn-count">{counts['Tutoriels']}</span>
-    </a>
-    <a href="/build-in-public" class={`hn-link${isActive('build-in-public') ? ' active' : ''}`}>
-      Build in public <span class="hn-count">{counts['Build in public']}</span>
-    </a>
-  </nav>
-
-  <div class="ht-right">
-    <a href="#newsletter" class="pill-btn">Newsletter →</a>
+  <div class="sh-inner">
+    <a href="/" class="sh-logo">REFLEX<span class="sh-dot">·</span>IA</a>
+    <nav class="sh-nav">
+      <a href="/comparatifs" class={`sh-link${isActive('comparatifs') ? ' sh-active' : ''}`}>Comparatifs</a>
+      <a href="/tutoriels" class={`sh-link${isActive('tutoriels') ? ' sh-active' : ''}`}>Tutoriels</a>
+      <a href="/outils-ia" class={`sh-link${isActive('outils-ia') ? ' sh-active' : ''}`}>Avis</a>
+      <a href="/build-in-public" class={`sh-link${isActive('build-in-public') ? ' sh-active' : ''}`}>Recommandations</a>
+      <a href="/#newsletter" class={`sh-link${isActive('newsletter') ? ' sh-active' : ''}`}>Newsletter</a>
+    </nav>
+    <a href="/#newsletter" class="sh-subscribe">S'abonner →</a>
   </div>
 </header>
 
 <slot />
 
+<section class="nl-section" id="newsletter">
+  <div class="nl-inner">
+    <div class="nl-left">
+      <p class="nl-label">📬 NEWSLETTER REFLEX IA</p>
+      <h2 class="nl-title">Un comparatif IA <em>tous les jeudis.</em></h2>
+      <p class="nl-desc">Le vendredi, les outils qu'on a testés. Le mardi, un tuto pas-à-pas. Zéro spam, désabonnement en 1 clic. <strong>4 200+ abonnés.</strong></p>
+      <form class="nl-form" onsubmit="return false;">
+        <input type="email" placeholder="ton@email.com" class="nl-input" />
+        <button type="submit" class="nl-btn">S'abonner →</button>
+      </form>
+    </div>
+    <div class="nl-right">
+      <p class="nl-issue-label">DERNIER NUMÉRO · 25 avr. 2026</p>
+      <p class="nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps ?</p>
+      <ul class="nl-bullets">
+        <li>→ Le tableau de comparaison à 4 critères</li>
+        <li>→ Le tuto : ton 1er agent en 12 min</li>
+        <li>→ La pépite de la semaine 💎</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <footer class="site-footer">
-  <a href="/" class="footer-logo">Reflex <em>IA</em></a>
-  <div class="footer-note">Des outils et des systèmes IA simples, pour tous, pour des résultats concrets.</div>
-  <div class="footer-note">Toi à la conception · L'IA toute l'exécution · © {new Date().getFullYear()}</div>
+  <div class="sf-inner">
+    <span class="sf-logo">reflex·ia <span class="sf-copy">© 2026 — L'IA simple, pour tout le monde.</span></span>
+    <nav class="sf-nav">
+      <a href="/manifeste">À propos</a>
+      <a href="#">Contact</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Mentions légales</a>
+    </nav>
+  </div>
 </footer>
 
 </body>
