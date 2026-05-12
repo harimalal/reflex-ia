@@ -16,19 +16,50 @@ function fmtDate(d: Date | string) {
 }
 
 const gradients = [
-  'linear-gradient(135deg,#6C63FF 0%,#3B1FBF 100%)',
-  'linear-gradient(135deg,#00C9C8 0%,#0096B7 100%)',
-  'linear-gradient(135deg,#FF6B6B 0%,#C0392B 100%)',
-  'linear-gradient(135deg,#FF9A3C 0%,#E05A00 100%)',
-  'linear-gradient(135deg,#2D2D44 0%,#111 100%)',
-  'linear-gradient(135deg,#43E97B 0%,#38F9D7 100%)',
+  'grad-1', 'grad-2', 'grad-3', 'grad-4', 'grad-5',
+  'grad-6', 'grad-7', 'grad-8', 'grad-9',
 ];
+
+const typeColors: Record<string, string> = {
+  'Comparatif': '#6C5CE7',
+  'Tutoriel': '#00B388',
+  'Avis': '#E84393',
+  'Top 10': '#FF6B35',
+  'Guide': '#3B8BD4',
+  'Top 5': '#FF6B35',
+};
+
+const categories = [
+  { id: 'all', label: 'Tout', color: '#111', icon: '★', count: allPosts.length },
+  { id: 'redaction', label: 'Rédaction', color: '#6C5CE7', icon: '✍️', count: 18 },
+  { id: 'site', label: 'Création de sites', color: '#3B8BD4', icon: '🌐', count: 12 },
+  { id: 'contenu', label: 'Création de contenu', color: '#E84393', icon: '🎨', count: 24 },
+  { id: 'auto', label: 'Automatisation', color: '#FF6B35', icon: '⚙️', count: 15 },
+  { id: 'code', label: 'Claude Code & dev', color: '#111111', icon: '⌘', count: 9 },
+  { id: 'agents', label: 'Agents IA', color: '#00B388', icon: '🤖', count: 11 },
+  { id: 'systemes', label: 'Systèmes IA', color: '#8D6E63', icon: '◈', count: 7 },
+  { id: 'productivity', label: 'Productivité', color: '#FFC107', icon: '⚡', count: 14 },
+];
+
+const badges = [
+  { label: '🥇 Top read', bg: 'rgba(255,255,255,.95)', c: '#111' },
+  { label: '🆕 Nouveau', bg: 'rgba(255,255,255,.95)', c: '#111' },
+  { label: '⭐ Sponsorisé non', bg: 'rgba(255,255,255,.95)', c: '#111' },
+];
+
+function hexToRgba(hex: string, alpha: number): string {
+  const h = hex.replace('#', '');
+  const r = parseInt(h.substring(0, 2), 16);
+  const g = parseInt(h.substring(2, 4), 16);
+  const b = parseInt(h.substring(4, 6), 16);
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+}
 ---
 
 <BaseLayout
   title="Des outils et systèmes IA pour tout le monde"
   description="Reflex IA analyse, évalue, compare et décortique tous les outils IA. Comparatifs, tutoriels, cas d'usages, analyses et recommandations."
-  canonical="https://reflex-ia.com/"
+  canonical="https://reflexi-ai.com/"
   activeNav="accueil"
 >
 
@@ -36,68 +67,69 @@ const gradients = [
 <section class="hero">
   <div class="hw">
     <div class="hl">
-      <span class="h-badge">Mis à jour chaque semaine · 110+ outils testés</span>
-      <h1 class="h-title">Des outils et<br>systèmes IA<br><em class="h-em">pour tout le monde</em></h1>
+      <div class="h-badge">
+        <span class="h-dot-live"></span>
+        Mis à jour chaque semaine · 110+ outils testés
+      </div>
+      <h1 class="h-title">Des outils et systèmes IA<br><span class="h-em">pour tout le monde</span></h1>
       <p class="h-hook">Trouves la bonne solution IA pour ton quotidien</p>
-      <p class="h-desc">Reflex IA analyse, évalue, compare et décortique tous les outils IA.<br>Comparatifs, tutoriels, cas d'usages, analyses et recommandations.</p>
+      <p class="h-desc">Reflex IA analyse, évalue, compare et décortique tous les outils IA. Comparatifs, tutoriels, cas d'usages, analyses et recommandations.</p>
       <div class="h-btns">
-        <a href="/comparatifs" class="hb-dark">Voir le dernier comparatif →</a>
-        <a href="#newsletter"  class="hb-out">Recevoir la newsletter</a>
+        <a href="/comparatifs" class="hb-dark">Voir le dernier comparatif &rarr;</a>
+        <a href="#newsletter" class="hb-out">Recevoir la newsletter</a>
       </div>
       <div class="h-stats">
-        <div class="h-dots">
-          <span class="hd" style="background:#FF6B6B"></span>
-          <span class="hd" style="background:#4ECDC4"></span>
-          <span class="hd" style="background:#FECA57"></span>
-          <span class="hd" style="background:#6C63FF"></span>
+        <div class="h-avatars">
+          <div class="h-av h-av-1"></div>
+          <div class="h-av h-av-2"></div>
+          <div class="h-av h-av-3"></div>
+          <div class="h-av h-av-4"></div>
         </div>
-        <span class="h-subs">4 200+ abonnés à la newsletter</span>
+        <span class="h-subs"><strong>4 200+</strong> abonnés à la newsletter</span>
       </div>
     </div>
 
-    <div class="hr">
-      <div class="hcard">
-        <div class="hc-top">
-          <div>
-            <p class="hc-lbl">COMPARATIF #047</p>
-            <p class="hc-ttl">Outils IA — création contenu</p>
-          </div>
-          <span class="hc-badge">★ TOP READ</span>
+    <div class="hcard">
+      <div class="hc-top">
+        <div>
+          <div class="hc-lbl">COMPARATIF #047</div>
+          <div class="hc-ttl">Outils IA — création contenu</div>
         </div>
-        <ul class="hc-list">
-          <li class="hc-item">
-            <span class="hc-rank" style="background:#FF6B6B">1</span>
-            <span class="hc-ico" style="background:#FF6B6B20;color:#FF6B6B">Ca</span>
-            <span class="hc-name">Canva</span>
-            <div class="hc-bw"><div class="hc-bar" style="width:90%"></div></div>
-            <span class="hc-sc">18/20</span>
-          </li>
-          <li class="hc-item">
-            <span class="hc-rank" style="background:#4ECDC4">2</span>
-            <span class="hc-ico" style="background:#4ECDC420;color:#4ECDC4">Ga</span>
-            <span class="hc-name">Gamma</span>
-            <div class="hc-bw"><div class="hc-bar" style="width:80%"></div></div>
-            <span class="hc-sc">16/20</span>
-          </li>
-          <li class="hc-item">
-            <span class="hc-rank" style="background:#6C63FF">3</span>
-            <span class="hc-ico" style="background:#6C63FF20;color:#6C63FF">Vi</span>
-            <span class="hc-name">Visme</span>
-            <div class="hc-bw"><div class="hc-bar" style="width:75%"></div></div>
-            <span class="hc-sc">15/20</span>
-          </li>
-          <li class="hc-item">
-            <span class="hc-rank" style="background:#FECA57;color:#111">4</span>
-            <span class="hc-ico" style="background:#FECA5720;color:#B8860B">Re</span>
-            <span class="hc-name">RelayThat</span>
-            <div class="hc-bw"><div class="hc-bar" style="width:65%"></div></div>
-            <span class="hc-sc">13/20</span>
-          </li>
-        </ul>
-        <div class="hc-foot">
-          <span>+ 12 autres outils analysés</span>
-          <a href="/comparatifs" class="hc-lnk">Lire →</a>
+        <span class="hc-badge">&starf; TOP READ</span>
+      </div>
+      <div class="hc-list">
+        <div class="hc-item">
+          <span class="hc-rank">1</span>
+          <div class="hc-ico" style="background:#00C4CC">Ca</div>
+          <span class="hc-name">Canva</span>
+          <div class="hc-bar-wrap"><div class="hc-bar" style="width:90%;background:#FFC107"></div></div>
+          <span class="hc-score">18/20</span>
         </div>
+        <div class="hc-item">
+          <span class="hc-rank hc-rank-2">2</span>
+          <div class="hc-ico" style="background:#6C3BEA">Ga</div>
+          <span class="hc-name">Gamma</span>
+          <div class="hc-bar-wrap"><div class="hc-bar" style="width:80%;background:#FFC107"></div></div>
+          <span class="hc-score">16/20</span>
+        </div>
+        <div class="hc-item">
+          <span class="hc-rank hc-rank-3">3</span>
+          <div class="hc-ico" style="background:#4D61FC">Vi</div>
+          <span class="hc-name">Visme</span>
+          <div class="hc-bar-wrap"><div class="hc-bar" style="width:75%;background:#4CAF50"></div></div>
+          <span class="hc-score">15/20</span>
+        </div>
+        <div class="hc-item">
+          <span class="hc-rank hc-rank-4">4</span>
+          <div class="hc-ico" style="background:#2563EB">Re</div>
+          <span class="hc-name">RelayThat</span>
+          <div class="hc-bar-wrap"><div class="hc-bar" style="width:65%;background:#90CAF9"></div></div>
+          <span class="hc-score">13/20</span>
+        </div>
+      </div>
+      <div class="hc-foot">
+        <span>+ 12 autres outils analysés</span>
+        <a href="/comparatifs" class="hc-lnk">Lire &rarr;</a>
       </div>
     </div>
   </div>
@@ -106,17 +138,25 @@ const gradients = [
 <!-- CATEGORIES -->
 <section class="cats">
   <div class="sw">
-    <h2 class="s-title">Explore par catégorie</h2>
-    <div class="cat-row">
-      <a href="/blog"      class="cpill cp-dark"><span>★</span>  <b>Tout</b>                <small>9 articles</small></a>
-      <a href="/blog"      class="cpill">        <span>✍️</span> <b>Rédaction</b>           <small>18 articles</small></a>
-      <a href="/blog"      class="cpill">        <span>🌐</span> <b>Création de sites</b>   <small>12 articles</small></a>
-      <a href="/blog"      class="cpill">        <span>🎨</span> <b>Création de contenu</b> <small>24 articles</small></a>
-      <a href="/outils-ia" class="cpill">        <span>⚙️</span> <b>Automatisation</b>      <small>15 articles</small></a>
-      <a href="/outils-ia" class="cpill">        <span>⌘</span>  <b>Claude Code & dev</b>   <small>9 articles</small></a>
-      <a href="/blog"      class="cpill">        <span>🤖</span> <b>Agents IA</b>            <small>11 articles</small></a>
-      <a href="/blog"      class="cpill">        <span>◈</span>  <b>Systèmes IA</b>          <small>7 articles</small></a>
-      <a href="/blog"      class="cpill">        <span>⚡</span> <b>Productivité</b>         <small>14 articles</small></a>
+    <div class="s-head">
+      <div class="s-head-line"></div>
+      <div class="s-head-txt">
+        <h2 class="s-title">Explore par catégorie</h2>
+      </div>
+    </div>
+    <div class="cat-grid">
+      {categories.map((cat, i) => (
+        <a href={cat.id === 'all' ? '/blog' : `/blog`} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
+          style={{
+            background: i === 0 ? cat.color : hexToRgba(cat.color, 0.10),
+            borderColor: i === 0 ? cat.color : hexToRgba(cat.color, 0.25),
+            color: cat.color,
+          }}>
+          <span class="cpill-icon">{cat.icon}</span>
+          <span class="cpill-label" style={{ color: i === 0 ? '#fff' : '#111' }}>{cat.label}</span>
+          <span class="cpill-count" style={{ color: i === 0 ? 'rgba(255,255,255,.85)' : hexToRgba(cat.color, 0.85) }}>{cat.count} articles</span>
+        </a>
+      ))}
     </div>
   </div>
 </section>
@@ -124,67 +164,79 @@ const gradients = [
 <!-- ARTICLES -->
 <section class="arts">
   <div class="sw">
-    <h2 class="s-title">Articles récents</h2>
-    <p class="s-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</p>
-
-    <div class="row1">
-      {featured && (
-        <a href={`/blog/${featured.data.permalink}`} class="af">
-          <div class="af-img" style={`background:${gradients[0]}`}>
-            <span class="af-une">★ À LA UNE</span>
-          </div>
-          <div class="af-tags">
-            {(featured.data.tags || []).slice(0,3).map((t: string) => <span class="tag">{t}</span>)}
-            <span class="tag">+13</span>
-          </div>
-        </a>
-      )}
-
-      {featuredTxt && (
-        <div class="at">
-          <span class="art-type">{featuredTxt.data.categorie?.toUpperCase()} · 8 min · {fmtDate(featuredTxt.data.date)}</span>
-          <h3 class="at-title">{featuredTxt.data.title}</h3>
-          <p class="at-desc">{featuredTxt.data.description}</p>
-          <a href={`/blog/${featuredTxt.data.permalink}`} class="at-cta">Lire le comparatif →</a>
-        </div>
-      )}
-
-      <div class="asb">
-        {sidebar.map((post, i) => {
-          const badges = [
-            { label:'🆕 Nouveau',        bg:'#E8FDF4', c:'#2E7D32' },
-            { label:'⭐ Sponsorisé non', bg:'#F0EFFE', c:'#6C63FF' },
-            { label:'🔥 Tendance',        bg:'#FFF0F0', c:'#C0392B' },
-          ];
-          const b = badges[i] ?? badges[0];
-          return (
-            <a href={`/blog/${post.data.permalink}`} class="am">
-              <div class="am-img" style={`background:${gradients[(i+1)%gradients.length]}`}>
-                <span class="am-badge" style={`background:${b.bg};color:${b.c}`}>{b.label}</span>
-              </div>
-              <div class="am-body">
-                <span class="art-type">{post.data.categorie?.toUpperCase()} · 6 min</span>
-                <p class="am-title">{post.data.title}</p>
-                <p class="am-desc">{post.data.description?.slice(0,80)}…</p>
-              </div>
-            </a>
-          );
-        })}
+    <div class="s-head">
+      <div class="s-head-line"></div>
+      <div class="s-head-txt">
+        <h2 class="s-title">Articles récents</h2>
       </div>
+      <span class="s-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</span>
     </div>
 
-    <div class="row2">
+    {featured && (
+      <div class="art-featured-row">
+        <a href={`/blog/${featured.data.permalink}`} class="art-featured">
+          <div class={`af-cover ${gradients[0]}`}>
+            <span class="af-une">&starf; À la une</span>
+            <div class="af-tags">
+              {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
+            </div>
+          </div>
+          <div class="af-body">
+            <div class="af-meta">
+              <span class="af-type" style={`color:${typeColors[featured.data.format] || '#6C5CE7'}`}>{featured.data.format || 'ARTICLE'}</span>
+              <span class="af-meta-sep">&middot;</span>
+              <span class="af-meta-txt">8 min</span>
+              <span class="af-meta-sep">&middot;</span>
+              <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
+            </div>
+            <h3 class="af-title">{featured.data.title}</h3>
+            <p class="af-excerpt">{featured.data.description}</p>
+            <span class="af-cta">Lire le comparatif &rarr;</span>
+          </div>
+        </a>
+
+        <div class="art-sub-row">
+          {sidebar.map((post, i) => {
+            const b = badges[i] ?? badges[0];
+            return (
+              <a href={`/blog/${post.data.permalink}`} class="art-sub">
+                <div class={`as-cover ${gradients[(i+1)%gradients.length]}`}>
+                  <span class="as-badge">{b.label}</span>
+                </div>
+                <div class="as-body">
+                  <div class="as-meta">
+                    <span class="as-type" style={`color:${typeColors[post.data.format] || '#6C5CE7'}`}>{post.data.format || 'ARTICLE'}</span>
+                    <span class="as-meta-sep">&middot;</span>
+                    <span class="as-read">6 min</span>
+                  </div>
+                  <h4 class="as-title">{post.data.title}</h4>
+                  <p class="as-excerpt">{post.data.description?.slice(0,80)}…</p>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    )}
+
+    <div class="art-grid">
       {grid.slice(0,6).map((post, i) => (
-        <a href={`/blog/${post.data.permalink}`} class="agc">
-          <div class="agc-img" style={`background:${gradients[i%gradients.length]}`}>
+        <a href={`/blog/${post.data.permalink}`} class="agc-card">
+          <div class={`agc-cover ${gradients[i%gradients.length]}`}>
+            {(post.data.tags || []).slice(0,1).map((t: string) => <span class="agc-badge">{t}</span>)}
             <div class="agc-tags">
-              {(post.data.tags || []).slice(0,3).map((t: string) => <span class="tgsm">{t}</span>)}
+              {(post.data.tags || []).slice(0,3).map((t: string) => <span class="agc-tag">{t}</span>)}
             </div>
           </div>
           <div class="agc-body">
-            <span class="art-type">{post.data.format?.toUpperCase() || 'ARTICLE'} · {fmtDate(post.data.date)}</span>
+            <div class="agc-meta">
+              <span class="agc-type" style={`color:${typeColors[post.data.format] || '#6C5CE7'}`}>{post.data.format || 'ARTICLE'}</span>
+              <span class="agc-meta-sep">&middot;</span>
+              <span class="agc-read">6 min</span>
+            </div>
             <h4 class="agc-title">{post.data.title}</h4>
-            <p class="agc-desc">{post.data.description?.slice(0,100)}…</p>
+            <p class="agc-excerpt">{post.data.description?.slice(0,100)}…</p>
+            <span class="agc-date">{fmtDate(post.data.date)}</span>
           </div>
         </a>
       ))}
@@ -192,99 +244,28 @@ const gradients = [
   </div>
 </section>
 
+<!-- NEWSLETTER -->
+<section class="nl-section" id="newsletter">
+  <div class="nl-inner">
+    <div>
+      <p class="nl-label">📬 Newsletter Reflex IA</p>
+      <h2 class="nl-title">Un comparatif IA <em>tous les jeudis.</em></h2>
+      <p class="nl-desc">Le vendredi, les outils qu'on a testés. Le mardi, un tuto pas-à-pas. Zéro spam, désabonnement en 1 clic. <strong>4 200+ abonnés.</strong></p>
+      <form class="nl-form" onsubmit="return false;">
+        <input type="email" placeholder="ton@email.com" class="nl-input" />
+        <button type="submit" class="nl-btn">S'abonner &rarr;</button>
+      </form>
+    </div>
+    <div class="nl-issue">
+      <div class="nl-issue-label">DERNIER NUMÉRO · 25 avr. 2026</div>
+      <div class="nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps ?</div>
+      <ul>
+        <li>&rarr; Le tableau de comparaison à 4 critères</li>
+        <li>&rarr; Le tuto : ton 1er agent en 12 min</li>
+        <li>&rarr; La pépite de la semaine 💎</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 </BaseLayout>
-
-<style>
-  .hero { padding:80px 0 60px; background:#fff; border-bottom:1px solid #eee; }
-  .hw { max-width:1200px; margin:0 auto; padding:0 32px; display:grid; grid-template-columns:1fr 420px; gap:80px; align-items:center; }
-  .h-badge { display:inline-flex; background:#E8F5E9; color:#2E7D32; font-size:12px; font-weight:600; padding:6px 14px; border-radius:20px; margin-bottom:24px; }
-  .h-title { font-family:'Bitter',serif; font-size:clamp(40px,5vw,68px); font-weight:900; line-height:1.05; letter-spacing:-.03em; margin-bottom:20px; color:#111; }
-  .h-em { font-style:italic; color:#a366cc; display:block; }
-  .h-hook { font-size:16px; font-weight:600; color:#111; margin-bottom:12px; }
-  .h-desc { font-size:15px; color:#666; line-height:1.65; margin-bottom:32px; max-width:520px; }
-  .h-btns { display:flex; gap:12px; margin-bottom:32px; flex-wrap:wrap; }
-  .hb-dark { background:#111; color:#fff; padding:12px 28px; border-radius:8px; font-size:14px; font-weight:600; transition:background .2s; }
-  .hb-dark:hover { background:#c8522a; }
-  .hb-out { background:#fff; color:#111; padding:12px 28px; border-radius:8px; font-size:14px; font-weight:600; border:2px solid #111; transition:all .2s; }
-  .hb-out:hover { background:#111; color:#fff; }
-  .h-stats { display:flex; align-items:center; gap:12px; }
-  .h-dots { display:flex; gap:6px; }
-  .hd { width:22px; height:22px; border-radius:50%; display:inline-block; }
-  .h-subs { font-size:13px; color:#888; }
-
-  .hcard { background:#fff; border:1px solid #e8e8e8; border-radius:16px; padding:24px; box-shadow:0 4px 24px rgba(0,0,0,.08); }
-  .hc-top { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px; gap:12px; }
-  .hc-lbl { font-size:11px; font-weight:700; color:#888; letter-spacing:.1em; text-transform:uppercase; margin-bottom:4px; }
-  .hc-ttl { font-size:15px; font-weight:700; color:#111; }
-  .hc-badge { background:#E8F5E9; color:#2E7D32; font-size:11px; font-weight:700; padding:4px 10px; border-radius:20px; white-space:nowrap; }
-  .hc-list { list-style:none; display:flex; flex-direction:column; gap:12px; margin-bottom:16px; }
-  .hc-item { display:flex; align-items:center; gap:10px; }
-  .hc-rank { width:22px; height:22px; border-radius:50%; font-size:11px; font-weight:700; color:#fff; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-  .hc-ico { width:28px; height:28px; border-radius:6px; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-  .hc-name { font-size:13px; font-weight:500; flex:1; }
-  .hc-bw { flex:1; height:4px; background:#f0f0f0; border-radius:2px; overflow:hidden; }
-  .hc-bar { height:100%; background:#FF9A3C; border-radius:2px; }
-  .hc-sc { font-size:12px; font-weight:700; white-space:nowrap; }
-  .hc-foot { display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid #f0f0f0; font-size:12px; color:#888; }
-  .hc-lnk { color:#c8522a; font-weight:600; font-size:13px; }
-
-  .cats { padding:56px 0; background:#faf9f7; border-bottom:1px solid #eee; }
-  .sw { max-width:1200px; margin:0 auto; padding:0 32px; }
-  .s-title { font-family:'Bitter',serif; font-size:28px; font-weight:900; text-align:center; margin-bottom:32px; color:#111; }
-  .s-sub { text-align:center; font-size:14px; color:#888; margin-top:-20px; margin-bottom:36px; }
-  .cat-row { display:flex; gap:10px; overflow-x:auto; padding-bottom:4px; }
-  .cat-row::-webkit-scrollbar { height:4px; }
-  .cat-row::-webkit-scrollbar-thumb { background:#ddd; border-radius:2px; }
-  .cpill { display:flex; flex-direction:column; align-items:center; gap:5px; padding:14px 18px; background:#fff; border:1px solid #e8e8e8; border-radius:10px; min-width:100px; text-align:center; transition:all .2s; flex-shrink:0; cursor:pointer; }
-  .cpill:hover { border-color:#c8522a; transform:translateY(-2px); }
-  .cpill span { font-size:20px; }
-  .cpill b { font-size:11px; font-weight:600; color:#111; line-height:1.3; }
-  .cpill small { font-size:10px; color:#888; }
-  .cp-dark { background:#111 !important; border-color:#111 !important; }
-  .cp-dark b, .cp-dark span { color:#fff; }
-  .cp-dark small { color:#aaa; }
-
-  .arts { padding:80px 0; background:#fff; }
-  .row1 { display:grid; grid-template-columns:260px 1fr 260px; gap:24px; margin-bottom:32px; }
-  .af { display:flex; flex-direction:column; gap:12px; }
-  .af-img { height:300px; border-radius:12px; position:relative; }
-  .af-une { position:absolute; top:16px; left:16px; background:rgba(0,0,0,.7); color:#fff; font-size:11px; font-weight:700; padding:4px 10px; border-radius:4px; }
-  .af-tags { display:flex; gap:6px; flex-wrap:wrap; }
-  .tag { background:#f0f0f0; color:#444; font-size:11px; font-weight:600; padding:3px 10px; border-radius:4px; }
-  .at { display:flex; flex-direction:column; justify-content:center; padding:16px 0; }
-  .art-type { font-size:11px; font-weight:700; color:#888; letter-spacing:.1em; text-transform:uppercase; margin-bottom:12px; display:block; }
-  .at-title { font-family:'Bitter',serif; font-size:28px; font-weight:900; line-height:1.15; color:#111; margin-bottom:16px; }
-  .at-desc { font-size:14px; color:#666; line-height:1.65; margin-bottom:20px; }
-  .at-cta { font-size:14px; font-weight:600; color:#c8522a; }
-  .asb { display:flex; flex-direction:column; gap:16px; }
-  .am { display:flex; flex-direction:column; gap:8px; }
-  .am-img { height:86px; border-radius:8px; position:relative; }
-  .am-badge { position:absolute; top:8px; left:8px; font-size:10px; font-weight:700; padding:3px 8px; border-radius:4px; }
-  .am-body { display:flex; flex-direction:column; gap:3px; }
-  .am-title { font-family:'Bitter',serif; font-size:13px; font-weight:700; color:#111; line-height:1.3; }
-  .am-desc { font-size:11px; color:#888; line-height:1.4; }
-  .row2 { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
-  .agc { background:#fff; border:1px solid #eee; border-radius:12px; overflow:hidden; transition:all .2s; display:flex; flex-direction:column; }
-  .agc:hover { transform:translateY(-3px); box-shadow:0 8px 24px rgba(0,0,0,.08); }
-  .agc-img { height:180px; position:relative; padding:12px; display:flex; align-items:flex-end; }
-  .agc-tags { display:flex; gap:6px; flex-wrap:wrap; }
-  .tgsm { background:rgba(255,255,255,.25); color:#fff; font-size:10px; font-weight:700; padding:2px 8px; border-radius:4px; backdrop-filter:blur(4px); }
-  .agc-body { padding:16px; flex:1; display:flex; flex-direction:column; gap:6px; }
-  .agc-title { font-family:'Bitter',serif; font-size:16px; font-weight:700; color:#111; line-height:1.35; }
-  .agc:hover .agc-title { color:#c8522a; }
-  .agc-desc { font-size:13px; color:#777; line-height:1.5; }
-
-  @media (max-width:900px) {
-    .hw { grid-template-columns:1fr; }
-    .hr { display:none; }
-    .row1 { grid-template-columns:1fr; }
-    .asb { display:none; }
-    .row2 { grid-template-columns:1fr 1fr; }
-  }
-  @media (max-width:600px) {
-    .hw, .sw { padding:0 16px; }
-    .h-btns { flex-direction:column; }
-    .hb-dark, .hb-out { width:100%; text-align:center; }
-    .row2 { grid-template-columns:1fr; }
-  }
-</style>

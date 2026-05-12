@@ -10,7 +10,7 @@ html { scroll-behavior: smooth; }
 .bf-body {
   background: #fafaf8;
   color: #1a1a1a;
-  font-family: 'Georgia', 'Times New Roman', serif;
+  font-family: var(--font);
   font-size: 18px;
   line-height: 1.85;
 }
@@ -43,7 +43,7 @@ html { scroll-behavior: smooth; }
   padding: 64px 0 56px;
 }
 .kicker {
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: .12em;
@@ -52,7 +52,7 @@ html { scroll-behavior: smooth; }
   margin-bottom: 16px;
 }
 .bf-article-header h1 {
-  font-family: 'Georgia', serif;
+  font-family: var(--font-serif);
   font-size: clamp(26px, 4.5vw, 42px);
   font-weight: 700;
   line-height: 1.2;
@@ -68,7 +68,7 @@ html { scroll-behavior: smooth; }
   margin-bottom: 28px;
 }
 .meta {
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 12px;
   color: #888;
   display: flex;
@@ -94,7 +94,7 @@ html { scroll-behavior: smooth; }
   border-radius: 0 8px 8px 0;
   padding: 24px 28px;
   margin: 40px 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
 }
 .toc-box h3 {
   font-size: 11px;
@@ -112,7 +112,7 @@ html { scroll-behavior: smooth; }
 /* ── Article Body ── */
 .bf-article-body { padding: 48px 0 64px; }
 .bf-article-body h2 {
-  font-family: 'Georgia', serif;
+  font-family: var(--font-serif);
   font-size: 28px;
   font-weight: 700;
   color: #111;
@@ -122,7 +122,7 @@ html { scroll-behavior: smooth; }
   border-top: 2px solid #111;
 }
 .bf-article-body h3 {
-  font-family: 'Georgia', serif;
+  font-family: var(--font-serif);
   font-size: 21px;
   font-weight: 700;
   color: #222;
@@ -155,7 +155,7 @@ html { scroll-behavior: smooth; }
   border-radius: 8px;
   padding: 20px 24px;
   margin: 28px 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 14px;
   color: #1a3a6e;
   line-height: 1.7;
@@ -169,7 +169,7 @@ html { scroll-behavior: smooth; }
   border-radius: 8px;
   padding: 18px 22px;
   margin: 28px 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 14px;
 }
 .reddit-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
@@ -185,7 +185,7 @@ html { scroll-behavior: smooth; }
   border-radius: 12px;
   padding: 28px 32px;
   margin: 36px 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
 }
 .tool-card-header {
   display: flex;
@@ -216,7 +216,7 @@ html { scroll-behavior: smooth; }
 .tool-score-label { font-size: 10px; color: #888; display: block; }
 .tool-card p { font-size: 14px; color: #444; line-height: 1.7; margin-bottom: 14px; }
 .tool-examples {
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 13px; color: #555;
   margin: 10px 0 16px; line-height: 1.6;
 }
@@ -270,7 +270,7 @@ html { scroll-behavior: smooth; }
 
 /* ── Pricing Block ── */
 .pricing-intro {
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 13px; color: #555; line-height: 1.6;
   margin: 16px 0 8px; font-style: italic;
 }
@@ -280,7 +280,7 @@ html { scroll-behavior: smooth; }
   border-radius: 10px;
   padding: 18px 20px;
   margin: 8px 0 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
 }
 .pricing-block-title {
   font-size: 10px; font-weight: 700;
@@ -315,7 +315,7 @@ html { scroll-behavior: smooth; }
 
 /* ── Ratings Block ── */
 .ratings-intro {
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 13px; color: #555; line-height: 1.6;
   margin: 16px 0 8px;
 }
@@ -326,7 +326,7 @@ html { scroll-behavior: smooth; }
   border-radius: 10px;
   padding: 18px 20px;
   margin: 20px 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
 }
 .ratings-header {
   display: flex; align-items: flex-start;
@@ -351,7 +351,7 @@ html { scroll-behavior: smooth; }
 .ratings-tag-pos { background: #E8F5E9; color: #1b5e20; }
 .ratings-tag-neg { background: #FFEBEE; color: #7f0000; }
 .ratings-conclusion {
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 13px; color: #444; line-height: 1.7;
   margin: 14px 0 0; padding: 12px 16px;
   background: #fafaf8; border-radius: 6px;
@@ -359,7 +359,7 @@ html { scroll-behavior: smooth; }
 }
 
 /* ── Score Snapshot ── */
-.score-snapshot { margin: 20px 0 24px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.score-snapshot { margin: 20px 0 24px; font-family: var(--font); }
 .snapshot-label {
   font-size: 10px; font-weight: 700;
   letter-spacing: .08em; text-transform: uppercase;
@@ -378,14 +378,14 @@ html { scroll-behavior: smooth; }
   margin: 40px 0;
 }
 .gem-box h3 {
-  font-family: 'Georgia', serif;
+  font-family: var(--font-serif);
   font-size: 22px; font-weight: 700;
   color: #7a5000; margin-bottom: 16px;
 }
 .gem-box p {
   font-size: 15px; color: #555; line-height: 1.75;
   margin-bottom: 14px;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
 }
 
 /* ── RedFlag Box ── */
@@ -397,14 +397,14 @@ html { scroll-behavior: smooth; }
   margin: 40px 0;
 }
 .redflag-box h3 {
-  font-family: 'Georgia', serif;
+  font-family: var(--font-serif);
   font-size: 22px; font-weight: 700;
   color: #7f0000; margin-bottom: 16px;
 }
 .redflag-item {
   margin-bottom: 18px; padding-bottom: 18px;
   border-bottom: 1px solid rgba(0,0,0,.06);
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 14px; color: #444; line-height: 1.7;
 }
 .redflag-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
@@ -413,7 +413,7 @@ html { scroll-behavior: smooth; }
 /* ── Verdict Table ── */
 .verdict-table {
   width: 100%; border-collapse: collapse;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 13px; margin: 28px 0;
   background: #fff;
   border-radius: 10px; overflow: hidden;
@@ -435,7 +435,7 @@ html { scroll-behavior: smooth; }
 
 /* ── Workflow Label ── */
 .wf-label {
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 10px; font-weight: 700;
   letter-spacing: .08em; text-transform: uppercase;
   color: #aaa; margin-bottom: 8px;
@@ -451,7 +451,7 @@ html { scroll-behavior: smooth; }
   border-radius: 10px;
   padding: 28px 20px; text-align: center;
   margin: 20px 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 13px; color: #aaa;
 }
 .img-slot strong {
@@ -464,7 +464,7 @@ html { scroll-behavior: smooth; }
 .bf-article-footer {
   background: #111; color: #888;
   padding: 40px 0;
-  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-family: var(--font);
   font-size: 13px; line-height: 1.7; text-align: center;
 }
 .bf-article-footer strong { color: #fff; }

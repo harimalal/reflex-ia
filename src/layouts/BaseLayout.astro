@@ -1,5 +1,4 @@
 ---
-import { getCollection } from 'astro:content';
 import '../styles/global.css';
 
 interface Props {
@@ -10,16 +9,6 @@ interface Props {
 }
 
 const { title, description = 'Reflex IA analyse, évalue, compare et décortique tous les outils IA.', canonical, activeNav } = Astro.props;
-
-const allPosts = (await getCollection('blog'))
-  .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'));
-
-const counts: Record<string, number> = {
-  'Outils IA':      allPosts.filter(p => p.data.categorie === 'Outils IA').length,
-  'Comparatifs':    allPosts.filter(p => p.data.categorie === 'Comparatifs').length,
-  'Tutoriels':      allPosts.filter(p => p.data.categorie === 'Tutoriels').length,
-  'Build in public':allPosts.filter(p => p.data.categorie === 'Build in public').length,
-};
 
 const path = Astro.url.pathname;
 const isActive = (nav: string) => {
@@ -39,7 +28,7 @@ const isActive = (nav: string) => {
   {canonical && <link rel="canonical" href={canonical} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
 <body>
 
@@ -53,43 +42,23 @@ const isActive = (nav: string) => {
       <a href="/build-in-public" class={`sh-link${isActive('build-in-public') ? ' sh-active' : ''}`}>Recommandations</a>
       <a href="/#newsletter" class={`sh-link${isActive('newsletter') ? ' sh-active' : ''}`}>Newsletter</a>
     </nav>
-    <a href="/#newsletter" class="sh-subscribe">S'abonner →</a>
+    <a href="/#newsletter" class="sh-subscribe">S'abonner &rarr;</a>
   </div>
 </header>
 
 <slot />
 
-<section class="nl-section" id="newsletter">
-  <div class="nl-inner">
-    <div class="nl-left">
-      <p class="nl-label">📬 NEWSLETTER REFLEX IA</p>
-      <h2 class="nl-title">Un comparatif IA <em>tous les jeudis.</em></h2>
-      <p class="nl-desc">Le vendredi, les outils qu'on a testés. Le mardi, un tuto pas-à-pas. Zéro spam, désabonnement en 1 clic. <strong>4 200+ abonnés.</strong></p>
-      <form class="nl-form" onsubmit="return false;">
-        <input type="email" placeholder="ton@email.com" class="nl-input" />
-        <button type="submit" class="nl-btn">S'abonner →</button>
-      </form>
-    </div>
-    <div class="nl-right">
-      <p class="nl-issue-label">DERNIER NUMÉRO · 25 avr. 2026</p>
-      <p class="nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps ?</p>
-      <ul class="nl-bullets">
-        <li>→ Le tableau de comparaison à 4 critères</li>
-        <li>→ Le tuto : ton 1er agent en 12 min</li>
-        <li>→ La pépite de la semaine 💎</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
 <footer class="site-footer">
   <div class="sf-inner">
-    <span class="sf-logo">reflex·ia <span class="sf-copy">© 2026 — L'IA simple, pour tout le monde.</span></span>
+    <div class="sf-left">
+      <span class="sf-logo">reflex<span class="sf-dot">·</span>ia</span>
+      <span class="sf-copy">&copy; 2026 &mdash; L&rsquo;IA simple, pour tout le monde.</span>
+    </div>
     <nav class="sf-nav">
-      <a href="/manifeste">À propos</a>
+      <a href="/manifeste">&Agrave; propos</a>
       <a href="#">Contact</a>
       <a href="#">LinkedIn</a>
-      <a href="#">Mentions légales</a>
+      <a href="#">Mentions l&eacute;gales</a>
     </nav>
   </div>
 </footer>

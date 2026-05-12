@@ -52,7 +52,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       display: flex;
       align-items: center;
       padding: 80px 20px;
-      border-bottom: 1px solid rgba(200, 82, 42, 0.1);
+      border-bottom: 1px solid var(--border);
     }
 
     .hero-content {
@@ -61,25 +61,25 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     }
 
     .hero h1 {
-      font-family: 'Bitter', serif;
       font-size: clamp(48px, 6vw, 80px);
-      font-weight: 900;
+      font-weight: 800;
       margin-bottom: 24px;
       line-height: 1.1;
+      letter-spacing: -0.03em;
     }
 
     .tagline {
-      font-family: 'Bitter', serif;
+      font-family: var(--font-serif);
       font-size: clamp(20px, 3vw, 32px);
       font-weight: 400;
       font-style: italic;
-      color: #8a8480;
+      color: var(--text-muted);
       line-height: 1.5;
     }
 
     .manifeste-body {
       padding: 80px 20px;
-      background: var(--cream);
+      background: var(--bg-off);
     }
 
     .container {
@@ -88,16 +88,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     }
 
     .manifeste-text h2 {
-      font-family: 'Bitter', serif;
       font-size: 28px;
       font-weight: 700;
       margin-bottom: 32px;
       line-height: 1.4;
-      color: var(--accent);
+      color: var(--purple);
     }
 
     .manifeste-text h3 {
-      font-family: 'Bitter', serif;
       font-size: 22px;
       font-weight: 700;
       margin-top: 48px;
@@ -106,7 +104,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     }
 
     .manifeste-text p {
-      font-family: 'DM Sans', sans-serif;
       font-size: 18px;
       line-height: 1.8;
       margin-bottom: 24px;
