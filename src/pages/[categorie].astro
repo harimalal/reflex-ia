@@ -3,26 +3,52 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 export async function getStaticPaths() {
-  const allPosts = (await getCollection('blog'))
-    .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'));
+  const allPosts = await getCollection('blog');
 
-  const categories = [
+  // Anciennes catégories (blog_*, compare_*)
+  const oldCategories = [
     { slug: 'outils-ia',       label: 'Outils IA' },
     { slug: 'comparatifs',     label: 'Comparatifs' },
     { slug: 'tutoriels',       label: 'Tutoriels' },
     { slug: 'build-in-public', label: 'Build in public' },
   ];
 
-  return categories.map(cat => ({
-    params: { categorie: cat.slug },
-    props: {
-      catLabel: cat.label,
-      catSlug:  cat.slug,
-      posts: allPosts
-        .filter(p => p.data.categorie === cat.label)
-        .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
-    },
-  }));
+  // Nouvelles catégories (article_*, article-*)
+  const newCategories = [
+    { slug: 'redaction',           label: 'Rédaction' },
+    { slug: 'creation-de-sites',   label: 'Création de sites' },
+    { slug: 'creation-de-contenu', label: 'Création de contenu' },
+    { slug: 'automatisation',      label: 'Automatisation' },
+    { slug: 'claude-code-dev',     label: 'Claude Code & dev' },
+    { slug: 'agents-ia',           label: 'Agents IA' },
+    { slug: 'systemes-ia',         label: 'Systèmes IA' },
+    { slug: 'productivite',        label: 'Productivité' },
+  ];
+
+  const allCategories = [...oldCategories, ...newCategories];
+
+  return allCategories.map(cat => {
+    let posts;
+    if (oldCategories.find(c => c.slug === cat.slug)) {
+      // Anciennes catégories : filter par id
+      posts = allPosts
+        .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
+        .filter(p => p.data.categorie === cat.label);
+    } else {
+      // Nouvelles catégories : filter par categorie field
+      posts = allPosts
+        .filter(p => p.data.categorie === cat.label);
+    }
+
+    return {
+      params: { categorie: cat.slug },
+      props: {
+        catLabel: cat.label,
+        catSlug:  cat.slug,
+        posts: posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
+      },
+    };
+  });
 }
 
 const { catLabel, catSlug, posts } = Astro.props;

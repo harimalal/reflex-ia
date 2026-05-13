@@ -5,6 +5,7 @@ permalink: article-outils-ia-presentations-v3
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Productivité"
 tags: ["Pourquoi ces outils ne se valent pas tous", "Gamma — La référence pour aller vite", "Beautiful.ai — Pour les équipes avec une charte", "Tome — Quand la narration prime", "Microsoft Copilot — Si tu vis sous Microsoft 365"]
 author: "Reflex IA"
 ---

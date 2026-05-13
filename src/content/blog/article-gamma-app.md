@@ -5,6 +5,7 @@ permalink: article-gamma-app
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Productivité"
 tags: ["Accueil", "Newsletter →", "Accueil", "Outils IA"]
 author: "Reflex IA"
 ---

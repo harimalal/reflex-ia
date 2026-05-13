@@ -5,6 +5,7 @@ permalink: article-alternatives-claude-2026
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Claude Code & dev"
 tags: ["Pourquoi chercher une alternative à Claude ?", "Les alternatives propriétaires moins chères", "Les modèles open source qui rivalisent vraiment", "Performance réelle : qui fait quoi mieux ?", "Pour les agents IA et l'automatisation"]
 author: "Reflex IA"
 ---

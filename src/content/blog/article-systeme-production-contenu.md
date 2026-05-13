@@ -5,6 +5,7 @@ permalink: article-systeme-production-contenu
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Rédaction"
 tags: ["Accueil", "Newsletter →", "Accueil", "Build in public"]
 author: "Reflex IA"
 ---

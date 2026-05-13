@@ -5,6 +5,7 @@ permalink: article-openclaw
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Agents IA"
 tags: ["Accueil", "Newsletter →", "Accueil", "Outils IA"]
 author: "Reflex IA"
 ---

@@ -5,6 +5,7 @@ permalink: article-wordpress-ghost-ssg
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Création de sites"
 tags: ["Accueil", "Newsletter →", "Accueil", "Comparatifs"]
 author: "Reflex IA"
 ---

@@ -5,6 +5,7 @@ permalink: article-blog-automatise
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Création de sites"
 tags: ["Accueil", "Newsletter →", "Accueil", "Tutoriels"]
 author: "Reflex IA"
 ---

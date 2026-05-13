@@ -5,6 +5,7 @@ permalink: article-netlify-vercel-cloudflare-ia-v2
 date: 2026-05-13
 charte: editorial
 format: blog
+categorie: "Création de sites"
 tags: ["Le projet type étudié", "Facilité de prise en main", "Base de données & Auth", "IA : intégration et coût", "CI/CD et déploiement GitHub"]
 author: "Reflex IA"
 ---
