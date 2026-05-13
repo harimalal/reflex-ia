@@ -160,18 +160,18 @@ img { max-width: 100%; height: auto; }
 .nl-btn { background: var(--ink); color: var(--white); border: none; border-radius: 999px; padding: 12px 22px; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; font-family: inherit; transition: opacity .2s; }
 .nl-btn:hover { opacity: .85; }
 /* Newsletter inline (entre catégories et articles) */
-.nl-inline { background: var(--yellow); border-top: 1px solid rgba(0,0,0,.07); border-bottom: 1px solid rgba(0,0,0,.07); padding: 20px 0; }
-.nli-wrap { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
-.nli-left { flex: 1; min-width: 200px; }
-.nli-label { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(0,0,0,.5); margin-bottom: 4px; }
-.nli-title { font-size: 15px; color: #111; line-height: 1.3; }
-.nli-title strong { font-weight: 800; }
+.nl-inline { background: #fffef0; border-top: 1px solid #ede9b0; border-bottom: 1px solid #ede9b0; padding: 28px 0; }
+.nli-wrap { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+.nli-left { flex: 1; min-width: 220px; }
+.nli-label { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; color: #111; margin-bottom: 6px; line-height: 1.15; }
+.nli-title { font-size: 14px; color: #666; line-height: 1.4; }
+.nli-title strong { font-weight: 700; color: #333; }
 .nli-form { display: flex; gap: 8px; flex: 2; min-width: 280px; }
-.nli-input { flex: 1; padding: 10px 16px; border-radius: 999px; border: 1.5px solid rgba(0,0,0,.15); background: #fff; font-size: 13.5px; font-family: inherit; outline: none; }
+.nli-input { flex: 1; padding: 11px 18px; border-radius: 999px; border: 1.5px solid #e0d080; background: #fff; font-size: 13.5px; font-family: inherit; outline: none; transition: border-color .2s; }
 .nli-input:focus { border-color: var(--ink); }
-.nli-btn { background: var(--ink); color: #fff; border: none; border-radius: 999px; padding: 10px 20px; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; font-family: inherit; transition: opacity .2s; }
+.nli-btn { background: var(--ink); color: #fff; border: none; border-radius: 999px; padding: 11px 22px; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; font-family: inherit; transition: opacity .2s; }
 .nli-btn:hover { opacity: .85; }
-.nli-note { font-size: 11px; color: rgba(0,0,0,.45); width: 100%; margin-top: 4px; }
+.nli-note { font-size: 11px; color: rgba(0,0,0,.4); width: 100%; margin-top: 6px; }
 .nl-issue { background: var(--white); border: 1.5px solid #f0e0a0; border-radius: 12px; padding: 18px; font-size: 12px; color: var(--text); line-height: 1.6; }
 .nl-issue-label { font-size: 11px; color: #999; margin-bottom: 8px; font-family: var(--font-mono); }
 .nl-issue-title { font-weight: 700; color: var(--ink); margin-bottom: 8px; font-size: 13px; }

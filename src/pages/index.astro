@@ -29,23 +29,16 @@ const typeColors: Record<string, string> = {
   'Top 5': '#FF6B35',
 };
 
-const allArticles = await getCollection('blog');
-
-const countByCategorie = (label: string) =>
-  allArticles.filter(p => p.data.categorie === label).length;
-
-const totalArticles = allArticles.filter(p => p.data.categorie).length;
-
 const categories = [
-  { id: 'all', label: 'Tout', color: '#111', icon: '★', count: totalArticles, href: '/tous-les-articles' },
-  { id: 'redaction', label: 'Rédaction', color: '#6C5CE7', icon: '✍️', count: countByCategorie('Rédaction'), href: '/redaction' },
-  { id: 'site', label: 'Création de sites', color: '#3B8BD4', icon: '🌐', count: countByCategorie('Création de sites'), href: '/creation-de-sites' },
-  { id: 'contenu', label: 'Création de contenu', color: '#E84393', icon: '🎨', count: countByCategorie('Création de contenu'), href: '/creation-de-contenu' },
-  { id: 'auto', label: 'Automatisation', color: '#FF6B35', icon: '⚙️', count: countByCategorie('Automatisation'), href: '/automatisation' },
-  { id: 'code', label: 'Claude Code & dev', color: '#111111', icon: '⌘', count: countByCategorie('Claude Code & dev'), href: '/claude-code-dev' },
-  { id: 'agents', label: 'Agents IA', color: '#00B388', icon: '🤖', count: countByCategorie('Agents IA'), href: '/agents-ia' },
-  { id: 'systemes', label: 'Systèmes IA', color: '#8D6E63', icon: '◈', count: countByCategorie('Systèmes IA'), href: '/systemes-ia' },
-  { id: 'productivity', label: 'Productivité', color: '#FFC107', icon: '⚡', count: countByCategorie('Productivité'), href: '/productivite' },
+  { id: 'all',          label: 'Tout',               color: '#111',    icon: '★',   count: 9,  href: '/tous-les-articles' },
+  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: '✍️',  count: 18, href: '/redaction' },
+  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: '🌐',  count: 12, href: '/creation-de-sites' },
+  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: '🎨',  count: 24, href: '/creation-de-contenu' },
+  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: '⚙️',  count: 15, href: '/automatisation' },
+  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: '⌘',   count: 9,  href: '/claude-code-dev' },
+  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: '🤖',  count: 11, href: '/agents-ia' },
+  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: '◈',   count: 7,  href: '/systemes-ia' },
+  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: '⚡',  count: 14, href: '/productivite' },
 ];
 
 const badges = [
@@ -173,7 +166,7 @@ function hexToRgba(hex: string, alpha: number): string {
   <div class="sw">
     <div class="nli-wrap">
       <div class="nli-left">
-        <p class="nli-label">📬 Newsletter Reflex IA</p>
+        <p class="nli-label">Newsletter Reflex IA</p>
         <p class="nli-title">Les meilleurs outils IA <strong>chaque semaine</strong></p>
       </div>
       <form class="nli-form" onsubmit="return false;">
