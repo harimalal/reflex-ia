@@ -9,10 +9,8 @@ const allPosts = allCollection
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
-const featured    = allPosts[0];
-const featuredTxt = allPosts[1];
-const sidebar     = allPosts.slice(2, 5);
-const grid        = allPosts.slice(5, 11);
+const featured = allPosts[0];
+const grid     = allPosts.slice(1, 6);
 
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
@@ -200,57 +198,32 @@ function hexToRgba(hex: string, alpha: number): string {
     </div>
 
     {featured && (
-      <div class="art-featured-row">
-        <a href={`/blog/${featured.data.permalink}`} class="art-featured">
-          <div class={`af-cover ${gradients[0]}`}>
-            <span class="af-une">&starf; À la une</span>
-            <div class="af-tags">
-              {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
-            </div>
+      <a href={`/blog/${featured.data.permalink}`} class="art-featured art-featured--full">
+        <div class={`af-cover ${gradients[0]}`}>
+          <span class="af-une">&starf; À la une</span>
+          <div class="af-tags">
+            {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
           </div>
-          <div class="af-body">
-            <div class="af-meta">
-              <span class="af-type" style={`color:${typeColors[featured.data.format] || '#6C5CE7'}`}>{featured.data.format || 'ARTICLE'}</span>
-              <span class="af-meta-sep">&middot;</span>
-              <span class="af-meta-txt">8 min</span>
-              <span class="af-meta-sep">&middot;</span>
-              <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
-            </div>
-            <h3 class="af-title">{featured.data.title}</h3>
-            <p class="af-excerpt">{featured.data.description}</p>
-            <span class="af-cta">Lire le comparatif &rarr;</span>
-          </div>
-        </a>
-
-        <div class="art-sub-row">
-          {sidebar.map((post, i) => {
-            const b = badges[i] ?? badges[0];
-            return (
-              <a href={`/blog/${post.data.permalink}`} class="art-sub">
-                <div class={`as-cover ${gradients[(i+1)%gradients.length]}`}>
-                  <span class="as-badge">{b.label}</span>
-                </div>
-                <div class="as-body">
-                  <div class="as-meta">
-                    <span class="as-type" style={`color:${typeColors[post.data.format] || '#6C5CE7'}`}>{post.data.format || 'ARTICLE'}</span>
-                    <span class="as-meta-sep">&middot;</span>
-                    <span class="as-read">6 min</span>
-                  </div>
-                  <h4 class="as-title">{post.data.title}</h4>
-                  <p class="as-excerpt">{post.data.description?.slice(0,80)}…</p>
-                </div>
-              </a>
-            );
-          })}
         </div>
-      </div>
+        <div class="af-body">
+          <div class="af-meta">
+            <span class="af-type" style={`color:${typeColors[featured.data.format] || '#6C5CE7'}`}>{featured.data.format || 'ARTICLE'}</span>
+            <span class="af-meta-sep">&middot;</span>
+            <span class="af-meta-txt">8 min</span>
+            <span class="af-meta-sep">&middot;</span>
+            <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
+          </div>
+          <h3 class="af-title">{featured.data.title}</h3>
+          <p class="af-excerpt">{featured.data.description}</p>
+          <span class="af-cta">Lire l'article &rarr;</span>
+        </div>
+      </a>
     )}
 
-    <div class="art-grid">
-      {grid.slice(0,6).map((post, i) => (
+    <div class="art-grid art-grid--3col">
+      {grid.map((post, i) => (
         <a href={`/blog/${post.data.permalink}`} class="agc-card">
-          <div class={`agc-cover ${gradients[i%gradients.length]}`}>
-            {(post.data.tags || []).slice(0,1).map((t: string) => <span class="agc-badge">{t}</span>)}
+          <div class={`agc-cover ${gradients[(i+1)%gradients.length]}`}>
             <div class="agc-tags">
               {(post.data.tags || []).slice(0,3).map((t: string) => <span class="agc-tag">{t}</span>)}
             </div>
@@ -271,28 +244,44 @@ function hexToRgba(hex: string, alpha: number): string {
   </div>
 </section>
 
-<!-- NEWSLETTER -->
-<section class="nl-section" id="newsletter">
-  <div class="nl-inner">
-    <div>
-      <p class="nl-label">📬 Newsletter Reflex IA</p>
-      <h2 class="nl-title">Un comparatif IA <em>tous les jeudis.</em></h2>
-      <p class="nl-desc">Le vendredi, les outils qu'on a testés. Le mardi, un tuto pas-à-pas. Zéro spam, désabonnement en 1 clic. <strong>4 200+ abonnés.</strong></p>
-      <form class="nl-form" onsubmit="return false;">
-        <input type="email" placeholder="ton@email.com" class="nl-input" />
-        <button type="submit" class="nl-btn">S'abonner &rarr;</button>
-      </form>
-    </div>
-    <div class="nl-issue">
-      <div class="nl-issue-label">DERNIER NUMÉRO · 25 avr. 2026</div>
-      <div class="nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps ?</div>
-      <ul>
-        <li>&rarr; Le tableau de comparaison à 4 critères</li>
-        <li>&rarr; Le tuto : ton 1er agent en 12 min</li>
-        <li>&rarr; La pépite de la semaine 💎</li>
-      </ul>
-    </div>
-  </div>
-</section>
+
+<style>
+  .art-featured--full {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border: 1px solid #eee;
+    margin-bottom: 32px;
+  }
+  .art-featured--full .af-cover {
+    width: 360px;
+    min-height: 240px;
+    flex-shrink: 0;
+  }
+  .art-featured--full .af-body {
+    padding: 32px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .art-grid--3col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  @media (max-width: 900px) {
+    .art-featured--full { flex-direction: column; }
+    .art-featured--full .af-cover { width: 100%; min-height: 180px; }
+    .art-grid--3col { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .art-grid--3col { grid-template-columns: 1fr; }
+  }
+</style>
 
 </BaseLayout>
