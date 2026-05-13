@@ -29,16 +29,23 @@ const typeColors: Record<string, string> = {
   'Top 5': '#FF6B35',
 };
 
+const allArticles = await getCollection('blog');
+
+const countByCategorie = (label: string) =>
+  allArticles.filter(p => p.data.categorie === label).length;
+
+const totalArticles = allArticles.filter(p => p.data.categorie).length;
+
 const categories = [
-  { id: 'all', label: 'Tout', color: '#111', icon: '★', count: allPosts.length },
-  { id: 'redaction', label: 'Rédaction', color: '#6C5CE7', icon: '✍️', count: 18 },
-  { id: 'site', label: 'Création de sites', color: '#3B8BD4', icon: '🌐', count: 12 },
-  { id: 'contenu', label: 'Création de contenu', color: '#E84393', icon: '🎨', count: 24 },
-  { id: 'auto', label: 'Automatisation', color: '#FF6B35', icon: '⚙️', count: 15 },
-  { id: 'code', label: 'Claude Code & dev', color: '#111111', icon: '⌘', count: 9 },
-  { id: 'agents', label: 'Agents IA', color: '#00B388', icon: '🤖', count: 11 },
-  { id: 'systemes', label: 'Systèmes IA', color: '#8D6E63', icon: '◈', count: 7 },
-  { id: 'productivity', label: 'Productivité', color: '#FFC107', icon: '⚡', count: 14 },
+  { id: 'all', label: 'Tout', color: '#111', icon: '★', count: totalArticles, href: '/tous-les-articles' },
+  { id: 'redaction', label: 'Rédaction', color: '#6C5CE7', icon: '✍️', count: countByCategorie('Rédaction'), href: '/redaction' },
+  { id: 'site', label: 'Création de sites', color: '#3B8BD4', icon: '🌐', count: countByCategorie('Création de sites'), href: '/creation-de-sites' },
+  { id: 'contenu', label: 'Création de contenu', color: '#E84393', icon: '🎨', count: countByCategorie('Création de contenu'), href: '/creation-de-contenu' },
+  { id: 'auto', label: 'Automatisation', color: '#FF6B35', icon: '⚙️', count: countByCategorie('Automatisation'), href: '/automatisation' },
+  { id: 'code', label: 'Claude Code & dev', color: '#111111', icon: '⌘', count: countByCategorie('Claude Code & dev'), href: '/claude-code-dev' },
+  { id: 'agents', label: 'Agents IA', color: '#00B388', icon: '🤖', count: countByCategorie('Agents IA'), href: '/agents-ia' },
+  { id: 'systemes', label: 'Systèmes IA', color: '#8D6E63', icon: '◈', count: countByCategorie('Systèmes IA'), href: '/systemes-ia' },
+  { id: 'productivity', label: 'Productivité', color: '#FFC107', icon: '⚡', count: countByCategorie('Productivité'), href: '/productivite' },
 ];
 
 const badges = [
@@ -146,7 +153,7 @@ function hexToRgba(hex: string, alpha: number): string {
     </div>
     <div class="cat-grid">
       {categories.map((cat, i) => (
-        <a href={cat.id === 'all' ? '/blog' : `/blog`} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
+        <a href={cat.href} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
           style={{
             background: i === 0 ? cat.color : hexToRgba(cat.color, 0.10),
             borderColor: i === 0 ? cat.color : hexToRgba(cat.color, 0.25),
@@ -157,6 +164,23 @@ function hexToRgba(hex: string, alpha: number): string {
           <span class="cpill-count" style={{ color: i === 0 ? 'rgba(255,255,255,.85)' : hexToRgba(cat.color, 0.85) }}>{cat.count} articles</span>
         </a>
       ))}
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER INLINE -->
+<section class="nl-inline">
+  <div class="sw">
+    <div class="nli-wrap">
+      <div class="nli-left">
+        <p class="nli-label">📬 Newsletter Reflex IA</p>
+        <p class="nli-title">Les meilleurs outils IA <strong>chaque semaine</strong></p>
+      </div>
+      <form class="nli-form" onsubmit="return false;">
+        <input type="email" placeholder="ton@email.com" class="nli-input" />
+        <button type="submit" class="nli-btn">S'abonner gratuitement &rarr;</button>
+      </form>
+      <p class="nli-note">4 200+ abonnés · Désabonnement en 1 clic · Zéro spam</p>
     </div>
   </div>
 </section>
