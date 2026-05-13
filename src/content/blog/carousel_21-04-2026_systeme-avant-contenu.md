@@ -5,7 +5,7 @@ permalink: carousel-system-value
 date: 2026-04-21
 charte: visual
 format: carousel
-categorie: build-in-public
+categorie: "Build in public"
 tags: [système, automatisation, contenu, IA, build-in-public]
 canonical: "https://reflex-ia.com/blog/carousel-system-value"
 author: Reflex IA

@@ -3,6 +3,8 @@ title: "OVHcloud vs Hostinger vs o2switch : quel hébergeur web choisir en 2026 
 description: "Comparatif de 7 hébergeurs web en 2026 : prix réels, performances, support. OVHcloud, Hostinger, o2switch, Infomaniak — verdict clair par profil."
 permalink: comparatif-hebergeur-web-2026
 date: 2026-04-26
+charte: editorial
+format: compare
 categorie: "Comparatifs"
 tags: ["hébergeur web", "OVHcloud", "Hostinger", "o2switch", "comparatif hébergeur 2026"]
 sujet: "Hébergeur web"

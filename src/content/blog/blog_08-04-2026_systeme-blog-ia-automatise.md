@@ -5,6 +5,8 @@ permalink: systeme-blog-ia-automatise-gratuit-2026
 keywords: blog IA automatisé, publier articles IA automatiquement, GitHub Cloudflare Pages blog, static site generator blog, système blog affiliation IA, blog IA gratuit 2026, automatiser publication articles
 author: L'IA pour tous
 date: 2026-04-08
+charte: editorial
+format: blog
 canonical: https://votre-site.com/blog/systeme-blog-ia-automatise-gratuit-2026
 categorie: Tutoriels
 tags: [Automatisation, IA, Blog, GitHub, Cloudflare, SSG]

@@ -5,6 +5,8 @@ permalink: wordpress-vs-ghost-vs-ssg-blog-ia-2026
 keywords: WordPress vs Ghost, WordPress vs site statique, meilleur CMS blog IA, Ghost vs WordPress affiliation, SSG blog comparatif, Cloudflare Pages vs Ghost, choisir CMS blog 2026
 author: L'IA pour tous
 date: 2026-04-08
+charte: editorial
+format: compare
 canonical: https://votre-site.com/blog/wordpress-vs-ghost-vs-ssg-blog-ia-2026
 categorie: Comparatifs
 tags: [WordPress, Ghost, SSG, CMS, Blog, Affiliation]

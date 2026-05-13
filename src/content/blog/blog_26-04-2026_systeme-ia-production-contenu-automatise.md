@@ -3,6 +3,8 @@ title: "Mon système IA pour automatiser à 99% ma production de contenu sans ja
 description: "6 fichiers texte, 10 formats, zéro décision répétée. Les vrais prompts, les vraies règles, l'architecture complète — et deux exemples live publiés ce matin."
 permalink: systeme-ia-automatiser-production-contenu-qualite
 date: 2026-04-26
+charte: editorial
+format: blog
 categorie: "Build in public"
 tags: ["système IA", "production de contenu", "automatisation", "pipeline IA", "build in public", "CONTENT_ENGINE"]
 sujet: "Système IA"

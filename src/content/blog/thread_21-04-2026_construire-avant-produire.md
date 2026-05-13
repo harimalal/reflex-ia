@@ -5,7 +5,7 @@ permalink: thread-system-value
 date: 2026-04-21
 charte: visual
 format: thread
-categorie: build-in-public
+categorie: "Build in public"
 tags: [système, automatisation, contenu, IA, build-in-public]
 canonical: "https://reflex-ia.com/blog/thread-system-value"
 author: Reflex IA
