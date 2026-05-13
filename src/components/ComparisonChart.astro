@@ -1,0 +1,111 @@
+---
+interface Tool {
+  rank: number;
+  name: string;
+  initials: string;
+  bgColor: string;
+  type: string;
+  facilite: number;
+  puissance: number;
+  scalabilite: number;
+  prix: number;
+}
+
+interface Props {
+  tools: Tool[];
+}
+
+const { tools } = Astro.props as Props;
+
+const getCritColor = (crit: string) => {
+  const colors: Record<string, string> = {
+    facilite: "#6C5CE7",
+    puissance: "#00A8E8",
+    scalabilite: "#00C875",
+    prix: "#FF6B6B"
+  };
+  return colors[crit] || "#999";
+};
+
+const renderStars = (rating: number, startX: number, y: number = 35, color: string) => {
+  const stars = [];
+  for (let i = 0; i < 5; i++) {
+    const x = startX + i * 11;
+    stars.push({
+      cx: x,
+      cy: y,
+      r: 4,
+      fill: i < rating ? color : "#e0e0dc"
+    });
+  }
+  return stars;
+};
+---
+
+<div class="comparison-grid">
+  {tools.map((tool) => (
+    <div class="comparison-row">
+      <svg width="100%" viewBox="0 0 700 62" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:8px;overflow:visible">
+        <!-- bg -->
+        <rect x="0" y="0" width="700" height="62" rx="8" fill="#fffbef"/>
+
+        <!-- rank -->
+        <circle cx="22" cy="31" r="12" fill="#FFC107"/>
+        <text x="22" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="#5c3c00">
+          {tool.rank}
+        </text>
+
+        <!-- logo -->
+        <rect x="42" y="16" width="30" height="30" rx="7" style={`fill:${tool.bgColor};`}/>
+        <text x="57" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="white">
+          {tool.initials}
+        </text>
+
+        <!-- name -->
+        <text x="82" y="28" font-size="12" font-weight="600" font-family="-apple-system,sans-serif" fill="#111">
+          {tool.name}
+        </text>
+        <text x="82" y="44" font-size="10" font-family="-apple-system,sans-serif" fill="#999">
+          {tool.type}
+        </text>
+
+        <!-- FACILITÉ -->
+        <text x="210" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#6C5CE7" font-weight="600">FACILITÉ</text>
+        {renderStars(tool.facilite, 210, 35, "#6C5CE7").map((star) => (
+          <circle cx={star.cx} cy={star.cy} r={star.r} fill={star.fill}/>
+        ))}
+
+        <!-- PUISSANCE -->
+        <text x="340" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#00A8E8" font-weight="600">PUISSANCE</text>
+        {renderStars(tool.puissance, 340, 35, "#00A8E8").map((star) => (
+          <circle cx={star.cx} cy={star.cy} r={star.r} fill={star.fill}/>
+        ))}
+
+        <!-- SCALABILITÉ -->
+        <text x="470" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#00C875" font-weight="600">SCALABILITÉ</text>
+        {renderStars(tool.scalabilite, 470, 35, "#00C875").map((star) => (
+          <circle cx={star.cx} cy={star.cy} r={star.r} fill={star.fill}/>
+        ))}
+
+        <!-- PRIX -->
+        <text x="600" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#FF6B6B" font-weight="600">PRIX</text>
+        {renderStars(tool.prix, 600, 35, "#FF6B6B").map((star) => (
+          <circle cx={star.cx} cy={star.cy} r={star.r} fill={star.fill}/>
+        ))}
+      </svg>
+    </div>
+  ))}
+</div>
+
+<style>
+  .comparison-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 32px 0;
+  }
+
+  .comparison-row {
+    width: 100%;
+  }
+</style>
