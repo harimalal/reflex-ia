@@ -2,7 +2,10 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const allPosts = (await getCollection('blog'))
+const allCollection = await getCollection('blog');
+const totalArticles = allCollection.length;
+
+const allPosts = allCollection
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
@@ -30,7 +33,7 @@ const typeColors: Record<string, string> = {
 };
 
 const categories = [
-  { id: 'all',          label: 'Tout',               color: '#111',    icon: '★',   count: 29, href: '/tous-les-articles' },
+  { id: 'all',          label: 'Tout',               color: '#111',    icon: '★',   count: totalArticles, href: '/tous-les-articles' },
   { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: '✍️',  count: 1,  href: '/redaction' },
   { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: '🌐',  count: 5,  href: '/creation-de-sites' },
   { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: '🎨',  count: 0,  href: '/creation-de-contenu' },
