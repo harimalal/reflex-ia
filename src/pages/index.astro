@@ -10,7 +10,7 @@ const allPosts = allCollection
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
 const featured = allPosts[0];
-const grid     = allPosts.slice(1, 6);
+const grid     = allPosts.slice(1, 7);
 
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
