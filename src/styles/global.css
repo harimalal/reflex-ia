@@ -100,6 +100,27 @@ img { max-width: 100%; height: auto; }
   .carousel-tool-desc { font-size: 13px; }
 }
 
+/* COMPARATIVE TABLE */
+.comp-section { background: var(--white); padding: 56px 0; border-top: 1px solid var(--border); }
+.comp-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+.comp-head { text-align: center; margin-bottom: 40px; }
+.comp-title { font-size: 28px; font-weight: 700; color: var(--ink); margin-bottom: 12px; letter-spacing: -0.02em; }
+.comp-subtitle { font-size: 15px; color: var(--text); max-width: 600px; margin: 0 auto; }
+.comp-table { width: 100%; border-collapse: collapse; }
+.comp-table th { text-align: left; padding: 16px; border-bottom: 2px solid var(--border-strong); font-weight: 700; font-size: 13px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.comp-table th:first-child { padding-left: 0; }
+.comp-table td { padding: 20px 16px; border-bottom: 1px solid var(--border); }
+.comp-table td:first-child { padding-left: 0; font-weight: 700; color: var(--ink); }
+.comp-tool-icon { font-size: 24px; margin-right: 8px; }
+.comp-score { font-weight: 700; color: var(--ink); font-size: 16px; }
+.comp-verdict { color: var(--text); font-size: 13px; line-height: 1.5; max-width: 240px; }
+
+@media (max-width: 768px) {
+  .comp-table th, .comp-table td { padding: 12px 10px; font-size: 13px; }
+  .comp-verdict { font-size: 12px; max-width: 180px; }
+  .comp-title { font-size: 22px; }
+}
+
 /* CATEGORIES */
 .cats { padding: 56px 0; background: var(--white); border-top: 1px solid var(--border); }
 .sw { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
