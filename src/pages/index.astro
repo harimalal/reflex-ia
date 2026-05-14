@@ -21,6 +21,17 @@ const gradientMap: Record<string, string> = {
   'Top 5': 'linear-gradient(135deg, #FF6B35 0%, #D45526 100%)',
 };
 
+const typeColors: Record<string, string> = {
+  'Comparatif': '#6C5CE7',
+  'Tutoriel': '#00B388',
+  'Avis': '#E84393',
+  'Top 10': '#FF6B35',
+  'Guide': '#3B8BD4',
+  'Top 5': '#FF6B35',
+};
+
+const cardColors = ['#6C5CE7', '#00B388', '#FF6B35', '#3B8BD4', '#E84393', '#8D6E63'];
+
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
 }

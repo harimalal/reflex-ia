@@ -91,7 +91,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
           const gradient = gradientMap[post.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)';
           return (
             <a href={articleUrl(post)} class="agn-card">
-              <div class="agn-img" style={{ background: gradient }}>
+              <div class="agn-img" style={`background:${gradient}`}>
                 <span class="agn-tag">{post.data.categorie}</span>
               </div>
               <div class="agn-body">
