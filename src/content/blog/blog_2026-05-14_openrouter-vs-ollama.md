@@ -206,15 +206,17 @@ Si tu construis des automations pour des clients → OpenRouter. Si tu gères de
 
 ## Ce qu'on compare vraiment {#quoi}
 
-OpenRouter et Ollama résolvent un problème similaire — accéder à des LLMs depuis son code — mais avec une philosophie opposée. OpenRouter délègue tout à des serveurs tiers. Ollama fait tout tourner chez toi.
+Avant tout : Ollama n'est pas un seul produit. C'est deux choses distinctes, et beaucoup d'articles les confondent.
 
-**OpenRouter** est un routeur cloud. Tu envoies une requête à un endpoint unique (`openrouter.ai/api/v1`), tu spécifies le modèle voulu, et OpenRouter route vers le bon provider en backend. Claude, GPT-4o, Gemini, Llama — tout passe par la même API. C'est son avantage principal. Et c'est aussi sa limite : tu dépends de leur infrastructure.
+**Ollama Local** = tu télécharges le binaire, tu `ollama pull llama3`, et un serveur LLM tourne sur `localhost:11434`. Aucun token ne quitte ta machine. Zéro frais par requête. Mais tu as besoin d'un GPU.
 
-**Ollama** fait tourner les modèles directement sur ta machine. Tu télécharges le binaire, tu `ollama pull llama3`, et un serveur local répond sur `localhost:11434`. Aucun token ne quitte ta machine. Zéro frais par requête.
+**Ollama Cloud** = un service SaaS avec des plans payants (Free, Pro à $20/mois, Max à $100/mois). Tu accèdes à des modèles open-source hébergés par Ollama, sans GPU, via leur API. La logique de quota est différente : pas de comptage de requêtes, mais un quota d'utilisation GPU. Tu es notifié par email à 90% du quota — pas coupé sec.
 
-<div class="pullquote">OpenRouter = commodité. Ollama = contrôle. Ce n'est pas une question de meilleur ou moins bon — c'est une question de priorités.</div>
+**OpenRouter** = agrégateur cloud. Un endpoint unique (`openrouter.ai/api/v1`) qui route vers 400+ modèles (Claude, GPT-4o, Gemini, Llama…). Pay-as-you-go au token.
 
-Les deux exposent une API compatible OpenAI. Ça veut dire que si tu as déjà du code qui tourne avec `openai.Client`, tu changes juste l'URL de base. La migration est souvent une ligne.
+<div class="pullquote">OpenRouter = accès aux modèles frontier, facturé au token. Ollama Cloud = forfait fixe, catalogue open-source. Ollama local = gratuit, mais tu gères le hardware.</div>
+
+Les trois exposent une API compatible OpenAI. Changer de fournisseur dans ton code = changer une URL. La migration est souvent une ligne.
 
 ## Coûts réels {#couts}
 
@@ -286,52 +288,54 @@ Les deux exposent une API compatible OpenAI. Ça veut dire que si tu as déjà d
 <div class="tool-score"><div class="tool-score-num">Local</div><span class="tool-score-label">Self-hosted</span></div>
 </div>
 
-<p>Ollama est gratuit à l'usage. Tu télécharges le binaire (Mac, Linux, Windows), tu pull un modèle, et tu as un serveur LLM qui tourne sur localhost. Pas de frais par requête. Le seul coût : le hardware et l'électricité.</p>
+<p>Ollama existe en deux formes. Ollama local = binaire sur ta machine, gratuit, besoin d'un GPU. Ollama Cloud = service SaaS avec plans tarifaires fixes, sans GPU requis. Ce sont deux produits différents avec des logiques de coût opposées.</p>
 
-<p class="tool-examples"><strong>Voir la documentation :</strong> <a href="https://ollama.ai/docs" target="_blank">Docs officielles Ollama</a> · <a href="https://ollama.ai/library" target="_blank">Bibliothèque de modèles</a></p>
+<p class="tool-examples"><strong>Voir la documentation :</strong> <a href="https://ollama.ai/docs" target="_blank">Docs officielles Ollama</a> · <a href="https://ollama.ai/library" target="_blank">Bibliothèque de modèles</a> · <a href="https://ollama.ai/pricing" target="_blank">Pricing Ollama Cloud</a></p>
 
-<p class="pricing-intro">Le coût réel d'Ollama dépend de ton hardware. Un GPU NVIDIA RTX 4090 (~$1500 d'occasion) amorti sur 18 mois = $83/mois. À partir de 3-4M tokens/mois avec OpenRouter, Ollama devient moins cher. En dessous, OpenRouter est souvent plus rentable.</p>
+<p class="pricing-intro">Ollama Cloud facture un quota d'utilisation GPU — pas des tokens. Le plan Pro à $20/mois offre 50x plus d'utilisation GPU que le Free. Selon les estimations terrain, ça correspond à ~212M tokens/semaine. Difficile à épuiser pour un usage quotidien normal.</p>
 <div class="pricing-block">
-<div class="pricing-block-title">Structure de coûts</div>
+<div class="pricing-block-title">Ollama Cloud — Plans disponibles (mai 2026)</div>
 <div class="pricing-plans">
 <div class="pricing-plan">
-<div class="pricing-plan-name">Logiciel</div>
-<div class="pricing-plan-price">0 €</div>
-<div class="pricing-plan-note">100% open-source, aucune licence</div>
+<div class="pricing-plan-name">Free</div>
+<div class="pricing-plan-price">0 $<span>/mois</span></div>
+<div class="pricing-plan-note">Usage léger · 1 modèle simultané · Expérimentation, chatbots, petits modèles</div>
 </div>
 <div class="pricing-plan highlight">
-<div class="pricing-plan-badge">Variable</div>
-<div class="pricing-plan-name">Hardware GPU</div>
-<div class="pricing-plan-price">400–2000 €</div>
-<div class="pricing-plan-note">RTX 3060 12GB (~400€) jusqu'au RTX 4090 (~1500€). VRAM = facteur limitant.</div>
+<div class="pricing-plan-badge">Recommandé</div>
+<div class="pricing-plan-name">Pro</div>
+<div class="pricing-plan-price">20 $<span>/mois</span></div>
+<div class="pricing-plan-note">50x plus que Free · 3 modèles simultanés · ~212M tokens/semaine estimés terrain · Modèles privés (3 max)</div>
 </div>
 <div class="pricing-plan">
-<div class="pricing-plan-name">Électricité</div>
-<div class="pricing-plan-price">10–30 €<span>/mois</span></div>
-<div class="pricing-plan-note">Selon GPU et intensité d'utilisation</div>
+<div class="pricing-plan-name">Max</div>
+<div class="pricing-plan-price">100 $<span>/mois</span></div>
+<div class="pricing-plan-note">5x Pro · 10 modèles simultanés · Usage intensif, agents parallèles</div>
 </div>
 </div>
 </div>
+
+<div class="highlight-box"><strong>Logique de quota Ollama Cloud :</strong> Pas de saturation par file d'attente. Pas de limite de requêtes par minute. Ollama mesure ton utilisation réelle du GPU. Tu reçois un email à 90% du quota — pas de coupure brutale. Les compteurs se remettent à zéro toutes les 5 heures (session) et toutes les semaines. Un utilisateur Pro témoigne : "J'utilise 2-3 agents Claude Code en parallèle et je n'ai jamais atteint les limites."</div>
 
 <div class="tool-pros-cons">
 <div class="tool-pros"><h4>Points forts</h4>
 <ul>
-<li><span class="pro-dot"></span>Zéro coût par token</li>
-<li><span class="pro-dot"></span>100% privé — rien ne quitte la machine</li>
-<li><span class="pro-dot"></span>Fonctionne offline</li>
-<li><span class="pro-dot"></span>Latence ultra-basse pour les agents locaux</li>
+<li><span class="pro-dot"></span>Coût fixe prévisible ($20 quoi qu'il arrive)</li>
+<li><span class="pro-dot"></span>Pas de saturation — quota GPU vs limite de requêtes</li>
+<li><span class="pro-dot"></span>Modèles open-source chinois exclusifs (Kimi K2.6, GLM, Qwen)</li>
+<li><span class="pro-dot"></span>Données non loguées selon leur politique</li>
 </ul>
 </div>
 <div class="tool-cons"><h4>Points faibles</h4>
 <ul>
-<li><span class="con-dot"></span>Investissement hardware initial</li>
-<li><span class="con-dot"></span>Modèles moins précis que Claude/GPT-4</li>
-<li><span class="con-dot"></span>Maintenance et updates manuels</li>
-<li><span class="con-dot"></span>VRAM limitante sur les gros modèles</li>
+<li><span class="con-dot"></span>Latence très variable (2s à plusieurs minutes en heure de pointe)</li>
+<li><span class="con-dot"></span>Limite 16k tokens en sortie par requête</li>
+<li><span class="con-dot"></span>Support client quasi-inexistant (critique récurrent)</li>
+<li><span class="con-dot"></span>Modèles moins précis que les frontier sur tâches complexes</li>
 </ul>
 </div>
 </div>
-<div class="tool-verdict"><strong>À retenir</strong>Ollama devient rentable à partir d'un usage intensif (3M+ tokens/mois) ou dès que la confidentialité des données est non-négociable. En dessous de ce seuil, l'investissement hardware se justifie moins.</div>
+<div class="tool-verdict"><strong>À retenir</strong>Ollama Cloud Pro à $20/mois est difficile à épuiser en usage quotidien. La limite qui coince vraiment : 16k tokens en sortie par requête — soit 10x moins que les providers concurrents. Pour les agents IA avec de longs contextes de sortie, c'est un vrai frein.</div>
 </div>
 
 ## Performance et latence {#performance}
@@ -374,6 +378,59 @@ La qualité des meilleurs modèles Ollama est solide pour la plupart des cas d'a
 <p>Mistral 7B est sous-estimé. Sur les tâches de classification, extraction de données structurées et résumé court, il égale GPT-3.5-turbo sur la plupart des benchmarks — et tourne sur un GPU 8GB. C'est le modèle à tester en premier si tu explores Ollama pour de l'automatisation légère.</p>
 <p>Pour la génération de code : CodeLlama 13B est plus précis que Mistral 7B. Si tu as 16GB de VRAM, commence par là.</p>
 </div>
+
+### Ollama Cloud vs OpenRouter : le match des offres gratuites
+
+Les deux ont un tier gratuit. Mais leur fonctionnement est radicalement différent.
+
+<table class="verdict-table">
+<thead>
+<tr>
+<th>Caractéristique</th>
+<th>Ollama Cloud Free</th>
+<th>OpenRouter Free</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type de limite</td>
+<td>Quota GPU (usage léger)</td>
+<td>20 req/min · 200 req/jour</td>
+</tr>
+<tr>
+<td>Disponibilité</td>
+<td>Stable, pas de saturation signalée</td>
+<td>Modèles souvent saturés, erreurs 404/429 fréquentes</td>
+</tr>
+<tr>
+<td>Prévisibilité</td>
+<td>Haute — quota défini, email à 90%</td>
+<td>Faible — disponibilité aléatoire selon charge</td>
+</tr>
+<tr>
+<td>Modèles disponibles</td>
+<td>Sélection open-source (Qwen, GLM, Kimi…)</td>
+<td>25+ modèles mais disponibilité variable</td>
+</tr>
+<tr>
+<td>Modèles simultanés</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Privacy</td>
+<td>Données non loguées</td>
+<td>Données peuvent servir à l'entraînement (offre gratuite)</td>
+</tr>
+<tr>
+<td>Idéal pour</td>
+<td>Usage régulier fiable sans surprise</td>
+<td>Tester beaucoup de modèles différents</td>
+</tr>
+</tbody>
+</table>
+
+Le verdict est clair : pour un usage régulier en tier gratuit, Ollama Cloud est plus fiable. Pour explorer un maximum de modèles sans s'engager, OpenRouter reste plus flexible.
 
 ## Setup et intégration {#setup}
 
@@ -524,11 +581,18 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 </div>
 
 <div class="redflag-box">
-<h3>Red flags Ollama</h3>
-<div class="redflag-item"><strong>2336 issues GitHub ouvertes en mai 2026.</strong> Ollama est actif et populaire, mais le backlog est significatif. Des bugs connus peuvent affecter certaines configurations GPU sans date de correction annoncée.</div>
-<div class="redflag-item"><strong>GPU AMD sur Windows : non supporté.</strong> L'accélération matérielle AMD sous Windows passe par ROCm, disponible sur Linux uniquement. Sur Windows avec un GPU AMD, tout tourne sur CPU — ce qui est 5 à 10x plus lent pour les gros modèles.</div>
-<div class="redflag-item"><strong>La qualité plafonne sur les tâches complexes.</strong> Pour du raisonnement multi-étapes, de la génération de code complexe ou des analyses nuancées, les modèles open-source locaux restent en dessous des modèles frontier. Ce n'est pas temporaire — c'est structurel avec les modèles actuellement disponibles en local.</div>
-<div class="redflag-item"><strong>Maintenance entièrement à ta charge.</strong> Updates de modèles, sécurité, gestion des versions — tout est manuel. Ce n'est pas un coût énorme, mais c'est du temps réel à prévoir si tu as plusieurs machines ou environnements.</div>
+<h3>Red flags Ollama Cloud</h3>
+<div class="redflag-item"><strong>Latence très variable, parfois insupportable.</strong> Des utilisateurs rapportent des temps de réponse entre 2 secondes et plusieurs minutes selon l'heure et le modèle. Sur GLM-5.1 en heure de pointe, certains ont mesuré plus de 300 secondes d'attente. Ce n'est pas un bug — c'est le comportement réel du service sous charge.</div>
+<div class="redflag-item"><strong>16k tokens en sortie maximum par requête.</strong> C'est la limite la plus frustrante pour un usage agentique. À titre de comparaison, la plupart des autres providers offrent 100k+ tokens en sortie. Si tu construis des agents qui génèrent de longs outputs (scripts, articles, code complexe), tu vas te heurter à ce mur rapidement.</div>
+<div class="redflag-item"><strong>Support client quasi-inexistant.</strong> Retour unanime de la communauté : "Si vous essayez de les contacter, vous n'obtenez tout simplement pas de réponse." Aucun SLA, aucune garantie de temps de réponse. Pour un usage pro où la continuité de service est critique, c'est un risque réel.</div>
+<div class="redflag-item"><strong>Catalogue limité aux modèles open-source.</strong> Pas de Claude, pas de GPT-4o, pas de Gemini. Si tu as besoin des meilleurs modèles frontier pour certaines tâches, Ollama Cloud ne peut pas te les fournir. Il faut alors sortir vers OpenRouter ou l'API directe.</div>
+</div>
+
+<div class="redflag-box">
+<h3>Red flags Ollama local</h3>
+<div class="redflag-item"><strong>GPU AMD sur Windows : accélération non supportée.</strong> ROCm (support AMD) est Linux-only. Sous Windows avec un GPU AMD, tout tourne sur CPU — 5 à 10x plus lent sur les gros modèles.</div>
+<div class="redflag-item"><strong>2336 issues GitHub ouvertes en mai 2026.</strong> Backlog significatif, des bugs GPU connus sans date de correction. Stable pour les configs courantes, plus risqué sur les setups non-standard.</div>
+<div class="redflag-item"><strong>Investissement hardware initial non négligeable.</strong> RTX 3060 12GB (~400€) minimum viable. RTX 4090 pour les modèles 70B. Sans GPU dédié, les performances sont décevantes.</div>
 </div>
 
 ## Verdict par profil {#verdict}
@@ -543,34 +607,39 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 </thead>
 <tbody>
 <tr>
-<td>Indépendant SaaS / dev</td>
+<td>Indépendant dev / créateur contenu intensif</td>
+<td>Ollama Cloud Pro + OpenRouter ponctuel</td>
+<td>$20 fixe pour le quotidien (génération, debug, agents). OpenRouter avec petit crédit pour les requêtes frontier critiques</td>
+</tr>
+<tr>
+<td>Agence avec données clients sensibles</td>
+<td>Ollama local + OpenRouter en fallback</td>
+<td>Données qui ne quittent pas la machine. OpenRouter uniquement pour les tâches sans donnée client</td>
+</tr>
+<tr>
+<td>Dev automation volume élevé</td>
+<td>Ollama Cloud Pro</td>
+<td>~212M tokens/semaine pour $20. Quota GPU prévisible, pas de surprise sur la facture</td>
+</tr>
+<tr>
+<td>Startup / prototype rapide</td>
 <td>OpenRouter</td>
-<td>Setup immédiat, accès aux frontier models, coûts faibles à usage modéré</td>
+<td>Accès immédiat à tous les frontier models, zéro hardware, scale au besoin</td>
 </tr>
 <tr>
-<td>Agence avec données clients</td>
-<td>Ollama + OpenRouter en fallback</td>
-<td>Privacy obligatoire en local, frontier via OpenRouter pour les tâches complexes ponctuelles</td>
+<td>Professionnel données très sensibles</td>
+<td>Ollama local uniquement</td>
+<td>Rien ne quitte la machine. Conformité légale et contractuelle garantie</td>
 </tr>
 <tr>
-<td>Dev automation interne</td>
-<td>Ollama</td>
-<td>Volume élevé, latence locale pour les boucles agents, zéro coût récurrent</td>
-</tr>
-<tr>
-<td>Startup early-stage</td>
-<td>OpenRouter</td>
-<td>Pas d'investissement hardware, accès aux meilleurs modèles, scale progressif</td>
-</tr>
-<tr>
-<td>Professionnel données sensibles</td>
-<td>Ollama uniquement</td>
-<td>Conformité légale/contractuelle, données qui ne quittent jamais la machine</td>
+<td>Tester beaucoup de modèles différents</td>
+<td>OpenRouter (tier gratuit)</td>
+<td>25+ modèles gratuits, catalogue le plus large, idéal pour comparer avant de s'engager</td>
 </tr>
 </tbody>
 </table>
 
-Ce n'est pas un choix définitif. Plusieurs équipes utilisent les deux selon le contexte : Ollama pour les tâches quotidiennes internes, OpenRouter pour les requêtes qui nécessitent Claude ou GPT-4o. L'API compatible OpenAI des deux outils rend ce switching transparent dans le code.
+La stratégie qui revient le plus dans les retours terrain : **Ollama Cloud Pro comme "daily driver"** (le gros du travail quotidien, sans surveiller le compteur) **+ OpenRouter avec $10 de crédit** pour les rares moments où tu as besoin d'un modèle frontier (Claude Sonnet sur un bug complexe, GPT-4o pour une tâche de raisonnement avancé). Les deux sont compatibles OpenAI API — le switch dans ton code est une ligne.
 
 <hr class="sep">
 
