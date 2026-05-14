@@ -204,19 +204,131 @@ Si tu construis des automations pour des clients → OpenRouter. Si tu gères de
 </ol>
 </div>
 
-## Ce qu'on compare vraiment {#quoi}
+## Avant de choisir, comprends comment ça marche {#comprendre}
 
-Avant tout : Ollama n'est pas un seul produit. C'est deux choses distinctes, et beaucoup d'articles les confondent.
+**Le problème que tu résous :** Tu as besoin d'accéder à des modèles LLM depuis ton code. Mais pas n'importe comment — tu veux de la stabilité, des coûts clairs, et pas de surprise quand tu scales. Deux philosophies s'opposent.
 
-**Ollama Local** = tu télécharges le binaire, tu `ollama pull llama3`, et un serveur LLM tourne sur `localhost:11434`. Aucun token ne quitte ta machine. Zéro frais par requête. Mais tu as besoin d'un GPU.
+### Comment ça marche — Schéma visuel
 
-**Ollama Cloud** = un service SaaS avec des plans payants (Free, Pro à $20/mois, Max à $100/mois). Tu accèdes à des modèles open-source hébergés par Ollama, sans GPU, via leur API. La logique de quota est différente : pas de comptage de requêtes, mais un quota d'utilisation GPU. Tu es notifié par email à 90% du quota — pas coupé sec.
+<svg viewBox="0 0 1000 580" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto; margin: 40px 0; border-radius: 8px; border: 1px solid #e8e8e5; background: #fafaf8;">
+  <defs>
+    <style>
+      .arrow { stroke: #999; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .label { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 12px; fill: #333; }
+      .title { font-family: 'Georgia', serif; font-size: 19px; font-weight: 700; fill: #111; }
+      .subtitle { font-size: 11px; fill: #666; }
+      .box { fill: #fff; stroke: #e8e8e5; stroke-width: 2; }
+      .box-accent { fill: #FFF5E6; stroke: #FF6B35; stroke-width: 2; }
+      .model-box { fill: #f7f7f5; stroke: #ddd; stroke-width: 1; }
+      .advantage { font-size: 11px; font-weight: 600; fill: #1b5e20; }
+      #arrowhead { fill: #999; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" />
+    </marker>
+  </defs>
 
-**OpenRouter** = agrégateur cloud. Un endpoint unique (`openrouter.ai/api/v1`) qui route vers 400+ modèles (Claude, GPT-4o, Gemini, Llama…). Pay-as-you-go au token.
+  <!-- Title -->
+  <text x="500" y="28" text-anchor="middle" class="title">Comment accéder à des modèles LLM</text>
 
-<div class="pullquote">OpenRouter = accès aux modèles frontier, facturé au token. Ollama Cloud = forfait fixe, catalogue open-source. Ollama local = gratuit, mais tu gères le hardware.</div>
+  <!-- Left side: OpenRouter -->
+  <rect x="40" y="65" width="420" height="500" class="box" rx="8"/>
+  <text x="60" y="95" class="title">OpenRouter</text>
+  <text x="60" y="115" class="subtitle">Routeur cloud · Pay-as-you-go au token</text>
 
-Les trois exposent une API compatible OpenAI. Changer de fournisseur dans ton code = changer une URL. La migration est souvent une ligne.
+  <!-- Your code -->
+  <rect x="60" y="135" width="140" height="55" class="box-accent" rx="4"/>
+  <text x="130" y="165" text-anchor="middle" class="label" font-weight="700">Ton code</text>
+
+  <!-- Arrow -->
+  <path d="M 130 190 L 130 225" class="arrow"/>
+  
+  <!-- OpenRouter center -->
+  <rect x="60" y="235" width="140" height="55" class="box-accent" rx="4"/>
+  <text x="130" y="260" text-anchor="middle" class="label" font-weight="700">OpenRouter</text>
+  <text x="130" y="278" text-anchor="middle" class="subtitle">1 endpoint</text>
+
+  <!-- Arrow -->
+  <path d="M 130 290 L 130 325" class="arrow"/>
+
+  <!-- Models -->
+  <text x="60" y="355" class="label" font-weight="600">Modèles disponibles :</text>
+  
+  <rect x="60" y="365" width="65" height="48" class="model-box" rx="3"/>
+  <text x="92.5" y="383" text-anchor="middle" class="label">Claude</text>
+  <text x="92.5" y="401" text-anchor="middle" class="label" font-size="10">Sonnet</text>
+
+  <rect x="140" y="365" width="65" height="48" class="model-box" rx="3"/>
+  <text x="172.5" y="383" text-anchor="middle" class="label">GPT-4o</text>
+  <text x="172.5" y="401" text-anchor="middle" class="label" font-size="10">OpenAI</text>
+
+  <rect x="220" y="365" width="65" height="48" class="model-box" rx="3"/>
+  <text x="252.5" y="383" text-anchor="middle" class="label">Gemini</text>
+  <text x="252.5" y="401" text-anchor="middle" class="label" font-size="10">Google</text>
+
+  <rect x="300" y="365" width="75" height="48" class="model-box" rx="3"/>
+  <text x="337.5" y="383" text-anchor="middle" class="label">+ 400</text>
+  <text x="337.5" y="401" text-anchor="middle" class="label" font-size="10">modèles</text>
+
+  <!-- Advantages -->
+  <text x="60" y="440" class="advantage">✓ Tous les frontier models (Claude, GPT-4o, Gemini)</text>
+  <text x="60" y="460" class="advantage">✓ Change de modèle à chaque requête sans friction</text>
+  <text x="60" y="480" class="advantage">✓ Setup immédiat, parfait pour prototyper</text>
+
+  <!-- Right side: Ollama Cloud -->
+  <rect x="520" y="65" width="420" height="500" class="box" rx="8"/>
+  <text x="540" y="95" class="title">Ollama Cloud</text>
+  <text x="540" y="115" class="subtitle">Service SaaS · Plans forfaitaires ($20/mois)</text>
+
+  <!-- Your code -->
+  <rect x="540" y="135" width="140" height="55" class="box-accent" rx="4"/>
+  <text x="610" y="165" text-anchor="middle" class="label" font-weight="700">Ton code</text>
+
+  <!-- Arrow -->
+  <path d="M 610 190 L 610 225" class="arrow"/>
+
+  <!-- Ollama Cloud center -->
+  <rect x="540" y="235" width="140" height="55" class="box-accent" rx="4"/>
+  <text x="610" y="260" text-anchor="middle" class="label" font-weight="700">Ollama Cloud</text>
+  <text x="610" y="278" text-anchor="middle" class="subtitle">API Ollama</text>
+
+  <!-- Arrow -->
+  <path d="M 610 290 L 610 325" class="arrow"/>
+
+  <!-- Models -->
+  <text x="540" y="355" class="label" font-weight="600">Modèles open-source performants :</text>
+  
+  <rect x="540" y="365" width="70" height="48" class="model-box" rx="3"/>
+  <text x="575" y="383" text-anchor="middle" class="label">Qwen</text>
+  <text x="575" y="401" text-anchor="middle" class="label" font-size="10">3.5 Coder</text>
+
+  <rect x="625" y="365" width="70" height="48" class="model-box" rx="3"/>
+  <text x="660" y="383" text-anchor="middle" class="label">Kimi</text>
+  <text x="660" y="401" text-anchor="middle" class="label" font-size="10">K2.6</text>
+
+  <rect x="710" y="365" width="70" height="48" class="model-box" rx="3"/>
+  <text x="745" y="383" text-anchor="middle" class="label">DeepSeek</text>
+  <text x="745" y="401" text-anchor="middle" class="label" font-size="10">Coder</text>
+
+  <rect x="795" y="365" width="125" height="48" class="model-box" rx="3"/>
+  <text x="857.5" y="383" text-anchor="middle" class="label">+ modèles</text>
+  <text x="857.5" y="401" text-anchor="middle" class="label" font-size="10">open-source</text>
+
+  <!-- Advantages -->
+  <text x="540" y="440" class="advantage">✓ Coût FIXE ($20/mois) — quoi qu'il arrive</text>
+  <text x="540" y="460" class="advantage">✓ Modèles performants à coût bas (Qwen, DeepSeek, Kimi)</text>
+  <text x="540" y="480" class="advantage">✓ Quota stable — pas de saturation, pas de surprise</text>
+</svg>
+
+**Ce que tu dois retenir du schéma :**
+
+**OpenRouter** = courtier universel. Tu dis "Claude", tu l'as. Tu dis "GPT-4o", c'est fait. Mais tu paies chaque token consommé. À usage intensif (créateur contenu, agents, bulk processing), ça grimpe très vite.
+
+**Ollama Cloud** = forfait opérationnel. Tu achètes un quota GPU pour le mois ($20, $100 ou gratuit). Tu l'utilises comme tu veux — pas de limite de requêtes, pas de saturation de serveurs, juste un plafond d'utilisation mensuelle. Les modèles sont open-source : Qwen Coder, DeepSeek V3, Kimi K2.6 — les pépites chinoises qui rivalisent avec GPT-3.5 ou Claude 3 sur la plupart des tâches, sauf le raisonnement ultra-complexe.
+
+<div class="pullquote">La vraie différence n'est pas la qualité. C'est : tu paies "à l'utilisation réelle token par token" (OpenRouter) vs tu paies "une capacité mensuelle" (Ollama Cloud). Deux modèles économiques opposés.</div>
+
+Les deux exposent une API compatible OpenAI. Changer entre les deux dans ton code = changer une URL. Une ligne.
 
 ## Coûts réels {#couts}
 
