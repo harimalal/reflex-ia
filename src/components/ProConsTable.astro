@@ -1,0 +1,91 @@
+---
+interface Props {
+  pros: string[];
+  cons: string[];
+}
+
+const { pros, cons } = Astro.props;
+---
+
+<div class="pro-cons-table">
+  <div class="pro-cons-col">
+    <h4>Points forts</h4>
+    <div class="pro-cons-items">
+      {pros.map((pro) => (
+        <div class="pro-cons-item pro-item">
+          <span class="pro-cons-indicator">✓</span>
+          <span>{pro}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+  <div class="pro-cons-col">
+    <h4>Points faibles</h4>
+    <div class="pro-cons-items">
+      {cons.map((con) => (
+        <div class="pro-cons-item con-item">
+          <span class="pro-cons-indicator">✗</span>
+          <span>{con}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</div>
+
+<style>
+.pro-cons-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+.pro-cons-col h4 {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  color: #1a1612;
+}
+
+.pro-cons-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pro-cons-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.pro-item {
+  background-color: rgba(76, 175, 80, 0.08);
+  color: #2e5233;
+  border-left: 3px solid #4caf50;
+}
+
+.con-item {
+  background-color: rgba(244, 67, 54, 0.08);
+  color: #5d2c2c;
+  border-left: 3px solid #f44336;
+}
+
+.pro-cons-indicator {
+  flex-shrink: 0;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+@media (max-width: 640px) {
+  .pro-cons-table {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

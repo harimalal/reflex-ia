@@ -1,0 +1,187 @@
+---
+interface Rating {
+  label: string;
+  percentage: number;
+  isPositive: boolean;
+}
+
+interface Props {
+  source: string;
+  score: number;
+  maxScore: number;
+  ratings: Rating[];
+  tags: Array<{ label: string; isPositive: boolean }>;
+  conclusion?: string;
+}
+
+const { source, score, maxScore, ratings, tags, conclusion } = Astro.props;
+---
+
+<div class="ratings-grid">
+  <div class="ratings-header">
+    <div class="ratings-source">{source}</div>
+    <div class="ratings-score">{score}/{maxScore}</div>
+  </div>
+
+  <div class="ratings-criteria">
+    {ratings.map((rating) => (
+      <div class="rating-row">
+        <div class="rating-label">{rating.label}</div>
+        <div class="rating-bar-container">
+          <div class="rating-bar">
+            <div
+              class={`rating-fill ${rating.isPositive ? 'positive' : 'negative'}`}
+              style={`width: ${rating.percentage}%`}
+            ></div>
+          </div>
+          <div class="rating-percentage">{rating.percentage}%</div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <div class="ratings-tags">
+    {tags.map((tag) => (
+      <span class={`tag ${tag.isPositive ? 'tag-pos' : 'tag-neg'}`}>
+        {tag.isPositive ? '✓' : '✗'} {tag.label}
+      </span>
+    ))}
+  </div>
+
+  {conclusion && (
+    <div class="ratings-conclusion">{conclusion}</div>
+  )}
+</div>
+
+<style>
+.ratings-grid {
+  margin: 24px 0;
+  padding: 18px;
+  background: #fefdfb;
+  border-radius: 8px;
+  border: 1px solid #ddd8cf;
+}
+
+.ratings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee9df;
+}
+
+.ratings-source {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8a8480;
+  font-weight: 700;
+}
+
+.ratings-score {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1612;
+}
+
+.ratings-criteria {
+  margin-bottom: 16px;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.rating-label {
+  flex-basis: 140px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #1a1612;
+}
+
+.rating-bar-container {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.rating-bar {
+  flex: 1;
+  height: 5px;
+  background: #e8e3d8;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.rating-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.rating-fill.positive {
+  background: linear-gradient(90deg, #4caf50, #66bb6a);
+}
+
+.rating-fill.negative {
+  background: linear-gradient(90deg, #f44336, #e53935);
+}
+
+.rating-percentage {
+  flex-basis: 35px;
+  text-align: right;
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+}
+
+.ratings-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee9df;
+}
+
+.tag {
+  font-size: 11px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.tag-pos {
+  background: rgba(76, 175, 80, 0.1);
+  color: #2e5233;
+}
+
+.tag-neg {
+  background: rgba(244, 67, 54, 0.1);
+  color: #5d2c2c;
+}
+
+.ratings-conclusion {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #555;
+  font-style: italic;
+}
+
+@media (max-width: 640px) {
+  .rating-label {
+    flex-basis: 100px;
+    font-size: 11px;
+  }
+
+  .rating-percentage {
+    flex-basis: 32px;
+    font-size: 10px;
+  }
+}
+</style>

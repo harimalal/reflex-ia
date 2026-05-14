@@ -29,16 +29,19 @@ const typeColors: Record<string, string> = {
   'Top 5': '#FF6B35',
 };
 
+function countByCategory(category: string): number {
+  return allPosts.filter(p => {
+    const cat = (p.data.categorie || '').replace(/^"/, '').replace(/"$/, '');
+    return cat.toLowerCase() === category.toLowerCase();
+  }).length;
+}
+
 const categories = [
   { id: 'all', label: 'Tout', color: '#111', icon: '★', count: allPosts.length },
-  { id: 'redaction', label: 'Rédaction', color: '#6C5CE7', icon: '✍️', count: 18 },
-  { id: 'site', label: 'Création de sites', color: '#3B8BD4', icon: '🌐', count: 12 },
-  { id: 'contenu', label: 'Création de contenu', color: '#E84393', icon: '🎨', count: 24 },
-  { id: 'auto', label: 'Automatisation', color: '#FF6B35', icon: '⚙️', count: 15 },
-  { id: 'code', label: 'Claude Code & dev', color: '#111111', icon: '⌘', count: 9 },
-  { id: 'agents', label: 'Agents IA', color: '#00B388', icon: '🤖', count: 11 },
-  { id: 'systemes', label: 'Systèmes IA', color: '#8D6E63', icon: '◈', count: 7 },
-  { id: 'productivity', label: 'Productivité', color: '#FFC107', icon: '⚡', count: 14 },
+  { id: 'outils-ia', label: 'Outils IA', color: '#FF6B35', icon: '⚙️', count: countByCategory('Outils IA') },
+  { id: 'tutoriels', label: 'Tutoriels', color: '#00B388', icon: '📚', count: countByCategory('Tutoriels') },
+  { id: 'comparatifs', label: 'Comparatifs', color: '#6C5CE7', icon: '⚖️', count: countByCategory('Comparatifs') },
+  { id: 'buildinpublic', label: 'Build in public', color: '#3B8BD4', icon: '🚀', count: countByCategory('Build in public') },
 ];
 
 const badges = [

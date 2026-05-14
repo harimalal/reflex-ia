@@ -1,0 +1,130 @@
+---
+interface Plan {
+  name: string;
+  price: string;
+  currency?: string;
+  period?: string;
+  highlight?: boolean;
+  includes: string[];
+}
+
+interface Props {
+  plans: Plan[];
+  title?: string;
+}
+
+const { plans, title = "Tarifs" } = Astro.props;
+---
+
+<div class="pricing-grid">
+  {title && <div class="pricing-grid-title">{title}</div>}
+  <div class="pricing-badges">
+    {plans.map((plan) => (
+      <div class={`pricing-badge ${plan.highlight ? 'highlight' : ''}`}>
+        <div class="pricing-badge-name">{plan.name}</div>
+        <div class="pricing-badge-price">
+          {plan.currency && <span class="currency">{plan.currency}</span>}
+          <span class="amount">{plan.price}</span>
+          {plan.period && <span class="period">/{plan.period}</span>}
+        </div>
+        <ul class="pricing-badge-includes">
+          {plan.includes.map((item) => (
+            <li>✓ {item}</li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</div>
+
+<style>
+.pricing-grid {
+  margin: 24px 0;
+}
+
+.pricing-grid-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  color: #888;
+}
+
+.pricing-badges {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.pricing-badge {
+  flex: 1;
+  min-width: 140px;
+  padding: 16px 14px;
+  border: 1px solid #ddd8cf;
+  border-radius: 8px;
+  background: #fefdfb;
+  transition: all 0.2s ease;
+}
+
+.pricing-badge.highlight {
+  border: 2px solid #6C5CE7;
+  background: rgba(108, 92, 231, 0.04);
+}
+
+.pricing-badge-name {
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #8a8480;
+  margin-bottom: 8px;
+}
+
+.pricing-badge-price {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  margin-bottom: 12px;
+}
+
+.currency {
+  font-size: 12px;
+  color: #8a8480;
+}
+
+.amount {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1612;
+}
+
+.period {
+  font-size: 11px;
+  color: #8a8480;
+}
+
+.pricing-badge-includes {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #555;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-badge-includes li {
+  margin: 5px 0;
+}
+
+@media (max-width: 640px) {
+  .pricing-badges {
+    flex-direction: column;
+  }
+
+  .pricing-badge {
+    min-width: 100%;
+  }
+}
+</style>
