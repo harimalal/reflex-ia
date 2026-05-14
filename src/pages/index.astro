@@ -93,38 +93,333 @@ function hexToRgba(hex: string, alpha: number): string {
       </div>
     </div>
 
-    <div class="carousel-container">
+    <div class="comp-card">
+      <div class="comp-card-inner">
       <div class="carousel-slides">
+
+        <!-- SLIDE 1 — Création contenu · dots · violet -->
         <div class="carousel-slide">
-          <div class="carousel-tool-icon">🫧</div>
-          <div class="carousel-tool-name">Bubble</div>
-          <div class="carousel-tool-desc">Plateforme NO-CODE complète. Pour construire rapidement des MVP avec logique métier avancée.</div>
-          <div style="font-size: 18px; font-weight: 700; color: var(--ink); margin-top: 8px;">18/20</div>
+          <div class="hc-top" style="border-bottom:2px solid #6C5CE7;">
+            <div>
+              <div class="hc-lbl" style="color:#6C5CE7;">COMPARATIF #047</div>
+              <div class="hc-ttl">Outils IA — création contenu</div>
+            </div>
+            <span class="hc-badge" style="background:#6C5CE7;">&starf; TOP READ</span>
+          </div>
+          <table class="hcc-tbl2">
+            <thead><tr>
+              <th style="width:20px;"></th>
+              <th class="th-tool">OUTIL</th>
+              <th style="color:#7B68EE;">DESIGN</th>
+              <th style="color:#E84393;">IA</th>
+              <th style="color:#FF6B35;">BATCH</th>
+              <th style="color:#3B8BD4;">PRIX</th>
+              <th style="width:36px;">SCORE</th>
+            </tr></thead>
+            <tbody>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#FFB800;">1</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#00C4CC;">Ca</span><div class="hcc-tnames"><span class="hcc-tname2">Canva</span><span class="hcc-tdesc2">Tout-en-un + IA</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●●●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#3B8BD4;">●●●●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-gold">18</span><div class="hcc-sbar2 sb-gold"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#FFB800;">2</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#6C3BEA;">Gm</span><div class="hcc-tnames"><span class="hcc-tname2">Gamma</span><span class="hcc-tdesc2">Présentation IA</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●●●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#3B8BD4;">●●●●</span><span class="de">●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-gold">16</span><div class="hcc-sbar2 sb-gold"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#00B388;">3</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#4D61FC;">Vi</span><div class="hcc-tnames"><span class="hcc-tname2">Visme</span><span class="hcc-tdesc2">Infographies</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●</span><span class="de">●●●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●</span><span class="de">●●●</span></span></td>
+                <td><span class="dw"><span style="color:#3B8BD4;">●●●</span><span class="de">●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-green">14</span><div class="hcc-sbar2 sb-green"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#74B9FF;">4</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#2563EB;">RT</span><div class="hcc-tnames"><span class="hcc-tname2">RelayThat</span><span class="hcc-tdesc2">Batch design</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●</span><span class="de">●●●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●●●</span></span></td>
+                <td><span class="dw"><span style="color:#3B8BD4;">●●●</span><span class="de">●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-blue">13</span><div class="hcc-sbar2 sb-blue"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#74B9FF;">5</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#FF6B35;">L5</span><div class="hcc-tnames"><span class="hcc-tname2">Lumen5</span><span class="hcc-tdesc2">Blog-to-vidéo IA</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#3B8BD4;">●●●</span><span class="de">●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-blue">13</span><div class="hcc-sbar2 sb-blue"></div></div></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
+
+        <!-- SLIDE 2 — Automatisation · grille 2x2 · orange -->
         <div class="carousel-slide">
-          <div class="carousel-tool-icon">🎨</div>
-          <div class="carousel-tool-name">Webflow</div>
-          <div class="carousel-tool-desc">Designer web visuel. Pour les sites dynamiques avec design sur-mesure et e-commerce.</div>
-          <div style="font-size: 18px; font-weight: 700; color: var(--ink); margin-top: 8px;">17/20</div>
+          <div class="hc-top" style="border-bottom:2px solid #FF6B35;">
+            <div>
+              <div class="hc-lbl" style="color:#FF6B35;">COMPARATIF #053</div>
+              <div class="hc-ttl">Automatisation IA — pour quoi faire ?</div>
+            </div>
+            <span class="hc-badge" style="background:#FF6B35;">&starf; NOUVEAU</span>
+          </div>
+          <div class="hcc-grid2 hcc-grid2--lg">
+            <div class="hcc-gc" style="background:#fff8f5;border-color:#ffd4b8;">
+              <div class="hcc-gc-ttl" style="color:#FF6B35;">⚡ Workflows no-code simples</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#FF6B35;color:#fff;">Zapier ★★</span>
+                <span class="hcc-gctag" style="background:#6C5CE7;color:#fff;">Make</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>8 000+ apps connectées</li>
+                <li>Automatisation sans code</li>
+                <li>Idéal pour démarrer</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#f8f5ff;border-color:#d4b8ff;">
+              <div class="hcc-gc-ttl" style="color:#7B68EE;">🤖 IA native &amp; agents</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#E84393;color:#fff;">n8n ★★</span>
+                <span class="hcc-gctag" style="background:#6C5CE7;color:#fff;">Make</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Agents IA autonomes</li>
+                <li>Logique conditionnelle avancée</li>
+                <li>Open-source &amp; self-host</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#f5fff9;border-color:#b8ffd4;">
+              <div class="hcc-gc-ttl" style="color:#00B388;">💰 Budget maîtrisé / flat-rate</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#00B388;color:#fff;">Pabbly ★★</span>
+                <span class="hcc-gctag" style="background:#555;color:#fff;">Activepieces</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Tâches illimitées, prix fixe</li>
+                <li>Alternative économique</li>
+                <li>Pas de surfacturation</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#f5f9ff;border-color:#b8d4ff;">
+              <div class="hcc-gc-ttl" style="color:#3B8BD4;">🔒 Données privées / RGPD</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#E84393;color:#fff;">n8n ★★</span>
+                <span class="hcc-gctag" style="background:#3B8BD4;color:#fff;">Activepieces</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Serveurs propres, zéro fuite</li>
+                <li>Conformité RGPD native</li>
+                <li>Santé, finance, juridique</li>
+              </ul>
+            </div>
+          </div>
         </div>
+
+        <!-- SLIDE 3 — Landing Page IA · grille 2x2 · rose -->
         <div class="carousel-slide">
-          <div class="carousel-tool-icon">📱</div>
-          <div class="carousel-tool-name">Glide</div>
-          <div class="carousel-tool-desc">Apps mobiles NO-CODE. Le plus rapide pour prototyper une app mobile connectée à une base de données.</div>
-          <div style="font-size: 18px; font-weight: 700; color: var(--ink); margin-top: 8px;">16/20</div>
+          <div class="hc-top" style="border-bottom:2px solid #E84393;">
+            <div>
+              <div class="hc-lbl" style="color:#E84393;">COMPARATIF #048</div>
+              <div class="hc-ttl">Landing Page IA — quel outil pour moi ?</div>
+            </div>
+            <span class="hc-badge" style="background:#E84393;">&starf; POPULAIRE</span>
+          </div>
+          <div class="hcc-grid2 hcc-grid2--lg">
+            <div class="hcc-gc" style="background:#fff5fa;border-color:#f9c6df;">
+              <div class="hcc-gc-ttl" style="color:#E84393;">🎨 Design &amp; portfolio</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#111;color:#fff;">Framer ★★</span>
+                <span class="hcc-gctag" style="background:#4353FF;color:#fff;">Webflow</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Animations fluides natives</li>
+                <li>Contrôle design total</li>
+                <li>Portfolio premium</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#f5f9ff;border-color:#c6d8f9;">
+              <div class="hcc-gc-ttl" style="color:#3B8BD4;">📣 Pub &amp; conversions</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#FF6B35;color:#fff;">Unbounce ★★</span>
+                <span class="hcc-gctag" style="background:#333;color:#fff;">Instapage</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>A/B testing natif</li>
+                <li>Budget pub &gt; 500€/mois</li>
+                <li>CRO optimisé</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#f5fff9;border-color:#c6f9e0;">
+              <div class="hcc-gc-ttl" style="color:#00B388;">⚡ MVP rapide</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#00B388;color:#fff;">Durable ★★</span>
+                <span class="hcc-gctag" style="background:#555;color:#fff;">Carrd</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Résultat en 30 secondes</li>
+                <li>Gratuit pour tester</li>
+                <li>Idée validée vite</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#fffbf5;border-color:#f9e6c6;">
+              <div class="hcc-gc-ttl" style="color:#FF6B35;">🏢 Site complet + SEO</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#4353FF;color:#fff;">Webflow ★★</span>
+                <span class="hcc-gctag" style="background:#333;color:#fff;">Squarespace</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Blog + landing + CMS</li>
+                <li>SEO structurel fort</li>
+                <li>Agence &amp; pro</li>
+              </ul>
+            </div>
+          </div>
         </div>
+
+        <!-- SLIDE 4 — Email automation · dots · vert -->
         <div class="carousel-slide">
-          <div class="carousel-tool-icon">🔧</div>
-          <div class="carousel-tool-name">Adalo</div>
-          <div class="carousel-tool-desc">Alternative à Glide. Interface intuitive pour les apps mobiles avec approche drag-and-drop.</div>
-          <div style="font-size: 18px; font-weight: 700; color: var(--ink); margin-top: 8px;">13/20</div>
+          <div class="hc-top" style="border-bottom:2px solid #00B388;">
+            <div>
+              <div class="hc-lbl" style="color:#00B388;">COMPARATIF #049</div>
+              <div class="hc-ttl">Email automation — solopreneur</div>
+            </div>
+            <span class="hc-badge" style="background:#00B388;">&starf; TRENDING</span>
+          </div>
+          <table class="hcc-tbl2">
+            <thead><tr>
+              <th style="width:20px;"></th>
+              <th class="th-tool">OUTIL</th>
+              <th style="color:#7B68EE;">AUTO.</th>
+              <th style="color:#E84393;">PAGES</th>
+              <th style="color:#00B388;">IA</th>
+              <th style="color:#FF6B35;">PRIX</th>
+              <th style="width:36px;">SCORE</th>
+            </tr></thead>
+            <tbody>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#FFB800;">1</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#1A1A2E;">AC</span><div class="hcc-tnames"><span class="hcc-tname2">ActiveCampaign</span><span class="hcc-tdesc2">CRM avancé</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●●●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#00B388;">●●●●●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●</span><span class="de">●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-gold">17</span><div class="hcc-sbar2 sb-gold"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#FFB800;">2</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#0A6FFF;">Bv</span><div class="hcc-tnames"><span class="hcc-tname2">Brevo</span><span class="hcc-tdesc2">SMS + CRM</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#00B388;">●●●●●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●●</span><span class="de">●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-gold">16</span><div class="hcc-sbar2 sb-gold"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#00B388;">3</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#00ADEF;">GR</span><div class="hcc-tnames"><span class="hcc-tname2">GetResponse</span><span class="hcc-tdesc2">Funnels + webs.</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#00B388;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●</span><span class="de">●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-green">15</span><div class="hcc-sbar2 sb-green"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#00B388;">4</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#FF6B35;">SY</span><div class="hcc-tnames"><span class="hcc-tname2">Systeme.io</span><span class="hcc-tdesc2">Funnels + affil.</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●●●</span></span></td>
+                <td><span class="dw"><span style="color:#00B388;">●●</span><span class="de">●●●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-green">15</span><div class="hcc-sbar2 sb-green"></div></div></td>
+              </tr>
+              <tr>
+                <td><span class="hcc-rank2" style="background:#00B388;">5</span></td>
+                <td><div class="hcc-tcell"><span class="hcc-logo2" style="background:#09C589;">ML</span><div class="hcc-tnames"><span class="hcc-tname2">MailerLite</span><span class="hcc-tdesc2">Newsletter min.</span></div></div></td>
+                <td><span class="dw"><span style="color:#7B68EE;">●●●●</span><span class="de">●</span></span></td>
+                <td><span class="dw"><span style="color:#E84393;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#00B388;">●●●</span><span class="de">●●</span></span></td>
+                <td><span class="dw"><span style="color:#FF6B35;">●●●●●</span></span></td>
+                <td><div class="hcc-sblock"><span class="hcc-snum sc-green">15</span><div class="hcc-sbar2 sb-green"></div></div></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
+
+        <!-- SLIDE 5 — LLMs · grille 2x2 pour quoi faire · bleu foncé -->
         <div class="carousel-slide">
-          <div class="carousel-tool-icon">⚙️</div>
-          <div class="carousel-tool-name">Mendix</div>
-          <div class="carousel-tool-desc">Plateforme entreprise NO-CODE. Pour les projets complexes avec gouvernance et scalabilité.</div>
-          <div style="font-size: 18px; font-weight: 700; color: var(--ink); margin-top: 8px;">12/20</div>
+          <div class="hc-top" style="border-bottom:2px solid #1a1a2e;">
+            <div>
+              <div class="hc-lbl" style="color:#6C5CE7;">COMPARATIF #052</div>
+              <div class="hc-ttl">Modèles LLM — pour quoi faire ?</div>
+            </div>
+            <span class="hc-badge" style="background:#1a1a2e;">&starf; HOT</span>
+          </div>
+          <div class="hcc-grid2 hcc-grid2--lg">
+            <div class="hcc-gc" style="background:#f5fff9;border-color:#b8ffd4;">
+              <div class="hcc-gc-ttl" style="color:#00B388;">💻 Code &amp; Développement</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#E55D2B;color:#fff;">Claude Opus</span>
+                <span class="hcc-gctag" style="background:#00B2FF;color:#fff;">DeepSeek R1</span>
+                <span class="hcc-gctag" style="background:#6C5CE7;color:#fff;">Llama 4</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Bugs réels (SWE-bench 80%+)</li>
+                <li>Refactoring &amp; architecture</li>
+                <li>Génération de tests</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#fff8f5;border-color:#ffd4b8;">
+              <div class="hcc-gc-ttl" style="color:#FF6B35;">🎨 Image &amp; Multimédia</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#4285F4;color:#fff;">Gemini 3.1 Pro</span>
+                <span class="hcc-gctag" style="background:#34A853;color:#fff;">Gemini Flash</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Génération &amp; analyse d'images</li>
+                <li>Compréhension vidéo native</li>
+                <li>Extraction depuis captures</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#f5f9ff;border-color:#b8d4ff;">
+              <div class="hcc-gc-ttl" style="color:#3B8BD4;">🧠 Raisonnement &amp; STEM</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#4285F4;color:#fff;">Gemini Deep Think</span>
+                <span class="hcc-gctag" style="background:#00B2FF;color:#fff;">DeepSeek R1</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Maths, science, AIME</li>
+                <li>Chain-of-thought vérifiable</li>
+                <li>Record ARC-AGI-2 mondial</li>
+              </ul>
+            </div>
+            <div class="hcc-gc" style="background:#f8f5ff;border-color:#d4b8ff;">
+              <div class="hcc-gc-ttl" style="color:#7B68EE;">🔒 RGPD &amp; Données privées</div>
+              <div class="hcc-gc-tags">
+                <span class="hcc-gctag" style="background:#E55D2B;color:#fff;">Mistral Large</span>
+                <span class="hcc-gctag" style="background:#555;color:#fff;">Gemma 4</span>
+              </div>
+              <ul class="hcc-gc-pts">
+                <li>Hébergement EU ou local</li>
+                <li>Données ne sortent pas</li>
+                <li>Gemma 4 : laptop 14 GB</li>
+              </ul>
+            </div>
+          </div>
         </div>
+
+      </div>
       </div>
       <div class="carousel-dots">
         <span class="dot active"></span>
@@ -132,108 +427,6 @@ function hexToRgba(hex: string, alpha: number): string {
         <span class="dot"></span>
         <span class="dot"></span>
         <span class="dot"></span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPARATIVE TABLE -->
-<section class="comp-section">
-  <div class="comp-wrap">
-    <div class="comp-head">
-      <h2 class="comp-title">Comparatif NO-CODE 2026</h2>
-      <p class="comp-subtitle">Les 5 meilleures plateformes pour construire sans coder. Évaluation Reflex IA basée sur 20 critères.</p>
-    </div>
-    <table class="comp-table">
-      <thead>
-        <tr>
-          <th>Outil</th>
-          <th>Score</th>
-          <th>Verdict</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><span class="comp-tool-icon">🫧</span>Bubble</td>
-          <td class="comp-score">18/20</td>
-          <td class="comp-verdict">Plateforme la plus complète. Logique métier avancée, API intégrations, scalabilité garantie.</td>
-        </tr>
-        <tr>
-          <td><span class="comp-tool-icon">🎨</span>Webflow</td>
-          <td class="comp-score">17/20</td>
-          <td class="comp-verdict">Meilleur design. CMS complet, e-commerce natif, hosting performant includeS.</td>
-        </tr>
-        <tr>
-          <td><span class="comp-tool-icon">📱</span>Glide</td>
-          <td class="comp-score">16/20</td>
-          <td class="comp-verdict">Plus rapide pour mobile. Prototypage en 30 min, UI/UX intuitif, bon marché.</td>
-        </tr>
-        <tr>
-          <td><span class="comp-tool-icon">🔧</span>Adalo</td>
-          <td class="comp-score">13/20</td>
-          <td class="comp-verdict">Alternative viable à Glide. Interface drag-and-drop, moins de templates pré-built.</td>
-        </tr>
-        <tr>
-          <td><span class="comp-tool-icon">⚙️</span>Mendix</td>
-          <td class="comp-score">12/20</td>
-          <td class="comp-verdict">Pour l'entreprise. Gouvernance, scalabilité, courbe d'apprentissage plus raide.</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- DASHBOARD -->
-<section class="dash-section">
-  <div class="dash-wrap">
-    <div class="dash-head">
-      <h2 class="dash-title">Trouvez l'outil qui vous convient</h2>
-      <p class="dash-subtitle">Recommandations Reflex IA basées sur votre profil et vos besoins.</p>
-    </div>
-    <div class="dash-grid">
-      <div class="dash-card">
-        <div class="dash-icon">👤</div>
-        <div class="dash-profile">Solopreneur</div>
-        <div class="dash-desc">Vous travaillez seul et voulez construire rapidement vos first ideas avec un budget serré.</div>
-        <div class="dash-recommend">Recommandé</div>
-        <div class="dash-tools">
-          <span class="dash-tool">Glide</span>
-          <span class="dash-tool">Webflow</span>
-          <span class="dash-tool">Bubble</span>
-        </div>
-      </div>
-      <div class="dash-card">
-        <div class="dash-icon">🚀</div>
-        <div class="dash-profile">Startup</div>
-        <div class="dash-desc">Vous levez des fonds et avez besoin d'une MVP scalable avec logique métier solide.</div>
-        <div class="dash-recommend">Recommandé</div>
-        <div class="dash-tools">
-          <span class="dash-tool">Bubble</span>
-          <span class="dash-tool">Webflow</span>
-          <span class="dash-tool">Glide</span>
-        </div>
-      </div>
-      <div class="dash-card">
-        <div class="dash-icon">🏢</div>
-        <div class="dash-profile">PME</div>
-        <div class="dash-desc">Vous avez une équipe et des processus. Vous voulez automatiser et moderniser votre tech.</div>
-        <div class="dash-recommend">Recommandé</div>
-        <div class="dash-tools">
-          <span class="dash-tool">Bubble</span>
-          <span class="dash-tool">Mendix</span>
-          <span class="dash-tool">Webflow</span>
-        </div>
-      </div>
-      <div class="dash-card">
-        <div class="dash-icon">🏛️</div>
-        <div class="dash-profile">Enterprise</div>
-        <div class="dash-desc">Vous avez des enjeux critiques de gouvernance, sécurité, et scalabilité à l'échelle.</div>
-        <div class="dash-recommend">Recommandé</div>
-        <div class="dash-tools">
-          <span class="dash-tool">Mendix</span>
-          <span class="dash-tool">Bubble</span>
-          <span class="dash-tool">Webflow</span>
-        </div>
       </div>
     </div>
   </div>
