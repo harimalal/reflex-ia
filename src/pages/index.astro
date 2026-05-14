@@ -1,6 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ToolsIcon from '../assets/category-icons/tools.svg';
+import TutorialsIcon from '../assets/category-icons/tutorials.svg';
+import CompareIcon from '../assets/category-icons/compare.svg';
+import BuildInPublicIcon from '../assets/category-icons/buildinpublic.svg';
 
 const allCollection = await getCollection('blog');
 const totalArticles = allCollection.length;
@@ -12,38 +16,29 @@ const allPosts = allCollection
 const featured = allPosts[0];
 const grid     = allPosts.slice(1, 7);
 
-const cardColors = [
-  '#6C5CE7', '#00B388', '#FF6B35', '#3B8BD4', '#E84393', '#8D6E63',
-];
+const gradientMap: Record<string, string> = {
+  'Comparatif': 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)',
+  'Tutoriel': 'linear-gradient(135deg, #00B388 0%, #008A6F 100%)',
+  'Avis': 'linear-gradient(135deg, #E84393 0%, #B03175 100%)',
+  'Top 10': 'linear-gradient(135deg, #FF6B35 0%, #D45526 100%)',
+  'Guide': 'linear-gradient(135deg, #3B8BD4 0%, #2F6FA8 100%)',
+  'Top 5': 'linear-gradient(135deg, #FF6B35 0%, #D45526 100%)',
+};
 
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
 }
 
-const gradients = [
-  'grad-1', 'grad-2', 'grad-3', 'grad-4', 'grad-5',
-  'grad-6', 'grad-7', 'grad-8', 'grad-9',
-];
-
-const typeColors: Record<string, string> = {
-  'Comparatif': '#6C5CE7',
-  'Tutoriel': '#00B388',
-  'Avis': '#E84393',
-  'Top 10': '#FF6B35',
-  'Guide': '#3B8BD4',
-  'Top 5': '#FF6B35',
-};
-
 const categories = [
-  { id: 'all',          label: 'Tout',               color: '#111',    icon: '★',   count: totalArticles, href: '/tous-les-articles' },
-  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: '✍️',  count: 1,  href: '/redaction' },
-  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: '🌐',  count: 5,  href: '/creation-de-sites' },
-  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: '🎨',  count: 0,  href: '/creation-de-contenu' },
-  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: '⚙️',  count: 1,  href: '/automatisation' },
-  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: '⌘',   count: 1,  href: '/claude-code-dev' },
-  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: '🤖',  count: 1,  href: '/agents-ia' },
-  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: '◈',   count: 1,  href: '/systemes-ia' },
-  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: '⚡',  count: 2,  href: '/productivite' },
+  { id: 'all',          label: 'Tout',               color: '#111',    icon: null,              count: totalArticles, href: '/tous-les-articles' },
+  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: TutorialsIcon,     count: 1,  href: '/redaction' },
+  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: ToolsIcon,         count: 5,  href: '/creation-de-sites' },
+  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: BuildInPublicIcon, count: 0,  href: '/creation-de-contenu' },
+  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: ToolsIcon,         count: 1,  href: '/automatisation' },
+  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: CompareIcon,       count: 1,  href: '/claude-code-dev' },
+  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: BuildInPublicIcon, count: 1,  href: '/agents-ia' },
+  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: ToolsIcon,         count: 1,  href: '/systemes-ia' },
+  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: BuildInPublicIcon, count: 2,  href: '/productivite' },
 ];
 
 const badges = [
@@ -157,7 +152,13 @@ function hexToRgba(hex: string, alpha: number): string {
             borderColor: i === 0 ? cat.color : hexToRgba(cat.color, 0.25),
             color: cat.color,
           }}>
-          <span class="cpill-icon">{cat.icon}</span>
+          {cat.icon ? (
+            <span class="cpill-icon" style={{ color: i === 0 ? '#fff' : cat.color }}>
+              <cat.icon width="20" height="20" />
+            </span>
+          ) : (
+            <span class="cpill-icon">★</span>
+          )}
           <span class="cpill-label" style={{ color: i === 0 ? '#fff' : '#111' }}>{cat.label}</span>
           <span class="cpill-count" style={{ color: i === 0 ? 'rgba(255,255,255,.85)' : hexToRgba(cat.color, 0.85) }}>{cat.count} articles</span>
         </a>
@@ -203,7 +204,7 @@ function hexToRgba(hex: string, alpha: number): string {
 
     {featured && (
       <a href={`/blog/${featured.data.permalink}`} class="art-featured art-featured--full">
-        <div class={`af-cover ${gradients[0]}`}>
+        <div class={`af-cover`} style={{ background: gradientMap[featured.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)' }}>
           <span class="af-une">&starf; À la une</span>
           <div class="af-tags">
             {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
@@ -227,9 +228,10 @@ function hexToRgba(hex: string, alpha: number): string {
     <div class="art-grid art-grid--3col">
       {grid.map((post, i) => {
         const col = cardColors[i % cardColors.length];
+        const gradient = gradientMap[post.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)';
         return (
           <a href={`/blog/${post.data.permalink}`} class="abadge-card">
-            <div class="abadge-top" style={`background:${col}`}>
+            <div class="abadge-top" style={`background:${gradient}`}>
               <span class="abadge-cat">{post.data.categorie || post.data.format || 'Article'}</span>
             </div>
             <div class="abadge-body">
@@ -246,6 +248,37 @@ function hexToRgba(hex: string, alpha: number): string {
 
 
 <style>
+  .s-head {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+  .s-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111;
+    margin: 0;
+  }
+  .s-sub {
+    font-size: 14px;
+    color: #666;
+    margin-top: 8px;
+    display: block;
+  }
+
+  /* Category icons */
+  .cpill-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+  }
+  .cpill-icon :global(svg) {
+    width: 100%;
+    height: 100%;
+    stroke: currentColor;
+  }
+
   /* Badge cards */
   .abadge-card {
     display: flex;
@@ -315,6 +348,7 @@ function hexToRgba(hex: string, alpha: number): string {
   }
   @media (max-width: 600px) {
     .art-grid--3col { grid-template-columns: 1fr; }
+    .s-title { font-size: 24px; }
   }
 </style>
 
