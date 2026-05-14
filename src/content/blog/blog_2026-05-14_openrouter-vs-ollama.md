@@ -8,7 +8,7 @@ format: blog
 categorie: "Comparatifs"
 author: "Reflex IA"
 kicker: "COMPARATIF TECHNIQUE · MAI 2026"
-standfirst: "Coûts réels, latence documentée, modèles disponibles, setup et avis vérifiés Reddit + G2. Verdict clair par profil — sans langue de bois."
+standfirst: "OpenRouter ou Ollama Cloud : lequel vraiment choisir pour tes coûts, tes modèles, ta latence? Cet article répond aux 7 questions critiques — pricing exhaustif, catalogue open-source vs frontier, performance production, stabilité, setup, verdict par profil. Avis vérifiés terrain."
 keywords:
   - "openrouter vs ollama"
   - "local LLM vs cloud API"
@@ -18,14 +18,16 @@ keywords:
 tags: ["OpenRouter", "Ollama", "LLM", "Comparatif", "Infrastructure IA"]
 readingTime: "8 min"
 charte: visual
+hideHeader: false
 ---
 
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
+.sidebar { display: none !important; }
 :root { --accent: #FF6B35; }
-body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New Roman', serif; font-size: 18px; line-height: 1.85; }
-.container { max-width: 740px; margin: 0 auto; padding: 0 24px; }
+body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New Roman', serif; font-size: 17px; line-height: 1.8; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
 .reading-bar { position: sticky; top: 0; height: 3px; background: #f0f0ed; z-index: 100; }
 .reading-fill { height: 3px; background: var(--accent); width: 0%; transition: width .1s; }
 .article-header { background: #111; color: #fff; padding: 64px 0 56px; }
@@ -38,20 +40,20 @@ body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New R
 .toc-box { background: #fff; border: 1px solid #e8e8e5; border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 24px 28px; margin: 40px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
 .toc-box h3 { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #888; margin-bottom: 14px; }
 .toc-box ol { padding-left: 20px; margin: 0; }
-.toc-box ol li { font-size: 14px; line-height: 1.6; margin-bottom: 6px; }
+.toc-box ol li { font-size: 16px; line-height: 1.7; margin-bottom: 8px; }
 .toc-box ol li a { color: #333; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s; }
 .toc-box ol li a:hover { color: #111; border-color: #ddd; }
 .article-body { padding: 48px 0 64px; }
-.article-body h2 { font-family: 'Georgia', serif; font-size: 28px; font-weight: 700; color: #111; margin: 52px 0 18px; line-height: 1.25; padding-top: 8px; border-top: 2px solid #111; }
-.article-body h3 { font-family: 'Georgia', serif; font-size: 21px; font-weight: 700; color: #222; margin: 36px 0 14px; }
-.article-body p { margin-bottom: 22px; color: #333; }
-.article-body p:first-of-type { font-size: 19px; line-height: 1.75; }
+.article-body h1 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #111; margin: 0 0 28px 0; line-height: 1.4; }
+.article-body h2 { font-family: 'Georgia', serif; font-size: 24px; font-weight: 700; color: #111; margin: 44px 0 20px; line-height: 1.2; padding-top: 10px; border-top: 1px solid #e8e8e5; letter-spacing: -0.02em; }
+.article-body h3 { font-family: 'Georgia', serif; font-size: 24px; font-weight: 700; color: #111; margin: 28px 0 16px; line-height: 1.3; }
+.article-body p { font-size: 17px; line-height: 1.8; margin-bottom: 18px; color: #333; }
 .article-body ul, .article-body ol { margin: 18px 0 24px 24px; color: #333; }
-.article-body ul li, .article-body ol li { margin-bottom: 8px; line-height: 1.7; }
+.article-body ul li, .article-body ol li { font-size: 17px; margin-bottom: 10px; line-height: 1.8; }
 .article-body strong { color: #111; font-weight: 700; }
 .sep { border: none; border-top: 1px solid #e8e8e5; margin: 48px 0; }
-.pullquote { border-left: 4px solid var(--accent); margin: 36px 0; padding: 4px 24px; font-style: italic; font-size: 20px; line-height: 1.6; color: #333; }
-.highlight-box { background: #f0f5ff; border: 1px solid #90caf9; border-radius: 8px; padding: 20px 24px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #1a3a6e; line-height: 1.7; }
+.pullquote { border-left: 4px solid var(--accent); margin: 36px 0; padding: 4px 24px; font-style: italic; font-size: 17px; line-height: 1.8; color: #333; font-family: 'Georgia', serif; }
+.highlight-box { background: #f0f5ff; border: 1px solid #90caf9; border-radius: 8px; padding: 24px 28px; margin: 28px 0; font-family: 'Georgia', serif; font-size: 17px; color: #1a1a1a; line-height: 1.8; }
 .highlight-box strong { color: #0d3b6e; }
 .reddit-quote { background: #fff; border: 1px solid #e8e8e5; border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; }
 .reddit-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
@@ -68,7 +70,7 @@ body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New R
 .tool-score { background: #f7f7f5; border-radius: 8px; padding: 8px 16px; text-align: center; flex-shrink: 0; }
 .tool-score-num { font-size: 22px; font-weight: 700; color: #111; }
 .tool-score-label { font-size: 10px; color: #888; display: block; }
-.tool-card p { font-size: 14px; color: #444; line-height: 1.7; margin-bottom: 14px; }
+.tool-card p { font-size: 17px; color: #333; line-height: 1.8; margin-bottom: 16px; }
 .tool-pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
 .tool-pros h4, .tool-cons h4 { font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 8px; }
 .tool-pros h4 { color: #1b5e20; }
@@ -113,11 +115,11 @@ body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New R
 .ratings-tag-neg { background: #FFEBEE; color: #7f0000; }
 .gem-box { background: #fffbef; border: 1.5px solid #ffd966; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }
 .gem-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7a5000; margin-bottom: 16px; }
-.gem-box p { font-size: 15px; color: #555; line-height: 1.75; margin-bottom: 14px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.gem-box p { font-size: 17px; color: #333; line-height: 1.8; margin-bottom: 14px; font-family: 'Georgia', serif; }
 .gem-box p:last-child { margin-bottom: 0; }
 .redflag-box { background: #fff8f8; border: 1.5px solid #ffcdd2; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }
 .redflag-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7f0000; margin-bottom: 16px; }
-.redflag-item { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid rgba(0,0,0,.06); font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #444; line-height: 1.7; }
+.redflag-item { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid rgba(0,0,0,.06); font-family: 'Georgia', serif; font-size: 17px; color: #333; line-height: 1.8; }
 .redflag-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
 .redflag-item strong { color: #c62828; }
 .verdict-table { width: 100%; border-collapse: collapse; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; margin: 28px 0; background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #e8e8e5; }
@@ -155,182 +157,32 @@ window.addEventListener('scroll', () => {
 
 <div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
 
-<header class="article-header">
-<div class="container">
-<div class="kicker">Comparatif Technique · Infrastructure IA</div>
-<h1>Open Router vs Ollama — Comparatif complet pour choisir en 2026</h1>
-<p class="standfirst">Coûts réels, latence documentée, modèles disponibles, setup et avis vérifiés Reddit + G2. Verdict clair par profil — sans langue de bois.</p>
-<div class="meta">
-<span>Mai 2026</span><span class="meta-dot">·</span><span>Lecture : ~8 min</span><span class="meta-dot">·</span><span class="meta-tag">OpenRouter</span><span class="meta-tag">Ollama</span><span class="meta-tag">LLM</span>
-</div>
-</div>
-</header>
-
 <div class="article-body">
 <div class="container">
 
-400+ modèles cloud depuis un seul endpoint ou zéro coût par token en local — c'est l'écart entre OpenRouter et Ollama. Les deux exposent une API compatible OpenAI. Mais là s'arrête la ressemblance. Et le choix entre les deux change radicalement selon ton profil.
+<h1>OpenRouter vs Ollama : lequel choisir en 2026 ?</h1>
 
-<div class="intro-besoin">
-<h3>Avant de lire — Contextualise ton besoin</h3>
-<div class="intro-besoin-grid">
-<div class="intro-besoin-item">
-<strong>Qu'est-ce que c'est ?</strong>
-OpenRouter = agrégateur cloud d'APIs LLM (un seul endpoint pour 400+ modèles). Ollama = runtime local pour faire tourner des modèles open-source directement sur ta machine.
-</div>
-<div class="intro-besoin-item">
-<strong>À quoi ça sert ?</strong>
-Appeler des LLMs depuis ton code, tes automations ou tes agents IA — sans passer par un dashboard. L'un facture au token, l'autre est gratuit si tu as le hardware.
-</div>
-<div class="intro-besoin-item">
-<strong>Pour qui ?</strong>
-Si tu construis des automations pour des clients → OpenRouter. Si tu gères des données sensibles ou que tu calcules tes coûts au long terme → Ollama. Si tu fais les deux → les deux.
-</div>
-</div>
-</div>
+Tu développes des applis, tu générez du contenu en masse — articles, scripts, posts vidéo. Tes coûts token explosent ou tu dois jongler entre plusieurs fournisseurs. C'est le même problème : tu as besoin d'accéder à des modèles LLM fiables depuis ton code, mais tu veux une stabilité prévisible et des coûts maîtrisés.
+
+Deux solutions s'opposent. OpenRouter te vend de la flexibilité — accès à 400+ modèles, tu paies ce que tu consommes. Ollama Cloud te vend un forfait — $20/mois, un quota GPU, zéro surprise. Pas la même philosophie. Et les cas d'usage ne sont pas les mêmes non plus.
+
+Appeler des LLMs depuis ton code, tes automations ou tes agents IA — sans passer par un dashboard. C'est le besoin commun. Mais OpenRouter et Ollama n'y répondent pas de la même façon. L'un offre la flexibilité maximale (400+ modèles, tu choisis). L'autre te propose un forfait prévisible ($20/mois, accès illimité aux modèles open-source).
 
 <div class="toc-box">
 <h3>Sommaire</h3>
 <ol>
-<li><a href="#quoi">Ce qu'on compare vraiment</a></li>
-<li><a href="#couts">Coûts réels</a></li>
-<li><a href="#performance">Performance et latence</a></li>
-<li><a href="#modeles">Modèles disponibles</a></li>
-<li><a href="#setup">Setup et intégration</a></li>
-<li><a href="#usages">Cas d'usage conseillés</a></li>
-<li><a href="#avis">Ce que disent les utilisateurs réels</a></li>
-<li><a href="#redflags">Red flags — limitations honnêtes</a></li>
-<li><a href="#verdict">Verdict par profil</a></li>
+<li><a href="#couts">Combien ça coûte vraiment ?</a></li>
+<li><a href="#performance">Lequel est stable et rapide en production ?</a></li>
+<li><a href="#modeles">Quel catalogue de modèles pour quoi faire ?</a></li>
+<li><a href="#setup">C'est facile à installer et à intégrer ?</a></li>
+<li><a href="#usages">Pour quel type de travail choisir lequel ?</a></li>
+<li><a href="#avis">Qu'en disent les utilisateurs qui l'utilisent vraiment ?</a></li>
+<li><a href="#redflags">Les vraies limitations à connaître</a></li>
+<li><a href="#verdict">Lequel pour ton cas exactement ?</a></li>
 </ol>
 </div>
 
-## Avant de choisir, comprends comment ça marche {#comprendre}
-
-**Le problème que tu résous :** Tu as besoin d'accéder à des modèles LLM depuis ton code. Mais pas n'importe comment — tu veux de la stabilité, des coûts clairs, et pas de surprise quand tu scales. Deux philosophies s'opposent.
-
-### Comment ça marche — Schéma visuel
-
-<svg viewBox="0 0 1000 580" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto; margin: 40px 0; border-radius: 8px; border: 1px solid #e8e8e5; background: #fafaf8;">
-  <defs>
-    <style>
-      .arrow { stroke: #999; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
-      .label { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 12px; fill: #333; }
-      .title { font-family: 'Georgia', serif; font-size: 19px; font-weight: 700; fill: #111; }
-      .subtitle { font-size: 11px; fill: #666; }
-      .box { fill: #fff; stroke: #e8e8e5; stroke-width: 2; }
-      .box-accent { fill: #FFF5E6; stroke: #FF6B35; stroke-width: 2; }
-      .model-box { fill: #f7f7f5; stroke: #ddd; stroke-width: 1; }
-      .advantage { font-size: 11px; font-weight: 600; fill: #1b5e20; }
-      #arrowhead { fill: #999; }
-    </style>
-    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-      <polygon points="0 0, 10 3, 0 6" />
-    </marker>
-  </defs>
-
-  <!-- Title -->
-  <text x="500" y="28" text-anchor="middle" class="title">Comment accéder à des modèles LLM</text>
-
-  <!-- Left side: OpenRouter -->
-  <rect x="40" y="65" width="420" height="500" class="box" rx="8"/>
-  <text x="60" y="95" class="title">OpenRouter</text>
-  <text x="60" y="115" class="subtitle">Routeur cloud · Pay-as-you-go au token</text>
-
-  <!-- Your code -->
-  <rect x="60" y="135" width="140" height="55" class="box-accent" rx="4"/>
-  <text x="130" y="165" text-anchor="middle" class="label" font-weight="700">Ton code</text>
-
-  <!-- Arrow -->
-  <path d="M 130 190 L 130 225" class="arrow"/>
-  
-  <!-- OpenRouter center -->
-  <rect x="60" y="235" width="140" height="55" class="box-accent" rx="4"/>
-  <text x="130" y="260" text-anchor="middle" class="label" font-weight="700">OpenRouter</text>
-  <text x="130" y="278" text-anchor="middle" class="subtitle">1 endpoint</text>
-
-  <!-- Arrow -->
-  <path d="M 130 290 L 130 325" class="arrow"/>
-
-  <!-- Models -->
-  <text x="60" y="355" class="label" font-weight="600">Modèles disponibles :</text>
-  
-  <rect x="60" y="365" width="65" height="48" class="model-box" rx="3"/>
-  <text x="92.5" y="383" text-anchor="middle" class="label">Claude</text>
-  <text x="92.5" y="401" text-anchor="middle" class="label" font-size="10">Sonnet</text>
-
-  <rect x="140" y="365" width="65" height="48" class="model-box" rx="3"/>
-  <text x="172.5" y="383" text-anchor="middle" class="label">GPT-4o</text>
-  <text x="172.5" y="401" text-anchor="middle" class="label" font-size="10">OpenAI</text>
-
-  <rect x="220" y="365" width="65" height="48" class="model-box" rx="3"/>
-  <text x="252.5" y="383" text-anchor="middle" class="label">Gemini</text>
-  <text x="252.5" y="401" text-anchor="middle" class="label" font-size="10">Google</text>
-
-  <rect x="300" y="365" width="75" height="48" class="model-box" rx="3"/>
-  <text x="337.5" y="383" text-anchor="middle" class="label">+ 400</text>
-  <text x="337.5" y="401" text-anchor="middle" class="label" font-size="10">modèles</text>
-
-  <!-- Advantages -->
-  <text x="60" y="440" class="advantage">✓ Tous les frontier models (Claude, GPT-4o, Gemini)</text>
-  <text x="60" y="460" class="advantage">✓ Change de modèle à chaque requête sans friction</text>
-  <text x="60" y="480" class="advantage">✓ Setup immédiat, parfait pour prototyper</text>
-
-  <!-- Right side: Ollama Cloud -->
-  <rect x="520" y="65" width="420" height="500" class="box" rx="8"/>
-  <text x="540" y="95" class="title">Ollama Cloud</text>
-  <text x="540" y="115" class="subtitle">Service SaaS · Plans forfaitaires ($20/mois)</text>
-
-  <!-- Your code -->
-  <rect x="540" y="135" width="140" height="55" class="box-accent" rx="4"/>
-  <text x="610" y="165" text-anchor="middle" class="label" font-weight="700">Ton code</text>
-
-  <!-- Arrow -->
-  <path d="M 610 190 L 610 225" class="arrow"/>
-
-  <!-- Ollama Cloud center -->
-  <rect x="540" y="235" width="140" height="55" class="box-accent" rx="4"/>
-  <text x="610" y="260" text-anchor="middle" class="label" font-weight="700">Ollama Cloud</text>
-  <text x="610" y="278" text-anchor="middle" class="subtitle">API Ollama</text>
-
-  <!-- Arrow -->
-  <path d="M 610 290 L 610 325" class="arrow"/>
-
-  <!-- Models -->
-  <text x="540" y="355" class="label" font-weight="600">Modèles open-source performants :</text>
-  
-  <rect x="540" y="365" width="70" height="48" class="model-box" rx="3"/>
-  <text x="575" y="383" text-anchor="middle" class="label">Qwen</text>
-  <text x="575" y="401" text-anchor="middle" class="label" font-size="10">3.5 Coder</text>
-
-  <rect x="625" y="365" width="70" height="48" class="model-box" rx="3"/>
-  <text x="660" y="383" text-anchor="middle" class="label">Kimi</text>
-  <text x="660" y="401" text-anchor="middle" class="label" font-size="10">K2.6</text>
-
-  <rect x="710" y="365" width="70" height="48" class="model-box" rx="3"/>
-  <text x="745" y="383" text-anchor="middle" class="label">DeepSeek</text>
-  <text x="745" y="401" text-anchor="middle" class="label" font-size="10">Coder</text>
-
-  <rect x="795" y="365" width="125" height="48" class="model-box" rx="3"/>
-  <text x="857.5" y="383" text-anchor="middle" class="label">+ modèles</text>
-  <text x="857.5" y="401" text-anchor="middle" class="label" font-size="10">open-source</text>
-
-  <!-- Advantages -->
-  <text x="540" y="440" class="advantage">✓ Coût FIXE ($20/mois) — quoi qu'il arrive</text>
-  <text x="540" y="460" class="advantage">✓ Modèles performants à coût bas (Qwen, DeepSeek, Kimi)</text>
-  <text x="540" y="480" class="advantage">✓ Quota stable — pas de saturation, pas de surprise</text>
-</svg>
-
-**Ce que tu dois retenir du schéma :**
-
-**OpenRouter** = courtier universel. Tu dis "Claude", tu l'as. Tu dis "GPT-4o", c'est fait. Mais tu paies chaque token consommé. À usage intensif (créateur contenu, agents, bulk processing), ça grimpe très vite.
-
-**Ollama Cloud** = forfait opérationnel. Tu achètes un quota GPU pour le mois ($20, $100 ou gratuit). Tu l'utilises comme tu veux — pas de limite de requêtes, pas de saturation de serveurs, juste un plafond d'utilisation mensuelle. Les modèles sont open-source : Qwen Coder, DeepSeek V3, Kimi K2.6 — les pépites chinoises qui rivalisent avec GPT-3.5 ou Claude 3 sur la plupart des tâches, sauf le raisonnement ultra-complexe.
-
-<div class="pullquote">La vraie différence n'est pas la qualité. C'est : tu paies "à l'utilisation réelle token par token" (OpenRouter) vs tu paies "une capacité mensuelle" (Ollama Cloud). Deux modèles économiques opposés.</div>
-
-Les deux exposent une API compatible OpenAI. Changer entre les deux dans ton code = changer une URL. Une ligne.
-
-## Coûts réels {#couts}
+## Combien ça coûte vraiment ? {#couts}
 
 <div class="tool-card">
 <div class="tool-card-header">
@@ -388,6 +240,8 @@ Les deux exposent une API compatible OpenAI. Changer entre les deux dans ton cod
 </div>
 </div>
 <div class="tool-verdict"><strong>À retenir</strong>OpenRouter est idéal pour démarrer vite ou accéder aux meilleurs modèles frontier. Mais à 500 000 tokens/jour, les factures deviennent sérieuses. Calcule ton break-even avec un GPU avant d'aller plus loin.</div>
+
+<div class="highlight-box"><strong>Offre gratuite vs payante :</strong> Le plan gratuit limite à 20 requêtes/minute et 200 requêtes/jour. Les modèles gratuits (DeepSeek R1, Llama 3.3, Gemma 3) sont subventionnés mais strictement rate-limitées. Pour l'offre payante : frais de plateforme 5,5% (minimum $0.80) ou 5% en crypto. Les prix des tokens sont facturés sans marge, au tarif du fournisseur backend. Support : communautaire pour gratuit, email uniquement pour payant avec réponses 24-72h généralement. Enterprise propose SLA et support dédié.</div>
 </div>
 
 <div class="tool-card">
@@ -448,9 +302,11 @@ Les deux exposent une API compatible OpenAI. Changer entre les deux dans ton cod
 </div>
 </div>
 <div class="tool-verdict"><strong>À retenir</strong>Ollama Cloud Pro à $20/mois est difficile à épuiser en usage quotidien. La limite qui coince vraiment : 16k tokens en sortie par requête — soit 10x moins que les providers concurrents. Pour les agents IA avec de longs contextes de sortie, c'est un vrai frein.</div>
+
+<div class="highlight-box"><strong>Plan Pro détails :</strong> Volume GPU 50x le plan gratuit = ~212 millions de tokens/semaine estimés terrain, soit ~850 millions de tokens/mois. Cette limite dépend de la vitesse du modèle : les modèles « flash » permettent plus de tokens traités dans le même quota qu'un modèle de raisonnement lent. Concurrence : exécution de 3 modèles cloud simultanément (vs 1 en gratuit), idéal pour agents parallèles ou combinaisons de modèles spécialisés. Fonctionnalités supplémentaires : upload de 3 modèles privés, accès au catalogue complet. Compteurs remis à zéro toutes les 5 heures (limite session) et toutes les semaines. Alerte email à 90% du quota. Les utilisateurs rapportent : « J'utilise 2-3 agents Claude Code en parallèle et je n'ai jamais atteint les limites. »</div>
 </div>
 
-## Performance et latence {#performance}
+## Lequel est stable et rapide en production ? {#performance}
 
 ### OpenRouter : latence cloud, fiabilité variable
 
@@ -471,7 +327,7 @@ Latence pour un premier token : souvent sous les 10ms en local. Zéro network ro
 
 <div class="highlight-box"><strong>Variables qui changent tout pour Ollama :</strong> La VRAM disponible détermine quelle taille de modèle tu peux faire tourner. 8GB VRAM → modèles 7B quantizés. 16GB → modèles 13B. 24GB → modèles 70B en Q4. En dessous de 8GB, les performances chutent significativement car le modèle déborde sur la RAM système.</div>
 
-## Modèles disponibles {#modeles}
+## Quel catalogue de modèles pour quoi faire ? {#modeles}
 
 ### OpenRouter : 400+ modèles, frontier inclus
 
@@ -544,7 +400,7 @@ Les deux ont un tier gratuit. Mais leur fonctionnement est radicalement différe
 
 Le verdict est clair : pour un usage régulier en tier gratuit, Ollama Cloud est plus fiable. Pour explorer un maximum de modèles sans s'engager, OpenRouter reste plus flexible.
 
-## Setup et intégration {#setup}
+## C'est facile à installer et à intégrer ? {#setup}
 
 ### OpenRouter : 5 minutes, vraiment
 
@@ -573,7 +429,7 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 <div class="reddit-body">"GPU driver hell on Ubuntu. Spent 2 hours getting NVIDIA drivers right before Ollama even recognized my GPU. On Mac M2 it was literally 3 commands. The experience gap between platforms is huge."</div>
 </div>
 
-## Cas d'usage conseillés {#usages}
+## Pour quel type de travail choisir lequel ? {#usages}
 
 ### OpenRouter — choisir quand :
 
@@ -593,7 +449,7 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 
 <div class="pullquote">Le meilleur setup pour la plupart des power users : Ollama pour les tâches sensibles et répétitives du quotidien, OpenRouter pour les requêtes qui nécessitent les modèles frontier.</div>
 
-## Ce que disent les utilisateurs réels {#avis}
+## Qu'en disent les utilisateurs qui l'utilisent vraiment ? {#avis}
 
 ### OpenRouter — avis vérifiés
 
@@ -682,7 +538,7 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 <div class="reddit-body">"Everything stays on my machine. No middleman, no data leak risk. That was the deciding factor for my agency work. I can't send client conversations to OpenAI or OpenRouter — legally and contractually it's not possible."</div>
 </div>
 
-## Red flags — limitations honnêtes {#redflags}
+## Les vraies limitations à connaître {#redflags}
 
 <div class="redflag-box">
 <h3>Red flags OpenRouter</h3>
@@ -707,7 +563,23 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 <div class="redflag-item"><strong>Investissement hardware initial non négligeable.</strong> RTX 3060 12GB (~400€) minimum viable. RTX 4090 pour les modèles 70B. Sans GPU dédié, les performances sont décevantes.</div>
 </div>
 
-## Verdict par profil {#verdict}
+<hr class="sep">
+
+## Synthèse comparative : à qui s'adresse chacun ? {#synthese}
+
+<div class="gem-box">
+<h3>✨ OpenRouter : pour qui ?</h3>
+<p>OpenRouter est idéal pour les développeurs et créateurs qui recherchent la diversité et la flexibilité maximales. C'est l'outil parfait pour prototyper vite, expérimenter avec 400+ modèles différents, ou construire des systèmes en production qui nécessitent de jongler entre plusieurs modèles sans friction. Si ton besoin principal est l'accès aux meilleurs modèles frontier (Claude, GPT-4o, Gemini) sans gérer de hardware, c'est la solution. Attention : dès que tu dépasses les limites du gratuit ou que tu as un usage intensif régulier, les factures deviennent sérieuses.</p>
+</div>
+
+<div class="gem-box">
+<h3>✨ Ollama Cloud Pro : pour qui ?</h3>
+<p>Ollama Cloud Pro à $20/mois est conçu pour les développeurs et créateurs avec un usage quotidien sérieux et prévisible. Sa philosophie est inverse d'OpenRouter : au lieu de payer au token, tu achètes un « droit à utiliser » 212M tokens/semaine. Cela le rend beaucoup plus prévisible et économique si tu as un usage régulier. Idéal si tu fais de l'automatisation intensive, si tu construis des agents IA parallèles, ou si tu as des données sensibles qui ne peuvent pas quitter ta machine (données client, données médicales, données juridiques). C'est aussi le choix si tu veux juste avoir une « dépense fixe prévisible » chaque mois sans surprises.</p>
+</div>
+
+<hr class="sep">
+
+## Lequel pour ton cas exactement ? {#verdict}
 
 <table class="verdict-table">
 <thead>

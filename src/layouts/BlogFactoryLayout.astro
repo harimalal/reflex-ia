@@ -20,6 +20,7 @@ const {
   categorie,
   kicker,
   standfirst,
+  hideHeader = false,
 } = post.data;
 
 const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
@@ -58,31 +59,33 @@ const jsonLd = {
   <!-- Barre de progression (réutilise la classe global.css) -->
   <div class="reading-bar" id="rb"></div>
 
-  <!-- Header article BLOG_FACTORY — pleine largeur, fond sombre -->
-  <div class="bf-article-header">
-    <div class="bf-container">
-      {kicker && <div class="kicker">{kicker}</div>}
-      <h1>{title}</h1>
-      {standfirst && <p class="standfirst">{standfirst}</p>}
-      <div class="meta">
-        <div>{dateFormatted}</div>
-        <div class="meta-dot">·</div>
-        <div>{readingMin} min de lecture</div>
-        {categorie && (
-          <>
-            <div class="meta-dot">·</div>
-            <div class="meta-tag">{categorie}</div>
-          </>
-        )}
-        {author !== 'Reflex IA' && (
-          <>
-            <div class="meta-dot">·</div>
-            <div>{author}</div>
-          </>
-        )}
+  <!-- Header article BLOG_FACTORY — pleine largeur, fond sombre (masquable) -->
+  {!hideHeader && (
+    <div class="bf-article-header">
+      <div class="bf-container">
+        {kicker && <div class="kicker">{kicker}</div>}
+        <h1>{title}</h1>
+        {standfirst && <p class="standfirst">{standfirst}</p>}
+        <div class="meta">
+          <div>{dateFormatted}</div>
+          <div class="meta-dot">·</div>
+          <div>{readingMin} min de lecture</div>
+          {categorie && (
+            <>
+              <div class="meta-dot">·</div>
+              <div class="meta-tag">{categorie}</div>
+            </>
+          )}
+          {author !== 'Reflex IA' && (
+            <>
+              <div class="meta-dot">·</div>
+              <div>{author}</div>
+            </>
+          )}
+        </div>
       </div>
     </div>
-  </div>
+  )}
 
   <!-- Grille contenu + sidebar (même structure qu'ArticleLayout) -->
   <div class="content">
