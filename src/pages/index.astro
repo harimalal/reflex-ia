@@ -1,10 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ToolsIcon from '../assets/category-icons/tools.svg';
-import TutorialsIcon from '../assets/category-icons/tutorials.svg';
-import CompareIcon from '../assets/category-icons/compare.svg';
-import BuildInPublicIcon from '../assets/category-icons/buildinpublic.svg';
 
 const allCollection = await getCollection('blog');
 const totalArticles = allCollection.length;
@@ -30,15 +26,15 @@ function fmtDate(d: Date | string) {
 }
 
 const categories = [
-  { id: 'all',          label: 'Tout',               color: '#111',    icon: null,              count: totalArticles, href: '/tous-les-articles' },
-  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: TutorialsIcon,     count: 1,  href: '/redaction' },
-  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: ToolsIcon,         count: 5,  href: '/creation-de-sites' },
-  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: BuildInPublicIcon, count: 0,  href: '/creation-de-contenu' },
-  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: ToolsIcon,         count: 1,  href: '/automatisation' },
-  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: CompareIcon,       count: 1,  href: '/claude-code-dev' },
-  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: BuildInPublicIcon, count: 1,  href: '/agents-ia' },
-  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: ToolsIcon,         count: 1,  href: '/systemes-ia' },
-  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: BuildInPublicIcon, count: 2,  href: '/productivite' },
+  { id: 'all',          label: 'Tout',               color: '#111',    icon: null,           count: totalArticles, href: '/tous-les-articles' },
+  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: 'tutorials.svg', count: 1,  href: '/redaction' },
+  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: 'tools.svg',     count: 5,  href: '/creation-de-sites' },
+  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: 'buildinpublic.svg', count: 0,  href: '/creation-de-contenu' },
+  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: 'tools.svg',     count: 1,  href: '/automatisation' },
+  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: 'compare.svg',   count: 1,  href: '/claude-code-dev' },
+  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: 'buildinpublic.svg', count: 1,  href: '/agents-ia' },
+  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: 'tools.svg',     count: 1,  href: '/systemes-ia' },
+  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: 'buildinpublic.svg', count: 2,  href: '/productivite' },
 ];
 
 const badges = [
@@ -154,7 +150,7 @@ function hexToRgba(hex: string, alpha: number): string {
           }}>
           {cat.icon ? (
             <span class="cpill-icon" style={{ color: i === 0 ? '#fff' : cat.color }}>
-              <cat.icon width="20" height="20" />
+              <img src={`/assets/category-icons/${cat.icon}`} alt={cat.label} />
             </span>
           ) : (
             <span class="cpill-icon">★</span>
@@ -273,10 +269,11 @@ function hexToRgba(hex: string, alpha: number): string {
     width: 20px;
     height: 20px;
   }
-  .cpill-icon :global(svg) {
+  .cpill-icon img {
     width: 100%;
     height: 100%;
     stroke: currentColor;
+    filter: currentColor;
   }
 
   /* Badge cards */
