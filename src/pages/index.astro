@@ -12,40 +12,37 @@ const allPosts = allCollection
 const featured = allPosts[0];
 const grid     = allPosts.slice(1, 7);
 
-const gradientMap: Record<string, string> = {
-  'Comparatif': 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)',
-  'Tutoriel': 'linear-gradient(135deg, #00B388 0%, #008A6F 100%)',
-  'Avis': 'linear-gradient(135deg, #E84393 0%, #B03175 100%)',
-  'Top 10': 'linear-gradient(135deg, #FF6B35 0%, #D45526 100%)',
-  'Guide': 'linear-gradient(135deg, #3B8BD4 0%, #2F6FA8 100%)',
-  'Top 5': 'linear-gradient(135deg, #FF6B35 0%, #D45526 100%)',
+const categoryGradientMap: Record<string, { gradient: string; color: string }> = {
+  'Automatisation':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
+  'Création de sites':   { gradient: 'linear-gradient(135deg, #3B8BD4 0%, #6EB3F7 100%)', color: '#3B8BD4' },
+  'Création de contenu': { gradient: 'linear-gradient(135deg, #E84393 0%, #FF7DC6 100%)', color: '#E84393' },
+  'Rédaction':           { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Claude Code & dev':   { gradient: 'linear-gradient(135deg, #1a1a2e 0%, #454560 100%)', color: '#111111' },
+  'Agents IA':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
+  'Systèmes IA':         { gradient: 'linear-gradient(135deg, #8D6E63 0%, #BCA09A 100%)', color: '#8D6E63' },
+  'Productivité':        { gradient: 'linear-gradient(135deg, #FFC107 0%, #FFE066 100%)', color: '#FFC107' },
+  'Outils IA':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
+  'Build in public':     { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Comparatifs':         { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Tutoriels':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
 };
 
-const typeColors: Record<string, string> = {
-  'Comparatif': '#6C5CE7',
-  'Tutoriel': '#00B388',
-  'Avis': '#E84393',
-  'Top 10': '#FF6B35',
-  'Guide': '#3B8BD4',
-  'Top 5': '#FF6B35',
-};
-
-const cardColors = ['#6C5CE7', '#00B388', '#FF6B35', '#3B8BD4', '#E84393', '#8D6E63'];
+const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' };
 
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
 }
 
 const categories = [
-  { id: 'all',          label: 'Tout',               color: '#111',    icon: null,           count: totalArticles, href: '/tous-les-articles' },
-  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: 'tutorials.svg', count: 1,  href: '/redaction' },
-  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: 'tools.svg',     count: 5,  href: '/creation-de-sites' },
-  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: 'buildinpublic.svg', count: 0,  href: '/creation-de-contenu' },
-  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: 'tools.svg',     count: 1,  href: '/automatisation' },
-  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: 'compare.svg',   count: 1,  href: '/claude-code-dev' },
-  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: 'buildinpublic.svg', count: 1,  href: '/agents-ia' },
-  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: 'tools.svg',     count: 1,  href: '/systemes-ia' },
-  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: 'buildinpublic.svg', count: 2,  href: '/productivite' },
+  { id: 'all',          label: 'Tout',               color: '#111',    icon: '★',   count: totalArticles, href: '/tous-les-articles' },
+  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: '✍️',  count: 1,  href: '/redaction' },
+  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: '🌐',  count: 5,  href: '/creation-de-sites' },
+  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: '🎨',  count: 0,  href: '/creation-de-contenu' },
+  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: '⚙️',  count: 1,  href: '/automatisation' },
+  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: '⌘',   count: 1,  href: '/claude-code-dev' },
+  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: '🤖',  count: 1,  href: '/agents-ia' },
+  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: '◈',   count: 1,  href: '/systemes-ia' },
+  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: '⚡',  count: 2,  href: '/productivite' },
 ];
 
 const badges = [
@@ -161,13 +158,7 @@ function hexToRgba(hex: string, alpha: number): string {
         return (
           <a href={cat.href} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
             style={`background:${bgColor};border-color:${borderColor};color:${cat.color}`}>
-            {cat.icon ? (
-              <span class="cpill-icon" style={`color:${iconColor}`}>
-                <img src={`/assets/category-icons/${cat.icon}`} alt={cat.label} />
-              </span>
-            ) : (
-              <span class="cpill-icon">★</span>
-            )}
+            <span class="cpill-icon" style={`color:${iconColor}`}>{cat.icon}</span>
             <span class="cpill-label" style={`color:${labelColor}`}>{cat.label}</span>
             <span class="cpill-count" style={`color:${countColor}`}>{cat.count} articles</span>
           </a>
@@ -212,42 +203,44 @@ function hexToRgba(hex: string, alpha: number): string {
       <span class="s-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</span>
     </div>
 
-    {featured && (
-      <a href={`/blog/${featured.data.permalink}`} class="art-featured art-featured--full">
-        <div class="af-cover" style={`background:${gradientMap[featured.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)'}`}>
-          <span class="af-une">&starf; À la une</span>
-          <div class="af-tags">
-            {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
+    {featured && (() => {
+      const cs = categoryGradientMap[featured.data.categorie] || defaultCatStyle;
+      return (
+        <a href={`/blog/${featured.data.permalink}`} class="art-featured art-featured--full">
+          <div class="af-cover" style={`background:${cs.gradient}`}>
+            <span class="af-une">&starf; À la une</span>
+            <div class="af-tags">
+              {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
+            </div>
           </div>
-        </div>
-        <div class="af-body">
-          <div class="af-meta">
-            <span class="af-type" style={`color:${typeColors[featured.data.format] || '#6C5CE7'}`}>{featured.data.format || 'ARTICLE'}</span>
-            <span class="af-meta-sep">&middot;</span>
-            <span class="af-meta-txt">8 min</span>
-            <span class="af-meta-sep">&middot;</span>
-            <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
+          <div class="af-body">
+            <div class="af-meta">
+              <span class="af-type" style={`color:${cs.color}`}>{featured.data.categorie || 'ARTICLE'}</span>
+              <span class="af-meta-sep">&middot;</span>
+              <span class="af-meta-txt">8 min</span>
+              <span class="af-meta-sep">&middot;</span>
+              <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
+            </div>
+            <h3 class="af-title">{featured.data.title}</h3>
+            <p class="af-excerpt">{featured.data.description}</p>
+            <span class="af-cta" style={`color:${cs.color}`}>Lire l'article &rarr;</span>
           </div>
-          <h3 class="af-title">{featured.data.title}</h3>
-          <p class="af-excerpt">{featured.data.description}</p>
-          <span class="af-cta">Lire l'article &rarr;</span>
-        </div>
-      </a>
-    )}
+        </a>
+      );
+    })()}
 
     <div class="art-grid art-grid--3col">
-      {grid.map((post, i) => {
-        const col = cardColors[i % cardColors.length];
-        const gradient = gradientMap[post.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)';
+      {grid.map((post) => {
+        const cs = categoryGradientMap[post.data.categorie] || defaultCatStyle;
         return (
           <a href={`/blog/${post.data.permalink}`} class="abadge-card">
-            <div class="abadge-top" style={`background:${gradient}`}>
-              <span class="abadge-cat">{post.data.categorie || post.data.format || 'Article'}</span>
+            <div class="abadge-top" style={`background:${cs.gradient}`}>
+              <span class="abadge-cat">{post.data.categorie || 'Article'}</span>
             </div>
             <div class="abadge-body">
               <h4 class="abadge-title">{post.data.title}</h4>
               <p class="abadge-excerpt">{post.data.description?.slice(0,90)}…</p>
-              <span class="abadge-lire" style={`color:${col}`}>Lire &rarr;</span>
+              <span class="abadge-lire" style={`color:${cs.color}`}>Lire &rarr;</span>
             </div>
           </a>
         );

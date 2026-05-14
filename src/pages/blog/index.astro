@@ -6,14 +6,21 @@ const allPosts = (await getCollection('blog'))
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
-const gradientMap: Record<string, string> = {
-  'Comparatif': 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)',
-  'Tutoriel': 'linear-gradient(135deg, #00B388 0%, #008A6F 100%)',
-  'Avis': 'linear-gradient(135deg, #E84393 0%, #B03175 100%)',
-  'Top 10': 'linear-gradient(135deg, #FF6B35 0%, #D45526 100%)',
-  'Guide': 'linear-gradient(135deg, #3B8BD4 0%, #2F6FA8 100%)',
-  'Top 5': 'linear-gradient(135deg, #FF6B35 0%, #D45526 100%)',
+const categoryGradientMap: Record<string, { gradient: string; color: string }> = {
+  'Automatisation':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
+  'Création de sites':   { gradient: 'linear-gradient(135deg, #3B8BD4 0%, #6EB3F7 100%)', color: '#3B8BD4' },
+  'Création de contenu': { gradient: 'linear-gradient(135deg, #E84393 0%, #FF7DC6 100%)', color: '#E84393' },
+  'Rédaction':           { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Claude Code & dev':   { gradient: 'linear-gradient(135deg, #1a1a2e 0%, #454560 100%)', color: '#111111' },
+  'Agents IA':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
+  'Systèmes IA':         { gradient: 'linear-gradient(135deg, #8D6E63 0%, #BCA09A 100%)', color: '#8D6E63' },
+  'Productivité':        { gradient: 'linear-gradient(135deg, #FFC107 0%, #FFE066 100%)', color: '#FFC107' },
+  'Outils IA':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
+  'Build in public':     { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Comparatifs':         { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Tutoriels':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
 };
+const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' };
 
 const dateStr = (d: Date) =>
   new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
@@ -30,11 +37,11 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
     <p class="page-sub">{allPosts.length} articles · Comparatifs, tutoriels, cas d'usages, analyses</p>
 
     <div class="articles-grid-new">
-      {allPosts.map((post, i) => {
-        const gradient = gradientMap[post.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)';
+      {allPosts.map((post) => {
+        const cs = categoryGradientMap[post.data.categorie] || defaultCatStyle;
         return (
         <a href={articleUrl(post)} class="agn-card">
-          <div class="agn-img" style={`background:${gradient}`}>
+          <div class="agn-img" style={`background:${cs.gradient}`}>
             <span class="agn-tag">{post.data.categorie}</span>
           </div>
           <div class="agn-body">
