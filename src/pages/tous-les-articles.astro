@@ -1,0 +1,67 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const allPosts = (await getCollection('blog'))
+  .filter(p => p.data.categorie)
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+const gradients = [
+  'grad-1', 'grad-2', 'grad-3', 'grad-4', 'grad-5',
+  'grad-6', 'grad-7', 'grad-8', 'grad-9',
+];
+
+const dateStr = (d: Date) =>
+  new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
+
+const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}`;
+---
+
+<BaseLayout
+  title="Tous les articles — Reflex IA"
+  description="Découvrez tous nos articles : comparatifs, tutoriels, guides et analyses sur l'IA."
+  activeNav="tous"
+>
+  <div class="page-wrap">
+    <div class="breadcrumb-new">
+      <a href="/">Accueil</a>
+      <span>›</span>
+      <span>Tous les articles</span>
+    </div>
+
+    <h1 class="page-heading">Tous les articles</h1>
+    <p class="page-sub">{allPosts.length} articles · Comparatifs, tutoriels, guides</p>
+
+    <div class="articles-grid-new">
+      {allPosts.map((post, i) => (
+        <a href={articleUrl(post)} class="agn-card">
+          <div class={`agn-img ${gradients[i % gradients.length]}`}>
+            <span class="agn-tag">{post.data.categorie}</span>
+          </div>
+          <div class="agn-body">
+            <span class="agn-meta">
+              {post.data.format?.toUpperCase() || 'ARTICLE'}
+              {post.data.readingTime ? ` · ${post.data.readingTime}` : ''}
+            </span>
+            <h2 class="agn-title">{post.data.title}</h2>
+            {post.data.description && <p class="agn-desc">{post.data.description.slice(0, 100)}…</p>}
+            <span class="agn-date">{dateStr(post.data.date)}</span>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .breadcrumb-new {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 24px;
+  }
+  .breadcrumb-new a { color: #888; transition: color .2s; }
+  .breadcrumb-new a:hover { color: var(--purple); }
+</style>

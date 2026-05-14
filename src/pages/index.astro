@@ -2,14 +2,19 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const allPosts = (await getCollection('blog'))
-  .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
+const allCollection = await getCollection('blog');
+const totalArticles = allCollection.length;
+
+const allPosts = allCollection
+  .filter(p => p.data.permalink)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
-const featured    = allPosts[0];
-const featuredTxt = allPosts[1];
-const sidebar     = allPosts.slice(2, 5);
-const grid        = allPosts.slice(5, 11);
+const featured = allPosts[0];
+const grid     = allPosts.slice(1, 7);
+
+const cardColors = [
+  '#6C5CE7', '#00B388', '#FF6B35', '#3B8BD4', '#E84393', '#8D6E63',
+];
 
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
@@ -29,19 +34,16 @@ const typeColors: Record<string, string> = {
   'Top 5': '#FF6B35',
 };
 
-function countByCategory(category: string): number {
-  return allPosts.filter(p => {
-    const cat = (p.data.categorie || '').replace(/^"/, '').replace(/"$/, '');
-    return cat.toLowerCase() === category.toLowerCase();
-  }).length;
-}
-
 const categories = [
-  { id: 'all', label: 'Tout', color: '#111', icon: '★', count: allPosts.length },
-  { id: 'outils-ia', label: 'Outils IA', color: '#FF6B35', icon: '⚙️', count: countByCategory('Outils IA') },
-  { id: 'tutoriels', label: 'Tutoriels', color: '#00B388', icon: '📚', count: countByCategory('Tutoriels') },
-  { id: 'comparatifs', label: 'Comparatifs', color: '#6C5CE7', icon: '⚖️', count: countByCategory('Comparatifs') },
-  { id: 'buildinpublic', label: 'Build in public', color: '#3B8BD4', icon: '🚀', count: countByCategory('Build in public') },
+  { id: 'all',          label: 'Tout',               color: '#111',    icon: '★',   count: totalArticles, href: '/tous-les-articles' },
+  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: '✍️',  count: 1,  href: '/redaction' },
+  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: '🌐',  count: 5,  href: '/creation-de-sites' },
+  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: '🎨',  count: 0,  href: '/creation-de-contenu' },
+  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: '⚙️',  count: 1,  href: '/automatisation' },
+  { id: 'code',         label: 'Claude Code & dev',   color: '#111111', icon: '⌘',   count: 1,  href: '/claude-code-dev' },
+  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: '🤖',  count: 1,  href: '/agents-ia' },
+  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: '◈',   count: 1,  href: '/systemes-ia' },
+  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: '⚡',  count: 2,  href: '/productivite' },
 ];
 
 const badges = [
@@ -149,7 +151,7 @@ function hexToRgba(hex: string, alpha: number): string {
     </div>
     <div class="cat-grid">
       {categories.map((cat, i) => (
-        <a href={cat.id === 'all' ? '/blog' : `/blog`} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
+        <a href={cat.href} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
           style={{
             background: i === 0 ? cat.color : hexToRgba(cat.color, 0.10),
             borderColor: i === 0 ? cat.color : hexToRgba(cat.color, 0.25),
@@ -164,91 +166,8 @@ function hexToRgba(hex: string, alpha: number): string {
   </div>
 </section>
 
-<!-- ARTICLES -->
-<section class="arts">
-  <div class="sw">
-    <div class="s-head">
-      <div class="s-head-line"></div>
-      <div class="s-head-txt">
-        <h2 class="s-title">Articles récents</h2>
-      </div>
-      <span class="s-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</span>
-    </div>
-
-    {featured && (
-      <div class="art-featured-row">
-        <a href={`/blog/${featured.data.permalink}`} class="art-featured">
-          <div class={`af-cover ${gradients[0]}`}>
-            <span class="af-une">&starf; À la une</span>
-            <div class="af-tags">
-              {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
-            </div>
-          </div>
-          <div class="af-body">
-            <div class="af-meta">
-              <span class="af-type" style={`color:${typeColors[featured.data.format] || '#6C5CE7'}`}>{featured.data.format || 'ARTICLE'}</span>
-              <span class="af-meta-sep">&middot;</span>
-              <span class="af-meta-txt">8 min</span>
-              <span class="af-meta-sep">&middot;</span>
-              <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
-            </div>
-            <h3 class="af-title">{featured.data.title}</h3>
-            <p class="af-excerpt">{featured.data.description}</p>
-            <span class="af-cta">Lire le comparatif &rarr;</span>
-          </div>
-        </a>
-
-        <div class="art-sub-row">
-          {sidebar.map((post, i) => {
-            const b = badges[i] ?? badges[0];
-            return (
-              <a href={`/blog/${post.data.permalink}`} class="art-sub">
-                <div class={`as-cover ${gradients[(i+1)%gradients.length]}`}>
-                  <span class="as-badge">{b.label}</span>
-                </div>
-                <div class="as-body">
-                  <div class="as-meta">
-                    <span class="as-type" style={`color:${typeColors[post.data.format] || '#6C5CE7'}`}>{post.data.format || 'ARTICLE'}</span>
-                    <span class="as-meta-sep">&middot;</span>
-                    <span class="as-read">6 min</span>
-                  </div>
-                  <h4 class="as-title">{post.data.title}</h4>
-                  <p class="as-excerpt">{post.data.description?.slice(0,80)}…</p>
-                </div>
-              </a>
-            );
-          })}
-        </div>
-      </div>
-    )}
-
-    <div class="art-grid">
-      {grid.slice(0,6).map((post, i) => (
-        <a href={`/blog/${post.data.permalink}`} class="agc-card">
-          <div class={`agc-cover ${gradients[i%gradients.length]}`}>
-            {(post.data.tags || []).slice(0,1).map((t: string) => <span class="agc-badge">{t}</span>)}
-            <div class="agc-tags">
-              {(post.data.tags || []).slice(0,3).map((t: string) => <span class="agc-tag">{t}</span>)}
-            </div>
-          </div>
-          <div class="agc-body">
-            <div class="agc-meta">
-              <span class="agc-type" style={`color:${typeColors[post.data.format] || '#6C5CE7'}`}>{post.data.format || 'ARTICLE'}</span>
-              <span class="agc-meta-sep">&middot;</span>
-              <span class="agc-read">6 min</span>
-            </div>
-            <h4 class="agc-title">{post.data.title}</h4>
-            <p class="agc-excerpt">{post.data.description?.slice(0,100)}…</p>
-            <span class="agc-date">{fmtDate(post.data.date)}</span>
-          </div>
-        </a>
-      ))}
-    </div>
-  </div>
-</section>
-
 <!-- NEWSLETTER -->
-<section class="nl-section" id="newsletter">
+<section class="nl-section" id="newsletter-top">
   <div class="nl-inner">
     <div>
       <p class="nl-label">📬 Newsletter Reflex IA</p>
@@ -270,5 +189,133 @@ function hexToRgba(hex: string, alpha: number): string {
     </div>
   </div>
 </section>
+
+<!-- ARTICLES -->
+<section class="arts">
+  <div class="sw">
+    <div class="s-head">
+      <div class="s-head-line"></div>
+      <div class="s-head-txt">
+        <h2 class="s-title">Articles récents</h2>
+      </div>
+      <span class="s-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</span>
+    </div>
+
+    {featured && (
+      <a href={`/blog/${featured.data.permalink}`} class="art-featured art-featured--full">
+        <div class={`af-cover ${gradients[0]}`}>
+          <span class="af-une">&starf; À la une</span>
+          <div class="af-tags">
+            {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
+          </div>
+        </div>
+        <div class="af-body">
+          <div class="af-meta">
+            <span class="af-type" style={`color:${typeColors[featured.data.format] || '#6C5CE7'}`}>{featured.data.format || 'ARTICLE'}</span>
+            <span class="af-meta-sep">&middot;</span>
+            <span class="af-meta-txt">8 min</span>
+            <span class="af-meta-sep">&middot;</span>
+            <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
+          </div>
+          <h3 class="af-title">{featured.data.title}</h3>
+          <p class="af-excerpt">{featured.data.description}</p>
+          <span class="af-cta">Lire l'article &rarr;</span>
+        </div>
+      </a>
+    )}
+
+    <div class="art-grid art-grid--3col">
+      {grid.map((post, i) => {
+        const col = cardColors[i % cardColors.length];
+        return (
+          <a href={`/blog/${post.data.permalink}`} class="abadge-card">
+            <div class="abadge-top" style={`background:${col}`}>
+              <span class="abadge-cat">{post.data.categorie || post.data.format || 'Article'}</span>
+            </div>
+            <div class="abadge-body">
+              <h4 class="abadge-title">{post.data.title}</h4>
+              <p class="abadge-excerpt">{post.data.description?.slice(0,90)}…</p>
+              <span class="abadge-lire" style={`color:${col}`}>Lire &rarr;</span>
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</section>
+
+
+<style>
+  /* Badge cards */
+  .abadge-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .abadge-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.10); }
+  .abadge-top {
+    height: 80px;
+    display: flex;
+    align-items: flex-end;
+    padding: 12px 16px;
+  }
+  .abadge-cat {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.9);
+    background: rgba(0,0,0,.18);
+    border-radius: 4px;
+    padding: 2px 8px;
+  }
+  .abadge-body { padding: 16px 18px 20px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .abadge-title { font-size: 15px; font-weight: 700; line-height: 1.35; color: #111; margin: 0; }
+  .abadge-excerpt { font-size: 13px; color: #666; line-height: 1.5; margin: 0; flex: 1; }
+  .abadge-lire { font-size: 13px; font-weight: 600; }
+
+  .art-featured--full {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border: 1px solid #eee;
+    margin-bottom: 32px;
+  }
+  .art-featured--full .af-cover {
+    width: 360px;
+    min-height: 240px;
+    flex-shrink: 0;
+  }
+  .art-featured--full .af-body {
+    padding: 32px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .art-grid--3col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  @media (max-width: 900px) {
+    .art-featured--full { flex-direction: column; }
+    .art-featured--full .af-cover { width: 100%; min-height: 180px; }
+    .art-grid--3col { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .art-grid--3col { grid-template-columns: 1fr; }
+  }
+</style>
 
 </BaseLayout>

@@ -1,0 +1,164 @@
+---
+interface Props {
+  title: string;
+  type: string;
+  score: number;
+  logoInitials: string;
+  logoBg: string;
+  rank: number;
+  content?: string;
+  scoreBreakdown?: {
+    facilite?: number;
+    puissance?: number;
+    scalabilite?: number;
+    prix?: number;
+  };
+}
+
+const {
+  title,
+  type,
+  score,
+  logoInitials,
+  logoBg,
+  rank,
+  content,
+  scoreBreakdown
+} = Astro.props as Props;
+
+const maxScore = 5;
+const getStars = (rating: number) => {
+  return Array.from({ length: 5 }, (_, i) => i < rating);
+};
+---
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style={`background:${logoBg};`}>
+      {logoInitials}
+    </div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">{title}</div>
+      <div class="tool-card-type">{type}</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">{score}</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  {content && <p set:html={content} />}
+
+  <div class="score-snapshot">
+    <div class="snapshot-label">Extrait du tableau comparatif</div>
+
+    <svg width="100%" viewBox="0 0 620 62" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:8px;overflow:visible">
+      <!-- bg row -->
+      <rect x="0" y="0" width="620" height="62" rx="8" fill="#fffbef"/>
+      <!-- rank circle -->
+      <circle cx="22" cy="31" r="12" fill="#FFC107"/>
+      <text x="22" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="#5c3c00">{rank}</text>
+      <!-- logo -->
+      <rect x="42" y="16" width="30" height="30" rx="7" style={`fill:${logoBg};`}/>
+      <text x="57" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="white">{logoInitials}</text>
+      <!-- name -->
+      <text x="82" y="28" font-size="12" font-weight="600" font-family="-apple-system,sans-serif" fill="#111">{title}</text>
+      <text x="82" y="44" font-size="10" font-family="-apple-system,sans-serif" fill="#999">{type}</text>
+
+      <!-- Rating breakdown -->
+      {scoreBreakdown && (
+        <>
+          <text x="210" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#6C5CE7" font-weight="600">FACILITÉ</text>
+          {getStars(scoreBreakdown.facilite || 0).map((filled, i) => (
+            <circle
+              cx={210 + i * 11}
+              cy="35"
+              r="4"
+              fill={filled ? "#6C5CE7" : "#e0e0dc"}
+            />
+          ))}
+        </>
+      )}
+    </svg>
+  </div>
+</div>
+
+<style>
+  .tool-card {
+    border: 1px solid #e0e0dc;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+    background: #fff;
+  }
+
+  .tool-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f0f0ed;
+  }
+
+  .tool-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 12px;
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .tool-card-meta {
+    flex: 1;
+  }
+
+  .tool-card-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 4px;
+  }
+
+  .tool-card-type {
+    font-size: 13px;
+    color: #999;
+  }
+
+  .tool-score {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+  }
+
+  .tool-score-num {
+    font-size: 28px;
+    font-weight: 700;
+    color: #FFC107;
+  }
+
+  .tool-score-label {
+    font-size: 14px;
+    color: #999;
+  }
+
+  .score-snapshot {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #f0f0ed;
+  }
+
+  .snapshot-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #999;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+</style>

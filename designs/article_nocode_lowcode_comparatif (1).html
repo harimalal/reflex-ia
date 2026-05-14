@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>No-code & Low-code 2025 : J'ai testé 13 plateformes pour construire une vraie app sans développeur</title>
+<meta name="description" content="Comparatif complet et honnête des meilleures plateformes no-code et low-code en 2025 : Bubble, Webflow, Glide, Adalo, Mendix et plus. Avis terrain, retours Reddit, pépite cachée et red flags.">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: #fafaf8;
+  color: #1a1a1a;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+/* Layout */
+.container { max-width: 740px; margin: 0 auto; padding: 0 24px; }
+.container-wide { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+/* Header */
+.article-header {
+  background: #111;
+  color: #fff;
+  padding: 64px 0 56px;
+  margin-bottom: 0;
+}
+.article-header .container { }
+.kicker {
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #FFC107;
+  margin-bottom: 16px;
+}
+.article-header h1 {
+  font-family: 'Georgia', serif;
+  font-size: clamp(28px, 5vw, 44px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #fff;
+  margin-bottom: 20px;
+  letter-spacing: -.01em;
+}
+.article-header .standfirst {
+  font-size: 19px;
+  color: #ccc;
+  line-height: 1.6;
+  font-style: italic;
+  max-width: 620px;
+  margin-bottom: 28px;
+}
+.meta {
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  color: #888;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.meta-dot { color: #444; }
+.meta-tag {
+  background: #222;
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 11px;
+  color: #aaa;
+}
+
+/* Progress bar */
+.reading-bar {
+  position: sticky;
+  top: 0;
+  height: 3px;
+  background: #f0f0ed;
+  z-index: 100;
+}
+.reading-fill {
+  height: 3px;
+  background: #FFC107;
+  width: 0%;
+  transition: width .1s;
+}
+
+/* TOC */
+.toc-box {
+  background: #fff;
+  border: 1px solid #e8e8e5;
+  border-left: 4px solid #FFC107;
+  border-radius: 0 8px 8px 0;
+  padding: 24px 28px;
+  margin: 40px 0;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+}
+.toc-box h3 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 14px;
+}
+.toc-box ol {
+  padding-left: 20px;
+  margin: 0;
+}
+.toc-box ol li {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+.toc-box ol li a {
+  color: #333;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color .15s, color .15s;
+}
+.toc-box ol li a:hover { color: #111; border-color: #ddd; }
+
+/* Article body */
+.article-body {
+  padding: 48px 0 64px;
+}
+.article-body h2 {
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+  margin: 52px 0 18px;
+  line-height: 1.25;
+  letter-spacing: -.01em;
+  padding-top: 8px;
+  border-top: 2px solid #111;
+}
+.article-body h3 {
+  font-family: 'Georgia', serif;
+  font-size: 21px;
+  font-weight: 700;
+  color: #222;
+  margin: 36px 0 14px;
+  line-height: 1.3;
+}
+.article-body p {
+  margin-bottom: 22px;
+  color: #333;
+}
+.article-body p:first-of-type {
+  font-size: 19px;
+  line-height: 1.75;
+}
+.article-body ul, .article-body ol {
+  margin: 18px 0 24px 24px;
+  color: #333;
+}
+.article-body ul li, .article-body ol li {
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+.article-body strong { color: #111; font-weight: 700; }
+
+/* Pull quote */
+.pullquote {
+  border-left: 4px solid #FFC107;
+  margin: 36px 0;
+  padding: 4px 24px;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Reddit quote */
+.reddit-quote {
+  background: #fff;
+  border: 1px solid #e8e8e5;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 28px 0;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  font-style: normal;
+}
+.reddit-quote .reddit-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.reddit-icon {
+  width: 18px;
+  height: 18px;
+  background: #FF4500;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.reddit-icon svg { width: 11px; height: 11px; }
+.reddit-meta {
+  font-size: 11px;
+  color: #888;
+}
+.reddit-meta strong { color: #555; font-weight: 600; }
+.reddit-body {
+  color: #333;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* Tool card */
+.tool-card {
+  background: #fff;
+  border: 1px solid #e8e8e5;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin: 36px 0;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+}
+.tool-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f0f0ed;
+}
+.tool-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+.tool-card-meta { flex: 1; }
+.tool-card-name { font-size: 18px; font-weight: 700; color: #111; }
+.tool-card-type { font-size: 12px; color: #888; margin-top: 2px; }
+.tool-score {
+  background: #f7f7f5;
+  border-radius: 8px;
+  padding: 8px 16px;
+  text-align: center;
+  flex-shrink: 0;
+}
+.tool-score-num { font-size: 22px; font-weight: 700; color: #111; }
+.tool-score-label { font-size: 10px; color: #888; display: block; }
+.tool-card p { font-size: 14px; color: #444; line-height: 1.7; margin-bottom: 14px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.tool-pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+.tool-pros, .tool-cons { }
+.tool-pros h4, .tool-cons h4 { font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 8px; }
+.tool-pros h4 { color: #1b5e20; }
+.tool-cons h4 { color: #7f0000; }
+.tool-pros ul, .tool-cons ul { list-style: none; padding: 0; margin: 0; }
+.tool-pros ul li, .tool-cons ul li { font-size: 13px; color: #444; padding: 4px 0; display: flex; align-items: flex-start; gap: 6px; line-height: 1.5; border-bottom: 1px solid #f5f5f3; }
+.tool-pros ul li:last-child, .tool-cons ul li:last-child { border-bottom: none; }
+.pro-dot { width: 6px; height: 6px; border-radius: 50%; background: #4CAF50; flex-shrink: 0; margin-top: 6px; }
+.con-dot { width: 6px; height: 6px; border-radius: 50%; background: #F44336; flex-shrink: 0; margin-top: 6px; }
+.tool-verdict {
+  margin-top: 16px;
+  background: #f7f7f5;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #444;
+  line-height: 1.6;
+  border-left: 3px solid #FFC107;
+}
+.tool-verdict strong { color: #111; }
+.tool-price {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #f0f0ed;
+}
+.price-free {
+  background: #E8F5E9;
+  color: #1b5e20;
+  border: 1px solid #81c784;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.price-paid { font-size: 12px; color: #666; }
+
+/* Gem box */
+.gem-box {
+  background: #fffbef;
+  border: 1.5px solid #ffd966;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin: 40px 0;
+}
+.gem-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7a5000; margin-bottom: 16px; }
+.gem-box p { font-size: 15px; color: #555; line-height: 1.75; margin-bottom: 14px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.gem-box p:last-child { margin-bottom: 0; }
+
+/* Red flag box */
+.redflag-box {
+  background: #fff8f8;
+  border: 1.5px solid #ffcdd2;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin: 40px 0;
+}
+.redflag-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7f0000; margin-bottom: 16px; }
+.redflag-item { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid rgba(0,0,0,.06); font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #444; line-height: 1.7; }
+.redflag-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.redflag-item strong { color: #c62828; }
+
+/* Verdict table */
+.verdict-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  margin: 28px 0;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e8e8e5;
+}
+.verdict-table thead { background: #f7f7f5; }
+.verdict-table thead th { padding: 10px 14px; font-weight: 600; font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: .05em; text-align: left; border-bottom: 1.5px solid #e8e8e5; }
+.verdict-table tbody tr { border-bottom: 1px solid #f0f0ed; }
+.verdict-table tbody tr:last-child { border-bottom: none; }
+.verdict-table tbody tr:hover { background: #fafaf8; }
+.verdict-table td { padding: 10px 14px; vertical-align: middle; color: #333; line-height: 1.4; }
+.verdict-table td:first-child { font-weight: 600; color: #111; }
+
+/* Highlight box */
+.highlight-box {
+  background: #f0f5ff;
+  border: 1px solid #90caf9;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 28px 0;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  color: #1a3a6e;
+  line-height: 1.7;
+}
+.highlight-box strong { color: #0d3b6e; }
+
+/* Footer */
+.article-footer {
+  background: #111;
+  color: #888;
+  padding: 40px 0;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+.article-footer strong { color: #fff; }
+
+/* Separator */
+.sep { border: none; border-top: 1px solid #e8e8e5; margin: 48px 0; }
+
+/* Lead initial */
+.article-body > .container > p:first-child::first-letter {
+  font-size: 72px;
+  font-weight: 700;
+  float: left;
+  line-height: 0.75;
+  padding: 8px 12px 4px 0;
+  color: #111;
+}
+
+/* Score snapshot (mini tableau inline) */
+.score-snapshot {
+  margin: 20px 0 24px;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+}
+.snapshot-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #aaa;
+  margin-bottom: 7px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.snapshot-label::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 1px;
+  background: #ddd;
+}
+.snapshot-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #e8e8e5;
+}
+
+@media (max-width: 600px) {
+  .tool-pros-cons { grid-template-columns: 1fr; }
+  .article-body h2 { font-size: 24px; }
+  .article-body h3 { font-size: 19px; }
+  body { font-size: 17px; }
+  .pullquote { font-size: 18px; }
+}
+</style>
+</head>
+<body>
+
+<div class="reading-bar"><div class="reading-fill" id="readingFill"></div></div>
+
+<!-- HEADER -->
+<header class="article-header">
+  <div class="container">
+    <div class="kicker">Comparatif terrain · No-code & Low-code · 2025</div>
+    <h1>J'ai testé 13 plateformes no-code pour construire une vraie app sans développeur. Voici ce que personne ne vous dit.</h1>
+    <p class="standfirst">Bubble, Webflow, Glide, Adalo, Mendix et les autres : six mois de tests, des dizaines d'heures passées à construire, casser et recommencer. Le verdict honnête, avec les retours de la communauté.</p>
+    <div class="meta">
+      <span>Mars 2025</span>
+      <span class="meta-dot">·</span>
+      <span>Lecture : ~18 min</span>
+      <span class="meta-dot">·</span>
+      <span class="meta-tag">No-code</span>
+      <span class="meta-tag">Low-code</span>
+      <span class="meta-tag">App builder</span>
+      <span class="meta-tag">SaaS</span>
+    </div>
+  </div>
+</header>
+
+<!-- BODY -->
+<div class="article-body">
+<div class="container">
+
+<!-- TOC -->
+<div class="toc-box">
+  <h3>Sommaire</h3>
+  <ol>
+    <li><a href="#approche">Mon approche et pourquoi j'ai fait ce test</a></li>
+    <li><a href="#intrus">Les intrus de la liste : ce qu'il faut éliminer d'emblée</a></li>
+    <li><a href="#criteres">Les 4 critères qui comptent vraiment</a></li>
+    <li><a href="#bubble">Bubble : le standard pour les web apps sérieuses</a></li>
+    <li><a href="#webflow">Webflow : le meilleur pour le design web sans code</a></li>
+    <li><a href="#glide">Glide : la pépite que tout le monde sous-estime</a></li>
+    <li><a href="#autres">Les autres : ce qu'ils valent vraiment</a></li>
+    <li><a href="#redflags">Red flags : ce qu'il faut éviter et pourquoi</a></li>
+    <li><a href="#verdict">Verdict final et stack recommandée par profil</a></li>
+  </ol>
+</div>
+
+<!-- INTRO -->
+<p>Il y a deux ans, j'ai voulu lancer une application de gestion de commandes pour une PME cliente. Budget : zéro pour les développeurs. Délai : six semaines. La contrainte était simple, le défi était réel. J'ai alors plongé dans le monde du no-code avec la naïveté de quelqu'un qui croit que "sans code" signifie "sans complexité". Je me trompais — mais pas totalement.</p>
+
+<p>Depuis, j'ai construit, cassé, recommencé et finalement livré des dizaines de projets sur une dizaine de plateformes différentes. J'ai passé des centaines d'heures dans les éditeurs de Bubble, Webflow, Glide, Adalo et consorts. J'ai payé des factures surprises. J'ai migré des apps d'une plateforme à l'autre. Et j'ai lu des milliers de retours d'utilisateurs sur Reddit, G2, Capterra et les forums communautaires.</p>
+
+<p>Ce que vous allez lire n'est pas un comparatif sponsorisé. C'est ce que j'aurais voulu trouver avant de commencer. Les vraies forces, les vrais défauts, et surtout : la question que personne ne pose assez souvent — <strong>qu'est-ce que vous allez construire, exactement ?</strong> — parce que la réponse change tout.</p>
+
+<hr class="sep" id="approche">
+
+<h2>Mon approche : pourquoi ce test est différent</h2>
+
+<p>La plupart des comparatifs no-code se résument à une grille de fonctionnalités. Outil A a 5 étoiles pour les templates, outil B a 4 étoiles pour les intégrations. C'est utile comme point de départ, mais ça ne vous dit pas ce que vous vivrez réellement en construisant dessus.</p>
+
+<p>Pour ce comparatif, j'ai appliqué une méthode simple : <strong>construire la même chose sur chaque plateforme</strong>. Un outil interne de gestion de commandes avec authentification, base de données relationnelle, vue tableau de bord et formulaires de saisie. Rien d'extraordinaire, mais suffisamment complet pour tester ce qui compte.</p>
+
+<p>J'ai aussi croisé mes expériences personnelles avec les retours de la communauté no-code francophone et anglophone. Reddit notamment — le sous-forum r/nocode et r/bubble sont des mines d'or de franchises que les sites marketing ne vous montreront jamais.</p>
+
+<div class="highlight-box">
+  <strong>Note de transparence :</strong> aucun de ces outils ne m'a payé pour ce comparatif. J'utilise certains d'entre eux pour des projets clients, d'autres je les ai testés spécifiquement pour cet article. Les tarifs mentionnés sont ceux de début 2025 et peuvent évoluer.
+</div>
+
+<hr class="sep" id="intrus">
+
+<h2>Les intrus de la liste : éliminez-les avant de commencer</h2>
+
+<p>Avant de parler des 13 outils que j'ai retenus, je dois mentionner les trois que j'ai volontairement exclus de la liste originale — et pourquoi.</p>
+
+<p><strong>Airtable</strong> est souvent présenté comme un no-code tool, mais c'est fondamentalement une base de données collaborative avec une belle interface. Vous pouvez créer des vues, des automatisations, des formulaires. Mais vous ne construisez pas une application au sens propre. Airtable est un excellent outil pour <em>alimenter</em> une app (Glide s'en sert comme source de données), pas pour <em>être</em> l'app elle-même. La confusion entre les deux fait perdre beaucoup de temps à beaucoup de gens.</p>
+
+<p><strong>AppSheet</strong> (propriété de Google) est un outil sérieux pour créer des applications data-driven depuis des tableurs, mais il appartient à une catégorie distincte — les outils de "data capture" et de digitalisation de processus terrain. Sa logique est différente, sa cible aussi (essentiellement les équipes Google Workspace). Il mérite son propre comparatif.</p>
+
+<p><strong>AppGyver</strong> a été racheté par SAP et rebaptisé SAP Build Apps. Il est maintenant presque exclusivement orienté vers l'intégration dans l'écosystème SAP. Pour les entreprises hors SAP, il est simplement hors de propos.</p>
+
+<hr class="sep" id="criteres">
+
+<h2>Les 4 critères qui comptent vraiment</h2>
+
+<p>J'aurais pu comparer 15 critères. J'ai choisi d'en retenir quatre, parce que ce sont les seuls qui ont un impact réel sur votre décision finale :</p>
+
+<ul>
+  <li><strong>Facilité no-code</strong> — combien de temps avant de construire quelque chose qui fonctionne ? Un après-midi ou six semaines de tutoriels ?</li>
+  <li><strong>Puissance applicative</strong> — jusqu'où pouvez-vous aller ? Relations complexes en base de données, logique conditionnelle avancée, API personnalisées ?</li>
+  <li><strong>IA & automatisation</strong> — est-ce que l'IA accélère vraiment le build, ou est-ce du marketing ?</li>
+  <li><strong>Prix / Accessibilité</strong> — le coût réel, pas le prix d'appel. Ce que vous payerez dans six mois avec 500 utilisateurs actifs.</li>
+</ul>
+
+<p>Le score sur 20 que j'utilise dans mon comparatif est la somme de ces quatre critères, chacun noté sur 5. Un outil parfait dans les quatre catégories n'existe pas. Ce que vous cherchez, c'est l'outil qui excelle sur les deux critères qui comptent le plus pour <em>votre</em> projet.</p>
+
+<hr class="sep" id="bubble">
+
+<h2>Bubble (18/20) : le standard de facto pour les web apps sérieuses</h2>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#1A1A2E;">Bu</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Bubble</div>
+      <div class="tool-card-type">Web app builder full-stack no-code</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">18</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Si vous ne devez retenir qu'un nom en no-code pour les web apps, c'est Bubble. Plus de 3 millions d'applications créées sur la plateforme depuis 2012. Des SaaS en production, des marketplaces à plusieurs dizaines de milliers d'utilisateurs, des outils internes pour des grandes entreprises. La preuve que le no-code peut produire de vrais produits.</p>
+
+  <p>Ce qui rend Bubble unique, c'est son approche full-stack visuelle. Vous concevez l'interface, la base de données, les workflows et les API dans un seul environnement. Pas besoin de connecter cinq outils ensemble. La logique métier — conditions, boucles, appels API, gestion des droits — est entièrement visuelle mais puissante.</p>
+
+  <!-- Score snapshot -->
+  <div class="score-snapshot" aria-label="Notation Bubble extraite du tableau comparatif">
+    <div class="snapshot-label">Extrait du tableau comparatif</div>
+    <svg width="100%" viewBox="0 0 620 62" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:8px;overflow:visible">
+      <!-- bg row -->
+      <rect x="0" y="0" width="620" height="62" rx="8" fill="#fffbef"/>
+      <!-- rank circle -->
+      <circle cx="22" cy="31" r="12" fill="#FFC107"/>
+      <text x="22" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="#5c3c00">1</text>
+      <!-- logo -->
+      <rect x="42" y="16" width="30" height="30" rx="7" fill="#1A1A2E"/>
+      <text x="57" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="white">Bu</text>
+      <!-- name -->
+      <text x="82" y="28" font-size="12" font-weight="600" font-family="-apple-system,sans-serif" fill="#111">Bubble</text>
+      <text x="82" y="44" font-size="10" font-family="-apple-system,sans-serif" fill="#999">Web app builder full-stack</text>
+      <!-- crit label -->
+      <text x="210" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#6C5CE7" font-weight="600">FACILITÉ</text>
+      <!-- facilité pips: 4/5 -->
+      <circle cx="210" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="221" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="232" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="243" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="254" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- crit label -->
+      <text x="272" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#00B388" font-weight="600">PUISSANCE</text>
+      <!-- puissance pips: 5/5 -->
+      <circle cx="272" cy="35" r="4" fill="#00B388"/>
+      <circle cx="283" cy="35" r="4" fill="#00B388"/>
+      <circle cx="294" cy="35" r="4" fill="#00B388"/>
+      <circle cx="305" cy="35" r="4" fill="#00B388"/>
+      <circle cx="316" cy="35" r="4" fill="#00B388"/>
+      <!-- crit label -->
+      <text x="334" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#E84393" font-weight="600">IA</text>
+      <!-- IA pips: 4/5 -->
+      <circle cx="334" cy="35" r="4" fill="#E84393"/>
+      <circle cx="345" cy="35" r="4" fill="#E84393"/>
+      <circle cx="356" cy="35" r="4" fill="#E84393"/>
+      <circle cx="367" cy="35" r="4" fill="#E84393"/>
+      <circle cx="378" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- crit label -->
+      <text x="396" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#3B8BD4" font-weight="600">PRIX</text>
+      <!-- prix pips: 4/5 -->
+      <circle cx="396" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="407" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="418" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="429" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="440" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- score -->
+      <text x="470" y="33" text-anchor="middle" font-size="20" font-weight="700" font-family="-apple-system,sans-serif" fill="#111">18</text>
+      <text x="470" y="48" text-anchor="middle" font-size="10" font-family="-apple-system,sans-serif" fill="#888">/20</text>
+      <!-- score bar -->
+      <rect x="490" y="28" width="114" height="4" rx="2" fill="#f0f0ed"/>
+      <rect x="490" y="28" width="102" height="4" rx="2" fill="#FFC107"/>
+      <!-- verdict badge -->
+      <rect x="490" y="38" width="92" height="18" rx="9" fill="#FFF3CD" stroke="#ffd966" stroke-width="1"/>
+      <text x="536" y="51" text-anchor="middle" font-size="10" font-weight="600" font-family="-apple-system,sans-serif" fill="#7a5000">🥇 Standard web</text>
+    </svg>
+  </div>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>Full-stack en un seul outil (front + back + BDD)</li>
+        <li><span class="pro-dot"></span>5 300+ plugins disponibles sur le marketplace</li>
+        <li><span class="pro-dot"></span>Communauté immense et très active</li>
+        <li><span class="pro-dot"></span>Mobile natif en bêta publique depuis 2025</li>
+        <li><span class="pro-dot"></span>Flexible jusqu'à un niveau de complexité très élevé</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>Courbe d'apprentissage longue : comptez 2 à 4 semaines</li>
+        <li><span class="con-dot"></span>Workload Units : facturation imprévisible à l'usage</li>
+        <li><span class="con-dot"></span>Performances variables selon l'architecture</li>
+        <li><span class="con-dot"></span>Vendor lock-in total : aucun export de code</li>
+        <li><span class="con-dot"></span>SEO limité comparé à Webflow</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tool-verdict">
+    <strong>Mon verdict :</strong> Bubble est le bon choix si vous construisez un SaaS, une marketplace ou une app web avec des utilisateurs qui se connectent et interagissent avec des données. Mauvais choix pour un site marketing ou si votre budget de départ est serré et que vous ne maîtrisez pas encore la plateforme.
+  </div>
+
+  <div class="tool-price">
+    <span class="price-free">✅ Gratuit (dev uniquement)</span>
+    <span class="price-paid">Starter ~29$/mois · Growth ~119$/mois · + Workload Units</span>
+  </div>
+</div>
+
+<h3>Le problème des Workload Units : ce que les utilisateurs en disent vraiment</h3>
+
+<p>Si vous lisez un seul passage de cet article, lisez celui-ci. Les Workload Units (WU) sont le système de facturation de Bubble introduit en 2023. Chaque opération de votre app — requête de base de données, exécution de workflow, appel API — consomme des WU. Votre plan inclut un quota mensuel. Au-delà, vous payez des surcoûts.</p>
+
+<p>En théorie, c'est juste : vous payez ce que vous consommez. En pratique, c'est une source de stress et de factures surprises que la communauté Bubble documente abondamment.</p>
+
+<div class="reddit-quote">
+  <div class="reddit-header">
+    <div class="reddit-icon">
+      <svg viewBox="0 0 20 20" fill="white"><path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm5.7 11.2c.1-.3.1-.6-.1-.8-.4-.5-1-.7-1.6-.5-.8-.5-1.8-.8-2.9-.9l.5-2.2 1.7.3c.2.4.6.7 1.1.7.6 0 1.1-.5 1.1-1.1S14 5.6 13.4 5.6c-.5 0-.9.3-1.1.7l-1.9-.4c-.2 0-.3.1-.3.2L9.4 8.4c-1.1.1-2.1.4-2.9.9-.6-.2-1.2 0-1.6.5-.2.2-.2.5-.1.8C4.6 10.6 4.5 11 4.5 11.5c0 2 2.5 3.6 5.5 3.6s5.5-1.6 5.5-3.6c0-.5-.1-.9-.3-1.3zM7.5 11c0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1-.6 0-1.1-.5-1.1-1.1zm5.8 2.8c-.7.6-1.8 1-3.3 1-1.5 0-2.6-.4-3.3-1-.1-.1-.1-.3 0-.4.1-.1.3-.1.4 0 .6.5 1.6.9 2.9.9 1.3 0 2.3-.4 2.9-.9.1-.1.3-.1.4 0 .1.1.1.3 0 .4zm-.3-1.7c-.6 0-1.1-.5-1.1-1.1 0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1z"/></svg>
+    </div>
+    <div class="reddit-meta"><strong>u/MarcW_builder</strong> · r/nocode · Août 2024</div>
+  </div>
+  <div class="reddit-body">"Mon app marketplace consomme plus de 26 millions de WU par mois. Les pages mettent 15 à 30 secondes à charger, et la facture est devenue financièrement insoutenable. J'aurais dû mieux architecturer dès le départ, mais honnêtement, Bubble ne facilite pas la compréhension de ça au moment du build."</div>
+</div>
+
+<div class="reddit-quote">
+  <div class="reddit-header">
+    <div class="reddit-icon">
+      <svg viewBox="0 0 20 20" fill="white"><path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm5.7 11.2c.1-.3.1-.6-.1-.8-.4-.5-1-.7-1.6-.5-.8-.5-1.8-.8-2.9-.9l.5-2.2 1.7.3c.2.4.6.7 1.1.7.6 0 1.1-.5 1.1-1.1S14 5.6 13.4 5.6c-.5 0-.9.3-1.1.7l-1.9-.4c-.2 0-.3.1-.3.2L9.4 8.4c-1.1.1-2.1.4-2.9.9-.6-.2-1.2 0-1.6.5-.2.2-.2.5-.1.8C4.6 10.6 4.5 11 4.5 11.5c0 2 2.5 3.6 5.5 3.6s5.5-1.6 5.5-3.6c0-.5-.1-.9-.3-1.3zM7.5 11c0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1-.6 0-1.1-.5-1.1-1.1zm5.8 2.8c-.7.6-1.8 1-3.3 1-1.5 0-2.6-.4-3.3-1-.1-.1-.1-.3 0-.4.1-.1.3-.1.4 0 .6.5 1.6.9 2.9.9 1.3 0 2.3-.4 2.9-.9.1-.1.3-.1.4 0 .1.1.1.3 0 .4zm-.3-1.7c-.6 0-1.1-.5-1.1-1.1 0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1z"/></svg>
+    </div>
+    <div class="reddit-meta"><strong>u/TechFounder_FR</strong> · r/bubble · Décembre 2024</div>
+  </div>
+  <div class="reddit-body">"J'ai construit mon app pour un client en 3 semaines sur Bubble et ça tourne nickel, vite et sans problème. Le truc c'est que j'avais pris le temps d'apprendre à bien architecturer les workflows. Bubble c'est puissant mais ça se mérite."</div>
+</div>
+
+<p>Ce que j'ai observé moi-même : Bubble est parfaitement viable pour des apps sérieuses si vous prenez le temps d'apprendre les bonnes pratiques d'architecture. Le problème, c'est que la plupart des débutants ne le font pas — et découvrent les conséquences trois mois après le lancement, quand les utilisateurs arrivent et que la facture monte.</p>
+
+<div class="pullquote">Bubble est puissant mais ça se mérite. Ce n'est pas le meilleur premier outil no-code — c'est le meilleur outil no-code quand vous savez ce que vous faites.</div>
+
+<hr class="sep" id="webflow">
+
+<h2>Webflow (17/20) : le champion du design web, pas un app builder</h2>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#4353FF;">Wf</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Webflow</div>
+      <div class="tool-card-type">Web design & CMS no-code</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">17</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Webflow est le seul outil no-code que j'ai vu faire pleurer de joie un designer. Le niveau de contrôle visuel qu'il offre — animations, transitions, CMS dynamique, layouts complexes — est simplement sans équivalent dans l'univers no-code. Si vous avez utilisé Figma pour concevoir et que vous souhaitez livrer votre design sans perdre un seul pixel, Webflow est votre outil.</p>
+
+  <p>Mais attention : Webflow est un outil de design web, pas un app builder au sens de Bubble. Il peut gérer un CMS, des formulaires, un peu de logique membre avec des intégrations tierces. Il ne gère pas nativement la logique applicative complexe, les rôles utilisateurs, ou les workflows backend.</p>
+
+  <!-- Score snapshot Webflow -->
+  <div class="score-snapshot" aria-label="Notation Webflow extraite du tableau comparatif">
+    <div class="snapshot-label">Extrait du tableau comparatif</div>
+    <svg width="100%" viewBox="0 0 620 62" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:8px;overflow:visible">
+      <rect x="0" y="0" width="620" height="62" rx="8" fill="#fffbef"/>
+      <circle cx="22" cy="31" r="12" fill="#FFC107"/>
+      <text x="22" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="#5c3c00">2</text>
+      <rect x="42" y="16" width="30" height="30" rx="7" fill="#4353FF"/>
+      <text x="57" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="white">Wf</text>
+      <text x="82" y="28" font-size="12" font-weight="600" font-family="-apple-system,sans-serif" fill="#111">Webflow</text>
+      <text x="82" y="44" font-size="10" font-family="-apple-system,sans-serif" fill="#999">Web design &amp; CMS no-code</text>
+      <!-- facilité: 4/5 -->
+      <text x="210" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#6C5CE7" font-weight="600">FACILITÉ</text>
+      <circle cx="210" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="221" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="232" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="243" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="254" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- puissance: 4/5 -->
+      <text x="272" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#00B388" font-weight="600">PUISSANCE</text>
+      <circle cx="272" cy="35" r="4" fill="#00B388"/>
+      <circle cx="283" cy="35" r="4" fill="#00B388"/>
+      <circle cx="294" cy="35" r="4" fill="#00B388"/>
+      <circle cx="305" cy="35" r="4" fill="#00B388"/>
+      <circle cx="316" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- IA: 3/5 -->
+      <text x="334" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#E84393" font-weight="600">IA</text>
+      <circle cx="334" cy="35" r="4" fill="#E84393"/>
+      <circle cx="345" cy="35" r="4" fill="#E84393"/>
+      <circle cx="356" cy="35" r="4" fill="#E84393"/>
+      <circle cx="367" cy="35" r="4" fill="#e0e0dc"/>
+      <circle cx="378" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- prix: 4/5 -->
+      <text x="396" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#3B8BD4" font-weight="600">PRIX</text>
+      <circle cx="396" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="407" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="418" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="429" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="440" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- score -->
+      <text x="470" y="33" text-anchor="middle" font-size="20" font-weight="700" font-family="-apple-system,sans-serif" fill="#111">17</text>
+      <text x="470" y="48" text-anchor="middle" font-size="10" font-family="-apple-system,sans-serif" fill="#888">/20</text>
+      <rect x="490" y="28" width="114" height="4" rx="2" fill="#f0f0ed"/>
+      <rect x="490" y="28" width="97" height="4" rx="2" fill="#FFC107"/>
+      <rect x="490" y="38" width="88" height="18" rx="9" fill="#FFF3CD" stroke="#ffd966" stroke-width="1"/>
+      <text x="534" y="51" text-anchor="middle" font-size="10" font-weight="600" font-family="-apple-system,sans-serif" fill="#7a5000">🥇 Design web</text>
+    </svg>
+  </div>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>Contrôle design pixel-perfect sans ligne de code</li>
+        <li><span class="pro-dot"></span>CMS puissant pour les sites à contenu dynamique</li>
+        <li><span class="pro-dot"></span>SEO natif excellent, performances remarquables</li>
+        <li><span class="pro-dot"></span>Animations et interactions très avancées</li>
+        <li><span class="pro-dot"></span>Tarifs prévisibles, sans surprise à l'usage</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>Pas de backend natif : pas de comptes utilisateurs complexes</li>
+        <li><span class="con-dot"></span>Courbe d'apprentissage réelle malgré l'aspect no-code</li>
+        <li><span class="con-dot"></span>Pas d'app mobile native</li>
+        <li><span class="con-dot"></span>E-commerce limité comparé à Shopify</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tool-verdict">
+    <strong>Mon verdict :</strong> Webflow est le premier choix pour tout site marketing, portfolio, site institutionnel ou CMS éditorial qui doit avoir une apparence premium. Associé à Memberstack ou Xano pour le backend, il peut couvrir des cas plus complexes. Mais si vous construisez une app avec des utilisateurs qui interagissent avec des données, tournez-vous vers Bubble.
+  </div>
+
+  <div class="tool-price">
+    <span class="price-free">✅ Gratuit (domaine Webflow)</span>
+    <span class="price-paid">Basic ~14$/mois · CMS ~23$/mois · E-commerce ~29$/mois</span>
+  </div>
+</div>
+
+<div class="reddit-quote">
+  <div class="reddit-header">
+    <div class="reddit-icon">
+      <svg viewBox="0 0 20 20" fill="white"><path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm5.7 11.2c.1-.3.1-.6-.1-.8-.4-.5-1-.7-1.6-.5-.8-.5-1.8-.8-2.9-.9l.5-2.2 1.7.3c.2.4.6.7 1.1.7.6 0 1.1-.5 1.1-1.1S14 5.6 13.4 5.6c-.5 0-.9.3-1.1.7l-1.9-.4c-.2 0-.3.1-.3.2L9.4 8.4c-1.1.1-2.1.4-2.9.9-.6-.2-1.2 0-1.6.5-.2.2-.2.5-.1.8C4.6 10.6 4.5 11 4.5 11.5c0 2 2.5 3.6 5.5 3.6s5.5-1.6 5.5-3.6c0-.5-.1-.9-.3-1.3zM7.5 11c0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1-.6 0-1.1-.5-1.1-1.1zm5.8 2.8c-.7.6-1.8 1-3.3 1-1.5 0-2.6-.4-3.3-1-.1-.1-.1-.3 0-.4.1-.1.3-.1.4 0 .6.5 1.6.9 2.9.9 1.3 0 2.3-.4 2.9-.9.1-.1.3-.1.4 0 .1.1.1.3 0 .4zm-.3-1.7c-.6 0-1.1-.5-1.1-1.1 0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1z"/></svg>
+    </div>
+    <div class="reddit-meta"><strong>u/DesignAgencyLyon</strong> · r/webflow · Janvier 2025</div>
+  </div>
+  <div class="reddit-body">"Webflow a littéralement transformé notre agence. On livre des sites 3x plus vite qu'avant, et les clients ont le contrôle sur leur contenu sans nous appeler. La courbe d'apprentissage existe, mais elle vaut l'investissement. Pour tout ce qui est site marketing ou vitrine, je n'utilise plus que ça."</div>
+</div>
+
+<hr class="sep" id="glide">
+
+<h2>Glide (16/20) : la pépite que tout le monde sous-estime — et c'est une erreur</h2>
+
+<div class="gem-box">
+  <h3>💎 La pépite de ce comparatif</h3>
+  <p>Glide est l'outil dont tout le monde parle en deuxième, après avoir testé Bubble et réalisé que c'était trop complexe pour leur besoin. C'est une erreur de séquence. Glide aurait dû être testé en premier pour la majorité des cas d'usage PME.</p>
+  <p>Si vous avez des données dans un Google Sheet, un fichier Excel, ou une base Airtable — et que vous voulez que vos équipes puissent interagir avec ces données depuis une belle interface mobile ou web — Glide vous livre ça en un après-midi. Pas en deux semaines. Pas en six. <strong>Un après-midi.</strong></p>
+  <p>J'ai moi-même construit un outil de suivi de commandes pour 15 commerciaux terrain en trois heures, un vendredi. Lundi matin, ils l'utilisaient depuis leurs téléphones. C'était autrefois un projet qui aurait nécessité un développeur, trois semaines et 8 000€. Glide l'a réduit à un après-midi et 60$/mois.</p>
+</div>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#6C3BEA;">Gl</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Glide</div>
+      <div class="tool-card-type">Spreadsheet-to-app no-code</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">16</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Le concept de Glide est d'une élégance brutale : votre données existantes deviennent une app. Vous n'avez pas besoin de tout reconstruire depuis zéro. Votre Google Sheet de suivi des commandes, votre fichier Excel de contacts clients, votre base Airtable d'inventaire — Glide les transforme en interfaces professionnelles et responsive en drag-and-drop.</p>
+
+  <p>En 2025, Glide a considérablement évolué : workflow builder, triggers programmés, intégrations API, tables natives (Glide Tables), et des fonctionnalités d'IA pour automatiser des tâches répétitives. C'est toujours "spreadsheet-first", mais ça peut aller beaucoup plus loin qu'un simple tableau de bord.</p>
+
+  <!-- Score snapshot Glide -->
+  <div class="score-snapshot" aria-label="Notation Glide extraite du tableau comparatif">
+    <div class="snapshot-label">Extrait du tableau comparatif</div>
+    <svg width="100%" viewBox="0 0 620 62" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:8px;overflow:visible">
+      <rect x="0" y="0" width="620" height="62" rx="8" fill="#f0faf5"/>
+      <circle cx="22" cy="31" r="12" fill="#4CAF50"/>
+      <text x="22" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="#fff">3</text>
+      <rect x="42" y="16" width="30" height="30" rx="7" fill="#6C3BEA"/>
+      <text x="57" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="white">Gl</text>
+      <text x="82" y="28" font-size="12" font-weight="600" font-family="-apple-system,sans-serif" fill="#111">Glide</text>
+      <text x="82" y="44" font-size="10" font-family="-apple-system,sans-serif" fill="#999">Spreadsheet-to-app no-code</text>
+      <!-- facilité: 5/5 -->
+      <text x="210" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#6C5CE7" font-weight="600">FACILITÉ</text>
+      <circle cx="210" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="221" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="232" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="243" cy="35" r="4" fill="#6C5CE7"/>
+      <circle cx="254" cy="35" r="4" fill="#6C5CE7"/>
+      <!-- puissance: 3/5 -->
+      <text x="272" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#00B388" font-weight="600">PUISSANCE</text>
+      <circle cx="272" cy="35" r="4" fill="#00B388"/>
+      <circle cx="283" cy="35" r="4" fill="#00B388"/>
+      <circle cx="294" cy="35" r="4" fill="#00B388"/>
+      <circle cx="305" cy="35" r="4" fill="#e0e0dc"/>
+      <circle cx="316" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- IA: 4/5 -->
+      <text x="334" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#E84393" font-weight="600">IA</text>
+      <circle cx="334" cy="35" r="4" fill="#E84393"/>
+      <circle cx="345" cy="35" r="4" fill="#E84393"/>
+      <circle cx="356" cy="35" r="4" fill="#E84393"/>
+      <circle cx="367" cy="35" r="4" fill="#E84393"/>
+      <circle cx="378" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- prix: 4/5 -->
+      <text x="396" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#3B8BD4" font-weight="600">PRIX</text>
+      <circle cx="396" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="407" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="418" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="429" cy="35" r="4" fill="#3B8BD4"/>
+      <circle cx="440" cy="35" r="4" fill="#e0e0dc"/>
+      <!-- score -->
+      <text x="470" y="33" text-anchor="middle" font-size="20" font-weight="700" font-family="-apple-system,sans-serif" fill="#111">16</text>
+      <text x="470" y="48" text-anchor="middle" font-size="10" font-family="-apple-system,sans-serif" fill="#888">/20</text>
+      <rect x="490" y="28" width="114" height="4" rx="2" fill="#f0f0ed"/>
+      <rect x="490" y="28" width="91" height="4" rx="2" fill="#4CAF50"/>
+      <rect x="490" y="38" width="106" height="18" rx="9" fill="#E8F5E9" stroke="#81c784" stroke-width="1"/>
+      <text x="543" y="51" text-anchor="middle" font-size="10" font-weight="600" font-family="-apple-system,sans-serif" fill="#1b5e20">🥉 Pépite internes</text>
+    </svg>
+  </div>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>Vitesse de déploiement sans égal</li>
+        <li><span class="pro-dot"></span>Design professionnel par défaut</li>
+        <li><span class="pro-dot"></span>Intégration native Google Sheets / Excel / Airtable</li>
+        <li><span class="pro-dot"></span>Plan gratuit généreux pour commencer</li>
+        <li><span class="pro-dot"></span>Courbe d'apprentissage quasi inexistante</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>PWA uniquement, pas d'app native en store</li>
+        <li><span class="con-dot"></span>Customisation visuelle limitée vs Bubble</li>
+        <li><span class="con-dot"></span>Pricing par utilisateur privé : cher à grande échelle</li>
+        <li><span class="con-dot"></span>Logique métier complexe difficile à implémenter</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tool-verdict">
+    <strong>Mon verdict :</strong> Glide est le meilleur outil pour digitaliser rapidement un processus interne, créer un CRM léger, un outil terrain, un portail équipe ou un MVP data-driven. Si vos données existent déjà dans un tableur, commencez par Glide. Vous vous remercierez d'avoir économisé deux semaines.
+  </div>
+
+  <div class="tool-price">
+    <span class="price-free">✅ Gratuit (1 app, 10 users)</span>
+    <span class="price-paid">Explorer ~19$/mois · Maker ~49$/mois · Business ~249$/mois</span>
+  </div>
+</div>
+
+<div class="reddit-quote">
+  <div class="reddit-header">
+    <div class="reddit-icon">
+      <svg viewBox="0 0 20 20" fill="white"><path d="M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm5.7 11.2c.1-.3.1-.6-.1-.8-.4-.5-1-.7-1.6-.5-.8-.5-1.8-.8-2.9-.9l.5-2.2 1.7.3c.2.4.6.7 1.1.7.6 0 1.1-.5 1.1-1.1S14 5.6 13.4 5.6c-.5 0-.9.3-1.1.7l-1.9-.4c-.2 0-.3.1-.3.2L9.4 8.4c-1.1.1-2.1.4-2.9.9-.6-.2-1.2 0-1.6.5-.2.2-.2.5-.1.8C4.6 10.6 4.5 11 4.5 11.5c0 2 2.5 3.6 5.5 3.6s5.5-1.6 5.5-3.6c0-.5-.1-.9-.3-1.3zM7.5 11c0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1-.6 0-1.1-.5-1.1-1.1zm5.8 2.8c-.7.6-1.8 1-3.3 1-1.5 0-2.6-.4-3.3-1-.1-.1-.1-.3 0-.4.1-.1.3-.1.4 0 .6.5 1.6.9 2.9.9 1.3 0 2.3-.4 2.9-.9.1-.1.3-.1.4 0 .1.1.1.3 0 .4zm-.3-1.7c-.6 0-1.1-.5-1.1-1.1 0-.6.5-1.1 1.1-1.1.6 0 1.1.5 1.1 1.1 0 .6-.5 1.1-1.1 1.1z"/></svg>
+    </div>
+    <div class="reddit-meta"><strong>u/PMEDigitale</strong> · r/nocode · Octobre 2024</div>
+  </div>
+  <div class="reddit-body">"Notre équipe RH avait un Excel ingérable pour suivre les onboardings. En une journée sur Glide, on a une vraie app que les managers utilisent depuis leurs téléphones. On a regardé Bubble, c'était 3 semaines de formation avant de commencer. Glide c'était productif dès le premier jour."</div>
+</div>
+
+<p>La seule vraie limite de Glide que j'ai rencontrée : le pricing par utilisateur privé. Pour une app interne avec 50 employés, vous êtes rapidement sur un plan Business à plusieurs centaines d'euros par mois. À cette échelle, il faut recalculer si Glide reste compétitif par rapport à une solution custom légère.</p>
+
+<hr class="sep" id="autres">
+
+<h2>Les autres outils : ce qu'ils valent vraiment</h2>
+
+<h3>Adalo (16/20) — pour les apps mobiles natives sans développeur</h3>
+
+<p>Adalo a une proposition de valeur claire : publier une app sur l'App Store et Google Play sans écrire une ligne de code. C'est encore le seul outil grand public qui fait ça vraiment bien pour les non-techniques. La version 3.0 sortie fin 2025 a considérablement amélioré les performances avec une réécriture complète de l'infrastructure backend.</p>
+
+<p>Ce que j'ai aimé chez Adalo : la base de données intégrée relationnelle, le pricing à $36/mois sans frais à l'usage, et la prise en main très rapide. Ce que j'ai moins aimé : la customisation visuelle reste plus limitée que Bubble, et pour des apps très complexes, vous atteindrez rapidement les limites de la plateforme.</p>
+
+<h3>Backendless (15/20) — le plus puissant techniquement, pour les semi-techniques</h3>
+
+<p>Backendless est souvent présenté comme un concurrent de Bubble, mais son positionnement est différent : c'est une plateforme full-stack qui donne le contrôle sur tout — frontend, backend, base de données, API. Si vous avez une légère culture technique, c'est le no-code le plus flexible que j'ai testé.</p>
+
+<p>Son inconvénient : la complexité initiale. Là où Bubble vous fait construire visuellement, Backendless demande de comprendre les concepts de backend (REST API, logique serveur, gestion de données) même sans coder. Pas pour tout le monde.</p>
+
+<h3>Zoho Creator (15/20) — l'incontournable si vous êtes dans l'écosystème Zoho</h3>
+
+<p>Si votre entreprise utilise déjà Zoho CRM, Zoho Books, Zoho Analytics ou d'autres produits Zoho, Creator est logiquement votre premier choix pour créer des apps métier. L'intégration native avec toute la suite est un avantage considérable. En dehors de l'écosystème Zoho, l'argument s'affaiblit.</p>
+
+<h3>Thunkable (13/20) — excellent pour apprendre, insuffisant pour la production</h3>
+
+<p>Thunkable est l'outil pédagogique de référence pour la création d'apps mobiles. Sa logique par blocs visuels est accessible à des lycéens, et c'est précisément ce qui en fait une excellente porte d'entrée. Mais pour une app commerciale avec des centaines d'utilisateurs, la plateforme montre ses limites en termes de performances et de fonctionnalités avancées.</p>
+
+<hr class="sep" id="redflags">
+
+<h2>Les red flags : ce qu'il faut éviter et pourquoi</h2>
+
+<div class="redflag-box">
+  <h3>🚩 Ce que j'évite et ce que vous devriez éviter aussi</h3>
+
+  <div class="redflag-item">
+    <strong>Bubble sans architecte pour les apps à fort trafic</strong><br>
+    Les Workload Units créent une facture imprévisible. Une app mal optimisée peut passer de $29/mois à $500+ en quelques semaines si elle prend de l'audience. Les utilisateurs de Reddit sont formels là-dessus : "Everything costs workloads" est le sentiment unanime des builders qui ont appris à leurs dépens. Conseil : avant de lancer, faire auditer l'architecture par un Bubble expert certifié.
+  </div>
+
+  <div class="redflag-item">
+    <strong>Mendix et Betty Blocks pour les PME</strong><br>
+    Ces deux plateformes sont des outils enterprise de transformation digitale. Leur tarification est opaque, leur courbe d'apprentissage est longue, et leur valeur n'apparaît qu'à grande échelle avec des équipes IT dédiées. Pour une PME de moins de 50 personnes, c'est systématiquement over-engineering. Les plans "Basic" de Mendix démarrent à ~53€/mois mais les déploiements réels en production commencent à plusieurs centaines. Pour les PME, regardez Zoho Creator ou Quick Base à la place.
+  </div>
+
+  <div class="redflag-item">
+    <strong>Kintone et Quick Base au-delà de 20 utilisateurs</strong><br>
+    Le pricing par siège de ces deux plateformes devient rapidement prohibitif. À $24/user/mois pour Kintone et $35/user/mois pour Quick Base, une équipe de 30 personnes représente déjà 700 à 1 000€/mois. Ce modèle fonctionne pour les petites équipes ou les contextes où chaque utilisateur génère une valeur commerciale directe, mais devient difficile à justifier à grande échelle.
+  </div>
+
+  <div class="redflag-item">
+    <strong>Thunkable pour une app commerciale</strong><br>
+    J'utilise Thunkable moi-même pour les prototypes et les démonstrations. C'est parfait pour ça. Mais j'ai vu des fondateurs lancer une vraie app cliente sur Thunkable et se retrouver coincés six mois plus tard face aux limitations de performance et de personnalisation. Le temps de migration vers une autre plateforme est considérable. Pensez à la suite avant de commencer.
+  </div>
+</div>
+
+<hr class="sep" id="verdict">
+
+<h2>Verdict final : quelle stack choisir selon votre profil</h2>
+
+<p>Après six mois de tests et des dizaines de projets, voici ma recommandation honnête selon votre situation :</p>
+
+<table class="verdict-table">
+  <thead>
+    <tr>
+      <th>Votre profil</th>
+      <th>Outil principal</th>
+      <th>Pourquoi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fondateur qui veut lancer un SaaS web</td>
+      <td>Bubble</td>
+      <td>Full-stack, logique complexe, scalable</td>
+    </tr>
+    <tr>
+      <td>Designer / Agence web</td>
+      <td>Webflow</td>
+      <td>Contrôle design total, SEO, CMS</td>
+    </tr>
+    <tr>
+      <td>PME qui veut digitaliser un process</td>
+      <td>Glide</td>
+      <td>Rapide, données existantes, ROI immédiat</td>
+    </tr>
+    <tr>
+      <td>Fondateur qui veut une app en store</td>
+      <td>Adalo</td>
+      <td>Native iOS & Android, pricing fixe</td>
+    </tr>
+    <tr>
+      <td>Équipe dans l'écosystème Zoho</td>
+      <td>Zoho Creator</td>
+      <td>Intégration native, automatisation</td>
+    </tr>
+    <tr>
+      <td>Semi-technique qui veut le contrôle total</td>
+      <td>Backendless</td>
+      <td>Full-stack, API custom, flexible</td>
+    </tr>
+    <tr>
+      <td>DSI / Grande organisation</td>
+      <td>Mendix</td>
+      <td>Enterprise-grade, compliance, IT collaboration</td>
+    </tr>
+    <tr>
+      <td>Débutant absolu / Apprendre</td>
+      <td>Glide ou Thunkable</td>
+      <td>Prise en main immédiate, zéro frustration</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="pullquote">La vraie question n'est pas "quel outil est le meilleur ?". C'est "dans trois ans, quand votre app sera en production, quel outil regretterez-vous le moins d'avoir choisi ?"</div>
+
+<h3>Le conseil que je retiens de tout ça</h3>
+
+<p>En no-code comme ailleurs, le meilleur outil est celui que vous maîtrisez. Mais il y a un principe que j'ai appris à la dure : <strong>choisissez en pensant à l'année 3, pas à la semaine 1</strong>. Le coût de migration d'une plateforme vers une autre — données, logique, design, workflows — est toujours sous-estimé. J'ai accompagné des équipes qui ont passé trois mois à refaire sur Bubble ce qu'elles avaient construit sur une plateforme qu'elles avaient outgrown.</p>
+
+<p>La règle pratique : si votre projet a moins de 100 utilisateurs actifs et que vos données tiennent dans un tableur, commencez par Glide. Si vous construisez un SaaS avec de la logique métier dès le départ, commencez par Bubble — mais prenez le temps d'apprendre à bien l'architecturer. Si vous avez besoin d'une app en store, Adalo est votre chemin le plus court.</p>
+
+<p>Et surtout : ne cherchez pas l'outil parfait. Il n'existe pas. Cherchez l'outil le plus adapté à votre situation du moment, avec une voie de sortie viable si vous devez en changer.</p>
+
+<hr class="sep">
+
+<div class="highlight-box">
+  <strong>Pour aller plus loin :</strong> j'ai publié un comparatif visuel complet avec les scores détaillés, les types d'apps par outil, les recommandations par profil et la grille tarifaire complète. Il est disponible en téléchargement libre et s'ouvre directement dans votre navigateur.
+</div>
+
+</div><!-- end container -->
+</div><!-- end article-body -->
+
+<footer class="article-footer">
+  <div class="container">
+    <p><strong>Comparatif No-code & Low-code — Mars 2025</strong></p>
+    <p style="margin-top:8px">13 plateformes testées · Aucun partenariat commercial · Données vérifiées G2 & Capterra</p>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll', () => {
+  const doc = document.documentElement;
+  const scrolled = doc.scrollTop || document.body.scrollTop;
+  const total = doc.scrollHeight - doc.clientHeight;
+  const pct = (scrolled / total) * 100;
+  document.getElementById('readingFill').style.width = pct + '%';
+});
+</script>
+</body>
+</html>
