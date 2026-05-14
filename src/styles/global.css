@@ -154,10 +154,10 @@ img { max-width: 100%; height: auto; }
 .s-title { font-size: 22px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
 .s-sub { font-size: 13px; color: var(--text-muted); margin-top: 8px; display: block; }
 .cat-grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 10px; }
-.cpill { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px 12px; border-radius: 14px; border: 1.5px solid; cursor: pointer; transition: all .18s; font-family: inherit; text-align: left; background: none; }
+.cpill { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 12px; border-radius: 14px; border: 1.5px solid; cursor: pointer; transition: all .18s; font-family: inherit; text-align: center; background: none; }
 .cpill:hover { transform: translateY(-2px); }
 .cpill-icon { font-size: 22px; line-height: 1; }
-.cpill-label { font-size: 12.5px; font-weight: 700; line-height: 1.2; }
+.cpill-label { font-size: 12.5px; font-weight: 700; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cpill-count { font-size: 10.5px; font-family: var(--font-mono); font-weight: 600; margin-top: 8px; }
 .cpill-dark .cpill-label, .cpill-dark .cpill-count, .cpill-dark { color: #fff; }
 
