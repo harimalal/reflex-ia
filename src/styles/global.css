@@ -82,6 +82,24 @@ img { max-width: 100%; height: auto; }
 .hc-foot { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 11px; color: var(--text-muted); display: flex; justify-content: space-between; }
 .hc-lnk { color: var(--purple); font-weight: 600; }
 
+/* CAROUSEL */
+.carousel-container { position: relative; width: 100%; max-width: 100%; }
+.carousel-slides { display: flex; transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+.carousel-slide { min-width: 100%; padding: 20px; display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center; }
+.carousel-tool-icon { font-size: 42px; }
+.carousel-tool-name { font-size: 16px; font-weight: 700; color: var(--ink); }
+.carousel-tool-desc { font-size: 14px; color: var(--text); line-height: 1.4; max-width: 280px; }
+.carousel-dots { display: flex; gap: 8px; justify-content: center; margin-top: 16px; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #ddd; cursor: pointer; transition: background 0.3s; }
+.dot.active { background: var(--ink); }
+
+@media (max-width: 768px) {
+  .carousel-slide { padding: 16px; }
+  .carousel-tool-icon { font-size: 36px; }
+  .carousel-tool-name { font-size: 14px; }
+  .carousel-tool-desc { font-size: 13px; }
+}
+
 /* CATEGORIES */
 .cats { padding: 56px 0; background: var(--white); border-top: 1px solid var(--border); }
 .sw { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
