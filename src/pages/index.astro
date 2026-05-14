@@ -141,24 +141,27 @@ function hexToRgba(hex: string, alpha: number): string {
       </div>
     </div>
     <div class="cat-grid">
-      {categories.map((cat, i) => (
-        <a href={cat.href} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
-          style={{
-            background: i === 0 ? cat.color : hexToRgba(cat.color, 0.10),
-            borderColor: i === 0 ? cat.color : hexToRgba(cat.color, 0.25),
-            color: cat.color,
-          }}>
-          {cat.icon ? (
-            <span class="cpill-icon" style={{ color: i === 0 ? '#fff' : cat.color }}>
-              <img src={`/assets/category-icons/${cat.icon}`} alt={cat.label} />
-            </span>
-          ) : (
-            <span class="cpill-icon">★</span>
-          )}
-          <span class="cpill-label" style={{ color: i === 0 ? '#fff' : '#111' }}>{cat.label}</span>
-          <span class="cpill-count" style={{ color: i === 0 ? 'rgba(255,255,255,.85)' : hexToRgba(cat.color, 0.85) }}>{cat.count} articles</span>
-        </a>
-      ))}
+      {categories.map((cat, i) => {
+        const bgColor = i === 0 ? cat.color : hexToRgba(cat.color, 0.10);
+        const borderColor = i === 0 ? cat.color : hexToRgba(cat.color, 0.25);
+        const labelColor = i === 0 ? '#fff' : '#111';
+        const countColor = i === 0 ? 'rgba(255,255,255,.85)' : hexToRgba(cat.color, 0.85);
+        const iconColor = i === 0 ? '#fff' : cat.color;
+        return (
+          <a href={cat.href} class={`cpill${i === 0 ? ' cpill-dark' : ''}`}
+            style={`background:${bgColor};border-color:${borderColor};color:${cat.color}`}>
+            {cat.icon ? (
+              <span class="cpill-icon" style={`color:${iconColor}`}>
+                <img src={`/assets/category-icons/${cat.icon}`} alt={cat.label} />
+              </span>
+            ) : (
+              <span class="cpill-icon">★</span>
+            )}
+            <span class="cpill-label" style={`color:${labelColor}`}>{cat.label}</span>
+            <span class="cpill-count" style={`color:${countColor}`}>{cat.count} articles</span>
+          </a>
+        );
+      })}
     </div>
   </div>
 </section>
@@ -200,7 +203,7 @@ function hexToRgba(hex: string, alpha: number): string {
 
     {featured && (
       <a href={`/blog/${featured.data.permalink}`} class="art-featured art-featured--full">
-        <div class={`af-cover`} style={{ background: gradientMap[featured.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)' }}>
+        <div class="af-cover" style={`background:${gradientMap[featured.data.format] || 'linear-gradient(135deg, #6C5CE7 0%, #5E4CB8 100%)'}`}>
           <span class="af-une">&starf; À la une</span>
           <div class="af-tags">
             {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
