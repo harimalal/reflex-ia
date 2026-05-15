@@ -5,16 +5,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 export async function getStaticPaths() {
   const allPosts = await getCollection('blog');
 
-  // Anciennes catégories (blog_*, compare_*)
-  const oldCategories = [
+  const categories = [
+    // Toutes les catégories
     { slug: 'outils-ia',       label: 'Outils IA' },
     { slug: 'comparatifs',     label: 'Comparatifs' },
     { slug: 'tutoriels',       label: 'Tutoriels' },
     { slug: 'build-in-public', label: 'Build in public' },
-  ];
-
-  // Nouvelles catégories (article_*, article-*)
-  const newCategories = [
     { slug: 'redaction',           label: 'Rédaction' },
     { slug: 'creation-de-sites',   label: 'Création de sites' },
     { slug: 'creation-de-contenu', label: 'Création de contenu' },
@@ -25,20 +21,10 @@ export async function getStaticPaths() {
     { slug: 'productivite',        label: 'Productivité' },
   ];
 
-  const allCategories = [...oldCategories, ...newCategories];
-
-  return allCategories.map(cat => {
-    let posts;
-    if (oldCategories.find(c => c.slug === cat.slug)) {
-      // Anciennes catégories : filter par id
-      posts = allPosts
-        .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
-        .filter(p => p.data.categorie === cat.label);
-    } else {
-      // Nouvelles catégories : filter par categorie field
-      posts = allPosts
-        .filter(p => p.data.categorie === cat.label);
-    }
+  return categories.map(cat => {
+    // Filter par categorie field pour TOUS les articles
+    const posts = allPosts
+      .filter(p => p.data.categorie === cat.label);
 
     return {
       params: { categorie: cat.slug },
