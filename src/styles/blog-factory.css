@@ -130,6 +130,14 @@ html { scroll-behavior: smooth; }
 }
 .bf-article-body p { margin-bottom: 22px; color: #333; }
 .bf-article-body p:first-of-type { font-size: 19px; line-height: 1.75; }
+.bf-article-body > .bf-container > p:first-child::first-letter {
+  font-size: 72px;
+  font-weight: 700;
+  float: left;
+  line-height: 0.75;
+  padding: 8px 12px 4px 0;
+  color: #111;
+}
 .bf-article-body ul,
 .bf-article-body ol { margin: 18px 0 24px 24px; color: #333; }
 .bf-article-body ul li,
@@ -278,7 +286,31 @@ html { scroll-behavior: smooth; }
 }
 
 /* ── Pricing Block (Badges 1 ligne) ── */
+.tool-price {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #f0f0ed;
+}
+.price-free {
+  background: rgba(76, 175, 80, 0.15);
+  color: #2e5233;
+  border: 1px solid #81c784;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.price-paid {
+  font-size: 12px;
+  color: #666;
+}
+
 .pricing-intro {
+
   font-family: var(--font);
   font-size: 12px; color: #555; line-height: 1.6;
   margin: 16px 0 10px; font-style: italic;

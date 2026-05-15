@@ -4,7 +4,7 @@ const CATEGORIES = [
   { id: 'site',      label: 'Création de sites', color: '#3B8BD4', icon: '🌐', count: 12 },
   { id: 'contenu',   label: 'Création de contenu', color: '#E84393', icon: '🎨', count: 24 },
   { id: 'auto',      label: 'Automatisation', color: '#FF6B35', icon: '⚙️', count: 15 },
-  { id: 'code',      label: 'Claude Code & dev', color: '#111111', icon: '⌘', count: 9 },
+  { id: 'code',      label: 'Claude Code', color: '#111111', icon: '⌘', count: 9 },
   { id: 'agents',    label: 'Agents IA', color: '#00B388', icon: '🤖', count: 11 },
   { id: 'systemes',  label: 'Systèmes IA', color: '#8D6E63', icon: '◈', count: 7 },
   { id: 'productivity', label: 'Productivité', color: '#FFC107', icon: '⚡', count: 14 },
