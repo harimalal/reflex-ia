@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
 import BlogFactoryLayout from '../../layouts/BlogFactoryLayout.astro';
 import HtmlArticleLayout from '../../layouts/HtmlArticleLayout.astro';
+import ArticleRichLayout from '../../layouts/ArticleRichLayout.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -21,7 +22,11 @@ if (charte !== 'html-native') {
 }
 ---
 
-{charte === 'visual' ? (
+{charte === 'rich' ? (
+  <ArticleRichLayout post={post}>
+    <Content />
+  </ArticleRichLayout>
+) : charte === 'visual' ? (
   <BlogFactoryLayout post={post}>
     <Content />
   </BlogFactoryLayout>

@@ -1,0 +1,54 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import BaseLayout from './BaseLayout.astro';
+import '../styles/article-components.css';
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+}
+
+const { post } = Astro.props;
+const { title, description, date, keywords = [], author = 'Reflex IA', canonical, permalink, categorie, accent } = post.data;
+
+const slug = permalink ?? post.slug;
+const canonicalUrl = canonical ?? `https://reflexia.com/blog/${slug}`;
+const accentColor = accent ?? '#6C5CE7';
+
+const catSlug = (categorie ?? '').toLowerCase()
+  .replace(/\s+/g, '-')
+  .replace(/[éè]/g, 'e')
+  .replace(/à/g, 'a');
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "datePublished": new Date(date).toISOString().split('T')[0],
+  "dateModified": new Date(date).toISOString().split('T')[0],
+  "author": { "@type": "Person", "name": author },
+  "publisher": { "@type": "Organization", "name": "Reflex IA" },
+  "url": canonicalUrl,
+};
+---
+
+<BaseLayout title={title} description={description} canonical={canonicalUrl} activeNav={catSlug}>
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
+
+  <div class="rich-wrapper" style={`--accent: ${accentColor};`}>
+    <slot />
+  </div>
+
+</BaseLayout>
+
+<script>
+  window.addEventListener('scroll', () => {
+    const f = document.getElementById('rFill');
+    if (!f) return;
+    const s = document.documentElement.scrollTop || document.body.scrollTop;
+    const t = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    f.style.width = (s / t * 100) + '%';
+  });
+</script>
