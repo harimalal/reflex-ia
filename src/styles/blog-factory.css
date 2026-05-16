@@ -38,6 +38,7 @@ html { scroll-behavior: smooth; }
 
 /* ── Article Header ── */
 .bf-article-header {
+  background: #111 !important;
   color: #fff;
   padding: 64px 0 56px;
 }
