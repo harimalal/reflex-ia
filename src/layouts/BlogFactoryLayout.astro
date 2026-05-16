@@ -18,6 +18,8 @@ const {
   canonical,
   permalink,
   categorie,
+  tags = [],
+  charte = 'rich',
   kicker,
   standfirst,
   hideHeader = false,
@@ -82,6 +84,12 @@ const jsonLd = {
               <div>{author}</div>
             </>
           )}
+          {tags.slice(0, 3).map((tag: string) => (
+            <>
+              <div class="meta-dot">·</div>
+              <div class="meta-tag">{tag}</div>
+            </>
+          ))}
         </div>
       </div>
     </div>
@@ -90,7 +98,7 @@ const jsonLd = {
   <!-- Grille contenu + sidebar (même structure qu'ArticleLayout) -->
   <div class="content">
     <main class="main">
-      <div class="bf-article-body" style="padding: 36px 48px 56px;">
+      <div class="bf-article-body" style={charte === 'visual' ? 'padding: 0;' : 'padding: 36px 48px 56px;'}>
         <slot />
       </div>
     </main>

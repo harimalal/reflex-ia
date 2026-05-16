@@ -13,18 +13,6 @@ standfirst: "Quel assistant email IA choisir en 2026 ? Superhuman, Shortwave ou 
 keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage email", "inbox zero", "make chatgpt email"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="container">
-<div class="kicker">Systèmes IA · Mai 2026</div>
-<h1>Construire un assistant IA personnel pour gérer vos emails</h1>
-<p class="standfirst">Superhuman à 30$/mois, Shortwave à 9$/mois, Spark AI à 5$/mois — ou zéro, avec Make + GPT API. Comparatif honnête, prix réels, avis terrain, et guide pour construire son propre triage Gmail.</p>
-<div class="meta">
-<span>Mai 2026</span><span class="meta-dot">·</span><span>Lecture : ~14 min</span><span class="meta-dot">·</span><span class="meta-tag">Intermédiaire</span><span class="meta-tag">Systèmes IA</span><span class="meta-tag">Evergreen</span>
-</div>
-</div>
-</header>
 
 <div class="article-body">
 <div class="container">

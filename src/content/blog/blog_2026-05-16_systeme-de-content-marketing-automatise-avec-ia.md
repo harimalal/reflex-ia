@@ -13,18 +13,6 @@ standfirst: "Comment automatiser son content marketing avec l'IA ? Solutions all
 keywords: ["content marketing ia", "jasper", "contents.com", "automatisation contenu", "pipeline seo", "narrato", "make workflow", "rédaction ia scale"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="container">
-<div class="kicker">Systèmes IA · Mai 2026</div>
-<h1>Système de content marketing automatisé avec IA</h1>
-<p class="standfirst">Plan · rédaction · SEO · publication · à l'échelle. Comparatif Jasper, Contents.com, Narrato et pipeline custom Notion + Claude + Make + WordPress — avec les coûts réels et le verdict par profil.</p>
-<div class="meta">
-<span>Mai 2026</span><span class="meta-dot">·</span><span>Lecture : ~14 min</span><span class="meta-dot">·</span><span class="meta-tag">Content Marketing</span><span class="meta-tag">IA</span><span class="meta-tag">Automatisation</span>
-</div>
-</div>
-</header>
 
 <div class="article-body">
 <div class="container">

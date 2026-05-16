@@ -24,7 +24,6 @@ hideHeader: false
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-.sidebar { display: none !important; }
 :root { --accent: #FF6B35; }
 body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New Roman', serif; font-size: 17px; line-height: 1.8; }
 .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
@@ -145,22 +144,9 @@ body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New R
 }
 </style>
 
-<script>
-window.addEventListener('scroll', () => {
-  const doc = document.documentElement;
-  const s = doc.scrollTop || document.body.scrollTop;
-  const t = doc.scrollHeight - doc.clientHeight;
-  const f = document.getElementById('rFill');
-  if (f) f.style.width = (s / t * 100) + '%';
-});
-</script>
-
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
 
 <div class="article-body">
 <div class="container">
-
-<h1>OpenRouter vs Ollama : lequel choisir en 2026 ?</h1>
 
 Tu développes des applis, tu générez du contenu en masse — articles, scripts, posts vidéo. Tes coûts token explosent ou tu dois jongler entre plusieurs fournisseurs. C'est le même problème : tu as besoin d'accéder à des modèles LLM fiables depuis ton code, mais tu veux une stabilité prévisible et des coûts maîtrisés.
 

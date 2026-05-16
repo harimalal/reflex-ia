@@ -13,18 +13,6 @@ standfirst: "Quels prompts IA faire tourner chaque jour en freelance ? Voici 10 
 keywords: ["prompts ia freelance", "bibliothèque prompts notion", "templates ia freelance", "chatgpt freelance productivité"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="container">
-<div class="kicker">Bases & Hacks · Mai 2026</div>
-<h1>10 prompts puissants pour gagner 2h par jour (freelance)</h1>
-<p class="standfirst">Les prompts qui font la différence ne sont pas les plus compliqués. Ce sont ceux qu'on relance chaque matin sans les réécrire. Voici les 10 qui tournent dans ma bibliothèque Notion — avec les variables, le contexte d'utilisation et le temps gagné estimé.</p>
-<div class="meta">
-<span>Mai 2026</span><span class="meta-dot">·</span><span>Lecture : ~9 min</span><span class="meta-dot">·</span><span class="meta-tag">Prompts IA</span><span class="meta-tag">Freelance</span><span class="meta-tag">Notion</span>
-</div>
-</div>
-</header>
 
 <div class="article-body">
 <div class="container">

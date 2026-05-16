@@ -19,13 +19,7 @@ const rec = [...sameCat, ...others].slice(0, 3);
 
 const dateStr = (d: Date) => new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
 
-// TOP IA DU MOMENT — données statiques centralisées ici
-const topIA = [
-  { tool:'Perplexity',score:8.4, note:'Référence pour la recherche avec sources. Coût maîtrisé.', url:'/outils-ia' },
-  { tool:'Gamma App', score:8.2, note:'Excellent pour présenter vite. Faible pour le contrôle précis.', url:'/blog/gamma-app-avis-outil-presentation-ia-2026' },
-  { tool:'Ghost CMS', score:7.6, note:'Meilleur compromis blog IA avec monétisation intégrée.', url:'/outils-ia' },
-  { tool:'OpenClaw',  score:7.1, note:'Puissant si tu maîtrises les risques. Dangereux pour les autres.', url:'/blog/openclaw-agent-ia-autonome' },
-];
+const latestPosts = allPosts.filter(p => p.id !== currentPostId).slice(0, 4);
 ---
 
 <aside class="sidebar">
@@ -43,16 +37,14 @@ const topIA = [
     </div>
   </div>
 
-  <!-- TOP IA DU MOMENT -->
+  <!-- DERNIERS ARTICLES -->
   <div class="sb-section">
-    <div class="sb-title">TOP IA DU MOMENT</div>
-    {topIA.map(t => (
-      <a href={t.url} class="verdict-card">
-        <div class="verdict-header">
-          <div class="verdict-tool">{t.tool}</div>
-          <div class="verdict-score">{t.score}<span>/10</span></div>
-        </div>
-        <div class="verdict-note">{t.note}</div>
+    <div class="sb-title">DERNIERS ARTICLES</div>
+    {latestPosts.map(p => (
+      <a href={`/blog/${p.data.permalink ?? p.slug}`} class="rec-article">
+        <div class="rec-tag">{p.data.categorie}</div>
+        <div class="rec-title">{p.data.title}</div>
+        <div class="rec-meta">{dateStr(p.data.date)}</div>
       </a>
     ))}
   </div>
