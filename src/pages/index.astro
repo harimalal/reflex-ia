@@ -440,15 +440,12 @@ function hexToRgba(hex: string, alpha: number): string {
     </div>
     <div class="cat-grid">
       {categories.map((cat, i) => {
-        const catStyle = categoryGradientMap[cat.label] || defaultCatStyle;
-        const gradient = catStyle.gradient;
         return (
           <a href={cat.href} class="cat-card"
-            style={`background:${gradient}`}>
+            style={`background:${cat.color}`}>
             <div class="cat-emoji">{cat.icon}</div>
             <div class="cat-label">{cat.label}</div>
             <div class="cat-count">{cat.count}</div>
-            <div class="cat-arrow">→</div>
           </a>
         );
       })}
@@ -560,28 +557,29 @@ function hexToRgba(hex: string, alpha: number): string {
   .cat-grid {
     display: flex;
     flex-wrap: nowrap;
-    gap: 8px;
+    gap: 10px;
     margin-top: 32px;
   }
   .cat-card {
     display: flex;
     align-items: center;
-    gap: 6px;
-    padding: 3px 8px;
-    border-radius: 4px;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 16px;
+    border-radius: 8px;
     text-decoration: none;
     color: #fff;
     transition: all .15s;
-    flex-shrink: 0;
+    flex: 1;
     font-weight: 600;
-    border: 1px solid rgba(255,255,255,.2);
+    text-align: center;
   }
   .cat-card:hover {
-    background: rgba(255,255,255,.08);
-    border-color: rgba(255,255,255,.3);
+    opacity: 0.9;
+    transform: translateY(-2px);
   }
   .cat-emoji {
-    font-size: 16px;
+    font-size: 24px;
     flex-shrink: 0;
     display: flex;
     align-items: center;
@@ -589,59 +587,53 @@ function hexToRgba(hex: string, alpha: number): string {
     line-height: 1;
   }
   .cat-label {
-    font-size: 10px;
+    font-size: 13px;
     font-weight: 700;
     margin: 0;
-    line-height: 1;
-    white-space: nowrap;
-    letter-spacing: .05em;
+    line-height: 1.2;
+    flex: 1;
   }
   .cat-count {
-    font-size: 9px;
+    font-size: 12px;
     font-weight: 700;
     margin: 0;
-    opacity: 0.85;
     flex-shrink: 0;
     white-space: nowrap;
-    letter-spacing: .03em;
-  }
-  .cat-arrow {
-    display: none;
-  }
-  .cat-card:hover .cat-arrow {
-    display: none;
+    background: rgba(255,255,255,.2);
+    padding: 2px 6px;
+    border-radius: 4px;
   }
   @media (max-width: 900px) {
     .cat-card {
-      padding: 2px 6px;
+      padding: 12px 14px;
     }
     .cat-emoji {
-      font-size: 14px;
+      font-size: 20px;
     }
     .cat-label {
-      font-size: 9px;
+      font-size: 12px;
     }
     .cat-count {
-      font-size: 8px;
+      font-size: 11px;
     }
   }
   @media (max-width: 640px) {
     .cat-grid {
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 8px;
     }
     .cat-card {
-      flex-shrink: 1;
-      padding: 3px 7px;
+      flex: 0 1 calc(50% - 4px);
+      padding: 10px 12px;
     }
     .cat-emoji {
-      font-size: 14px;
+      font-size: 18px;
     }
     .cat-label {
-      font-size: 9px;
+      font-size: 11px;
     }
     .cat-count {
-      font-size: 8px;
+      font-size: 10px;
     }
   }
   /* Badge cards */
