@@ -35,6 +35,32 @@ keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage 
 
 <div class="highlight-box"><strong>Ce que cet article couvre :</strong> Un comparatif honnête des trois principaux assistants email IA du marché (Superhuman, Shortwave, Spark AI) — prix réels, forces, limites, avis G2 sourcés. Et pour ceux qui veulent plus de contrôle ou zéro abonnement supplémentaire : comment construire son propre système de triage Gmail avec Make + GPT API pour ~10€/mois tout compris.</div>
 
+<div class="needs-framework" id="criteres">
+  <h3>5 critères pour bien choisir votre assistant email IA</h3>
+  <ul>
+    <li>
+      <span class="need-number">1</span>
+      <span><strong>Triage automatique sans apprentissage initial</strong> — L'outil doit classer vos emails par priorité dès le premier jour, sans entraînement manuel fastidieux.</span>
+    </li>
+    <li>
+      <span class="need-number">2</span>
+      <span><strong>Résumés intelligents de threads</strong> — Les conversations longues doivent être synthétisées en 2-3 lignes actionnables, sans que vous ayez à tout relire.</span>
+    </li>
+    <li>
+      <span class="need-number">3</span>
+      <span><strong>Suggestions de réponses contextuelles</strong> — L'IA doit proposer des drafts adaptés au ton de l'échange, pas des templates génériques.</span>
+    </li>
+    <li>
+      <span class="need-number">4</span>
+      <span><strong>Intégration native sans friction</strong> — Compatible Gmail et Outlook sans configuration complexe, idéalement en extension ou app native.</span>
+    </li>
+    <li>
+      <span class="need-number">5</span>
+      <span><strong>Contrôle de la confidentialité des données</strong> — Les emails contiennent des données sensibles. L'outil doit préciser ce qui est transmis aux LLMs et comment.</span>
+    </li>
+  </ul>
+</div>
+
 <div class="toc-box">
 <h3>Sommaire</h3>
 <ol>
@@ -42,6 +68,7 @@ keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage 
   <li><a href="#superhuman">Superhuman — le premium assumé</a></li>
   <li><a href="#shortwave">Shortwave — l'alternative Gmail-native</a></li>
   <li><a href="#spark-ai">Spark AI — le plus accessible</a></li>
+  <li><a href="#tableau-comparatif">Vue comparative synthétique</a></li>
   <li><a href="#construire-son-systeme">Construire son propre triage Gmail avec Make + GPT</a></li>
   <li><a href="#verdict">Quel assistant pour quel profil</a></li>
 </ol>
@@ -358,6 +385,50 @@ keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage 
   <p class="ratings-conclusion">Spark AI est excellent pour les petites équipes qui partagent un inbox ou collaborent sur des réponses. Pour le triage solo d'inbox perso, c'est un mauvais choix — ses fonctions IA ne font pas ce que tu imagines.</p>
   <div class="tool-verdict"><strong>À retenir</strong> — Spark AI n'est pas un assistant email IA au sens strict. C'est un outil de collaboration qui a des fonctions IA. Si tu cherches un vrai triage automatique, regarde Shortwave ou construis ton propre système.</div>
 </div>
+
+<h2 id="tableau-comparatif">Vue comparative synthétique</h2>
+<table class="comparison-table">
+<thead>
+  <tr>
+    <th>Outil</th>
+    <th>Triage IA</th>
+    <th>Résumés threads</th>
+    <th>Réponses IA</th>
+    <th>Prix/mois</th>
+    <th>Score G2</th>
+    <th>Pour qui</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Superhuman</td>
+    <td class="cell-winner">Excellent — split inbox IA</td>
+    <td>Résumés courts</td>
+    <td>Drafts IA inclus</td>
+    <td>30 $</td>
+    <td>4,7/5</td>
+    <td>Executives, founders</td>
+  </tr>
+  <tr>
+    <td>Shortwave</td>
+    <td>Bon — bundles auto</td>
+    <td class="cell-winner">Excellent — magic inbox</td>
+    <td>Réponses suggérées</td>
+    <td>25 $/mois (Pro)</td>
+    <td>4,4/5</td>
+    <td>Équipes tech, solopreneurs</td>
+  </tr>
+  <tr>
+    <td>Spark AI</td>
+    <td>Correct — priorité basique</td>
+    <td>Résumés présents</td>
+    <td class="cell-winner">Meilleur rapport qualité/prix</td>
+    <td>Gratuit / 9,99 $/mois</td>
+    <td>4,4/5</td>
+    <td>Débutants, freelances budget</td>
+  </tr>
+</tbody>
+</table>
 
 <div class="reddit-quote">
   <div class="reddit-header">

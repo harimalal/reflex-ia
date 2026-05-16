@@ -172,6 +172,62 @@
 .verdict-table td { padding: 10px 14px; vertical-align: middle; color: #333; line-height: 1.4; }
 .verdict-table td:first-child { font-weight: 600; color: #111; }
 
+/* ── Needs Framework ── */
+.needs-framework {
+  background: #f8f9fe;
+  border: 1px solid #e0e4fb;
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  padding: 24px 28px;
+  margin: 32px 0;
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+}
+.needs-framework h3 {
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 12px; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 18px;
+}
+.needs-framework ul { list-style: none; padding: 0; margin: 0; }
+.needs-framework ul li {
+  font-size: 14px; color: #333; line-height: 1.7;
+  padding: 10px 0; border-bottom: 1px solid #e8eafc;
+  display: flex; align-items: flex-start; gap: 12px;
+}
+.needs-framework ul li:last-child { border-bottom: none; padding-bottom: 0; }
+.needs-framework ul li strong { color: #111; }
+.need-number {
+  min-width: 22px; height: 22px;
+  background: var(--accent); color: #fff;
+  border-radius: 50%; font-size: 11px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+
+/* ── Comparison Table ── */
+.comparison-table {
+  width: 100%; border-collapse: collapse;
+  font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px;
+  margin: 28px 0; background: #fff;
+  border-radius: 10px; overflow: hidden;
+  border: 1px solid #e8e8e5;
+}
+.comparison-table thead { background: #111; }
+.comparison-table thead th {
+  padding: 12px 14px; font-weight: 600; font-size: 11px;
+  color: #ccc; text-transform: uppercase; letter-spacing: .05em;
+  text-align: left; border-bottom: none;
+}
+.comparison-table thead th:first-child { color: #fff; }
+.comparison-table tbody tr { border-bottom: 1px solid #f0f0ed; }
+.comparison-table tbody tr:last-child { border-bottom: none; }
+.comparison-table tbody tr:hover { background: #fafaf8; }
+.comparison-table td {
+  padding: 11px 14px; vertical-align: middle;
+  color: #333; line-height: 1.4;
+}
+.comparison-table td:first-child { font-weight: 700; color: #111; font-size: 14px; }
+.cell-winner { background: #fffbef !important; font-weight: 600; color: #7a5000 !important; }
+
 /* ── Workflow ── */
 .wf-label { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #aaa; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
 .wf-label::before { content: ''; width: 12px; height: 1px; background: #ddd; }

@@ -35,6 +35,32 @@ keywords: ["prompts ia freelance", "bibliothèque prompts notion", "templates ia
 
 <div class="highlight-box"><strong>Ce que tu vas trouver ici :</strong> 10 prompts IA conçus pour les tâches répétitives du freelance. Chacun est présenté avec le prompt exact (variables entre crochets), le contexte d'utilisation, et le temps gagné estimé. Tous sont adaptés à ChatGPT, Claude ou Mistral. Tous peuvent être stockés dans Notion pour une réutilisation immédiate.</div>
 
+<div class="needs-framework" id="criteres">
+  <h3>5 critères d'un prompt vraiment efficace</h3>
+  <ul>
+    <li>
+      <span class="need-number">1</span>
+      <span><strong>Rôle + contexte précis</strong> — Un bon prompt place l'IA dans un rôle défini avec le contexte métier. "Tu es expert en..." vaut 3× mieux qu'une instruction directe sans cadre.</span>
+    </li>
+    <li>
+      <span class="need-number">2</span>
+      <span><strong>Variables entre crochets</strong> — Les variables [CLIENT], [SECTEUR], [BUDGET] permettent de réutiliser le prompt à l'infini. Un prompt sans variables est un one-shot.</span>
+    </li>
+    <li>
+      <span class="need-number">3</span>
+      <span><strong>Format de sortie spécifié</strong> — "Réponds en 5 puces" ou "Structure : accroche / argument / CTA" évite de reformater le résultat à la main.</span>
+    </li>
+    <li>
+      <span class="need-number">4</span>
+      <span><strong>Contraintes négatives incluses</strong> — Dire à l'IA ce qu'elle ne doit PAS faire améliore la précision autant que les instructions positives.</span>
+    </li>
+    <li>
+      <span class="need-number">5</span>
+      <span><strong>Testable et mesurable</strong> — Un prompt efficace produit un résultat utilisable sans retouches majeures. Si tu corriges plus de 20% du texte, le prompt est mal construit.</span>
+    </li>
+  </ul>
+</div>
+
 <div class="toc-box">
 <h3>Sommaire</h3>
 <ol>
@@ -43,6 +69,7 @@ keywords: ["prompts ia freelance", "bibliothèque prompts notion", "templates ia
   <li><a href="#prompts-emails">Prompts emails et relances (3)</a></li>
   <li><a href="#prompts-production">Prompts production et organisation (4)</a></li>
   <li><a href="#bibliotheque-notion">Construire ta bibliothèque Notion</a></li>
+  <li><a href="#tableau-comparatif">Récapitulatif des 10 prompts</a></li>
   <li><a href="#pieges">Ce qu'il ne faut pas faire avec les prompts</a></li>
 </ol>
 </div>
@@ -188,6 +215,91 @@ Tu es un relecteur-correcteur expert en [type de texte : ex. contenu web, texte 
 Tu es [prénom], freelance [spécialité], qui rédige un rapport mensuel pour [nom du client]. Mois : [mois]. Rédige un rapport structuré à partir de ces données brutes : [colle tes notes ou données chiffrées : posts publiés, impressions, clics, ventes, livrables rendus, etc.]. Format : résumé exécutif (5 lignes max), résultats vs objectifs du mois, faits marquants, points d'attention, recommandations pour le mois suivant. Ton : pro et orienté résultats. Maximum 500 mots. Ce rapport sera lu par [le CEO / le directeur marketing / la responsable comm] du client.</div>
 
 <p><strong>Temps gagné estimé :</strong> 40 à 60 minutes par rapport. Sur 4 clients, c'est 2 à 4 heures récupérées chaque fin de mois.</p>
+
+<h2 id="tableau-comparatif">Récapitulatif des 10 prompts</h2>
+<table class="comparison-table">
+<thead>
+  <tr>
+    <th>#</th>
+    <th>Prompt</th>
+    <th>Cas d'usage principal</th>
+    <th>Temps gagné estimé</th>
+    <th>Niveau</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>1</td>
+    <td><strong>Proposition commerciale complète</strong></td>
+    <td>Répondre à un brief client</td>
+    <td>45-90 min</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><strong>Email de suivi post-appel découverte</strong></td>
+    <td>Relancer un prospect après un premier appel</td>
+    <td>20-30 min</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><strong>Contre-proposition face à une négociation de prix</strong></td>
+    <td>Défendre sa valeur sans baisser les bras</td>
+    <td>15-25 min</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><strong>Relance facture impayée</strong></td>
+    <td>Récupérer un paiement en retard</td>
+    <td>20 min</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><strong>Demande de témoignage client</strong></td>
+    <td>Obtenir un avis après mission réussie</td>
+    <td>15 min</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><strong>Brief client avant démarrage</strong></td>
+    <td>Cadrer un projet et réduire les allers-retours</td>
+    <td>30-45 min</td>
+    <td>Intermédiaire</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><strong>Compte rendu de réunion</strong></td>
+    <td>Synthèse post-call avec actions et responsables</td>
+    <td>25-40 min</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><strong>Plan de contenu mensuel</strong></td>
+    <td>Planifier la communication d'un client</td>
+    <td>1h30-2h</td>
+    <td>Intermédiaire</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><strong>Révision et amélioration d'un texte</strong></td>
+    <td>Relire et corriger un texte livré</td>
+    <td>20-35 min</td>
+    <td>Débutant</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><strong>Rapport mensuel d'activité client</strong></td>
+    <td>Synthèse résultats + recommandations mensuelle</td>
+    <td>40-60 min</td>
+    <td>Intermédiaire</td>
+  </tr>
+</tbody>
+</table>
 
 <div class="redflag-box">
 <h3>Red flags — ce qui tue l'efficacité de tes prompts</h3>
