@@ -38,9 +38,18 @@ html { scroll-behavior: smooth; }
 
 /* ── Article Header ── */
 .bf-article-header {
-  background: #111;
   color: #fff;
   padding: 64px 0 56px;
+}
+.header-badge {
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 18px;
+  opacity: 0.95;
 }
 .kicker {
   font-family: var(--font);
@@ -48,7 +57,7 @@ html { scroll-behavior: smooth; }
   font-weight: 700;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: #6C5CE7;
+  color: rgba(255,255,255,.7);
   margin-bottom: 16px;
 }
 .bf-article-header h1 {

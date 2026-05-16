@@ -21,11 +21,17 @@
 .reading-fill { height: 3px; background: var(--accent); width: 0%; transition: width .1s; }
 
 /* ── Article Header ── */
-.article-header { background: #111; color: #fff; padding: 64px 0 56px; }
+.article-header { color: #fff; padding: 64px 0 56px; }
+.header-badge {
+  font-family: -apple-system, 'Segoe UI', sans-serif;
+  font-size: 12px; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: #fff; margin-bottom: 18px;
+  opacity: 0.95;
+}
 .article-header .kicker {
   font-family: -apple-system, 'Segoe UI', sans-serif;
   font-size: 11px; font-weight: 700; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--accent); margin-bottom: 16px;
+  text-transform: uppercase; color: rgba(255,255,255,.7); margin-bottom: 16px;
 }
 .article-header h1 {
   font-family: 'Georgia', serif;

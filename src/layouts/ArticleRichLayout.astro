@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
+import { extractKeywords } from '../lib/keywords';
 import '../styles/article-components.css';
 
 interface Props {
@@ -32,6 +33,18 @@ const catSlug = (categorie ?? '').toLowerCase()
   .replace(/[éè]/g, 'e')
   .replace(/à/g, 'a');
 
+const catGradients: Record<string, string> = {
+  'Tous les articles':   'linear-gradient(135deg, #1a1a1a 0%, #111 100%)',
+  'Comparatifs':         'linear-gradient(135deg, #6C5CE7 0%, #8D7AFF 100%)',
+  'Tutoriels':           'linear-gradient(135deg, #00B388 0%, #00E5B8 100%)',
+  'Automatisation':      'linear-gradient(135deg, #E84393 0%, #FF5FB8 100%)',
+  'Systèmes IA':         'linear-gradient(135deg, #8D6E63 0%, #B59A8F 100%)',
+  'Claude Code':         'linear-gradient(135deg, #FF6B35 0%, #FFB366 100%)',
+};
+
+const headerGradient = catGradients[categorie ?? ''] || catGradients['Comparatifs'];
+const keywords = extractKeywords(title);
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
@@ -53,9 +66,9 @@ const jsonLd = {
   <div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
 
   {!hideHeader && (
-    <div class="article-header">
+    <div class="article-header" style={`background:${headerGradient}`}>
       <div class="container">
-        {kicker && <div class="kicker">{kicker}</div>}
+        {keywords && <div class="header-badge">{keywords}</div>}
         <h1>{title}</h1>
         {standfirst && <p class="standfirst">{standfirst}</p>}
         <div class="meta">
