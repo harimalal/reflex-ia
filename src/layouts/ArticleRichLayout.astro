@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
+import Sidebar from '../components/Sidebar.astro';
 import '../styles/article-components.css';
 
 interface Props {
@@ -8,11 +9,23 @@ interface Props {
 }
 
 const { post } = Astro.props;
-const { title, description, date, keywords = [], author = 'Reflex IA', canonical, permalink, categorie, accent } = post.data;
+const {
+  title, description, date, keywords = [],
+  author = 'Reflex IA', canonical, permalink,
+  categorie, accent, kicker, standfirst,
+  tags = [], hideHeader = false,
+} = post.data;
 
 const slug = permalink ?? post.slug;
 const canonicalUrl = canonical ?? `https://reflexia.com/blog/${slug}`;
 const accentColor = accent ?? '#6C5CE7';
+
+const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
+  day: 'numeric', month: 'long', year: 'numeric'
+}).format(new Date(date));
+
+const wordCount = post.body?.split(/\s+/).length ?? 0;
+const readingMin = Math.max(1, Math.round(wordCount / 200));
 
 const catSlug = (categorie ?? '').toLowerCase()
   .replace(/\s+/g, '-')
@@ -37,11 +50,63 @@ const jsonLd = {
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
 
-  <div class="rich-wrapper" style={`--accent: ${accentColor};`}>
-    <slot />
+  <div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
+
+  {!hideHeader && (
+    <div class="article-header">
+      <div class="container">
+        {kicker && <div class="kicker">{kicker}</div>}
+        <h1>{title}</h1>
+        {standfirst && <p class="standfirst">{standfirst}</p>}
+        <div class="meta">
+          <div>{dateFormatted}</div>
+          <div class="meta-dot">·</div>
+          <div>{readingMin} min de lecture</div>
+          {categorie && (
+            <>
+              <div class="meta-dot">·</div>
+              <div class="meta-tag">{categorie}</div>
+            </>
+          )}
+          {author !== 'Reflex IA' && (
+            <>
+              <div class="meta-dot">·</div>
+              <div>{author}</div>
+            </>
+          )}
+          {tags.slice(0, 3).map((tag: string) => (
+            <>
+              <div class="meta-dot">·</div>
+              <div class="meta-tag">{tag}</div>
+            </>
+          ))}
+        </div>
+      </div>
+    </div>
+  )}
+
+  <div class="content">
+    <main class="main">
+      <div class="rich-wrapper" style={`--accent: ${accentColor};`}>
+        <slot />
+      </div>
+    </main>
+    <Sidebar currentPostId={post.id} currentCategorie={categorie} />
   </div>
 
 </BaseLayout>
+
+<style is:global>
+  /* Header pleine largeur — override global.css qui contraint à 720px */
+  .article-header {
+    background: #111 !important;
+    color: #fff !important;
+    padding: 64px 0 56px !important;
+    max-width: none !important;
+    margin: 0 !important;
+    border-bottom: none !important;
+  }
+</style>
 
 <script>
   window.addEventListener('scroll', () => {
