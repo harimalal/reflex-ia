@@ -4,6 +4,6 @@
 |----|-------|------|---------|--------|
 | s001 | ChatGPT vs Claude vs Gemini — rédaction contenu | 2026-05-15 | blog_2026-05-15_chatgpt-vs-claude-vs-gemini-redaction-contenu.md | Publié |
 | s005 | Automatiser la veille concurrentielle (Make + ChatGPT) | 2026-05-15 | blog_2026-05-15_automatiser-veille-concurrentielle-make-chatgpt.md | Publié |
-| s007 | Construire un assistant IA personnel pour gérer vos emails | 2026-05-16 | blog_2026-05-16_construire-un-assistant-ia-personnel-pour-gerer-vos-emails.md | En cours |
-| s008 | Système de content marketing automatisé avec IA | 2026-05-16 | blog_2026-05-16_systeme-de-content-marketing-automatise-avec-ia.md | En cours |
-| s009 | 10 prompts puissants pour gagner 2h par jour (freelance) | 2026-05-16 | blog_2026-05-16_10-prompts-puissants-pour-gagner-2h-par-jour-freelance.md | En cours |
+| s007 | Construire un assistant IA personnel pour gérer vos emails | 2026-05-16 | blog_2026-05-16_construire-un-assistant-ia-personnel-pour-gerer-vos-emails.md | Publié — 86/100 |
+| s008 | Système de content marketing automatisé avec IA | 2026-05-16 | blog_2026-05-16_systeme-de-content-marketing-automatise-avec-ia.md | Publié — 84/100 |
+| s009 | 10 prompts puissants pour gagner 2h par jour (freelance) | 2026-05-16 | blog_2026-05-16_10-prompts-puissants-pour-gagner-2h-par-jour-freelance.md | Publié — 82/100 |
