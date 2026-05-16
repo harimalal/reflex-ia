@@ -34,15 +34,12 @@ function fmtDate(d: Date | string) {
 }
 
 const categories = [
-  { id: 'all',          label: 'Tout',               color: '#111',    icon: '★',   count: totalArticles, href: '/tous-les-articles' },
-  { id: 'redaction',    label: 'Rédaction',           color: '#6C5CE7', icon: '✍️',  count: 1,  href: '/redaction' },
-  { id: 'site',         label: 'Création de sites',   color: '#3B8BD4', icon: '🌐',  count: 5,  href: '/creation-de-sites' },
-  { id: 'contenu',      label: 'Création de contenu', color: '#E84393', icon: '🎨',  count: 0,  href: '/creation-de-contenu' },
-  { id: 'auto',         label: 'Automatisation',      color: '#FF6B35', icon: '⚙️',  count: 1,  href: '/automatisation' },
-  { id: 'code',         label: 'Claude Code',   color: '#111111', icon: '⌘',   count: 1,  href: '/claude-code-dev' },
-  { id: 'agents',       label: 'Agents IA',           color: '#00B388', icon: '🤖',  count: 1,  href: '/agents-ia' },
-  { id: 'systemes',     label: 'Systèmes IA',         color: '#8D6E63', icon: '◈',   count: 1,  href: '/systemes-ia' },
-  { id: 'productivity', label: 'Productivité',        color: '#FFC107', icon: '⚡',  count: 2,  href: '/productivite' },
+  { id: 'all',          label: 'Tous les articles',        color: '#111',    icon: '★',   count: totalArticles, href: '/tous-les-articles' },
+  { id: 'comparatifs',  label: 'Comparatifs',              color: '#6C5CE7', icon: '⚖️',  count: 8,  href: '/comparatifs' },
+  { id: 'tutoriels',    label: 'Tutoriels',                color: '#00B388', icon: '🎯',  count: 7,  href: '/tutoriels' },
+  { id: 'auto',         label: 'Automatisation',            color: '#FF6B35', icon: '⚙️',  count: 1,  href: '/automatisation' },
+  { id: 'systemes',     label: 'Systèmes IA',               color: '#8D6E63', icon: '◈',   count: 1,  href: '/systemes-ia' },
+  { id: 'code',         label: 'Claude Code',               color: '#111111', icon: '⌘',   count: 1,  href: '/claude-code-dev' },
 ];
 
 const badges = [
@@ -77,7 +74,7 @@ function hexToRgba(hex: string, alpha: number): string {
       </div>
       <h1 class="h-title">Des outils et systèmes IA<br><span class="h-em">qui font vraiment la différence</span></h1>
       <p class="h-hook">Reflex IA évalue les outils IA qui changent vraiment ta productivité, ta créativité, ton business.</p>
-      <p class="h-desc">Comparatifs terrain, tutoriels, recommandations par profil.</p>
+      <p class="h-desc">Les freelances gagnent 8h/semaine en choisissant la bonne IA. Comparatifs terrain, tutoriels, recommandations par profil.</p>
       <div class="h-btns">
         <a href="/comparatifs" class="hb-dark">Voir le dernier comparatif &rarr;</a>
         <a href="#newsletter" class="hb-out">Recevoir la newsletter</a>
@@ -461,29 +458,6 @@ function hexToRgba(hex: string, alpha: number): string {
   </div>
 </section>
 
-<!-- NEWSLETTER -->
-<section class="nl-section" id="newsletter-top">
-  <div class="nl-inner">
-    <div>
-      <p class="nl-label">📬 Newsletter Reflex IA</p>
-      <h2 class="nl-title">Un comparatif IA <em>tous les jeudis.</em></h2>
-      <p class="nl-desc">Le vendredi, les outils qu'on a testés. Le mardi, un tuto pas-à-pas. Zéro spam, désabonnement en 1 clic. <strong>4 200+ abonnés.</strong></p>
-      <form class="nl-form" onsubmit="return false;">
-        <input type="email" placeholder="ton@email.com" class="nl-input" />
-        <button type="submit" class="nl-btn">S'abonner &rarr;</button>
-      </form>
-    </div>
-    <div class="nl-issue">
-      <div class="nl-issue-label">DERNIER NUMÉRO · 25 avr. 2026</div>
-      <div class="nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps ?</div>
-      <ul>
-        <li>&rarr; Le tableau de comparaison à 4 critères</li>
-        <li>&rarr; Le tuto : ton 1er agent en 12 min</li>
-        <li>&rarr; La pépite de la semaine 💎</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
 <!-- ARTICLES -->
 <section class="arts">
@@ -542,6 +516,29 @@ function hexToRgba(hex: string, alpha: number): string {
   </div>
 </section>
 
+<!-- NEWSLETTER -->
+<section class="nl-section" id="newsletter">
+  <div class="nl-inner">
+    <div>
+      <p class="nl-label">📬 Newsletter Reflex IA</p>
+      <h2 class="nl-title">Un comparatif IA <em>tous les jeudis.</em></h2>
+      <p class="nl-desc">Le vendredi, les outils qu'on a testés. Le mardi, un tuto pas-à-pas. Zéro spam, désabonnement en 1 clic. <strong>4 200+ abonnés.</strong></p>
+      <form class="nl-form" onsubmit="return false;">
+        <input type="email" placeholder="ton@email.com" class="nl-input" />
+        <button type="submit" class="nl-btn">Recevois un comparatif chaque jeudi &rarr;</button>
+      </form>
+    </div>
+    <div class="nl-issue">
+      <div class="nl-issue-label">DERNIER NUMÉRO · 25 avr. 2026</div>
+      <div class="nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps ?</div>
+      <ul>
+        <li>&rarr; Le tableau de comparaison à 4 critères</li>
+        <li>&rarr; Le tuto : ton 1er agent en 12 min</li>
+        <li>&rarr; La pépite de la semaine 💎</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <style>
   .s-head {
