@@ -7,3 +7,17 @@
 | s007 | Construire un assistant IA personnel pour gérer vos emails | 2026-05-16 | blog_2026-05-16_construire-un-assistant-ia-personnel-pour-gerer-vos-emails.md | Publié — 86/100 |
 | s008 | Système de content marketing automatisé avec IA | 2026-05-16 | blog_2026-05-16_systeme-de-content-marketing-automatise-avec-ia.md | Publié — 84/100 |
 | s009 | 10 prompts puissants pour gagner 2h par jour (freelance) | 2026-05-16 | blog_2026-05-16_10-prompts-puissants-pour-gagner-2h-par-jour-freelance.md | Publié — 82/100 |
+
+## Retrofit composants — 2026-05-16
+
+Ajout needs-framework + comparison-table dans 5 articles comparatifs existants :
+
+| Fichier | needs-framework | comparison-table | Placés correctement |
+|---------|----------------|-----------------|---------------------|
+| article_plateformes_ia_native_2026.md | ✅ | ✅ | ✅ |
+| blog_2026-04-30_outils-ia-newsletter-2026.md | ✅ | ✅ | ✅ |
+| blog_2026-05-14_openrouter-vs-ollama.md | ✅ | ✅ | ✅ |
+| blog_2026-05-15_automatiser-veille-concurrentielle-make-chatgpt.md | ✅ | ✅ | ✅ |
+| blog_2026-05-15_chatgpt-vs-claude-vs-gemini-redaction-contenu.md | ✅ | ✅ | ✅ |
+
+Commit : `d4bf3ec` — poussé sur main.

@@ -13,18 +13,6 @@ standfirst: "Quelles automatisations IA configurent vraiment du temps ? 5 workfl
 keywords: ["automatisation ia freelance", "make workflow productivité", "5h semaine automatisation ia", "make openai workflow"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="container">
-<div class="kicker">Automatisations · Mai 2026</div>
-<h1>5 automatisations IA pour libérer 5h par semaine</h1>
-<p class="standfirst">5 workflows Make + IA configurables en moins d'une heure chacun. Modules exacts, prompts testés, coût réel. Pour freelances et solopreneurs qui veulent du temps, pas des promesses.</p>
-<div class="meta">
-<span>Mai 2026</span><span class="meta-dot">·</span><span>Lecture : ~15 min</span><span class="meta-dot">·</span><span class="meta-tag">Make.com</span><span class="meta-tag">OpenAI</span><span class="meta-tag">Productivité</span>
-</div>
-</div>
-</header>
 
 <div class="article-body">
 <div class="container">

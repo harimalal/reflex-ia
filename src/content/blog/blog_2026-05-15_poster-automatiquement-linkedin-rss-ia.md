@@ -13,18 +13,6 @@ standfirst: "Comment publier automatiquement sur LinkedIn depuis un flux RSS ave
 keywords: ["linkedin automatisation rss", "make chatgpt linkedin post", "publication linkedin automatique ia", "pipeline rss linkedin make"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="container">
-<div class="kicker">Automatisations · Mai 2026</div>
-<h1>Poster automatiquement sur LinkedIn : le pipeline RSS + IA + Make</h1>
-<p class="standfirst">Pipeline complet Make + ChatGPT pour publier depuis un flux RSS. Modules exacts, prompt testé, exemple de post généré — de zéro à actif en 45 minutes.</p>
-<div class="meta">
-<span>Mai 2026</span><span class="meta-dot">·</span><span class="meta-dot">·</span><span>Lecture : ~11 min</span><span class="meta-dot">·</span><span class="meta-tag">Make.com</span><span class="meta-tag">LinkedIn</span><span class="meta-tag">RSS</span>
-</div>
-</div>
-</header>
 
 <div class="article-body">
 <div class="container">

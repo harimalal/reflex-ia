@@ -13,18 +13,6 @@ standfirst: "Comment configurer Make.com avec ChatGPT ? Modules exacts, prompt t
 keywords: ["make automatisation ia", "make chatgpt workflow", "make openai module configuration", "automatiser gmail ia"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="container">
-<div class="kicker">Automatisations · Mai 2026</div>
-<h1>Automatiser avec Make et l'IA : le workflow Gmail pas à pas</h1>
-<p class="standfirst">Comment configurer Make.com avec ChatGPT en partant de zéro. Modules exacts, prompt testé, résultat concret : un scénario actif en 45 minutes.</p>
-<div class="meta">
-<span>Mai 2026</span><span class="meta-dot">·</span><span>Lecture : ~12 min</span><span class="meta-dot">·</span><span class="meta-tag">Make.com</span><span class="meta-tag">OpenAI</span><span class="meta-tag">No-code</span>
-</div>
-</div>
-</header>
 
 <div class="article-body">
 <div class="container">
