@@ -440,17 +440,14 @@ function hexToRgba(hex: string, alpha: number): string {
     </div>
     <div class="cat-grid">
       {categories.map((cat, i) => {
-        const bgColor = cat.color;
-        const textColor = i === 0 ? '#fff' : '#fff';
-        const accentColor = i === 0 ? 'rgba(255,255,255,.3)' : 'rgba(255,255,255,.25)';
+        const catStyle = categoryGradientMap[cat.label] || defaultCatStyle;
+        const gradient = catStyle.gradient;
         return (
           <a href={cat.href} class="cat-card"
-            style={`background:${bgColor};--accent:${accentColor}`}>
+            style={`background:${gradient}`}>
             <div class="cat-emoji">{cat.icon}</div>
-            <div class="cat-content">
-              <h3 class="cat-label">{cat.label}</h3>
-              <p class="cat-count">{cat.count} articles</p>
-            </div>
+            <div class="cat-label">{cat.label}</div>
+            <div class="cat-count">{cat.count}</div>
             <div class="cat-arrow">→</div>
           </a>
         );
@@ -561,21 +558,22 @@ function hexToRgba(hex: string, alpha: number): string {
 
   /* Category cards */
   .cat-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
     margin-top: 32px;
   }
   .cat-card {
     display: flex;
     align-items: center;
-    gap: 20px;
-    padding: 28px 32px;
+    gap: 16px;
+    padding: 32px 36px;
     border-radius: 16px;
     text-decoration: none;
     color: #fff;
     transition: transform .2s, box-shadow .2s;
-    border: 2px solid var(--accent);
+    flex: 1;
+    min-width: 240px;
     position: relative;
     overflow: hidden;
   }
@@ -583,73 +581,85 @@ function hexToRgba(hex: string, alpha: number): string {
     content: '';
     position: absolute;
     top: 0;
-    left: 0;
+    left: -100%;
     right: 0;
     bottom: 0;
-    background: linear-gradient(135deg, transparent 0%, var(--accent) 100%);
-    opacity: 0;
-    transition: opacity .2s;
+    background: rgba(255,255,255,.15);
+    transition: left .3s ease;
     pointer-events: none;
   }
   .cat-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(0,0,0,.2);
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(0,0,0,.25);
   }
   .cat-card:hover::before {
-    opacity: 1;
+    left: 0;
   }
   .cat-emoji {
-    font-size: 48px;
+    font-size: 56px;
     flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 64px;
-    height: 64px;
-  }
-  .cat-content {
-    flex: 1;
-    min-width: 0;
   }
   .cat-label {
-    font-size: 18px;
+    font-size: 22px;
     font-weight: 700;
     margin: 0;
     line-height: 1.2;
+    flex: 1;
   }
   .cat-count {
-    font-size: 14px;
-    margin: 6px 0 0;
-    opacity: 0.9;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+    opacity: 0.95;
+    flex-shrink: 0;
+    white-space: nowrap;
   }
   .cat-arrow {
-    font-size: 24px;
+    font-size: 28px;
     flex-shrink: 0;
-    opacity: 0.7;
+    opacity: 0.8;
     transition: transform .2s;
   }
   .cat-card:hover .cat-arrow {
-    transform: translateX(4px);
+    transform: translateX(6px);
     opacity: 1;
   }
-  @media (max-width: 768px) {
-    .cat-grid {
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-    }
+  @media (max-width: 900px) {
     .cat-card {
-      flex-direction: column;
-      text-align: center;
-      padding: 24px;
-      gap: 12px;
+      min-width: 220px;
+      padding: 28px 32px;
     }
     .cat-emoji {
-      width: 56px;
-      height: 56px;
-      font-size: 40px;
+      font-size: 48px;
     }
     .cat-label {
-      font-size: 16px;
+      font-size: 20px;
+    }
+    .cat-count {
+      font-size: 15px;
+    }
+  }
+  @media (max-width: 640px) {
+    .cat-grid {
+      flex-direction: column;
+      gap: 12px;
+    }
+    .cat-card {
+      width: 100%;
+      min-width: unset;
+      padding: 24px 28px;
+    }
+    .cat-emoji {
+      font-size: 44px;
+    }
+    .cat-label {
+      font-size: 18px;
+    }
+    .cat-count {
+      font-size: 14px;
     }
   }
   /* Badge cards */
