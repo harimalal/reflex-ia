@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { extractKeywords } from '../lib/keywords';
 
 const allPosts = (await getCollection('blog'))
   .filter(p => p.data.categorie)
@@ -49,7 +50,7 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
         return (
           <a href={articleUrl(post)} class="agn-card">
             <div class="agn-img" style={`background:${cs.gradient}`}>
-              <span class="agn-tag">{post.data.categorie}</span>
+              <span class="agn-keywords">{extractKeywords(post.data.title)}</span>
             </div>
             <div class="agn-body">
               <span class="agn-meta" style={`color:${cs.color}`}>

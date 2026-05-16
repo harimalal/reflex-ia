@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { extractKeywords } from '../lib/keywords';
 
 const allCollection = await getCollection('blog');
 const totalArticles = allCollection.length;
@@ -506,7 +507,7 @@ function hexToRgba(hex: string, alpha: number): string {
         return (
           <a href={`/blog/${post.data.permalink}`} class="abadge-card">
             <div class="abadge-top" style={`background:${cs.gradient}`}>
-              <span class="abadge-cat">{post.data.categorie || 'Article'}</span>
+              <span class="abadge-keywords">{extractKeywords(post.data.title)}</span>
             </div>
             <div class="abadge-body">
               <h4 class="abadge-title">{post.data.title}</h4>
@@ -648,10 +649,17 @@ function hexToRgba(hex: string, alpha: number): string {
   }
   .abadge-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.10); }
   .abadge-top {
-    height: 80px;
+    height: 40px;
     display: flex;
-    align-items: flex-end;
+    align-items: center;
+    justify-content: center;
     padding: 12px 16px;
+  }
+  .abadge-keywords {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.2;
   }
   .abadge-cat {
     font-size: 11px;

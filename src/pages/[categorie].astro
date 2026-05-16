@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { extractKeywords } from '../lib/keywords';
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('blog');
@@ -85,7 +86,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
           return (
             <a href={articleUrl(post)} class="agn-card">
               <div class="agn-img" style={`background:${cs.gradient}`}>
-                <span class="agn-tag">{post.data.categorie}</span>
+                <span class="agn-keywords">{extractKeywords(post.data.title)}</span>
               </div>
               <div class="agn-body">
                 <span class="agn-meta" style={`color:${cs.color}`}>

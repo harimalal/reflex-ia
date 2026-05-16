@@ -8,7 +8,11 @@ const STOPWORDS = new Set([
   'nous', 'vous', 'eux', 'elles', 'ai', 'as', 'avons', 'avez', 'ont', 'été',
   'être', 'avoir', 'faire', 'aller', 'venir', 'pouvoir', 'devoir', 'vouloir',
   'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix',
-  'plus', 'moins', 'fois', 'fois', '2025', '2026', '2024'
+  'plus', 'moins', 'fois', 'jour', 'semaine', 'mois', 'année', '2025', '2026', '2024',
+  'automatiser', 'automatisations', 'créer', 'création', 'construire', 'poster', 'générer',
+  'rédiger', 'rédaction', 'comparer', 'comparatif', 'utiliser', 'mettre', 'mises',
+  'libérer', 'gagner', 'gérer', 'prendre', 'donner', 'devenir', 'recevoir',
+  'automatiquement', 'manuellement'
 ]);
 
 export function extractKeywords(title: string): string {

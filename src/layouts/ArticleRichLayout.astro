@@ -43,7 +43,7 @@ const catGradients: Record<string, string> = {
 };
 
 const headerGradient = catGradients[categorie ?? ''] || catGradients['Comparatifs'];
-const keywords = extractKeywords(title);
+const headerKeywords = extractKeywords(title);
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -68,7 +68,7 @@ const jsonLd = {
   {!hideHeader && (
     <div class="article-header" style={`background:${headerGradient}`}>
       <div class="container">
-        {keywords && <div class="header-badge">{keywords}</div>}
+        {headerKeywords && <div class="header-badge">{headerKeywords}</div>}
         <h1>{title}</h1>
         {standfirst && <p class="standfirst">{standfirst}</p>}
         <div class="meta">

@@ -287,8 +287,8 @@ img { max-width: 100%; height: auto; }
 .articles-grid-new { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
 .agn-card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: all .2s; display: flex; flex-direction: column; }
 .agn-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,.08); border-color: #d4d4d0; }
-.agn-img { height: 180px; position: relative; display: flex; align-items: flex-end; padding: 12px; }
-.agn-tag { background: rgba(255,255,255,.9); color: var(--ink); font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 4px; letter-spacing: .08em; text-transform: uppercase; }
+.agn-img { height: 90px; position: relative; display: flex; align-items: center; justify-content: center; padding: 12px; }
+.agn-keywords { font-size: 22px; font-weight: 700; color: #fff; line-height: 1.2; text-align: center; }
 .agn-body { padding: 20px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
 .agn-meta { font-size: 11px; color: var(--text-muted); letter-spacing: .04em; }
 .agn-title { font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.35; }
