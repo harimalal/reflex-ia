@@ -54,6 +54,17 @@ tags: ["automatisation", "make", "chatgpt", "no-code", "veille"]
 </ol>
 </div>
 
+<div class="needs-framework">
+  <h3>Ce qu'il faut évaluer avant de construire ce workflow</h3>
+  <ul>
+    <li><span class="need-number">1</span><div><strong>Volume de sources à surveiller</strong> — Moins de 10 sources, veille hebdomadaire : le plan Make gratuit (1 000 crédits/mois) suffit. Plus de 15 sources en quotidien : passer au plan Core à 9 $/mois. Au-delà de 20 sources actives, un SaaS dédié (Feedly, Mention) devient plus rentable en temps de setup.</div></li>
+    <li><span class="need-number">2</span><div><strong>Budget mensuel disponible</strong> — Ce workflow peut tourner à 0 €/mois (Make gratuit + GPT-4o mini + Google Sheets). Pour une veille quotidienne sérieuse : environ 10 $/mois tout compris. C'est 10 à 15 fois moins cher qu'un outil SaaS de veille standard.</div></li>
+    <li><span class="need-number">3</span><div><strong>Clé API OpenAI distincte de ChatGPT Plus</strong> — Point de friction n°1 documenté : l'abonnement ChatGPT Plus à 20 $/mois ne donne pas accès à l'API. Make s'intègre avec platform.openai.com, pas avec ChatGPT. Compte séparé requis.</div></li>
+    <li><span class="need-number">4</span><div><strong>Temps d'installation initial</strong> — Prévoir 2 à 3 heures pour la première mise en place si c'est ta première fois avec Make. Ensuite, le workflow tourne seul. Moins de 3 heures à investir : un SaaS clé en main est plus rationnel.</div></li>
+    <li><span class="need-number">5</span><div><strong>Type de sources à couvrir</strong> — Google Alerts RSS couvre Google Search. Il ne couvre pas LinkedIn, YouTube, podcasts ni newsletters. Si tes concurrents communiquent surtout sur les réseaux sociaux, complète avec des flux RSS directs ou passe à Feedly.</div></li>
+  </ul>
+</div>
+
 ## Les outils du workflow {#outils-du-workflow}
 
 <p>Trois outils. C'est tout. Make orchestre l'automatisation, ChatGPT analyse et résume, Google Sheets stocke et affiche. Chacun fait une chose bien.</p>
@@ -395,6 +406,45 @@ Réponds en 5 lignes maximum. Sois direct.
   <h3>La config qui change tout</h3>
   <p>Utilise GPT-4o mini (pas GPT-4o) pour les résumés individuels quotidiens, et GPT-4o uniquement pour la synthèse hebdomadaire consolidée. GPT-4o mini est 16x moins cher que GPT-4o et produit des résumés d'articles individuels quasi identiques en qualité. Pour 500 articles/mois, ça fait passer le coût API de 1,25 $ à 0,08 $. La différence n'est mesurable que sur la synthèse — là où un modèle plus intelligent fait vraiment la différence.</p>
 </div>
+
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Outil</th>
+      <th>Rôle dans le workflow</th>
+      <th>Plan gratuit</th>
+      <th>Coût en prod</th>
+      <th>Score G2</th>
+      <th>Limite principale</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Make</td>
+      <td class="cell-winner">Orchestration — connecte RSS, IA et Sheets</td>
+      <td>1 000 crédits/mois</td>
+      <td>9 $/mois (Core)</td>
+      <td>4.7 / 5</td>
+      <td>Courbe apprentissage (2h)</td>
+    </tr>
+    <tr>
+      <td>ChatGPT API</td>
+      <td>Résumé et analyse IA de chaque article</td>
+      <td>Non (clé API séparée)</td>
+      <td class="cell-winner">~1 $ / 500 articles</td>
+      <td>4.7 / 5</td>
+      <td>Clé API ≠ abonnement ChatGPT Plus</td>
+    </tr>
+    <tr>
+      <td>Google Sheets</td>
+      <td>Stockage et dashboard des résultats</td>
+      <td class="cell-winner">Illimité · gratuit</td>
+      <td>0 €</td>
+      <td>—</td>
+      <td>Lent au-delà de 10 000 lignes</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Les pièges réels documentés {#pieges-reels}
 

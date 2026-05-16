@@ -65,6 +65,17 @@ tags: ["outils-ia", "comparatifs", "rédaction", "chatgpt", "claude", "gemini"]
   </ol>
 </div>
 
+<div class="needs-framework">
+  <h3>Ce qu'il faut évaluer avant de choisir un assistant IA pour la rédaction</h3>
+  <ul>
+    <li><span class="need-number">1</span><div><strong>Tenue sur les textes longs avec consignes multiples</strong> — C'est le critère qui différencie le plus les outils en production. Claude tient les instructions éditoriales jusqu'à la dernière phrase. ChatGPT dérive silencieusement après 800 mots. Gemini glisse vers un registre neutre sur les articles de plus de 1 000 mots.</div></li>
+    <li><span class="need-number">2</span><div><strong>Images et multimodalité dans le même outil</strong> — Si ton workflow inclut la génération d'illustrations ou d'images sociales, seul ChatGPT intègre DALL-E nativement. Claude ne génère pas d'images. Gemini génère des images mais avec une qualité inégale.</div></li>
+    <li><span class="need-number">3</span><div><strong>Recherche web en temps réel</strong> — Tu veux vérifier des faits récents ou t'appuyer sur des sources actualisées pendant la rédaction ? ChatGPT et Gemini ont accès au web. Claude standard n'a pas de recherche web native (possible via Projects avec uploads manuels).</div></li>
+    <li><span class="need-number">4</span><div><strong>Intégration avec ton écosystème</strong> — Tu travailles dans Google Docs, Gmail, Drive au quotidien ? Gemini est intégré nativement dans Google Workspace — le seul des trois à l'être. Pour les autres, le workflow passe par copier-coller entre onglets.</div></li>
+    <li><span class="need-number">5</span><div><strong>Rapport qualité/prix et fréquence d'usage</strong> — Les trois plans standard coûtent 20 $/mois. La différence se joue sur ce que tu obtiens : Claude pour la prose française structurée, ChatGPT pour la polyvalence, Gemini si tu consolides avec Google One (2 To de stockage inclus).</div></li>
+  </ul>
+</div>
+
 <hr class="sep" id="chatgpt">
 
 <h2 id="chatgpt">ChatGPT GPT-4o : le plus connu, pas toujours le plus fiable sur les longs textes</h2>
@@ -425,6 +436,45 @@ tags: ["outils-ia", "comparatifs", "rédaction", "chatgpt", "claude", "gemini"]
   <h3>La pépite : combiner ChatGPT + Claude pour 40 $/mois</h3>
   <p>La vraie pépite de ce comparatif n'est pas un outil — c'est un combo. ChatGPT Plus pour la recherche web en temps réel, les images DALL-E, et les briefs rapides. Claude Pro pour la rédaction finale avec consignes précises. Total : 40 $/mois. Beaucoup de rédacteurs professionnels sur Reddit avouent utiliser les deux — pas par excès, mais parce que chaque outil gagne dans son domaine. Le workflow concret : recherche et plan sur ChatGPT, rédaction finale sur Claude. En termes de ROI, même si tu factures 50 € de l'heure, les deux heures récupérées par semaine remboursent les 40 € en moins d'un mois.</p>
 </div>
+
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Outil</th>
+      <th>Score rédaction</th>
+      <th>Prix/mois</th>
+      <th>Long format (+1 000 mots)</th>
+      <th>Image native</th>
+      <th>Point fort clé</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ChatGPT GPT-4o</td>
+      <td>7.6 / 10</td>
+      <td>20 $</td>
+      <td>Dérive après 800 mots</td>
+      <td class="cell-winner">Oui — DALL-E intégré</td>
+      <td>Polyvalence · vitesse · recherche web</td>
+    </tr>
+    <tr>
+      <td>Claude Sonnet 4.6</td>
+      <td class="cell-winner">9.1 / 10</td>
+      <td>20 $</td>
+      <td class="cell-winner">Tient les consignes sur 3 000 mots</td>
+      <td>Non</td>
+      <td>Meilleur brief complexe en français</td>
+    </tr>
+    <tr>
+      <td>Gemini 2.0 Pro</td>
+      <td>7.2 / 10</td>
+      <td>19,99 $</td>
+      <td>Dérive vers ton neutre</td>
+      <td>Oui</td>
+      <td class="cell-winner">Google Workspace natif</td>
+    </tr>
+  </tbody>
+</table>
 
 <div class="redflag-box">
   <h3>Red flags à connaître avant de s'abonner</h3>

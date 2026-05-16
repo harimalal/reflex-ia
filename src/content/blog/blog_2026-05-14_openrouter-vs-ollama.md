@@ -182,6 +182,17 @@ Appeler des LLMs depuis ton code, tes automations ou tes agents IA — sans pass
 </ol>
 </div>
 
+<div class="needs-framework">
+  <h3>Ce qu'il faut évaluer avant de choisir entre OpenRouter et Ollama</h3>
+  <ul>
+    <li><span class="need-number">1</span><div><strong>Confidentialité des données</strong> — Tu traites des données client, médicales ou juridiques ? Ollama local est le seul choix : rien ne quitte ta machine. OpenRouter transite par deux maillons externes (OpenRouter + provider backend).</div></li>
+    <li><span class="need-number">2</span><div><strong>Prévisibilité du budget</strong> — Usage régulier et prévisible → Ollama Cloud Pro à 20 $/mois fixe (~212M tokens/semaine). Usage irrégulier ou bursts ponctuels → OpenRouter pay-as-you-go, tu ne paies que ce que tu consommes.</div></li>
+    <li><span class="need-number">3</span><div><strong>Besoin de modèles frontier</strong> — Claude, GPT-4o, Gemini 1.5 Pro dans ton code ? OpenRouter uniquement. Ollama se limite aux modèles open-source (Llama, Mistral, Qwen…) — excellents pour l'automatisation courante, mais pas de frontier.</div></li>
+    <li><span class="need-number">4</span><div><strong>Latence et disponibilité</strong> — Agents IA avec boucles intensives ou applications temps réel → Ollama local (sous 10ms, 300+ tokens/s sur GPU). Usage cloud acceptable et hardware insuffisant → OpenRouter (35-50ms en conditions normales).</div></li>
+    <li><span class="need-number">5</span><div><strong>Setup disponible</strong> — OpenRouter : 5 minutes, une clé API, aucun hardware. Ollama local : 15-45 minutes selon l'OS, GPU requis pour de vraies performances. Ollama Cloud : même facilité qu'OpenRouter, forfait fixe.</div></li>
+  </ul>
+</div>
+
 ## Combien ça coûte vraiment ? {#couts}
 
 <div class="tool-card">
@@ -537,6 +548,37 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 <div class="reddit-header"><div class="reddit-icon"></div><div class="reddit-meta"><strong>u/freelance_dev_eu</strong> · r/LocalLLM · Réponse à "Ollama for client work?" — profil : dev indépendant, données médicales</div></div>
 <div class="reddit-body">"Everything stays on my machine. No middleman, no data leak risk. That was the deciding factor for my agency work. I can't send client conversations to OpenAI or OpenRouter — legally and contractually it's not possible."</div>
 </div>
+
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Outil</th>
+      <th>Catalogue modèles</th>
+      <th>Tarif</th>
+      <th>Données</th>
+      <th>Latence typ.</th>
+      <th>À choisir si</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>OpenRouter</td>
+      <td class="cell-winner">400+ modèles dont frontier (Claude, GPT-4o)</td>
+      <td>Pay-as-you-go</td>
+      <td>Via tiers multiples</td>
+      <td>35-50 ms</td>
+      <td>tu as besoin des meilleurs modèles frontier</td>
+    </tr>
+    <tr>
+      <td>Ollama Cloud Pro</td>
+      <td>Open-source uniquement</td>
+      <td class="cell-winner">20 $/mois fixe</td>
+      <td>Non loguées</td>
+      <td>Variable (2s–plusieurs min)</td>
+      <td class="cell-winner">tu veux un coût prévisible, données sensibles</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Les vraies limitations à connaître {#redflags}
 

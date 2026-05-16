@@ -53,6 +53,17 @@ Pour qui ? Si tu es créateur de contenu, consultant indépendant, coach, ou que
 
 <hr class="sep">
 
+<div class="needs-framework">
+  <h3>Ce qu'il faut évaluer avant de choisir un outil newsletter IA</h3>
+  <ul>
+    <li><span class="need-number">1</span><div><strong>Monétisation</strong> — Tu prévois des abonnements payants ? Substack prend 10% + Stripe. Beehiiv prend 0%. Sur 2 000 €/mois de revenus, c'est 260 € économisés chaque mois. Le calcul est vite fait.</div></li>
+    <li><span class="need-number">2</span><div><strong>Taille du plan gratuit</strong> — Systeme.io : 2 000 contacts, emails illimités. Beehiiv : 2 500 abonnés. Brevo : contacts illimités, 300 emails/jour. Mailchimp : 250 contacts seulement en 2026. Le plan gratuit détermine combien de temps tu peux tester sans payer.</div></li>
+    <li><span class="need-number">3</span><div><strong>Rédaction IA intégrée ou externe</strong> — Brevo (Aura), Beehiiv et Mailchimp ont une IA incluse pour les objets et le contenu. Copy.ai est l'outil le plus puissant pour la rédaction automatique, mais il ne gère pas l'envoi — il se branche sur les autres.</div></li>
+    <li><span class="need-number">4</span><div><strong>Multi-canal ou newsletter seule</strong> — Si tu communiques aussi par SMS ou WhatsApp, Brevo est le seul outil de cette liste avec un vrai multi-canal unifié. Les autres se concentrent sur l'email.</div></li>
+    <li><span class="need-number">5</span><div><strong>Offre à vendre en parallèle</strong> — Tu lances une formation, un coaching ou un produit digital en même temps ? Systeme.io est le seul outil de ce comparatif qui inclut aussi tunnels de vente, cours en ligne et affiliation — gratuitement jusqu'à 2 000 contacts.</div></li>
+  </ul>
+</div>
+
 ## Beehiiv — la référence créateurs en 2026 {#beehiiv}
 
 Beehiiv s'est imposé comme la plateforme de référence pour les créateurs qui veulent monétiser leur liste. La raison principale : 0% de commission sur tes revenus d'abonnements payants. Substack en prend 10%. Beehiiv ne prend rien au-delà des frais Stripe standards. (Spoiler : parmi les 6 outils testés ici, c'est le seul à tenir vraiment cette promesse.)
@@ -589,6 +600,61 @@ L'email editor est volontairement simple — principalement du texte. Ce n'est p
     Systeme.io est le meilleur départ pour un créateur qui lance sa première newsletter avec un budget zéro. 2000 contacts gratuits, emails illimités, et tout ce qu'il faut pour vendre une offre en parallèle. La limite : si tu veux des emails visuellement soignés ou une automation complexe, tu migreras vers Beehiiv dans 6 mois. C'est prévu.
   </div>
 </div>
+
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Outil</th>
+      <th>Type</th>
+      <th>Plan gratuit</th>
+      <th>Prix départ</th>
+      <th>Score G2</th>
+      <th>À choisir si</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Beehiiv</td>
+      <td>Créateurs</td>
+      <td>2 500 contacts</td>
+      <td>42 $/mois</td>
+      <td>4.7 / 5</td>
+      <td class="cell-winner">tu veux monétiser sans commission</td>
+    </tr>
+    <tr>
+      <td>Brevo</td>
+      <td>Multi-canal</td>
+      <td>Contacts illimités</td>
+      <td>9 $/mois</td>
+      <td>4.5 / 5</td>
+      <td class="cell-winner">tu envoies sur plusieurs canaux</td>
+    </tr>
+    <tr>
+      <td>Mailchimp</td>
+      <td>E-commerce</td>
+      <td>250 contacts</td>
+      <td>13 $/mois</td>
+      <td>4.4 / 5</td>
+      <td>tu as déjà une stack Intuit en place</td>
+    </tr>
+    <tr>
+      <td>Copy.ai</td>
+      <td>Rédaction IA</td>
+      <td>2 000 mots/mois</td>
+      <td>49 $/mois</td>
+      <td>4.8 / 5</td>
+      <td class="cell-winner">tu veux automatiser la rédaction</td>
+    </tr>
+    <tr>
+      <td>Systeme.io</td>
+      <td>Tout-en-un</td>
+      <td>2 000 contacts</td>
+      <td>27 $/mois</td>
+      <td>4.8 / 5</td>
+      <td class="cell-winner">tu pars de zéro avec budget nul</td>
+    </tr>
+  </tbody>
+</table>
 
 <hr class="sep">
 

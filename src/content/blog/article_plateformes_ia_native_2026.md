@@ -109,6 +109,17 @@ readingTime: "16 min"
 
 <p>Ce qui compte vraiment : le temps de mise en place, la fiabilité à l'usage, et le coût réel une fois qu'on sort des exemples marketing.</p>
 
+<div class="needs-framework">
+  <h3>Ce qu'il faut évaluer avant de choisir une plateforme IA-native</h3>
+  <ul>
+    <li><span class="need-number">1</span><div><strong>Type de tâches à automatiser</strong> — Traitement batch de documents, scraping, PDF → Gumloop. Délégation email, agenda, CRM → Lindy. Enrichissement de leads à volume → Clay. Les trois ne se remplacent pas.</div></li>
+    <li><span class="need-number">2</span><div><strong>Profil technique</strong> — Builder qui pense en systèmes : Gumloop ou Clay. Non-technique ou dirigeant : Lindy (setup en langage naturel, premier résultat en moins d'une heure).</div></li>
+    <li><span class="need-number">3</span><div><strong>Prévisibilité des coûts</strong> — Les trois facturent à la consommation. Toujours tester le coût réel sur un batch représentatif avant de scaler — une exécution de 100 PDFs sur Gumloop peut vider un plan mensuel entier si mal anticipée.</div></li>
+    <li><span class="need-number">4</span><div><strong>Couverture des intégrations</strong> — Lindy : 4 000+ intégrations natives. Gumloop : nœuds Python/JS pour les cas non standards. Clay : waterfall 150+ sources de données B2B exclusivement.</div></li>
+    <li><span class="need-number">5</span><div><strong>Besoin de validation humaine</strong> — Si tu veux valider avant que l'IA n'agisse (emails clients, publications), Relay.app est le seul outil de cette liste avec une étape de contrôle humain native intégrée dans le workflow.</div></li>
+  </ul>
+</div>
+
 <hr class="sep" id="gumloop">
 
 <h2>Gumloop (17/20) : le pipeline IA visuel le plus puissant du marché pour le traitement batch</h2>
@@ -724,6 +735,41 @@ readingTime: "16 min"
   <p>Là où Gumloop et Lindy automatisent de bout en bout, Relay.app a fait un choix éditorial différent : <strong>permettre d'insérer des étapes de validation humaine dans un workflow IA</strong>. L'IA traite, analyse, prépare. L'humain valide avant que l'action ne soit déclenchée. Ce modèle est plus lent. Il est aussi radicalement plus fiable pour tout ce qui touche à des interactions client, des envois commerciaux, ou des publications.</p>
   <p>Dans mon test de triage email support, Relay.app était le seul outil qui proposait automatiquement une réponse rédigée par l'IA, attendait ma validation d'un clic, puis l'envoyait. Aucun email n'est parti sans que je l'aie vu. Ce n'est pas de l'automatisation totale — c'est de l'assistance augmentée. Et pour beaucoup d'équipes, c'est exactement ce dont elles ont besoin.</p>
 </div>
+
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Outil</th>
+      <th>Usage principal</th>
+      <th>Tarif départ</th>
+      <th>Score terrain</th>
+      <th>Point fort unique</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gumloop</td>
+      <td>Pipeline batch · scraping · PDF</td>
+      <td>~37 $/mois</td>
+      <td>17 / 20</td>
+      <td class="cell-winner">Canvas visuel no-code · 70M$ levés</td>
+    </tr>
+    <tr>
+      <td>Lindy AI</td>
+      <td>Agent email · agenda · CRM</td>
+      <td>49 $/mois (Plus)</td>
+      <td>17 / 20</td>
+      <td class="cell-winner">Setup langage naturel · 4 000+ intégrations</td>
+    </tr>
+    <tr>
+      <td>Clay</td>
+      <td>Enrichissement GTM · outbound</td>
+      <td>~134 $/mois (Starter)</td>
+      <td>15 / 20</td>
+      <td class="cell-winner">Waterfall 150+ sources · 78% match email</td>
+    </tr>
+  </tbody>
+</table>
 
 <hr class="sep" id="redflags">
 
