@@ -25,3 +25,7 @@ Commit : `d4bf3ec` — poussé sur main.
 | 2026-07-26 | s010 | ChatGPT pour débutants : le guide complet pour démarrer | s010 | Guide pratique débutant | Article long format | Débutant | ✅ | ✅ | ✅ | — | ✅ | — |
 
 | 2026-07-26 | s062 | Apollo vs Clay vs Lemlist : prospection B2B 2026 | s062 | Outils IA prospection | Article long format | Intermédiaire | ✅ | ✅ | ✅ | ✅ | — | ✅ |
+
+| 2026-07-26 | s062-Waterfall | Waterfall Enrichment avec Clay : passer de 40% à 90% de match email | s062 | Outils IA prospection | Article long format | Intermédiaire | ✅ | ✅ | ✅ | ✅ | — | ✅ |
+| 2026-07-26 | s062-n8n | Clay + n8n : pipeline de leads scoring et routing automatique | s062 | Automatisations | Article long format | Intermédiaire | ✅ | ✅ | ✅ | ✅ | — | ✅ |
+| 2026-07-26 | s062-ABM | Clay pour l'ABM : personaliser 1000 comptes comme si c'était un seul | s062 | Stratégie | Article long format | Intermédiaire | ✅ | ✅ | ✅ | ✅ | — | ✅ |
