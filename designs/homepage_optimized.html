@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reflex IA — Audit & Recommandations Optimisées</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: #fff; color: #111; font-family: 'Inter', -apple-system, sans-serif; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; height: auto; }
+
+:root {
+  --ink: #111;
+  --text: #555;
+  --text-secondary: #666;
+  --text-muted: #888;
+  --white: #fff;
+  --border: #eeeeeb;
+  --border-strong: #e8e8e5;
+  --bg-off: #f8f8f6;
+  --accent: #E84393;
+  --purple: #6C5CE7;
+  --green: #00B388;
+  --orange: #FF6B35;
+  --blue: #3B8BD4;
+  --yellow: #FFC107;
+  --brown: #8D6E63;
+  --nl-bg: #fffbef;
+  --nl-border: #ffd966;
+  --nl-text: #7a5000;
+}
+
+/* ════════════════════════════════════════════════════════ */
+/* SWITCHER (pour itérer les versions) */
+/* ════════════════════════════════════════════════════════ */
+.switcher {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 9999;
+  background: var(--ink); display: flex; align-items: center;
+  padding: 0 24px; height: 50px; gap: 6px;
+  border-bottom: 2px solid var(--accent);
+  font-family: 'JetBrains Mono', monospace;
+}
+.sw-label { font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin-right: 12px; white-space: nowrap; }
+.sw-btn {
+  font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .08em;
+  padding: 5px 16px; border: 1px solid rgba(255,255,255,.15);
+  background: transparent; color: rgba(255,255,255,.4); cursor: pointer;
+  transition: all .15s; white-space: nowrap; text-transform: uppercase;
+}
+.sw-btn:hover { border-color: var(--accent); color: var(--accent); }
+.sw-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.sw-spacer { flex: 1; }
+.sw-tag { font-size: 9px; letter-spacing: .12em; color: rgba(255,255,255,.2); text-transform: uppercase; }
+
+.design { display: none; min-height: 100vh; padding-top: 50px; }
+.design.active { display: block; }
+
+/* ════════════════════════════════════════════════════════ */
+/* DESIGN OPTIMISÉ */
+/* ════════════════════════════════════════════════════════ */
+.opt {
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--white);
+}
+
+/* NAV */
+.opt-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 60px; height: 70px; border-bottom: 1px solid var(--border);
+  background: var(--white); position: sticky; top: 50px; z-index: 100;
+}
+.opt-logo { font-size: 17px; font-weight: 800; letter-spacing: -.02em; }
+.opt-logo em { color: var(--accent); font-style: normal; }
+.opt-navlinks { display: flex; gap: 32px; }
+.opt-navlinks a { font-size: 11.5px; font-weight: 500; letter-spacing: .07em; text-transform: uppercase; color: #6b6058; transition: color .15s; }
+.opt-navlinks a:hover { color: var(--accent); }
+.opt-navcta { font-size: 12px; font-weight: 600; background: var(--ink); color: var(--white); padding: 10px 22px; border-radius: 20px; transition: opacity .15s; }
+.opt-navcta:hover { opacity: .85; }
+
+/* HERO OPTIMISÉ */
+.opt-hero {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+  max-width: 1200px; margin: 0 auto; padding: 90px 60px 80px;
+}
+.opt-eyebrow {
+  font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .2em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 22px;
+  display: flex; align-items: center; gap: 12px;
+}
+.opt-eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: var(--accent); }
+.opt-h1 {
+  font-family: 'Instrument Serif', serif; font-size: 50px; font-weight: 700;
+  line-height: 1.1; letter-spacing: -.02em; margin-bottom: 18px; color: var(--ink);
+}
+.opt-h1 em { font-style: italic; color: var(--accent); }
+.opt-herosub { font-size: 17px; line-height: 1.72; color: var(--text); margin-bottom: 28px; max-width: 500px; }
+.opt-herodesc { font-size: 15px; line-height: 1.65; color: var(--text-secondary); margin-bottom: 36px; max-width: 550px; }
+
+/* HERO CTАС OPTIMISÉS */
+.opt-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 32px; }
+.opt-btn-primary {
+  font-size: 14px; font-weight: 700; letter-spacing: .03em;
+  background: var(--ink); color: var(--white); padding: 14px 28px;
+  border-radius: 999px; transition: transform .15s, box-shadow .15s;
+}
+.opt-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(17,17,17,.20); }
+.opt-btn-secondary {
+  font-size: 14px; font-weight: 700; letter-spacing: .03em;
+  color: var(--ink); border: 2px solid var(--ink); padding: 12px 26px;
+  border-radius: 999px; transition: all .15s; background: transparent;
+}
+.opt-btn-secondary:hover { background: var(--ink); color: var(--white); }
+
+.opt-stats {
+  display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--text-muted);
+}
+.opt-avatars { display: flex; }
+.opt-av { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--white); margin-left: -10px; }
+.opt-av:first-child { margin-left: 0; }
+.opt-av-1 { background: var(--purple); }
+.opt-av-2 { background: var(--accent); }
+.opt-av-3 { background: var(--orange); }
+.opt-av-4 { background: var(--green); }
+.opt-subs { color: var(--text-muted); }
+.opt-subs strong { color: var(--ink); font-weight: 700; }
+
+/* HERO CARD (comparatif) */
+.opt-card {
+  background: var(--white); border-radius: 20px; padding: 24px;
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 0 28px 64px rgba(108,92,231,.12), 0 4px 14px rgba(0,0,0,.05);
+  height: 380px; display: flex; flex-direction: column;
+}
+.opt-card-top {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+}
+.opt-card-title { font-size: 15px; font-weight: 700; color: var(--ink); }
+.opt-card-label { font-size: 10px; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+.opt-card-badge {
+  font-size: 10px; font-weight: 700; color: var(--white); background: var(--green);
+  padding: 4px 10px; border-radius: 12px; letter-spacing: .05em; flex-shrink: 0;
+}
+.opt-card-content {
+  flex: 1; overflow-y: auto; font-size: 13px; line-height: 1.5; color: var(--text);
+}
+.opt-card-content ul { list-style: none; margin: 12px 0; }
+.opt-card-content li { margin: 8px 0; padding-left: 18px; position: relative; }
+.opt-card-content li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+/* ════════════════════════════════════════════════════════ */
+/* SECTION NARRATIVE (NOUVELLE) */
+/* ════════════════════════════════════════════════════════ */
+.opt-narrative {
+  background: var(--bg-off); padding: 80px 60px; text-align: center;
+}
+.opt-narrative-inner {
+  max-width: 700px; margin: 0 auto;
+}
+.opt-narrative h2 {
+  font-family: 'Instrument Serif', serif; font-size: 32px; font-weight: 700;
+  margin-bottom: 22px; color: var(--ink);
+}
+.opt-narrative p {
+  font-size: 16px; line-height: 1.75; color: var(--text);
+  margin-bottom: 16px;
+}
+.opt-narrative em {
+  font-style: italic; color: var(--accent); font-weight: 600;
+}
+
+/* ════════════════════════════════════════════════════════ */
+/* CATEGORIES */
+/* ════════════════════════════════════════════════════════ */
+.opt-cats { padding: 80px 60px; background: var(--white); }
+.opt-cats-inner { max-width: 1200px; margin: 0 auto; }
+.opt-section-head {
+  text-align: center; margin-bottom: 48px;
+}
+.opt-section-title {
+  font-family: 'Instrument Serif', serif; font-size: 36px; font-weight: 700;
+  color: var(--ink); margin-bottom: 12px;
+}
+.opt-section-sub {
+  font-size: 15px; color: var(--text-secondary);
+}
+.opt-cat-grid {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px;
+}
+.opt-cat-card {
+  padding: 22px; border-radius: 12px; text-decoration: none; color: var(--white);
+  font-weight: 700; text-align: center; transition: transform .15s, opacity .15s;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 100px;
+}
+.opt-cat-card:hover { opacity: 0.9; transform: translateY(-3px); }
+.opt-cat-label { font-size: 16px; margin-bottom: 8px; }
+.opt-cat-count {
+  font-size: 13px; background: rgba(255,255,255,.25); padding: 3px 8px;
+  border-radius: 4px; font-weight: 600;
+}
+
+/* ════════════════════════════════════════════════════════ */
+/* ARTICLES (ENRICHIS) */
+/* ════════════════════════════════════════════════════════ */
+.opt-arts { padding: 80px 60px; background: var(--bg-off); }
+.opt-arts-inner { max-width: 1200px; margin: 0 auto; }
+
+/* Featured article */
+.opt-featured {
+  display: grid; grid-template-columns: 350px 1fr; gap: 40px;
+  border-radius: 12px; overflow: hidden; background: var(--white);
+  border: 1px solid var(--border); margin-bottom: 48px; text-decoration: none;
+  color: inherit; transition: transform .15s, box-shadow .15s;
+}
+.opt-featured:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,.10); }
+.opt-featured-cover {
+  width: 100%; height: 240px; background: linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%);
+  display: flex; align-items: center; justify-content: center; color: var(--white);
+  font-family: 'Instrument Serif', serif; font-size: 18px;
+}
+.opt-featured-body { padding: 32px 36px; display: flex; flex-direction: column; justify-content: center; }
+.opt-featured-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 12px; }
+.opt-featured-title { font-family: 'Instrument Serif', serif; font-size: 22px; font-weight: 700; margin-bottom: 12px; color: var(--ink); line-height: 1.3; }
+.opt-featured-excerpt { font-size: 15px; line-height: 1.6; color: var(--text); margin-bottom: 16px; }
+.opt-featured-cta { color: var(--accent); font-weight: 700; font-size: 14px; }
+
+/* Article grid (ENRICHIES) */
+.opt-art-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.opt-art-card {
+  display: flex; flex-direction: column; border-radius: 12px; overflow: hidden;
+  border: 1px solid var(--border); text-decoration: none; color: inherit;
+  background: var(--white); transition: transform .15s, box-shadow .15s;
+}
+.opt-art-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,.10); }
+
+.opt-art-cover {
+  height: 140px; display: flex; align-items: center; justify-content: center;
+  font-family: 'Instrument Serif', serif; font-size: 42px; font-weight: 700;
+  color: var(--white);
+}
+.opt-art-body { padding: 18px 20px 22px; flex: 1; display: flex; flex-direction: column; }
+.opt-art-cat { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+.opt-art-title { font-family: 'Instrument Serif', serif; font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 10px; line-height: 1.3; }
+.opt-art-excerpt { font-size: 13px; line-height: 1.5; color: var(--text-secondary); margin-bottom: 12px; flex: 1; }
+.opt-art-meta {
+  font-size: 11px; color: var(--text-muted);
+  display: flex; gap: 8px; align-items: center;
+}
+.opt-art-meta span { display: flex; align-items: center; gap: 4px; }
+.opt-art-lire { color: var(--accent); font-weight: 700; font-size: 12px; }
+
+/* ════════════════════════════════════════════════════════ */
+/* NEWSLETTER (RENFORCÉE) */
+/* ════════════════════════════════════════════════════════ */
+.opt-nl { background: var(--nl-bg); padding: 80px 60px; }
+.opt-nl-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.opt-nl-left h2 {
+  font-family: 'Instrument Serif', serif; font-size: 38px; font-weight: 700;
+  margin-bottom: 16px; color: var(--ink);
+}
+.opt-nl-left em { font-style: italic; color: var(--accent); }
+.opt-nl-desc { font-size: 16px; line-height: 1.65; color: var(--text); margin-bottom: 28px; }
+.opt-nl-form {
+  display: flex; flex-direction: column; gap: 14px;
+}
+.opt-nl-input {
+  padding: 14px 18px; border: 1.5px solid var(--nl-border);
+  border-radius: 8px; font-size: 14px; background: var(--white);
+  font-family: 'Inter', sans-serif;
+}
+.opt-nl-btn {
+  padding: 14px 22px; background: var(--ink); color: var(--white);
+  font-weight: 700; border-radius: 8px; font-size: 14px; cursor: pointer;
+  border: none; transition: opacity .15s;
+}
+.opt-nl-btn:hover { opacity: 0.85; }
+.opt-nl-trust {
+  font-size: 12px; color: var(--nl-text); margin-top: 8px;
+}
+.opt-nl-trust strong { font-weight: 700; }
+
+.opt-nl-right {
+  border: 2px solid var(--nl-border); border-radius: 12px;
+  padding: 28px; background: var(--white);
+}
+.opt-nl-issue-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--nl-text); margin-bottom: 8px; }
+.opt-nl-issue-title { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 14px; }
+.opt-nl-issue-list { list-style: none; }
+.opt-nl-issue-list li { font-size: 13px; color: var(--text); margin: 8px 0; padding-left: 18px; position: relative; }
+.opt-nl-issue-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+
+/* ════════════════════════════════════════════════════════ */
+/* RESPONSIVE */
+/* ════════════════════════════════════════════════════════ */
+@media (max-width: 900px) {
+  .opt-hero { grid-template-columns: 1fr; }
+  .opt-card { height: auto; min-height: 300px; }
+  .opt-featured { grid-template-columns: 1fr; }
+  .opt-featured-cover { height: 200px; }
+  .opt-art-grid { grid-template-columns: repeat(2, 1fr); }
+  .opt-cat-grid { grid-template-columns: repeat(3, 1fr); }
+  .opt-nl-inner { grid-template-columns: 1fr; }
+  .opt-nav { padding: 0 40px; }
+  .opt-hero { padding: 60px 40px 50px; }
+}
+
+@media (max-width: 600px) {
+  .opt-hero { padding: 40px 24px; }
+  .opt-h1 { font-size: 36px; }
+  .opt-nav { padding: 0 24px; height: 60px; }
+  .opt-navlinks { display: none; }
+  .opt-art-grid { grid-template-columns: 1fr; }
+  .opt-cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .opt-actions { flex-direction: column; align-items: stretch; }
+  .opt-btn-primary, .opt-btn-secondary { width: 100%; text-align: center; }
+  .opt-featured-body { padding: 24px; }
+  .opt-nl-inner { padding: 60px 24px; }
+}
+</style>
+</head>
+<body>
+
+<div class="switcher">
+  <span class="sw-label">REFLEX'IA · Audit Optimisé</span>
+  <button class="sw-btn active" onclick="show('optimized', this)">OPTIMISÉ</button>
+  <button class="sw-btn" onclick="show('current', this)">VERSION ACTUELLE (pour comparaison)</button>
+  <div class="sw-spacer"></div>
+  <span class="sw-tag">Homepage Redesign · Mai 2026</span>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- DESIGN OPTIMISÉ (AVEC RECOMMANDATIONS AUDIT) -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<div id="design-optimized" class="design active opt">
+
+<!-- NAV -->
+<nav class="opt-nav">
+  <div class="opt-logo">REFLEX<em>IA</em></div>
+  <div class="opt-navlinks">
+    <a href="#comparatifs">Comparatifs</a>
+    <a href="#articles">Tutoriels</a>
+    <a href="#about">À propos</a>
+  </div>
+  <a href="#newsletter" class="opt-navcta">S'abonner</a>
+</nav>
+
+<!-- HERO OPTIMISÉ -->
+<section class="opt-hero">
+  <div>
+    <div class="opt-eyebrow">Mis à jour chaque semaine · 110+ outils testés</div>
+    <h1 class="opt-h1">Des outils et systèmes IA<br><em>qui font vraiment la différence</em></h1>
+    <p class="opt-herosub">Reflex IA teste les 1000+ outils IA pour que tu aies juste le meilleur.</p>
+    <p class="opt-herodesc">
+      Les freelances gagnent <strong>8h/semaine</strong> en choisissant la bonne IA.
+      Comparatifs terrain, tutoriels, recommandations par profil. Zéro affiliation, zéro secret.
+    </p>
+    <div class="opt-actions">
+      <a href="#comparatifs" class="opt-btn-primary">Voir les comparatifs &rarr;</a>
+      <a href="#newsletter" class="opt-btn-secondary">Je m'abonne, j'épargne 8h/semaine</a>
+    </div>
+    <div class="opt-stats">
+      <div class="opt-avatars">
+        <div class="opt-av opt-av-1"></div>
+        <div class="opt-av opt-av-2"></div>
+        <div class="opt-av opt-av-3"></div>
+        <div class="opt-av opt-av-4"></div>
+      </div>
+      <span class="opt-subs"><strong>4 200+</strong> ont choisi de rester informés</span>
+    </div>
+  </div>
+
+  <!-- HERO CARD -->
+  <div class="opt-card">
+    <div class="opt-card-top">
+      <div>
+        <div class="opt-card-label">Comparatif #047</div>
+        <div class="opt-card-title">Outils IA — création contenu</div>
+      </div>
+      <span class="opt-card-badge">TOP READ</span>
+    </div>
+    <div class="opt-card-content">
+      <ul>
+        <li>1. Canva — Tout-en-un + IA native</li>
+        <li>2. Gamma — Présentation IA fluide</li>
+        <li>3. Visme — Infographies en batch</li>
+        <li>4. RelayThat — Batch design rapide</li>
+        <li>5. Lumen5 — Blog-to-vidéo IA</li>
+      </ul>
+      <p style="margin-top: 12px; font-size: 12px; color: var(--text-muted);">
+        Scoring : Design · IA · Batch · Prix · Verdict final
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION NARRATIVE (NOUVELLE — RECOMMANDATION AUDIT) -->
+<section class="opt-narrative">
+  <div class="opt-narrative-inner">
+    <h2>Pourquoi Reflex IA existe</h2>
+    <p>
+      On teste les outils IA pour que tu aies juste le meilleur.
+      <em>Pas d'affiliation, pas de sponsoring caché.</em>
+      Juste la vérité terrain, mise à jour chaque semaine.
+    </p>
+    <p style="font-size: 14px; color: var(--text-muted); margin-top: 20px;">
+      Chaque outil a un verdict honnête : scoring transparent, cas d'usage réel, pièges à éviter.
+    </p>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="opt-cats" id="comparatifs">
+  <div class="opt-cats-inner">
+    <div class="opt-section-head">
+      <h2 class="opt-section-title">Explore par catégorie</h2>
+    </div>
+    <div class="opt-cat-grid">
+      <a href="#" class="opt-cat-card" style="background: linear-gradient(135deg, #1a1a1a 0%, #111 100%);">
+        <span class="opt-cat-label">Tous les articles</span>
+        <span class="opt-cat-count">45</span>
+      </a>
+      <a href="#" class="opt-cat-card" style="background: linear-gradient(135deg, #6C5CE7 0%, #8D7AFF 100%);">
+        <span class="opt-cat-label">Comparatifs</span>
+        <span class="opt-cat-count">8</span>
+      </a>
+      <a href="#" class="opt-cat-card" style="background: linear-gradient(135deg, #00B388 0%, #00E5B8 100%);">
+        <span class="opt-cat-label">Tutoriels</span>
+        <span class="opt-cat-count">7</span>
+      </a>
+      <a href="#" class="opt-cat-card" style="background: linear-gradient(135deg, #E84393 0%, #FF5FB8 100%);">
+        <span class="opt-cat-label">Automatisation</span>
+        <span class="opt-cat-count">1</span>
+      </a>
+      <a href="#" class="opt-cat-card" style="background: linear-gradient(135deg, #8D6E63 0%, #B59A8F 100%);">
+        <span class="opt-cat-label">Systèmes IA</span>
+        <span class="opt-cat-count">1</span>
+      </a>
+      <a href="#" class="opt-cat-card" style="background: linear-gradient(135deg, #FF6B35 0%, #FFB366 100%);">
+        <span class="opt-cat-label">Claude Code</span>
+        <span class="opt-cat-count">1</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES (ENRICHIS — RECOMMANDATION AUDIT) -->
+<section class="opt-arts" id="articles">
+  <div class="opt-arts-inner">
+    <div class="opt-section-head">
+      <h2 class="opt-section-title">Articles récents</h2>
+      <p class="opt-section-sub">Comparatifs terrain, tutoriels pas-à-pas, analyses, cas d'usages</p>
+    </div>
+
+    <!-- Featured article enrichi -->
+    <a href="#" class="opt-featured">
+      <div class="opt-featured-cover" style="background: linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%);">
+        Canva AI<br>2026
+      </div>
+      <div class="opt-featured-body">
+        <div class="opt-featured-meta">COMPARATIF · 8 min · 25 avr. 2026</div>
+        <h3 class="opt-featured-title">Outils IA création contenu — Canva, Gamma & compagnie</h3>
+        <p class="opt-featured-excerpt">Les 5 meilleurs outils testés terrain. Scoring transparent : design, IA, batch, prix. Qui mérite vraiment ton temps et ton budget?</p>
+        <span class="opt-featured-cta">Lire l'article &rarr;</span>
+      </div>
+    </a>
+
+    <!-- Grid articles enrichis -->
+    <div class="opt-art-grid">
+      <a href="#" class="opt-art-card">
+        <div class="opt-art-cover" style="background: linear-gradient(135deg, #FF6B35 0%, #FFB366 100%);">⚙️</div>
+        <div class="opt-art-body">
+          <span class="opt-art-cat">COMPARATIF</span>
+          <h4 class="opt-art-title">Automatisation IA — Zapier, Make, n8n</h4>
+          <p class="opt-art-excerpt">Workflows no-code vs. agents IA autonomes. Budget maîtrisé ou données privées? Quel outil pour quel besoin?</p>
+          <div class="opt-art-meta">
+            <span>⏱ 6 min</span>
+            <span>📅 18 mai</span>
+          </div>
+          <span class="opt-art-lire">Lire →</span>
+        </div>
+      </a>
+
+      <a href="#" class="opt-art-card">
+        <div class="opt-art-cover" style="background: linear-gradient(135deg, #3B8BD4 0%, #6EB3F7 100%);">🎯</div>
+        <div class="opt-art-body">
+          <span class="opt-art-cat">TUTORIEL</span>
+          <h4 class="opt-art-title">Landing Page IA — Framer, Webflow, Carrd</h4>
+          <p class="opt-art-excerpt">De l'MVP en 30 sec au site complet avec SEO. Scoring design, conversions, temps de mise en ligne.</p>
+          <div class="opt-art-meta">
+            <span>⏱ 12 min</span>
+            <span>📅 15 mai</span>
+          </div>
+          <span class="opt-art-lire">Lire →</span>
+        </div>
+      </a>
+
+      <a href="#" class="opt-art-card">
+        <div class="opt-art-cover" style="background: linear-gradient(135deg, #E84393 0%, #FF7DC6 100%);">📧</div>
+        <div class="opt-art-body">
+          <span class="opt-art-cat">COMPARATIF</span>
+          <h4 class="opt-art-title">Email automation — ActiveCampaign, Brevo, GetResponse</h4>
+          <p class="opt-art-excerpt">CRM avancé ou newsletter légère? Pages de vente intégrées? Test honnête des 5 meilleures solutions.</p>
+          <div class="opt-art-meta">
+            <span>⏱ 7 min</span>
+            <span>📅 12 mai</span>
+          </div>
+          <span class="opt-art-lire">Lire →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER RENFORCÉE (RECOMMANDATIONS AUDIT) -->
+<section class="opt-nl" id="newsletter">
+  <div class="opt-nl-inner">
+    <div>
+      <h2>Un comparatif IA<br><em>tous les jeudis.</em></h2>
+      <p class="opt-nl-desc">
+        Chaque jeudi : <strong>1 comparatif terrain</strong> pour choisir sans te tromper.
+        Les autres jours, on teste pour toi en silence.
+        Zéro spam, désabonne-toi en 1 clic.
+      </p>
+      <form class="opt-nl-form" onsubmit="return false;">
+        <input type="email" placeholder="ton@email.com" class="opt-nl-input" required>
+        <button type="submit" class="opt-nl-btn">Je m'abonne au comparatif du jeudi &rarr;</button>
+        <div class="opt-nl-trust">
+          <strong>✓ Envoyé jeudi matin à 9h</strong> · Zéro data partagée
+        </div>
+      </form>
+    </div>
+
+    <div class="opt-nl-right">
+      <div class="opt-nl-issue-label">Dernier numéro · 16 mai 2026</div>
+      <div class="opt-nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps?</div>
+      <ul class="opt-nl-issue-list">
+        <li>Le tableau de comparaison transparent à 4 critères</li>
+        <li>Le tuto : ton 1er agent IA autonomous en 12 min</li>
+        <li>La pépite de la semaine 💎 qu'on a découverte</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!-- VERSION ACTUELLE (POUR COMPARAISON / CONTEXTE) -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<div id="design-current" class="design opt">
+  <div style="padding: 60px; background: var(--bg-off); max-width: 1200px; margin: 0 auto;">
+    <h2 style="font-family: 'Instrument Serif', serif; font-size: 32px; margin-bottom: 24px;">Version actuelle (index.astro)</h2>
+    <p style="font-size: 15px; color: var(--text); line-height: 1.7; margin-bottom: 20px;">
+      Cette vue montre la structure de la page actuelle live sur reflexi-ai.com.
+      Pour comparer côte à côte, retourne à la version optimisée.
+    </p>
+    <div style="background: var(--white); padding: 32px; border-radius: 12px; border: 1px solid var(--border);">
+      <h3 style="font-size: 18px; margin: 20px 0 12px; color: var(--accent);">Recommandations appliquées dans la version optimisée :</h3>
+      <ul style="list-style: none; font-size: 14px; line-height: 1.8; color: var(--text);">
+        <li style="margin: 8px 0; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--green); font-weight: 700;">✓</span>
+          <strong>Hero CTA</strong> — "Je m'abonne, j'épargne 8h/semaine" (promesse + bénéfice) vs. "Recevoir la newsletter" (descriptif)
+        </li>
+        <li style="margin: 8px 0; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--green); font-weight: 700;">✓</span>
+          <strong>Section narrative</strong> — Nouvelle section "Pourquoi Reflex IA existe" entre hero et articles (contexte émotionnel manquant)
+        </li>
+        <li style="margin: 8px 0; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--green); font-weight: 700;">✓</span>
+          <strong>Articles enrichis</strong> — Temps de lecture + date + catégorie visibles (contexte d'engagement)
+        </li>
+        <li style="margin: 8px 0; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--green); font-weight: 700;">✓</span>
+          <strong>Newsletter form</strong> — "✓ Envoyé jeudi matin à 9h" + "Zéro data partagée" (confiance micro)
+        </li>
+        <li style="margin: 8px 0; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--green); font-weight: 700;">✓</span>
+          <strong>Social proof live</strong> — "4 200+ ont choisi de rester informés" (plus inclusif que "abonnés")
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+function show(designId, btn) {
+  // Hide all
+  document.querySelectorAll('.design').forEach(d => d.classList.remove('active'));
+  document.querySelectorAll('.sw-btn').forEach(b => b.classList.remove('active'));
+
+  // Show selected
+  const id = designId === 'optimized' ? 'design-optimized' : 'design-current';
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+
+  // Scroll to top
+  window.scrollTo(0, 50);
+}
+</script>
+
+</body>
+</html>

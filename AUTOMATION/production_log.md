@@ -21,3 +21,7 @@ Ajout needs-framework + comparison-table dans 5 articles comparatifs existants :
 | blog_2026-05-15_chatgpt-vs-claude-vs-gemini-redaction-contenu.md | ✅ | ✅ | ✅ |
 
 Commit : `d4bf3ec` — poussé sur main.
+
+| 2026-07-26 | s010 | ChatGPT pour débutants : le guide complet pour démarrer | s010 | Guide pratique débutant | Article long format | Débutant | ✅ | ✅ | ✅ | — | ✅ | — |
+
+| 2026-07-26 | s062 | Apollo vs Clay vs Lemlist : prospection B2B 2026 | s062 | Outils IA prospection | Article long format | Intermédiaire | ✅ | ✅ | ✅ | ✅ | — | ✅ |
