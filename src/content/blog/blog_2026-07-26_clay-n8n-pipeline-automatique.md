@@ -22,7 +22,7 @@ keywords: ["clay n8n", "pipeline leads", "automation b2b", "lead scoring", "rout
 
 <p>Ce processus manuel coûte 45 minutes par lead. Sur 50 leads/semaine, c'est 37 heures. Presque un temps plein. Et personne ne fait ça avec constance.</p>
 
-<p>La solution ? Un pipeline automatisé : Clay enrichit → n8n score et route → CRM reçoit → Outreach déclenche. Sans intervention humaine. Sans copier-coller. Sans Excel.</p>
+<p>La solution ? Un pipeline automatisé : <a href="https://clay.com">Clay</a> enrichit → <a href="https://n8n.io">n8n</a> score et route → CRM reçoit → Outreach déclenche. Sans intervention humaine. Sans copier-coller. Sans Excel.</p>
 
 <div class="highlight-box">
 <strong>Qu'est-ce que c'est ?</strong> Un pipeline automatisé qui connecte Clay (enrichissement de données) à n8n (automatisation de workflow) pour qualifier, scorer et router les leads vers les bons outils sans intervention manuelle.<br><br>
@@ -227,6 +227,8 @@ Testez avec 10 leads réels avant de passer à 100. Les edge cases (caractères 
 </div>
 
 <p>Un pipeline Clay + n8n n'est pas un luxe technique. C'est un <em>advantage compétitif</em>. Pendant que vos concurrents copient-coller, vous réagissez en temps réel. C'est la différence entre un système qui travaille pour vous et un système qui vous fait travailler.</p>
+
+<p>Ce pipeline repose sur deux piliers : <a href="https://reflex-ia.com/blog/waterfall-enrichment-clay-match-email-90-pourcent">la waterfall enrichment</a> pour des données fiables à 90%, et <a href="https://reflex-ia.com/blog/clay-abm-personnalisation-echelle-1000-comptes">l'ABM avec Clay</a> pour personnaliser l'outreach à grande échelle. Et si vous découvrez Clay, commencez par mon <a href="https://reflex-ia.com/blog/apollo-ai-vs-clay-vs-lemlist-prospection-b2b">comparatif Apollo vs Clay vs Lemlist</a> pour comprendre pourquoi c'est l'outil le plus puissant du marché.</p>
 
 <div class="highlight-box">
 <strong>En résumé :</strong> Clay enrichit → n8n score et route → CRM stocke → Outreach déclenche → Analytics rapporte. Temps gagné : 37h/semaine. Coût : $200-400/mois. ROI vs VA : 5x moins cher, 8x plus rapide. La clé : scorer avant d'envoyer, et configurer des webhooks bidirectionnels.

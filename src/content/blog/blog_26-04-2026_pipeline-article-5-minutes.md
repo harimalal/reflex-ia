@@ -221,13 +221,13 @@ C'est là que le systeme IA pour produire le contenu prend le relais.
 |-------|----------------------|-------|
 | **DeepSeek R1 Reflection** | Recherche approfondie, mode raisonnement | ② |
 | **CONTENT_ENGINE** | Système de fichiers + moteur de production (CERVEAU / SKILL / FORMAT / AUDIT / STYLE) | ⑤→⑧ |
-| **Claude Code (Sonnet 4.6)** | Orchestration complète du pipeline | ④→⑩ |
+| **<a href="https://claude.ai">Claude Code</a> (Sonnet 4.6)** | Orchestration complète du pipeline | ④→⑩ |
 | **Astro 4 + Content Collections** | Site statique, fichiers `.md` → pages HTML | ⑪ |
 | **GitHub** | Versionnement + trigger de déploiement | ⑪ |
 | **Cloudflare Pages** | Déploiement automatique sur git push | ⑪ |
 | **Gmail MCP** | Envoi du brouillon HTML mobile | ⑨ |
 
-**DeepSeek R1 Reflection** — Une IA de recherche accessible gratuitement sur son interface web. On lui soumet un sujet et un angle de travail. Elle passe plusieurs minutes à raisonner, puis livre un fichier de recherche structuré : tableaux, données chiffrées, cas d'usage. C'est l'équivalent d'un documentaliste qui remet sa synthèse avant que la rédaction commence.
+**DeepSeek R1 Reflection** — Une IA de recherche accessible gratuitement sur son interface web, parmi les <a href="/blog/article-alternatives-claude-2026">alternatives modernes aux LLMs leaders</a>. On lui soumet un sujet et un angle de travail. Elle passe plusieurs minutes à raisonner, puis livre un fichier de recherche structuré : tableaux, données chiffrées, cas d'usage. C'est l'équivalent d'un documentaliste qui remet sa synthèse avant que la rédaction commence.
 
 **CONTENT_ENGINE** — C'est le cerveau du pipeline. Ce n'est pas un logiciel — c'est un système de fichiers en format Markdown qui définit le rôle, l'expertise à adopter, les directives et le processus pour produire le contenu. Un fichier de configuration par projet (CERVEAU.md) décrit l'audience, la palette visuelle et les règles éditoriales. Des fichiers de production (SKILL, COMPARE, AUDIT, STYLE) définissent comment écrire, structurer et vérifier chaque article. Claude Code lit ces fichiers et les applique à la lettre.
 

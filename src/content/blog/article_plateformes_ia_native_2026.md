@@ -692,6 +692,10 @@ readingTime: "16 min"
 
 <p>Le point de douleur le plus documenté chez Clay : les crédits brûlés pendant l'apprentissage. Des utilisateurs rapportent avoir dépensé plus de 500€ simplement en apprenant à utiliser l'interface. Ce n'est pas un bug — c'est le modèle économique. Sachez-le avant de commencer.</p>
 
+<div class="highlight-box">
+  <strong>→ Pour aller plus loin sur Clay :</strong> j'ai détaillé la technique de <a href="/blog/waterfall-enrichment-clay-match-email-90-pourcent">waterfall enrichment qui fait passer le taux de match email de 40% à 90%</a>, comment <a href="/blog/clay-n8n-pipeline-leads-scoring-routing-automatique">connecter Clay à n8n pour un pipeline de scoring et routing automatique</a>, et comment l'utiliser pour <a href="/blog/clay-abm-personnalisation-echelle-1000-comptes">personnaliser l'outreach ABM sur 1000 comptes</a>. Si tu compares encore les outils de prospection, voir aussi <a href="/blog/apollo-ai-vs-clay-vs-lemlist-prospection-b2b">Apollo vs Clay vs Lemlist</a>.
+</div>
+
 <hr class="sep" id="relevance">
 
 <h2>Relevance AI : la puissance enterprise, le prix qui va avec</h2>

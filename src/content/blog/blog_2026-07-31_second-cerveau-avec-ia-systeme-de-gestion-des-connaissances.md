@@ -357,7 +357,7 @@ Voici le plan d'action minimal pour construire votre second cerveau IA. Pas de p
 <p>Non. Obsidian est gratuit et illimité pour l'usage personnel. Vous pouvez y ajouter des plugins IA gratuits qui utilisent des modèles locaux via Ollama. Le coût devient alors 0€. La limite sera la puissance de votre machine pour faire tourner les modèles localement.</p>
 
 <h3>Est-ce que ça marche si je ne suis pas technique ?</h3>
-<p>Oui, avec Notion. L'interface est intuitive, l'IA est intégrée en un clic. Vous n'avez jamais à toucher une ligne de code ou une clé API. Avec Obsidian, attendez-vous à 3-4h de configuration initiale et quelques tutos YouTube.</p>
+<p>Oui, avec <a href="https://notion.so/pricing">Notion</a>. L'interface est intuitive, l'IA est intégrée en un clic. Vous n'avez jamais à toucher une ligne de code ou une clé API. Avec <a href="https://obsidian.md">Obsidian</a>, attendez-vous à 3-4h de configuration initiale et quelques tutos YouTube.</p>
 
 <h3>Quelle est la différence avec Evernote ou OneNote ?</h3>
 <p>Evernote et OneNote sont des classeurs numériques. Ils stockent. Un second cerveau avec IA connecte, résume, retrouve et fait émerger des patterns. La différence, c'est le passage d'un entrepôt passif à un assistant actif.</p>

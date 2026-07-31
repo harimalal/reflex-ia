@@ -29,7 +29,7 @@ keywords: ["chatgpt débutant", "guide chatgpt", "gpt-4o gratuit", "chatgpt plus
 <div class="article-body">
 <div class="container">
 
-<p>Tout le monde en parle. Vos collègues l'utilisent. Vos clients le mentionnent. Et vous, vous ouvrez ChatGPT pour la première fois en vous demandant : <em>"Par où commencer sans passer pour un idiot ?"</em></p>
+<p>Tout le monde en parle. Vos collègues l'utilisent. Vos clients le mentionnent. Et vous, vous ouvrez <a href="https://chatgpt.com">ChatGPT</a> pour la première fois en vous demandant : <em>"Par où commencer sans passer pour un idiot ?"</em></p>
 
 <p>Je connais ce sentiment. Il y a deux ans, j'ai créé mon premier compte OpenAI en cliquant sur un lien Twitter. Je n'avais aucune idée de ce que j'allais trouver. J'ai tapé "bonjour" comme un robot de 1985. La réponse était brillante — et j'ai immédiatement sous-estimé l'outil. C'est le piège classique : on pense que ChatGPT est une Google améliorée. C'est faux. C'est un interlocuteur. Et comme tout interlocuteur, il faut apprendre à lui parler.</p>
 
