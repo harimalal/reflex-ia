@@ -13,18 +13,8 @@ standfirst: "Un second cerveau avec IA, ça sert à quoi concrètement ? À ne p
 keywords: ["second cerveau ia", "notion ai vs obsidian", "pkm ia", "gestion connaissances", "productivité freelance", "rag personnel", "système ia"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="article-kicker">SYSTÈMES IA · JUILLET 2026</div>
-<h1>Second cerveau IA : mon système pour retrouver n'importe quelle info en 30 secondes</h1>
-<p class="standfirst">Un second cerveau avec IA, ça sert à quoi concrètement ? À ne plus jamais chercher une note pendant 20 minutes. À retrouver cette idée géniale notée il y a 6 mois en 3 secondes. À connecter automatiquement vos lectures, vos réunions et vos projets sans effort. Voici comment.</p>
-<div class="article-meta">
-<span class="article-date">31 juillet 2026</span>
-<span class="article-reading-time">12 min de lecture</span>
-<span class="article-category"><a href="/categorie/systemes-ia">Systèmes IA</a></span>
-</div>
-</header>
+<div class="article-body">
+<div class="container">
 
 Je me suis retrouvé devant 847 notes éparpillées dans 6 applications différentes. Une idée de business model notée dans Apple Notes. Un extrait de bouquin dans Google Keep. Trois pages de veille concurrentielle dans Notion. Un brouillon d'article dans Ulysses. Et cette fameuse citation parfaite pour mon prochain post LinkedIn — introuvable.
 
@@ -361,6 +351,9 @@ Voici le plan d'action minimal pour construire votre second cerveau IA. Pas de p
 
 <h3>Quelle est la différence avec Evernote ou OneNote ?</h3>
 <p>Evernote et OneNote sont des classeurs numériques. Ils stockent. Un second cerveau avec IA connecte, résume, retrouve et fait émerger des patterns. La différence, c'est le passage d'un entrepôt passif à un assistant actif.</p>
+
+</div>
+</div>
 
 <footer class="article-footer">
 <div class="author-box">
