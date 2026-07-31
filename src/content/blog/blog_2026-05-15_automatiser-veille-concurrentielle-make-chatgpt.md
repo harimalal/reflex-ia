@@ -6,7 +6,7 @@ charte: visual
 format: blog
 categorie: "Automatisation"
 permalink: "automatiser-veille-concurrentielle-make-chatgpt"
-canonical: "https://reflexia.com/blog/automatiser-veille-concurrentielle-make-chatgpt"
+canonical: "https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt"
 author: "Reflex IA"
 keywords:
   - "automatiser veille concurrentielle make chatgpt"

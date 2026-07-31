@@ -11,6 +11,12 @@ interface Props {
 const { post } = Astro.props;
 const { title, description, date, categorie, score, verdict, verdictBox, readingTime, canonical, permalink } = post.data;
 
+// Calcul automatique du temps de lecture si absent du frontmatter
+const displayReadingTime = readingTime ?? (() => {
+  const wc = post.body?.split(/\s+/).length ?? 0;
+  return `${Math.max(1, Math.round(wc / 200))} min`;
+})();
+
 // Calculer prev / next (triés par date décroissante)
 const allPosts = (await getCollection('blog'))
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
@@ -55,7 +61,7 @@ const articleUrl = (p: CollectionEntry<'blog'>) => `/blog/${p.data.permalink ?? 
         <p class="ah-deck">{description}</p>
         <div class="ah-meta">
           <div class="ah-meta-item">{dateFormatted}</div>
-          {readingTime && <><div class="ah-meta-sep"></div><div class="ah-meta-item">{readingTime} de lecture</div></>}
+          {displayReadingTime && <><div class="ah-meta-sep"></div><div class="ah-meta-item">{displayReadingTime} de lecture</div></>}
           {score !== undefined && (
             <div class="ah-score-inline" style="margin-left:auto">
               <div class="ah-score-label">Note terrain</div>

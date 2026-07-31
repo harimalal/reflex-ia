@@ -6,7 +6,7 @@ charte: visual
 format: blog
 categorie: "Outils IA"
 permalink: "outils-ia-newsletter-2026"
-canonical: "https://reflexia.com/blog/outils-ia-newsletter-2026"
+canonical: "https://reflex-ia.com/blog/outils-ia-newsletter-2026"
 keywords:
   - "outils IA automatiser newsletter 2026"
   - "automatiser newsletter avec IA créateurs"

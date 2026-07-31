@@ -6,7 +6,7 @@ charte: visual
 format: blog
 categorie: "Outils IA"
 permalink: "chatgpt-vs-claude-vs-gemini-redaction-contenu"
-canonical: "https://reflexia.com/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu"
+canonical: "https://reflex-ia.com/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu"
 author: "Reflex IA"
 keywords:
   - "chatgpt vs claude vs gemini rédaction"
@@ -551,6 +551,6 @@ tags: ["outils-ia", "comparatifs", "rédaction", "chatgpt", "claude", "gemini"]
 
 <footer class="article-footer">
   <div class="container">
-    <strong>ChatGPT vs Claude vs Gemini pour la rédaction : test terrain 2026</strong> · 3 outils testés · Sources : G2, Capterra, Reddit, pages officielles · Mai 2026 · <a href="https://reflexia.com/blog/">Blog Reflex IA</a>
+    <strong>ChatGPT vs Claude vs Gemini pour la rédaction : test terrain 2026</strong> · 3 outils testés · Sources : G2, Capterra, Reddit, pages officielles · Mai 2026 · <a href="https://reflex-ia.com/blog/">Blog Reflex IA</a>
   </div>
 </footer>
