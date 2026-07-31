@@ -8,6 +8,8 @@
 | s008 | Système de content marketing automatisé avec IA | 2026-05-16 | blog_2026-05-16_systeme-de-content-marketing-automatise-avec-ia.md | Publié — 84/100 |
 | s009 | 10 prompts puissants pour gagner 2h par jour (freelance) | 2026-05-16 | blog_2026-05-16_10-prompts-puissants-pour-gagner-2h-par-jour-freelance.md | Publié — 82/100 |
 
+| s012 | Second cerveau avec IA — système de gestion des connaissances | 2026-07-31 | blog_2026-07-31_second-cerveau-avec-ia-systeme-de-gestion-des-connaissances.md | Publié — 86/100 |
+
 ## Retrofit composants — 2026-05-16
 
 Ajout needs-framework + comparison-table dans 5 articles comparatifs existants :
