@@ -96,6 +96,18 @@ Le blog utilisait 4 formats différents (chartes) : `rich` (13 articles, standar
 
 Résultat : mesh dense avec 2-3 liens sortants par article, tous réciproques. Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie header/reading-bar.
 
+## Retrofit maillage interne — Phase 3 : Cluster Assistants IA — 2026-08-01
+
+3 des 4 articles (alternatives-claude, openrouter-vs-ollama, chatgpt-vs-claude-vs-gemini) étaient déjà maillés entre eux grâce aux liens ajoutés lors de la migration format (Phase précédente). Seul "Guide ChatGPT débutant" avait 0 lien sortant alors qu'il recevait déjà un lien entrant depuis chatgpt-vs-claude-vs-gemini.
+
+| Fichier | Liens sortants | Statut |
+|---------|-----------------|--------|
+| article_alternatives_claude_2026.md | 3 (chatgpt-vs-claude-gemini, openrouter-ollama, plateformes-ia-native) | Déjà présent |
+| blog_2026-05-14_openrouter-vs-ollama.md | 2 (alternatives-claude, plateformes-ia-native) | Déjà présent |
+| blog_2026-05-15_chatgpt-vs-claude-vs-gemini-redaction-contenu.md | 3 (alternatives-claude, guide-débutant, openrouter-ollama) | Déjà présent |
+| blog_2026-07-26_guide-chatgpt-debutant.md | 3 (chatgpt-vs-claude-gemini, alternatives-claude, openrouter-ollama) | Ajouté |
+
+Résultat : mesh complet sur les 4 articles. Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie.
+
 **Reste :**
-- Phase 3 : Cluster Assistants IA (ChatGPT/Claude/Gemini — 4 articles)
 - Phase 4 : Landing pages par outil (optionnel)
