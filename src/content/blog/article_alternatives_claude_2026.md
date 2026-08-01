@@ -29,7 +29,7 @@ keywords: ["alternative claude", "deepseek vs claude", "gemini flash prix", "lla
 </ol>
 </div>
 
-<p>Claude reste une référence. C'est factuel. Sur l'écriture longue, le suivi d'instructions complexes, les contextes de 1M de tokens avec cohérence maintenue — Anthropic a construit quelque chose qui s'utilise différemment de ses concurrents. Quiconque dit le contraire n'a pas vraiment testé en production.</p>
+<p><a href="https://claude.ai">Claude</a> reste une référence. C'est factuel. Sur l'écriture longue, le suivi d'instructions complexes, les contextes de 1M de tokens avec cohérence maintenue — Anthropic a construit quelque chose qui s'utilise différemment de ses concurrents. Quiconque dit le contraire n'a pas vraiment testé en production.</p>
 
 <p>Mais.</p>
 
@@ -70,11 +70,11 @@ keywords: ["alternative claude", "deepseek vs claude", "gemini flash prix", "lla
 
 <h2 id="proprietaires">Les alternatives propriétaires moins chères</h2>
 
-<p>Commençons par le tier le plus simple à adopter : des APIs managées, pas d'infra à gérer, intégration directe dans Make.com, n8n ou Zapier via clé API. Trois modèles sortent du lot.</p>
+<p>Commençons par le tier le plus simple à adopter : des APIs managées, pas d'infra à gérer, intégration directe dans <a href="https://make.com">Make.com</a>, <a href="https://n8n.io">n8n</a> ou <a href="https://zapier.com">Zapier</a> via clé API. Trois modèles sortent du lot.</p>
 
 <h3>DeepSeek V4 Flash — le disrupteur de prix</h3>
 
-<p>DeepSeek a fait ce qu'on pensait impossible : construire un modèle qui rivalise avec les frontières américaines à une fraction du coût. V4 Flash, sorti en avril 2026, coûte $0,14 par million de tokens en entrée — contre $3 pour Claude Sonnet. C'est 21x moins cher. Sur SWE-bench Verified (benchmark coding standardisé), il plafonne à 79%, contre 80,8% pour Claude Opus 4.6. L'écart est réel mais marginalement faible pour 90% des usages courants.</p>
+<p><a href="https://deepseek.com">DeepSeek</a> a fait ce qu'on pensait impossible : construire un modèle qui rivalise avec les frontières américaines à une fraction du coût. V4 Flash, sorti en avril 2026, coûte $0,14 par million de tokens en entrée — contre $3 pour Claude Sonnet. C'est 21x moins cher. Sur SWE-bench Verified (benchmark coding standardisé), il plafonne à 79%, contre 80,8% pour Claude Opus 4.6. L'écart est réel mais marginalement faible pour 90% des usages courants.</p>
 
 <p>Ce qui le rend particulièrement efficace pour les pipelines d'automatisation, c'est le cache. Les tokens déjà vus ne coûtent que $0,0028 par million — soit 50 fois moins qu'un nouveau token. Concrètement : un agent qui réutilise un gros system prompt paie presque rien sur les appels suivants.</p>
 
@@ -112,7 +112,7 @@ keywords: ["alternative claude", "deepseek vs claude", "gemini flash prix", "lla
 
 <h3>Gemini 2.5 Flash — le mid-tier polyvalent</h3>
 
-<p>Gemini 2.5 Flash est l'option que je recommande en premier à une équipe Ops qui veut couper sa facture LLM sans prise de tête. $0,30 en entrée, $2,50 en sortie, 1M de contexte, caching à 90% de réduction sur les tokens répétés — et une intégration native dans Google Workspace si votre équipe y vit déjà. C'est solide.</p>
+<p><a href="https://gemini.google.com">Gemini</a> 2.5 Flash est l'option que je recommande en premier à une équipe Ops qui veut couper sa facture LLM sans prise de tête. $0,30 en entrée, $2,50 en sortie, 1M de contexte, caching à 90% de réduction sur les tokens répétés — et une intégration native dans Google Workspace si votre équipe y vit déjà. C'est solide.</p>
 
 <p>Le vrai avantage concurrentiel n'est pas le prix brut — DeepSeek est plus bas. C'est la combinaison : API Google stable, latence prévisible, conformité cloud occidentale, et un système de caching qui rend les longs workflows récurrents quasi-gratuits. Un agent avec un gros system prompt fixe paie $0,20/M au lieu de $2,00/M sur les requêtes cachées. La facture peut tomber à 10% du coût nominal.</p>
 
@@ -235,7 +235,7 @@ keywords: ["alternative claude", "deepseek vs claude", "gemini flash prix", "lla
 
 <h3>Qwen 3.5 (32B / 235B) — le favori communautaire de 2026</h3>
 
-<p>Qwen 3.5 d'Alibaba est le modèle open-weight le plus recommandé sur r/LocalLLaMA en avril 2026. Pas à cause des benchmarks — à cause de l'usage réel. La version 32B tient sur un Mac Studio M4 (64 Go de RAM) avec Ollama, génère du code de qualité proche de Claude Sonnet, et supporte 200 langues. C'est assez dingue pour un modèle gratuit.</p>
+<p><a href="https://qwen.ai">Qwen</a> 3.5 d'Alibaba est le modèle open-weight le plus recommandé sur r/LocalLLaMA en avril 2026. Pas à cause des benchmarks — à cause de l'usage réel. La version 32B tient sur un Mac Studio M4 (64 Go de RAM) avec Ollama, génère du code de qualité proche de Claude Sonnet, et supporte 200 langues. C'est assez dingue pour un modèle gratuit.</p>
 
 <p>La version 235B (avec seulement 22B paramètres actifs en mode MoE) va plus loin : contexte natif de 262K tokens, extensible à 1M+, et performances qui rivalisent avec des modèles commerciaux sur les benchmarks de raisonnement et de code. Sur r/LocalLLaMA : <em>« most broadly recommended family right now across use cases »</em>.</p>
 

@@ -128,5 +128,15 @@ Rattachement des 4 derniers articles isolés en 2 paires réciproques :
 
 Résultat : plus aucun article isolé sur le blog. Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie.
 
+## Liens externes vers les outils cités — 2026-08-01
+
+Audit : 129 mentions d'outils logiciels sans aucun lien vers leur site officiel, sur 22 des 23 articles. Périmètre retenu (validé) : uniquement les outils "sujet principal" (mentionnés dans un titre, une section dédiée, ou un composant tool-card/pricing-block) — 90 mentions ciblées, mentions secondaires de passage exclues.
+
+5 agents lancés en parallèle par lots thématiques (LLM/modèles, Clay/no-code, Automatisations, Content/Productivité, Emailing/Landing) — tous ont buté sur la limite de session API après un traitement partiel (~25 mentions faites). Travail terminé en édition scriptée pour les 65 mentions restantes, même règle que les agents : lien sur la première mention en texte libre, jamais dans un `<h2>`/`<h3>`, jamais si déjà lié ailleurs dans le fichier.
+
+Résultat final : 12 mentions restantes après vérification, toutes légitimement ignorées (le nom de l'outil n'apparaît que dans le texte d'un lien interne déjà existant — impossible d'imbriquer un second lien). Un vrai oubli trouvé et corrigé : Notion sur "10 prompts puissants".
+
+Build Astro validé (40 pages), aucun lien interne cassé, aucune anomalie header/reading-bar, balance des `<div>` correcte sur les 23 fichiers.
+
 **Reste :**
 - Phase 4 : Landing pages par outil (optionnel)

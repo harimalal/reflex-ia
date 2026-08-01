@@ -26,7 +26,7 @@ tags: ["automatisation", "make", "chatgpt", "no-code", "veille"]
 
 <p>Le problème n'est pas le manque de discipline. C'est l'absence de système. Sans automatisation, la veille concurrentielle ressemble à ce que tout le monde fait : rien pendant deux semaines, puis une session de rattrapage frénétique un dimanche soir. Si tu es solopreneur ou freelance, tu n'as pas ce temps.</p>
 
-<div class="highlight-box"><strong>Ce que ce guide couvre :</strong> Un workflow concret Make + ChatGPT + Google Sheets, testé et documenté. Pas de théorie — des étapes, des prix réels, des pièges à éviter. Objectif : une veille automatisée qui tourne sans toi pour moins de 15 €/mois.</div>
+<div class="highlight-box"><strong>Ce que ce guide couvre :</strong> Un workflow concret Make + <a href="https://chatgpt.com">ChatGPT</a> + Google Sheets, testé et documenté. Pas de théorie — des étapes, des prix réels, des pièges à éviter. Objectif : une veille automatisée qui tourne sans toi pour moins de 15 €/mois.</div>
 
 ## Ce que le workflow va faire pour toi {#ce-que-le-workflow-fait}
 
@@ -84,7 +84,7 @@ tags: ["automatisation", "make", "chatgpt", "no-code", "veille"]
       <span class="tool-score-label">/10</span>
     </div>
   </div>
-  <p>Make est la colonne vertébrale du workflow. Il connecte toutes les pièces — RSS, OpenAI, Google Sheets — et les fait tourner selon un calendrier. Son interface visuelle en mode schéma (pas de liste linéaire comme Zapier) permet de construire des logiques complexes sans une ligne de code. La courbe d'apprentissage est réelle mais pas insurmontable : 2 heures pour maîtriser les bases.</p>
+  <p>Make est la colonne vertébrale du workflow. Il connecte toutes les pièces — RSS, OpenAI, Google Sheets — et les fait tourner selon un calendrier. Son interface visuelle en mode schéma (pas de liste linéaire comme <a href="https://zapier.com">Zapier</a>) permet de construire des logiques complexes sans une ligne de code. La courbe d'apprentissage est réelle mais pas insurmontable : 2 heures pour maîtriser les bases.</p>
   <p class="tool-examples"><strong>Voir des exemples :</strong> <a href="https://www.make.com/en/integrations/openai-gpt-3/google-sheets" target="_blank" rel="noopener">Intégration OpenAI + Google Sheets sur Make</a> · <a href="https://www.make.com/en/integrations/rss/google-sheets" target="_blank" rel="noopener">Intégration RSS + Google Sheets</a></p>
   <div class="tool-pros-cons">
     <div class="tool-pros">
@@ -300,7 +300,7 @@ tags: ["automatisation", "make", "chatgpt", "no-code", "veille"]
       </ul>
     </div>
   </div>
-  <div class="tool-verdict"><strong>À retenir</strong> Google Sheets est le meilleur stockage pour démarrer. Quand le volume grossit (500+ entrées/mois), envisage Notion ou Airtable pour une vue plus exploitable.</div>
+  <div class="tool-verdict"><strong>À retenir</strong> Google Sheets est le meilleur stockage pour démarrer. Quand le volume grossit (500+ entrées/mois), envisage <a href="https://notion.so">Notion</a> ou <a href="https://airtable.com">Airtable</a> pour une vue plus exploitable.</div>
 </div>
 
 ## Construire le workflow étape par étape {#construire-le-workflow}

@@ -42,7 +42,7 @@ keywords: ["landing page ia", "framer landing page", "webflow ai", "landa ai", "
 
 <p>Créer une landing page efficace sans développeur ni designer — c'est possible depuis plusieurs années. Mais depuis 2025, les générateurs IA ont changé la donne : vous décrivez votre offre en langage naturel, l'outil génère la structure, le texte et le design. Ce qui prenait une semaine prend maintenant moins d'une heure.</p>
 
-<p>Le problème : l'offre s'est fragmentée. Il y a les outils de design (Framer, Webflow), les générateurs IA purs (Landa, Durable), les plateformes de conversion (Unbounce), les suites marketing (HubSpot), les outils volume (Landingi). Choisir le mauvais pour votre besoin, c'est payer pour des fonctionnalités que vous n'utiliserez jamais.</p>
+<p>Le problème : l'offre s'est fragmentée. Il y a les outils de design (Framer, Webflow), les générateurs IA purs (Landa, Durable), les plateformes de conversion (Unbounce), les suites marketing (<a href="https://hubspot.com">HubSpot</a>), les outils volume (<a href="https://landingi.com">Landingi</a>). Choisir le mauvais pour votre besoin, c'est payer pour des fonctionnalités que vous n'utiliserez jamais.</p>
 
 <p>J'ai testé sept outils avec le même brief, les mêmes critères, le même objectif. Voici ce que j'ai mesuré — et ce que les pages marketing ne vous disent pas.</p>
 

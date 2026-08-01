@@ -35,7 +35,7 @@ Aujourd'hui, la même édition prend 1h40. Pas parce que j'ai sacrifié la quali
 Pour qui ? Si tu es créateur de contenu, consultant indépendant, coach, ou que tu construis une audience autour d'une expertise, une newsletter est le canal le plus rentable que tu puisses avoir. Pas d'algorithme entre toi et tes abonnés. Pas de portée organique qui s'effondre. Juste une liste que tu possèdes.
 
 <div class="highlight-box">
-  <strong>Ce que couvre cet article :</strong> 6 outils testés — Beehiiv, Brevo, Mailchimp, Copy.ai, Systeme.io, Substack. Pour chaque outil : prix réel (pas la page marketing), avis G2/Capterra vérifiés, red flags documentés, et pour qui ça convient vraiment.
+  <strong>Ce que couvre cet article :</strong> 6 outils testés — Beehiiv, Brevo, Mailchimp, Copy.ai, Systeme.io, <a href="https://substack.com">Substack</a>. Pour chaque outil : prix réel (pas la page marketing), avis G2/Capterra vérifiés, red flags documentés, et pour qui ça convient vraiment.
 </div>
 
 <div class="toc-box">
@@ -103,8 +103,8 @@ L'IA intégrée aide à rédiger les newsletters depuis un prompt, optimise les 
       <h4>Points faibles</h4>
       <ul>
         <li><span class="con-dot"></span>Saut brutal entre gratuit et Scale ($42/mois)</li>
-        <li><span class="con-dot"></span>Automation moins puissante qu'ActiveCampaign</li>
-        <li><span class="con-dot"></span>Intégrations tierces via Zapier (pas natif)</li>
+        <li><span class="con-dot"></span>Automation moins puissante qu'<a href="https://activecampaign.com">ActiveCampaign</a></li>
+        <li><span class="con-dot"></span>Intégrations tierces via <a href="https://zapier.com">Zapier</a> (pas natif)</li>
       </ul>
     </div>
   </div>

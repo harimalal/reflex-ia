@@ -49,7 +49,7 @@ Appeler des LLMs depuis ton code, tes automations ou tes agents IA — sans pass
   <ul>
     <li><span class="need-number">1</span><div><strong>Confidentialité des données</strong> — Tu traites des données client, médicales ou juridiques ? Ollama local est le seul choix : rien ne quitte ta machine. OpenRouter transite par deux maillons externes (OpenRouter + provider backend).</div></li>
     <li><span class="need-number">2</span><div><strong>Prévisibilité du budget</strong> — Usage régulier et prévisible → Ollama Cloud Pro à 20 $/mois fixe (~212M tokens/semaine). Usage irrégulier ou bursts ponctuels → OpenRouter pay-as-you-go, tu ne paies que ce que tu consommes.</div></li>
-    <li><span class="need-number">3</span><div><strong>Besoin de modèles frontier</strong> — Claude, GPT-4o, Gemini 1.5 Pro dans ton code ? OpenRouter uniquement. Ollama se limite aux modèles open-source (Llama, Mistral, Qwen…) — excellents pour l'automatisation courante, mais pas de frontier.</div></li>
+    <li><span class="need-number">3</span><div><strong>Besoin de modèles frontier</strong> — <a href="https://claude.ai">Claude</a>, GPT-4o, <a href="https://gemini.google.com">Gemini</a> 1.5 Pro dans ton code ? OpenRouter uniquement. Ollama se limite aux modèles open-source (Llama, <a href="https://mistral.ai">Mistral</a>, Qwen…) — excellents pour l'automatisation courante, mais pas de frontier.</div></li>
     <li><span class="need-number">4</span><div><strong>Latence et disponibilité</strong> — Agents IA avec boucles intensives ou applications temps réel → Ollama local (sous 10ms, 300+ tokens/s sur GPU). Usage cloud acceptable et hardware insuffisant → OpenRouter (35-50ms en conditions normales).</div></li>
     <li><span class="need-number">5</span><div><strong>Setup disponible</strong> — OpenRouter : 5 minutes, une clé API, aucun hardware. Ollama local : 15-45 minutes selon l'OS, GPU requis pour de vraies performances. Ollama Cloud : même facilité qu'OpenRouter, forfait fixe.</div></li>
   </ul>
@@ -71,7 +71,7 @@ Appeler des LLMs depuis ton code, tes automations ou tes agents IA — sans pass
 
 <p class="tool-examples"><strong>Voir la documentation :</strong> <a href="https://openrouter.ai/docs" target="_blank">API docs officielles</a> · <a href="https://openrouter.ai/pricing" target="_blank">Pricing en temps réel</a></p>
 
-<p class="pricing-intro">Pour un indépendant avec 500 000 tokens/mois : Gemini Flash à $0.075/M revient à ~$0.04, GPT-4o à $2.50/M revient à ~$1.25. Le plan gratuit couvre les tests avec DeepSeek R1, Llama 3.3 ou Gemma 3 — mais avec des limites strictes.</p>
+<p class="pricing-intro">Pour un indépendant avec 500 000 tokens/mois : Gemini Flash à $0.075/M revient à ~$0.04, GPT-4o à $2.50/M revient à ~$1.25. Le plan gratuit couvre les tests avec <a href="https://deepseek.com">DeepSeek</a> R1, Llama 3.3 ou Gemma 3 — mais avec des limites strictes.</p>
 <div class="pricing-block">
 <div class="pricing-block-title">Plans disponibles</div>
 <div class="pricing-plans">

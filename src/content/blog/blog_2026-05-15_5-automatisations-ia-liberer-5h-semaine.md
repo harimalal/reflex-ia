@@ -32,7 +32,7 @@ keywords: ["automatisation ia freelance", "make workflow productivité", "5h sem
 
 <p>Ces 5 automatisations ne remplacent pas le travail à forte valeur. Elles absorbent ce qui ne mérite pas ton attention.</p>
 
-<div class="highlight-box"><strong>Ce que tu vas configurer :</strong> 5 scénarios Make indépendants, chacun connectant Gmail, Notion, Slack ou LinkedIn à un modèle IA via l'API OpenAI. Aucun code. Chaque automatisation prend 30 à 60 minutes à mettre en place. Coût total estimé : 15 à 25 €/mois (Make Core 9€ + OpenAI ~5-15€ selon volume).</div>
+<div class="highlight-box"><strong>Ce que tu vas configurer :</strong> 5 scénarios <a href="https://make.com">Make</a> indépendants, chacun connectant Gmail, <a href="https://notion.so">Notion</a>, <a href="https://slack.com">Slack</a> ou LinkedIn à un modèle IA via l'API OpenAI. Aucun code. Chaque automatisation prend 30 à 60 minutes à mettre en place. Coût total estimé : 15 à 25 €/mois (Make Core 9€ + OpenAI ~5-15€ selon volume).</div>
 
 <h2>Prérequis communs aux 5 automatisations</h2>
 

@@ -19,7 +19,7 @@ standfirst: "6 plateformes testées, scores vérifiés sur G2 et Capterra. Ce qu
 
 <p>Si tu vends une formation en ligne, tu en as besoin pour envoyer une séquence de bienvenue, relancer les non-inscrits et afficher une page de paiement. Si tu es freelance ou coach, c'est ce qui te permet de capturer des prospects via un formulaire, puis de les nurturer automatiquement pendant que tu travailles sur d'autres clients. Sans ça, tu envoies des emails un par un depuis ta boîte Gmail — et tu perds des ventes sans même le savoir.</p>
 
-<p>Le problème : le marché est saturé. Brevo, MailerLite, ActiveCampaign, Systeme.io, GetResponse, Klaviyo… Tous promettent la même chose. Les prix varient de 0€ à des centaines d'euros par mois. Et certains enfouissent les fonctionnalités dont tu as vraiment besoin derrière un plan premium que tu ne verras pas venir.</p>
+<p>Le problème : le marché est saturé. Brevo, MailerLite, ActiveCampaign, Systeme.io, GetResponse, <a href="https://klaviyo.com">Klaviyo</a>… Tous promettent la même chose. Les prix varient de 0€ à des centaines d'euros par mois. Et certains enfouissent les fonctionnalités dont tu as vraiment besoin derrière un plan premium que tu ne verras pas venir.</p>
 
 <p>J'ai passé en revue les 6 plateformes les plus pertinentes pour un entrepreneur débutant ou en phase de lancement. Voici ce que j'ai trouvé — sans langue de bois.</p>
 
@@ -48,8 +48,8 @@ standfirst: "6 plateformes testées, scores vérifiés sur G2 et Capterra. Ce qu
 <h3>Les 3 fonctionnalités clés à vérifier avant de choisir</h3>
 <ul>
   <li><span class="need-number">1</span><div><strong>Automation réelle</strong> — pas juste un autorépondeur. Un vrai workflow déclenché par le comportement : ouverture d'email, clic sur un lien, soumission d'un formulaire, visite d'une page.</div></li>
-  <li><span class="need-number">2</span><div><strong>Page de vente ou landing page intégrée</strong> — pour ne pas avoir besoin d'un outil séparé (Carrd, Notion, WordPress) juste pour afficher une offre.</div></li>
-  <li><span class="need-number">3</span><div><strong>Formulaire d'inscription</strong> — embed sur ton site ou popup autonome, connecté directement à ta liste sans passer par Zapier.</div></li>
+  <li><span class="need-number">2</span><div><strong>Page de vente ou landing page intégrée</strong> — pour ne pas avoir besoin d'un outil séparé (Carrd, <a href="https://notion.so">Notion</a>, WordPress) juste pour afficher une offre.</div></li>
+  <li><span class="need-number">3</span><div><strong>Formulaire d'inscription</strong> — embed sur ton site ou popup autonome, connecté directement à ta liste sans passer par <a href="https://zapier.com">Zapier</a>.</div></li>
 </ul>
 </div>
 
@@ -262,7 +262,7 @@ standfirst: "6 plateformes testées, scores vérifiés sur G2 et Capterra. Ce qu
     <div class="reddit-icon"></div>
     <div class="reddit-meta"><strong>u/entrepreneur_fr</strong> · r/EntrepreneurFR · mars 2026</div>
   </div>
-  <div class="reddit-body">"J'ai migré de Mailchimp à Brevo l'an dernier. La différence de prix est énorme — je payais 65€/mois pour 8 000 contacts chez Mailchimp, maintenant je paie 18€ chez Brevo. L'interface est moins jolie mais tout fonctionne. L'automation est suffisante pour mes besoins."</div>
+  <div class="reddit-body">"J'ai migré de <a href="https://mailchimp.com">Mailchimp</a> à Brevo l'an dernier. La différence de prix est énorme — je payais 65€/mois pour 8 000 contacts chez Mailchimp, maintenant je paie 18€ chez Brevo. L'interface est moins jolie mais tout fonctionne. L'automation est suffisante pour mes besoins."</div>
 </div>
 
 <hr class="sep">

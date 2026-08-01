@@ -27,7 +27,7 @@ tags: ["Comparatifs", "No-code", "Low-code", "App builder", "SaaS"]
 
 <p>Il y a deux ans, j'ai voulu lancer une application de gestion de commandes pour une PME cliente. Budget : zéro pour les développeurs. Délai : six semaines. La contrainte était simple, le défi était réel. J'ai alors plongé dans le monde du no-code avec la naïveté de quelqu'un qui croit que "sans code" signifie "sans complexité". Je me trompais — mais pas totalement.</p>
 
-<p>Depuis, j'ai construit, cassé, recommencé et finalement livré des dizaines de projets sur une dizaine de plateformes différentes. J'ai passé des centaines d'heures dans les éditeurs de Bubble, Webflow, Glide, Adalo et consorts. J'ai payé des factures surprises. J'ai migré des apps d'une plateforme à l'autre. Et j'ai lu des milliers de retours d'utilisateurs sur Reddit, G2, Capterra et les forums communautaires.</p>
+<p>Depuis, j'ai construit, cassé, recommencé et finalement livré des dizaines de projets sur une dizaine de plateformes différentes. J'ai passé des centaines d'heures dans les éditeurs de <a href="https://bubble.io">Bubble</a>, <a href="https://webflow.com">Webflow</a>, <a href="https://glideapps.com">Glide</a>, Adalo et consorts. J'ai payé des factures surprises. J'ai migré des apps d'une plateforme à l'autre. Et j'ai lu des milliers de retours d'utilisateurs sur Reddit, G2, Capterra et les forums communautaires.</p>
 
 <p>Ce que vous allez lire n'est pas un comparatif sponsorisé. C'est ce que j'aurais voulu trouver avant de commencer. Les vraies forces, les vrais défauts, et surtout : la question que personne ne pose assez souvent — <strong>qu'est-ce que vous allez construire, exactement ?</strong> — parce que la réponse change tout.</p>
 
@@ -70,7 +70,7 @@ tags: ["Comparatifs", "No-code", "Low-code", "App builder", "SaaS"]
 
 <p>Avant de parler des outils que j'ai retenus, je dois mentionner ceux que j'ai volontairement exclus de la liste — et pourquoi.</p>
 
-<p><strong>Airtable</strong> est souvent présenté comme un outil no-code, mais c'est fondamentalement une base de données collaborative avec une belle interface. Vous pouvez créer des vues, des automatisations, des formulaires. Mais vous ne construisez pas une application au sens propre. Airtable est un excellent outil pour <em>alimenter</em> une app (Glide s'en sert comme source de données), pas pour <em>être</em> l'app elle-même. La confusion entre les deux fait perdre beaucoup de temps à beaucoup de gens.</p>
+<p><strong><a href="https://airtable.com">Airtable</a></strong> est souvent présenté comme un outil no-code, mais c'est fondamentalement une base de données collaborative avec une belle interface. Vous pouvez créer des vues, des automatisations, des formulaires. Mais vous ne construisez pas une application au sens propre. Airtable est un excellent outil pour <em>alimenter</em> une app (Glide s'en sert comme source de données), pas pour <em>être</em> l'app elle-même. La confusion entre les deux fait perdre beaucoup de temps à beaucoup de gens.</p>
 
 <p><strong>AppSheet</strong> (propriété de Google) est un outil sérieux pour créer des applications data-driven depuis des tableurs, mais il appartient à une catégorie distincte — les outils de "data capture" et de digitalisation de processus terrain. Sa logique est différente, sa cible aussi (essentiellement les équipes Google Workspace). Il mérite son propre comparatif.</p>
 

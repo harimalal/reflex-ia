@@ -16,7 +16,7 @@ keywords: ["clay n8n", "pipeline leads", "automation b2b", "lead scoring", "rout
 <div class="article-body">
 <div class="container">
 
-<p>Un lead entre dans votre pipeline. Vous l'enrichissez dans Clay. Vous copiez son email dans HubSpot. Vous vérifiez s'il correspond à votre ICP. Vous l'attribuez à un SDR. Vous rédigez un email personnalisé. Vous l'envoyez. Puis vous faites un rapport dans Excel pour savoir combien de leads ont été traités cette semaine.</p>
+<p>Un lead entre dans votre pipeline. Vous l'enrichissez dans Clay. Vous copiez son email dans <a href="https://hubspot.com">HubSpot</a>. Vous vérifiez s'il correspond à votre ICP. Vous l'attribuez à un SDR. Vous rédigez un email personnalisé. Vous l'envoyez. Puis vous faites un rapport dans Excel pour savoir combien de leads ont été traités cette semaine.</p>
 
 <p>Ce processus manuel coûte 45 minutes par lead. Sur 50 leads/semaine, c'est 37 heures. Presque un temps plein. Et personne ne fait ça avec constance.</p>
 
@@ -54,8 +54,8 @@ keywords: ["clay n8n", "pipeline leads", "automation b2b", "lead scoring", "rout
     <tr><td>1</td><td>Clay</td><td>Enrichissement waterfall + scoring</td><td>15h/semaine</td></tr>
     <tr><td>2</td><td>n8n</td><td>Logique conditionnelle + routing</td><td>10h/semaine</td></tr>
     <tr><td>3</td><td>HubSpot / Salesforce</td><td>Stockage + attribution SDR</td><td>5h/semaine</td></tr>
-    <tr><td>4</td><td>Lemlist / Smartlead</td><td>Envoi séquences personnalisées</td><td>5h/semaine</td></tr>
-    <tr><td>5</td><td>Google Sheets / Notion</td><td>Rapports automatiques</td><td>2h/semaine</td></tr>
+    <tr><td>4</td><td><a href="https://lemlist.com">Lemlist</a> / Smartlead</td><td>Envoi séquences personnalisées</td><td>5h/semaine</td></tr>
+    <tr><td>5</td><td>Google Sheets / <a href="https://notion.so">Notion</a></td><td>Rapports automatiques</td><td>2h/semaine</td></tr>
   </tbody>
 </table>
 </div>
@@ -86,7 +86,7 @@ keywords: ["clay n8n", "pipeline leads", "automation b2b", "lead scoring", "rout
   "email_confidence": 92,
   "company": "Entreprise SAS",
   "employees": 45,
-  "technologies": ["HubSpot", "Slack", "Notion"],
+  "technologies": ["HubSpot", "<a href="https://slack.com">Slack</a>", "Notion"],
   "icp_score": 78,
   "recent_hiring": ["Sales Engineer", "Customer Success"],
   "last_funding": "$12M Series A (Juin 2026)"
@@ -94,7 +94,7 @@ keywords: ["clay n8n", "pipeline leads", "automation b2b", "lead scoring", "rout
 
 <h2 id="n8n">Couche 2 : n8n — le cerveau du pipeline</h2>
 
-<p>n8n est l'outil d'automatisation open-source qui remplace Zapier, Make et les workflows propriétaires. Il se connecte à 400+ outils, incluant Clay, HubSpot, Salesforce, Slack, Gmail, et n'importe quelle API.</p>
+<p>n8n est l'outil d'automatisation open-source qui remplace <a href="https://zapier.com">Zapier</a>, <a href="https://make.com">Make</a> et les workflows propriétaires. Il se connecte à 400+ outils, incluant Clay, HubSpot, Salesforce, Slack, Gmail, et n'importe quelle API.</p>
 
 <p>Le workflow n8n pour ce pipeline fait 4 choses :</p>
 
@@ -251,7 +251,7 @@ Testez avec 10 leads réels avant de passer à 100. Les edge cases (caractères 
 
 <div class="faq-item">
 <h3>Quel CRM fonctionne le mieux avec ce pipeline ?</h3>
-<p>HubSpot (gratuit jusqu'à 1000 contacts) est le plus simple à intégrer. Salesforce demande plus de configuration mais offre plus de flexibilité. Pour les petites équipes, Notion + Airtable comme CRM lightweight fonctionnent aussi via les modules n8n natifs.</p>
+<p>HubSpot (gratuit jusqu'à 1000 contacts) est le plus simple à intégrer. Salesforce demande plus de configuration mais offre plus de flexibilité. Pour les petites équipes, Notion + <a href="https://airtable.com">Airtable</a> comme CRM lightweight fonctionnent aussi via les modules n8n natifs.</p>
 </div>
 
 <div class="faq-item">

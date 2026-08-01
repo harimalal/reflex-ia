@@ -57,7 +57,7 @@ keywords: ["clay waterfall", "enrichment données", "email finder b2b", "lead en
 
 <h3>Étape 1 : Import et filtrage ICP</h3>
 
-<p>Avant d'enrichir, filtrez. Clay permet d'importer des listes depuis LinkedIn, Salesforce, HubSpot, ou un CSV brut. Mais l'astuce est dans le filtrage préalable :</p>
+<p>Avant d'enrichir, filtrez. Clay permet d'importer des listes depuis LinkedIn, Salesforce, <a href="https://hubspot.com">HubSpot</a>, ou un CSV brut. Mais l'astuce est dans le filtrage préalable :</p>
 
 <ul>
 <li>Taille d'entreprise : 10-500 employés (ajustez selon votre ICP)</li>

@@ -21,7 +21,7 @@ keywords: ["prompts ia freelance", "bibliothèque prompts notion", "templates ia
 
 <p>Le problème n'est pas le talent. C'est la friction. Repartir de zéro à chaque fois sur des tâches récurrentes — propositions, briefs, relances, comptes rendus — c'est du temps qui s'évapore. Du temps qui ne va ni à tes clients, ni à ton développement.</p>
 
-<div class="highlight-box"><strong>Ce que tu vas trouver ici :</strong> 10 prompts IA conçus pour les tâches répétitives du freelance. Chacun est présenté avec le prompt exact (variables entre crochets), le contexte d'utilisation, et le temps gagné estimé. Tous sont adaptés à ChatGPT, Claude ou Mistral. Tous peuvent être stockés dans Notion pour une réutilisation immédiate.</div>
+<div class="highlight-box"><strong>Ce que tu vas trouver ici :</strong> 10 prompts IA conçus pour les tâches répétitives du freelance. Chacun est présenté avec le prompt exact (variables entre crochets), le contexte d'utilisation, et le temps gagné estimé. Tous sont adaptés à ChatGPT, Claude ou Mistral. Tous peuvent être stockés dans <a href="https://notion.so">Notion</a> pour une réutilisation immédiate.</div>
 
 <div class="needs-framework" id="criteres">
   <h3>5 critères d'un prompt vraiment efficace</h3>
@@ -130,7 +130,7 @@ Tu es un freelance [spécialité] qui reçoit un retour d'un prospect : "[messag
 
 <h2 id="prompts-emails">Prompts emails et relances</h2>
 
-<p>Les emails représentent entre 30 et 50% du temps administratif d'un freelance selon les enquêtes HubSpot 2025 sur les travailleurs indépendants. Ces prompts couvrent les situations les plus fréquentes et les plus inconfortables.</p>
+<p>Les emails représentent entre 30 et 50% du temps administratif d'un freelance selon les enquêtes <a href="https://hubspot.com">HubSpot</a> 2025 sur les travailleurs indépendants. Ces prompts couvrent les situations les plus fréquentes et les plus inconfortables.</p>
 
 <h3 id="prompt-4">Prompt 4 — La relance facture impayée</h3>
 
@@ -304,7 +304,7 @@ Tu es [prénom], freelance [spécialité], qui rédige un rapport mensuel pour [
 <p>Structure recommandée pour une base Notion de prompts :</p>
 
 <ul>
-  <li><strong>Propriétés de chaque fiche :</strong> Nom du prompt · Catégorie (Commercial / Emails / Production / Organisation) · Outil compatible (ChatGPT / Claude / Mistral) · Temps gagné estimé · Date de dernière utilisation</li>
+  <li><strong>Propriétés de chaque fiche :</strong> Nom du prompt · Catégorie (Commercial / Emails / Production / Organisation) · Outil compatible (<a href="https://chatgpt.com">ChatGPT</a> / <a href="https://claude.ai">Claude</a> / <a href="https://mistral.ai">Mistral</a>) · Temps gagné estimé · Date de dernière utilisation</li>
   <li><strong>Champ "Prompt" :</strong> le texte exact avec les variables entre [crochets] clairement visibles</li>
   <li><strong>Champ "Exemple de sortie" :</strong> coller le meilleur output obtenu — ça sert de référence pour calibrer les prochains</li>
   <li><strong>Vue filtrée "Mes favoris" :</strong> les 5 prompts utilisés le plus souvent, accessibles en un clic</li>
@@ -349,7 +349,7 @@ Tu es [prénom], freelance [spécialité], qui rédige un rapport mensuel pour [
 </div>
 <div class="faq-item">
   <h3>Peut-on automatiser l'envoi de ces prompts avec des outils comme Make ou Zapier ?</h3>
-  <p>Certains oui. Le compte rendu de réunion (Prompt 7) peut être automatisé via un workflow Make : transcription audio → OpenAI → email de CR envoyé automatiquement. Le rapport mensuel (Prompt 10) peut être déclenché chaque 1er du mois via Zapier + Google Sheets + OpenAI. Les prompts commerciaux (propositions, emails) nécessitent une personnalisation manuelle — l'automatisation totale donnerait des résultats trop génériques.</p>
+  <p>Certains oui. Le compte rendu de réunion (Prompt 7) peut être automatisé via un workflow <a href="https://make.com">Make</a> : transcription audio → OpenAI → email de CR envoyé automatiquement. Le rapport mensuel (Prompt 10) peut être déclenché chaque 1er du mois via <a href="https://zapier.com">Zapier</a> + Google Sheets + OpenAI. Les prompts commerciaux (propositions, emails) nécessitent une personnalisation manuelle — l'automatisation totale donnerait des résultats trop génériques.</p>
 </div>
 <div class="faq-item">
   <h3>Quelle est la différence entre la méthode R.I.T.E et les autres frameworks de prompting ?</h3>

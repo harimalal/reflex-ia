@@ -106,7 +106,7 @@ La vitesse. Tout est local. La recherche est instantanée. Même avec 5000 notes
 
 Le graph de connaissances. Visualisez les connexions entre toutes vos notes. C'est beau, c'est utile, et ça révèle des patterns que vous n'aviez pas vus.
 
-Les plugins IA. La communauté a créé des dizaines de plugins qui connectent Obsidian à GPT-4o, Claude, ou des modèles locaux via Ollama. Vous choisissez votre moteur IA, vous gardez le contrôle.
+Les plugins IA. La communauté a créé des dizaines de plugins qui connectent Obsidian à GPT-4o, <a href="https://claude.ai">Claude</a>, ou des modèles locaux via <a href="https://ollama.com">Ollama</a>. Vous choisissez votre moteur IA, vous gardez le contrôle.
 
 La gratuité du cœur. Obsidian est gratuit pour un usage personnel. Vous payez uniquement si vous voulez la synchronisation (5$/mois) ou la publication (10$/mois).
 
@@ -152,7 +152,7 @@ Après 3 mois d'itérations, voici le système qui a survécu. Il est basé sur 
 
 <h3>Couche 1 : La capture (Inbox)</h3>
 
-Tout arrive ici. J'utilise l'extension Notion Web Clipper pour les articles, un raccourci iOS pour les idées rapides, et l'intégration Slack pour les messages importants.
+Tout arrive ici. J'utilise l'extension Notion Web Clipper pour les articles, un raccourci iOS pour les idées rapides, et l'intégration <a href="https://slack.com">Slack</a> pour les messages importants.
 
 Règle d'or : une capture ne doit pas prendre plus de 10 secondes. Si vous devez choisir un dossier, ajouter des tags, formater — vous ne le ferez pas. Capturez. Traitez plus tard.
 

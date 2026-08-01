@@ -78,7 +78,7 @@ keywords: ["clay abm", "account based marketing", "personnalisation échelle", "
   <div class="pricing-plan">
     <div class="pricing-plan-badge">SIGNAL 3</div>
     <div class="pricing-plan-name">Technologies</div>
-    <div class="pricing-plan-note">BuiltWith · SimilarTech · "Stack Salesforce + HubSpot = stack enterprise"</div>
+    <div class="pricing-plan-note">BuiltWith · SimilarTech · "Stack Salesforce + <a href="https://hubspot.com">HubSpot</a> = stack enterprise"</div>
   </div>
 </div>
 </div>
@@ -184,7 +184,7 @@ keywords: ["clay abm", "account based marketing", "personnalisation échelle", "
   </thead>
   <tbody>
     <tr><td>Taux de match email</td><td>85%+</td><td>Clay analytics natif</td></tr>
-    <tr><td>Taux d'ouverture</td><td>40%+</td><td>Lemlist / Smartlead dashboard</td></tr>
+    <tr><td>Taux d'ouverture</td><td>40%+</td><td><a href="https://lemlist.com">Lemlist</a> / Smartlead dashboard</td></tr>
     <tr><td>Taux de réponse</td><td>10%+</td><td>Réponses directes + LinkedIn</td></tr>
     <tr><td>Meetings bookés / 100 comptes</td><td>3-5</td><td>CRM (HubSpot/Salesforce)</td></tr>
     <tr><td>Coût par meeting</td><td>$50-150</td><td>Total dépenses / Nombre meetings</td></tr>
@@ -238,7 +238,7 @@ Le premier email est personnalisé. La relance ? "Juste remonter ce message." No
 
 <div class="faq-item">
 <h3>Quel outil d'envoi pour l'ABM avec Clay ?</h3>
-<p>Lemlist pour la personnalisation visuelle (logos, images custom) à petite échelle (200-500 comptes). Smartlead pour le volume (1000+ comptes) avec warm-up intégré et meilleure délivrabilité. Apollo si vous voulez tout-en-un avec données + envoi.</p>
+<p>Lemlist pour la personnalisation visuelle (logos, images custom) à petite échelle (200-500 comptes). Smartlead pour le volume (1000+ comptes) avec warm-up intégré et meilleure délivrabilité. <a href="https://apollo.io">Apollo</a> si vous voulez tout-en-un avec données + envoi.</p>
 </div>
 
 <div class="faq-item">

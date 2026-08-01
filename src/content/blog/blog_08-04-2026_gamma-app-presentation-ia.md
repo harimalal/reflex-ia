@@ -43,7 +43,7 @@ Vous avez passé deux heures sur PowerPoint hier pour aligner des boîtes de tex
 
 Il existe deux types de douleur dans la création de présentations. La première est visible : les heures passées à formater, aligner, choisir des couleurs, retailler des images. La seconde est plus sournoise : le syndrome de la page blanche. Savoir quoi dire, dans quel ordre, avec quelle logique narrative.
 
-PowerPoint et Google Slides n'ont jamais résolu aucun des deux. Ils fournissent un canevas vide et des outils de mise en page. La structure, le contenu, le design — tout repose sur vous. Canva améliore le design via les templates, mais l'écriture reste entièrement manuelle.
+PowerPoint et Google Slides n'ont jamais résolu aucun des deux. Ils fournissent un canevas vide et des outils de mise en page. La structure, le contenu, le design — tout repose sur vous. <a href="https://canva.com">Canva</a> améliore le design via les templates, mais l'écriture reste entièrement manuelle.
 
 Gamma attaque les deux problèmes simultanément. À partir d'un simple prompt texte — un sujet, une idée, un plan copié-collé — il génère une présentation complète : texte structuré, mise en page cohérente, images générées ou sourcées, palette de couleurs unifiée. En moins de 60 secondes.
 

@@ -35,7 +35,7 @@ keywords: ["linkedin automatisation rss", "make chatgpt linkedin post", "publica
 
 <p>Publier 3 fois par semaine sur LinkedIn, c'est une contrainte. Trouver quoi dire, rédiger, formater, publier au bon moment. Pour quelqu'un qui a déjà un blog ou qui suit des sources sectorielles, tout le contenu existe. Il manque juste la transformation automatique.</p>
 
-<p>Ce pipeline prend un article RSS, demande à ChatGPT d'en faire un post LinkedIn structuré, et publie. Sans intervention. Make Template de référence : <a href="https://www.make.com/en/templates/3485-post-new-rss-items-to-linkedin" target="_blank" rel="noopener">Template #3485 — Post new RSS items to LinkedIn</a>.</p>
+<p>Ce pipeline prend un article RSS, demande à <a href="https://chatgpt.com">ChatGPT</a> d'en faire un post LinkedIn structuré, et publie. Sans intervention. Make Template de référence : <a href="https://www.make.com/en/templates/3485-post-new-rss-items-to-linkedin" target="_blank" rel="noopener">Template #3485 — Post new RSS items to LinkedIn</a>.</p>
 
 <div class="highlight-box"><strong>Ce que tu vas construire :</strong> Un scénario Make qui surveille un flux RSS, génère un post LinkedIn formaté via ChatGPT (avec accroche, corps, hashtags, CTA), et publie directement sur ton profil LinkedIn — avec un filtre qualité pour ne pas publier n'importe quoi.</div>
 
@@ -229,7 +229,7 @@ Et toi, quelle erreur IA as-tu vue le plus souvent dans ton contexte ?<br><br>
 
 <p>Voici un exemple documenté du pipeline avec des données réelles :</p>
 
-<p><strong>Source RSS</strong> : Blog Reflex IA — article "OpenRouter vs Ollama : lequel choisir en 2026"</p>
+<p><strong>Source RSS</strong> : Blog Reflex IA — article "<a href="https://openrouter.ai">OpenRouter</a> vs <a href="https://ollama.com">Ollama</a> : lequel choisir en 2026"</p>
 <p><strong>Description RSS</strong> : "OpenRouter et Ollama répondent au même besoin mais avec des philosophies opposées. L'un est cloud, l'autre local. L'un est simple, l'autre offre un contrôle total..."</p>
 
 <p><strong>Post LinkedIn généré</strong> :</p>
@@ -249,7 +249,7 @@ Vous faites tourner des modèles en local ou vous restez sur le cloud ? Curieux 
 
 <div class="gem-box">
 <h3>La pépite</h3>
-<p>Ajouter un deuxième module OpenAI après la génération du post pour lui demander d'évaluer le post sur 10 (score d'engagement estimé). Si le score est inférieur à 7, stocker le post dans une base Notion "À revoir" au lieu de le publier directement. Tu obtiens une queue de posts à faible qualité que tu peux améliorer manuellement avant publication — sans bloquer le pipeline pour les bons posts.</p>
+<p>Ajouter un deuxième module OpenAI après la génération du post pour lui demander d'évaluer le post sur 10 (score d'engagement estimé). Si le score est inférieur à 7, stocker le post dans une base <a href="https://notion.so">Notion</a> "À revoir" au lieu de le publier directement. Tu obtiens une queue de posts à faible qualité que tu peux améliorer manuellement avant publication — sans bloquer le pipeline pour les bons posts.</p>
 </div>
 
 <div class="redflag-box">

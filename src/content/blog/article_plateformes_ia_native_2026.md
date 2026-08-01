@@ -26,14 +26,14 @@ readingTime: "16 min"
 <div class="article-body">
 <div class="container">
 
-<p>Tu as scrollé sur LinkedIn et tu es tombé sur quelqu'un qui parle de son "agent IA qui gère ses emails à sa place". Tu as cliqué. Démo impressionnante. Puis tu es allé chercher le pricing — et là, "crédits", "runs", "tokens LLM"... tu ne sais plus exactement ce que tu vas payer ni si ça va vraiment faire ce que la vidéo promet. Et tu te demandes si c'est vraiment différent de ce que tu fais déjà avec Zapier.</p>
+<p>Tu as scrollé sur LinkedIn et tu es tombé sur quelqu'un qui parle de son "agent IA qui gère ses emails à sa place". Tu as cliqué. Démo impressionnante. Puis tu es allé chercher le pricing — et là, "crédits", "runs", "tokens LLM"... tu ne sais plus exactement ce que tu vas payer ni si ça va vraiment faire ce que la vidéo promet. Et tu te demandes si c'est vraiment différent de ce que tu fais déjà avec <a href="https://zapier.com">Zapier</a>.</p>
 
 <p>J'ai eu exactement ce doute. Alors j'ai fait ce que tu évites : j'ai payé pour tester. Trois mois, quatre plateformes, trois workflows en conditions réelles. J'ai brûlé des crédits sur des tests idiots. J'ai migré un workflow d'une plateforme à l'autre parce que j'avais mal choisi au départ. J'ai aussi trouvé des cas d'usage où ces outils récupèrent vraiment 3 heures par semaine. Voilà ce que ça donne — sans le filtre marketing.</p>
 
 <div class="highlight-box">
   <strong>C'est quoi une plateforme IA-native — et c'est pour qui ?</strong><br><br>
-  Contrairement à Zapier ou Make qui exécutent des règles fixes ("si X alors Y"), ces plateformes utilisent un LLM pour raisonner et décider. Gumloop analyse 500 PDFs et en extrait des données structurées sans qu'on lui dise exactement quoi chercher. Lindy lit tes emails et rédige des réponses adaptées au contexte. Clay recherche des signaux d'achat sur 150 sources et personnalise ta prospection.<br><br>
-  <strong>Pour qui :</strong> si tu passes 3h+ par semaine sur des tâches qui demandent de la compréhension contextuelle — trier des emails, enrichir des contacts, analyser des documents — ces outils peuvent faire une différence réelle. Si tes workflows sont simples et répétables, Make ou n8n font mieux pour moins cher.
+  Contrairement à Zapier ou <a href="https://make.com">Make</a> qui exécutent des règles fixes ("si X alors Y"), ces plateformes utilisent un LLM pour raisonner et décider. <a href="https://gumloop.com">Gumloop</a> analyse 500 PDFs et en extrait des données structurées sans qu'on lui dise exactement quoi chercher. <a href="https://lindy.ai">Lindy</a> lit tes emails et rédige des réponses adaptées au contexte. <a href="https://clay.com">Clay</a> recherche des signaux d'achat sur 150 sources et personnalise ta prospection.<br><br>
+  <strong>Pour qui :</strong> si tu passes 3h+ par semaine sur des tâches qui demandent de la compréhension contextuelle — trier des emails, enrichir des contacts, analyser des documents — ces outils peuvent faire une différence réelle. Si tes workflows sont simples et répétables, Make ou <a href="https://n8n.io">n8n</a> font mieux pour moins cher.
 </div>
 
 <div class="toc-box">
@@ -67,7 +67,7 @@ readingTime: "16 min"
 <p>Pricing, fiabilité, cas d'usage — tout change. Les plateformes IA-native facturent à la consommation : crédits, tokens, appels LLM. Le coût est variable et peut surprendre. La fiabilité aussi est différente : un workflow Zapier fait exactement ce qu'on lui dit, toujours. Un agent IA fait ce qu'il interprète comme étant demandé — et cette interprétation peut parfois être incorrecte.</p>
 
 <div class="highlight-box">
-  <strong>Ce comparatif couvre exclusivement les plateformes IA-native :</strong> Gumloop, Lindy AI, Clay, Relay.app et Relevance AI. Ces outils d'automation IA sans code constituent une catégorie distincte. Pour les outils no-code et low-code classiques, voir <a href="/blog/article-nocode-lowcode-comparatif">le comparatif 13 plateformes no-code/low-code</a>.
+  <strong>Ce comparatif couvre exclusivement les plateformes IA-native :</strong> Gumloop, Lindy AI, Clay, <a href="https://relay.app">Relay.app</a> et <a href="https://relevanceai.com">Relevance AI</a>. Ces outils d'automation IA sans code constituent une catégorie distincte. Pour les outils no-code et low-code classiques, voir <a href="/blog/article-nocode-lowcode-comparatif">le comparatif 13 plateformes no-code/low-code</a>.
 </div>
 
 <hr class="sep" id="approche">
@@ -534,7 +534,7 @@ readingTime: "16 min"
     </div>
   </div>
 
-  <p>Le principe central : le waterfall enrichment. Plutôt que de dépendre d'un seul fournisseur de données, Clay interroge séquentiellement 150+ sources jusqu'à trouver l'information cherchée. Sur un test de 2 000 contacts B2B, des équipes indépendantes ont mesuré 78% de taux de correspondance pour les emails — contre 42% avec Apollo seul. La différence est massive quand on fait de l'outbound à volume.</p>
+  <p>Le principe central : le waterfall enrichment. Plutôt que de dépendre d'un seul fournisseur de données, Clay interroge séquentiellement 150+ sources jusqu'à trouver l'information cherchée. Sur un test de 2 000 contacts B2B, des équipes indépendantes ont mesuré 78% de taux de correspondance pour les emails — contre 42% avec <a href="https://apollo.io">Apollo</a> seul. La différence est massive quand on fait de l'outbound à volume.</p>
 
   <!-- Score snapshot -->
   <div class="score-snapshot">
@@ -700,7 +700,7 @@ readingTime: "16 min"
 
 <h2>Relevance AI : la puissance enterprise, le prix qui va avec</h2>
 
-<p>Relevance AI n'est pas pour tout le monde. Autant le dire clairement dès le départ. Le plan Team démarre à 349$/mois — et c'est le plan d'entrée pour les équipes. Canva, Autodesk et Rakuten l'utilisent. Ce ne sont pas des clients typiques d'une startup en seed.</p>
+<p>Relevance AI n'est pas pour tout le monde. Autant le dire clairement dès le départ. Le plan Team démarre à 349$/mois — et c'est le plan d'entrée pour les équipes. <a href="https://canva.com">Canva</a>, Autodesk et Rakuten l'utilisent. Ce ne sont pas des clients typiques d'une startup en seed.</p>
 
 <p>Ce que Relevance AI fait vraiment bien : construire des équipes d'agents spécialisés qui orchestrent entre eux. Pas un agent qui fait plusieurs choses — plusieurs agents, chacun expert dans un domaine, qui se passent le contexte. Un agent "BDR" qui qualifie les leads, un agent "Researcher" qui enrichit les profils, un agent "Support" qui triage les tickets. Chacun a sa mémoire, ses outils, sa logique. C'est sophistiqué. C'est aussi ce qui le rend difficile à configurer sans expertise.</p>
 

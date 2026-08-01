@@ -21,7 +21,7 @@ keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage 
 
 <p>Tu passes 25 minutes à trier. Tous les matins. Ça fait 150 heures par an. Soit presque 4 semaines de travail entières dédiées à déplacer des emails d'une case à l'autre. C'est à ce moment-là qu'on commence à chercher "assistant email IA" — et qu'on tombe sur trois ou quatre noms qui reviennent partout : Superhuman, Shortwave, Spark AI. Sauf que personne ne dit clairement lequel prendre, à quel prix, et si ça vaut vraiment la peine.</p>
 
-<div class="highlight-box"><strong>Ce que cet article couvre :</strong> Un comparatif honnête des trois principaux assistants email IA du marché (Superhuman, Shortwave, Spark AI) — prix réels, forces, limites, avis G2 sourcés. Et pour ceux qui veulent plus de contrôle ou zéro abonnement supplémentaire : comment construire son propre système de triage Gmail avec Make + GPT API pour ~10€/mois tout compris.</div>
+<div class="highlight-box"><strong>Ce que cet article couvre :</strong> Un comparatif honnête des trois principaux assistants email IA du marché (Superhuman, Shortwave, Spark AI) — prix réels, forces, limites, avis G2 sourcés. Et pour ceux qui veulent plus de contrôle ou zéro abonnement supplémentaire : comment construire son propre système de triage Gmail avec <a href="https://make.com">Make</a> + GPT API pour ~10€/mois tout compris.</div>
 
 <div class="toc-box">
 <h3>Sommaire</h3>
@@ -447,7 +447,7 @@ Ne retourne rien d'autre que le JSON brut. Pas de blocs markdown. Pas d'explicat
 
 <div class="gem-box">
 <h3>La pépite</h3>
-<p>Ajouter un troisième champ <code>resume</code> dans le JSON retourné par OpenAI — une phrase de résumé de l'email. Puis créer un deuxième scénario Make qui agrège ces résumés chaque matin à 8h et te les envoie par Slack ou email. Tu sais ce qui t'attend avant d'ouvrir ta boîte. Aucune configuration Gmail supplémentaire. Le coût additionnel est nul — tu paies déjà le token pour classifier, autant extraire le résumé dans le même appel.</p>
+<p>Ajouter un troisième champ <code>resume</code> dans le JSON retourné par OpenAI — une phrase de résumé de l'email. Puis créer un deuxième scénario Make qui agrège ces résumés chaque matin à 8h et te les envoie par <a href="https://slack.com">Slack</a> ou email. Tu sais ce qui t'attend avant d'ouvrir ta boîte. Aucune configuration Gmail supplémentaire. Le coût additionnel est nul — tu paies déjà le token pour classifier, autant extraire le résumé dans le même appel.</p>
 </div>
 
 <h2 id="tableau-comparatif">Vue comparative synthétique</h2>

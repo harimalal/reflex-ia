@@ -21,7 +21,7 @@ keywords: ["content marketing ia", "jasper", "contents.com", "automatisation con
 
 <p>L'IA change l'équation. Mais pas de la façon dont on te la vend souvent. Il ne s'agit pas de cliquer sur un bouton et regarder les articles s'écrire tout seuls. Il s'agit de construire un système — soit avec une solution all-in-one, soit avec un pipeline custom — qui prend en charge les parties répétables du processus et te laisse te concentrer sur la stratégie et l'angle éditorial.</p>
 
-<div class="highlight-box"><strong>Ce que couvre cet article :</strong> Les trois solutions all-in-one les plus utilisées en 2026 (Jasper, Contents.com, Narrato) avec tarifs réels, avis terrain et limites documentées. Et l'alternative — construire son propre pipeline avec Notion, Claude, Make et WordPress — avec l'architecture, les coûts et les cas où ça vaut (ou ne vaut pas) la peine.</div>
+<div class="highlight-box"><strong>Ce que couvre cet article :</strong> Les trois solutions all-in-one les plus utilisées en 2026 (Jasper, Contents.com, Narrato) avec tarifs réels, avis terrain et limites documentées. Et l'alternative — construire son propre pipeline avec <a href="https://notion.so">Notion</a>, <a href="https://claude.ai">Claude</a>, <a href="https://make.com">Make</a> et WordPress — avec l'architecture, les coûts et les cas où ça vaut (ou ne vaut pas) la peine.</div>
 
 <div class="toc-box">
 <h3>Sommaire</h3>
@@ -435,7 +435,7 @@ keywords: ["content marketing ia", "jasper", "contents.com", "automatisation con
 
 <div class="gem-box">
 <h3>La pépite</h3>
-<p>Ajoute une étape "enrichissement recherche" dans ton pipeline Make avant la génération Claude. Un module Perplexity API ou une recherche web simple insère dans le prompt des données fraîches sur le sujet : stats récentes, noms d'outils actuels, prix en vigueur. Résultat : des articles avec des faits vérifiables et actuels, sans aucune hallucination sur des données obsolètes. Ça prend 20 minutes à configurer et ça change radicalement la qualité factuelle des sorties.</p>
+<p>Ajoute une étape "enrichissement recherche" dans ton pipeline Make avant la génération Claude. Un module <a href="https://perplexity.ai">Perplexity</a> API ou une recherche web simple insère dans le prompt des données fraîches sur le sujet : stats récentes, noms d'outils actuels, prix en vigueur. Résultat : des articles avec des faits vérifiables et actuels, sans aucune hallucination sur des données obsolètes. Ça prend 20 minutes à configurer et ça change radicalement la qualité factuelle des sorties.</p>
 </div>
 
 <h2 id="tableau-comparatif">Vue comparative synthétique</h2>
@@ -527,7 +527,7 @@ keywords: ["content marketing ia", "jasper", "contents.com", "automatisation con
 </div>
 <div class="faq-item">
   <h3>Peut-on connecter Claude directement à WordPress sans coder ?</h3>
-  <p>Oui, via Make.com (ou n8n en open source). Make propose une intégration native Anthropic Claude + WordPress qui permet de créer des articles en brouillon automatiquement. La configuration de base prend 45 à 90 minutes. Le vrai travail est dans la rédaction du prompt système qui définit la voix et la structure — pas dans la partie technique Make.</p>
+  <p>Oui, via Make.com (ou <a href="https://n8n.io">n8n</a> en open source). Make propose une intégration native Anthropic Claude + WordPress qui permet de créer des articles en brouillon automatiquement. La configuration de base prend 45 à 90 minutes. Le vrai travail est dans la rédaction du prompt système qui définit la voix et la structure — pas dans la partie technique Make.</p>
 </div>
 <div class="faq-item">
   <h3>Contents.com fonctionne-t-il vraiment pour le SEO multilingue ?</h3>

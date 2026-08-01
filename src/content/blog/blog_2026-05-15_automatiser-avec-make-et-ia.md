@@ -35,7 +35,7 @@ keywords: ["make automatisation ia", "make chatgpt workflow", "make openai modul
 
 <p>Ouvrir sa boîte Gmail le matin et voir 80 emails non lus. La moitié inutile, un quart urgent, le reste à traiter. Trier ça à la main prend 20 à 40 minutes. Chaque jour.</p>
 
-<p>Ce tutoriel construit un scénario Make qui lit chaque email entrant, demande à ChatGPT de le classifier, puis applique automatiquement le bon label Gmail. Zéro code. Zéro tri manuel.</p>
+<p>Ce tutoriel construit un scénario Make qui lit chaque email entrant, demande à <a href="https://chatgpt.com">ChatGPT</a> de le classifier, puis applique automatiquement le bon label Gmail. Zéro code. Zéro tri manuel.</p>
 
 <div class="highlight-box"><strong>Ce que tu vas construire :</strong> Un scénario Make qui classe automatiquement tes emails Gmail en catégories (Client, Facture, Support, Commercial, Autre) avec un niveau de priorité (Urgent, Normal, Faible) — via le module OpenAI Create a Chat Completion. Template de référence : <a href="https://www.make.com/en/templates/12155-ai-tools-101-ai-email-classification-with-gmail-chatgpt-and-freshdesk" target="_blank" rel="noopener">Make Template #12155</a>.</div>
 
@@ -253,8 +253,8 @@ Corps : {{1.snippet}}</div>
 <p>Le scénario de base classe les emails. On peut l'étendre facilement :</p>
 <ul>
   <li><strong>Ajouter une étoile</strong> sur les emails "Urgent" → Gmail > Modify an Email Thread</li>
-  <li><strong>Créer une tâche Notion</strong> pour chaque email "Client" → module Notion > Create a Page</li>
-  <li><strong>Envoyer un résumé Slack</strong> des emails urgents chaque matin à 8h</li>
+  <li><strong>Créer une tâche <a href="https://notion.so">Notion</a></strong> pour chaque email "Client" → module Notion > Create a Page</li>
+  <li><strong>Envoyer un résumé <a href="https://slack.com">Slack</a></strong> des emails urgents chaque matin à 8h</li>
 </ul>
 
 <div class="reddit-quote">

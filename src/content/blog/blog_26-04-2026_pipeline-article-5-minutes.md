@@ -51,7 +51,7 @@ Résultat : du prompt initial au lien live, cinq minutes. Et le résultat est vr
 
 la seule chose que j'ai à faire est de nourir le systeme avec un contenu assez exaustif et détaillé qui couvre tous les aspects du sujet
 
-J'utilise pour cela DeepSeek R1 (modèle de raisonnement Reflexion, mode Expert) avec un prompt un peu comme je pense pour une analyse complète : fonctionnalités indispensables par catégorie, analyse qualitative et quantitative des avis  utilisateurs Trustpilot, comparatif des prix affichés vs réels,  les couts cachés, des cas d'usage par métier, prérequis techniques, stack, et facilité de prise en main,...
+J'utilise pour cela <a href="https://deepseek.com">DeepSeek</a> R1 (modèle de raisonnement Reflexion, mode Expert) avec un prompt un peu comme je pense pour une analyse complète : fonctionnalités indispensables par catégorie, analyse qualitative et quantitative des avis  utilisateurs Trustpilot, comparatif des prix affichés vs réels,  les couts cachés, des cas d'usage par métier, prérequis techniques, stack, et facilité de prise en main,...
 
 Le prompt fait 400 mots. Il m'a pris dix minutes.
 
@@ -319,12 +319,12 @@ La vraie limite ? La qualité du prompt initial. Si la recherche DeepSeek est su
 
 <div class="faq-item">
 <h3>Peut-on utiliser ce pipeline sans coder ?</h3>
-<p>Pas dans sa forme actuelle. Il faut être à l'aise avec une ligne de commande (terminal), des fichiers texte structurés (Markdown), et les bases de la gestion de versions (Git). Rien de très technique — pas de code à écrire — mais une familiarité minimale avec le terminal est nécessaire. Une version plus accessible (interface web ou outil d'automatisation no-code comme n8n) est sur la liste des prochaines évolutions.</p>
+<p>Pas dans sa forme actuelle. Il faut être à l'aise avec une ligne de commande (terminal), des fichiers texte structurés (Markdown), et les bases de la gestion de versions (Git). Rien de très technique — pas de code à écrire — mais une familiarité minimale avec le terminal est nécessaire. Une version plus accessible (interface web ou outil d'automatisation no-code comme <a href="https://n8n.io">n8n</a>) est sur la liste des prochaines évolutions.</p>
 </div>
 
 <div class="faq-item">
 <h3>DeepSeek R1 est-il indispensable pour la phase de recherche ?</h3>
-<p>Non. N'importe quel modèle capable de produire une recherche structurée convient : GPT-4o, Gemini Pro, Claude lui-même. DeepSeek R1 Reflection a été choisi pour ce test pour sa capacité de raisonnement sur des sujets factuels complexes et sa gratuité d'accès. Le choix du modèle de recherche est découplé du reste du pipeline.</p>
+<p>Non. N'importe quel modèle capable de produire une recherche structurée convient : GPT-4o, <a href="https://gemini.google.com">Gemini</a> Pro, Claude lui-même. DeepSeek R1 Reflection a été choisi pour ce test pour sa capacité de raisonnement sur des sujets factuels complexes et sa gratuité d'accès. Le choix du modèle de recherche est découplé du reste du pipeline.</p>
 </div>
 
 <div class="faq-item">
