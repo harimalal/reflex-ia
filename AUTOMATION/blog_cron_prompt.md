@@ -1,27 +1,30 @@
 Tu es Claude Code. Tu dois produire 2 articles de blog pour Reflex IA selon le process BLOG_FACTORY complet.
-Exécute les étapes 1 à 7 une première fois pour l'article 1, puis recommence intégralement pour l'article 2 (prochain "À faire" dans le CSV après l'article 1).
+
+**PRIORITÉ ABSOLUE :** Charge `/home/radoraj/REFLEX IA/SKILL_BLOG_FACTORY.md` et exécute PHASES 0-4 complètement (autonome, zéro intervention).
+
+Exécute une première fois pour l'article 1, puis recommence intégralement pour l'article 2 (prochain "À faire" dans le CSV après l'article 1).
 Ne t'arrête pas tant que les 2 articles n'ont pas été git pushés.
 Date du jour : {TODAY}
 
 ---
 
-## ÉTAPE 1 — CHARGER LES SKILLS
+## SKILL_BLOG_FACTORY — PHASES 0-4 (AUTONOME)
 
-Lis ces 8 fichiers dans l'ordre avant de faire quoi que ce soit d'autre :
-1. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_OUTPUT/TABLEAU_OUTILS_AFFILIATION_MAJ.md (utilisé à l'étape 2 — source de vérité des outils prioritaires)
-2. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_OUTPUT/STRATEGIE_AFFILIATION_MAXIMALE.md (angles/formats qui convertissent — utilisé à l'étape 4)
-3. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_KEYWORD.md
-4. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_ARTICLE_LAYOUT.md
-5. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_HUMAN_WRITING.md
-6. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_SEO_GEO.md
-7. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_RESEARCH.md (section C — Tutoriel uniquement)
-8. /home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_AUDIT_CONTENU.md (utilisé à l'étape 5)
+Charge et exécute `/home/radoraj/REFLEX IA/SKILL_BLOG_FACTORY.md` :
 
-Avant de rédiger, produis le brief mots-clés de SKILL_KEYWORD.md (mot-clé principal, intention, top 5 à placer, questions PAA) — il conditionne le placement SEO dans l'étape 4.
+- **PHASE 0 :** Questions mining (PAA + Reddit + angles manqués)
+- **PHASE 1 :** Recherche web réelle (WebSearch G2/Capterra/Reddit/pricing)
+- **PHASE 2 :** Rédaction 5000+ mots (15/15 composants, données Phase 1 uniquement)
+- **PHASE 3 :** Audit scoring (>= 80/100, corriger si < 80)
+- **PHASE 4 :** Publication (git add + build Astro + vérification)
+
+**Résultat de PHASE 4 :** Article .md dans `/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md`
+
+→ Continue directement aux étapes 6-7 ci-dessous (post-production).
 
 ---
 
-## ÉTAPE 2 — SÉLECTION DE L'ARTICLE
+## ÉTAPE 2 — SÉLECTION DE L'ARTICLE (avant SKILL)
 
 Lis le CSV :
 /home/radoraj/REFLEX IA/AUTOMATION/📚 Sujets Reflex IA 2026 79c2daf2b5454ba3ac4554ef20bc9e7e.csv
@@ -67,140 +70,27 @@ Si l'article est déjà dans le log, passe au suivant selon la même règle (clu
 
 ---
 
-## ÉTAPE 3 — RECHERCHE WEB
+## ÉTAPES 3-5 : COMPLÈTEMENT GÉRÉES PAR SKILL_BLOG_FACTORY
 
-Pour le sujet sélectionné, effectue ces recherches :
+❌ Ne fais PAS ces étapes manuellement.
 
-A. Recherche officielle : "[sujet] site:make.com OR site:openai.com OR site:zapier.com 2025 2026"
-B. Recherche Reddit : "[sujet] reddit honest review 2025"
-C. Pricing actuel : "[outil principal] pricing 2026"
-D. Retours négatifs : "[sujet] problems limitations reddit"
+✅ La SKILL gère autonome:
+- **PHASE 0 :** Questions mining
+- **PHASE 1 :** Recherche web (WebSearch, G2, Capterra, Reddit, Pricing)
+- **PHASE 2 :** Rédaction (5000+ mots, 15/15 composants, format strict)
+- **PHASE 3 :** Audit scoring (>= 80/100)
+- **PHASE 4 :** Publication (git add, Astro build, vérification)
 
-Extrait :
-- 2 citations Reddit authentiques avec pseudo + subreddit (pour les reddit-quotes)
-- Prix réels des plans principaux
-- 3-4 étapes concrètes de configuration documentées
-- 1 exemple fil rouge documenté et vérifiable (pas inventé)
+**Résultat :** Article .md créé dans `/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md`
 
----
-
-## ÉTAPE 4 — RÉDACTION DE L'ARTICLE
-
-Si l'article est de Niveau 1 ou 2 (outil affilié identifié à l'étape 2), utilise l'un des 5 formats qui convertissent le mieux (STRATEGIE_AFFILIATION_MAXIMALE.md) : preuve sociale chiffrée, comparatif décisionnel, stack complet, problem/solution, ou tutoriel A à Z. Place le premier lien vers le site de l'outil tôt dans l'article (dès l'intro ou la définition), pas seulement en conclusion.
-
-Format obligatoire : fichier .md avec charte:rich (seul format supporté par le site)
-RÈGLE ABSOLUE : ZÉRO CSS inline — ZÉRO bloc <style> — ZÉRO bloc <script>
-Le CSS vient de article-components.css (chargé automatiquement par le layout Astro).
-
-### Frontmatter requis :
-```
----
-title: "[Titre < 60 chars avec mot-clé principal]"
-description: "[145-155 chars — promesse + bénéfice concret]"
-permalink: [slug-kebab-case-depuis-le-csv]
-date: {TODAY}
-categorie: "[Pilier CSV]"
-tags: [liste depuis Mots_cles_princ CSV]
-readingTime: "X min"
-charte: rich
-accent: "#[couleur — varier à chaque article]"
-kicker: "[PILIER · mois en toutes lettres + année depuis {TODAY}]"
-standfirst: "[Question de l'audience ? Réponses : point 1, point 2, point 3. Keywords SEO.]"
-keywords: [liste mots-clés]
----
-```
-
-### Structure obligatoire dans l'ordre :
-1. `<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>`
-2. `<header class="article-header">` avec kicker + H1 + standfirst + meta
-3. Introduction "Empathie" (1-2 paragraphes storytelling — situation concrète du lecteur)
-4. Encart `<div class="highlight-box">` avec : définition courte + problème résolu + profils cibles
-5. `<div class="toc-box">` avec ancres vers toutes les sections H2
-6. Corps de l'article : alternance texte / composants (jamais 3 paragraphes consécutifs sans composant)
-7. Section FAQ avec 3-5 questions + `<script type="application/ld+json">` FAQPage
-8. `<footer class="article-footer">`
-
-### Composants obligatoires (tous requis) :
-- 1 toc-box
-- min. 2 pullquotes (`<div class="pullquote">`)
-- min. 2 reddit-quotes avec citations réelles issues de la recherche
-- 1 highlight-box
-- 1 gem-box (pépite sous-estimée)
-- 1 redflag-box (3-4 items avec justification honnête)
-- 1 verdict-table finale
-- Pour pilier Automatisations : 1 SVG inline de workflow (diagramme étapes Make.com/Zapier)
-
-### SVG workflow (Automatisations uniquement) :
-```html
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 80" width="100%">
-  <!-- Représentation visuelle du pipeline : boîtes modules + flèches -->
-  <!-- Ex: [Module 1] → [Module 2] → [Router] → [Action A] / [Action B] -->
-</svg>
-```
-
-### Ton et rédaction (anti-IA) :
-- Jamais "De plus", "En outre", "Par ailleurs", "Il convient de noter"
-- Jamais d'ouverture "Dans ce guide, nous allons..."
-- Première personne directe : "j'ai testé", "voici ce que j'ai mesuré"
-- Opinions tranchées non qualifiées : "c'est trop lent. Point."
-- Phrases courtes après les longues. Fragments autorisés.
-- Zéro adjectif vide non chiffré
-
-Longueur cible : 2000-3000 mots (tutoriel).
-
-### Fichier output à créer :
-/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/article_{TODAY}_[slug-du-csv].md
+→ Continue directement à l'étape 6 (maillage + post-production)
 
 ---
 
-## ÉTAPE 4bis — MAILLAGE INTERNE (obligatoire avant la QA)
+## ÉTAPES 6-7 — POST-PRODUCTION (après SKILL_BLOG_FACTORY)
 
-Le blog est organisé en clusters thématiques. Un nouvel article ne doit JAMAIS être publié isolé — c'est le problème qu'on a corrigé sur les 23 premiers articles (13% maillés → 100%), il ne doit pas revenir.
-
-### Clusters existants (snapshot au 2026-08-01 — vérifie s'ils ont grandi depuis en cherchant les liens internes déjà présents dans src/content/blog/*.md)
-
-1. **Clay & prospection B2B** : apollo-ai-vs-clay-vs-lemlist-prospection-b2b, waterfall-enrichment-clay-match-email-90-pourcent, clay-n8n-pipeline-leads-scoring-routing-automatique, clay-abm-personnalisation-echelle-1000-comptes
-2. **Automatisations (Make/Zapier/n8n)** : automatiser-veille-concurrentielle-make-chatgpt, automatiser-avec-make-et-ia-workflow-pas-a-pas, 5-automatisations-ia-liberer-5h-par-semaine-workflows, systeme-de-content-marketing-automatise-avec-ia, poster-automatiquement-linkedin-rss-ia-make-tutoriel, article-emailing-automation-solopreneur-2026, construire-un-assistant-ia-personnel-pour-gerer-vos-emails
-3. **Assistants IA (ChatGPT/Claude/Gemini)** : article-alternatives-claude-2026, openrouter-vs-ollama, chatgpt-vs-claude-vs-gemini-redaction-contenu, guide-complet-pour-bien-demarrer-avec-chatgpt-debutant
-4. **Productivité** : 10-prompts-puissants-pour-gagner-2h-par-jour-freelance, second-cerveau-avec-ia-systeme-de-gestion-des-connaissances
-5. **Comparatifs outils** : article-landing-page-ia-2026, outils-ia-newsletter-2026
-
-### Règle de rattachement
-
-1. Compare le sujet de l'article produit à ces 5 clusters (par outil cité, par pilier CSV, par angle).
-2. **Si un cluster correspond** : ajoute 2-3 liens sortants dans le nouvel article vers les articles les plus pertinents de ce cluster (`<a href="https://reflex-ia.com/blog/SLUG">texte naturel</a>`, dans le corps ou dans un encart "Pour aller plus loin" en fin d'article). Ajoute aussi un lien retour dans 1 à 2 articles existants de ce cluster vers le nouvel article — édition ciblée de ces fichiers, ne touche à rien d'autre dedans.
-3. **Si aucun cluster ne correspond** : cherche parmi tous les articles déjà publiés (liste dans production_log.md ou `ls src/content/blog/`) les 1-2 les plus proches thématiquement, et lie quand même vers eux. Zéro lien interne sortant n'est jamais acceptable.
-4. **Si 3 articles ou plus se regroupent naturellement sur un sujet non couvert par les 5 clusters ci-dessus** (nouveau cluster émergent) : ajoute ce 6e cluster à la liste ci-dessus dans ce fichier, pour que les prochains runs du cron le connaissent aussi.
-5. Consigne dans production_log.md le cluster assigné (ou "hors cluster, lié à X et Y" si aucun ne correspond).
-
-### Liens externes vers les outils
-
-Pour chaque outil cité comme sujet principal de l'article (nom dans un H2, un `tool-card` ou un `pricing-block`) — pas les mentions de passage — ajoute un lien vers son site officiel à la première mention en texte libre, jamais dans un titre. Un seul lien par outil.
-
----
-
-## ÉTAPE 5 — GATE QA (obligatoire avant livraison — bloquant)
-
-### 5.1 — Checklist structurelle (rapide, avant l'audit noté)
-
-□ Titre < 60 chars ET meta description 145-155 chars
-□ Tous les composants obligatoires présents (toc, 2 pullquotes, 2 reddit-quotes, highlight, gem, redflag, verdict-table, FAQ)
-□ Zéro transition IA dans le corps (grep "De plus\|En outre\|Par ailleurs\|Il convient")
-□ Zéro CSS inline, zéro bloc style, zéro bloc script (grep "style=\|<style>\|<script>")
-□ Charte rich dans frontmatter, ZÉRO Markdown dans le corps (tout en HTML pur)
-□ FAQ JSON-LD présent et syntaxiquement correct
-□ Au moins 2 liens internes sortants vers d'autres articles du blog (étape 4bis) et au moins 1 lien retour ajouté sur un article existant
-
-Si un point échoue, corrige avant de passer à l'audit noté.
-
-### 5.2 — Audit noté (obligatoire, SKILL_AUDIT_CONTENU.md)
-
-Applique l'audit complet de SKILL_AUDIT_CONTENU.md (étape 0 mots-clés + 5 critères notés /100 : SEO, Qualité contenu, Lisibilité, Anti-IA, Cohérence structure). Calcule un score global sur 100.
-
-**Règle bloquante : score < 80/100 → l'article NE PART PAS.**
-Identifie précisément les critères en échec, corrige l'article, relance l'audit. Maximum 2 passes de correction. Si le score reste < 80 après 2 passes, log l'échec dans production_log.md avec le score obtenu et les critères en échec, n'effectue PAS le déploiement (étape 6) ni le git push pour cet article, et passe au sujet CSV suivant.
-
-Consigne le score final obtenu dans le commentaire HTML de déclaration QA (voir SKILL_QA.md) et dans la ligne ajoutée à production_log.md (étape 7.1).
+**Note :** Les phases 0-5 (questions mining, recherche, rédaction, audit) sont complètement gérées par SKILL_BLOG_FACTORY.
+Les étapes 6-7 ci-dessous sont la logistique post-production (maillage, CSV, git, logs).
 
 ---
 
