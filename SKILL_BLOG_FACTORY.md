@@ -1,0 +1,548 @@
+# SKILL : BLOG_FACTORY REFLEX IA
+> Production autonome d'articles blog qualité production. Zéro intervention utilisateur.
+
+---
+
+## QUAND INVOQUER CETTE SKILL
+
+Utilisateur dit :
+- "Crée un article sur X"
+- "Lance un nouvel article : Y"
+- Toute demande article blog Reflex IA
+
+**→ Je charge cette SKILL et exécute Phases 0-4 complètement**
+
+---
+
+## OBJECTIFS À ATTEINDRE (NON-NÉGOCIABLES)
+
+| Critère | Objectif | Vérification |
+|---------|----------|--------------|
+| **Composants** | 15/15 ✅ | Checklist phase 2 |
+| **Audit Score** | >= 80/100 | Fichier audit |
+| **Format** | charte:rich, zéro CSS inline | Inspection code |
+| **Maillage** | 3+ liens vers articles Reflex IA | Grep dans fichier |
+| **Anti-IA** | Zéro patterns détectés | Grep transitions + adjectifs |
+| **Données** | 100% vérifiées (WebSearch) | Sources documentées |
+| **Publication** | Live + build success | Git log + Astro build |
+
+---
+
+## PHASE 0️⃣ : QUESTIONS MINING (30-45 min)
+
+### Objectif
+Identifier les 10-15 vraies questions que l'audience se pose sur le sujet.
+
+### Process
+1. **PAA Google :** Rechercher PAA pour mot-clé principal
+2. **Reddit questions :** Chercher posts dont titre = question
+3. **Angles manqués :** Questions non répondues par articles existants
+
+### Output requis
+Fichier `/tmp/claude-1000/.../scratchpad/PHASE0_questions_[date].md`
+
+Contenu :
+```
+## PAA Questions Trouvées
+- Question 1
+- Question 2
+...
+
+## Reddit Questions Authentiques
+- "question?" (subreddit, upvotes)
+- Lien source
+...
+
+## Angles Manqués
+- Angle non couvert
+- Pourquoi c'est important
+...
+```
+
+### Checklist Phase 0
+- [ ] 5+ PAA questions trouvées
+- [ ] 5+ Reddit questions authentiques
+- [ ] 3+ angles manqués identifiés
+- [ ] Fichier saved
+- [ ] Prêt pour Phase 1
+
+---
+
+## PHASE 1️⃣ : RECHERCHE WEB RÉELLE (1-2h)
+
+### Objectif
+Extraire UNIQUEMENT données vérifiées de sources authentiques.
+
+### Process (SKILL_RESEARCH Section A + D)
+
+**Recherche 1 : Pricing officielles**
+```
+"[tool] pricing 2026"
+"[tool] plans cost"
+"[tool] pricing page"
+```
+→ Extraire prix réels, tiers, add-ons
+
+**Recherche 2 : G2 / Capterra**
+```
+"[tool] G2 reviews 2026"
+"[tool] Capterra rating"
+```
+→ Rating, nb reviews, points récurrents
+
+**Recherche 3 : Reddit honest reviews**
+```
+"[tool] reddit honest review 2026"
+"[tool] reddit problems limitations"
+"[tool] reddit worth it"
+```
+→ Retours terrain, red flags, comparaisons
+
+**Recherche 4 : Alternatives et limitations**
+```
+"[tool] alternative reddit 2026"
+"[tool] limitations reddit"
+"[tool] expensive reddit"
+```
+→ Quand l'outil échoue, alternatives
+
+### Output requis
+Fichier `/tmp/claude-1000/.../scratchpad/PHASE1_recherche_[date].md`
+
+Contenu structuré par outil :
+```
+## [TOOL NAME]
+
+### Pricing 2026
+- Free: ...
+- Pro: $XX/month
+- Enterprise: $XX
+- Hidden costs: (portals, add-ons, etc)
+
+### G2/Capterra Rating
+- G2: 4.5/5 (1,200 reviews)
+- Capterra: 4.3/5 (800 reviews)
+- Key strengths: (3-4 points récurrents)
+- Key weaknesses: (3-4 points récurrents)
+
+### Reddit Quotes (Authentiques)
+- "Citation" (subreddit, upvotes, date)
+- Lien source
+...
+
+### Limitations Documentées
+- Limitation 1 (source: Reddit/G2)
+- Limitation 2 (source: G2)
+...
+
+### Alternatives Mentionnées
+- Alternative 1 (quand + pourquoi)
+- Alternative 2 (quand + pourquoi)
+```
+
+### Checklist Phase 1
+- [ ] 3+ sources WebSearch par outil
+- [ ] Pricing réels documentés
+- [ ] G2/Capterra ratings présents
+- [ ] 2+ citations Reddit authentiques par outil
+- [ ] Limitations vérifiées (pas inventées)
+- [ ] Sources explicitement listées
+- [ ] Données pour 2-3+ outils (si comparatif)
+- [ ] Fichier saved
+
+---
+
+## PHASE 2️⃣ : RÉDACTION COMPLÈTE (2-4h)
+
+### Objectif
+Créer article 5000+ mots avec TOUS composants + données Phase 1 UNIQUEMENT.
+
+### Process
+
+**Frontmatter obligatoire :**
+```yaml
+title: "<60 chars, keyword principal"
+description: "145-155 chars, promesse + bénéfice"
+permalink: slug-kebab-case
+date: YYYY-MM-DD
+categorie: "[Pilier du CSV]"
+tags: [de Phase 0 questions]
+readingTime: "XX min"
+charte: rich
+accent: "#hexcolor (varier par article)"
+kicker: "CATÉGORIE · MOIS ANNÉE"
+standfirst: "Audience question ? Réponses : point 1, point 2. Keywords."
+keywords: [mots-clés phase 0]
+```
+
+**Structure obligatoire :**
+
+1. **Reading-bar** `<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>`
+
+2. **Article-body wrapper** `<div class="article-body"><div class="container">`
+
+3. **Introduction empathie** (3-5 paragraphes)
+   - Situation réelle (pas inventée)
+   - Problème utilisateur identifié
+   - Questions authentiques listées
+   - Hook empathique
+
+4. **Highlight-box intro-besoin**
+   ```html
+   <div class="highlight-box">
+   <strong>Ce que tu vas trouver :</strong> [Promise]
+   </div>
+   ```
+
+5. **Toc-box** avec anchors
+   ```html
+   <div class="toc-box">
+   <strong>Sommaire</strong>
+   <ul>
+   <li><a href="#section-1">1. Section titre</a></li>
+   </ul>
+   </div>
+   ```
+
+6. **Needs-framework** (4-5 critères)
+   ```html
+   <div class="needs-framework">
+   <h3>X critères pour...</h3>
+   <ul>
+   <li><span class="need-number">🔢</span> <strong>Critère:</strong> Description</li>
+   </ul>
+   </div>
+   ```
+
+7. **H2 sections détaillées** (3-7 sections)
+   - Chaque H2 : 800-1200 mots
+   - Intro + sous-sections + exemples
+   - Données UNIQUEMENT Phase 1
+
+8. **Pullquotes** (2+ total)
+   ```html
+   <div class="pullquote">
+   "Citation percutante en rapport direct avec la section"
+   </div>
+   ```
+
+9. **Reddit-quotes** (2+ total, authentiques de Phase 1)
+   ```html
+   <p><em>"Citation Reddit"</em> — r/subreddit, 234 upvotes</p>
+   ```
+
+10. **Comparison-tables** (si comparatif)
+    ```html
+    <table class="comparison-table">
+    <thead><tr><th>Critère</th><th>Tool A</th><th>Tool B</th></tr></thead>
+    <tbody>...</tbody>
+    </table>
+    ```
+
+11. **Gem-box** (pépite)
+    ```html
+    <div class="gem-box">
+    <strong>La pépite :</strong> [Insight souvent oublié]
+    </div>
+    ```
+
+12. **Redflag-box** (3-4 pièges)
+    ```html
+    <div class="redflag-box">
+    <strong>Red flags à éviter</strong>
+    <ul>
+    <li>❌ <strong>Piège :</strong> Explication honnête</li>
+    </ul>
+    </div>
+    ```
+
+13. **Verdict-table** (recommandations par profil)
+    ```html
+    <table class="comparison-table">
+    <thead><tr><th>Profil</th><th>Recommandation</th></tr></thead>
+    </table>
+    ```
+
+14. **FAQ section** + JSON-LD
+    ```html
+    <h2>Questions Fréquentes</h2>
+    <h3>Question 1 ?</h3>
+    <p>Réponse directe.</p>
+
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [...]}
+    </script>
+    ```
+
+15. **Maillage interne** (3+ liens)
+    ```html
+    <h2>Articles Liés</h2>
+    <ul>
+    <li><a href="/blog/[slug]/">Titre</a> — Description courte</li>
+    </ul>
+    ```
+
+16. **Article-footer**
+    ```html
+    <footer class="article-footer">
+    <div class="container">
+    <p style="color: #fff;"><strong>Résumé :</strong> [Key takeaway]</p>
+    </div>
+    </footer>
+    ```
+
+**Format OBLIGATOIRE :**
+- [ ] Fichier .md avec `charte: rich`
+- [ ] Zéro CSS inline (`style=` forbidden)
+- [ ] Zéro `<style>` blocks
+- [ ] Zéro `<script>` (except FAQ JSON-LD)
+- [ ] Header PAS dans body (Astro le génère)
+- [ ] HTML pur seulement
+- [ ] Noms fichier : `blog_YYYY-MM-DD_slug-kebab.md`
+
+**Ton OBLIGATOIRE (SKILL_HUMAN_WRITING) :**
+- [ ] Zéro "De plus", "En outre", "Par ailleurs"
+- [ ] Zéro "Dans ce guide, nous allons..."
+- [ ] Zéro adjectifs vides sans chiffres
+- [ ] Voix variable (shorts + longs)
+- [ ] Opinions tranchées assumées
+- [ ] Anecdotes UNIQUEMENT si chiffrées
+
+**SEO OBLIGATOIRE (SKILL_SEO_GEO) :**
+- [ ] Title < 60 chars
+- [ ] Meta description 145-155 chars
+- [ ] H1 unique contenant keyword
+- [ ] Keyword < 100 premier mots
+- [ ] H2 avec variantes sémantiques
+- [ ] Réponses directes début section
+- [ ] Au moins 1 question/réponse (H3)
+
+### Checklist Phase 2
+- [ ] Frontmatter complet et correct
+- [ ] 15/15 composants présents
+- [ ] 5000+ mots
+- [ ] Toutes données de Phase 1
+- [ ] Format charte:rich strict
+- [ ] Zéro CSS inline, zéro style blocks
+- [ ] Header PAS dans body
+- [ ] Ton anti-IA validated
+- [ ] SEO checklist passed
+- [ ] Fichier créé : `/home/radoraj/REFLEX IA/src/content/blog/blog_YYYY-MM-DD_slug.md`
+
+---
+
+## PHASE 3️⃣ : AUDIT QUALITÉ (45-60 min)
+
+### Objectif
+Vérifier score >= 80/100 sur 5 critères.
+
+### Process (SKILL_AUDIT_CONTENU.md)
+
+**5 Critères + poids :**
+
+1. **SEO Technique (20%)**
+   - [ ] Title < 60 chars ✅
+   - [ ] Meta 145-155 chars ✅
+   - [ ] H1 unique keyword ✅
+   - [ ] Keyword < 100 words ✅
+   - [ ] H2 sémantiques variées ✅
+   - [ ] 2+ sources externes citées ✅
+
+2. **Qualité Contenu (25%)**
+   - [ ] Arguments étayés (données Phase 1) ✅
+   - [ ] Toutes données vérifiées ✅
+   - [ ] Sources explicites ✅
+   - [ ] Exemples concrets ✅
+   - [ ] Pas d'anecdotes inventées ✅
+
+3. **Facilité Lecture (20%)**
+   - [ ] Phrases courtes + long mix ✅
+   - [ ] Jamais 3 paragraphes consécutifs sans composant ✅
+   - [ ] Pullquotes placées ✅
+   - [ ] Tables parsemées ✅
+   - [ ] Visual breaks abondants ✅
+
+4. **Rétention (20%)**
+   - [ ] Accroche empathique (pas prix) ✅
+   - [ ] Storytelling présent ✅
+   - [ ] Voix variable (registres) ✅
+   - [ ] CTA explicite ✅
+   - [ ] Verdict table final ✅
+
+5. **Détection IA (15%)**
+   - [ ] Zéro "De plus", "En outre" ✅ (grep)
+   - [ ] Zéro "Dans ce guide..." ✅
+   - [ ] Zéro adjectifs vides ✅
+   - [ ] Voix humaine ✅
+   - [ ] Pas d'anecdotes fictives ✅
+
+### Scoring Formula
+```
+Score = (SEO×0.20 + Contenu×0.25 + Lecture×0.20 + Rétention×0.20 + IA×0.15) × 100
+```
+
+### Output requis
+Fichier `/tmp/claude-1000/.../scratchpad/PHASE3_audit_[date].md`
+
+Contenu :
+```
+## AUDIT SCORING
+
+### SEO Technique (20%)
+- Title: ✅ 52 chars
+- Meta: ✅ 148 chars
+...
+**Score: 5/5**
+
+### Qualité Contenu (25%)
+...
+**Score: 4.5/5**
+
+### Facilité Lecture (20%)
+...
+**Score: 5/5**
+
+### Rétention (20%)
+...
+**Score: 5/5**
+
+### Détection IA (15%)
+...
+**Score: 5/5**
+
+---
+## SCORING FINAL
+
+(5 + 4.5 + 5 + 5 + 5) / 5 = **SCORE: 88/100** ✅
+
+**VERDICT: APPROVED FOR PUBLICATION**
+```
+
+### Checklist Phase 3
+- [ ] Score calculé sur 5 critères
+- [ ] Score final >= 80/100
+- [ ] Si < 80 : identifier défauts + corriger + re-audit
+- [ ] Fichier audit saved
+- [ ] Prêt pour Phase 4
+
+---
+
+## PHASE 4️⃣ : PUBLICATION (30 min)
+
+### Objectif
+Déployer article en production live.
+
+### Process
+
+**Étape 1 : Préparer le fichier**
+```bash
+cd "/home/radoraj/REFLEX IA"
+# Vérifier que blog_YYYY-MM-DD_slug.md existe
+ls -lh src/content/blog/blog_YYYY-MM-DD_*.md
+```
+
+**Étape 2 : Git**
+```bash
+git add src/content/blog/blog_YYYY-MM-DD_slug.md
+git commit -m "blog: [titre court] — [type/date/mois année]"
+git push origin main
+```
+
+**Étape 3 : Build Astro**
+```bash
+npm run build
+# Vérifier : "43 page(s) built" (ou +1 vs avant)
+```
+
+**Étape 4 : Vérifier HTML**
+```bash
+ls -lh dist/blog/slug-kebab-case-2026/index.html
+# Taille > 20K
+wc -w dist/blog/slug-kebab-case-2026/index.html
+# Mots > 4000
+```
+
+### Checklist Phase 4
+- [ ] Git add + commit réussi
+- [ ] Git push origin main réussi
+- [ ] npm run build : "43 page(s) built"
+- [ ] HTML généré > 20K
+- [ ] Article accessible : `/blog/slug-kebab-case-2026/`
+- [ ] Pas d'erreurs Astro
+- [ ] Git log affiche commit
+
+---
+
+## 🎯 CHECKLIST FINAL (AVANT DE TERMINER)
+
+**Article est COMPLET si :**
+
+- [ ] PHASE 0 : Questions mining fichier saved
+- [ ] PHASE 1 : Recherche web fichier + sources documentées
+- [ ] PHASE 2 : Article .md 5000+ mots + 15/15 composants + format strict
+- [ ] PHASE 3 : Audit scoring >= 80/100
+- [ ] PHASE 4 : Git live + build success
+- [ ] URL accessible : `/blog/slug-kebab-case/`
+- [ ] HTML généré > 20K
+- [ ] Pas d'erreurs visuelles
+
+**Tous cochés = Article FINI et LIVE**
+
+---
+
+## ⚠️ ERREURS CRITIQUES (NE PAS FAIRE)
+
+- ❌ Passer Phase 0 (questions)
+- ❌ Passer Phase 1 (recherche web)
+- ❌ Générer sans données Phase 1
+- ❌ Composants < 15/15
+- ❌ Score audit < 80/100 (corriger d'abord)
+- ❌ Header `<header>` dans body (Astro le génère)
+- ❌ CSS inline quelconque
+- ❌ Publier sans build success
+
+**Si une erreur = STOP. Corriger avant suite.**
+
+---
+
+## 📚 RÉFÉRENCES OBLIGATOIRES
+
+Charger avant de commencer :
+
+- `/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/CERVEAU.md`
+- `/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_RESEARCH.md`
+- `/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_ARTICLE_LAYOUT.md`
+- `/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_HUMAN_WRITING.md`
+- `/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_SEO_GEO.md`
+- `/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/BLOG_FACTORY_SKILLS/SKILL_AUDIT_CONTENU.md`
+
+---
+
+## 🚀 INVOCATION
+
+**Quand utilisateur dit :**
+```
+"Crée un article sur X"
+```
+
+**Je fais :**
+```
+1. Charge cette SKILL (SKILL_BLOG_FACTORY.md)
+2. Charge tous les références
+3. Phase 0 → Phase 1 → Phase 2 → Phase 3 → Phase 4
+4. Zéro interaction utilisateur
+5. Deliverable : Article LIVE en production
+```
+
+---
+
+## 📊 VERSION & STATUT
+
+- **Version :** 1.0 (final)
+- **Créé :** 2026-08-01
+- **Statut :** OBLIGATOIRE pour TOUS articles Reflex IA blog
+- **Maintenance :** Updater si BLOG_FACTORY skills changent
+
+---
+
+**Skill créé pour qualité production 100% autonome. Zéro déviation.**
