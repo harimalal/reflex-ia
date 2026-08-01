@@ -204,11 +204,21 @@ Consigne le score final obtenu dans le commentaire HTML de déclaration QA (voir
 
 ---
 
-## ÉTAPE 6 — DÉPLOIEMENT
+## ÉTAPE 6 — DÉPLOIEMENT ET SAUVEGARDE
 
-Copie le fichier BLOG_FACTORY vers le blog Astro :
+### 6.1 — Déploiement vers le blog Astro
+```bash
 cp "/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/article_{TODAY}_[slug].md" \
    "/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md"
+```
+
+### 6.2 — Sauvegarde dans le dossier projet (obligatoire, avant le git push)
+Copie systématiquement le même fichier final (celui réellement déployé, avec le score QA et les liens de maillage déjà intégrés) vers le dossier projet, en plus de la copie déjà présente dans BLOG_FACTORY_OUTPUT :
+```bash
+cp "/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md" \
+   "/home/radoraj/CONTENT_ENGINE/PROJETS/REFLEX_IA/blog_{TODAY}_[slug].md"
+```
+Cette copie sert de sauvegarde indépendante du dépôt Git — elle doit exister même si un push échoue plus tard.
 
 ---
 
