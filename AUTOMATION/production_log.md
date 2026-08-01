@@ -1,9 +1,14 @@
 # Production Log — Reflex IA Blog
 
+**Fichier canonique unique.** Fusionné le 2026-08-01 avec `/home/radoraj/CENTRAL_LOGS/SESSIONS/REFLEX_IA/production_log.md` (devenu un simple pointeur vers ce fichier — ne plus y écrire). Toute la production passée et future se consigne ici, y compris les runs du cron `blog_cron.sh`.
+
 | ID | Titre | Date | Fichier | Statut |
 |----|-------|------|---------|--------|
-| s001 | ChatGPT vs Claude vs Gemini — rédaction contenu | 2026-05-15 | blog_2026-05-15_chatgpt-vs-claude-vs-gemini-redaction-contenu.md | Publié |
-| s005 | Automatiser la veille concurrentielle (Make + ChatGPT) | 2026-05-15 | blog_2026-05-15_automatiser-veille-concurrentielle-make-chatgpt.md | Publié |
+| s001 | ChatGPT vs Claude vs Gemini — rédaction contenu | 2026-05-15 | blog_2026-05-15_chatgpt-vs-claude-vs-gemini-redaction-contenu.md | Publié — 86/100 |
+| s005 | Automatiser la veille concurrentielle (Make + ChatGPT) | 2026-05-15 | blog_2026-05-15_automatiser-veille-concurrentielle-make-chatgpt.md | Publié — 86/100 |
+| s006 | Automatiser avec Make et l'IA : le workflow Gmail pas à pas | 2026-05-15 | blog_2026-05-15_automatiser-avec-make-et-ia.md | Publié |
+| s024 | 5 automatisations IA pour libérer 5h par semaine | 2026-05-15 | blog_2026-05-15_5-automatisations-ia-liberer-5h-semaine.md | Publié |
+| s053 | Poster automatiquement sur LinkedIn — pipeline RSS + IA + Make | 2026-05-15 | blog_2026-05-15_poster-automatiquement-linkedin-rss-ia.md | Publié |
 | s007 | Construire un assistant IA personnel pour gérer vos emails | 2026-05-16 | blog_2026-05-16_construire-un-assistant-ia-personnel-pour-gerer-vos-emails.md | Publié — 86/100 |
 | s008 | Système de content marketing automatisé avec IA | 2026-05-16 | blog_2026-05-16_systeme-de-content-marketing-automatise-avec-ia.md | Publié — 84/100 |
 | s009 | 10 prompts puissants pour gagner 2h par jour (freelance) | 2026-05-16 | blog_2026-05-16_10-prompts-puissants-pour-gagner-2h-par-jour-freelance.md | Publié — 82/100 |
@@ -140,3 +145,17 @@ Build Astro validé (40 pages), aucun lien interne cassé, aucune anomalie heade
 
 **Reste :**
 - Phase 4 : Landing pages par outil (optionnel)
+
+## Article — Maillage interne SEO avec l'IA — 2026-08-01
+
+| ID | Titre | Date | Fichier | Statut |
+|----|-------|------|---------|--------|
+| — | Maillage interne SEO avec l'IA : comment Claude Code a réparé 23 articles | 2026-08-01 | blog_2026-08-01_maillage-interne-seo-guide-methode-cas-reel.md | Publié — Tutoriels |
+
+Article de bilan documentant le chantier de maillage interne mené sur ce blog (audit, clusters, réécriture par lots, liens externes, difficultés, bilan chiffré temps/tokens/résultats). Commit `eb80a69`.
+
+## Réconciliation des logs de production — 2026-08-01
+
+Deux fichiers `production_log.md` coexistaient sans se référencer : celui-ci (versionné dans le repo Git, tenu à jour pendant les sessions manuelles) et `/home/radoraj/CENTRAL_LOGS/SESSIONS/REFLEX_IA/production_log.md` (utilisé par `blog_cron.sh`/`blog_cron_prompt.md` pour la vérification anti-doublon et le logging automatique, non versionné).
+
+Fusionnés en un seul fichier canonique : **celui-ci**. Entrées manquantes récupérées depuis CENTRAL_LOGS : s006, s024, s053 (produits le 2026-05-15, absents de ce fichier jusqu'ici). `blog_cron_prompt.md` mis à jour pour lire/écrire ici désormais. Le fichier CENTRAL_LOGS a été remplacé par un pointeur vers ce fichier.
