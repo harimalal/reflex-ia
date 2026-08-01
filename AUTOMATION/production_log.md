@@ -115,6 +115,18 @@ Résultat : mesh complet sur les 4 articles. Build Astro validé, 40 pages, aucu
 
 Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie.
 
+## Retrofit maillage interne — Mini-clusters Productivité + Comparatifs outils — 2026-08-01
+
+Rattachement des 4 derniers articles isolés en 2 paires réciproques :
+
+| Fichier | Lien ajouté | Cluster |
+|---------|-------------|---------|
+| 10-prompts-puissants-pour-gagner-2h-par-jour-freelance.md | → second-cerveau-avec-ia | Productivité |
+| second-cerveau-avec-ia-systeme-de-gestion-des-connaissances.md | → 10-prompts-puissants | Productivité |
+| article_landing_page_ia_2026.md | → outils-ia-newsletter-2026 (lien retour, l'inverse existait déjà) | Comparatifs outils |
+| blog_2026-04-30_outils-ia-newsletter-2026.md | (déjà lié vers landing-page-ia depuis la migration format) | Comparatifs outils |
+
+Résultat : plus aucun article isolé sur le blog. Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie.
+
 **Reste :**
 - Phase 4 : Landing pages par outil (optionnel)
-- Articles encore isolés (hors périmètre automatisation) : 10 prompts puissants, Second cerveau IA, Landing Page IA, Outils IA Newsletter

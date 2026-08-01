@@ -292,6 +292,8 @@ Voici le plan d'action minimal pour construire votre second cerveau IA. Pas de p
 </table>
 </div>
 
+<p>Pour remplir ce second cerveau plus vite, <a href="https://reflex-ia.com/blog/10-prompts-puissants-pour-gagner-2h-par-jour-freelance">notre bibliothèque de 10 prompts IA pour freelances</a> te donne des templates prêts à connecter directement à ton système de notes.</p>
+
 <h2>FAQ — Second cerveau avec IA</h2>
 
 <script type="application/ld+json">

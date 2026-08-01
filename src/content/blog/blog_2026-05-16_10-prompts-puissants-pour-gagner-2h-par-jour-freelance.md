@@ -327,6 +327,8 @@ Tu es [prénom], freelance [spécialité], qui rédige un rapport mensuel pour [
   </tbody>
 </table>
 
+<p>Ta bibliothèque Notion de prompts n'est que la première brique d'un système plus large : notre guide sur le <a href="https://reflex-ia.com/blog/second-cerveau-avec-ia-systeme-de-gestion-des-connaissances">second cerveau avec IA</a> montre comment connecter cette bibliothèque à l'ensemble de tes notes, comptes-rendus et idées pour ne plus jamais rechercher une info manuellement.</p>
+
 </div>
 </div>
 
