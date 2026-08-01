@@ -80,3 +80,22 @@ Le blog utilisait 4 formats différents (chartes) : `rich` (13 articles, standar
 - `src/content/config.ts` : `charte` passé de `z.enum([...4 valeurs])` à `z.literal('rich')`, retrait des champs `htmlContent`/`score`/`verdict`/`verdictBox` devenus inutilisés
 
 **Résultat :** 23/23 articles en `charte: rich`, un seul layout possible dans tout le repo. Build validé (40 pages), zéro lien cassé, zéro header/reading-bar dupliqué, zéro `<style>` inline résiduel, zéro balise `<div>` déséquilibrée sur l'ensemble du blog.
+
+## Retrofit maillage interne — Phase 2 : Cluster Automatisations — 2026-08-01
+
+6 articles Make/Zapier/n8n/emailing maillés entre eux (2 avaient déjà des liens partiels ajoutés lors de la migration format Phase précédente) :
+
+| Fichier | Liens sortants | Statut |
+|---------|-----------------|--------|
+| automatiser-veille-concurrentielle-make-chatgpt.md | 2 (Make workflow, content marketing) | Déjà présent |
+| automatiser-avec-make-et-ia.md | 3 (5-automatisations, poster-linkedin, veille) | Ajouté |
+| 5-automatisations-ia-liberer-5h-semaine.md | 3 (veille, Make workflow, assistant email) | Ajouté |
+| systeme-de-content-marketing-automatise-avec-ia.md | 3 (poster-linkedin, Make workflow, veille) | Ajouté |
+| poster-automatiquement-linkedin-rss-ia.md | 3 (content marketing, Make workflow, 5-automatisations) | Ajouté |
+| article_emailing_automation_solopreneur_2026.md | 3 (Make workflow, content marketing, assistant email) | Déjà présent |
+
+Résultat : mesh dense avec 2-3 liens sortants par article, tous réciproques. Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie header/reading-bar.
+
+**Reste :**
+- Phase 3 : Cluster Assistants IA (ChatGPT/Claude/Gemini — 4 articles)
+- Phase 4 : Landing pages par outil (optionnel)

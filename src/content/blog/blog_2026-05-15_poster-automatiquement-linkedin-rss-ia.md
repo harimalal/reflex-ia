@@ -272,6 +272,8 @@ Vous faites tourner des modèles en local ou vous restez sur le cloud ? Curieux 
   </tbody>
 </table>
 
+<p>Ce pipeline n'est qu'une pièce du puzzle : si tu veux industrialiser la production de contenu en amont, pas seulement sa distribution, notre <a href="https://reflex-ia.com/blog/systeme-de-content-marketing-automatise-avec-ia">guide sur le content marketing automatisé avec l'IA</a> couvre les outils all-in-one et les pipelines custom. Pour maîtriser Make à la base, <a href="https://reflex-ia.com/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas">notre tutoriel pas à pas du premier workflow Gmail</a> est le meilleur point de départ. Et si tu cherches d'autres automatisations du même type, <a href="https://reflex-ia.com/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows">5 automatisations IA pour libérer 5h par semaine</a> en couvre 5 de plus.</p>
+
 </div>
 </div>
 

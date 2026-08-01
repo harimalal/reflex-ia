@@ -302,6 +302,8 @@ Tu es un analyste de veille concurrentielle. On te donne une liste de nouvelles 
   </tbody>
 </table>
 
+<p>Tu veux aller plus loin sur l'une de ces 5 automatisations ? Les workflows #3 et #5 (veille) sont détaillés en profondeur dans notre <a href="https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt">guide complet sur l'automatisation de la veille concurrentielle avec Make + ChatGPT</a>. Si tu pars de zéro avec Make, <a href="https://reflex-ia.com/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas">notre tutoriel pas à pas du premier workflow Gmail</a> pose les bases. Et pour le tri d'emails clients (automatisation #4), <a href="https://reflex-ia.com/blog/construire-un-assistant-ia-personnel-pour-gerer-vos-emails">construire un assistant IA personnel pour gérer ses emails</a> va plus loin que le simple archivage CRM.</p>
+
 </div>
 </div>
 

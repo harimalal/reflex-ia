@@ -290,6 +290,8 @@ Corps : {{1.snippet}}</div>
   </tbody>
 </table>
 
+<p>Une fois ce premier workflow Gmail maîtrisé, la logique se transpose facilement ailleurs : notre guide sur <a href="https://reflex-ia.com/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows">5 automatisations IA pour libérer 5h par semaine</a> couvre 5 autres cas d'usage complets avec Make, et <a href="https://reflex-ia.com/blog/poster-automatiquement-linkedin-rss-ia-make-tutoriel">le pipeline RSS + IA pour poster automatiquement sur LinkedIn</a> réutilise exactement la même architecture Make + prompt. Si ta veille concurrentielle te prend encore du temps manuellement, <a href="https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt">ce guide sur l'automatisation de la veille avec Make + ChatGPT</a> t'évite de repartir de zéro.</p>
+
 </div>
 </div>
 
