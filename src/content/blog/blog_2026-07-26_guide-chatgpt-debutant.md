@@ -13,19 +13,6 @@ standfirst: "Vous n'avez jamais utilisé ChatGPT ? Voici comment créer un compt
 keywords: ["chatgpt débutant", "guide chatgpt", "gpt-4o gratuit", "chatgpt plus", "premier prompt", "openai"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
-<header class="article-header">
-<div class="container">
-<div class="kicker">Bases & Hacks · Juillet 2026</div>
-<h1>ChatGPT pour débutants : le guide complet pour démarrer</h1>
-<p class="standfirst">Vous n'avez jamais utilisé ChatGPT ? Voici comment créer un compte, choisir le bon plan gratuit ou payant, écrire des prompts qui fonctionnent, et éviter l'erreur que 90% des débutants commettent.</p>
-<div class="meta">
-<span>26 Juillet 2026</span><span class="meta-dot">·</span><span>Lecture : ~8 min</span><span class="meta-dot">·</span><span class="meta-tag">ChatGPT</span><span class="meta-tag">Débutant</span><span class="meta-tag">Guide</span>
-</div>
-</div>
-</header>
-
 <div class="article-body">
 <div class="container">
 

@@ -13,8 +13,6 @@ standfirst: "L'ABM traditionnel = 10 comptes manuellement. L'ABM avec Clay = 100
 keywords: ["clay abm", "account based marketing", "personnalisation échelle", "outreach ciblé", "abm automation"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
 <div class="article-body">
 <div class="container">
 

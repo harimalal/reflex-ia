@@ -1,8 +1,5 @@
 ---
 import { getCollection } from 'astro:content';
-import ArticleLayout from '../../layouts/ArticleLayout.astro';
-import BlogFactoryLayout from '../../layouts/BlogFactoryLayout.astro';
-import HtmlArticleLayout from '../../layouts/HtmlArticleLayout.astro';
 import ArticleRichLayout from '../../layouts/ArticleRichLayout.astro';
 
 export async function getStaticPaths() {
@@ -14,26 +11,9 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const charte = post.data.charte;
-
-// html-native : pas besoin de render() — le HTML est dans htmlContent
-if (charte !== 'html-native') {
-  var { Content } = await post.render();
-}
+const { Content } = await post.render();
 ---
 
-{charte === 'rich' ? (
-  <ArticleRichLayout post={post}>
-    <Content />
-  </ArticleRichLayout>
-) : charte === 'visual' ? (
-  <BlogFactoryLayout post={post}>
-    <Content />
-  </BlogFactoryLayout>
-) : charte === 'html-native' ? (
-  <HtmlArticleLayout post={post} />
-) : (
-  <ArticleLayout post={post}>
-    <Content />
-  </ArticleLayout>
-)}
+<ArticleRichLayout post={post}>
+  <Content />
+</ArticleRichLayout>

@@ -50,3 +50,33 @@ Résultat : mesh bidirectionnel complet (4 articles Clay ↔ entre eux + passere
 - Phase 2 : Cluster Automatisations (Make/Zapier/n8n — 5 articles)
 - Phase 3 : Cluster Assistants IA (ChatGPT/Claude/Gemini — 4 articles)
 - Phase 4 : Landing pages par outil (optionnel)
+
+## Unification format unique "rich" — 2026-08-01
+
+Le blog utilisait 4 formats différents (chartes) : `rich` (13 articles, standard depuis mai), `visual` (4), `html-native` (4, HTML brut embarqué), `editorial` (2, les tout premiers articles). Décision : tout migrer vers `rich` pour éliminer la dette technique (bugs de header dupliqué, styles inline non partagés, CSS orpheline) et simplifier la maintenance.
+
+10 articles convertis vers `charte: rich` (6 agents en parallèle) :
+
+| Fichier | Ancienne charte | Accent | Notes |
+|---------|-----------------|--------|-------|
+| article_alternatives_claude_2026.md | html-native | #3B82F6 | Extraction depuis blob htmlContent (68k car.), 3 liens internes ajoutés |
+| article_emailing_automation_solopreneur_2026.md | html-native | #14B8A6 | Idem, tableaux prix → pricing-block |
+| article_landing_page_ia_2026.md | html-native | #EC4899 | 2 liens internes cassés corrigés au passage |
+| article_nocode_lowcode_comparatif.md | html-native | #F97316 | Lien retour réciproque vers plateformes-ia-native-2026 |
+| blog_2026-04-30_outils-ia-newsletter-2026.md | visual | #22C55E | Wrapper article-body ajouté |
+| blog_2026-05-14_openrouter-vs-ollama.md | visual | #0EA5E9 | ~120 lignes de `<style>` inline supprimées |
+| blog_2026-05-15_automatiser-veille-concurrentielle-make-chatgpt.md | visual | #A855F7 | — |
+| blog_2026-05-15_chatgpt-vs-claude-vs-gemini-redaction-contenu.md | visual | #EF4444 | — |
+| blog_08-04-2026_gamma-app-presentation-ia.md | editorial | #06B6D4 | score/verdict/verdictBox repliés en tool-verdict + highlight-box |
+| blog_26-04-2026_pipeline-article-5-minutes.md | editorial | #8B5CF6 | Ancre de sommaire cassée (#pipeline → #systemeia) corrigée |
+
+**Bugs de header/reading-bar dupliqués trouvés et corrigés en plus** (markdown recréant à la main ce que le layout génère déjà depuis le frontmatter) :
+- `blog_2026-07-26_guide-chatgpt-debutant.md` — header ET reading-bar dupliqués (données divergentes : titre tronqué, 8 min vs temps auto-calculé)
+- `blog_2026-07-26_apollo-vs-clay-vs-lemlist-prospection-b2b.md`, `clay-abm-personnalisation-echelle.md`, `clay-n8n-pipeline-automatique.md`, `clay-waterfall-enrichment-match-email.md` — reading-bar dupliquée (mineur, header correct)
+
+**Nettoyage structurel :**
+- `src/pages/blog/[slug].astro` simplifié : suppression du switch sur `charte`, un seul chemin via `ArticleRichLayout`
+- Suppression de `ArticleLayout.astro`, `BlogFactoryLayout.astro`, `HtmlArticleLayout.astro`, `blog-factory.css`, `editorial.css`
+- `src/content/config.ts` : `charte` passé de `z.enum([...4 valeurs])` à `z.literal('rich')`, retrait des champs `htmlContent`/`score`/`verdict`/`verdictBox` devenus inutilisés
+
+**Résultat :** 23/23 articles en `charte: rich`, un seul layout possible dans tout le repo. Build validé (40 pages), zéro lien cassé, zéro header/reading-bar dupliqué, zéro `<style>` inline résiduel, zéro balise `<div>` déséquilibrée sur l'ensemble du blog.

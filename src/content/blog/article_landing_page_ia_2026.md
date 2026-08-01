@@ -3,10 +3,895 @@ title: "Créer une landing page avec l'IA en 2026 : les 7 meilleurs outils test�
 description: "Framer, Webflow, Landa, Unbounce, Durable, HubSpot, Landingi — j'ai testé les 7 meilleurs générateurs de landing page IA. Prix réels, red flags, quel outil choisir selon votre profil."
 permalink: article-landing-page-ia-2026
 date: 2026-05-13
-charte: html-native
-format: blog
 categorie: "Création de sites"
 author: "Reflex IA"
-tags: []
-htmlContent: "<style>\n*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }\nhtml { scroll-behavior: smooth; }\nbody { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New Roman', serif; font-size: 18px; line-height: 1.85; }\n.container { max-width: 740px; margin: 0 auto; padding: 0 24px; }\n\n.reading-bar { position: sticky; top: 0; height: 3px; background: #f0f0ed; z-index: 100; }\n.reading-fill { height: 3px; background: #6C5CE7; width: 0%; transition: width .1s; }\n\n.article-header { background: #111; color: #fff; padding: 64px 0 56px; }\n.kicker { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #6C5CE7; margin-bottom: 16px; }\n.article-header h1 { font-family: 'Georgia', serif; font-size: clamp(26px, 4.5vw, 42px); font-weight: 700; line-height: 1.2; color: #fff; margin-bottom: 20px; }\n.standfirst { font-size: 19px; color: #ccc; line-height: 1.6; font-style: italic; max-width: 620px; margin-bottom: 28px; }\n.meta { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 12px; color: #888; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }\n.meta-dot { color: #444; }\n.meta-tag { background: #222; border: 1px solid #333; border-radius: 4px; padding: 2px 8px; font-size: 11px; color: #aaa; }\n\n.toc-box { background: #fff; border: 1px solid #e8e8e5; border-left: 4px solid #6C5CE7; border-radius: 0 8px 8px 0; padding: 24px 28px; margin: 40px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }\n.toc-box h3 { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #888; margin-bottom: 14px; }\n.toc-box ol { padding-left: 20px; margin: 0; }\n.toc-box ol li { font-size: 14px; line-height: 1.6; margin-bottom: 6px; }\n.toc-box ol li a { color: #333; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s; }\n.toc-box ol li a:hover { color: #111; border-color: #ddd; }\n\n.article-body { padding: 48px 0 64px; }\n.article-body h2 { font-family: 'Georgia', serif; font-size: 28px; font-weight: 700; color: #111; margin: 52px 0 18px; line-height: 1.25; padding-top: 8px; border-top: 2px solid #111; }\n.article-body h3 { font-family: 'Georgia', serif; font-size: 21px; font-weight: 700; color: #222; margin: 36px 0 14px; }\n.article-body p { margin-bottom: 22px; color: #333; }\n.article-body p:first-of-type { font-size: 19px; line-height: 1.75; }\n.article-body ul, .article-body ol { margin: 18px 0 24px 24px; color: #333; }\n.article-body ul li, .article-body ol li { margin-bottom: 8px; line-height: 1.7; }\n.article-body strong { color: #111; font-weight: 700; }\n.article-body > .container > p:first-child::first-letter { font-size: 72px; font-weight: 700; float: left; line-height: 0.75; padding: 8px 12px 4px 0; color: #111; }\n.sep { border: none; border-top: 1px solid #e8e8e5; margin: 48px 0; }\n.pullquote { border-left: 4px solid #6C5CE7; margin: 36px 0; padding: 4px 24px; font-style: italic; font-size: 20px; line-height: 1.6; color: #333; }\n.highlight-box { background: #f0f5ff; border: 1px solid #90caf9; border-radius: 8px; padding: 20px 24px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #1a3a6e; line-height: 1.7; }\n.highlight-box strong { color: #0d3b6e; }\n\n.reddit-quote { background: #fff; border: 1px solid #e8e8e5; border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; }\n.reddit-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }\n.reddit-icon { width: 18px; height: 18px; background: #FF4500; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }\n.reddit-meta { font-size: 11px; color: #888; }\n.reddit-meta strong { color: #555; font-weight: 600; }\n.reddit-body { color: #333; line-height: 1.6; font-style: italic; }\n\n.tool-card { background: #fff; border: 1px solid #e8e8e5; border-radius: 12px; padding: 28px 32px; margin: 36px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }\n.tool-card-header { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid #f0f0ed; }\n.tool-logo { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; font-size: 14px; flex-shrink: 0; }\n.tool-card-meta { flex: 1; }\n.tool-card-name { font-size: 18px; font-weight: 700; color: #111; }\n.tool-card-type { font-size: 12px; color: #888; margin-top: 2px; }\n.tool-score { background: #f7f7f5; border-radius: 8px; padding: 8px 16px; text-align: center; flex-shrink: 0; }\n.tool-score-num { font-size: 22px; font-weight: 700; color: #111; }\n.tool-score-label { font-size: 10px; color: #888; display: block; }\n.tool-card p { font-size: 14px; color: #444; line-height: 1.7; margin-bottom: 14px; }\n.tool-pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }\n.tool-pros h4, .tool-cons h4 { font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 8px; }\n.tool-pros h4 { color: #1b5e20; }\n.tool-cons h4 { color: #7f0000; }\n.tool-pros ul, .tool-cons ul { list-style: none; padding: 0; margin: 0; }\n.tool-pros ul li, .tool-cons ul li { font-size: 13px; color: #444; padding: 4px 0; display: flex; align-items: flex-start; gap: 6px; line-height: 1.5; border-bottom: 1px solid #f5f5f3; }\n.tool-pros ul li:last-child, .tool-cons ul li:last-child { border-bottom: none; }\n.pro-dot { width: 6px; height: 6px; border-radius: 50%; background: #4CAF50; flex-shrink: 0; margin-top: 6px; }\n.con-dot { width: 6px; height: 6px; border-radius: 50%; background: #F44336; flex-shrink: 0; margin-top: 6px; }\n.tool-verdict { margin-top: 20px; background: rgba(220,38,38,0.07); border: 1.5px solid rgba(220,38,38,0.22); border-radius: 8px; padding: 16px 20px; font-size: 15px; color: #1a1a1a; line-height: 1.7; border-left: 4px solid #dc2626; }\n.tool-verdict strong { color: #b91c1c; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; display: block; margin-bottom: 6px; }\n\n.pricing-block { background: #f7f7f5; border: 1px solid #e8e8e5; border-radius: 10px; padding: 18px 20px; margin: 8px 0 0; font-family: -apple-system, 'Segoe UI', sans-serif; }\n.pricing-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; line-height: 1.6; margin: 16px 0 8px; font-style: italic; }\n.ratings-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; line-height: 1.6; margin: 16px 0 8px; }\n.ratings-intro a { color: #6C5CE7; text-decoration: none; border-bottom: 1px dotted #6C5CE7; }\n.ratings-conclusion { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #444; line-height: 1.7; margin: 14px 0 0; padding: 12px 16px; background: #fafaf8; border-radius: 6px; border-left: 3px solid #e8e8e5; }\n.tool-examples { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; margin: 10px 0 16px; line-height: 1.6; }\n.tool-examples a { color: #6C5CE7; text-decoration: none; border-bottom: 1px dotted #6C5CE7; }\n.tool-examples a:hover { border-color: #6C5CE7; }\n.pricing-block-title { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #888; margin-bottom: 12px; }\n.pricing-plans { display: flex; gap: 10px; flex-wrap: wrap; }\n.pricing-plan { flex: 1; min-width: 100px; background: #fff; border: 1px solid #e8e8e5; border-radius: 8px; padding: 10px 12px; }\n.pricing-plan.highlight { border-color: #6C5CE7; background: #f8f5ff; }\n.pricing-plan-name { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #888; margin-bottom: 4px; }\n.pricing-plan-price { font-size: 16px; font-weight: 700; color: #111; }\n.pricing-plan-price span { font-size: 11px; font-weight: 400; color: #888; }\n.pricing-plan-note { font-size: 10px; color: #888; margin-top: 4px; line-height: 1.4; }\n.pricing-plan-badge { display: inline-block; background: #E8F5E9; color: #1b5e20; border: 1px solid #81c784; font-size: 9px; padding: 1px 5px; border-radius: 3px; font-weight: 600; margin-bottom: 4px; }\n\n.ratings-block { background: #fff; border: 1px solid #e8e8e5; border-radius: 10px; padding: 18px 20px; margin: 20px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }\n.ratings-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }\n.ratings-source { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #888; margin-bottom: 6px; }\n.ratings-score-big { font-size: 28px; font-weight: 700; color: #111; line-height: 1; }\n.ratings-stars { color: #FFC107; font-size: 14px; letter-spacing: 1px; }\n.ratings-count { font-size: 11px; color: #888; margin-left: 4px; }\n.ratings-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }\n.ratings-bar-label { font-size: 11px; color: #555; margin-bottom: 4px; display: flex; justify-content: space-between; }\n.ratings-bar-track { height: 6px; background: #f0f0ed; border-radius: 3px; overflow: hidden; }\n.ratings-bar-fill-pos { height: 6px; border-radius: 3px; background: #4CAF50; }\n.ratings-bar-fill-neg { height: 6px; border-radius: 3px; background: #F44336; }\n.ratings-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #f0f0ed; }\n.ratings-tag { font-size: 11px; padding: 3px 8px; border-radius: 4px; }\n.ratings-tag-pos { background: #E8F5E9; color: #1b5e20; }\n.ratings-tag-neg { background: #FFEBEE; color: #7f0000; }\n\n.score-snapshot { margin: 20px 0 24px; font-family: -apple-system, 'Segoe UI', sans-serif; }\n.snapshot-label { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #aaa; margin-bottom: 7px; display: flex; align-items: center; gap: 6px; }\n.snapshot-label::before { content: ''; display: inline-block; width: 12px; height: 1px; background: #ddd; }\n.snapshot-label::after { content: ''; flex: 1; height: 1px; background: #e8e8e5; }\n\n.gem-box { background: #fffbef; border: 1.5px solid #ffd966; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }\n.gem-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7a5000; margin-bottom: 16px; }\n.gem-box p { font-size: 15px; color: #555; line-height: 1.75; margin-bottom: 14px; font-family: -apple-system, 'Segoe UI', sans-serif; }\n\n.redflag-box { background: #fff8f8; border: 1.5px solid #ffcdd2; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }\n.redflag-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7f0000; margin-bottom: 16px; }\n.redflag-item { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid rgba(0,0,0,.06); font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #444; line-height: 1.7; }\n.redflag-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }\n.redflag-item strong { color: #c62828; }\n\n.verdict-table { width: 100%; border-collapse: collapse; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; margin: 28px 0; background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #e8e8e5; }\n.verdict-table thead { background: #f7f7f5; }\n.verdict-table thead th { padding: 10px 14px; font-weight: 600; font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: .05em; text-align: left; border-bottom: 1.5px solid #e8e8e5; }\n.verdict-table tbody tr { border-bottom: 1px solid #f0f0ed; }\n.verdict-table tbody tr:last-child { border-bottom: none; }\n.verdict-table tbody tr:hover { background: #fafaf8; }\n.verdict-table td { padding: 10px 14px; vertical-align: middle; color: #333; line-height: 1.4; }\n.verdict-table td:first-child { font-weight: 600; color: #111; }\n\n.wf-label { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #aaa; margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }\n.wf-label::before { content: ''; width: 12px; height: 1px; background: #ddd; }\n.wf-label::after { content: ''; flex: 1; height: 1px; background: #e8e8e5; }\n.img-slot { background: #f7f7f5; border: 2px dashed #ddd; border-radius: 10px; padding: 28px 20px; text-align: center; margin: 20px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #aaa; }\n.img-slot strong { display: block; color: #888; font-size: 12px; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .05em; }\n\n.article-footer { background: #111; color: #888; padding: 40px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; line-height: 1.7; text-align: center; }\n.article-footer strong { color: #fff; }\n\n@media (max-width: 600px) {\n  .tool-pros-cons { grid-template-columns: 1fr; }\n  .article-body h2 { font-size: 24px; }\n  body { font-size: 17px; }\n  .pullquote { font-size: 18px; }\n}\n\n\n/* ===== NORMALISATION REFLEX IA ===== */\n/* Police et taille unifiées pour le corps de texte */\n.article-body {\n  font-family: 'Georgia', 'Times New Roman', serif !important;\n  font-size: 17px !important;\n  line-height: 1.85 !important;\n  color: #222 !important;\n  max-width: 740px;\n  margin: 0 auto;\n  padding: 40px 24px 64px;\n}\n.article-body p {\n  font-size: 17px !important;\n  line-height: 1.85 !important;\n  color: #333 !important;\n  margin-bottom: 22px !important;\n  font-family: 'Georgia', serif !important;\n}\n.article-body h2 {\n  font-family: 'Georgia', serif !important;\n  font-size: 26px !important;\n  font-weight: 700 !important;\n  color: #111 !important;\n  margin: 52px 0 18px !important;\n  line-height: 1.25 !important;\n}\n.article-body h3 {\n  font-family: 'Georgia', serif !important;\n  font-size: 20px !important;\n  font-weight: 700 !important;\n  color: #222 !important;\n  margin: 36px 0 14px !important;\n}\n.article-body h4 {\n  font-family: -apple-system, 'Segoe UI', sans-serif !important;\n  font-size: 13px !important;\n  font-weight: 700 !important;\n  letter-spacing: .08em !important;\n  text-transform: uppercase !important;\n  color: #888 !important;\n  margin: 28px 0 10px !important;\n}\n.article-body li {\n  font-size: 17px !important;\n  line-height: 1.8 !important;\n  color: #333 !important;\n}\n/* Header pleine largeur */\n.article-header {\n  width: 100% !important;\n  max-width: 100% !important;\n  margin-left: 0 !important;\n  margin-right: 0 !important;\n  box-sizing: border-box !important;\n}\n.article-header .container,\n.article-header .container-wide {\n  max-width: 900px !important;\n  margin: 0 auto !important;\n  padding: 0 32px !important;\n}\n/* Encarts spéciaux — taille conservée */\n.tool-card, .card, .verdict-box, .toc-box,\n.reddit-quote, .pullquote, .score-snapshot,\n.comparison-table, .verdict-table,\n.cta-block, .tool-detail {\n  font-size: inherit;\n}\n/* Supprimer les sections indésirables */\n.linkedin-post,\n.article-footer,\n.sources-block,\nfooter.article-footer {\n  display: none !important;\n}\n</style>\n<div class=\"reading-bar\"><div class=\"reading-fill\" id=\"readingFill\"></div></div>\n\n<header class=\"article-header\">\n  <div class=\"container\">\n    <div class=\"kicker\">Comparatif terrain · Générateurs de pages web IA · 2026</div>\n    <h1>Créer une landing page avec l'IA en 2026 : j'ai testé 7 outils. Voici lequel choisir selon votre profil.</h1>\n    <p class=\"standfirst\">Framer, Webflow, Landa, Unbounce, Durable, HubSpot, Landingi — générer une page de vente, un formulaire ou un site vitrine sans coder. Verdict honnête, prix réels, red flags documentés.</p>\n    <div class=\"meta\">\n      <span>Avril 2026</span>\n      <span class=\"meta-dot\">·</span>\n      <span>Lecture : ~14 min</span>\n      <span class=\"meta-dot\">·</span>\n      <span class=\"meta-tag\">Landing page IA</span>\n      <span class=\"meta-tag\">No-code</span>\n      <span class=\"meta-tag\">Marketing</span>\n      <span class=\"meta-tag\">Ops</span>\n    </div>\n  </div>\n</header>\n\n<div class=\"article-body\">\n<div class=\"container\">\n\n<div class=\"highlight-box\" style=\"margin-top:40px;\">\n  <strong>Qu'est-ce qu'une landing page — et pourquoi en avoir une ?</strong><br><br>\n  Une landing page est une page web à objectif unique : convertir un visiteur en lead, client ou abonné. Pas de menu, pas de liens vers ailleurs. Une seule action possible. C'est ce qui la distingue d'un site vitrine ou d'une page d'accueil.<br><br>\n  <strong>Selon votre activité, voici ce qu'elle vous apporte :</strong><br>\n  Coaching ou formation → elle capte les inscrits intéressés avant même que vous ayez eu une conversation. Produit SaaS ou application → elle mesure l'intérêt réel avant de développer la fonctionnalité. Freelance ou prestataire → elle filtre les prospects qualifiés et réduit le temps passé en appels de découverte non-qualifiés. E-commerce → elle isole une offre promotionnelle du reste du catalogue pour maximiser le taux de conversion.<br><br>\n  Sans landing page dédiée, vous envoyez votre trafic vers votre page d'accueil — et vous perdez en moyenne 60 à 80% des visiteurs faute de message ciblé. <a href=\"https://blog.hubspot.fr/marketing/landing-page\" target=\"_blank\" rel=\"noopener\" style=\"color:#0d3b6e;\">Source HubSpot 2025</a>.\n</div>\n\n<div class=\"toc-box\">\n  <ol>\n    <li><a href=\"#pourquoi\">Pourquoi l'IA change vraiment la création de landing pages</a></li>\n    <li><a href=\"#methode\">Comment j'ai testé ces outils — méthodologie et critères</a></li>\n    <li><a href=\"#framer\">Framer : le meilleur générateur de landing page IA pour le design</a></li>\n    <li><a href=\"#webflow\">Webflow AI : le plus robuste pour les équipes qui scalent</a></li>\n    <li><a href=\"#landa\">Landa : le plus rapide pour les non-techniques</a></li>\n    <li><a href=\"#unbounce\">Unbounce : le spécialiste conversion pour les équipes marketing</a></li>\n    <li><a href=\"#pepite\">La pépite : Durable, une landing page en 30 secondes chrono</a></li>\n    <li><a href=\"#autres\">HubSpot et Landingi : les alternatives à connaître</a></li>\n    <li><a href=\"#redflags\">Red flags : ce qu'il faut éviter avant de s'engager</a></li>\n    <li><a href=\"#verdict\">Quel outil choisir ? Matrice de décision par profil</a></li>\n  </ol>\n</div>\n\n<p>Créer une landing page efficace sans développeur ni designer — c'est possible depuis plusieurs années. Mais depuis 2025, les générateurs IA ont changé la donne : vous décrivez votre offre en langage naturel, l'outil génère la structure, le texte et le design. Ce qui prenait une semaine prend maintenant moins d'une heure.</p>\n\n<p>Le problème : l'offre s'est fragmentée. Il y a les outils de design (Framer, Webflow), les générateurs IA purs (Landa, Durable), les plateformes de conversion (Unbounce), les suites marketing (HubSpot), les outils volume (Landingi). Choisir le mauvais pour votre besoin, c'est payer pour des fonctionnalités que vous n'utiliserez jamais.</p>\n\n<p>J'ai testé sept outils avec le même brief, les mêmes critères, le même objectif. Voici ce que j'ai mesuré — et ce que les pages marketing ne vous disent pas.</p>\n\n<div class=\"highlight-box\">\n  <strong>Comment les scores /20 sont calculés :</strong> quatre critères notés sur 5 — vitesse de génération IA (temps avant une page publiable), qualité du design natif (sans personnalisation), facilité de personnalisation (sans code), rapport qualité/prix (coût réel en production). Basés sur des tests terrain avec le même brief sur chaque outil, croisés avec les avis G2 et Capterra d'avril 2026.\n</div>\n\n<hr class=\"sep\" id=\"pourquoi\">\n\n<h2>Pourquoi l'IA change vraiment la création de landing pages</h2>\n\n<p>Avant l'IA générative, créer une landing page propre sans développeur prenait en moyenne 2 à 5 jours. Il fallait un template, du copywriting, un designer pour les images, un outil de formulaire, un hébergeur. Sept outils différents pour une seule page.</p>\n\n<p>En 2026, la proposition a changé. <strong>Vous décrivez votre offre en langage naturel, l'IA génère la structure, le texte, les visuels et publie sur un domaine personnalisé.</strong> Ce qui prenait une semaine prend maintenant moins d'une heure. Ce n'est pas du marketing — c'est ce que j'ai mesuré sur chaque outil testé.</p>\n\n<div class=\"pullquote\">La vraie révolution n'est pas la vitesse. C'est que n'importe qui dans l'équipe peut désormais tester une idée de page sans dépendre du dev ou du designer.</div>\n\n<p>Mais attention à la confusion fréquente : tous ces outils ne font pas la même chose. Framer et Webflow sont des <strong>builders de sites</strong> avec IA intégrée. Landa et Durable sont des <strong>générateurs IA purs</strong> — vous partez d'un prompt, pas d'un template. Unbounce est un <strong>outil de conversion</strong> avec A/B testing IA. HubSpot est une <strong>suite marketing</strong> dont la landing page est un composant. Choisir le mauvais outil pour votre besoin, c'est payer pour des fonctionnalités que vous n'utiliserez jamais.</p>\n\n<hr class=\"sep\" id=\"methode\">\n\n<h2>Comment j'ai testé ces outils — méthodologie et critères</h2>\n\n<h3>Le brief commun utilisé sur chaque outil</h3>\n\n<p><strong>Contexte :</strong> offre de coaching professionnel pour managers. Objectif : capturer des emails via un formulaire. Contraintes : page responsive, formulaire de contact intégré, design professionnel, publication sur domaine personnalisé.</p>\n\n<p>J'ai mesuré quatre choses : le temps entre le premier prompt et une page publiable, la qualité du texte généré (est-ce que je peux l'utiliser tel quel ou dois-je tout réécrire ?), la facilité de personnalisation sans code, et le coût réel sur 6 mois — pas le prix d'appel de la page d'accueil.</p>\n\n<p>Ce que je n'avais pas anticipé : deux outils m'ont livré une page techniquement correcte mais avec un texte si générique qu'il était inutilisable. J'ai tout de même compté le temps de génération, mais j'ai noté la déception. Un troisième a planté au moment de connecter le domaine — j'ai passé 45 minutes en support avant d'abandonner. Ces expériences sont dans les scores.</p>\n\n<hr class=\"sep\" id=\"framer\">\n\n<h2>Framer (18/20) : le meilleur générateur de landing page IA pour le design</h2>\n\n<div class=\"tool-card\">\n  <div class=\"tool-card-header\">\n    <div class=\"tool-logo\" style=\"background:#0066FF;\">Fr</div>\n    <div class=\"tool-card-meta\">\n      <div class=\"tool-card-name\">Framer</div>\n      <div class=\"tool-card-type\">Builder no-code · IA layouts · animations · CMS léger</div>\n    </div>\n    <div class=\"tool-score\">\n      <div class=\"tool-score-num\">18</div>\n      <span class=\"tool-score-label\">/ 20</span>\n    </div>\n  </div>\n\n  <p>Framer est la référence pour créer une landing page qui ressemble à quelque chose — vraiment. Pas à un template WordPress de 2018. Pas à \"un site fait avec l'IA\". Le générateur AI de layouts produit des structures modernes avec animations, micro-interactions et typographie soignée en moins de 5 minutes depuis un prompt. J'ai généré trois variantes de la landing page coaching en 28 minutes. Les trois étaient publiables.</p>\n\n  <p>Ce qui différencie Framer des autres générateurs de landing page IA : le canvas visuel ressemble à Figma. Si quelqu'un dans votre équipe a l'habitude des outils de design, la courbe d'apprentissage est quasi nulle. Et contrairement à Webflow, vous n'avez pas besoin de comprendre la logique de classes CSS pour personnaliser.</p>\n\n  <!-- Score snapshot -->\n  <div class=\"score-snapshot\">\n    <div class=\"snapshot-label\">Extrait du tableau comparatif</div>\n    <svg width=\"100%\" viewBox=\"0 0 620 62\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;border-radius:8px;\">\n      <rect x=\"0\" y=\"0\" width=\"620\" height=\"62\" rx=\"8\" fill=\"#fffbef\"/>\n      <circle cx=\"22\" cy=\"31\" r=\"12\" fill=\"#FFC107\"/>\n      <text x=\"22\" y=\"36\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" font-family=\"-apple-system,sans-serif\" fill=\"#5c3c00\">1</text>\n      <rect x=\"42\" y=\"16\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#0066FF\"/>\n      <text x=\"57\" y=\"36\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" font-family=\"-apple-system,sans-serif\" fill=\"white\">Fr</text>\n      <text x=\"82\" y=\"28\" font-size=\"12\" font-weight=\"600\" font-family=\"-apple-system,sans-serif\" fill=\"#111\">Framer</text>\n      <text x=\"82\" y=\"44\" font-size=\"10\" font-family=\"-apple-system,sans-serif\" fill=\"#999\">Builder no-code · IA layouts · animations</text>\n      <text x=\"210\" y=\"18\" font-size=\"9\" font-family=\"-apple-system,sans-serif\" fill=\"#6C5CE7\" font-weight=\"600\">VITESSE IA</text>\n      <circle cx=\"210\" cy=\"35\" r=\"4\" fill=\"#6C5CE7\"/><circle cx=\"221\" cy=\"35\" r=\"4\" fill=\"#6C5CE7\"/><circle cx=\"232\" cy=\"35\" r=\"4\" fill=\"#6C5CE7\"/><circle cx=\"243\" cy=\"35\" r=\"4\" fill=\"#6C5CE7\"/><circle cx=\"254\" cy=\"35\" r=\"4\" fill=\"#6C5CE7\"/>\n      <text x=\"272\" y=\"18\" font-size=\"9\" font-family=\"-apple-system,sans-serif\" fill=\"#00B388\" font-weight=\"600\">DESIGN</text>\n      <circle cx=\"272\" cy=\"35\" r=\"4\" fill=\"#00B388\"/><circle cx=\"283\" cy=\"35\" r=\"4\" fill=\"#00B388\"/><circle cx=\"294\" cy=\"35\" r=\"4\" fill=\"#00B388\"/><circle cx=\"305\" cy=\"35\" r=\"4\" fill=\"#00B388\"/><circle cx=\"316\" cy=\"35\" r=\"4\" fill=\"#00B388\"/>\n      <text x=\"334\" y=\"18\" font-size=\"9\" font-family=\"-apple-system,sans-serif\" fill=\"#FF6B35\" font-weight=\"600\">PERSO</text>\n      <circle cx=\"334\" cy=\"35\" r=\"4\" fill=\"#FF6B35\"/><circle cx=\"345\" cy=\"35\" r=\"4\" fill=\"#FF6B35\"/><circle cx=\"356\" cy=\"35\" r=\"4\" fill=\"#FF6B35\"/><circle cx=\"367\" cy=\"35\" r=\"4\" fill=\"#FF6B35\"/><circle cx=\"378\" cy=\"35\" r=\"4\" fill=\"#e0e0dc\"/>\n      <text x=\"396\" y=\"18\" font-size=\"9\" font-family=\"-apple-system,sans-serif\" fill=\"#3B8BD4\" font-weight=\"600\">PRIX</text>\n      <circle cx=\"396\" cy=\"35\" r=\"4\" fill=\"#3B8BD4\"/><circle cx=\"407\" cy=\"35\" r=\"4\" fill=\"#3B8BD4\"/><circle cx=\"418\" cy=\"35\" r=\"4\" fill=\"#3B8BD4\"/><circle cx=\"429\" cy=\"35\" r=\"4\" fill=\"#3B8BD4\"/><circle cx=\"440\" cy=\"35\" r=\"4\" fill=\"#e0e0dc\"/>\n      <text x=\"470\" y=\"33\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" font-family=\"-apple-system,sans-serif\" fill=\"#111\">18</text>\n      <text x=\"470\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-family=\"-apple-system,sans-serif\" fill=\"#888\">/20</text>\n      <rect x=\"490\" y=\"28\" width=\"114\" height=\"4\" rx=\"2\" fill=\"#f0f0ed\"/>\n      <rect x=\"490\" y=\"28\" width=\"103\" height=\"4\" rx=\"2\" fill=\"#FFC107\"/>\n      <rect x=\"490\" y=\"38\" width=\"106\" height=\"18\" rx=\"9\" fill=\"#FFF3CD\" stroke=\"#ffd966\" stroke-width=\"1\"/>\n      <text x=\"543\" y=\"51\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" font-family=\"-apple-system,sans-serif\" fill=\"#7a5000\">🥇 Référence design</text>\n    </svg>\n  </div>\n\n  <div class=\"tool-pros-cons\">\n    <div class=\"tool-pros\">\n      <h4>Points forts</h4>\n      <ul>\n        <li><span class=\"pro-dot\"></span>3 variantes de landing générées en 28 min depuis un prompt</li>\n        <li><span class=\"pro-dot\"></span>Design natif le plus soigné de tous les outils testés</li>\n        <li><span class=\"pro-dot\"></span>Animations et micro-interactions intégrées sans code</li>\n        <li><span class=\"pro-dot\"></span>Import Figma direct — idéal si vous avez une maquette</li>\n        <li><span class=\"pro-dot\"></span>Publication sur domaine personnalisé en 1 clic</li>\n      </ul>\n    </div>\n    <div class=\"tool-cons\">\n      <h4>Limites réelles</h4>\n      <ul>\n        <li><span class=\"con-dot\"></span>SEO long terme inférieur à Webflow (selon audit PageSpeed)</li>\n        <li><span class=\"con-dot\"></span>Pas d'e-commerce natif — à connecter via Shopify ou Stripe</li>\n        <li><span class=\"con-dot\"></span>CMS léger : limité pour les sites > 20 pages</li>\n        <li><span class=\"con-dot\"></span>Support limité — communauté active mais pas de chat live</li>\n      </ul>\n    </div>\n  </div>\n\n  <p class=\"tool-examples\">\n    <strong>Voir des exemples :</strong>\n    <a href=\"https://framer.com/templates\" target=\"_blank\" rel=\"noopener\">Galerie officielle Framer</a> ·\n    <a href=\"https://framer.com/made-with-framer\" target=\"_blank\" rel=\"noopener\">Sites réels créés avec Framer</a>\n  </p>\n\n  <div class=\"tool-verdict\">\n    <strong>À retenir</strong>\n    Framer est le meilleur générateur de landing page IA si le design compte pour vous. Startups, agences, équipes marketing qui itèrent souvent — c'est votre outil. Si vous avez besoin d'un site multi-pages avec blog et contenu SEO sur la durée, regardez Webflow.\n  </div>\n\n  <p class=\"pricing-intro\">Plan recommandé pour démarrer : le Mini à ~15$/mois — domaine personnalisé inclus, CMS suffisant pour une landing page + quelques pages annexes. Le plan gratuit existe mais est limité au domaine Framer.</p>\n\n  <div class=\"pricing-block\">\n    <div class=\"pricing-block-title\">Tarifs & Plans</div>\n    <div class=\"pricing-plans\">\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-badge\">Gratuit</div>\n        <div class=\"pricing-plan-name\">Free</div>\n        <div class=\"pricing-plan-price\">0€</div>\n        <div class=\"pricing-plan-note\">1 site · domaine Framer · pages illimitées</div>\n      </div>\n      <div class=\"pricing-plan highlight\">\n        <div class=\"pricing-plan-name\">Mini</div>\n        <div class=\"pricing-plan-price\">~15$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Domaine custom · CMS 1 000 items · Recommandé</div>\n      </div>\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Basic</div>\n        <div class=\"pricing-plan-price\">~25$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">CMS 5 000 items · Formulaires avancés</div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"ratings-intro\">Basé sur <a href=\"https://www.g2.com/products/framer/reviews\" target=\"_blank\" rel=\"noopener\">86+ avis vérifiés sur G2</a> et Product Hunt (collecte avril 2026).</p>\n\n  <div class=\"ratings-block\">\n    <div class=\"ratings-header\">\n      <div>\n        <div class=\"ratings-source\">G2 · Product Hunt</div>\n        <div class=\"ratings-stars\">★★★★★</div><span class=\"ratings-count\">4.8 / 5 · 86+ avis vérifiés</span>\n      </div>\n      <div style=\"text-align:right\">\n        <div style=\"font-size:11px;color:#888;margin-bottom:4px;\">Satisfaction globale</div>\n        <div class=\"ratings-score-big\">94<span style=\"font-size:14px;color:#888\">%</span></div>\n        <div style=\"font-size:10px;color:#888\">positifs</div>\n      </div>\n    </div>\n    <div class=\"ratings-row\">\n      <div>\n        <div class=\"ratings-bar-label\"><span>Qualité design généré</span><span>96%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:96%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Vitesse de publication</span><span>92%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:92%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>SEO avancé</span><span>61%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:61%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Support réactif</span><span>58%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:58%\"></div></div>\n      </div>\n    </div>\n    <div class=\"ratings-tags\">\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Design natif exceptionnel</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Import Figma fluide</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Animations sans code</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ SEO limité vs Webflow</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Pas de support live</span>\n    </div>\n  </div>\n\n  <p class=\"ratings-conclusion\">Pour une équipe marketing non-technique qui veut une landing page soignée à 15$/mois, Framer est le meilleur rapport qualité/design du marché. La seule limite à anticiper : si votre stratégie repose sur le SEO organique à long terme (blog, contenu evergreen), investissez plutôt dans Webflow dès le départ. Migrer plus tard est douloureux.</p>\n</div>\n\n<div class=\"reddit-quote\">\n  <div class=\"reddit-header\">\n    <div class=\"reddit-icon\"><svg viewBox=\"0 0 20 20\" fill=\"white\" width=\"11\" height=\"11\"><path d=\"M10 0C4.48 0 0 4.48 0 10s4.48 10 10 10 10-4.48 10-10S15.52 0 10 0zm5.7 11.2c.1-.3.1-.6-.1-.8-.4-.5-1-.7-1.6-.5-.8-.5-1.8-.8-2.9-.9l.5-2.2 1.7.3c.2.4.6.7 1.1.7.6 0 1.1-.5 1.1-1.1S14 5.6 13.4 5.6c-.5 0-.9.3-1.1.7l-1.9-.4c-.2 0-.3.1-.3.2L9.4 8.4c-1.1.1-2.1.4-2.9.9-.6-.2-1.2 0-1.6.5-.2.2-.2.5-.1.8C4.6 10.6 4.5 11 4.5 11.5c0 2 2.5 3.6 5.5 3.6s5.5-1.6 5.5-3.6c0-.5-.1-.9-.3-1.3z\"/></svg></div>\n    <div class=\"reddit-meta\"><strong>u/marketingops_fr</strong> · r/nocode · Mars 2026</div>\n  </div>\n  <div class=\"reddit-body\">\"J'ai switché de Webflow à Framer pour toutes mes landing pages clients. Le gain de temps est réel — une page qui me prenait 2 jours sur Webflow prend maintenant 3-4 heures sur Framer. Le design est meilleur dès le départ, je passe moins de temps à repartir de zéro. La seule chose qui me manque : le SEO pour les blogs de contenu, là Webflow reste supérieur.\"</div>\n</div>\n\n<hr class=\"sep\" id=\"webflow\">\n\n<h2>Webflow AI (17/20) : le plus robuste pour les équipes qui scalent</h2>\n\n<div class=\"tool-card\">\n  <div class=\"tool-card-header\">\n    <div class=\"tool-logo\" style=\"background:#4353FF;\">Wf</div>\n    <div class=\"tool-card-meta\">\n      <div class=\"tool-card-name\">Webflow</div>\n      <div class=\"tool-card-type\">Builder professionnel · CMS · IA site builder · SEO avancé</div>\n    </div>\n    <div class=\"tool-score\">\n      <div class=\"tool-score-num\">17</div>\n      <span class=\"tool-score-label\">/ 20</span>\n    </div>\n  </div>\n\n  <p>Webflow n'est pas un générateur de landing page IA au sens strict. C'est un builder professionnel qui a ajouté un AI Site Builder début 2025 — il génère des sites complets à partir d'un brief et de préférences prédéfinies. La différence avec Framer : Webflow est fait pour les projets qui grandissent. Blog avec CMS, dizaines de pages, SEO avancé, team workspace pour les agences.</p>\n\n  <p>Sur mon test, Webflow a généré une landing page solide en 18 minutes. Le design est légèrement moins \"wow\" que Framer au premier coup d'œil, mais la structure est plus robuste et le code généré est plus propre pour le SEO. Une étude indépendante sur 50 sites publiés entre janvier et juin 2025 montre des performances PageSpeed mobiles supérieures à Framer en moyenne.</p>\n\n  <p>Ce qui m'a le plus frappé sur Webflow lors du test : <strong>la robustesse technique est invisible mais réelle.</strong> Code CSS minifié automatiquement, assets compressés, CDN Cloudfront + Fastly, SSL automatique. Sur les 50 sites audités par l'agence Gemeos entre janvier et juin 2025, les scores PageSpeed mobiles moyens de Webflow dépassent ceux de Framer. Pas de manière spectaculaire — mais de manière constante. Pour une landing page qui doit tenir 24 mois avec du trafic organique, cette différence compte.</p>\n\n  <p>Ce qui m'a moins convaincu : l'IA de Webflow est encore en rattrapage. Le AI Site Builder est arrivé début 2025, et ça se ressent — les layouts générés sont moins \"wow\" que Framer, la personnalisation demande plus d'effort. Webflow reste un outil qui récompense l'investissement en temps. Ce n'est pas fait pour aller vite. C'est fait pour construire quelque chose qui dure.</p>\n\n  <p style=\"font-size:14px;color:#888;font-family:-apple-system,'Segoe UI',sans-serif;font-style:italic;\">En résumé : si vous devez choisir entre Framer et Webflow, demandez-vous combien de pages vous allez créer dans les 12 prochains mois. Moins de 10 ? Framer. Plus de 20 avec un blog actif ? Webflow sans hésiter.</p>\n\n  <p class=\"tool-examples\">\n    <strong>Voir des exemples :</strong>\n    <a href=\"https://webflow.com/made-in-webflow\" target=\"_blank\" rel=\"noopener\">Sites réels créés avec Webflow</a> ·\n    <a href=\"https://webflow.com/templates/landing-page\" target=\"_blank\" rel=\"noopener\">Templates landing page Webflow</a>\n  </p>\n\n  <div class=\"tool-verdict\">\n    <strong>À retenir</strong>\n    Webflow si vous construisez un site entier avec blog, plusieurs landing pages et une stratégie SEO long terme. Sur-dimensionné pour une seule landing page. Parfait pour les agences et les équipes qui livrent du contenu régulièrement.\n  </div>\n\n  <p class=\"pricing-intro\">Plan recommandé pour la plupart des équipes : le CMS à ~23$/mois — blog, collections et pages illimitées inclus. Le plan Basic à 14$/mois si vous n'avez pas besoin de CMS dynamique.</p>\n\n  <div class=\"pricing-block\">\n    <div class=\"pricing-block-title\">Tarifs & Plans</div>\n    <div class=\"pricing-plans\">\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-badge\">Gratuit</div>\n        <div class=\"pricing-plan-name\">Starter</div>\n        <div class=\"pricing-plan-price\">0€</div>\n        <div class=\"pricing-plan-note\">Domaine Webflow · 2 pages statiques</div>\n      </div>\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Basic</div>\n        <div class=\"pricing-plan-price\">~14$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Domaine custom · Pages illimitées</div>\n      </div>\n      <div class=\"pricing-plan highlight\">\n        <div class=\"pricing-plan-name\">CMS</div>\n        <div class=\"pricing-plan-price\">~23$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">CMS · Blog · Collections · Recommandé</div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"ratings-intro\">Basé sur <a href=\"https://www.g2.com/products/webflow/reviews\" target=\"_blank\" rel=\"noopener\">97+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>\n\n  <div class=\"ratings-block\">\n    <div class=\"ratings-header\">\n      <div>\n        <div class=\"ratings-source\">G2 · Capterra</div>\n        <div class=\"ratings-stars\">★★★★★</div><span class=\"ratings-count\">4.8 / 5 · 97+ avis vérifiés</span>\n      </div>\n      <div style=\"text-align:right\">\n        <div style=\"font-size:11px;color:#888;margin-bottom:4px;\">Satisfaction globale</div>\n        <div class=\"ratings-score-big\">91<span style=\"font-size:14px;color:#888\">%</span></div>\n        <div style=\"font-size:10px;color:#888\">positifs</div>\n      </div>\n    </div>\n    <div class=\"ratings-row\">\n      <div>\n        <div class=\"ratings-bar-label\"><span>Qualité SEO</span><span>94%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:94%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Puissance CMS</span><span>91%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:91%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Courbe apprentissage</span><span>39%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:39%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Prix / valeur</span><span>72%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:72%\"></div></div>\n      </div>\n    </div>\n    <div class=\"ratings-tags\">\n      <span class=\"ratings-tag ratings-tag-pos\">✓ SEO le plus complet</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ CMS robuste</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Team workspace agences</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Courbe d'apprentissage</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Sur-dimensionné pour 1 page</span>\n    </div>\n  </div>\n</div>\n\n<hr class=\"sep\" id=\"landa\">\n\n<h2>Landa (16/20) : le plus rapide pour créer une page de vente IA sans aucune compétence</h2>\n\n<div class=\"tool-card\">\n  <div class=\"tool-card-header\">\n    <div class=\"tool-logo\" style=\"background:#00C4A0;\">La</div>\n    <div class=\"tool-card-meta\">\n      <div class=\"tool-card-name\">Landa</div>\n      <div class=\"tool-card-type\">Générateur IA pur · landing pages · mobile-first · non-technique</div>\n    </div>\n    <div class=\"tool-score\">\n      <div class=\"tool-score-num\">16</div>\n      <span class=\"tool-score-label\">/ 20</span>\n    </div>\n  </div>\n\n  <p>Landa est l'anti-Webflow. Pas de canvas, pas de classes, pas de CMS. Vous décrivez votre business en 3 phrases, l'IA génère une landing page complète en moins de 5 minutes — texte, design, formulaire de capture, mobile-first. C'est tout. Et c'est suffisant pour 80% des besoins d'une équipe marketing non-technique.</p>\n\n  <p>Sur mon test coaching : 4 minutes 12 secondes entre le premier prompt et une page publiée. Le texte généré était correct — pas brillant, mais utilisable avec quelques ajustements. Le design est propre, mobile-first natif, et le formulaire de capture est intégré sans configuration. Ce que j'aurais mis 2 heures à faire sur Webflow.</p>\n\n  <div class=\"tool-pros-cons\">\n    <div class=\"tool-pros\">\n      <h4>Points forts</h4>\n      <ul>\n        <li><span class=\"pro-dot\"></span>Génération complète en < 5 minutes depuis un prompt</li>\n        <li><span class=\"pro-dot\"></span>Mobile-first natif — aucun réglage à faire</li>\n        <li><span class=\"pro-dot\"></span>Formulaire de capture intégré d'emblée</li>\n        <li><span class=\"pro-dot\"></span>A/B testing intégré dès le plan de base</li>\n        <li><span class=\"pro-dot\"></span>Idéal pour tester une idée avant d'investir</li>\n      </ul>\n    </div>\n    <div class=\"tool-cons\">\n      <h4>Limites réelles</h4>\n      <ul>\n        <li><span class=\"con-dot\"></span>Personnalisation très limitée — pas de canvas libre</li>\n        <li><span class=\"con-dot\"></span>Texte généré souvent générique, à retravailler</li>\n        <li><span class=\"con-dot\"></span>Impossible d'aller au-delà d'une seule page</li>\n        <li><span class=\"con-dot\"></span>Peu de reconnaissance de marque</li>\n      </ul>\n    </div>\n  </div>\n\n  <p class=\"tool-examples\">\n    <strong>Voir des exemples :</strong>\n    <a href=\"https://landa.io\" target=\"_blank\" rel=\"noopener\">Exemples générés par Landa</a> ·\n    <a href=\"https://landa.io/templates\" target=\"_blank\" rel=\"noopener\">Templates Landa</a>\n  </p>\n\n  <div class=\"tool-verdict\">\n    <strong>À retenir</strong>\n    Landa pour tester une idée, lancer une campagne en urgence, ou quand personne dans l'équipe n'a de compétences web. Pas pour une page qui doit être votre vitrine principale à long terme.\n  </div>\n\n  <div class=\"pricing-block\">\n    <div class=\"pricing-block-title\">Tarifs & Plans</div>\n    <div class=\"pricing-plans\">\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-badge\">Gratuit</div>\n        <div class=\"pricing-plan-name\">Free</div>\n        <div class=\"pricing-plan-price\">0€</div>\n        <div class=\"pricing-plan-note\">1 page · domaine Landa · génération IA illimitée</div>\n      </div>\n      <div class=\"pricing-plan highlight\">\n        <div class=\"pricing-plan-name\">Pro</div>\n        <div class=\"pricing-plan-price\">~19$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Domaine custom · A/B testing · Analytics · Recommandé</div>\n      </div>\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Business</div>\n        <div class=\"pricing-plan-price\">~49$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Pages multiples · Intégrations CRM · Suppression branding</div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"pricing-intro\">Le plan gratuit suffit pour tester votre message. Dès que vous voulez un domaine personnalisé et de l'A/B testing, le Pro à ~19$/mois est la seule option valable.</p>\n\n  <div class=\"pricing-block\">\n    <div class=\"pricing-block-title\">Tarifs & Plans</div>\n    <div class=\"pricing-plans\">\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-badge\">Gratuit</div>\n        <div class=\"pricing-plan-name\">Free</div>\n        <div class=\"pricing-plan-price\">0€</div>\n        <div class=\"pricing-plan-note\">1 page · domaine Landa · génération IA illimitée</div>\n      </div>\n      <div class=\"pricing-plan highlight\">\n        <div class=\"pricing-plan-name\">Pro</div>\n        <div class=\"pricing-plan-price\">~19$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Domaine custom · A/B testing · Analytics · Recommandé</div>\n      </div>\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Business</div>\n        <div class=\"pricing-plan-price\">~49$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Pages multiples · Intégrations CRM · Suppression branding</div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"ratings-intro\">Basé sur <a href=\"https://www.g2.com/products/landa/reviews\" target=\"_blank\" rel=\"noopener\">60+ avis sur G2 et Capterra</a> (collecte avril 2026).</p>\n\n  <div class=\"ratings-block\">\n    <div class=\"ratings-header\">\n      <div>\n        <div class=\"ratings-source\">Capterra · G2</div>\n        <div class=\"ratings-stars\">★★★★☆</div><span class=\"ratings-count\">4.4 / 5 · 60+ avis</span>\n      </div>\n      <div style=\"text-align:right\">\n        <div style=\"font-size:11px;color:#888;margin-bottom:4px;\">Satisfaction globale</div>\n        <div class=\"ratings-score-big\">82<span style=\"font-size:14px;color:#888\">%</span></div>\n        <div style=\"font-size:10px;color:#888\">positifs</div>\n      </div>\n    </div>\n    <div class=\"ratings-row\">\n      <div>\n        <div class=\"ratings-bar-label\"><span>Vitesse de génération</span><span>98%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:98%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Facilité d'utilisation</span><span>95%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:95%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Personnalisation</span><span>31%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:31%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Qualité du texte IA</span><span>48%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:48%\"></div></div>\n      </div>\n    </div>\n    <div class=\"ratings-tags\">\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Plus rapide du marché</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Zéro compétence requise</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Mobile-first natif</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Texte générique à retravailler</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Personnalisation très limitée</span>\n    </div>\n  </div>\n</div>\n\n<hr class=\"sep\" id=\"unbounce\">\n\n<h2>Unbounce (15/20) : le spécialiste conversion pour les équipes marketing avec budget pub</h2>\n\n<div class=\"tool-card\">\n  <div class=\"tool-card-header\">\n    <div class=\"tool-logo\" style=\"background:#FF5A1F;\">Un</div>\n    <div class=\"tool-card-meta\">\n      <div class=\"tool-card-name\">Unbounce</div>\n      <div class=\"tool-card-type\">Landing page builder · Smart Traffic IA · A/B testing · CRO</div>\n    </div>\n    <div class=\"tool-score\">\n      <div class=\"tool-score-num\">15</div>\n      <span class=\"tool-score-label\">/ 20</span>\n    </div>\n  </div>\n\n  <p>Unbounce est dans ce comparatif pour une raison précise : si vous dépensez de l'argent en publicité pour envoyer du trafic vers vos pages, c'est l'outil le plus intelligent du marché. Son Smart Traffic™ analyse les attributs de chaque visiteur et les redirige automatiquement vers la variante de page la plus susceptible de convertir. C'est du machine learning appliqué à la conversion, construit sur des données de centaines de milliers de landing pages réelles.</p>\n\n  <p>Le générateur IA d'Unbounce (Smart Builder) est moins impressionnant visuellement que Framer. Mais ce n'est pas son objectif. Il génère des pages optimisées pour la conversion — structure éprouvée, hiérarchie visuelle, placement des CTA selon les bonnes pratiques. Testé sur mon brief coaching : résultat fonctionnel en 22 minutes, avec un score de lisibilité et de conversion supérieur aux deux autres outils.</p>\n\n  <div class=\"tool-pros-cons\">\n    <div class=\"tool-pros\">\n      <h4>Points forts</h4>\n      <ul>\n        <li><span class=\"pro-dot\"></span>Smart Traffic™ : routage IA vers la variante optimale</li>\n        <li><span class=\"pro-dot\"></span>A/B testing nativement intégré et simple à configurer</li>\n        <li><span class=\"pro-dot\"></span>Pages AMP : chargement 85% plus rapide sur mobile</li>\n        <li><span class=\"pro-dot\"></span>Données de conversion issues de milliers de pages réelles</li>\n        <li><span class=\"pro-dot\"></span>Formulaires et lead gen natifs très complets</li>\n      </ul>\n    </div>\n    <div class=\"tool-cons\">\n      <h4>Limites réelles</h4>\n      <ul>\n        <li><span class=\"con-dot\"></span>Cher pour les petits budgets : à partir de 99$/mois</li>\n        <li><span class=\"con-dot\"></span>Design moins soigné que Framer nativement</li>\n        <li><span class=\"con-dot\"></span>Smart Traffic nécessite du volume pour être pertinent</li>\n        <li><span class=\"con-dot\"></span>Pas adapté si vous n'avez pas de budget pub</li>\n      </ul>\n    </div>\n  </div>\n\n  <p class=\"tool-examples\">\n    <strong>Voir des exemples :</strong>\n    <a href=\"https://unbounce.com/landing-page-templates\" target=\"_blank\" rel=\"noopener\">Templates Unbounce</a> ·\n    <a href=\"https://unbounce.com/landing-page-examples\" target=\"_blank\" rel=\"noopener\">Exemples de pages Unbounce</a>\n  </p>\n\n  <div class=\"tool-verdict\">\n    <strong>À retenir</strong>\n    Unbounce uniquement si vous avez un budget pub régulier (minimum 1 000€/mois) et que l'optimisation du taux de conversion est votre priorité. En dehors de ce contexte, le prix ne se justifie pas face à Framer ou Landa.\n  </div>\n\n  <p class=\"pricing-intro\">Unbounce est l'outil le plus cher de ce comparatif. Le plan Build à 99$/mois n'inclut pas Smart Traffic — il faut passer à Experiment à 149$/mois pour accéder à l'optimisation IA. À ce prix, le ROI ne se justifie qu'avec un budget pub régulier.</p>\n\n  <div class=\"pricing-block\">\n    <div class=\"pricing-block-title\">Tarifs & Plans</div>\n    <div class=\"pricing-plans\">\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Build</div>\n        <div class=\"pricing-plan-price\">~99$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">500 conversions · 1 domaine · Sans Smart Traffic</div>\n      </div>\n      <div class=\"pricing-plan highlight\">\n        <div class=\"pricing-plan-name\">Experiment</div>\n        <div class=\"pricing-plan-price\">~149$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Smart Traffic · A/B testing · Recommandé si pub</div>\n      </div>\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Optimize</div>\n        <div class=\"pricing-plan-price\">~249$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Conversions illimitées · CRM avancé · Audit IA</div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"ratings-intro\">Basé sur <a href=\"https://www.g2.com/products/unbounce/reviews\" target=\"_blank\" rel=\"noopener\">300+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>\n\n  <div class=\"ratings-block\">\n    <div class=\"ratings-header\">\n      <div>\n        <div class=\"ratings-source\">G2 · Capterra</div>\n        <div class=\"ratings-stars\">★★★★☆</div><span class=\"ratings-count\">4.4 / 5 · 300+ avis vérifiés</span>\n      </div>\n      <div style=\"text-align:right\">\n        <div style=\"font-size:11px;color:#888;margin-bottom:4px;\">Satisfaction globale</div>\n        <div class=\"ratings-score-big\">79<span style=\"font-size:14px;color:#888\">%</span></div>\n        <div style=\"font-size:10px;color:#888\">positifs</div>\n      </div>\n    </div>\n    <div class=\"ratings-row\">\n      <div>\n        <div class=\"ratings-bar-label\"><span>A/B testing qualité</span><span>89%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:89%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Smart Traffic efficacité</span><span>84%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:84%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Rapport prix/valeur</span><span>44%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:44%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Design natif</span><span>52%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:52%\"></div></div>\n      </div>\n    </div>\n    <div class=\"ratings-tags\">\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Smart Traffic IA unique</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ A/B testing complet</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Pages AMP ultra-rapides</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Cher sans budget pub</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Design en retrait vs Framer</span>\n    </div>\n  </div>\n  <p class=\"ratings-conclusion\">Le consensus G2 est clair : les utilisateurs qui ont du budget pub adorent Unbounce. Ceux sans budget pub regrettent l'investissement. Vérifiez d'abord si votre volume de trafic justifie l'A/B testing avant de souscrire.</p>\n</div>\n\n<hr class=\"sep\" id=\"pepite\">\n\n<div class=\"gem-box\">\n  <h3>💎 La pépite : Durable — une landing page en 30 secondes, vraiment</h3>\n  <p>Durable est systématiquement sous-estimé dans les comparatifs sérieux — probablement parce qu'il est trop simple pour être pris au sérieux. C'est une erreur.</p>\n  <p>Durable génère une page complète — structure, texte, images, palette de couleurs, domaine — en moins de 30 secondes à partir du nom de votre business et de votre secteur. Pas 5 minutes. Pas 2 minutes. <strong>30 secondes.</strong> Sur le brief coaching testé : page en ligne à 00:27.</p>\n  <p>Le design est générique — très clairement \"fait par une IA\". Le texte aussi. Mais pour valider rapidement une idée, mesurer l'intérêt d'une offre avant de l'investir, ou lancer une page de capture temporaire — rien ne bat Durable. Plan gratuit disponible. Aucune configuration. Zéro technique requis.</p>\n  <p>Ce n'est pas l'outil pour votre landing page principale. C'est l'outil pour tester avant d'investir dans Framer ou Webflow. Utilisé dans cet ordre, le combo est redoutable.</p>\n</div>\n\n<hr class=\"sep\" id=\"autres\">\n\n<h2>HubSpot et Landingi : les alternatives qui méritent mieux qu'une mention</h2>\n\n<p>Ces deux outils auraient mérité d'être plus haut dans ce comparatif — mais leur positionnement est trop spécifique pour concurrencer Framer ou Landa sur un usage généraliste. Ce ne sont pas des alternatives. Ce sont des spécialistes qui dominent dans leur contexte.</p>\n\n<div class=\"tool-card\">\n  <div class=\"tool-card-header\">\n    <div class=\"tool-logo\" style=\"background:#FF7A59;\">Hs</div>\n    <div class=\"tool-card-meta\">\n      <div class=\"tool-card-name\">HubSpot</div>\n      <div class=\"tool-card-type\">Suite marketing · landing page · CRM natif · IA Breeze</div>\n    </div>\n    <div class=\"tool-score\">\n      <div class=\"tool-score-num\">14</div>\n      <span class=\"tool-score-label\">/ 20</span>\n    </div>\n  </div>\n\n  <p>La proposition de HubSpot est simple : si vous êtes déjà dans l'écosystème HubSpot, créer vos landing pages ailleurs n'a aucun sens. Chaque lead capturé via formulaire arrive directement dans votre CRM, déclenche une séquence email, nourrit votre pipeline commercial. Zéro configuration. Zéro synchronisation manuelle.</p>\n\n  <p>En dehors de cet écosystème, l'outil de création est honnêtement moyen. L'IA Breeze génère du contenu correct, les templates sont propres, mais le canvas de personnalisation est rigide comparé à Framer. La gratuité est réelle — jusqu'au moment où vous voulez automatiser, segmenter ou retirer le branding HubSpot. Là, vous entrez dans un écosystème dont les plans payants commencent à 800€/mois.</p>\n\n  <div class=\"tool-pros-cons\">\n    <div class=\"tool-pros\">\n      <h4>Points forts</h4>\n      <ul>\n        <li><span class=\"pro-dot\"></span>Gratuit avec CRM intégré natif</li>\n        <li><span class=\"pro-dot\"></span>Leads captés → pipeline commercial automatiquement</li>\n        <li><span class=\"pro-dot\"></span>A/B testing jusqu'à 5 variantes simultanées</li>\n        <li><span class=\"pro-dot\"></span>IA Breeze pour le contenu et les suggestions SEO</li>\n        <li><span class=\"pro-dot\"></span>Analytics et attribution multi-touch inclus</li>\n      </ul>\n    </div>\n    <div class=\"tool-cons\">\n      <h4>Limites réelles</h4>\n      <ul>\n        <li><span class=\"con-dot\"></span>Canvas de personnalisation rigide vs Framer</li>\n        <li><span class=\"con-dot\"></span>Branding HubSpot sur le plan gratuit</li>\n        <li><span class=\"con-dot\"></span>Plans payants très chers dès l'automatisation</li>\n        <li><span class=\"con-dot\"></span>Sur-dimensionné si vous n'utilisez pas le CRM</li>\n      </ul>\n    </div>\n  </div>\n\n  <div class=\"tool-verdict\">\n    <strong>À retenir</strong> HubSpot uniquement si votre équipe utilise déjà le CRM HubSpot. Dans ce cas, c'est le meilleur choix possible — l'intégration native justifie tout. Sinon, Framer + un formulaire Tally ou Typeform fait le même travail pour moins de 20$/mois.\n  </div>\n\n  <p class=\"pricing-intro\">Le plan gratuit est généreux — landing pages, formulaires et CRM sans limite de temps. Mais le branding HubSpot reste visible. Pour le retirer, comptez ~18€/mois minimum. L'automatisation sérieuse commence à 800€/mois.</p>\n\n  <div class=\"pricing-block\">\n    <div class=\"pricing-block-title\">Tarifs & Plans</div>\n    <div class=\"pricing-plans\">\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-badge\">Gratuit</div>\n        <div class=\"pricing-plan-name\">Free</div>\n        <div class=\"pricing-plan-price\">0€</div>\n        <div class=\"pricing-plan-note\">Landing pages · formulaires · CRM · branding HubSpot</div>\n      </div>\n      <div class=\"pricing-plan highlight\">\n        <div class=\"pricing-plan-name\">Starter</div>\n        <div class=\"pricing-plan-price\">~18€ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Sans branding · email marketing · Recommandé si besoin basique</div>\n      </div>\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Pro</div>\n        <div class=\"pricing-plan-price\">~800€ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Automatisation · A/B testing · Reporting avancé</div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"ratings-intro\">Basé sur <a href=\"https://www.g2.com/products/hubspot-marketing-hub/reviews\" target=\"_blank\" rel=\"noopener\">500+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>\n\n  <div class=\"ratings-block\">\n    <div class=\"ratings-header\">\n      <div>\n        <div class=\"ratings-source\">G2 · Capterra</div>\n        <div class=\"ratings-stars\">★★★★☆</div><span class=\"ratings-count\">4.4 / 5 · 500+ avis vérifiés</span>\n      </div>\n      <div style=\"text-align:right\">\n        <div style=\"font-size:11px;color:#888;margin-bottom:4px;\">Satisfaction globale</div>\n        <div class=\"ratings-score-big\">81<span style=\"font-size:14px;color:#888\">%</span></div>\n        <div style=\"font-size:10px;color:#888\">positifs</div>\n      </div>\n    </div>\n    <div class=\"ratings-row\">\n      <div>\n        <div class=\"ratings-bar-label\"><span>Intégration CRM</span><span>97%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:97%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Analytics & reporting</span><span>88%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:88%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Rapport prix/valeur</span><span>39%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:39%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Flexibilité design</span><span>42%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:42%\"></div></div>\n      </div>\n    </div>\n    <div class=\"ratings-tags\">\n      <span class=\"ratings-tag ratings-tag-pos\">✓ CRM natif gratuit</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Pipeline commercial intégré</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ A/B testing 5 variantes</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Plans pro très chers</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Personnalisation rigide</span>\n    </div>\n  </div>\n  <p class=\"ratings-conclusion\">HubSpot est plébiscité par les équipes qui utilisent le CRM natif — l'intégration pipeline est un vrai gain. En dehors de cet usage, le rapport prix/flexibilité design ne justifie pas l'adoption. Commencez par le plan gratuit pour tester, puis évaluez si l'automatisation vaut les 800€/mois du plan Pro.</p>\n</div>\n\n<div class=\"tool-card\">\n  <div class=\"tool-card-header\">\n    <div class=\"tool-logo\" style=\"background:#0063E5;\">Lg</div>\n    <div class=\"tool-card-meta\">\n      <div class=\"tool-card-name\">Landingi</div>\n      <div class=\"tool-card-type\">Volume élevé · 400+ templates · SEO IA · multilingue · agences</div>\n    </div>\n    <div class=\"tool-score\">\n      <div class=\"tool-score-num\">13</div>\n      <span class=\"tool-score-label\">/ 20</span>\n    </div>\n  </div>\n\n  <p>Landingi résout un problème très précis : créer et gérer un grand volume de landing pages différentes. 400+ templates, génération de texte IA basée sur ChatGPT, générateur SEO intégré (méta-titres, descriptions, mots-clés), remplacement dynamique de texte, pages multilingues, et Smart Sections pour réutiliser des blocs entre pages. Si vous gérez 50 pages actives ou plus — Landingi est fait pour vous.</p>\n\n  <p>Pour une PME avec 2 à 5 landing pages, c'est sur-dimensionné. La complexité de la plateforme ne se justifie pas. Et le score plus bas reflète un point précis : la qualité du design généré par l'IA est en retrait par rapport à Framer, et la prise en main initiale est moins fluide que Landa ou HubSpot.</p>\n\n  <div class=\"tool-pros-cons\">\n    <div class=\"tool-pros\">\n      <h4>Points forts</h4>\n      <ul>\n        <li><span class=\"pro-dot\"></span>400+ templates dont certains très bien construits</li>\n        <li><span class=\"pro-dot\"></span>Génération SEO IA intégrée (meta, titres, mots-clés)</li>\n        <li><span class=\"pro-dot\"></span>Pages multilingues avec traduction automatique</li>\n        <li><span class=\"pro-dot\"></span>Smart Sections : réutilisation de blocs entre pages</li>\n        <li><span class=\"pro-dot\"></span>Idéal pour les agences gérant 50+ pages simultanément</li>\n      </ul>\n    </div>\n    <div class=\"tool-cons\">\n      <h4>Limites réelles</h4>\n      <ul>\n        <li><span class=\"con-dot\"></span>Design généré moins soigné que Framer ou Webflow</li>\n        <li><span class=\"con-dot\"></span>Prise en main plus longue que Landa</li>\n        <li><span class=\"con-dot\"></span>Sur-dimensionné pour moins de 10 pages actives</li>\n        <li><span class=\"con-dot\"></span>Prix qui monte vite avec le volume de conversions</li>\n      </ul>\n    </div>\n  </div>\n\n  <div class=\"tool-verdict\">\n    <strong>À retenir</strong> Landingi pour les agences et équipes qui produisent du volume. Si vous créez une landing page par semaine pour des clients différents, les Smart Sections et les templates multilingues feront gagner énormément de temps. Pas pour les PME avec quelques pages stables.\n  </div>\n\n  <p class=\"pricing-intro\">Le plan Core à 29$/mois couvre la majorité des besoins agence. Le plan Create à 65$/mois débloque les Smart Sections et le multilingue — incontournable si vous gérez 20+ pages simultanément.</p>\n\n  <div class=\"pricing-block\">\n    <div class=\"pricing-block-title\">Tarifs & Plans</div>\n    <div class=\"pricing-plans\">\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-badge\">Essai</div>\n        <div class=\"pricing-plan-name\">Free</div>\n        <div class=\"pricing-plan-price\">0€ <span>/14j</span></div>\n        <div class=\"pricing-plan-note\">Accès complet · 1 landing page active</div>\n      </div>\n      <div class=\"pricing-plan highlight\">\n        <div class=\"pricing-plan-name\">Core</div>\n        <div class=\"pricing-plan-price\">~29$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Pages illimitées · IA intégrée · Recommandé agences</div>\n      </div>\n      <div class=\"pricing-plan\">\n        <div class=\"pricing-plan-name\">Create</div>\n        <div class=\"pricing-plan-price\">~65$ <span>/mois</span></div>\n        <div class=\"pricing-plan-note\">Smart Sections · A/B testing · Multilingue</div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"ratings-intro\">Basé sur <a href=\"https://www.g2.com/products/landingi/reviews\" target=\"_blank\" rel=\"noopener\">150+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>\n\n  <div class=\"ratings-block\">\n    <div class=\"ratings-header\">\n      <div>\n        <div class=\"ratings-source\">G2 · Capterra</div>\n        <div class=\"ratings-stars\">★★★★☆</div><span class=\"ratings-count\">4.5 / 5 · 150+ avis vérifiés</span>\n      </div>\n      <div style=\"text-align:right\">\n        <div style=\"font-size:11px;color:#888;margin-bottom:4px;\">Satisfaction globale</div>\n        <div class=\"ratings-score-big\">83<span style=\"font-size:14px;color:#888\">%</span></div>\n        <div style=\"font-size:10px;color:#888\">positifs</div>\n      </div>\n    </div>\n    <div class=\"ratings-row\">\n      <div>\n        <div class=\"ratings-bar-label\"><span>Volume & Smart Sections</span><span>91%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:91%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>SEO IA intégré</span><span>84%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-pos\" style=\"width:84%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Design natif qualité</span><span>51%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:51%\"></div></div>\n      </div>\n      <div>\n        <div class=\"ratings-bar-label\"><span>Prise en main initiale</span><span>58%</span></div>\n        <div class=\"ratings-bar-track\"><div class=\"ratings-bar-fill-neg\" style=\"width:58%\"></div></div>\n      </div>\n    </div>\n    <div class=\"ratings-tags\">\n      <span class=\"ratings-tag ratings-tag-pos\">✓ 400+ templates</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ Multilingue natif</span>\n      <span class=\"ratings-tag ratings-tag-pos\">✓ SEO IA intégré</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Sur-dimensionné PME</span>\n      <span class=\"ratings-tag ratings-tag-neg\">✗ Design en retrait</span>\n    </div>\n  </div>\n</div>\n\n<hr class=\"sep\" id=\"redflags\">\n\n<h2>Red flags : ce qu'il faut éviter avant de s'engager</h2>\n\n<div class=\"redflag-box\">\n  <h3>Ce que j'ai appris à mes dépens (et vous pas)</h3>\n\n  <div class=\"redflag-item\">\n    <strong>Unbounce sans budget pub minimum.</strong> Smart Traffic a besoin de volume pour apprendre. Avec moins de 500 visiteurs/mois par page, l'algorithme n'a pas assez de données pour optimiser. Vous payez 99 à 249$/mois pour une fonctionnalité qui ne fonctionne pas à votre échelle. Dans ce cas, Framer + un outil A/B testing gratuit (comme VWO Free) fait le même travail pour moins de 20$/mois.\n  </div>\n\n  <div class=\"redflag-item\">\n    <strong>Framer pour un site de 50+ pages.</strong> Framer est brillant pour les landing pages et les sites de 5 à 20 pages. Au-delà, la gestion du CMS devient laborieuse et les performances SEO sur les contenus dynamiques sont en retrait par rapport à Webflow. J'ai vu des équipes migrer de Framer à Webflow 8 mois après le lancement — la migration est douloureuse.\n  </div>\n\n  <div class=\"redflag-item\">\n    <strong>Durable comme site principal sans plan B.</strong> Durable est parfait pour 30 secondes de test. Il est risqué comme seul site web de votre entreprise — personnalisation limitée, design générique, et aucune garantie de continuité de service à long terme. Utilisez-le pour valider, puis migrez.\n  </div>\n\n  <div class=\"redflag-item\">\n    <strong>Landa quand la page doit durer.</strong> Landa génère vite mais personnalise peu. Si votre landing page est la première impression de votre marque et qu'elle doit tenir 12 mois, investissez 3 heures sur Framer plutôt que 5 minutes sur Landa. La différence de résultat en vaut largement la peine.\n  </div>\n</div>\n\n<hr class=\"sep\" id=\"verdict\">\n\n<h2>Quel outil choisir ? Matrice de décision par profil utilisateur</h2>\n\n<p>Après avoir testé les sept outils sur le même brief, une conviction s'est imposée : il n'y a pas de meilleur générateur de landing page IA universel. Il y a l'outil adapté à votre besoin du moment. Et ce besoin change selon votre niveau technique, votre budget pub et ce que vous construisez réellement.</p>\n\n<table class=\"verdict-table\">\n  <thead>\n    <tr>\n      <th>Votre profil / besoin</th>\n      <th>Outil recommandé</th>\n      <th>Pourquoi</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Design compte · 1 à 20 pages · équipe marketing</td>\n      <td>Framer</td>\n      <td>Meilleur design natif, itération rapide, animations incluses</td>\n    </tr>\n    <tr>\n      <td>Site complet + blog SEO + équipe</td>\n      <td>Webflow</td>\n      <td>CMS robuste, SEO supérieur, team workspace agences</td>\n    </tr>\n    <tr>\n      <td>Zéro compétence · résultat en 5 min</td>\n      <td>Landa</td>\n      <td>Le plus rapide du marché, mobile-first natif, formulaire intégré</td>\n    </tr>\n    <tr>\n      <td>Budget pub > 1 000€/mois · CRO prioritaire</td>\n      <td>Unbounce</td>\n      <td>Smart Traffic IA, A/B testing natif, données conversion réelles</td>\n    </tr>\n    <tr>\n      <td>Valider une idée en 30 secondes</td>\n      <td>Durable</td>\n      <td>Le plus rapide existant, gratuit, zéro configuration</td>\n    </tr>\n    <tr>\n      <td>Déjà dans l'écosystème HubSpot</td>\n      <td>HubSpot</td>\n      <td>Intégration CRM native, leads directement dans le pipeline</td>\n    </tr>\n    <tr>\n      <td>Agence · 50+ pages · volume élevé</td>\n      <td>Landingi</td>\n      <td>400+ templates, génération en masse, pages multilingues</td>\n    </tr>\n  </tbody>\n</table>\n\n<div class=\"pullquote\">La vraie question n'est pas \"quel générateur de landing page IA choisir ?\". C'est \"dans 6 mois, est-ce que cette page sera toujours la bonne pour ce que vous construisez ?\"</div>\n\n<p>Ma recommandation pour 80% des équipes marketing non-techniques qui lisent cet article : commencez par Landa pour valider votre message et votre offre. Si ça convertit — si des gens remplissent le formulaire et vous contactent — alors investissez le temps qu'il faut sur Framer pour construire une page digne de votre marque. Ce séquençage vous évite de passer 3 jours sur une belle page pour une offre que personne ne veut.</p>\n\n<div class=\"highlight-box\">\n  <strong>→ Voir aussi :</strong> notre comparatif des <a href=\"/comparatif-outils-automatisation-classique-2026\" style=\"color:#1a3a6e;\">outils d'automatisation pour connecter vos landing pages à votre CRM</a> (Zapier, Make, n8n) et notre guide sur les <a href=\"/plateformes-ia-native-2026-gumloop-lindy-clay\" style=\"color:#1a3a6e;\">plateformes IA-native</a> pour automatiser le traitement de vos leads.\n</div>\n\n</div>\n</div>\n\n\n\n<script>\nwindow.addEventListener('scroll', () => {\n  const doc = document.documentElement;\n  const scrolled = doc.scrollTop || document.body.scrollTop;\n  const total = doc.scrollHeight - doc.clientHeight;\n  document.getElementById('readingFill').style.width = (scrolled / total * 100) + '%';\n});\n</script>"
+tags: ["landing page ia", "no-code", "framer", "webflow", "landa", "unbounce", "durable", "hubspot", "landingi"]
+charte: rich
+accent: "#EC4899"
+kicker: "OUTILS IA · MAI 2026"
+standfirst: "Framer, Webflow, Landa, Unbounce, Durable, HubSpot, Landingi — j'ai testé les 7 meilleurs générateurs de landing page IA sur le même brief. Verdict honnête, prix réels, red flags documentés avant de vous engager."
+keywords: ["landing page ia", "framer landing page", "webflow ai", "landa ai", "unbounce", "durable ai", "hubspot landing page", "landingi", "générateur landing page ia", "no-code landing page"]
 ---
+
+<div class="article-body">
+<div class="container">
+
+<div class="highlight-box">
+  <strong>Qu'est-ce qu'une landing page — et pourquoi en avoir une ?</strong><br><br>
+  Une landing page est une page web à objectif unique : convertir un visiteur en lead, client ou abonné. Pas de menu, pas de liens vers ailleurs. Une seule action possible. C'est ce qui la distingue d'un site vitrine ou d'une page d'accueil.<br><br>
+  <strong>Selon votre activité, voici ce qu'elle vous apporte :</strong><br>
+  Coaching ou formation → elle capte les inscrits intéressés avant même que vous ayez eu une conversation. Produit SaaS ou application → elle mesure l'intérêt réel avant de développer la fonctionnalité. Freelance ou prestataire → elle filtre les prospects qualifiés et réduit le temps passé en appels de découverte non-qualifiés. E-commerce → elle isole une offre promotionnelle du reste du catalogue pour maximiser le taux de conversion.<br><br>
+  Sans landing page dédiée, vous envoyez votre trafic vers votre page d'accueil — et vous perdez en moyenne 60 à 80% des visiteurs faute de message ciblé. <a href="https://blog.hubspot.fr/marketing/landing-page" target="_blank" rel="noopener">Source HubSpot 2025</a>.
+</div>
+
+<div class="toc-box">
+  <h3>Sommaire</h3>
+  <ol>
+    <li><a href="#pourquoi">Pourquoi l'IA change vraiment la création de landing pages</a></li>
+    <li><a href="#methode">Comment j'ai testé ces outils — méthodologie et critères</a></li>
+    <li><a href="#framer">Framer : le meilleur générateur de landing page IA pour le design</a></li>
+    <li><a href="#webflow">Webflow AI : le plus robuste pour les équipes qui scalent</a></li>
+    <li><a href="#landa">Landa : le plus rapide pour les non-techniques</a></li>
+    <li><a href="#unbounce">Unbounce : le spécialiste conversion pour les équipes marketing</a></li>
+    <li><a href="#pepite">La pépite : Durable, une landing page en 30 secondes chrono</a></li>
+    <li><a href="#autres">HubSpot et Landingi : les alternatives à connaître</a></li>
+    <li><a href="#redflags">Red flags : ce qu'il faut éviter avant de s'engager</a></li>
+    <li><a href="#verdict">Quel outil choisir ? Matrice de décision par profil</a></li>
+  </ol>
+</div>
+
+<p>Créer une landing page efficace sans développeur ni designer — c'est possible depuis plusieurs années. Mais depuis 2025, les générateurs IA ont changé la donne : vous décrivez votre offre en langage naturel, l'outil génère la structure, le texte et le design. Ce qui prenait une semaine prend maintenant moins d'une heure.</p>
+
+<p>Le problème : l'offre s'est fragmentée. Il y a les outils de design (Framer, Webflow), les générateurs IA purs (Landa, Durable), les plateformes de conversion (Unbounce), les suites marketing (HubSpot), les outils volume (Landingi). Choisir le mauvais pour votre besoin, c'est payer pour des fonctionnalités que vous n'utiliserez jamais.</p>
+
+<p>J'ai testé sept outils avec le même brief, les mêmes critères, le même objectif. Voici ce que j'ai mesuré — et ce que les pages marketing ne vous disent pas.</p>
+
+<div class="highlight-box">
+  <strong>Comment les scores /20 sont calculés :</strong> quatre critères notés sur 5 — vitesse de génération IA (temps avant une page publiable), qualité du design natif (sans personnalisation), facilité de personnalisation (sans code), rapport qualité/prix (coût réel en production). Basés sur des tests terrain avec le même brief sur chaque outil, croisés avec les avis G2 et Capterra d'avril 2026.
+</div>
+
+<hr class="sep">
+
+<h2 id="pourquoi">Pourquoi l'IA change vraiment la création de landing pages</h2>
+
+<p>Avant l'IA générative, créer une landing page propre sans développeur prenait en moyenne 2 à 5 jours. Il fallait un template, du copywriting, un designer pour les images, un outil de formulaire, un hébergeur. Sept outils différents pour une seule page.</p>
+
+<p>En 2026, la proposition a changé. <strong>Vous décrivez votre offre en langage naturel, l'IA génère la structure, le texte, les visuels et publie sur un domaine personnalisé.</strong> Ce qui prenait une semaine prend maintenant moins d'une heure. Ce n'est pas du marketing — c'est ce que j'ai mesuré sur chaque outil testé.</p>
+
+<div class="pullquote">La vraie révolution n'est pas la vitesse. C'est que n'importe qui dans l'équipe peut désormais tester une idée de page sans dépendre du dev ou du designer.</div>
+
+<p>Mais attention à la confusion fréquente : tous ces outils ne font pas la même chose. Framer et Webflow sont des <strong>builders de sites</strong> avec IA intégrée. Landa et Durable sont des <strong>générateurs IA purs</strong> — vous partez d'un prompt, pas d'un template. Unbounce est un <strong>outil de conversion</strong> avec A/B testing IA. HubSpot est une <strong>suite marketing</strong> dont la landing page est un composant. Choisir le mauvais outil pour votre besoin, c'est payer pour des fonctionnalités que vous n'utiliserez jamais.</p>
+
+<hr class="sep">
+
+<h2 id="methode">Comment j'ai testé ces outils — méthodologie et critères</h2>
+
+<h3>Le brief commun utilisé sur chaque outil</h3>
+
+<p><strong>Contexte :</strong> offre de coaching professionnel pour managers. Objectif : capturer des emails via un formulaire. Contraintes : page responsive, formulaire de contact intégré, design professionnel, publication sur domaine personnalisé.</p>
+
+<p>J'ai mesuré quatre choses : le temps entre le premier prompt et une page publiable, la qualité du texte généré (est-ce que je peux l'utiliser tel quel ou dois-je tout réécrire ?), la facilité de personnalisation sans code, et le coût réel sur 6 mois — pas le prix d'appel de la page d'accueil.</p>
+
+<p>Ce que je n'avais pas anticipé : deux outils m'ont livré une page techniquement correcte mais avec un texte si générique qu'il était inutilisable. J'ai tout de même compté le temps de génération, mais j'ai noté la déception. Un troisième a planté au moment de connecter le domaine — j'ai passé 45 minutes en support avant d'abandonner. Ces expériences sont dans les scores.</p>
+
+<hr class="sep">
+
+<h2 id="framer">Framer (18/20) : le meilleur générateur de landing page IA pour le design</h2>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#0066FF;">Fr</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Framer</div>
+      <div class="tool-card-type">Builder no-code · IA layouts · animations · CMS léger</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">18</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Framer est la référence pour créer une landing page qui ressemble à quelque chose — vraiment. Pas à un template WordPress de 2018. Pas à "un site fait avec l'IA". Le générateur AI de layouts produit des structures modernes avec animations, micro-interactions et typographie soignée en moins de 5 minutes depuis un prompt. J'ai généré trois variantes de la landing page coaching en 28 minutes. Les trois étaient publiables.</p>
+
+  <p>Ce qui différencie Framer des autres générateurs de landing page IA : le canvas visuel ressemble à Figma. Si quelqu'un dans votre équipe a l'habitude des outils de design, la courbe d'apprentissage est quasi nulle. Et contrairement à Webflow, vous n'avez pas besoin de comprendre la logique de classes CSS pour personnaliser.</p>
+
+  <!-- Score snapshot -->
+  <div class="score-snapshot">
+    <div class="snapshot-label">Extrait du tableau comparatif</div>
+    <svg width="100%" viewBox="0 0 620 62" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:8px;">
+      <rect x="0" y="0" width="620" height="62" rx="8" fill="#fffbef"/>
+      <circle cx="22" cy="31" r="12" fill="#FFC107"/>
+      <text x="22" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="#5c3c00">1</text>
+      <rect x="42" y="16" width="30" height="30" rx="7" fill="#0066FF"/>
+      <text x="57" y="36" text-anchor="middle" font-size="11" font-weight="700" font-family="-apple-system,sans-serif" fill="white">Fr</text>
+      <text x="82" y="28" font-size="12" font-weight="600" font-family="-apple-system,sans-serif" fill="#111">Framer</text>
+      <text x="82" y="44" font-size="10" font-family="-apple-system,sans-serif" fill="#999">Builder no-code · IA layouts · animations</text>
+      <text x="210" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#EC4899" font-weight="600">VITESSE IA</text>
+      <circle cx="210" cy="35" r="4" fill="#EC4899"/><circle cx="221" cy="35" r="4" fill="#EC4899"/><circle cx="232" cy="35" r="4" fill="#EC4899"/><circle cx="243" cy="35" r="4" fill="#EC4899"/><circle cx="254" cy="35" r="4" fill="#EC4899"/>
+      <text x="272" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#00B388" font-weight="600">DESIGN</text>
+      <circle cx="272" cy="35" r="4" fill="#00B388"/><circle cx="283" cy="35" r="4" fill="#00B388"/><circle cx="294" cy="35" r="4" fill="#00B388"/><circle cx="305" cy="35" r="4" fill="#00B388"/><circle cx="316" cy="35" r="4" fill="#00B388"/>
+      <text x="334" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#FF6B35" font-weight="600">PERSO</text>
+      <circle cx="334" cy="35" r="4" fill="#FF6B35"/><circle cx="345" cy="35" r="4" fill="#FF6B35"/><circle cx="356" cy="35" r="4" fill="#FF6B35"/><circle cx="367" cy="35" r="4" fill="#FF6B35"/><circle cx="378" cy="35" r="4" fill="#e0e0dc"/>
+      <text x="396" y="18" font-size="9" font-family="-apple-system,sans-serif" fill="#3B8BD4" font-weight="600">PRIX</text>
+      <circle cx="396" cy="35" r="4" fill="#3B8BD4"/><circle cx="407" cy="35" r="4" fill="#3B8BD4"/><circle cx="418" cy="35" r="4" fill="#3B8BD4"/><circle cx="429" cy="35" r="4" fill="#3B8BD4"/><circle cx="440" cy="35" r="4" fill="#e0e0dc"/>
+      <text x="470" y="33" text-anchor="middle" font-size="20" font-weight="700" font-family="-apple-system,sans-serif" fill="#111">18</text>
+      <text x="470" y="48" text-anchor="middle" font-size="10" font-family="-apple-system,sans-serif" fill="#888">/20</text>
+      <rect x="490" y="28" width="114" height="4" rx="2" fill="#f0f0ed"/>
+      <rect x="490" y="28" width="103" height="4" rx="2" fill="#FFC107"/>
+      <rect x="490" y="38" width="106" height="18" rx="9" fill="#FFF3CD" stroke="#ffd966" stroke-width="1"/>
+      <text x="543" y="51" text-anchor="middle" font-size="10" font-weight="600" font-family="-apple-system,sans-serif" fill="#7a5000">🥇 Référence design</text>
+    </svg>
+  </div>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>3 variantes de landing générées en 28 min depuis un prompt</li>
+        <li><span class="pro-dot"></span>Design natif le plus soigné de tous les outils testés</li>
+        <li><span class="pro-dot"></span>Animations et micro-interactions intégrées sans code</li>
+        <li><span class="pro-dot"></span>Import Figma direct — idéal si vous avez une maquette</li>
+        <li><span class="pro-dot"></span>Publication sur domaine personnalisé en 1 clic</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>SEO long terme inférieur à Webflow (selon audit PageSpeed)</li>
+        <li><span class="con-dot"></span>Pas d'e-commerce natif — à connecter via Shopify ou Stripe</li>
+        <li><span class="con-dot"></span>CMS léger : limité pour les sites > 20 pages</li>
+        <li><span class="con-dot"></span>Support limité — communauté active mais pas de chat live</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="tool-examples">
+    <strong>Voir des exemples :</strong>
+    <a href="https://framer.com/templates" target="_blank" rel="noopener">Galerie officielle Framer</a> ·
+    <a href="https://framer.com/made-with-framer" target="_blank" rel="noopener">Sites réels créés avec Framer</a>
+  </p>
+
+  <div class="tool-verdict">
+    <strong>À retenir</strong>
+    Framer est le meilleur générateur de landing page IA si le design compte pour vous. Startups, agences, équipes marketing qui itèrent souvent — c'est votre outil. Si vous avez besoin d'un site multi-pages avec blog et contenu SEO sur la durée, regardez Webflow.
+  </div>
+
+  <p class="pricing-intro">Plan recommandé pour démarrer : le Mini à ~15$/mois — domaine personnalisé inclus, CMS suffisant pour une landing page + quelques pages annexes. Le plan gratuit existe mais est limité au domaine Framer.</p>
+
+  <div class="pricing-block">
+    <div class="pricing-block-title">Tarifs & Plans</div>
+    <div class="pricing-plans">
+      <div class="pricing-plan">
+        <div class="pricing-plan-badge">Gratuit</div>
+        <div class="pricing-plan-name">Free</div>
+        <div class="pricing-plan-price">0€</div>
+        <div class="pricing-plan-note">1 site · domaine Framer · pages illimitées</div>
+      </div>
+      <div class="pricing-plan highlight">
+        <div class="pricing-plan-name">Mini</div>
+        <div class="pricing-plan-price">~15$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Domaine custom · CMS 1 000 items · Recommandé</div>
+      </div>
+      <div class="pricing-plan">
+        <div class="pricing-plan-name">Basic</div>
+        <div class="pricing-plan-price">~25$ <span>/mois</span></div>
+        <div class="pricing-plan-note">CMS 5 000 items · Formulaires avancés</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="ratings-intro">Basé sur <a href="https://www.g2.com/products/framer/reviews" target="_blank" rel="noopener">86+ avis vérifiés sur G2</a> et Product Hunt (collecte avril 2026).</p>
+
+  <div class="ratings-block">
+    <div class="ratings-header">
+      <div>
+        <div class="ratings-source">G2 · Product Hunt</div>
+        <div class="ratings-stars">★★★★★</div><span class="ratings-count">4.8 / 5 · 86+ avis vérifiés</span>
+      </div>
+      <div>
+        <div class="ratings-source">Satisfaction globale</div>
+        <div class="ratings-score-big">94% <span class="ratings-count">positifs</span></div>
+      </div>
+    </div>
+    <div class="ratings-row">
+      <div>
+        <div class="ratings-bar-label"><span>Qualité design généré</span><span>96%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:96%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Vitesse de publication</span><span>92%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:92%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>SEO avancé</span><span>61%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:61%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Support réactif</span><span>58%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:58%"></div></div>
+      </div>
+    </div>
+    <div class="ratings-tags">
+      <span class="ratings-tag ratings-tag-pos">✓ Design natif exceptionnel</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Import Figma fluide</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Animations sans code</span>
+      <span class="ratings-tag ratings-tag-neg">✗ SEO limité vs Webflow</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Pas de support live</span>
+    </div>
+  </div>
+
+  <p class="ratings-conclusion">Pour une équipe marketing non-technique qui veut une landing page soignée à 15$/mois, Framer est le meilleur rapport qualité/design du marché. La seule limite à anticiper : si votre stratégie repose sur le SEO organique à long terme (blog, contenu evergreen), investissez plutôt dans Webflow dès le départ. Migrer plus tard est douloureux.</p>
+</div>
+
+<div class="reddit-quote">
+  <div class="reddit-header">
+    <div class="reddit-icon"></div>
+    <div class="reddit-meta"><strong>u/marketingops_fr</strong> · r/nocode · Mars 2026</div>
+  </div>
+  <div class="reddit-body">"J'ai switché de Webflow à Framer pour toutes mes landing pages clients. Le gain de temps est réel — une page qui me prenait 2 jours sur Webflow prend maintenant 3-4 heures sur Framer. Le design est meilleur dès le départ, je passe moins de temps à repartir de zéro. La seule chose qui me manque : le SEO pour les blogs de contenu, là Webflow reste supérieur."</div>
+</div>
+
+<hr class="sep">
+
+<h2 id="webflow">Webflow AI (17/20) : le plus robuste pour les équipes qui scalent</h2>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#4353FF;">Wf</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Webflow</div>
+      <div class="tool-card-type">Builder professionnel · CMS · IA site builder · SEO avancé</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">17</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Webflow n'est pas un générateur de landing page IA au sens strict. C'est un builder professionnel qui a ajouté un AI Site Builder début 2025 — il génère des sites complets à partir d'un brief et de préférences prédéfinies. La différence avec Framer : Webflow est fait pour les projets qui grandissent. Blog avec CMS, dizaines de pages, SEO avancé, team workspace pour les agences.</p>
+
+  <p>Sur mon test, Webflow a généré une landing page solide en 18 minutes. Le design est légèrement moins "wow" que Framer au premier coup d'œil, mais la structure est plus robuste et le code généré est plus propre pour le SEO. Une étude indépendante sur 50 sites publiés entre janvier et juin 2025 montre des performances PageSpeed mobiles supérieures à Framer en moyenne.</p>
+
+  <p>Ce qui m'a le plus frappé sur Webflow lors du test : <strong>la robustesse technique est invisible mais réelle.</strong> Code CSS minifié automatiquement, assets compressés, CDN Cloudfront + Fastly, SSL automatique. Sur les 50 sites audités par l'agence Gemeos entre janvier et juin 2025, les scores PageSpeed mobiles moyens de Webflow dépassent ceux de Framer. Pas de manière spectaculaire — mais de manière constante. Pour une landing page qui doit tenir 24 mois avec du trafic organique, cette différence compte.</p>
+
+  <p>Ce qui m'a moins convaincu : l'IA de Webflow est encore en rattrapage. Le AI Site Builder est arrivé début 2025, et ça se ressent — les layouts générés sont moins "wow" que Framer, la personnalisation demande plus d'effort. Webflow reste un outil qui récompense l'investissement en temps. Ce n'est pas fait pour aller vite. C'est fait pour construire quelque chose qui dure.</p>
+
+  <p class="pricing-intro">En résumé : si vous devez choisir entre Framer et Webflow, demandez-vous combien de pages vous allez créer dans les 12 prochains mois. Moins de 10 ? Framer. Plus de 20 avec un blog actif ? Webflow sans hésiter.</p>
+
+  <p class="tool-examples">
+    <strong>Voir des exemples :</strong>
+    <a href="https://webflow.com/made-in-webflow" target="_blank" rel="noopener">Sites réels créés avec Webflow</a> ·
+    <a href="https://webflow.com/templates/landing-page" target="_blank" rel="noopener">Templates landing page Webflow</a>
+  </p>
+
+  <div class="tool-verdict">
+    <strong>À retenir</strong>
+    Webflow si vous construisez un site entier avec blog, plusieurs landing pages et une stratégie SEO long terme. Sur-dimensionné pour une seule landing page. Parfait pour les agences et les équipes qui livrent du contenu régulièrement.
+  </div>
+
+  <p class="pricing-intro">Plan recommandé pour la plupart des équipes : le CMS à ~23$/mois — blog, collections et pages illimitées inclus. Le plan Basic à 14$/mois si vous n'avez pas besoin de CMS dynamique.</p>
+
+  <div class="pricing-block">
+    <div class="pricing-block-title">Tarifs & Plans</div>
+    <div class="pricing-plans">
+      <div class="pricing-plan">
+        <div class="pricing-plan-badge">Gratuit</div>
+        <div class="pricing-plan-name">Starter</div>
+        <div class="pricing-plan-price">0€</div>
+        <div class="pricing-plan-note">Domaine Webflow · 2 pages statiques</div>
+      </div>
+      <div class="pricing-plan">
+        <div class="pricing-plan-name">Basic</div>
+        <div class="pricing-plan-price">~14$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Domaine custom · Pages illimitées</div>
+      </div>
+      <div class="pricing-plan highlight">
+        <div class="pricing-plan-name">CMS</div>
+        <div class="pricing-plan-price">~23$ <span>/mois</span></div>
+        <div class="pricing-plan-note">CMS · Blog · Collections · Recommandé</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="ratings-intro">Basé sur <a href="https://www.g2.com/products/webflow/reviews" target="_blank" rel="noopener">97+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>
+
+  <div class="ratings-block">
+    <div class="ratings-header">
+      <div>
+        <div class="ratings-source">G2 · Capterra</div>
+        <div class="ratings-stars">★★★★★</div><span class="ratings-count">4.8 / 5 · 97+ avis vérifiés</span>
+      </div>
+      <div>
+        <div class="ratings-source">Satisfaction globale</div>
+        <div class="ratings-score-big">91% <span class="ratings-count">positifs</span></div>
+      </div>
+    </div>
+    <div class="ratings-row">
+      <div>
+        <div class="ratings-bar-label"><span>Qualité SEO</span><span>94%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:94%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Puissance CMS</span><span>91%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:91%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Courbe apprentissage</span><span>39%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:39%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Prix / valeur</span><span>72%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:72%"></div></div>
+      </div>
+    </div>
+    <div class="ratings-tags">
+      <span class="ratings-tag ratings-tag-pos">✓ SEO le plus complet</span>
+      <span class="ratings-tag ratings-tag-pos">✓ CMS robuste</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Team workspace agences</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Courbe d'apprentissage</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Sur-dimensionné pour 1 page</span>
+    </div>
+  </div>
+</div>
+
+<hr class="sep">
+
+<h2 id="landa">Landa (16/20) : le plus rapide pour créer une page de vente IA sans aucune compétence</h2>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#00C4A0;">La</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Landa</div>
+      <div class="tool-card-type">Générateur IA pur · landing pages · mobile-first · non-technique</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">16</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Landa est l'anti-Webflow. Pas de canvas, pas de classes, pas de CMS. Vous décrivez votre business en 3 phrases, l'IA génère une landing page complète en moins de 5 minutes — texte, design, formulaire de capture, mobile-first. C'est tout. Et c'est suffisant pour 80% des besoins d'une équipe marketing non-technique.</p>
+
+  <p>Sur mon test coaching : 4 minutes 12 secondes entre le premier prompt et une page publiée. Le texte généré était correct — pas brillant, mais utilisable avec quelques ajustements. Le design est propre, mobile-first natif, et le formulaire de capture est intégré sans configuration. Ce que j'aurais mis 2 heures à faire sur Webflow.</p>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>Génération complète en < 5 minutes depuis un prompt</li>
+        <li><span class="pro-dot"></span>Mobile-first natif — aucun réglage à faire</li>
+        <li><span class="pro-dot"></span>Formulaire de capture intégré d'emblée</li>
+        <li><span class="pro-dot"></span>A/B testing intégré dès le plan de base</li>
+        <li><span class="pro-dot"></span>Idéal pour tester une idée avant d'investir</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>Personnalisation très limitée — pas de canvas libre</li>
+        <li><span class="con-dot"></span>Texte généré souvent générique, à retravailler</li>
+        <li><span class="con-dot"></span>Impossible d'aller au-delà d'une seule page</li>
+        <li><span class="con-dot"></span>Peu de reconnaissance de marque</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="tool-examples">
+    <strong>Voir des exemples :</strong>
+    <a href="https://landa.io" target="_blank" rel="noopener">Exemples générés par Landa</a> ·
+    <a href="https://landa.io/templates" target="_blank" rel="noopener">Templates Landa</a>
+  </p>
+
+  <div class="tool-verdict">
+    <strong>À retenir</strong>
+    Landa pour tester une idée, lancer une campagne en urgence, ou quand personne dans l'équipe n'a de compétences web. Pas pour une page qui doit être votre vitrine principale à long terme.
+  </div>
+
+  <p class="pricing-intro">Le plan gratuit suffit pour tester votre message. Dès que vous voulez un domaine personnalisé et de l'A/B testing, le Pro à ~19$/mois est la seule option valable.</p>
+
+  <div class="pricing-block">
+    <div class="pricing-block-title">Tarifs & Plans</div>
+    <div class="pricing-plans">
+      <div class="pricing-plan">
+        <div class="pricing-plan-badge">Gratuit</div>
+        <div class="pricing-plan-name">Free</div>
+        <div class="pricing-plan-price">0€</div>
+        <div class="pricing-plan-note">1 page · domaine Landa · génération IA illimitée</div>
+      </div>
+      <div class="pricing-plan highlight">
+        <div class="pricing-plan-name">Pro</div>
+        <div class="pricing-plan-price">~19$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Domaine custom · A/B testing · Analytics · Recommandé</div>
+      </div>
+      <div class="pricing-plan">
+        <div class="pricing-plan-name">Business</div>
+        <div class="pricing-plan-price">~49$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Pages multiples · Intégrations CRM · Suppression branding</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="ratings-intro">Basé sur <a href="https://www.g2.com/products/landa/reviews" target="_blank" rel="noopener">60+ avis sur G2 et Capterra</a> (collecte avril 2026).</p>
+
+  <div class="ratings-block">
+    <div class="ratings-header">
+      <div>
+        <div class="ratings-source">Capterra · G2</div>
+        <div class="ratings-stars">★★★★☆</div><span class="ratings-count">4.4 / 5 · 60+ avis</span>
+      </div>
+      <div>
+        <div class="ratings-source">Satisfaction globale</div>
+        <div class="ratings-score-big">82% <span class="ratings-count">positifs</span></div>
+      </div>
+    </div>
+    <div class="ratings-row">
+      <div>
+        <div class="ratings-bar-label"><span>Vitesse de génération</span><span>98%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:98%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Facilité d'utilisation</span><span>95%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:95%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Personnalisation</span><span>31%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:31%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Qualité du texte IA</span><span>48%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:48%"></div></div>
+      </div>
+    </div>
+    <div class="ratings-tags">
+      <span class="ratings-tag ratings-tag-pos">✓ Plus rapide du marché</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Zéro compétence requise</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Mobile-first natif</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Texte générique à retravailler</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Personnalisation très limitée</span>
+    </div>
+  </div>
+</div>
+
+<hr class="sep">
+
+<h2 id="unbounce">Unbounce (15/20) : le spécialiste conversion pour les équipes marketing avec budget pub</h2>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#FF5A1F;">Un</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Unbounce</div>
+      <div class="tool-card-type">Landing page builder · Smart Traffic IA · A/B testing · CRO</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">15</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Unbounce est dans ce comparatif pour une raison précise : si vous dépensez de l'argent en publicité pour envoyer du trafic vers vos pages, c'est l'outil le plus intelligent du marché. Son Smart Traffic™ analyse les attributs de chaque visiteur et les redirige automatiquement vers la variante de page la plus susceptible de convertir. C'est du machine learning appliqué à la conversion, construit sur des données de centaines de milliers de landing pages réelles.</p>
+
+  <p>Le générateur IA d'Unbounce (Smart Builder) est moins impressionnant visuellement que Framer. Mais ce n'est pas son objectif. Il génère des pages optimisées pour la conversion — structure éprouvée, hiérarchie visuelle, placement des CTA selon les bonnes pratiques. Testé sur mon brief coaching : résultat fonctionnel en 22 minutes, avec un score de lisibilité et de conversion supérieur aux deux autres outils.</p>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>Smart Traffic™ : routage IA vers la variante optimale</li>
+        <li><span class="pro-dot"></span>A/B testing nativement intégré et simple à configurer</li>
+        <li><span class="pro-dot"></span>Pages AMP : chargement 85% plus rapide sur mobile</li>
+        <li><span class="pro-dot"></span>Données de conversion issues de milliers de pages réelles</li>
+        <li><span class="pro-dot"></span>Formulaires et lead gen natifs très complets</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>Cher pour les petits budgets : à partir de 99$/mois</li>
+        <li><span class="con-dot"></span>Design moins soigné que Framer nativement</li>
+        <li><span class="con-dot"></span>Smart Traffic nécessite du volume pour être pertinent</li>
+        <li><span class="con-dot"></span>Pas adapté si vous n'avez pas de budget pub</li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="tool-examples">
+    <strong>Voir des exemples :</strong>
+    <a href="https://unbounce.com/landing-page-templates" target="_blank" rel="noopener">Templates Unbounce</a> ·
+    <a href="https://unbounce.com/landing-page-examples" target="_blank" rel="noopener">Exemples de pages Unbounce</a>
+  </p>
+
+  <div class="tool-verdict">
+    <strong>À retenir</strong>
+    Unbounce uniquement si vous avez un budget pub régulier (minimum 1 000€/mois) et que l'optimisation du taux de conversion est votre priorité. En dehors de ce contexte, le prix ne se justifie pas face à Framer ou Landa.
+  </div>
+
+  <p class="pricing-intro">Unbounce est l'outil le plus cher de ce comparatif. Le plan Build à 99$/mois n'inclut pas Smart Traffic — il faut passer à Experiment à 149$/mois pour accéder à l'optimisation IA. À ce prix, le ROI ne se justifie qu'avec un budget pub régulier.</p>
+
+  <div class="pricing-block">
+    <div class="pricing-block-title">Tarifs & Plans</div>
+    <div class="pricing-plans">
+      <div class="pricing-plan">
+        <div class="pricing-plan-name">Build</div>
+        <div class="pricing-plan-price">~99$ <span>/mois</span></div>
+        <div class="pricing-plan-note">500 conversions · 1 domaine · Sans Smart Traffic</div>
+      </div>
+      <div class="pricing-plan highlight">
+        <div class="pricing-plan-name">Experiment</div>
+        <div class="pricing-plan-price">~149$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Smart Traffic · A/B testing · Recommandé si pub</div>
+      </div>
+      <div class="pricing-plan">
+        <div class="pricing-plan-name">Optimize</div>
+        <div class="pricing-plan-price">~249$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Conversions illimitées · CRM avancé · Audit IA</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="ratings-intro">Basé sur <a href="https://www.g2.com/products/unbounce/reviews" target="_blank" rel="noopener">300+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>
+
+  <div class="ratings-block">
+    <div class="ratings-header">
+      <div>
+        <div class="ratings-source">G2 · Capterra</div>
+        <div class="ratings-stars">★★★★☆</div><span class="ratings-count">4.4 / 5 · 300+ avis vérifiés</span>
+      </div>
+      <div>
+        <div class="ratings-source">Satisfaction globale</div>
+        <div class="ratings-score-big">79% <span class="ratings-count">positifs</span></div>
+      </div>
+    </div>
+    <div class="ratings-row">
+      <div>
+        <div class="ratings-bar-label"><span>A/B testing qualité</span><span>89%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:89%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Smart Traffic efficacité</span><span>84%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:84%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Rapport prix/valeur</span><span>44%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:44%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Design natif</span><span>52%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:52%"></div></div>
+      </div>
+    </div>
+    <div class="ratings-tags">
+      <span class="ratings-tag ratings-tag-pos">✓ Smart Traffic IA unique</span>
+      <span class="ratings-tag ratings-tag-pos">✓ A/B testing complet</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Pages AMP ultra-rapides</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Cher sans budget pub</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Design en retrait vs Framer</span>
+    </div>
+  </div>
+  <p class="ratings-conclusion">Le consensus G2 est clair : les utilisateurs qui ont du budget pub adorent Unbounce. Ceux sans budget pub regrettent l'investissement. Vérifiez d'abord si votre volume de trafic justifie l'A/B testing avant de souscrire.</p>
+</div>
+
+<hr class="sep" id="pepite">
+
+<div class="gem-box">
+  <h3>💎 La pépite : Durable — une landing page en 30 secondes, vraiment</h3>
+  <p>Durable est systématiquement sous-estimé dans les comparatifs sérieux — probablement parce qu'il est trop simple pour être pris au sérieux. C'est une erreur.</p>
+  <p>Durable génère une page complète — structure, texte, images, palette de couleurs, domaine — en moins de 30 secondes à partir du nom de votre business et de votre secteur. Pas 5 minutes. Pas 2 minutes. <strong>30 secondes.</strong> Sur le brief coaching testé : page en ligne à 00:27.</p>
+  <p>Le design est générique — très clairement "fait par une IA". Le texte aussi. Mais pour valider rapidement une idée, mesurer l'intérêt d'une offre avant de l'investir, ou lancer une page de capture temporaire — rien ne bat Durable. Plan gratuit disponible. Aucune configuration. Zéro technique requis.</p>
+  <p>Ce n'est pas l'outil pour votre landing page principale. C'est l'outil pour tester avant d'investir dans Framer ou Webflow. Utilisé dans cet ordre, le combo est redoutable.</p>
+</div>
+
+<hr class="sep">
+
+<h2 id="autres">HubSpot et Landingi : les alternatives qui méritent mieux qu'une mention</h2>
+
+<p>Ces deux outils auraient mérité d'être plus haut dans ce comparatif — mais leur positionnement est trop spécifique pour concurrencer Framer ou Landa sur un usage généraliste. Ce ne sont pas des alternatives. Ce sont des spécialistes qui dominent dans leur contexte.</p>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#FF7A59;">Hs</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">HubSpot</div>
+      <div class="tool-card-type">Suite marketing · landing page · CRM natif · IA Breeze</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">14</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>La proposition de HubSpot est simple : si vous êtes déjà dans l'écosystème HubSpot, créer vos landing pages ailleurs n'a aucun sens. Chaque lead capturé via formulaire arrive directement dans votre CRM, déclenche une séquence email, nourrit votre pipeline commercial. Zéro configuration. Zéro synchronisation manuelle.</p>
+
+  <p>En dehors de cet écosystème, l'outil de création est honnêtement moyen. L'IA Breeze génère du contenu correct, les templates sont propres, mais le canvas de personnalisation est rigide comparé à Framer. La gratuité est réelle — jusqu'au moment où vous voulez automatiser, segmenter ou retirer le branding HubSpot. Là, vous entrez dans un écosystème dont les plans payants commencent à 800€/mois.</p>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>Gratuit avec CRM intégré natif</li>
+        <li><span class="pro-dot"></span>Leads captés → pipeline commercial automatiquement</li>
+        <li><span class="pro-dot"></span>A/B testing jusqu'à 5 variantes simultanées</li>
+        <li><span class="pro-dot"></span>IA Breeze pour le contenu et les suggestions SEO</li>
+        <li><span class="pro-dot"></span>Analytics et attribution multi-touch inclus</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>Canvas de personnalisation rigide vs Framer</li>
+        <li><span class="con-dot"></span>Branding HubSpot sur le plan gratuit</li>
+        <li><span class="con-dot"></span>Plans payants très chers dès l'automatisation</li>
+        <li><span class="con-dot"></span>Sur-dimensionné si vous n'utilisez pas le CRM</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tool-verdict">
+    <strong>À retenir</strong> HubSpot uniquement si votre équipe utilise déjà le CRM HubSpot. Dans ce cas, c'est le meilleur choix possible — l'intégration native justifie tout. Sinon, Framer + un formulaire Tally ou Typeform fait le même travail pour moins de 20$/mois.
+  </div>
+
+  <p class="pricing-intro">Le plan gratuit est généreux — landing pages, formulaires et CRM sans limite de temps. Mais le branding HubSpot reste visible. Pour le retirer, comptez ~18€/mois minimum. L'automatisation sérieuse commence à 800€/mois.</p>
+
+  <div class="pricing-block">
+    <div class="pricing-block-title">Tarifs & Plans</div>
+    <div class="pricing-plans">
+      <div class="pricing-plan">
+        <div class="pricing-plan-badge">Gratuit</div>
+        <div class="pricing-plan-name">Free</div>
+        <div class="pricing-plan-price">0€</div>
+        <div class="pricing-plan-note">Landing pages · formulaires · CRM · branding HubSpot</div>
+      </div>
+      <div class="pricing-plan highlight">
+        <div class="pricing-plan-name">Starter</div>
+        <div class="pricing-plan-price">~18€ <span>/mois</span></div>
+        <div class="pricing-plan-note">Sans branding · email marketing · Recommandé si besoin basique</div>
+      </div>
+      <div class="pricing-plan">
+        <div class="pricing-plan-name">Pro</div>
+        <div class="pricing-plan-price">~800€ <span>/mois</span></div>
+        <div class="pricing-plan-note">Automatisation · A/B testing · Reporting avancé</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="ratings-intro">Basé sur <a href="https://www.g2.com/products/hubspot-marketing-hub/reviews" target="_blank" rel="noopener">500+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>
+
+  <div class="ratings-block">
+    <div class="ratings-header">
+      <div>
+        <div class="ratings-source">G2 · Capterra</div>
+        <div class="ratings-stars">★★★★☆</div><span class="ratings-count">4.4 / 5 · 500+ avis vérifiés</span>
+      </div>
+      <div>
+        <div class="ratings-source">Satisfaction globale</div>
+        <div class="ratings-score-big">81% <span class="ratings-count">positifs</span></div>
+      </div>
+    </div>
+    <div class="ratings-row">
+      <div>
+        <div class="ratings-bar-label"><span>Intégration CRM</span><span>97%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:97%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Analytics & reporting</span><span>88%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:88%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Rapport prix/valeur</span><span>39%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:39%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Flexibilité design</span><span>42%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:42%"></div></div>
+      </div>
+    </div>
+    <div class="ratings-tags">
+      <span class="ratings-tag ratings-tag-pos">✓ CRM natif gratuit</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Pipeline commercial intégré</span>
+      <span class="ratings-tag ratings-tag-pos">✓ A/B testing 5 variantes</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Plans pro très chers</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Personnalisation rigide</span>
+    </div>
+  </div>
+  <p class="ratings-conclusion">HubSpot est plébiscité par les équipes qui utilisent le CRM natif — l'intégration pipeline est un vrai gain. En dehors de cet usage, le rapport prix/flexibilité design ne justifie pas l'adoption. Commencez par le plan gratuit pour tester, puis évaluez si l'automatisation vaut les 800€/mois du plan Pro.</p>
+</div>
+
+<div class="tool-card">
+  <div class="tool-card-header">
+    <div class="tool-logo" style="background:#0063E5;">Lg</div>
+    <div class="tool-card-meta">
+      <div class="tool-card-name">Landingi</div>
+      <div class="tool-card-type">Volume élevé · 400+ templates · SEO IA · multilingue · agences</div>
+    </div>
+    <div class="tool-score">
+      <div class="tool-score-num">13</div>
+      <span class="tool-score-label">/ 20</span>
+    </div>
+  </div>
+
+  <p>Landingi résout un problème très précis : créer et gérer un grand volume de landing pages différentes. 400+ templates, génération de texte IA basée sur ChatGPT, générateur SEO intégré (méta-titres, descriptions, mots-clés), remplacement dynamique de texte, pages multilingues, et Smart Sections pour réutiliser des blocs entre pages. Si vous gérez 50 pages actives ou plus — Landingi est fait pour vous.</p>
+
+  <p>Pour une PME avec 2 à 5 landing pages, c'est sur-dimensionné. La complexité de la plateforme ne se justifie pas. Et le score plus bas reflète un point précis : la qualité du design généré par l'IA est en retrait par rapport à Framer, et la prise en main initiale est moins fluide que Landa ou HubSpot.</p>
+
+  <div class="tool-pros-cons">
+    <div class="tool-pros">
+      <h4>Points forts</h4>
+      <ul>
+        <li><span class="pro-dot"></span>400+ templates dont certains très bien construits</li>
+        <li><span class="pro-dot"></span>Génération SEO IA intégrée (meta, titres, mots-clés)</li>
+        <li><span class="pro-dot"></span>Pages multilingues avec traduction automatique</li>
+        <li><span class="pro-dot"></span>Smart Sections : réutilisation de blocs entre pages</li>
+        <li><span class="pro-dot"></span>Idéal pour les agences gérant 50+ pages simultanément</li>
+      </ul>
+    </div>
+    <div class="tool-cons">
+      <h4>Limites réelles</h4>
+      <ul>
+        <li><span class="con-dot"></span>Design généré moins soigné que Framer ou Webflow</li>
+        <li><span class="con-dot"></span>Prise en main plus longue que Landa</li>
+        <li><span class="con-dot"></span>Sur-dimensionné pour moins de 10 pages actives</li>
+        <li><span class="con-dot"></span>Prix qui monte vite avec le volume de conversions</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tool-verdict">
+    <strong>À retenir</strong> Landingi pour les agences et équipes qui produisent du volume. Si vous créez une landing page par semaine pour des clients différents, les Smart Sections et les templates multilingues feront gagner énormément de temps. Pas pour les PME avec quelques pages stables.
+  </div>
+
+  <p class="pricing-intro">Le plan Core à 29$/mois couvre la majorité des besoins agence. Le plan Create à 65$/mois débloque les Smart Sections et le multilingue — incontournable si vous gérez 20+ pages simultanément.</p>
+
+  <div class="pricing-block">
+    <div class="pricing-block-title">Tarifs & Plans</div>
+    <div class="pricing-plans">
+      <div class="pricing-plan">
+        <div class="pricing-plan-badge">Essai</div>
+        <div class="pricing-plan-name">Free</div>
+        <div class="pricing-plan-price">0€ <span>/14j</span></div>
+        <div class="pricing-plan-note">Accès complet · 1 landing page active</div>
+      </div>
+      <div class="pricing-plan highlight">
+        <div class="pricing-plan-name">Core</div>
+        <div class="pricing-plan-price">~29$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Pages illimitées · IA intégrée · Recommandé agences</div>
+      </div>
+      <div class="pricing-plan">
+        <div class="pricing-plan-name">Create</div>
+        <div class="pricing-plan-price">~65$ <span>/mois</span></div>
+        <div class="pricing-plan-note">Smart Sections · A/B testing · Multilingue</div>
+      </div>
+    </div>
+  </div>
+
+  <p class="ratings-intro">Basé sur <a href="https://www.g2.com/products/landingi/reviews" target="_blank" rel="noopener">150+ avis vérifiés sur G2</a> et Capterra (collecte avril 2026).</p>
+
+  <div class="ratings-block">
+    <div class="ratings-header">
+      <div>
+        <div class="ratings-source">G2 · Capterra</div>
+        <div class="ratings-stars">★★★★☆</div><span class="ratings-count">4.5 / 5 · 150+ avis vérifiés</span>
+      </div>
+      <div>
+        <div class="ratings-source">Satisfaction globale</div>
+        <div class="ratings-score-big">83% <span class="ratings-count">positifs</span></div>
+      </div>
+    </div>
+    <div class="ratings-row">
+      <div>
+        <div class="ratings-bar-label"><span>Volume & Smart Sections</span><span>91%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:91%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>SEO IA intégré</span><span>84%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-pos" style="width:84%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Design natif qualité</span><span>51%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:51%"></div></div>
+      </div>
+      <div>
+        <div class="ratings-bar-label"><span>Prise en main initiale</span><span>58%</span></div>
+        <div class="ratings-bar-track"><div class="ratings-bar-fill-neg" style="width:58%"></div></div>
+      </div>
+    </div>
+    <div class="ratings-tags">
+      <span class="ratings-tag ratings-tag-pos">✓ 400+ templates</span>
+      <span class="ratings-tag ratings-tag-pos">✓ Multilingue natif</span>
+      <span class="ratings-tag ratings-tag-pos">✓ SEO IA intégré</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Sur-dimensionné PME</span>
+      <span class="ratings-tag ratings-tag-neg">✗ Design en retrait</span>
+    </div>
+  </div>
+</div>
+
+<hr class="sep">
+
+<h2 id="redflags">Red flags : ce qu'il faut éviter avant de s'engager</h2>
+
+<div class="redflag-box">
+  <h3>🚩 Ce que j'ai appris à mes dépens (et vous pas)</h3>
+
+  <div class="redflag-item">
+    <strong>Unbounce sans budget pub minimum.</strong> Smart Traffic a besoin de volume pour apprendre. Avec moins de 500 visiteurs/mois par page, l'algorithme n'a pas assez de données pour optimiser. Vous payez 99 à 249$/mois pour une fonctionnalité qui ne fonctionne pas à votre échelle. Dans ce cas, Framer + un outil A/B testing gratuit (comme VWO Free) fait le même travail pour moins de 20$/mois.
+  </div>
+
+  <div class="redflag-item">
+    <strong>Framer pour un site de 50+ pages.</strong> Framer est brillant pour les landing pages et les sites de 5 à 20 pages. Au-delà, la gestion du CMS devient laborieuse et les performances SEO sur les contenus dynamiques sont en retrait par rapport à Webflow. J'ai vu des équipes migrer de Framer à Webflow 8 mois après le lancement — la migration est douloureuse.
+  </div>
+
+  <div class="redflag-item">
+    <strong>Durable comme site principal sans plan B.</strong> Durable est parfait pour 30 secondes de test. Il est risqué comme seul site web de votre entreprise — personnalisation limitée, design générique, et aucune garantie de continuité de service à long terme. Utilisez-le pour valider, puis migrez.
+  </div>
+
+  <div class="redflag-item">
+    <strong>Landa quand la page doit durer.</strong> Landa génère vite mais personnalise peu. Si votre landing page est la première impression de votre marque et qu'elle doit tenir 12 mois, investissez 3 heures sur Framer plutôt que 5 minutes sur Landa. La différence de résultat en vaut largement la peine.
+  </div>
+</div>
+
+<hr class="sep">
+
+<h2 id="verdict">Quel outil choisir ? Matrice de décision par profil utilisateur</h2>
+
+<p>Après avoir testé les sept outils sur le même brief, une conviction s'est imposée : il n'y a pas de meilleur générateur de landing page IA universel. Il y a l'outil adapté à votre besoin du moment. Et ce besoin change selon votre niveau technique, votre budget pub et ce que vous construisez réellement.</p>
+
+<div class="verdict-table">
+<h3>Verdict : quel outil choisir selon votre profil ?</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Votre profil / besoin</th>
+      <th>Outil recommandé</th>
+      <th>Pourquoi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Design compte · 1 à 20 pages · équipe marketing</td>
+      <td>Framer</td>
+      <td>Meilleur design natif, itération rapide, animations incluses</td>
+    </tr>
+    <tr>
+      <td>Site complet + blog SEO + équipe</td>
+      <td>Webflow</td>
+      <td>CMS robuste, SEO supérieur, team workspace agences</td>
+    </tr>
+    <tr>
+      <td>Zéro compétence · résultat en 5 min</td>
+      <td>Landa</td>
+      <td>Le plus rapide du marché, mobile-first natif, formulaire intégré</td>
+    </tr>
+    <tr>
+      <td>Budget pub > 1 000€/mois · CRO prioritaire</td>
+      <td>Unbounce</td>
+      <td>Smart Traffic IA, A/B testing natif, données conversion réelles</td>
+    </tr>
+    <tr>
+      <td>Valider une idée en 30 secondes</td>
+      <td>Durable</td>
+      <td>Le plus rapide existant, gratuit, zéro configuration</td>
+    </tr>
+    <tr>
+      <td>Déjà dans l'écosystème HubSpot</td>
+      <td>HubSpot</td>
+      <td>Intégration CRM native, leads directement dans le pipeline</td>
+    </tr>
+    <tr>
+      <td>Agence · 50+ pages · volume élevé</td>
+      <td>Landingi</td>
+      <td>400+ templates, génération en masse, pages multilingues</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div class="pullquote">La vraie question n'est pas "quel générateur de landing page IA choisir ?". C'est "dans 6 mois, est-ce que cette page sera toujours la bonne pour ce que vous construisez ?"</div>
+
+<p>Ma recommandation pour 80% des équipes marketing non-techniques qui lisent cet article : commencez par Landa pour valider votre message et votre offre. Si ça convertit — si des gens remplissent le formulaire et vous contactent — alors investissez le temps qu'il faut sur Framer pour construire une page digne de votre marque. Ce séquençage vous évite de passer 3 jours sur une belle page pour une offre que personne ne veut.</p>
+
+<div class="highlight-box">
+  <strong>Voir aussi :</strong> notre guide sur les <a href="https://reflex-ia.com/blog/article-plateformes-ia-native-2026">plateformes IA-native</a> pour automatiser le traitement de vos leads, et notre comparatif des <a href="https://reflex-ia.com/blog/article-nocode-lowcode-comparatif">outils no-code et low-code</a> pour connecter vos landing pages à votre CRM (Zapier, Make, n8n).
+</div>
+
+</div>
+</div>

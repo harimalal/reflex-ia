@@ -13,8 +13,6 @@ standfirst: "Vous copiez-collez des leads entre 4 outils ? Voici comment Clay + 
 keywords: ["clay n8n", "pipeline leads", "automation b2b", "lead scoring", "routing automatique"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
 <div class="article-body">
 <div class="container">
 

@@ -2,8 +2,8 @@
 title: "Veille concurrentielle automatique : Make + ChatGPT 2026"
 description: "Workflow Make + ChatGPT + Google Sheets pour automatiser ta veille concurrentielle. Prix réels, étapes pas à pas, pièges documentés. Moins de 15 €/mois."
 date: 2026-05-15
-charte: visual
-format: blog
+charte: rich
+accent: "#A855F7"
 categorie: "Automatisation"
 permalink: "automatiser-veille-concurrentielle-make-chatgpt"
 canonical: "https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt"
@@ -18,6 +18,9 @@ kicker: "AUTOMATISATION · 2026"
 standfirst: "Tu surveilles encore tes concurrents à la main ? Ce workflow Make + ChatGPT + Google Sheets tourne tout seul : il récupère tes sources, résume chaque article avec l'IA, et log tout dans un tableau propre. Ce guide répond à : quel plan Make utiliser, combien ça coûte vraiment, comment connecter Google Alerts en RSS, comment structurer le prompt ChatGPT, quelles sont les 4 erreurs qui font planter le setup, et à quel moment un outil SaaS dédié devient plus rentable."
 tags: ["automatisation", "make", "chatgpt", "no-code", "veille"]
 ---
+
+<div class="article-body">
+<div class="container">
 
 <p>Trois heures. C'est ce que tu perds chaque semaine si tu surveilles tes concurrents manuellement — ouvrir des onglets, copier des titres dans un doc, essayer de te souvenir de ce que tu as déjà lu. C'est épuisant. Et surtout, c'est inutile en 2026.</p>
 
@@ -494,6 +497,11 @@ Réponds en 5 lignes maximum. Sois direct.
 </table>
 
 <p>La règle de décision est simple : si tu as moins de 3 heures à investir dans le setup et moins de 10 sources à surveiller, un SaaS de veille clé en main comme Feedly ou Mention est plus rationnel. Si tu veux contrôler chaque paramètre et dépenser moins de 15 €/mois, Make + ChatGPT + Sheets est imbattable.</p>
+
+<p>Pour aller plus loin sur Make : notre guide <a href="https://reflex-ia.com/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas">automatiser avec Make et l'IA, pas à pas</a> détaille d'autres workflows. Et si tu veux industrialiser ta production de contenu avec la même logique d'automatisation, notre article sur le <a href="https://reflex-ia.com/blog/systeme-de-content-marketing-automatise-avec-ia">système de content marketing automatisé avec l'IA</a> complète parfaitement cette veille concurrentielle.</p>
+
+</div>
+</div>
 
 <div class="faq-section">
 <div class="container">

@@ -4,9 +4,9 @@ description: "Comparatif exhaustif : coûts réels, latence, modèles, setup. Av
 permalink: openrouter-vs-ollama
 canonical: "https://reflex-ia.com/blog/openrouter-vs-ollama"
 date: 2026-05-14
-format: blog
 categorie: "Comparatifs"
 author: "Reflex IA"
+accent: "#0EA5E9"
 kicker: "COMPARATIF TECHNIQUE · MAI 2026"
 standfirst: "OpenRouter ou Ollama Cloud : lequel vraiment choisir pour tes coûts, tes modèles, ta latence? Cet article répond aux 7 questions critiques — pricing exhaustif, catalogue open-source vs frontier, performance production, stabilité, setup, verdict par profil. Avis vérifiés terrain."
 keywords:
@@ -17,133 +17,9 @@ keywords:
   - "quand utiliser ollama"
 tags: ["OpenRouter", "Ollama", "LLM", "Comparatif", "Infrastructure IA"]
 readingTime: "8 min"
-charte: visual
+charte: rich
 hideHeader: false
 ---
-
-<style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-:root { --accent: #FF6B35; }
-body { background: #fafaf8; color: #1a1a1a; font-family: 'Georgia', 'Times New Roman', serif; font-size: 17px; line-height: 1.8; }
-.container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
-.reading-bar { position: sticky; top: 0; height: 3px; background: #f0f0ed; z-index: 100; }
-.reading-fill { height: 3px; background: var(--accent); width: 0%; transition: width .1s; }
-.article-header { background: #111; color: #fff; padding: 64px 0 56px; }
-.kicker { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
-.article-header h1 { font-family: 'Georgia', serif; font-size: clamp(26px, 4.5vw, 42px); font-weight: 700; line-height: 1.2; color: #fff; margin-bottom: 20px; }
-.standfirst { font-size: 19px; color: #ccc; line-height: 1.6; font-style: italic; max-width: 620px; margin-bottom: 28px; }
-.meta { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 12px; color: #888; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-.meta-dot { color: #444; }
-.meta-tag { background: #222; border: 1px solid #333; border-radius: 4px; padding: 2px 8px; font-size: 11px; color: #aaa; }
-.toc-box { background: #fff; border: 1px solid #e8e8e5; border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 24px 28px; margin: 40px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
-.toc-box h3 { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #888; margin-bottom: 14px; }
-.toc-box ol { padding-left: 20px; margin: 0; }
-.toc-box ol li { font-size: 16px; line-height: 1.7; margin-bottom: 8px; }
-.toc-box ol li a { color: #333; text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s; }
-.toc-box ol li a:hover { color: #111; border-color: #ddd; }
-.article-body { padding: 48px 0 64px; }
-.article-body h1 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #111; margin: 0 0 28px 0; line-height: 1.4; }
-.article-body h2 { font-family: 'Georgia', serif; font-size: 24px; font-weight: 700; color: #111; margin: 44px 0 20px; line-height: 1.2; padding-top: 10px; border-top: 1px solid #e8e8e5; letter-spacing: -0.02em; }
-.article-body h3 { font-family: 'Georgia', serif; font-size: 24px; font-weight: 700; color: #111; margin: 28px 0 16px; line-height: 1.3; }
-.article-body p { font-size: 17px; line-height: 1.8; margin-bottom: 18px; color: #333; }
-.article-body ul, .article-body ol { margin: 18px 0 24px 24px; color: #333; }
-.article-body ul li, .article-body ol li { font-size: 17px; margin-bottom: 10px; line-height: 1.8; }
-.article-body strong { color: #111; font-weight: 700; }
-.sep { border: none; border-top: 1px solid #e8e8e5; margin: 48px 0; }
-.pullquote { border-left: 4px solid var(--accent); margin: 36px 0; padding: 4px 24px; font-style: italic; font-size: 17px; line-height: 1.8; color: #333; font-family: 'Georgia', serif; }
-.highlight-box { background: #f0f5ff; border: 1px solid #90caf9; border-radius: 8px; padding: 24px 28px; margin: 28px 0; font-family: 'Georgia', serif; font-size: 17px; color: #1a1a1a; line-height: 1.8; }
-.highlight-box strong { color: #0d3b6e; }
-.reddit-quote { background: #fff; border: 1px solid #e8e8e5; border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; }
-.reddit-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
-.reddit-icon { width: 18px; height: 18px; background: #FF4500; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.reddit-meta { font-size: 11px; color: #888; }
-.reddit-meta strong { color: #555; font-weight: 600; }
-.reddit-body { color: #333; line-height: 1.6; font-style: italic; }
-.tool-card { background: #fff; border: 1px solid #e8e8e5; border-radius: 12px; padding: 28px 32px; margin: 36px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
-.tool-card-header { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid #f0f0ed; }
-.tool-logo { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; font-size: 14px; flex-shrink: 0; }
-.tool-card-meta { flex: 1; }
-.tool-card-name { font-size: 18px; font-weight: 700; color: #111; }
-.tool-card-type { font-size: 12px; color: #888; margin-top: 2px; }
-.tool-score { background: #f7f7f5; border-radius: 8px; padding: 8px 16px; text-align: center; flex-shrink: 0; }
-.tool-score-num { font-size: 22px; font-weight: 700; color: #111; }
-.tool-score-label { font-size: 10px; color: #888; display: block; }
-.tool-card p { font-size: 17px; color: #333; line-height: 1.8; margin-bottom: 16px; }
-.tool-pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
-.tool-pros h4, .tool-cons h4 { font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 8px; }
-.tool-pros h4 { color: #1b5e20; }
-.tool-cons h4 { color: #7f0000; }
-.tool-pros ul, .tool-cons ul { list-style: none; padding: 0; margin: 0; }
-.tool-pros ul li, .tool-cons ul li { font-size: 13px; color: #444; padding: 4px 0; display: flex; align-items: flex-start; gap: 6px; line-height: 1.5; border-bottom: 1px solid #f5f5f3; }
-.tool-pros ul li:last-child, .tool-cons ul li:last-child { border-bottom: none; }
-.pro-dot { width: 6px; height: 6px; border-radius: 50%; background: #4CAF50; flex-shrink: 0; margin-top: 6px; }
-.con-dot { width: 6px; height: 6px; border-radius: 50%; background: #F44336; flex-shrink: 0; margin-top: 6px; }
-.tool-verdict { margin-top: 20px; background: rgba(220,38,38,0.07); border: 1.5px solid rgba(220,38,38,0.22); border-radius: 8px; padding: 16px 20px; font-size: 15px; color: #1a1a1a; line-height: 1.7; border-left: 4px solid #dc2626; }
-.tool-verdict strong { color: #b91c1c; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; display: block; margin-bottom: 6px; }
-.tool-examples { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; margin: 10px 0 16px; line-height: 1.6; }
-.tool-examples a { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
-.pricing-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; line-height: 1.6; margin: 16px 0 8px; font-style: italic; }
-.pricing-block { background: #f7f7f5; border: 1px solid #e8e8e5; border-radius: 10px; padding: 18px 20px; margin: 8px 0 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
-.pricing-block-title { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #888; margin-bottom: 12px; }
-.pricing-plans { display: flex; gap: 10px; flex-wrap: wrap; }
-.pricing-plan { flex: 1; min-width: 100px; background: #fff; border: 1px solid #e8e8e5; border-radius: 8px; padding: 10px 12px; }
-.pricing-plan.highlight { border-color: var(--accent); background: #fafaf8; }
-.pricing-plan-name { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #888; margin-bottom: 4px; }
-.pricing-plan-price { font-size: 16px; font-weight: 700; color: #111; }
-.pricing-plan-price span { font-size: 11px; font-weight: 400; color: #888; }
-.pricing-plan-note { font-size: 10px; color: #888; margin-top: 4px; line-height: 1.4; }
-.pricing-plan-badge { display: inline-block; background: #E8F5E9; color: #1b5e20; border: 1px solid #81c784; font-size: 9px; padding: 1px 5px; border-radius: 3px; font-weight: 600; margin-bottom: 4px; }
-.ratings-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; line-height: 1.6; margin: 16px 0 8px; }
-.ratings-intro a { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
-.ratings-conclusion { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #444; line-height: 1.7; margin: 14px 0 0; padding: 12px 16px; background: #fafaf8; border-radius: 6px; border-left: 3px solid #e8e8e5; }
-.ratings-block { background: #fff; border: 1px solid #e8e8e5; border-radius: 10px; padding: 18px 20px; margin: 20px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
-.ratings-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
-.ratings-source { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #888; margin-bottom: 6px; }
-.ratings-score-big { font-size: 28px; font-weight: 700; color: #111; line-height: 1; }
-.ratings-stars { color: #FFC107; font-size: 14px; letter-spacing: 1px; }
-.ratings-count { font-size: 11px; color: #888; margin-left: 4px; }
-.ratings-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
-.ratings-bar-label { font-size: 11px; color: #555; margin-bottom: 4px; display: flex; justify-content: space-between; }
-.ratings-bar-track { height: 6px; background: #f0f0ed; border-radius: 3px; overflow: hidden; }
-.ratings-bar-fill-pos { height: 6px; border-radius: 3px; background: #4CAF50; }
-.ratings-bar-fill-neg { height: 6px; border-radius: 3px; background: #F44336; }
-.ratings-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; padding-top: 12px; border-top: 1px solid #f0f0ed; }
-.ratings-tag { font-size: 11px; padding: 3px 8px; border-radius: 4px; }
-.ratings-tag-pos { background: #E8F5E9; color: #1b5e20; }
-.ratings-tag-neg { background: #FFEBEE; color: #7f0000; }
-.gem-box { background: #fffbef; border: 1.5px solid #ffd966; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }
-.gem-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7a5000; margin-bottom: 16px; }
-.gem-box p { font-size: 17px; color: #333; line-height: 1.8; margin-bottom: 14px; font-family: 'Georgia', serif; }
-.gem-box p:last-child { margin-bottom: 0; }
-.redflag-box { background: #fff8f8; border: 1.5px solid #ffcdd2; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }
-.redflag-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7f0000; margin-bottom: 16px; }
-.redflag-item { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid rgba(0,0,0,.06); font-family: 'Georgia', serif; font-size: 17px; color: #333; line-height: 1.8; }
-.redflag-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
-.redflag-item strong { color: #c62828; }
-.verdict-table { width: 100%; border-collapse: collapse; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; margin: 28px 0; background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #e8e8e5; }
-.verdict-table thead { background: #f7f7f5; }
-.verdict-table thead th { padding: 10px 14px; font-weight: 600; font-size: 11px; color: #888; text-transform: uppercase; letter-spacing: .05em; text-align: left; border-bottom: 1.5px solid #e8e8e5; }
-.verdict-table tbody tr { border-bottom: 1px solid #f0f0ed; }
-.verdict-table tbody tr:last-child { border-bottom: none; }
-.verdict-table tbody tr:hover { background: #fafaf8; }
-.verdict-table td { padding: 10px 14px; vertical-align: middle; color: #333; line-height: 1.4; }
-.verdict-table td:first-child { font-weight: 600; color: #111; }
-.intro-besoin { background: #fff; border: 1px solid #e8e8e5; border-radius: 10px; padding: 24px 28px; margin: 32px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
-.intro-besoin h3 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: #888; margin-bottom: 14px; }
-.intro-besoin-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
-.intro-besoin-item { font-size: 13px; color: #444; line-height: 1.65; }
-.intro-besoin-item strong { display: block; color: #111; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 5px; }
-.article-footer { background: #111; color: #888; padding: 40px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; line-height: 1.8; }
-.article-footer strong { color: #ccc; }
-@media (max-width: 600px) {
-  .tool-pros-cons { grid-template-columns: 1fr; }
-  .ratings-row { grid-template-columns: 1fr; }
-  .intro-besoin-grid { grid-template-columns: 1fr; }
-  .pricing-plans { flex-direction: column; }
-}
-</style>
-
 
 <div class="article-body">
 <div class="container">
@@ -652,6 +528,8 @@ C'est tout. Si tu utilises l'API OpenAI avec le SDK Python ou JS, la migration e
 </table>
 
 La stratégie qui revient le plus dans les retours terrain : **Ollama Cloud Pro comme "daily driver"** (le gros du travail quotidien, sans surveiller le compteur) **+ OpenRouter avec $10 de crédit** pour les rares moments où tu as besoin d'un modèle frontier (Claude Sonnet sur un bug complexe, GPT-4o pour une tâche de raisonnement avancé). Les deux sont compatibles OpenAI API — le switch dans ton code est une ligne.
+
+<p>Si tu veux creuser le sujet des modèles frontier disponibles via OpenRouter, notre comparatif des <a href="https://reflex-ia.com/blog/article-alternatives-claude-2026">alternatives à Claude en 2026</a> détaille les options. Et pour situer OpenRouter et Ollama face aux plateformes tout-en-un IA-native du marché, voir notre <a href="https://reflex-ia.com/blog/article-plateformes-ia-native-2026">comparatif terrain complet</a>.</p>
 
 <hr class="sep">
 

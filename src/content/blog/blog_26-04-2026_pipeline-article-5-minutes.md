@@ -3,34 +3,37 @@ title: "Comment je publie un article SEO en 5 minutes grâce à mon système IA"
 description: "Premier exemple live de mon syteme IA de creation de contenu totalement automatisé, mais selon mes préférences. DeepSeek R1 + Claude Code + Cloudflare Pages — 2 100 mots, audité, déployé, sans ouvrir un seul logiciel, sans rien copier coller."
 permalink: systeme-ia-article-seo-5-minutes-automatique-gratuit-claude-code
 date: 2026-04-26
-charte: editorial
+charte: rich
 format: blog
 categorie: "Build in public"
 tags: ["systeme IA", "build in public","Claude Code", "SEO automatisé", "Cloudflare Pages", "CONTENT_ENGINE"]
-sujet: "Pipeline 5 min"
-readingTime: "8 min"
+author: "Reflex IA"
+accent: "#8B5CF6"
+kicker: "BUILD IN PUBLIC · AVRIL 2026"
+standfirst: "Premier exemple live de mon système IA de création de contenu, entièrement automatisé selon mes propres règles. DeepSeek R1 + Claude Code + Cloudflare Pages : 2 100 mots audités et déployés sans ouvrir un seul logiciel, sans copier-coller."
 ---
 
-## Sommaire {#sommaire}
+<div class="article-body">
+<div class="container">
 
-1. [Ce qui s'est passé exactement](#ce-qui-sest-passe)
-2. [Le seul vrai travail : le prompt](#le-prompt)
-3. [Le pipeline : humain vs machine](#pipeline)
-4. [La stack technique](#stack)
-5. [Les chiffres bruts](#chiffres)
-6. [L'exemple live](#exemple-live)
-7. [Ce que ça change vraiment](#ce-que-ca-change)
-8. [FAQ](#faq)
-
----
+<div class="toc-box">
+<h3>Ce que vous allez découvrir</h3>
+<ol>
+<li><a href="#ce-qui-sest-passe">Ce qui s'est passé exactement</a></li>
+<li><a href="#le-prompt">Le seul vrai travail : le prompt</a></li>
+<li><a href="#systemeia">Le pipeline : humain vs machine</a></li>
+<li><a href="#stack">La stack technique</a></li>
+<li><a href="#chiffres">Les chiffres bruts</a></li>
+<li><a href="#exemple-live">L'exemple live</a></li>
+<li><a href="#ce-que-ca-change">Ce que ça change vraiment</a></li>
+</ol>
+</div>
 
 Je tape deux mots dans mon terminal Claude Code installé sur mon ordinateur en local. Pas une commande informatique. Pas un login. Juste : "content". Puis "reflex ia".
 
 Cinq minutes plus tard, un article de 2 100 mots est en ligne. Audité sur quatre dimensions pour être optimisé avec toutes les règles pour espérer plaire à Google. Deux graphiques vectoriels intégrés directement dans la page (SVG inline), générés selon la palette de couleurs exacte du site. Une version brouillon envoyée sur mon Gmail pour relecture sur téléphone. Tout ça sans avoir ouvert WordPress, Notion, Google Docs, ou n'importe quel des outils classiques pour publier...pas une seule fois.
 
 Ce n'était pas un test. C'était le premier exemple live de mon pipeline de production de contenu pour Reflex IA. Voilà exactement comment ça fonctionne
-
----
 
 ## Ce qui s'est passé exactement {#ce-qui-sest-passe}
 
@@ -44,8 +47,6 @@ Résultat : du prompt initial au lien live, cinq minutes. Et le résultat est vr
 > **[Lire l'article publié →](/blog/comparatif-hebergeur-web-2026)**
 > OVHcloud vs Hostinger vs o2switch — comparatif 2026, 7 hébergeurs, verdict par profil.
 
----
-
 ## Le seul vrai travail : "le prompt sytème" {#le-prompt}
 
 la seule chose que j'ai à faire est de nourir le systeme avec un contenu assez exaustif et détaillé qui couvre tous les aspects du sujet
@@ -57,8 +58,6 @@ Le prompt fait 400 mots. Il m'a pris dix minutes.
 DeepSeek a travaillé en mode réflexion pendant plusieurs minutes, puis livré un fichier de recherche structuré de plusieurs milliers de mots : tableaux comparatifs, données Trustpilot, prix réels, parts de marché, cas d'usage détaillés. J'ai sauvegardé ce fichier au format texte structuré (`.md`, Markdown) et je l'ai déposé dans un seul dossier : `CONTENT_ENGINE/INPUT/`.
 
 C'est là que le systeme IA pour produire le contenu prend le relais.
-
----
 
 ## Le systeme IA : humain vs machine {#systemeia}
 
@@ -211,8 +210,6 @@ C'est là que le systeme IA pour produire le contenu prend le relais.
 <figcaption>Sur 11 étapes, seules 4 impliquent une action humaine. Les 3 dernières prennent moins de 15 secondes au total. L'essentiel du travail humain est concentré sur le prompt initial — c'est là que l'intelligence métier s'applique.</figcaption>
 </figure>
 
----
-
 ## La stack technique {#stack}
 
 **Chaque outil de la chaîne a un rôle précis.** Aucun ne se substitue à un autre.
@@ -243,8 +240,6 @@ C'est là que le systeme IA pour produire le contenu prend le relais.
 
 > **[Lire comment fonctionne le CONTENT_ENGINE →](/build-in-public)**
 > Architecture, fichiers, règles de production — la documentation complète.
-
----
 
 ## Les chiffres bruts {#chiffres}
 
@@ -291,8 +286,6 @@ C'est là que le systeme IA pour produire le contenu prend le relais.
 
 Cinq minutes entre le terminal et le lien en ligne — hors les 10 minutes de réflexion du prompt. 2 100 mots produits : un comparatif complet, 7 hébergeurs, tableau, verdict par profil, FAQ en 5 questions. Un rédacteur y passerait 2 à 3 heures. L'optimisation pour Google (SEO on-page) ressort à 9/10 : 10 critères vérifiés automatiquement — présence du mot-clé dans le titre principal (H1) et dans les 100 premiers mots, densité entre 1 et 2 %, description affichée dans les résultats de recherche (meta description) de moins de 155 caractères, liens de navigation dans la page (ancres) fonctionnels, hiérarchie des titres cohérente (H1/H2/H3). L'optimisation pour les IA citantes comme ChatGPT ou Perplexity (GEO) atteint 6/6 : chaque section commence par une réponse directe, chaque donnée est attribuée à une source, chaque paragraphe se comprend hors contexte — c'est ce qui permet à ces outils de citer l'article dans leurs réponses. Les ~18 000 unités de traitement du texte (tokens) de contexte correspondent aux 5 fichiers de configuration plus le fichier source DeepSeek, soit environ 70 pages A4 ingérées avant d'écrire une seule ligne. Le déploiement : 40 secondes entre l'envoi vers le dépôt de code (git push) et l'article visible en ligne.
 
----
-
 ## L'exemple live {#exemple-live}
 
 L'article produit : **"OVHcloud vs Hostinger vs o2switch : quel hébergeur web choisir en 2026 ?"**
@@ -309,40 +302,48 @@ La source de l'article — le fichier de recherche DeepSeek — contenait des do
 > **[Lire l'article →](/blog/comparatif-hebergeur-web-2026)**
 > 7 hébergeurs · 2 100 mots · verdict tranché · en ligne depuis le 26-04-2026
 
----
-
 ## Ce que ça change vraiment {#ce-que-ca-change}
 
 Je n'aurais pas publié cet article sans ce syteme. Pas par manque de compétence — par manque de temps et de connaissances techniques pour intervenir manuellement dans tout ce processus sans comptez la charge mentale de gérer tout cela pour 50 articles...impossible!
 
 Construire un comparatif de sept hébergeurs en partant de zéro demande : une journée de recherche, deux heures de rédaction, une heure de mise en forme, trente minutes de vérification SEO, un déploiement manuel. Cinq à huit heures en tout. Avec ce sytème IA, la recherche reste humaine (le prompt DeepSeek), le reste devient un processus.
 
-
 La vraie limite ? La qualité du prompt initial. Si la recherche DeepSeek est superficielle, l'article sera superficiel. Si le CERVEAU.md du projet est mal défini, la charte et le ton seront approximatifs. Le pipeline amplifie la qualité de l'intention — il ne la remplace pas.
 
----
+</div>
+</div>
 
-## FAQ {#faq}
+<div class="faq-section">
+<div class="container">
+<h2>Questions fréquentes</h2>
 
-### Peut-on utiliser ce pipeline sans coder ? {#faq-sans-coder}
+<div class="faq-item">
+<h3>Peut-on utiliser ce pipeline sans coder ?</h3>
+<p>Pas dans sa forme actuelle. Il faut être à l'aise avec une ligne de commande (terminal), des fichiers texte structurés (Markdown), et les bases de la gestion de versions (Git). Rien de très technique — pas de code à écrire — mais une familiarité minimale avec le terminal est nécessaire. Une version plus accessible (interface web ou outil d'automatisation no-code comme n8n) est sur la liste des prochaines évolutions.</p>
+</div>
 
-Pas dans sa forme actuelle. Il faut être à l'aise avec une ligne de commande (terminal), des fichiers texte structurés (Markdown), et les bases de la gestion de versions (Git). Rien de très technique — pas de code à écrire — mais une familiarité minimale avec le terminal est nécessaire. Une version plus accessible (interface web ou outil d'automatisation no-code comme n8n) est sur la liste des prochaines évolutions.
+<div class="faq-item">
+<h3>DeepSeek R1 est-il indispensable pour la phase de recherche ?</h3>
+<p>Non. N'importe quel modèle capable de produire une recherche structurée convient : GPT-4o, Gemini Pro, Claude lui-même. DeepSeek R1 Reflection a été choisi pour ce test pour sa capacité de raisonnement sur des sujets factuels complexes et sa gratuité d'accès. Le choix du modèle de recherche est découplé du reste du pipeline.</p>
+</div>
 
-### DeepSeek R1 est-il indispensable pour la phase de recherche ? {#faq-deepseek}
+<div class="faq-item">
+<h3>L'article est-il vraiment optimisé SEO ou juste "assez bon" ?</h3>
+<p>L'audit automatique mesure des critères factuels vérifiables : présence du mot-clé dans le titre principal (H1), dans les 100 premiers mots, densité entre 1 et 2 %, description affichée dans Google (meta description) de 155 caractères maximum, liens de navigation internes (ancres) fonctionnels, hiérarchie des titres cohérente (H1/H2/H3). Ce n'est pas une garantie de classement — c'est une garantie que les bases techniques sont présentes. Le reste dépend de la qualité du contenu, de l'autorité du domaine, et des liens entrants depuis d'autres sites (backlinks).</p>
+</div>
 
-Non. N'importe quel modèle capable de produire une recherche structurée convient : GPT-4o, Gemini Pro, Claude lui-même. DeepSeek R1 Reflection a été choisi pour ce test pour sa capacité de raisonnement sur des sujets factuels complexes et sa gratuité d'accès. Le choix du modèle de recherche est découplé du reste du pipeline.
+<div class="faq-item">
+<h3>Combien coûte ce pipeline à faire tourner ?</h3>
+<p>Le coût principal est Claude Code (abonnement mensuel). DeepSeek R1 est gratuit sur son interface web. Cloudflare Pages est gratuit jusqu'à 500 déploiements par mois. GitHub est gratuit. Le coût par article est donc quasi nul une fois le pipeline en place.</p>
+</div>
 
-### L'article est-il vraiment optimisé SEO ou juste "assez bon" ? {#faq-qualite-seo}
+<div class="faq-item">
+<h3>Est-ce que tu vas documenter comment construire ce pipeline ?</h3>
+<p>Oui — c'est l'objet de la série Build in public sur ce site. Les prochains articles couvriront : l'architecture CONTENT_ENGINE détaillée, le CERVEAU.md et comment l'écrire, la construction des fichiers MOTEUR, et comment adapter le pipeline à d'autres types de sites. La liste complète est dans le <a href="/build-in-public">journal de bord</a>.</p>
+</div>
 
-L'audit automatique mesure des critères factuels vérifiables : présence du mot-clé dans le titre principal (H1), dans les 100 premiers mots, densité entre 1 et 2 %, description affichée dans Google (meta description) de 155 caractères maximum, liens de navigation internes (ancres) fonctionnels, hiérarchie des titres cohérente (H1/H2/H3). Ce n'est pas une garantie de classement — c'est une garantie que les bases techniques sont présentes. Le reste dépend de la qualité du contenu, de l'autorité du domaine, et des liens entrants depuis d'autres sites (backlinks).
-
-### Combien coûte ce pipeline à faire tourner ? {#faq-cout}
-
-Le coût principal est Claude Code (abonnement mensuel). DeepSeek R1 est gratuit sur son interface web. Cloudflare Pages est gratuit jusqu'à 500 déploiements par mois. GitHub est gratuit. Le coût par article est donc quasi nul une fois le pipeline en place.
-
-### Est-ce que tu vas documenter comment construire ce pipeline ? {#faq-documentation}
-
-Oui — c'est l'objet de la série Build in public sur ce site. Les prochains articles couvriront : l'architecture CONTENT_ENGINE détaillée, le CERVEAU.md et comment l'écrire, la construction des fichiers MOTEUR, et comment adapter le pipeline à d'autres types de sites. La liste complète est dans le [journal de bord](/build-in-public).
+</div>
+</div>
 
 <!-- SEO DASHBOARD
 Mot-clé principal    : pipeline article SEO automatisé Claude Code

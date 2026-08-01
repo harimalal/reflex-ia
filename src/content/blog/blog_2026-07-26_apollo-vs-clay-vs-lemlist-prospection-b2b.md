@@ -13,8 +13,6 @@ standfirst: "Vous envoyez des cold emails dans le vide ? Voici lequel de ces 3 o
 keywords: ["apollo io", "clay prospection", "lemlist", "prospection b2b", "cold email ia", "lead generation", "outreach automation"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
 <div class="article-body">
 <div class="container">
 

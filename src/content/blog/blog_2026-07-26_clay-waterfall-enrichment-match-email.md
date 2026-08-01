@@ -13,8 +13,6 @@ standfirst: "Vous enrichissez vos leads avec un seul fournisseur ? Vous jetez 60
 keywords: ["clay waterfall", "enrichment données", "email finder b2b", "lead enrichment", "waterfall email"]
 ---
 
-<div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
-
 <div class="article-body">
 <div class="container">
 
