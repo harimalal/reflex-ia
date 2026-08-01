@@ -109,5 +109,12 @@ Résultat : mesh dense avec 2-3 liens sortants par article, tous réciproques. B
 
 Résultat : mesh complet sur les 4 articles. Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie.
 
+## Retrofit maillage interne — Rattachement automatisation — 2026-08-01
+
+"Construire un assistant IA pour gérer vos emails" recevait déjà 2 liens entrants du cluster Automatisations (5-automatisations-ia, emailing-automation-solopreneur) sans jamais en émettre. Ajout de 3 liens sortants (Make workflow Gmail, 5-automatisations, emailing-automation) pour boucler la réciprocité. Les 2 autres articles isolés restants (10 prompts puissants, Second cerveau IA) relèvent de productivité/PKM, pas d'automatisation — non rattachés à ce cluster.
+
+Build Astro validé, 40 pages, aucun lien cassé, aucune anomalie.
+
 **Reste :**
 - Phase 4 : Landing pages par outil (optionnel)
+- Articles encore isolés (hors périmètre automatisation) : 10 prompts puissants, Second cerveau IA, Landing Page IA, Outils IA Newsletter

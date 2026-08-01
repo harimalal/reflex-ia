@@ -519,6 +519,8 @@ Ne retourne rien d'autre que le JSON brut. Pas de blocs markdown. Pas d'explicat
   </tbody>
 </table>
 
+<p>Si tu choisis l'option Make + GPT API, <a href="https://reflex-ia.com/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas">notre tutoriel pas à pas du workflow Gmail avec Make</a> détaille exactement ce montage. Ce triage n'est qu'une automatisation parmi d'autres possibles sur ta boîte mail : <a href="https://reflex-ia.com/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows">5 automatisations IA pour libérer 5h par semaine</a> en couvre 4 de plus. Et si tu gères aussi des campagnes email sortantes, <a href="https://reflex-ia.com/blog/article-emailing-automation-solopreneur-2026">notre comparatif des logiciels d'emailing automation</a> complète cette gestion de la boîte de réception.</p>
+
 </div>
 </div>
 
