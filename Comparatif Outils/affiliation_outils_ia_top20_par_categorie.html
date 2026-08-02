@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top 20 Outils IA par Catégorie — Utilisateurs, CA, IA intégrée & Affiliation 2026</title>
+<style>
+:root {
+  --bg: #ffffff;
+  --text: #0f0f0f;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --navy: #0f172a;
+  --blue: #1d4ed8;
+  --green: #059669;
+  --red: #dc2626;
+  --gold: #d97706;
+  --purple: #7c3aed;
+  --teal: #0d9488;
+  --orange: #ea580c;
+  --pink: #db2777;
+  --slate: #475569;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+
+body {
+  background:#fff;
+  color:#0f0f0f;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size:13px;
+  line-height:1.55;
+}
+
+/* HEADER */
+.page-header {
+  background: linear-gradient(160deg, #0a0f1e 0%, #1a2744 60%, #0a0f1e 100%);
+  color:#fff;
+  padding:48px 44px 40px;
+  position:relative;
+  overflow:hidden;
+}
+.page-header::after {
+  content:'';
+  position:absolute;
+  bottom:-80px;right:-80px;
+  width:280px;height:280px;
+  background:radial-gradient(circle,rgba(99,102,241,0.12) 0%,transparent 70%);
+  border-radius:50%;
+}
+.eyebrow {
+  font-family:'Courier New',monospace;
+  font-size:10px;letter-spacing:3px;text-transform:uppercase;
+  color:#818cf8;margin-bottom:14px;
+}
+h1 {font-size:30px;font-weight:700;line-height:1.18;letter-spacing:-0.4px;margin-bottom:10px;max-width:750px;}
+h1 em {font-style:normal;color:#67e8f9;}
+.header-sub {color:#94a3b8;font-size:14px;max-width:660px;margin-bottom:26px;}
+.header-stats {display:flex;gap:28px;flex-wrap:wrap;}
+.hstat-num {display:block;font-size:24px;font-weight:700;color:#fff;font-family:'Courier New',monospace;}
+.hstat-label {font-size:10px;color:#64748b;text-transform:uppercase;letter-spacing:1px;}
+
+/* LEGEND */
+.legend-bar {
+  background:#f8fafc;border-bottom:1px solid var(--border);
+  padding:12px 44px;display:flex;gap:16px;flex-wrap:wrap;align-items:center;
+  font-size:11px;
+}
+.legend-label {font-weight:700;letter-spacing:0.8px;text-transform:uppercase;color:var(--muted);margin-right:4px;}
+
+/* BADGES */
+.badge {
+  display:inline-block;padding:2px 7px;border-radius:3px;
+  font-size:10px;font-weight:700;letter-spacing:0.3px;white-space:nowrap;
+}
+.badge-ai-oui { background:#d1fae5;color:#065f46;border:1px solid #6ee7b7;}
+.badge-ai-partiel { background:#fef9c3;color:#854d0e;border:1px solid #fde047;}
+.badge-ai-non { background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;}
+.badge-lifetime { background:#fef3c7;color:#92400e;border:1px solid #fcd34d;}
+.badge-12m { background:#dcfce7;color:#166534;border:1px solid #86efac;}
+.badge-24m { background:#cffafe;color:#164e63;border:1px solid #67e8f9;}
+.badge-onetime { background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;}
+.badge-none { background:#fee2e2;color:#991b1b;border:1px solid #fca5a5;}
+.badge-partner { background:#ede9fe;color:#5b21b6;border:1px solid #c4b5fd;}
+
+/* CAT NAV */
+.cat-nav {
+  padding:12px 44px;background:#fff;
+  border-bottom:2px solid #0f172a;
+  display:flex;gap:5px;flex-wrap:wrap;align-items:center;
+}
+.cat-nav-label {font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-right:6px;}
+.cat-pill {
+  padding:3px 10px;border-radius:16px;font-size:11px;font-weight:600;
+  cursor:pointer;text-decoration:none;border:1.5px solid transparent;transition:all 0.15s;
+  font-family:'Georgia',serif;
+}
+
+/* SECTION */
+.section-block {padding:0 44px 36px;}
+.section-title {
+  display:flex;align-items:center;gap:12px;
+  padding:24px 0 14px;border-bottom:2px solid currentColor;margin-bottom:16px;
+}
+.section-icon {
+  width:32px;height:32px;border-radius:7px;
+  display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;
+}
+.section-title h2 {font-size:17px;font-weight:700;letter-spacing:-0.2px;}
+.section-count {margin-left:auto;font-size:11px;font-weight:600;font-family:'Courier New',monospace;opacity:0.55;}
+.section-note {
+  background:#f8fafc;border-left:3px solid #6366f1;
+  padding:8px 14px;margin-bottom:14px;font-size:11px;color:var(--muted);border-radius:0 5px 5px 0;
+}
+
+/* TABLE */
+.aff-table {width:100%;border-collapse:collapse;font-size:12px;}
+.aff-table thead tr {background:#0f172a;color:#fff;}
+.aff-table th {
+  padding:9px 10px;text-align:left;font-size:9px;
+  font-weight:700;letter-spacing:1.2px;text-transform:uppercase;
+  font-family:'Courier New',monospace;white-space:nowrap;
+}
+.aff-table td {padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:top;}
+.aff-table tbody tr:hover {background:#f8fafc;}
+.aff-table tbody tr:last-child td {border-bottom:none;}
+
+/* Rank */
+.rank-cell {
+  font-family:'Courier New',monospace;font-weight:700;font-size:14px;
+  text-align:center;white-space:nowrap;
+}
+.rank-1 {color:#d97706;}
+.rank-2 {color:#6b7280;}
+.rank-3 {color:#b45309;}
+.rank-other {color:#94a3b8;}
+
+/* Tool name */
+.tool-name {font-weight:700;font-size:12.5px;color:#0f172a;}
+.tool-desc {font-size:10.5px;color:var(--muted);margin-top:1px;line-height:1.4;}
+
+/* Users */
+.users-val {font-weight:700;font-size:13px;color:#0f172a;}
+.users-prog {font-size:10px;margin-top:2px;}
+.prog-up {color:#059669;font-weight:600;}
+.prog-down {color:#dc2626;font-weight:600;}
+.prog-stable {color:#d97706;font-weight:600;}
+
+/* Revenue */
+.rev-val {font-weight:700;font-size:12px;color:#1d4ed8;}
+.rev-note {font-size:10px;color:var(--muted);margin-top:1px;}
+
+/* AI cell */
+.ai-cell {white-space:nowrap;}
+
+/* Commission */
+.comm-rate {font-weight:700;font-size:13px;color:#059669;}
+.comm-detail {font-size:10px;color:var(--muted);margin-top:1px;}
+
+/* Cookie */
+.cookie-val {font-family:'Courier New',monospace;font-weight:700;font-size:12px;}
+
+/* Avis */
+.avis-cell {font-size:10.5px;color:#374151;line-height:1.5;max-width:160px;}
+.avis-pos {color:#059669;font-weight:600;}
+.avis-neg {color:#dc2626;font-weight:600;}
+
+/* Link */
+.aff-link a {
+  display:inline-block;padding:3px 8px;background:#0f172a;color:#fff;
+  border-radius:4px;font-size:10px;font-weight:600;text-decoration:none;
+  white-space:nowrap;font-family:'Courier New',monospace;
+}
+.aff-link a:hover {background:#1d4ed8;}
+.no-prog-sm {
+  display:inline-block;padding:3px 8px;background:#fee2e2;color:#991b1b;
+  border-radius:4px;font-size:10px;font-weight:600;font-family:'Courier New',monospace;
+}
+.partner-sm {
+  display:inline-block;padding:3px 8px;background:#ede9fe;color:#5b21b6;
+  border-radius:4px;font-size:10px;font-weight:600;font-family:'Courier New',monospace;
+}
+
+/* GEM */
+.gem-box {
+  background:linear-gradient(135deg,#fefce8,#fef9c3);
+  border:2px solid #fde047;border-radius:10px;padding:16px 18px;
+  margin:20px 44px 8px;display:flex;gap:14px;align-items:flex-start;
+}
+.gem-icon {font-size:22px;flex-shrink:0;margin-top:2px;}
+.gem-title {font-size:12px;font-weight:700;color:#854d0e;margin-bottom:3px;}
+.gem-body {font-size:11px;color:#713f12;line-height:1.6;}
+
+/* RED FLAG */
+.redflag-box {
+  background:#fef2f2;border:2px solid #fca5a5;border-radius:10px;
+  padding:16px 18px;margin:0 44px 28px;display:flex;gap:14px;align-items:flex-start;
+}
+.redflag-title {font-size:12px;font-weight:700;color:#991b1b;margin-bottom:3px;}
+.redflag-body {font-size:11px;color:#7f1d1d;line-height:1.6;}
+.rf-list {list-style:none;}
+.rf-list li::before {content:"✗ ";color:var(--red);font-weight:700;}
+
+/* POST */
+.copy-wrap {margin:0 44px 4px;padding:16px;background:#f1f5f9;border-radius:8px;border:1px solid var(--border);}
+.copy-wrap h3 {font-size:12px;font-weight:700;margin-bottom:8px;color:#0f172a;}
+.copy-wrap textarea {
+  width:100%;height:110px;font-size:11px;padding:8px;
+  border:1px solid var(--border);border-radius:5px;resize:vertical;
+  font-family:'Georgia',serif;background:#fff;color:#0f0f0f;
+}
+.btn-copy {
+  margin-top:6px;padding:7px 14px;background:#0f172a;color:#fff;
+  border:none;border-radius:5px;font-size:11px;font-weight:600;cursor:pointer;
+  font-family:'Georgia',serif;
+}
+.btn-copy:hover{background:#1e40af;}
+
+/* FOOTER */
+.page-footer {
+  background:#0f172a;color:#475569;padding:24px 44px;
+  font-size:10.5px;line-height:1.7;margin-top:36px;
+}
+.page-footer strong{color:#94a3b8;}
+
+/* SEPARATOR */
+.cat-separator {height:2px;background:linear-gradient(90deg,#e2e8f0,transparent);margin:0 44px 0;}
+
+@media(max-width:900px){
+  .page-header,.legend-bar,.cat-nav,.section-block,.gem-box,.redflag-box,.copy-wrap,.cat-separator{padding-left:12px;padding-right:12px;}
+  .gem-box,.redflag-box,.copy-wrap,.cat-separator{margin-left:12px;margin-right:12px;}
+  .aff-table{font-size:10px;}
+  .aff-table th,.aff-table td{padding:6px 6px;}
+  h1{font-size:19px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="page-header">
+  <div class="eyebrow">INTELLIGENCE ARTIFICIELLE × MARCHÉ × AFFILIATION — MAI 2026</div>
+  <h1>Top 20 Outils IA par Catégorie<br><em>Utilisateurs · CA · IA intégrée · Programme d'affiliation</em></h1>
+  <p class="header-sub">Pour chaque catégorie : les outils dominants classés par usage réel, avec leurs données de marché vérifiées (Sacra, SimilarWeb, Crunchbase) et le détail de leur programme d'affiliation. Outils mainstream et niches inclus.</p>
+  <div class="header-stats">
+    <div class="hstat"><span class="hstat-num">11</span><span class="hstat-label">Catégories</span></div>
+    <div class="hstat"><span class="hstat-num">80+</span><span class="hstat-label">Outils classés</span></div>
+    <div class="hstat"><span class="hstat-num">Sources</span><span class="hstat-label">Sacra · SimilarWeb · a16z</span></div>
+  </div>
+</div>
+
+<!-- LEGEND -->
+<div class="legend-bar">
+  <span class="legend-label">IA :</span>
+  <span class="badge badge-ai-oui">IA NATIVE</span>
+  <span class="badge badge-ai-partiel">IA PARTIELLE</span>
+  <span class="badge badge-ai-non">PAS D'IA</span>
+  <span style="margin-left:12px;" class="legend-label">Affiliation :</span>
+  <span class="badge badge-lifetime">À VIE</span>
+  <span class="badge badge-12m">12 MOIS</span>
+  <span class="badge badge-24m">24 MOIS</span>
+  <span class="badge badge-onetime">ONE-SHOT</span>
+  <span class="badge badge-none">AUCUN</span>
+  <span class="badge badge-partner">PARTNERS</span>
+</div>
+
+<!-- CAT NAV -->
+<div class="cat-nav">
+  <span class="cat-nav-label">Aller à :</span>
+  <a class="cat-pill" href="#redaction" style="background:#eff6ff;color:#1d4ed8;border-color:#93c5fd;">✍️ Rédaction</a>
+  <a class="cat-pill" href="#seo" style="background:#f0fdf4;color:#166534;border-color:#86efac;">🔍 SEO</a>
+  <a class="cat-pill" href="#video" style="background:#fdf4ff;color:#7e22ce;border-color:#d8b4fe;">🎬 Vidéo</a>
+  <a class="cat-pill" href="#voix" style="background:#fff7ed;color:#9a3412;border-color:#fdba74;">🎙️ Voix</a>
+  <a class="cat-pill" href="#image" style="background:#fdf2f8;color:#9d174d;border-color:#f9a8d4;">🎨 Image</a>
+  <a class="cat-pill" href="#automation" style="background:#f0fdfa;color:#115e59;border-color:#5eead4;">⚡ Automation</a>
+  <a class="cat-pill" href="#chatbot" style="background:#fefce8;color:#854d0e;border-color:#fde047;">🤖 Chatbot/Agents</a>
+  <a class="cat-pill" href="#productivite" style="background:#f5f3ff;color:#5b21b6;border-color:#c4b5fd;">📋 Productivité</a>
+  <a class="cat-pill" href="#design" style="background:#fff1f2;color:#9f1239;border-color:#fda4af;">🖌️ Design</a>
+  <a class="cat-pill" href="#code" style="background:#f8fafc;color:#334155;border-color:#94a3b8;">💻 Code</a>
+  <a class="cat-pill" href="#llm" style="background:#fafaf9;color:#1c1917;border-color:#d6d3d1;">🧠 LLMs</a>
+</div>
+
+<!-- ============================
+  1. RÉDACTION IA
+============================= -->
+<div class="section-block" id="redaction">
+  <div class="section-title" style="color:#1d4ed8;">
+    <div class="section-icon" style="background:#eff6ff;">✍️</div>
+    <h2>Rédaction & Copywriting IA</h2>
+    <span class="section-count">12 outils</span>
+  </div>
+  <div class="section-note">Trafic SimilarWeb annuel 2025 · Revenus estimés (Sacra, GetLatka, Crunchbase) · Programme d'affiliation vérifié sur pages officielles</div>
+  <table class="aff-table">
+    <thead><tr>
+      <th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">Grammarly</div><div class="tool-desc">Grammar + IA editing · 30M+ users</div></td>
+        <td><div class="users-val">40M users</div><div class="users-prog"><span class="prog-stable">↗ stable</span></div></td>
+        <td><div class="rev-val">$700M ARR</div><div class="rev-note">+8% YoY · Merged Coda 2024</div></td>
+        <td><span class="badge badge-ai-partiel">IA PARTIELLE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">IA greffée sur outil existant</div></td>
+        <td><div class="comm-rate">$20/Premium<br>$0,20/Free</div></td>
+        <td><span class="badge badge-onetime">ONE-SHOT</span></td>
+        <td class="cookie-val">90j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Conversion massive</span><br><span class="avis-neg">✗ Pas de récurrent</span></td>
+        <td><div class="aff-link"><a href="https://www.grammarly.com/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">QuillBot</div><div class="tool-desc">Paraphrase IA · étudiants / pros</div></td>
+        <td><div class="users-val">680M visites/an</div><div class="users-prog"><span class="prog-up">↑ +22% YoY</span></div></td>
+        <td><div class="rev-val">~$150M est.</div><div class="rev-note">Racheté par Course Hero</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">tiered / durée abonnement</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ #1 trafic rédaction</span><br><span class="avis-neg">✗ Cookie 30j court</span></td>
+        <td><div class="aff-link"><a href="https://quillbot.com/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">Jasper AI</div><div class="tool-desc">Marketing content · enterprise</div></td>
+        <td><div class="users-val">340M visites/an</div><div class="users-prog"><span class="prog-down">↓ -35% (pivot enterprise 2024)</span></div></td>
+        <td><div class="rev-val">~$55M ARR</div><div class="rev-note">↓ de $120M en 2023</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">25–30%</div><div class="comm-detail">monte à 30% après 100 conv.</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">14j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Marque connue</span><br><span class="avis-neg">✗ Cookie 14j = trop court</span><br><span class="avis-neg">✗ Revenus en baisse</span></td>
+        <td><div class="aff-link"><a href="https://www.jasper.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">Writesonic</div><div class="tool-desc">SEO content · Chatsonic · Article Writer 6</div></td>
+        <td><div class="users-val">270M visites/an</div><div class="users-prog"><span class="prog-up">↑ croissance régulière</span></div></td>
+        <td><div class="rev-val">~$30M est.</div><div class="rev-note">10M+ users déclaré</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30–40%</div><div class="comm-detail">↑ 40% top affiliés</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td class="cookie-val">90j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Lifetime + 90j cookie</span><br><span class="avis-neg">✗ Crédits confus (Reddit)</span></td>
+        <td><div class="aff-link"><a href="https://writesonic.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">Copy.ai</div><div class="tool-desc">GTM automation · templates marketing</div></td>
+        <td><div class="users-val">220M visites/an</div><div class="users-prog"><span class="prog-stable">↔ stable</span></div></td>
+        <td><div class="rev-val">~$25M est.</div><div class="rev-note">Pivot GTM depuis 2024</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">45%</div><div class="comm-detail">mois 1 seulement</div></td>
+        <td><span class="badge badge-onetime">MOIS 1</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 45% = fort en one-shot</span><br><span class="avis-neg">✗ Pas de récurrent</span></td>
+        <td><div class="aff-link"><a href="https://www.copy.ai/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Rytr</div><div class="tool-desc">Rédaction rapide · plans budget</div></td>
+        <td><div class="users-val">~8M users</div><div class="users-prog"><span class="prog-up">↑ base loyale</span></div></td>
+        <td><div class="rev-val">~$10M est.</div><div class="rev-note">Bootstrapped</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Lifetime · conversion facile</span><br><span class="avis-neg">✗ Panier moyen faible</span></td>
+        <td><div class="aff-link"><a href="https://rytr.me/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#7</td>
+        <td><div class="tool-name">Anyword</div><div class="tool-desc">Copywriting IA prédictif · scoring perf.</div></td>
+        <td><div class="users-val">~5M users</div><div class="users-prog"><span class="prog-up">↑ +40% YoY</span></div></td>
+        <td><div class="rev-val">~$12M est.</div><div class="rev-note">Fondé 2012</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">40%</div><div class="comm-detail">récurrent à vie · top marché</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td class="cookie-val">90j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 40% lifetime = best-in-class</span><br><span class="avis-pos">✓ Différenciation scoring</span></td>
+        <td><div class="aff-link"><a href="https://anyword.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#8</td>
+        <td><div class="tool-name">Notion AI</div><div class="tool-desc">IA dans workspace · intégré Business plan</div></td>
+        <td><div class="users-val">100M+ users</div><div class="users-prog"><span class="prog-up">↑ 50% ARR vient de l'IA</span></div></td>
+        <td><div class="rev-val">$500–600M ARR</div><div class="rev-note">+100% YoY 2025</div></td>
+        <td><span class="badge badge-ai-partiel">IA INTÉGRÉE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">GPT-4 + Claude dans workspace</div></td>
+        <td><div class="comm-rate">50%</div><div class="comm-detail">plans Plus/Business/AI</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 50% récurrent · produit universel</span><br><span class="avis-neg">✗ Pas de paid ads autorisées</span></td>
+        <td><div class="aff-link"><a href="https://www.notion.so/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#9</td>
+        <td><div class="tool-name">TextCortex</div><div class="tool-desc">Multi-LLM writing · browser extension</div></td>
+        <td><div class="users-val">~2M users</div><div class="users-prog"><span class="prog-up">↑ +60% YoY</span></div></td>
+        <td><div class="rev-val">~$8M est.</div><div class="rev-note">Fondé Berlin 2021</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Lifetime 30% · peu concurrencé</span><br><span class="avis-neg">✗ Moins connu = effort contenu</span></td>
+        <td><div class="aff-link"><a href="https://textcortex.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#10</td>
+        <td><div class="tool-name">Sudowrite</div><div class="tool-desc">Rédaction fiction / romans IA</div></td>
+        <td><div class="users-val">~500K users</div><div class="users-prog"><span class="prog-up">↑ niche auteurs</span></div></td>
+        <td><div class="rev-val">~$5M est.</div><div class="rev-note">Niche très fidèle</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">25%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Niche fiction = peu d'affiliés</span><br><span class="avis-pos">✓ Conversion forte (utilisateurs passionnés)</span></td>
+        <td><div class="aff-link"><a href="https://www.sudowrite.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#11</td>
+        <td><div class="tool-name">Longshot AI</div><div class="tool-desc">Long-form blog + fact-checking IA</div></td>
+        <td><div class="users-val">~800K users</div><div class="users-prog"><span class="prog-stable">↔</span></div></td>
+        <td><div class="rev-val">~$4M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Fact-checking = différenciant SEO</span></td>
+        <td><div class="aff-link"><a href="https://longshot.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#12</td>
+        <td><div class="tool-name">Writer.com</div><div class="tool-desc">Enterprise AI writing · LLM propriétaire</div></td>
+        <td><div class="users-val">Enterprise B2B</div><div class="users-prog"><span class="prog-up">↑ $200M levée 2025</span></div></td>
+        <td><div class="rev-val">~$50M ARR</div><div class="rev-note">Valorisation $1,9B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">LLM propriétaire Palmyra</div></td>
+        <td><div class="comm-rate">Partenaires</div></td>
+        <td><span class="badge badge-partner">ENTERPRISE</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas d'affilié individuel</span><br><span class="avis-pos">✓ Excellent contenu comparatif B2B</span></td>
+        <td><div class="partner-sm">Enterprise</div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="cat-separator"></div>
+
+<!-- ============================
+  2. SEO / RECHERCHE
+============================= -->
+<div class="section-block" id="seo">
+  <div class="section-title" style="color:#166534;">
+    <div class="section-icon" style="background:#f0fdf4;">🔍</div>
+    <h2>SEO & Recherche IA</h2>
+    <span class="section-count">8 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">Semrush</div><div class="tool-desc">SEO all-in-one · leader mondial</div></td>
+        <td><div class="users-val">~10M users</div><div class="users-prog"><span class="prog-up">↑ coté Nasdaq</span></div></td>
+        <td><div class="rev-val">$370M ARR</div><div class="rev-note">Public · coté en bourse</div></td>
+        <td><span class="badge badge-ai-partiel">IA INTÉGRÉE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">AI Writing, AI SEO assistant</div></td>
+        <td><div class="comm-rate">$200 / vente<br>$10 / trial</div></td>
+        <td><span class="badge badge-onetime">ONE-SHOT</span></td>
+        <td class="cookie-val">120j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ $200 fixe + 120j cookie</span><br><span class="avis-neg">✗ Pas de récurrent</span></td>
+        <td><div class="aff-link"><a href="https://www.semrush.com/partner/affiliate/" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">Ahrefs</div><div class="tool-desc">Backlinks + keyword research · #2 mondial</div></td>
+        <td><div class="users-val">~7M users</div><div class="users-prog"><span class="prog-stable">↔ stable</span></div></td>
+        <td><div class="rev-val">~$100M est.</div><div class="rev-note">Privé, bootstrapped</div></td>
+        <td><span class="badge badge-ai-partiel">IA INTÉGRÉE</span></td>
+        <td><div class="comm-rate">Fermé</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Programme stoppé 2019 — frustration documentée</span></td>
+        <td><div class="no-prog-sm">Fermé 2019</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">Surfer SEO</div><div class="tool-desc">Content optimiser + AI scoring live</div></td>
+        <td><div class="users-val">~150K users</div><div class="users-prog"><span class="prog-up">↑ forte croissance</span></div></td>
+        <td><div class="rev-val">~$25M ARR</div><div class="rev-note">Valorisation ~$100M</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Jusqu'à 125%<br>CPA</div><div class="comm-detail">75% mois 1 / 15% annuel</div></td>
+        <td><span class="badge badge-onetime">CPA variable</span></td>
+        <td class="cookie-val">Non précisé</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 75% premier mois = fort payout</span><br><span class="avis-neg">✗ Structure complexe</span></td>
+        <td><div class="aff-link"><a href="https://surferseo.com/affiliate/" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">SE Ranking</div><div class="tool-desc">SEO plateforme complète · alt. Semrush</div></td>
+        <td><div class="users-val">~500K users</div><div class="users-prog"><span class="prog-up">↑ +30% YoY</span></div></td>
+        <td><div class="rev-val">~$20M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">AI Writer intégré</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td class="cookie-val">120j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Lifetime + 120j = PÉPITE</span><br><span class="avis-pos">✓ Peu de contenu affilié en fr</span></td>
+        <td><div class="aff-link"><a href="https://seranking.com/affiliate.html" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">Perplexity AI</div><div class="tool-desc">IA Search avec sources live · Pro $20/m</div></td>
+        <td><div class="users-val">~15M users</div><div class="users-prog"><span class="prog-up">↑ +300% YoY 2025</span></div></td>
+        <td><div class="rev-val">~$100M ARR</div><div class="rev-note">Valorisation $9B (jan 2026)</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">$10 fixe<br>+ 10%</div><div class="comm-detail">récurrent à vie · via Dub.co</div></td>
+        <td><span class="badge badge-lifetime">À VIE récurrent</span></td>
+        <td class="cookie-val">Via Dub.co</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Référé reçoit 1 mois gratuit</span><br><span class="avis-neg">✗ $2/m récurrent = faible valeur</span></td>
+        <td><div class="aff-link"><a href="https://partners.dub.co/perplexity" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Frase.io</div><div class="tool-desc">Brief SEO + rédaction intégrés</div></td>
+        <td><div class="users-val">~300K users</div><div class="users-prog"><span class="prog-stable">↔ niche stable</span></div></td>
+        <td><div class="rev-val">~$10M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Audience SEO = conversion forte</span><br><span class="avis-neg">✗ Niche étroite</span></td>
+        <td><div class="aff-link"><a href="https://www.frase.io/affiliates/" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#7</td>
+        <td><div class="tool-name">Search Atlas</div><div class="tool-desc">SEO all-in-one + OTTO AI agent</div></td>
+        <td><div class="users-val">~100K users</div><div class="users-prog"><span class="prog-up">↑ forte croissance 2025</span></div></td>
+        <td><div class="rev-val">~$8M est.</div><div class="rev-note">Montée rapide 2024-2026</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Agent OTTO SEO autonome</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Pépite : peu de contenu affilié, forte croissance</span></td>
+        <td><div class="aff-link"><a href="https://searchatlas.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#8</td>
+        <td><div class="tool-name">Mangools</div><div class="tool-desc">KWFinder + backlinks · accessible</div></td>
+        <td><div class="users-val">~250K users</div><div class="users-prog"><span class="prog-stable">↔ base fidèle</span></div></td>
+        <td><div class="rev-val">~$8M est.</div></td>
+        <td><span class="badge badge-ai-non">PAS D'IA</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Lifetime récurrent · prix accessible</span><br><span class="avis-neg">✗ Pas d'IA · perdra des parts</span></td>
+        <td><div class="aff-link"><a href="https://mangools.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="cat-separator"></div>
+
+<!-- ============================
+  3. VIDÉO IA
+============================= -->
+<div class="section-block" id="video">
+  <div class="section-title" style="color:#7e22ce;">
+    <div class="section-icon" style="background:#fdf4ff;">🎬</div>
+    <h2>Vidéo IA (génération, avatars, édition)</h2>
+    <span class="section-count">10 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">CapCut</div><div class="tool-desc">Édition vidéo IA · Bytedance · mobile</div></td>
+        <td><div class="users-val">736M MAU</div><div class="users-prog"><span class="prog-up">↑ #1 mondial app vidéo</span></div></td>
+        <td><div class="rev-val">> $1B est.</div><div class="rev-note">Via Bytedance / B2B CapCut Pro</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Auto-captions, text-to-video, AI effects</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">CapCut for Business affiliate</div></td>
+        <td><span class="badge badge-partner">Business</span></td>
+        <td class="cookie-val">Non précisé</td>
+        <td class="avis-cell"><span class="avis-pos">✓ #1 usage · conversion naturelle</span><br><span class="avis-neg">✗ Programme peu structuré</span></td>
+        <td><div class="aff-link"><a href="https://www.capcut.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">Synthesia</div><div class="tool-desc">Avatars IA enterprise · 70% Fortune 100</div></td>
+        <td><div class="users-val">~50K entreprises</div><div class="users-prog"><span class="prog-up">↑ 390M visites/an</span></div></td>
+        <td><div class="rev-val">$146M ARR</div><div class="rev-note">Valorisation $2,1B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">20–25%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Panier enterprise élevé</span><br><span class="avis-neg">✗ Cycle de vente long B2B</span></td>
+        <td><div class="aff-link"><a href="https://www.synthesia.io/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">HeyGen</div><div class="tool-desc">Avatars IA · 40K+ clients · G2 fastest growing</div></td>
+        <td><div class="users-val">85K+ clients</div><div class="users-prog"><span class="prog-up">↑ 1024% YoY 2023-24</span></div></td>
+        <td><div class="rev-val">$100M ARR</div><div class="rev-note">$500M valorisation</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">Non précisé</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Produit viral · Instant Avatar</span><br><span class="avis-pos">✓ 1024% croissance = confiance</span></td>
+        <td><div class="aff-link"><a href="https://www.heygen.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">Runway ML</div><div class="tool-desc">Gen-3 Alpha · vidéo génératrice</div></td>
+        <td><div class="users-val">320M visites/an</div><div class="users-prog"><span class="prog-up">↑ forte croissance créateurs</span></div></td>
+        <td><div class="rev-val">~$100M est.</div><div class="rev-note">Valorisation $1,5B+</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Gen-4.5 video generation</div></td>
+        <td><div class="comm-rate">Invitations</div></td>
+        <td><span class="badge badge-none">NON PUBLIC</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas de programme public</span><br><span class="avis-pos">✓ Clé pour contenu comparatif</span></td>
+        <td><div class="no-prog-sm">Sur invitation</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">InVideo AI</div><div class="tool-desc">Scripts → vidéos finies · templates IA</div></td>
+        <td><div class="users-val">~7M users</div><div class="users-prog"><span class="prog-up">↑ +40% YoY</span></div></td>
+        <td><div class="rev-val">~$30M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">50%/25%</div><div class="comm-detail">50% mois 1 · 25% annuel · cookie 4 mois</div></td>
+        <td><span class="badge badge-onetime">MOIS 1 / ANNÉE 1</span></td>
+        <td class="cookie-val">4 mois !</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Cookie 4 mois = record vidéo</span><br><span class="avis-pos">✓ 50% = très élevé</span></td>
+        <td><div class="aff-link"><a href="https://invideo.io/affiliate/" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Pika Labs</div><div class="tool-desc">Text/image → vidéo courte</div></td>
+        <td><div class="users-val">280M visites/an</div><div class="users-prog"><span class="prog-up">↑ forte adoption 2024-25</span></div></td>
+        <td><div class="rev-val">$85M est.</div><div class="rev-note">Valorisation $700M</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Non public</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas de programme affilié</span><br><span class="avis-pos">✓ Intégré dans Freepik (affiliable)</span></td>
+        <td><div class="no-prog-sm">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#7</td>
+        <td><div class="tool-name">Descript</div><div class="tool-desc">Édition audio/vidéo par transcript IA</div></td>
+        <td><div class="users-val">~5M users</div><div class="users-prog"><span class="prog-up">↑ +75% YoY ARR</span></div></td>
+        <td><div class="rev-val">$55M ARR</div><div class="rev-note">+75% YoY · Sacra 2025</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Produit multi-usage</span><br><span class="avis-neg">✗ Concurrence Riverside forte</span></td>
+        <td><div class="aff-link"><a href="https://www.descript.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#8</td>
+        <td><div class="tool-name">Pictory</div><div class="tool-desc">Blog → vidéo auto · sous-titres IA</div></td>
+        <td><div class="users-val">~2M users</div><div class="users-prog"><span class="prog-up">↑ stable niche</span></div></td>
+        <td><div class="rev-val">~$10M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">20–50%</div><div class="comm-detail">récurrent + 2-tier</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 2-tier = revenu sur sous-affiliés</span><br><span class="avis-pos">✓ Rating 90/100 (affiliate.watch)</span></td>
+        <td><div class="aff-link"><a href="https://pictory.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#9</td>
+        <td><div class="tool-name">Luma AI (Dream Machine)</div><div class="tool-desc">Vidéo IA réaliste · 200M visites/an</div></td>
+        <td><div class="users-val">200M visites/an</div><div class="users-prog"><span class="prog-up">↑ forte adoption créateurs</span></div></td>
+        <td><div class="rev-val">~$40M est.</div><div class="rev-note">Valorisation $250M</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Non public</div></td>
+        <td><span class="badge badge-none">AUCUN PUBLIC</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas d'affilié public</span><br><span class="avis-pos">✓ Disponible via Freepik</span></td>
+        <td><div class="no-prog-sm">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#10</td>
+        <td><div class="tool-name">Repurpose.io</div><div class="tool-desc">Repurposing multiplateforme automatisé</div></td>
+        <td><div class="users-val">~500K users</div><div class="users-prog"><span class="prog-stable">↔ niche podcast</span></div></td>
+        <td><div class="rev-val">~$5M est.</div></td>
+        <td><span class="badge badge-ai-partiel">IA PARTIELLE</span></td>
+        <td><div class="comm-rate">50%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 50% = top du marché vidéo</span><br><span class="avis-pos">✓ Niche podcast/YouTube peu concurrencée</span></td>
+        <td><div class="aff-link"><a href="https://repurpose.io/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="cat-separator"></div>
+
+<!-- ============================
+  4. VOIX IA
+============================= -->
+<div class="section-block" id="voix">
+  <div class="section-title" style="color:#9a3412;">
+    <div class="section-icon" style="background:#fff7ed;">🎙️</div>
+    <h2>Voix IA (TTS, Voice Cloning, Transcription)</h2>
+    <span class="section-count">6 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">ElevenLabs</div><div class="tool-desc">TTS humain · 32 langues · Forbes AI 50</div></td>
+        <td><div class="users-val">41% Fortune 500</div><div class="users-prog"><span class="prog-up">↑ $500M ARR en avril 2026</span></div></td>
+        <td><div class="rev-val">$500M ARR</div><div class="rev-note">Valorisation $6,6B · 580 employés</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">22–55%</div><div class="comm-detail">55% via PartnerStack premier mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ #1 mondial · 55% payout max</span><br><span class="avis-neg">✗ Cookie 30j trop court</span></td>
+        <td><div class="aff-link"><a href="https://elevenlabs.io/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">Murf AI</div><div class="tool-desc">130+ voix IA · e-learning pro</div></td>
+        <td><div class="users-val">~3M users</div><div class="users-prog"><span class="prog-up">↑ forte adopition corporate</span></div></td>
+        <td><div class="rev-val">~$20M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 24 mois · cookie 90j</div></td>
+        <td><span class="badge badge-24m">24 MOIS</span></td>
+        <td class="cookie-val">90j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 24 mois récurrents = rare</span><br><span class="avis-pos">✓ Cookie 90j généreux</span></td>
+        <td><div class="aff-link"><a href="https://murf.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">Castmagic</div><div class="tool-desc">Audio/vidéo → contenu · 60+ langues</div></td>
+        <td><div class="users-val">~500K users</div><div class="users-prog"><span class="prog-up">↑ adoption podcast forte</span></div></td>
+        <td><div class="rev-val">~$8M est.</div><div class="rev-note">Clients HubSpot, Metallica</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 18 mois · via PartnerStack</div></td>
+        <td><span class="badge badge-24m">18 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 18 mois récurrents · niche podcasters</span></td>
+        <td><div class="aff-link"><a href="https://castmagic.io/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">Otter.ai</div><div class="tool-desc">Transcription réunions · Zoom/Meet/Teams</div></td>
+        <td><div class="users-val">~10M users</div><div class="users-prog"><span class="prog-stable">↔ stable</span></div></td>
+        <td><div class="rev-val">~$30M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Use case universel</span><br><span class="avis-neg">✗ Cookie 30j et 20% = dans la moyenne</span></td>
+        <td><div class="aff-link"><a href="https://otter.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">Krisp AI</div><div class="tool-desc">Noise canceling IA · remote work</div></td>
+        <td><div class="users-val">~5M users</div><div class="users-prog"><span class="prog-up">↑ +45% post-COVID</span></div></td>
+        <td><div class="rev-val">~$15M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">40%</div><div class="comm-detail">récurrent · 12 mois via PartnerStack</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">90j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 40% + 90j · peu de contenu affilié</span><br><span class="avis-pos">✓ Remote work = niche pérenne</span></td>
+        <td><div class="aff-link"><a href="https://krisp.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Speechify</div><div class="tool-desc">Text-to-speech écoute rapide · mobile</div></td>
+        <td><div class="users-val">~20M users</div><div class="users-prog"><span class="prog-up">↑ mobile first</span></div></td>
+        <td><div class="rev-val">~$50M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Programme actif</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Grand public · facilité conversion</span><br><span class="avis-neg">✗ Conditions peu transparentes</span></td>
+        <td><div class="aff-link"><a href="https://speechify.com/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="cat-separator"></div>
+
+<!-- ============================
+  5. IMAGE IA
+============================= -->
+<div class="section-block" id="image">
+  <div class="section-title" style="color:#9d174d;">
+    <div class="section-icon" style="background:#fdf2f8;">🎨</div>
+    <h2>Génération d'Images IA</h2>
+    <span class="section-count">10 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">Midjourney</div><div class="tool-desc">#1 image IA · 26,8% market share</div></td>
+        <td><div class="users-val">21M users Discord</div><div class="users-prog"><span class="prog-up">↑ +28% en 19 mois</span></div></td>
+        <td><div class="rev-val">$500M ARR</div><div class="rev-note">Valorisation $10,5B · 107 employés</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">invitation manuelle stricte</div></td>
+        <td><span class="badge badge-partner">SUR INVITATION</span></td>
+        <td class="cookie-val">60–90j</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Quasi-inaccessible comme affilié</span><br><span class="avis-pos">✓ Excellent pour contenu comparatif</span></td>
+        <td><div class="no-prog-sm">Sur invitation</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">Freepik + Magnific</div><div class="tool-desc">Stock + Mystic AI + video + upscaler</div></td>
+        <td><div class="users-val">~60M users</div><div class="users-prog"><span class="prog-up">↑ +120% YoY depuis pivot IA</span></div></td>
+        <td><div class="rev-val">$200M est. 2025</div><div class="rev-note">Valorisation $1B · Magnific acquis 2024</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Mystic + Magnific upscaler + Kling/Veo/Pika</div></td>
+        <td><div class="comm-rate">15% Freepik<br>30% Magnific</div><div class="comm-detail">Freepik: 15% récurrent · Magnific: 30% lifetime + 20% annuel</div></td>
+        <td><span class="badge badge-lifetime">MAGNIFIC À VIE</span></td>
+        <td class="cookie-val">30j · 90j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 2 programmes combinables</span><br><span class="avis-pos">✓ Freepik = porte d'entrée massive</span></td>
+        <td><div class="aff-link"><a href="https://www.magnific.com/affiliates" target="_blank">→ Magnific</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">Leonardo AI</div><div class="tool-desc">Image IA + fine-tuning · racheté Canva</div></td>
+        <td><div class="users-val">~10M users</div><div class="users-prog"><span class="prog-up">↑ intégration Canva $320M+</span></div></td>
+        <td><div class="rev-val">~$30M est.</div><div class="rev-note">Acquis par Canva >$320M (juil 2024)</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Via Canva depuis acquisition</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Fine-tuning = niche gaming/design</span><br><span class="avis-neg">✗ Programme peu documenté post-achat</span></td>
+        <td><div class="aff-link"><a href="https://leonardo.ai/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">Ideogram</div><div class="tool-desc">Text-to-image · texte lisible dans images</div></td>
+        <td><div class="users-val">~5M users</div><div class="users-prog"><span class="prog-up">↑ intégré Freepik March 2025</span></div></td>
+        <td><div class="rev-val">~$20M est.</div><div class="rev-note">Valorisation $80M+</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Non divulgué</div><div class="comm-detail">Approbation manuelle · créateurs ciblés</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">Non précisé</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Best-in-class texte dans images</span><br><span class="avis-neg">✗ Commission non publique</span></td>
+        <td><div class="aff-link"><a href="https://ideogram.ai/affiliate" target="_blank">→ Candidater</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">Adobe Firefly</div><div class="tool-desc">IA créative Adobe · intégration CC</div></td>
+        <td><div class="users-val">30M CC users</div><div class="users-prog"><span class="prog-up">↑ intégration native CC</span></div></td>
+        <td><div class="rev-val">Via Adobe $21,5B</div><div class="rev-note">Firefly = feature dans CC</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">85% mois 1</div><div class="comm-detail">Adobe Affiliate · via Impact</div></td>
+        <td><span class="badge badge-onetime">ONE-SHOT</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Marque Adobe = confiance max</span><br><span class="avis-neg">✗ Commissions CC complexes</span></td>
+        <td><div class="aff-link"><a href="https://www.adobe.com/affiliates.html" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Krea AI</div><div class="tool-desc">Génération temps réel · upscaling 22K</div></td>
+        <td><div class="users-val">~2M users</div><div class="users-prog"><span class="prog-up">↑ croissance rapide 2025</span></div></td>
+        <td><div class="rev-val">~$10M est.</div><div class="rev-note">Valorisation $150M+ 2025</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Réel-time generation < 50ms</div></td>
+        <td><div class="comm-rate">Non public</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Réaltime = produit "wow"</span><br><span class="avis-neg">✗ Pas de programme affilié</span></td>
+        <td><div class="no-prog-sm">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#7</td>
+        <td><div class="tool-name">Luminar Neo (Skylum)</div><div class="tool-desc">Photo editing IA · Photoshop alternative</div></td>
+        <td><div class="users-val">~5M users</div><div class="users-prog"><span class="prog-stable">↔ stable</span></div></td>
+        <td><div class="rev-val">~$25M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Portrait Bokeh, Sky AI, Neon Power</div></td>
+        <td><div class="comm-rate">20–40%</div><div class="comm-detail">par vente · via FlexOffers/PartnerStack</div></td>
+        <td><span class="badge badge-onetime">PAR VENTE</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Niche photographes peu exploitée</span><br><span class="avis-neg">✗ One-shot · pas de récurrent</span></td>
+        <td><div class="aff-link"><a href="https://skylum.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#8</td>
+        <td><div class="tool-name">ImagineArt</div><div class="tool-desc">Image IA · tokens créatifs · multi-style</div></td>
+        <td><div class="users-val">~2M users</div><div class="users-prog"><span class="prog-up">↑ croissance createurs</span></div></td>
+        <td><div class="rev-val">~$5M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">50%</div><div class="comm-detail">récurrent · cookie 60j · PÉPITE</div></td>
+        <td><span class="badge badge-lifetime">RÉCURRENT</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 50% récurrent = meilleur du marché image</span><br><span class="avis-pos">✓ Peu d'affiliés encore</span></td>
+        <td><div class="aff-link"><a href="https://www.imagine.art/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#9</td>
+        <td><div class="tool-name">NightCafe</div><div class="tool-desc">Image IA communautaire · hobbyistes</div></td>
+        <td><div class="users-val">~10M users</div><div class="users-prog"><span class="prog-stable">↔ 23% market share</span></div></td>
+        <td><div class="rev-val">~$10M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">15–20%</div><div class="comm-detail">sur crédits référés</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Facile d'accès</span><br><span class="avis-neg">✗ Panier moyen faible</span></td>
+        <td><div class="aff-link"><a href="https://nightcafe.studio/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#10</td>
+        <td><div class="tool-name">Stable Diffusion / Stability AI</div><div class="tool-desc">Open-source image gen · API + DreamStudio</div></td>
+        <td><div class="users-val">Millions d'installs</div><div class="users-prog"><span class="prog-stable">↔ usage via tiers</span></div></td>
+        <td><div class="rev-val">~$50M est.</div><div class="rev-note">Difficultés financières 2024</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Non public</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas d'affilié · open-source</span><br><span class="avis-pos">✓ Utile en contenu comparatif technique</span></td>
+        <td><div class="no-prog-sm">Open-source</div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="cat-separator"></div>
+
+<!-- ============================
+  6. AUTOMATISATION
+============================= -->
+<div class="section-block" id="automation">
+  <div class="section-title" style="color:#115e59;">
+    <div class="section-icon" style="background:#f0fdfa;">⚡</div>
+    <h2>Automatisation No-Code / Low-Code / Agents</h2>
+    <span class="section-count">8 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">Zapier</div><div class="tool-desc">#1 iPaaS · 8000+ apps · SMB dominant</div></td>
+        <td><div class="users-val">~5M users</div><div class="users-prog"><span class="prog-stable">↔ leader établi</span></div></td>
+        <td><div class="rev-val">$400M ARR</div><div class="rev-note">Valorisation $5B · 800 employés</div></td>
+        <td><span class="badge badge-ai-partiel">IA INTÉGRÉE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">AI Steps, Tables, Interfaces</div></td>
+        <td><div class="comm-rate">Pas de programme<br>cash public</div></td>
+        <td><span class="badge badge-partner">PARTNERS</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Frustration historique · pas d'affilié cash</span><br><span class="avis-pos">✓ Solution Partner pour agences</span></td>
+        <td><div class="partner-sm">Solution Partner</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">Make.com</div><div class="tool-desc">Automation visuelle · ex-Integromat</div></td>
+        <td><div class="users-val">~500K users</div><div class="users-prog"><span class="prog-up">↑ forte croissance</span></div></td>
+        <td><div class="rev-val">~$100M est.</div><div class="rev-note">Filiale Celonis</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Visual AI Workflow · LLM nodes</div></td>
+        <td><div class="comm-rate">35%</div><div class="comm-detail">récurrent · 12 mois · ouvert à tous</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">Non précisé</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Ouvert à tous sans sélection</span><br><span class="avis-neg">✗ Wise only + seuil 3 users</span></td>
+        <td><div class="aff-link"><a href="https://www.make.com/en/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">n8n</div><div class="tool-desc">Automation open-source · 174K⭐ GitHub</div></td>
+        <td><div class="users-val">230K+ actifs</div><div class="users-prog"><span class="prog-up">↑ x10 ARR YoY 2024-2025</span></div></td>
+        <td><div class="rev-val">$40M ARR</div><div class="rev-note">Valorisation $2,5B · 67 employés</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Agents IA · LLM nodes · RAG workflows</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 12 mois · Cloud uniquement</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">90j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Cookie 90j · communauté GitHub fidèle</span><br><span class="avis-neg">✗ Self-hosted = pas d'affiliation</span></td>
+        <td><div class="aff-link"><a href="https://n8n.io/affiliates/" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">Gumloop</div><div class="tool-desc">AI automation no-code · agents LLM</div></td>
+        <td><div class="users-val">~50K users</div><div class="users-prog"><span class="prog-up">↑ +400% 2024–2025</span></div></td>
+        <td><div class="rev-val">~$5M est.</div><div class="rev-note">$70,6M levée · Y Combinator</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">100% LLM-powered · Drag & Drop agents</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 12 mois · code promo inclus</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">Non précisé</td>
+        <td class="avis-cell"><span class="avis-pos">✓ YC-backed · produit IA-first</span><br><span class="avis-pos">✓ Co-promotion par l'équipe</span><br><span class="avis-neg">✗ 20% = dans la moyenne basse</span></td>
+        <td><div class="aff-link"><a href="https://www.gumloop.com/partners/apply-to-be-a-creator" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">Lindy AI</div><div class="tool-desc">Agents IA autonomes no-code</div></td>
+        <td><div class="users-val">~30K users</div><div class="users-prog"><span class="prog-up">↑ croissance rapide</span></div></td>
+        <td><div class="rev-val">~$5M est.</div><div class="rev-note">Fondé 2023</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Agents 100% autonomes · multi-tâches</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Programme en déploiement</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Forte croissance · peu d'affiliés</span><br><span class="avis-neg">✗ Programme récent peu documenté</span></td>
+        <td><div class="aff-link"><a href="https://www.lindy.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Activepieces</div><div class="tool-desc">Automation open-source · alt. Zapier</div></td>
+        <td><div class="users-val">~20K users</div><div class="users-prog"><span class="prog-up">↑ forte communauté dev</span></div></td>
+        <td><div class="rev-val">~$2M est.</div><div class="rev-note">Open-source + Cloud</div></td>
+        <td><span class="badge badge-ai-partiel">IA PARTIELLE</span></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent via PartnerStack</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">60j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Open-source = confiance dev</span><br><span class="avis-neg">✗ Très niche technique</span></td>
+        <td><div class="aff-link"><a href="https://www.activepieces.com/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#7</td>
+        <td><div class="tool-name">Clay</div><div class="tool-desc">Enrichissement data + outreach IA</div></td>
+        <td><div class="users-val">~50K users</div><div class="users-prog"><span class="prog-up">↑ $150M levée jan 2025</span></div></td>
+        <td><div class="rev-val">~$20M ARR</div><div class="rev-note">Valorisation $1,25B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Claygent AI · enrichissement automatisé</div></td>
+        <td><div class="comm-rate">Partenaires</div></td>
+        <td><span class="badge badge-partner">PARTENAIRES</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Produit viral B2B GTM</span><br><span class="avis-neg">✗ Pas de programme public</span></td>
+        <td><div class="partner-sm">Partenaires</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#8</td>
+        <td><div class="tool-name">GetResponse</div><div class="tool-desc">Email automation IA · 25 ans ancienneté</div></td>
+        <td><div class="users-val">~350K users</div><div class="users-prog"><span class="prog-stable">↔ stable</span></div></td>
+        <td><div class="rev-val">~$60M est.</div></td>
+        <td><span class="badge badge-ai-partiel">IA INTÉGRÉE</span></td>
+        <td><div class="comm-rate">40–60%</div><div class="comm-detail">récurrent · 12 mois · cookie 120j</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">120j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 40–60% + cookie 120j = combinaison rare</span></td>
+        <td><div class="aff-link"><a href="https://www.getresponse.com/affiliate-programs" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="cat-separator"></div>
+
+<!-- ============================
+  7. DESIGN
+============================= -->
+<div class="section-block" id="design">
+  <div class="section-title" style="color:#9f1239;">
+    <div class="section-icon" style="background:#fff1f2;">🖌️</div>
+    <h2>Design & Création Visuelle IA</h2>
+    <span class="section-count">6 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">Canva</div><div class="tool-desc">Design IA · 265M MAU · Magic Studio</div></td>
+        <td><div class="users-val">265M MAU</div><div class="users-prog"><span class="prog-up">↑ +47% YoY · 31M payants</span></div></td>
+        <td><div class="rev-val">$4B ARR</div><div class="rev-note">Valorisation $42B · Sydney</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Magic Studio · 800M usages IA/mois</div></td>
+        <td><div class="comm-rate">Jusqu'à $36</div><div class="comm-detail">par abonné Canva Pro</div></td>
+        <td><span class="badge badge-onetime">ONE-SHOT</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Conversion maximale (produit connu)</span><br><span class="avis-neg">✗ $36 fixe · marché saturé</span></td>
+        <td><div class="aff-link"><a href="https://www.canva.com/affiliates/" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">Adobe Creative Cloud</div><div class="tool-desc">Suite pro IA · Firefly · Photoshop</div></td>
+        <td><div class="users-val">30M+ abonnés CC</div><div class="users-prog"><span class="prog-stable">↔ +11% YoY</span></div></td>
+        <td><div class="rev-val">$21,5B</div><div class="rev-note">CA total Adobe · public NASDAQ</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">Firefly · Sensei · Generative Fill</div></td>
+        <td><div class="comm-rate">85% mois 1</div><div class="comm-detail">via Adobe Affiliate (Impact)</div></td>
+        <td><span class="badge badge-onetime">MOIS 1</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 85% mois 1 · panier élevé ($55+/m)</span><br><span class="avis-neg">✗ Pas de récurrent</span></td>
+        <td><div class="aff-link"><a href="https://www.adobe.com/affiliates.html" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">Figma</div><div class="tool-desc">Design collaboratif · $743M ARR</div></td>
+        <td><div class="users-val">~10M users</div><div class="users-prog"><span class="prog-up">↑ +31% YoY</span></div></td>
+        <td><div class="rev-val">$743M ARR</div><div class="rev-note">Acquis Adobe $20B (annulé) · IPO 2025</div></td>
+        <td><span class="badge badge-ai-partiel">IA INTÉGRÉE</span><div style="font-size:10px;margin-top:2px;color:var(--muted)">AI Features beta · pas encore IA-first</div></td>
+        <td><div class="comm-rate">Non public</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas de programme affilié public</span><br><span class="avis-pos">✓ Utile en comparatif B2B design</span></td>
+        <td><div class="no-prog-sm">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">Gamma App</div><div class="tool-desc">Présentations IA en secondes · slides</div></td>
+        <td><div class="users-val">~3M users</div><div class="users-prog"><span class="prog-up">↑ forte viralité 2024-25</span></div></td>
+        <td><div class="rev-val">~$10M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Via PartnerStack · $50 seuil</div></td>
+        <td><span class="badge badge-12m">12 MOIS</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Wow effect garanti · croissance</span><br><span class="avis-neg">✗ Conditions peu documentées</span></td>
+        <td><div class="aff-link"><a href="https://gamma.app/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">Looka</div><div class="tool-desc">Logo IA + branding kit + site web</div></td>
+        <td><div class="users-val">~2M users</div><div class="users-prog"><span class="prog-up">↑ niche création d'entreprises</span></div></td>
+        <td><div class="rev-val">~$15M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">25%</div><div class="comm-detail">par vente · via ShareASale</div></td>
+        <td><span class="badge badge-onetime">PAR VENTE</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Niche entrepreneurs peu concurrencée</span><br><span class="avis-neg">✗ One-shot uniquement</span></td>
+        <td><div class="aff-link"><a href="https://looka.com/affiliates" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Logome</div><div class="tool-desc">Logo IA + brand kit · génération rapide</div></td>
+        <td><div class="users-val">~500K users</div><div class="users-prog"><span class="prog-up">↑ croissance récente</span></div></td>
+        <td><div class="rev-val">~$5M est.</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">50%</div><div class="comm-detail">par vente · via PartnerStack</div></td>
+        <td><span class="badge badge-onetime">PAR VENTE</span></td>
+        <td class="cookie-val">30j</td>
+        <td class="avis-cell"><span class="avis-pos">✓ 50% = top du marché design branding</span></td>
+        <td><div class="aff-link"><a href="https://logome.ai/affiliate" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="cat-separator"></div>
+
+<!-- ============================
+  8. LLMs / IA GÉNÉRIQUES
+============================= -->
+<div class="section-block" id="llm">
+  <div class="section-title" style="color:#1c1917;">
+    <div class="section-icon" style="background:#fafaf9;">🧠</div>
+    <h2>LLMs & IA Génériques (Chatbots grand public)</h2>
+    <span class="section-count">8 outils</span>
+  </div>
+  <div class="section-note">Note : Ces outils dominent l'usage mais ont quasi-unanimement fermé leur affiliation individuelle. Utiles pour le contenu comparatif pour rediriger vers des alternatives affiliables.</div>
+  <table class="aff-table">
+    <thead><tr><th>#</th><th style="width:120px;">Outil</th><th style="width:90px;">Utilisateurs</th><th style="width:75px;">CA estimé</th><th>IA intégrée</th><th style="width:90px;">Commission</th><th>Durée</th><th>Cookie</th><th style="width:150px;">Avis terrain</th><th>Lien</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="rank-cell rank-1">#1</td>
+        <td><div class="tool-name">ChatGPT / OpenAI</div><div class="tool-desc">#1 mondial · 5,8B visites/mois août 2025</div></td>
+        <td><div class="users-val">388M MAU</div><div class="users-prog"><span class="prog-up">↑ 69% du trafic IA mondial</span></div></td>
+        <td><div class="rev-val">~$4B ARR</div><div class="rev-note">Valorisation $300B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Aucun</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas de programme affilié public</span><br><span class="avis-pos">✓ Meilleur angle : "alternative à ChatGPT"</span></td>
+        <td><div class="no-prog-sm">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-2">#2</td>
+        <td><div class="tool-name">Google Gemini</div><div class="tool-desc">IA Google · 700M visites/mois</div></td>
+        <td><div class="users-val">>700M visites/m</div><div class="users-prog"><span class="prog-up">↑ #1 app downloads</span></div></td>
+        <td><div class="rev-val">Via Google</div><div class="rev-note">Google Cloud IA > $12B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Via Workspace</div></td>
+        <td><span class="badge badge-partner">RESELLERS</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas d'affilié individuel</span></td>
+        <td><div class="no-prog-sm">Google Partners</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-3">#3</td>
+        <td><div class="tool-name">Claude / Anthropic</div><div class="tool-desc">+18,7% trafic en août 2025 · context 1M</div></td>
+        <td><div class="users-val">~50M MAU</div><div class="users-prog"><span class="prog-up">↑ +18,7% MoM août 2025</span></div></td>
+        <td><div class="rev-val">~$800M ARR</div><div class="rev-note">Valorisation $61B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Enterprise seulement</div></td>
+        <td><span class="badge badge-partner">ENTERPRISE</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas d'affilié individuel</span><br><span class="avis-pos">✓ Très cité comparatifs IA</span></td>
+        <td><div class="no-prog-sm">Partner Network</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#4</td>
+        <td><div class="tool-name">Perplexity AI</div><div class="tool-desc">IA Search · 15M users · $9B valorisation</div></td>
+        <td><div class="users-val">~15M users</div><div class="users-prog"><span class="prog-up">↑ +300% YoY 2025</span></div></td>
+        <td><div class="rev-val">~$100M ARR</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">$10 + 10%</div><div class="comm-detail">récurrent à vie via Dub.co</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td class="cookie-val">Via Dub</td>
+        <td class="avis-cell"><span class="avis-pos">✓ Seul LLM grand public avec affilié ouvert</span><br><span class="avis-neg">✗ $2/m récurrent = faible valeur brute</span></td>
+        <td><div class="aff-link"><a href="https://partners.dub.co/perplexity" target="_blank">→ Rejoindre</a></div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#5</td>
+        <td><div class="tool-name">Microsoft Copilot</div><div class="tool-desc">IA Microsoft 365 · Windows + Office</div></td>
+        <td><div class="users-val">> 1B via M365</div><div class="users-prog"><span class="prog-up">↑ intégration Windows</span></div></td>
+        <td><div class="rev-val">Via Microsoft</div><div class="rev-note">M365 Business > $70B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Via MS Partners</div></td>
+        <td><span class="badge badge-partner">MS PARTNERS</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas d'affilié individuel simple</span></td>
+        <td><div class="partner-sm">MS Partners</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#6</td>
+        <td><div class="tool-name">Mistral AI</div><div class="tool-desc">LLM européen · $400M ARR 2025</div></td>
+        <td><div class="users-val">~5M users</div><div class="users-prog"><span class="prog-up">↑ forte croissance EU</span></div></td>
+        <td><div class="rev-val">$400M ARR</div><div class="rev-note">Valorisation $6B</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Non public</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas de programme affilié</span><br><span class="avis-pos">✓ Angle RGPD/souveraineté fort</span></td>
+        <td><div class="no-prog-sm">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#7</td>
+        <td><div class="tool-name">DeepSeek</div><div class="tool-desc">LLM chinois open-source · disruption 2025</div></td>
+        <td><div class="users-val">~70M app users</div><div class="users-prog"><span class="prog-down">↓ -50% depuis mai 2025</span></div></td>
+        <td><div class="rev-val">Gratuit / API</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Aucun</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Open-source · pas de revenu SaaS</span><br><span class="avis-pos">✓ Bon pour comparatif coût/performance</span></td>
+        <td><div class="no-prog-sm">Open-source</div></td>
+      </tr>
+      <tr>
+        <td class="rank-cell rank-other">#8</td>
+        <td><div class="tool-name">xAI Grok</div><div class="tool-desc">IA X (Twitter) · Premium requis</div></td>
+        <td><div class="users-val">Via X Premium</div><div class="users-prog"><span class="prog-stable">↔ lié à Twitter usage</span></div></td>
+        <td><div class="rev-val">Via X Corp</div></td>
+        <td><span class="badge badge-ai-oui">IA NATIVE</span></td>
+        <td><div class="comm-rate">Aucun</div></td>
+        <td><span class="badge badge-none">AUCUN</span></td>
+        <td class="cookie-val">—</td>
+        <td class="avis-cell"><span class="avis-neg">✗ Pas de programme affilié</span></td>
+        <td><div class="no-prog-sm">Pas de programme</div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- GEM BOX -->
+<div class="gem-box">
+  <div class="gem-icon">💎</div>
+  <div>
+    <div class="gem-title">Pépites — les programmes sous-exploités avec le meilleur ratio effort/revenu</div>
+    <div class="gem-body">
+      <strong>ImagineArt</strong> : 50% récurrent + cookie 60j sur marché image — quasi-aucun affilié francophone. <strong>SE Ranking</strong> : 30% lifetime + 120j cookie — alternatif à Semrush avec très peu de contenu affilié. <strong>Krisp AI</strong> : 40% sur 12 mois + 90j cookie — niche remote work quasi-vierge. <strong>Gumloop</strong> : produit IA-first YC, co-promotion par l'équipe — affilié idéal pour audience automation. <strong>Castmagic</strong> : 30% sur 18 mois niche podcasters — aucune concurrence en français. <strong>Repurpose.io</strong> : 50% récurrent 12 mois, explicable en une phrase. <strong>Magnific (Freepik)</strong> : 30% lifetime sur outil upscaling unique + 700K designers utilisateurs.
+    </div>
+  </div>
+</div>
+
+<!-- RED FLAG BOX -->
+<div class="redflag-box">
+  <div class="redflag-icon">🚩</div>
+  <div>
+    <div class="redflag-title">Red Flags — Les pièges les plus courants identifiés terrain</div>
+    <div class="redflag-body">
+      <ul class="rf-list">
+        <li><strong>ChatGPT, Claude, Gemini, Grok, DeepSeek, Mistral</strong> — les LLMs les plus puissants = zéro affiliation individuelle. Utiles uniquement pour le trafic comparatif.</li>
+        <li><strong>Zapier</strong> — #1 de l'automation à $400M ARR mais AUCUN programme cash. Frustration massive des affiliés documentée sur APDB.</li>
+        <li><strong>Ahrefs</strong> — programme fermé depuis 2019 sans explication. Le #2 mondial du SEO est inaccessible en affiliation.</li>
+        <li><strong>Midjourney, Krea AI, Luma AI, Pika Labs, Runway</strong> — les meilleurs outils image/vidéo IA n'ont pas (ou peu) de programmes publics ouverts.</li>
+        <li><strong>Figma, Canva ($36 one-shot)</strong> — massivement utilisés mais extrêmement concurrentiels en contenu affilié. ROI contenu très faible.</li>
+        <li><strong>Copy.ai, Adobe CC</strong> — commissions hautes MAIS one-shot uniquement. Pas de rente possible.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- COPY -->
+<div class="copy-wrap">
+  <h3>Post LinkedIn prêt à copier — angle "Les vrais chiffres"</h3>
+  <textarea id="postText2">━━━━━━━━━━
+Les outils IA les plus utilisés ne paient pas d'affiliation.
+
+ChatGPT : 388M MAU — 0 programme.
+Claude : $800M ARR — 0 programme individuel.
+Midjourney : $500M CA — invitation uniquement.
+━━━━━━━━━━
+Pendant ce temps, les vrais cash machines :
+
+💰 ElevenLabs — $500M ARR · 22–55% commission
+💰 Notion — $600M ARR · 50% sur 12 mois
+💰 Canva — $4B ARR · $36 fixe (mais saturé)
+💰 Make.com — 35% sur 12 mois · ouvert à tous
+━━━━━━━━━━
+💎 Les pépites méconnues :
+
+→ ImagineArt : 50% récurrent · peu d'affiliés
+→ SE Ranking : 30% à vie + cookie 120j
+→ Krisp AI : 40% + cookie 90j · niche remote work
+→ Gumloop : IA-native · co-promo par l'équipe
+━━━━━━━━━━
+🚩 À éviter :
+❌ Zapier ($400M ARR mais 0 programme cash)
+❌ Ahrefs (fermé depuis 2019, toujours cherché)
+❌ Figma/Canva (saturés, one-shot only)
+━━━━━━━━━━
+La règle : plus un outil est connu, moins il a besoin de toi.
+
+Tableau complet (60+ outils, CA, users, affiliation) → en commentaire 👇
+
+#AffiliationIA #MachineARevenu #PassiveIncome #NoCode #AITools</textarea>
+  <button class="btn-copy" onclick="navigator.clipboard.writeText(document.getElementById('postText2').value).then(()=>{this.textContent='✓ Copié !';setTimeout(()=>{this.textContent='Copier le post'},2000)})">Copier le post</button>
+</div>
+
+<!-- FOOTER -->
+<div class="page-footer">
+  <strong>Sources :</strong> Sacra.com (revenus/valorisations), SimilarWeb (trafic), a16z Top 100 Gen AI Apps (6e édition mars 2026), Crunchbase, GetLatka, TechCrunch, CNBC, pages officielles programmes d'affiliation, affiliate.watch, PartnerStack Marketplace, APDB. Données vérifiées mai 2026. <br><strong>Avertissement :</strong> Les chiffres de CA sont des estimations d'analystes tiers sauf mention contraire. Les conditions d'affiliation peuvent évoluer sans préavis.
+</div>
+
+</body>
+</html>

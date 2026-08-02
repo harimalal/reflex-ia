@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Machine à Affiliation IA 2026 — 60+ programmes classés par catégorie</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #0f0f0f;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --accent: #1a56db;
+    --accent-soft: #eff6ff;
+    --gold: #d97706;
+    --gold-soft: #fffbeb;
+    --green: #059669;
+    --green-soft: #ecfdf5;
+    --red: #dc2626;
+    --red-soft: #fef2f2;
+    --purple: #7c3aed;
+    --purple-soft: #f5f3ff;
+    --orange: #ea580c;
+    --orange-soft: #fff7ed;
+    --teal: #0d9488;
+    --teal-soft: #f0fdfa;
+    --indigo: #4338ca;
+    --pink: #db2777;
+    --slate: #475569;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* HEADER */
+  .page-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%);
+    color: #fff;
+    padding: 52px 40px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  .page-header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .header-eyebrow {
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #93c5fd;
+    margin-bottom: 14px;
+  }
+  .page-header h1 {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+    max-width: 700px;
+  }
+  .page-header h1 em {
+    font-style: normal;
+    color: #60a5fa;
+  }
+  .header-sub {
+    color: #94a3b8;
+    font-size: 15px;
+    max-width: 620px;
+    margin-bottom: 28px;
+  }
+  .header-stats {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+  .hstat {
+    text-align: center;
+  }
+  .hstat-num {
+    display: block;
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+  }
+  .hstat-label {
+    font-size: 11px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* LEGEND & NAV */
+  .legend-bar {
+    background: #f8fafc;
+    border-bottom: 1px solid var(--border);
+    padding: 16px 40px;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .legend-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+  .badge-lifetime { background: #fef9c3; color: #854d0e; border: 1px solid #fde047; }
+  .badge-12m { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+  .badge-24m { background: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+  .badge-onetime { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+  .badge-none { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+  .badge-partner { background: #ede9fe; color: #5b21b6; border: 1px solid #c4b5fd; }
+
+  /* CATEGORY NAV */
+  .cat-nav {
+    padding: 14px 40px;
+    background: #fff;
+    border-bottom: 2px solid #0f172a;
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .cat-nav-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-right: 6px;
+  }
+  .cat-pill {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1.5px solid transparent;
+    transition: all 0.15s;
+    font-family: 'Georgia', serif;
+  }
+  .cat-pill:hover { transform: translateY(-1px); }
+
+  /* SECTION TITLE */
+  .section-block {
+    padding: 0 40px 40px;
+  }
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 28px 0 18px;
+    border-bottom: 2px solid currentColor;
+    margin-bottom: 20px;
+  }
+  .section-icon {
+    width: 36px; height: 36px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .section-title h2 {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+  }
+  .section-count {
+    margin-left: auto;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: 'Courier New', monospace;
+    opacity: 0.6;
+  }
+
+  /* TABLE */
+  .aff-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .aff-table thead tr {
+    background: #0f172a;
+    color: #fff;
+  }
+  .aff-table th {
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-family: 'Courier New', monospace;
+    white-space: nowrap;
+  }
+  .aff-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .aff-table tbody tr:hover { background: #f8fafc; }
+  .aff-table tbody tr:last-child td { border-bottom: none; }
+
+  .tool-name {
+    font-weight: 700;
+    font-size: 13px;
+    color: #0f172a;
+    white-space: nowrap;
+  }
+  .tool-desc {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+    line-height: 1.4;
+  }
+
+  .comm-rate {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--green);
+    white-space: nowrap;
+  }
+  .comm-detail {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .cookie-val {
+    font-family: 'Courier New', monospace;
+    font-weight: 700;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .cond-list {
+    font-size: 11px;
+    color: #374151;
+    line-height: 1.5;
+  }
+  .cond-list li { list-style: none; padding-left: 0; }
+  .cond-list li::before { content: "· "; color: var(--muted); }
+
+  .comment-cell {
+    font-size: 11px;
+    color: #374151;
+    line-height: 1.5;
+    max-width: 200px;
+  }
+  .comment-pos { color: var(--green); font-weight: 600; }
+  .comment-neg { color: var(--red); font-weight: 600; }
+
+  .aff-link a {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #0f172a;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    font-family: 'Courier New', monospace;
+    transition: background 0.15s;
+  }
+  .aff-link a:hover { background: var(--accent); }
+  .no-prog {
+    display: inline-block;
+    padding: 4px 10px;
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    font-family: 'Courier New', monospace;
+  }
+
+  /* GEM BOX */
+  .gem-box {
+    background: linear-gradient(135deg, #fefce8, #fef9c3);
+    border: 2px solid #fde047;
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 28px 40px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .gem-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+  .gem-title { font-size: 13px; font-weight: 700; color: #854d0e; margin-bottom: 4px; }
+  .gem-body { font-size: 12px; color: #713f12; line-height: 1.6; }
+
+  /* RED FLAG BOX */
+  .redflag-box {
+    background: #fef2f2;
+    border: 2px solid #fca5a5;
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 0 40px 28px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .redflag-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+  .redflag-title { font-size: 13px; font-weight: 700; color: #991b1b; margin-bottom: 4px; }
+  .redflag-body { font-size: 12px; color: #7f1d1d; line-height: 1.6; }
+  .redflag-list { list-style: none; }
+  .redflag-list li { padding: 2px 0; }
+  .redflag-list li::before { content: "✗ "; color: var(--red); font-weight: 700; }
+
+  /* FOOTER */
+  .page-footer {
+    background: #0f172a;
+    color: #475569;
+    padding: 30px 40px;
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 40px;
+  }
+  .page-footer strong { color: #94a3b8; }
+
+  /* COPY BUTTON */
+  .copy-wrap {
+    margin: 0 40px 0;
+    padding: 20px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .copy-wrap h3 { font-size: 13px; font-weight: 700; margin-bottom: 10px; color: #0f172a; }
+  .copy-wrap textarea {
+    width: 100%;
+    height: 120px;
+    font-size: 12px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    resize: vertical;
+    font-family: 'Georgia', serif;
+    background: #fff;
+    color: #0f172a;
+  }
+  .btn-copy {
+    margin-top: 8px;
+    padding: 8px 16px;
+    background: #0f172a;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Georgia', serif;
+  }
+  .btn-copy:hover { background: #1e40af; }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .page-header, .legend-bar, .cat-nav, .section-block, .gem-box, .redflag-box, .copy-wrap { padding-left: 16px; padding-right: 16px; }
+    .gem-box, .redflag-box, .copy-wrap { margin-left: 16px; margin-right: 16px; }
+    .aff-table { font-size: 11px; }
+    .aff-table th, .aff-table td { padding: 8px 8px; }
+    .header-stats { gap: 16px; }
+    .page-header h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="page-header">
+  <div class="header-eyebrow">INTELLIGENCE ARTIFICIELLE × AFFILIATION — MAI 2026</div>
+  <h1>Machine à Affiliation IA<br><em>60+ programmes classés par catégorie</em></h1>
+  <p class="header-sub">Tous les programmes d'affiliation des outils IA — génériques et spécialisés — avec commissions, conditions, durée cookie et avis terrain. Mis à jour mai 2026.</p>
+  <div class="header-stats">
+    <div class="hstat"><span class="hstat-num">62</span><span class="hstat-label">Outils analysés</span></div>
+    <div class="hstat"><span class="hstat-num">11</span><span class="hstat-label">Catégories</span></div>
+    <div class="hstat"><span class="hstat-num">50%</span><span class="hstat-label">Commission max</span></div>
+    <div class="hstat"><span class="hstat-num">180j</span><span class="hstat-label">Cookie max</span></div>
+  </div>
+</div>
+
+<!-- LEGEND -->
+<div class="legend-bar">
+  <span class="legend-label">Durée commission :</span>
+  <span class="badge badge-lifetime">À VIE</span>
+  <span class="badge badge-24m">24 mois</span>
+  <span class="badge badge-12m">12 mois</span>
+  <span class="badge badge-onetime">One-shot</span>
+  <span class="badge badge-partner">Partenaire seulement</span>
+  <span class="badge badge-none">Pas de programme</span>
+</div>
+
+<!-- CAT NAV -->
+<div class="cat-nav">
+  <span class="cat-nav-label">Catégories :</span>
+  <a class="cat-pill" href="#redaction" style="background:#eff6ff;color:#1d4ed8;border-color:#93c5fd;">Rédaction IA</a>
+  <a class="cat-pill" href="#seo" style="background:#f0fdf4;color:#166534;border-color:#86efac;">SEO / Recherche</a>
+  <a class="cat-pill" href="#video" style="background:#fdf4ff;color:#7e22ce;border-color:#d8b4fe;">Vidéo IA</a>
+  <a class="cat-pill" href="#voix" style="background:#fff7ed;color:#9a3412;border-color:#fdba74;">Voix IA</a>
+  <a class="cat-pill" href="#image" style="background:#fdf2f8;color:#9d174d;border-color:#f9a8d4;">Image IA</a>
+  <a class="cat-pill" href="#automation" style="background:#f0fdfa;color:#115e59;border-color:#5eead4;">Automatisation</a>
+  <a class="cat-pill" href="#chatbot" style="background:#fefce8;color:#854d0e;border-color:#fde047;">Chatbot / Agents</a>
+  <a class="cat-pill" href="#productivite" style="background:#f5f3ff;color:#5b21b6;border-color:#c4b5fd;">Productivité</a>
+  <a class="cat-pill" href="#code" style="background:#f8fafc;color:#334155;border-color:#94a3b8;">Code IA</a>
+  <a class="cat-pill" href="#crm" style="background:#fff1f2;color:#9f1239;border-color:#fda4af;">CRM / Marketing</a>
+  <a class="cat-pill" href="#generiques" style="background:#fafaf9;color:#1c1917;border-color:#d6d3d1;">IA Génériques</a>
+</div>
+
+<!-- ============================
+  1. RÉDACTION IA
+============================= -->
+<div class="section-block" id="redaction">
+  <div class="section-title" style="color:#1d4ed8;">
+    <div class="section-icon" style="background:#eff6ff;">✍️</div>
+    <h2>Rédaction & Copywriting IA</h2>
+    <span class="section-count">10 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead>
+      <tr>
+        <th style="width:140px;">Outil</th>
+        <th style="width:110px;">Commission</th>
+        <th>Durée</th>
+        <th style="width:80px;">Cookie</th>
+        <th style="width:160px;">Conditions clés</th>
+        <th style="width:190px;">Avis terrain</th>
+        <th style="width:100px;">Lien programme</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">Jasper AI</div><div class="tool-desc">Rédaction IA enterprise Dell, IBM</div></td>
+        <td><div class="comm-rate">25–30%</div><div class="comm-detail">récurrent · monte à 30% après 100 conversions</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">14 jours</span></td>
+        <td><ul class="cond-list"><li>Approbation manuelle</li><li>Pas sur plans Enterprise</li><li>Via FirstPromoter</li><li>Seuil : $50</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Marque reconnue, taux de conversion solide</span><br><span class="comment-neg">✗ Cookie 14j trop court selon affiliés Reddit</span><br><span class="comment-neg">✗ Commission stoppée à 12 mois</span></div></td>
+        <td><div class="aff-link"><a href="https://www.jasper.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Writesonic</div><div class="tool-desc">SEO content, Article Writer 6, Chatsonic</div></td>
+        <td><div class="comm-rate">30–40%</div><div class="comm-detail">récurrent · monte à 40% top affiliés</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Site actif requis (review)</li><li>Approbation ~48h</li><li>Via Tapfiliate</li><li>Paiement PayPal</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Lifetime commission = meilleur modèle long terme</span><br><span class="comment-pos">✓ Cookie 90j généreux</span><br><span class="comment-neg">✗ Critiques sur crédits confus côté user</span></div></td>
+        <td><div class="aff-link"><a href="https://writesonic.com/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Rytr</div><div class="tool-desc">Court & long format, 40+ templates</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie · env. $9–$29/mois plans</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Approbation facile</li><li>Paiement PayPal</li><li>Seuil : $50</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Lifetime + entrée de gamme = conversion facile</span><br><span class="comment-neg">✗ Panier moyen faible ($9–$29)</span></div></td>
+        <td><div class="aff-link"><a href="https://rytr.me/?via=affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Copy.ai</div><div class="tool-desc">Marketeurs, 90+ templates campagnes</div></td>
+        <td><div class="comm-rate">45%</div><div class="comm-detail">first month only · plans à $49+</div></td>
+        <td><span class="badge badge-onetime">Mois 1 uniquement</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Accès direct (pas approbation)</li><li>Via PartnerStack</li><li>Paiement: Stripe/PayPal</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ One-shot seulement — mauvais long terme</span><br><span class="comment-pos">✓ Plans à $49+ donc payout décent au départ</span></div></td>
+        <td><div class="aff-link"><a href="https://www.copy.ai/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">QuillBot</div><div class="tool-desc">Paraphrase, résumé, citations — étudiants</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · tiered par durée abonnement</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via Impact Radius</li><li>Volume d'audience nécessaire</li><li>Cookie 30j court</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Taux de conversion élevé (base étudiante)</span><br><span class="comment-neg">✗ Cookie 30j limite les conversions tardives</span></div></td>
+        <td><div class="aff-link"><a href="https://quillbot.com/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Grammarly</div><div class="tool-desc">Grammar + IA · 30M+ users</div></td>
+        <td><div class="comm-rate">$20 / Premium<br>$0,20 / Free</div><div class="comm-detail">fixe par lead</div></td>
+        <td><span class="badge badge-onetime">Fixe one-shot</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Via Impact Radius</li><li>Volume requis pour accès</li><li>Approbation manuelle</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Conversion massive (produit connu)</span><br><span class="comment-pos">✓ Paiement aussi sur compte gratuit</span><br><span class="comment-neg">✗ $20 fixe · pas de récurrent</span></div></td>
+        <td><div class="aff-link"><a href="https://www.grammarly.com/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">TextCortex</div><div class="tool-desc">Multi-LLM writing assistant</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Inscription directe</li><li>Dashboard dédié</li><li>Paiement PayPal</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Lifetime 30% · modèle solide</span><br><span class="comment-neg">✗ Moins connu que Jasper → conversion plus difficile</span></div></td>
+        <td><div class="aff-link"><a href="https://textcortex.com/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Anyword</div><div class="tool-desc">Copywriting IA prédictif, scores performance</div></td>
+        <td><div class="comm-rate">40%</div><div class="comm-detail">récurrent à vie</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Via Rewardful</li><li>Seuil : $100</li><li>Paiement mensuel PayPal</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 40% lifetime = top du marché rédaction</span><br><span class="comment-pos">✓ Différenciation via scores prédictifs</span></div></td>
+        <td><div class="aff-link"><a href="https://anyword.com/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Frase.io</div><div class="tool-desc">Brief SEO + rédaction intégrés</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 60-day cookie</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Approbation manuelle</li><li>Niche SEO très ciblée</li><li>Via PartnerStack</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Conversion forte sur audience SEO</span><br><span class="comment-neg">✗ Niche étroite hors SEO</span></div></td>
+        <td><div class="aff-link"><a href="https://www.frase.io/affiliates/" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">AdCreative.ai</div><div class="tool-desc">Visuels pub IA · 3M+ marketeurs</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie · via PartnerStack</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Clients Snap, Philips</li><li>Paiement mensuel</li><li>Seuil : $50</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Excellent pour audience marketing/ads</span><br><span class="comment-pos">✓ Lifetime récurrent, bon panier moyen</span></div></td>
+        <td><div class="aff-link"><a href="https://adcreative.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  2. SEO / RECHERCHE
+============================= -->
+<div class="section-block" id="seo">
+  <div class="section-title" style="color:#166534;">
+    <div class="section-icon" style="background:#f0fdf4;">🔍</div>
+    <h2>SEO & Recherche IA</h2>
+    <span class="section-count">6 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">Semrush</div><div class="tool-desc">SEO all-in-one · leader du marché</div></td>
+        <td><div class="comm-rate">$200 / vente<br>$10 / trial</div><div class="comm-detail">one-shot fixe élevé</div></td>
+        <td><span class="badge badge-onetime">Fixe one-shot</span></td>
+        <td><span class="cookie-val">120 jours</span></td>
+        <td><ul class="cond-list"><li>Via Impact Radius</li><li>Virement / PayPal</li><li>Plans $130–$500+/mois</li><li>Seuil : $50</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ $200 fixe · marque ultra-connue</span><br><span class="comment-pos">✓ Cookie 120j = référence marché</span><br><span class="comment-neg">✗ Pas de récurrent = pas de rente</span></div></td>
+        <td><div class="aff-link"><a href="https://www.semrush.com/partner/affiliate/" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Surfer SEO</div><div class="tool-desc">Content optimiser + keyword research IA</div></td>
+        <td><div class="comm-rate">Jusqu'à 125%<br>CPA</div><div class="comm-detail">75% mensuel · 15% annuel premier abonnement</div></td>
+        <td><span class="badge badge-onetime">CPA variable</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Via PartnerStack</li><li>Clients : Shopify, Jasper</li><li>150K marketeurs</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 75% premier mois = paiement massif immédiat</span><br><span class="comment-neg">✗ Structure complexe, pas de récurrent long terme</span></div></td>
+        <td><div class="aff-link"><a href="https://surferseo.com/affiliate/" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Ahrefs</div><div class="tool-desc">Backlinks, keywords, audit · #2 mondial</div></td>
+        <td><div class="comm-rate">Fermé</div><div class="comm-detail">Programme arrêté en 2019</div></td>
+        <td><span class="badge badge-none">PAS DE PROGRAMME</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Programme stoppé 2019</li><li>Pas d'affiliation individuelle</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Frustration importante des affiliés lors de la fermeture</span><br><span class="comment-pos">✓ Utile en comparatif pour rediriger vers Semrush</span></div></td>
+        <td><div class="no-prog">Programme fermé</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Perplexity AI</div><div class="tool-desc">IA Search avec citations live</div></td>
+        <td><div class="comm-rate">$10 fixe<br>+ 10%</div><div class="comm-detail">$10 à l'inscription + 10% mensuel récurrent</div></td>
+        <td><span class="badge badge-lifetime">À VIE récurrent</span></td>
+        <td><span class="cookie-val">Via Dub.co</span></td>
+        <td><ul class="cond-list"><li>Via Dub Partners</li><li>Lancé début 2026</li><li>Référé reçoit 1 mois gratuit</li><li>Plan Pro : $20/mois</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Programme récent, croissance forte</span><br><span class="comment-pos">✓ Référé reçoit 1 mois gratuit → conversion facilitée</span><br><span class="comment-neg">✗ $2/mois récurrent = faible en valeur brute</span></div></td>
+        <td><div class="aff-link"><a href="https://partners.dub.co/perplexity" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">SE Ranking</div><div class="tool-desc">SEO plateforme alternative Semrush</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">120 jours</span></td>
+        <td><ul class="cond-list"><li>Cookie 120j très généreux</li><li>Via PartnerStack</li><li>Support marketing dédié</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Lifetime + cookie 120j = combinaison exceptionnelle</span><br><span class="comment-pos">✓ Alternative crédible à Semrush, moins concurrentielle</span></div></td>
+        <td><div class="aff-link"><a href="https://seranking.com/affiliate.html" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">GetGenie AI</div><div class="tool-desc">SEO + rédaction IA pour WordPress</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · niche WP forte</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Plugin WordPress natif</li><li>Approbation 48h</li><li>Paiement PayPal</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Niche WordPress très ciblée et convertissante</span><br><span class="comment-neg">✗ Moins connu, demande du contenu éducatif</span></div></td>
+        <td><div class="aff-link"><a href="https://getgenie.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  3. VIDÉO IA
+============================= -->
+<div class="section-block" id="video">
+  <div class="section-title" style="color:#7e22ce;">
+    <div class="section-icon" style="background:#fdf4ff;">🎬</div>
+    <h2>Vidéo IA (génération & édition)</h2>
+    <span class="section-count">8 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">InVideo AI</div><div class="tool-desc">Scripts → vidéos finies, avatars</div></td>
+        <td><div class="comm-rate">50% mois 1<br>25% annuel</div><div class="comm-detail">50% premier mois mensuel · 25% abonnement annuel</div></td>
+        <td><span class="badge badge-onetime">Mois 1 / Année 1</span></td>
+        <td><span class="cookie-val">4 mois</span></td>
+        <td><ul class="cond-list"><li>Cookie 120j = record vidéo</li><li>Via PartnerStack</li><li>Marketing assets fournis</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 50% premier mois = très fort en one-shot</span><br><span class="comment-pos">✓ Cookie 4 mois exceptionnel pour vidéo</span><br><span class="comment-neg">✗ Pas de récurrent long terme</span></div></td>
+        <td><div class="aff-link"><a href="https://invideo.io/affiliate/" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Synthesia</div><div class="tool-desc">Avatars IA enterprise, vidéos multilingues</div></td>
+        <td><div class="comm-rate">20–25%</div><div class="comm-detail">récurrent · 20% plans perso · 25% selon tier</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>ISO certifié → clients enterprise</li><li>Plans $22–$67+/mois</li><li>Approbation manuelle</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Enterprise = panier moyen élevé</span><br><span class="comment-pos">✓ Rétention client très haute → 12 mois bien valorisés</span><br><span class="comment-neg">✗ Marché B2B = cycle de vente long</span></div></td>
+        <td><div class="aff-link"><a href="https://www.synthesia.io/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">HeyGen</div><div class="tool-desc">Avatars réalistes, voice cloning, doublage</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Vidéo illimitée sur plans payants</li><li>Forte demande créateurs</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Croissance virale, produit "wow effect"</span><br><span class="comment-pos">✓ Facile à démontrer via tutoriels</span></div></td>
+        <td><div class="aff-link"><a href="https://www.heygen.com/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Pictory</div><div class="tool-desc">Blog → vidéo auto, sous-titres IA</div></td>
+        <td><div class="comm-rate">20–50%</div><div class="comm-detail">récurrent + 2-tier disponible</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Programme 2 niveaux</li><li>Approbation 24h</li><li>Via PartnerStack</li><li>Rating : 90/100 (affiliate.watch)</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 2-tier = revenu sur sous-affiliés</span><br><span class="comment-pos">✓ Très bien noté par la communauté affiliés</span><br><span class="comment-neg">✗ Marché concurrentiel (InVideo, Synthesia)</span></div></td>
+        <td><div class="aff-link"><a href="https://pictory.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Descript</div><div class="tool-desc">Édition audio/vidéo + transcription IA</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Feature Overdub (voice clone)</li><li>Content creators ciblés</li><li>Approbation manuelle</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Produit multi-usage (voice + video + transcript)</span><br><span class="comment-neg">✗ Concurrence Riverside, CapCut forte</span></div></td>
+        <td><div class="aff-link"><a href="https://www.descript.com/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Runway ML</div><div class="tool-desc">Génération vidéo IA avancée (Gen-3)</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Programme en cours de déploiement</div></td>
+        <td><span class="badge badge-partner">Partenaires seulement</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Partenariats créateurs sélectifs</li><li>Pas de programme public</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Pas de programme affilié ouvert au public</span><br><span class="comment-pos">✓ Produit exceptionnel pour du contenu organique</span></div></td>
+        <td><div class="no-prog">Sur invitation</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Lumen5</div><div class="tool-desc">Blog/article → vidéo automatisée</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Programme partenaire actif</div></td>
+        <td><span class="badge badge-partner">Via partenaires</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Inscription via lumen5.com/partners</li><li>Contenu marketeurs B2B</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Cas d'usage très simple à expliquer</span><br><span class="comment-neg">✗ Taux peu connu, peu de retours affiliés</span></div></td>
+        <td><div class="aff-link"><a href="https://lumen5.com/partners" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Repurpose.io</div><div class="tool-desc">Repurposing multiplateforme automatisé</div></td>
+        <td><div class="comm-rate">50%</div><div class="comm-detail">récurrent · programme très généreux</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Approbation directe</li><li>Paiement mensuel PayPal</li><li>Plans $25–$99/mois</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 50% = top du marché vidéo</span><br><span class="comment-pos">✓ Audience podcast/YouTube = niche parfaite</span></div></td>
+        <td><div class="aff-link"><a href="https://repurpose.io/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  4. VOIX IA
+============================= -->
+<div class="section-block" id="voix">
+  <div class="section-title" style="color:#9a3412;">
+    <div class="section-icon" style="background:#fff7ed;">🎙️</div>
+    <h2>Voix IA (TTS, Voice Cloning)</h2>
+    <span class="section-count">5 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">ElevenLabs</div><div class="tool-desc">TTS humain, 32 langues · Forbes AI 50</div></td>
+        <td><div class="comm-rate">22–55%</div><div class="comm-detail">22% standard · 55% max via PartnerStack (premiers 12 mois)</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via PartnerStack</li><li>Clients : TIME, Perplexity, Chess.com</li><li>Rating : 84/100 (affiliate.watch)</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Produit leader, qualité vocale inégalée</span><br><span class="comment-pos">✓ 55% premiers mois = payout élevé</span><br><span class="comment-neg">✗ Cookie 30j limite les conversions longues</span></div></td>
+        <td><div class="aff-link"><a href="https://elevenlabs.io/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Murf AI</div><div class="tool-desc">130+ voix, 20 langues · e-learning</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 24 mois</div></td>
+        <td><span class="badge badge-24m">24 mois</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Cookie 90j + 24 mois = combinaison rare</li><li>Via PartnerStack</li><li>Plans $23–$74/mois</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 24 mois récurrents = rare sur le marché voix</span><br><span class="comment-pos">✓ Cookie 90j très généreux</span><br><span class="comment-neg">✗ Taux 20% inférieur à ElevenLabs</span></div></td>
+        <td><div class="aff-link"><a href="https://murf.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Speechify</div><div class="tool-desc">Text-to-speech lecture rapide</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Programme actif · conditions sur inscription</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Large audience grand public</li><li>Multi-device sync</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Grand public → conversions larges (étudiants, pros)</span><br><span class="comment-neg">✗ Conditions peu transparentes</span></div></td>
+        <td><div class="aff-link"><a href="https://speechify.com/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Castmagic</div><div class="tool-desc">Audio/vidéo → contenu textuel IA</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 18 mois</div></td>
+        <td><span class="badge badge-24m">18 mois</span></td>
+        <td><span class="cookie-val">60 jours</span></td>
+        <td><ul class="cond-list"><li>Clients : HubSpot, Metallica</li><li>60+ langues</li><li>Via PartnerStack</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 18 mois récurrents = excellent long terme</span><br><span class="comment-pos">✓ Parfait pour niche podcasters</span></div></td>
+        <td><div class="aff-link"><a href="https://castmagic.io/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Otter.ai</div><div class="tool-desc">Transcription réunions IA</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · plans Business</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Intégration Zoom/Meet/Teams</li><li>Approbation directe</li><li>Via PartnerStack</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Use case universel (toutes équipes)</span><br><span class="comment-neg">✗ Cookie 30j et 20% dans la moyenne basse</span></div></td>
+        <td><div class="aff-link"><a href="https://otter.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  5. IMAGE IA
+============================= -->
+<div class="section-block" id="image">
+  <div class="section-title" style="color:#9d174d;">
+    <div class="section-icon" style="background:#fdf2f8;">🎨</div>
+    <h2>Génération d'images IA</h2>
+    <span class="section-count">5 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">Midjourney</div><div class="tool-desc">#1 génération image IA créative</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">Approbation manuelle stricte · code promo 10% off</div></td>
+        <td><span class="badge badge-12m">12 mois (non confirmé)</span></td>
+        <td><span class="cookie-val">60–90 jours</span></td>
+        <td><ul class="cond-list"><li>Sélection manuelle très sélective</li><li>Audience community requise</li><li>Code promo personnalisé fourni</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Produit viral, notoriété maximale</span><br><span class="comment-neg">✗ Sélection très difficile (pas de programme ouvert)</span><br><span class="comment-neg">✗ Conditions non publiées publiquement</span></div></td>
+        <td><div class="no-prog">Sur invitation</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Leonardo.ai</div><div class="tool-desc">Image IA + fine-tuning modèles</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Programme partenaire actif</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Usage gaming / creative pro</li><li>Fine-tuning = différenciation</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Niche gaming/design très engagée</span><br><span class="comment-neg">✗ Conditions peu documentées</span></div></td>
+        <td><div class="aff-link"><a href="https://leonardo.ai/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Adobe Firefly</div><div class="tool-desc">IA créative Adobe · intégration CC</div></td>
+        <td><div class="comm-rate">Via Adobe</div><div class="comm-detail">Programme affilié Adobe global</div></td>
+        <td><span class="badge badge-onetime">One-shot (Adobe)</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via Adobe Affiliate (Impact)</li><li>Commissions sur Creative Cloud</li><li>85% premier mois</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Marque Adobe = confiance maximale</span><br><span class="comment-neg">✗ Commissions complexes via Adobe global</span></div></td>
+        <td><div class="aff-link"><a href="https://www.adobe.com/affiliates.html" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">NightCafe</div><div class="tool-desc">Image IA communautaire, crédits</div></td>
+        <td><div class="comm-rate">15–20%</div><div class="comm-detail">sur achat crédits référés</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Approbation directe</li><li>Niche créative / hobbyiste</li><li>Paiement PayPal mensuel</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Facile d'accès, communauté active</span><br><span class="comment-neg">✗ Panier moyen faible (crédits $10–50)</span></div></td>
+        <td><div class="aff-link"><a href="https://nightcafe.studio/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Canva</div><div class="tool-desc">Design + IA · 100M+ users</div></td>
+        <td><div class="comm-rate">Jusqu'à $36</div><div class="comm-detail">par nouvel abonné Canva Pro</div></td>
+        <td><span class="badge badge-onetime">Fixe one-shot</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via Impact Radius</li><li>Contenu créatif requis</li><li>Rating : fort (marque)</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Conversion ultra-facile (produit connu mondialement)</span><br><span class="comment-neg">✗ $36 fixe · pas de récurrent</span><br><span class="comment-neg">✗ Marché très saturé en contenu affilié</span></div></td>
+        <td><div class="aff-link"><a href="https://www.canva.com/affiliates/" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  6. AUTOMATISATION
+============================= -->
+<div class="section-block" id="automation">
+  <div class="section-title" style="color:#115e59;">
+    <div class="section-icon" style="background:#f0fdfa;">⚡</div>
+    <h2>Automatisation No-Code / Low-Code</h2>
+    <span class="section-count">5 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">Make.com</div><div class="tool-desc">Automatisation visuelle · ex-Integromat</div></td>
+        <td><div class="comm-rate">35%</div><div class="comm-detail">récurrent · 12 mois · quiconque peut s'inscrire</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Open to all (compte Make requis)</li><li>Paiement via Wise</li><li>Seuil : $100 + 3 users payants</li><li>La période 12m commence à l'inscription, pas au 1er paiement</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 35% · programme ouvert sans sélection</span><br><span class="comment-pos">✓ Audience automation = forte rétention</span><br><span class="comment-neg">✗ Wise only = problème pour certains pays</span><br><span class="comment-neg">✗ Seuil 3 users payants avant premier paiement</span></div></td>
+        <td><div class="aff-link"><a href="https://www.make.com/en/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">n8n</div><div class="tool-desc">Automation open-source · self-hosted</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 12 mois · Cloud seulement</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Via PartnerStack</li><li>Cloud uniquement (pas self-hosted)</li><li>Paiement PayPal</li><li>Seuil : €100</li><li>Plans €20/mois+</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Cookie 90j + niche technique très fidèle</span><br><span class="comment-pos">✓ Communauté GitHub engagée (174K⭐)</span><br><span class="comment-neg">✗ Audience technique = plus difficile à atteindre</span><br><span class="comment-neg">✗ Plans à partir de €20 → payout modeste</span></div></td>
+        <td><div class="aff-link"><a href="https://n8n.io/affiliates/" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Zapier</div><div class="tool-desc">#1 automation · 8000+ apps</div></td>
+        <td><div class="comm-rate">Pas de programme<br>public</div><div class="comm-detail">Solution Partner Program uniquement</div></td>
+        <td><span class="badge badge-partner">Partners seulement</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Solution Partner (agences/consultants)</li><li>Referral benefit sur clients</li><li>Délai review : 7–21 jours</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Pas de programme affilié cash public</span><br><span class="comment-pos">✓ Referral benefit pour agences partenaires</span><br><span class="comment-neg">✗ Frustration notée sur forums affiliés (APDB)</span></div></td>
+        <td><div class="aff-link"><a href="https://zapier.com/l/solution-partner" target="_blank">→ Partenaire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Lindy AI</div><div class="tool-desc">Agents IA no-code automatisés</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Programme en déploiement</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>IA native · agents autonomes</li><li>Inscription directe</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Produit IA-first en forte croissance</span><br><span class="comment-neg">✗ Programme récent, peu de retours affiliés</span></div></td>
+        <td><div class="aff-link"><a href="https://www.lindy.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">GetResponse</div><div class="tool-desc">Email marketing + automation IA</div></td>
+        <td><div class="comm-rate">40–60%</div><div class="comm-detail">récurrent · 12 mois · comptes vérifiés</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">120 jours</span></td>
+        <td><ul class="cond-list"><li>40% standard · 60% affiliés vérifiés</li><li>Clients : Stripe, Red Bull</li><li>Via PartnerStack</li><li>Cookie 120j exceptionnel</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 40–60% = parmi les plus hauts du marché</span><br><span class="comment-pos">✓ Cookie 120j = rare à ce niveau</span><br><span class="comment-pos">✓ 25 ans d'ancienneté = confiance</span></div></td>
+        <td><div class="aff-link"><a href="https://www.getresponse.com/affiliate-programs" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  7. CHATBOT / AGENTS
+============================= -->
+<div class="section-block" id="chatbot">
+  <div class="section-title" style="color:#854d0e;">
+    <div class="section-icon" style="background:#fefce8;">🤖</div>
+    <h2>Chatbot & Agents IA</h2>
+    <span class="section-count">5 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">ManyChat</div><div class="tool-desc">Chatbot FB/Insta/WhatsApp · e-comm</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Via PartnerStack</li><li>Forte intégration e-commerce</li><li>Plans $15–$145/mois</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Produit "go-to" Instagram automation</span><br><span class="comment-pos">✓ Cookie 90j + niche e-comm très convertissante</span></div></td>
+        <td><div class="aff-link"><a href="https://manychat.com/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">CustomGPT.ai</div><div class="tool-desc">Agents GPT sur données propriétaires</div></td>
+        <td><div class="comm-rate">15–20%</div><div class="comm-detail">récurrent · 24 mois · 10K+ entreprises</div></td>
+        <td><span class="badge badge-24m">24 mois</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>GDPR compliant</li><li>Support 1:1 avec Partner Manager</li><li>Via PartnerStack</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 24 mois récurrents + support dédié</span><br><span class="comment-pos">✓ Panier enterprise élevé</span><br><span class="comment-neg">✗ Taux 15–20% inférieur à la concurrence</span></div></td>
+        <td><div class="aff-link"><a href="https://customgpt.ai/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Chatfuel</div><div class="tool-desc">Chatbot no-code social media</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Solutions custom · commission selon projet</div></td>
+        <td><span class="badge badge-partner">Variable / Sur devis</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Approbation partenaire</li><li>Cookie 30j court</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ No-code · facile à démontrer</span><br><span class="comment-neg">✗ Conditions opaques, peu de retours affiliés</span></div></td>
+        <td><div class="aff-link"><a href="https://chatfuel.com/partners" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">SmartReach AI</div><div class="tool-desc">Outreach B2B multicanal automatisé</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie · valeur annuelle moyenne $2 900</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Support 1:1 Partner Manager</li><li>Via PartnerStack</li><li>B2B sales focus</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ ACV $2 900 = payout lifetime très significatif</span><br><span class="comment-pos">✓ Support partenaire de qualité</span></div></td>
+        <td><div class="aff-link"><a href="https://smartreach.io/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Voiceflow</div><div class="tool-desc">Builder agents IA conversationnels</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · programme partenaire</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Niche développeurs / agences</li><li>Approbation manuelle</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Montée en puissance forte sur niche agents IA</span><br><span class="comment-neg">✗ Audience technique = effort contenu plus élevé</span></div></td>
+        <td><div class="aff-link"><a href="https://www.voiceflow.com/partners" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  8. PRODUCTIVITÉ
+============================= -->
+<div class="section-block" id="productivite">
+  <div class="section-title" style="color:#5b21b6;">
+    <div class="section-icon" style="background:#f5f3ff;">📋</div>
+    <h2>Productivité & Collaboration IA</h2>
+    <span class="section-count">7 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">Notion (+ AI)</div><div class="tool-desc">Workspace IA · 100M+ users</div></td>
+        <td><div class="comm-rate">50%</div><div class="comm-detail">récurrent · 12 mois · plans Plus/Business/AI</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via PartnerStack + Cuelinks</li><li>Pas de paid ads autorisées</li><li>Rating : 92,63/100 (affiliate.watch)</li><li>Équipes 50 users → $2 500 potentiels</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ 50% sur 12 mois = meilleur ratio productivité</span><br><span class="comment-pos">✓ Produit universel → conversion large</span><br><span class="comment-neg">✗ Cookie 30j seulement</span><br><span class="comment-neg">✗ Paid ads interdites</span></div></td>
+        <td><div class="aff-link"><a href="https://www.notion.so/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">ClickUp</div><div class="tool-desc">All-in-one productivity · tâches + IA</div></td>
+        <td><div class="comm-rate">$25 / workspace<br>Tier 1</div><div class="comm-detail">CPA tiered · $5–$25 selon pays</div></td>
+        <td><span class="badge badge-onetime">CPA fixe</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>$25 US/UK/CA/AU/NZ</li><li>$5–$15 autres pays</li><li>Via PartnerStack</li><li>Clients : Sephora, T-Mobile</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Conversion élevée (produit freemium fort)</span><br><span class="comment-neg">✗ CPA fixe = pas de récurrent</span><br><span class="comment-neg">✗ Discriminant selon pays d'audience</span></div></td>
+        <td><div class="aff-link"><a href="https://clickup.com/affiliate-program" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Gamma</div><div class="tool-desc">Présentations IA en secondes</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Via PartnerStack · $50 seuil · PayPal</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via PartnerStack</li><li>Seuil : $50</li><li>Paiement PayPal</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Croissance rapide · wow effect garanti</span><br><span class="comment-neg">✗ Conditions peu documentées publiquement</span></div></td>
+        <td><div class="aff-link"><a href="https://gamma.app/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Loom</div><div class="tool-desc">Vidéo async + IA summaries</div></td>
+        <td><div class="comm-rate">15%</div><div class="comm-detail">récurrent · programme partenaire</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via PartnerStack</li><li>Racheté par Atlassian 2023</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Produit universel équipes async</span><br><span class="comment-neg">✗ 15% = dans la moyenne basse du marché</span></div></td>
+        <td><div class="aff-link"><a href="https://www.loom.com/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Airtable</div><div class="tool-desc">Base de données no-code + IA</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Programme partenaire B2B</div></td>
+        <td><span class="badge badge-partner">Enterprise/Partners</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Focus agences/intégrateurs</li><li>Pas de programme public individuel</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Pas de programme affilié grand public</span><br><span class="comment-pos">✓ Comparatif utile pour rediriger vers Notion</span></div></td>
+        <td><div class="no-prog">Partners B2B</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Monday.com</div><div class="tool-desc">Project management IA · 200K+ entreprises</div></td>
+        <td><div class="comm-rate">$100–$200</div><div class="comm-detail">CPA fixe selon plan converti</div></td>
+        <td><span class="badge badge-onetime">CPA one-shot</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via Impact Radius</li><li>Approbation manuelle</li><li>Clients B2B ciblés</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ CPA élevé ($100–200) sur clients enterprise</span><br><span class="comment-neg">✗ Pas de récurrent · cycle de vente long</span></div></td>
+        <td><div class="aff-link"><a href="https://monday.com/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Asana</div><div class="tool-desc">Task management enterprise + IA</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Programme partenaire uniquement</div></td>
+        <td><span class="badge badge-partner">Partners seulement</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Partner program (agences)</li><li>Pas d'affilié individuel</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Aucun programme affilié public</span></div></td>
+        <td><div class="no-prog">Partners uniquement</div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  9. CODE IA
+============================= -->
+<div class="section-block" id="code">
+  <div class="section-title" style="color:#334155;">
+    <div class="section-icon" style="background:#f8fafc;">💻</div>
+    <h2>Assistants Code IA</h2>
+    <span class="section-count">4 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">GitHub Copilot</div><div class="tool-desc">IA code Microsoft/OpenAI · #1 dev</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Microsoft Partner Program uniquement</div></td>
+        <td><span class="badge badge-partner">Enterprise partners</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Microsoft Partner Network</li><li>Pas d'affilié individuel</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Pas de programme affilié public</span><br><span class="comment-pos">✓ Utile en contenu comparatif développeurs</span></div></td>
+        <td><div class="aff-link"><a href="https://partner.microsoft.com" target="_blank">→ Partners MS</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Tabnine</div><div class="tool-desc">Code IA · privacy-first, on-premise</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Partnerships enterprise commissions</div></td>
+        <td><span class="badge badge-partner">Enterprise</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>On-premise option unique</li><li>Zero data retention</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Argument fort sur audiences sécurité/enterprise</span><br><span class="comment-neg">✗ Programme affilié peu documenté</span></div></td>
+        <td><div class="aff-link"><a href="https://www.tabnine.com/partners" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Cursor</div><div class="tool-desc">IDE IA natif · montée en puissance 2025</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Pas de programme affilié annoncé</div></td>
+        <td><span class="badge badge-none">PAS DE PROGRAMME</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Croissance organique forte</li><li>Pas besoin d'affiliation</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Aucun programme affilié</span><br><span class="comment-pos">✓ Excellent pour contenu comparatif code IA</span></div></td>
+        <td><div class="no-prog">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Windsurf (Codeium)</div><div class="tool-desc">Code IA gratuit · alternative Copilot</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Partnerships disponibles</div></td>
+        <td><span class="badge badge-partner">Via partenaires</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Free tier très généreux</li><li>Context pinning différenciant</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Free tier = conversion d'audience facile</span><br><span class="comment-neg">✗ Programme peu structuré</span></div></td>
+        <td><div class="aff-link"><a href="https://codeium.com/partners" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  10. CRM / MARKETING
+============================= -->
+<div class="section-block" id="crm">
+  <div class="section-title" style="color:#9f1239;">
+    <div class="section-icon" style="background:#fff1f2;">📊</div>
+    <h2>CRM & Marketing IA</h2>
+    <span class="section-count">5 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">HubSpot</div><div class="tool-desc">CRM + Marketing IA · +200K entreprises</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent · 12 mois</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">180 jours</span></td>
+        <td><ul class="cond-list"><li>Cookie 180j = record marché CRM</li><li>Via Impact Radius</li><li>Contenu B2B requis</li><li>Ressources marketing fournies</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Cookie 180j = meilleur du marché CRM</span><br><span class="comment-pos">✓ Marque référence B2B → forte confiance</span><br><span class="comment-neg">✗ Commissions stoppées après 12 mois</span></div></td>
+        <td><div class="aff-link"><a href="https://www.hubspot.com/partners/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Kit (ConvertKit)</div><div class="tool-desc">Email marketing créateurs · IA intégrée</div></td>
+        <td><div class="comm-rate">30%</div><div class="comm-detail">récurrent à vie · montée en charge</div></td>
+        <td><span class="badge badge-lifetime">À VIE</span></td>
+        <td><span class="cookie-val">90 jours</span></td>
+        <td><ul class="cond-list"><li>Audience créateurs ciblée</li><li>Via PartnerStack</li><li>Lifetime après 12 mois standard</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Lifetime récurrent = modèle de rente idéal</span><br><span class="comment-pos">✓ Niche créateurs/newsletters = fidélité forte</span></div></td>
+        <td><div class="aff-link"><a href="https://kit.com/affiliates" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Mailchimp</div><div class="tool-desc">Email + IA · leader PME</div></td>
+        <td><div class="comm-rate">$30 / referral</div><div class="comm-detail">Intuit Marketplace · fixe one-shot</div></td>
+        <td><span class="badge badge-onetime">Fixe one-shot</span></td>
+        <td><span class="cookie-val">30 jours</span></td>
+        <td><ul class="cond-list"><li>Via Intuit Marketplace</li><li>Racheté par Intuit</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Marque PME très connue = conversion facile</span><br><span class="comment-neg">✗ Seulement $30 fixe — peu compétitif vs GetResponse</span></div></td>
+        <td><div class="aff-link"><a href="https://mailchimp.com/about/affiliates/" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Salesforce (Einstein)</div><div class="tool-desc">CRM enterprise + IA Einstein</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Salesforce Partner Network</div></td>
+        <td><span class="badge badge-partner">ISV Partners</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Partners ISV / consultants</li><li>Pas de programme affilié public</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Aucun programme affilié individuel</span></div></td>
+        <td><div class="no-prog">Partners ISV</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Smartli</div><div class="tool-desc">Copywriting IA e-commerce · Shopify</div></td>
+        <td><div class="comm-rate">20%</div><div class="comm-detail">récurrent · 12 mois · plans payants</div></td>
+        <td><span class="badge badge-12m">12 mois</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Clients Basecamp, Grammarly</li><li>Via PartnerStack</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Niche e-commerce très ciblée</span><br><span class="comment-neg">✗ 20% dans la moyenne basse</span></div></td>
+        <td><div class="aff-link"><a href="https://smartli.me/affiliate" target="_blank">→ S'inscrire</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ============================
+  11. IA GÉNÉRIQUES (LLM)
+============================= -->
+<div class="section-block" id="generiques">
+  <div class="section-title" style="color:#1c1917;">
+    <div class="section-icon" style="background:#fafaf9;">🧠</div>
+    <h2>IA Génériques & LLMs grand public</h2>
+    <span class="section-count">7 outils</span>
+  </div>
+  <table class="aff-table">
+    <thead><tr><th style="width:140px;">Outil</th><th style="width:110px;">Commission</th><th>Durée</th><th style="width:80px;">Cookie</th><th style="width:160px;">Conditions clés</th><th style="width:190px;">Avis terrain</th><th style="width:100px;">Lien programme</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><div class="tool-name">ChatGPT / OpenAI</div><div class="tool-desc">#1 mondial · GPT-4o, ChatGPT Plus</div></td>
+        <td><div class="comm-rate">Pas de programme</div><div class="comm-detail">OpenAI ne propose pas d'affiliation publique</div></td>
+        <td><span class="badge badge-none">PAS DE PROGRAMME</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Pas d'affilié public confirmé 2025</li><li>Focus : R&D et API enterprise</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Frustration majeure des affiliés IA — le #1 est inaccessible</span><br><span class="comment-pos">✓ Excellent pour du contenu "alternative à ChatGPT"</span></div></td>
+        <td><div class="no-prog">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Claude / Anthropic</div><div class="tool-desc">IA Anthropic · Claude Pro, Claude Team</div></td>
+        <td><div class="comm-rate">Pas d'affilié<br>individuel</div><div class="comm-detail">Claude Partner Network → entreprises uniquement</div></td>
+        <td><span class="badge badge-none">ENTERPRISE UNIQUEMENT</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Claude Partner Network (2026)</li><li>$100M investissement partenaires</li><li>Co-selling enterprise, certifications</li><li>Pas d'affilié individuel</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Aucun programme affilié individuel public</span><br><span class="comment-pos">✓ Très cité dans les comparatifs (trafic organique)</span></div></td>
+        <td><div class="no-prog">Partners enterprise</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Google Gemini</div><div class="tool-desc">IA Google · intégré Workspace</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Google Partner Program uniquement</div></td>
+        <td><span class="badge badge-partner">Google Partners</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Via Google Workspace Resellers</li><li>Pas de programme affilié individuel</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Pas d'affiliation individuelle</span></div></td>
+        <td><div class="no-prog">Google Partners</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Copilot Microsoft</div><div class="tool-desc">IA Microsoft 365 · Bing + Office</div></td>
+        <td><div class="comm-rate">Via Microsoft</div><div class="comm-detail">Microsoft Partner Network</div></td>
+        <td><span class="badge badge-partner">MS Partners</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Microsoft Partner Network</li><li>Commissions via Resellers</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Possible via M365 Business plans (Reseller)</span><br><span class="comment-neg">✗ Pas de programme individuel simple</span></div></td>
+        <td><div class="aff-link"><a href="https://partner.microsoft.com" target="_blank">→ MS Partners</a></div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">xAI Grok</div><div class="tool-desc">IA de Elon Musk · X Premium</div></td>
+        <td><div class="comm-rate">Non public</div><div class="comm-detail">Lié à X Premium · pas d'affilié</div></td>
+        <td><span class="badge badge-none">PAS DE PROGRAMME</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Accès via X Premium</li><li>Pas de programme affilié séparé</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Aucune affiliation possible</span></div></td>
+        <td><div class="no-prog">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">DeepSeek</div><div class="tool-desc">LLM open-source chinois · disruption 2025</div></td>
+        <td><div class="comm-rate">Pas de programme</div><div class="comm-detail">Accès gratuit / API · pas d'affilié</div></td>
+        <td><span class="badge badge-none">PAS DE PROGRAMME</span></td>
+        <td><span class="cookie-val">—</span></td>
+        <td><ul class="cond-list"><li>Open-source / API pricing seul</li><li>Pas de programme affiliation</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-neg">✗ Aucun programme · modèle API sans SaaS</span><br><span class="comment-pos">✓ Utile en contenu comparatif LLMs</span></div></td>
+        <td><div class="no-prog">Pas de programme</div></td>
+      </tr>
+      <tr>
+        <td><div class="tool-name">Poe (Quora)</div><div class="tool-desc">Agrégateur LLMs · ChatGPT + Claude + etc.</div></td>
+        <td><div class="comm-rate">Variable</div><div class="comm-detail">Programme creators en test</div></td>
+        <td><span class="badge badge-partner">Creators program</span></td>
+        <td><span class="cookie-val">Non précisé</span></td>
+        <td><ul class="cond-list"><li>Programme créateurs bots</li><li>Monétisation via usage</li></ul></td>
+        <td><div class="comment-cell"><span class="comment-pos">✓ Intéressant pour créateurs de bots spécialisés</span><br><span class="comment-neg">✗ Pas d'affiliation classique</span></div></td>
+        <td><div class="aff-link"><a href="https://poe.com/creators" target="_blank">→ Creators</a></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- GEM BOX -->
+<div class="gem-box">
+  <div class="gem-icon">💎</div>
+  <div>
+    <div class="gem-title">Pépites à cibler en priorité — combinaison commission × durée × cookie</div>
+    <div class="gem-body">
+      <strong>SE Ranking</strong> : 30% lifetime + cookie 120j — méconnu, quasiment pas de concurrence en contenu affilié. <strong>Anyword</strong> : 40% lifetime récurrent, un des meilleurs ratios du marché rédaction. <strong>GetResponse</strong> : 40–60% sur 12 mois + cookie 120j — combinaison rare. <strong>SmartReach AI</strong> : 30% lifetime sur un ACV de $2 900, soit plus de $800 par client converti et retenu. <strong>Castmagic</strong> : 30% sur 18 mois, niche podcasters quasi-vierge. <strong>Repurpose.io</strong> : 50% sur 12 mois pour une audience YouTube/podcast — cas d'usage ultra-lisible.
+    </div>
+  </div>
+</div>
+
+<!-- RED FLAG BOX -->
+<div class="redflag-box">
+  <div class="redflag-icon">🚩</div>
+  <div>
+    <div class="redflag-title">Red Flags — programmes à éviter ou à utiliser avec prudence</div>
+    <div class="gem-body">
+      <ul class="redflag-list">
+        <li><strong>ChatGPT, Claude, Gemini, Grok, DeepSeek</strong> — les LLMs grand public les plus cités n'ont aucun programme affilié individuel. Bon pour le contenu organique, zéro pour les commissions directes.</li>
+        <li><strong>Zapier</strong> — #1 de l'automation mais pas de programme affilié cash public. Solution Partner seulement (agences). Frustration historique documentée sur forums.</li>
+        <li><strong>Ahrefs</strong> — programme fermé depuis 2019 sans explication. Toujours cherché mais jamais monétisable.</li>
+        <li><strong>Copy.ai</strong> — 45% mais uniquement le 1er mois. Passé ce cap, zéro récurrent. Mauvais pour une stratégie long terme.</li>
+        <li><strong>Canva</strong> — marque facile à vendre mais $36 fixe dans un marché ultra-saturé. ROI contenu très faible.</li>
+        <li><strong>Midjourney</strong> — produit viral mais programme quasi-inaccessible (invitation manuelle). Ne pas compter dessus.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- POST SOCIAL COPY -->
+<div class="copy-wrap" style="margin-bottom:0;">
+  <h3>Post LinkedIn prêt à copier</h3>
+  <textarea id="postText">━━━━━━━━━━
+J'ai recensé 60+ programmes d'affiliation d'outils IA.
+
+La conclusion ? Les plus connus ne paient pas.
+ChatGPT, Claude, Gemini : aucun programme individuel.
+━━━━━━━━━━
+Les vrais cash machines (récurrent + long terme) :
+
+💎 SE Ranking — 30% lifetime + cookie 120j
+💎 Anyword — 40% lifetime récurrent
+💎 GetResponse — jusqu'à 60% sur 12 mois
+💎 Make.com — 35% sur 12 mois (ouvert à tous)
+💎 Notion AI — 50% sur 12 mois
+━━━━━━━━━━
+🚩 À éviter :
+❌ Zapier (pas de cash program public)
+❌ Ahrefs (fermé depuis 2019)
+❌ Copy.ai (45% mais 1er mois seulement)
+━━━━━━━━━━
+Profil par cas d'usage :
+→ Audience SEO : Semrush ($200/vente) + SE Ranking (lifetime)
+→ Audience créateurs : Notion + Kit/ConvertKit + Rytr
+→ Audience automation : Make.com + n8n
+→ Audience vidéo : Repurpose.io (50%) + InVideo (50%)
+━━━━━━━━━━
+Tableau complet avec conditions, cookie et avis terrain → en commentaire 👇
+
+#AffiliationIA #MarketingDigital #PassiveIncome #AITools #NoCode</textarea>
+  <button class="btn-copy" onclick="navigator.clipboard.writeText(document.getElementById('postText').value).then(()=>{this.textContent='✓ Copié !';setTimeout(()=>{this.textContent='Copier le post'},2000)})">Copier le post</button>
+</div>
+
+<!-- FOOTER -->
+<div class="page-footer">
+  <strong>Sources :</strong> Pages officielles programmes d'affiliation, PartnerStack Marketplace, affiliate.watch, Affiverse Media, Shopify Blog, eesel AI, affitor.com, help.make.com, n8n.io/affiliates. Données vérifiées mai 2026. Les conditions peuvent évoluer : toujours vérifier sur la page officielle avant de s'inscrire. <br><br>
+  <strong>Note :</strong> Ce tableau est fourni à titre informatif. Les taux de commission, durées et conditions sont susceptibles de changer sans préavis de la part des éditeurs.
+</div>
+
+</body>
+</html>

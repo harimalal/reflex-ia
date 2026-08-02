@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatif Plateformes d'Agents IA Autonomes — No-Code à Code-First</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1080px; margin: 0 auto; }
+
+.header { margin-bottom: 20px; }
+.header h1 { font-size: 21px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.header p  { font-size: 13px; color: #666; }
+
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* ── Section heading — big centered H1-style ── */
+.sec-heading { text-align:center; margin:36px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* ── Table ── */
+table { width:100%; border-collapse:collapse; font-size:12px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-simplicite  { background:#6C5CE7; }
+.p-puissance   { background:#E84393; }
+.p-securite    { background:#FF6B35; }
+.p-prix        { background:#3B8BD4; }
+.p-off         { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:3px; }
+.score-fill { height:3px;border-radius:2px; }
+
+/* Prix cell */
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+/* Stars */
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap;letter-spacing:-.5px; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+/* Content pills */
+.ct { display:inline-block;font-size:9.5px;padding:2px 5px;border-radius:3px;margin:1px;color:#fff; }
+.ct-nocode     { background:#6C5CE7; }
+.ct-codefirst  { background:#E53935; }
+.ct-selfhost   { background:#00B388; }
+.ct-mcp        { background:#FF6B35; }
+.ct-multiagent { background:#8D6E63; }
+.ct-cloud      { background:#3B8BD4; }
+
+/* Badge/Verdict */
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* ── Content type cards ── */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* ── Profiles ── */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* ── Cards ── */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* ── Post ── */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.8;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+
+/* Source note */
+.src-note { font-size:10.5px; color:#999; margin-top:10px; line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="header">
+  <h1>Comparatif : Plateformes et outils pour créer des agents IA autonomes</h1>
+  <p>8 outils analysés · 4 critères · Du no-code cloud au framework code-first · MCP, sécurité &amp; déploiement · Classement décroissant</p>
+</div>
+
+<div class="tag-bar">
+  <div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Simplicité de configuration /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#E84393"></div>Puissance &amp; flexibilité technique /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>Sécurité &amp; fiabilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix / Accessibilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FFC107"></div>⭐ Avis clients vérifiés (G2 · Capterra · Trustpilot)</div>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:26px">#</th>
+      <th style="min-width:160px">Outil</th>
+      <th class="c" style="width:66px"><span style="color:#6C5CE7">●</span> Simplicité</th>
+      <th class="c" style="width:66px"><span style="color:#E84393">●</span> Puissance</th>
+      <th class="c" style="width:66px"><span style="color:#FF6B35">●</span> Sécurité</th>
+      <th class="c" style="width:66px"><span style="color:#3B8BD4">●</span> Prix</th>
+      <th class="c" style="width:56px">Score /20</th>
+      <th class="c" style="width:130px">Gratuit · Prix standard</th>
+      <th class="c" style="width:100px">⭐ Avis clients</th>
+      <th style="width:110px">Contenu clé</th>
+      <th class="c" style="width:110px">Verdict</th>
+    </tr>
+  </thead>
+  <tbody id="tb"></tbody>
+</table>
+
+<!-- SECTION : Ce que construisent les équipes -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>🤖 Ce que les équipes construisent avec ces outils</h2>
+  </div>
+  <div class="sec-sub">Les 6 usages incontournables, du workflow no-code à l'agent multi-étapes</div>
+</div>
+
+<div class="ct-grid">
+  <div class="ct-card" style="border-color:#6C5CE7">
+    <div class="ct-card-top" style="background:#f5f3ff">
+      <h4 style="color:#6C5CE7">🔧 Automatisation métier no-code</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">Zapier ★</span>
+        <span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">Make ★</span>
+        <span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">n8n ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Déclencheurs et actions entre apps SaaS</li>
+        <li>Routage de leads et synchro CRM</li>
+        <li>Notifications et rapports automatisés</li>
+        <li>Zéro ligne de code pour démarrer</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#E53935">
+    <div class="ct-card-top" style="background:#fff5f5">
+      <h4 style="color:#E53935">💬 Assistant personnel / agent conversationnel</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#E53935;color:#E53935">Lindy ★</span>
+        <span class="ct-tool-tag" style="border-color:#E53935;color:#E53935">Relevance AI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Triage automatique des e-mails</li>
+        <li>Préparation et suivi de réunions</li>
+        <li>Qualification de leads entrants</li>
+        <li>Réponses rédigées dans ton style</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#00B388">
+    <div class="ct-card-top" style="background:#f0faf5">
+      <h4 style="color:#00B388">📚 Backend agentique avec RAG</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">Dify ★</span>
+        <span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">n8n ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Base de connaissances vectorisée</li>
+        <li>Chatbot qui répond depuis tes documents</li>
+        <li>API exposée pour ton propre produit</li>
+        <li>Auto-hébergeable pour garder les données</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#8D6E63">
+    <div class="ct-card-top" style="background:#faf7f5">
+      <h4 style="color:#8D6E63">🧠 Orchestration multi-agents pour la recherche</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#8D6E63;color:#8D6E63">CrewAI ★</span>
+        <span class="ct-tool-tag" style="border-color:#8D6E63;color:#8D6E63">LangGraph ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Équipe d'agents avec rôles spécialisés</li>
+        <li>Pipeline recherche → analyse → rédaction</li>
+        <li>Contrôle fin de l'état et des transitions</li>
+        <li>Nécessite de coder en Python</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#FF6B35">
+    <div class="ct-card-top" style="background:#fff5f0">
+      <h4 style="color:#FF6B35">🔌 Agent connecté à des outils via MCP</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#FF6B35;color:#FF6B35">Dify ★</span>
+        <span class="ct-tool-tag" style="border-color:#FF6B35;color:#FF6B35">n8n ★</span>
+        <span class="ct-tool-tag" style="border-color:#FF6B35;color:#FF6B35">Make ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Agent qui consomme des serveurs MCP externes</li>
+        <li>Workflow publié lui-même comme serveur MCP</li>
+        <li>Interopérabilité avec Claude, Cursor, Windsurf</li>
+        <li>Standard qui remplace les intégrations sur-mesure</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#3B8BD4">
+    <div class="ct-card-top" style="background:#eef6fd">
+      <h4 style="color:#3B8BD4">🔒 Déploiement souverain / auto-hébergé</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#3B8BD4;color:#3B8BD4">Dify ★</span>
+        <span class="ct-tool-tag" style="border-color:#3B8BD4;color:#3B8BD4">n8n ★</span>
+        <span class="ct-tool-tag" style="border-color:#3B8BD4;color:#3B8BD4">CrewAI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Données qui ne quittent jamais ton serveur</li>
+        <li>Conformité RGPD facilitée par design</li>
+        <li>Coût maîtrisé : seulement l'infra + les appels LLM</li>
+        <li>Nécessite une équipe capable de maintenir le serveur</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION : Profils -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>🎯 Recommandations par profil</h2>
+  </div>
+  <div class="sec-sub">Quel outil choisir selon ton niveau technique et ton besoin</div>
+</div>
+<div class="profiles-grid">
+  <div class="prof-card">
+    <h4>Non-développeur qui veut démarrer vite</h4>
+    <span class="prof-tool">Zapier ★★</span><span class="prof-tool">Make</span>
+    <div class="prof-note">Zéro code, catalogue d'apps immense. Make coûte moins cher à volume égal, Zapier a l'écosystème le plus large.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Équipe technique qui veut le contrôle total</h4>
+    <span class="prof-tool">n8n ★★</span><span class="prof-tool">Dify</span>
+    <div class="prof-note">Auto-hébergeable, MCP natif, nœuds LangChain intégrés. Le meilleur rapport contrôle/coût si vous savez maintenir un serveur.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Développeur Python qui code ses agents</h4>
+    <span class="prof-tool">CrewAI ★★</span><span class="prof-tool">LangGraph</span>
+    <div class="prof-note">CrewAI pour démarrer vite avec des rôles d'agents clairs. LangGraph quand il faut un contrôle chirurgical sur chaque transition d'état.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Productivité individuelle / assistant perso</h4>
+    <span class="prof-tool">Lindy ★★</span>
+    <div class="prof-note">Le plus simple pour un usage solo (triage e-mail, planning). Budgétez large : le système de crédits est peu prévisible.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Équipe GTM / sales qui veut une "AI Workforce"</h4>
+    <span class="prof-tool">Relevance AI ★★</span>
+    <div class="prof-note">Agents dédiés recherche, outreach, qualification. Prévoyez du temps pour maîtriser le système de double facturation.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Entreprise avec exigence de souveraineté des données</h4>
+    <span class="prof-tool">Dify ★★</span><span class="prof-tool">n8n</span>
+    <div class="prof-note">Auto-hébergement complet, aucune donnée ne transite par un tiers. Les deux références pour une architecture agentique interne.</div>
+  </div>
+</div>
+
+<!-- SECTION : Pépite & Red flags -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>💎 La pépite &amp; 🚩 Les red flags</h2>
+  </div>
+  <div class="sec-sub">Ce que personne ne vous dit avant de choisir</div>
+</div>
+<div class="bottom-cards">
+  <div class="card card-gem">
+    <h3>💎 La pépite : CrewAI</h3>
+    <ul>
+      <li><strong>Gratuit et open-source (licence MIT)</strong> — aucun coût de plateforme si vous vous auto-hébergez, vous ne payez que les appels LLM que vous choisissez, y compris des modèles locaux via Ollama pour zéro coût d'API.</li>
+      <li><strong>Conçu autour de rôles d'agents clairs</strong> — chercheur, analyste, rédacteur — qui rend le multi-agent lisible et débogable, là où des frameworks comme LangChain demandent plus d'abstraction.</li>
+      <li>Sous-estimé par les non-développeurs qui ne le croisent jamais (pas de pub, pas de marketing no-code), mais déjà utilisé en production chez des entreprises comme DocuSign ou PwC.</li>
+    </ul>
+  </div>
+  <div class="card card-red">
+    <h3>🚩 Red flags à surveiller</h3>
+    <ul>
+      <li><strong>Lindy</strong> — le plan gratuit a disparu lors de la refonte tarifaire 2026 ; facturation à la surprise documentée (un utilisateur facturé 550$ de dépassement), support quasi inexistant (Trustpilot 1,7/5).</li>
+      <li><strong>Zapier</strong> — la facturation à la tâche grimpe très vite ; des utilisateurs rapportent des factures mensuelles de 1 000 à 3 500$ une fois les AI Agents activés, sans option d'auto-hébergement pour plafonner les coûts.</li>
+      <li><strong>Relevance AI</strong> — double compteur de facturation (Actions + Vendor Credits) jugé confus par plusieurs utilisateurs indépendants malgré le positionnement "no-code".</li>
+      <li><strong>LangGraph</strong> — la courbe d'apprentissage la plus raide du comparatif ; nécessite du code Python/JS de bout en bout, à réserver aux équipes déjà à l'aise techniquement.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SECTION : Post -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>✍️ Post LinkedIn / Instagram — prêt à copier-coller</h2>
+  </div>
+  <div class="sec-sub">Personnalise l'intro si besoin, le reste est prêt à publier</div>
+</div>
+<div class="post-box">
+  <div class="post-label">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="#0077B5"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    Post copier-coller
+  </div>
+  <button class="copy-btn" onclick="copyPost()">Copier</button>
+  <div class="post-content" id="post-text">🤖 J'ai comparé 8 plateformes pour créer des agents IA autonomes, du no-code au code Python pur.
+Voici ce que j'aurais aimé savoir avant de choisir la mauvaise brique technique.
+
+━━━━━━━━━━━━━━━━━━
+🏆 LE TOP 3 (classement sur 20)
+━━━━━━━━━━━━━━━━━━
+
+🥇 Dify (19/20) — le plus complet, open-source et MCP natif
+→ Auto-hébergeable gratuitement, ou cloud dès 59$/mois
+→ Supporte tous les LLM majeurs + RAG intégré
+→ Publie lui-même ses agents comme serveurs MCP
+
+🥇 n8n (17/20) — le meilleur équilibre contrôle/coût
+→ 1 396 nœuds, dont 70+ nœuds IA basés sur LangChain
+→ Auto-hébergement gratuit, facturé à l'exécution pas à l'action
+→ Nécessite un peu de notions API/code pour en tirer le meilleur
+
+🥉 Make (16/20) — le no-code le plus abordable
+→ Agents IA + outils MCP ajoutés en 2026
+→ Gratuit pour démarrer, Core à 9$/mois
+→ Conformité GDPR/SOC2/SOC3 intégrée
+
+━━━━━━━━━━━━
+💎 LA PÉPITE
+━━━━━━━━━━━━
+
+🔄 CrewAI — gratuit, open-source, invisible du grand public
+→ Licence MIT, zéro coût de plateforme en auto-hébergé
+→ Compatible modèles locaux (Ollama) pour zéro coût d'API
+→ Déjà en production chez DocuSign et PwC
+
+━━━━━━━━━━━━━━━━━━━━
+🚩 CE QU'IL FAUT SURVEILLER
+━━━━━━━━━━━━━━━━━━━━
+
+❌ Lindy → plan gratuit disparu en 2026, facturation à la surprise.
+❌ Zapier → coûts qui explosent vite avec les AI Agents activés.
+❌ LangGraph → 100% code, à réserver aux équipes techniques.
+
+━━━━━━━━━━━━━━━━━━━━━━
+💡 MA STACK IDÉALE PAR PROFIL
+━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 Démarrer sans coder → Zapier ou Make
+🔧 Équipe technique, contrôle total → n8n ou Dify
+🐍 Développeur Python → CrewAI puis LangGraph si besoin de plus de contrôle
+🏢 Souveraineté des données → Dify ou n8n auto-hébergés
+
+Le vrai game changer ?
+Ce n'est pas le framework le plus puissant sur le papier. C'est celui qui correspond à votre niveau de code ET à votre besoin réel de contrôle sur les données.
+
+Sauvegardez ce post 🔖 et taguez quelqu'un qui hésite encore entre Zapier et coder ses propres agents 👇
+
+#AgentsIA #Automatisation #MCP #NoCode #IA #Automation #TechFrançaise</div>
+</div>
+
+<div class="src-note">Scores basés sur les avis vérifiés G2, Capterra et Trustpilot (2026) ainsi que les pages de tarification et la documentation officielle de chaque outil, consultées en août 2026. Les modèles de crédits, les intégrations MCP et les prix évoluent très vite dans cette catégorie — vérifiez toujours la source officielle avant de vous engager.</div>
+
+</div>
+
+<script>
+const tools = [
+  { rank:1, name:"Dify", type:"Open-source · Agents + RAG + MCP", si:4,pu:5,se:5,pr:5, free:"✅ Gratuit (self-hosted illimité)", paid:"Cloud Pro 59$/mois", stars:4.8, starsN:"87 avis", src:"avis mixtes", content:["selfhost","mcp"], badge:"b-gold", verdict:"🥇 Le plus complet", color:"#155EEF", letter:"Di", rc:"rank-1", rn:"rn-1" },
+  { rank:2, name:"n8n", type:"Workflow node-based · IA native", si:3,pu:5,se:4,pr:5, free:"✅ Gratuit (self-hosted)", paid:"Cloud Starter 24€/mois", stars:4.9, starsN:"avis vérifiés", src:"G2/Capterra", content:["selfhost","mcp"], badge:"b-gold", verdict:"🥇 Contrôle/coût optimal", color:"#EA4B71", letter:"n8", rc:"rank-2", rn:"rn-2" },
+  { rank:3, name:"Make", type:"No-code visuel · Agents IA", si:4,pu:4,se:4,pr:4, free:"✅ Gratuit", paid:"Core 9$/mois", stars:4.4, starsN:"avis vérifiés", src:"G2", content:["nocode","mcp"], badge:"b-silver", verdict:"🥉 No-code abordable", color:"#6D00CC", letter:"Mk", rc:"rank-3", rn:"rn-3" },
+  { rank:4, name:"CrewAI", type:"Framework Python · Multi-agent", si:2,pu:5,se:4,pr:4, free:"✅ Gratuit (open-source)", paid:"Cloud dès 25$/mois", stars:4.3, starsN:"avis éditoriaux", src:"avis mixtes", content:["codefirst","multiagent"], badge:"b-blue", verdict:"💎 Pépite dev", color:"#FF5A1F", letter:"Cw", rc:"rank-4", rn:"rn-4" },
+  { rank:5, name:"Zapier", type:"No-code cloud · Le plus large catalogue", si:5,pu:4,se:3,pr:2, free:"✅ Gratuit (limité)", paid:"Pro 19,99$/mois", stars:4.5, starsN:"1 830+ avis", src:"G2", content:["nocode","cloud"], badge:"b-blue", verdict:"★ Le plus simple", color:"#FF4A00", letter:"Zp", rc:"rank-5", rn:"rn-5" },
+  { rank:6, name:"Relevance AI", type:"AI Workforce · GTM/Sales", si:3,pu:4,se:4,pr:3, free:"✅ Gratuit (200 actions)", paid:"Pro 19$/mois", stars:4.3, starsN:"21 avis", src:"G2", content:["nocode","multiagent"], badge:"b-ok", verdict:"✓ AI Workforce GTM", color:"#0EA5E9", letter:"Rv", rc:"", rn:"rn-n" },
+  { rank:7, name:"LangGraph", type:"Framework graphes · Contrôle total", si:1,pu:5,se:4,pr:4, free:"✅ Gratuit (librairie)", paid:"Platform 39$/mois/util.", stars:4.4, starsN:"avis mixtes", src:"avis mixtes", content:["codefirst","multiagent"], badge:"b-ok", verdict:"✓ Contrôle chirurgical", color:"#1C3D5A", letter:"Lg", rc:"", rn:"rn-n" },
+  { rank:8, name:"Lindy", type:"Assistant IA perso · No-code", si:5,pu:3,se:2,pr:2, free:"⏱ Essai 7 jours", paid:"Plus 49,99$/mois", stars:4.9, starsN:"170+ avis (Trustpilot 1,7★)", src:"G2", content:["nocode","cloud"], badge:"b-warn", verdict:"⚠️ Facturation surprise", color:"#7C3AED", letter:"Ld", rc:"", rn:"rn-n" },
+];
+
+const ctLabels = { nocode:"No-code", codefirst:"Code-first", selfhost:"Auto-hébergeable", mcp:"MCP natif", multiagent:"Multi-agent", cloud:"Cloud only" };
+const ctColors = { nocode:"ct-nocode", codefirst:"ct-codefirst", selfhost:"ct-selfhost", mcp:"ct-mcp", multiagent:"ct-multiagent", cloud:"ct-cloud" };
+const scoreColors = { 'b-gold':'#FFC107','b-silver':'#4CAF50','b-blue':'#2196F3','b-ok':'#9e9e9e','b-warn':'#FF9800','b-red':'#F44336' };
+
+function pips(n, cls) {
+  let h = '<div class="pip-row">';
+  for(let i=1;i<=5;i++) h += `<div class="pip ${i<=n ? cls : 'p-off'}"></div>`;
+  return h + '</div>';
+}
+
+function renderStars(v) {
+  let s = '';
+  for(let i=1;i<=5;i++){
+    if(i <= Math.floor(v)) s += '★';
+    else if(v - Math.floor(v) >= 0.5 && i === Math.ceil(v)) s += '★';
+    else s += '☆';
+  }
+  return s;
+}
+
+function logoSvg(t) {
+  const fs = t.letter.length > 2 ? 8 : t.letter.length === 2 ? 11 : 13;
+  return `<div class="logo-box" style="background:${t.color}"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="${fs}" font-weight="700" font-family="-apple-system,sans-serif">${t.letter}</text></svg></div>`;
+}
+
+const tbody = document.getElementById('tb');
+tools.forEach(t => {
+  const total = t.si + t.pu + t.se + t.pr;
+  const pct = Math.round((total/20)*100);
+  const fc = scoreColors[t.badge] || '#ccc';
+  const ctHtml = (t.content||[]).map(k=>`<span class="ct ${ctColors[k]}">${ctLabels[k]}</span>`).join('');
+  const tr = document.createElement('tr');
+  if(t.rc) tr.className = t.rc;
+  tr.innerHTML = `
+    <td><div class="rn ${t.rn}">${t.rank}</div></td>
+    <td><div class="logo-cell">${logoSvg(t)}<div><div class="t-name">${t.name}</div><div class="t-type">${t.type}</div></div></div></td>
+    <td class="c">${pips(t.si,'p-simplicite')}</td>
+    <td class="c">${pips(t.pu,'p-puissance')}</td>
+    <td class="c">${pips(t.se,'p-securite')}</td>
+    <td class="c">${pips(t.pr,'p-prix')}</td>
+    <td><div class="score-num">${total}</div><div class="score-bar"><div class="score-fill" style="width:${pct}%;background:${fc}"></div></div></td>
+    <td><div class="prix-wrap"><span class="prix-free">${t.free}</span><span class="prix-paid">${t.paid}</span></div></td>
+    <td><div class="stars-wrap"><span class="star-icons">${renderStars(t.stars)}</span><span class="star-score">${t.stars}</span><span class="star-count">${t.starsN} · ${t.src}</span></div></td>
+    <td>${ctHtml}</td>
+    <td class="c"><span class="badge ${t.badge}">${t.verdict}</span></td>
+  `;
+  tbody.appendChild(tr);
+});
+
+function copyPost() {
+  const txt = document.getElementById('post-text').innerText;
+  navigator.clipboard.writeText(txt).then(() => {
+    const btn = document.querySelector('.copy-btn');
+    btn.textContent = '✓ Copié !';
+    btn.style.background='#111'; btn.style.color='#fff';
+    setTimeout(()=>{ btn.textContent='Copier'; btn.style.background='#fff'; btn.style.color='#555'; }, 2000);
+  });
+}
+</script>
+</body>
+</html>

@@ -263,6 +263,112 @@
 .faq-item h3 { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 16px; font-weight: 600; color: #111; margin-bottom: 10px; }
 .faq-item p { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #444; line-height: 1.7; margin: 0; }
 
+/* ═══════════════════════════════════════════════════════════
+   COMPARATIF — design system SKILL_COMPARATIF, préfixe cmp-
+   Réutilisé par tous les articles compare_*.md (onglet Comparatifs)
+   Ne pas modifier sans mettre à jour SKILL_COMPARATIF_FACTORY.md
+═══════════════════════════════════════════════════════════ */
+
+/* ── Bandeau intrus retirés ── */
+.cmp-intrus-banner {
+  background: #fff8f8; border: 1.5px solid #ffcdd2; border-radius: 10px;
+  padding: 14px 20px; margin: 24px 0;
+  font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #7f0000; line-height: 1.6;
+}
+.cmp-intrus-banner strong { color: #b91c1c; }
+
+/* ── Tag bar (légende des critères) ── */
+.cmp-tagbar { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 24px 0 8px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.cmp-tag { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #555; }
+.cmp-tag-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+
+/* ── Table comparative à rangs ── */
+.cmp-table {
+  width: 100%; border-collapse: collapse;
+  font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px;
+  margin: 20px 0 32px; background: #fff;
+  border-radius: 10px; overflow: hidden; border: 1px solid #e8e8e5;
+}
+.cmp-table thead { background: #f7f7f5; }
+.cmp-table thead th {
+  padding: 10px 10px; font-weight: 600; font-size: 10px; color: #888;
+  text-transform: uppercase; letter-spacing: .05em; text-align: left;
+  border-bottom: 1.5px solid #e8e8e5;
+}
+.cmp-table tbody tr { border-bottom: 1px solid #eeeeeb; }
+.cmp-table tbody tr:last-child { border-bottom: none; }
+.cmp-table tbody tr:hover { background: #fafaf8; }
+.cmp-table td { padding: 10px; vertical-align: middle; color: #333; }
+.cmp-table .cmp-rank-1, .cmp-table .cmp-rank-2 { background: linear-gradient(90deg, #fffbef, #fff); }
+.cmp-table .cmp-rank-3 { background: linear-gradient(90deg, #f0faf5, #fff); }
+.cmp-table .cmp-rank-4, .cmp-table .cmp-rank-5 { background: linear-gradient(90deg, #f0f5ff, #fff); }
+
+/* ── Cercle de rang ── */
+.cmp-rn { width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 11px; }
+.cmp-rn-1, .cmp-rn-2 { background: #FFC107; color: #5c3c00; }
+.cmp-rn-3 { background: #4CAF50; color: #fff; }
+.cmp-rn-4, .cmp-rn-5 { background: #90CAF9; color: #0d3b6e; }
+.cmp-rn-n { background: #f0f0ed; color: #888; }
+
+/* ── Logo outil (initiales) ── */
+.cmp-logo { width: 30px; height: 30px; border-radius: 7px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 11px; flex-shrink: 0; }
+.cmp-tool-name { display: flex; align-items: center; gap: 10px; }
+.cmp-tool-name-text { font-weight: 700; color: #111; font-size: 13px; }
+.cmp-tool-type { font-size: 10px; color: #999; font-weight: 400; }
+
+/* ── Pips de score ── */
+.cmp-pip-row { display: flex; gap: 2.5px; }
+.cmp-pip { width: 8px; height: 8px; border-radius: 50%; }
+.cmp-pip-off { background: #e0e0dc; }
+.cmp-pip-c1 { background: #6C5CE7; }
+.cmp-pip-c2 { background: #00B388; }
+.cmp-pip-c3 { background: #FF6B35; }
+.cmp-pip-c4 { background: #3B8BD4; }
+
+/* ── Prix / gratuit ── */
+.cmp-price-free { display: inline-block; background: #E8F5E9; color: #1b5e20; border: 1px solid #81c784; border-radius: 10px; padding: 2px 8px; font-size: 10px; font-weight: 600; }
+.cmp-price-paid { font-size: 10px; color: #555; display: block; margin-top: 3px; }
+
+/* ── Étoiles ── */
+.cmp-stars { color: #FFC107; letter-spacing: 1px; }
+
+/* ── Badges verdict ── */
+.cmp-badge { display: inline-block; border-radius: 5px; padding: 3px 9px; font-size: 11px; font-weight: 600; border: 1px solid; white-space: nowrap; }
+.cmp-badge-gold { background: #FFF3CD; color: #7a5000; border-color: #ffd966; }
+.cmp-badge-silver { background: #E8F5E9; color: #1b5e20; border-color: #81c784; }
+.cmp-badge-blue { background: #E3F2FD; color: #0d3b6e; border-color: #90CAF9; }
+.cmp-badge-ok { background: #f5f5f3; color: #555; border-color: #ddd; }
+.cmp-badge-warn { background: #FFF3E0; color: #7a4000; border-color: #ffcc80; }
+.cmp-badge-red { background: #FFEBEE; color: #7f0000; border-color: #ef9a9a; }
+
+/* ── Titre de section centré (sous-sections comparatif) ── */
+.cmp-section-heading { text-align: center; margin: 44px 0 22px; position: relative; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.cmp-section-heading::before { content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: #e0e0dc; }
+.cmp-section-heading span { position: relative; display: inline-block; background: #fafaf8; padding: 0 20px; }
+.cmp-section-heading h3 { font-size: 19px; font-weight: 700; color: #111; font-family: 'Georgia', serif; margin: 0; }
+.cmp-section-heading p { font-size: 12px; color: #888; margin: 5px 0 0; }
+
+/* ── Grille "ce que créent les utilisateurs" ── */
+.cmp-content-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 32px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.cmp-content-card { border-radius: 12px; border: 1.5px solid #e8e8e5; overflow: hidden; background: #fff; }
+.cmp-content-card-top { padding: 12px 14px 10px; }
+.cmp-content-card-top h4 { font-size: 13px; font-weight: 700; color: #111; margin: 0 0 8px; }
+.cmp-content-tag { display: inline-block; background: #fff; border-radius: 5px; border: 1.5px solid; font-size: 11px; font-weight: 600; padding: 2px 8px; margin: 0 4px 4px 0; }
+.cmp-content-card-body { background: #fafaf8; border-top: 1px solid #e8e8e5; padding: 10px 14px; }
+.cmp-content-card-body ul { list-style: none; margin: 0; padding: 0; }
+.cmp-content-card-body li { font-size: 11px; color: #555; padding: 5px 0; border-bottom: 1px solid rgba(0,0,0,.05); }
+.cmp-content-card-body li:last-child { border-bottom: none; }
+
+/* ── Grille "recommandations par profil" ── */
+.cmp-profile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 32px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.cmp-profile-card { background: #f7f7f5; border-radius: 10px; padding: 15px 16px; }
+.cmp-profile-card h4 { font-size: 12.5px; font-weight: 600; color: #111; margin: 0 0 10px; }
+.cmp-profile-tool { display: inline-block; background: #fff; border: 1px solid #e0e0dc; border-radius: 4px; font-size: 11px; padding: 3px 8px; margin: 0 4px 4px 0; color: #333; }
+
+@media (max-width: 700px) {
+  .cmp-content-grid, .cmp-profile-grid { grid-template-columns: 1fr; }
+}
+
 /* ── Responsive ── */
 @media (max-width: 600px) {
   .tool-pros-cons { grid-template-columns: 1fr; }
@@ -272,4 +378,6 @@
   .pullquote { font-size: 18px; }
   .tool-card { padding: 20px 20px; }
   .gem-box, .redflag-box { padding: 20px 20px; }
+  .cmp-table { font-size: 11px; }
+  .cmp-table thead th, .cmp-table td { padding: 7px 5px; }
 }
