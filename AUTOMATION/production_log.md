@@ -159,3 +159,11 @@ Article de bilan documentant le chantier de maillage interne mené sur ce blog (
 Deux fichiers `production_log.md` coexistaient sans se référencer : celui-ci (versionné dans le repo Git, tenu à jour pendant les sessions manuelles) et `/home/radoraj/CENTRAL_LOGS/SESSIONS/REFLEX_IA/production_log.md` (utilisé par `blog_cron.sh`/`blog_cron_prompt.md` pour la vérification anti-doublon et le logging automatique, non versionné).
 
 Fusionnés en un seul fichier canonique : **celui-ci**. Entrées manquantes récupérées depuis CENTRAL_LOGS : s006, s024, s053 (produits le 2026-05-15, absents de ce fichier jusqu'ici). `blog_cron_prompt.md` mis à jour pour lire/écrire ici désormais. Le fichier CENTRAL_LOGS a été remplacé par un pointeur vers ce fichier.
+
+## Article — Comparatif LLM 2026 — 2026-08-02
+
+| ID | Titre | Date | Fichier | Statut |
+|----|-------|------|---------|--------|
+| — | Comparatif LLM 2026 : benchmarks, coût, contexte, usages | 2026-08-02 | blog_2026-08-02_comparatif-llm-2026-benchmarks-cout-contexte-usage.md | Publié — 90/100 — hors CSV (sujet direct utilisateur) |
+
+Demande directe hors sélection CSV : guide comparatif complet des LLM (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM, MiniMax, Llama, Grok, Mistral) — benchmarks (GPQA Diamond, SWE-bench Verified, Arena Elo), coût réel par million de tokens (avec le piège des tokens de raisonnement cachés), fenêtre de contexte annoncée vs effective, cas d'usage (code/tâche simple/agent), et l'alternative souveraine européenne (Mistral Large 3). Recherche web réelle (LLM Stats, LM Council, Artificial Analysis, sources pricing officielles). 5028 mots, 3 tool-cards détaillées (Claude, DeepSeek, Mistral), 13 modèles couverts au total via le tableau comparatif synthétique. Aucune redondance avec les articles existants (chatgpt-vs-claude-vs-gemini cible la rédaction de contenu, openrouter-vs-ollama cible le switch d'outil — celui-ci est le premier panorama généraliste multi-familles du blog).
