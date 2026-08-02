@@ -570,8 +570,8 @@ keywords: ["notion vs airtable", "airtable hidden costs", "google sheets limits"
 
 <ul>
 <li><a href="/blog/prompts-vs-skills-vs-agents-ia-2026/">Prompts vs Skills vs Agents IA en 2026 : Quand utiliser chacun</a> — Guide sur les 3 niveaux de complexité IA</li>
-<li><a href="/blog/">Clay & Prospection B2B : Enrichissement de données</a> — Comment structurer vos listes de contacts</li>
-<li><a href="/blog/">Make, Zapier, n8n : Automatisations 2026</a> — Connecter Notion/Airtable à d'autres outils</li>
+<li><a href="/blog/waterfall-enrichment-clay-match-email-90-pourcent/">Waterfall Enrichment avec Clay : passer de 40% à 90% de match email</a> — Comment structurer vos listes de contacts</li>
+<li><a href="/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows/">5 automatisations IA pour libérer 5h par semaine</a> — Connecter Notion/Airtable à d'autres outils</li>
 </ul>
 
 <footer class="article-footer">

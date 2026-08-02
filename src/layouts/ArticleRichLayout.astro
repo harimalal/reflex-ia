@@ -18,7 +18,7 @@ const {
 } = post.data;
 
 const slug = permalink ?? post.slug;
-const canonicalUrl = canonical ?? `https://reflexia.com/blog/${slug}`;
+const canonicalUrl = canonical ?? new URL(`/blog/${slug}/`, Astro.site).toString();
 const accentColor = accent ?? '#6C5CE7';
 
 const dateFormatted = new Intl.DateTimeFormat('fr-FR', {

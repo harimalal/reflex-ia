@@ -15,17 +15,6 @@ keywords: ["prompt vs agent", "skill vs prompt", "agent IA 2026", "quand utilise
 
 <div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
 
-<header class="article-header">
-<div class="container">
-<div class="kicker">ASSISTANTS IA · AOÛT 2026</div>
-<h1>Prompts vs Skills vs Agents IA : Quand utiliser chacun en 2026</h1>
-<p class="standfirst">Trois niveaux de complexité. Trois résultats différents. Trois coûts distincts.</p>
-<div class="meta">
-<span>Août 2026</span><span class="meta-dot">·</span><span>Lecture : 15 min</span><span class="meta-dot">·</span><span class="meta-tag">Claude</span><span class="meta-tag">Automation</span>
-</div>
-</div>
-</header>
-
 <div class="article-body">
 <div class="container">
 
