@@ -10,7 +10,7 @@
 .rich-wrapper {
   background: #fafaf8;
   font-family: 'Georgia', 'Times New Roman', serif;
-  font-size: 18px;
+  font-size: 17px;
   line-height: 1.85;
   color: #1a1a1a;
 }
@@ -68,8 +68,8 @@
   padding-top: 8px; border-top: 2px solid #111;
 }
 .article-body h3 { font-family: 'Georgia', serif; font-size: 21px; font-weight: 700; color: #222; margin: 36px 0 14px; }
-.article-body p { margin-bottom: 22px; color: #333; }
-.article-body p:first-of-type { font-size: 19px; line-height: 1.75; }
+.article-body p { margin-bottom: 22px; color: #333; font-size: 17px; }
+.article-body p:first-of-type { font-size: 17px; line-height: 1.75; }
 .article-body ul, .article-body ol { margin: 18px 0 24px 24px; color: #333; }
 .article-body ul li, .article-body ol li { margin-bottom: 8px; line-height: 1.7; }
 .article-body strong { color: #111; font-weight: 700; }
@@ -84,17 +84,17 @@
 .pullquote { border-left: 4px solid var(--accent); margin: 36px 0; padding: 4px 24px; font-style: italic; font-size: 20px; line-height: 1.6; color: #333; }
 
 /* ── Highlight Box ── */
-.highlight-box { background: #f0f5ff; border: 1px solid #90caf9; border-radius: 8px; padding: 20px 24px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #1a3a6e; line-height: 1.7; }
+.highlight-box { background: #f0f5ff; border: 1px solid #90caf9; border-radius: 8px; padding: 20px 24px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #1a3a6e; line-height: 1.7; }
 .highlight-box strong { color: #0d3b6e; }
 .highlight-box a { color: #0d3b6e; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 
 /* ── Reddit Quote ── */
-.reddit-quote { background: #fff; border: 1px solid #e8e8e5; border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; }
+.reddit-quote { background: #fff; border: 1px solid #e8e8e5; border-radius: 8px; padding: 18px 22px; margin: 28px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
 .reddit-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
 .reddit-icon { width: 18px; height: 18px; background: #FF4500; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .reddit-meta { font-size: 11px; color: #888; }
 .reddit-meta strong { color: #555; font-weight: 600; }
-.reddit-body { color: #333; line-height: 1.6; font-style: italic; }
+.reddit-body { color: #333; line-height: 1.6; font-style: italic; font-size: 17px; }
 
 /* ── Tool Card ── */
 .tool-card { background: #fff; border: 1px solid #e8e8e5; border-radius: 12px; padding: 28px 32px; margin: 36px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
@@ -106,8 +106,8 @@
 .tool-score { background: #f7f7f5; border-radius: 8px; padding: 8px 16px; text-align: center; flex-shrink: 0; }
 .tool-score-num { font-size: 22px; font-weight: 700; color: #111; }
 .tool-score-label { font-size: 10px; color: #888; display: block; }
-.tool-card p { font-size: 14px; color: #444; line-height: 1.7; margin-bottom: 14px; }
-.tool-examples { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; margin: 10px 0 16px; line-height: 1.6; }
+.tool-card p { font-size: 17px; color: #444; line-height: 1.7; margin-bottom: 14px; }
+.tool-examples { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #555; margin: 10px 0 16px; line-height: 1.6; }
 .tool-examples a { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
 .tool-examples a:hover { opacity: 0.8; }
 .tool-pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
@@ -119,11 +119,11 @@
 .tool-pros ul li:last-child, .tool-cons ul li:last-child { border-bottom: none; }
 .pro-dot { width: 6px; height: 6px; border-radius: 50%; background: #4CAF50; flex-shrink: 0; margin-top: 6px; }
 .con-dot { width: 6px; height: 6px; border-radius: 50%; background: #F44336; flex-shrink: 0; margin-top: 6px; }
-.tool-verdict { margin-top: 20px; background: rgba(220,38,38,0.07); border: 1.5px solid rgba(220,38,38,0.22); border-radius: 8px; padding: 16px 20px; font-size: 15px; color: #1a1a1a; line-height: 1.7; border-left: 4px solid #dc2626; }
+.tool-verdict { margin-top: 20px; background: rgba(220,38,38,0.07); border: 1.5px solid rgba(220,38,38,0.22); border-radius: 8px; padding: 16px 20px; font-size: 17px; color: #1a1a1a; line-height: 1.7; border-left: 4px solid #dc2626; }
 .tool-verdict strong { color: #b91c1c; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; display: block; margin-bottom: 6px; }
 
 /* ── Pricing ── */
-.pricing-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; line-height: 1.6; margin: 16px 0 8px; font-style: italic; }
+.pricing-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #555; line-height: 1.6; margin: 16px 0 8px; font-style: italic; }
 .pricing-block { background: #f7f7f5; border: 1px solid #e8e8e5; border-radius: 10px; padding: 18px 20px; margin: 8px 0 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
 .pricing-block-title { font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #888; margin-bottom: 12px; }
 .pricing-plans { display: flex; gap: 10px; flex-wrap: wrap; }
@@ -136,9 +136,9 @@
 .pricing-plan-badge { display: inline-block; background: #E8F5E9; color: #1b5e20; border: 1px solid #81c784; font-size: 9px; padding: 1px 5px; border-radius: 3px; font-weight: 600; margin-bottom: 4px; }
 
 /* ── Ratings ── */
-.ratings-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #555; line-height: 1.6; margin: 16px 0 8px; }
+.ratings-intro { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #555; line-height: 1.6; margin: 16px 0 8px; }
 .ratings-intro a { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
-.ratings-conclusion { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px; color: #444; line-height: 1.7; margin: 14px 0 0; padding: 12px 16px; background: #fafaf8; border-radius: 6px; border-left: 3px solid #e8e8e5; }
+.ratings-conclusion { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #444; line-height: 1.7; margin: 14px 0 0; padding: 12px 16px; background: #fafaf8; border-radius: 6px; border-left: 3px solid #e8e8e5; }
 .ratings-block { background: #fff; border: 1px solid #e8e8e5; border-radius: 10px; padding: 18px 20px; margin: 20px 0; font-family: -apple-system, 'Segoe UI', sans-serif; }
 .ratings-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
 .ratings-source { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #888; margin-bottom: 6px; }
@@ -164,13 +164,13 @@
 /* ── Gem Box ── */
 .gem-box { background: #fffbef; border: 1.5px solid #ffd966; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }
 .gem-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7a5000; margin-bottom: 16px; }
-.gem-box p { font-size: 15px; color: #555; line-height: 1.75; margin-bottom: 14px; font-family: -apple-system, 'Segoe UI', sans-serif; }
+.gem-box p { font-size: 17px; color: #555; line-height: 1.75; margin-bottom: 14px; font-family: -apple-system, 'Segoe UI', sans-serif; }
 .gem-box p:last-child { margin-bottom: 0; }
 
 /* ── Redflag Box ── */
 .redflag-box { background: #fff8f8; border: 1.5px solid #ffcdd2; border-radius: 12px; padding: 28px 32px; margin: 40px 0; }
 .redflag-box h3 { font-family: 'Georgia', serif; font-size: 22px; font-weight: 700; color: #7f0000; margin-bottom: 16px; }
-.redflag-item { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid rgba(0,0,0,.06); font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #444; line-height: 1.7; }
+.redflag-item { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px solid rgba(0,0,0,.06); font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #444; line-height: 1.7; }
 .redflag-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
 .redflag-item strong { color: #c62828; }
 
@@ -201,7 +201,7 @@
 }
 .needs-framework ul { list-style: none; padding: 0; margin: 0; }
 .needs-framework ul li {
-  font-size: 14px; color: #333; line-height: 1.7;
+  font-size: 17px; color: #333; line-height: 1.7;
   padding: 10px 0; border-bottom: 1px solid #e8eafc;
   display: flex; align-items: flex-start; gap: 12px;
 }
@@ -261,7 +261,7 @@
 .faq-item { border-bottom: 1px solid #e8e8e5; padding: 20px 0; }
 .faq-item:last-child { border-bottom: none; }
 .faq-item h3 { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 16px; font-weight: 600; color: #111; margin-bottom: 10px; }
-.faq-item p { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #444; line-height: 1.7; margin: 0; }
+.faq-item p { font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 17px; color: #444; line-height: 1.7; margin: 0; }
 
 /* ── Responsive ── */
 @media (max-width: 600px) {
