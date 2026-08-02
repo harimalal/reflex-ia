@@ -56,6 +56,30 @@ keywords: ["comparatif llm 2026", "meilleur llm 2026", "llm open source chinois"
 </ul>
 </div>
 
+<figure class="workflow-figure">
+<div class="wf-label">Carte du paysage LLM 2026 — positionnement approximatif, prix de sortie par million de tokens (échelle non linéaire)</div>
+<svg width="100%" viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:10px;border:1px solid #e8e8e5;">
+<rect width="700" height="320" fill="#1a1a2e" rx="10"/>
+<text x="24" y="28" font-size="11" font-weight="700" letter-spacing="1" fill="#10B981" font-family="-apple-system,sans-serif">OUVERT (poids ouverts)</text>
+<line x1="0" y1="160" x2="700" y2="160" stroke="#444" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="24" y="300" font-size="11" font-weight="700" letter-spacing="1" fill="#8B5CF6" font-family="-apple-system,sans-serif">FERMÉ (propriétaire)</text>
+<circle cx="90" cy="65" r="5" fill="#10B981"/><text x="90" y="50" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Llama 4 Scout</text>
+<circle cx="150" cy="115" r="5" fill="#10B981"/><text x="150" y="132" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">DeepSeek V4 Pro</text>
+<circle cx="230" cy="65" r="5" fill="#10B981"/><text x="230" y="50" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Mistral Large 3</text>
+<circle cx="300" cy="115" r="5" fill="#10B981"/><text x="300" y="132" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">MiniMax M3</text>
+<circle cx="360" cy="65" r="5" fill="#10B981"/><text x="360" y="50" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Qwen 3.6 Plus</text>
+<circle cx="360" cy="115" r="5" fill="#10B981"/><text x="360" y="132" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">GLM-5.2</text>
+<circle cx="500" cy="65" r="5" fill="#10B981"/><text x="500" y="50" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Kimi K3</text>
+<circle cx="210" cy="205" r="5" fill="#8B5CF6"/><text x="210" y="222" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Claude Haiku 4.5</text>
+<circle cx="430" cy="255" r="5" fill="#8B5CF6"/><text x="430" y="272" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Gemini 3.1 Pro</text>
+<circle cx="490" cy="205" r="5" fill="#8B5CF6"/><text x="490" y="222" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Claude Sonnet 5</text>
+<circle cx="580" cy="255" r="5" fill="#8B5CF6"/><text x="580" y="272" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">Claude Opus 5</text>
+<circle cx="630" cy="205" r="5" fill="#8B5CF6"/><text x="630" y="222" text-anchor="middle" font-size="10" fill="#ccc" font-family="-apple-system,sans-serif">GPT-5.6 Sol</text>
+<text x="350" y="312" text-anchor="middle" font-size="10" fill="#777" font-family="-apple-system,sans-serif">← moins cher · plus cher →</text>
+</svg>
+<figcaption>Positionnement indicatif des familles de modèles citées dans cet article, par gouvernance (ouvert/fermé) et prix de sortie par million de tokens. Données : tableau comparatif ci-dessous, sources détaillées section par section.</figcaption>
+</figure>
+
 ---
 
 <h2 id="americains-fermes">1. Les Géants Fermés Américains : Claude, GPT, Gemini</h2>
@@ -577,6 +601,45 @@ keywords: ["comparatif llm 2026", "meilleur llm 2026", "llm open source chinois"
 "Un agent qui appelle vingt outils par tâche n'a pas besoin du modèle le plus intelligent. Il a besoin du modèle qui ne se trompe jamais sur le format d'un appel de fonction."
 </div>
 
+<figure class="workflow-figure">
+<div class="wf-label">Router une requête selon la tâche — logique de décision simplifiée</div>
+<svg width="100%" viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:10px;border:1px solid #e8e8e5;">
+<rect width="700" height="230" fill="#1a1a2e" rx="10"/>
+<rect x="270" y="15" width="160" height="40" rx="8" fill="#333" stroke="#666" stroke-width="1"/>
+<text x="350" y="39" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">🎯 VOTRE REQUÊTE</text>
+<line x1="310" y1="55" x2="95" y2="110" stroke="#555" stroke-width="1.5" marker-end="url(#arrFlow)"/>
+<line x1="335" y1="55" x2="270" y2="110" stroke="#555" stroke-width="1.5" marker-end="url(#arrFlow)"/>
+<line x1="365" y1="55" x2="445" y2="110" stroke="#555" stroke-width="1.5" marker-end="url(#arrFlow)"/>
+<line x1="390" y1="55" x2="620" y2="110" stroke="#555" stroke-width="1.5" marker-end="url(#arrFlow)"/>
+<rect x="20" y="110" width="150" height="95" rx="8" fill="#4CAF50" opacity=".14" stroke="#4CAF50" stroke-width="1.5"/>
+<text x="95" y="134" text-anchor="middle" font-size="10" font-weight="700" fill="#4CAF50" font-family="-apple-system,sans-serif">⚡ SIMPLE / VOLUME</text>
+<text x="95" y="152" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">résumer, classer,</text>
+<text x="95" y="164" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">extraire</text>
+<text x="95" y="188" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">→ Haiku 4.5</text>
+<text x="95" y="200" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">DeepSeek Flash</text>
+<rect x="195" y="110" width="150" height="95" rx="8" fill="#EF4444" opacity=".14" stroke="#EF4444" stroke-width="1.5"/>
+<text x="270" y="134" text-anchor="middle" font-size="10" font-weight="700" fill="#EF4444" font-family="-apple-system,sans-serif">💻 CODE COMPLEXE</text>
+<text x="270" y="152" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">architecture,</text>
+<text x="270" y="164" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">refactoring</text>
+<text x="270" y="188" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">→ GPT-5.6 Sol</text>
+<text x="270" y="200" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">Claude Fable 5</text>
+<rect x="370" y="110" width="150" height="95" rx="8" fill="#4D6BFE" opacity=".16" stroke="#4D6BFE" stroke-width="1.5"/>
+<text x="445" y="134" text-anchor="middle" font-size="10" font-weight="700" fill="#4D6BFE" font-family="-apple-system,sans-serif">🤖 AGENT + OUTILS</text>
+<text x="445" y="152" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">MCP, boucles</text>
+<text x="445" y="164" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">multi-étapes</text>
+<text x="445" y="188" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">→ Sonnet 5</text>
+<text x="445" y="200" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">Kimi K2.7</text>
+<rect x="545" y="110" width="150" height="95" rx="8" fill="#FF7000" opacity=".16" stroke="#FF7000" stroke-width="1.5"/>
+<text x="620" y="134" text-anchor="middle" font-size="10" font-weight="700" fill="#FF7000" font-family="-apple-system,sans-serif">🔒 DONNÉES UE</text>
+<text x="620" y="152" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">conformité,</text>
+<text x="620" y="164" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">souveraineté</text>
+<text x="620" y="188" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">→ Mistral</text>
+<text x="620" y="200" text-anchor="middle" font-size="9" font-weight="700" fill="#fff" font-family="-apple-system,sans-serif">Large 3</text>
+<defs><marker id="arrFlow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#555"/></marker></defs>
+</svg>
+<figcaption>Logique de routage simplifiée par cas d'usage — le détail par modèle est dans le tableau ci-dessous et la section 5.</figcaption>
+</figure>
+
 <table class="comparison-table">
 <thead>
 <tr>
@@ -642,7 +705,58 @@ keywords: ["comparatif llm 2026", "meilleur llm 2026", "llm open source chinois"
 
 <p>Premier mécanisme : les modèles "thinking" (GPT-5 en mode raisonnement, DeepSeek R1, et équivalents) génèrent des tokens de réflexion internes, invisibles dans la réponse finale, mais facturés comme tokens de sortie. Ce surcoût peut multiplier la facture réelle par 3 à 10 par rapport au prix affiché en tête de page.</p>
 
+<figure class="workflow-figure">
+<div class="wf-label">Prix de sortie par million de tokens — échelle logarithmique (les petits prix seraient invisibles en échelle linéaire)</div>
+<svg width="100%" viewBox="0 0 700 278" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:10px;border:1px solid #e8e8e5;">
+<rect width="700" height="278" fill="#1a1a2e" rx="10"/>
+<text x="15" y="37" font-size="12" fill="#ccc" font-family="-apple-system,sans-serif">DeepSeek V4 Flash</text>
+<rect x="230" y="24" width="26" height="18" rx="4" fill="#10B981"/>
+<text x="264" y="37" font-size="11" fill="#10B981" font-family="-apple-system,sans-serif">0,28$</text>
+<text x="15" y="71" font-size="12" fill="#ccc" font-family="-apple-system,sans-serif">Mistral Large 3</text>
+<rect x="230" y="58" width="154" height="18" rx="4" fill="#10B981"/>
+<text x="392" y="71" font-size="11" fill="#10B981" font-family="-apple-system,sans-serif">1,50$</text>
+<text x="15" y="105" font-size="12" fill="#ccc" font-family="-apple-system,sans-serif">Qwen 3.6 Plus</text>
+<rect x="230" y="92" width="205" height="18" rx="4" fill="#10B981"/>
+<text x="443" y="105" font-size="11" fill="#10B981" font-family="-apple-system,sans-serif">3$</text>
+<text x="15" y="139" font-size="12" fill="#ccc" font-family="-apple-system,sans-serif">Kimi K3</text>
+<rect x="230" y="126" width="322" height="18" rx="4" fill="#10B981"/>
+<text x="560" y="139" font-size="11" fill="#10B981" font-family="-apple-system,sans-serif">15$</text>
+<text x="15" y="173" font-size="12" fill="#ccc" font-family="-apple-system,sans-serif">Claude Sonnet 5</text>
+<rect x="230" y="160" width="322" height="18" rx="4" fill="#6366F1"/>
+<text x="560" y="173" font-size="11" fill="#6366F1" font-family="-apple-system,sans-serif">15$</text>
+<text x="15" y="207" font-size="12" fill="#ccc" font-family="-apple-system,sans-serif">GPT-5.6 Sol</text>
+<rect x="230" y="194" width="373" height="18" rx="4" fill="#6366F1"/>
+<text x="611" y="207" font-size="11" fill="#6366F1" font-family="-apple-system,sans-serif">30$</text>
+<text x="15" y="241" font-size="12" fill="#ccc" font-family="-apple-system,sans-serif">Claude Fable 5</text>
+<rect x="230" y="228" width="410" height="18" rx="4" fill="#6366F1"/>
+<text x="648" y="241" font-size="11" fill="#6366F1" font-family="-apple-system,sans-serif">50$</text>
+<text x="230" y="263" font-size="10" fill="#666" font-family="-apple-system,sans-serif">■ open source</text>
+<text x="330" y="263" font-size="10" fill="#666" font-family="-apple-system,sans-serif">■ fermé</text>
+</svg>
+<figcaption>Prix de sortie par million de tokens, modèles cités dans cet article. Longueur de barre non linéaire (échelle logarithmique) pour rendre les petits prix lisibles. Données : LLM Stats, TLDL, Artificial Analysis (juillet 2026).</figcaption>
+</figure>
+
 <p>Deuxième mécanisme : la fenêtre de contexte annoncée n'est presque jamais celle réellement exploitable. Des analyses portant sur 22 modèles frontière montrent qu'un modèle qui annonce 200 000 tokens devient souvent instable ou perd en qualité autour de 130 000 tokens en pratique — 60 à 70% du chiffre affiché.</p>
+
+<figure class="workflow-figure">
+<div class="wf-label">Contexte annoncé vs contexte réellement exploitable — capacité effective en pratique</div>
+<svg width="100%" viewBox="0 0 700 225" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:10px;border:1px solid #e8e8e5;">
+<rect width="700" height="225" fill="#1a1a2e" rx="10"/>
+<text x="40" y="25" font-size="12" fill="#ddd" font-family="-apple-system,sans-serif">GPT-5.6 Sol — 1,1M annoncé → ≈770K utile (70%)</text>
+<rect x="40" y="33" width="620" height="14" rx="7" fill="#2a2a3e"/>
+<rect x="40" y="33" width="434" height="14" rx="7" fill="#F59E0B"/>
+<text x="40" y="78" font-size="12" fill="#ddd" font-family="-apple-system,sans-serif">Claude Sonnet 5 — 1M annoncé → ≈650K utile (65%)</text>
+<rect x="40" y="86" width="620" height="14" rx="7" fill="#2a2a3e"/>
+<rect x="40" y="86" width="403" height="14" rx="7" fill="#F59E0B"/>
+<text x="40" y="131" font-size="12" fill="#ddd" font-family="-apple-system,sans-serif">Gemini 3.1 Pro — 1M annoncé → ≈620K utile (62%)</text>
+<rect x="40" y="139" width="620" height="14" rx="7" fill="#2a2a3e"/>
+<rect x="40" y="139" width="384" height="14" rx="7" fill="#F59E0B"/>
+<text x="40" y="184" font-size="12" fill="#ddd" font-family="-apple-system,sans-serif">Llama 4 Scout — 10M annoncé → ≈6,5M utile (65%)</text>
+<rect x="40" y="192" width="620" height="14" rx="7" fill="#2a2a3e"/>
+<rect x="40" y="192" width="403" height="14" rx="7" fill="#F59E0B"/>
+</svg>
+<figcaption>Estimation de la capacité de contexte réellement exploitable sans perte de qualité, à partir d'analyses portant sur 22 modèles frontière (juin 2026). La part grisée n'est pas "fausse" — elle devient simplement moins fiable au-delà du seuil effectif.</figcaption>
+</figure>
 
 <div class="highlight-box">
 <strong>Ce qui change vraiment le calcul :</strong> le taux de cache hit et le ratio entrée/sortie de votre charge de travail pèsent souvent plus lourd que le prix du rate card. Un modèle "cher" avec un excellent taux de cache peut coûter moins qu'un modèle "pas cher" sans cache sur le même volume.
