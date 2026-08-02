@@ -43,6 +43,39 @@ tags: ["seo", "maillage interne", "claude code", "agents ia", "build in public"]
 
 <p>Sur les 23 articles publiés depuis avril, l'audit a montré que 3 seulement renvoyaient vers un autre article du site. Treize pour cent. Les 20 autres étaient publiés, indexés, mais isolés du reste du contenu — sans qu'on l'ait décidé, simplement parce que chaque article avait été écrit sans regarder les précédents.</p>
 
+<figure class="workflow-figure">
+<div class="wf-label">Le chantier en 5 étapes — vue d'ensemble de la méthode</div>
+<svg width="100%" viewBox="0 0 700 160" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:10px;border:1px solid #e8e8e5;">
+<rect width="700" height="160" fill="#1a1a2e" rx="10"/>
+<rect x="10" y="45" width="120" height="70" rx="8" fill="#059669" opacity=".14" stroke="#059669" stroke-width="1.5"/>
+<text x="70" y="75" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="-apple-system,sans-serif">🔍 AUDIT</text>
+<text x="70" y="93" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">état des lieux</text>
+<text x="70" y="105" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">ouvert</text>
+<line x1="130" y1="80" x2="143" y2="80" stroke="#555" stroke-width="1.5" marker-end="url(#arrMesh)"/>
+<rect x="145" y="45" width="120" height="70" rx="8" fill="#059669" opacity=".14" stroke="#059669" stroke-width="1.5"/>
+<text x="205" y="75" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="-apple-system,sans-serif">🗺️ PLAN</text>
+<text x="205" y="93" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">5 clusters</text>
+<text x="205" y="105" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">thématiques</text>
+<line x1="265" y1="80" x2="278" y2="80" stroke="#555" stroke-width="1.5" marker-end="url(#arrMesh)"/>
+<rect x="280" y="45" width="120" height="70" rx="8" fill="#059669" opacity=".14" stroke="#059669" stroke-width="1.5"/>
+<text x="340" y="75" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="-apple-system,sans-serif">✍️ RÉÉCRITURE</text>
+<text x="340" y="93" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">10 articles</text>
+<text x="340" y="105" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">par lots</text>
+<line x1="400" y1="80" x2="413" y2="80" stroke="#555" stroke-width="1.5" marker-end="url(#arrMesh)"/>
+<rect x="415" y="45" width="120" height="70" rx="8" fill="#059669" opacity=".14" stroke="#059669" stroke-width="1.5"/>
+<text x="475" y="75" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="-apple-system,sans-serif">🔗 LIENS OUTILS</text>
+<text x="475" y="93" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">90 mentions</text>
+<text x="475" y="105" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">corrigées</text>
+<line x1="535" y1="80" x2="548" y2="80" stroke="#555" stroke-width="1.5" marker-end="url(#arrMesh)"/>
+<rect x="550" y="45" width="120" height="70" rx="8" fill="#059669" opacity=".14" stroke="#059669" stroke-width="1.5"/>
+<text x="610" y="75" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="-apple-system,sans-serif">✅ CHECK</text>
+<text x="610" y="93" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">build + liens</text>
+<text x="610" y="105" text-anchor="middle" font-size="9" fill="#aaa" font-family="-apple-system,sans-serif">après chaque lot</text>
+<defs><marker id="arrMesh" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#555"/></marker></defs>
+</svg>
+<figcaption>Les 5 étapes du chantier, dans l'ordre réellement suivi — détaillées ci-dessous.</figcaption>
+</figure>
+
 <h2 id="audit">Étape 1 — L'audit et l'artefact visuel</h2>
 
 <p>Plutôt que de livrer une liste de fichiers dans le terminal, Claude Code a construit un artefact HTML interactif : tableau de bord avec les statistiques globales, liste des articles maillés et non maillés, opportunités de clusters par thématique détectée automatiquement (Clay, automatisations Make/Zapier/n8n, assistants IA). Ce document a servi de base de décision pour prioriser le chantier — commencer par le cluster le plus dense (4 articles sur Clay, déjà proches thématiquement) plutôt que de traiter les 23 articles dans le désordre.</p>
@@ -67,6 +100,45 @@ tags: ["seo", "maillage interne", "claude code", "agents ia", "build in public"]
 </div>
 
 <p>Pour chaque cluster, le plan précisait qui lie qui, avec quel texte d'ancrage, et dans quelle section de l'article. Sur les petits clusters (4 articles), un mesh complet — chaque article lie les 3 autres. Sur le cluster à 7 articles, un modèle plus dense mais pas systématique : 2 à 3 liens sortants par article, choisis pour leur pertinence réelle plutôt que pour atteindre un quota.</p>
+
+<figure class="workflow-figure">
+<div class="wf-label">Le maillage, avant/après — 23 articles isolés vs 5 clusters connectés</div>
+<svg width="100%" viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:10px;border:1px solid #e8e8e5;">
+<rect width="700" height="280" fill="#1a1a2e" rx="10"/>
+<text x="175" y="28" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1" fill="#888" font-family="-apple-system,sans-serif">AVANT</text>
+<text x="175" y="44" text-anchor="middle" font-size="10" fill="#666" font-family="-apple-system,sans-serif">23 articles, 3 maillés</text>
+<circle cx="60" cy="80" r="5" fill="#555"/><circle cx="110" cy="65" r="5" fill="#555"/><circle cx="170" cy="95" r="5" fill="#555"/><circle cx="230" cy="70" r="5" fill="#555"/><circle cx="280" cy="110" r="5" fill="#555"/>
+<circle cx="50" cy="150" r="5" fill="#555"/><circle cx="120" cy="165" r="5" fill="#555"/><circle cx="190" cy="150" r="5" fill="#555"/><circle cx="260" cy="185" r="5" fill="#555"/><circle cx="90" cy="215" r="5" fill="#555"/>
+<circle cx="160" cy="225" r="5" fill="#555"/><circle cx="230" cy="235" r="5" fill="#555"/><circle cx="40" cy="185" r="5" fill="#555"/><circle cx="280" cy="60" r="5" fill="#555"/>
+<line x1="350" y1="15" x2="350" y2="265" stroke="#444" stroke-width="1" stroke-dasharray="5,5"/>
+<text x="525" y="28" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1" fill="#fff" font-family="-apple-system,sans-serif">APRÈS</text>
+<text x="525" y="44" text-anchor="middle" font-size="10" fill="#aaa" font-family="-apple-system,sans-serif">23/23 maillés, 5 clusters</text>
+<g stroke="#F59E0B" stroke-width="1.2" opacity=".8">
+<line x1="420" y1="70" x2="470" y2="70"/><line x1="420" y1="70" x2="420" y2="110"/><line x1="420" y1="70" x2="470" y2="110"/>
+<line x1="470" y1="70" x2="420" y2="110"/><line x1="470" y1="70" x2="470" y2="110"/><line x1="420" y1="110" x2="470" y2="110"/>
+</g>
+<circle cx="420" cy="70" r="6" fill="#F59E0B"/><circle cx="470" cy="70" r="6" fill="#F59E0B"/><circle cx="420" cy="110" r="6" fill="#F59E0B"/><circle cx="470" cy="110" r="6" fill="#F59E0B"/>
+<text x="445" y="132" text-anchor="middle" font-size="9" fill="#F59E0B" font-family="-apple-system,sans-serif">Clay (4)</text>
+<g stroke="#06B6D4" stroke-width="1.2" opacity=".8">
+<line x1="560" y1="60" x2="610" y2="50"/><line x1="610" y1="50" x2="650" y2="80"/><line x1="650" y1="80" x2="620" y2="120"/><line x1="620" y1="120" x2="570" y2="110"/><line x1="570" y1="110" x2="560" y2="60"/>
+</g>
+<circle cx="560" cy="60" r="6" fill="#06B6D4"/><circle cx="610" cy="50" r="6" fill="#06B6D4"/><circle cx="650" cy="80" r="6" fill="#06B6D4"/><circle cx="620" cy="120" r="6" fill="#06B6D4"/><circle cx="570" cy="110" r="6" fill="#06B6D4"/>
+<text x="605" y="140" text-anchor="middle" font-size="9" fill="#06B6D4" font-family="-apple-system,sans-serif">Automatisations (7)</text>
+<g stroke="#8B5CF6" stroke-width="1.2" opacity=".8">
+<line x1="420" y1="175" x2="470" y2="175"/><line x1="420" y1="175" x2="420" y2="215"/><line x1="420" y1="175" x2="470" y2="215"/>
+<line x1="470" y1="175" x2="420" y2="215"/><line x1="470" y1="175" x2="470" y2="215"/><line x1="420" y1="215" x2="470" y2="215"/>
+</g>
+<circle cx="420" cy="175" r="6" fill="#8B5CF6"/><circle cx="470" cy="175" r="6" fill="#8B5CF6"/><circle cx="420" cy="215" r="6" fill="#8B5CF6"/><circle cx="470" cy="215" r="6" fill="#8B5CF6"/>
+<text x="445" y="237" text-anchor="middle" font-size="9" fill="#8B5CF6" font-family="-apple-system,sans-serif">Assistants IA (4)</text>
+<line x1="560" y1="175" x2="610" y2="175" stroke="#34D399" stroke-width="1.2"/>
+<circle cx="560" cy="175" r="6" fill="#34D399"/><circle cx="610" cy="175" r="6" fill="#34D399"/>
+<text x="585" y="197" text-anchor="middle" font-size="9" fill="#34D399" font-family="-apple-system,sans-serif">Productivité (2)</text>
+<line x1="560" y1="225" x2="610" y2="225" stroke="#EF4444" stroke-width="1.2"/>
+<circle cx="560" cy="225" r="6" fill="#EF4444"/><circle cx="610" cy="225" r="6" fill="#EF4444"/>
+<text x="585" y="247" text-anchor="middle" font-size="9" fill="#EF4444" font-family="-apple-system,sans-serif">Comparatifs (2)</text>
+</svg>
+<figcaption>Représentation schématique — nombre de nœuds et de clusters fidèle à l'audit, positions illustratives.</figcaption>
+</figure>
 
 <h2 id="reecriture">Étape 3 — La réécriture par lots, un cluster à la fois</h2>
 
@@ -128,6 +200,30 @@ tags: ["seo", "maillage interne", "claude code", "agents ia", "build in public"]
 <h3 id="bilan-temps">Le temps</h3>
 
 <p>Les horodatages des commits Git donnent une lecture honnête, sans arrondi favorable. Le cœur du chantier — audit Clay, fix CSS, fix header dupliqué, migration des 10 articles vers le format unique, trois clusters de maillage, rattachement des derniers isolés — tient dans une fenêtre continue d'environ <strong>1 heure 14 minutes</strong>, de 01h11 à 02h25. La dernière étape, les liens externes, a été poussée plus de 10 heures plus tard, après une interruption qui inclut le temps de réponse indisponible sur les agents (limite de session réinitialisée à heure fixe) et le blocage disque plein — pas du temps de traitement actif, mais du temps d'attente réel qu'un bilan honnête ne doit pas effacer.</p>
+
+<figure class="workflow-figure">
+<div class="wf-label">La frise réelle — un bloc dense, puis une attente qui ne se voit pas dans le code (échelle non linéaire)</div>
+<svg width="100%" viewBox="0 0 700 150" xmlns="http://www.w3.org/2000/svg" style="display:block;border-radius:10px;border:1px solid #e8e8e5;">
+<rect width="700" height="150" fill="#1a1a2e" rx="10"/>
+<line x1="40" y1="90" x2="420" y2="90" stroke="#059669" stroke-width="6" stroke-linecap="round"/>
+<circle cx="70" cy="90" r="3.5" fill="#fff"/><circle cx="145" cy="90" r="3.5" fill="#fff"/><circle cx="220" cy="90" r="3.5" fill="#fff"/><circle cx="295" cy="90" r="3.5" fill="#fff"/><circle cx="390" cy="90" r="3.5" fill="#fff"/>
+<text x="70" y="65" text-anchor="middle" font-size="9" fill="#ccc" font-family="-apple-system,sans-serif">audit</text>
+<text x="145" y="65" text-anchor="middle" font-size="9" fill="#ccc" font-family="-apple-system,sans-serif">fix CSS</text>
+<text x="220" y="65" text-anchor="middle" font-size="9" fill="#ccc" font-family="-apple-system,sans-serif">fix header</text>
+<text x="295" y="65" text-anchor="middle" font-size="9" fill="#ccc" font-family="-apple-system,sans-serif">migration</text>
+<text x="390" y="65" text-anchor="middle" font-size="9" fill="#ccc" font-family="-apple-system,sans-serif">clusters</text>
+<text x="40" y="115" font-size="10" font-weight="700" fill="#059669" font-family="-apple-system,sans-serif">01h11</text>
+<text x="420" y="115" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="-apple-system,sans-serif">02h25</text>
+<text x="230" y="115" text-anchor="middle" font-size="9" fill="#666" font-family="-apple-system,sans-serif">≈ 1h14 en continu</text>
+<line x1="428" y1="82" x2="436" y2="98" stroke="#555" stroke-width="2"/><line x1="438" y1="82" x2="446" y2="98" stroke="#555" stroke-width="2"/>
+<line x1="452" y1="90" x2="620" y2="90" stroke="#444" stroke-width="3" stroke-dasharray="3,4"/>
+<circle cx="640" cy="90" r="4" fill="#888"/>
+<text x="536" y="112" text-anchor="middle" font-size="9" fill="#888" font-family="-apple-system,sans-serif">attente (limite API + disque plein)</text>
+<text x="640" y="65" text-anchor="middle" font-size="9" fill="#ccc" font-family="-apple-system,sans-serif">liens externes</text>
+<text x="640" y="115" text-anchor="middle" font-size="10" font-weight="700" fill="#888" font-family="-apple-system,sans-serif">+10h plus tard</text>
+</svg>
+<figcaption>Horodatages reconstitués depuis les commits Git du dépôt reflex-ia (2026-08-01). Rupture d'échelle volontaire entre les deux segments.</figcaption>
+</figure>
 
 <h3 id="bilan-cout">Le coût</h3>
 
