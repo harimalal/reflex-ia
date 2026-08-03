@@ -86,7 +86,11 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
     </div>
 
     <h1 class="page-heading">{catLabel}</h1>
-    <p class="page-sub">{posts.length} article{posts.length > 1 ? 's' : ''} · Comparatifs, tutoriels, analyses</p>
+    {catSlug === 'comparatifs' ? (
+      <p class="page-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</p>
+    ) : (
+      <p class="page-sub">{posts.length} article{posts.length > 1 ? 's' : ''} · Comparatifs, tutoriels, analyses</p>
+    )}
 
     {filterCats.length > 0 && (
       <>
@@ -94,10 +98,13 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
           <input type="text" id="article-search" placeholder="Rechercher un article…" autocomplete="off" />
         </div>
         <div class="filters">
-          <button class="filter-btn active" data-filter="all">Tous</button>
-          {filterCats.map((cat: string) => (
-            <button class="filter-btn" data-filter={cat}>{cat}</button>
-          ))}
+          <button class="filter-btn active" data-filter="all" style="--btn-color:#111">Tous</button>
+          {filterCats.map((cat: string) => {
+            const btnColor = (categoryGradientMap[cat] || defaultCatStyle).color;
+            return (
+              <button class="filter-btn" data-filter={cat} style={`--btn-color:${btnColor}`}>{cat}</button>
+            );
+          })}
         </div>
       </>
     )}
@@ -220,15 +227,15 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
   }
   .filter-btn {
     padding: 8px 16px;
-    border: 1px solid #ddd;
+    border: 1.5px solid var(--btn-color, #ddd);
     border-radius: 20px;
     background: #fff;
-    color: #444;
+    color: var(--btn-color, #444);
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
     transition: all .2s;
   }
-  .filter-btn:hover { border-color: var(--purple); color: var(--purple); }
-  .filter-btn.active { background: #111; border-color: #111; color: #fff; }
+  .filter-btn:hover { background: var(--btn-color, #111); color: #fff; }
+  .filter-btn.active { background: var(--btn-color, #111); border-color: var(--btn-color, #111); color: #fff; }
 </style>
