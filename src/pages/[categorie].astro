@@ -23,9 +23,14 @@ export async function getStaticPaths() {
   ];
 
   return categories.map(cat => {
-    // Filter par categorie field pour TOUS les articles
-    const posts = allPosts
-      .filter(p => p.data.categorie === cat.label);
+    // La page Comparatifs regroupe tous les articles, filtrables par catégorie côté client
+    const posts = cat.slug === 'comparatifs'
+      ? allPosts.filter(p => p.data.categorie)
+      : allPosts.filter(p => p.data.categorie === cat.label);
+
+    const filterCats = cat.slug === 'comparatifs'
+      ? [...new Set(posts.map(p => p.data.categorie))].sort()
+      : [];
 
     return {
       params: { categorie: cat.slug },
@@ -33,12 +38,13 @@ export async function getStaticPaths() {
         catLabel: cat.label,
         catSlug:  cat.slug,
         posts: posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
+        filterCats,
       },
     };
   });
 }
 
-const { catLabel, catSlug, posts } = Astro.props;
+const { catLabel, catSlug, posts, filterCats } = Astro.props;
 
 const categoryGradientMap: Record<string, { gradient: string; color: string }> = {
   'Automatisation':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
@@ -77,6 +83,15 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
     <h1 class="page-heading">{catLabel}</h1>
     <p class="page-sub">{posts.length} article{posts.length > 1 ? 's' : ''} · Comparatifs, tutoriels, analyses</p>
 
+    {filterCats.length > 0 && (
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        {filterCats.map((cat: string) => (
+          <button class="filter-btn" data-filter={cat}>{cat}</button>
+        ))}
+      </div>
+    )}
+
     {posts.length === 0 ? (
       <p class="page-empty">Aucun article dans cette catégorie pour le moment.</p>
     ) : (
@@ -84,7 +99,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
         {posts.map((post) => {
           const cs = categoryGradientMap[post.data.categorie] || defaultCatStyle;
           return (
-            <a href={articleUrl(post)} class="agn-card">
+            <a href={articleUrl(post)} class="agn-card" data-category={post.data.categorie}>
               <div class="agn-img" style={`background:${cs.gradient}`}>
                 <span class="agn-keywords">{extractKeywords(post.data.title)}</span>
               </div>
@@ -104,6 +119,22 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
     )}
   </div>
 </BaseLayout>
+
+{filterCats.length > 0 && (
+  <script>
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.agn-card').forEach((card) => {
+          const match = filter === 'all' || card.getAttribute('data-category') === filter;
+          (card as HTMLElement).style.display = match ? '' : 'none';
+        });
+      });
+    });
+  </script>
+)}
 
 <style>
   .breadcrumb-new {
@@ -133,4 +164,25 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
   }
 
   .page-empty { font-size: 15px; color: #888; font-style: italic; padding: 40px 0; }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+  .filter-btn {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    background: #fff;
+    color: #444;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .filter-btn:hover { border-color: var(--purple); color: var(--purple); }
+  .filter-btn.active { background: #111; border-color: #111; color: #fff; }
 </style>
