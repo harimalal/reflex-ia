@@ -167,3 +167,9 @@ Fusionnés en un seul fichier canonique : **celui-ci**. Entrées manquantes réc
 | — | Comparatif LLM 2026 : benchmarks, coût, contexte, usages | 2026-08-02 | blog_2026-08-02_comparatif-llm-2026-benchmarks-cout-contexte-usage.md | Publié — 90/100 — hors CSV (sujet direct utilisateur) |
 
 Demande directe hors sélection CSV : guide comparatif complet des LLM (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM, MiniMax, Llama, Grok, Mistral) — benchmarks (GPQA Diamond, SWE-bench Verified, Arena Elo), coût réel par million de tokens (avec le piège des tokens de raisonnement cachés), fenêtre de contexte annoncée vs effective, cas d'usage (code/tâche simple/agent), et l'alternative souveraine européenne (Mistral Large 3). Recherche web réelle (LLM Stats, LM Council, Artificial Analysis, sources pricing officielles). 5028 mots, 3 tool-cards détaillées (Claude, DeepSeek, Mistral), 13 modèles couverts au total via le tableau comparatif synthétique. Aucune redondance avec les articles existants (chatgpt-vs-claude-vs-gemini cible la rédaction de contenu, openrouter-vs-ollama cible le switch d'outil — celui-ci est le premier panorama généraliste multi-familles du blog).
+
+## Article — Notion AI vs Coda AI vs Craft — 2026-08-03
+
+| ID | Titre | Date | Fichier | Statut |
+|----|-------|------|---------|--------|
+| s004 | Notion AI vs Coda AI vs Craft : comparatif 2026 | 2026-08-03 | blog_2026-08-03_notion-ai-vs-coda-ai-vs-craft-comparatif-2026.md | Publié — 91/100 — Notion AI (priorité 1) niveau 1 — cluster: hors cluster |
