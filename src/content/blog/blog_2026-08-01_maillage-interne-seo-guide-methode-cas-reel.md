@@ -6,7 +6,7 @@ canonical: "https://reflex-ia.com/blog/maillage-interne-seo-guide-methode-cas-re
 date: 2026-08-01
 charte: rich
 accent: "#059669"
-categorie: "Tutoriels"
+categorie: "Systèmes IA"
 author: "Reflex IA"
 kicker: "TUTORIELS · SEO · CLAUDE CODE · AOÛT 2026"
 standfirst: "On a confié tout le chantier de maillage interne à Claude Code : l'audit, le plan de liens, la réécriture des articles par lots, les liens vers les outils, et la vérification à chaque étape. Voici le déroulé complet — méthode, difficultés réelles rencontrées en route, et un bilan qui ne s'arrête pas au temps passé et au coût en tokens."

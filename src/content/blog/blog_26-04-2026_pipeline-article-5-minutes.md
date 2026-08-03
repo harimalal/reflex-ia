@@ -5,7 +5,7 @@ permalink: systeme-ia-article-seo-5-minutes-automatique-gratuit-claude-code
 date: 2026-04-26
 charte: rich
 format: blog
-categorie: "Build in public"
+categorie: "Systèmes IA"
 tags: ["systeme IA", "build in public","Claude Code", "SEO automatisé", "Cloudflare Pages", "CONTENT_ENGINE"]
 author: "Reflex IA"
 accent: "#8B5CF6"
