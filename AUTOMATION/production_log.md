@@ -173,3 +173,9 @@ Demande directe hors sélection CSV : guide comparatif complet des LLM (Claude, 
 | ID | Titre | Date | Fichier | Statut |
 |----|-------|------|---------|--------|
 | s004 | Notion AI vs Coda AI vs Craft : comparatif 2026 | 2026-08-03 | blog_2026-08-03_notion-ai-vs-coda-ai-vs-craft-comparatif-2026.md | Publié — 91/100 — Notion AI (priorité 1) niveau 1 — cluster: hors cluster |
+
+## Article — Copy.ai 2026 — 2026-08-03
+
+| ID | Titre | Date | Fichier | Statut |
+|----|-------|------|---------|--------|
+| s151 | Copy.ai 2026 : forces, failles et verdict honnête | 2026-08-03 | blog_2026-08-03_copy-ai-ia-copywriting-marketing-complet.md | Publié — 87/100 — Copy.ai (priorité 2) niveau 1 — GTM Platform, workflows, comparatif Jasper/Writesonic — cluster: hors cluster |
