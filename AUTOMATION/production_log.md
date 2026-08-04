@@ -179,3 +179,4 @@ Demande directe hors sélection CSV : guide comparatif complet des LLM (Claude, 
 | ID | Titre | Date | Fichier | Statut |
 |----|-------|------|---------|--------|
 | s151 | Copy.ai 2026 : forces, failles et verdict honnête | 2026-08-03 | blog_2026-08-03_copy-ai-ia-copywriting-marketing-complet.md | Publié — 87/100 — Copy.ai (priorité 2) niveau 1 — GTM Platform, workflows, comparatif Jasper/Writesonic — cluster: hors cluster |
+| s154 | Writesonic 2026 : test complet — prix, GEO et limites | 2026-08-04 | blog_2026-08-04_writesonic-ia-redaction-seo-prix.md | Publié — 92/100 — Writesonic (priorité 3) niveau 1 — Article Writer 6.0, Chatsonic multi-modèle, GEO tracking — cluster: hors cluster |
