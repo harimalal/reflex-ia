@@ -174,6 +174,16 @@ keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage 
   <div class="tool-verdict"><strong>À retenir</strong> — Superhuman est justifié uniquement pour les profils qui traitent 100+ emails par jour et pour qui la vitesse est une priorité absolue. À 33$/mois, le ROI est réel dans ce cas précis. Pour tous les autres, c'est cher pour ce que c'est.</div>
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Superhuman</div>
+<h3>Pas de plan gratuit, pas d'essai sans engagement</h3>
+<p>Carte bancaire requise dès l'inscription — Superhuman assume un positionnement 100% premium, sans période de test sans engagement. Facturé 33$/mois en annuel ou 40$/mois au mois.</p>
+<div class="cta-trial-actions">
+<a href="https://superhuman.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Superhuman →</a>
+<span class="cta-trial-note">Dès 33$/mois (annuel)</span>
+</div>
+</div>
+
 <h2 id="shortwave">Shortwave — l'IA native qui change vraiment l'inbox</h2>
 
 <p>Shortwave vient d'une équipe qui a construit Google Inbox. Ça se voit dans la philosophie : l'objectif n'est pas de rendre l'email plus rapide à trier, mais de pré-trier avant que tu arrives. Le "magic inbox" groupe automatiquement les newsletters, les notifications SaaS et les emails qui ne demandent pas d'action. Ce qui reste dans ton inbox principal, c'est ce qui mérite ta réponse.</p>
@@ -271,6 +281,16 @@ keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage 
   </div>
   <p class="ratings-conclusion">Shortwave est la meilleure option pour les utilisateurs Gmail qui veulent de l'IA native sans casser leur budget. Le triage automatique fonctionne vraiment — pas juste en démo. La limitation Gmail-only est rédhibitoire si tu utilises Outlook.</p>
   <div class="tool-verdict"><strong>À retenir</strong> — Shortwave est le meilleur rapport qualité/prix pour les utilisateurs Gmail purs. À 8,50$/mois, c'est l'outil à tester en premier si tu traites 40 à 150 emails par jour.</div>
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Shortwave</div>
+<h3>Plan gratuit disponible, IA complète dès 8,50$/mois</h3>
+<p>Le plan gratuit couvre les fonctions de base mais bride l'IA. Le plan Personal à 8,50$/mois (annuel) débloque le magic inbox, les résumés et la recherche naturelle — il couvre 95% des besoins individuels.</p>
+<div class="cta-trial-actions">
+<a href="https://www.shortwave.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Shortwave gratuitement →</a>
+<span class="cta-trial-note">Plan Personal dès 8,50$/mois</span>
+</div>
 </div>
 
 <div class="pullquote">Shortwave à 8,50$/mois contre Superhuman à 33$/mois — pour 90% des profils Gmail, la différence de prix n'est pas justifiée par la différence de résultat.</div>
@@ -380,6 +400,16 @@ keywords: ["assistant email ia", "superhuman", "shortwave", "gmail ia", "triage 
     <div class="reddit-meta"><strong>u/solofounder_ops</strong> · r/SaaS · Mars 2026</div>
   </div>
   <div class="reddit-body">"J'ai testé Spark pendant 3 mois en pensant avoir un triage automatique comme Shortwave. Il n'y en a pas. L'IA aide à rédiger, pas à trier. Si tu veux du vrai triage sans payer Superhuman, construis quelque chose avec Make et GPT API. Coût total : ~10€/mois et tu contrôles tout."</div>
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Spark AI</div>
+<h3>Plan gratuit disponible, IA complète dès 8,25$/mois</h3>
+<p>Le plan gratuit couvre 1 compte email avec un quota IA mensuel limité. Le plan Plus à 8,25$/mois (annuel) est le minimum pour l'IA complète, le multi-comptes et le snooze avancé.</p>
+<div class="cta-trial-actions">
+<a href="https://sparkmailapp.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Spark AI gratuitement →</a>
+<span class="cta-trial-note">Plan Plus dès 8,25$/mois</span>
+</div>
 </div>
 
 <h2 id="construire-son-systeme">Construire son propre triage Gmail avec Make + GPT API</h2>

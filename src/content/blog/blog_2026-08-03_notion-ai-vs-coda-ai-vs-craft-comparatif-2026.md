@@ -152,6 +152,16 @@ C'est honnête. Et c'est ce que j'ai mesuré sur ma propre utilisation.
 Notion AI Business est excellent pour les équipes déjà investies dans l'écosystème Notion. Les Custom Agents et Ask Notion justifient les $20/utilisateur pour les power users qui documentent intensément. Pour les solopreneurs ou les équipes légères en dessous de 5 personnes, le calcul devient moins évident — surtout si votre usage IA principal est la rédaction de contenu plutôt que l'orchestration de workflows.
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Notion AI</div>
+<h3>Plan Free avec IA en essai limité, IA complète sur Business à $20/mois</h3>
+<p>Le Free et le Plus ($10) partagent le même quota IA limité — l'IA complète (Custom Agents, Ask Notion) nécessite le plan Business à $20/utilisateur/mois.</p>
+<div class="cta-trial-actions">
+<a href="https://www.notion.so" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Notion gratuitement →</a>
+<span class="cta-trial-note">IA complète dès $20/user/mois</span>
+</div>
+</div>
+
 <h2 id="coda-ai">Coda AI : le modèle makers-only qui change tout pour les grandes équipes</h2>
 
 Coda est l'outsider le plus intéressant de ce comparatif. Moins connu que Notion, moins "sexy" visuellement, moins présent dans les discussions grand public. Mais potentiellement le plus rentable pour un profil précis — et ce profil est plus courant qu'on ne le pense.
@@ -250,6 +260,16 @@ L'interface est moins intuitive pour les utilisateurs non-techniques. Notion a �
 Coda est le choix économiquement optimal pour les équipes où moins de la moitié des membres créent activement des documents. L'IA est bien intégrée mais moins spectaculaire que les Custom Agents de Notion. La vraie valeur de Coda est dans ses databases avancées et son modèle de pricing — pas dans sa couche IA en soi.
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Coda</div>
+<h3>Viewers gratuits illimités, $30/maker/mois pour le plan Team</h3>
+<p>Seuls les "Doc Makers" paient — viewers et commenteurs sont gratuits sans limite. L'IA commence à $6/maker/mois (6 000 crédits) ; l'option illimitée passe à $12/maker/mois en plus du plan Team.</p>
+<div class="cta-trial-actions">
+<a href="https://coda.io" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Coda →</a>
+<span class="cta-trial-note">Dès $30/maker/mois</span>
+</div>
+</div>
+
 <h2 id="craft">Craft : le cahier de luxe Apple-native avec MCP intégré à $4.80/mois</h2>
 
 Craft joue dans une catégorie radicalement différente. Ce n'est pas un outil collaboratif pour équipes. Ce n'est pas une base de données. C'est un outil d'écriture personnel, visuellement soigné, rapide, et désormais connecté à l'IA via des connexions MCP natives.
@@ -331,6 +351,16 @@ La concurrence directe de Craft pour les utilisateurs Apple qui veulent moins ch
 <div class="tool-verdict">
 <strong>À retenir sur Craft</strong>
 Craft est le choix idéal pour les créateurs solos, writers, journalistes et consultants entièrement dans l'écosystème Apple. Son prix ($4.80/mois) est imbattable pour la qualité de l'expérience. Les connexions MCP natives lui donnent une extensibilité que peu de gens connaissent encore. Mais dès qu'un membre de l'équipe est sous Windows ou Android : éliminatoire.
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Craft</div>
+<h3>Dès $4.80/mois (annuel), imbattable pour l'écosystème Apple</h3>
+<p>Le plan Plus à $4.80/mois en annuel inclut l'IA native et les connexions MCP — moins cher qu'un café par semaine. Réservé aux utilisateurs Apple : pas de Windows, pas d'Android.</p>
+<div class="cta-trial-actions">
+<a href="https://www.craft.do" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Craft →</a>
+<span class="cta-trial-note">Dès $4.80/mois (annuel)</span>
+</div>
 </div>
 
 <h2 id="comparatif">Vue comparative synthétique</h2>

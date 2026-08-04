@@ -121,6 +121,16 @@ keywords: ["apollo io", "clay prospection", "lemlist", "prospection b2b", "cold 
 
 <div class="pullquote">Apollo est le meilleur outil pour commencer. Il est aussi le meilleur outil pour comprendre pourquoi vous avez besoin de mieux.</div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Apollo.io</div>
+<h3>Plan gratuit : 900 crédits/an, Professional à $99/mois pour un usage sérieux</h3>
+<p>Le gratuit suffit juste pour tester, pas pour travailler. Le plan Basic à $49/mois manque de filtres avancés et de séquences illimitées — Professional à $99/mois (annuel) est le plan recommandé pour démarrer sérieusement.</p>
+<div class="cta-trial-actions">
+<a href="https://www.apollo.io" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Apollo.io gratuitement →</a>
+<span class="cta-trial-note">Plan Professional dès $99/mois</span>
+</div>
+</div>
+
 <h2 id="clay">Clay : le scalpel de l'enrichissement de données</h2>
 
 <p>Clay ne fait pas de prospection. Clay fait de l'enrichissement de données — et il le fait mieux que personne.</p>
@@ -177,6 +187,16 @@ keywords: ["apollo io", "clay prospection", "lemlist", "prospection b2b", "cold 
 <p>Ça change tout. Et personne n'en parle assez.</p>
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Clay</div>
+<h3>Pas de plan gratuit — Starter à $149/mois, plus les crédits d'enrichissement</h3>
+<p>Le coût réel commence à $149/mois (Starter) pour les premiers workflows. Pro à $349/mois débloque le waterfall enrichment et les colonnes IA. Prévoir un budget crédits en plus — les débutants brûlent vite leur enveloppe la première semaine.</p>
+<div class="cta-trial-actions">
+<a href="https://www.clay.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Clay →</a>
+<span class="cta-trial-note">Dès $149/mois + crédits</span>
+</div>
+</div>
+
 <h2 id="lemlist">Lemlist : la personnalisation visuelle à l'échelle</h2>
 
 <p>Lemlist joue dans une catégorie différente. Ce n'est pas un outil de prospection — c'est un outil d'<em>envoi</em> de cold emails, avec une spécialisation : la personnalisation visuelle.</p>
@@ -215,6 +235,16 @@ keywords: ["apollo io", "clay prospection", "lemlist", "prospection b2b", "cold 
 <p>La limitation est évidente : Lemlist sans source de prospects, c'est une Ferrari sans essence. Vous devez déjà avoir une liste enrichie. C'est pourquoi la plupart des utilisateurs avancés combinent Lemlist avec Apollo (pour la data) ou Clay (pour l'enrichissement).</p>
 
 <div class="pullquote">Lemlist ne trouve pas vos prospects. Il les fait répondre. C'est une différence fondamentale.</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Lemlist</div>
+<h3>Le moins cher des trois : Email Pro à $63/mois</h3>
+<p>Pas de base de données intégrée — vous importez vos propres prospects (Apollo, Clay, LinkedIn Sales Navigator). Email Pro à $63/mois (annuel) inclut 3 expéditeurs, la personnalisation IA et Lemwarm.</p>
+<div class="cta-trial-actions">
+<a href="https://www.lemlist.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Lemlist →</a>
+<span class="cta-trial-note">Dès $63/mois (annuel)</span>
+</div>
+</div>
 
 <h2 id="comparatif">Comparatif métier : lequel pour quel profil ?</h2>
 

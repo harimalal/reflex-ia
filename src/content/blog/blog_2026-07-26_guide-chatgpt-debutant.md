@@ -105,6 +105,16 @@ keywords: ["chatgpt débutant", "guide chatgpt", "gpt-4o gratuit", "chatgpt plus
 </table>
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester ChatGPT</div>
+<h3>Plan gratuit sérieux, Plus à $20/mois quand l'usage dépasse 30 min/jour</h3>
+<p>Le gratuit donne accès à GPT-4o, Canvas, recherche web basique et analyse d'images — la seule limite est le nombre de messages/jour. Passez à Plus quand vous utilisez ChatGPT plus de 30 minutes par jour ou avez besoin de Deep Research et Sora.</p>
+<div class="cta-trial-actions">
+<a href="https://chatgpt.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer ChatGPT gratuitement →</a>
+<span class="cta-trial-note">Plan Plus dès $20/mois</span>
+</div>
+</div>
+
 <h2 id="premiers-pas">Les 5 premières choses à faire avec ChatGPT</h2>
 
 <p>Vous avez un compte. Vous êtes sur la page d'accueil. Voici cinq actions concrètes pour ne pas tourner en rond.</p>

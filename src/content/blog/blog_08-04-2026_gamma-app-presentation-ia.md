@@ -156,6 +156,16 @@ Accès anticipé aux nouvelles fonctionnalités, modèles IA les plus avancés, 
 
 > **Note pratique :** le plan Free avec 400 crédits est généreux. Un deck de 10 slides consomme environ 40 crédits. Vous avez de la marge pour tester sans vous précipiter sur un abonnement.
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Gamma</div>
+<h3>400 crédits gratuits, aucune carte bancaire</h3>
+<p>Le plan Free suffit pour une dizaine de présentations complètes (les crédits ne se rechargent pas mensuellement). Passez au plan Plus dès que le volume dépasse ce crédit initial.</p>
+<div class="cta-trial-actions">
+<a href="https://gamma.app" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Gamma gratuitement →</a>
+<span class="cta-trial-note">Aucune carte requise · Plan Plus dès $8/mois</span>
+</div>
+</div>
+
 ## 7. Ce que les utilisateurs disent vraiment {#avis}
 
 ### Ce qu'ils apprécient

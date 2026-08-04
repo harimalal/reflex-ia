@@ -141,6 +141,26 @@ L'IA n'est pas intégrée nativement. Vous devez installer des plugins, configur
 <p class="pricing-note">Prix vérifiés sur notion.so/pricing et obsidian.md/pricing — juillet 2026. L'API Claude Haiku coûte ~0,25€ pour 1000 requêtes de résumé.</p>
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Notion AI</div>
+<h3>Plan gratuit limité, add-on IA à 9,50€/mois/membre</h3>
+<p>Le plan gratuit couvre l'usage de base. L'add-on Notion AI ajoute 9,50€/mois/membre — 29€/mois au total si vous êtes déjà sur le plan Business à 19,50€.</p>
+<div class="cta-trial-actions">
+<a href="https://www.notion.so" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Notion gratuitement →</a>
+<span class="cta-trial-note">IA dès +9,50€/mois</span>
+</div>
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Obsidian</div>
+<h3>Gratuit pour un usage personnel, sync à $5/mois</h3>
+<p>Le cœur d'Obsidian est gratuit et illimité en local. Vous payez uniquement si vous voulez la synchronisation cloud ($5/mois) ou la publication ($10/mois). L'IA passe par des plugins avec vos propres clés API.</p>
+<div class="cta-trial-actions">
+<a href="https://obsidian.md" class="cta-trial-button" target="_blank" rel="noopener sponsored">Télécharger Obsidian gratuitement →</a>
+<span class="cta-trial-note">Sync optionnelle dès $5/mois</span>
+</div>
+</div>
+
 <h2 id="architecture">L'architecture de mon second cerveau en 4 couches</h2>
 
 Après 3 mois d'itérations, voici le système qui a survécu. Il est basé sur la méthode PARA de Tiago Forte, mais augmentée d'une couche IA.

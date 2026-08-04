@@ -309,6 +309,16 @@ Le calcul ne se fait pas sur le coût affiché mais sur le delta de productivit�
 <strong>Ce que les utilisateurs critiquent (G2 + Reddit 2026)</strong> : la qualité insuffisante du long-form, le manque de transparence sur les consommations de crédits, la régression de certaines fonctionnalités après l'acquisition Fullcast, le saut tarifaire brutal entre $29 et $1,000, et le Brand Voice jugé moins profond que Jasper par les utilisateurs qui ont testé les deux.
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Copy.ai</div>
+<h3>Plan Free généreux, saut direct à $1,000/mois pour les vrais workflows</h3>
+<p>2 000 mots/mois, 10 crédits chat et 200 crédits workflow gratuits — l'un des plans gratuits les plus généreux du marché pour évaluer l'outil. Le plan Chat à $29/mois est une entrée symbolique ; les workflows GTM différenciants commencent au Growth à $1,000/mois.</p>
+<div class="cta-trial-actions">
+<a href="https://www.copy.ai" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Copy.ai gratuitement →</a>
+<span class="cta-trial-note">Plan Growth dès $1,000/mois</span>
+</div>
+</div>
+
 <h2 id="comparatif">Copy.ai vs Jasper vs Writesonic : positionnement en 2026</h2>
 
 En 2026, ces trois outils ont des positionnements radicalement distincts. Les comparer comme s'ils étaient interchangeables est l'erreur la plus courante dans les comparatifs qu'on trouve en ligne — et elle mène à des décisions d'achat mal calibrées.

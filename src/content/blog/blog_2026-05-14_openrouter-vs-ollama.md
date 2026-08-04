@@ -117,6 +117,16 @@ Appeler des LLMs depuis ton code, tes automations ou tes agents IA — sans pass
 <div class="highlight-box"><strong>Offre gratuite vs payante :</strong> Le plan gratuit limite à 20 requêtes/minute et 200 requêtes/jour. Les modèles gratuits (DeepSeek R1, Llama 3.3, Gemma 3) sont subventionnés mais strictement rate-limitées. Pour l'offre payante : frais de plateforme 5,5% (minimum $0.80) ou 5% en crypto. Les prix des tokens sont facturés sans marge, au tarif du fournisseur backend. Support : communautaire pour gratuit, email uniquement pour payant avec réponses 24-72h généralement. Enterprise propose SLA et support dédié.</div>
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester OpenRouter</div>
+<h3>Plan gratuit limité, puis pay-as-you-go sans abonnement</h3>
+<p>20 requêtes/minute et 200/jour sur les modèles gratuits (DeepSeek R1, Llama 3.3, Gemma 3) pour tester l'API. Au-delà, aucun forfait fixe : tu payes uniquement les tokens consommés, au tarif du fournisseur backend + 5,5% de frais de plateforme.</p>
+<div class="cta-trial-actions">
+<a href="https://openrouter.ai" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer OpenRouter gratuitement →</a>
+<span class="cta-trial-note">Aucun engagement · Facturation à l'usage</span>
+</div>
+</div>
+
 <div class="tool-card">
 <div class="tool-card-header">
 <div class="tool-logo" style="background:#1a1a1a;">OL</div>
@@ -177,6 +187,16 @@ Appeler des LLMs depuis ton code, tes automations ou tes agents IA — sans pass
 <div class="tool-verdict"><strong>À retenir</strong>Ollama Cloud Pro à $20/mois est difficile à épuiser en usage quotidien. La limite qui coince vraiment : 16k tokens en sortie par requête — soit 10x moins que les providers concurrents. Pour les agents IA avec de longs contextes de sortie, c'est un vrai frein.</div>
 
 <div class="highlight-box"><strong>Plan Pro détails :</strong> Volume GPU 50x le plan gratuit = ~212 millions de tokens/semaine estimés terrain, soit ~850 millions de tokens/mois. Cette limite dépend de la vitesse du modèle : les modèles « flash » permettent plus de tokens traités dans le même quota qu'un modèle de raisonnement lent. Concurrence : exécution de 3 modèles cloud simultanément (vs 1 en gratuit), idéal pour agents parallèles ou combinaisons de modèles spécialisés. Fonctionnalités supplémentaires : upload de 3 modèles privés, accès au catalogue complet. Compteurs remis à zéro toutes les 5 heures (limite session) et toutes les semaines. Alerte email à 90% du quota. Les utilisateurs rapportent : « J'utilise 2-3 agents Claude Code en parallèle et je n'ai jamais atteint les limites. »</div>
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Ollama Cloud</div>
+<h3>Plan Free pour tester, $20/mois pour le quota Pro</h3>
+<p>Le plan Free (1 modèle simultané) suffit pour l'expérimentation. Le plan Pro à $20/mois offre 50x plus de quota GPU (~212M tokens/semaine estimés terrain) — difficile à épuiser en usage quotidien normal.</p>
+<div class="cta-trial-actions">
+<a href="https://ollama.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Ollama Cloud →</a>
+<span class="cta-trial-note">Coût fixe prévisible · Plan Pro à $20/mois</span>
+</div>
 </div>
 
 ## Lequel est stable et rapide en production ? {#performance}

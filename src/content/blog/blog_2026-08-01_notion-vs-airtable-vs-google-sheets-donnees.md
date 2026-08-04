@@ -106,6 +106,16 @@ keywords: ["notion vs airtable", "airtable hidden costs", "google sheets limits"
 <strong>Signal d'alerte :</strong> Si tu trouves une donnée au mauvais endroit ou dupliquée, c'est le signal d'arrêt pour Sheets. Migre avant que ça devienne un chaos.
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Google Sheets</div>
+<h3>$0/mois, vraiment gratuit</h3>
+<p>Zéro frais, sauf si tu veux dépasser le stockage Google gratuit (100GB à $1.99/mois). Suffisant pour moins de 500 lignes, sans relations complexes.</p>
+<div class="cta-trial-actions">
+<a href="https://sheets.google.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Ouvrir Google Sheets →</a>
+<span class="cta-trial-note">Gratuit sans limite de temps</span>
+</div>
+</div>
+
 ---
 
 <h2 id="notion-equilibre">2. Notion : $12/mois, puis $20 si tu veux l'IA</h2>
@@ -181,6 +191,16 @@ keywords: ["notion vs airtable", "airtable hidden costs", "google sheets limits"
 
 <div class="pullquote">
 "Notion excelle à transformer vos documents en databases. Notion échoue à transformer vos databases en systèmes complexes."
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Notion</div>
+<h3>Plan Free disponible, $12/mois pour les databases illimitées</h3>
+<p>Le Free suffit pour tester (5 guests, 5MB uploads). Le plan Plus à $12/user/mois débloque les databases illimitées. L'IA native nécessite le plan Business à $20/user/mois depuis mai 2025.</p>
+<div class="cta-trial-actions">
+<a href="https://www.notion.so" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Notion gratuitement →</a>
+<span class="cta-trial-note">Plan Plus dès $12/user/mois</span>
+</div>
 </div>
 
 ---
@@ -298,6 +318,16 @@ keywords: ["notion vs airtable", "airtable hidden costs", "google sheets limits"
 <li>❌ <strong>Pas d'IA incluse :</strong> Contrairement à Notion Business, Airtable AI est un add-on. Coûte cher pour peu de valeur ajoutée.</li>
 <li>❌ <strong>Doublement des prix en 2 ans :</strong> Si le trend continue, prépare-toi à des hausses autres années.</li>
 </ul>
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Airtable</div>
+<h3>$20 affiché, prévoir le double avec les add-ons</h3>
+<p>Le prix vitrine n'inclut ni Portals ni AI — budget réel proche de $200+/mois pour une team qui utilise les fonctions avancées. Pertinent à partir de 5+ personnes avec automations complexes.</p>
+<div class="cta-trial-actions">
+<a href="https://www.airtable.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Airtable →</a>
+<span class="cta-trial-note">Dès $20/mois, add-ons en plus</span>
+</div>
 </div>
 
 ---

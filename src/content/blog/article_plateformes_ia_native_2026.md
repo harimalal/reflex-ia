@@ -199,6 +199,16 @@ readingTime: "16 min"
     </div>
   </div>
 
+  <div class="cta-trial-box">
+  <div class="cta-trial-kicker">Tester Gumloop</div>
+  <h3>Plan Free avec 14 jours d'essai Pro inclus</h3>
+  <p>Le Free donne des crédits limités et un essai Pro de 14 jours pour valider un cas d'usage réel. Le plan Pro (~$37/mois) est le plan recommandé pour démarrer sérieusement, facturé au crédit selon l'usage.</p>
+  <div class="cta-trial-actions">
+  <a href="https://www.gumloop.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Gumloop gratuitement →</a>
+  <span class="cta-trial-note">Plan Pro dès ~$37/mois</span>
+  </div>
+  </div>
+
   <!-- RATINGS G2 -->
   <div class="ratings-block">
     <div class="ratings-header">
@@ -410,6 +420,16 @@ readingTime: "16 min"
     </div>
   </div>
 
+  <div class="cta-trial-box">
+  <div class="cta-trial-kicker">Tester Lindy</div>
+  <h3>Plan Free quasi inutilisable en prod, Plus à ~$49/mois pour démarrer</h3>
+  <p>Le Free (400 crédits, ~40 tâches/mois) sert surtout à découvrir l'interface. Le plan Plus à ~$49/mois (5 000 crédits, 1 500 tâches) est le plan recommandé pour un vrai usage.</p>
+  <div class="cta-trial-actions">
+  <a href="https://www.lindy.ai" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Lindy gratuitement →</a>
+  <span class="cta-trial-note">Plan Plus dès ~$49/mois</span>
+  </div>
+  </div>
+
   <!-- RATINGS G2 -->
   <div class="ratings-block">
     <div class="ratings-header">
@@ -600,6 +620,16 @@ readingTime: "16 min"
         <div class="pricing-plan-note">Surcharge si dépassement mensuel · À surveiller</div>
       </div>
     </div>
+  </div>
+
+  <div class="cta-trial-box">
+  <div class="cta-trial-kicker">Tester Clay</div>
+  <h3>14 jours d'essai gratuit, accès Pro complet</h3>
+  <p>1 000 crédits offerts pour tester l'outil en conditions réelles. Le plan Growth à ~$446/mois (sync CRM, API, waterfall complet) est le plan recommandé pour les équipes GTM — attention à la surcharge de 50% en cas de dépassement.</p>
+  <div class="cta-trial-actions">
+  <a href="https://www.clay.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Clay gratuitement →</a>
+  <span class="cta-trial-note">14 jours offerts · Dès ~$134/mois ensuite</span>
+  </div>
   </div>
 
   <!-- RATINGS G2 -->
