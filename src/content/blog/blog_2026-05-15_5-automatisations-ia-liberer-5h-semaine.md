@@ -42,6 +42,26 @@ keywords: ["automatisation ia freelance", "make workflow productivité", "5h sem
   <li><strong>Comptes connectés selon l'automatisation</strong> : Gmail, Notion, Slack, Zoom ou Fireflies.</li>
 </ul>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Make</div>
+<h3>Plan Free pour démarrer, Core à 9€/mois pour les 5 automatisations</h3>
+<p>Le Free (1 000 opérations) suffit pour tester chaque scénario avant de s'engager. Le plan Core à 9€/mois (10 000 opérations) couvre confortablement les 5 automatisations de ce guide.</p>
+<div class="cta-trial-actions">
+<a href="https://www.make.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Make gratuitement →</a>
+<span class="cta-trial-note">Plan Core dès 9€/mois</span>
+</div>
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Notion</div>
+<h3>Plan gratuit pour le CRM et la base de veille</h3>
+<p>Notion sert de base de données dans 3 des 5 automatisations (comptes-rendus, veille RSS, CRM prospects). Le plan gratuit suffit largement pour ce volume d'usage personnel.</p>
+<div class="cta-trial-actions">
+<a href="https://www.notion.so" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Notion gratuitement →</a>
+<span class="cta-trial-note">Gratuit pour un usage personnel</span>
+</div>
+</div>
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="100%" style="max-width:880px;display:block;margin:2rem auto;">
   <rect width="880" height="190" rx="10" fill="#f0fdf4"/>
   <text x="440" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d" font-family="sans-serif">VUE D'ENSEMBLE — 5 automatisations</text>

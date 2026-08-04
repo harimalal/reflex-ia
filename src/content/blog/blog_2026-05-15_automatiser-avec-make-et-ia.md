@@ -91,6 +91,16 @@ keywords: ["make automatisation ia", "make chatgpt workflow", "make openai modul
 
 <div class="highlight-box"><strong>À propos du coût OpenAI :</strong> gpt-4o-mini coûte 0,15 $ pour 1M tokens en entrée. Classifier un email de 300 mots consomme environ 500 tokens. 100 emails/jour = 1 500 000 tokens/mois = ~0,23 $ par mois. Rester sur gpt-4o-mini pour ce type de tâche.</div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Make</div>
+<h3>Plan Free pour tester, Core à 9€/mois pour un usage quotidien</h3>
+<p>Le Free (1 000 opérations/mois) suffit pour construire et tester ce scénario. Passe au plan Core à 9€/mois (10 000 opérations) dès que le workflow tourne en production sur ta boîte réelle.</p>
+<div class="cta-trial-actions">
+<a href="https://www.make.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Make gratuitement →</a>
+<span class="cta-trial-note">Plan Core dès 9€/mois</span>
+</div>
+</div>
+
 <h2 id="etape-1">Étape 1 — Créer le scénario dans Make</h2>
 
 <h3>Ouvrir un nouveau scénario</h3>

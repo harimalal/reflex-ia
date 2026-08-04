@@ -166,6 +166,16 @@ keywords: ["clay waterfall", "enrichment données", "email finder b2b", "lead en
 
 <div class="pullquote">$539/mois pour 1000 leads qualifiés. Ou $4000/mois pour un SDR qui en trouve 200 à la main. Le calcul est vite fait.</div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Clay</div>
+<h3>14 jours d'essai gratuit, accès Pro complet</h3>
+<p>1 000 crédits offerts pour tester la waterfall en conditions réelles. Le plan Pro à $349/mois plus crédits d'enrichissement (~$190/mois pour 1000 leads) est le budget réel à prévoir à l'échelle.</p>
+<div class="cta-trial-actions">
+<a href="https://www.clay.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Clay gratuitement →</a>
+<span class="cta-trial-note">14 jours offerts · Dès $149/mois ensuite</span>
+</div>
+</div>
+
 <h2 id="erreurs">Les 4 erreurs qui tuent votre waterfall</h2>
 
 <div class="redflag-box">

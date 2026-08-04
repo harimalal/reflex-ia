@@ -92,6 +92,16 @@ keywords: ["linkedin automatisation rss", "make chatgpt linkedin post", "publica
   <li><strong>Durée</strong> : 45 minutes pour la configuration complète.</li>
 </ul>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Make</div>
+<h3>Plan Free suffisant pour ce pipeline</h3>
+<p>La limite de fréquence LinkedIn (1 post/10 min via API) fait que le plan Free de Make couvre largement ce pipeline. Passe au Core à 9€/mois seulement si tu ajoutes d'autres scénarios en parallèle.</p>
+<div class="cta-trial-actions">
+<a href="https://www.make.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Make gratuitement →</a>
+<span class="cta-trial-note">Gratuit pour ce pipeline</span>
+</div>
+</div>
+
 <h2 id="etape-1">Étape 1 — Configurer le module RSS dans Make</h2>
 
 <h3>Créer le scénario et ajouter RSS > Watch RSS Feed Items</h3>

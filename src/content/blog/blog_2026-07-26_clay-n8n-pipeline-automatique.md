@@ -92,6 +92,16 @@ keywords: ["clay n8n", "pipeline leads", "automation b2b", "lead scoring", "rout
   "last_funding": "$12M Series A (Juin 2026)"
 }</code></pre>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Clay</div>
+<h3>14 jours d'essai gratuit, accès Pro complet</h3>
+<p>1 000 crédits offerts pour tester l'enrichissement webhook en conditions réelles. Le plan Starter à ~$149/mois couvre les premiers workflows au-delà de l'essai.</p>
+<div class="cta-trial-actions">
+<a href="https://www.clay.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Clay gratuitement →</a>
+<span class="cta-trial-note">14 jours offerts · Dès ~$149/mois ensuite</span>
+</div>
+</div>
+
 <h2 id="n8n">Couche 2 : n8n — le cerveau du pipeline</h2>
 
 <p>n8n est l'outil d'automatisation open-source qui remplace <a href="https://zapier.com">Zapier</a>, <a href="https://make.com">Make</a> et les workflows propriétaires. Il se connecte à 400+ outils, incluant Clay, HubSpot, Salesforce, Slack, Gmail, et n'importe quelle API.</p>
@@ -142,6 +152,16 @@ IF icp_score < 50 → Route "Rejet"</code></pre>
     <div class="pricing-plan-name">Rejet</div>
     <div class="pricing-plan-note">Google Sheet "cold" → Révision trimestrielle → Pas d'outreach actif</div>
   </div>
+</div>
+</div>
+
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester n8n</div>
+<h3>Gratuit en auto-hébergement, cloud dès $20/mois</h3>
+<p>Open-source et gratuit si tu t'auto-héberges (VPS dès $5/mois). La version cloud n8n.cloud démarre à $20/mois — compter $50-100/mois de crédits pour un pipeline de 1000 leads/mois.</p>
+<div class="cta-trial-actions">
+<a href="https://n8n.io" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer n8n →</a>
+<span class="cta-trial-note">Gratuit en self-hosted · Cloud dès $20/mois</span>
 </div>
 </div>
 

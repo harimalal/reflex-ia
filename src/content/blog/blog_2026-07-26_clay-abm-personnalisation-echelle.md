@@ -39,6 +39,16 @@ keywords: ["clay abm", "account based marketing", "personnalisation échelle", "
 </ol>
 </div>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Clay</div>
+<h3>14 jours d'essai gratuit, accès Pro complet</h3>
+<p>1 000 crédits offerts pour tester l'enrichissement et les colonnes IA en conditions réelles avant d'engager un budget. Compter ensuite $400-700/mois pour enrichir et scorer 1000 comptes ABM par mois.</p>
+<div class="cta-trial-actions">
+<a href="https://www.clay.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Clay gratuitement →</a>
+<span class="cta-trial-note">14 jours offerts</span>
+</div>
+</div>
+
 <h2 id="impossible">Pourquoi l'ABM traditionnel ne scale pas</h2>
 
 <p>J'ai travaillé avec une agence SaaS qui faisait de l'ABM "à l'ancienne". Leur processus pour 20 comptes cibles :</p>
