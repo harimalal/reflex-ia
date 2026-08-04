@@ -173,6 +173,16 @@ Pour une équipe de 3 personnes sur Pro : 3 × $59 = **$177/mois** + Surfer = $2
 <figcaption>Données : pages de pricing officielles Jasper, Writesonic, Copy.ai, OpenAI — août 2026. Coût SEO réel calculé avec Surfer SEO Essential ($69/mois) pour Jasper et Copy.ai (non inclus nativement). Writesonic inclut les outils SEO dans son plan.</figcaption>
 </figure>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Jasper</div>
+<h3>7 jours d'essai gratuit sur le plan Pro</h3>
+<p>Carte bancaire demandée à l'inscription — annule avant la fin des 7 jours si Jasper ne correspond pas, aucune facturation ne sera prélevée. Ensuite, $59/mois/siège en facturation annuelle.</p>
+<div class="cta-trial-actions">
+<a href="https://www.jasper.ai" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Jasper gratuitement →</a>
+<span class="cta-trial-note">Sans engagement · Plan Pro dès $59/mois/siège</span>
+</div>
+</div>
+
 <h2 id="brand-voice">Brand Voice et Jasper IQ — le différenciateur qui justifie le prix</h2>
 
 Si Jasper a un argument massue contre ses concurrents, c'est son système Brand Voice. C'est systématiquement cité comme la fonctionnalité numéro un dans les avis G2 positifs. Pas les templates, pas la vitesse, pas les agents — la Brand Voice.

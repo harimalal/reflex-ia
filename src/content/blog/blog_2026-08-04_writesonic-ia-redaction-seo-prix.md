@@ -207,6 +207,16 @@ Pas de tarif public. Contacter le sales.
 <figcaption>Données : pages de pricing officielles Writesonic, Jasper, Copy.ai — août 2026. Plans comparés : tier principal accessible à un solopreneur ou petite équipe. Plans enterprise exclus.</figcaption>
 </figure>
 
+<div class="cta-trial-box">
+<div class="cta-trial-kicker">Tester Writesonic</div>
+<h3>Plan gratuit permanent, sans carte bancaire</h3>
+<p>1 article IA/mois, audit de site inclus et accès limité à Chatsonic pour évaluer l'interface. Bascule vers le plan Starter ($79/mois en annuel, 3 utilisateurs inclus) dès que le volume de production compte vraiment.</p>
+<div class="cta-trial-actions">
+<a href="https://writesonic.com" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer Writesonic gratuitement →</a>
+<span class="cta-trial-note">Aucune carte requise pour démarrer</span>
+</div>
+</div>
+
 <h3>Le problème des crédits non reportables</h3>
 
 Writesonic fonctionne avec un système de crédits qui ne se reportent pas d'un mois sur l'autre. Si vous ne produisez que 20 articles en juillet et que votre plan en prévoit 50, les 30 crédits restants disparaissent. Si vous produisez 60 articles en août, vous êtes bloqué à mi-mois.

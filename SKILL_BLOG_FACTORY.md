@@ -18,7 +18,7 @@ Utilisateur dit :
 
 | Critère | Objectif | Vérification |
 |---------|----------|--------------|
-| **Composants** | 15/15 ✅ | Checklist phase 2 |
+| **Composants** | 16/16 ✅ | Checklist phase 2 |
 | **Audit Score** | >= 80/100 | Fichier audit |
 | **Format** | charte:rich, zéro CSS inline | Inspection code |
 | **Maillage** | 3+ liens vers articles Reflex IA | Grep dans fichier |
@@ -256,14 +256,31 @@ keywords: [mots-clés phase 0]
     </div>
     ```
 
-13. **Verdict-table** (recommandations par profil)
+13. **CTA-trial-box** (essai gratuit / plan payant — un par outil principal évalué)
+    - Toujours noir/orange (`cta-trial-box`) — signature Reflex IA constante quel que soit l'accent de l'article, ne jamais reprendre la couleur `--accent`
+    - Placement : juste après la présentation du prix de l'outil (fin de section pricing), avant la section suivante
+    - Copy honnête : reprendre les vraies conditions d'essai de Phase 1 (CB requise ou non, durée, plan gratuit permanent vs trial limité) — jamais une promesse générique
+    - Pour un article comparatif avec plusieurs outils principaux : un encart par outil, chacun à son point de présentation de prix respectif
+    ```html
+    <div class="cta-trial-box">
+    <div class="cta-trial-kicker">Tester [Outil]</div>
+    <h3>[Condition d'essai réelle — ex: 7 jours d'essai gratuit sur le plan Pro]</h3>
+    <p>[Détail honnête : CB requise ou non, ce qui est inclus, prix ensuite]</p>
+    <div class="cta-trial-actions">
+    <a href="https://[site-officiel]" class="cta-trial-button" target="_blank" rel="noopener sponsored">Essayer [Outil] gratuitement →</a>
+    <span class="cta-trial-note">[Note courte : sans engagement / plan dès $X]</span>
+    </div>
+    </div>
+    ```
+
+14. **Verdict-table** (recommandations par profil)
     ```html
     <table class="comparison-table">
     <thead><tr><th>Profil</th><th>Recommandation</th></tr></thead>
     </table>
     ```
 
-14. **FAQ section** + JSON-LD
+15. **FAQ section** + JSON-LD
     ```html
     <h2>Questions Fréquentes</h2>
     <h3>Question 1 ?</h3>
@@ -274,7 +291,7 @@ keywords: [mots-clés phase 0]
     </script>
     ```
 
-15. **Maillage interne** (3+ liens)
+16. **Maillage interne** (3+ liens)
     ```html
     <h2>Articles Liés</h2>
     <ul>
@@ -282,7 +299,24 @@ keywords: [mots-clés phase 0]
     </ul>
     ```
 
-16. **Article-footer**
+17. **SVG inline — visuels optionnels** (seulement si pertinent pour illustrer une comparaison, un workflow, un modèle, ou tout format visuel)
+    - Placer : après une section dense (3+ paragraphes) ou pour illustrer un concept clé
+    - Structure : `<figure class="workflow-figure">` (style déjà défini dans article-components.css)
+    - Toujours citer source données dans `<figcaption>` (ex : "Données : LLM Stats, TLDL, juillet 2026")
+    - Types recommandés : workflow/pipeline, carte positionnement (2D scatter), graphique barres (comparaison magnitude), jauge/gauge (ratio), flowchart décision, infographie
+    - **JAMAIS** : importer/linker images externes ou graphiques tiers — créer l'SVG à partir des données Phase 1
+    - Ne jamais dupliquer un tableau déjà présent
+    ```html
+    <figure class="workflow-figure">
+    <div class="wf-label">Titre du visuel descriptif</div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 [width] [height]" width="100%" style="border-radius:10px;border:1px solid #e8e8e5;">
+    <!-- SVG maison — créé à partir des données vérifiées de Phase 1 -->
+    </svg>
+    <figcaption>Données : [source authentique de Phase 1 — ex: G2, Capterra, Reddit, pricing officiel]</figcaption>
+    </figure>
+    ```
+
+18. **Article-footer**
     ```html
     <footer class="article-footer">
     <div class="container">
@@ -319,7 +353,8 @@ keywords: [mots-clés phase 0]
 
 ### Checklist Phase 2
 - [ ] Frontmatter complet et correct
-- [ ] 15/15 composants présents
+- [ ] 16/16 composants obligatoires présents
+- [ ] SVG inline ajouté (si pertinent pour illustration — comparaison/workflow/modèle) ✅ optionnel
 - [ ] 5000+ mots
 - [ ] Toutes données de Phase 1
 - [ ] Format charte:rich strict
@@ -366,7 +401,7 @@ Vérifier score >= 80/100 sur 5 critères.
    - [ ] Accroche empathique (pas prix) ✅
    - [ ] Storytelling présent ✅
    - [ ] Voix variable (registres) ✅
-   - [ ] CTA explicite ✅
+   - [ ] CTA explicite : cta-trial-box présent pour chaque outil principal, noir/orange, placé après la présentation du prix ✅
    - [ ] Verdict table final ✅
 
 5. **Détection IA (15%)**
@@ -479,7 +514,7 @@ wc -w dist/blog/slug-kebab-case-2026/index.html
 
 - [ ] PHASE 0 : Questions mining fichier saved
 - [ ] PHASE 1 : Recherche web fichier + sources documentées
-- [ ] PHASE 2 : Article .md 5000+ mots + 15/15 composants + format strict
+- [ ] PHASE 2 : Article .md 5000+ mots + 16/16 composants obligatoires + SVG inline si pertinent + format strict
 - [ ] PHASE 3 : Audit scoring >= 80/100
 - [ ] PHASE 4 : Git live + build success
 - [ ] URL accessible : `/blog/slug-kebab-case/`
@@ -495,7 +530,7 @@ wc -w dist/blog/slug-kebab-case-2026/index.html
 - ❌ Passer Phase 0 (questions)
 - ❌ Passer Phase 1 (recherche web)
 - ❌ Générer sans données Phase 1
-- ❌ Composants < 15/15
+- ❌ Composants < 16/16
 - ❌ Score audit < 80/100 (corriger d'abord)
 - ❌ Header `<header>` dans body (Astro le génère)
 - ❌ CSS inline quelconque
