@@ -1,5 +1,5 @@
 ---
-title: "Writesonic vs Jasper vs Copy.ai : rédaction IA 2026"
+title: "Writesonic, Jasper ou Copy.ai : rédaction IA 2026"
 description: "9 outils IA de rédaction & copywriting scorés et classés : Writesonic, TextCortex, Jasper, Copy.ai. Pépite méconnue, red flags et classement 2026."
 permalink: redaction-copywriting-ia-2026
 date: 2026-08-05

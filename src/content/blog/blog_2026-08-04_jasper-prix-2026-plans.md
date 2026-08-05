@@ -1,5 +1,5 @@
 ---
-title: "Jasper AI 2026 : prix décortiqués et verdict honnête"
+title: "Avis Jasper AI 2026 : prix décortiqués et mon verdict"
 description: "Jasper AI 2026 : Creator vs Pro vs Business décortiqués. Brand Voice, Campaigns, Jasper IQ — le vrai coût total. Pour qui ça vaut $59/mois et pour qui non."
 permalink: jasper-prix-2026-plans
 date: 2026-08-04

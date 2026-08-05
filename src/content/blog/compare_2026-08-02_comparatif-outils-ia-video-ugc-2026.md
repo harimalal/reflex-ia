@@ -1,5 +1,5 @@
 ---
-title: "Outils IA vidéo UGC 2026 : comparatif de 8 générateurs"
+title: "Top 8 des générateurs vidéo UGC par IA en 2026"
 description: "Creatify, HeyGen, Argil, Synthesia : 8 outils IA vidéo UGC comparés pour la pub et le e-commerce, scores vérifiés G2/Capterra, pépite et red flags 2026."
 permalink: comparatif-outils-ia-video-ugc-2026
 date: 2026-08-02

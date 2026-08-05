@@ -1,5 +1,5 @@
 ---
-title: "Prompts vs Skills vs Agents IA : Quand utiliser chacun en 2026"
+title: "Prompt, Skill ou Agent IA : quand utiliser chacun ?"
 description: "Prompt ? Skill autonome ? Agent stratégique ? Guide complet pour choisir le bon outil selon vos besoins, avec 6 exemples input/output réels et matrice décisionnelle."
 permalink: prompts-vs-skills-vs-agents-ia-2026
 date: 2026-08-01
