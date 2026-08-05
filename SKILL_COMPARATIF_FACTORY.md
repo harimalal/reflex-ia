@@ -70,8 +70,15 @@ Si aucun comparatif source n'existe encore pour le sujet demandé : charger `CER
 
 ### 1. Titre SEO + métadonnées
 
+**Titre — toujours nommer 2-3 outils réels du comparatif, jamais la seule catégorie générique.**
+Correction du 05/08/2026 (retour utilisateur) : `"[Catégorie] : comparatif complet 2026"` est un titre faible en SEO — personne ne tape "rédaction copywriting IA comparatif complet 2026" dans Google. Les gens cherchent des noms d'outils précis ou des "X vs Y". Format à utiliser : `"[Outil 1] vs [Outil 2] vs [Outil 3] : [mot-clé catégorie courte] [année]"`.
+- Choisir 2-3 outils parmi le TOP du tableau (triés par score), en privilégiant ceux les plus reconnus/recherchés si plusieurs se valent (ex: préférer un outil grand public à un outil niche de score équivalent) — mais toujours des outils réellement présents et bien classés dans le comparatif, jamais un outil halo hors sujet.
+- Vérifier qu'aucun autre article déjà publié sur le site ne porte déjà ce même triplet "X vs Y vs Z" en titre (grep les titres existants) — si collision, changer la combinaison d'outils pour différencier l'angle de recherche ciblé.
+- Garder le mot-clé de catégorie courte à la fin (`rédaction IA`, `SEO IA`, `agents IA`, `IA code`...), pas la formulation longue du nom de catégorie complet.
+- Exemples : `"Writesonic vs Jasper vs Copy.ai : rédaction IA 2026"` · `"Surfer SEO vs NeuronWriter vs Semrush : SEO IA 2026"` (Semrush/Ahrefs/SE Ranking exclus du trio ici car déjà titre d'un autre article dédié) · `"Cursor vs Windsurf vs Claude Code : IA code 2026"`.
+
 ```yaml
-title: "<60 chars, mot-clé catégorie + année>"          # ex: "Comparatif Générateurs de Carrousels IA 2026"
+title: "<60 chars, 2-3 outils du comparatif + mot-clé catégorie courte + année>"
 description: "145-155 chars, promesse + nb outils testés"
 permalink: slug-kebab-case
 date: YYYY-MM-DD

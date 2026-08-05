@@ -1,5 +1,5 @@
 ---
-title: "Outils IA de notes de réunion et transcription : comparatif complet 2026"
+title: "Fathom vs Fireflies vs Fellow : notes IA 2026"
 description: "Fathom, Fireflies.ai, Fellow, Grain, tl;dv, MeetGeek, Granola, Otter.ai : comparatif 2026 des outils IA de notes de réunion — scores, prix réels, avis G2 et red flags à connaître avant de choisir."
 permalink: comparatif-outils-notes-reunion-transcription-ia-2026
 date: 2026-08-04

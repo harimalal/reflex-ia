@@ -1,5 +1,5 @@
 ---
-title: "SEO & Recherche IA : comparatif complet 2026"
+title: "Surfer SEO vs NeuronWriter vs Semrush : SEO IA 2026"
 description: "Semrush, SE Ranking, NeuronWriter, Surfer SEO : 8 outils IA de SEO & recherche scorés en 2026. Pépite méconnue, red flags et classement par profil."
 permalink: seo-recherche-ia-2026
 date: 2026-08-05
