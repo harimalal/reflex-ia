@@ -159,9 +159,15 @@ Créer article 5000+ mots avec TOUS composants + données Phase 1 UNIQUEMENT.
 
 ### Process
 
-**Frontmatter obligatoire :**
+**Titre — 4 axes obligatoires (corrigé le 06/08/2026, retour utilisateur) :**
+1. **Mot-clé principal proche du début** — outil(s) nommé(s) ou terme de catégorie précis dans les 50-60 premiers caractères, jamais noyé en fin de titre.
+2. **Un déclencheur/bénéfice** — chiffre, promesse de gain de temps, ou tension à résoudre ("le vrai coût caché", "quand utiliser chacun", "peut-il remplacer").
+3. **Mots "déclencheurs" de clic** — "2026", "guide", "comparatif", "test", "avis" fonctionnent ; varier avec "complet", "le match", "Top N", "quel/lequel choisir".
+4. **Varier le format d'un article à l'autre** — ne jamais retomber systématiquement sur le même moule ("X vs Y vs Z : catégorie année"). Alterner entre question ("X peut-il remplacer Y ?", "Quel X choisir en 2026 ?"), "X, Y ou Z : ...", "Top N des...", "Avis X 2026 : ...", "[Catégorie] : le match X vs Y".
+   - Avant de valider, comparer au titre des articles déjà publiés sur un sujet proche (grep les titres du dossier `src/content/blog/`) : si un autre article possède déjà un triplet d'outils ou une formule quasi identique en titre, changer l'angle ou la combinaison d'outils pour éviter la cannibalisation SEO.
+
 ```yaml
-title: "<60 chars, keyword principal"
+title: "<60 chars, mot-clé principal + déclencheur, format varié — voir 4 axes ci-dessus"
 description: "145-155 chars, promesse + bénéfice"
 permalink: slug-kebab-case
 date: YYYY-MM-DD

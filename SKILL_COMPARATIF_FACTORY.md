@@ -70,15 +70,18 @@ Si aucun comparatif source n'existe encore pour le sujet demandé : charger `CER
 
 ### 1. Titre SEO + métadonnées
 
-**Titre — toujours nommer 2-3 outils réels du comparatif, jamais la seule catégorie générique.**
-Correction du 05/08/2026 (retour utilisateur) : `"[Catégorie] : comparatif complet 2026"` est un titre faible en SEO — personne ne tape "rédaction copywriting IA comparatif complet 2026" dans Google. Les gens cherchent des noms d'outils précis ou des "X vs Y". Format à utiliser : `"[Outil 1] vs [Outil 2] vs [Outil 3] : [mot-clé catégorie courte] [année]"`.
-- Choisir 2-3 outils parmi le TOP du tableau (triés par score), en privilégiant ceux les plus reconnus/recherchés si plusieurs se valent (ex: préférer un outil grand public à un outil niche de score équivalent) — mais toujours des outils réellement présents et bien classés dans le comparatif, jamais un outil halo hors sujet.
-- Vérifier qu'aucun autre article déjà publié sur le site ne porte déjà ce même triplet "X vs Y vs Z" en titre (grep les titres existants) — si collision, changer la combinaison d'outils pour différencier l'angle de recherche ciblé.
-- Garder le mot-clé de catégorie courte à la fin (`rédaction IA`, `SEO IA`, `agents IA`, `IA code`...), pas la formulation longue du nom de catégorie complet.
-- Exemples : `"Writesonic vs Jasper vs Copy.ai : rédaction IA 2026"` · `"Surfer SEO vs NeuronWriter vs Semrush : SEO IA 2026"` (Semrush/Ahrefs/SE Ranking exclus du trio ici car déjà titre d'un autre article dédié) · `"Cursor vs Windsurf vs Claude Code : IA code 2026"`.
+**Titre — toujours nommer 2-3 outils réels du comparatif, jamais la seule catégorie générique. Varier le format à chaque comparatif (corrigé le 06/08/2026, retour utilisateur).**
+`"[Catégorie] : comparatif complet 2026"` est un titre SEO faible — personne ne tape "rédaction copywriting IA comparatif complet 2026" dans Google. Mais répéter mécaniquement "[Outil 1] vs [Outil 2] vs [Outil 3] : [catégorie] [année]" sur CHAQUE comparatif est aussi un défaut (monotonie, moins de couverture de requêtes différentes). 4 axes à combiner, en variant le format d'un comparatif à l'autre :
+1. Mot-clé principal (outil(s) ou catégorie précise) dans les 50-60 premiers caractères.
+2. Un déclencheur/bénéfice : "lequel choisir", "le vrai coût cachë", "le match".
+3. Mots déclencheurs : "2026", "comparatif", "Top N", "avis" — varier lequel est utilisé.
+4. Alterner le format : `"X, Y ou Z : lequel choisir en [année] ?"` · `"[Catégorie] [année] : le match X, Y, Z"` · `"Top N des [catégorie] en [année]"` · `"X vs Y vs Z : [mot-clé court] [année]"`. Ne jamais enchaîner deux comparatifs consécutifs de la file avec exactement le même moule.
+- Choisir 2-3 outils parmi le TOP du tableau (triés par score), en privilégiant les plus reconnus si plusieurs se valent — jamais un outil halo hors sujet.
+- Vérifier par grep qu'aucun autre article publié ne porte déjà ce triplet ou une formule quasi identique — si collision, changer la combinaison d'outils ou l'angle.
+- Exemples réels appliqués : `"Writesonic, Jasper ou Copy.ai : rédaction IA 2026"` · `"SEO IA 2026 : le match Surfer SEO, NeuronWriter, Semrush"` · `"IA de code 2026 : Cursor, Windsurf ou Claude Code ?"` · `"Semrush, Ahrefs ou SE Ranking : lequel choisir en 2026 ?"`.
 
 ```yaml
-title: "<60 chars, 2-3 outils du comparatif + mot-clé catégorie courte + année>"
+title: "<60 chars, mot-clé + déclencheur, format varié — voir 4 axes ci-dessus>"
 description: "145-155 chars, promesse + nb outils testés"
 permalink: slug-kebab-case
 date: YYYY-MM-DD
