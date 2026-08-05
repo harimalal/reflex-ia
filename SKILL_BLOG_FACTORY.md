@@ -274,17 +274,32 @@ keywords: [mots-clés phase 0]
     ```
 
 14. **Verdict-table** (recommandations par profil)
+    - Classe exacte `verdict-table` (jamais `comparison-table`, réservée au composant 10) — toujours un vrai `<table>`, jamais une grille de `<div>`
     ```html
-    <table class="comparison-table">
-    <thead><tr><th>Profil</th><th>Recommandation</th></tr></thead>
+    <table class="verdict-table">
+    <thead>
+    <tr><th>Profil</th><th>Recommandation</th><th>Pourquoi</th></tr>
+    </thead>
+    <tbody>
+    <tr><td>[Profil]</td><td>[Outil recommandé]</td><td>[Raison concrète en une phrase]</td></tr>
+    </tbody>
     </table>
     ```
 
 15. **FAQ section** + JSON-LD
+    - Toujours envelopper dans `.faq-section > .container` — sans ce `.container` interne, la section s'affiche sur toute la largeur de la page au lieu de la largeur de l'article (bug constaté le 05/08/2026)
     ```html
-    <h2>Questions Fréquentes</h2>
+    <div class="faq-section">
+    <div class="container">
+    <h2>Questions fréquentes</h2>
+
+    <div class="faq-item">
     <h3>Question 1 ?</h3>
     <p>Réponse directe.</p>
+    </div>
+
+    </div>
+    </div>
 
     <script type="application/ld+json">
     {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [...]}
@@ -297,6 +312,61 @@ keywords: [mots-clés phase 0]
     <ul>
     <li><a href="/blog/[slug]/">Titre</a> — Description courte</li>
     </ul>
+    ```
+
+17bis. **Tool-card + ratings-block + pricing-block** (obligatoire pour tout article qui évalue un ou plusieurs outils individuellement — comparatifs multi-outils, tests d'outil unique)
+    - Ces trois classes ont un nom PROCHE mais DISTINCT de leurs sous-éléments — ne jamais inventer de préfixe court (`tc-`, `pb-`, `rating-item` n'existent pas dans le CSS et rendent sans aucun style, bug constaté le 05/08/2026). Copier exactement la structure ci-dessous.
+    ```html
+    <div class="tool-card">
+    <div class="tool-card-header">
+    <div class="tool-logo" style="background:#[couleur de marque];">[1-2 lettres]</div>
+    <div class="tool-card-meta">
+    <div class="tool-card-name">[Nom outil]</div>
+    <div class="tool-card-type">[Positionnement court]</div>
+    </div>
+    <div class="tool-score"><div class="tool-score-num">[note ou statut]</div><span class="tool-score-label">[source]</span></div>
+    </div>
+
+    <p>[Paragraphe de présentation ou données clés — un &lt;p&gt; direct hérite du style .tool-card p, pas besoin de classe]</p>
+
+    <div class="ratings-block">
+    <p>[Phrase avec les notes réelles — ex : G2 : 4,5/5 sur 200+ avis. Capterra : 4,7/5.]</p>
+    </div>
+
+    <div class="tool-pros-cons">
+    <div class="tool-pros"><h4>Points forts</h4>
+    <ul>
+    <li><span class="pro-dot"></span>[Point fort]</li>
+    </ul>
+    </div>
+    <div class="tool-cons"><h4>Points faibles</h4>
+    <ul>
+    <li><span class="con-dot"></span>[Point faible]</li>
+    </ul>
+    </div>
+    </div>
+
+    <div class="tool-verdict"><strong>À retenir</strong>[Synthèse assumée en 1-2 phrases]</div>
+    </div>
+    ```
+    - Si l'outil a plusieurs plans tarifaires à présenter, ajouter un `pricing-block` (avant ou après le `ratings-block`, jamais imbriqué dedans) :
+    ```html
+    <div class="pricing-block">
+    <div class="pricing-block-title">Plans disponibles</div>
+    <div class="pricing-plans">
+    <div class="pricing-plan">
+    <div class="pricing-plan-name">[Nom du plan]</div>
+    <div class="pricing-plan-price">[Prix]<span>/mois</span></div>
+    <div class="pricing-plan-note">[Ce qui est inclus]</div>
+    </div>
+    <div class="pricing-plan highlight">
+    <div class="pricing-plan-badge">Recommandé</div>
+    <div class="pricing-plan-name">[Nom du plan]</div>
+    <div class="pricing-plan-price">[Prix]<span>/mois</span></div>
+    <div class="pricing-plan-note">[Ce qui est inclus]</div>
+    </div>
+    </div>
+    </div>
     ```
 
 17. **SVG inline — visuels optionnels** (seulement si pertinent pour illustrer une comparaison, un workflow, un modèle, ou tout format visuel)
@@ -535,6 +605,7 @@ wc -w dist/blog/slug-kebab-case-2026/index.html
 - ❌ Header `<header>` dans body (Astro le génère)
 - ❌ CSS inline quelconque
 - ❌ Publier sans build success
+- ❌ Inventer un nom de classe CSS non listé dans ce fichier (ex: `nf-*`, `ctb-*`, `tc-*`, `pb-*`, `vt-*`) — copier exactement les classes des exemples ci-dessus. Une classe inventée ne casse pas le build (Astro accepte n'importe quelle string) mais rend sans aucun style sur le site — le bug passe inaperçu jusqu'à une relecture visuelle manuelle. Avant de livrer, `grep` le fichier produit contre `src/styles/article-components.css` pour confirmer que chaque classe de composant utilisée y est bien définie.
 
 **Si une erreur = STOP. Corriger avant suite.**
 
