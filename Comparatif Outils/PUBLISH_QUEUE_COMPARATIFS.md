@@ -1,0 +1,44 @@
+# PUBLISH_QUEUE_COMPARATIFS.md — File de publication automatique sur le site
+
+Ce fichier pilote le cron de publication (18h et 19h, 2 comparatifs/jour). Contrairement à `PROGRAMME_COMPARATIFS.md` (qui pilote la GÉNÉRATION de nouveaux HTML, jamais publiée automatiquement), ce fichier pilote la PUBLICATION sur reflex-ia.com de comparatifs HTML déjà produits et présents dans ce dossier, via `SKILL_COMPARATIF_FACTORY.md`.
+
+Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab à 18h et 19h (Europe/Paris). Chaque run publie UNE ligne "À publier" (la première dans l'ordre), git commit + push + `npm run build` inclus — publication automatique, sans validation humaine intermédiaire (changement de politique demandé le 05/08/2026 ; auparavant la publication de comparatifs était toujours manuelle).
+
+## Exclusions permanentes (ne jamais ajouter à la file)
+
+- `affiliation_outils_ia_2026.html`, `affiliation_outils_ia_top20_par_categorie.html` — fichiers de données d'affiliation, pas des comparatifs.
+- `comparatif_affiliation_automatisation_2026.html`, `comparatif_automatisation_nocode_2026.html`, `comparatif_outils_automatisation.html` — doublon fort déjà signalé dans `PROGRAMME_COMPARATIFS.md` (catégorie 3), arbitrage humain requis avant toute publication (choisir lequel publier / fusionner). Ne jamais publier automatiquement tant que cette note n'est pas levée manuellement.
+- `comparatif_plateformes_agents_ia.html` — version 1, supersédée par `comparatif_plateformes_agents_ia_v2.html` (même H1, v2 plus complet : ajoute Flowise, Gumloop, Microsoft Agent Framework). Ne publier que la v2.
+
+## File d'attente (ordre de publication)
+
+| # | Fichier source | Sujet | Statut |
+|---|-----------------|-------|--------|
+| 1 | `comparatif_affiliation_redaction_copywriting_2026.html` | Rédaction & Copywriting IA | Publié le 2026-08-05 18:09 — compare_2026-08-05_redaction-copywriting-ia-2026.md |
+| 2 | `comparatif_affiliation_seo_2026.html` | SEO & Recherche IA | Publié le 2026-08-05 19:06 — compare_2026-08-05_seo-recherche-ia-2026.md |
+| 3 | `comparatif_affiliation_productivite_2026.html` | Productivité & Collaboration IA | Publié le 2026-08-06 23:22 — compare_2026-08-06_productivite-collaboration-ia-2026.md |
+| 4 | `comparatif_affiliation_voix_ia_2026.html` | Voix IA (TTS, Voice Cloning) | Publié le 2026-08-06 23:31 — compare_2026-08-06_voix-ia-tts-clonage-vocal-2026.md |
+| 5 | `comparatif_affiliation_video_ia_2026.html` | Vidéo IA (génération & édition) | Publié le 2026-08-07 18:08 — compare_2026-08-07_video-ia-generation-montage-2026.md |
+| 6 | `comparatif_affiliation_crm_marketing_2026.html` | CRM & Marketing IA | Publié le 2026-08-07 19:09 — compare_2026-08-07_crm-marketing-ia-2026.md |
+| 7 | `comparatif_affiliation_images_ia_2026.html` | Génération d'images IA | Publié le 2026-08-11 — compare_2026-08-11_generateurs-images-ia-2026.md |
+| 8 | `comparatif_affiliation_chatbot_agents_2026.html` | Chatbot & Agents conversationnels IA | À publier |
+| 9 | `comparatif_affiliation_code_ia_2026.html` | Assistants Code IA | À publier |
+| 10 | `comparatif_affiliation_notes_reunion_2026.html` | Notes de réunion & transcription IA | À publier |
+| 11 | `comparatif_affiliation_musique_ia_2026.html` | Génération de musique IA | À publier |
+| 12 | `comparatif_llm_modeles_2026.html` | LLM & modèles génériques 2026 | À publier |
+| 13 | `comparatif_plateformes_ia_native.html` | Plateformes IA natives | À publier |
+| 14 | `comparatif_plateformes_agents_ia_v2.html` | Plateformes & outils pour créer des agents IA autonomes (dev) | À publier |
+| 15 | `comparatif_nocode_lowcode.html` | App builders no-code/low-code | À publier |
+| 16 | `comparatif_emailing_automation_2026.html` | Emailing & automation marketing | À publier |
+| 17 | `comparatif_outils_tunnels_de_vente.html` | Tunnels de vente | À publier |
+| 18 | `comparatif_outils_creative_ads_statique.html` | Créatives publicitaires statiques | À publier |
+| 19 | `comparatif_outils_ia_creation_contenu_2026.html` | Création de contenu IA (généraliste) | À publier |
+| 20 | `comparatif_outils_upscaling_images.html` | Upscaling d'images | À publier |
+| 21 | `comparatif_luma_agents_video_image_2026.html` | Agents créatifs multimodaux (Luma & co) | À publier |
+| 22 | `comparatif_bases_de_donnees.html` | Bases de données | À publier |
+
+Déjà publiés avant la mise en place de ce cron (pour référence, ne pas retraiter) : `comparatif_generateurs_carrousels_ia.html`, `comparatif_outils_ia_video_ugc.html`, `comparatif_agents_ia_business_en_ligne_2026.html`.
+
+## Règle quand la file est épuisée
+
+Si toutes les lignes sont à "Publié", ne rien faire et ajouter une ligne "File épuisée le [date] — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md." Ne pas la répéter à chaque run du même jour.
