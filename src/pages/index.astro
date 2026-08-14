@@ -187,6 +187,7 @@ function fmtDate(d: Date | string) {
      ============================================================ -->
 <section class="hv2-needs">
   <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--blue">
     <div class="hv2-shead">
       <div>
         <h2 class="hv2-stitle">Vous cherchez une IA pour&hellip;</h2>
@@ -284,6 +285,7 @@ function fmtDate(d: Date | string) {
 
     </div>
   </div>
+  </div>
 </section>
 
 <!-- ============================================================
@@ -291,6 +293,7 @@ function fmtDate(d: Date | string) {
      ============================================================ -->
 <section class="hv2-reco" id="recommandations">
   <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--orange">
     <div class="hv2-shead">
       <div>
         <h2 class="hv2-stitle">Nos recommandations du moment</h2>
@@ -374,6 +377,7 @@ function fmtDate(d: Date | string) {
       <svg viewBox="0 0 24 24" width="14" height="14" fill="#FFB800" aria-hidden="true"><path d="M13.4 2.4 4.6 13.3h6.1L10.6 21.6l8.8-10.9h-6.1z" /></svg>
       Aucun outil ne vous convient ? On le dit aussi. Notre objectif : vous aider à faire le bon choix, pas à tout prix.
     </p>
+  </div>
   </div>
 </section>
 
@@ -472,6 +476,7 @@ function fmtDate(d: Date | string) {
      ============================================================ -->
 <section class="hv2-duels">
   <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--pink">
     <div class="hv2-shead">
       <div>
         <h2 class="hv2-stitle">Les comparatifs les plus utiles</h2>
@@ -574,6 +579,7 @@ function fmtDate(d: Date | string) {
 
     </div>
   </div>
+  </div>
 </section>
 
 <!-- ============================================================
@@ -581,6 +587,7 @@ function fmtDate(d: Date | string) {
      ============================================================ -->
 <section class="hv2-tests">
   <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--green">
     <div class="hv2-shead">
       <div>
         <h2 class="hv2-stitle">Ce qu&rsquo;on vient de tester</h2>
@@ -627,6 +634,7 @@ function fmtDate(d: Date | string) {
         );
       })}
     </div>
+  </div>
   </div>
 </section>
 
@@ -711,6 +719,17 @@ function fmtDate(d: Date | string) {
 .hv2-reco .hv2-stitle { color: #FF6B35; }
 .hv2-duels .hv2-stitle { color: #E84393; }
 .hv2-tests .hv2-stitle { color: #00B388; }
+
+/* --- Cadre coloré de section (même traitement que "Comment on choisit nos outils") --- */
+.hv2-band {
+  border-radius: 18px;
+  padding: 34px 32px;
+  border: 1px solid transparent;
+}
+.hv2-band--blue   { background: linear-gradient(135deg, #EDF5FC 0%, #F7FBFE 100%); border-color: rgba(59,139,212,.22); }
+.hv2-band--orange { background: linear-gradient(135deg, #FFF1E9 0%, #FFF8F4 100%); border-color: rgba(255,107,53,.22); }
+.hv2-band--pink   { background: linear-gradient(135deg, #FDEEF5 0%, #FEF7FA 100%); border-color: rgba(232,67,147,.22); }
+.hv2-band--green  { background: linear-gradient(135deg, #E9FAF4 0%, #F5FDFA 100%); border-color: rgba(0,179,136,.22); }
 .hv2-ssub {
   font-size: 13.5px;
   color: var(--text-muted);
@@ -1116,6 +1135,7 @@ function fmtDate(d: Date | string) {
   background: linear-gradient(135deg, #F4F2FE 0%, #F7F6FD 100%);
   border-radius: 18px;
   padding: 34px 32px;
+  border: 1px solid rgba(108,92,231,.22);
 }
 .hv2-method-title {
   font-size: 27px;
