@@ -1,0 +1,485 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonical?: string;
+  activeNav?: string;
+}
+
+const { title, description = 'Reflex IA analyse, évalue, compare et décortique tous les outils IA.', canonical, activeNav } = Astro.props;
+
+const path = Astro.url.pathname;
+const isActive = (nav: string) => {
+  if (activeNav) return activeNav === nav;
+  if (nav === 'accueil') return path === '/';
+  return path.startsWith(`/${nav}`);
+};
+---
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title} — Reflex IA</title>
+  <meta name="description" content={description} />
+  {canonical && <link rel="canonical" href={canonical} />}
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  {canonical && <meta property="og:url" content={canonical} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <slot name="head" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header class="home-header">
+  <div class="hh-inner">
+
+    <a href="/" class="hh-brand" aria-label="Reflex IA — accueil">
+      <svg class="hh-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="hh-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#6C5CE7" />
+            <stop offset="55%" stop-color="#8A7BFF" />
+            <stop offset="100%" stop-color="#A9CBFF" />
+          </linearGradient>
+        </defs>
+        <circle cx="16" cy="16" r="10.8" fill="none" stroke="url(#hh-logo-grad)" stroke-width="4" />
+        <path d="M20.4 11.6c1.8 1.8 1.6 4.9-.5 7-2.1 2.1-5.2 2.3-7 .5z" fill="url(#hh-logo-grad)" />
+      </svg>
+      <span class="hh-word">REFLEX<span class="hh-sep">&middot;</span>IA</span>
+    </a>
+
+    <nav class="hh-nav" aria-label="Navigation principale">
+
+      <div class="hh-item hh-has-menu">
+        <a href="/comparatifs" class={`hh-link${isActive('comparatifs') ? ' hh-current' : ''}`}>
+          Comparatifs
+          <svg class="hh-chev" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">
+            <path d="M4 6.5 8 10.5 12 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <div class="hh-menu">
+          <a href="/comparatifs">Tous les comparatifs</a>
+          <a href="/redaction">R&eacute;daction</a>
+          <a href="/creation-de-contenu">Cr&eacute;ation de contenu</a>
+          <a href="/agents-ia">Agents IA</a>
+        </div>
+      </div>
+
+      <div class="hh-item hh-has-menu">
+        <a href="/outils-ia" class={`hh-link${isActive('outils-ia') ? ' hh-current' : ''}`}>
+          Outils IA
+          <svg class="hh-chev" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">
+            <path d="M4 6.5 8 10.5 12 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <div class="hh-menu">
+          <a href="/outils-ia">Tous les outils IA</a>
+          <a href="/creation-de-sites">Cr&eacute;ation de sites</a>
+          <a href="/productivite">Productivit&eacute;</a>
+          <a href="/systemes-ia">Syst&egrave;mes IA</a>
+        </div>
+      </div>
+
+      <div class="hh-item">
+        <a href="/automatisation" class={`hh-link${isActive('automatisation') ? ' hh-current' : ''}`}>Automatisations</a>
+      </div>
+
+      <div class="hh-item">
+        <a href="/tous-les-articles" class={`hh-link${isActive('tous-les-articles') ? ' hh-current' : ''}`}>Guides</a>
+      </div>
+
+      <div class="hh-item">
+        <a href="/#recommandations" class="hh-link">Nos recommandations</a>
+      </div>
+
+    </nav>
+
+    <div class="hh-actions">
+      <a href="/tous-les-articles" class="hh-search" aria-label="Rechercher un article">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M16.5 16.5 21 21" />
+        </svg>
+      </a>
+      <a href="/#newsletter" class="hh-cta">
+        Newsletter gratuite
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <rect x="2.5" y="5" width="19" height="14" rx="2.5" />
+          <path d="M3.5 7 12 13 20.5 7" />
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</header>
+
+<slot />
+
+<footer class="home-footer">
+  <div class="hf-inner">
+
+    <div class="hf-brand">
+      <a href="/" class="hf-logo" aria-label="Reflex IA — accueil">
+        <svg class="hf-mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="hf-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#6C5CE7" />
+              <stop offset="55%" stop-color="#8A7BFF" />
+              <stop offset="100%" stop-color="#A9CBFF" />
+            </linearGradient>
+          </defs>
+          <circle cx="16" cy="16" r="10.8" fill="none" stroke="url(#hf-logo-grad)" stroke-width="4" />
+          <path d="M20.4 11.6c1.8 1.8 1.6 4.9-.5 7-2.1 2.1-5.2 2.3-7 .5z" fill="url(#hf-logo-grad)" />
+        </svg>
+        <span class="hf-word">REFLEX<span class="hf-sep">&middot;</span>IA</span>
+      </a>
+      <p class="hf-tagline">On teste l&rsquo;IA pour vous aider<br />&agrave; choisir les bons outils.</p>
+      <div class="hf-social">
+        <a href="#" class="hf-soc" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M23 4.9c-.8.4-1.7.6-2.6.8a4.5 4.5 0 0 0 2-2.5c-.9.5-1.9.9-2.9 1.1a4.5 4.5 0 0 0-7.7 4.1A12.8 12.8 0 0 1 2.5 3.6a4.5 4.5 0 0 0 1.4 6 4.4 4.4 0 0 1-2-.6v.1c0 2.2 1.5 4 3.6 4.4a4.5 4.5 0 0 1-2 .1 4.5 4.5 0 0 0 4.2 3.1A9 9 0 0 1 1 18.6a12.7 12.7 0 0 0 6.9 2c8.3 0 12.8-6.9 12.8-12.8V7.2c.9-.6 1.6-1.4 2.3-2.3z" />
+          </svg>
+        </a>
+        <a href="#" class="hf-soc" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.1a4.2 4.2 0 0 1 3.8-2c4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4V9z" />
+          </svg>
+        </a>
+        <a href="#" class="hf-soc" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 4.8 12 4.8 12 4.8s-7 0-8.9.6A3 3 0 0 0 1 7.5 31 31 0 0 0 .4 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.6 12 31 31 0 0 0 23 7.5zM9.8 15.3V8.7l5.8 3.3-5.8 3.3z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="hf-col" aria-label="Explorer">
+      <p class="hf-head">Explorer</p>
+      <a href="/comparatifs">Comparatifs</a>
+      <a href="/outils-ia">Outils IA</a>
+      <a href="/automatisation">Automatisations</a>
+      <a href="/tous-les-articles">Guides</a>
+    </nav>
+
+    <nav class="hf-col" aria-label="Ressources">
+      <p class="hf-head">Ressources</p>
+      <a href="/#recommandations">Nos recommandations</a>
+      <a href="/#methodologie">M&eacute;thodologie</a>
+      <a href="/manifeste">&Agrave; propos</a>
+      <a href="/#newsletter">Newsletter</a>
+    </nav>
+
+    <nav class="hf-col" aria-label="L&eacute;gal">
+      <p class="hf-head">L&eacute;gal</p>
+      <a href="#">Mentions l&eacute;gales</a>
+      <a href="#">Confidentialit&eacute;</a>
+      <a href="#">CGU</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="hf-legal">
+      <p>&copy; 2026 Reflex&middot;IA</p>
+      <p>Tous droits r&eacute;serv&eacute;s.</p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const slidesContainer = document.querySelector('.carousel-slides');
+  const slides = document.querySelectorAll('.carousel-slide');
+  const dots = document.querySelectorAll('.dot');
+
+  if (!slidesContainer || slides.length === 0) return;
+
+  let currentSlide = 0;
+  const totalSlides = slides.length;
+  let autoAdvanceTimer;
+
+  function goToSlide(slideIndex) {
+    if (slideIndex < 0) slideIndex = totalSlides - 1;
+    if (slideIndex >= totalSlides) slideIndex = 0;
+
+    currentSlide = slideIndex;
+    const offset = -currentSlide * 100;
+    slidesContainer.style.transform = `translate3d(${offset}%, 0, 0)`;
+
+    dots.forEach(dot => dot.classList.remove('active'));
+    dots[currentSlide].classList.add('active');
+  }
+
+  function nextSlide() {
+    goToSlide(currentSlide + 1);
+  }
+
+  function resetAutoAdvance() {
+    clearInterval(autoAdvanceTimer);
+    autoAdvanceTimer = setInterval(nextSlide, 5000);
+  }
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', function() {
+      goToSlide(index);
+      resetAutoAdvance();
+    });
+  });
+
+  goToSlide(0);
+  resetAutoAdvance();
+});
+</script>
+
+<style>
+/* ============================================================
+   HOME HEADER (V2) — utilisé uniquement par la page d'accueil
+   ============================================================ */
+.home-header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.hh-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* --- Logo --- */
+.hh-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+}
+.hh-mark { display: block; }
+.hh-word {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.hh-sep { color: var(--ink); }
+
+/* --- Navigation --- */
+.hh-nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex: 1;
+}
+.hh-item { position: relative; }
+.hh-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  white-space: nowrap;
+  padding: 20px 0;
+  transition: color .2s;
+}
+.hh-link:hover,
+.hh-link.hh-current { color: var(--purple); }
+.hh-chev { color: #999; transition: transform .2s; }
+.hh-has-menu:hover .hh-chev,
+.hh-has-menu:focus-within .hh-chev { transform: rotate(180deg); }
+
+/* --- Menus déroulants (CSS pur, pas de JS) --- */
+.hh-menu {
+  position: absolute;
+  top: 100%;
+  left: -14px;
+  min-width: 208px;
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  box-shadow: 0 14px 34px rgba(17, 17, 17, .10);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity .18s, transform .18s, visibility .18s;
+}
+.hh-has-menu:hover .hh-menu,
+.hh-has-menu:focus-within .hh-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.hh-menu a {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #444;
+  padding: 8px 11px;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: background .15s, color .15s;
+}
+.hh-menu a:hover {
+  background: var(--bg-off);
+  color: var(--ink);
+}
+
+/* --- Actions (recherche + CTA) --- */
+.hh-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+.hh-search {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  transition: background .18s, border-color .18s;
+}
+.hh-search:hover {
+  background: var(--bg-off);
+  border-color: #d8d8d4;
+}
+.hh-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--purple);
+  color: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 11px 18px;
+  border-radius: 10px;
+  white-space: nowrap;
+  transition: background .18s, transform .18s;
+}
+.hh-cta:hover {
+  background: #5a4bd6;
+  transform: translateY(-1px);
+}
+
+/* ============================================================
+   HOME FOOTER (V2)
+   ============================================================ */
+.home-footer {
+  background: #fff;
+  border-top: 1px solid var(--border);
+  padding: 44px 0 40px;
+}
+.hf-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1.15fr 1fr 1.1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* --- Colonne marque --- */
+.hf-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.hf-mark { display: block; }
+.hf-word {
+  font-size: 16.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.hf-sep { color: var(--ink); }
+.hf-tagline {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+.hf-social {
+  display: flex;
+  gap: 16px;
+}
+.hf-soc {
+  color: var(--ink);
+  display: inline-flex;
+  transition: color .18s;
+}
+.hf-soc:hover { color: var(--purple); }
+
+/* --- Colonnes de liens --- */
+.hf-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.hf-head {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.hf-col a {
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: color .18s;
+}
+.hf-col a:hover { color: var(--ink); }
+
+/* --- Copyright --- */
+.hf-legal {
+  text-align: right;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1080px) {
+  .hh-inner { gap: 24px; padding: 0 20px; }
+  .hh-nav { gap: 18px; }
+  .hh-link { font-size: 13.5px; }
+}
+@media (max-width: 900px) {
+  .hh-nav { display: none; }
+  .hh-inner { justify-content: space-between; gap: 16px; }
+  .hf-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 24px;
+    padding: 0 20px;
+  }
+  .hf-legal { text-align: left; }
+}
+@media (max-width: 560px) {
+  .hh-cta { font-size: 12.5px; padding: 10px 14px; }
+  .hf-inner { grid-template-columns: 1fr; }
+}
+</style>
+
+</body>
+</html>
