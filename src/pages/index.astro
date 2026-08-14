@@ -109,23 +109,6 @@ function fmtDate(d: Date | string) {
         <p class="hv2-proof-line"><strong>120+</strong> outils testés</p>
         <p class="hv2-proof-line"><strong>41+</strong> comparatifs visuels disponibles</p>
       </div>
-
-      <div class="hv2-crit">
-        <div class="hv2-crit-inner">
-          <span class="hv2-crit-label">On a tout passé au crible&nbsp;:</span>
-          <span class="hv2-crit-tags">
-            <span class="hv2-tag">Prix réels</span>
-            <span class="hv2-tag">Qualité du résultat</span>
-            <span class="hv2-tag">Facilité d&rsquo;utilisation</span>
-            <span class="hv2-tag">Intégrations dans votre écosystème</span>
-            <span class="hv2-tag">Performances réelles</span>
-            <span class="hv2-tag">Limites à savoir</span>
-            <span class="hv2-tag">Rapport qualité/prix</span>
-            <span class="hv2-tag">Pièges à éviter</span>
-            <span class="hv2-tag">Red flags</span>
-          </span>
-        </div>
-      </div>
     </div>
 
     <!-- Comparatif à la une (slideshow existant, format inchangé) -->
@@ -466,6 +449,25 @@ function fmtDate(d: Date | string) {
       </div>
     </div>
 
+  </div>
+
+  <div class="hv2-wrap">
+    <div class="hv2-crit">
+      <div class="hv2-crit-inner">
+        <span class="hv2-crit-label">On a tout passé au crible&nbsp;:</span>
+        <span class="hv2-crit-tags">
+          <span class="hv2-tag">Prix réels</span>
+          <span class="hv2-tag">Qualité du résultat</span>
+          <span class="hv2-tag">Facilité d&rsquo;utilisation</span>
+          <span class="hv2-tag">Intégrations dans votre écosystème</span>
+          <span class="hv2-tag">Performances réelles</span>
+          <span class="hv2-tag">Limites à savoir</span>
+          <span class="hv2-tag">Rapport qualité/prix</span>
+          <span class="hv2-tag">Pièges à éviter</span>
+          <span class="hv2-tag">Red flags</span>
+        </span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1294,20 +1296,14 @@ function fmtDate(d: Date | string) {
 .hv2-proof-line { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text); }
 .hv2-proof-line strong { display: inline-block; width: 54px; flex: 0 0 auto; color: var(--purple); font-weight: 700; }
 
-.hv2-crit { margin-bottom: 4px; }
+.hv2-crit { margin: 22px 0 4px; }
 .hv2-crit-inner {
   display: flex;
   align-items: center;
-  gap: 10px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  padding-bottom: 2px;
-  padding-right: 28px;
-  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent 100%);
-  mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent 100%);
+  flex-wrap: wrap;
+  row-gap: 9px;
+  column-gap: 10px;
 }
-.hv2-crit-inner::-webkit-scrollbar { display: none; }
 .hv2-crit-label {
   font-size: 11.5px;
   font-weight: 700;
@@ -1315,7 +1311,7 @@ function fmtDate(d: Date | string) {
   white-space: nowrap;
   flex-shrink: 0;
 }
-.hv2-crit-tags { display: flex; flex-wrap: nowrap; gap: 7px; flex-shrink: 0; }
+.hv2-crit-tags { display: flex; flex-wrap: wrap; gap: 7px; }
 .hv2-tag {
   font-size: 11px;
   font-weight: 600;
