@@ -416,5 +416,50 @@ const isActive = (nav: string) => {
 }
 </style>
 
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const slidesContainer = document.querySelector('.carousel-slides');
+  const slides = document.querySelectorAll('.carousel-slide');
+  const dots = document.querySelectorAll('.dot');
+
+  if (!slidesContainer || slides.length === 0) return;
+
+  let currentSlide = 0;
+  const totalSlides = slides.length;
+  let autoAdvanceTimer;
+
+  function goToSlide(slideIndex) {
+    if (slideIndex < 0) slideIndex = totalSlides - 1;
+    if (slideIndex >= totalSlides) slideIndex = 0;
+
+    currentSlide = slideIndex;
+    const offset = -currentSlide * 100;
+    slidesContainer.style.transform = `translate3d(${offset}%, 0, 0)`;
+
+    dots.forEach(dot => dot.classList.remove('active'));
+    dots[currentSlide].classList.add('active');
+  }
+
+  function nextSlide() {
+    goToSlide(currentSlide + 1);
+  }
+
+  function resetAutoAdvance() {
+    clearInterval(autoAdvanceTimer);
+    autoAdvanceTimer = setInterval(nextSlide, 5000);
+  }
+
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', function() {
+      goToSlide(index);
+      resetAutoAdvance();
+    });
+  });
+
+  goToSlide(0);
+  resetAutoAdvance();
+});
+</script>
+
 </body>
 </html>
