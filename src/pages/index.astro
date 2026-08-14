@@ -8,7 +8,19 @@ const allPosts = allCollection
   .filter(p => p.data.permalink)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
-const recent = allPosts.slice(0, 4);
+const recent = allPosts.slice(0, 8);
+
+const usageTypeMap: Record<string, string> = {
+  'code-ia-cursor-windsurf-copilot-2026': 'Assistants code IA',
+  'chatbot-agents-ia-conversationnels-2026': 'Chatbots & agents IA',
+  'taskade-freelances-organiser-clients': 'Organisation & gestion clients',
+  'automatiser-meta-descriptions-writesonic-make': 'Automatisation SEO',
+  'generateurs-images-ia-2026': 'Génération d’images',
+  'voiceflow-vs-botpress-agent-conversationnel': 'Agents conversationnels',
+  'manychat-vs-chatfuel-chatbot-2026': 'Chatbot Instagram / DM',
+  'copyai-agences-multi-clients': 'Rédaction multi-clients',
+  'claude-projects-vs-notion-ai-vs-gpts-equipe': 'Collaboration IA en équipe',
+};
 
 const categoryGradientMap: Record<string, { gradient: string; color: string }> = {
   'Automatisation':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
@@ -49,7 +61,7 @@ function fmtDate(d: Date | string) {
     <div class="hv2-hero-left">
       <p class="hv2-trust">
         <svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="#00A87E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10.5 3.6 3.5L16 6" /></svg>
-        Tests réels. Comparatifs honnêtes. Recommandations claires.
+        Recommandations par métiers, par budget, par niveau en IA.
       </p>
 
       <h1 class="hv2-h1">
@@ -58,8 +70,13 @@ function fmtDate(d: Date | string) {
       </h1>
 
       <p class="hv2-sub">
-        On teste les outils IA à votre place pour vous aider<br />
-        à choisir ceux qui valent vraiment le coup.
+        Les outils et systèmes IA qui boostent vraiment<br />
+        <span class="hv2-rotator" aria-live="polite">
+          <span class="hv2-rotator-word is-active">votre productivité</span>
+          <span class="hv2-rotator-word">votre créativité</span>
+          <span class="hv2-rotator-word">vos compétences</span>
+          <span class="hv2-rotator-word">votre business</span>
+        </span>
       </p>
 
       <ul class="hv2-minis">
@@ -100,20 +117,33 @@ function fmtDate(d: Date | string) {
         </a>
       </div>
 
-      <div class="hv2-proof">
-        <span class="hv2-avatars">
-          <span class="hv2-av hv2-av-1"></span>
-          <span class="hv2-av hv2-av-2"></span>
-          <span class="hv2-av hv2-av-3"></span>
-          <span class="hv2-av hv2-av-4"></span>
+      <div class="hv2-proof hv2-proof--stack">
+        <p class="hv2-proof-line">
+          <span class="hv2-avatars">
+            <span class="hv2-av hv2-av-1"></span>
+            <span class="hv2-av hv2-av-2"></span>
+            <span class="hv2-av hv2-av-3"></span>
+            <span class="hv2-av hv2-av-4"></span>
+          </span>
+          <strong>4 200+</strong> lecteurs nous font déjà confiance
+        </p>
+        <p class="hv2-proof-line"><strong>120+</strong> outils testés</p>
+        <p class="hv2-proof-line"><strong>41+</strong> comparatifs visuels disponibles</p>
+      </div>
+
+      <div class="hv2-crit">
+        <span class="hv2-crit-label">On a tout passé au crible&nbsp;:</span>
+        <span class="hv2-crit-tags">
+          <span class="hv2-tag">Prix réels</span>
+          <span class="hv2-tag">Qualité du résultat</span>
+          <span class="hv2-tag">Facilité d&rsquo;utilisation</span>
+          <span class="hv2-tag">Intégrations dans votre écosystème</span>
+          <span class="hv2-tag">Performances réelles</span>
+          <span class="hv2-tag">Limites à savoir</span>
+          <span class="hv2-tag">Rapport qualité/prix</span>
+          <span class="hv2-tag">Pièges à éviter</span>
+          <span class="hv2-tag">Red flags</span>
         </span>
-        <span class="hv2-proof-main"><strong>4 200+</strong> lecteurs nous font déjà confiance</span>
-        <span class="hv2-proof-sep"></span>
-        <span class="hv2-proof-stat"><strong>120+</strong> outils testés</span>
-        <span class="hv2-proof-sep"></span>
-        <span class="hv2-proof-stat"><strong>85+</strong> comparatifs</span>
-        <span class="hv2-proof-sep"></span>
-        <span class="hv2-proof-score">4,8/5</span>
       </div>
     </div>
 
@@ -305,7 +335,8 @@ function fmtDate(d: Date | string) {
       </a>
     </div>
 
-    <div class="hv2-tools">
+    <div class="hv2-scroll-wrap">
+    <div class="hv2-tools" data-scroll>
 
       <div class="hv2-tool hv2-tool--best">
         <span class="hv2-best-badge">
@@ -316,22 +347,14 @@ function fmtDate(d: Date | string) {
           Meilleur choix
         </span>
         <div class="hv2-tool-idrow">
-          <span class="hv2-logo hv2-logo-claude hv2-logo--lg" aria-hidden="true">A\</span>
-          <h3 class="hv2-tool-name">Claude 3.5</h3>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111" stroke-width="1.4" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2.6" /><path d="M8.4 16.6V7.9l7.2 8.7V7.4" /></svg>
+          </span>
+          <h3 class="hv2-tool-name">Notion</h3>
         </div>
-        <p class="hv2-tool-desc">Rédaction, analyse, documents longs</p>
-        <p class="hv2-tool-score">9,4/10 <span class="hv2-star">&#9733;</span></p>
-        <a href="/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu" class="hv2-tool-btn hv2-tool-btn--best">Notre choix</a>
-      </div>
-
-      <div class="hv2-tool">
-        <span class="hv2-logo hv2-logo-gpt hv2-logo--lg">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 19.6 7.6v8.8L12 20.8 4.4 16.4V7.6z" /><path d="M12 8.3 15.8 10.5v4.4L12 17.1l-3.8-2.2v-4.4z" /></svg>
-        </span>
-        <h3 class="hv2-tool-name">ChatGPT (GPT-4o)</h3>
-        <p class="hv2-tool-desc">Polyvalent, rapide, écosystème riche</p>
-        <p class="hv2-tool-score">9,2/10 <span class="hv2-star">&#9733;</span></p>
-        <a href="/blog/guide-complet-pour-bien-demarrer-avec-chatgpt-debutant" class="hv2-tool-btn">Voir le test</a>
+        <p class="hv2-tool-desc">Notes, docs et IA intégrée pour toute l&rsquo;équipe</p>
+        <p class="hv2-tool-score">9,3/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026" class="hv2-tool-btn hv2-tool-btn--best">Notre choix</a>
       </div>
 
       <div class="hv2-tool">
@@ -345,32 +368,65 @@ function fmtDate(d: Date | string) {
       </div>
 
       <div class="hv2-tool">
-        <span class="hv2-logo hv2-logo-plain hv2-logo--lg">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3.4v13" />
-            <path d="M12.6 4.6c3.2 2.1 5.4 5.6 6.2 9.8h-6.2" />
-            <path d="M3.2 17.6h17.6c-1 2.3-3.3 3.7-5.8 3.7H9c-2.5 0-4.8-1.4-5.8-3.7z" />
-          </svg>
-        </span>
-        <h3 class="hv2-tool-name">Midjourney</h3>
-        <p class="hv2-tool-desc">Génération d&rsquo;images ultra qualitative</p>
-        <p class="hv2-tool-score">9,2/10 <span class="hv2-star">&#9733;</span></p>
-        <a href="/blog/generateurs-images-ia-2026" class="hv2-tool-btn">Voir le test</a>
+        <span class="hv2-logo hv2-logo-jasper hv2-logo--lg">J</span>
+        <h3 class="hv2-tool-name">Jasper</h3>
+        <p class="hv2-tool-desc">Rédaction IA, Brand Voice pour les équipes</p>
+        <p class="hv2-tool-score">8,9/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/jasper-prix-2026-plans" class="hv2-tool-btn">Voir le test</a>
       </div>
 
       <div class="hv2-tool">
-        <span class="hv2-logo hv2-logo-plain hv2-logo--lg">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2.6" />
-            <path d="M8.4 16.6V7.9l7.2 8.7V7.4" />
-          </svg>
-        </span>
-        <h3 class="hv2-tool-name">Notion AI</h3>
-        <p class="hv2-tool-desc">Organisation, prise de notes et productivité</p>
+        <span class="hv2-logo hv2-logo-writesonic hv2-logo--lg">W</span>
+        <h3 class="hv2-tool-name">Writesonic</h3>
+        <p class="hv2-tool-desc">Rédaction SEO et GEO tracking IA</p>
         <p class="hv2-tool-score">8,8/10 <span class="hv2-star">&#9733;</span></p>
-        <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026" class="hv2-tool-btn">Voir le test</a>
+        <a href="/blog/writesonic-ia-redaction-seo-prix" class="hv2-tool-btn">Voir le test</a>
       </div>
 
+      <div class="hv2-tool">
+        <span class="hv2-logo hv2-logo-11labs hv2-logo--lg">11</span>
+        <h3 class="hv2-tool-name">ElevenLabs</h3>
+        <p class="hv2-tool-desc">Voix IA et clonage vocal réaliste</p>
+        <p class="hv2-tool-score">9,0/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/voix-ia-tts-clonage-vocal-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <span class="hv2-logo hv2-logo-n8n hv2-logo--lg">n8n</span>
+        <h3 class="hv2-tool-name">n8n</h3>
+        <p class="hv2-tool-desc">Automatisation open-source, self-hosted</p>
+        <p class="hv2-tool-score">8,7/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/make-vs-n8n-automatisation-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <span class="hv2-logo hv2-logo-perplexity hv2-logo--lg">P</span>
+        <h3 class="hv2-tool-name">Perplexity</h3>
+        <p class="hv2-tool-desc">Recherche IA, réponses sourcées</p>
+        <p class="hv2-tool-score">8,6/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/seo-recherche-ia-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <span class="hv2-logo hv2-logo-getresponse hv2-logo--lg">GR</span>
+        <h3 class="hv2-tool-name">GetResponse</h3>
+        <p class="hv2-tool-desc">Emailing et automation marketing</p>
+        <p class="hv2-tool-score">8,5/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/article-emailing-automation-solopreneur-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <span class="hv2-logo hv2-logo-repurpose hv2-logo--lg">R</span>
+        <h3 class="hv2-tool-name">Repurpose</h3>
+        <p class="hv2-tool-desc">Repurposing de contenu multi-plateforme</p>
+        <p class="hv2-tool-score">8,4/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/video-ia-generation-montage-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+    </div>
+    <button type="button" class="hv2-scroll-arrow" data-scroll-next="hv2-tools" aria-label="Voir 4 outils de plus">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
     </div>
 
     <p class="hv2-reco-note">
@@ -487,7 +543,8 @@ function fmtDate(d: Date | string) {
       </a>
     </div>
 
-    <div class="hv2-duels-grid">
+    <div class="hv2-scroll-wrap">
+    <div class="hv2-duels-grid" data-scroll>
 
       <a href="/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu" class="hv2-dcard">
         <div class="hv2-dlogos">
@@ -508,15 +565,15 @@ function fmtDate(d: Date | string) {
         </span>
       </a>
 
-      <a href="/comparatifs" class="hv2-dcard">
+      <a href="/blog/make-vs-n8n-automatisation-2026" class="hv2-dcard">
         <div class="hv2-dlogos">
           <span class="hv2-logo hv2-logo-make hv2-logo--md">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" aria-hidden="true"><path d="M6.4 18 9.2 6h2.5L8.9 18zM11.4 18 14.2 6h2.5l-2.8 12zM16.4 18 19.2 6h1.6l-2 12z" /></svg>
           </span>
           <span class="hv2-vs">vs</span>
-          <span class="hv2-logo hv2-logo-plain hv2-logo--md hv2-logo-zapier">Zapier</span>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md hv2-logo-n8n">n8n</span>
         </div>
-        <h3 class="hv2-dcard-t">Make vs Zapier</h3>
+        <h3 class="hv2-dcard-t">Make vs n8n</h3>
         <p class="hv2-dcard-q">Quelle plateforme d&rsquo;automatisation est la plus efficace ?</p>
         <span class="hv2-win hv2-win--purple">
           <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
@@ -555,7 +612,24 @@ function fmtDate(d: Date | string) {
         </span>
       </a>
 
-      <a href="/blog/claude-projects-vs-notion-ai-vs-gpts-equipe" class="hv2-dcard">
+      <a href="/blog/copywriting-ia-jasper-copyai-writesonic-comparatif-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-jasper hv2-logo--md">J</span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-writesonic hv2-logo--md">W</span>
+        </div>
+        <h3 class="hv2-dcard-t">Jasper vs Writesonic</h3>
+        <p class="hv2-dcard-q">Quel outil de rédaction IA pour votre équipe ?</p>
+        <span class="hv2-win hv2-win--purple">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : Jasper
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026" class="hv2-dcard">
         <div class="hv2-dlogos">
           <span class="hv2-logo hv2-logo-plain hv2-logo--md">
             <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="#111" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">
@@ -564,19 +638,74 @@ function fmtDate(d: Date | string) {
             </svg>
           </span>
           <span class="hv2-vs">vs</span>
-          <span class="hv2-logo hv2-logo-claude hv2-logo--md" aria-hidden="true">A\</span>
+          <span class="hv2-logo hv2-logo-leo hv2-logo--md" aria-hidden="true">Co</span>
         </div>
-        <h3 class="hv2-dcard-t">Notion AI vs Claude</h3>
-        <p class="hv2-dcard-q">Quel outil pour organiser et analyser vos informations ?</p>
+        <h3 class="hv2-dcard-t">Notion AI vs Coda AI</h3>
+        <p class="hv2-dcard-q">Quel assistant IA pour organiser vos notes et docs ?</p>
         <span class="hv2-win hv2-win--green">
           <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
-          Gagnant : Claude
+          Gagnant : Notion AI
         </span>
         <span class="hv2-dcard-link">Voir le comparatif
           <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
         </span>
       </a>
 
+      <a href="/blog/voix-ia-tts-clonage-vocal-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-11labs hv2-logo--md">11</span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-leo hv2-logo--md" aria-hidden="true">Mu</span>
+        </div>
+        <h3 class="hv2-dcard-t">ElevenLabs vs Murf AI</h3>
+        <p class="hv2-dcard-q">Quel outil voix IA pour du clonage vocal réaliste ?</p>
+        <span class="hv2-win hv2-win--green">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : ElevenLabs
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/article-emailing-automation-solopreneur-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-getresponse hv2-logo--md">GR</span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md hv2-logo-zapier">Brevo</span>
+        </div>
+        <h3 class="hv2-dcard-t">GetResponse vs Brevo</h3>
+        <p class="hv2-dcard-q">Quel outil d&rsquo;emailing automation pour solopreneurs ?</p>
+        <span class="hv2-win hv2-win--purple">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : GetResponse
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/video-ia-generation-montage-2026" class="hv2-dcard">
+        <div class="hv2-dlogos hv2-dlogos--trio">
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md" aria-hidden="true">HG</span>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md hv2-logo-zapier">CapCut</span>
+          <span class="hv2-logo hv2-logo-leo hv2-logo--md" aria-hidden="true">De</span>
+        </div>
+        <h3 class="hv2-dcard-t">HeyGen vs CapCut vs Descript</h3>
+        <p class="hv2-dcard-q">Quel outil vidéo IA pour créer sans filmer ?</p>
+        <span class="hv2-win hv2-win--grey">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : HeyGen
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+    </div>
+    <button type="button" class="hv2-scroll-arrow" data-scroll-next="hv2-duels-grid" aria-label="Voir 4 comparatifs de plus">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
     </div>
   </div>
   </div>
@@ -599,9 +728,11 @@ function fmtDate(d: Date | string) {
       </a>
     </div>
 
-    <div class="hv2-tests-grid">
+    <div class="hv2-scroll-wrap">
+    <div class="hv2-tests-grid" data-scroll>
       {recent.map((post, i) => {
         const cs = categoryGradientMap[post.data.categorie ?? ''] || defaultCatStyle;
+        const usage = usageTypeMap[post.data.permalink ?? ''] || post.data.categorie || 'Article';
         return (
           <a href={`/blog/${post.data.permalink}`} class="hv2-test">
             <div class="hv2-test-head" style={`background:${cs.gradient}`}>
@@ -615,6 +746,7 @@ function fmtDate(d: Date | string) {
                   </svg>
                 </span>
               )}
+              <span class="hv2-test-usage">{usage}</span>
             </div>
             <div class="hv2-test-body">
               <p class="hv2-test-meta">
@@ -633,6 +765,10 @@ function fmtDate(d: Date | string) {
           </a>
         );
       })}
+    </div>
+    <button type="button" class="hv2-scroll-arrow" data-scroll-next="hv2-tests-grid" aria-label="Voir 4 articles de plus">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
     </div>
   </div>
   </div>
@@ -795,6 +931,17 @@ function fmtDate(d: Date | string) {
   color: var(--text);
   margin-bottom: 30px;
 }
+.hv2-rotator { display: inline-grid; vertical-align: top; }
+.hv2-rotator-word {
+  grid-area: 1 / 1;
+  color: var(--purple);
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .45s ease, transform .45s ease;
+  white-space: nowrap;
+}
+.hv2-rotator-word.is-active { opacity: 1; transform: translateY(0); }
 
 .hv2-minis {
   display: flex;
@@ -876,6 +1023,29 @@ function fmtDate(d: Date | string) {
 .hv2-proof-sep { width: 1px; height: 15px; background: #e2e0ee; }
 .hv2-proof-stat strong { color: var(--purple); font-weight: 700; font-size: 12.5px; }
 .hv2-proof-score { color: var(--purple); font-weight: 700; font-size: 12.5px; }
+.hv2-proof--stack { flex-direction: column; align-items: flex-start; gap: 7px; margin-bottom: 22px; }
+.hv2-proof-line { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text); }
+.hv2-proof-line strong { color: var(--purple); font-weight: 700; }
+
+.hv2-crit { margin-bottom: 4px; }
+.hv2-crit-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 9px;
+}
+.hv2-crit-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.hv2-tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  padding: 5px 11px;
+  white-space: nowrap;
+}
 
 /* --- Carte comparatif à la une --- */
 .hv2-duel-card {
@@ -1004,6 +1174,13 @@ function fmtDate(d: Date | string) {
 .hv2-logo-plain { background: transparent; }
 .hv2-logo-leo { background: #1B1630; }
 .hv2-logo-zapier { color: #FF4A00; font-size: 11px; letter-spacing: -0.02em; background: #fff; border: 1px solid var(--border); }
+.hv2-logo-jasper { background: #8B5CF6; color: #fff; }
+.hv2-logo-writesonic { background: #0EA5E9; color: #fff; }
+.hv2-logo-11labs { background: #111; color: #fff; font-size: 13px; }
+.hv2-logo-n8n { color: #EA4B71; font-size: 11px; letter-spacing: -0.02em; background: #fff; border: 1px solid var(--border); }
+.hv2-logo-perplexity { background: #20808D; color: #fff; }
+.hv2-logo-getresponse { background: #00C4B3; color: #fff; font-size: 13px; }
+.hv2-logo-repurpose { background: #FF5B33; color: #fff; }
 
 /* ============================================================
    2. VOUS CHERCHEZ UNE IA POUR...
@@ -1045,14 +1222,42 @@ function fmtDate(d: Date | string) {
    3. NOS RECOMMANDATIONS DU MOMENT
    ============================================================ */
 .hv2-reco { background: #FBFBFD; padding: 40px 0 44px; }
-.hv2-tools {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 14px;
+.hv2-scroll-wrap { position: relative; }
+.hv2-scroll-arrow {
+  position: absolute;
+  top: 50%;
+  right: -16px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(23, 20, 60, .14);
+  transition: background .18s, border-color .18s, color .18s;
+  z-index: 2;
 }
+.hv2-scroll-arrow:hover { border-color: var(--purple); color: var(--purple); }
+.hv2-tools {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hv2-tools::-webkit-scrollbar { display: none; }
 .hv2-tool {
   display: flex;
   flex-direction: column;
+  flex: 0 0 calc((100% - 4 * 14px) / 5);
+  scroll-snap-align: start;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -1203,15 +1408,22 @@ function fmtDate(d: Date | string) {
    ============================================================ */
 .hv2-duels { background: #FBFBFD; padding: 10px 0 44px; }
 .hv2-duels-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
   gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
+.hv2-duels-grid::-webkit-scrollbar { display: none; }
 .hv2-dcard {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
+  flex: 0 0 calc((100% - 3 * 16px) / 4);
+  scroll-snap-align: start;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -1262,13 +1474,20 @@ function fmtDate(d: Date | string) {
    ============================================================ */
 .hv2-tests { background: #FBFBFD; padding: 10px 0 46px; }
 .hv2-tests-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
   gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
+.hv2-tests-grid::-webkit-scrollbar { display: none; }
 .hv2-test {
   display: flex;
   flex-direction: column;
+  flex: 0 0 calc((100% - 3 * 16px) / 4);
+  scroll-snap-align: start;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -1279,8 +1498,17 @@ function fmtDate(d: Date | string) {
 .hv2-test-head {
   height: 92px;
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
+  justify-content: space-between;
   padding: 14px 16px;
+}
+.hv2-test-usage {
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  text-shadow: 0 1px 3px rgba(0,0,0,.18);
 }
 .hv2-une {
   display: inline-flex;
@@ -1420,9 +1648,9 @@ function fmtDate(d: Date | string) {
   .hv2-wrap { padding: 0 20px; }
   .hv2-hero-grid { grid-template-columns: 1fr; gap: 36px; }
   .hv2-needs-grid { grid-template-columns: repeat(3, 1fr); }
-  .hv2-tools { grid-template-columns: repeat(3, 1fr); }
-  .hv2-duels-grid { grid-template-columns: repeat(2, 1fr); }
-  .hv2-tests-grid { grid-template-columns: repeat(2, 1fr); }
+  .hv2-tool { flex-basis: calc((100% - 2 * 14px) / 3); }
+  .hv2-dcard { flex-basis: calc((100% - 16px) / 2); }
+  .hv2-test { flex-basis: calc((100% - 16px) / 2); }
   .hv2-method-band { grid-template-columns: 1fr; }
   .hv2-nl { grid-template-columns: 1fr 1fr; }
   .hv2-nl-form-col { grid-column: 1 / -1; }
@@ -1435,9 +1663,10 @@ function fmtDate(d: Date | string) {
 }
 @media (max-width: 640px) {
   .hv2-needs-grid { grid-template-columns: repeat(2, 1fr); }
-  .hv2-tools { grid-template-columns: 1fr; }
-  .hv2-duels-grid { grid-template-columns: 1fr; }
-  .hv2-tests-grid { grid-template-columns: 1fr; }
+  .hv2-tool { flex-basis: 88%; }
+  .hv2-dcard { flex-basis: 88%; }
+  .hv2-test { flex-basis: 88%; }
+  .hv2-scroll-arrow { display: none; }
   .hv2-nl { grid-template-columns: 1fr; padding: 28px 22px; }
   .hv2-nl-list { border-left: 0; padding-left: 0; }
   .hv2-minis { gap: 16px; }
@@ -1448,5 +1677,29 @@ function fmtDate(d: Date | string) {
   .hv2-duel-head { flex-wrap: wrap; row-gap: 10px; }
 }
 </style>
+
+<script>
+  const rotatorWords = document.querySelectorAll('.hv2-rotator-word');
+  if (rotatorWords.length > 1) {
+    let rIndex = 0;
+    setInterval(() => {
+      rotatorWords[rIndex].classList.remove('is-active');
+      rIndex = (rIndex + 1) % rotatorWords.length;
+      rotatorWords[rIndex].classList.add('is-active');
+    }, 2200);
+  }
+
+  document.querySelectorAll('[data-scroll-next]').forEach((btn) => {
+    const targetClass = btn.getAttribute('data-scroll-next');
+    const row = targetClass ? document.querySelector(`.${targetClass}`) : null;
+    if (!row) return;
+    btn.addEventListener('click', () => {
+      const card = row.querySelector(':scope > *');
+      const step = card ? card.getBoundingClientRect().width + 16 : row.clientWidth * 0.8;
+      const atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+      row.scrollBy({ left: atEnd ? -row.scrollWidth : step * 4, behavior: 'smooth' });
+    });
+  });
+</script>
 
 </HomeLayout>
