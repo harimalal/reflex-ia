@@ -113,15 +113,13 @@ function fmtDate(d: Date | string) {
       </div>
 
       <div class="hv2-proof hv2-proof--stack">
-        <p class="hv2-proof-line">
-          <span class="hv2-avatars">
-            <span class="hv2-av hv2-av-1"></span>
-            <span class="hv2-av hv2-av-2"></span>
-            <span class="hv2-av hv2-av-3"></span>
-            <span class="hv2-av hv2-av-4"></span>
-          </span>
-          <strong>4 200+</strong> lecteurs nous font déjà confiance
-        </p>
+        <span class="hv2-avatars">
+          <span class="hv2-av hv2-av-1"></span>
+          <span class="hv2-av hv2-av-2"></span>
+          <span class="hv2-av hv2-av-3"></span>
+          <span class="hv2-av hv2-av-4"></span>
+        </span>
+        <p class="hv2-proof-line"><strong>4 200+</strong> lecteurs nous font déjà confiance</p>
         <p class="hv2-proof-line"><strong>120+</strong> outils testés</p>
         <p class="hv2-proof-line"><strong>41+</strong> comparatifs visuels disponibles</p>
       </div>
@@ -1012,8 +1010,9 @@ function fmtDate(d: Date | string) {
 .hv2-proof-stat strong { color: var(--purple); font-weight: 700; font-size: 12.5px; }
 .hv2-proof-score { color: var(--purple); font-weight: 700; font-size: 12.5px; }
 .hv2-proof--stack { flex-direction: column; align-items: flex-start; gap: 7px; margin-bottom: 22px; }
+.hv2-proof--stack .hv2-avatars { margin-bottom: 4px; }
 .hv2-proof-line { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text); }
-.hv2-proof-line strong { color: var(--purple); font-weight: 700; }
+.hv2-proof-line strong { display: inline-block; width: 54px; flex: 0 0 auto; color: var(--purple); font-weight: 700; }
 
 .hv2-crit { margin-bottom: 4px; }
 .hv2-crit-label {
