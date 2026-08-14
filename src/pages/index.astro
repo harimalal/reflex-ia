@@ -745,10 +745,11 @@ function fmtDate(d: Date | string) {
   <div class="hv2-wrap">
     <div class="hv2-method-band">
 
-      <div class="hv2-method-intro">
-        <h2 class="hv2-method-title">Comment on choisit<br />nos outils</h2>
-        <p class="hv2-method-desc">Une méthode transparente pour des recommandations en qui vous pouvez avoir confiance.</p>
-        <a href="/manifeste" class="hv2-method-btn">En savoir plus sur notre méthode</a>
+      <div class="hv2-shead">
+        <div>
+          <h2 class="hv2-stitle">Comment on choisit nos outils</h2>
+          <p class="hv2-ssub">Une méthode transparente pour des recommandations en qui vous pouvez avoir confiance.</p>
+        </div>
       </div>
 
       <ol class="hv2-steps">
@@ -798,6 +799,10 @@ function fmtDate(d: Date | string) {
         </li>
 
       </ol>
+
+      <div class="hv2-method-btn-row">
+        <a href="/manifeste" class="hv2-method-btn">En savoir plus sur notre méthode</a>
+      </div>
 
     </div>
   </div>
@@ -1339,7 +1344,8 @@ function fmtDate(d: Date | string) {
   flex-shrink: 0;
 }
 .hv2-logo--md { width: 40px; height: 40px; border-radius: 10px; font-size: 17px; }
-.hv2-logo--lg { width: 44px; height: 44px; border-radius: 11px; font-size: 19px; }
+.hv2-logo--lg { width: 22px; height: 22px; border-radius: 6px; font-size: 9px; }
+.hv2-logo--lg svg { width: 60%; height: 60%; }
 .hv2-logo-gpt { background: #10A37F; color: #fff; }
 .hv2-logo-claude { background: #E4C9AC; color: #1E1206; letter-spacing: -0.06em; }
 .hv2-logo-make { background: #6D00CC; color: #fff; }
@@ -1475,7 +1481,7 @@ function fmtDate(d: Date | string) {
 }
 .hv2-tool-idrow .hv2-tool-name { margin-top: 0; }
 .hv2-tool-desc { font-size: 13px; line-height: 1.5; color: var(--text-secondary); margin: 9px 0 14px; flex: 1; }
-.hv2-tool-score { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+.hv2-tool-score { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 16px; text-align: center; }
 .hv2-star { color: #FFB800; font-size: 13px; }
 .hv2-tool-btn {
   display: block;
@@ -1517,23 +1523,15 @@ function fmtDate(d: Date | string) {
    ============================================================ */
 .hv2-method { background: #FBFBFD; padding: 10px 0 46px; }
 .hv2-method-band {
-  display: grid;
-  grid-template-columns: 1fr 3.15fr;
-  gap: 32px;
+  display: flex;
+  flex-direction: column;
   background: linear-gradient(135deg, #F4F2FE 0%, #F7F6FD 100%);
   border-radius: 18px;
   padding: 34px 32px;
   border: 1px solid rgba(108,92,231,.22);
 }
-.hv2-method-title {
-  font-size: 27px;
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  line-height: 1.22;
-  color: #6C5CE7;
-  margin-bottom: 14px;
-}
-.hv2-method-desc { font-size: 13px; line-height: 1.65; color: var(--text-secondary); margin-bottom: 20px; }
+.hv2-method .hv2-stitle { color: #6C5CE7; }
+.hv2-method-btn-row { display: flex; justify-content: center; margin-top: 28px; }
 .hv2-method-btn {
   display: inline-block;
   background: #fff;
@@ -1553,6 +1551,7 @@ function fmtDate(d: Date | string) {
   align-items: flex-start;
   gap: 10px;
   list-style: none;
+  margin-top: 6px;
 }
 .hv2-step { flex: 1; min-width: 0; }
 .hv2-step-arrow {
@@ -1831,7 +1830,6 @@ function fmtDate(d: Date | string) {
   .hv2-tool { flex-basis: calc((100% - 2 * 14px) / 3); }
   .hv2-dcard { flex-basis: calc((100% - 16px) / 2); }
   .hv2-test { flex-basis: calc((100% - 16px) / 2); }
-  .hv2-method-band { grid-template-columns: 1fr; }
   .hv2-nl { grid-template-columns: 1fr 1fr; }
   .hv2-nl-form-col { grid-column: 1 / -1; }
 }
