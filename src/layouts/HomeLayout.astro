@@ -44,17 +44,6 @@ const isActive = (nav: string) => {
   <div class="hh-inner">
 
     <a href="/" class="hh-brand" aria-label="Reflex IA — accueil">
-      <svg class="hh-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true" focusable="false">
-        <defs>
-          <linearGradient id="hh-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#6C5CE7" />
-            <stop offset="55%" stop-color="#8A7BFF" />
-            <stop offset="100%" stop-color="#A9CBFF" />
-          </linearGradient>
-        </defs>
-        <circle cx="16" cy="16" r="10.8" fill="none" stroke="url(#hh-logo-grad)" stroke-width="4" />
-        <path d="M20.4 11.6c1.8 1.8 1.6 4.9-.5 7-2.1 2.1-5.2 2.3-7 .5z" fill="url(#hh-logo-grad)" />
-      </svg>
       <span class="hh-word">REFLEX<span class="hh-sep">&middot;</span>IA</span>
     </a>
 
@@ -130,17 +119,6 @@ const isActive = (nav: string) => {
 
     <div class="hf-brand">
       <a href="/" class="hf-logo" aria-label="Reflex IA — accueil">
-        <svg class="hf-mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
-          <defs>
-            <linearGradient id="hf-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#6C5CE7" />
-              <stop offset="55%" stop-color="#8A7BFF" />
-              <stop offset="100%" stop-color="#A9CBFF" />
-            </linearGradient>
-          </defs>
-          <circle cx="16" cy="16" r="10.8" fill="none" stroke="url(#hf-logo-grad)" stroke-width="4" />
-          <path d="M20.4 11.6c1.8 1.8 1.6 4.9-.5 7-2.1 2.1-5.2 2.3-7 .5z" fill="url(#hf-logo-grad)" />
-        </svg>
         <span class="hf-word">REFLEX<span class="hf-sep">&middot;</span>IA</span>
       </a>
       <p class="hf-tagline">On teste l&rsquo;IA pour vous aider<br />&agrave; choisir les bons outils.</p>
@@ -223,14 +201,13 @@ const isActive = (nav: string) => {
   gap: 9px;
   flex-shrink: 0;
 }
-.hh-mark { display: block; }
 .hh-word {
   font-size: 19px;
   font-weight: 800;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
-.hh-sep { color: var(--ink); }
+.hh-sep { color: #E84393; }
 
 /* --- Navigation --- */
 .hh-nav {
@@ -360,14 +337,13 @@ const isActive = (nav: string) => {
   gap: 8px;
   margin-bottom: 14px;
 }
-.hf-mark { display: block; }
 .hf-word {
   font-size: 16.5px;
   font-weight: 800;
   letter-spacing: -0.01em;
   color: var(--ink);
 }
-.hf-sep { color: var(--ink); }
+.hf-sep { color: #E84393; }
 .hf-tagline {
   font-size: 13px;
   line-height: 1.6;
