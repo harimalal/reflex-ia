@@ -112,7 +112,7 @@ const isActive = (nav: string) => {
         </svg>
       </a>
       <a href="/#newsletter" class="hh-cta">
-        Newsletter gratuite
+        <span class="hh-cta-label">Newsletter gratuite</span>
         <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
           <rect x="2.5" y="5" width="19" height="14" rx="2.5" />
           <path d="M3.5 7 12 13 20.5 7" />
@@ -478,6 +478,10 @@ document.addEventListener('DOMContentLoaded', function() {
 @media (max-width: 560px) {
   .hh-cta { font-size: 12.5px; padding: 10px 14px; }
   .hf-inner { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+  .hh-cta-label { display: none; }
+  .hh-cta { padding: 10px; }
 }
 </style>
 

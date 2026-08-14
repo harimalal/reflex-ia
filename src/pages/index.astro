@@ -740,6 +740,11 @@ function fmtDate(d: Date | string) {
   gap: 40px;
   align-items: start;
 }
+.hv2-hero-left,
+.hv2-duel-card {
+  min-width: 0;
+  max-width: 100%;
+}
 
 .hv2-trust {
   display: inline-flex;
@@ -897,7 +902,7 @@ function fmtDate(d: Date | string) {
   margin: 5px 0 16px;
 }
 
-.hv2-tbl-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+.hv2-tbl-wrap { overflow-x: auto; max-width: 100%; border: 1px solid var(--border); border-radius: 12px; }
 .hv2-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; }
 .hv2-tbl th, .hv2-tbl td {
   padding: 10px 12px;
@@ -1417,6 +1422,7 @@ function fmtDate(d: Date | string) {
   .hv2-step { flex: 1 1 100%; }
   .hv2-verdict { flex-direction: column; }
   .hv2-verdict-lbl { border-right: 0; border-bottom: 1px solid #DCEBE0; padding: 12px 18px; }
+  .hv2-duel-head { flex-wrap: wrap; row-gap: 10px; }
 }
 </style>
 
