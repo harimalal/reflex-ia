@@ -8,9 +8,7 @@ const allPosts = allCollection
   .filter(p => p.data.permalink)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
-const featured = allPosts[0];
-const grid     = allPosts.slice(1, 4);
-const recent   = [featured, ...grid].filter(Boolean);
+const recent = allPosts.slice(0, 4);
 
 const categoryGradientMap: Record<string, { gradient: string; color: string }> = {
   'Automatisation':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
@@ -147,7 +145,7 @@ function fmtDate(d: Date | string) {
               </th>
               <th class="hv2-col-win">
                 <span class="hv2-th-tool">
-                  <span class="hv2-logo hv2-logo-claude">A\</span>
+                  <span class="hv2-logo hv2-logo-claude" aria-hidden="true">A\</span>
                   Claude 3.5
                 </span>
               </th>
@@ -315,7 +313,7 @@ function fmtDate(d: Date | string) {
           Meilleur choix
         </span>
         <div class="hv2-tool-idrow">
-          <span class="hv2-logo hv2-logo-claude hv2-logo--lg">A\</span>
+          <span class="hv2-logo hv2-logo-claude hv2-logo--lg" aria-hidden="true">A\</span>
           <h3 class="hv2-tool-name">Claude 3.5</h3>
         </div>
         <p class="hv2-tool-desc">Rédaction, analyse, documents longs</p>
@@ -492,7 +490,7 @@ function fmtDate(d: Date | string) {
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 19.6 7.6v8.8L12 20.8 4.4 16.4V7.6z" /><path d="M12 8.3 15.8 10.5v4.4L12 17.1l-3.8-2.2v-4.4z" /></svg>
           </span>
           <span class="hv2-vs">vs</span>
-          <span class="hv2-logo hv2-logo-claude hv2-logo--md">A\</span>
+          <span class="hv2-logo hv2-logo-claude hv2-logo--md" aria-hidden="true">A\</span>
         </div>
         <h3 class="hv2-dcard-t">ChatGPT vs Claude</h3>
         <p class="hv2-dcard-q">Quel assistant IA choisir en 2026 ?</p>
@@ -561,7 +559,7 @@ function fmtDate(d: Date | string) {
             </svg>
           </span>
           <span class="hv2-vs">vs</span>
-          <span class="hv2-logo hv2-logo-claude hv2-logo--md">A\</span>
+          <span class="hv2-logo hv2-logo-claude hv2-logo--md" aria-hidden="true">A\</span>
         </div>
         <h3 class="hv2-dcard-t">Notion AI vs Claude</h3>
         <p class="hv2-dcard-q">Quel outil pour organiser et analyser vos informations ?</p>
@@ -1301,6 +1299,7 @@ function fmtDate(d: Date | string) {
   flex: 1;
   display: -webkit-box;
   -webkit-line-clamp: 3;
+  line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
