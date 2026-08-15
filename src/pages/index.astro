@@ -1,17 +1,26 @@
 ---
 import { getCollection } from 'astro:content';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { extractKeywords } from '../lib/keywords';
+import HomeLayout from '../layouts/HomeLayout.astro';
 
 const allCollection = await getCollection('blog');
-const totalArticles = allCollection.length;
 
 const allPosts = allCollection
   .filter(p => p.data.permalink)
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime());
 
-const featured = allPosts[0];
-const grid     = allPosts.slice(1, 7);
+const recent = allPosts.slice(0, 8);
+
+const usageTypeMap: Record<string, string> = {
+  'code-ia-cursor-windsurf-copilot-2026': 'Assistants code IA',
+  'chatbot-agents-ia-conversationnels-2026': 'Chatbots & agents IA',
+  'taskade-freelances-organiser-clients': 'Organisation & gestion clients',
+  'automatiser-meta-descriptions-writesonic-make': 'Automatisation SEO',
+  'generateurs-images-ia-2026': 'Génération d’images',
+  'voiceflow-vs-botpress-agent-conversationnel': 'Agents conversationnels',
+  'manychat-vs-chatfuel-chatbot-2026': 'Chatbot Instagram / DM',
+  'copyai-agences-multi-clients': 'Rédaction multi-clients',
+  'claude-projects-vs-notion-ai-vs-gpts-equipe': 'Collaboration IA en équipe',
+};
 
 const categoryGradientMap: Record<string, { gradient: string; color: string }> = {
   'Automatisation':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
@@ -19,7 +28,7 @@ const categoryGradientMap: Record<string, { gradient: string; color: string }> =
   'Création de sites':   { gradient: 'linear-gradient(135deg, #3B8BD4 0%, #6EB3F7 100%)', color: '#3B8BD4' },
   'Création de contenu': { gradient: 'linear-gradient(135deg, #E84393 0%, #FF7DC6 100%)', color: '#E84393' },
   'Rédaction':           { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
-  'Claude Code':   { gradient: 'linear-gradient(135deg, #1a1a2e 0%, #454560 100%)', color: '#111111' },
+  'Claude Code':         { gradient: 'linear-gradient(135deg, #1a1a2e 0%, #454560 100%)', color: '#111111' },
   'Agents IA':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
   'Systèmes IA':         { gradient: 'linear-gradient(135deg, #8D6E63 0%, #BCA09A 100%)', color: '#8D6E63' },
   'Productivité':        { gradient: 'linear-gradient(135deg, #FFC107 0%, #FFE066 100%)', color: '#FFC107' },
@@ -32,74 +41,77 @@ const categoryGradientMap: Record<string, { gradient: string; color: string }> =
 const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' };
 
 function fmtDate(d: Date | string) {
-  return new Date(d).toLocaleDateString('fr-FR', { day:'numeric', month:'short', year:'numeric' });
-}
-
-const catGradients: Record<string, string> = {
-  'Tous les articles':   'linear-gradient(135deg, #1a1a1a 0%, #111 100%)',
-  'Comparatifs':         'linear-gradient(135deg, #6C5CE7 0%, #8D7AFF 100%)',
-  'Tutoriels':           'linear-gradient(135deg, #00B388 0%, #00E5B8 100%)',
-  'Automatisation':      'linear-gradient(135deg, #E84393 0%, #FF5FB8 100%)',
-  'Systèmes IA':         'linear-gradient(135deg, #8D6E63 0%, #B59A8F 100%)',
-  'Claude Code':         'linear-gradient(135deg, #FF6B35 0%, #FFB366 100%)',
-};
-
-const categories = [
-  { id: 'all',          label: 'Tous les articles',        color: '#111',    icon: '★',   count: totalArticles, href: '/tous-les-articles' },
-  { id: 'comparatifs',  label: 'Comparatifs',              color: '#6C5CE7', icon: '⚖️',  count: 8,  href: '/comparatifs' },
-  { id: 'auto',         label: 'Automatisation',            color: '#FF6B35', icon: '⚙️',  count: 1,  href: '/automatisation' },
-  { id: 'systemes',     label: 'Systèmes IA',               color: '#8D6E63', icon: '◈',   count: 1,  href: '/systemes-ia' },
-  { id: 'code',         label: 'Claude Code',               color: '#111111', icon: '⌘',   count: 1,  href: '/claude-code-dev' },
-];
-
-const badges = [
-  { label: '🥇 Top read', bg: 'rgba(255,255,255,.95)', c: '#111' },
-  { label: '🆕 Nouveau', bg: 'rgba(255,255,255,.95)', c: '#111' },
-  { label: '⭐ Sponsorisé non', bg: 'rgba(255,255,255,.95)', c: '#111' },
-];
-
-function hexToRgba(hex: string, alpha: number): string {
-  const h = hex.replace('#', '');
-  const r = parseInt(h.substring(0, 2), 16);
-  const g = parseInt(h.substring(2, 4), 16);
-  const b = parseInt(h.substring(4, 6), 16);
-  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+  return new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
 }
 ---
 
-<BaseLayout
+<HomeLayout
   title="Des outils et systèmes IA qui font vraiment la différence"
-  description="Reflex IA évalue les outils IA qui changent vraiment ta productivité, ta créativité, ton business. Comparatifs terrain, tutoriels, recommandations par profil."
+  description="Reflex IA teste les outils IA à votre place : comparatifs objectifs sur 7 critères, verdicts clairs et recommandations pour choisir ceux qui valent vraiment le coup."
   canonical="https://reflexi-ai.com/"
   activeNav="accueil"
 >
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hw">
-    <div class="hl">
-      <div class="h-badge">
-        <span class="h-dot-live"></span>
-        Mis à jour chaque semaine · 110+ outils testés
+<!-- ============================================================
+     1. HERO
+     ============================================================ -->
+<section class="hv2-hero">
+  <div class="hv2-wrap hv2-hero-grid">
+
+    <div class="hv2-hero-left">
+      <p class="hv2-trust">
+        <svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="#00A87E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10.5 3.6 3.5L16 6" /></svg>
+        Recommandations par métiers, par budget, par niveau en IA.
+      </p>
+
+      <h1 class="hv2-h1">
+        Les outils et systèmes IA<br />
+        qui boostent vraiment<br />
+        <span class="hv2-rotator" aria-live="polite">
+          <span class="hv2-rotator-word is-active">ta productivité</span>
+          <span class="hv2-rotator-word">ta créativité</span>
+          <span class="hv2-rotator-word">tes compétences</span>
+          <span class="hv2-rotator-word">ton business</span>
+        </span>
+      </h1>
+
+      <ul class="hv2-minis">
+        <li class="hv2-mini">
+          <span class="hv2-mini-dot" style="background:#6C5CE7;" aria-hidden="true"></span>
+          <span class="hv2-mini-txt"><strong>Tests concrets</strong>sur des cas réels</span>
+        </li>
+        <li class="hv2-mini">
+          <span class="hv2-mini-dot" style="background:#FF6B35;" aria-hidden="true"></span>
+          <span class="hv2-mini-txt"><strong>Comparatifs objectifs</strong>selon 7 critères</span>
+        </li>
+        <li class="hv2-mini">
+          <span class="hv2-mini-dot" style="background:#00B388;" aria-hidden="true"></span>
+          <span class="hv2-mini-txt"><strong>Verdict clair</strong>et recommandations</span>
+        </li>
+      </ul>
+
+      <div class="hv2-hero-cta">
+        <a href="/comparatifs" class="hv2-btn-primary">
+          Voir les comparatifs les plus utiles
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </a>
+        <a href="/#newsletter" class="hv2-btn-ghost">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.6" y="5" width="18.8" height="14" rx="2.4" />
+            <path d="m3.6 7 8.4 6 8.4-6" />
+          </svg>
+          Recevoir la sélection du jeudi
+        </a>
       </div>
-      <h1 class="h-title">Des outils et systèmes IA<br><span class="h-em">qui font vraiment la différence</span></h1>
-      <p class="h-hook">Reflex IA évalue les outils IA qui changent vraiment ta productivité, ta créativité, ton business.</p>
-      <p class="h-desc">Les freelances gagnent 8h/semaine en choisissant la bonne IA. Comparatifs terrain, tutoriels, recommandations par profil.</p>
-      <div class="h-btns">
-        <a href="/comparatifs" class="hb-dark">Voir le dernier comparatif &rarr;</a>
-        <a href="#newsletter" class="hb-out">Recevoir la newsletter</a>
-      </div>
-      <div class="h-stats">
-        <div class="h-avatars">
-          <div class="h-av h-av-1"></div>
-          <div class="h-av h-av-2"></div>
-          <div class="h-av h-av-3"></div>
-          <div class="h-av h-av-4"></div>
-        </div>
-        <span class="h-subs"><strong>4 200+</strong> abonnés à la newsletter</span>
+
+      <div class="hv2-proof hv2-proof--stack">
+        <p class="hv2-proof-line"><strong>4 200+</strong> lecteurs nous font déjà confiance</p>
+        <p class="hv2-proof-line"><strong>120+</strong> outils testés</p>
+        <p class="hv2-proof-line"><strong>41+</strong> comparatifs visuels disponibles</p>
       </div>
     </div>
 
+    <!-- Comparatif à la une (slideshow existant, format inchangé) -->
     <div class="comp-card">
       <div class="comp-card-inner">
       <div class="carousel-slides">
@@ -436,283 +448,1434 @@ function hexToRgba(hex: string, alpha: number): string {
         <span class="dot"></span>
       </div>
     </div>
+
+  </div>
+
+  <div class="hv2-wrap">
+    <div class="hv2-crit">
+      <div class="hv2-crit-inner">
+        <span class="hv2-crit-label">On a tout passé au crible&nbsp;:</span>
+        <span class="hv2-crit-tags">
+          <span class="hv2-tag">Prix réels</span>
+          <span class="hv2-tag">Qualité du résultat</span>
+          <span class="hv2-tag">Facilité d&rsquo;utilisation</span>
+          <span class="hv2-tag">Intégrations dans votre écosystème</span>
+          <span class="hv2-tag">Performances réelles</span>
+          <span class="hv2-tag">Limites à savoir</span>
+          <span class="hv2-tag">Rapport qualité/prix</span>
+          <span class="hv2-tag">Pièges à éviter</span>
+          <span class="hv2-tag">Red flags</span>
+        </span>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- CATEGORIES -->
-<section class="cats">
-  <div class="sw">
-    <div class="s-head">
-      <div class="s-head-line"></div>
-      <div class="s-head-txt">
-        <h2 class="s-title">Explore par catégorie</h2>
+<!-- ============================================================
+     2. VOUS CHERCHEZ UNE IA POUR...
+     ============================================================ -->
+<section class="hv2-needs">
+  <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--blue">
+    <div class="hv2-shead">
+      <div>
+        <h2 class="hv2-stitle">Vous cherchez une IA pour&hellip;</h2>
+        <p class="hv2-ssub">Trouvez rapidement les meilleurs outils selon votre besoin.</p>
       </div>
     </div>
-    <div class="cat-grid">
-      {categories.map((cat, i) => {
-        const gradient = catGradients[cat.label] || catGradients['Comparatifs'];
+
+    <div class="hv2-needs-grid">
+
+      <a href="/tous-les-articles" class="hv2-need">
+        <span class="hv2-need-ico" style="background:#EFEDFD;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6C5CE7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 20.2h4L20 8.2a2.3 2.3 0 0 0-3.2-3.2L4.8 17z" />
+            <path d="m15.4 6.4 3.2 3.2" />
+          </svg>
+        </span>
+        <h3 class="hv2-need-t">Écrire</h3>
+        <p class="hv2-need-d">Rédaction, articles, emails, contenu&hellip;</p>
+        <span class="hv2-need-arrow">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/tous-les-articles" class="hv2-need">
+        <span class="hv2-need-ico" style="background:#FDEDF4;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#E84393" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4.4" width="18" height="15.2" rx="2.6" />
+            <circle cx="8.6" cy="10" r="1.7" />
+            <path d="m4 17.4 4.6-4.2 3.6 3.3 3.2-3 4.6 4.3" />
+          </svg>
+        </span>
+        <h3 class="hv2-need-t">Créer</h3>
+        <p class="hv2-need-d">Images, vidéos, design, audio&hellip;</p>
+        <span class="hv2-need-arrow">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/automatisation" class="hv2-need">
+        <span class="hv2-need-ico" style="background:#E6F7F2;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#00B388" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13.4 2.4 4.6 13.3h6.1L10.6 21.6l8.8-10.9h-6.1z" />
+          </svg>
+        </span>
+        <h3 class="hv2-need-t">Automatiser</h3>
+        <p class="hv2-need-d">Workflows, tâches, process, no-code&hellip;</p>
+        <span class="hv2-need-arrow">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/claude-code-dev" class="hv2-need">
+        <span class="hv2-need-ico" style="background:#E9F2FB;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3B8BD4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 7.2 4.2 12 9 16.8M15 7.2 19.8 12 15 16.8M13.2 5.4l-2.4 13.2" />
+          </svg>
+        </span>
+        <h3 class="hv2-need-t">Coder</h3>
+        <p class="hv2-need-d">Dév, code, sites, applications&hellip;</p>
+        <span class="hv2-need-arrow">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/outils-ia" class="hv2-need">
+        <span class="hv2-need-ico" style="background:#FFF0E9;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FF6B35" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 20h16M6.6 20v-4.6M11 20v-7.6M15.4 20v-5.4M19.8 20V8.4" />
+            <path d="m5.4 12.6 4.4-4.2 3.4 2.6 5.2-5.6" />
+            <path d="M14.6 4.8h4.2V9" />
+          </svg>
+        </span>
+        <h3 class="hv2-need-t">Analyser</h3>
+        <p class="hv2-need-d">Données, docs, tableaux, PDF&hellip;</p>
+        <span class="hv2-need-arrow">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/tous-les-articles" class="hv2-need">
+        <span class="hv2-need-ico" style="background:#EFEDFD;">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6C5CE7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.4 8.6a9 9 0 1 1-4.6-4.8" />
+            <path d="M17.4 11.2a5.4 5.4 0 1 1-3.9-4.5" />
+            <circle cx="12" cy="12" r="1.7" />
+            <path d="m12.8 11.2 4.6-4.6V3.4l3.4 3.4h-3.2" />
+          </svg>
+        </span>
+        <h3 class="hv2-need-t">Vendre</h3>
+        <p class="hv2-need-d">Sales, CRM, prospection, marketing&hellip;</p>
+        <span class="hv2-need-arrow">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     3. NOS RECOMMANDATIONS DU MOMENT
+     ============================================================ -->
+<section class="hv2-reco" id="recommandations">
+  <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--orange">
+    <div class="hv2-shead">
+      <div>
+        <h2 class="hv2-stitle">Nos recommandations du moment</h2>
+        <p class="hv2-ssub">Les outils IA que nous utilisons et recommandons aujourd&rsquo;hui.</p>
+      </div>
+      <a href="/outils-ia" class="hv2-slink">
+        Voir toutes nos recommandations
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+      </a>
+    </div>
+
+    <div class="hv2-scroll-wrap">
+    <div class="hv2-tools" data-scroll>
+
+      <div class="hv2-tool hv2-tool--best">
+        <span class="hv2-best-badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#D99022" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="9.4" r="5.4" />
+            <path d="M8.6 13.8 7.4 21l4.6-2.4 4.6 2.4-1.2-7.2" />
+          </svg>
+          Meilleur choix
+        </span>
+        <a href="/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu" class="hv2-tool-tag">Meilleure IA pour rédiger</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-claude hv2-logo--lg" aria-hidden="true">A\</span>
+          <h3 class="hv2-tool-name">Claude</h3>
+        </div>
+        <p class="hv2-tool-desc">Rédaction, analyse, documents longs</p>
+        <p class="hv2-tool-score">9,4/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu" class="hv2-tool-btn hv2-tool-btn--best">Notre choix</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/voix-ia-tts-clonage-vocal-2026" class="hv2-tool-tag">Meilleure IA pour la voix</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-11labs hv2-logo--lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><rect x="6" y="4" width="4.4" height="16" rx="2.2" /><rect x="13.6" y="8.4" width="4.4" height="11.6" rx="2.2" /></svg>
+          </span>
+          <h3 class="hv2-tool-name">ElevenLabs</h3>
+        </div>
+        <p class="hv2-tool-desc">Voix IA et clonage vocal réaliste</p>
+        <p class="hv2-tool-score">9,0/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/voix-ia-tts-clonage-vocal-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/article-landing-page-ia-2026" class="hv2-tool-tag">Meilleure IA pour créer un site</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-framer hv2-logo--lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="#fff"><path d="M5 4h14v6.5h-7v7L5 10.5z" /></svg>
+          </span>
+          <h3 class="hv2-tool-name">Framer</h3>
+        </div>
+        <p class="hv2-tool-desc">Sites web IA, animations et design premium</p>
+        <p class="hv2-tool-score">9,1/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/article-landing-page-ia-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/make-vs-n8n-automatisation-2026" class="hv2-tool-tag">Meilleure IA pour automatiser</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-n8n hv2-logo--lg">n8n</span>
+          <h3 class="hv2-tool-name">n8n</h3>
+        </div>
+        <p class="hv2-tool-desc">Automatisation open-source, self-hosted</p>
+        <p class="hv2-tool-score">8,7/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/make-vs-n8n-automatisation-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/jasper-prix-2026-plans" class="hv2-tool-tag">Meilleure IA pour une agence</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-jasper hv2-logo--lg">J</span>
+          <h3 class="hv2-tool-name">Jasper</h3>
+        </div>
+        <p class="hv2-tool-desc">Rédaction IA, Brand Voice pour les équipes</p>
+        <p class="hv2-tool-score">8,9/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/jasper-prix-2026-plans" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/seo-recherche-ia-2026" class="hv2-tool-tag">Meilleure IA pour chercher</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-perplexity hv2-logo--lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.6v18.8M12 2.6 6.4 8v8L12 21.4M12 2.6 17.6 8v8L12 21.4M6.4 8h11.2M6.4 16h11.2" /></svg>
+          </span>
+          <h3 class="hv2-tool-name">Perplexity</h3>
+        </div>
+        <p class="hv2-tool-desc">Recherche IA, réponses sourcées</p>
+        <p class="hv2-tool-score">8,6/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/seo-recherche-ia-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/article-emailing-automation-solopreneur-2026" class="hv2-tool-tag">Meilleure IA pour un freelance</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-getresponse hv2-logo--lg">GR</span>
+          <h3 class="hv2-tool-name">GetResponse</h3>
+        </div>
+        <p class="hv2-tool-desc">Emailing et automation marketing</p>
+        <p class="hv2-tool-score">8,5/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/article-emailing-automation-solopreneur-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026" class="hv2-tool-tag">Meilleure IA pour s&rsquo;organiser</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-plain hv2-logo--lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111" stroke-width="1.4" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2.6" /><path d="M8.4 16.6V7.9l7.2 8.7V7.4" /></svg>
+          </span>
+          <h3 class="hv2-tool-name">Notion</h3>
+        </div>
+        <p class="hv2-tool-desc">Notes, docs et IA intégrée pour toute l&rsquo;équipe</p>
+        <p class="hv2-tool-score">9,3/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/voiceflow-vs-botpress-agent-conversationnel" class="hv2-tool-tag">Meilleure IA pour créer des agents</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-voiceflow hv2-logo--lg">V</span>
+          <h3 class="hv2-tool-name">Voiceflow</h3>
+        </div>
+        <p class="hv2-tool-desc">Création d&rsquo;agents conversationnels IA</p>
+        <p class="hv2-tool-score">8,6/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/voiceflow-vs-botpress-agent-conversationnel" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+      <div class="hv2-tool">
+        <a href="/blog/productivite-collaboration-ia-2026" class="hv2-tool-tag">Meilleure IA pour gérer une équipe</a>
+        <div class="hv2-tool-idrow">
+          <span class="hv2-logo hv2-logo-clickup hv2-logo--lg" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15 12 9l7.5 6" /><path d="M8 18.4 12 15.2l4 3.2" /></svg>
+          </span>
+          <h3 class="hv2-tool-name">ClickUp</h3>
+        </div>
+        <p class="hv2-tool-desc">Gestion de projet et productivité IA</p>
+        <p class="hv2-tool-score">8,8/10 <span class="hv2-star">&#9733;</span></p>
+        <a href="/blog/productivite-collaboration-ia-2026" class="hv2-tool-btn">Voir le test</a>
+      </div>
+
+    </div>
+    <button type="button" class="hv2-scroll-arrow" data-scroll-next="hv2-tools" aria-label="Voir 5 outils de plus">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    </div>
+
+    <p class="hv2-reco-note">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="#FFB800" aria-hidden="true"><path d="M13.4 2.4 4.6 13.3h6.1L10.6 21.6l8.8-10.9h-6.1z" /></svg>
+      Aucun outil ne vous convient ? On le dit aussi. Notre objectif : vous aider à faire le bon choix, pas à tout prix.
+    </p>
+  </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. COMMENT ON CHOISIT NOS OUTILS
+     ============================================================ -->
+<section class="hv2-method" id="methodologie">
+  <div class="hv2-wrap">
+    <div class="hv2-method-band">
+
+      <div class="hv2-shead">
+        <div>
+          <h2 class="hv2-stitle">Comment on choisit nos outils</h2>
+          <p class="hv2-ssub">Une méthode transparente pour des recommandations en qui vous pouvez avoir confiance.</p>
+        </div>
+      </div>
+
+      <ol class="hv2-steps">
+
+        <li class="hv2-step">
+          <div class="hv2-step-top">
+            <span class="hv2-step-num">01</span>
+          </div>
+          <h3 class="hv2-step-t">On sélectionne</h3>
+          <p class="hv2-step-d">Les outils qui méritent vraiment d&rsquo;être testés (selon vos besoins).</p>
+        </li>
+
+        <li class="hv2-step-arrow" aria-hidden="true">
+          <svg viewBox="0 0 40 12" width="40" height="12" fill="none" stroke="#B9B4E8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h35M31 1.6 36 6l-5 4.4" /></svg>
+        </li>
+
+        <li class="hv2-step">
+          <div class="hv2-step-top">
+            <span class="hv2-step-num">02</span>
+          </div>
+          <h3 class="hv2-step-t">On teste</h3>
+          <p class="hv2-step-d">Sur des cas d&rsquo;usage réels, en conditions réelles.</p>
+        </li>
+
+        <li class="hv2-step-arrow" aria-hidden="true">
+          <svg viewBox="0 0 40 12" width="40" height="12" fill="none" stroke="#B9B4E8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h35M31 1.6 36 6l-5 4.4" /></svg>
+        </li>
+
+        <li class="hv2-step">
+          <div class="hv2-step-top">
+            <span class="hv2-step-num">03</span>
+          </div>
+          <h3 class="hv2-step-t">On compare</h3>
+          <p class="hv2-step-d">Selon 7 critères clés (objectivité, performance, prix, simplicité, etc.).</p>
+        </li>
+
+        <li class="hv2-step-arrow" aria-hidden="true">
+          <svg viewBox="0 0 40 12" width="40" height="12" fill="none" stroke="#B9B4E8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h35M31 1.6 36 6l-5 4.4" /></svg>
+        </li>
+
+        <li class="hv2-step">
+          <div class="hv2-step-top">
+            <span class="hv2-step-num">04</span>
+          </div>
+          <h3 class="hv2-step-t">On tranche</h3>
+          <p class="hv2-step-d">On recommande un gagnant quand il y en a un. Sinon, on vous le dit.</p>
+        </li>
+
+      </ol>
+
+      <div class="hv2-method-btn-row">
+        <a href="/manifeste" class="hv2-method-btn">En savoir plus sur notre méthode</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. LES COMPARATIFS LES PLUS UTILES
+     ============================================================ -->
+<section class="hv2-duels">
+  <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--pink">
+    <div class="hv2-shead">
+      <div>
+        <h2 class="hv2-stitle">Les comparatifs les plus utiles</h2>
+      </div>
+      <a href="/comparatifs" class="hv2-slink">
+        Voir tous les comparatifs
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+      </a>
+    </div>
+
+    <div class="hv2-scroll-wrap">
+    <div class="hv2-duels-grid" data-scroll>
+
+      <a href="/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-gpt hv2-logo--md">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2 19.6 7.6v8.8L12 20.8 4.4 16.4V7.6z" /><path d="M12 8.3 15.8 10.5v4.4L12 17.1l-3.8-2.2v-4.4z" /></svg>
+          </span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-claude hv2-logo--md" aria-hidden="true">A\</span>
+        </div>
+        <h3 class="hv2-dcard-t">ChatGPT vs Claude</h3>
+        <p class="hv2-dcard-q">Quel assistant IA choisir en 2026 ?</p>
+        <span class="hv2-win hv2-win--green">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : Claude
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/make-vs-n8n-automatisation-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-make hv2-logo--md">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff" aria-hidden="true"><path d="M6.4 18 9.2 6h2.5L8.9 18zM11.4 18 14.2 6h2.5l-2.8 12zM16.4 18 19.2 6h1.6l-2 12z" /></svg>
+          </span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md hv2-logo-n8n">n8n</span>
+        </div>
+        <h3 class="hv2-dcard-t">Make vs n8n</h3>
+        <p class="hv2-dcard-q">Quelle plateforme d&rsquo;automatisation est la plus efficace ?</p>
+        <span class="hv2-win hv2-win--purple">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : Make
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/generateurs-images-ia-2026" class="hv2-dcard">
+        <div class="hv2-dlogos hv2-dlogos--trio">
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="#111" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3.4v13" /><path d="M12.6 4.6c3.2 2.1 5.4 5.6 6.2 9.8h-6.2" /><path d="M3.2 17.6h17.6c-1 2.3-3.3 3.7-5.8 3.7H9c-2.5 0-4.8-1.4-5.8-3.7z" />
+            </svg>
+          </span>
+          <span class="hv2-logo hv2-logo-leo hv2-logo--md">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#E9DCC4" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3.6c3 0 4.8 2.4 4.8 5.6 0 4.4-2 8.4-4.8 11.2-2.8-2.8-4.8-6.8-4.8-11.2 0-3.2 1.8-5.6 4.8-5.6z" />
+              <path d="M10 9.4h.01M14 9.4h.01" />
+            </svg>
+          </span>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="#EB1000" aria-hidden="true"><path d="M9.4 3.4 2.6 20.6h4.3l1.5-4h3.5l-1.5-3.7H9.7l1.5-4.2 4.6 11.9h4.6L13.6 3.4z" /></svg>
+          </span>
+        </div>
+        <h3 class="hv2-dcard-t">Midjourney vs Leonardo vs Firefly</h3>
+        <p class="hv2-dcard-q">Quelle IA choisir pour créer des images exceptionnelles ?</p>
+        <span class="hv2-win hv2-win--grey">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : Midjourney
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/copywriting-ia-jasper-copyai-writesonic-comparatif-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-jasper hv2-logo--md">J</span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-writesonic hv2-logo--md">W</span>
+        </div>
+        <h3 class="hv2-dcard-t">Jasper vs Writesonic</h3>
+        <p class="hv2-dcard-q">Quel outil de rédaction IA pour votre équipe ?</p>
+        <span class="hv2-win hv2-win--purple">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : Jasper
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="#111" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2.6" />
+              <path d="M8.4 16.6V7.9l7.2 8.7V7.4" />
+            </svg>
+          </span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-leo hv2-logo--md" aria-hidden="true">Co</span>
+        </div>
+        <h3 class="hv2-dcard-t">Notion AI vs Coda AI</h3>
+        <p class="hv2-dcard-q">Quel assistant IA pour organiser vos notes et docs ?</p>
+        <span class="hv2-win hv2-win--green">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : Notion AI
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/voix-ia-tts-clonage-vocal-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-11labs hv2-logo--md">11</span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-leo hv2-logo--md" aria-hidden="true">Mu</span>
+        </div>
+        <h3 class="hv2-dcard-t">ElevenLabs vs Murf AI</h3>
+        <p class="hv2-dcard-q">Quel outil voix IA pour du clonage vocal réaliste ?</p>
+        <span class="hv2-win hv2-win--green">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : ElevenLabs
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/article-emailing-automation-solopreneur-2026" class="hv2-dcard">
+        <div class="hv2-dlogos">
+          <span class="hv2-logo hv2-logo-getresponse hv2-logo--md">GR</span>
+          <span class="hv2-vs">vs</span>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md hv2-logo-zapier">Brevo</span>
+        </div>
+        <h3 class="hv2-dcard-t">GetResponse vs Brevo</h3>
+        <p class="hv2-dcard-q">Quel outil d&rsquo;emailing automation pour solopreneurs ?</p>
+        <span class="hv2-win hv2-win--purple">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : GetResponse
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+      <a href="/blog/video-ia-generation-montage-2026" class="hv2-dcard">
+        <div class="hv2-dlogos hv2-dlogos--trio">
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md" aria-hidden="true">HG</span>
+          <span class="hv2-logo hv2-logo-plain hv2-logo--md hv2-logo-zapier">CapCut</span>
+          <span class="hv2-logo hv2-logo-leo hv2-logo--md" aria-hidden="true">De</span>
+        </div>
+        <h3 class="hv2-dcard-t">HeyGen vs CapCut vs Descript</h3>
+        <p class="hv2-dcard-q">Quel outil vidéo IA pour créer sans filmer ?</p>
+        <span class="hv2-win hv2-win--grey">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6h8v4.6a4 4 0 0 1-8 0zM10.8 12.6h2.4l.4 3.4h-3.2zM8.6 19.8h6.8" /></svg>
+          Gagnant : HeyGen
+        </span>
+        <span class="hv2-dcard-link">Voir le comparatif
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+        </span>
+      </a>
+
+    </div>
+    <button type="button" class="hv2-scroll-arrow" data-scroll-next="hv2-duels-grid" aria-label="Voir 4 comparatifs de plus">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. CE QU'ON VIENT DE TESTER (articles réels)
+     ============================================================ -->
+<section class="hv2-tests">
+  <div class="hv2-wrap">
+  <div class="hv2-band hv2-band--green">
+    <div class="hv2-shead">
+      <div>
+        <h2 class="hv2-stitle">Ce qu&rsquo;on vient de tester</h2>
+        <p class="hv2-ssub">Nos derniers tests et avis sur les outils IA.</p>
+      </div>
+      <a href="/tous-les-articles" class="hv2-slink">
+        Voir tous les tests
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+      </a>
+    </div>
+
+    <div class="hv2-scroll-wrap">
+    <div class="hv2-tests-grid" data-scroll>
+      {recent.map((post, i) => {
+        const cs = categoryGradientMap[post.data.categorie ?? ''] || defaultCatStyle;
+        const usage = usageTypeMap[post.data.permalink ?? ''] || post.data.categorie || 'Article';
         return (
-          <a href={cat.href} class="cat-card"
-            style={`background:${gradient}`}>
-            <div class="cat-label">{cat.label}</div>
-            <div class="cat-count">{cat.count}</div>
+          <a href={`/blog/${post.data.permalink}`} class="hv2-test">
+            <div class="hv2-test-head" style={`background:${cs.gradient}`}>
+              <div class="hv2-test-head-top">
+                {i === 0 ? (
+                  <span class="hv2-une">&#9733; À LA UNE</span>
+                ) : (
+                  <span class="hv2-test-glyph">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="9.2" />
+                      <path d="M9.4 5.4v5.2L6 17.2h12l-3.4-6.6V5.4" />
+                    </svg>
+                  </span>
+                )}
+                <span class="hv2-test-usage">{usage}</span>
+              </div>
+              <h3 class="hv2-test-t">{post.data.title}</h3>
+            </div>
+            <div class="hv2-test-body">
+              <p class="hv2-test-meta">
+                <span class="hv2-test-cat" style={`color:${cs.color}`}>{(post.data.categorie || 'Article').toUpperCase()}</span>
+                <span class="hv2-test-dot">&middot;</span>
+                <span>{post.data.readingTime || '8 min'}</span>
+                <span class="hv2-test-dot">&middot;</span>
+                <span>{fmtDate(post.data.date)}</span>
+              </p>
+              <p class="hv2-test-d">{post.data.description}</p>
+              <span class="hv2-test-link">Lire le test
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+              </span>
+            </div>
           </a>
         );
       })}
     </div>
+    <button type="button" class="hv2-scroll-arrow" data-scroll-next="hv2-tests-grid" aria-label="Voir 4 articles de plus">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+    </div>
+  </div>
   </div>
 </section>
 
+<!-- ============================================================
+     7. NEWSLETTER
+     ============================================================ -->
+<section class="hv2-nl-section" id="newsletter">
+  <div class="hv2-wrap">
+    <div class="hv2-nl">
 
-<!-- ARTICLES -->
-<section class="arts">
-  <div class="sw">
-    <div class="s-head">
-      <div class="s-head-line"></div>
-      <div class="s-head-txt">
-        <h2 class="s-title">Articles récents</h2>
+      <div class="hv2-nl-pitch">
+        <h2 class="hv2-nl-title">Chaque jeudi, une IA<br />qui mérite votre attention.</h2>
+        <p class="hv2-nl-desc">On filtre l&rsquo;actualité IA pour vous. 1 sélection claire,<br />1 verdict, 0 spam.</p>
       </div>
-      <span class="s-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</span>
-    </div>
 
-    {featured && (() => {
-      const cs = categoryGradientMap[featured.data.categorie] || defaultCatStyle;
-      return (
-        <a href={`/blog/${featured.data.permalink}`} class="art-featured art-featured--full">
-          <div class="af-cover" style={`background:${cs.gradient}`}>
-            <span class="af-une">&starf; À la une</span>
-            <div class="af-tags">
-              {(featured.data.tags || []).slice(0,4).map((t: string) => <span class="af-tag">{t}</span>)}
-            </div>
-          </div>
-          <div class="af-body">
-            <div class="af-meta">
-              <span class="af-type" style={`color:${cs.color}`}>{featured.data.categorie || 'ARTICLE'}</span>
-              <span class="af-meta-sep">&middot;</span>
-              <span class="af-meta-txt">8 min</span>
-              <span class="af-meta-sep">&middot;</span>
-              <span class="af-meta-txt">{fmtDate(featured.data.date)}</span>
-            </div>
-            <h3 class="af-title">{featured.data.title}</h3>
-            <p class="af-excerpt">{featured.data.description}</p>
-            <span class="af-cta" style={`color:${cs.color}`}>Lire l'article &rarr;</span>
-          </div>
-        </a>
-      );
-    })()}
-
-    <div class="art-grid art-grid--3col">
-      {grid.map((post) => {
-        const cs = categoryGradientMap[post.data.categorie] || defaultCatStyle;
-        return (
-          <a href={`/blog/${post.data.permalink}`} class="abadge-card">
-            <div class="abadge-top" style={`background:${cs.gradient}`}>
-              <span class="abadge-keywords">{extractKeywords(post.data.title)}</span>
-            </div>
-            <div class="abadge-body">
-              <h4 class="abadge-title">{post.data.title}</h4>
-              <p class="abadge-excerpt">{post.data.description?.slice(0,90)}…</p>
-              <span class="abadge-lire" style={`color:${cs.color}`}>Lire &rarr;</span>
-            </div>
-          </a>
-        );
-      })}
-    </div>
-  </div>
-</section>
-
-<!-- NEWSLETTER -->
-<section class="nl-section" id="newsletter">
-  <div class="nl-inner">
-    <div>
-      <p class="nl-label">📬 Newsletter Reflex IA</p>
-      <h2 class="nl-title">Un comparatif IA <em>tous les jeudis.</em></h2>
-      <p class="nl-desc">Le vendredi, les outils qu'on a testés. Le mardi, un tuto pas-à-pas. Zéro spam, désabonnement en 1 clic. <strong>4 200+ abonnés.</strong></p>
-      <form class="nl-form" onsubmit="return false;">
-        <input type="email" placeholder="ton@email.com" class="nl-input" />
-        <button type="submit" class="nl-btn">Recevois un comparatif chaque jeudi &rarr;</button>
-      </form>
-    </div>
-    <div class="nl-issue">
-      <div class="nl-issue-label">DERNIER NUMÉRO · 25 avr. 2026</div>
-      <div class="nl-issue-title">#047 — Manus, Devin, Genspark : qui mérite ton temps ?</div>
-      <ul>
-        <li>&rarr; Le tableau de comparaison à 4 critères</li>
-        <li>&rarr; Le tuto : ton 1er agent en 12 min</li>
-        <li>&rarr; La pépite de la semaine 💎</li>
+      <ul class="hv2-nl-list">
+        <li>
+          <svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10.5 3.6 3.5L16 6" /></svg>
+          Les meilleurs outils testés et comparés
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10.5 3.6 3.5L16 6" /></svg>
+          Des recommandations claires et actionnables
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10.5 3.6 3.5L16 6" /></svg>
+          En 5 minutes, chaque jeudi matin
+        </li>
       </ul>
+
+      <div class="hv2-nl-form-col">
+        <form class="hv2-nl-form" onsubmit="return false;">
+          <label class="hv2-sr" for="hv2-nl-email">Votre adresse e-mail</label>
+          <input id="hv2-nl-email" type="email" class="hv2-nl-input" placeholder="votre@email.com" />
+          <button type="submit" class="hv2-nl-btn">
+            Recevoir la sélection du jeudi
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+          </button>
+        </form>
+        <div class="hv2-nl-proof">
+          <span class="hv2-avatars">
+            <span class="hv2-av hv2-av-1"></span>
+            <span class="hv2-av hv2-av-2"></span>
+            <span class="hv2-av hv2-av-3"></span>
+            <span class="hv2-av hv2-av-4"></span>
+          </span>
+          Déjà 4 200+ lecteurs chaque jeudi
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
 
 <style>
-  .s-head {
-    text-align: center;
-    margin-bottom: 48px;
-  }
-  .s-title {
-    font-size: 32px;
-    font-weight: 700;
-    color: #111;
-    margin: 0;
-  }
-  .s-sub {
-    font-size: 14px;
-    color: #666;
-    margin-top: 8px;
-    display: block;
-  }
+/* ============================================================
+   HOMEPAGE V2 — styles scopés (préfixe hv2-)
+   ============================================================ */
+.hv2-wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
 
-  /* Category cards */
-  .cat-grid {
-    display: flex;
-    flex-wrap: nowrap;
-    gap: 12px;
-    margin-top: 32px;
-  }
-  .cat-card {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 20px 24px;
-    border-radius: 12px;
-    text-decoration: none;
-    color: #fff;
-    transition: all .15s;
-    flex: 1;
-    font-weight: 700;
-    text-align: center;
-  }
-  .cat-card:hover {
-    opacity: 0.9;
-    transform: translateY(-2px);
-  }
-  .cat-label {
-    font-size: 18px;
-    font-weight: 700;
-    margin: 0;
-    line-height: 1.3;
-    flex: 1;
-    letter-spacing: -0.01em;
-  }
-  .cat-count {
-    font-size: 14px;
-    font-weight: 700;
-    margin: 0;
-    flex-shrink: 0;
-    white-space: nowrap;
-    background: rgba(255,255,255,.25);
-    padding: 4px 10px;
-    border-radius: 6px;
-    min-width: 32px;
-    text-align: center;
-  }
-  @media (max-width: 900px) {
-    .cat-card {
-      padding: 16px 20px;
-    }
-    .cat-label {
-      font-size: 16px;
-    }
-    .cat-count {
-      font-size: 13px;
-    }
-  }
-  @media (max-width: 640px) {
-    .cat-grid {
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .cat-card {
-      flex: 0 1 calc(50% - 5px);
-      padding: 14px 16px;
-    }
-    .cat-label {
-      font-size: 14px;
-    }
-    .cat-count {
-      font-size: 12px;
-    }
-  }
-  /* Badge cards */
-  .abadge-card {
-    display: flex;
-    flex-direction: column;
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid #eee;
-    text-decoration: none;
-    color: inherit;
-    background: #fff;
-    transition: transform .15s, box-shadow .15s;
-  }
-  .abadge-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.10); }
-  .abadge-top {
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 16px;
-  }
-  .abadge-keywords {
-    font-size: 22px;
-    font-weight: 700;
-    color: #fff;
-    line-height: 1.2;
-  }
-  .abadge-cat {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: rgba(255,255,255,.9);
-    background: rgba(0,0,0,.18);
-    border-radius: 4px;
-    padding: 2px 8px;
-  }
-  .abadge-body { padding: 16px 18px 20px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
-  .abadge-title { font-size: 15px; font-weight: 700; line-height: 1.35; color: #111; margin: 0; }
-  .abadge-excerpt { font-size: 13px; color: #666; line-height: 1.5; margin: 0; flex: 1; }
-  .abadge-lire { font-size: 13px; font-weight: 600; }
+.hv2-sr {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
 
-  .art-featured--full {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    border-radius: 12px;
-    overflow: hidden;
-    text-decoration: none;
-    color: inherit;
-    background: #fff;
-    border: 1px solid #eee;
-    margin-bottom: 32px;
-  }
-  .art-featured--full .af-cover {
-    width: 360px;
-    min-height: 240px;
-    flex-shrink: 0;
-  }
-  .art-featured--full .af-body {
-    padding: 32px 36px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .art-grid--3col {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-  }
-  @media (max-width: 900px) {
-    .art-featured--full { flex-direction: column; }
-    .art-featured--full .af-cover { width: 100%; min-height: 180px; }
-    .art-grid--3col { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 600px) {
-    .art-grid--3col { grid-template-columns: 1fr; }
-    .s-title { font-size: 24px; }
-  }
+/* --- En-tête de section commun --- */
+.hv2-shead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+.hv2-stitle {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.hv2-needs .hv2-stitle { color: #3B8BD4; }
+.hv2-reco .hv2-stitle { color: #FF6B35; }
+.hv2-duels .hv2-stitle { color: #E84393; }
+.hv2-tests .hv2-stitle { color: #00B388; }
+
+/* --- Cadre coloré de section (même traitement que "Comment on choisit nos outils") --- */
+.hv2-band {
+  border-radius: 18px;
+  padding: 34px 32px;
+  border: 1px solid transparent;
+}
+.hv2-band--blue   { background: linear-gradient(135deg, #EDF5FC 0%, #F7FBFE 100%); border-color: rgba(59,139,212,.22); }
+.hv2-band--orange { background: linear-gradient(135deg, #FFF1E9 0%, #FFF8F4 100%); border-color: rgba(255,107,53,.22); }
+.hv2-band--pink   { background: linear-gradient(135deg, #FDEEF5 0%, #FEF7FA 100%); border-color: rgba(232,67,147,.22); }
+.hv2-band--green  { background: linear-gradient(135deg, #E9FAF4 0%, #F5FDFA 100%); border-color: rgba(0,179,136,.22); }
+.hv2-ssub {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-top: 7px;
+}
+.hv2-slink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--purple);
+  white-space: nowrap;
+  padding-top: 6px;
+  transition: gap .18s;
+}
+.hv2-slink:hover { gap: 11px; }
+
+/* ============================================================
+   1. HERO
+   ============================================================ */
+.hv2-hero {
+  background: linear-gradient(180deg, #FBFAFE 0%, #F7F7FB 100%);
+  padding: 44px 0 56px;
+}
+.hv2-hero-grid {
+  display: grid;
+  grid-template-columns: 1.14fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.hv2-hero-left,
+.comp-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hv2-trust {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #E7F7F0;
+  color: #0E8C6B;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  margin-bottom: 24px;
+}
+.hv2-h1 {
+  font-size: clamp(26px, 3.6vw, 46px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 22px;
+  white-space: nowrap;
+}
+.hv2-rotator { display: inline-grid; vertical-align: top; }
+.hv2-rotator-word {
+  grid-area: 1 / 1;
+  color: var(--purple);
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .45s ease, transform .45s ease;
+  white-space: nowrap;
+}
+.hv2-rotator-word.is-active { opacity: 1; transform: translateY(0); }
+
+.hv2-minis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  list-style: none;
+  margin-bottom: 30px;
+}
+.hv2-mini { display: flex; align-items: center; gap: 10px; }
+.hv2-mini-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+.hv2-mini-txt {
+  display: flex;
+  flex-direction: column;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+.hv2-mini-txt strong { font-size: 13px; font-weight: 600; color: var(--ink); }
+
+.hv2-hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.hv2-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--purple);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 17px;
+  border-radius: 11px;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(108, 92, 231, .28);
+  transition: background .18s, transform .18s;
+}
+.hv2-btn-primary:hover { background: #5a4bd6; transform: translateY(-1px); }
+.hv2-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 17px;
+  border-radius: 11px;
+  border: 1px solid var(--border-strong);
+  white-space: nowrap;
+  transition: border-color .18s, transform .18s;
+}
+.hv2-btn-ghost:hover { border-color: #cdc9f2; transform: translateY(-1px); }
+
+.hv2-proof {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.hv2-avatars { display: inline-flex; }
+.hv2-av {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-left: -9px;
+  display: inline-block;
+}
+.hv2-av:first-child { margin-left: 0; }
+.hv2-av-1 { background: linear-gradient(140deg, #8E7BFF, #6C5CE7); }
+.hv2-av-2 { background: linear-gradient(140deg, #FF9A76, #FF6B35); }
+.hv2-av-3 { background: linear-gradient(140deg, #59D3B4, #00B388); }
+.hv2-av-4 { background: linear-gradient(140deg, #FF8AC0, #E84393); }
+.hv2-proof-main { color: var(--text); }
+.hv2-proof-main strong { color: var(--ink); font-weight: 700; }
+.hv2-proof-sep { width: 1px; height: 15px; background: #e2e0ee; }
+.hv2-proof-stat strong { color: var(--purple); font-weight: 700; font-size: 12.5px; }
+.hv2-proof-score { color: var(--purple); font-weight: 700; font-size: 12.5px; }
+.hv2-proof--stack { flex-direction: column; align-items: flex-start; gap: 7px; margin-bottom: 22px; }
+.hv2-proof-line { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text); }
+.hv2-proof-line strong { display: inline-block; width: 54px; flex: 0 0 auto; color: var(--purple); font-weight: 700; }
+
+.hv2-crit { margin: 22px 0 4px; }
+.hv2-crit-inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  row-gap: 9px;
+  column-gap: 10px;
+}
+.hv2-crit-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.hv2-crit-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.hv2-tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  padding: 5px 11px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* --- Logos outils --- */
+.hv2-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px; height: 26px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.hv2-logo--md { width: 40px; height: 40px; border-radius: 10px; font-size: 17px; }
+.hv2-logo--lg { width: 22px; height: 22px; border-radius: 6px; font-size: 9px; }
+.hv2-logo--lg svg { width: 60%; height: 60%; }
+.hv2-logo-gpt { background: #10A37F; color: #fff; }
+.hv2-logo-claude { background: #E4C9AC; color: #1E1206; letter-spacing: -0.06em; }
+.hv2-logo-make { background: #6D00CC; color: #fff; }
+.hv2-logo-plain { background: transparent; }
+.hv2-logo-leo { background: #1B1630; }
+.hv2-logo-zapier { color: #FF4A00; font-size: 11px; letter-spacing: -0.02em; background: #fff; border: 1px solid var(--border); }
+.hv2-logo-jasper { background: #8B5CF6; color: #fff; }
+.hv2-logo-writesonic { background: #0EA5E9; color: #fff; }
+.hv2-logo-11labs { background: #111; color: #fff; font-size: 13px; }
+.hv2-logo-n8n { color: #EA4B71; font-size: 11px; letter-spacing: -0.02em; background: #fff; border: 1px solid var(--border); }
+.hv2-logo-perplexity { background: #20808D; color: #fff; }
+.hv2-logo-getresponse { background: #00C4B3; color: #fff; font-size: 13px; }
+.hv2-logo-framer { background: #0A0A0A; color: #fff; }
+.hv2-logo-voiceflow { background: #7A2CE0; color: #fff; }
+.hv2-logo-clickup { background: #7B68EE; color: #fff; font-size: 13px; }
+
+/* ============================================================
+   2. VOUS CHERCHEZ UNE IA POUR...
+   ============================================================ */
+.hv2-needs { background: #FBFBFD; padding: 46px 0 40px; }
+.hv2-needs-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+.hv2-need {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 18px 18px;
+  transition: transform .18s, box-shadow .18s, border-color .18s;
+}
+.hv2-need:hover {
+  transform: translateY(-3px);
+  border-color: #ded9f7;
+  box-shadow: 0 10px 26px rgba(23, 20, 60, .08);
+}
+.hv2-need-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.hv2-need-t { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+.hv2-need-d { font-size: 12.5px; line-height: 1.5; color: var(--text-muted); flex: 1; margin-bottom: 16px; }
+.hv2-need-arrow { color: var(--ink); display: inline-flex; }
+.hv2-need:hover .hv2-need-arrow { color: var(--purple); }
+
+/* ============================================================
+   3. NOS RECOMMANDATIONS DU MOMENT
+   ============================================================ */
+.hv2-reco { background: #FBFBFD; padding: 40px 0 44px; }
+.hv2-scroll-wrap { position: relative; }
+.hv2-scroll-arrow {
+  position: absolute;
+  top: 50%;
+  right: -16px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(23, 20, 60, .14);
+  transition: background .18s, border-color .18s, color .18s;
+  z-index: 2;
+}
+.hv2-scroll-arrow:hover { border-color: var(--purple); color: var(--purple); }
+.hv2-tools {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hv2-tools::-webkit-scrollbar { display: none; }
+.hv2-tool {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 calc((100% - 4 * 14px) / 5);
+  scroll-snap-align: start;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 18px;
+  transition: transform .18s, box-shadow .18s;
+}
+.hv2-tool:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(23, 20, 60, .08); }
+.hv2-tool--best { background: #FEF8EC; border-color: #F4E3C2; }
+.hv2-best-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid #F0DEBC;
+  color: #7A5A16;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  padding: 6px 11px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+.hv2-tool-tag {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: var(--purple);
+  margin-bottom: 10px;
+}
+.hv2-tool-tag:hover { text-decoration: underline; }
+.hv2-tool-idrow { display: flex; align-items: center; gap: 12px; }
+.hv2-tool-name {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-top: 14px;
+}
+.hv2-tool-idrow .hv2-tool-name { margin-top: 0; }
+.hv2-tool-desc { font-size: 13px; line-height: 1.5; color: var(--text-secondary); margin: 9px 0 14px; flex: 1; }
+.hv2-tool-score { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 16px; text-align: center; }
+.hv2-star { color: #FFB800; font-size: 13px; }
+.hv2-tool-btn {
+  display: block;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  border-radius: 9px;
+  padding: 11px 12px;
+  transition: border-color .18s, background .18s;
+}
+.hv2-tool-btn:hover { border-color: var(--purple); color: var(--purple); }
+.hv2-tool-btn--best {
+  background: #E9F7EE;
+  border-color: #CDEBD8;
+  color: #0E7C4F;
+}
+.hv2-tool-btn--best:hover { background: #DCF2E5; border-color: #B6E2C7; color: #0E7C4F; }
+
+.hv2-reco-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  margin-top: 16px;
+  padding: 13px 20px;
+  background: #FFFDF6;
+  border: 1px solid #F3ECD9;
+  border-radius: 12px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+/* ============================================================
+   4. COMMENT ON CHOISIT NOS OUTILS
+   ============================================================ */
+.hv2-method { background: #FBFBFD; padding: 10px 0 46px; }
+.hv2-method-band {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #F4F2FE 0%, #F7F6FD 100%);
+  border-radius: 18px;
+  padding: 34px 32px;
+  border: 1px solid rgba(108,92,231,.22);
+}
+.hv2-method .hv2-stitle { color: #6C5CE7; }
+.hv2-method-btn-row { display: flex; justify-content: center; margin-top: 28px; }
+.hv2-method-btn {
+  display: inline-block;
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  transition: border-color .18s, transform .18s;
+}
+.hv2-method-btn:hover { border-color: var(--purple); color: var(--purple); transform: translateY(-1px); }
+
+.hv2-steps {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  list-style: none;
+  margin-top: 6px;
+}
+.hv2-step { flex: 1; min-width: 0; }
+.hv2-step-arrow {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  padding-top: 34px;
+}
+.hv2-step-top { display: flex; justify-content: center; margin-bottom: 14px; }
+.hv2-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px; height: 26px;
+  border-radius: 8px;
+  background: var(--purple);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.hv2-step-t { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 9px; text-align: center; }
+.hv2-step-d { font-size: 12.5px; line-height: 1.6; color: var(--text-secondary); text-align: center; }
+
+/* ============================================================
+   5. LES COMPARATIFS LES PLUS UTILES
+   ============================================================ */
+.hv2-duels { background: #FBFBFD; padding: 10px 0 44px; }
+.hv2-duels-grid {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hv2-duels-grid::-webkit-scrollbar { display: none; }
+.hv2-dcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 0 0 calc((100% - 3 * 16px) / 4);
+  scroll-snap-align: start;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px 20px 20px;
+  transition: transform .18s, box-shadow .18s, border-color .18s;
+}
+.hv2-dcard:hover {
+  transform: translateY(-3px);
+  border-color: #ded9f7;
+  box-shadow: 0 10px 26px rgba(23, 20, 60, .08);
+}
+.hv2-dlogos { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.hv2-dlogos--trio { gap: 8px; }
+.hv2-vs { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+.hv2-dcard-t {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  line-height: 1.3;
+  margin-bottom: 9px;
+}
+.hv2-dcard-q { font-size: 13px; line-height: 1.55; color: var(--text-secondary); margin-bottom: 16px; flex: 1; }
+.hv2-win {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+.hv2-win--green { background: #E9F7EE; color: #0E7C4F; }
+.hv2-win--purple { background: #EFEDFD; color: #5442C9; }
+.hv2-win--grey { background: #F3F3F6; color: #4A4A55; }
+.hv2-dcard-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+/* ============================================================
+   6. CE QU'ON VIENT DE TESTER
+   ============================================================ */
+.hv2-tests { background: #FBFBFD; padding: 10px 0 46px; }
+.hv2-tests-grid {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hv2-tests-grid::-webkit-scrollbar { display: none; }
+.hv2-test {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 calc((100% - 3 * 16px) / 4);
+  scroll-snap-align: start;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform .18s, box-shadow .18s;
+}
+.hv2-test:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(23, 20, 60, .08); }
+.hv2-test-head {
+  min-height: 172px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 16px 18px;
+}
+.hv2-test-head-top { display: flex; align-items: flex-start; justify-content: space-between; }
+.hv2-test-usage {
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  text-shadow: 0 1px 3px rgba(0,0,0,.18);
+}
+.hv2-une {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+.hv2-test-glyph { display: inline-flex; opacity: .9; }
+.hv2-test-body { padding: 16px 18px 20px; display: flex; flex-direction: column; flex: 1; }
+.hv2-test-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.hv2-test-cat { font-weight: 700; letter-spacing: .06em; }
+.hv2-test-dot { color: #ccc; }
+.hv2-test-t {
+  color: #fff;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  text-align: center;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .16);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.hv2-test-d {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.hv2-test-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+/* ============================================================
+   7. NEWSLETTER
+   ============================================================ */
+.hv2-nl-section { background: #FBFBFD; padding: 10px 0 50px; }
+.hv2-nl {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1.05fr;
+  gap: 34px;
+  align-items: center;
+  background: linear-gradient(120deg, #6C5CE7 0%, #7B69F0 55%, #8A79F5 100%);
+  border-radius: 20px;
+  padding: 34px 38px;
+}
+.hv2-nl-title {
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+  color: #fff;
+  margin-bottom: 12px;
+}
+.hv2-nl-desc { font-size: 13.5px; line-height: 1.6; color: rgba(255, 255, 255, .82); }
+.hv2-nl-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-left: 1px solid rgba(255, 255, 255, .22);
+  padding-left: 34px;
+}
+.hv2-nl-list li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, .95);
+}
+.hv2-nl-form { display: flex; flex-direction: column; gap: 10px; }
+.hv2-nl-input {
+  width: 100%;
+  background: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 16px;
+  font-size: 13.5px;
+  font-family: var(--font);
+  color: var(--ink);
+}
+.hv2-nl-input::placeholder { color: #9b9bab; }
+.hv2-nl-input:focus { outline: 2px solid rgba(255, 255, 255, .7); outline-offset: 2px; }
+.hv2-nl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #111;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-family: var(--font);
+  cursor: pointer;
+  transition: background .18s;
+}
+.hv2-nl-btn:hover { background: #000; }
+.hv2-nl-proof {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, .88);
+}
+.hv2-nl-proof .hv2-av { border-color: #7568EE; width: 24px; height: 24px; }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1080px) {
+  .hv2-wrap { padding: 0 20px; }
+  .hv2-hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .hv2-needs-grid { grid-template-columns: repeat(3, 1fr); }
+  .hv2-tool { flex-basis: calc((100% - 2 * 14px) / 3); }
+  .hv2-dcard { flex-basis: calc((100% - 16px) / 2); }
+  .hv2-test { flex-basis: calc((100% - 16px) / 2); }
+  .hv2-nl { grid-template-columns: 1fr 1fr; }
+  .hv2-nl-form-col { grid-column: 1 / -1; }
+}
+@media (max-width: 860px) {
+  .hv2-steps { flex-wrap: wrap; gap: 24px; }
+  .hv2-step { flex: 1 1 44%; }
+  .hv2-step-arrow { display: none; }
+  .hv2-shead { flex-direction: column; gap: 12px; }
+}
+@media (max-width: 640px) {
+  .hv2-needs-grid { grid-template-columns: repeat(2, 1fr); }
+  .hv2-tool { flex-basis: 88%; }
+  .hv2-dcard { flex-basis: 88%; }
+  .hv2-test { flex-basis: 88%; }
+  .hv2-scroll-arrow { display: none; }
+  .hv2-nl { grid-template-columns: 1fr; padding: 28px 22px; }
+  .hv2-nl-list { border-left: 0; padding-left: 0; }
+  .hv2-minis { gap: 16px; }
+  .hv2-hero-cta a { width: 100%; justify-content: center; }
+  .hv2-step { flex: 1 1 100%; }
+}
 </style>
 
-</BaseLayout>
+<script>
+  const rotatorWords = document.querySelectorAll('.hv2-rotator-word');
+  if (rotatorWords.length > 1) {
+    let rIndex = 0;
+    setInterval(() => {
+      rotatorWords[rIndex].classList.remove('is-active');
+      rIndex = (rIndex + 1) % rotatorWords.length;
+      rotatorWords[rIndex].classList.add('is-active');
+    }, 2200);
+  }
+
+  document.querySelectorAll('[data-scroll-next]').forEach((btn) => {
+    const targetClass = btn.getAttribute('data-scroll-next');
+    const row = targetClass ? document.querySelector(`.${targetClass}`) : null;
+    if (!row) return;
+    btn.addEventListener('click', () => {
+      const card = row.querySelector(':scope > *');
+      const step = card ? card.getBoundingClientRect().width + 16 : row.clientWidth * 0.8;
+      const visibleCount = Math.max(1, Math.round(row.clientWidth / step));
+      const atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+      row.scrollBy({ left: atEnd ? -row.scrollWidth : step * visibleCount, behavior: 'smooth' });
+    });
+  });
+</script>
+
+</HomeLayout>
