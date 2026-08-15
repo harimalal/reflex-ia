@@ -10,24 +10,41 @@ export async function getStaticPaths() {
     // Toutes les catégories
     { slug: 'outils-ia',       label: 'Outils IA' },
     { slug: 'comparatifs',     label: 'Comparatifs' },
-    { slug: 'redaction',           label: 'Rédaction' },
+    // Rédaction, Création de contenu et Vendre ne sont pas des valeurs de "categorie" dans le
+    // frontmatter des articles — ce sont des "besoins" homepage. On les peuple par mots-clés sur
+    // le titre, sans toucher au champ categorie existant des articles.
+    { slug: 'redaction',           label: 'Rédaction',
+      keywords: ['rédaction', 'copywriting', 'copy.ai', 'jasper', 'writesonic', 'brand voice', 'meta description'] },
     { slug: 'creation-de-sites',   label: 'Création de sites' },
-    { slug: 'creation-de-contenu', label: 'Création de contenu' },
+    { slug: 'creation-de-contenu', label: 'Création de contenu',
+      keywords: ['présentation', 'carrousel', 'vidéo', 'ugc', 'image ia', 'midjourney', 'leonardo', 'firefly',
+                 'heygen', 'capcut', 'elevenlabs', 'murf', 'play.ht', 'suno', 'beatoven', 'gamma app'] },
     { slug: 'automatisation',      label: 'Automatisation' },
     { slug: 'claude-code-dev',     label: 'Claude Code' },
     { slug: 'agents-ia',           label: 'Agents IA' },
     { slug: 'systemes-ia',         label: 'Systèmes IA' },
     { slug: 'productivite',        label: 'Productivité' },
+    { slug: 'vendre',              label: 'Vendre',
+      keywords: ['prospection', 'abm', 'leads', 'crm', 'chatbot', 'lemlist', 'expandi', 'waalaxy', 'hubspot',
+                 'zoho', 'activecampaign', 'manychat', 'chatfuel', 'voiceflow', 'botpress', 'sintra', 'lindy',
+                 'gohighlevel'] },
   ];
 
   // Fusionne les libellés catégorie qui désignent la même chose (ex: faute de frappe "Automatisations")
   const normalizeCategorie = (c?: string) => c === 'Automatisations' ? 'Automatisation' : c;
 
+  const matchesKeywords = (title: string, keywords: string[]) => {
+    const t = title.toLowerCase();
+    return keywords.some(k => t.includes(k));
+  };
+
   return categories.map(cat => {
     // La page Comparatifs regroupe tous les articles, filtrables par catégorie côté client
     const posts = cat.slug === 'comparatifs'
       ? allPosts.filter(p => p.data.categorie)
-      : allPosts.filter(p => p.data.categorie === cat.label);
+      : cat.keywords
+        ? allPosts.filter(p => matchesKeywords(p.data.title, cat.keywords))
+        : allPosts.filter(p => normalizeCategorie(p.data.categorie) === cat.label);
 
     const filterCats = cat.slug === 'comparatifs'
       ? [...new Set(posts.map(p => normalizeCategorie(p.data.categorie)))].sort()
@@ -63,6 +80,7 @@ const categoryGradientMap: Record<string, { gradient: string; color: string }> =
   'Build in public':     { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
   'Comparatifs':         { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
   'Tutoriels':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
+  'Vendre':              { gradient: 'linear-gradient(135deg, #16A34A 0%, #4ADE80 100%)', color: '#16A34A' },
 };
 const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' };
 
