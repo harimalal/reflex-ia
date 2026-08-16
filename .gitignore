@@ -8,3 +8,7 @@ node_modules/
 
 # Local Netlify folder
 .netlify
+
+# embedded worktrees
+.claude/worktrees/
+.worktrees/
