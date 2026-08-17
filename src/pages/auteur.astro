@@ -2,6 +2,18 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const canonicalUrl = new URL('/auteur', Astro.site).toString();
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Hari Raja",
+    "url": canonicalUrl,
+    "jobTitle": "Fondateur de Reflex IA",
+    "description": "Ingénieur et testeur d'outils IA, fondateur de Reflex IA. Construit des systèmes IA-natifs et documente ce qui fonctionne vraiment.",
+  },
+};
 ---
 
 <BaseLayout
@@ -10,18 +22,35 @@ const canonicalUrl = new URL('/auteur', Astro.site).toString();
   canonical={canonicalUrl}
   activeNav="auteur"
 >
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
   <main class="auteur-page">
     <section class="auteur-hero">
       <div class="auteur-avatar" aria-hidden="true">HR</div>
       <h1>Hari Raja</h1>
-      <p class="auteur-role">Fondateur de Reflex IA</p>
+      <p class="auteur-role">Fondateur de Reflex IA — ingénieur, testeur, bâtisseur de systèmes IA</p>
     </section>
 
     <section class="auteur-body">
       <div class="container">
-        <p>Je suis Hari Raja, et j'écris tout ce que vous lisez sur Reflex IA.</p>
-        <p>Reflex IA existe pour une raison simple : il y a trop d'outils IA, trop de bruit marketing, et pas assez de retours honnêtes sur ce qui fonctionne vraiment. Chaque article, comparatif ou guide publié ici est testé avant d'être écrit — pas généré à partir d'une fiche produit.</p>
-        <p>Vous pouvez me retrouver sur <a href="/manifeste">le manifeste du site</a> pour comprendre la philosophie derrière Reflex IA.</p>
+
+        <p class="lead">Je suis Hari Raja. Reflex IA n'est pas un site que j'ai commandé à quelqu'un d'autre — c'est celui que j'écris, que je code, et dont je teste personnellement chaque outil avant d'en parler.</p>
+
+        <h2>Pourquoi je fais ça</h2>
+        <p>Il y a un nouvel outil IA qui sort chaque semaine, une nouvelle promesse marketing, un nouveau « game changer ». La plupart des sites qui en parlent se contentent de reformuler la page de pricing de l'éditeur. Ce n'est pas ce que je veux faire ici.</p>
+        <p>Ma curiosité fonctionne dans l'autre sens : avant d'écrire quoi que ce soit sur un outil, je le fais tourner. Je regarde où il casse, ce qu'il promet et ne tient pas, et ce qu'il fait vraiment mieux que les alternatives. Un comparatif qui ne dit que du bien d'un outil n'est pas un comparatif, c'est une pub déguisée — et ça, je le vois passer trop souvent dans ce secteur.</p>
+
+        <h2>Ingénieur avant d'être rédacteur</h2>
+        <p>Je n'écris pas sur l'IA en spectateur. Je construis avec — au quotidien, sur des systèmes en production, pas des démos. Reflex IA elle-même est le résultat de ce réflexe : le pipeline qui produit les articles que vous lisez, les comparatifs, les automatisations de publication, tout est construit et affiné par mes soins, avec l'IA comme collaborateur d'exécution plutôt que comme simple outil de rédaction.</p>
+        <p>Au-delà de Reflex IA, j'applique la même approche à d'autres systèmes IA-natifs — automatisation métier, outils de gestion, contenu à l'échelle. C'est cette pratique concrète, pas seulement de la veille, qui nourrit ce que vous lisez ici : je sais quand un outil tient vraiment ses promesses parce que je l'ai intégré dans un vrai système, pas seulement ouvert cinq minutes.</p>
+
+        <h2>Ce qui m'anime</h2>
+        <p>Trois choses reviennent dans tout ce que je fais : la curiosité — tester avant de juger, sans a priori ; l'ingéniosité — préférer un système qui tourne vraiment à une démo qui brille ; et l'exigence — ne publier que ce que je peux défendre si on me pose la question qui fâche.</p>
+
+        <h2>Mon engagement envers vous</h2>
+        <p>Chaque comparatif publié ici inclut les limites de l'outil, pas seulement ses forces — vous trouverez systématiquement un encart « Red flags à éviter » à côté de chaque recommandation. Quand un lien est un lien d'affiliation, c'est indiqué, et ça n'a jamais changé un seul verdict : le détail est expliqué dans notre <a href="/politique-affiliation">politique d'affiliation</a>.</p>
+        <p>Vous pouvez retrouver la philosophie complète du site sur <a href="/manifeste">le manifeste de Reflex IA</a>, ou me contacter directement via la <a href="/contact">page Contact</a> — erreur repérée, outil à tester, question sur un article : j'y réponds moi-même.</p>
+
       </div>
     </section>
   </main>
@@ -38,7 +67,10 @@ const canonicalUrl = new URL('/auteur', Astro.site).toString();
     margin: 0 auto 20px;
   }
   .auteur-hero h1 { font-size: 32px; margin: 0 0 8px; }
-  .auteur-role { color: #666; font-size: 16px; margin: 0; }
-  .auteur-body p { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 20px; }
-  .auteur-body a { color: inherit; text-decoration: underline; }
+  .auteur-role { color: #666; font-size: 16px; margin: 0; max-width: 480px; margin: 0 auto; }
+  .auteur-body h2 { font-size: 22px; font-weight: 700; margin: 40px 0 16px; color: #111; }
+  .auteur-body h2:first-of-type { margin-top: 32px; }
+  .auteur-body p { font-size: 17px; line-height: 1.75; color: #333; margin: 0 0 20px; }
+  .auteur-body p.lead { font-size: 19px; font-weight: 500; color: #111; }
+  .auteur-body a { color: inherit; font-weight: 500; text-decoration: underline; }
 </style>
