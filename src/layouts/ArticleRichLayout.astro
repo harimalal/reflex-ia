@@ -88,12 +88,8 @@ const faqJsonLd = faqMatches.length > 0 ? {
               <div class="meta-tag">{categorie}</div>
             </>
           )}
-          {author !== 'Reflex IA' && (
-            <>
-              <div class="meta-dot">·</div>
-              <div>{author}</div>
-            </>
-          )}
+          <div class="meta-dot">·</div>
+          <div>Par {author}</div>
           {tags.slice(0, 3).map((tag: string) => (
             <>
               <div class="meta-dot">·</div>
@@ -110,6 +106,15 @@ const faqJsonLd = faqMatches.length > 0 ? {
       <div class="rich-wrapper" style={`--accent: ${accentColor};`}>
         <slot />
       </div>
+      {author === 'Hari Raja' && (
+        <div class="author-box">
+          <div class="author-box-avatar" aria-hidden="true">HR</div>
+          <div class="author-box-text">
+            <p class="author-box-name">Écrit par {author}</p>
+            <p class="author-box-bio">Je teste et documente les outils IA pour indépendants et petites équipes. <a href="/auteur">En savoir plus sur moi →</a></p>
+          </div>
+        </div>
+      )}
     </main>
     <Sidebar currentPostId={post.id} currentCategorie={categorie} />
   </div>

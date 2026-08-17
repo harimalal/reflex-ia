@@ -411,3 +411,18 @@
   .cmp-table { font-size: 11px; }
   .cmp-table thead th, .cmp-table td { padding: 7px 5px; }
 }
+
+.author-box {
+  display: flex; gap: 16px; align-items: flex-start;
+  margin: 48px 0 0; padding: 24px;
+  background: #f7f7f5; border-radius: 12px;
+}
+.author-box-avatar {
+  flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%;
+  background: #111; color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 16px; font-weight: 700;
+}
+.author-box-name { font-weight: 600; font-size: 15px; margin: 0 0 4px; color: #111; }
+.author-box-bio { font-size: 15px; line-height: 1.6; color: #555; margin: 0; }
+.author-box-bio a { color: inherit; font-weight: 500; }
