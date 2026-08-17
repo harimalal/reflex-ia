@@ -62,12 +62,23 @@ const faqJsonLd = faqMatches.length > 0 ? {
     "acceptedAnswer": { "@type": "Answer", "text": stripTags(answer) },
   })),
 } : null;
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": new URL('/', Astro.site).toString() },
+    ...(categorie ? [{ "@type": "ListItem", "position": 2, "name": categorie, "item": new URL(`/${catSlug}`, Astro.site).toString() }] : []),
+    { "@type": "ListItem", "position": categorie ? 3 : 2, "name": title, "item": canonicalUrl },
+  ],
+};
 ---
 
 <BaseLayout title={title} description={description} canonical={canonicalUrl} activeNav={catSlug}>
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
   {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
 
   <div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
@@ -75,6 +86,17 @@ const faqJsonLd = faqMatches.length > 0 ? {
   {!hideHeader && (
     <div class="article-header">
       <div class="container">
+        <nav class="article-breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">Accueil</a>
+          <span>›</span>
+          {categorie && (
+            <>
+              <a href={`/${catSlug}`}>{categorie}</a>
+              <span>›</span>
+            </>
+          )}
+          <span class="article-breadcrumb-current">{title}</span>
+        </nav>
         {headerKeywords && <div class="header-badge">{headerKeywords}</div>}
         <h1>{title}</h1>
         {standfirst && <p class="standfirst">{standfirst}</p>}
@@ -130,6 +152,28 @@ const faqJsonLd = faqMatches.length > 0 ? {
     max-width: none !important;
     margin: 0 !important;
     border-bottom: none !important;
+  }
+
+  .article-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.55);
+    margin-bottom: 24px;
+  }
+  .article-breadcrumb a { color: rgba(255, 255, 255, 0.55); transition: color .2s; }
+  .article-breadcrumb a:hover { color: #fff; }
+  .article-breadcrumb-current {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 320px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  @media (max-width: 640px) {
+    .article-breadcrumb-current { max-width: 160px; }
   }
 </style>
 
