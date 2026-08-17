@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const canonicalUrl = new URL('/auteur', Astro.site).toString();
+---
+
+<BaseLayout
+  title="Hari Raja — Auteur"
+  description="Hari Raja teste, compare et documente les outils IA les plus utiles pour indépendants et petites équipes sur Reflex IA."
+  canonical={canonicalUrl}
+  activeNav="auteur"
+>
+  <main class="auteur-page">
+    <section class="auteur-hero">
+      <div class="auteur-avatar" aria-hidden="true">HR</div>
+      <h1>Hari Raja</h1>
+      <p class="auteur-role">Fondateur de Reflex IA</p>
+    </section>
+
+    <section class="auteur-body">
+      <div class="container">
+        <p>Je suis Hari Raja, et j'écris tout ce que vous lisez sur Reflex IA.</p>
+        <p>Reflex IA existe pour une raison simple : il y a trop d'outils IA, trop de bruit marketing, et pas assez de retours honnêtes sur ce qui fonctionne vraiment. Chaque article, comparatif ou guide publié ici est testé avant d'être écrit — pas généré à partir d'une fiche produit.</p>
+        <p>Vous pouvez me retrouver sur <a href="/manifeste">le manifeste du site</a> pour comprendre la philosophie derrière Reflex IA.</p>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .auteur-page { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+  .auteur-hero { text-align: center; margin-bottom: 48px; }
+  .auteur-avatar {
+    width: 88px; height: 88px; border-radius: 50%;
+    background: #111; color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 28px; font-weight: 700;
+    margin: 0 auto 20px;
+  }
+  .auteur-hero h1 { font-size: 32px; margin: 0 0 8px; }
+  .auteur-role { color: #666; font-size: 16px; margin: 0; }
+  .auteur-body p { font-size: 17px; line-height: 1.7; color: #333; margin: 0 0 20px; }
+  .auteur-body a { color: inherit; text-decoration: underline; }
+</style>
