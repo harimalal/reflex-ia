@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const canonicalUrl = new URL('/contact', Astro.site).toString();
+---
+
+<BaseLayout
+  title="Contact"
+  description="Une question, une suggestion d'outil à tester, une erreur à signaler ? Contactez Reflex IA."
+  canonical={canonicalUrl}
+  activeNav="contact"
+>
+  <main class="legal-page">
+    <section class="legal-hero">
+      <div class="legal-hero-content">
+        <h1>Contact</h1>
+        <p class="legal-tagline">Une question, une correction, une idée d'article ? J'y réponds moi-même.</p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="legal-container">
+
+        <div class="legal-callout">
+          Adresse e-mail de contact en cours d'activation — <span class="legal-todo">[à compléter]</span>. En attendant, un formulaire ou canal de contact alternatif sera ajouté ici.
+        </div>
+
+        <h2>Pourquoi m'écrire</h2>
+        <p>Reflex IA est un site que je gère et écris moi-même. Trois bonnes raisons de me contacter :</p>
+        <ul>
+          <li><strong>Une erreur ou une information périmée</strong> dans un article (prix, fonctionnalité, comparatif) — le marché des outils IA bouge vite, et je préfère corriger vite plutôt que laisser une inexactitude en ligne.</li>
+          <li><strong>Une suggestion d'outil à tester</strong> — si vous utilisez un outil IA qui mérite un comparatif ou un avis honnête, dites-le moi.</li>
+          <li><strong>Une question sur un article</strong> ou une demande de précision sur un test.</li>
+        </ul>
+
+        <h2>Délai de réponse</h2>
+        <p>Je réponds personnellement à chaque message, généralement sous 3 à 5 jours ouvrés.</p>
+
+        <h2>Pour les demandes de partenariat</h2>
+        <p>Si vous représentez un outil IA et souhaitez être testé pour un comparatif, merci de préciser cette intention dans votre message — les conditions d'un test sont détaillées dans notre <a href="/politique-affiliation">politique d'affiliation</a>.</p>
+
+      </div>
+    </section>
+  </main>
+
+  <style>
+    .legal-page { min-height: 100vh; }
+    .legal-hero { padding: 72px 20px 48px; border-bottom: 1px solid var(--border); }
+    .legal-hero-content { max-width: 720px; margin: 0 auto; }
+    .legal-hero h1 { font-size: clamp(36px, 5vw, 52px); font-weight: 800; margin-bottom: 12px; line-height: 1.1; letter-spacing: -0.02em; }
+    .legal-tagline { font-family: var(--font-serif); font-size: 20px; font-style: italic; color: var(--text-muted); }
+    .legal-body { padding: 56px 20px 96px; background: var(--bg-off); }
+    .legal-container { max-width: 720px; margin: 0 auto; }
+    .legal-callout {
+      background: var(--white); border: 1px solid var(--border-strong); border-left: 3px solid var(--purple);
+      border-radius: 8px; padding: 16px 20px; font-size: 15px; color: var(--text); line-height: 1.6; margin-bottom: 40px;
+    }
+    .legal-todo { color: var(--orange); font-weight: 600; }
+    .legal-container h2 { font-size: 22px; font-weight: 700; margin: 40px 0 16px; color: var(--ink); }
+    .legal-container h2:first-of-type { margin-top: 0; }
+    .legal-container p { font-size: 16px; line-height: 1.75; color: var(--text); margin-bottom: 16px; }
+    .legal-container ul { margin: 0 0 20px; padding-left: 22px; }
+    .legal-container li { font-size: 16px; line-height: 1.75; color: var(--text); margin-bottom: 8px; }
+    .legal-container a { color: var(--purple); text-decoration: underline; }
+    @media (max-width: 768px) {
+      .legal-hero { padding: 48px 16px 32px; }
+      .legal-body { padding: 40px 16px 64px; }
+    }
+  </style>
+</BaseLayout>

@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const canonicalUrl = new URL('/confidentialite', Astro.site).toString();
+---
+
+<BaseLayout
+  title="Politique de confidentialité"
+  description="Comment Reflex IA traite vos données personnelles : ce que nous collectons, pourquoi, et vos droits RGPD."
+  canonical={canonicalUrl}
+  activeNav="confidentialite"
+>
+  <main class="legal-page">
+    <section class="legal-hero">
+      <div class="legal-hero-content">
+        <h1>Politique de confidentialité</h1>
+        <p class="legal-tagline">Peu de données, aucun tracking publicitaire, jamais revendues.</p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="legal-container">
+
+        <h2>Responsable du traitement</h2>
+        <p>Hari Raja, éditeur de Reflex IA, est responsable du traitement des données décrites ci-dessous. Pour toute question, utilisez notre <a href="/contact">page Contact</a>.</p>
+
+        <h2>Ce que nous collectons aujourd'hui</h2>
+        <p>Reflex IA n'utilise actuellement <strong>aucun cookie de suivi</strong> ni outil d'analyse tierce (pas de Google Analytics, pas de pixel publicitaire). La seule donnée personnelle que nous pouvons collecter est votre <strong>adresse e-mail</strong>, si vous choisissez de vous inscrire à notre newsletter.</p>
+
+        <h2>Newsletter</h2>
+        <p>Si vous vous inscrivez à la newsletter hebdomadaire, votre adresse e-mail est utilisée exclusivement pour vous envoyer cette sélection. Elle n'est :</p>
+        <ul>
+          <li>jamais vendue, louée ou partagée avec un tiers à des fins commerciales ;</li>
+          <li>jamais croisée avec d'autres bases de données externes ;</li>
+          <li>conservée que le temps de votre abonnement — vous pouvez vous désinscrire à tout moment via le lien présent dans chaque e-mail.</li>
+        </ul>
+
+        <h2>Base légale</h2>
+        <p>Le traitement de votre e-mail pour la newsletter repose sur votre consentement explicite (inscription volontaire), conformément à l'article 6.1.a du Règlement Général sur la Protection des Données (RGPD).</p>
+
+        <h2>Durée de conservation</h2>
+        <p>Votre e-mail est conservé tant que vous restez inscrit à la newsletter. En cas de désinscription, il est supprimé de notre liste de diffusion sous 30 jours.</p>
+
+        <h2>Vos droits</h2>
+        <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et d'opposition concernant vos données personnelles, ainsi que d'un droit à la portabilité. Pour exercer ces droits, contactez-nous via la <a href="/contact">page Contact</a>.</p>
+        <p>Vous disposez également du droit d'introduire une réclamation auprès de la CNIL (Commission Nationale de l'Informatique et des Libertés) si vous estimez que vos droits ne sont pas respectés : <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">cnil.fr</a>.</p>
+
+        <h2>Cookies</h2>
+        <p>Le site n'installe aucun cookie de mesure d'audience ou de publicité ciblée à ce jour. Si cela évolue, cette page sera mise à jour et, le cas échéant, un bandeau de consentement sera ajouté conformément à la réglementation en vigueur.</p>
+
+        <h2>Liens tiers et affiliation</h2>
+        <p>Reflex IA contient des liens vers des sites tiers, dont certains sont des liens d'affiliation. Une fois que vous cliquez sur ces liens, vous quittez notre site et êtes soumis à la politique de confidentialité du site tiers, sur laquelle nous n'avons aucun contrôle.</p>
+
+        <h2>Modifications</h2>
+        <p>Cette politique peut évoluer, notamment si de nouveaux outils de mesure ou de collecte sont ajoutés au site. La date de dernière mise à jour est indiquée ci-dessous.</p>
+
+        <p class="legal-updated">Dernière mise à jour : 18 août 2026.</p>
+
+      </div>
+    </section>
+  </main>
+
+  <style>
+    .legal-page { min-height: 100vh; }
+    .legal-hero { padding: 72px 20px 48px; border-bottom: 1px solid var(--border); }
+    .legal-hero-content { max-width: 720px; margin: 0 auto; }
+    .legal-hero h1 { font-size: clamp(36px, 5vw, 52px); font-weight: 800; margin-bottom: 12px; line-height: 1.1; letter-spacing: -0.02em; }
+    .legal-tagline { font-family: var(--font-serif); font-size: 20px; font-style: italic; color: var(--text-muted); }
+    .legal-body { padding: 56px 20px 96px; background: var(--bg-off); }
+    .legal-container { max-width: 720px; margin: 0 auto; }
+    .legal-container h2 { font-size: 22px; font-weight: 700; margin: 40px 0 16px; color: var(--ink); }
+    .legal-container h2:first-of-type { margin-top: 0; }
+    .legal-container p { font-size: 16px; line-height: 1.75; color: var(--text); margin-bottom: 16px; }
+    .legal-container ul { margin: 0 0 20px; padding-left: 22px; }
+    .legal-container li { font-size: 16px; line-height: 1.75; color: var(--text); margin-bottom: 8px; }
+    .legal-container a { color: var(--purple); text-decoration: underline; }
+    .legal-updated { margin-top: 48px; font-size: 14px; color: var(--text-muted); }
+    @media (max-width: 768px) {
+      .legal-hero { padding: 48px 16px 32px; }
+      .legal-body { padding: 40px 16px 64px; }
+    }
+  </style>
+</BaseLayout>

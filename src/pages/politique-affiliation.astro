@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const canonicalUrl = new URL('/politique-affiliation', Astro.site).toString();
+---
+
+<BaseLayout
+  title="Politique d'affiliation"
+  description="Comment Reflex IA finance ses tests gratuits via des liens d'affiliation, sans que cela influence nos verdicts."
+  canonical={canonicalUrl}
+  activeNav="politique-affiliation"
+>
+  <main class="legal-page">
+    <section class="legal-hero">
+      <div class="legal-hero-content">
+        <h1>Politique d'affiliation</h1>
+        <p class="legal-tagline">Comment ce site se finance, et pourquoi ça ne change rien à ce qu'on vous dit.</p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="legal-container">
+
+        <h2>Pourquoi des liens d'affiliation</h2>
+        <p>Reflex IA teste des dizaines d'outils IA, gratuitement pour vous. Pour financer ce travail (temps de test, abonnements payants aux outils, hébergement), certains liens vers les outils que nous recommandons sont des <strong>liens d'affiliation</strong> : si vous cliquez et souscrivez à une offre payante, nous pouvons percevoir une commission de l'éditeur de l'outil.</p>
+        <p><strong>Cela ne change jamais le prix que vous payez.</strong> La commission est versée par l'éditeur de l'outil, pas prélevée sur votre facture.</p>
+
+        <h2>Ce que ça ne change pas</h2>
+        <p>Un lien d'affiliation ne garantit jamais une bonne note. Notre règle est simple : on teste avant d'écrire, et on documente les limites de chaque outil même quand un lien d'affiliation existe. Vous trouverez dans nos comparatifs des encarts « Red flags à éviter » qui listent honnêtement les points faibles des outils recommandés — y compris ceux avec lesquels nous avons un partenariat.</p>
+        <p>Les outils sans programme d'affiliation sont testés et classés selon les mêmes critères que les autres. L'existence (ou l'absence) d'un lien d'affiliation n'influence pas le classement d'un comparatif.</p>
+
+        <h2>Comment reconnaître un lien d'affiliation</h2>
+        <p>Conformément aux recommandations de la DGCCRF sur la transparence des comparateurs en ligne, les encarts contenant un lien d'affiliation sont identifiables visuellement sur nos articles (bouton d'essai en fin de section tarifaire) et le principe général est expliqué sur cette page, accessible depuis le pied de page de chaque article.</p>
+
+        <h2>Comment nous testons</h2>
+        <p>Avant de publier un comparatif ou un avis, nous consultons les tarifs et fonctionnalités officiels de l'éditeur, croisons les retours d'utilisateurs réels (forums, avis vérifiés) et, quand c'est possible, testons l'outil directement. Un article n'est jamais écrit uniquement à partir d'une fiche produit fournie par un éditeur.</p>
+
+        <h2>Vous représentez un outil IA ?</h2>
+        <p>Si vous souhaitez qu'un outil soit testé pour un comparatif Reflex IA, contactez-nous via la <a href="/contact">page Contact</a>. Un test reste soumis à notre méthodologie éditoriale indépendante : nous ne publions pas de contenu sponsorisé déguisé en test.</p>
+
+        <p class="legal-updated">Dernière mise à jour : 18 août 2026.</p>
+
+      </div>
+    </section>
+  </main>
+
+  <style>
+    .legal-page { min-height: 100vh; }
+    .legal-hero { padding: 72px 20px 48px; border-bottom: 1px solid var(--border); }
+    .legal-hero-content { max-width: 720px; margin: 0 auto; }
+    .legal-hero h1 { font-size: clamp(36px, 5vw, 52px); font-weight: 800; margin-bottom: 12px; line-height: 1.1; letter-spacing: -0.02em; }
+    .legal-tagline { font-family: var(--font-serif); font-size: 20px; font-style: italic; color: var(--text-muted); }
+    .legal-body { padding: 56px 20px 96px; background: var(--bg-off); }
+    .legal-container { max-width: 720px; margin: 0 auto; }
+    .legal-container h2 { font-size: 22px; font-weight: 700; margin: 40px 0 16px; color: var(--ink); }
+    .legal-container h2:first-of-type { margin-top: 0; }
+    .legal-container p { font-size: 16px; line-height: 1.75; color: var(--text); margin-bottom: 16px; }
+    .legal-container a { color: var(--purple); text-decoration: underline; }
+    .legal-updated { margin-top: 48px; font-size: 14px; color: var(--text-muted); }
+    @media (max-width: 768px) {
+      .legal-hero { padding: 48px 16px 32px; }
+      .legal-body { padding: 40px 16px 64px; }
+    }
+  </style>
+</BaseLayout>
