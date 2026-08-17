@@ -4,7 +4,7 @@ description: "Workflow Make + ChatGPT + Google Sheets pour automatiser ta veille
 date: 2026-05-15
 charte: rich
 accent: "#A855F7"
-categorie: "Automatisation"
+categorie: "Automatisations"
 permalink: "automatiser-veille-concurrentielle-make-chatgpt"
 canonical: "https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt"
 author: "Hari Raja"
