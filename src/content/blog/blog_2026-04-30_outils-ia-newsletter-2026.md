@@ -4,7 +4,7 @@ description: "Beehiiv, Brevo, Mailchimp, Copy.ai, Systeme.io, Substack — 6 out
 date: 2026-04-30
 charte: rich
 accent: "#22C55E"
-author: "Reflex IA"
+author: "Hari Raja"
 categorie: "Outils IA"
 permalink: "outils-ia-newsletter-2026"
 canonical: "https://reflex-ia.com/blog/outils-ia-newsletter-2026"

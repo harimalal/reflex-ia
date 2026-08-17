@@ -8,7 +8,7 @@ format: blog
 categorie: "Outils IA"
 tags: ["Gamma", "présentation IA", "PowerPoint", "outils IA"]
 canonical: "https://reflex-ia.com/blog/gamma-app-avis-outil-presentation-ia-2026"
-author: "Reflex IA"
+author: "Hari Raja"
 accent: "#06B6D4"
 kicker: "OUTILS IA · AVRIL 2026"
 standfirst: "Gamma transforme un simple prompt en présentation complète et soignée en moins de 60 secondes. Fonctionnalités, tarifs, comparatif face à PowerPoint et Canva : voici ce qu'il faut savoir avant de se lancer."

@@ -7,7 +7,7 @@ charte: rich
 format: blog
 categorie: "Systèmes IA"
 tags: ["systeme IA", "build in public","Claude Code", "SEO automatisé", "Cloudflare Pages", "CONTENT_ENGINE"]
-author: "Reflex IA"
+author: "Hari Raja"
 accent: "#8B5CF6"
 kicker: "BUILD IN PUBLIC · AVRIL 2026"
 standfirst: "Premier exemple live de mon système IA de création de contenu, entièrement automatisé selon mes propres règles. DeepSeek R1 + Claude Code + Cloudflare Pages : 2 100 mots audités et déployés sans ouvrir un seul logiciel, sans copier-coller."

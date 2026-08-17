@@ -7,7 +7,7 @@ accent: "#A855F7"
 categorie: "Automatisation"
 permalink: "automatiser-veille-concurrentielle-make-chatgpt"
 canonical: "https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt"
-author: "Reflex IA"
+author: "Hari Raja"
 keywords:
   - "automatiser veille concurrentielle make chatgpt"
   - "veille concurrentielle automatique ia"

@@ -7,7 +7,7 @@ date: 2026-05-15
 charte: rich
 accent: "#FF6B35"
 categorie: "Comparatifs"
-author: "Reflex IA"
+author: "Hari Raja"
 kicker: "COMPARATIF TERRAIN · PLATEFORMES IA-NATIVE · 2026"
 standfirst: "Quelle plateforme IA-native choisir en 2026 ? J'ai testé Gumloop, Lindy et Clay pendant trois mois — agents autonomes, pipelines batch, enrichissement IA. Voici ce que les pages marketing ne montrent pas sur ces outils, et ce qu'ils peuvent vraiment faire en production."
 keywords:
