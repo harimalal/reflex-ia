@@ -56,7 +56,7 @@ keywords: [onboarding client ia, automatisation onboarding, notion make workflow
 
 <h2 id="frein">Pourquoi l'onboarding manuel est un frein à la croissance</h2>
 
-<p>Le chiffre qui fait mal en premier : les agences qui automatisent leur processus d'onboarding client gagnent en moyenne 8 heures par client. Sur un portefeuille avec 2 nouvelles missions par mois, c'est 16 heures récupérées — soit deux jours de travail — sans produire davantage. Source : US Tech Automations, 2026.</p>
+<p>Le chiffre qui fait mal en premier : les agences qui automatisent leur processus d'onboarding client gagnent en moyenne 8 heures par client. Sur un portefeuille avec 2 nouvelles missions par mois, c'est 16 heures récupérées — soit deux jours de travail — sans produire davantage. Source : <a href="https://ustechautomations.com/resources/blog/how-to-build-client-onboarding-to-kickoff-automation-in-us-tech-automations-workflow-guide-2026" target="_blank" rel="noopener noreferrer">US Tech Automations, « How Marketing Agencies Save 8 Hours per Client », 2026</a>.</p>
 
 <p>Mais le problème du manuel ne se limite pas au temps. Il y a la cohérence. L'email de bienvenue rédigé à 23h un vendredi soir n'a pas le même ton que celui de mardi matin. Le questionnaire de brief oublié sur deux dossiers sur dix crée une friction dès les premières heures. Les accès envoyés en deux fois parce qu'on a oublié Figma la première fois — ça laisse une impression.</p>
 
