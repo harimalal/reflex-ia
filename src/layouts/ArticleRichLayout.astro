@@ -49,11 +49,25 @@ const jsonLd = {
   "publisher": { "@type": "Organization", "name": "Reflex IA" },
   "url": canonicalUrl,
 };
+
+const faqRegex = /<div class="faq-item">\s*<h3>(.*?)<\/h3>\s*<p>(.*?)<\/p>\s*<\/div>/gs;
+const stripTags = (s: string) => s.replace(/<[^>]+>/g, '').trim();
+const faqMatches = [...(post.body ?? '').matchAll(faqRegex)];
+const faqJsonLd = faqMatches.length > 0 ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqMatches.map(([, question, answer]) => ({
+    "@type": "Question",
+    "name": stripTags(question),
+    "acceptedAnswer": { "@type": "Answer", "text": stripTags(answer) },
+  })),
+} : null;
 ---
 
 <BaseLayout title={title} description={description} canonical={canonicalUrl} activeNav={catSlug}>
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
   {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
 
   <div class="reading-bar"><div class="reading-fill" id="rFill"></div></div>
