@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const canonicalUrl = new URL('/manifeste', Astro.site).toString();
 ---
 
 <BaseLayout
   title="Manifeste"
   description="Outils IA, automatisations et systèmes IA simples pour des résultats concrets."
-  canonical="https://reflex-ia.com/manifeste"
+  canonical={canonicalUrl}
   activeNav="manifeste"
 >
   <main class="manifeste-page">

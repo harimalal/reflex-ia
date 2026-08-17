@@ -7,7 +7,7 @@ charte: rich
 format: blog
 categorie: "Outils IA"
 tags: ["Gamma", "présentation IA", "PowerPoint", "outils IA"]
-canonical: "https://reflexe-ia.com/blog/gamma-app-avis-outil-presentation-ia-2026"
+canonical: "https://reflex-ia.com/blog/gamma-app-avis-outil-presentation-ia-2026"
 author: "Reflex IA"
 accent: "#06B6D4"
 kicker: "OUTILS IA · AVRIL 2026"

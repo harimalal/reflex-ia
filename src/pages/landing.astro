@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const canonicalUrl = new URL('/landing', Astro.site).toString();
 ---
 
 <BaseLayout
   title="Reflex IA — Des outils et systèmes IA qui font vraiment la différence"
   description="Reflex IA évalue les outils IA qui changent vraiment ta productivité, ta créativité, ton business. Comparatifs terrain, tutoriels, recommandations par profil."
-  canonical="https://reflexi-ai.com/landing"
+  canonical={canonicalUrl}
 >
 
 <main class="page-wrap">

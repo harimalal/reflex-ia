@@ -43,12 +43,14 @@ const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
 }
+
+const canonicalUrl = new URL('/', Astro.site).toString();
 ---
 
 <HomeLayout
   title="Des outils et systèmes IA qui font vraiment la différence"
   description="Reflex IA teste les outils IA à votre place : comparatifs objectifs sur 7 critères, verdicts clairs et recommandations pour choisir ceux qui valent vraiment le coup."
-  canonical="https://reflexi-ai.com/"
+  canonical={canonicalUrl}
   activeNav="accueil"
 >
 

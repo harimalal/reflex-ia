@@ -18,7 +18,10 @@ const {
 } = post.data;
 
 const slug = permalink ?? post.slug;
-const canonicalUrl = canonical ?? new URL(`/blog/${slug}/`, Astro.site).toString();
+const derivedUrl = new URL(`/blog/${slug}/`, Astro.site).toString();
+const canonicalUrl = (canonical && new URL(canonical).hostname === new URL(Astro.site!).hostname)
+  ? canonical
+  : derivedUrl;
 const accentColor = accent ?? '#6C5CE7';
 
 const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
