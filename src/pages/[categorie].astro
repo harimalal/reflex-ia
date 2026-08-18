@@ -98,7 +98,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
   description={`Comparatifs, tutoriels et analyses Reflex IA sur ${catLabel.toLowerCase()}.`}
   activeNav={catSlug}
 >
-  <div class="page-wrap">
+  <main class="page-wrap">
     <div class="breadcrumb-new">
       <a href="/">Accueil</a>
       <span>›</span>
@@ -154,7 +154,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`
         })}
       </div>
     )}
-  </div>
+  </main>
 </BaseLayout>
 
 {filterCats.length > 0 && (

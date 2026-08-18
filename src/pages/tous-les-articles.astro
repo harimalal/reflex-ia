@@ -35,7 +35,7 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
   description="Découvrez tous nos articles : comparatifs, tutoriels, guides et analyses sur l'IA."
   activeNav="tous"
 >
-  <div class="page-wrap">
+  <main class="page-wrap">
     <div class="breadcrumb-new">
       <a href="/">Accueil</a>
       <span>›</span>
@@ -66,7 +66,7 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
         );
       })}
     </div>
-  </div>
+  </main>
 </BaseLayout>
 
 <style>
