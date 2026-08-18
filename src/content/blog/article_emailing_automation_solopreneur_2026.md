@@ -4,7 +4,7 @@ description: "Logiciel emailing automation, page de vente et formulaire : compar
 permalink: article-emailing-automation-solopreneur-2026
 date: 2026-05-13
 categorie: "Automatisations"
-author: "Hari Raja"
+author: "Hari Malala"
 tags: ["emailing", "marketing automation", "brevo", "activecampaign", "systeme.io", "mailerlite", "getresponse", "klaviyo", "solopreneur"]
 charte: rich
 accent: "#14B8A6"

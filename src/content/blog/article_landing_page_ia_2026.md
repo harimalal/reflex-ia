@@ -4,7 +4,7 @@ description: "Framer, Webflow, Landa, Unbounce, Durable, HubSpot, Landingi — j
 permalink: article-landing-page-ia-2026
 date: 2026-05-13
 categorie: "Création de sites"
-author: "Hari Raja"
+author: "Hari Malala"
 tags: ["landing page ia", "no-code", "framer", "webflow", "landa", "unbounce", "durable", "hubspot", "landingi"]
 charte: rich
 accent: "#EC4899"

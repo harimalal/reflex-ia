@@ -7,7 +7,7 @@ accent: "#EF4444"
 categorie: "Outils IA"
 permalink: "chatgpt-vs-claude-vs-gemini-redaction-contenu"
 canonical: "https://reflex-ia.com/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu"
-author: "Hari Raja"
+author: "Hari Malala"
 keywords:
   - "chatgpt vs claude vs gemini rédaction"
   - "assistant ia rédaction contenu"

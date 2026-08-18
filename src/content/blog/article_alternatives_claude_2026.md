@@ -4,7 +4,7 @@ description: "Alternatives à Claude moins chères en 2026 : DeepSeek, Gemini Fl
 permalink: article-alternatives-claude-2026
 date: 2026-05-13
 categorie: "Claude Code"
-author: "Hari Raja"
+author: "Hari Malala"
 tags: ["claude", "anthropic", "deepseek", "gemini", "llama", "qwen", "mistral", "llm", "comparatif ia"]
 charte: rich
 accent: "#3B82F6"

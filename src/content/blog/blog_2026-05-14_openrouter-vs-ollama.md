@@ -5,7 +5,7 @@ permalink: openrouter-vs-ollama
 canonical: "https://reflex-ia.com/blog/openrouter-vs-ollama"
 date: 2026-05-14
 categorie: "Comparatifs"
-author: "Hari Raja"
+author: "Hari Malala"
 accent: "#0EA5E9"
 kicker: "COMPARATIF TECHNIQUE · MAI 2026"
 standfirst: "OpenRouter ou Ollama Cloud : lequel vraiment choisir pour tes coûts, tes modèles, ta latence? Cet article répond aux 7 questions critiques — pricing exhaustif, catalogue open-source vs frontier, performance production, stabilité, setup, verdict par profil. Avis vérifiés terrain."

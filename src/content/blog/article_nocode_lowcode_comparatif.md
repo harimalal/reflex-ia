@@ -7,7 +7,7 @@ date: 2026-05-13
 charte: rich
 accent: "#F97316"
 categorie: "Création de sites"
-author: "Hari Raja"
+author: "Hari Malala"
 kicker: "COMPARATIF TERRAIN · NO-CODE & LOW-CODE · 2026"
 standfirst: "13 plateformes no-code et low-code testées sur six mois — Bubble, Webflow, Glide, Adalo et les autres. Constructions, migrations, factures surprises : le verdict honnête, sans filtre marketing, avec les retours terrain de la communauté."
 keywords:

@@ -13,7 +13,7 @@ const blog = defineCollection({
     categorie: z.string().optional(),
     tags: z.array(z.string()).default([]),
     canonical: z.string().optional().transform(v => v || undefined),
-    author: z.string().default('Hari Raja'),
+    author: z.string().default('Hari Malala'),
     // Accepte string CSV (anciens articles) ou array
     keywords: z.preprocess(
       v => typeof v === 'string' ? v.split(',').map((s: string) => s.trim()).filter(Boolean) : v,
