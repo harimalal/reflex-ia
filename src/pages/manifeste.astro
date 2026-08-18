@@ -20,53 +20,71 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
     <section class="manifeste-body">
       <div class="container">
         <article class="manifeste-text">
-          <h3 class="mtitle mtitle--blue">Qui je suis</h3>
-          <p>Ingénieur de formation, vingt ans de développement dans la chimie et les produits cosmétiques. Ce qui m'intéresse : comprendre les choses, les décortiquer, tester, trouver des solutions — et partager.</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--blue">Qui je suis</h3>
+            <p>Ingénieur de formation, vingt ans de développement dans la chimie et les produits cosmétiques. Ce qui m'intéresse : comprendre les choses, les décortiquer, tester, trouver des solutions — et partager.</p>
+          </div>
 
-          <h3 class="mtitle mtitle--orange">Mon switch vers l'IA</h3>
-          <p>Tout a commencé petit à petit, avec ChatGPT. Mais dès les premiers instants, l'usage est devenu régulier, puis de plus en plus approfondi. Je n'ai pas hésité à aller creuser les techniques, à comprendre comment ça fonctionnait vraiment — sans venir de l'informatique, sans savoir coder au départ. Cette progression pas à pas, ingrédient après ingrédient comme en formulation, m'a amené là où je suis aujourd'hui : à construire des systèmes complets.</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--orange">Mon switch vers l'IA</h3>
+            <p>Tout a commencé petit à petit, avec ChatGPT. Mais dès les premiers instants, l'usage est devenu régulier, puis de plus en plus approfondi. Je n'ai pas hésité à aller creuser les techniques, à comprendre comment ça fonctionnait vraiment — sans venir de l'informatique, sans savoir coder au départ. Cette progression pas à pas, ingrédient après ingrédient comme en formulation, m'a amené là où je suis aujourd'hui : à construire des systèmes complets.</p>
+          </div>
 
-          <h3 class="mtitle mtitle--pink">Mon approche</h3>
-          <p>Je ne suis pas "créateur de contenu" — je suis architecte de systèmes IA. Ce qui m'excite, c'est de construire des workflows automatisés qui produisent un résultat concret : un PDF généré pour un client, un site dynamique connecté à une base Notion, un prototype SaaS. Claude, n8n, Notion, Supabase, Netlify — c'est ma boîte à outils.</p>
-          <p>REFLEX IA, c'est le prolongement direct de cette pratique : je teste les outils en conditions réelles, en les intégrant dans de vrais systèmes, avant d'en parler. Pas de survol théorique.</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--pink">Mon approche</h3>
+            <p>Je ne suis pas "créateur de contenu" — je suis architecte de systèmes IA. Ce qui m'excite, c'est de construire des workflows automatisés qui produisent un résultat concret : un PDF généré pour un client, un site dynamique connecté à une base Notion, un prototype SaaS. Claude, n8n, Notion, Supabase, Netlify — c'est ma boîte à outils.</p>
+            <p>REFLEX IA, c'est le prolongement direct de cette pratique : je teste les outils en conditions réelles, en les intégrant dans de vrais systèmes, avant d'en parler. Pas de survol théorique.</p>
+          </div>
 
-          <h3 class="mtitle mtitle--green">Comment j'utilise l'IA</h3>
-          <p>Concrètement, au quotidien : Claude Code comme poste de pilotage, connecté via MCP à mes outils. Notion pour structurer les données, n8n pour automatiser les enchaînements, Netlify pour déployer. Un besoin arrive → le système le transforme en livrable — PDF, site, prototype.</p>
-          <p>Je pilote plusieurs projets en parallèle sur environ deux heures par jour, et je garde une trace de tout : j'ai construit mon propre tableau de bord pour suivre les outils IA que je teste et les livrables que je produis, projet par projet.</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--green">Comment j'utilise l'IA</h3>
+            <p>Concrètement, au quotidien : Claude Code comme poste de pilotage, connecté via MCP à mes outils. Notion pour structurer les données, n8n pour automatiser les enchaînements, Netlify pour déployer. Un besoin arrive → le système le transforme en livrable — PDF, site, prototype.</p>
+            <p>Je pilote plusieurs projets en parallèle sur environ deux heures par jour, et je garde une trace de tout : j'ai construit mon propre tableau de bord pour suivre les outils IA que je teste et les livrables que je produis, projet par projet.</p>
+          </div>
 
-          <h3 class="mtitle mtitle--purple">Ma stack IA</h3>
-          <ul>
-            <li><strong>DeepSeek</strong> — réflexion stratégique, échanges quotidiens, recherche approfondie, formation</li>
-            <li><strong>Claude Code / Claude IA</strong> — réalisation de projets</li>
-            <li><strong>ChatGPT / Gemini</strong> — génération d'image</li>
-            <li><strong>NotebookLM</strong> — base de connaissances, production de contenu</li>
-            <li><strong>Hermes Agent</strong> — en cours d'apprentissage</li>
-          </ul>
+          <div class="msection">
+            <h3 class="mtitle mtitle--purple">Ma stack IA</h3>
+            <ul>
+              <li><strong>DeepSeek</strong> — réflexion stratégique, échanges quotidiens, recherche approfondie, formation</li>
+              <li><strong>Claude Code / Claude IA</strong> — réalisation de projets</li>
+              <li><strong>ChatGPT / Gemini</strong> — génération d'image</li>
+              <li><strong>NotebookLM</strong> — base de connaissances, production de contenu</li>
+              <li><strong>Hermes Agent</strong> — en cours d'apprentissage</li>
+            </ul>
+          </div>
 
-          <h3 class="mtitle mtitle--blue">Quelques systèmes livrés</h3>
-          <ul>
-            <li><strong>REFLEX IA</strong> — blog IA en Astro/Cloudflare Pages, audité et repensé de bout en bout</li>
-            <li><strong>ARTEASY</strong> — SaaS B2B pour artisans fabricants, formulaire connecté à l'API Notion</li>
-            <li><strong>Cosmétique &amp; IA</strong> — vingt ans d'expertise formulation transformés en outils concrets :
-              <ul>
-                <li><strong>DIYLAB</strong> : application de formulation DIY guidée, du diagnostic peau à la suggestion d'ingrédients</li>
-                <li>Pipeline de catégorisation réglementaire : 241 matières premières classées en 8 catégories (Python/pandas)</li>
-                <li><strong>COSMETIC MANIA</strong> : contenus formulation — scripts voix off, infographies animées, analyseur interactif</li>
-              </ul>
-            </li>
-            <li>Outil de pronostic hippique — système de scoring multi-critères avec recherche web intégrée</li>
-            <li><strong>Brevet Hero</strong> — application web gamifiée (PWA)</li>
-          </ul>
-          <p>Du simple site au produit full-stack — chaque projet est livré, pas juste imaginé.</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--blue">Quelques systèmes livrés</h3>
+            <ul>
+              <li><strong>REFLEX IA</strong> — blog IA en Astro/Cloudflare Pages, audité et repensé de bout en bout</li>
+              <li><strong>ARTEASY</strong> — SaaS B2B pour artisans fabricants, formulaire connecté à l'API Notion</li>
+              <li><strong>Cosmétique &amp; IA</strong> — vingt ans d'expertise formulation transformés en outils concrets :
+                <ul>
+                  <li><strong>DIYLAB</strong> : application de formulation DIY guidée, du diagnostic peau à la suggestion d'ingrédients</li>
+                  <li>Pipeline de catégorisation réglementaire : 241 matières premières classées en 8 catégories (Python/pandas)</li>
+                  <li><strong>COSMETIC MANIA</strong> : contenus formulation — scripts voix off, infographies animées, analyseur interactif</li>
+                </ul>
+              </li>
+              <li>Outil de pronostic hippique — système de scoring multi-critères avec recherche web intégrée</li>
+              <li><strong>Brevet Hero</strong> — application web gamifiée (PWA)</li>
+            </ul>
+            <p>Du simple site au produit full-stack — chaque projet est livré, pas juste imaginé.</p>
+          </div>
 
-          <h3 class="mtitle mtitle--orange">Comment je vois l'IA</h3>
-          <p>Pour beaucoup, l'IA se résume à un gain de productivité. Pour moi, c'est un levier de réalisation : elle me permet de concrétiser moi-même des projets, du plus simple (une tâche automatisée) au plus complexe (un logiciel qui intègre l'IA).</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--orange">Comment je vois l'IA</h3>
+            <p>Pour beaucoup, l'IA se résume à un gain de productivité. Pour moi, c'est un levier de réalisation : elle me permet de concrétiser moi-même des projets, du plus simple (une tâche automatisée) au plus complexe (un logiciel qui intègre l'IA).</p>
+          </div>
 
-          <h3 class="mtitle mtitle--pink">Mes valeurs</h3>
-          <p>La transmission plutôt que le calcul pur. La liberté. Le partage. Rendre accessible ce qui semble complexe, sans hype ni raccourci.</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--pink">Mes valeurs</h3>
+            <p>La transmission plutôt que le calcul pur. La liberté. Le partage. Rendre accessible ce qui semble complexe, sans hype ni raccourci.</p>
+          </div>
 
-          <h3 class="mtitle mtitle--purple">Pourquoi REFLEX IA</h3>
-          <p>Montrer, à travers des systèmes qui marchent vraiment, qu'on peut passer de l'idée à la réalisation — pas juste en parler.</p>
+          <div class="msection">
+            <h3 class="mtitle mtitle--purple">Pourquoi REFLEX IA</h3>
+            <p>Montrer, à travers des systèmes qui marchent vraiment, qu'on peut passer de l'idée à la réalisation — pas juste en parler.</p>
+          </div>
         </article>
       </div>
     </section>
@@ -117,12 +135,17 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
       margin: 0 auto;
     }
 
-    .manifeste-text h2 {
-      font-size: 28px;
-      font-weight: 700;
-      margin-bottom: 32px;
-      line-height: 1.4;
-      color: var(--purple);
+    .manifeste-text {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .msection {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 34px;
     }
 
     .mtitle {
@@ -131,8 +154,7 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
       font-weight: 800;
       letter-spacing: -0.025em;
       line-height: 1.2;
-      margin-top: 48px;
-      margin-bottom: 16px;
+      margin: 0 0 16px;
     }
     .mtitle--blue   { color: #3B8BD4; }
     .mtitle--orange { color: #FF6B35; }
@@ -140,18 +162,25 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
     .mtitle--green  { color: #00B388; }
     .mtitle--purple { color: #6C5CE7; }
 
-    .manifeste-text p {
-      font-size: 18px;
-      line-height: 1.8;
-      margin-bottom: 24px;
-      color: #4a4540;
+    .manifeste-text p,
+    .manifeste-text li {
+      font-size: 17px;
+      line-height: 1.75;
+      color: #333;
     }
 
-    .manifeste-text p:first-of-type {
-      font-size: 20px;
-      font-weight: 500;
-      color: var(--ink);
+    .manifeste-text p { margin: 0 0 18px; }
+    .manifeste-text p:last-child { margin-bottom: 0; }
+
+    .manifeste-text ul {
+      margin: 0 0 18px;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
     }
+    .manifeste-text ul:last-child { margin-bottom: 0; }
+    .manifeste-text ul ul { margin: 8px 0 0; }
 
     @media (max-width: 768px) {
       .hero {
@@ -171,17 +200,12 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
         padding: 60px 16px;
       }
 
-      .manifeste-text h2 {
-        font-size: 22px;
+      .msection {
+        padding: 24px 22px;
       }
 
       .mtitle {
         font-size: 23px;
-        margin-top: 36px;
-      }
-
-      .manifeste-text p {
-        font-size: 16px;
       }
     }
   </style>
