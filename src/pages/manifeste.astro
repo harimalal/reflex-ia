@@ -5,40 +5,68 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
 ---
 
 <BaseLayout
-  title="Manifeste"
-  description="Outils IA, automatisations et systèmes IA simples pour des résultats concrets."
+  title="À propos"
+  description="Ingénieur de formation, vingt ans dans la chimie et les produits cosmétiques, aujourd'hui architecte de systèmes IA. Qui je suis et pourquoi Reflex IA."
   canonical={canonicalUrl}
   activeNav="manifeste"
 >
   <main class="manifeste-page">
     <section class="hero">
       <div class="hero-content">
-        <h1>Manifeste</h1>
-        <p class="tagline">Toi à la conception, l'IA toute l'exécution.</p>
+        <h1>À propos</h1>
       </div>
     </section>
 
     <section class="manifeste-body">
       <div class="container">
         <article class="manifeste-text">
-          <h2>Outils IA, automatisations et systèmes IA simples pour des résultats concrets.</h2>
+          <h3>Qui je suis</h3>
+          <p>Ingénieur de formation, vingt ans de développement dans la chimie et les produits cosmétiques. Ce qui m'intéresse : comprendre les choses, les décortiquer, tester, trouver des solutions — et partager.</p>
 
-          <p>L'IA va vite. Les opportunités sont énormes. Mais avec elle, le bruit aussi.</p>
+          <h3>Mon switch vers l'IA</h3>
+          <p>Tout a commencé petit à petit, avec ChatGPT. Mais dès les premiers instants, l'usage est devenu régulier, puis de plus en plus approfondi. Je n'ai pas hésité à aller creuser les techniques, à comprendre comment ça fonctionnait vraiment — sans venir de l'informatique, sans savoir coder au départ. Cette progression pas à pas, ingrédient après ingrédient comme en formulation, m'a amené là où je suis aujourd'hui : à construire des systèmes complets.</p>
 
-          <p>Nous croyons que la vraie valeur réside dans trois leviers simples : des outils justes, des automatisations qui libèrent du temps, et des systèmes IA qu'on peut vraiment déployer.</p>
+          <h3>Mon approche</h3>
+          <p>Je ne suis pas "créateur de contenu" — je suis architecte de systèmes IA. Ce qui m'excite, c'est de construire des workflows automatisés qui produisent un résultat concret : un PDF généré pour un client, un site dynamique connecté à une base Notion, un prototype SaaS. Claude, n8n, Notion, Supabase, Netlify — c'est ma boîte à outils.</p>
+          <p>REFLEX IA, c'est le prolongement direct de cette pratique : je teste les outils en conditions réelles, en les intégrant dans de vrais systèmes, avant d'en parler. Pas de survol théorique.</p>
 
-          <p>Pas de buzzword. Pas d'hype. Juste du pragmatisme.</p>
+          <h3>Comment j'utilise l'IA</h3>
+          <p>Concrètement, au quotidien : Claude Code comme poste de pilotage, connecté via MCP à mes outils. Notion pour structurer les données, n8n pour automatiser les enchaînements, Netlify pour déployer. Un besoin arrive → le système le transforme en livrable — PDF, site, prototype.</p>
+          <p>Je pilote plusieurs projets en parallèle sur environ deux heures par jour, et je garde une trace de tout : j'ai construit mon propre tableau de bord pour suivre les outils IA que je teste et les livrables que je produis, projet par projet.</p>
 
-          <h3>Pour les créateurs et indépendants</h3>
-          <p>L'IA n'est pas là pour te remplacer. Elle est là pour amplifier ce que tu fais déjà bien : imaginer, créer, décider. Pendant que tu conçois, l'IA exécute. Plus de temps pour ce qui compte vraiment.</p>
+          <h3>Ma stack IA</h3>
+          <ul>
+            <li><strong>DeepSeek</strong> — réflexion stratégique, échanges quotidiens, recherche approfondie, formation</li>
+            <li><strong>Claude Code / Claude IA</strong> — réalisation de projets</li>
+            <li><strong>ChatGPT / Gemini</strong> — génération d'image</li>
+            <li><strong>NotebookLM</strong> — base de connaissances, production de contenu</li>
+            <li><strong>Hermes Agent</strong> — en cours d'apprentissage</li>
+          </ul>
 
-          <h3>Pour les équipes et entreprises</h3>
-          <p>Les vraies gains viennent de l'automatisation intelligente. Pas besoin de transformer toute ton infra. Des outils, des workflows, des systèmes intégrés dans ce que vous faites déjà. Résultats concrets. ROI clair.</p>
+          <h3>Quelques systèmes livrés</h3>
+          <ul>
+            <li><strong>REFLEX IA</strong> — blog IA en Astro/Cloudflare Pages, audité et repensé de bout en bout</li>
+            <li><strong>ARTEASY</strong> — SaaS B2B pour artisans fabricants, formulaire connecté à l'API Notion</li>
+            <li><strong>Cosmétique &amp; IA</strong> — vingt ans d'expertise formulation transformés en outils concrets :
+              <ul>
+                <li><strong>DIYLAB</strong> : application de formulation DIY guidée, du diagnostic peau à la suggestion d'ingrédients</li>
+                <li>Pipeline de catégorisation réglementaire : 241 matières premières classées en 8 catégories (Python/pandas)</li>
+                <li><strong>COSMETIC MANIA</strong> : contenus formulation — scripts voix off, infographies animées, analyseur interactif</li>
+              </ul>
+            </li>
+            <li>Outil de pronostic hippique — système de scoring multi-critères avec recherche web intégrée</li>
+            <li><strong>Brevet Hero</strong> — application web gamifiée (PWA)</li>
+          </ul>
+          <p>Du simple site au produit full-stack — chaque projet est livré, pas juste imaginé.</p>
 
-          <h3>Notre engagement</h3>
-          <p>Chaque outil qu'on explore, chaque système qu'on teste, chaque automatisation qu'on documente — c'est pour que tu puisses vraiment les utiliser demain. Pas de concepts flous. Du code, des templates, des workflows qu'on a validés.</p>
+          <h3>Comment je vois l'IA</h3>
+          <p>Pour beaucoup, l'IA se résume à un gain de productivité. Pour moi, c'est un levier de réalisation : elle me permet de concrétiser moi-même des projets, du plus simple (une tâche automatisée) au plus complexe (un logiciel qui intègre l'IA).</p>
 
-          <p>Bienvenue chez Reflex IA.</p>
+          <h3>Mes valeurs</h3>
+          <p>La transmission plutôt que le calcul pur. La liberté. Le partage. Rendre accessible ce qui semble complexe, sans hype ni raccourci.</p>
+
+          <h3>Pourquoi REFLEX IA</h3>
+          <p>Montrer, à travers des systèmes qui marchent vraiment, qu'on peut passer de l'idée à la réalisation — pas juste en parler.</p>
         </article>
       </div>
     </section>
