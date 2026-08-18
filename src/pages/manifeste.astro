@@ -20,21 +20,21 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
     <section class="manifeste-body">
       <div class="container">
         <article class="manifeste-text">
-          <h3>Qui je suis</h3>
+          <h3 class="mtitle mtitle--blue">Qui je suis</h3>
           <p>Ingénieur de formation, vingt ans de développement dans la chimie et les produits cosmétiques. Ce qui m'intéresse : comprendre les choses, les décortiquer, tester, trouver des solutions — et partager.</p>
 
-          <h3>Mon switch vers l'IA</h3>
+          <h3 class="mtitle mtitle--orange">Mon switch vers l'IA</h3>
           <p>Tout a commencé petit à petit, avec ChatGPT. Mais dès les premiers instants, l'usage est devenu régulier, puis de plus en plus approfondi. Je n'ai pas hésité à aller creuser les techniques, à comprendre comment ça fonctionnait vraiment — sans venir de l'informatique, sans savoir coder au départ. Cette progression pas à pas, ingrédient après ingrédient comme en formulation, m'a amené là où je suis aujourd'hui : à construire des systèmes complets.</p>
 
-          <h3>Mon approche</h3>
+          <h3 class="mtitle mtitle--pink">Mon approche</h3>
           <p>Je ne suis pas "créateur de contenu" — je suis architecte de systèmes IA. Ce qui m'excite, c'est de construire des workflows automatisés qui produisent un résultat concret : un PDF généré pour un client, un site dynamique connecté à une base Notion, un prototype SaaS. Claude, n8n, Notion, Supabase, Netlify — c'est ma boîte à outils.</p>
           <p>REFLEX IA, c'est le prolongement direct de cette pratique : je teste les outils en conditions réelles, en les intégrant dans de vrais systèmes, avant d'en parler. Pas de survol théorique.</p>
 
-          <h3>Comment j'utilise l'IA</h3>
+          <h3 class="mtitle mtitle--green">Comment j'utilise l'IA</h3>
           <p>Concrètement, au quotidien : Claude Code comme poste de pilotage, connecté via MCP à mes outils. Notion pour structurer les données, n8n pour automatiser les enchaînements, Netlify pour déployer. Un besoin arrive → le système le transforme en livrable — PDF, site, prototype.</p>
           <p>Je pilote plusieurs projets en parallèle sur environ deux heures par jour, et je garde une trace de tout : j'ai construit mon propre tableau de bord pour suivre les outils IA que je teste et les livrables que je produis, projet par projet.</p>
 
-          <h3>Ma stack IA</h3>
+          <h3 class="mtitle mtitle--purple">Ma stack IA</h3>
           <ul>
             <li><strong>DeepSeek</strong> — réflexion stratégique, échanges quotidiens, recherche approfondie, formation</li>
             <li><strong>Claude Code / Claude IA</strong> — réalisation de projets</li>
@@ -43,7 +43,7 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
             <li><strong>Hermes Agent</strong> — en cours d'apprentissage</li>
           </ul>
 
-          <h3>Quelques systèmes livrés</h3>
+          <h3 class="mtitle mtitle--blue">Quelques systèmes livrés</h3>
           <ul>
             <li><strong>REFLEX IA</strong> — blog IA en Astro/Cloudflare Pages, audité et repensé de bout en bout</li>
             <li><strong>ARTEASY</strong> — SaaS B2B pour artisans fabricants, formulaire connecté à l'API Notion</li>
@@ -59,13 +59,13 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
           </ul>
           <p>Du simple site au produit full-stack — chaque projet est livré, pas juste imaginé.</p>
 
-          <h3>Comment je vois l'IA</h3>
+          <h3 class="mtitle mtitle--orange">Comment je vois l'IA</h3>
           <p>Pour beaucoup, l'IA se résume à un gain de productivité. Pour moi, c'est un levier de réalisation : elle me permet de concrétiser moi-même des projets, du plus simple (une tâche automatisée) au plus complexe (un logiciel qui intègre l'IA).</p>
 
-          <h3>Mes valeurs</h3>
+          <h3 class="mtitle mtitle--pink">Mes valeurs</h3>
           <p>La transmission plutôt que le calcul pur. La liberté. Le partage. Rendre accessible ce qui semble complexe, sans hype ni raccourci.</p>
 
-          <h3>Pourquoi REFLEX IA</h3>
+          <h3 class="mtitle mtitle--purple">Pourquoi REFLEX IA</h3>
           <p>Montrer, à travers des systèmes qui marchent vraiment, qu'on peut passer de l'idée à la réalisation — pas juste en parler.</p>
         </article>
       </div>
@@ -125,13 +125,20 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
       color: var(--purple);
     }
 
-    .manifeste-text h3 {
-      font-size: 22px;
-      font-weight: 700;
+    .mtitle {
+      font-family: var(--font);
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
       margin-top: 48px;
       margin-bottom: 16px;
-      line-height: 1.3;
     }
+    .mtitle--blue   { color: #3B8BD4; }
+    .mtitle--orange { color: #FF6B35; }
+    .mtitle--pink   { color: #E84393; }
+    .mtitle--green  { color: #00B388; }
+    .mtitle--purple { color: #6C5CE7; }
 
     .manifeste-text p {
       font-size: 18px;
@@ -168,8 +175,8 @@ const canonicalUrl = new URL('/manifeste', Astro.site).toString();
         font-size: 22px;
       }
 
-      .manifeste-text h3 {
-        font-size: 18px;
+      .mtitle {
+        font-size: 23px;
         margin-top: 36px;
       }
 
