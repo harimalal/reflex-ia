@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Page introuvable (404)"
+  description="Cette page n'existe pas ou plus sur Reflex IA."
+>
+  <main class="legal-page">
+    <section class="legal-hero">
+      <div class="legal-hero-content">
+        <h1>404 — Page introuvable</h1>
+        <p class="legal-tagline">Cette page a été déplacée, renommée, ou n'a jamais existé.</p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="legal-container">
+        <p>Voici quelques pistes pour continuer :</p>
+        <ul>
+          <li><a href="/">Retour à l'accueil</a></li>
+          <li><a href="/tous-les-articles">Tous les articles</a></li>
+          <li><a href="/comparatifs">Comparatifs d'outils IA</a></li>
+          <li><a href="/contact">Signaler un lien cassé</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
