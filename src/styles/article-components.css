@@ -248,8 +248,11 @@
   width: 100%; border-collapse: collapse;
   font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px;
   margin: 28px 0; background: #fff;
-  border-radius: 10px; overflow: hidden;
+  border-radius: 10px;
   border: 1px solid #e8e8e5;
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 .comparison-table thead { background: #111; }
 .comparison-table thead th {
@@ -315,7 +318,10 @@
   width: 100%; border-collapse: collapse;
   font-family: -apple-system, 'Segoe UI', sans-serif; font-size: 13px;
   margin: 20px 0 32px; background: #fff;
-  border-radius: 10px; overflow: hidden; border: 1px solid #e8e8e5;
+  border-radius: 10px; border: 1px solid #e8e8e5;
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 .cmp-table thead { background: #f7f7f5; }
 .cmp-table thead th {
