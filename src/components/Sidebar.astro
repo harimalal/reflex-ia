@@ -41,7 +41,7 @@ const latestPosts = allPosts.filter(p => p.id !== currentPostId).slice(0, 4);
   <div class="sb-section">
     <div class="sb-title">DERNIERS ARTICLES</div>
     {latestPosts.map(p => (
-      <a href={`/blog/${p.data.permalink ?? p.slug}`} class="rec-article">
+      <a href={`/blog/${p.data.permalink ?? p.slug}/`} class="rec-article">
         <div class="rec-tag">{p.data.categorie}</div>
         <div class="rec-title">{p.data.title}</div>
         <div class="rec-meta">{dateStr(p.data.date)}</div>
@@ -54,7 +54,7 @@ const latestPosts = allPosts.filter(p => p.id !== currentPostId).slice(0, 4);
     <div class="sb-section">
       <div class="sb-title">Articles recommandés</div>
       {rec.map(p => (
-        <a href={`/blog/${p.data.permalink ?? p.slug}`} class="rec-article">
+        <a href={`/blog/${p.data.permalink ?? p.slug}/`} class="rec-article">
           <div class="rec-tag">{p.data.categorie}</div>
           <div class="rec-title">{p.data.title}</div>
           <div class="rec-meta">{dateStr(p.data.date)}{p.data.readingTime ? ` · ${p.data.readingTime}` : ''}</div>

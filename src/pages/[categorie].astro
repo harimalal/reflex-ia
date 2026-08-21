@@ -90,12 +90,13 @@ const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF
 const dateStr = (d: Date) =>
   new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
 
-const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}`;
+const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/`;
 ---
 
 <BaseLayout
   title={`${catLabel} — Reflex IA`}
   description={`Comparatifs, tutoriels et analyses Reflex IA sur ${catLabel.toLowerCase()}.`}
+  canonical={new URL(`/${catSlug}/`, Astro.site).toString()}
   activeNav={catSlug}
 >
   <main class="page-wrap">

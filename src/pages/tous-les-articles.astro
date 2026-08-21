@@ -27,12 +27,13 @@ const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF
 const dateStr = (d: Date) =>
   new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
 
-const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}`;
+const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}/`;
 ---
 
 <BaseLayout
   title="Tous les articles"
   description="Découvrez tous nos articles : comparatifs, tutoriels, guides et analyses sur l'IA."
+  canonical={new URL('/tous-les-articles/', Astro.site).toString()}
   activeNav="tous"
 >
   <main class="page-wrap">
