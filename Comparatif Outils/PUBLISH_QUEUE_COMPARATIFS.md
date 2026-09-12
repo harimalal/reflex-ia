@@ -21,13 +21,13 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 | 5 | `comparatif_affiliation_video_ia_2026.html` | Vidéo IA (génération & édition) | Publié le 2026-08-07 18:08 — compare_2026-08-07_video-ia-generation-montage-2026.md |
 | 6 | `comparatif_affiliation_crm_marketing_2026.html` | CRM & Marketing IA | Publié le 2026-08-07 19:09 — compare_2026-08-07_crm-marketing-ia-2026.md |
 | 7 | `comparatif_affiliation_images_ia_2026.html` | Génération d'images IA | Publié le 2026-08-11 — compare_2026-08-11_generateurs-images-ia-2026.md |
-| 8 | `comparatif_affiliation_chatbot_agents_2026.html` | Chatbot & Agents conversationnels IA | À publier |
-| 9 | `comparatif_affiliation_code_ia_2026.html` | Assistants Code IA | À publier |
-| 10 | `comparatif_affiliation_notes_reunion_2026.html` | Notes de réunion & transcription IA | À publier |
-| 11 | `comparatif_affiliation_musique_ia_2026.html` | Génération de musique IA | À publier |
-| 12 | `comparatif_llm_modeles_2026.html` | LLM & modèles génériques 2026 | À publier |
-| 13 | `comparatif_plateformes_ia_native.html` | Plateformes IA natives | À publier |
-| 14 | `comparatif_plateformes_agents_ia_v2.html` | Plateformes & outils pour créer des agents IA autonomes (dev) | À publier |
+| 8 | `comparatif_affiliation_chatbot_agents_2026.html` | Chatbot & Agents conversationnels IA | Publié le 2026-08-12 18:09 — compare_2026-08-12_chatbot-agents-ia-conversationnels-2026.md |
+| 9 | `comparatif_affiliation_code_ia_2026.html` | Assistants Code IA | Publié le 2026-08-12 19:11 — compare_2026-08-12_code-ia-cursor-windsurf-copilot-2026.md |
+| 10 | `comparatif_affiliation_notes_reunion_2026.html` | Notes de réunion & transcription IA | Publié le 2026-08-14 19:08 — compare_2026-08-14_notes-reunion-transcription-ia-2026.md |
+| 11 | `comparatif_affiliation_musique_ia_2026.html` | Génération de musique IA | Publié le 2026-08-15 18:09 — compare_2026-08-15_suno-elevenlabs-beatoven-musique-ia-2026.md |
+| 12 | `comparatif_llm_modeles_2026.html` | LLM & modèles génériques 2026 | Publié le 2026-08-15 19:14 — compare_2026-08-15_gemini-claude-gpt5-llm-2026.md |
+| 13 | `comparatif_plateformes_ia_native.html` | Plateformes IA natives | Publié le 2026-08-16 17:04 — compare_2026-08-16_plateformes-ia-natives-gumloop-lindy-clay-2026.md |
+| 14 | `comparatif_plateformes_agents_ia_v2.html` | Plateformes & outils pour créer des agents IA autonomes (dev) | Publié le 2026-08-16 19:09 — compare_2026-08-16_dify-n8n-flowise-agents-ia-autonomes-2026.md |
 | 15 | `comparatif_nocode_lowcode.html` | App builders no-code/low-code | À publier |
 | 16 | `comparatif_emailing_automation_2026.html` | Emailing & automation marketing | À publier |
 | 17 | `comparatif_outils_tunnels_de_vente.html` | Tunnels de vente | À publier |
