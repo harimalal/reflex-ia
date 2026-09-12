@@ -159,12 +159,19 @@ Créer article 5000+ mots avec TOUS composants + données Phase 1 UNIQUEMENT.
 
 ### Process
 
+**Titre — règle d'intention d'achat (ajoutée le 12/09/2026, audit "thermomètre des titres") :**
+Un titre fort réunit toujours 3 ingrédients : **outil(s) nommé(s)** + **catégorie/type d'outil** + **déclencheur commercial** (vs · ou · comparatif · avis · prix · lequel/quel choisir · meilleur · top N · remplacer). L'audit du 12/09/2026 a montré que les titres qui en perdent un glissent vers une intention purement informationnelle (curieux loin de l'achat) au lieu de capter quelqu'un prêt à s'abonner :
+- Sans outil nommé (ex. "5 automatisations IA pour gagner du temps") → on rate toutes les recherches "marque". Toujours nommer le ou les outils réellement couverts par l'article, même dans un titre listicle/bénéfice.
+- Sans catégorie (ex. juste "X vs Y" sans dire de quel type d'outil) → on rate les recherches génériques ("meilleur logiciel de X"). Le mot de catégorie doit être dans le titre VISIBLE, pas seulement dans le permalink.
+- Sans déclencheur commercial (titre en mode "comment faire"/"le workflow"/"la méthode") → le lecteur reste en phase de découverte. Un tutoriel sur un outil payant doit quand même signaler un axe achat si le contenu le permet (prix, plan, "vs alternative") — jamais au prix d'inventer un prix absent de l'article.
+
 **Titre — 4 axes obligatoires (corrigé le 06/08/2026, retour utilisateur) :**
 1. **Mot-clé principal proche du début** — outil(s) nommé(s) ou terme de catégorie précis dans les 50-60 premiers caractères, jamais noyé en fin de titre.
 2. **Un déclencheur/bénéfice** — chiffre, promesse de gain de temps, ou tension à résoudre ("le vrai coût caché", "quand utiliser chacun", "peut-il remplacer").
 3. **Mots "déclencheurs" de clic** — "2026", "guide", "comparatif", "test", "avis" fonctionnent ; varier avec "complet", "le match", "Top N", "quel/lequel choisir".
 4. **Varier le format d'un article à l'autre** — ne jamais retomber systématiquement sur le même moule ("X vs Y vs Z : catégorie année"). Alterner entre question ("X peut-il remplacer Y ?", "Quel X choisir en 2026 ?"), "X, Y ou Z : ...", "Top N des...", "Avis X 2026 : ...", "[Catégorie] : le match X vs Y".
    - Avant de valider, comparer au titre des articles déjà publiés sur un sujet proche (grep les titres du dossier `src/content/blog/`) : si un autre article possède déjà un triplet d'outils ou une formule quasi identique en titre, changer l'angle ou la combinaison d'outils pour éviter la cannibalisation SEO.
+   - Exception assumée : un article purement pédagogique/conceptuel sans outil payant identifiable (ex. explication de concepts) peut rester informationnel — ne pas forcer un faux angle achat qui trahirait le contenu.
 
 ```yaml
 title: "<60 chars, mot-clé principal + déclencheur, format varié — voir 4 axes ci-dessus"

@@ -1,5 +1,5 @@
 ---
-title: "Midjourney peut-il rattraper Ideogram sur le texte en 2026 ?"
+title: "Midjourney vs Ideogram : quelle IA image choisir pour le texte ?"
 description: "Midjourney a lancé V8 pour corriger le texte illisible, Ideogram reste la référence. Pricing revérifié, droits comparés, verdict par profil 2026."
 permalink: midjourney-vs-ideogram-texte-lisible-2026
 date: 2026-08-16

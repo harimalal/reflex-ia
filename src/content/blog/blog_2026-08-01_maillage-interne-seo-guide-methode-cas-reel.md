@@ -1,5 +1,5 @@
 ---
-title: "Maillage interne SEO : Claude Code répare 23 articles"
+title: "Claude Code pour le SEO : automatiser le maillage interne (cas réel 2026)"
 description: "Maillage interne SEO piloté par Claude Code : audit, clusters, réécriture par lots, liens vers les outils. Méthode complète, difficultés réelles, bilan chiffré."
 permalink: maillage-interne-seo-guide-methode-cas-reel
 canonical: "https://reflex-ia.com/blog/maillage-interne-seo-guide-methode-cas-reel"

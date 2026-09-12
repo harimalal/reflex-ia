@@ -1,5 +1,5 @@
 ---
-title: "5 automatisations IA pour libérer 5h par semaine"
+title: "Make, Zapier ou n8n : 5 automatisations IA pour gagner 5h par semaine"
 description: "5 workflows Make + IA configurables en moins d'1h chacun : Gmail, réunions, RSS, CRM, veille. Modules exacts, prompts testés, résultats mesurables pour freelances."
 permalink: 5-automatisations-ia-liberer-5h-par-semaine-workflows
 date: 2026-05-15

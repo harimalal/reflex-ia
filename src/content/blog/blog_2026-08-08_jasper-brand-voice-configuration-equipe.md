@@ -1,5 +1,5 @@
 ---
-title: "Jasper Brand Voice : configurer la voix de marque en équipe"
+title: "Jasper Brand Voice : configuration et prix du plan Business (2026)"
 description: "Brand Voice de Jasper : configuration complète pour équipes marketing, gestion multi-voix, Jasper IQ, coût réel par plan et alternatives honnêtes. 2026."
 permalink: jasper-brand-voice-configuration-equipe
 date: 2026-08-08

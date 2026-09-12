@@ -1,5 +1,5 @@
 ---
-title: "Poster automatiquement sur LinkedIn : le pipeline RSS + IA + Make"
+title: "Make pour LinkedIn : automatiser ses posts avec RSS + IA (guide 2026)"
 description: "Configurer un pipeline RSS → ChatGPT → LinkedIn avec Make.com en 2026. Modules exacts, prompt testé, exemple de post généré. Tutoriel complet en 45 minutes."
 permalink: poster-automatiquement-linkedin-rss-ia-make-tutoriel
 date: 2026-05-15

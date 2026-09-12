@@ -1,5 +1,5 @@
 ---
-title: "Clay pour l'ABM : personaliser 1000 comptes comme si c'était un seul"
+title: "Clay ABM : la méthode pour personnaliser 1000 comptes (guide 2026)"
 description: "L'ABM à l'échelle était impossible avant Clay. Voici comment enrichir, scorer et personnaliser l'outreach pour 1000 comptes cibles avec des données uniques par entreprise."
 permalink: clay-abm-personnalisation-echelle-1000-comptes
 date: 2026-07-26

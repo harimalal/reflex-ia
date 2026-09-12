@@ -1,5 +1,5 @@
 ---
-title: "Second cerveau IA : retrouver toute info en 30 secondes"
+title: "Notion ou Obsidian : quel outil de second cerveau IA choisir ?"
 description: "J'ai testé Notion AI et Obsidian 3 mois pour un second cerveau augmenté. Résultat : 7h gagnées par semaine, zéro info perdue. Mon système complet."
 permalink: second-cerveau-avec-ia-systeme-de-gestion-des-connaissances
 date: 2026-07-31

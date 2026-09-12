@@ -1,5 +1,5 @@
 ---
-title: "Créer une landing page avec l'IA en 2026 : les 7 meilleurs outils testés"
+title: "Framer, Unbounce ou Durable : les 7 meilleurs outils de landing page IA (2026)"
 description: "Framer, Webflow, Landa, Unbounce, Durable, HubSpot, Landingi — j'ai testé les 7 meilleurs générateurs de landing page IA. Prix réels, red flags, quel outil choisir selon votre profil."
 permalink: article-landing-page-ia-2026
 date: 2026-05-13

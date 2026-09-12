@@ -1,5 +1,5 @@
 ---
-title: "Voiceflow vs Botpress : le comparatif technique 2026"
+title: "Voiceflow vs Botpress : quel outil de chatbot IA choisir en 2026 ?"
 description: "Voiceflow vs Botpress pour un agent conversationnel : architecture, NLU, self-hosting réel, pricing vérifié à la source. Le comparatif dev, pas marketing."
 permalink: voiceflow-vs-botpress-agent-conversationnel
 date: 2026-08-11

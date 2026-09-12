@@ -1,5 +1,5 @@
 ---
-title: "Taskade pour freelances : organiser 5 clients sans se perdre"
+title: "Taskade pour freelances : prix et organisation de 5 clients"
 description: "Taskade pour freelances : workspace par client, dashboard Genesis, Free vs Pro honnête. Gérer 5 clients sans chaos — coût réel et limites documentées."
 permalink: taskade-freelances-organiser-clients
 date: 2026-08-12

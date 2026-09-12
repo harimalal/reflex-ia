@@ -79,6 +79,7 @@ Si aucun comparatif source n'existe encore pour le sujet demandé : charger `CER
 - Choisir 2-3 outils parmi le TOP du tableau (triés par score), en privilégiant les plus reconnus si plusieurs se valent — jamais un outil halo hors sujet.
 - Vérifier par grep qu'aucun autre article publié ne porte déjà ce triplet ou une formule quasi identique — si collision, changer la combinaison d'outils ou l'angle.
 - Exemples réels appliqués : `"Writesonic, Jasper ou Copy.ai : rédaction IA 2026"` · `"SEO IA 2026 : le match Surfer SEO, NeuronWriter, Semrush"` · `"IA de code 2026 : Cursor, Windsurf ou Claude Code ?"` · `"Semrush, Ahrefs ou SE Ranking : lequel choisir en 2026 ?"`.
+- **Le mot de catégorie doit être dans le titre VISIBLE, pas seulement dans le permalink** (audit du 12/09/2026 : `"ElevenLabs, Murf ou Play.ht : lequel choisir en 2026 ?"` a le déclencheur "lequel choisir" mais pas "voix IA"/TTS — mot-clé perdu). Un titre `"X, Y ou Z : lequel choisir en [année] ?"` sans catégorie est incomplet ; préférer `"X, Y ou Z : quel [catégorie] choisir en [année] ?"`.
 
 ```yaml
 title: "<60 chars, mot-clé + déclencheur, format varié — voir 4 axes ci-dessus>"
