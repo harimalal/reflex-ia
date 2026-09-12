@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatif Outils IA Vidéo — Génération & Édition 2026 — avec programmes d'affiliation</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1120px; margin: 0 auto; }
+
+.header { margin-bottom: 14px; }
+.header h1 { font-size: 22px; font-weight: 700; color: #111; margin-bottom: 5px; letter-spacing: -.02em; }
+.header p  { font-size: 13px; color: #666; }
+
+
+/* Bandeau intrus */
+.intrus-banner { background:#fff5f5; border:1.5px solid #ffcdd2; border-radius:10px; padding:12px 16px; margin-bottom:20px; font-size:12px; color:#7f0000; }
+.intrus-banner strong { color:#c62828; }
+.intrus-banner ul { margin-top:6px; padding-left:16px; }
+.intrus-banner ul li { margin-bottom:3px; }
+
+/* Tag bar */
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* Section heading */
+.sec-heading { text-align:center; margin:38px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* Table */
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:1080px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:700;color:#fff; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-qual { background:#6C5CE7; }
+.p-ia   { background:#E84393; }
+.p-fa   { background:#FF6B35; }
+.p-prix { background:#3B8BD4; }
+.p-off  { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:4px; }
+.score-fill { height:3px;border-radius:2px; }
+
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+.aff-wrap { text-align:center; }
+.aff-comm { display:block; font-size:10.5px; color:#333; font-weight:600; }
+.aff-cond { display:block; font-size:9.5px; color:#999; margin-top:1px; }
+.aff-btn { display:inline-block; margin-top:5px; background:#111; color:#fff !important; text-decoration:none; font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+.aff-btn:hover { background:#333; }
+.no-prog { display:inline-block; margin-top:5px; background:#f5f5f3; color:#888; font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* Content type cards */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* Profiles */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* Cards Pépite / Red flags */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* Méthodologie */
+.methodo { background:#f7f7f5;border-radius:10px;padding:14px 16px;margin-top:28px;font-size:11px;color:#666;line-height:1.7; }
+.methodo strong { color:#333; }
+
+/* Post social */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative;margin-top:0; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.85;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+
+@media (max-width: 700px) {
+  .profiles-grid { grid-template-columns:1fr 1fr; }
+  .ct-grid { grid-template-columns:1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Comparatif : Outils IA de Génération & Édition Vidéo en 2026</h1>
+  <p>8 outils analysés · 4 critères · Programmes d'affiliation vérifiés · Classement décroissant par score</p>
+</div>
+
+<!-- BANDEAU INTRUS -->
+<div class="intrus-banner">
+  <strong>⚠️ 1 outil retiré de cette comparaison (hors catégorie)</strong>
+  <ul>
+    <li><strong>Repurpose.io</strong> — Plateforme d'automatisation de publication multi-plateforme (republie automatiquement un contenu existant sur Instagram, TikTok, Pinterest, Snapchat...). Ce n'est ni un outil de génération vidéo par IA, ni un outil de montage : c'est un outil de distribution. Il n'apparaît pas dans ce comparatif malgré un programme d'affiliation généreux (50% récurrent, 12 mois, cookie 60j) — l'affiliation ne justifie jamais l'inclusion d'un outil hors périmètre.</li>
+  </ul>
+</div>
+
+<!-- TAG BAR critères -->
+<div class="tag-bar">
+  <div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Qualité du rendu /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#E84393"></div>IA générative & avatars /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>Facilité de montage /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix / Accessibilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FFC107"></div>⭐ Avis vérifiés G2 · Capterra · App Store</div>
+</div>
+
+<!-- TABLE -->
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th style="width:26px">#</th>
+      <th style="min-width:150px">Outil</th>
+      <th class="c" style="width:60px"><span style="color:#6C5CE7">●</span> Rendu</th>
+      <th class="c" style="width:60px"><span style="color:#E84393">●</span> IA</th>
+      <th class="c" style="width:60px"><span style="color:#FF6B35">●</span> Montage</th>
+      <th class="c" style="width:60px"><span style="color:#3B8BD4">●</span> Prix</th>
+      <th class="c" style="width:56px">Score /20</th>
+      <th class="c" style="width:120px">Gratuit · Prix</th>
+      <th class="c" style="width:95px">⭐ Avis</th>
+      <th class="c" style="width:140px">🔗 Programme d'affiliation</th>
+      <th class="c" style="width:130px">À retenir</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <!-- #1 HeyGen -->
+    <tr class="rank-1">
+      <td><div class="rn rn-1">1</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#4338CA;">Hg</div><div><div class="t-name">HeyGen</div><div class="t-type">Avatars IA + doublage multilingue</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">16</div><div class="score-bar"><div class="score-fill" style="width:80%;background:#FFC107;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (3 vidéos/mois)</span><span class="prix-paid">Creator dès $24/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.8</span><span class="star-count">1 924 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20% récurrent</span><span class="aff-cond">12 mois</span><a class="aff-btn" href="https://www.heygen.com/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Référence avatar IA</span></td>
+    </tr>
+
+    <!-- #2 CapCut -->
+    <tr class="rank-2">
+      <td><div class="rn rn-2">2</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#111111;">CC</div><div><div class="t-name">CapCut</div><div class="t-type">Montage tout-en-un + IA</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">16</div><div class="score-bar"><div class="score-fill" style="width:80%;background:#FFC107;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (généreux)</span><span class="prix-paid">Pro $19,99/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.6</span><span class="star-count">1,1M+ avis App Store</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20–35% récurrent</span><span class="aff-cond">cookie 30j · via Impact</span><a class="aff-btn" href="https://www.capcut.com/partners/affiliate-program" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Meilleur rapport gratuit/pro</span></td>
+    </tr>
+
+    <!-- #3 Descript -->
+    <tr class="rank-3">
+      <td><div class="rn rn-3">3</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#0EA5E9;">De</div><div><div class="t-name">Descript</div><div class="t-type">Montage par texte + transcription</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#4CAF50;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (1h transcription/mois)</span><span class="prix-paid">Creator $24/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.6</span><span class="star-count">858 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% récurrent</span><span class="aff-cond">12 mois · cookie 60j</span><a class="aff-btn" href="https://www.descript.com/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-silver">💎 Montage façon traitement de texte</span></td>
+    </tr>
+
+    <!-- #4 Runway ML -->
+    <tr class="rank-4">
+      <td><div class="rn rn-4">4</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#1A1A2E;">Rw</div><div><div class="t-name">Runway ML</div><div class="t-type">Génération vidéo cinématique (Gen-4)</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">14</div><div class="score-bar"><div class="score-fill" style="width:70%;background:#2196F3;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">125 crédits (one-shot)</span><span class="prix-paid">Standard $12/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.3</span><span class="star-count">avis mixtes G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">Non public</span><span class="aff-cond">partenaires seulement</span><span class="no-prog">Sur invitation</span></div></td>
+      <td class="c"><span class="badge b-blue">★ Qualité cinématique</span></td>
+    </tr>
+
+    <!-- #5 Synthesia -->
+    <tr class="rank-5">
+      <td><div class="rn rn-5">5</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#4F46E5;">Sy</div><div><div class="t-name">Synthesia</div><div class="t-type">Avatars IA enterprise · formation</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">13</div><div class="score-bar"><div class="score-fill" style="width:65%;background:#2196F3;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Essai limité</span><span class="prix-paid">Personal ~$22/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.7</span><span class="star-count">avis vérifiés G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20–25% récurrent</span><span class="aff-cond">12 mois · cookie 60j</span><a class="aff-btn" href="https://www.synthesia.io/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-blue">★ Référence formation/L&D</span></td>
+    </tr>
+
+    <!-- #6 InVideo AI -->
+    <tr>
+      <td><div class="rn rn-n">6</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#F4511E;">IV</div><div><div class="t-name">InVideo AI</div><div class="t-type">Script → vidéo générée</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#9e9e9e;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (2 min IA/semaine)</span><span class="prix-paid">Plus ~$20/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.4</span><span class="star-count">170+ avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">50% mois 1 / 25% annuel</span><span class="aff-cond">cookie 4 mois</span><a class="aff-btn" href="https://invideo.io/affiliate/" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-ok">✓ Script → vidéo rapide</span></td>
+    </tr>
+
+    <!-- #7 Pictory -->
+    <tr>
+      <td><div class="rn rn-n">7</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#0D9488;">Pi</div><div><div class="t-name">Pictory</div><div class="t-type">Blog/vidéo → clips repurposés</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#9e9e9e;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Essai seulement</span><span class="prix-paid">Starter $25/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.5</span><span class="star-count">79 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20–50% récurrent</span><span class="aff-cond">12 mois · cookie 60j</span><a class="aff-btn" href="https://pictory.ai/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-ok">✓ Repurposing blog→vidéo</span></td>
+    </tr>
+
+    <!-- #8 Lumen5 -->
+    <tr>
+      <td><div class="rn rn-n">8</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#E63946;">L5</div><div><div class="t-name">Lumen5</div><div class="t-type">Article/blog → vidéo automatisée</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">1/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-fa"></span><span class="pip p-fa"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">7</div><div class="score-bar"><div class="score-fill" style="width:35%;background:#FF9800;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Essai limité</span><span class="prix-paid">Basic $29/mois (720p)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.5</span><span class="star-count">70 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">Variable</span><span class="aff-cond">via partenaires</span><a class="aff-btn" href="https://lumen5.com/partners" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-warn">⚠️ Techno datée</span></td>
+    </tr>
+
+  </tbody>
+</table>
+</div>
+
+<!-- Méthodologie scores -->
+<div class="methodo">
+  <strong>Méthodologie des scores /5 :</strong> Scores établis à partir de G2, Capterra, avis App Store/Google Play et retours Reddit (r/VideoEditing, r/ArtificialInteligence, r/content_marketing), croisés avec les données de programme d'affiliation officielles (source : <em>affiliation_outils_ia_2026.html</em>, août 2026). Aucun score issu exclusivement de la page marketing de l'outil.
+  <br><strong>5/5</strong> = référence de la catégorie sur ce critère · <strong>4/5</strong> = très bon, 1-2 points en retrait · <strong>3/5</strong> = correct avec lacunes notables · <strong>2/5</strong> = limité · <strong>1/5</strong> = insuffisant
+</div>
+
+
+<!-- SECTION : Ce que produisent les utilisateurs -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>🎬 Ce que produisent les créateurs vidéo</h2></div>
+  <div class="sec-sub">6 usages incontournables en 2026 — formation, pub, social, podcast, doublage, repurposing</div>
+</div>
+
+<div class="ct-grid">
+
+  <div class="ct-card" style="border-color:#4338CA">
+    <div class="ct-card-top" style="background:#eef2ff">
+      <h4 style="color:#4338CA">🎓 Formation & onboarding corporate</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#4F46E5;color:#4F46E5">Synthesia ★</span>
+        <span class="ct-tool-tag" style="border-color:#4338CA;color:#4338CA">HeyGen ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Modules L&D multilingues sans tournage</li>
+      <li>Mise à jour du script sans re-tournage</li>
+      <li>Compliance et onboarding en masse</li>
+      <li>Avatar présentateur unique pour toute la bibliothèque</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#F4511E">
+    <div class="ct-card-top" style="background:#fff3ed">
+      <h4 style="color:#F4511E">📢 Vidéos marketing & publicités générées</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#1A1A2E;color:#1A1A2E">Runway ML ★</span>
+        <span class="ct-tool-tag" style="border-color:#F4511E;color:#F4511E">InVideo AI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Teasers cinématiques texte → vidéo</li>
+      <li>Script transformé en vidéo complète en quelques minutes</li>
+      <li>Modèles Sora 2 / Veo 3.1 bundlés</li>
+      <li>Prototypage créatif rapide pour tester des concepts</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#111111">
+    <div class="ct-card-top" style="background:#f5f5f5">
+      <h4 style="color:#111111">📱 Contenu social court format</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#111111;color:#111111">CapCut ★</span>
+        <span class="ct-tool-tag" style="border-color:#0D9488;color:#0D9488">Pictory ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Recadrage vertical automatique multi-plateforme</li>
+      <li>Templates tendance TikTok / Reels / Shorts</li>
+      <li>Sous-titres et effets en un clic</li>
+      <li>Découpage de webinaires en clips courts</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#0EA5E9">
+    <div class="ct-card-top" style="background:#eff8ff">
+      <h4 style="color:#0EA5E9">🎙️ Podcasts & contenu long format</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#0EA5E9;color:#0EA5E9">Descript ★</span>
+        <span class="ct-tool-tag" style="border-color:#111111;color:#111111">CapCut ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Montage par suppression de texte (transcript-based)</li>
+      <li>Nettoyage voix / bruit de fond en un clic</li>
+      <li>Overdub pour corriger une phrase sans reprise</li>
+      <li>Export multi-format : épisode complet + clips</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#4F46E5">
+    <div class="ct-card-top" style="background:#f2f1fe">
+      <h4 style="color:#4F46E5">🌍 Doublage & vidéos multilingues</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#4338CA;color:#4338CA">HeyGen ★</span>
+        <span class="ct-tool-tag" style="border-color:#4F46E5;color:#4F46E5">Synthesia ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Traduction vidéo automatique 175+ langues</li>
+      <li>Lip-sync synchronisé sur l'avatar</li>
+      <li>Voix clonée directement dans la langue cible</li>
+      <li>Un seul tournage pour un déploiement mondial</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#0D9488">
+    <div class="ct-card-top" style="background:#effaf8">
+      <h4 style="color:#0D9488">♻️ Repurposing blog / webinaire → vidéo</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#0D9488;color:#0D9488">Pictory ★</span>
+        <span class="ct-tool-tag" style="border-color:#E63946;color:#E63946">Lumen5 ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Conversion d'un article de blog en vidéo résumée</li>
+      <li>Identification automatique des citations clés d'un webinaire</li>
+      <li>Montage stock + voix IA sans tournage</li>
+      <li>Publication rapide sans compétence montage</li>
+    </ul></div>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Recommandations par profil -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>🎯 Recommandations par profil</h2></div>
+  <div class="sec-sub">Quel outil choisir selon ta situation réelle ?</div>
+</div>
+
+<div class="profiles-grid">
+
+  <div class="prof-card">
+    <h4>📱 Créateur solo réseaux sociaux</h4>
+    <span class="prof-tool" style="background:#f5f5f5;border-color:#111111;color:#111111;">CapCut ★ Recommandé</span>
+    <p class="prof-note">Gratuit généreux, templates tendance, exports rapides. Bascule vers Descript dès que tu fais du talking-head long format.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🎓 Équipe formation / L&D corporate</h4>
+    <span class="prof-tool" style="background:#f2f1fe;border-color:#4F46E5;color:#4F46E5;">Synthesia ★ Recommandé</span>
+    <p class="prof-note">Avatar unique multilingue pour toute la bibliothèque de modules. Budgète le coût par minute et les avatars custom à $1 000.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🌍 Marque multilingue / marketing avatar</h4>
+    <span class="prof-tool" style="background:#eef2ff;border-color:#4338CA;color:#4338CA;">HeyGen ★ Recommandé</span>
+    <p class="prof-note">Meilleur réalisme d'avatar du marché (4.8/5 sur G2). Attention aux quotas "illimités" qui changent sans préavis.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🎬 Motion designer / créateur pub avancé</h4>
+    <span class="prof-tool" style="background:#f0f0f5;border-color:#1A1A2E;color:#1A1A2E;">Runway ML ★ Recommandé</span>
+    <p class="prof-note">Qualité cinématique Gen-4 inégalée sur de bons prompts. Le système de crédits punit lourdement les générations ratées.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🎙️ Podcaster / créateur audio-vidéo</h4>
+    <span class="prof-tool" style="background:#eff8ff;border-color:#0EA5E9;color:#0EA5E9;">Descript ★ Recommandé</span>
+    <p class="prof-note">Montage aussi simple que corriger un document texte. Référence pour le nettoyage audio et la suppression de silences.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>⚡ Marketeur pressé, besoin d'un brouillon vite</h4>
+    <span class="prof-tool" style="background:#fff3ed;border-color:#F4511E;color:#F4511E;">InVideo AI ★ Recommandé</span>
+    <span class="prof-tool">Pictory (complémentaire)</span>
+    <p class="prof-note">Script → vidéo en quelques minutes. Surveille ta consommation de crédits sur les modèles haut de gamme (Sora 2, Veo 3.1).</p>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Pépite & Red flags -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>💎 Pépite &amp; 🚩 Red flags</h2></div>
+</div>
+
+<div class="bottom-cards">
+
+  <div class="card card-gem">
+    <h3>💎 Pépite — Descript</h3>
+    <ul>
+      <li><strong>Montage par transcript, pas par timeline :</strong> pendant que tout le monde se bat sur les avatars IA (HeyGen, Synthesia), Descript a construit un truc plus discret mais redoutable — éditer une vidéo comme on corrige un document Word. Supprimer une phrase du texte supprime le passage vidéo correspondant.</li>
+      <li><strong>Overdub :</strong> corrige une phrase entière sans reprise de tournage, en clonant ta propre voix. Rare à ce niveau d'accessibilité.</li>
+      <li><strong>Sous-coté face au bruit médiatique des avatars :</strong> 4.6/5 sur 858 avis G2, référence silencieuse des podcasters et créateurs long format alors que la communication marketing du secteur se concentre sur les avatars.</li>
+    </ul>
+  </div>
+
+  <div class="card card-red">
+    <h3>🚩 Red flags à connaître</h3>
+    <ul>
+      <li><strong>InVideo AI — piège à crédits :</strong> les modèles haut de gamme (Sora 2, Veo 3.1) consomment les crédits si vite qu'un plan Plus à 100 crédits/mois permet à peine une vidéo Pro par mois. Les générations ratées consomment aussi les crédits, sans remboursement.</li>
+      <li><strong>Synthesia — cher pour ce que c'est :</strong> avatar custom facturé $1 000, tarification à la minute qui explose vite en usage L&D à l'échelle, et malgré le prix les gestes restent figés sur les scripts longs.</li>
+      <li><strong>Lumen5 — techno datée :</strong> montage stock + correspondance de mots-clés, pas de vraie génération. Rendu perçu comme générique par les utilisateurs ("ton contenu ressemble à celui du concurrent") et critiques récurrentes sur les délais de rendu.</li>
+      <li><strong>Runway ML — fiabilité inégale :</strong> qualité cinématique au sommet du marché sur de bons prompts, mais plusieurs utilisateurs rapportent des générations jugées inutilisables sans remboursement des crédits consommés.</li>
+    </ul>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Post social -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>📤 Post LinkedIn / Instagram — Prêt à publier</h2></div>
+  <div class="sec-sub">Copie-colle directement — adapte les emojis selon ta charte</div>
+</div>
+
+<div class="post-box">
+  <div class="post-label">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+    Post LinkedIn / Instagram
+  </div>
+  <button class="copy-btn" onclick="copyPost()">Copier</button>
+  <div class="post-content" id="post-text">J'ai comparé 8 outils IA de génération & édition vidéo en 2026.
+Voici ce que personne ne te dit vraiment.
+
+━━━━━━━━━━
+
+TOP 3 avec scores /20 :
+
+🥇 HeyGen — 16/20 → Le meilleur réalisme d'avatar IA. 4.8/5 sur 1 924 avis G2.
+🥇 CapCut — 16/20 → Gratuit généreux, montage social ultra-rapide.
+🥉 Descript — 15/20 → Édite ta vidéo comme un document texte.
+
+━━━━━━━━━━
+
+💎 LA PÉPITE : Descript
+
+Pendant que tout le monde se bat sur les avatars IA,
+Descript fait un truc que ni HeyGen ni Synthesia ne proposent :
+supprimer une phrase du texte = supprimer le passage vidéo.
+Overdub clone ta voix pour corriger sans reprise de tournage.
+4.6/5 sur 858 avis G2 — largement sous-coté.
+
+━━━━━━━━━━
+
+🚩 RED FLAGS
+
+❌ InVideo AI → Piège à crédits sur Sora 2/Veo 3.1, une vidéo Pro par mois sur le plan Plus
+❌ Synthesia → Cher : avatar custom à $1 000, facturation à la minute qui explose en L&D
+❌ Lumen5 → Techno datée, rendu générique, pas de vraie génération
+❌ Runway ML → Qualité cinématique au top mais fiabilité inégale, crédits non remboursés
+
+━━━━━━━━━━
+
+🎯 QUEL OUTIL SELON TON PROFIL
+
+📱 Créateur solo social → CapCut (gratuit généreux)
+🎓 Formation corporate → Synthesia (avatar multilingue)
+🌍 Marketing multilingue → HeyGen (meilleur réalisme)
+🎬 Motion designer → Runway ML (qualité cinématique)
+🎙️ Podcaster → Descript (montage par texte)
+⚡ Brouillon rapide → InVideo AI (script → vidéo)
+
+━━━━━━━━━━
+
+Tu utilises lequel ? 👇
+Sauvegarde ce post — tu vas en avoir besoin au moment de choisir.
+
+#VideoIA #IntelligenceArtificielle #OutilsIA #VideoMarketing #ContentCreation #AIVideo #MarketingDigital</div>
+</div>
+
+</div><!-- /page -->
+
+<script>
+function copyPost() {
+  var text = document.getElementById('post-text').innerText;
+  navigator.clipboard.writeText(text).then(function() {
+    var btn = document.querySelector('.copy-btn');
+    btn.textContent = 'Copié ✓';
+    btn.style.background = '#111';
+    btn.style.color = '#fff';
+    btn.style.borderColor = '#111';
+    setTimeout(function() {
+      btn.textContent = 'Copier';
+      btn.style.background = '#fff';
+      btn.style.color = '#555';
+      btn.style.borderColor = '#ddd';
+    }, 2000);
+  });
+}
+</script>
+</body>
+</html>

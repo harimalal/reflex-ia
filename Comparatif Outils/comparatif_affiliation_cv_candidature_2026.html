@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatif Outils IA de Génération de CV & Candidature 2026 — avec programmes d'affiliation</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1120px; margin: 0 auto; }
+
+.header { margin-bottom: 14px; }
+.header h1 { font-size: 22px; font-weight: 700; color: #111; margin-bottom: 5px; letter-spacing: -.02em; }
+.header p  { font-size: 13px; color: #666; }
+
+/* Tag bar */
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* Section heading */
+.sec-heading { text-align:center; margin:38px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* Table */
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:1080px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:700;color:#fff; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-qual   { background:#E84393; }
+.p-ats    { background:#6C5CE7; }
+.p-design { background:#FF6B35; }
+.p-prix   { background:#3B8BD4; }
+.p-off    { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:4px; }
+.score-fill { height:3px;border-radius:2px; }
+
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+.aff-wrap { text-align:center; }
+.aff-comm { display:block; font-size:10.5px; color:#333; font-weight:600; }
+.aff-cond { display:block; font-size:9.5px; color:#999; margin-top:1px; }
+.aff-btn { display:inline-block; margin-top:5px; background:#111; color:#fff !important; text-decoration:none; font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+.aff-btn:hover { background:#333; }
+.aff-none { font-size:10.5px; color:#999; }
+
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* Content type cards */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* Profiles */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* Cards Pépite / Red flags */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* Méthodologie */
+.methodo { background:#f7f7f5;border-radius:10px;padding:14px 16px;margin-top:28px;font-size:11px;color:#666;line-height:1.7; }
+.methodo strong { color:#333; }
+
+/* Post social */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative;margin-top:0; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.85;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Comparatif : Générateurs de CV & Candidature IA en 2026</h1>
+  <p>8 outils analysés · 4 critères · Programmes d'affiliation vérifiés · Classement décroissant par score</p>
+</div>
+
+<!-- TAG BAR critères -->
+<div class="tag-bar">
+  <div class="tag"><div class="tag-dot" style="background:#E84393"></div>Qualité rédaction IA /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Optimisation ATS /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>Design & templates /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix / Accessibilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FFC107"></div>⭐ Avis vérifiés G2 · Trustpilot · Reddit</div>
+</div>
+
+<!-- TABLE -->
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th style="width:26px">#</th>
+      <th style="min-width:150px">Outil</th>
+      <th class="c" style="width:60px"><span style="color:#E84393">●</span> Rédaction</th>
+      <th class="c" style="width:60px"><span style="color:#6C5CE7">●</span> ATS</th>
+      <th class="c" style="width:60px"><span style="color:#FF6B35">●</span> Design</th>
+      <th class="c" style="width:60px"><span style="color:#3B8BD4">●</span> Prix</th>
+      <th class="c" style="width:56px">Score /20</th>
+      <th class="c" style="width:120px">Gratuit · Prix</th>
+      <th class="c" style="width:95px">⭐ Avis</th>
+      <th class="c" style="width:140px">🔗 Programme d'affiliation</th>
+      <th class="c" style="width:150px">À retenir</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <!-- #1 Enhancv -->
+    <tr class="rank-1">
+      <td><div class="rn rn-1">1</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#1B2A4A;">En</div><div><div class="t-name">Enhancv</div><div class="t-type">CV IA design & tailoring</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">16</div><div class="score-bar"><div class="score-fill" style="width:80%;background:#1B2A4A;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (12 items, filigrane)</span><span class="prix-paid">Dès $13,33/mois (trim.)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.6</span><span class="star-count">892 avis Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme public confirmé</span></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Meilleur tailoring & design</span></td>
+    </tr>
+
+    <!-- #2 Kickresume -->
+    <tr class="rank-2">
+      <td><div class="rn rn-2">2</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#FF5A5F;">Ki</div><div><div class="t-name">Kickresume</div><div class="t-type">CV & lettre IA (GPT-4)</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">16</div><div class="score-bar"><div class="score-fill" style="width:80%;background:#FF5A5F;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit limité</span><span class="prix-paid">Dès $4,50/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.6</span><span class="star-count">3 585+ avis Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme public confirmé</span></div></td>
+      <td class="c"><span class="badge b-gold">🥈 GPT-4, le plus complet</span></td>
+    </tr>
+
+    <!-- #3 Rezi -->
+    <tr class="rank-3">
+      <td><div class="rn rn-3">3</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#00B37E;">Re</div><div><div class="t-name">Rezi</div><div class="t-type">CV IA orienté ATS</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#00B37E;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (1 CV, export DOCX)</span><span class="prix-paid">$29/mois ou $149 à vie</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.8</span><span class="star-count">avis limités G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% (12 mois)</span><span class="aff-cond">Enterprise 70%</span><a class="aff-btn" href="https://partners.dub.co/rezi/login" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-silver">🎯 Spécialiste ATS pur</span></td>
+    </tr>
+
+    <!-- #4 Novoresume -->
+    <tr class="rank-4">
+      <td><div class="rn rn-4">4</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#2E5BFF;">No</div><div><div class="t-name">Novoresume</div><div class="t-type">CV IA templates + optimiseur</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">14</div><div class="score-bar"><div class="score-fill" style="width:70%;background:#2E5BFF;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit limité</span><span class="prix-paid">Dès $8,33/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.5</span><span class="star-count">1 400+ avis Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-blue">💰 Meilleur rapport qualité/prix</span></td>
+    </tr>
+
+    <!-- #5 Teal -->
+    <tr class="rank-5">
+      <td><div class="rn rn-5">5</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#0d9488;">Te</div><div><div class="t-name">Teal</div><div class="t-type">CV IA + suivi candidatures</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">13</div><div class="score-bar"><div class="score-fill" style="width:65%;background:#0d9488;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit généreux</span><span class="prix-paid">Teal+ $29/mois ou $179/an</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.3</span><span class="star-count">avis limités Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">Existant</span><span class="aff-cond">taux non communiqué</span><a class="aff-btn" href="https://www.tealhq.com/partner/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-blue">🆓 Meilleur plan gratuit + tracker</span></td>
+    </tr>
+
+    <!-- #6 VisualCV -->
+    <tr>
+      <td><div class="rn rn-n">6</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#2D6CDF;">VC</div><div><div class="t-name">VisualCV</div><div class="t-type">CV en ligne + analytics</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">13</div><div class="score-bar"><div class="score-fill" style="width:65%;background:#2D6CDF;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (filigrane)</span><span class="prix-paid">Dès $9,08/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.6</span><span class="star-count">118 avis Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% nouveau · 20% renouv.</span><span class="aff-cond">cookie 30j</span><a class="aff-btn" href="https://www.visualcv.com/affiliates/" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-ok">📊 Analytics & portfolio uniques</span></td>
+    </tr>
+
+    <!-- #7 Resume.io -->
+    <tr>
+      <td><div class="rn rn-n">7</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#5B4FE9;">Rio</div><div><div class="t-name">Resume.io</div><div class="t-type">CV IA grand public</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#5B4FE9;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Essai 7j payant</span><span class="prix-paid">~$24,95/mois après essai</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.2</span><span class="star-count">55 000+ avis Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% à vie</span><span class="aff-cond">cookie 30j</span><a class="aff-btn" href="https://resume.io/affiliates" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-warn">⚠️ Auto-abonnement peu clair</span></td>
+    </tr>
+
+    <!-- #8 Zety -->
+    <tr>
+      <td><div class="rn rn-n">8</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#FF6A39;">Ze</div><div><div class="t-name">Zety</div><div class="t-type">CV IA grand public</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-ats"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-design"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">1/5</div></td>
+      <td class="c"><div class="score-num">10</div><div class="score-bar"><div class="score-fill" style="width:50%;background:#FF6A39;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Essai $1,95/14j</span><span class="prix-paid">Puis $25,95/4 sem.</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.2</span><span class="star-count">11 600+ avis Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">$12 fixe / signup</span><span class="aff-cond">cookie 30j</span><a class="aff-btn" href="https://zety.com/affiliates" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-red">🚩 Évitez — facturation agressive</span></td>
+    </tr>
+
+  </tbody>
+</table>
+</div>
+
+<!-- Méthodologie scores -->
+<div class="methodo">
+  <strong>Méthodologie des scores /5 :</strong> Scores établis à partir de G2, Trustpilot, et retours Reddit (r/jobs, r/resumes, r/careerguidance), croisés avec les données de programme d'affiliation officielles quand elles existent (source : <em>affiliation_outils_ia_2026.html</em>, aucune entrée CV/candidature à ce jour — programmes vérifiés directement auprès de chaque éditeur en août 2026). Aucun score issu exclusivement de la page marketing de l'outil. Les notes G2 à faible volume d'avis sont signalées "avis limités" et complétées par Trustpilot.
+  <br><strong>5/5</strong> = référence de la catégorie sur ce critère · <strong>4/5</strong> = très bon, 1-2 points en retrait · <strong>3/5</strong> = correct avec lacunes notables · <strong>2/5</strong> = limité · <strong>1/5</strong> = insuffisant
+</div>
+
+
+<!-- SECTION : Ce que produisent les utilisateurs -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>📄 Ce que produisent les utilisateurs</h2></div>
+  <div class="sec-sub">6 usages incontournables en 2026 — CV corporate, ATS, lettre, suivi, portfolio, international</div>
+</div>
+
+<div class="ct-grid">
+
+  <div class="ct-card" style="border-color:#E84393">
+    <div class="ct-card-top" style="background:#fff0f7">
+      <h4 style="color:#E84393">👔 CV professionnel corporate / cadre</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#1B2A4A;color:#1B2A4A">Enhancv ★</span>
+        <span class="ct-tool-tag" style="border-color:#FF5A5F;color:#FF5A5F">Kickresume ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Mise en page premium adaptée aux postes de direction</li>
+      <li>Sections personnalisées (réalisations chiffrées, "achievements")</li>
+      <li>Export PDF haute fidélité pour candidatures spontanées</li>
+      <li>Personal branding cohérent avec LinkedIn</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#6C5CE7">
+    <div class="ct-card-top" style="background:#f5f3ff">
+      <h4 style="color:#6C5CE7">🎯 CV optimisé ATS / candidatures en volume</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#00B37E;color:#00B37E">Rezi ★</span>
+        <span class="ct-tool-tag" style="border-color:#2E5BFF;color:#2E5BFF">Novoresume ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Score de compatibilité contre Workday, Greenhouse, Taleo, iCIMS</li>
+      <li>Analyse des mots-clés manquants par offre ciblée</li>
+      <li>Templates minimalistes sans tableaux ni colonnes piégeuses</li>
+      <li>Versions multiples du même CV adaptées poste par poste</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#00B388">
+    <div class="ct-card-top" style="background:#f0faf5">
+      <h4 style="color:#00B388">✉️ Lettre de motivation générée par IA</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#FF5A5F;color:#FF5A5F">Kickresume ★</span>
+        <span class="ct-tool-tag" style="border-color:#1B2A4A;color:#1B2A4A">Enhancv ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Génération à partir de l'offre d'emploi collée dans l'outil</li>
+      <li>Ton ajustable (formel, direct, storytelling)</li>
+      <li>Reprise automatique des points forts du CV</li>
+      <li>Relecture et suggestions de reformulation</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#FF6B35">
+    <div class="ct-card-top" style="background:#fff5f0">
+      <h4 style="color:#FF6B35">🗂️ Suivi de candidatures & organisation</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#0d9488;color:#0d9488">Teal ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Pipeline de candidatures façon kanban (à postuler, en attente, entretien)</li>
+      <li>Extension navigateur pour sauvegarder une offre en un clic</li>
+      <li>Comparateur de mots-clés CV vs offre en temps réel</li>
+      <li>Relances et rappels de suivi automatisés</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#3B8BD4">
+    <div class="ct-card-top" style="background:#f0f5ff">
+      <h4 style="color:#3B8BD4">📊 CV en ligne trackable & portfolio</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#2D6CDF;color:#2D6CDF">VisualCV ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Lien de CV partageable avec suivi des ouvertures et du temps de lecture</li>
+      <li>Portfolio intégré pour profils créatifs ou techniques</li>
+      <li>Alertes quand un recruteur consulte le CV</li>
+      <li>Export PDF + version web toujours synchronisées</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#8D6E63">
+    <div class="ct-card-top" style="background:#fdf6f0">
+      <h4 style="color:#8D6E63">🌍 CV multilingue / candidature internationale</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#2E5BFF;color:#2E5BFF">Novoresume ★</span>
+        <span class="ct-tool-tag" style="border-color:#5B4FE9;color:#5B4FE9">Resume.io ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Formats adaptés aux normes locales (Europass, US letter, A4)</li>
+      <li>Interface disponible en plusieurs langues</li>
+      <li>Bibliothèque de modèles conformes aux standards de plusieurs pays</li>
+      <li>Traduction assistée des intitulés de poste</li>
+    </ul></div>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Recommandations par profil -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>🎯 Recommandations par profil</h2></div>
+  <div class="sec-sub">Quel outil choisir selon ta situation réelle ?</div>
+</div>
+
+<div class="profiles-grid">
+
+  <div class="prof-card">
+    <h4>📨 Candidat en recherche intensive, gros volume</h4>
+    <span class="prof-tool" style="background:#f0fdf9;border-color:#00B37E;color:#00B37E;">Rezi ★ Recommandé</span>
+    <span class="prof-tool">Novoresume (complément budget)</span>
+    <p class="prof-note">Seul outil qui teste explicitement contre Workday, Greenhouse, Taleo et iCIMS. Le Rezi Score sur 23 métriques évite de deviner pourquoi une candidature est rejetée par un filtre automatique.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>👔 Cadre / manager senior, poste premium</h4>
+    <span class="prof-tool" style="background:#f0f2f8;border-color:#1B2A4A;color:#1B2A4A;">Enhancv ★ Recommandé</span>
+    <p class="prof-note">Meilleur score design et tailoring dans l'étude 2026 menée sur 150 professionnels seniors. Le prix se justifie pour une candidature à fort enjeu, moins pour de la candidature en masse.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🎓 Jeune diplômé / première candidature</h4>
+    <span class="prof-tool" style="background:#fff0f0;border-color:#FF5A5F;color:#FF5A5F;">Kickresume ★ Recommandé</span>
+    <p class="prof-note">Génère des sections entières à partir du seul intitulé de poste, utile quand l'expérience à valoriser est mince. Vérifie chaque bullet généré : l'IA hallucine parfois des détails à corriger.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🗂️ Recherche longue, plusieurs candidatures en parallèle</h4>
+    <span class="prof-tool" style="background:#f0fdfa;border-color:#0d9488;color:#0d9488;">Teal ★ Recommandé</span>
+    <p class="prof-note">Le plan gratuit le plus généreux de la sélection pour construire un CV complet. La vraie valeur est le tracker de candidatures et l'extension navigateur, pas la génération IA en elle-même.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>💼 Freelance / consultant, CV partageable en ligne</h4>
+    <span class="prof-tool" style="background:#eef4ff;border-color:#2D6CDF;color:#2D6CDF;">VisualCV ★ Recommandé</span>
+    <p class="prof-note">Seul outil de la sélection avec analytics sur les consultations du CV et embed de portfolio. Utile pour savoir si une candidature a réellement été ouverte par le recruteur.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>💸 Budget serré, candidature ponctuelle</h4>
+    <span class="prof-tool" style="background:#eef1ff;border-color:#2E5BFF;color:#2E5BFF;">Novoresume ★ Recommandé</span>
+    <p class="prof-note">Dès $8,33/mois avec garantie satisfait ou remboursé 14 jours sur l'annuel. Évite Zety et son cycle d'essai à $1,95 qui bascule vite sur une facturation toutes les 4 semaines.</p>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Pépite & Red flags -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>💎 Pépite &amp; 🚩 Red flags</h2></div>
+</div>
+
+<div class="bottom-cards">
+
+  <div class="card card-gem">
+    <h3>💎 Pépite — VisualCV</h3>
+    <ul>
+      <li><strong>Analytics de consultation uniques :</strong> aucun autre outil de la sélection ne montre qui a ouvert le CV, combien de temps il a été consulté et quand — une donnée concrète pour savoir si une candidature est vraiment regardée ou juste archivée.</li>
+      <li><strong>Portfolio intégré :</strong> embed de projets et de liens directement dans le CV en ligne, un vrai plus pour les profils créatifs ou techniques que les générateurs purs (Rezi, Novoresume) ne proposent pas.</li>
+      <li><strong>Solide sans être hype :</strong> 4.6/5 sur Trustpilot (118 avis), moins connu qu'Enhancv ou Kickresume mais aucun signal d'alarme relevé, et un prix d'entrée à $9,08/mois qui reste dans la moyenne basse de la catégorie.</li>
+    </ul>
+  </div>
+
+  <div class="card card-red">
+    <h3>🚩 Red flags à connaître</h3>
+    <ul>
+      <li><strong>Zety — poursuivi en justice pour pratiques anticoncurrentielles :</strong> plainte antitrust fédérale déposée en avril 2026 (Rocket Resume v. BOLD) visant Zety, MyPerfectResume et LiveCareer, avec un schéma de facturation dénoncé : essai à $1,95/14 jours qui bascule sur $25,95 toutes les 4 semaines (soit 13 prélèvements par an), et un bouton d'annulation signalé comme peu réactif par plusieurs utilisateurs.</li>
+      <li><strong>Resume.io — auto-abonnement peu transparent :</strong> plainte la plus fréquente sur Trustpilot : passage automatique à ~$24,95/mois à l'issue de l'essai payant de 7 jours, sans rappel clair avant le prélèvement.</li>
+      <li><strong>Enhancv — essai hebdomadaire à reconduction automatique :</strong> le plan Pro Weekly à $24,99 se renouvelle automatiquement, et le plan gratuit plafonne à 12 éléments de section avec filigrane Enhancv sur l'export — à surveiller si le budget est serré.</li>
+      <li><strong>Rezi — bullets IA à retravailler systématiquement :</strong> plusieurs avis G2 décrivent un contenu généré qui ressemble à du copier-coller de fiche de poste générique, nécessitant une réécriture manuelle avant envoi.</li>
+    </ul>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Post social -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>📤 Post LinkedIn / Instagram — Prêt à publier</h2></div>
+  <div class="sec-sub">Copie-colle directement — adapte les emojis selon ta charte</div>
+</div>
+
+<div class="post-box">
+  <div class="post-label">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+    Post LinkedIn / Instagram
+  </div>
+  <button class="copy-btn" onclick="copyPost()">Copier</button>
+  <div class="post-content" id="post-text">J'ai comparé 8 générateurs de CV IA en 2026.
+Un des plus utilisés du marché fait l'objet d'une plainte antitrust fédérale.
+
+━━━━━━━━━━
+
+TOP 3 avec scores /20 :
+
+🥇 Enhancv — 16/20 → Meilleur design et tailoring, validé par 150 pros seniors testés.
+🥈 Kickresume — 16/20 → GPT-4, génère des sections entières depuis un simple intitulé de poste.
+🥉 Rezi — 15/20 → Le seul testé contre Workday, Greenhouse, Taleo et iCIMS.
+
+━━━━━━━━━━
+
+💎 LA PÉPITE : VisualCV
+
+Pendant que tout le monde se bat sur le design du CV,
+VisualCV répond à la vraie question : "est-ce que quelqu'un l'a lu ?"
+Analytics de consultation + portfolio intégré. $9,08/mois. 4.6/5 Trustpilot.
+
+━━━━━━━━━━
+
+🚩 RED FLAGS
+
+❌ Zety → Plainte antitrust fédérale (avril 2026), essai $1,95 qui bascule sur $25,95 toutes les 4 semaines
+❌ Resume.io → Auto-abonnement ~$25/mois après l'essai, peu de rappel avant prélèvement
+❌ Enhancv → Essai hebdo à reconduction auto, plan gratuit plafonné à 12 items + filigrane
+❌ Rezi → Bullets IA génériques, réécriture manuelle presque toujours nécessaire
+
+━━━━━━━━━━
+
+🎯 QUEL OUTIL SELON TON PROFIL
+
+📨 Candidature en masse, ATS strict → Rezi ($29/mois ou $149 à vie)
+👔 Poste cadre / premium → Enhancv (dès $13,33/mois)
+🎓 Premier CV, peu d'expérience → Kickresume (dès $4,50/mois)
+🗂️ Recherche longue, multi-candidatures → Teal (gratuit généreux)
+💸 Budget serré → Novoresume (dès $8,33/mois)
+
+━━━━━━━━━━
+
+Tu utilises lequel ? 👇
+Sauvegarde ce post — tu vas en avoir besoin au moment de choisir.
+
+#RechercheEmploi #CV #IA #JobSearch #CareerTips #OutilsIA #Recrutement</div>
+</div>
+
+</div><!-- /page -->
+
+<script>
+function copyPost() {
+  var text = document.getElementById('post-text').innerText;
+  navigator.clipboard.writeText(text).then(function() {
+    var btn = document.querySelector('.copy-btn');
+    btn.textContent = 'Copié ✓';
+    btn.style.background = '#111';
+    btn.style.color = '#fff';
+    btn.style.borderColor = '#111';
+    setTimeout(function() {
+      btn.textContent = 'Copier';
+      btn.style.background = '#fff';
+      btn.style.color = '#555';
+      btn.style.borderColor = '#ddd';
+    }, 2000);
+  });
+}
+</script>
+</body>
+</html>

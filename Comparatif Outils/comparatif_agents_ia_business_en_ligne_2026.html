@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatif Agents IA qui pilotent un business en ligne — 2026</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1080px; margin: 0 auto; }
+
+.header { margin-bottom: 20px; }
+.header h1 { font-size: 21px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.header p  { font-size: 13px; color: #666; }
+
+/* ── Encart de synthèse ── */
+.summary-box { background:#f7f7f5; border:1.5px solid #e0e0dc; border-radius:12px; padding:18px 20px; margin-bottom:24px; }
+.summary-box h3 { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:#666; margin-bottom:10px; }
+.summary-box ul { list-style:none; padding:0; }
+.summary-box li { font-size:14px; color:#333; line-height:1.65; padding:7px 0; border-bottom:1px solid rgba(0,0,0,.06); }
+.summary-box li:last-child { border-bottom:none; }
+.summary-box li strong { color:#111; }
+
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* ── Bandeau intrus ── */
+.intrus-banner { background:#fff8f8; border:1.5px solid #ffcdd2; border-radius:10px; padding:13px 16px; margin-bottom:20px; font-size:12.5px; color:#7f0000; line-height:1.6; }
+.intrus-banner strong { color:#b91c1c; }
+
+/* ── Section heading — big centered H1-style ── */
+.sec-heading { text-align:center; margin:36px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* ── Table ── */
+table { width:100%; border-collapse:collapse; font-size:12px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-au   { background:#6C5CE7; }
+.p-co   { background:#00B388; }
+.p-fa   { background:#FF6B35; }
+.p-pr   { background:#3B8BD4; }
+.p-off  { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:3px; }
+.score-fill { height:3px;border-radius:2px; }
+
+/* Prix cell */
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-nofree { display:inline-block;background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+/* Stars */
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap;letter-spacing:-.5px; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+/* Content pills */
+.ct { display:inline-block;font-size:9.5px;padding:2px 5px;border-radius:3px;margin:1px;color:#fff; }
+.ct-support   { background:#3B8BD4; }
+.ct-vente     { background:#E53935; }
+.ct-contenu   { background:#00B388; }
+.ct-recherche { background:#6C5CE7; }
+.ct-ops       { background:#8D6E63; }
+.ct-delegation{ background:#FF6B35; }
+
+/* Badge/Verdict */
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* ── Content type cards ── */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* ── Profiles ── */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:13px;color:#555;margin-top:7px;line-height:1.6; }
+
+/* ── Cards ── */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:13.5px;color:#444;padding:6px 0;line-height:1.6;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* ── Post ── */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.8;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+
+/* Source note */
+.src-note { font-size:10.5px; color:#999; margin-top:10px; line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="header">
+  <h1>Comparatif : Agents IA qui pilotent un business en ligne</h1>
+  <p>8 outils analysés · 4 critères · Autonomie d'exécution, couverture fonctionnelle, facilité de déploiement, prix solopreneur · Classement décroissant</p>
+</div>
+
+<div class="summary-box">
+  <h3>Points clés</h3>
+  <ul>
+    <li><strong>Top 3</strong> : Sintra AI (17/20) devant Lindy AI (15/20) et GoHighLevel AI Employee (14/20) — Sintra prend la tête grâce à ses 12 employés IA par rôle prêts à l'emploi (marketing, vente, support, ops) sans code, pensés pour un solopreneur qui porte trop de casquettes.</li>
+    <li><strong>Pépite</strong> : GoHighLevel AI Employee — peu pensé comme "agent IA" au premier abord, mais l'add-on à 97$/mois (Voix, Conversation, Avis, Contenu, Funnel) rentabilise son coût en 30 à 60 jours pour la plupart des agences et créateurs déjà sur la plateforme.</li>
+    <li><strong>Red flags</strong> : Genspark AI (1,7/5 sur Trustpilot, crédits facturés même sur tâches échouées), Manus AI (2,6/5 sur G2, plaintes de facturation surprise sur Reddit/Trustpilot), Artisan AI (280 à 660$/mois pour une IA qui ne peut pas tenir une conversation), Beam AI (990 à 3 990$/mois — hors budget pour une structure en ligne solo ou petite équipe).</li>
+  </ul>
+</div>
+
+<div class="tag-bar">
+  <div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Autonomie d'exécution /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#00B388"></div>Couverture fonctionnelle business /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>Facilité de déploiement /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix accessible solopreneur /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FFC107"></div>⭐ Avis clients vérifiés (G2 · Trustpilot)</div>
+</div>
+
+<div class="intrus-banner"><strong>Outils écartés :</strong> 11x AI (Alice) — AI SDR pur, budget entreprise (5 000 à 15 000$/mois), hors de portée pour une structure en ligne solo ou petite équipe. CrewAI, Relevance AI, n8n, LangGraph — frameworks d'orchestration pour développeurs, déjà comparés dans notre comparatif dédié aux plateformes d'agents IA : ce sont des briques à assembler soi-même, pas des employés IA prêts à l'emploi.</div>
+
+<table>
+  <thead>
+    <tr>
+      <th style="width:26px">#</th>
+      <th style="min-width:170px">Agent IA</th>
+      <th class="c" style="width:66px"><span style="color:#6C5CE7">●</span> Autonomie</th>
+      <th class="c" style="width:66px"><span style="color:#00B388">●</span> Couverture</th>
+      <th class="c" style="width:66px"><span style="color:#FF6B35">●</span> Déploiement</th>
+      <th class="c" style="width:66px"><span style="color:#3B8BD4">●</span> Prix</th>
+      <th class="c" style="width:56px">Score /20</th>
+      <th class="c" style="width:140px">Gratuit · Prix standard</th>
+      <th class="c" style="width:110px">⭐ Avis clients</th>
+      <th style="width:110px">Ce qu'il pilote</th>
+      <th class="c" style="width:130px">Verdict</th>
+    </tr>
+  </thead>
+  <tbody id="tb"></tbody>
+</table>
+
+<!-- SECTION : Ce que pilotent ces agents -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>🤖 Ce que ces agents pilotent réellement</h2>
+  </div>
+  <div class="sec-sub">Les 6 fonctions business déléguées, du support client au code</div>
+</div>
+
+<div class="ct-grid">
+  <div class="ct-card" style="border-color:#3B8BD4">
+    <div class="ct-card-top" style="background:#eef6fd">
+      <h4 style="color:#3B8BD4">☎️ Support client & prise de rendez-vous</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#3B8BD4;color:#3B8BD4">GoHighLevel ★</span>
+        <span class="ct-tool-tag" style="border-color:#3B8BD4;color:#3B8BD4">Sintra AI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Appels entrants qualifiés et routés sans réceptionniste</li>
+        <li>Réservation de rendez-vous en autonomie</li>
+        <li>Réponses aux avis clients générées automatiquement</li>
+        <li>Escalade vers un humain seulement si nécessaire</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#E53935">
+    <div class="ct-card-top" style="background:#fff5f5">
+      <h4 style="color:#E53935">📤 Prospection & vente sortante</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#E53935;color:#E53935">Artisan AI ★</span>
+        <span class="ct-tool-tag" style="border-color:#E53935;color:#E53935">Lindy AI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Emails de prospection envoyés en autonomie</li>
+        <li>Relances de leads sans intervention manuelle</li>
+        <li>Qualification et enrichissement de bases de contacts</li>
+        <li>Aucune vraie conversation multi-tours pour l'instant</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#00B388">
+    <div class="ct-card-top" style="background:#f0faf5">
+      <h4 style="color:#00B388">📝 Contenu & marketing automatisés</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">Sintra AI ★</span>
+        <span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">GoHighLevel ★</span>
+        <span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">Genspark AI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Rédaction et publication de contenu selon la charte</li>
+        <li>Funnels et pages de vente générés automatiquement</li>
+        <li>Base de connaissance partagée entre les rôles IA</li>
+        <li>Cohérence de ton d'un canal à l'autre</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#6C5CE7">
+    <div class="ct-card-top" style="background:#f5f3ff">
+      <h4 style="color:#6C5CE7">🔎 Recherche, code & livrables complexes</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">Manus AI ★</span>
+        <span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">ChatGPT Agent ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Navigation web réelle pour rassembler des données</li>
+        <li>Écriture et exécution de code de bout en bout</li>
+        <li>Livrable fini (rapport, site, fichier) depuis un seul prompt</li>
+        <li>Consommation de crédits à surveiller de près</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#8D6E63">
+    <div class="ct-card-top" style="background:#faf7f5">
+      <h4 style="color:#8D6E63">⚙️ Opérations internes & workflows multi-outils</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#8D6E63;color:#8D6E63">Lindy AI ★</span>
+        <span class="ct-tool-tag" style="border-color:#8D6E63;color:#8D6E63">Beam AI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Automatisations connectées à l'email, Slack, CRM</li>
+        <li>Traitement de documents et de processus répétitifs</li>
+        <li>Agents pré-configurés pour des tâches métier précises</li>
+        <li>Coût qui grimpe vite avec le volume traité</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ct-card" style="border-color:#FF6B35">
+    <div class="ct-card-top" style="background:#fff5f0">
+      <h4 style="color:#FF6B35">👥 Délégation multi-rôles façon équipe complète</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#FF6B35;color:#FF6B35">Sintra AI ★</span>
+        <span class="ct-tool-tag" style="border-color:#FF6B35;color:#FF6B35">Lindy AI ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body">
+      <ul>
+        <li>Un "employé IA" par fonction (marketing, vente, support...)</li>
+        <li>Mémoire et contexte partagés entre les rôles</li>
+        <li>Zéro embauche pour couvrir plusieurs métiers</li>
+        <li>Autonomie réelle encore inégale selon le rôle</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION : Profils -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>🎯 Recommandations par profil</h2>
+  </div>
+  <div class="sec-sub">Quel agent choisir selon ton business et ton budget</div>
+</div>
+<div class="profiles-grid">
+  <div class="prof-card">
+    <h4>Solopreneur qui porte trop de casquettes</h4>
+    <span class="prof-tool">Sintra AI ★★</span>
+    <div class="prof-note">12 employés IA prêts à l'emploi partageant la même base de connaissance. Le point de départ le plus rapide pour déléguer sans embaucher, avec un plafond de crédits à surveiller.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Créateur qui automatise emails, CRM et suivi de leads</h4>
+    <span class="prof-tool">Lindy AI ★★</span>
+    <div class="prof-note">Le plus orienté action réelle dans tes outils, pas seulement génération de texte. Facturé au crédit — reste rentable si les tâches sont simples et le volume prévisible.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Agence ou coach qui vend un service en ligne</h4>
+    <span class="prof-tool">GoHighLevel AI Employee ★★</span>
+    <div class="prof-note">Voix, chat, avis, contenu et funnels dans un seul add-on à 97$/mois, à condition d'être déjà sur GoHighLevel. Break-even atteint en 30 à 60 jours pour la plupart des utilisateurs.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Petite équipe qui veut un généraliste recherche + code</h4>
+    <span class="prof-tool">Manus AI ★★</span>
+    <div class="prof-note">Le plus capable pour des livrables complexes de bout en bout (recherche, code, rapport). Budgétez large : le système de crédits surprend régulièrement les utilisateurs payants.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Déjà abonné à ChatGPT, veut tester l'agentique sans nouvel outil</h4>
+    <span class="prof-tool">ChatGPT Agent ★★</span>
+    <div class="prof-note">Inclus dès le plan Plus à 20$/mois. Polyvalent mais pas pensé "employé métier" : il faut construire soi-même chaque rôle business à coups de prompts.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Créateur qui veut des livrables rapides (site, deck, image)</h4>
+    <span class="prof-tool">Genspark AI ★★</span>
+    <div class="prof-note">Rapide pour produire un premier jet. À utiliser en connaissance de cause : la note Trustpilot (1,7/5) reflète des plaintes répétées sur la facturation des crédits.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Équipe commerciale early-stage avec budget prospection dédié</h4>
+    <span class="prof-tool">Artisan AI ★★</span>
+    <div class="prof-note">Ava envoie des emails de prospection en volume, mais ne tient pas de vraie conversation. À réserver à une équipe qui a déjà un process de vente rodé, pas à un premier agent business.</div>
+  </div>
+  <div class="prof-card">
+    <h4>Structure avec des process complexes et un budget IT</h4>
+    <span class="prof-tool">Beam AI ★★</span>
+    <div class="prof-note">200+ agents pré-configurés pour des process lourds (conformité, facturation). Hors de portée budgétaire d'un business en ligne solo ou d'une petite équipe.</div>
+  </div>
+</div>
+
+<!-- SECTION : Pépite & Red flags -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>💎 La pépite &amp; 🚩 Les red flags</h2>
+  </div>
+  <div class="sec-sub">Ce que personne ne vous dit avant de choisir</div>
+</div>
+<div class="bottom-cards">
+  <div class="card card-gem">
+    <h3>💎 La pépite : GoHighLevel AI Employee</h3>
+    <ul>
+      <li><strong>Personne ne pense "agent IA" en premier, et c'est une erreur</strong> — les cinq outils (Voix, Conversation, Avis, Contenu, Funnel) automatisent 70 à 80% des appels entrants et qualifient les leads sans réceptionniste.</li>
+      <li><strong>ROI documenté par les utilisateurs eux-mêmes</strong> — l'add-on à 97$/mois est régulièrement rentabilisé en 30 à 60 jours, un délai rarement atteint par les agents "généralistes" du marché.</li>
+      <li>Nécessite déjà un abonnement GoHighLevel actif (dès 97$/mois) — le coût total n'est pas celui d'un outil isolé, mais reste imbattable pour une agence qui gère déjà ses clients dessus.</li>
+    </ul>
+  </div>
+  <div class="card card-red">
+    <h3>🚩 Red flags à surveiller</h3>
+    <ul>
+      <li><strong>Genspark AI</strong> — 1,7/5 sur Trustpilot (112 avis, 84% à 1 étoile) ; crédits facturés même sur des tâches échouées, sessions "illimitées" plafonnées à 5h en pratique.</li>
+      <li><strong>Manus AI</strong> — seulement 2,6/5 sur G2 (échantillon réduit, 4 avis) ; plaintes récurrentes de facturation surprise sur Reddit et Trustpilot, certaines tâches consommant 900 crédits d'un coup.</li>
+      <li><strong>Artisan AI</strong> — 280 à 660$/mois pour une IA qui envoie des emails mais ne tient pas de conversation ni n'adapte son ton aux réponses ; un commentaire Reddit la décrit comme "du Mad Libs avec un logo".</li>
+      <li><strong>Beam AI</strong> — 990 à 3 990$/mois, agents sur devis dès 10 000$ ; hors budget pour une structure en ligne solo ou une petite équipe, malgré une vraie puissance d'automatisation (81 à 93%).</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SECTION : Post -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner">
+    <h2>✍️ Post LinkedIn / Instagram — prêt à copier-coller</h2>
+  </div>
+  <div class="sec-sub">Personnalise l'intro si besoin, le reste est prêt à publier</div>
+</div>
+<div class="post-box">
+  <div class="post-label">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="#0077B5"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    Post copier-coller
+  </div>
+  <button class="copy-btn" onclick="copyPost()">Copier</button>
+  <div class="post-content" id="post-text">🤖 J'ai comparé 8 agents IA qui promettent de piloter ton business en ligne à ta place.
+Voici ce que j'aurais aimé savoir avant de sortir la carte bancaire.
+
+━━━━━━━━━━━━━━━━━━
+🏆 LE TOP 3 (classement sur 20)
+━━━━━━━━━━━━━━━━━━
+
+🥇 Sintra AI (17/20) — 12 employés IA par rôle, prêts à l'emploi
+→ Marketing, vente, support, ops : un rôle IA dédié par fonction
+→ Base de connaissance partagée entre tous les rôles
+→ Dès 39$/mois (1 rôle), 97$/mois pour l'équipe complète
+
+🥈 Lindy AI (15/20) — le plus orienté action réelle
+→ Agit dans tes outils (email, CRM, Slack), pas juste du texte
+→ Facturé au crédit, reste dans le budget si les tâches sont simples
+
+🥉 GoHighLevel AI Employee (14/20) — le meilleur ROI pour les agences
+→ Voix, chat, avis, contenu et funnels dans un seul add-on
+→ 97$/mois, rentabilisé en 30 à 60 jours pour la plupart des utilisateurs
+
+━━━━━━━━━━━━
+💎 LA PÉPITE
+━━━━━━━━━━━━
+
+🔄 GoHighLevel AI Employee — personne n'y pense en premier
+→ ROI documenté par les utilisateurs eux-mêmes
+→ Nécessite un abonnement GoHighLevel actif en plus
+
+━━━━━━━━━━━━━━━━━━━━
+🚩 CE QU'IL FAUT SURVEILLER
+━━━━━━━━━━━━━━━━━━━━
+
+❌ Genspark AI → 1,7/5 sur Trustpilot, crédits facturés sur tâches échouées.
+❌ Manus AI → facturation surprise récurrente, 900 crédits pour une seule tâche.
+❌ Artisan AI → 280 à 660$/mois pour une IA qui ne tient pas de conversation.
+❌ Beam AI → 990 à 3 990$/mois, hors budget solopreneur.
+
+━━━━━━━━━━━━━━━━━━━━━━
+💡 MA STACK IDÉALE PAR PROFIL
+━━━━━━━━━━━━━━━━━━━━━━
+
+🧑‍💻 Solopreneur multi-casquettes → Sintra AI
+📬 Automatiser emails/CRM/leads → Lindy AI
+🏢 Agence, funnels et RDV → GoHighLevel AI Employee
+🔎 Recherche + code + livrables → Manus AI (budget large)
+💬 Déjà sur ChatGPT → ChatGPT Agent
+
+Le vrai game changer ?
+Ce n'est pas l'outil avec le pitch le plus spectaculaire sur X. C'est celui qui agit réellement dans tes outils sans exploser ta facture au bout de deux semaines.
+
+Sauvegardez ce post 🔖 et taguez quelqu'un qui envisage de "remplacer son équipe" par une IA sans avoir lu les avis Trustpilot 👇
+
+#AgentsIA #IABusiness #Automatisation #Entrepreneuriat #BusinessEnLigne #IA2026</div>
+</div>
+
+<div class="src-note">Scores basés sur les avis vérifiés G2 et Trustpilot (2026) ainsi que les pages de tarification officielles de chaque outil, consultées en août 2026. Manus AI (4 avis G2) et Beam AI (15 avis agrégés) reposent sur des échantillons réduits — notés avec prudence. Les prix et systèmes de crédits évoluent régulièrement, vérifiez toujours la page officielle avant de vous engager.</div>
+
+</div>
+
+<script>
+const tools = [
+  { rank:1, name:"Sintra AI", type:"12 employés IA par rôle · Solopreneurs", au:3,co:5,fa:5,pr:4, free:"❌ Pas de gratuit permanent", paid:"39$/mois (1 rôle) → 97$/mois (12 rôles)", stars:4.5, starsN:"8 593 avis", src:"Trustpilot", content:["contenu","delegation"], badge:"b-gold", verdict:"🥇 Le plus complet pour piloter seul", color:"#EC4899", letter:"Si", rc:"rank-1", rn:"rn-1" },
+  { rank:2, name:"Lindy AI", type:"Agents IA no-code sur-mesure", au:5,co:4,fa:3,pr:3, free:"⏱ Essai gratuit 7 jours", paid:"Plus 49,99$/mois", stars:4.9, starsN:"170 avis", src:"G2", content:["vente","ops","delegation"], badge:"b-gold", verdict:"🥇 Le plus autonome et flexible", color:"#6C5CE7", letter:"Li", rc:"rank-2", rn:"rn-2" },
+  { rank:3, name:"GoHighLevel AI Employee", type:"Voix + chat + avis + funnel · Agences", au:4,co:4,fa:3,pr:3, free:"❌ Add-on payant uniquement", paid:"97$/mois (+ abonnement GHL actif)", stars:4.2, starsN:"3 600+ avis", src:"G2", content:["support","contenu"], badge:"b-silver", verdict:"🥉 Meilleur ROI agences", color:"#1565C0", letter:"GH", rc:"rank-3", rn:"rn-3" },
+  { rank:4, name:"Manus AI", type:"Agent généraliste : recherche, code, livrables", au:5,co:3,fa:4,pr:2, free:"✅ Gratuit (crédits limités)", paid:"Standard 20$/mois (4 000 crédits)", stars:2.6, starsN:"4 avis (échantillon réduit)", src:"G2", content:["recherche"], badge:"b-blue", verdict:"💪 Capable, facturation à surveiller", color:"#0F766E", letter:"Ma", rc:"rank-4", rn:"rn-4" },
+  { rank:5, name:"ChatGPT Agent", type:"Agent généraliste OpenAI · Navigateur + code", au:3,co:2,fa:5,pr:4, free:"⏱ Aperçu limité (Free/Go)", paid:"Inclus dès Plus 20$/mois", stars:4.7, starsN:"2 000+ avis (produit global)", src:"G2", content:["recherche"], badge:"b-ok", verdict:"✓ Polyvalent, pas un employé dédié", color:"#10A37F", letter:"GPT", rc:"rank-5", rn:"rn-5" },
+  { rank:6, name:"Genspark AI", type:"Super agent : sites, decks, images", au:4,co:3,fa:4,pr:1, free:"✅ Essai gratuit limité", paid:"Plus 24,99$/mois", stars:1.7, starsN:"112 avis", src:"Trustpilot", content:["contenu"], badge:"b-warn", verdict:"⚠️ Buzz fort, avis très négatifs", color:"#F97316", letter:"Ge", rc:"", rn:"rn-n" },
+  { rank:7, name:"Beam AI", type:"Agents IA pré-configurés · Processus entreprise", au:5,co:3,fa:2,pr:1, free:"❌ Aucun gratuit, devis requis", paid:"Dès 990$/mois (Agent S)", stars:4.3, starsN:"15 avis (échantillon réduit, 86% satisfaction)", src:"G2/Capterra", content:["ops"], badge:"b-warn", verdict:"⚠️ Puissant mais hors budget solopreneur", color:"#92400E", letter:"Be", rc:"", rn:"rn-n" },
+  { rank:8, name:"Artisan AI", type:"Ava, IA BDR · Prospection email sortante", au:3,co:2,fa:2,pr:2, free:"❌ Aucun plan gratuit", paid:"Intern 280$/mois", stars:3.9, starsN:"22 avis", src:"G2", content:["vente"], badge:"b-red", verdict:"❌ Cher pour une autonomie limitée", color:"#B91C1C", letter:"Ar", rc:"", rn:"rn-n" },
+];
+
+const ctLabels = { support:"Support & RDV", vente:"Vente sortante", contenu:"Contenu & marketing", recherche:"Recherche & code", ops:"Ops internes", delegation:"Délégation multi-rôles" };
+const ctColors = { support:"ct-support", vente:"ct-vente", contenu:"ct-contenu", recherche:"ct-recherche", ops:"ct-ops", delegation:"ct-delegation" };
+const scoreColors = { 'b-gold':'#FFC107','b-silver':'#4CAF50','b-blue':'#2196F3','b-ok':'#9e9e9e','b-warn':'#FF9800','b-red':'#F44336' };
+
+function pips(n, cls) {
+  let h = '<div class="pip-row">';
+  for(let i=1;i<=5;i++) h += `<div class="pip ${i<=n ? cls : 'p-off'}"></div>`;
+  return h + '</div>';
+}
+
+function renderStars(v) {
+  let s = '';
+  for(let i=1;i<=5;i++){
+    if(i <= Math.floor(v)) s += '★';
+    else if(v - Math.floor(v) >= 0.5 && i === Math.ceil(v)) s += '★';
+    else s += '☆';
+  }
+  return s;
+}
+
+function logoSvg(t) {
+  const fs = t.letter.length > 2 ? 8 : t.letter.length === 2 ? 11 : 13;
+  return `<div class="logo-box" style="background:${t.color}"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="${fs}" font-weight="700" font-family="-apple-system,sans-serif">${t.letter}</text></svg></div>`;
+}
+
+const tbody = document.getElementById('tb');
+tools.forEach(t => {
+  const total = t.au + t.co + t.fa + t.pr;
+  const pct = Math.round((total/20)*100);
+  const fc = scoreColors[t.badge] || '#ccc';
+  const ctHtml = (t.content||[]).map(k=>`<span class="ct ${ctColors[k]}">${ctLabels[k]}</span>`).join('');
+  const freeCls = t.free.startsWith('❌') ? 'prix-nofree' : 'prix-free';
+  const tr = document.createElement('tr');
+  if(t.rc) tr.className = t.rc;
+  tr.innerHTML = `
+    <td><div class="rn ${t.rn}">${t.rank}</div></td>
+    <td><div class="logo-cell">${logoSvg(t)}<div><div class="t-name">${t.name}</div><div class="t-type">${t.type}</div></div></div></td>
+    <td class="c">${pips(t.au,'p-au')}</td>
+    <td class="c">${pips(t.co,'p-co')}</td>
+    <td class="c">${pips(t.fa,'p-fa')}</td>
+    <td class="c">${pips(t.pr,'p-pr')}</td>
+    <td><div class="score-num">${total}</div><div class="score-bar"><div class="score-fill" style="width:${pct}%;background:${fc}"></div></div></td>
+    <td><div class="prix-wrap"><span class="${freeCls}">${t.free}</span><span class="prix-paid">${t.paid}</span></div></td>
+    <td><div class="stars-wrap"><span class="star-icons">${renderStars(t.stars)}</span><span class="star-score">${t.stars}</span><span class="star-count">${t.starsN} · ${t.src}</span></div></td>
+    <td>${ctHtml}</td>
+    <td class="c"><span class="badge ${t.badge}">${t.verdict}</span></td>
+  `;
+  tbody.appendChild(tr);
+});
+
+function copyPost() {
+  const txt = document.getElementById('post-text').innerText;
+  navigator.clipboard.writeText(txt).then(() => {
+    const btn = document.querySelector('.copy-btn');
+    btn.textContent = '✓ Copié !';
+    btn.style.background='#111'; btn.style.color='#fff';
+    setTimeout(()=>{ btn.textContent='Copier'; btn.style.background='#fff'; btn.style.color='#555'; }, 2000);
+  });
+}
+</script>
+</body>
+</html>

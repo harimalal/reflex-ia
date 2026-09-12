@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatif Outils Automatisation No-Code / Low-Code 2026 — avec programmes d'affiliation</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1120px; margin: 0 auto; }
+
+.header { margin-bottom: 14px; }
+.header h1 { font-size: 22px; font-weight: 700; color: #111; margin-bottom: 5px; letter-spacing: -.02em; }
+.header p  { font-size: 13px; color: #666; }
+
+/* Bandeau intrus */
+.intrus-banner { background:#fff5f5; border:1.5px solid #ffcdd2; border-radius:10px; padding:12px 16px; margin-bottom:20px; font-size:12px; color:#7f0000; }
+.intrus-banner strong { color:#c62828; }
+.intrus-banner ul { margin-top:6px; padding-left:16px; }
+.intrus-banner ul li { margin-bottom:3px; }
+
+/* Tag bar */
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* Section heading */
+.sec-heading { text-align:center; margin:38px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* Table */
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:1080px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:700;color:#fff; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-facil { background:#6C5CE7; }
+.p-power { background:#E84393; }
+.p-ia    { background:#FF6B35; }
+.p-prix  { background:#3B8BD4; }
+.p-off   { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:4px; }
+.score-fill { height:3px;border-radius:2px; }
+
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+.aff-wrap { text-align:center; }
+.aff-comm { display:block; font-size:10.5px; color:#333; font-weight:600; }
+.aff-cond { display:block; font-size:9.5px; color:#999; margin-top:1px; }
+.aff-btn { display:inline-block; margin-top:5px; background:#111; color:#fff !important; text-decoration:none; font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+.aff-btn:hover { background:#333; }
+.aff-none { display:block; font-size:10.5px; color:#aaa; font-style:italic; }
+
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* Content type cards */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* Profiles */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* Cards Pépite / Red flags */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* Méthodologie */
+.methodo { background:#f7f7f5;border-radius:10px;padding:14px 16px;margin-top:28px;font-size:11px;color:#666;line-height:1.7; }
+.methodo strong { color:#333; }
+
+/* Post social */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative;margin-top:0; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.85;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+
+@media (max-width: 720px) { .profiles-grid { grid-template-columns:1fr 1fr; } .ct-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Comparatif : Outils d'Automatisation No-Code &amp; Low-Code en 2026</h1>
+  <p>7 outils analysés · 4 critères · Programmes d'affiliation vérifiés · Classement décroissant par score</p>
+</div>
+
+<!-- BANDEAU INTRUS -->
+<div class="intrus-banner">
+  <strong>⚠️ 2 outils retirés de cette comparaison (hors périmètre)</strong>
+  <ul>
+    <li><strong>GetResponse</strong> — plateforme d'email marketing avec automatisation intégrée, pas un outil d'automatisation de workflows inter-applications (iPaaS). Sa place est dans la catégorie CRM &amp; Marketing IA, pas ici.</li>
+    <li><strong>Lindy AI</strong> — agent IA autonome ("employé IA") à raisonnement orienté objectif, pas un outil de workflow trigger-action classique comme les 7 outils comparés ici. Sa place est dans la catégorie Chatbot &amp; Agents IA.</li>
+  </ul>
+</div>
+
+<!-- TAG BAR critères -->
+<div class="tag-bar">
+  <div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Facilité no-code /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#E84393"></div>Puissance &amp; flexibilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>IA &amp; agents natifs /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix / Accessibilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FFC107"></div>⭐ Avis vérifiés G2 · Capterra · Reddit</div>
+</div>
+
+<!-- TABLE -->
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th style="width:26px">#</th>
+      <th style="min-width:150px">Outil</th>
+      <th class="c" style="width:60px"><span style="color:#6C5CE7">●</span> Facilité</th>
+      <th class="c" style="width:60px"><span style="color:#E84393">●</span> Puissance</th>
+      <th class="c" style="width:60px"><span style="color:#FF6B35">●</span> IA</th>
+      <th class="c" style="width:60px"><span style="color:#3B8BD4">●</span> Prix</th>
+      <th class="c" style="width:56px">Score /20</th>
+      <th class="c" style="width:130px">Gratuit · Prix</th>
+      <th class="c" style="width:95px">⭐ Avis</th>
+      <th class="c" style="width:140px">🔗 Programme d'affiliation</th>
+      <th class="c" style="width:130px">À retenir</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <!-- #1 Make.com -->
+    <tr class="rank-1">
+      <td><div class="rn rn-1">1</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#6D00CC;">Mk</div><div><div class="t-name">Make.com</div><div class="t-type">Automatisation visuelle · ex-Integromat</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">17</div><div class="score-bar"><div class="score-fill" style="width:85%;background:#6D00CC;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Free 1 000 ops/mois</span><span class="prix-paid">Core dès $9/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.6</span><span class="star-count">270+ avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">35% récurrent</span><span class="aff-cond">12 mois · seuil $100</span><a class="aff-btn" href="https://www.make.com/en/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Meilleur équilibre puissance/prix</span></td>
+    </tr>
+
+    <!-- #2 n8n -->
+    <tr class="rank-2">
+      <td><div class="rn rn-2">2</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#EA4B71;font-size:8px;">n8n</div><div><div class="t-name">n8n</div><div class="t-type">Automation open-source · self-hosted</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="score-num">17</div><div class="score-bar"><div class="score-fill" style="width:85%;background:#EA4B71;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Self-hosted gratuit</span><span class="prix-paid">Cloud dès €20/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.7</span><span class="star-count">280+ avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% récurrent</span><span class="aff-cond">12 mois · Cloud only · cookie 90j</span><a class="aff-btn" href="https://n8n.io/affiliates/" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Le plus flexible (profil technique)</span></td>
+    </tr>
+
+    <!-- #3 Relay.app -->
+    <tr class="rank-3">
+      <td><div class="rn rn-3">3</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#1B72D8;">Re</div><div><div class="t-name">Relay.app</div><div class="t-type">Automatisation AI-native + validation humaine</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">16</div><div class="score-bar"><div class="score-fill" style="width:80%;background:#1B72D8;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Free plan</span><span class="prix-paid">Pro $19/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.9</span><span class="star-count">71 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-silver">🌟 UX la plus intuitive</span></td>
+    </tr>
+
+    <!-- #4 Zapier -->
+    <tr class="rank-4">
+      <td><div class="rn rn-4">4</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#FF4A00;">Za</div><div><div class="t-name">Zapier</div><div class="t-type">#1 automation · 8 000+ apps</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#FF4A00;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Free 100 tâches/mois</span><span class="prix-paid">Pro dès $19,99/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.5</span><span class="star-count">1 800+ avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">Pas de programme public</span><span class="aff-cond">Solution Partner (agences) seulement</span><a class="aff-btn" href="https://zapier.com/l/solution-partner" target="_blank" rel="noopener">→ Partenaire</a></div></td>
+      <td class="c"><span class="badge b-blue">🏆 Référence du marché</span></td>
+    </tr>
+
+    <!-- #5 Activepieces -->
+    <tr class="rank-5">
+      <td><div class="rn rn-5">5</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#0D9488;">Ap</div><div><div class="t-name">Activepieces</div><div class="t-type">Alternative Zapier open-source</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#0D9488;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">10 flows actifs gratuits</span><span class="prix-paid">$5/flow actif/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.8</span><span class="star-count">142 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-blue">💰 Alternative Zapier économique</span></td>
+    </tr>
+
+    <!-- #6 Gumloop -->
+    <tr>
+      <td><div class="rn rn-n">6</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#F59E0B;">Gl</div><div><div class="t-name">Gumloop</div><div class="t-type">Automatisation AI-first · pipelines contenu</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">14</div><div class="score-bar"><div class="score-fill" style="width:70%;background:#F59E0B;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Free 5k crédits/mois</span><span class="prix-paid">Pro dès $37/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.8</span><span class="star-count">6 avis G2 (récent)</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-ok">🤖 Niche IA contenu/recherche</span></td>
+    </tr>
+
+    <!-- #7 Pabbly Connect -->
+    <tr>
+      <td><div class="rn rn-n">7</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#00A651;">Pb</div><div><div class="t-name">Pabbly Connect</div><div class="t-type">Automatisation budget · lifetime deal</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-facil"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-power"></span><span class="pip p-power"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">1/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="score-num">11</div><div class="score-bar"><div class="score-fill" style="width:55%;background:#00A651;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Free limité</span><span class="prix-paid">Dès $16/mois ou lifetime $249+</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.4</span><span class="star-count">20 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% récurrent / 20% lifetime</span><span class="aff-cond">cookie 365j</span><a class="aff-btn" href="https://www.pabbly.com/affiliates/" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-warn">⚠️ Budget only, logique limitée</span></td>
+    </tr>
+
+  </tbody>
+</table>
+</div>
+
+<!-- Méthodologie scores -->
+<div class="methodo">
+  <strong>Méthodologie des scores /5 :</strong> Scores établis à partir de G2, Capterra, et retours Reddit (r/nocode, r/automation, r/SaaS, r/aiagents), croisés avec les données de programme d'affiliation officielles (source : <em>affiliation_outils_ia_2026.html</em>, mai 2026). Aucun score issu exclusivement de la page marketing de l'outil.
+  <br><strong>5/5</strong> = référence de la catégorie sur ce critère · <strong>4/5</strong> = très bon, 1-2 points en retrait · <strong>3/5</strong> = correct avec lacunes notables · <strong>2/5</strong> = limité · <strong>1/5</strong> = insuffisant
+</div>
+
+
+<!-- SECTION : Ce que construisent les utilisateurs -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>⚙️ Ce que construisent les utilisateurs</h2></div>
+  <div class="sec-sub">6 usages incontournables en 2026 — sync de données, alertes, IA, validation, dev, onboarding</div>
+</div>
+
+<div class="ct-grid">
+
+  <div class="ct-card" style="border-color:#6C5CE7">
+    <div class="ct-card-top" style="background:#f5f3ff">
+      <h4 style="color:#6C5CE7">🔗 Synchronisation de données entre outils SaaS</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#6D00CC;color:#6D00CC">Make.com ★</span>
+        <span class="ct-tool-tag" style="border-color:#FF4A00;color:#FF4A00">Zapier ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>CRM ↔ Google Sheets ↔ facturation synchronisés en continu</li>
+      <li>Formulaires web → base de données ou CRM sans code</li>
+      <li>E-commerce ↔ outil comptable, stocks mis à jour en temps réel</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#E84393">
+    <div class="ct-card-top" style="background:#fff0f7">
+      <h4 style="color:#E84393">🔔 Notifications &amp; alertes automatisées</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#0D9488;color:#0D9488">Activepieces ★</span>
+        <span class="ct-tool-tag" style="border-color:#00A651;color:#00A651">Pabbly Connect ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Alertes Slack/email sur événements métier (paiement, ticket, stock bas)</li>
+      <li>Rappels automatiques d'équipe sur deadlines</li>
+      <li>Monitoring simple de formulaires ou de boîtes mail</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#FF6B35">
+    <div class="ct-card-top" style="background:#fff5f0">
+      <h4 style="color:#FF6B35">🤖 Pipelines IA de contenu &amp; recherche</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#F59E0B;color:#F59E0B">Gumloop ★</span>
+        <span class="ct-tool-tag" style="border-color:#EA4B71;color:#EA4B71">n8n ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Briefs SEO générés automatiquement à partir de mots-clés</li>
+      <li>Veille concurrentielle : scraping + résumé IA quotidien</li>
+      <li>Enrichissement de leads via LLM avant envoi au CRM</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#3B8BD4">
+    <div class="ct-card-top" style="background:#f0f5ff">
+      <h4 style="color:#3B8BD4">✅ Workflows avec validation humaine</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#1B72D8;color:#1B72D8">Relay.app ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Approbation d'achats ou de notes de frais avant exécution</li>
+      <li>Revue de contenu marketing avant publication automatique</li>
+      <li>Escalade finance/RH avec étape de validation manuelle intégrée</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#546E7A">
+    <div class="ct-card-top" style="background:#f3f5f6">
+      <h4 style="color:#546E7A">🛠️ Automatisations techniques avancées</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#EA4B71;color:#EA4B71">n8n ★</span>
+        <span class="ct-tool-tag" style="border-color:#6D00CC;color:#6D00CC">Make.com ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Appels API custom non couverts par un connecteur natif</li>
+      <li>Étapes de code JavaScript/Python insérées dans le workflow</li>
+      <li>Environnements dev/staging/prod séparés avec versioning</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#00B388">
+    <div class="ct-card-top" style="background:#f0faf5">
+      <h4 style="color:#00B388">📋 Onboarding client &amp; gestion de leads</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#FF4A00;color:#FF4A00">Zapier ★</span>
+        <span class="ct-tool-tag" style="border-color:#0D9488;color:#0D9488">Activepieces ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Capture formulaire → CRM avec attribution automatique</li>
+      <li>Séquences de bienvenue déclenchées par inscription</li>
+      <li>Qualification et scoring de leads sans intervention manuelle</li>
+    </ul></div>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Recommandations par profil -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>🎯 Recommandations par profil</h2></div>
+  <div class="sec-sub">Quel outil choisir selon ton contexte réel ?</div>
+</div>
+
+<div class="profiles-grid">
+
+  <div class="prof-card">
+    <h4>👤 Solo / non-technique</h4>
+    <span class="prof-tool" style="background:#fff0e8;border-color:#FF4A00;color:#FF4A00;">Zapier ★ Recommandé</span>
+    <span class="prof-tool">Relay.app (alternative simple)</span>
+    <p class="prof-note">Le plus simple à prendre en main, la doc la plus complète. Surveille ta consommation de tâches : la facture grimpe vite passé quelques automatisations à plusieurs étapes.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🏢 PME, workflows complexes</h4>
+    <span class="prof-tool" style="background:#f5edff;border-color:#6D00CC;color:#6D00CC;">Make.com ★ Recommandé</span>
+    <p class="prof-note">Routers, itérateurs, branches conditionnelles avancées, à 60% moins cher que Zapier à volume comparable. Le meilleur choix par défaut pour la majorité des équipes.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>👨‍💻 Équipe technique / développeurs</h4>
+    <span class="prof-tool" style="background:#fdeef1;border-color:#EA4B71;color:#EA4B71;">n8n ★ Recommandé</span>
+    <p class="prof-note">Self-hosted, code JS/Python natif, coût quasi nul à grande échelle. Exige de la compétence DevOps (Docker, Postgres) — pas pour les non-techniques.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>💰 Budget très serré / migration Zapier</h4>
+    <span class="prof-tool" style="background:#e8f7f4;border-color:#0D9488;color:#0D9488;">Activepieces ★ Recommandé</span>
+    <span class="prof-tool">Pabbly Connect (alternative)</span>
+    <p class="prof-note">$5/flow actif en exécutions illimitées, ou édition self-hosted gratuite. Bibliothèque d'intégrations plus réduite (680+) que Zapier ou Make — vérifie tes apps critiques avant de migrer.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>✅ RevOps / RH / Finance avec approbations</h4>
+    <span class="prof-tool" style="background:#e8f2ff;border-color:#1B72D8;color:#1B72D8;">Relay.app ★ Recommandé</span>
+    <p class="prof-note">Étapes d'approbation et de saisie manuelle intégrées nativement — pas besoin de bricoler une automatisation "tout ou rien" pour garder le contrôle humain sur les décisions sensibles.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>📊 Marketing / SEO — pipelines IA</h4>
+    <span class="prof-tool" style="background:#fff6e8;border-color:#F59E0B;color:#F59E0B;">Gumloop ★ Recommandé</span>
+    <p class="prof-note">Pensé dès le départ pour les pipelines de contenu et de recherche pilotés par IA. Ne remplace pas un iPaaS généraliste — encore jeune, seulement 6 avis G2 à ce jour.</p>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Pépite & Red flags -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>💎 Pépite &amp; 🚩 Red flags</h2></div>
+</div>
+
+<div class="bottom-cards">
+
+  <div class="card card-gem">
+    <h3>💎 Pépite — Relay.app</h3>
+    <ul>
+      <li><strong>Validation humaine native, pas bricolée :</strong> Zapier, Make et n8n peuvent simuler des étapes d'approbation avec des webhooks et des délais manuels, mais Relay.app les intègre nativement dans le builder — approbation, saisie manuelle, escalade, sans configuration exotique.</li>
+      <li><strong>4.9/5 sur G2, 71 avis, et pourtant méconnu :</strong> ce n'est pas un petit outil douteux — c'est le mieux noté des 7 comparés ici, avec un usage réel documenté en RevOps, RH et Finance.</li>
+      <li><strong>AI-native dès la conception, pas ajouté après coup :</strong> contrairement à Zapier dont les fonctions IA sont qualifiées de "bolted on" par les utilisateurs, Relay a construit son moteur en pensant l'IA comme partenaire de décision, pas comme gadget marketing.</li>
+    </ul>
+  </div>
+
+  <div class="card card-red">
+    <h3>🚩 Red flags à connaître</h3>
+    <ul>
+      <li><strong>Zapier — la facturation à la tâche punit les workflows multi-étapes :</strong> un workflow à 8 étapes traitant 100 leads/jour consomme 24 000 tâches/mois. Des utilisateurs rapportent des factures dépassant $800/mois pour des automatisations qui coûteraient une fraction de ce prix sur Make ou n8n.</li>
+      <li><strong>n8n self-hosted — "gratuit" ne veut pas dire "sans effort" :</strong> Docker, Postgres, Redis, mises à jour de sécurité et monitoring sont à ta charge. Des CVE ont été documentées sur des instances self-hosted en 2025-2026. Sans compétence DevOps, la version Cloud payante est le choix réaliste.</li>
+      <li><strong>Gumloop — hors de son terrain, ce n'est plus pertinent :</strong> excellent sur les pipelines de contenu et de recherche pilotés par IA, mais ce n'est pas un remplaçant généraliste de Zapier ou Make. Seulement 6 avis G2 à ce jour — trop tôt pour juger sa fiabilité à long terme.</li>
+      <li><strong>Pabbly Connect — le prix est imbattable, la logique ne suit pas :</strong> dès qu'un workflow demande plusieurs conditions imbriquées ou une logique avancée, les utilisateurs G2 signalent des blocages. Reste correct pour des automatisations simples et linéaires, pas au-delà.</li>
+    </ul>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Post social -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>📤 Post LinkedIn / Instagram — Prêt à publier</h2></div>
+  <div class="sec-sub">Copie-colle directement — adapte les emojis selon ta charte</div>
+</div>
+
+<div class="post-box">
+  <div class="post-label">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+    Post LinkedIn / Instagram
+  </div>
+  <button class="copy-btn" onclick="copyPost()">Copier</button>
+  <div class="post-content" id="post-text">J'ai comparé 7 outils d'automatisation no-code en 2026 (Zapier, Make, n8n et les alternatives).
+Voici ce qui change vraiment cette année.
+
+━━━━━━━━━━
+
+TOP 3 avec scores /20 :
+
+🥇 Make.com — 17/20 → Le meilleur équilibre puissance/prix. Canvas visuel + branching avancé.
+🥈 n8n — 17/20 → Le plus flexible, mais réservé aux profils techniques (self-host = DevOps).
+🥉 Relay.app — 16/20 → UX ultra intuitive, workflows avec validation humaine intégrée.
+
+━━━━━━━━━━
+
+💎 LA PÉPITE : Relay.app
+
+Pendant que tout le monde se bat sur Zapier vs Make vs n8n,
+Relay.app fait un truc qu'aucun des trois ne fait aussi bien :
+des étapes d'approbation humaine natives dans le workflow.
+4.9/5 sur G2 (71 avis). $19/mois. Encore largement sous-radar.
+
+━━━━━━━━━━
+
+🚩 RED FLAGS
+
+❌ Zapier sans surveillance → Facture à la tâche. 8 étapes × 100 leads/jour = 24 000 tâches/mois. Certains paient $800+/mois.
+❌ n8n self-hosted "gratuit" → Gratuit en licence, pas en temps. Docker, Postgres, patchs de sécu : c'est toi le DevOps.
+❌ Gumloop hors de son terrain → Très bon sur les pipelines IA contenu/recherche, pas un remplaçant généraliste. Seulement 6 avis G2.
+❌ Pabbly Connect pour du complexe → Prix imbattable, mais craque dès que la logique conditionnelle se complique.
+
+━━━━━━━━━━
+
+🎯 QUEL OUTIL SELON TON PROFIL
+
+👤 Solo non-technique → Zapier (simple, surveille tes tâches)
+🏢 PME, workflows complexes → Make.com (dès $9/mois)
+👨‍💻 Équipe dev / technique → n8n (self-hosted, coût quasi nul à l'échelle)
+✅ RevOps / RH / Finance → Relay.app (validation humaine intégrée)
+💰 Budget serré → Activepieces ($5/flow, exécutions illimitées)
+
+━━━━━━━━━━
+
+Tu utilises lequel ? 👇
+Sauvegarde ce post — tu vas en avoir besoin au moment de choisir.
+
+#Automatisation #NoCode #IA #Zapier #Make #n8n #OutilsIA</div>
+</div>
+
+</div><!-- /page -->
+
+<script>
+function copyPost() {
+  var text = document.getElementById('post-text').innerText;
+  navigator.clipboard.writeText(text).then(function() {
+    var btn = document.querySelector('.copy-btn');
+    btn.textContent = 'Copié ✓';
+    btn.style.background = '#111';
+    btn.style.color = '#fff';
+    btn.style.borderColor = '#111';
+    setTimeout(function() {
+      btn.textContent = 'Copier';
+      btn.style.background = '#fff';
+      btn.style.color = '#555';
+      btn.style.borderColor = '#ddd';
+    }, 2000);
+  });
+}
+</script>
+</body>
+</html>

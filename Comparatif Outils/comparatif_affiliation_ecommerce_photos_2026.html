@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatif Outils IA Photos Produit & Visuels E-commerce 2026 — avec programmes d'affiliation</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1120px; margin: 0 auto; }
+
+.header { margin-bottom: 14px; }
+.header h1 { font-size: 22px; font-weight: 700; color: #111; margin-bottom: 5px; letter-spacing: -.02em; }
+.header p  { font-size: 13px; color: #666; }
+
+/* Tag bar */
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* Section heading */
+.sec-heading { text-align:center; margin:38px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* Table */
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:1080px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:700;color:#fff; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-qual  { background:#6C5CE7; }
+.p-ia    { background:#E84393; }
+.p-batch { background:#FF6B35; }
+.p-prix  { background:#3B8BD4; }
+.p-off   { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:4px; }
+.score-fill { height:3px;border-radius:2px; }
+
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+.aff-wrap { text-align:center; }
+.aff-comm { display:block; font-size:10.5px; color:#333; font-weight:600; }
+.aff-cond { display:block; font-size:9.5px; color:#999; margin-top:1px; }
+.aff-btn { display:inline-block; margin-top:5px; background:#111; color:#fff !important; text-decoration:none; font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+.aff-btn:hover { background:#333; }
+.aff-none { font-size:10.5px; color:#999; font-style:italic; }
+
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* Content type cards */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* Profiles */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* Cards Pépite / Red flags */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* Méthodologie */
+.methodo { background:#f7f7f5;border-radius:10px;padding:14px 16px;margin-top:28px;font-size:11px;color:#666;line-height:1.7; }
+.methodo strong { color:#333; }
+
+/* Post social */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative;margin-top:0; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.85;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Comparatif : Outils IA pour Photos Produit & Visuels E-commerce en 2026</h1>
+  <p>8 outils analysés · 4 critères · Programmes d'affiliation vérifiés · Classement décroissant par score</p>
+</div>
+
+<!-- TAG BAR critères -->
+<div class="tag-bar">
+  <div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Qualité & réalisme du rendu /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#E84393"></div>Fonctions IA avancées /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>Batch & automatisation /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix / Accessibilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FFC107"></div>⭐ Avis vérifiés G2 · Trustpilot · Shopify · Product Hunt</div>
+</div>
+
+<!-- TABLE -->
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th style="width:26px">#</th>
+      <th style="min-width:150px">Outil</th>
+      <th class="c" style="width:60px"><span style="color:#6C5CE7">●</span> Rendu</th>
+      <th class="c" style="width:60px"><span style="color:#E84393">●</span> IA</th>
+      <th class="c" style="width:60px"><span style="color:#FF6B35">●</span> Batch</th>
+      <th class="c" style="width:60px"><span style="color:#3B8BD4">●</span> Prix</th>
+      <th class="c" style="width:56px">Score /20</th>
+      <th class="c" style="width:130px">Gratuit · Prix</th>
+      <th class="c" style="width:110px">⭐ Avis</th>
+      <th class="c" style="width:140px">🔗 Programme d'affiliation</th>
+      <th class="c" style="width:150px">À retenir</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <!-- #1 Photoroom -->
+    <tr class="rank-1">
+      <td><div class="rn rn-1">1</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#5B4FE8;">PR</div><div><div class="t-name">Photoroom</div><div class="t-type">Éditeur photo produit tout-en-un</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="score-num">17</div><div class="score-bar"><div class="score-fill" style="width:85%;background:#FFC107;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (filigrane)</span><span class="prix-paid">Pro dès $5-7,50/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.3</span><span class="star-count">18 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20% récurrent</span><span class="aff-cond">cookie 30j · via Awin</span><a class="aff-btn" href="https://www.photoroom.com/affiliates" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Best généraliste mobile</span></td>
+    </tr>
+
+    <!-- #2 Claid.ai -->
+    <tr class="rank-2">
+      <td><div class="rn rn-2">2</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#0F9D78;">CL</div><div><div class="t-name">Claid.ai</div><div class="t-type">Automatisation catalogue & API</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">17</div><div class="score-bar"><div class="score-fill" style="width:85%;background:#FFC107;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Essai limité</span><span class="prix-paid">Essentials $9/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.5</span><span class="star-count">1 avis G2 (faible)</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% récurrent</span><span class="aff-cond">cookie 60j · min $20</span><a class="aff-btn" href="https://claid.ai/affiliate-program" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Catalogues volumineux & API</span></td>
+    </tr>
+
+    <!-- #3 Nightjar -->
+    <tr class="rank-3">
+      <td><div class="rn rn-3">3</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#2B2E4A;">NJ</div><div><div class="t-name">Nightjar</div><div class="t-type">Photographie catalogue premium</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">16</div><div class="score-bar"><div class="score-fill" style="width:80%;background:#4CAF50;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Pas de palier gratuit</span><span class="prix-paid">Dès $0,12/image</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★☆☆</span><span class="star-score">3.0</span><span class="star-count">2 avis Shopify (faible)</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-silver">🏆 Qualité catalogue premium</span></td>
+    </tr>
+
+    <!-- #4 AutoRetouch -->
+    <tr class="rank-4">
+      <td><div class="rn rn-4">4</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#E8590C;">AR</div><div><div class="t-name">AutoRetouch</div><div class="t-type">Retouche mode & marketplace</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#2196F3;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Pas de palier gratuit</span><span class="prix-paid">Dès €0,07-0,25/image (min. 10k/an)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.3</span><span class="star-count">18 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-blue">⚙️ Référence workflows mode</span></td>
+    </tr>
+
+    <!-- #5 Pixelcut -->
+    <tr class="rank-5">
+      <td><div class="rn rn-5">5</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#FF6B4A;">PX</div><div><div class="t-name">Pixelcut</div><div class="t-type">Éditeur photo mobile IA</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#2196F3;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit sans filigrane (limité)</span><span class="prix-paid">Pro $9,99/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★☆☆☆</span><span class="star-score">1.7</span><span class="star-count">69 avis Trustpilot</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30% 1ère année</span><span class="aff-cond">cookie 60j</span><a class="aff-btn" href="https://www.pixelcut.ai/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-warn">⚠️ Puissant, confiance à vérifier</span></td>
+    </tr>
+
+    <!-- #6 Flair AI -->
+    <tr>
+      <td><div class="rn rn-n">6</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#EC4899;">FL</div><div><div class="t-name">Flair AI</div><div class="t-type">Scènes produit génératives</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="score-num">14</div><div class="score-bar"><div class="score-fill" style="width:70%;background:#9e9e9e;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">5 images gratuites</span><span class="prix-paid">Pro $8/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.5</span><span class="star-count">1 avis G2 (faible)</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20% récurrent</span><span class="aff-cond">par client payant</span><a class="aff-btn" href="https://flair-ai-1.getrewardful.com/signup" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-ok">✨ Créatif, fidélité variable</span></td>
+    </tr>
+
+    <!-- #7 Remove.bg -->
+    <tr>
+      <td><div class="rn rn-n">7</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#06B6D4;">bg</div><div><div class="t-name">Remove.bg</div><div class="t-type">Détourage IA spécialisé</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">14</div><div class="score-bar"><div class="score-fill" style="width:70%;background:#9e9e9e;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (basse résolution)</span><span class="prix-paid">Dès €3 (pay-as-you-go)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.4</span><span class="star-count">29 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">15% récurrent</span><span class="aff-cond">cookie 30j · plafond $100</span><a class="aff-btn" href="https://www.remove.bg/affiliate/info" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-ok">🔲 Détourage fiable, rien d'autre</span></td>
+    </tr>
+
+    <!-- #8 Pebblely -->
+    <tr>
+      <td><div class="rn rn-n">8</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#6C8EFF;">PB</div><div><div class="t-name">Pebblely</div><div class="t-type">Fonds IA pour petits catalogues</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-qual"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-ia"></span><span class="pip p-ia"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-batch"></span><span class="pip p-batch"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#FF9800;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">40 images gratuites/mois</span><span class="prix-paid">Basic $19/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.2</span><span class="star-count">5 avis Product Hunt (faible)</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-warn">⚠️ Limité au-delà de 50 SKU</span></td>
+    </tr>
+
+  </tbody>
+</table>
+</div>
+
+<!-- Méthodologie scores -->
+<div class="methodo">
+  <strong>Méthodologie des scores /5 :</strong> Scores établis à partir de G2, Capterra, Trustpilot, Shopify App Store et Product Hunt (selon la présence de chaque outil sur ces plateformes), croisés avec les retours Reddit (r/ecommerce, r/shopify, r/EtsySellers) et les pages pricing officielles. Catégorie absente de <em>affiliation_outils_ia_2026.html</em> — chaque programme d'affiliation a été vérifié individuellement en recherche directe (août 2026). Aucun score issu exclusivement de la page marketing de l'outil.
+  <br><strong>Note sur les échantillons d'avis :</strong> cette catégorie est récente et beaucoup plus niche que les précédentes — plusieurs outils affichent un nombre d'avis vérifiés très faible (Claid.ai, Flair AI : 1 avis G2 ; Nightjar : 2 avis ; Pebblely : 5 avis). Ces chiffres sont indiqués tels quels plutôt que masqués, avec la mention "(faible)" quand l'échantillon est trop réduit pour être pleinement représentatif.
+  <br><strong>5/5</strong> = référence de la catégorie sur ce critère · <strong>4/5</strong> = très bon, 1-2 points en retrait · <strong>3/5</strong> = correct avec lacunes notables · <strong>2/5</strong> = limité · <strong>1/5</strong> = insuffisant
+</div>
+
+
+<!-- SECTION : Ce que produisent les utilisateurs -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>📦 Ce que produisent les vendeurs e-commerce</h2></div>
+  <div class="sec-sub">6 usages incontournables en 2026 — du détourage catalogue à la retouche mode</div>
+</div>
+
+<div class="ct-grid">
+
+  <div class="ct-card" style="border-color:#6C5CE7">
+    <div class="ct-card-top" style="background:#f5f3ff">
+      <h4 style="color:#6C5CE7">🔲 Détourage & fond blanc catalogue</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#5B4FE8;color:#5B4FE8">Photoroom ★</span>
+        <span class="ct-tool-tag" style="border-color:#06B6D4;color:#06B6D4">Remove.bg ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Fond blanc/transparent conforme Amazon, Etsy, eBay en un clic</li>
+      <li>Traitement par lot de centaines de SKU</li>
+      <li>Export multi-format (PNG, WebP, specs marketplace)</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#E84393">
+    <div class="ct-card-top" style="background:#fff0f7">
+      <h4 style="color:#E84393">🎨 Mises en scène lifestyle générées par IA</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#EC4899;color:#EC4899">Flair AI ★</span>
+        <span class="ct-tool-tag" style="border-color:#6C8EFF;color:#6C8EFF">Pebblely ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Produit placé dans un décor généré par simple prompt texte</li>
+      <li>Variations de scènes pour tests A/B publicitaires</li>
+      <li>Alternative directe au shooting lifestyle traditionnel</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#00B388">
+    <div class="ct-card-top" style="background:#f0faf5">
+      <h4 style="color:#00B388">🏭 Catalogues volumineux & API</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#0F9D78;color:#0F9D78">Claid.ai ★</span>
+        <span class="ct-tool-tag" style="border-color:#2B2E4A;color:#2B2E4A">Nightjar ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Traitement de milliers de SKU via API</li>
+      <li>Cohérence visuelle garantie sur tout le catalogue</li>
+      <li>Intégration directe aux flux e-commerce (Shopify, PIM)</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#FF6B35">
+    <div class="ct-card-top" style="background:#fff5f0">
+      <h4 style="color:#FF6B35">👗 Retouche mode & ghost mannequin</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#E8590C;color:#E8590C">AutoRetouch ★</span>
+        <span class="ct-tool-tag" style="border-color:#FF6B4A;color:#FF6B4A">Pixelcut ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Effet mannequin fantôme sans mannequin physique</li>
+      <li>Retouche peau et tissu automatisée</li>
+      <li>Adaptation multi-marketplace en un seul run</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#3B8BD4">
+    <div class="ct-card-top" style="background:#f0f5ff">
+      <h4 style="color:#3B8BD4">📱 Visuels marketplace multi-canal</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#FF6B4A;color:#FF6B4A">Pixelcut ★</span>
+        <span class="ct-tool-tag" style="border-color:#5B4FE8;color:#5B4FE8">Photoroom ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Formats calibrés Amazon, eBay, Etsy, Shopify</li>
+      <li>Brand kit appliqué automatiquement sur toute la gamme</li>
+      <li>Édition mobile pensée pour le vendeur solo</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#8D6E63">
+    <div class="ct-card-top" style="background:#fdf6f0">
+      <h4 style="color:#8D6E63">✨ Upscaling & finitions qualité studio</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#2B2E4A;color:#2B2E4A">Nightjar ★</span>
+        <span class="ct-tool-tag" style="border-color:#0F9D78;color:#0F9D78">Claid.ai ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Correction colorimétrique et éclairage automatisées</li>
+      <li>Upscale haute résolution pour le zoom produit</li>
+      <li>Recettes réutilisables pour une cohérence photo après photo</li>
+    </ul></div>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Recommandations par profil -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>🎯 Recommandations par profil</h2></div>
+  <div class="sec-sub">Quel outil choisir selon ta situation réelle ?</div>
+</div>
+
+<div class="profiles-grid">
+
+  <div class="prof-card">
+    <h4>📱 Vendeur solo mobile-first (Etsy, Depop, Vinted)</h4>
+    <span class="prof-tool" style="background:#eeecff;border-color:#5B4FE8;color:#5B4FE8;">Photoroom ★ Recommandé</span>
+    <p class="prof-note">Free tier généreux, appli mobile aboutie, détourage instantané depuis le téléphone. Vérifie bien les conditions d'abonnement avant de passer au plan payant.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🌱 Petite boutique Shopify qui démarre</h4>
+    <span class="prof-tool" style="background:#eef2ff;border-color:#6C8EFF;color:#6C8EFF;">Pebblely ★ Recommandé</span>
+    <p class="prof-note">40 images gratuites/mois, aucune carte bancaire requise pour tester. Change d'outil dès que le catalogue dépasse 50 SKU — la qualité des rendus se dégrade nettement.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>👗 Marque mode avec catalogue volumineux</h4>
+    <span class="prof-tool" style="background:#fff1e6;border-color:#E8590C;color:#E8590C;">AutoRetouch ★ Recommandé</span>
+    <span class="prof-tool">Pixelcut (ghost mannequin complémentaire)</span>
+    <p class="prof-note">Ghost mannequin et retouche peau natifs, jusqu'à 100 images éditées simultanément. Le prix par image se justifie dès un volume mensuel conséquent.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🛒 Vendeur multi-marketplace (Amazon + eBay + Etsy)</h4>
+    <span class="prof-tool" style="background:#fff0ec;border-color:#FF6B4A;color:#FF6B4A;">Pixelcut ★ Recommandé</span>
+    <p class="prof-note">Virtual try-on, AI shadows, formats calibrés par marketplace. Lis attentivement les conditions d'essai avant de payer à l'année — plusieurs témoignages signalent des engagements non annoncés clairement.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🎬 Marque DTC qui veut du contenu lifestyle créatif</h4>
+    <span class="prof-tool" style="background:#fdf0f6;border-color:#EC4899;color:#EC4899;">Flair AI ★ Recommandé</span>
+    <p class="prof-note">Scènes générées par texte dès $8/mois. Prévoir des retouches manuelles sur les produits complexes ou aux surfaces réfléchissantes — la fidélité au produit source varie.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🏢 Retailer avec catalogue 1000+ SKU et besoin de cohérence</h4>
+    <span class="prof-tool" style="background:#eceef5;border-color:#2B2E4A;color:#2B2E4A;">Nightjar ★ Recommandé</span>
+    <span class="prof-tool">Claid.ai (alternative API)</span>
+    <p class="prof-note">Rendu le plus fidèle de la sélection (logos, textures préservés), tarification au volume dégressive dès 100 000 images/mois. Pas de palier gratuit pour tester.</p>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Pépite & Red flags -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>💎 Pépite &amp; 🚩 Red flags</h2></div>
+</div>
+
+<div class="bottom-cards">
+
+  <div class="card card-gem">
+    <h3>💎 Pépite — AutoRetouch</h3>
+    <ul>
+      <li><strong>Seul outil avec un vrai ghost mannequin + retouche peau natifs :</strong> pendant que Photoroom, Pixelcut et Pebblely misent sur le détourage et les décors génératifs, AutoRetouch cible spécifiquement la mode — un usage que les outils grand public gèrent mal ou pas du tout.</li>
+      <li><strong>Capacité batch au niveau de Claid/Nightjar, largement sous-médiatisé :</strong> jusqu'à 100 images éditées simultanément avec API, sans figurer dans la majorité des classements grand public dominés par les marques consumer (Photoroom, Pixelcut).</li>
+      <li><strong>4.3/5 sur 18 avis G2, aucun signal d'alarme :</strong> contrairement à la moitié de cette sélection (Photoroom, Pixelcut, Claid), pas d'écart suspect entre les plateformes d'avis ni de plainte récurrente sur la facturation.</li>
+    </ul>
+  </div>
+
+  <div class="card card-red">
+    <h3>🚩 Red flags à connaître</h3>
+    <ul>
+      <li><strong>Photoroom — écart énorme entre plateformes d'avis :</strong> 4.3/5 sur G2 (18 avis) contre une majorité d'avis 1 étoile sur Trustpilot (241 avis) : facturation contestée après essai gratuit, désabonnement compliqué, support quasi injoignable selon de nombreux témoignages récents.</li>
+      <li><strong>Pixelcut — TrustScore de 1,7/5 sur 69 avis Trustpilot (81% à 1 étoile) :</strong> malgré des fonctions IA parmi les plus avancées de la sélection (ghost mannequin, virtual try-on), plusieurs utilisateurs rapportent un essai de 3 jours qui bascule sur un engagement annuel non annoncé clairement ($60-100) et des refus de remboursement.</li>
+      <li><strong>Claid.ai — un seul avis vérifié sur G2 à ce jour :</strong> échantillon bien trop faible pour trancher malgré le positionnement "enterprise-grade" ; le système de crédits devient par ailleurs restrictif dès qu'on multiplie scènes générées et variations produit.</li>
+      <li><strong>Pebblely — qualité qui chute nettement au-delà de 50 SKU :</strong> parfait pour tester le concept sur un petit catalogue, mais pas pensé pour accompagner une boutique en croissance réelle.</li>
+    </ul>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Post social -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>📤 Post LinkedIn / Instagram — Prêt à publier</h2></div>
+  <div class="sec-sub">Copie-colle directement — adapte les emojis selon ta charte</div>
+</div>
+
+<div class="post-box">
+  <div class="post-label">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+    Post LinkedIn / Instagram
+  </div>
+  <button class="copy-btn" onclick="copyPost()">Copier</button>
+  <div class="post-content" id="post-text">J'ai comparé 8 outils IA de photos produit & visuels e-commerce en 2026.
+Deux d'entre eux ont un écart énorme entre leur note G2 et leur note Trustpilot.
+
+━━━━━━━━━━
+
+TOP 3 avec scores /20 :
+
+🥇 Photoroom — 17/20 → Le plus complet pour un vendeur mobile-first. Dès $5/mois.
+🥈 Claid.ai — 17/20 → Automatisation catalogue et API pour du volume. $9/mois.
+🥉 Nightjar — 16/20 → La meilleure fidélité de rendu, mais pas de palier gratuit.
+
+━━━━━━━━━━
+
+💎 LA PÉPITE : AutoRetouch
+
+Pendant que tout le monde compare Photoroom et Pixelcut,
+AutoRetouch fait le seul truc qu'aucun des deux ne fait bien :
+ghost mannequin + retouche peau natifs, pensés pour la mode.
+100 images éditées en simultané. 4.3/5 sur G2, zéro signal d'alarme.
+
+━━━━━━━━━━
+
+🚩 RED FLAGS
+
+❌ Photoroom → 4.3/5 sur G2 (18 avis) mais majorité d'avis 1 étoile sur Trustpilot (241 avis) : facturation et désabonnement contestés
+❌ Pixelcut → TrustScore 1,7/5 sur 69 avis : essai 3 jours qui bascule sur un engagement annuel non annoncé
+❌ Claid.ai → un seul avis vérifié sur G2, système de crédits restrictif à l'usage
+❌ Pebblely → qualité qui chute au-delà de 50 SKU, pas fait pour un catalogue en croissance
+
+━━━━━━━━━━
+
+🎯 QUEL OUTIL SELON TON PROFIL
+
+📱 Vendeur solo Etsy/Depop → Photoroom ($5-7,50/mois)
+🌱 Petite boutique qui démarre → Pebblely (gratuit jusqu'à 40 images/mois)
+👗 Marque mode, gros catalogue → AutoRetouch (ghost mannequin natif)
+🛒 Multi-marketplace → Pixelcut (vérifier les conditions d'abonnement avant de payer)
+🏢 Retailer 1000+ SKU → Nightjar (cohérence catalogue, pas de free tier)
+
+━━━━━━━━━━
+
+Tu utilises lequel ? 👇
+Sauvegarde ce post — tu vas en avoir besoin au moment de choisir.
+
+#Ecommerce #IA #OutilsIA #ProductPhotography #Shopify #VenteEnLigne #MarketingDigital</div>
+</div>
+
+</div><!-- /page -->
+
+<script>
+function copyPost() {
+  var text = document.getElementById('post-text').innerText;
+  navigator.clipboard.writeText(text).then(function() {
+    var btn = document.querySelector('.copy-btn');
+    btn.textContent = 'Copié ✓';
+    btn.style.background = '#111';
+    btn.style.color = '#fff';
+    btn.style.borderColor = '#111';
+    setTimeout(function() {
+      btn.textContent = 'Copier';
+      btn.style.background = '#fff';
+      btn.style.color = '#555';
+      btn.style.borderColor = '#ddd';
+    }, 2000);
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparatif Outils IA Notes de Réunion & Transcription 2026 — avec programmes d'affiliation</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1120px; margin: 0 auto; }
+
+.header { margin-bottom: 14px; }
+.header h1 { font-size: 22px; font-weight: 700; color: #111; margin-bottom: 5px; letter-spacing: -.02em; }
+.header p  { font-size: 13px; color: #666; }
+
+/* Tag bar */
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* Section heading */
+.sec-heading { text-align:center; margin:38px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* Table */
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:1080px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;font-weight:700;color:#fff; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-prec { background:#E84393; }
+.p-int  { background:#6C5CE7; }
+.p-feat { background:#FF6B35; }
+.p-prix { background:#3B8BD4; }
+.p-off  { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:4px; }
+.score-fill { height:3px;border-radius:2px; }
+
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+.aff-wrap { text-align:center; }
+.aff-comm { display:block; font-size:10.5px; color:#333; font-weight:600; }
+.aff-cond { display:block; font-size:9.5px; color:#999; margin-top:1px; }
+.aff-btn { display:inline-block; margin-top:5px; background:#111; color:#fff !important; text-decoration:none; font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap; }
+.aff-btn:hover { background:#333; }
+.aff-none { display:inline-block; margin-top:5px; background:#f5f5f3; color:#888; font-size:10px; font-weight:600; padding:4px 10px; border-radius:20px; white-space:nowrap; border:1px solid #ddd; }
+
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* Content type cards */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* Profiles */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* Cards Pépite / Red flags */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* Méthodologie */
+.methodo { background:#f7f7f5;border-radius:10px;padding:14px 16px;margin-top:28px;font-size:11px;color:#666;line-height:1.7; }
+.methodo strong { color:#333; }
+
+/* Post social */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative;margin-top:0; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.85;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+
+@media (max-width: 900px) { .ct-grid, .profiles-grid { grid-template-columns:1fr 1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Comparatif : Outils IA de Notes de Réunion & Transcription en 2026</h1>
+  <p>8 outils analysés · 4 critères · Programmes d'affiliation vérifiés · Classement décroissant par score</p>
+</div>
+
+<!-- TAG BAR critères -->
+<div class="tag-bar">
+  <div class="tag"><div class="tag-dot" style="background:#E84393"></div>Précision transcription & résumés IA /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Intégrations & workflow /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>Fonctionnalités avancées /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix / Accessibilité /5</div>
+  <div class="tag"><div class="tag-dot" style="background:#FFC107"></div>⭐ Avis vérifiés G2 · Capterra · Reddit</div>
+</div>
+
+<!-- TABLE -->
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr>
+      <th style="width:26px">#</th>
+      <th style="min-width:150px">Outil</th>
+      <th class="c" style="width:60px"><span style="color:#E84393">●</span> Précision</th>
+      <th class="c" style="width:60px"><span style="color:#6C5CE7">●</span> Intégrations</th>
+      <th class="c" style="width:60px"><span style="color:#FF6B35">●</span> Fonctions</th>
+      <th class="c" style="width:60px"><span style="color:#3B8BD4">●</span> Prix</th>
+      <th class="c" style="width:56px">Score /20</th>
+      <th class="c" style="width:120px">Gratuit · Prix</th>
+      <th class="c" style="width:95px">⭐ Avis</th>
+      <th class="c" style="width:140px">🔗 Programme d'affiliation</th>
+      <th class="c" style="width:130px">À retenir</th>
+    </tr>
+  </thead>
+  <tbody>
+
+    <!-- #1 Fathom -->
+    <tr class="rank-1">
+      <td><div class="rn rn-1">1</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#6C5CE7;">Fa</div><div><div class="t-name">Fathom</div><div class="t-type">Notes de réunion IA</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="score-num">18</div><div class="score-bar"><div class="score-fill" style="width:90%;background:#FFC107;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit à vie</span><span class="prix-paid">Premium $19/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">5.0</span><span class="star-count">6 900+ avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20%</span><span class="aff-cond">1ère année</span><a class="aff-btn" href="https://www.fathom.ai/partner-programs" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Meilleur gratuit du marché</span></td>
+    </tr>
+
+    <!-- #2 Fireflies.ai -->
+    <tr class="rank-2">
+      <td><div class="rn rn-2">2</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#FF7A00;">FF</div><div><div class="t-name">Fireflies.ai</div><div class="t-type">Transcription + intelligence commerciale</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">18</div><div class="score-bar"><div class="score-fill" style="width:90%;background:#FFC107;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit limité</span><span class="prix-paid">Pro $10/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.7</span><span class="star-count">746 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">10–30%</span><span class="aff-cond">12 mois · cookie 90j</span><a class="aff-btn" href="https://fireflies.ai/partnership/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-gold">🥇 Leader CRM & sales intelligence</span></td>
+    </tr>
+
+    <!-- #3 Fellow -->
+    <tr class="rank-3">
+      <td><div class="rn rn-3">3</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#00B388;">Fe</div><div><div class="t-name">Fellow</div><div class="t-type">Agendas + notes + suivi d'actions</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">5/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">16</div><div class="score-bar"><div class="score-fill" style="width:80%;background:#4CAF50;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit limité</span><span class="prix-paid">Team $7/mois/utilisateur</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.7</span><span class="star-count">2 384 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">$50 fixe</span><span class="aff-cond">one-shot · Ambassador, sur candidature</span><a class="aff-btn" href="https://fellow.ai/partners/ambassadors" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-silver">🏆 Cycle de vie complet réunion</span></td>
+    </tr>
+
+    <!-- #4 Grain -->
+    <tr class="rank-4">
+      <td><div class="rn rn-4">4</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#D4A017;">Gr</div><div><div class="t-name">Grain</div><div class="t-type">Deal intelligence customer-facing</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#2196F3;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit 1 poste</span><span class="prix-paid">Starter dès $15/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.6</span><span class="star-count">299 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-none">Pas de programme connu</span></div></td>
+      <td class="c"><span class="badge b-blue">📊 Deal intelligence équipes CS/Sales</span></td>
+    </tr>
+
+    <!-- #5 tl;dv -->
+    <tr class="rank-5">
+      <td><div class="rn rn-5">5</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#1B72D8;">tl</div><div><div class="t-name">tl;dv</div><div class="t-type">Enregistrement + conformité enterprise</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#2196F3;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit limité</span><span class="prix-paid">Pro $18/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.7</span><span class="star-count">489 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">25%</span><span class="aff-cond">récurrent · sans limite précisée</span><a class="aff-btn" href="https://tldv.io/partner-programs/" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-blue">🔒 Conformité enterprise, bot/sans-bot</span></td>
+    </tr>
+
+    <!-- #6 MeetGeek -->
+    <tr>
+      <td><div class="rn rn-n">6</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#EF5DA8;">MG</div><div><div class="t-name">MeetGeek</div><div class="t-type">Notetaker généraliste économique</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="score-num">14</div><div class="score-bar"><div class="score-fill" style="width:70%;background:#9e9e9e;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit 5h/mois</span><span class="prix-paid">Pro $9,99/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.6</span><span class="star-count">478 avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">30%</span><span class="aff-cond">récurrent · 12 mois</span><a class="aff-btn" href="https://meetgeek.ai/partner" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-ok">💰 Alternative économique correcte</span></td>
+    </tr>
+
+    <!-- #7 Granola -->
+    <tr>
+      <td><div class="rn rn-n">7</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#C9A66B;">Gn</div><div><div class="t-name">Granola</div><div class="t-type">Notetaker individuel sans bot</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#FF9800;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit (25 notes)</span><span class="prix-paid">Business $14/mois</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">5.0</span><span class="star-count">6 000+ avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">$20 fixe</span><span class="aff-cond">one-shot · par réunion validée</span><a class="aff-btn" href="https://partners.dub.co/granola" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-warn">⚠️ Solo, sans intégration CRM</span></td>
+    </tr>
+
+    <!-- #8 Otter.ai -->
+    <tr>
+      <td><div class="rn rn-n">8</div></td>
+      <td><div class="logo-cell"><div class="logo-box" style="background:#2D3E50;">Ot</div><div><div class="t-name">Otter.ai</div><div class="t-type">Transcription pionnière, archive</div></div></div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-prec"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-int"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">4/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-feat"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">3/5</div></td>
+      <td class="c"><div class="pip-row"><span class="pip p-prix"></span><span class="pip p-prix"></span><span class="pip p-off"></span><span class="pip p-off"></span><span class="pip p-off"></span></div><div style="font-size:10px;color:#888;margin-top:3px;">2/5</div></td>
+      <td class="c"><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#F44336;"></div></div></td>
+      <td><div class="prix-wrap"><span class="prix-free">Gratuit 300 min/mois</span><span class="prix-paid">Pro $8,33/mois (annuel)</span></div></td>
+      <td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.4</span><span class="star-count">480+ avis G2</span></div></td>
+      <td><div class="aff-wrap"><span class="aff-comm">20%</span><span class="aff-cond">12 mois · cookie 30j</span><a class="aff-btn" href="https://otter.ai/affiliate" target="_blank" rel="noopener">→ S'inscrire</a></div></td>
+      <td class="c"><span class="badge b-red">🚩 Pionnier vieillissant, procès en cours</span></td>
+    </tr>
+
+  </tbody>
+</table>
+</div>
+
+<!-- Méthodologie scores -->
+<div class="methodo">
+  <strong>Méthodologie des scores /5 :</strong> Scores établis à partir de G2, Capterra, et retours Reddit (r/productivity, r/sales, r/remotework), croisés avec les données de programme d'affiliation officielles (source : <em>affiliation_outils_ia_2026.html</em> pour Otter.ai, recherche marché directe pour les 7 autres outils absents de ce fichier, août 2026). Aucun score issu exclusivement de la page marketing de l'outil.
+  <br><strong>5/5</strong> = référence de la catégorie sur ce critère · <strong>4/5</strong> = très bon, 1-2 points en retrait · <strong>3/5</strong> = correct avec lacunes notables · <strong>2/5</strong> = limité · <strong>1/5</strong> = insuffisant
+</div>
+
+
+<!-- SECTION : Ce que produisent les utilisateurs -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>🗒️ Ce que produisent les utilisateurs</h2></div>
+  <div class="sec-sub">6 usages incontournables en 2026 — compte-rendu, actions, CRM, archives, agenda, capture privée</div>
+</div>
+
+<div class="ct-grid">
+
+  <div class="ct-card" style="border-color:#E84393">
+    <div class="ct-card-top" style="background:#fff0f7">
+      <h4 style="color:#E84393">📝 Comptes-rendus & résumés automatiques</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">Fathom ★</span>
+        <span class="ct-tool-tag" style="border-color:#D4A017;color:#D4A017">Grain ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Résumé structuré généré à la fin de chaque appel</li>
+      <li>Points clés, décisions et citations horodatées</li>
+      <li>Partage instantané par lien ou export Slack/Notion</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#6C5CE7">
+    <div class="ct-card-top" style="background:#f5f3ff">
+      <h4 style="color:#6C5CE7">✅ Suivi des actions & tâches</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">Fellow ★</span>
+        <span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">Fathom ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Extraction automatique des "action items" par intervenant</li>
+      <li>Assignation et rappels de suivi post-réunion</li>
+      <li>Historique des engagements pris d'une réunion à l'autre</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#00B388">
+    <div class="ct-card-top" style="background:#f0faf5">
+      <h4 style="color:#00B388">📊 Intelligence commerciale & CRM</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#FF7A00;color:#FF7A00">Fireflies ★</span>
+        <span class="ct-tool-tag" style="border-color:#D4A017;color:#D4A017">Grain ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Journalisation auto des appels dans Salesforce, HubSpot, Pipedrive</li>
+      <li>Suivi du temps de parole, sentiment, sujets abordés</li>
+      <li>Clips vidéo découpés pour partager un moment précis</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#FF6B35">
+    <div class="ct-card-top" style="background:#fff5f0">
+      <h4 style="color:#FF6B35">🔍 Archives recherchables & bibliothèque</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#2D3E50;color:#2D3E50">Otter.ai ★</span>
+        <span class="ct-tool-tag" style="border-color:#FF7A00;color:#FF7A00">Fireflies ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Recherche full-text dans des centaines de transcripts</li>
+      <li>Playlists et dossiers thématiques par projet ou client</li>
+      <li>Historique long terme consultable hors du calendrier</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#3B8BD4">
+    <div class="ct-card-top" style="background:#f0f5ff">
+      <h4 style="color:#3B8BD4">🗓️ Agendas & préparation de réunion</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">Fellow ★</span>
+        <span class="ct-tool-tag" style="border-color:#1B72D8;color:#1B72D8">tl;dv ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Ordre du jour collaboratif avant l'appel</li>
+      <li>Templates de 1:1, rétrospective, standup</li>
+      <li>Boucle complète : avant, pendant, après la réunion</li>
+    </ul></div>
+  </div>
+
+  <div class="ct-card" style="border-color:#8D6E63">
+    <div class="ct-card-top" style="background:#fdf6f0">
+      <h4 style="color:#8D6E63">🔒 Capture privée sans bot</h4>
+      <div class="ct-tools-bar">
+        <span class="ct-tool-tag" style="border-color:#C9A66B;color:#C9A66B">Granola ★</span>
+        <span class="ct-tool-tag" style="border-color:#1B72D8;color:#1B72D8">tl;dv ★</span>
+      </div>
+    </div>
+    <div class="ct-card-body"><ul>
+      <li>Aucun bot visible qui rejoint l'appel</li>
+      <li>Notes prises localement, capture audio système</li>
+      <li>Réponse aux organisations qui interdisent les bots IA</li>
+    </ul></div>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Recommandations par profil -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>🎯 Recommandations par profil</h2></div>
+  <div class="sec-sub">Quel outil choisir selon ta situation réelle ?</div>
+</div>
+
+<div class="profiles-grid">
+
+  <div class="prof-card">
+    <h4>💸 Freelance / solo qui veut du gratuit illimité</h4>
+    <span class="prof-tool" style="background:#f5f3ff;border-color:#6C5CE7;color:#6C5CE7;">Fathom ★ Recommandé</span>
+    <p class="prof-note">Le seul de la sélection à offrir transcription, résumés et clips illimités gratuitement à vie. Premium à $19/mois seulement si tu dépasses 5 appels avancés/mois.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>📈 Équipe sales / pipeline piloté par le CRM</h4>
+    <span class="prof-tool" style="background:#fff3e8;border-color:#FF7A00;color:#FF7A00;">Fireflies.ai ★ Recommandé</span>
+    <span class="prof-tool">Grain (deal intelligence)</span>
+    <p class="prof-note">Journalisation automatique dans Salesforce/HubSpot/Pipedrive, tracking du temps de parole et du sentiment. Standard du marché pour les équipes commerciales.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🗓️ Manager qui veut agendas + suivi d'actions</h4>
+    <span class="prof-tool" style="background:#e6f7f1;border-color:#00B388;color:#00B388;">Fellow ★ Recommandé</span>
+    <p class="prof-note">Seul outil qui couvre tout le cycle : ordre du jour avant, notes précises pendant, actions trackées après. Dès $7/mois/utilisateur.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🤝 Customer Success / équipe orientée client</h4>
+    <span class="prof-tool" style="background:#fdf8ec;border-color:#D4A017;color:#D4A017;">Grain ★ Recommandé</span>
+    <p class="prof-note">Clips vidéo et insights clients pensés pour partager la voix du client en interne. Plan gratuit limité à 1 poste, Business à $29/mois pour l'équipe.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🏢 Entreprise avec exigences de conformité</h4>
+    <span class="prof-tool" style="background:#e8f4ff;border-color:#1B72D8;color:#1B72D8;">tl;dv ★ Recommandé</span>
+    <p class="prof-note">Options bot et sans-bot, contrôles de conformité pensés pour l'enterprise. Base d'avis plus restreinte (489 sur G2) mais 85% en 5 étoiles.</p>
+  </div>
+
+  <div class="prof-card">
+    <h4>🔒 Utilisateur privacy-conscious qui refuse les bots</h4>
+    <span class="prof-tool" style="background:#fdf6f0;border-color:#C9A66B;color:#C9A66B;">Granola ★ Recommandé</span>
+    <p class="prof-note">Ne rejoint jamais l'appel comme un bot visible. Bon choix individuel, mais aucune intégration CRM — pas pensé pour un usage d'équipe commerciale.</p>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Pépite & Red flags -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>💎 Pépite &amp; 🚩 Red flags</h2></div>
+</div>
+
+<div class="bottom-cards">
+
+  <div class="card card-gem">
+    <h3>💎 Pépite — Fellow</h3>
+    <ul>
+      <li><strong>Le seul outil qui couvre tout le cycle de vie de la réunion :</strong> ordre du jour collaboratif avant l'appel, transcription et notes IA pendant, agent IA de suivi des actions après. Fathom et Fireflies excellent sur la capture, aucun des deux ne gère la préparation.</li>
+      <li><strong>Choix de The New York Times Wirecutter :</strong> désigné meilleur outil pour transcrire et résumer les réunions, une reconnaissance rare hors des classements G2/Capterra classiques.</li>
+      <li><strong>Prix d'entrée accessible :</strong> $7/mois/utilisateur en plan Team, largement en dessous de Fireflies ou tl;dv pour un périmètre fonctionnel plus large.</li>
+    </ul>
+  </div>
+
+  <div class="card card-red">
+    <h3>🚩 Red flags à connaître</h3>
+    <ul>
+      <li><strong>Otter.ai — procès en cours et "shrinkflation" :</strong> class action déposée en août 2025 (Brewer v. Otter.ai) pour usage non consenti des transcripts dans l'entraînement de modèles IA. En parallèle, les quotas de transcription mensuels ont chuté de 6 000 à 1 200 minutes pour un prix en hausse.</li>
+      <li><strong>Granola — écart suspect entre plateformes d'avis :</strong> G2 affiche 6 000+ avis à 5.0/5, mais le volume observé sur d'autres plateformes tierces plafonne à une cinquantaine d'avis. Pas d'intégration CRM native — reste un outil individuel, pas une solution d'équipe.</li>
+      <li><strong>MeetGeek — la précision reste le point faible n°1 :</strong> sur G2, les mentions négatives liées à l'exactitude de la transcription (erreurs, transcript approximatif) dominent les retours, malgré une note globale correcte de 4.6/5.</li>
+      <li><strong>Grain — plan gratuit trop restreint :</strong> un seul poste "notetaker" inclus, il faut passer à Business ($29/mois) pour équiper une petite équipe — cher face à l'offre gratuite illimitée de Fathom.</li>
+    </ul>
+  </div>
+
+</div>
+
+
+<!-- SECTION : Post social -->
+<div class="sec-heading">
+  <div class="sec-line"></div>
+  <div class="sec-inner"><h2>📤 Post LinkedIn / Instagram — Prêt à publier</h2></div>
+  <div class="sec-sub">Copie-colle directement — adapte les emojis selon ta charte</div>
+</div>
+
+<div class="post-box">
+  <div class="post-label">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+    Post LinkedIn / Instagram
+  </div>
+  <button class="copy-btn" onclick="copyPost()">Copier</button>
+  <div class="post-content" id="post-text">J'ai comparé 8 outils IA de notes de réunion & transcription en 2026.
+Voici ce que personne ne te dit vraiment.
+
+━━━━━━━━━━
+
+TOP 3 avec scores /20 :
+
+🥇 Fathom — 18/20 → Gratuit à vie, illimité. Rien à débourser pour commencer.
+🥈 Fireflies.ai — 18/20 → Le plus profond sur l'automatisation CRM et sales.
+🥉 Fellow — 16/20 → Le seul qui gère agenda + notes + actions de bout en bout.
+
+━━━━━━━━━━
+
+💎 LA PÉPITE : Fellow
+
+Pendant que tout le monde compare Fathom et Fireflies sur la capture,
+Fellow fait un truc que ni l'un ni l'autre ne propose vraiment :
+ordre du jour avant, notes pendant, actions trackées après.
+Choix du New York Times Wirecutter. Dès $7/mois/utilisateur.
+
+━━━━━━━━━━
+
+🚩 RED FLAGS
+
+❌ Otter.ai → Procès en cours (usage des données) + quotas divisés par 5 pour un prix en hausse
+❌ Granola → 6 000+ avis 5★ sur G2 mais à peine 50 sur les autres plateformes, écart à surveiller
+❌ MeetGeek → La précision de transcription reste le point faible n°1 signalé par les utilisateurs
+❌ Grain → Plan gratuit limité à 1 seul poste, Business à $29/mois pour équiper une équipe
+
+━━━━━━━━━━
+
+🎯 QUEL OUTIL SELON TON PROFIL
+
+💸 Freelance / solo → Fathom (gratuit illimité)
+📈 Équipe sales / CRM → Fireflies.ai
+🗓️ Manager / agendas → Fellow ($7/mois/utilisateur)
+🤝 Customer Success → Grain
+🏢 Entreprise / conformité → tl;dv
+🔒 Anti-bot / privacy → Granola
+
+━━━━━━━━━━
+
+Tu utilises lequel ? 👇
+Sauvegarde ce post — tu vas en avoir besoin au moment de choisir.
+
+#ProductivitéIA #IA #OutilsIA #Réunions #Transcription #RemoteWork #SaaS</div>
+</div>
+
+</div><!-- /page -->
+
+<script>
+function copyPost() {
+  var text = document.getElementById('post-text').innerText;
+  navigator.clipboard.writeText(text).then(function() {
+    var btn = document.querySelector('.copy-btn');
+    btn.textContent = 'Copié ✓';
+    btn.style.background = '#111';
+    btn.style.color = '#fff';
+    btn.style.borderColor = '#111';
+    setTimeout(function() {
+      btn.textContent = 'Copier';
+      btn.style.background = '#fff';
+      btn.style.color = '#555';
+      btn.style.borderColor = '#ddd';
+    }, 2000);
+  });
+}
+</script>
+</body>
+</html>
