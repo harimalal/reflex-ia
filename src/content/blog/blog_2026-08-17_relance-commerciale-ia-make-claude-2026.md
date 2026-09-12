@@ -411,7 +411,7 @@ keywords: [relance commerciale ia, automatisation relance, make claude séquence
 <ul>
 <li><a href="/blog/onboarding-client-notion-make-ia-2026/">Onboarding client IA : le workflow Notion + Make (2026)</a> — Autre usage Make + Claude pour l'accueil client automatisé</li>
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n 2026 : lequel choisir pour automatiser ?</a> — Comparatif complet pricing et capacités d'automatisation</li>
-<li><a href="/blog/clay-make-pipeline-prospection-linkedin/">Clay + Make : automatiser sa prospection LinkedIn en 2026</a> — Pour aller plus loin sur l'enrichissement et le ciblage avant la relance</li>
+<li><a href="/blog/automatiser-la-prospection-linkedin-avec-l-ia-et-sales-navigator/">Clay + Make : automatiser sa prospection LinkedIn en 2026</a> — Pour aller plus loin sur l'enrichissement et le ciblage avant la relance</li>
 <li><a href="/blog/zapier-debutant-premiere-automatisation/">Zapier débutant 2026 : premier Zap en 15 minutes</a> — Alternative à Make pour ceux qui préfèrent commencer simplement</li>
 </ul>
 

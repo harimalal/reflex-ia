@@ -410,7 +410,7 @@ keywords: ["taskade 2026", "taskade vs notion", "taskade vs trello", "taskade ag
 
 <h3>Pour aller plus loin sur les outils IA pour votre workflow</h3>
 
-<p>Si vous explorez les alternatives à Notion avec des capacités IA, lisez notre <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026/">comparatif Notion AI vs Coda AI vs Craft</a> pour une analyse complète des forces de chacun. Pour construire un système de gestion des connaissances personnel avec l'IA, notre guide sur le <a href="/blog/second-cerveau-avec-ia-systeme-de-gestion-des-connaissances/">second cerveau avec l'IA</a> couvre les patterns les plus efficaces. Et si les agents Taskade vous intéressent pour des workflows plus complexes, notre article sur <a href="/blog/automatiser-avec-make-et-ia/">Make et l'IA</a> montre jusqu'où vous pouvez aller avec des orchestrateurs dédiés.</p>
+<p>Si vous explorez les alternatives à Notion avec des capacités IA, lisez notre <a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026/">comparatif Notion AI vs Coda AI vs Craft</a> pour une analyse complète des forces de chacun. Pour construire un système de gestion des connaissances personnel avec l'IA, notre guide sur le <a href="/blog/second-cerveau-avec-ia-systeme-de-gestion-des-connaissances/">second cerveau avec l'IA</a> couvre les patterns les plus efficaces. Et si les agents Taskade vous intéressent pour des workflows plus complexes, notre article sur <a href="/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas/">Make et l'IA</a> montre jusqu'où vous pouvez aller avec des orchestrateurs dédiés.</p>
 
 </div>
 </div>

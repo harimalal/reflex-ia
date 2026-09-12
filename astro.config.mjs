@@ -5,7 +5,9 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://reflex-ia.com',
   output: 'static',
-  integrations: [sitemap()],
+  integrations: [sitemap({
+    filter: (page) => !page.includes('/landing/') && !page.includes('/preview-home/'),
+  })],
   markdown: {
     remarkPlugins: [remarkHeadingId],
   },

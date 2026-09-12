@@ -541,10 +541,10 @@ Clay propose des intégrations directes avec les principaux CRM (HubSpot, Salesf
 
 <h2>Articles liés</h2>
 <ul>
-<li><a href="/blog/apollo-vs-clay-vs-lemlist-prospection-b2b-2026/">Apollo vs Clay vs Lemlist : prospection B2B 2026</a> — Le comparatif complet sur les trois outils phares de l'outbound, avec scoring et verdict par cas d'usage.</li>
-<li><a href="/blog/clay-waterfall-enrichment-match-email/">Waterfall Enrichment avec Clay : passer de 40% à 90% de match email</a> — Comment configurer les cascades d'enrichissement dans Clay pour maximiser le taux de contact trouvé.</li>
-<li><a href="/blog/clay-n8n-pipeline-automatique/">Clay + n8n : pipeline de leads scoring et routing automatique</a> — Connecter Clay à n8n pour scorer les leads et les router vers les bons commerciaux automatiquement.</li>
-<li><a href="/blog/clay-abm-personnalisation-echelle/">Clay pour l'ABM : personnaliser 1000 comptes comme si c'était un seul</a> — La méthode pour utiliser Clay comme infrastructure d'un programme ABM à grande échelle.</li>
+<li><a href="/blog/apollo-ai-vs-clay-vs-lemlist-prospection-b2b/">Apollo vs Clay vs Lemlist : prospection B2B 2026</a> — Le comparatif complet sur les trois outils phares de l'outbound, avec scoring et verdict par cas d'usage.</li>
+<li><a href="/blog/waterfall-enrichment-clay-match-email-90-pourcent/">Waterfall Enrichment avec Clay : passer de 40% à 90% de match email</a> — Comment configurer les cascades d'enrichissement dans Clay pour maximiser le taux de contact trouvé.</li>
+<li><a href="/blog/clay-n8n-pipeline-leads-scoring-routing-automatique/">Clay + n8n : pipeline de leads scoring et routing automatique</a> — Connecter Clay à n8n pour scorer les leads et les router vers les bons commerciaux automatiquement.</li>
+<li><a href="/blog/clay-abm-personnalisation-echelle-1000-comptes/">Clay pour l'ABM : personnaliser 1000 comptes comme si c'était un seul</a> — La méthode pour utiliser Clay comme infrastructure d'un programme ABM à grande échelle.</li>
 <li><a href="/blog/automatiser-la-prospection-linkedin-avec-l-ia-et-sales-navigator/">Clay + Make : automatiser sa prospection LinkedIn en 2026</a> — Le tutoriel pas à pas pour construire le pipeline complet, de Sales Navigator à l'envoi automatisé.</li>
 </ul>
 
