@@ -48,6 +48,7 @@ Commité en fin de session. Source de vérité unique pour l'historique.
 ## Règles absolues
 
 - Jamais de données inventées dans les articles (tout vient de la recherche web Phase 0-1)
-- Build Astro vérifié (npm run build) avant push si modification de src/
+- **`npm run build` DOIT être vert AVANT tout `git push origin main`, jamais après.** Ordre strict : build → vérifier → push. Ne JAMAIS push puis builder ensuite « pour vérifier » — c'est la cause racine des erreurs d'indexation GSC du 2026-09-12 (header dupliqué + liens `/comparatifs/xxx/` inexistants poussés en prod avant d'être détectés). `npm run build` lance automatiquement `scripts/check-internal-links.mjs` (liens internes morts + routes inventées) avant `astro build` — un lien cassé fait échouer le build, donc bloque le push. Si le build échoue : corriger le fichier et refaire `npm run build`, ne jamais forcer le push.
+- Piège récurrent : `/comparatifs/`, `/outils-ia/` et les autres catégories de `src/pages/[categorie].astro` sont des pages de listing **plates** (pas de nesting). Un comparatif ou article individuel vit TOUJOURS sous `/blog/[permalink]/`, jamais sous `/comparatifs/[slug]/`.
 - Toujours grep les classes CSS dans src/styles/article-components.css avant d'utiliser un composant
 - git commit en français, messages courts
