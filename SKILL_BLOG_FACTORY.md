@@ -552,20 +552,18 @@ cd "/home/radoraj/REFLEX IA"
 ls -lh src/content/blog/blog_YYYY-MM-DD_*.md
 ```
 
-**Étape 2 : Git**
-```bash
-git add src/content/blog/blog_YYYY-MM-DD_slug.md
-git commit -m "blog: [titre court] — [type/date/mois année]"
-git push origin main
-```
-
-**Étape 3 : Build Astro**
+**Étape 2 : Build Astro (AVANT push — inclut le check des liens internes)**
 ```bash
 npm run build
+# npm run build lance d'abord scripts/check-internal-links.mjs : si un lien interne
+# est mort ou pointe vers une route inexistante (ex: /comparatifs/xxx/ qui n'existe pas,
+# seul /comparatifs/ plat existe via [categorie].astro), le build échoue ICI, avant tout push.
 # Vérifier : "43 page(s) built" (ou +1 vs avant)
 ```
+Si le build échoue (liens invalides, erreur Astro) : corrige le fichier et relance `npm run build`.
+Ne passe à l'étape 3 que si le build est vert.
 
-**Étape 4 : Vérifier HTML**
+**Étape 3 : Vérifier HTML**
 ```bash
 ls -lh dist/blog/slug-kebab-case-2026/index.html
 # Taille > 20K
@@ -573,13 +571,20 @@ wc -w dist/blog/slug-kebab-case-2026/index.html
 # Mots > 4000
 ```
 
+**Étape 4 : Git (seulement après build + vérification HTML réussis)**
+```bash
+git add src/content/blog/blog_YYYY-MM-DD_slug.md
+git commit -m "blog: [titre court] — [type/date/mois année]"
+git push origin main
+```
+
 ### Checklist Phase 4
-- [ ] Git add + commit réussi
-- [ ] Git push origin main réussi
-- [ ] npm run build : "43 page(s) built"
+- [ ] npm run build (avec check-internal-links) : vert, "43 page(s) built"
 - [ ] HTML généré > 20K
 - [ ] Article accessible : `/blog/slug-kebab-case-2026/`
 - [ ] Pas d'erreurs Astro
+- [ ] Git add + commit réussi
+- [ ] Git push origin main réussi (uniquement après build vert)
 - [ ] Git log affiche commit
 
 ---

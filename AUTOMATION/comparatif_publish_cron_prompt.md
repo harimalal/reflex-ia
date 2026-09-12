@@ -18,14 +18,20 @@ TÂCHE DE CE RUN
    d. Exclus totalement toute section "Post LinkedIn/Instagram" et le script `copyPost()` du fichier source — jamais publiés sur le site.
    e. Nom de fichier : `src/content/blog/compare_[TODAY]_[slug-kebab].md` (remplace [TODAY] par la date du jour au format AAAA-MM-JJ).
    f. QA (`SKILL_COMPARATIF_FACTORY.md` Phase 2 + `Comparatif Outils/SKILL_QA.md` checklist comparatif) : structure complète, aucune donnée inventée par rapport à la source, aucun placeholder, liens internes vers 2-3 articles/comparatifs Reflex IA déjà publiés dans `src/content/blog/` (vérifie qu'ils existent avant de les lier).
-   g. Publication (`./SKILL_COMPARATIF_FACTORY.md` Phase 3) :
+   g. Publication (`./SKILL_COMPARATIF_FACTORY.md` Phase 3) — **build AVANT push, jamais l'inverse** :
+      ```
+      npm run build
+      ```
+      `npm run build` lance d'abord `scripts/check-internal-links.mjs` (liens internes morts ou
+      routes inexistantes — ex: `/comparatifs/xxx/` n'existe pas, seul `/comparatifs/` plat existe)
+      puis `astro build`. Si ça échoue, corrige le fichier `compare_[TODAY]_[slug].md` et relance
+      `npm run build` — ne push rien tant que ce n'est pas vert. Une fois vert, vérifie que la page
+      apparaît dans `dist/blog/[slug]/index.html`, puis :
       ```
       git add src/content/blog/compare_[TODAY]_[slug].md
       git commit -m "comparatif: [titre court]"
       git push origin main
-      npm run build
       ```
-      Vérifie que le build se termine sans erreur et que la page apparaît dans `dist/blog/[slug]/index.html`.
    h. Mets à jour la ligne correspondante dans `./Comparatif Outils/PUBLISH_QUEUE_COMPARATIFS.md` : statut passe de "À publier" à "Publié le [date] [heure] — compare_[TODAY]_[slug].md".
 
 INTERDICTIONS ABSOLUES
@@ -34,7 +40,7 @@ INTERDICTIONS ABSOLUES
 - Ne jamais utiliser le format BLOG_FACTORY (tool-card, FAQ+JSON-LD, pricing-block, ratings-block, article-footer noir) pour un comparatif — uniquement la structure `cmp-*` de référence.
 - Ne jamais republier une ligne déjà marquée "Publié".
 - Ne jamais commit autre chose que le fichier `compare_*.md` de ce run (pas de `git add -A`, pas de fichiers de la session précédente).
-- Si le build Astro échoue, ne pas forcer le push s'il n'a pas déjà eu lieu ; si le push a déjà eu lieu avant l'échec du build, log l'erreur clairement dans le résumé de fin de tâche pour reprise manuelle.
+- Le build (`npm run build`, avec check-internal-links) doit être vert AVANT tout `git push`. Si le build échoue, ne push jamais — corrige le fichier et relance le build. Ne pousse que lorsque `npm run build` est vert.
 
 FIN DE TÂCHE
 Termine par un résumé texte court : fichier source traité, slug publié, statut du build, statut de la file d'attente restante (nombre de lignes "À publier" restantes).
