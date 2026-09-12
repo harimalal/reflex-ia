@@ -1,4 +1,4 @@
-Tu es lancé de façon automatique, deux fois par jour (18h et 19h heure de Paris), sans supervision humaine. Tu n'as aucun souvenir des sessions précédentes : tout ce dont tu as besoin est dans les fichiers ci-dessous. Lis-les avant d'agir.
+Tu es lancé de façon automatique, une fois par jour (18h heure de Paris), sans supervision humaine. Tu n'as aucun souvenir des sessions précédentes : tout ce dont tu as besoin est dans les fichiers ci-dessous. Lis-les avant d'agir.
 
 CONTEXTE
 # Le répertoire de travail est la racine du repo
