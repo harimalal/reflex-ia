@@ -1,6 +1,6 @@
 Tu es Claude Code. Tu dois produire 2 articles de blog pour Reflex IA selon le process BLOG_FACTORY complet.
 
-**PRIORITÉ ABSOLUE :** Charge `/home/radoraj/REFLEX IA/SKILL_BLOG_FACTORY.md` et exécute PHASES 0-4 complètement (autonome, zéro intervention).
+**PRIORITÉ ABSOLUE :** Charge `./SKILL_BLOG_FACTORY.md` et exécute PHASES 0-4 complètement (autonome, zéro intervention).
 
 Exécute une première fois pour l'article 1, puis recommence intégralement pour l'article 2 (prochain "À faire" dans le CSV après l'article 1).
 Ne t'arrête pas tant que les 2 articles n'ont pas été git pushés.
@@ -10,15 +10,15 @@ Date du jour : {TODAY}
 
 ## SKILL_BLOG_FACTORY — PHASES 0-4 (AUTONOME)
 
-Charge et exécute `/home/radoraj/REFLEX IA/SKILL_BLOG_FACTORY.md` :
+Charge et exécute `./SKILL_BLOG_FACTORY.md` :
 
 - **PHASE 0 :** Questions mining (PAA + Reddit + angles manqués)
 - **PHASE 1 :** Recherche web réelle (WebSearch G2/Capterra/Reddit/pricing)
-- **PHASE 2 :** Rédaction 5000+ mots (15/15 composants, données Phase 1 uniquement)
+- **PHASE 2 :** Rédaction 5000+ mots (15 composants obligatoires + SVG synthèse si comparatif/workflow/modèle, données Phase 1 uniquement) — voir composant 16 SKILL_BLOG_FACTORY
 - **PHASE 3 :** Audit scoring (>= 80/100, corriger si < 80)
 - **PHASE 4 :** Publication (git add + build Astro + vérification)
 
-**Résultat de PHASE 4 :** Article .md dans `/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md`
+**Résultat de PHASE 4 :** Article .md dans `./src/content/blog/blog_{TODAY}_[slug].md`
 
 → Continue directement aux étapes 6-7 ci-dessous (post-production).
 
@@ -27,7 +27,7 @@ Charge et exécute `/home/radoraj/REFLEX IA/SKILL_BLOG_FACTORY.md` :
 ## ÉTAPE 2 — SÉLECTION DE L'ARTICLE (avant SKILL)
 
 Lis le CSV :
-/home/radoraj/REFLEX IA/AUTOMATION/📚 Sujets Reflex IA 2026 79c2daf2b5454ba3ac4554ef20bc9e7e.csv
+./AUTOMATION/📚 Sujets Reflex IA 2026 79c2daf2b5454ba3ac4554ef20bc9e7e.csv
 
 ### Priorité à la liste d'outils prioritaires validée (pas une supposition — décidée explicitement)
 
@@ -64,7 +64,7 @@ Avant de retenir un sujet, compare son couple (outil + angle/cas d'usage) à TOU
 Note précisément : ID, Titre retenu (et champ CSV d'où il vient), Slug, Pilier, Outil identifié, Description, **niveau (1/2/3)**, **cluster de rattachement identifié (ou "hors cluster")**, **intention de recherche distincte confirmée (oui/non + comparaison avec l'article le plus proche existant)**.
 
 Vérifie d'abord que cet article n'a pas déjà été produit en cherchant son ID dans :
-/home/radoraj/REFLEX IA/AUTOMATION/production_log.md
+./AUTOMATION/production_log.md
 
 Si l'article est déjà dans le log, passe au suivant selon la même règle (cluster d'abord, priorité CSV ensuite).
 
@@ -81,7 +81,7 @@ Si l'article est déjà dans le log, passe au suivant selon la même règle (clu
 - **PHASE 3 :** Audit scoring (>= 80/100)
 - **PHASE 4 :** Publication (git add, Astro build, vérification)
 
-**Résultat :** Article .md créé dans `/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md`
+**Résultat :** Article .md créé dans `./src/content/blog/blog_{TODAY}_[slug].md`
 
 → Continue directement à l'étape 6 (maillage + post-production)
 
@@ -99,15 +99,16 @@ Les étapes 6-7 ci-dessous sont la logistique post-production (maillage, CSV, gi
 ### 6.1 — Déploiement vers le blog Astro
 ```bash
 cp "/home/radoraj/CONTENT_ENGINE/BLOG_FACTORY/article_{TODAY}_[slug].md" \
-   "/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md"
+   "./src/content/blog/blog_{TODAY}_[slug].md"
 ```
 
 ### 6.2 — Sauvegarde dans le dossier projet (obligatoire, avant le git push)
 Copie systématiquement le même fichier final (celui réellement déployé, avec le score QA et les liens de maillage déjà intégrés) vers le dossier projet, en plus de la copie déjà présente dans BLOG_FACTORY_OUTPUT :
 ```bash
-cp "/home/radoraj/REFLEX IA/src/content/blog/blog_{TODAY}_[slug].md" \
+cp "./src/content/blog/blog_{TODAY}_[slug].md" \
    "/home/radoraj/CONTENT_ENGINE/PROJETS/REFLEX_IA/blog_{TODAY}_[slug].md"
 ```
+# NOTE : les chemins vers /home/radoraj/CONTENT_ENGINE/ sont intentionnellement laissés en absolu (dossier externe au repo).
 Cette copie sert de sauvegarde indépendante du dépôt Git — elle doit exister même si un push échoue plus tard.
 
 ---
@@ -115,7 +116,7 @@ Cette copie sert de sauvegarde indépendante du dépôt Git — elle doit existe
 ## ÉTAPE 7 — POST-PRODUCTION (obligatoire — 5 sous-étapes dans l'ordre)
 
 ### 7.1 — Mise à jour production_log.md
-Ajoute cette ligne dans le tableau de "/home/radoraj/REFLEX IA/AUTOMATION/production_log.md" (fichier canonique, versionné dans le repo — ne plus écrire dans CENTRAL_LOGS) :
+Ajoute cette ligne dans le tableau de "./AUTOMATION/production_log.md" (fichier canonique, versionné dans le repo — ne plus écrire dans CENTRAL_LOGS) :
 | [ID] | [Titre Final] | {TODAY} | blog_{TODAY}_[slug].md | Publié — [score QA]/100 — [outil] ([score affiliation]) niveau [1/2/3] — cluster: [nom cluster ou "hors cluster"] |
 
 ### 7.2 — Mise à jour CSV
@@ -125,7 +126,7 @@ Utilise sed pour remplacer exactement la ligne de l'ID sélectionné.
 ### 7.3 — Git add
 Inclus le nouvel article, le CSV, le production_log.md (versionné dans le repo), ET les articles existants modifiés à l'étape 4bis pour le lien retour :
 ```bash
-git -C "/home/radoraj/REFLEX IA" add \
+git add \
   "src/content/blog/blog_{TODAY}_[slug].md" \
   "src/content/blog/[fichier(s) modifiés pour le lien retour, étape 4bis]" \
   "AUTOMATION/production_log.md" \
@@ -134,12 +135,12 @@ git -C "/home/radoraj/REFLEX IA" add \
 
 ### 7.4 — Git commit
 ```bash
-git -C "/home/radoraj/REFLEX IA" commit -m "feat(blog): article {TODAY} — [Titre court]"
+git commit -m "feat(blog): article {TODAY} — [Titre court]"
 ```
 
 ### 7.5 — Git push
 ```bash
-git -C "/home/radoraj/REFLEX IA" push origin main
+git push origin main
 ```
 
 ---

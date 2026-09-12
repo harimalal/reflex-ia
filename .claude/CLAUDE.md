@@ -1,0 +1,53 @@
+# REFLEX IA — Contexte de session
+
+Tu travailles sur Reflex IA, un site de contenu SEO sur les outils IA pour entrepreneurs francophones.
+URL : https://reflexi-ai.com
+Repo : https://github.com/harimalal/reflex-ia
+
+## Stack
+
+- Framework : Astro (src/content/blog/ pour les articles, src/pages/ pour les pages)
+- Déploiement : Cloudflare Pages, push sur main = déploiement automatique
+- Articles blog : fichiers .md dans src/content/blog/
+  - Préfixe blog_ : articles BLOG_FACTORY
+  - Préfixe compare_ : comparatifs SKILL_COMPARATIF_FACTORY
+- Build local : npm run build (vérifier avant push si modifications structurelles)
+
+## Skills disponibles dans ce repo
+
+- `SKILL_BLOG_FACTORY.md` — production d'articles blog (5000+ mots, 15 composants, 4 phases)
+- `SKILL_COMPARATIF_FACTORY.md` — reformatage et publication comparatifs HTML → MD
+- `AGENT/AGENT_REFLEXIA_MASTER.md` — framework agent complet avec skills, templates, knowledge-base
+- `Comparatif Outils/SKILL_QA.md` — checklist QA comparatifs
+- `Comparatif Outils/SKILL_RESEARCH.md` — protocole de recherche
+
+## Crons disponibles
+
+- `AUTOMATION/blog_cron_prompt.md` — production 2 articles/jour
+- `AUTOMATION/comparatif_publish_cron_prompt.md` — publication 1 comparatif/jour
+Pour lancer manuellement : lire le fichier cron et exécuter les phases décrites.
+
+## Avant de démarrer une session
+
+1. git pull origin main
+2. Lire ce fichier
+3. Lire AUTOMATION/production_log.md pour l'état des publications récentes
+4. Lire Comparatif Outils/PUBLISH_QUEUE_COMPARATIFS.md pour la file comparatifs
+
+## État actuel (2026-09-12)
+
+Production active : articles blog (2/jour via cron) + comparatifs (1/jour via cron).
+CSV sujets : AUTOMATION/📚 Sujets Reflex IA 2026 *.csv
+File comparatifs : Comparatif Outils/PUBLISH_QUEUE_COMPARATIFS.md
+
+## Convention SESSIONS/ (cloud + CLI)
+
+Chaque session crée SESSIONS/AAAA-MM-JJ-HHMM-[cloud|cli]-[slug].md
+Commité en fin de session. Source de vérité unique pour l'historique.
+
+## Règles absolues
+
+- Jamais de données inventées dans les articles (tout vient de la recherche web Phase 0-1)
+- Build Astro vérifié (npm run build) avant push si modification de src/
+- Toujours grep les classes CSS dans src/styles/article-components.css avant d'utiliser un composant
+- git commit en français, messages courts
