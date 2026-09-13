@@ -1,5 +1,5 @@
 ---
-title: "Semrush + Make : reporting SEO automatisé (prix du stack)"
+title: "Semrush : automatiser son reporting SEO avec Make (prix)"
 description: "Automatiser son reporting SEO mensuel : Semrush + GSC + Make + Claude, coût réel par approche, pipeline no-code et avancé, verdict pour agences et consultants indépendants."
 permalink: reporting-seo-automatise-semrush-make-claude
 date: 2026-08-08
