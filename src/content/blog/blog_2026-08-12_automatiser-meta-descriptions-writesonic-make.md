@@ -3,6 +3,9 @@ title: "Writesonic + Make : 100 meta descriptions SEO avec le Bulk Generator"
 description: "Pipeline Writesonic + Make pour meta descriptions SEO en masse : bulk generator, coût réel, étapes Make. CTR +20% documenté, pièges et verdict."
 permalink: automatiser-meta-descriptions-writesonic-make
 date: 2026-08-12
+outils: ["Writesonic"]
+usage: "Rédaction & SEO"
+format: "article"
 categorie: "Automatisations"
 tags: ["writesonic", "make", "seo", "meta description", "automatisation", "bulk generator", "pipeline seo"]
 readingTime: "14 min"

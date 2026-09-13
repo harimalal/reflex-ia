@@ -3,6 +3,9 @@ title: "Shorts et Reels IA 2026 : Opus Clip, Quso ou Munch ?"
 description: "Opus Clip, Quso ou Munch : quel outil pour vos shorts et Reels IA en 2026 ? Pricing réel, limites documentées et verdict par profil de créateur de contenu."
 permalink: opus-clip-quso-munch-shorts-reels-ia-2026
 date: 2026-08-16
+outils: ["Opus Clip", "Quso (ex Vidyo.ai)", "Munch"]
+usage: "Image & vidéo"
+format: "article"
 categorie: "Automatisations"
 tags: [opus-clip, quso, vidyo-ai, munch, shorts, reels, tiktok, repurpose-video, automatisation]
 readingTime: "13 min"

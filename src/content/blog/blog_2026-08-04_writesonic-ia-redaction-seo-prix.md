@@ -3,6 +3,9 @@ title: "Writesonic 2026 : mon test complet, prix et limites"
 description: "Writesonic 2026 : Article Writer 6.0, Chatsonic multi-modèle, GEO tracking IA. Test honnête : pricing plan par plan, failles et verdict par profil."
 permalink: writesonic-ia-redaction-seo-prix
 date: 2026-08-04
+outils: ["Writesonic"]
+usage: "Rédaction & SEO"
+format: "article"
 categorie: "Outils IA"
 tags: ["writesonic", "rédaction seo ia", "chatsonic", "geo ia", "outil ia rédaction", "writesonic prix 2026", "article writer"]
 readingTime: "17 min"

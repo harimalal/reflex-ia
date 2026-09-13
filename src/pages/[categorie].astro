@@ -2,55 +2,55 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { extractKeywords } from '../lib/keywords';
+// Généré par scripts/build-search-index.mjs — le nom porte un hash de contenu
+// pour que Cloudflare ne serve jamais un index périmé après une publication.
+import searchIndex from '../lib/search-index.json';
+
+const searchIndexUrl = searchIndex.url;
 
 export async function getStaticPaths() {
   const allPosts = await getCollection('blog');
 
+  const isGuide    = (p: any) => p.data.format === 'guide';
+  const isOutilsIA = (p: any) => !isGuide(p) && p.data.outils?.length >= 1 && p.data.outils.length <= 2;
+
+  // Les 3 rubriques principales : filtres par usage + recherche plein texte.
+  // Les slugs hérités restent servis (URL déjà indexées) et sont remappés sur un usage.
   const categories = [
-    // Toutes les catégories
-    { slug: 'outils-ia',       label: 'Outils IA' },
-    { slug: 'comparatifs',     label: 'Comparatifs' },
-    // Rédaction, Création de contenu et Vendre ne sont pas des valeurs de "categorie" dans le
-    // frontmatter des articles — ce sont des "besoins" homepage. On les peuple par mots-clés sur
-    // le titre, sans toucher au champ categorie existant des articles.
-    { slug: 'redaction',           label: 'Rédaction',
-      keywords: ['rédaction', 'copywriting', 'copy.ai', 'jasper', 'writesonic', 'brand voice', 'meta description'] },
-    { slug: 'creation-de-sites',   label: 'Création de sites' },
-    { slug: 'creation-de-contenu', label: 'Création de contenu',
-      keywords: ['présentation', 'carrousel', 'vidéo', 'ugc', 'image ia', 'midjourney', 'leonardo', 'firefly',
-                 'heygen', 'capcut', 'elevenlabs', 'murf', 'play.ht', 'suno', 'beatoven', 'gamma app'] },
-    { slug: 'automatisation',      label: 'Automatisation' },
-    { slug: 'claude-code-dev',     label: 'Claude Code' },
-    { slug: 'agents-ia',           label: 'Agents IA',
-      keywords: ['agent ia', 'agents ia', 'sintra', 'lindy', 'gohighlevel', 'gumloop', 'voiceflow', 'botpress',
-                 'chatbot', 'manychat', 'chatfuel'] },
-    { slug: 'systemes-ia',         label: 'Systèmes IA' },
-    { slug: 'productivite',        label: 'Productivité',
-      keywords: ['notion', 'taskade', 'clickup', 'workspace', 'pkm', 'obsidian'] },
-    { slug: 'vendre',              label: 'Vendre',
-      keywords: ['prospection', 'abm', 'leads', 'crm', 'chatbot', 'lemlist', 'expandi', 'waalaxy', 'hubspot',
-                 'zoho', 'activecampaign', 'manychat', 'chatfuel', 'voiceflow', 'botpress', 'sintra', 'lindy',
-                 'gohighlevel'] },
+    { slug: 'guides',      label: 'Guides',      main: true,
+      sub: "Nos panoramas complets : tous les outils d'une catégorie, comparés et classés.",
+      select: (p: any) => isGuide(p) },
+    { slug: 'outils-ia',   label: 'Outils IA',   main: true,
+      sub: "Avis, prix et tests d'un ou deux outils à la fois.",
+      select: isOutilsIA },
+    { slug: 'comparatifs', label: 'Comparatifs', main: true,
+      sub: "Duels, tests et cas d'usage — tout sauf les panoramas de catégorie.",
+      select: (p: any) => !isGuide(p) },
+
+    { slug: 'redaction',           label: 'Rédaction',           usage: 'Rédaction & SEO' },
+    { slug: 'automatisation',      label: 'Automatisation',      usage: 'Automatisation & agents' },
+    { slug: 'agents-ia',           label: 'Agents IA',           usage: 'Automatisation & agents' },
+    { slug: 'vendre',              label: 'Vendre',              usage: 'Prospection & CRM' },
+    { slug: 'productivite',        label: 'Productivité',        usage: 'Productivité & organisation' },
+    { slug: 'creation-de-contenu', label: 'Création de contenu', usage: 'Image & vidéo' },
+    { slug: 'creation-de-sites',   label: 'Création de sites',   usage: 'Code & sites web' },
+    { slug: 'systemes-ia',         label: 'Systèmes IA',         usage: 'Assistants IA' },
+    { slug: 'claude-code-dev',     label: 'Claude Code',         usage: 'Code & sites web' },
   ];
 
-  // Fusionne les libellés catégorie qui désignent la même chose (ex: faute de frappe "Automatisations")
-  const normalizeCategorie = (c?: string) => c === 'Automatisations' ? 'Automatisation' : c;
-
-  const matchesKeywords = (title: string, keywords: string[]) => {
-    const t = title.toLowerCase();
-    return keywords.some(k => t.includes(k));
-  };
-
   return categories.map(cat => {
-    // La page Comparatifs regroupe tous les articles, filtrables par catégorie côté client
-    const posts = cat.slug === 'comparatifs'
-      ? allPosts.filter(p => p.data.categorie)
-      : cat.keywords
-        ? allPosts.filter(p => matchesKeywords(p.data.title, cat.keywords))
-        : allPosts.filter(p => normalizeCategorie(p.data.categorie) === cat.label);
+    const posts = cat.select
+      ? allPosts.filter(cat.select)
+      : allPosts.filter(p => p.data.usage === cat.usage);
 
-    const filterCats = cat.slug === 'comparatifs'
-      ? [...new Set(posts.map(p => normalizeCategorie(p.data.categorie)))].sort()
+    // Un bouton par usage réellement présent dans la rubrique, du plus fourni au moins fourni
+    const counts = new Map<string, number>();
+    for (const p of posts) {
+      const u = p.data.usage;
+      if (u) counts.set(u, (counts.get(u) ?? 0) + 1);
+    }
+    const filterCats = cat.main
+      ? [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([u]) => u)
       : [];
 
     return {
@@ -58,6 +58,7 @@ export async function getStaticPaths() {
       props: {
         catLabel: cat.label,
         catSlug:  cat.slug,
+        catSub:   cat.sub ?? null,
         posts: posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
         filterCats,
       },
@@ -65,25 +66,18 @@ export async function getStaticPaths() {
   });
 }
 
-const { catLabel, catSlug, posts, filterCats } = Astro.props;
+const { catLabel, catSlug, catSub, posts, filterCats } = Astro.props;
 
-const normalizeCategorie = (c?: string) => c === 'Automatisations' ? 'Automatisation' : c;
-
+// Une couleur par famille d'usage — la même partout (carte, badge, bouton de filtre)
 const categoryGradientMap: Record<string, { gradient: string; color: string }> = {
-  'Automatisation':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
-  'Automatisations':     { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
-  'Création de sites':   { gradient: 'linear-gradient(135deg, #3B8BD4 0%, #6EB3F7 100%)', color: '#3B8BD4' },
-  'Création de contenu': { gradient: 'linear-gradient(135deg, #E84393 0%, #FF7DC6 100%)', color: '#E84393' },
-  'Rédaction':           { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
-  'Claude Code':   { gradient: 'linear-gradient(135deg, #1a1a2e 0%, #454560 100%)', color: '#111111' },
-  'Agents IA':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
-  'Systèmes IA':         { gradient: 'linear-gradient(135deg, #8D6E63 0%, #BCA09A 100%)', color: '#8D6E63' },
-  'Productivité':        { gradient: 'linear-gradient(135deg, #FFC107 0%, #FFE066 100%)', color: '#FFC107' },
-  'Outils IA':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
-  'Build in public':     { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
-  'Comparatifs':         { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
-  'Tutoriels':           { gradient: 'linear-gradient(135deg, #00B388 0%, #00DFAA 100%)', color: '#00B388' },
-  'Vendre':              { gradient: 'linear-gradient(135deg, #16A34A 0%, #4ADE80 100%)', color: '#16A34A' },
+  'Rédaction & SEO':             { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Automatisation & agents':     { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
+  'Prospection & CRM':           { gradient: 'linear-gradient(135deg, #16A34A 0%, #4ADE80 100%)', color: '#16A34A' },
+  'Productivité & organisation': { gradient: 'linear-gradient(135deg, #D99400 0%, #FFC94D 100%)', color: '#B87A00' },
+  'Assistants IA':               { gradient: 'linear-gradient(135deg, #0F766E 0%, #2DD4BF 100%)', color: '#0F766E' },
+  'Image & vidéo':               { gradient: 'linear-gradient(135deg, #E84393 0%, #FF7DC6 100%)', color: '#E84393' },
+  'Code & sites web':            { gradient: 'linear-gradient(135deg, #3B8BD4 0%, #6EB3F7 100%)', color: '#3B8BD4' },
+  'Voix & audio':                { gradient: 'linear-gradient(135deg, #8D6E63 0%, #BCA09A 100%)', color: '#8D6E63' },
 };
 const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' };
 
@@ -107,87 +101,194 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
     </div>
 
     <h1 class="page-heading">{catLabel}</h1>
-    {catSlug === 'comparatifs' ? (
-      <p class="page-sub">Comparatifs, tutoriels, cas d'usages, analyses et recommandations</p>
-    ) : (
-      <p class="page-sub">{posts.length} article{posts.length > 1 ? 's' : ''} · Comparatifs, tutoriels, analyses</p>
-    )}
+    {catSub && <p class="page-sub">{catSub}</p>}
 
     {filterCats.length > 0 && (
       <>
-        <div class="search-bar">
-          <input type="text" id="article-search" placeholder="Rechercher un article…" autocomplete="off" />
-        </div>
-        <div class="filters">
-          <button class="filter-btn active" data-filter="all" style="--btn-color:#111">Tous</button>
+        <div class="filters" role="group" aria-label={`Filtrer ${catLabel} par usage`}>
+          <button class="filter-btn active" data-filter="all" aria-pressed="true" style="--btn-color:#111">Tous</button>
           {filterCats.map((cat: string) => {
             const btnColor = (categoryGradientMap[cat] || defaultCatStyle).color;
             return (
-              <button class="filter-btn" data-filter={cat} style={`--btn-color:${btnColor}`}>{cat}</button>
+              <button class="filter-btn" data-filter={cat} aria-pressed="false" style={`--btn-color:${btnColor}`}>{cat}</button>
             );
           })}
+        </div>
+        <div class="search-bar">
+          <label class="sr-only" for="article-search">Rechercher dans les articles</label>
+          <input type="search" id="article-search" placeholder="Rechercher un mot dans tous les articles…" autocomplete="off" />
         </div>
       </>
     )}
 
+    <p class="results-count" id="results-count" aria-live="polite" data-total={posts.length}>
+      {posts.length} article{posts.length > 1 ? 's' : ''}
+    </p>
+
     {posts.length === 0 ? (
       <p class="page-empty">Aucun article dans cette catégorie pour le moment.</p>
     ) : (
-      <div class="articles-grid-new">
-        {posts.map((post) => {
-          const cs = categoryGradientMap[post.data.categorie] || defaultCatStyle;
-          return (
-            <a href={articleUrl(post)} class="agn-card" data-category={normalizeCategorie(post.data.categorie)}>
-              <div class="agn-img" style={`background:${cs.gradient}`}>
-                <span class="agn-keywords">{extractKeywords(post.data.title)}</span>
-              </div>
-              <div class="agn-body">
-                <span class="agn-meta" style={`color:${cs.color}`}>
-                  {post.data.categorie?.toUpperCase() || 'ARTICLE'}
-                  {post.data.readingTime ? ` · ${post.data.readingTime}` : ''}
-                </span>
-                <h2 class="agn-title">{post.data.title}</h2>
-                {post.data.description && <p class="agn-desc">{post.data.description.slice(0, 100)}…</p>}
-                <span class="agn-date">{dateStr(post.data.date)}</span>
-              </div>
-            </a>
-          );
-        })}
-      </div>
+      <>
+        <div class="articles-grid-new">
+          {posts.map((post) => {
+            const usage = post.data.usage;
+            const cs = categoryGradientMap[usage] || defaultCatStyle;
+            return (
+              <a href={articleUrl(post)} class="agn-card" data-category={usage} data-slug={post.data.permalink ?? post.slug}>
+                <div class="agn-img" style={`background:${cs.gradient}`}>
+                  <span class="agn-keywords">{extractKeywords(post.data.title)}</span>
+                </div>
+                <div class="agn-body">
+                  <span class="agn-meta" style={`color:${cs.color}`}>
+                    {usage?.toUpperCase() || 'ARTICLE'}
+                    {post.data.readingTime ? ` · ${post.data.readingTime}` : ''}
+                  </span>
+                  <h2 class="agn-title">{post.data.title}</h2>
+                  {post.data.description && <p class="agn-desc">{post.data.description.slice(0, 100)}…</p>}
+                  <span class="agn-date">{dateStr(post.data.date)}</span>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+        <p class="page-empty" id="no-results" hidden>
+          Aucun article ne correspond. <button type="button" id="reset-search" class="link-btn">Réinitialiser</button>
+        </p>
+      </>
     )}
   </main>
 </BaseLayout>
 
 {filterCats.length > 0 && (
-  <script>
+  <script define:vars={{ indexUrl: searchIndexUrl }}>
     let currentFilter = 'all';
+    let index = null;          // { terms: { mot: [slug…] } } chargé au premier focus
+    let indexLoading = null;
+
     const searchInput = document.getElementById('article-search');
-    const cards = document.querySelectorAll('.agn-card');
+    const cards       = Array.from(document.querySelectorAll('.agn-card'));
+    const countEl     = document.getElementById('results-count');
+    const noResults   = document.getElementById('no-results');
+    const grid        = document.querySelector('.articles-grid-new');
+    const total       = cards.length;
+
+    // "Générateur d'Images" -> "generateur d images" : accents, casse et apostrophes neutralisés
+    const norm = (s) => s
+      .toLowerCase()
+      .normalize('NFD').replace(/[̀-ͯ]/g, '')
+      .replace(/['’`]/g, ' ');
+
+    function loadIndex() {
+      if (indexLoading) return indexLoading;
+      indexLoading = fetch(indexUrl)
+        .then((r) => r.json())
+        .then((data) => { index = data; return data; })
+        .catch(() => { index = { terms: {} }; return index; });
+      return indexLoading;
+    }
+
+    // Un article correspond s'il contient TOUS les mots tapés (préfixe accepté sur chacun)
+    function matchingSlugs(query) {
+      if (!index) return null;
+      const words = norm(query).split(/[^a-z0-9.+#]+/).filter(Boolean);
+      if (!words.length) return null;
+      const common = new Set(index.common || []);
+      let acc = null;
+      for (const w of words) {
+        // mot écarté de l'index car présent presque partout : il ne filtre rien,
+        // on l'ignore au lieu de renvoyer zéro résultat
+        if (common.has(w)) continue;
+        const hits = new Set();
+        const exact = index.terms[w];
+        if (exact) { for (const id of exact) hits.add(id); }
+        else {
+          for (const term in index.terms) {
+            if (term.startsWith(w)) { for (const id of index.terms[term]) hits.add(id); }
+          }
+        }
+        acc = acc === null ? hits : new Set([...acc].filter((id) => hits.has(id)));
+        if (!acc.size) break;
+      }
+      if (acc === null) return null;   // que des mots ultra-courants : on n'exclut personne
+      // les identifiants numériques redeviennent des permalinks
+      return new Set([...acc].map((id) => index.slugs[id]));
+    }
 
     function applyFilters() {
-      const query = (searchInput && searchInput.value || '').toLowerCase().trim();
-      cards.forEach((card) => {
-        const category = card.getAttribute('data-category');
-        const titleEl = card.querySelector('.agn-title');
-        const title = (titleEl && titleEl.textContent || '').toLowerCase();
-        const matchesCategory = currentFilter === 'all' || category === currentFilter;
-        const matchesSearch = query === '' || title.includes(query);
-        card.style.display = (matchesCategory && matchesSearch) ? '' : 'none';
-      });
+      const query = (searchInput && searchInput.value || '').trim();
+      const slugs = query ? matchingSlugs(query) : null;
+      const q = norm(query);
+      let visible = 0;
+
+      for (const card of cards) {
+        const okCat = currentFilter === 'all' || card.getAttribute('data-category') === currentFilter;
+        let okSearch = true;
+        if (query) {
+          const title = norm(card.querySelector('.agn-title')?.textContent || '');
+          // le titre répond tout de suite, l'index prend le relais sur le corps de l'article
+          okSearch = title.includes(q) || (slugs ? slugs.has(card.getAttribute('data-slug')) : false);
+        }
+        const show = okCat && okSearch;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      }
+
+      if (countEl) {
+        countEl.textContent = visible === total
+          ? `${total} article${total > 1 ? 's' : ''}`
+          : `${visible} article${visible > 1 ? 's' : ''} sur ${total}`;
+      }
+      if (noResults) noResults.hidden = visible !== 0;
+      if (grid) grid.hidden = visible === 0;
     }
 
     document.querySelectorAll('.filter-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.filter-btn').forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         currentFilter = btn.getAttribute('data-filter');
         applyFilters();
       });
     });
 
     if (searchInput) {
-      searchInput.addEventListener('input', applyFilters);
+      let timer;
+      searchInput.addEventListener('focus', loadIndex, { once: true });
+      searchInput.addEventListener('input', () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          // si l'index n'est pas encore là, on affiche déjà les titres puis on réaffine
+          if (!index) loadIndex().then(applyFilters);
+          applyFilters();
+        }, 150);
+      });
+      searchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { searchInput.value = ''; applyFilters(); }
+      });
     }
+
+    // Les menus déroulants du header pointent vers /rubrique/?f=Famille d'usage
+    const wanted = new URLSearchParams(location.search).get('f');
+    if (wanted) {
+      const target = [...document.querySelectorAll('.filter-btn')].find((b) => b.dataset.filter === wanted);
+      if (target) target.click();
+    }
+
+    document.getElementById('reset-search')?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      document.querySelectorAll('.filter-btn').forEach((b) => {
+        const isAll = b.getAttribute('data-filter') === 'all';
+        b.classList.toggle('active', isAll);
+        b.setAttribute('aria-pressed', String(isAll));
+      });
+      currentFilter = 'all';
+      applyFilters();
+      searchInput?.focus();
+    });
   </script>
 )}
 
@@ -219,6 +320,49 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
   }
 
   .page-empty { font-size: 15px; color: #888; font-style: italic; padding: 40px 0; }
+
+  .sr-only {
+    position: absolute;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .results-count {
+    font-size: 13px;
+    color: #888;
+    margin: 0 0 20px;
+    text-align: center;
+  }
+
+  .link-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    color: var(--purple);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  /* En dessous de 420px, les pastilles de filtre défilent au lieu d'empiler
+     4 lignes qui repoussent la grille sous la ligne de flottaison. */
+  @media (max-width: 420px) {
+    .filters {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      justify-content: flex-start;
+      padding-bottom: 6px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .filters::-webkit-scrollbar { display: none; }
+    .filter-btn { flex: 0 0 auto; }
+    .search-bar input { max-width: none; }
+  }
 
   .search-bar {
     display: flex;

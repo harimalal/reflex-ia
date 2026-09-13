@@ -2,6 +2,9 @@
 title: "Make + ChatGPT : automatiser sa veille concurrentielle (prix et méthode 2026)"
 description: "Workflow Make + ChatGPT + Google Sheets pour automatiser ta veille concurrentielle. Prix réels, étapes pas à pas, pièges documentés. Moins de 15 €/mois."
 date: 2026-05-15
+outils: ["Make (ex-Integromat)", "ChatGPT API (OpenAI)", "Google Sheets"]
+usage: "Automatisation & agents"
+format: "article"
 charte: rich
 accent: "#A855F7"
 categorie: "Automatisations"

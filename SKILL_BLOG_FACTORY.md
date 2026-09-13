@@ -178,6 +178,9 @@ title: "<60 chars, mot-clé principal + déclencheur, format varié — voir 4 a
 description: "145-155 chars, promesse + bénéfice"
 permalink: slug-kebab-case
 date: YYYY-MM-DD
+format: "article"          # OBLIGATOIRE — "article" ici ; "guide" est réservé aux comparatifs HTML
+usage: "…"                 # OBLIGATOIRE — une seule des 8 valeurs, voir ci-dessous
+outils: ["Outil A", "…"]   # OBLIGATOIRE — outils réellement ÉVALUÉS (pas simplement cités)
 categorie: "[Pilier du CSV]"
 tags: [de Phase 0 questions]
 readingTime: "XX min"
@@ -187,6 +190,18 @@ kicker: "CATÉGORIE · MOIS ANNÉE"
 standfirst: "Audience question ? Réponses : point 1, point 2. Keywords."
 keywords: [mots-clés phase 0]
 ```
+
+**Champs `usage` et `outils` — ils décident où l'article apparaît sur le site (ajouté le 13/09/2026)**
+
+`usage` doit valoir EXACTEMENT une de ces 8 valeurs (le build échoue sinon) :
+`Rédaction & SEO` · `Automatisation & agents` · `Prospection & CRM` · `Productivité & organisation` · `Assistants IA` · `Image & vidéo` · `Code & sites web` · `Voix & audio`
+
+Choisir d'après ce que le LECTEUR cherche à faire, pas d'après l'outil : un tutoriel Make pour la prospection va dans `Prospection & CRM`, pas dans `Automatisation & agents`.
+
+`outils` liste les outils réellement évalués — ceux qui ont une tool-card, un pricing-block ou une section dédiée. **Ne pas y mettre les outils seulement mentionnés en passant.** C'est ce compte qui range l'article :
+- 1 ou 2 outils → l'article apparaît dans la rubrique **Outils IA** (+ Comparatifs)
+- 3 outils ou plus → rubrique **Comparatifs** uniquement
+- article conceptuel sans outil payant → `outils: []`
 
 **Structure obligatoire :**
 

@@ -3,6 +3,9 @@ title: "ChatGPT gratuit ou Plus en 2026 : lequel choisir pour débuter ?"
 description: "Vous n'avez jamais utilisé ChatGPT ? Ce guide vous montre comment créer un compte, choisir le bon plan, écrire vos premiers prompts et éviter les erreurs classiques."
 permalink: guide-complet-pour-bien-demarrer-avec-chatgpt-debutant
 date: 2026-07-26
+outils: ["ChatGPT"]
+usage: "Assistants IA"
+format: "article"
 categorie: "Bases & Hacks"
 tags: ["chatgpt", "guide", "débutant", "gpt-4o", "openai", "prompt", "canvas"]
 readingTime: "8 min"

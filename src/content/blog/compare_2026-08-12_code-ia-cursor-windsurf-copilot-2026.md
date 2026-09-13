@@ -3,11 +3,13 @@ title: "Cursor, Windsurf ou GitHub Copilot : code IA 2026"
 description: "Cursor, Windsurf ou GitHub Copilot ? 8 assistants de code IA classés en 2026 : scores sur 4 critères, la pépite méconnue et les red flags à éviter."
 permalink: code-ia-cursor-windsurf-copilot-2026
 date: 2026-08-12
+outils: ["Cursor", "Windsurf (Codeium)", "Claude Code", "GitHub Copilot", "Amazon Q Developer", "Tabnine", "JetBrains AI Assistant", "Sourcegraph Cody"]
+usage: "Code & sites web"
 categorie: "Comparatifs"
 tags: ["assistants code ia", "cursor", "windsurf", "github copilot", "claude code", "amazon q developer", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich
-format: "comparatif"
+format: "guide"
 accent: "#6C5CE7"
 kicker: "COMPARATIFS · AOÛT 2026"
 standfirst: "Quel assistant de code IA choisir en 2026 ? Réponses : 8 outils classés par score réel, la pépite AWS que personne ne mentionne, et les red flags que le marketing cache."

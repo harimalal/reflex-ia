@@ -3,11 +3,13 @@ title: "HeyGen, CapCut, Descript : le match vidéo IA 2026"
 description: "8 outils vidéo IA testés : génération, montage, avatars. HeyGen, CapCut, Descript au sommet. Scores vérifiés, pépite et red flags sur les crédits."
 permalink: video-ia-generation-montage-2026
 date: 2026-08-07
+outils: ["HeyGen", "CapCut", "Descript", "Runway ML", "Synthesia", "InVideo AI", "Pictory", "Lumen5"]
+usage: "Image & vidéo"
 categorie: "Comparatifs"
 tags: ["vidéo ia", "heygen", "capcut", "descript", "runway ml", "synthesia", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich
-format: "comparatif"
+format: "guide"
 accent: "#6C5CE7"
 kicker: "COMPARATIFS · AOÛT 2026"
 standfirst: "HeyGen, CapCut ou Descript pour créer des vidéos sans filmer ? Le classement complet de 8 outils avec scores, la pépite que les créateurs sous-estiment, et les red flags sur les crédits."

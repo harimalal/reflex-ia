@@ -3,6 +3,9 @@ title: "Writesonic e-commerce : prix et Bulk Generator pour 200 fiches produits"
 description: "Writesonic peut-il remplacer un rédacteur e-commerce ? Bulk Generator, workflow Shopify, comparatif Copy.ai et verdict honnête par profil de boutique."
 permalink: writesonic-ecommerce-fiches-produits-masse-2026
 date: 2026-08-16
+outils: ["Writesonic"]
+usage: "Rédaction & SEO"
+format: "article"
 categorie: "Cas d'usage"
 tags: [writesonic, e-commerce, fiches produits, bulk generator, shopify, copy-ai, ia-ecommerce]
 readingTime: "12 min"

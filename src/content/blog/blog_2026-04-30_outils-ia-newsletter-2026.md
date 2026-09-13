@@ -2,6 +2,9 @@
 title: "6 outils IA pour automatiser sa newsletter en 2026 (testés)"
 description: "Beehiiv, Brevo, Mailchimp, Copy.ai, Systeme.io, Substack — 6 outils IA testés pour automatiser sa newsletter en 2026. Prix réels, red flags, quel outil choisir."
 date: 2026-04-30
+outils: ["Beehiiv", "Brevo", "Mailchimp", "Copy.ai", "Systeme.io"]
+usage: "Prospection & CRM"
+format: "article"
 charte: rich
 accent: "#22C55E"
 author: "Hari Malala"

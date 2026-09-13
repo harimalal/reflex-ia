@@ -6,7 +6,7 @@ const BLOG_DIR = 'src/content/blog';
 // Routes générées par src/pages/[categorie].astro : pages de listing plates,
 // PAS de nesting (ex: /comparatifs/xxx/ n'existe pas, seul /comparatifs/ existe).
 const CATEGORY_SLUGS = new Set([
-  'outils-ia', 'comparatifs', 'redaction', 'creation-de-sites',
+  'guides', 'outils-ia', 'comparatifs', 'redaction', 'creation-de-sites',
   'creation-de-contenu', 'automatisation', 'claude-code-dev',
   'agents-ia', 'systemes-ia', 'productivite', 'vendre',
 ]);
@@ -47,6 +47,29 @@ for (const file of files) {
 
 const errors = [];
 
+// Les crons publient 3 articles/jour sans relecture humaine : un frontmatter
+// incomplet ferait disparaître l'article des rubriques sans que personne ne le voie.
+const USAGES_VALIDES = [
+  'Rédaction & SEO', 'Automatisation & agents', 'Prospection & CRM',
+  'Productivité & organisation', 'Assistants IA', 'Image & vidéo',
+  'Code & sites web', 'Voix & audio',
+];
+
+for (const file of files) {
+  const content = readFileSync(join(BLOG_DIR, file), 'utf8');
+  const usage = content.match(/^usage:\s*"?([^"\n]+)"?\s*$/m)?.[1]?.trim();
+
+  if (!usage) {
+    errors.push(`${file}: champ "usage" manquant — l'article n'apparaîtrait dans aucun filtre de rubrique`);
+  } else if (!USAGES_VALIDES.includes(usage)) {
+    errors.push(`${file}: usage "${usage}" inconnu — valeurs acceptées : ${USAGES_VALIDES.join(' · ')}`);
+  }
+
+  if (!/^outils:\s*\[/m.test(content)) {
+    errors.push(`${file}: champ "outils" manquant — impossible de savoir si l'article va dans la rubrique Outils IA`);
+  }
+}
+
 for (const file of files) {
   const content = readFileSync(join(BLOG_DIR, file), 'utf8');
   const hrefMatches = content.matchAll(/href="(\/[^"]*)"/g);
@@ -80,10 +103,10 @@ for (const file of files) {
 }
 
 if (errors.length > 0) {
-  console.error(`\n❌ ${errors.length} lien(s) interne(s) invalide(s) détecté(s) :\n`);
+  console.error(`\n❌ ${errors.length} problème(s) détecté(s) avant publication :\n`);
   for (const e of errors) console.error(`  - ${e}`);
-  console.error('\nCorrige ces liens avant de pusher (voir AUTOMATION/production_log.md pour les permalinks valides).\n');
+  console.error('\nCorrige avant de pusher (permalinks valides : AUTOMATION/production_log.md · champs frontmatter : .claude/CLAUDE.md).\n');
   process.exit(1);
 }
 
-console.log(`✅ Liens internes OK (${files.length} fichiers, ${validPermalinks.size} permalinks vérifiés)`);
+console.log(`✅ Liens internes + frontmatter OK (${files.length} fichiers, ${validPermalinks.size} permalinks vérifiés)`);

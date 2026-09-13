@@ -3,6 +3,9 @@ title: "Copy.ai pour agences : plans et organisation multi-clients (2026)"
 description: "Copy.ai en agence : Teamspaces par client, Brand Voice, Infobase, prix réel pour 10 comptes. Le workflow Notion et les pièges à éviter en 2026."
 permalink: copyai-agences-multi-clients
 date: 2026-08-11
+outils: ["Copy.ai"]
+usage: "Rédaction & SEO"
+format: "article"
 categorie: "Outils IA"
 tags: ["copy.ai", "agence marketing", "brand voice", "multi-clients", "notion", "automatisation brief"]
 readingTime: "16 min"

@@ -4,6 +4,9 @@ description: "Comparatif exhaustif : coûts réels, latence, modèles, setup. Av
 permalink: openrouter-vs-ollama
 canonical: "https://reflex-ia.com/blog/openrouter-vs-ollama"
 date: 2026-05-14
+outils: ["OpenRouter", "Ollama"]
+usage: "Assistants IA"
+format: "article"
 categorie: "Comparatifs"
 author: "Hari Malala"
 accent: "#0EA5E9"

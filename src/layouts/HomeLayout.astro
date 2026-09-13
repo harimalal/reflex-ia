@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { getCollection } from 'astro:content';
 
 interface Props {
   title: string;
@@ -9,6 +10,26 @@ interface Props {
 }
 
 const { title, description = 'Reflex IA analyse, évalue, compare et décortique tous les outils IA.', canonical, activeNav } = Astro.props;
+
+// Les menus déroulants sont déduits du contenu : une famille d'usage n'y apparaît
+// que si la rubrique contient au moins un article, donc jamais de menu vide.
+const allPosts = await getCollection('blog');
+const isGuide = (p: any) => p.data.format === 'guide';
+const usagesOf = (filter: (p: any) => boolean) => {
+  const counts = new Map<string, number>();
+  for (const p of allPosts.filter(filter)) {
+    const u = p.data.usage;
+    if (u) counts.set(u, (counts.get(u) ?? 0) + 1);
+  }
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([u]) => u);
+};
+
+const navMenus = {
+  guides:      usagesOf(isGuide),
+  'outils-ia': usagesOf((p) => !isGuide(p) && p.data.outils?.length >= 1 && p.data.outils.length <= 2),
+  comparatifs: usagesOf((p) => !isGuide(p)),
+};
+const menuHref = (slug: string, usage: string) => `/${slug}/?f=${encodeURIComponent(usage)}`;
 
 const path = Astro.url.pathname;
 const isActive = (nav: string) => {
@@ -58,9 +79,7 @@ const isActive = (nav: string) => {
         </a>
         <div class="hh-menu">
           <a href="/comparatifs">Tous les comparatifs</a>
-          <a href="/redaction">R&eacute;daction</a>
-          <a href="/creation-de-contenu">Cr&eacute;ation de contenu</a>
-          <a href="/agents-ia">Agents IA</a>
+          {navMenus.comparatifs.map((u) => <a href={menuHref('comparatifs', u)}>{u}</a>)}
         </div>
       </div>
 
@@ -73,22 +92,25 @@ const isActive = (nav: string) => {
         </a>
         <div class="hh-menu">
           <a href="/outils-ia">Tous les outils IA</a>
-          <a href="/creation-de-sites">Cr&eacute;ation de sites</a>
-          <a href="/productivite">Productivit&eacute;</a>
-          <a href="/systemes-ia">Syst&egrave;mes IA</a>
+          {navMenus['outils-ia'].map((u) => <a href={menuHref('outils-ia', u)}>{u}</a>)}
+        </div>
+      </div>
+
+      <div class="hh-item hh-has-menu">
+        <a href="/guides" class={`hh-link${isActive('guides') ? ' hh-current' : ''}`}>
+          Guides
+          <svg class="hh-chev" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">
+            <path d="M4 6.5 8 10.5 12 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <div class="hh-menu">
+          <a href="/guides">Tous les guides</a>
+          {navMenus.guides.map((u) => <a href={menuHref('guides', u)}>{u}</a>)}
         </div>
       </div>
 
       <div class="hh-item">
         <a href="/automatisation" class={`hh-link${isActive('automatisation') ? ' hh-current' : ''}`}>Automatisations</a>
-      </div>
-
-      <div class="hh-item">
-        <a href="/tous-les-articles" class={`hh-link${isActive('tous-les-articles') ? ' hh-current' : ''}`}>Guides</a>
-      </div>
-
-      <div class="hh-item">
-        <a href="/#recommandations" class="hh-link">Nos recommandations</a>
       </div>
 
     </nav>
@@ -145,13 +167,12 @@ const isActive = (nav: string) => {
       <p class="hf-head">Explorer</p>
       <a href="/comparatifs">Comparatifs</a>
       <a href="/outils-ia">Outils IA</a>
+      <a href="/guides">Guides</a>
       <a href="/automatisation">Automatisations</a>
-      <a href="/tous-les-articles">Guides</a>
     </nav>
 
     <nav class="hf-col" aria-label="Ressources">
       <p class="hf-head">Ressources</p>
-      <a href="/#recommandations">Nos recommandations</a>
       <a href="/#methodologie">M&eacute;thodologie</a>
       <a href="/manifeste">&Agrave; propos</a>
       <a href="/#newsletter">Newsletter</a>

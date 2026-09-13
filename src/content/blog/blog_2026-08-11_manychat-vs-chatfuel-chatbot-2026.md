@@ -3,6 +3,9 @@ title: "ManyChat vs Chatfuel 2026 : quel chatbot Instagram/DM ?"
 description: "ManyChat ou Chatfuel en 2026 ? Pricing revérifié à la source, IA conversationnelle comparée, coût réel par contact actif et verdict par profil e-commerce."
 permalink: manychat-vs-chatfuel-chatbot-2026
 date: 2026-08-11
+outils: ["ManyChat", "Chatfuel"]
+usage: "Automatisation & agents"
+format: "article"
 categorie: "Outils IA"
 tags: ["manychat", "chatfuel", "chatbot instagram", "automatisation messenger", "dm automation", "e-commerce conversationnel"]
 readingTime: "18 min"

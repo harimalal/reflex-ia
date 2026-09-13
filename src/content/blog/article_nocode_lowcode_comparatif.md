@@ -4,6 +4,9 @@ description: "Comparatif complet et honnête des meilleures plateformes no-code 
 permalink: article-nocode-lowcode-comparatif
 canonical: "https://reflex-ia.com/blog/article-nocode-lowcode-comparatif"
 date: 2026-05-13
+outils: ["Bubble", "Webflow", "Glide"]
+usage: "Code & sites web"
+format: "article"
 charte: rich
 accent: "#F97316"
 categorie: "Création de sites"

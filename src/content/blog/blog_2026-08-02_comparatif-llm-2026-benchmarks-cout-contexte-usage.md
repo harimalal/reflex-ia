@@ -3,6 +3,9 @@ title: "Quel LLM choisir en 2026 ? Coût, contexte, benchmarks"
 description: "Claude, GPT, Gemini, DeepSeek, Qwen, Mistral : comparatif LLM 2026, benchmarks réels, prix par token, contexte, et quel modèle choisir selon votre usage."
 permalink: comparatif-llm-2026-benchmarks-cout-contexte-usage
 date: 2026-08-02
+outils: ["Claude (Anthropic)", "DeepSeek V4", "Mistral Large 3"]
+usage: "Assistants IA"
+format: "article"
 categorie: "Comparatifs"
 tags: ["llm", "claude", "gpt", "gemini", "deepseek", "qwen", "mistral", "open source", "2026", "comparatif"]
 readingTime: "20 min"

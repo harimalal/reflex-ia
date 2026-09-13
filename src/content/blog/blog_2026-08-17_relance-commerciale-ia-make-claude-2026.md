@@ -3,6 +3,9 @@ title: "Make + Claude : prix et méthode de relance commerciale (2026)"
 description: "Créer une séquence de relance commerciale avec Make et Claude en 2026 : 5 emails, personnalisation IA, 3× plus de réponses. Méthode, pricing et pièges."
 permalink: relance-commerciale-ia-make-claude-2026
 date: 2026-08-17
+outils: ["Make.com"]
+usage: "Prospection & CRM"
+format: "article"
 categorie: "Automatisations"
 tags: [relance commerciale, automatisation, Make, Claude, cold email, séquence, B2B]
 readingTime: "12 min"

@@ -4,6 +4,9 @@ description: "Maillage interne SEO piloté par Claude Code : audit, clusters, r�
 permalink: maillage-interne-seo-guide-methode-cas-reel
 canonical: "https://reflex-ia.com/blog/maillage-interne-seo-guide-methode-cas-reel"
 date: 2026-08-01
+outils: ["Claude Code"]
+usage: "Rédaction & SEO"
+format: "article"
 charte: rich
 accent: "#059669"
 categorie: "Systèmes IA"

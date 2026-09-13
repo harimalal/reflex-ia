@@ -3,11 +3,13 @@ title: "Gumloop vs Lindy vs Clay : plateformes IA-native 2026"
 description: "Gumloop, Lindy AI, Clay, Relay.app, Relevance AI : 6 plateformes IA-native testées en 2026. Scores réels, pépite méconnue et 4 red flags documentés."
 permalink: gumloop-lindy-clay-plateformes-ia-native-2026
 date: 2026-08-16
+outils: ["Gumloop", "Lindy AI", "Clay", "Relay.app", "Relevance AI", "Zapier AI"]
+usage: "Automatisation & agents"
 categorie: "Comparatifs"
 tags: ["plateformes ia", "agents ia", "gumloop", "lindy ai", "clay gtm", "relevance ai", "workflows ia", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich
-format: "comparatif"
+format: "guide"
 accent: "#6C5CE7"
 kicker: "COMPARATIFS · AOÛT 2026"
 standfirst: "Quelle plateforme IA-native choisir ? Réponses : 6 outils classés avec scores réels, la pépite que le marketing oublie, et les red flags à éviter."

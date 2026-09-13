@@ -3,6 +3,9 @@ title: "Perplexity AI 2026 : vaut-il mieux que Google et ChatGPT pour la recherc
 description: "Perplexity AI Pro à 20 $/mois vaut-il le coup face à Google gratuit et ChatGPT Plus ? Test honnête avec pricing réels, G2, Deep Research, et verdict par profil."
 permalink: perplexity-ai-2026-vs-google-chatgpt-recherche-pro
 date: 2026-09-12
+outils: ["Perplexity AI", "Google AI Mode", "ChatGPT Search"]
+usage: "Assistants IA"
+format: "article"
 categorie: "Outils IA"
 tags: ["perplexity ai", "google ai", "chatgpt search", "recherche ia", "deep research"]
 readingTime: "11 min"

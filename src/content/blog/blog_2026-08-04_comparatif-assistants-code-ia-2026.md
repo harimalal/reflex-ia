@@ -3,8 +3,10 @@ title: "IA de code 2026 : Cursor, Windsurf ou Claude Code ?"
 description: "Cursor, Windsurf, Claude Code, GitHub Copilot, Amazon Q Developer, Tabnine, JetBrains AI, Sourcegraph Cody : comparatif 2026 des assistants de code IA — scores, prix réels, avis et red flags à connaître."
 permalink: comparatif-assistants-code-ia-2026
 date: 2026-08-04
+outils: ["Cursor", "Windsurf (Codeium)", "Claude Code", "GitHub Copilot", "Amazon Q Developer", "Tabnine", "JetBrains AI Assistant", "Sourcegraph Cody"]
+usage: "Code & sites web"
 categorie: "Comparatifs"
-format: "comparatif"
+format: "article"
 tags: ["assistant code ia", "cursor", "windsurf", "github copilot", "claude code", "comparatif 2026", "outils ia developpeur"]
 readingTime: "10 min"
 charte: rich

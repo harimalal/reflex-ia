@@ -43,8 +43,11 @@ const isActive = (nav: string) => {
 <header class="site-header">
   <div class="sh-inner">
     <a href="/" class="sh-logo">REFLEX<span class="sh-dot">·</span>IA</a>
-    <nav class="sh-nav">
+    <nav class="sh-nav" aria-label="Navigation principale">
       <a href="/comparatifs" class={`sh-link${isActive('comparatifs') ? ' sh-active' : ''}`}>Comparatifs</a>
+      <a href="/outils-ia" class={`sh-link${isActive('outils-ia') ? ' sh-active' : ''}`}>Outils IA</a>
+      <a href="/guides" class={`sh-link${isActive('guides') ? ' sh-active' : ''}`}>Guides</a>
+      <a href="/automatisation" class={`sh-link${isActive('automatisation') ? ' sh-active' : ''}`}>Automatisations</a>
     </nav>
     <a href="/#newsletter" class="sh-subscribe">S'abonner &rarr;</a>
   </div>

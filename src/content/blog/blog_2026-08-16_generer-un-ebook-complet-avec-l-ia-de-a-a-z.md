@@ -3,6 +3,9 @@ title: "Ebook IA : Jasper+Designrr peut-il battre ChatGPT+Canva ?"
 description: "Générer un ebook complet avec l'IA : Jasper + Designrr contre ChatGPT + Canva, workflow détaillé, pricing réel PDF/EPUB et verdict par profil créateur."
 permalink: generer-un-ebook-complet-avec-l-ia-de-a-a-z
 date: 2026-08-16
+outils: ["ChatGPT (Plus)", "Canva Pro", "Jasper", "Designrr"]
+usage: "Rédaction & SEO"
+format: "article"
 categorie: "Bases & Hacks"
 tags: [ebook ia, chatgpt, canva, jasper, designrr, pdf, epub, lead magnet]
 readingTime: "19 min"

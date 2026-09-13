@@ -3,6 +3,9 @@ title: "Make vs n8n 2026 : lequel choisir pour automatiser ?"
 description: "Make ou n8n pour vos automatisations ? Comparatif 2026 : prix réels, agents IA natifs, souveraineté RGPD, verdict par profil. Données G2 et Reddit."
 permalink: make-vs-n8n-automatisation-2026
 date: 2026-08-07
+outils: ["Make.com", "n8n"]
+usage: "Automatisation & agents"
+format: "article"
 categorie: "Automatisations"
 tags: [make, n8n, automatisation, workflow, comparatif, open-source, self-hosted, RGPD]
 readingTime: "14 min"

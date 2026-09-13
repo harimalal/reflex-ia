@@ -3,6 +3,9 @@ title: "HeyGen, Synthesia ou Colossyan : quel avatar IA parle vraiment français
 description: "Comparatif 2026 des 3 plateformes d'avatars IA pour les formations d'entreprise. Prix réels, qualité du français, SCORM, avis G2 — on tranche sans détour."
 permalink: heygen-synthesia-colossyan-avatar-ia-francais-formations
 date: 2026-09-12
+outils: ["HeyGen", "Synthesia", "Colossyan"]
+usage: "Image & vidéo"
+format: "article"
 categorie: "Outils IA"
 tags: ["avatar ia", "heygen", "synthesia", "colossyan", "formation entreprise", "vidéo ia"]
 readingTime: "12 min"

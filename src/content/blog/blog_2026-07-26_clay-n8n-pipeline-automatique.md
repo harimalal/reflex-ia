@@ -3,6 +3,9 @@ title: "Clay + n8n : construire un pipeline de lead scoring (architecture 2026)"
 description: "Comment connecter Clay à n8n pour qualifier, scorer et router vos leads automatiquement. Pipeline complète : enrichissement → scoring → CRM → outreach."
 permalink: clay-n8n-pipeline-leads-scoring-routing-automatique
 date: 2026-07-26
+outils: ["Clay", "n8n"]
+usage: "Prospection & CRM"
+format: "article"
 categorie: "Automatisations"
 tags: ["clay", "n8n", "automation", "lead scoring", "crm", "workflow"]
 readingTime: "12 min"

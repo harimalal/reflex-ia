@@ -79,6 +79,8 @@ Si aucun comparatif source n'existe encore pour le sujet demandé : charger `CER
 - Choisir 2-3 outils parmi le TOP du tableau (triés par score), en privilégiant les plus reconnus si plusieurs se valent — jamais un outil halo hors sujet.
 - Vérifier par grep qu'aucun autre article publié ne porte déjà ce triplet ou une formule quasi identique — si collision, changer la combinaison d'outils ou l'angle.
 - Exemples réels appliqués : `"Writesonic, Jasper ou Copy.ai : rédaction IA 2026"` · `"SEO IA 2026 : le match Surfer SEO, NeuronWriter, Semrush"` · `"IA de code 2026 : Cursor, Windsurf ou Claude Code ?"` · `"Semrush, Ahrefs ou SE Ranking : lequel choisir en 2026 ?"`.
+- **`format: "guide"` est obligatoire** : c'est lui qui place le comparatif dans la rubrique Guides (et l'exclut de Comparatifs). Un comparatif sans ce champ disparaît de la rubrique.
+- **`usage` doit valoir exactement une de ces 8 valeurs** (le build échoue sinon) : `Rédaction & SEO` · `Automatisation & agents` · `Prospection & CRM` · `Productivité & organisation` · `Assistants IA` · `Image & vidéo` · `Code & sites web` · `Voix & audio`. Choisir d'après ce que le lecteur cherche à faire. Image et vidéo sont volontairement fusionnés ; la voix reste séparée (personne ne cherche du clonage vocal sous « Image & vidéo »).
 - **Le mot de catégorie doit être dans le titre VISIBLE, pas seulement dans le permalink** (audit du 12/09/2026 : `"ElevenLabs, Murf ou Play.ht : lequel choisir en 2026 ?"` a le déclencheur "lequel choisir" mais pas "voix IA"/TTS — mot-clé perdu). Un titre `"X, Y ou Z : lequel choisir en [année] ?"` sans catégorie est incomplet ; préférer `"X, Y ou Z : quel [catégorie] choisir en [année] ?"`.
 
 ```yaml
@@ -86,6 +88,9 @@ title: "<60 chars, mot-clé + déclencheur, format varié — voir 4 axes ci-des
 description: "145-155 chars, promesse + nb outils testés"
 permalink: slug-kebab-case
 date: YYYY-MM-DD
+format: "guide"            # OBLIGATOIRE — range le comparatif dans la rubrique Guides
+usage: "…"                 # OBLIGATOIRE — une des 8 valeurs, voir ci-dessous
+outils: ["Outil A", "…"]   # OBLIGATOIRE — les outils du tableau comparatif
 categorie: "Comparatifs"
 tags: [mots-clés catégorie]
 readingTime: "X min"

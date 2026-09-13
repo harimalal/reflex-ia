@@ -3,6 +3,9 @@ title: "Clay : la technique d'enrichissement de données pour 90% de match email
 description: "Comment Clay cascade 50+ bases de données pour trouver 9 emails sur 10. Guide technique pour RevOps et growth teams qui en ont marre des rebonds."
 permalink: waterfall-enrichment-clay-match-email-90-pourcent
 date: 2026-07-26
+outils: ["Clay"]
+usage: "Prospection & CRM"
+format: "article"
 categorie: "Outils IA"
 tags: ["clay", "waterfall enrichment", "email finder", "lead gen", "b2b", "data quality"]
 readingTime: "11 min"

@@ -3,6 +3,9 @@ title: "Copy.ai vs Jasper : le match publicités 2026"
 description: "Copy.ai vs Jasper pour les publicités IA : quels prix réels, quelle Brand Voice, quelle qualité de copies ? Verdict honnête pour choisir en 2026."
 permalink: copy-ai-vs-jasper-publicites-2026
 date: 2026-08-09
+outils: ["Copy.ai", "Jasper AI"]
+usage: "Rédaction & SEO"
+format: "article"
 categorie: "Outils IA"
 tags: ["copy.ai", "jasper", "publicités ia", "ads copywriting", "brand voice", "comparatif copywriting"]
 readingTime: "15 min"

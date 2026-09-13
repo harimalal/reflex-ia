@@ -3,6 +3,9 @@ title: "Framer, Unbounce ou Durable : les 7 meilleurs outils de landing page IA 
 description: "Framer, Webflow, Landa, Unbounce, Durable, HubSpot, Landingi — j'ai testé les 7 meilleurs générateurs de landing page IA. Prix réels, red flags, quel outil choisir selon votre profil."
 permalink: article-landing-page-ia-2026
 date: 2026-05-13
+outils: ["Framer", "Webflow", "Landa", "Unbounce", "HubSpot", "Landingi"]
+usage: "Code & sites web"
+format: "article"
 categorie: "Création de sites"
 author: "Hari Malala"
 tags: ["landing page ia", "no-code", "framer", "webflow", "landa", "unbounce", "durable", "hubspot", "landingi"]

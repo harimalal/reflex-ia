@@ -3,11 +3,13 @@ title: "Productivité IA 2026 : ClickUp, Notion ou Slack ?"
 description: "ClickUp, Notion, Slack, Miro, Monday.com : 9 outils de productivité IA testés et scorés en 2026. Pépite Gamma, red flags Loom et Airtable inclus."
 permalink: productivite-collaboration-ia-2026
 date: 2026-08-06
+outils: ["ClickUp", "Notion", "Slack", "Monday.com", "Miro", "Asana", "Airtable", "Gamma", "Loom"]
+usage: "Productivité & organisation"
 categorie: "Comparatifs"
 tags: ["productivité ia", "collaboration ia", "clickup", "notion", "slack", "miro", "monday.com", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich
-format: "comparatif"
+format: "guide"
 accent: "#6C5CE7"
 kicker: "COMPARATIFS · AOÛT 2026"
 standfirst: "ClickUp, Notion ou Slack : lequel pour votre équipe ? 9 outils de productivité IA scorés sur leur vraie valeur IA, leurs tarifs réels et les pièges de facturation que personne ne mentionne dans les comparatifs génériques."

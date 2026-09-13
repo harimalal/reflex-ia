@@ -3,6 +3,9 @@ title: "Midjourney vs Ideogram : quelle IA image choisir pour le texte ?"
 description: "Midjourney a lancé V8 pour corriger le texte illisible, Ideogram reste la référence. Pricing revérifié, droits comparés, verdict par profil 2026."
 permalink: midjourney-vs-ideogram-texte-lisible-2026
 date: 2026-08-16
+outils: ["Midjourney", "Ideogram"]
+usage: "Image & vidéo"
+format: "article"
 categorie: "Outils IA"
 tags: ["midjourney", "ideogram", "génération image ia", "texte dans l'image", "typographie ia", "midjourney v8", "comparatif image ia"]
 readingTime: "22 min"

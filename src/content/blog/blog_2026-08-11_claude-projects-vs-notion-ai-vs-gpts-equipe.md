@@ -3,6 +3,9 @@ title: "Claude Projects vs Notion AI vs GPTs en équipe : le match"
 description: "Claude Projects, Notion AI ou GPTs pour une équipe : qui garde vraiment le contexte partagé ? Mémoire, permissions, coût réel comparés pour 2026."
 permalink: claude-projects-vs-notion-ai-vs-gpts-equipe
 date: 2026-08-11
+outils: ["Claude Projects", "Notion AI", "GPTs personnalisés + ChatGPT Business"]
+usage: "Assistants IA"
+format: "article"
 categorie: "Outils IA"
 tags: ["claude projects", "notion ai", "gpts personnalisés", "collaboration équipe ia", "mémoire partagée", "chatgpt business"]
 readingTime: "16 min"

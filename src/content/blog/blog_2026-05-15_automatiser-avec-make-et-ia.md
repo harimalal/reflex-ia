@@ -3,6 +3,9 @@ title: "Make pour Gmail : automatiser ses emails (tutoriel et prix 2026)"
 description: "Configurer Make.com avec ChatGPT en 2026 : modules exacts, paramètres, prompt de classification. Tutoriel complet — de zéro à un scénario actif en 45 minutes."
 permalink: automatiser-avec-make-et-ia-workflow-pas-a-pas
 date: 2026-05-15
+outils: ["Make"]
+usage: "Automatisation & agents"
+format: "article"
 categorie: "Automatisations"
 tags: ["make", "automatisation", "ia", "no-code", "workflow", "gmail", "chatgpt"]
 readingTime: "12 min"

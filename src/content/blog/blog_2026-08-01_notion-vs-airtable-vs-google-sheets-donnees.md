@@ -3,6 +3,9 @@ title: "Notion, Airtable ou Sheets : le vrai coût caché 2026"
 description: "Notion $12 vs Airtable qui coûte réellement $20-30k pour une team. Données vérifiées G2, Reddit, pricing réel 2026. Quand migrer, quand rester, pourquoi utiliser les DEUX."
 permalink: notion-vs-airtable-vs-google-sheets-donnees-2026
 date: 2026-08-01
+outils: ["Notion", "Airtable", "Google Sheets"]
+usage: "Productivité & organisation"
+format: "article"
 categorie: "Comparatifs"
 tags: ["notion", "airtable", "google sheets", "base de donnees", "productivite", "2026"]
 readingTime: "18 min"
