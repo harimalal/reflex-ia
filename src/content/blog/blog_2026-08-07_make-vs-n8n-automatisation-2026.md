@@ -378,6 +378,7 @@ keywords: [make vs n8n, make.com, n8n, automatisation, workflow automation, no-c
 
 <h2>Articles liés</h2>
 <ul>
+<li><a href="/blog/n8n-openai-agent-ia-auto-heberge-cout-reel-2026/">n8n + OpenAI : agent IA auto-hébergé, le coût réel (2026)</a> — Pour aller plus loin sur les agents IA natifs de n8n évoqués ici : architecture complète, coût mensuel réel et pièges de production</li>
 <li><a href="/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas/">Automatiser avec Make et l'IA : le workflow Gmail pas à pas</a> — Guide pratique pour construire votre premier scénario Make avec une étape IA intégrée</li>
 <li><a href="/blog/clay-n8n-pipeline-leads-scoring-routing-automatique/">Clay + n8n : pipeline de leads scoring et routing automatique</a> — Un exemple concret d'orchestration n8n sur un cas B2B réel avec agents de qualification</li>
 <li><a href="/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows/">5 automatisations IA pour libérer 5h par semaine</a> — Les workflows les plus rentables à déployer en premier, compatibles Make et n8n</li>
