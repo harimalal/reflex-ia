@@ -1,5 +1,5 @@
 ---
-title: "Taskade vs Notion : quel workspace IA choisir en 2026"
+title: "Taskade vs Notion : quel workspace IA choisir (2026) ?"
 description: "Taskade ou Notion en 2026 ? L'IA complète chez Notion est à $20/user/mois. Taskade la propose à $10/mois flat. Agents, bases de données, Genesis — verdict par profil."
 permalink: taskade-vs-notion-workspace-ia-2026
 date: 2026-08-09

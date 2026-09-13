@@ -1,5 +1,5 @@
 ---
-title: "Productivité IA 2026 : ClickUp, Notion ou Slack ?"
+title: "Productivité IA (2026) : ClickUp, Notion ou Slack ?"
 description: "ClickUp, Notion, Slack, Miro, Monday.com : 9 outils de productivité IA testés et scorés en 2026. Pépite Gamma, red flags Loom et Airtable inclus."
 permalink: productivite-collaboration-ia-2026
 date: 2026-08-06

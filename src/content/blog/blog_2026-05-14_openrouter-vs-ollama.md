@@ -1,5 +1,5 @@
 ---
-title: "OpenRouter vs Ollama : lequel choisir en 2026 ?"
+title: "OpenRouter vs Ollama : lequel choisir (2026) ?"
 description: "Comparatif exhaustif : coûts réels, latence, modèles, setup. Avis vérifiés Reddit + G2. Verdict clair par profil — indépendants, agence, dev automation."
 permalink: openrouter-vs-ollama
 canonical: "https://reflex-ia.com/blog/openrouter-vs-ollama"

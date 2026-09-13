@@ -1,5 +1,5 @@
 ---
-title: "ElevenLabs, Murf ou Play.ht : lequel choisir en 2026 ?"
+title: "ElevenLabs, Murf ou Play.ht : lequel choisir (2026) ?"
 description: "8 outils voix IA testés en 2026 : ElevenLabs, Murf AI, Play.ht, Resemble AI. Scores vérifiés, pépite méconnue et red flags à éviter avant de vous abonner."
 permalink: voix-ia-tts-clonage-vocal-2026
 date: 2026-08-06
