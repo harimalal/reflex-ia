@@ -1,5 +1,5 @@
 ---
-title: "Cursor, Windsurf ou GitHub Copilot : code IA 2026"
+title: "Cursor, Windsurf ou GitHub Copilot : quel IDE IA choisir (2026) ?"
 description: "Cursor, Windsurf ou GitHub Copilot ? 8 assistants de code IA classés en 2026 : scores sur 4 critères, la pépite méconnue et les red flags à éviter."
 permalink: code-ia-cursor-windsurf-copilot-2026
 date: 2026-08-12

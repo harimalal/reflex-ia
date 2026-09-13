@@ -1,5 +1,5 @@
 ---
-title: "Voiceflow vs Chatbase vs Botpress : chatbot IA 2026"
+title: "Voiceflow vs Chatbase vs Botpress : quel chatbot IA choisir (2026) ?"
 description: "7 chatbots et agents IA testés en 2026 : Voiceflow, Chatbase, Botpress, ManyChat — scores G2 vérifiés, pépite méconnue et red flags avant de choisir."
 permalink: chatbot-agents-ia-conversationnels-2026
 date: 2026-08-12

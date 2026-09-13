@@ -1,5 +1,5 @@
 ---
-title: "ChatGPT vs Claude vs Gemini : rédaction 2026"
+title: "ChatGPT vs Claude vs Gemini : quelle IA choisir pour rédiger (2026) ?"
 description: "ChatGPT, Claude ou Gemini pour rédiger en français ? Test terrain 2026 : long format, consignes, ton, prix réels. Verdict honnête par profil."
 date: 2026-05-15
 outils: ["ChatGPT GPT-4o", "Claude Sonnet 4.6", "Gemini 2.0 Pro"]
