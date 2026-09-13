@@ -13,7 +13,10 @@ const blog = defineCollection({
     // "article" = tout le reste (rubrique Comparatifs)
     format: z.string().default('article'),
     categorie: z.string().optional(),
-    // Famille d'usage lecteur — alimente les boutons de filtre des 3 rubriques
+    // Famille d'usage lecteur — alimente les boutons de filtre des 3 rubriques.
+    // Obligatoire : aligné sur scripts/check-internal-links.mjs qui bloque déjà
+    // le build si absent — avant ce changement, seul le script le garantissait,
+    // pas le schéma (audit fondations du 13/09/2026).
     usage: z.enum([
       'Rédaction & SEO',
       'Automatisation & agents',
@@ -23,9 +26,11 @@ const blog = defineCollection({
       'Image & vidéo',
       'Code & sites web',
       'Voix & audio',
-    ]).optional(),
+    ]),
     // Outils réellement évalués. 1 ou 2 => l'article entre dans la rubrique Outils IA.
-    outils: z.array(z.string()).default([]),
+    // Obligatoire (tableau vide autorisé pour l'exception "article conceptuel sans
+    // outil payant" — voir CLAUDE.md) : même raison que ci-dessus.
+    outils: z.array(z.string()),
     tags: z.array(z.string()).default([]),
     canonical: z.string().optional().transform(v => v || undefined),
     author: z.string().default('Hari Malala'),
