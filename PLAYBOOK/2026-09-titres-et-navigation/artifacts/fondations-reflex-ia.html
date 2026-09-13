@@ -1,0 +1,168 @@
+<title>Fondations Reflex IA</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+:root{--paper:#FAF7F2;--ink:#221D18;--muted:#726A5E;--line:#E6DFD3;--line-s:#D8CFBF;
+--bad:#B23A2E;--bad-bg:#F7E7E2;--mid:#AD7E2E;--mid-bg:#F5ECD9;--ok:#1F8A5A;--ok-bg:#E5F4EC;
+--top:#6C5CE7;--top-bg:#EFEBFB;--card:#FFF}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1B1712;--ink:#F3EDE3;--muted:#B7AC9B;
+--line:#352E26;--line-s:#453C30;--bad:#E17A6C;--bad-bg:#3B231F;--mid:#E0AD5C;--mid-bg:#3A2F1A;
+--ok:#6FCB9B;--ok-bg:#173226;--top:#B0A3F5;--top-bg:#2A2440;--card:#221D18}}
+:root[data-theme="dark"]{--paper:#1B1712;--ink:#F3EDE3;--muted:#B7AC9B;--line:#352E26;--line-s:#453C30;
+--bad:#E17A6C;--bad-bg:#3B231F;--mid:#E0AD5C;--mid-bg:#3A2F1A;--ok:#6FCB9B;--ok-bg:#173226;--top:#B0A3F5;--top-bg:#2A2440;--card:#221D18}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;line-height:1.6;padding:0 20px}
+.wrap{max-width:880px;margin:0 auto;padding-block:48px 90px}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+h1{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(28px,4.5vw,42px);line-height:1.1;margin:0 0 16px;text-wrap:balance}
+.dek{font-size:17px;color:var(--muted);max-width:70ch;margin:0 0 32px}
+.dek b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:44px}
+.stat{background:var(--card);border:1px solid var(--line-s);border-radius:10px;padding:16px 18px}
+.stat .n{font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:600;display:block;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat .l{font-size:12.5px;color:var(--muted);margin-top:5px;display:block}
+h2{font-family:'Fraunces',serif;font-weight:700;font-size:24px;margin:0 0 6px;text-wrap:balance}
+.h2s{color:var(--muted);font-size:14.5px;margin:0 0 22px;max-width:70ch}
+section{margin-top:52px}
+.sec-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--top);margin:0 0 8px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:10px}
+.card-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:5px}
+.card-t{font-weight:600;font-size:15px}
+.pill{font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:20px;white-space:nowrap;letter-spacing:.02em}
+.pill-bad{background:var(--bad-bg);color:var(--bad)}
+.pill-mid{background:var(--mid-bg);color:var(--mid)}
+.pill-ok{background:var(--ok-bg);color:var(--ok)}
+.pill-top{background:var(--top-bg);color:var(--top)}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+.card code{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:14px 0 6px}
+th{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600;padding:8px 12px;border-bottom:1px solid var(--line-s)}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:none}
+.tbl-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 4px 8px}
+.tbl-wrap table{margin:0}
+.tbl-wrap th:first-child,.tbl-wrap td:first-child{padding-left:14px}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:12.5px}
+.rec{background:var(--top-bg);border-radius:10px;padding:18px 20px;margin-top:16px}
+.rec .lbl{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--top);font-weight:700;margin-bottom:6px;display:block}
+.rec p{margin:0;font-size:14.5px}
+.rec p+p{margin-top:8px}
+.phase{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.phase:first-of-type{border-top:none;padding-top:6px}
+.phase-n{font-family:'Fraunces',serif;font-weight:700;font-size:26px;color:var(--top);flex:none;width:34px}
+.phase-b h3{font-family:'Source Sans 3',sans-serif;font-weight:700;font-size:16px;margin:0 0 4px}
+.phase-b p{margin:0 0 8px;font-size:14px;color:var(--muted);max-width:64ch}
+.phase-tags{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:11.5px;background:var(--paper);border:1px solid var(--line-s);border-radius:6px;padding:3px 9px;font-family:'IBM Plex Mono',monospace}
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+footer p{max-width:70ch}
+</style>
+<div class="wrap">
+
+<p class="eyebrow">Reflex IA · audit technique · 13 septembre 2026</p>
+<h1>Fondations : ce qu'il faut poser avant de construire</h1>
+<p class="dek">Le site tourne, publie, et déploie sans accroc — <b>mais tout ce qui existe est pensé pour du contenu statique.</b> Zéro compte utilisateur, zéro paiement, zéro base de données, zéro test, zéro CI. Avant d'ajouter membres payants, newsletter payante ou formations, il y a un chantier de fondations à faire — la moitié est du nettoyage rapide, l'autre moitié est une vraie décision d'architecture.</p>
+
+<div class="stats">
+<div class="stat"><span class="n" style="color:var(--bad)">3 majeures</span><span class="l">de retard sur Astro (4.16 → 7.3)</span></div>
+<div class="stat"><span class="n" style="color:var(--bad)">11</span><span class="l">vulnérabilités npm (1 critique, 7 hautes)</span></div>
+<div class="stat"><span class="n" style="color:var(--mid)">0</span><span class="l">test, lint, CI ou formatter</span></div>
+<div class="stat"><span class="n" style="color:var(--top)">0 → 4</span><span class="l">briques manquantes pour du payant (auth, DB, paiement, contenu protégé)</span></div>
+</div>
+
+<section>
+<p class="sec-eyebrow">Ce qui tient déjà</p>
+<h2>La base n'est pas fragile, elle est juste incomplète</h2>
+<p class="h2s">Avant la liste de problèmes : ce qui fonctionne bien et qu'il ne faut surtout pas casser en avançant.</p>
+<div class="card"><div class="card-h"><span class="card-t">Content Collections + schéma Zod</span><span class="pill pill-ok">solide</span></div><p><code>src/content/config.ts</code> type les 80 articles (titre, description, usage, outils…). C'est la vraie fondation à étendre pour un futur contenu « membre uniquement ».</p></div>
+<div class="card"><div class="card-h"><span class="card-t">Garde-fous de build maison</span><span class="pill pill-ok">solide</span></div><p><code>scripts/check-internal-links.mjs</code> bloque le build sur liens morts, frontmatter incomplet, doublons d'outils (Jaccard ≥ 80%) et titres hors gabarit. Rare qu'un site de cette taille ait ce niveau de garde-fou sans framework de test.</p></div>
+<div class="card"><div class="card-h"><span class="card-t">Discipline de déploiement</span><span class="pill pill-ok">solide</span></div><p>Règle « build vert avant push » réellement suivie (65 commits, historique propre), déploiement Cloudflare Pages sur push <code>main</code>. À conserver telle quelle même après l'ajout d'un backend.</p></div>
+</section>
+
+<section>
+<p class="sec-eyebrow">Dette technique</p>
+<h2>Ce qui traîne et coûtera plus cher plus tard</h2>
+<p class="h2s">Classé par ce que ça coûte si on l'ignore en ajoutant des fonctionnalités par-dessus.</p>
+
+<div class="card"><div class="card-h"><span class="card-t">Astro 4.16.19, dernière version 7.3.2</span><span class="pill pill-bad">bloquant</span></div><p>Trois versions majeures de retard. La Content Layer API (chargement de contenu, nécessaire pour brancher une base de données ou une API externe plus tard) n'existe qu'à partir d'Astro 5 — <code>type: 'content'</code> dans le schéma actuel est déjà l'ancienne API. Migrer maintenant, à froid, coûte une session ; migrer dans 6 mois avec un système de membres par-dessus coûtera beaucoup plus.</p></div>
+
+<div class="card"><div class="card-h"><span class="card-t">11 vulnérabilités npm (dont 1 critique)</span><span class="pill pill-bad">bloquant</span></div><p>Toutes transitives (<code>js-yaml</code>, <code>nanoid</code>, <code>postcss</code>, <code>sharp</code> via <code>gray-matter</code>/Astro lui-même) — aucune n'est exploitable sur un site 100% statique aujourd'hui. Ça change day one si le site accepte des comptes, des formulaires ou des uploads.</p></div>
+
+<div class="card"><div class="card-h"><span class="card-t">Deux systèmes de validation qui se contredisent</span><span class="pill pill-mid">à corriger</span></div><p>Le schéma Zod déclare <code>usage</code> et <code>outils</code> optionnels ; <code>scripts/check-internal-links.mjs</code> les rend obligatoires par une vérification regex séparée. Ça marche aujourd'hui par discipline, pas par garantie du type-system — le prochain champ obligatoire (ex. <code>tier: "gratuit" | "membre"</code> pour du contenu payant) risque d'être ajouté au mauvais endroit.</p></div>
+
+<div class="card"><div class="card-h"><span class="card-t">Zéro CI, zéro lint, zéro test</span><span class="pill pill-mid">à corriger</span></div><p>Le seul filet est <code>npm run build</code> lancé à la main. Ça tient à 80 articles et un frontmatter simple ; ça ne tient plus avec de l'auth, du paiement et une logique métier (qui a accès à quoi).</p></div>
+
+<div class="card"><div class="card-h"><span class="card-t">Fichiers morts et repo alourdi</span><span class="pill pill-mid">nettoyage rapide</span></div><p><code>src/pages/index.astro.bak-carousel-v1</code>, <code>src/styles/global.css.bak-carousel-v1</code>, <code>public/preview-home.html</code> (1,7 Mo, page de preview qui n'est plus référencée) et <code>designs/</code> (11 Mo d'exports versionnés dans git). Git garde déjà l'historique — aucune raison de trimballer ces fichiers dans chaque clone.</p></div>
+
+<div class="card"><div class="card-h"><span class="card-t">1 242 styles inline dans les articles</span><span class="pill pill-mid">nuance</span></div><p>Contredit la règle « zéro CSS inline » du projet — mais l'essentiel sert à colorer dynamiquement les logos/pastilles par marque (<code>style="background:#6C5CE7"</code>), ce qu'une classe statique ne peut pas faire seule. Pas urgent ; migrer vers des variables CSS (<code>style="--brand:#6C5CE7"</code> + classe qui la consomme) le jour où le design system doit supporter un thème membre.</p></div>
+
+<div class="card"><div class="card-h"><span class="card-t">Racine du repo mélangée contenu + code</span><span class="pill pill-ok">cosmétique</span></div><p><code>AGENT/</code>, <code>BROUILLONS/</code>, <code>Comparatif Outils/</code>, <code>AUTOMATION/</code>, <code>docs/</code>, <code>PLAYBOOK/</code>, <code>SESSIONS/</code> cohabitent avec <code>src/</code> à la racine. Ça n'a jamais cassé un build, mais un futur contributeur (humain ou agent) met plus longtemps à distinguer « ce qui est le site » de « ce qui a servi à le produire ». Simple à ranger sous <code>_ops/</code> ou <code>.internal/</code> quand il y aura du temps mort.</p></div>
+</section>
+
+<section>
+<p class="sec-eyebrow">Écart avec l'ambition</p>
+<h2>Ce que « membres, newsletter payante, formations » exige vraiment</h2>
+<p class="h2s">Le site actuel est un générateur de pages statiques. Chacune de ces briques est absente aujourd'hui — pas cassée, absente.</p>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>Brique</th><th>État actuel</th><th>Nécessaire pour</th></tr></thead>
+<tbody>
+<tr><td><b>Comptes & authentification</b></td><td class="mono">aucun — pas de middleware, pas de session</td><td>Membres, formations, contenu payant</td></tr>
+<tr><td><b>Paiement récurrent</b></td><td class="mono">aucun</td><td>Newsletter payante, abonnement membre, formations</td></tr>
+<tr><td><b>Base de données</b></td><td class="mono">aucune — le contenu est 80 fichiers <code>.md</code> lus au build</td><td>Comptes, statut d'abonnement, progression formation</td></tr>
+<tr><td><b>Rendu dynamique / SSR</b></td><td class="mono"><code>output: 'static'</code> — tout est pré-généré</td><td>Vérifier "cet utilisateur a-t-il payé ?" avant d'afficher une page</td></tr>
+<tr><td><b>UI interactive (formulaires, dashboard)</b></td><td class="mono">aucun framework d'îlot (React/Vue/Svelte)</td><td>Espace membre, suivi de formation, gestion d'abonnement</td></tr>
+<tr><td><b>Emailing transactionnel</b></td><td class="mono">aucun</td><td>Confirmation de paiement, envoi de newsletter, accès formation</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<p class="sec-eyebrow">La vraie décision</p>
+<h2>Construire le membre payant sur mesure, ou brancher un service existant ?</h2>
+<p class="h2s">C'est le choix qui détermine tout le reste du plan — à trancher avant d'écrire la première ligne de code de la partie payante.</p>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>Option</th><th>Ce que ça implique</th><th>Risque</th><th>Délai réaliste</th></tr></thead>
+<tbody>
+<tr><td><b>A — SaaS du marché</b><br><span class="mono" style="color:var(--muted)">Beehiiv/Kit (newsletter payante), Systeme.io/Podia (formations), Stripe géré par eux</span></td><td>Le site Astro reste statique tel quel, il pointe vers ces plateformes pour l'inscription/paiement/accès</td><td>Faible</td><td>Jours</td></tr>
+<tr><td><b>B — Sous-domaine applicatif séparé</b><br><span class="mono" style="color:var(--muted)">ex. membres.reflexi-ai.com en Astro SSR ou Next.js sur Cloudflare, connecté par SSO</span></td><td>Le moteur SEO actuel n'est jamais touché ; le produit payant est un projet neuf avec ses propres tests/CI dès le départ</td><td>Moyen</td><td>Semaines</td></tr>
+<tr><td><b>C — Tout intégrer dans Astro actuel</b><br><span class="mono" style="color:var(--muted)">adaptateur Cloudflare (SSR), D1 (comptes), Stripe, middleware d'auth</span></td><td>Une seule codebase, mais elle passe de statique à dynamique — chaque page devient une décision (statique ou vérifiée par session)</td><td>Élevé</td><td>Mois</td></tr>
+</tbody>
+</table>
+</div>
+<div class="rec">
+<span class="lbl">Recommandation</span>
+<p><b>Option A pour valider, Option B si ça marche.</b> Rien dans l'audit ne justifie de construire l'auth et le paiement à la main avant d'avoir prouvé qu'il y a des gens prêts à payer — le risque technique le plus cher ici serait de construire l'option C en premier et de découvrir ensuite que l'offre ne trouve pas son public.</p>
+<p>Le moteur de contenu (Content Collections, le script de garde-fous, les 80 articles) n'a besoin de rien de tout ça pour continuer à tourner et à publier — il peut avancer sur son rythme actuel pendant que la partie payante se construit à côté.</p>
+</div>
+</section>
+
+<section>
+<p class="sec-eyebrow">Feuille de route</p>
+<h2>Dans quel ordre</h2>
+<div class="phase">
+<span class="phase-n">0</span>
+<div class="phase-b"><h3>Nettoyage — une session</h3><p>Supprimer les <code>.bak-carousel-v1</code>, sortir <code>designs/</code> du suivi git (garder en local ou déplacer vers un espace de stockage dédié), supprimer <code>public/preview-home.html</code> si inutilisé, aligner le schéma Zod sur les règles réellement appliquées (rendre <code>usage</code>/<code>outils</code> obligatoires dans <code>config.ts</code> aussi).</p><div class="phase-tags"><span class="chip">risque : nul</span><span class="chip">bloque rien</span></div></div>
+</div>
+<div class="phase">
+<span class="phase-n">1</span>
+<div class="phase-b"><h3>Mise à niveau — une session</h3><p><code>npm audit fix</code> pour les vulnérabilités sans breaking change, puis migration Astro 4 → 7 (breaking changes à traiter un par un, <code>npm run build</code> comme filet). Ajouter ESLint + Prettier + un <code>.github/workflows/build.yml</code> minimal qui lance <code>npm run build</code> sur chaque PR.</p><div class="phase-tags"><span class="chip">risque : faible</span><span class="chip">build vert à chaque étape</span></div></div>
+</div>
+<div class="phase">
+<span class="phase-n">2</span>
+<div class="phase-b"><h3>Décision + validation de la demande</h3><p>Choisir Option A/B/C ci-dessus. Si A : ouvrir un compte Beehiiv/Systeme.io et tester une offre payante en une semaine sans toucher au code du site. Si la demande existe, passer à l'option B.</p><div class="phase-tags"><span class="chip">risque : faible</span><span class="chip">valide le marché avant d'investir</span></div></div>
+</div>
+<div class="phase">
+<span class="phase-n">3</span>
+<div class="phase-b"><h3>Espace membre (si la demande est validée)</h3><p>Sous-domaine ou nouveau projet Astro SSR + adaptateur Cloudflare, D1 pour les comptes, Stripe pour le paiement, auth via Lucia ou Auth.js. CI et tests dès le premier commit — pas de dette à rattraper cette fois.</p><div class="phase-tags"><span class="chip">risque : moyen</span><span class="chip">semaines</span></div></div>
+</div>
+<div class="phase">
+<span class="phase-n">4</span>
+<div class="phase-b"><h3>Formations</h3><p>Une fois l'espace membre en place, la brique formation (vidéo hébergée + suivi de progression) se greffe dessus plutôt que de dupliquer l'auth et le paiement une seconde fois.</p><div class="phase-tags"><span class="chip">dépend de la phase 3</span></div></div>
+</div>
+</section>
+
+<footer><p>Périmètre : dépendances (<code>package.json</code>, <code>npm audit</code>), configuration (<code>astro.config.mjs</code>, <code>tsconfig.json</code>, <code>src/content/config.ts</code>), structure du repo, et écart avec les 4 fonctionnalités citées (IA, membres, newsletter payante, formations). N'inclut pas d'audit de performance runtime (Lighthouse/CWV) ni d'audit du contenu éditorial, déjà couverts par <code>AUDIT_SEO_COMPLET_2026-08-18.md</code>.</p></footer>
+</div>
