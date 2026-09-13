@@ -1,5 +1,5 @@
 ---
-title: "Top 20 des LLM en 2026 : Gemini, Claude ou GPT-5 ?"
+title: "Top 21 des LLM en 2026 : Gemini, Claude ou GPT-5 ?"
 description: "21 modèles LLM comparés en 2026 : Gemini, Claude Opus, GPT-5.2 et les meilleurs open source. Coûts API, agents IA et une pépite à 0,20$/M de tokens."
 permalink: gemini-claude-gpt5-llm-2026
 date: 2026-08-15
