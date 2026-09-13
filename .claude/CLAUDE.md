@@ -23,8 +23,9 @@ Repo : https://github.com/harimalal/reflex-ia
 
 ## Crons disponibles
 
-- `AUTOMATION/blog_cron_prompt.md` — production 2 articles/jour
-- `AUTOMATION/comparatif_publish_cron_prompt.md` — publication 1 comparatif/jour
+- `AUTOMATION/blog_cron_prompt.md` — production 2 articles/jour (09h06 Paris)
+- `AUTOMATION/comparatif_publish_cron_prompt.md` — publication 1 comparatif/jour (18h Paris)
+- `AUTOMATION/CRONS_ROUTINES.md` — **comment créer et diagnostiquer les Routines** (prompts à coller, vérifications)
 Pour lancer manuellement : lire le fichier cron et exécuter les phases décrites.
 
 ## Avant de démarrer une session
@@ -57,4 +58,5 @@ Commité en fin de session. Source de vérité unique pour l'historique.
 - **Titre de 40 à 60 caractères, jamais plus** — `npm run build` échoue au-delà (Google tronque, et la fourchette 40-60 vaut +33% de CTR selon Backlinko). Trois signaux gratuits à appliquer quand la place le permet : chiffre **impair obligatoire** pour un "Top N" (+20% vs pair) — si le compte réel est pair, ne jamais retirer ni inventer un outil : utiliser `Top [N-1] … + 1 pépite` (ex. 8 outils testés → "Top 7 … + 1 pépite"), le total reste exact, une **parenthèse** "proof cue" type `(2026)` (+38%), et pour un format "Avis X" le combo **avis + prix + alternatives** (n'annoncer "alternatives" que si l'article en nomme vraiment). Détail et sources : audit du 13/09/2026, section Titre de SKILL_BLOG_FACTORY.md.
 - **Au moins un H2 à intention d'achat par article** (prix, coût, "vaut-il son prix", verdict par profil), en variant la formulation d'un article à l'autre.
 - **Titre = outil(s) nommé(s) + catégorie/type d'outil + déclencheur commercial** (vs/ou/comparatif/avis/prix/lequel choisir/meilleur/top N/remplacer), les trois VISIBLES dans le titre (pas seulement dans le permalink). Audit du 12/09/2026 : détail complet et rationale dans SKILL_BLOG_FACTORY.md (section Titre) et SKILL_COMPARATIF_FACTORY.md (section 1. Titre SEO + métadonnées). Exception : un article purement pédagogique sans outil payant identifiable peut rester informationnel, ne pas forcer un faux angle achat.
+- **Une Routine (cron) se crée UNIQUEMENT depuis l'interface claude.ai/code, avec le dépôt `harimalal/reflex-ia` sélectionné.** Jamais via l'outil MCP `create_trigger` depuis une session : celui-ci n'a aucun paramètre pour attacher un dépôt, la Routine part avec `sources: []` et `outcomes: []`, et le conteneur démarre dans `/home/user` **sans le dépôt cloné**. L'agent échoue dès `git pull origin main`, n'a ni skill ni CSV, et s'arrête en 70 secondes — en étant marqué `SUCCEEDED`. C'est ce qui s'est passé le 13/09/2026. Corollaire : **`ROUTINE_RUN_STATUS_SUCCEEDED` ne prouve rien.** Les seuls indicateurs fiables sont la durée du run (un run blog de moins de 5 minutes est vide) et la présence d'un commit du jour sur `main`. Détail complet et prompts à recopier : `AUTOMATION/CRONS_ROUTINES.md`.
 - git commit en français, messages courts

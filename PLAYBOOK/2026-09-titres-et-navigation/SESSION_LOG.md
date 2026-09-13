@@ -136,12 +136,17 @@ Dans `CLAUDE.md`, `SKILL_BLOG_FACTORY.md` et `SKILL_COMPARATIF_FACTORY.md` :
 
 ## Point d'arrêt — où reprendre
 
-**Les crons n'ont pas tourné le 13/09 au matin.** Aucun article publié depuis le 12/09
-au soir alors que le blog était programmé à 9h06 Paris. C'est le premier point à vérifier
-à la reprise : les Routines sont créées et actives (`trig_01Am6d3LYPQ1rrvQhrERQ66N` pour
-le blog, `trig_01ECzvyZ4cpPyVvgn4BZ5Fek` pour le comparatif), mais aucune n'a produit de
-commit. Le run comparatif déclenché manuellement le 12/09 au soir n'a lui non plus rien
-poussé.
+**RÉSOLU le 13/09 à 11h — les crons tournaient dans un conteneur vide.** Les deux Routines
+(`trig_01Am6d3LYPQ1rrvQhrERQ66N` blog, `trig_01ECzvyZ4cpPyVvgn4BZ5Fek` comparatif) se sont
+bien déclenchées à l'heure, mais elles ont été créées par un agent via MCP, ce qui les laisse
+avec `sources: []` : **le dépôt n'est pas cloné**. Le run blog du 13/09 a duré 70 secondes et
+s'est déclaré `SUCCEEDED` — ce statut ne dit que « la session a démarré », jamais « le travail
+a été fait ». Les deux Routines sont désormais désactivées ; elles doivent être **recréées
+depuis l'interface claude.ai/code avec le dépôt sélectionné**, `create_trigger` n'ayant aucun
+paramètre pour attacher un dépôt.
+
+Diagnostic complet, prompts à recopier et méthode de vérification :
+`AUTOMATION/CRONS_ROUTINES.md` et `SESSIONS/2026-09-13-1100-cloud-diagnostic-crons.md`.
 
 Autres chantiers ouverts :
 - Google Search Console : aucun connecteur n'existe (ni Claude, ni Zapier). L'API
