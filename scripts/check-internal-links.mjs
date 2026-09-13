@@ -46,6 +46,7 @@ for (const file of files) {
 }
 
 const errors = [];
+const warnings = [];
 
 // Les crons publient 3 articles/jour sans relecture humaine : un frontmatter
 // incomplet ferait disparaître l'article des rubriques sans que personne ne le voie.
@@ -69,11 +70,19 @@ for (const file of files) {
     errors.push(`${file}: champ "outils" manquant — impossible de savoir si l'article va dans la rubrique Outils IA`);
   }
 
-  // 40-60 caractères : fourchette mesurée par Backlinko (+33% de CTR), et déjà la
-  // limite écrite dans les deux skills — 42% des titres la violaient avant contrôle.
+  // 40-60 caractères reste la CIBLE (Backlinko, +33% de CTR dans cette fourchette),
+  // mais l'intention de recherche prime dessus (audit du 13/09/2026 : la limite dure
+  // à 60 avait déjà fait perdre "complet" au titre du guide n8n/Zapier/Make et
+  // poussait à des artifices comme "+ 1 pépite" pour respecter la règle du chiffre
+  // impair). Le plafond dur ne bloque le build qu'au-delà de 70 — au-delà, aucun
+  // gain d'intention ne justifie plus la troncature Google. Entre 61 et 70, c'est
+  // un avertissement (voir console), pas une erreur : à vérifier au cas par cas
+  // que les caractères en plus servent une requête réelle et pas du remplissage.
   const titre = content.match(/^title:\s*"(.+)"\s*$/m)?.[1];
-  if (titre && titre.length > 60) {
-    errors.push(`${file}: titre de ${titre.length} caractères (max 60) — sera tronqué dans Google : "${titre}"`);
+  if (titre && titre.length > 70) {
+    errors.push(`${file}: titre de ${titre.length} caractères (max 70) — sera tronqué dans Google : "${titre}"`);
+  } else if (titre && titre.length > 60) {
+    warnings.push(`${file}: titre de ${titre.length} caractères (cible 40-60) — vérifier que le dépassement sert une requête réelle et n'est pas du remplissage : "${titre}"`);
   }
 }
 
@@ -138,6 +147,12 @@ for (const file of files) {
       errors.push(`${file}: lien suspect ${href} (route inconnue — vérifier qu'elle existe dans src/pages/)`);
     }
   }
+}
+
+if (warnings.length > 0) {
+  console.warn(`\n⚠️  ${warnings.length} avertissement(s) (n'empêchent pas le build) :\n`);
+  for (const w of warnings) console.warn(`  - ${w}`);
+  console.warn('');
 }
 
 if (errors.length > 0) {

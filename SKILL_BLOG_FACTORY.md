@@ -159,32 +159,38 @@ Créer article 5000+ mots avec TOUS composants + données Phase 1 UNIQUEMENT.
 
 ### Process
 
-**Titre — règle d'intention d'achat (ajoutée le 12/09/2026, audit "thermomètre des titres") :**
-Un titre fort réunit toujours 3 ingrédients : **outil(s) nommé(s)** + **catégorie/type d'outil** + **déclencheur commercial** (vs · ou · comparatif · avis · prix · lequel/quel choisir · meilleur · top N · remplacer). L'audit du 12/09/2026 a montré que les titres qui en perdent un glissent vers une intention purement informationnelle (curieux loin de l'achat) au lieu de capter quelqu'un prêt à s'abonner :
-- Sans outil nommé (ex. "5 automatisations IA pour gagner du temps") → on rate toutes les recherches "marque". Toujours nommer le ou les outils réellement couverts par l'article, même dans un titre listicle/bénéfice.
-- Sans catégorie (ex. juste "X vs Y" sans dire de quel type d'outil) → on rate les recherches génériques ("meilleur logiciel de X"). Le mot de catégorie doit être dans le titre VISIBLE, pas seulement dans le permalink.
-- Sans déclencheur commercial (titre en mode "comment faire"/"le workflow"/"la méthode") → le lecteur reste en phase de découverte. Un tutoriel sur un outil payant doit quand même signaler un axe achat si le contenu le permet (prix, plan, "vs alternative") — jamais au prix d'inventer un prix absent de l'article.
+**Titre — l'intention de recherche prime sur tout le reste (ajouté le 13/09/2026, audit "titres vs intention") :**
+Avant d'appliquer une seule des règles de formule ci-dessous, se poser la question inverse : *quelqu'un qui a un problème à résoudre ou un achat à faire taperait-il vraiment cette phrase dans Google ?* Un titre qui coche "outil + catégorie + déclencheur" mais qu'aucun humain ne tape jamais ne convertit pas mieux qu'un titre informationnel — il rate juste la recherche en plus. Vérifier via Google autocomplete / "Autres questions posées" / le protocole `Comparatif Outils/SKILL_RESEARCH.md` avant de figer le titre, pas après.
 
-**Titre — 4 axes obligatoires (corrigé le 06/08/2026, retour utilisateur) :**
+Un anti-pattern identifié le 13/09/2026 en auditant tous les titres publiés (à ne plus reproduire) :
+- **Le "stack" inventé en "ToolA + ToolB"** : "Make + Claude : relance commerciale, prix et méthode", "Semrush + Make : reporting SEO automatisé", "Clay + n8n : pipeline de lead scoring", "Writesonic + Make : 100 meta descriptions SEO"… Personne ne tape "outil A + outil B" comme unité de recherche — on tape le nom de la tâche ("automatiser une relance commerciale avec l'IA") ou un seul nom d'outil suivi de la tâche ("make relance commerciale automatique"). Un tutoriel qui combine deux outils doit mettre en titre l'outil principal + la tâche, et ne citer le second outil que si la combinaison exacte est elle-même une requête connue (rare — vérifier avant, ne pas supposer).
+
+⚠️ Le chiffre impair des "Top N" (`Top [N-1] … + 1 pépite`) N'EST PAS un anti-pattern — retour utilisateur du 13/09/2026 après une tentative de le remplacer par "coller au volume réel" : la règle du chiffre impair reste la norme, voir ci-dessous. La pépite est réellement l'un des outils testés (présenté à part du classement numéroté, pas retiré du total) — ce n'est pas une donnée inventée.
+
+**Titre — 3 ingrédients (ajusté le 13/09/2026, ex-"règle d'intention d'achat" du 12/09) :**
+Un titre fort réunit **outil(s) nommé(s)** + **catégorie/type d'outil** + **déclencheur** (achat : vs · ou · comparatif · avis · prix · lequel/quel choisir · meilleur · top N · remplacer — OU informationnel légitime si la tâche elle-même est ce qu'on cherche : "comment faire X", "peut-on encore X en 2026"). Les 3 ingrédients restent la checklist par défaut, mais aucun des 3 ne doit être forcé si le résultat sonne comme une phrase que personne ne tape :
+- Sans outil nommé (ex. "5 automatisations IA pour gagner du temps") → on rate toutes les recherches "marque". Toujours nommer le ou les outils réellement couverts par l'article — mais UN outil suffit si le titre couvre un stack ; ne pas empiler tous les noms.
+- Sans catégorie (ex. juste "X vs Y" sans dire de quel type d'outil) → on rate les recherches génériques ("meilleur logiciel de X"). Le mot de catégorie doit être dans le titre VISIBLE, pas seulement dans le permalink.
+- Sans déclencheur → un tutoriel sur un outil payant doit signaler un axe utile (prix, plan, "vs alternative") si le contenu le permet — jamais au prix d'inventer un prix absent de l'article, et jamais au prix d'un mot-outil ("le match", "le comparatif terrain") qui ne correspond à aucune requête : ces formules restent tolérées comme habillage tant que le reste du titre porte déjà les vrais mots-clés, mais ne comptent pas comme le déclencheur.
+
+**Titre — variation de format (corrigé le 06/08/2026, retour utilisateur) :**
 1. **Mot-clé principal proche du début** — outil(s) nommé(s) ou terme de catégorie précis dans les 50-60 premiers caractères, jamais noyé en fin de titre.
-2. **Un déclencheur/bénéfice** — chiffre, promesse de gain de temps, ou tension à résoudre ("le vrai coût caché", "quand utiliser chacun", "peut-il remplacer").
-3. **Mots "déclencheurs" de clic** — "2026", "guide", "comparatif", "test", "avis" fonctionnent ; varier avec "complet", "le match", "Top N", "quel/lequel choisir".
-4. **Varier le format d'un article à l'autre** — ne jamais retomber systématiquement sur le même moule ("X vs Y vs Z : catégorie année"). Alterner entre question ("X peut-il remplacer Y ?", "Quel X choisir en 2026 ?"), "X, Y ou Z : ...", "Top N des...", "Avis X 2026 : ...", "[Catégorie] : le match X vs Y".
+2. **Un déclencheur/bénéfice réel** — chiffre, promesse de gain de temps, ou tension à résoudre, à condition que ce soit une formulation qu'on retrouverait dans une recherche ou un "PAA" ("le vrai coût caché", "quand utiliser chacun", "peut-il remplacer").
+3. **Varier le format d'un article à l'autre** — ne jamais retomber systématiquement sur le même moule. Alterner entre question ("X peut-il remplacer Y ?", "Quel X choisir en 2026 ?"), "X, Y ou Z : ...", "Top N des...", "Avis X 2026 : ...". Choisir le format qui correspond à l'intention réelle de CE sujet, pas par rotation mécanique.
    - Avant de valider, comparer au titre des articles déjà publiés sur un sujet proche (grep les titres du dossier `src/content/blog/`) : si un autre article possède déjà un triplet d'outils ou une formule quasi identique en titre, changer l'angle ou la combinaison d'outils pour éviter la cannibalisation SEO.
    - Exception assumée : un article purement pédagogique/conceptuel sans outil payant identifiable (ex. explication de concepts) peut rester informationnel — ne pas forcer un faux angle achat qui trahirait le contenu.
 
-**Titre — 4 signaux mesurés (ajoutés le 13/09/2026, audit "anatomie des titres") :**
-Ces quatre signaux sont documentés chiffres à l'appui (Backlinko sur 4M de résultats, HubSpot × Outbrain sur 3,3M de titres). Ils coûtent zéro effort de contenu.
-1. **40-60 caractères, jamais plus** (+33% de CTR dans cette fourchette ; au-delà Google tronque). `npm run build` ÉCHOUE si un titre dépasse 60 — ce n'est plus une consigne mais un contrôle.
-2. **Chiffre impair pour les listicles** (+20% vs un chiffre pair) : préférer "Top 7" ou "Top 9" à "Top 8". ⚠️ La coupure se décide à la CONCEPTION du comparatif, en choisissant combien d'outils évaluer — ne JAMAIS retirer un outil réellement testé d'un article existant juste pour passer à un chiffre impair.
-3. **Une parenthèse "proof cue" quand la place le permet** (+38% de CTR) : `(2026)`, `(guide complet)`, `(prix réel)`. Jamais au prix de dépasser 60 caractères.
+**Titre — longueur et chiffres (corrigé le 13/09/2026 : l'intention prime sur le 60 caractères) :**
+1. **40-60 caractères = la CIBLE, pas un plafond absolu.** Le plafond dur (`npm run build`) est maintenant à **70** caractères — au-delà, Google tronque trop pour que ça vaille le coup. Entre 61 et 70, le build affiche un avertissement (non bloquant) : c'est le signal pour vérifier que le dépassement sert une vraie requête (ex. un 3e outil réellement recherché) et n'est pas du remplissage. Ne JAMAIS sacrifier un mot porteur d'intention (comme "complet" dans un titre de guide) juste pour repasser sous 60.
+2. **Chiffre du listicle : l'impair reste la règle par défaut (corrigé le 13/09/2026 — retour utilisateur sur la tentative "coller au volume réel" du même jour, abandonnée).** Chiffre impair pour les listicles (+20% de CTR vs pair, Backlinko) : préférer "Top 7" ou "Top 9" à "Top 8". Si le compte réel est pair (ex. 8 outils testés), ne JAMAIS retirer un outil réellement testé pour tomber sur un impair — utiliser `Top [N-1] … + 1 pépite` (ex. 8 outils testés → "Top 7 des générateurs de carrousels IA + 1 pépite"). La pépite reste l'un des outils réellement testés, juste mise en avant à part du classement numéroté plutôt que dedans — le total reste exact, ce n'est pas une donnée inventée.
+3. **Une parenthèse "proof cue" quand la place le permet** (+38% de CTR) : `(2026)`, `(guide complet)`, `(prix réel)`. Ne pas la sacrifier pour rester sous 60 si elle porte une intention réelle (ex. "guide complet" que quelqu'un cherche vraiment) — voir point 1.
 4. **Pour un format "Avis X" : combiner avis + prix + alternatives** dans le titre — c'est la formule la mieux documentée pour ce type. N'annoncer "alternatives" QUE si l'article nomme réellement des outils concurrents, jamais sur une mention de passage.
 
 **Sous-titres H2 — au moins un H2 à intention d'achat (ajouté le 13/09/2026) :**
 Chaque article doit contenir au moins un H2 portant explicitement sur le prix, le coût ou le choix : "Prix et plans de X en 2026", "Ce que ça coûte vraiment pour [profil]", "X vaut-il son prix ?", "Verdict par profil". L'audit du 13/09 a montré que 25% seulement des articles avaient un H2 mentionnant le prix — c'était un bon réflexe acquis mais non écrit, donc non garanti. Éviter en revanche de recopier la même formule d'un article à l'autre ("Ce que ça coûte vraiment" apparaissait à l'identique dans 15 articles) : varier la formulation à sujet égal.
 
 ```yaml
-title: "<60 chars, mot-clé principal + déclencheur, format varié — voir 4 axes ci-dessus"
+title: "<intention de recherche vérifiée, 40-60 chars cible / 70 max, mot-clé principal + déclencheur — voir 4 axes ci-dessus"
 description: "145-155 chars, promesse + bénéfice"
 permalink: slug-kebab-case
 date: YYYY-MM-DD

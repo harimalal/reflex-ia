@@ -1,5 +1,5 @@
 ---
-title: "HeyGen, CapCut, Descript : le match vidéo IA 2026"
+title: "HeyGen, CapCut ou Descript : quel outil vidéo IA choisir ?"
 description: "8 outils vidéo IA testés : génération, montage, avatars. HeyGen, CapCut, Descript au sommet. Scores vérifiés, pépite et red flags sur les crédits."
 permalink: video-ia-generation-montage-2026
 date: 2026-08-07

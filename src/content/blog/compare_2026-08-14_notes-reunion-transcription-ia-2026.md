@@ -1,5 +1,5 @@
 ---
-title: "Fathom, Fireflies, Fellow : le match notes IA 2026"
+title: "Fathom, Fireflies ou Fellow : quel outil de transcription IA ?"
 description: "8 outils de notes de réunion et transcription IA comparés en 2026 : Fathom, Fireflies.ai, Fellow, tl;dv. Scores, pépite méconnue et red flags à éviter."
 permalink: notes-reunion-transcription-ia-2026
 date: 2026-08-14
