@@ -70,6 +70,37 @@ for (const file of files) {
   }
 }
 
+// Deux articles qui évaluent le MÊME jeu d'outils se cannibalisent en SEO.
+// Arrivé deux fois en août 2026 : un comparatif publié sous le préfixe blog_,
+// puis le même fichier source republié en compare_ 8 jours plus tard.
+// Mesure de Jaccard (intersection / union) et non "recouvrement du plus petit" :
+// un panorama de 9 outils qui contient les 3 d'un duel n'est PAS un doublon,
+// ce sont deux angles différents (duel de leaders vs panorama de catégorie).
+const outilsPar = new Map();
+for (const file of files) {
+  const content = readFileSync(join(BLOG_DIR, file), 'utf8');
+  const liste = content.match(/^outils:\s*\[(.*)\]\s*$/m)?.[1] ?? '';
+  const noms = [...liste.matchAll(/"([^"]+)"/g)]
+    .map((m) => m[1].toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim());
+  if (noms.length >= 4) outilsPar.set(file, new Set(noms));
+}
+
+const fichiersAvecOutils = [...outilsPar.keys()];
+for (let i = 0; i < fichiersAvecOutils.length; i++) {
+  for (let j = i + 1; j < fichiersAvecOutils.length; j++) {
+    const [a, b] = [fichiersAvecOutils[i], fichiersAvecOutils[j]];
+    const sa = outilsPar.get(a), sb = outilsPar.get(b);
+    const inter = [...sa].filter((o) => sb.has(o)).length;
+    const union = new Set([...sa, ...sb]).size;
+    if (inter / union >= 0.8) {
+      errors.push(
+        `${a} et ${b} évaluent le même jeu d'outils (${inter}/${union} en commun) — ` +
+        `doublon SEO : fusionner, ou différencier réellement l'angle et les outils couverts`
+      );
+    }
+  }
+}
+
 for (const file of files) {
   const content = readFileSync(join(BLOG_DIR, file), 'utf8');
   const hrefMatches = content.matchAll(/href="(\/[^"]*)"/g);

@@ -10,6 +10,8 @@ Ce run publie UN comparatif d'outils IA sur reflex-ia.com (onglet "Comparatifs")
 
 TÂCHE DE CE RUN
 1. Dans `Comparatif Outils/PUBLISH_QUEUE_COMPARATIFS.md`, identifie la PREMIÈRE ligne encore au statut "À publier" dans la table "File d'attente (ordre de publication)" (dans l'ordre, ne saute jamais une ligne, ne retraite jamais une ligne "Publié"). Ignore strictement toute ligne listée dans "Exclusions permanentes" même si elle apparaît par erreur dans la table.
+
+1bis. **Vérifie que cette source n'a pas déjà été publiée sous un autre préfixe.** La file ne connaît que les fichiers `compare_*`, mais certains comparatifs ont été publiés par le passé en `blog_*` — republier la même source crée deux pages identiques qui se cannibalisent (arrivé les 4, 12 et 14 août 2026 sur les assistants de code et les notes de réunion). Avant de traiter la ligne : relève les outils du tableau du fichier HTML source, puis `grep '^outils:' src/content/blog/*.md` et compare. Si un article existant évalue déjà ce jeu d'outils, NE PUBLIE PAS : marque la ligne "Déjà publié le [date] — voir [fichier existant]" dans la file et passe à la ligne suivante. `npm run build` bloquerait de toute façon le push (seuil : 80 % d'outils en commun).
 2. Si la file est totalement épuisée (aucune ligne "À publier"), n'exécute aucune action de publication. Ajoute une ligne à la fin du fichier : "File épuisée le [date et heure] — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md." (une seule fois par jour, vérifie qu'elle n'existe pas déjà pour aujourd'hui) et arrête-toi là.
 3. Pour le fichier HTML source retenu :
    a. Lis-le en entier (`./Comparatif Outils/[fichier].html`).

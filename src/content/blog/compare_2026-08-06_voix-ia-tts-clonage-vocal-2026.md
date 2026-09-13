@@ -292,7 +292,7 @@ keywords: ["voix ia", "meilleur outil tts 2026", "elevenlabs avis", "murf ai avi
 
 <h2>Comparatifs liés</h2>
 <ul>
-<li><a href="/blog/comparatif-outils-notes-reunion-transcription-ia-2026/">Fathom, Fireflies ou Fellow : quelle IA de notes en 2026 ?</a> — l'autre face de la voix : outils qui convertissent l'audio en texte, résumés et compte-rendus automatiques.</li>
+<li><a href="/blog/notes-reunion-transcription-ia-2026/">Fathom, Fireflies ou Fellow : quelle IA de notes en 2026 ?</a> — l'autre face de la voix : outils qui convertissent l'audio en texte, résumés et compte-rendus automatiques.</li>
 <li><a href="/blog/agents-ia-business-en-ligne-2026/">Sintra AI vs Lindy AI vs GoHighLevel : agents IA 2026</a> — pour aller plus loin avec les agents vocaux et automatiser votre business en ligne.</li>
 <li><a href="/blog/redaction-copywriting-ia-2026/">Writesonic, Jasper ou Copy.ai : rédaction IA 2026</a> — les outils pour produire le texte que vous allez ensuite mettre en voix.</li>
 </ul>

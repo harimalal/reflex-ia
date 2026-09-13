@@ -164,7 +164,7 @@ Fusionnés en un seul fichier canonique : **celui-ci**. Entrées manquantes réc
 
 | ID | Titre | Date | Fichier | Statut |
 |----|-------|------|---------|--------|
-| — | Comparatif LLM 2026 : benchmarks, coût, contexte, usages | 2026-08-02 | blog_2026-08-02_comparatif-llm-2026-benchmarks-cout-contexte-usage.md | Publié — 90/100 — hors CSV (sujet direct utilisateur) |
+| — | Coût réel des LLM en 2026 : Claude, DeepSeek et Mistral décryptés | 2026-08-02 | blog_2026-08-02_comparatif-llm-2026-benchmarks-cout-contexte-usage.md | Publié — 90/100 — hors CSV (sujet direct utilisateur) |
 
 Demande directe hors sélection CSV : guide comparatif complet des LLM (Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM, MiniMax, Llama, Grok, Mistral) — benchmarks (GPQA Diamond, SWE-bench Verified, Arena Elo), coût réel par million de tokens (avec le piège des tokens de raisonnement cachés), fenêtre de contexte annoncée vs effective, cas d'usage (code/tâche simple/agent), et l'alternative souveraine européenne (Mistral Large 3). Recherche web réelle (LLM Stats, LM Council, Artificial Analysis, sources pricing officielles). 5028 mots, 3 tool-cards détaillées (Claude, DeepSeek, Mistral), 13 modèles couverts au total via le tableau comparatif synthétique. Aucune redondance avec les articles existants (chatgpt-vs-claude-vs-gemini cible la rédaction de contenu, openrouter-vs-ollama cible le switch d'outil — celui-ci est le premier panorama généraliste multi-familles du blog).
 
@@ -209,3 +209,23 @@ Demande directe hors sélection CSV : guide comparatif complet des LLM (Claude, 
 | s067 | Make + Claude : prix et méthode de relance commerciale (2026) | 2026-08-17 | blog_2026-08-17_relance-commerciale-ia-make-claude-2026.md | Publié — 91/100 — Make (priorité 9) niveau 2 — séquence 5 emails 18 jours, stats B2B réels (53% meetings email 3, 3× réponses 4-7 emails), personnalisation Claude par accroche, pricing Make Core 10,59€ + Claude API $3/1000 emails, comparison-table Make vs Lemlist vs Instantly vs Woodpecker, verdict-table 6 profils, gem-box re-prospection anciens contacts — cluster: Automatisations |
 | s017 | HeyGen, Synthesia ou Colossyan : quel avatar IA parle vraiment français ? | 2026-09-12 | blog_2026-09-12_heygen-synthesia-colossyan-avatar-ia-francais-formations.md | Publié — 93/100 — HeyGen/Synthesia/Colossyan (Haute) niveau 1 — comparatif avatar IA formations, 5 critères, pricing réels (HeyGen crédit-trap, Synthesia 10min/mois Starter, Colossyan SCORM tous plans), G2 confirmé, gem-box Colossyan L&D, redflag système crédits, verdict 5 profils — cluster: hors cluster |
 | s030 | Perplexity AI 2026 : vaut-il mieux que Google et ChatGPT pour la recherche pro ? | 2026-09-12 | blog_2026-09-12_perplexity-ai-2026-vs-google-chatgpt-recherche-pro.md | Publié — 92/100 — Perplexity/Google/ChatGPT (Haute) niveau 1 — moteur recherche IA pro, 5 critères citations/fraîcheur/DeepResearch/prix, pricing réels (Pro $20, Max $200, Enterprise $40-$325), G2 4.5/5 vérifié, gem-box Pro $20 ROI, redflag plan gratuit 3 queries/jour + hallucinations, verdict 5 profils — cluster: hors cluster |
+
+## Déduplication comparatifs — 2026-09-13
+
+Deux comparatifs avaient été publiés **deux fois**, sous le préfixe `blog_` puis republiés
+en `compare_` 8 à 10 jours plus tard depuis le même fichier HTML source (mêmes 8 outils,
+même structure `cmp-*`). Les versions `blog_` du 4 août ont été supprimées et redirigées
+en 301 vers le guide conservé :
+
+| Supprimé | Redirigé vers |
+|----------|---------------|
+| blog_2026-08-04_comparatif-outils-notes-reunion-transcription-ia-2026.md | /blog/notes-reunion-transcription-ia-2026/ |
+| blog_2026-08-04_comparatif-assistants-code-ia-2026.md | /blog/code-ia-cursor-windsurf-copilot-2026/ |
+
+Trois autres paires suspectées de doublon se sont révélées être **deux angles légitimes**
+(duel de 3 leaders vs panorama de catégorie) : LLM, copywriting, plateformes IA-native.
+Leurs titres ont été différenciés pour lever l'ambiguïté côté Google, sans canonique.
+
+Garde-fou ajouté dans `scripts/check-internal-links.mjs` : le build échoue si deux articles
+partagent 80 % ou plus de leur champ `outils` (mesure de Jaccard, pour ne pas confondre un
+panorama qui englobe un duel avec un vrai doublon).
