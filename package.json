@@ -5,11 +5,23 @@
   "scripts": {
     "dev": "astro dev",
     "build": "node scripts/check-internal-links.mjs && node scripts/build-search-index.mjs && astro build && node scripts/fix-sitemap-index.mjs",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.1.0",
     "astro": "^4.16.0",
     "remark-heading-id": "^1.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "astro-eslint-parser": "^1.4.0",
+    "eslint": "^10.10.0",
+    "eslint-plugin-astro": "^1.7.0",
+    "prettier": "^3.9.6",
+    "prettier-plugin-astro": "^1.0.0",
+    "typescript-eslint": "^8.70.0"
   }
 }

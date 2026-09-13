@@ -17,16 +17,6 @@ interface Props {
 
 const { tools } = Astro.props as Props;
 
-const getCritColor = (crit: string) => {
-  const colors: Record<string, string> = {
-    facilite: "#6C5CE7",
-    puissance: "#00A8E8",
-    scalabilite: "#00C875",
-    prix: "#FF6B6B"
-  };
-  return colors[crit] || "#999";
-};
-
 const renderStars = (rating: number, startX: number, y: number = 35, color: string) => {
   const stars = [];
   for (let i = 0; i < 5; i++) {

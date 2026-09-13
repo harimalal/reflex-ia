@@ -26,7 +26,6 @@ const {
   scoreBreakdown
 } = Astro.props as Props;
 
-const maxScore = 5;
 const getStars = (rating: number) => {
   return Array.from({ length: 5 }, (_, i) => i < rating);
 };

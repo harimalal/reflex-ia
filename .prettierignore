@@ -1,0 +1,23 @@
+dist/
+node_modules/
+.astro/
+designs/
+public/search-index.*.json
+src/lib/search-index.json
+package-lock.json
+
+# Contenu éditorial, pas du code — jamais reformaté automatiquement
+src/content/blog/
+
+# Docs, skills, sessions, sources HTML de comparatifs, assets legacy —
+# pas le code de l'app. Prettier ne couvre que src/ (hors contenu) et scripts/.
+public/
+AGENT/
+AUTOMATION/
+BLOG_FACTORY_SKILLS/
+BROUILLONS/
+Comparatif Outils/
+docs/
+PLAYBOOK/
+SESSIONS/
+*.md
