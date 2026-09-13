@@ -4,7 +4,7 @@ description: "Gumloop, Lindy, Clay, Relay.app testés pendant 3 mois en conditio
 permalink: article-plateformes-ia-native-2026
 canonical: "https://reflex-ia.com/blog/article-plateformes-ia-native-2026"
 date: 2026-05-15
-outils: ["Gumloop", "Lindy AI", "Clay"]
+outils: ["Gumloop", "Lindy AI", "Clay", "Relay.app"]
 usage: "Automatisation & agents"
 format: "article"
 charte: rich
