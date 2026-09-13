@@ -17,3 +17,7 @@ src/lib/search-index.json
 # embedded worktrees
 .claude/worktrees/
 .worktrees/
+
+# Maquettes/exports de design (11 Mo, jamais lus par le build) — gardés en
+# local, plus versionnés. Audit fondations du 13/09/2026.
+designs/
