@@ -1,5 +1,5 @@
 ---
-title: "Assistant IA emails : Gmail + Make (guide complet 2026)"
+title: "Assistant IA emails : Gmail + Make, le prix réel (2026)"
 description: "Superhuman, Shortwave ou Spark AI : lequel choisit pour votre inbox ? Et comment construire votre propre triage Gmail avec Make + GPT API. Comparatif honnête + guide pratique."
 permalink: construire-un-assistant-ia-personnel-pour-gerer-vos-emails
 date: 2026-05-16
