@@ -1,0 +1,255 @@
+<title>Titres Avant Après</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+:root{--paper:#FAF7F2;--ink:#221D18;--muted:#726A5E;--line:#E6DFD3;--line-s:#D8CFBF;
+--bad:#B23A2E;--bad-bg:#F7E7E2;--mid:#AD7E2E;--mid-bg:#F5ECD9;--ok:#1F8A5A;--ok-bg:#E5F4EC;
+--top:#6C5CE7;--top-bg:#EFEBFB;--card:#FFF;}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1B1712;--ink:#F3EDE3;--muted:#B7AC9B;
+--line:#352E26;--line-s:#453C30;--bad:#E17A6C;--bad-bg:#3B231F;--mid:#E0AD5C;--mid-bg:#3A2F1A;
+--ok:#6FCB9B;--ok-bg:#173226;--top:#B0A3F5;--top-bg:#2A2440;--card:#221D18;}}
+:root[data-theme="dark"]{--paper:#1B1712;--ink:#F3EDE3;--muted:#B7AC9B;--line:#352E26;--line-s:#453C30;
+--bad:#E17A6C;--bad-bg:#3B231F;--mid:#E0AD5C;--mid-bg:#3A2F1A;--ok:#6FCB9B;--ok-bg:#173226;--top:#B0A3F5;--top-bg:#2A2440;--card:#221D18;}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;line-height:1.55;padding:0 20px}
+.wrap{max-width:880px;margin:0 auto;padding-block:48px 80px}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(28px,4.5vw,40px);line-height:1.12;margin:0 0 14px;text-wrap:balance}
+.dek{font-size:17px;color:var(--muted);max-width:66ch;margin:0 0 30px}
+.dek b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin-bottom:26px}
+.stat{background:var(--card);border:1px solid var(--line-s);border-radius:10px;padding:14px 16px}
+.stat .n{font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;display:block;line-height:1.1}
+.stat .l{font-size:12px;color:var(--muted);margin-top:4px;display:block}
+.timeline{background:var(--card);border:1px solid var(--line-s);border-radius:10px;padding:18px 20px;margin-bottom:40px}
+.timeline h3{font-family:'Fraunces',serif;font-size:16px;margin:0 0 12px;font-weight:600}
+.step{display:flex;gap:12px;align-items:baseline;font-size:14px;padding:5px 0}
+.step .c{font-family:'IBM Plex Mono',monospace;font-size:11.5px;padding:2px 8px;border-radius:5px;flex:none;font-weight:600}
+h2{font-family:'Fraunces',serif;font-weight:600;font-size:22px;margin:0 0 6px}
+.h2s{color:var(--muted);font-size:14.5px;margin:0 0 20px;max-width:68ch}
+section{margin-top:46px}
+.pair{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 16px;margin-bottom:9px}
+.before,.after{display:flex;gap:10px;align-items:baseline;font-size:14.5px;flex-wrap:wrap}
+.before{margin-bottom:6px}
+.before s{color:var(--muted);text-decoration-color:var(--bad)}
+.after .t{font-weight:600}
+.len{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;padding:2px 7px;border-radius:5px;flex:none;font-variant-numeric:tabular-nums}
+.len-bad{background:var(--bad-bg);color:var(--bad)}
+.len-mid{background:var(--mid-bg);color:var(--mid)}
+.len-ok{background:var(--ok-bg);color:var(--ok)}
+.tag{font-size:11px;padding:2px 8px;border-radius:5px;font-weight:600;white-space:nowrap}
+.tag-top{background:var(--top-bg);color:var(--top)}
+.tag-exc{background:var(--mid-bg);color:var(--mid)}
+.tag-sup{background:var(--bad-bg);color:var(--bad)}
+.sup{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 16px;margin-bottom:9px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.sup s{color:var(--muted);text-decoration-color:var(--bad);font-size:14.5px}
+.note{background:var(--mid-bg);border-radius:8px;padding:14px 16px;font-size:13.5px;margin-top:18px}
+.note b{color:var(--mid)}
+footer{margin-top:54px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+</style>
+<div class="wrap">
+<p class="eyebrow">Reflex IA · état d''origine → 13 septembre 2026</p>
+<h1>Titres : avant / après</h1>
+<p class="dek">Les <b>43 titres réécrits</b> depuis l''état d''origine, à travers trois passes successives : intention d''achat, déduplication, puis longueur et signaux de CTR. Tout est en ligne.</p>
+
+<div class="stats">
+<div class="stat"><span class="n">43</span><span class="l">titres réécrits sur 79</span></div>
+<div class="stat"><span class="n" style="color:var(--ok)">77/77</span><span class="l">dans la fourchette 40-60</span></div>
+<div class="stat"><span class="n" style="color:var(--ok)">0</span><span class="l">titre tronqué par Google</span></div>
+<div class="stat"><span class="n" style="color:var(--top)">6/6</span><span class="l">"Top N" en chiffre impair</span></div>
+</div>
+
+<div class="timeline">
+<h3>Les trois passes, dans l''ordre</h3>
+<div class="step"><span class="c" style="background:var(--mid-bg);color:var(--mid)">12/09</span><span><b>Intention d''achat</b> — 30 titres passés de froid/tiède à chaud (outil nommé + catégorie + déclencheur commercial). Effet de bord : plusieurs titres se sont allongés, faisant passer les hors-limite de 14 à 32.</span></div>
+<div class="step"><span class="c" style="background:var(--bad-bg);color:var(--bad)">13/09</span><span><b>Déduplication</b> — 2 comparatifs publiés en double supprimés et redirigés, 5 titres différenciés pour que le panorama et l''article long ne se cannibalisent plus.</span></div>
+<div class="step"><span class="c" style="background:var(--ok-bg);color:var(--ok)">13/09</span><span><b>Longueur et CTR</b> — les 32 titres hors limite ramenés sous 60 caractères, parenthèses « proof cue » ajoutées, et tous les « Top N » passés en chiffre impair.</span></div>
+</div>
+
+<section>
+<h2>Les 43 réécritures</h2>
+<p class="h2s">Triées par caractères économisés. La pastille de gauche donne la longueur : rouge au-delà de 60 (tronqué par Google), ambre entre 40 et 60, vert pour la version finale.</p>
+<div class="pair">
+<div class="before"><span class="len len-bad">98</span><s>No-code &amp; Low-code 2025 : J&#x27;ai testé 13 plateformes pour construire une vraie app sans développeur</s></div>
+<div class="after"><span class="len len-ok">57</span><span class="t">Bubble, Webflow ou Adalo : 13 plateformes no-code testées</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">93</span><s>Gamma App : Créer des Présentations Professionnelles avec l&#x27;IA en Moins de 60 Secondes (2026)</s></div>
+<div class="after"><span class="len len-ok">59</span><span class="t">Gamma App vs Canva : avis, prix et présentations IA en 2026</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">78</span><s>Plateformes IA-native 2026 : Gumloop, Lindy, Clay — Comparatif terrain honnête</s></div>
+<div class="after"><span class="len len-ok">51</span><span class="t">Gumloop, Lindy ou Clay : le comparatif terrain 2026</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">79</span><s>Alternative Claude Anthropic 2026 : 12 modèles IA comparés — prix, perf, agents</s></div>
+<div class="after"><span class="len len-ok">53</span><span class="t">Alternatives à Claude (2026) : 12 modèles IA comparés</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">80</span><s>Perplexity AI 2026 : vaut-il mieux que Google et ChatGPT pour la recherche pro ?</s></div>
+<div class="after"><span class="len len-ok">58</span><span class="t">Perplexity vs Google et ChatGPT : quel moteur IA en 2026 ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">72</span><s>Créer une landing page avec l&#x27;IA en 2026 : les 7 meilleurs outils testés</s></div>
+<div class="after"><span class="len len-ok">54</span><span class="t">Top 7 des outils de landing page IA : Framer, Unbounce</span><span class="tag tag-top">Top N impair</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">68</span><s>Clay pour l&#x27;ABM : personaliser 1000 comptes comme si c&#x27;était un seul</s></div>
+<div class="after"><span class="len len-ok">50</span><span class="t">Clay ABM : personnaliser 1000 comptes (guide 2026)</span><span class="tag tag-exc">exception tutoriel</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">69</span><s>Logiciel emailing automation 2026 : 6 outils testés pour solopreneurs</s></div>
+<div class="after"><span class="len len-ok">53</span><span class="t">Logiciel emailing automation (2026) : 6 outils testés</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">73</span><s>HeyGen, Synthesia ou Colossyan : quel avatar IA parle vraiment français ?</s></div>
+<div class="after"><span class="len len-ok">58</span><span class="t">HeyGen, Synthesia ou Colossyan : quel avatar IA français ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">63</span><s>ChatGPT pour débutants : le guide complet pour démarrer en 2026</s></div>
+<div class="after"><span class="len len-ok">49</span><span class="t">ChatGPT gratuit ou Plus (2026) : lequel choisir ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">67</span><s>Waterfall Enrichment avec Clay : passer de 40% à 90% de match email</s></div>
+<div class="after"><span class="len len-ok">54</span><span class="t">Clay : enrichissement de données et 90% de match email</span><span class="tag tag-exc">exception tutoriel</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">68</span><s>Comment je publie un article SEO en 5 minutes grâce à mon système IA</s></div>
+<div class="after"><span class="len len-ok">56</span><span class="t">Claude Code : publier un article SEO en 5 minutes (2026)</span><span class="tag tag-exc">exception tutoriel</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">59</span><s>Jasper Brand Voice : configurer la voix de marque en équipe</s></div>
+<div class="after"><span class="len len-ok">49</span><span class="t">Jasper Brand Voice : prix du plan Business (2026)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">59</span><s>Automatiser avec Make et l&#x27;IA : le workflow Gmail pas à pas</s></div>
+<div class="after"><span class="len len-ok">52</span><span class="t">Make pour Gmail : automatiser ses emails (prix 2026)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">65</span><s>Poster automatiquement sur LinkedIn : le pipeline RSS + IA + Make</s></div>
+<div class="after"><span class="len len-ok">58</span><span class="t">Make pour LinkedIn : automatiser ses posts RSS + IA (prix)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">50</span><s>Avis Copy.ai 2026 : forces, failles et mon verdict</s></div>
+<div class="after"><span class="len len-ok">43</span><span class="t">Avis Copy.ai 2026 : prix, forces et failles</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-bad">61</span><s>Clay + n8n : pipeline de leads scoring et routing automatique</s></div>
+<div class="after"><span class="len len-ok">57</span><span class="t">Clay + n8n : pipeline de lead scoring (architecture 2026)</span><span class="tag tag-exc">exception tutoriel</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">57</span><s>Clay + Make : automatiser sa prospection LinkedIn en 2026</s></div>
+<div class="after"><span class="len len-ok">53</span><span class="t">Clay + Make vs Sales Navigator : prospection LinkedIn</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">60</span><s>Midjourney peut-il rattraper Ideogram sur le texte en 2026 ?</s></div>
+<div class="after"><span class="len len-ok">56</span><span class="t">Midjourney vs Ideogram : quelle IA image pour le texte ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">57</span><s>Writesonic e-commerce : générer 200 fiches produits en 1h</s></div>
+<div class="after"><span class="len len-ok">53</span><span class="t">Writesonic e-commerce : prix et Bulk Generator (2026)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">59</span><s>Agent IA autonome pour générer des leads : mythe ou réalité</s></div>
+<div class="after"><span class="len len-ok">56</span><span class="t">CrewAI, AutoGPT ou AgentGPT : quel agent IA pour leads ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">55</span><s>Second cerveau IA : retrouver toute info en 30 secondes</s></div>
+<div class="after"><span class="len len-ok">53</span><span class="t">Notion ou Obsidian : quel second cerveau IA choisir ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">53</span><s>Avis Jasper AI 2026 : prix décortiqués et mon verdict</s></div>
+<div class="after"><span class="len len-ok">51</span><span class="t">Avis Jasper AI 2026 : prix, limites et alternatives</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">54</span><s>Copy.ai pour agences : gérer 10 clients sans confusion</s></div>
+<div class="after"><span class="len len-ok">52</span><span class="t">Copy.ai pour agences : plans et multi-clients (2026)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">52</span><s>Gemini, Claude ou GPT-5 : quel LLM choisir en 2026 ?</s></div>
+<div class="after"><span class="len len-ok">50</span><span class="t">Top 21 des LLM en 2026 : Gemini, Claude ou GPT-5 ?</span><span class="tag tag-top">Top N impair</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">56</span><s>10 prompts puissants pour gagner 2h par jour (freelance)</s></div>
+<div class="after"><span class="len len-ok">55</span><span class="t">10 prompts ChatGPT pour freelances : gagner 2h par jour</span><span class="tag tag-exc">exception tutoriel</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">60</span><s>Taskade pour freelances : organiser 5 clients sans se perdre</s></div>
+<div class="after"><span class="len len-ok">59</span><span class="t">Taskade pour freelances : prix et organisation de 5 clients</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">53</span><s>Gumloop vs Lindy vs Clay : plateformes IA-native 2026</s></div>
+<div class="after"><span class="len len-ok">52</span><span class="t">Top 5 des plateformes IA-native + 1 pépite : Gumloop</span><span class="tag tag-top">Top N impair</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">56</span><s>Zapier débutant 2026 : premier Zap en 15 minutes (guide)</s></div>
+<div class="after"><span class="len len-ok">56</span><span class="t">Zapier gratuit ou payant en 2026 : le guide pour débuter</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">57</span><s>Reporting SEO automatisé : Semrush + Make + Claude (2026)</s></div>
+<div class="after"><span class="len len-ok">57</span><span class="t">Semrush + Make : reporting SEO automatisé (prix du stack)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">56</span><s>ElevenLabs vs Resemble AI : la pépite a changé de métier</s></div>
+<div class="after"><span class="len len-ok">56</span><span class="t">ElevenLabs vs Resemble AI : quel clonage vocal en 2026 ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">52</span><s>Relance commerciale IA : Make + Claude, méthode 2026</s></div>
+<div class="after"><span class="len len-ok">52</span><span class="t">Make + Claude : relance commerciale, prix et méthode</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">53</span><s>Quel LLM choisir en 2026 ? Coût, contexte, benchmarks</s></div>
+<div class="after"><span class="len len-ok">54</span><span class="t">Coût réel des LLM (2026) : Claude, DeepSeek et Mistral</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">56</span><s>Veille concurrentielle automatique : Make + ChatGPT 2026</s></div>
+<div class="after"><span class="len len-ok">59</span><span class="t">Veille concurrentielle IA : Make + ChatGPT, prix et méthode</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">55</span><s>Writesonic + Make : 100 meta descriptions SEO en 30 min</s></div>
+<div class="after"><span class="len len-ok">58</span><span class="t">Writesonic + Make : 100 meta descriptions SEO, quel plan ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">46</span><s>Top 8 des générateurs de carrousels IA en 2026</s></div>
+<div class="after"><span class="len len-ok">49</span><span class="t">Top 7 des générateurs de carrousels IA + 1 pépite</span><span class="tag tag-top">Top N impair</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">46</span><s>Top 8 des générateurs vidéo UGC par IA en 2026</s></div>
+<div class="after"><span class="len len-ok">49</span><span class="t">Top 7 des générateurs vidéo UGC par IA + 1 pépite</span><span class="tag tag-top">Top N impair</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">53</span><s>Maillage interne SEO : Claude Code répare 23 articles</s></div>
+<div class="after"><span class="len len-ok">57</span><span class="t">Claude Code pour le SEO : automatiser le maillage interne</span><span class="tag tag-exc">exception tutoriel</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">55</span><s>Onboarding client IA : le workflow Notion + Make (2026)</s></div>
+<div class="after"><span class="len len-ok">59</span><span class="t">Notion + Make : prix et workflow d&#x27;onboarding client (2026)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">52</span><s>Voiceflow vs Botpress : le comparatif technique 2026</s></div>
+<div class="after"><span class="len len-ok">57</span><span class="t">Voiceflow vs Botpress : quel chatbot IA choisir en 2026 ?</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">49</span><s>Writesonic, Jasper ou Copy.ai : rédaction IA 2026</s></div>
+<div class="after"><span class="len len-ok">54</span><span class="t">Top 9 des outils de rédaction IA : Writesonic, Anyword</span><span class="tag tag-top">Top N impair</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">48</span><s>Construire un assistant IA pour gérer vos emails</s></div>
+<div class="after"><span class="len len-ok">55</span><span class="t">Assistant IA emails : Gmail + Make, le prix réel (2026)</span></div>
+</div>
+<div class="pair">
+<div class="before"><span class="len len-mid">48</span><s>5 automatisations IA pour libérer 5h par semaine</s></div>
+<div class="after"><span class="len len-ok">58</span><span class="t">Make, Zapier ou n8n : 5 automatisations IA (gagner 5h/sem)</span></div>
+</div>
+</section>
+
+<section>
+<h2>Les 2 titres supprimés</h2>
+<p class="h2s">Comparatifs publiés deux fois depuis la même source HTML, à 8 et 10 jours d''écart. Pages supprimées et redirigées en 301 vers le guide conservé.</p>
+<div class="sup"><s>IA de code 2026 : Cursor, Windsurf ou Claude Code ?</s><span class="tag tag-sup">supprimé · 301</span></div><div class="sup"><s>Fathom, Fireflies ou Fellow : quelle IA de notes en 2026 ?</s><span class="tag tag-sup">supprimé · 301</span></div>
+</section>
+
+<div class="note"><b>Sur les « exception tutoriel » :</b> ces titres n''ont volontairement pas de déclencheur commercial, parce que leur article ne contient ni prix ni plan — études de cas Claude Code, techniques Clay. Annoncer un prix aurait promis un contenu absent. À l''inverse, 3 titres ont été repris une seconde fois pour réintégrer le prix, l''article en contenant vraiment (jusqu''à 44 mentions pour Gmail + Make).</div>
+
+<footer><p>Règles ancrées dans <code>SKILL_BLOG_FACTORY.md</code>, <code>SKILL_COMPARATIF_FACTORY.md</code> et <code>CLAUDE.md</code>. Le build échoue désormais si un titre dépasse 60 caractères, si <code>usage</code> ou <code>outils</code> manquent, ou si deux articles partagent 80 % de leurs outils.</p></footer>
+</div>

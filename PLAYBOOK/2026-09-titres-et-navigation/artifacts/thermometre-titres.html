@@ -1,0 +1,256 @@
+<title>Thermomètre des Titres</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+  :root{
+    --paper:#FAF7F2; --ink:#221D18; --muted:#726A5E;
+    --line:#E6DFD3; --line-strong:#D8CFBF;
+    --cold:#3E6E8E; --cold-bg:#E9F0F4;
+    --mid:#AD7E2E; --mid-bg:#F5ECD9;
+    --hot:#B23A2E; --hot-bg:#F7E7E2;
+    --card-bg:#FFFFFF;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#1B1712; --ink:#F3EDE3; --muted:#B7AC9B;
+      --line:#352E26; --line-strong:#453C30;
+      --cold:#7FB3D5; --cold-bg:#213038;
+      --mid:#E0AD5C; --mid-bg:#3A2F1A;
+      --hot:#E17A6C; --hot-bg:#3B231F;
+      --card-bg:#221D18;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#1B1712; --ink:#F3EDE3; --muted:#B7AC9B;
+    --line:#352E26; --line-strong:#453C30;
+    --cold:#7FB3D5; --cold-bg:#213038;
+    --mid:#E0AD5C; --mid-bg:#3A2F1A;
+    --hot:#E17A6C; --hot-bg:#3B231F;
+    --card-bg:#221D18;
+  }
+  *{box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;line-height:1.55;padding:0 20px;}
+  .wrap{max-width:840px;margin:0 auto;padding-block:48px 80px;}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(28px,4.5vw,40px);line-height:1.12;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance;}
+  .dek{font-size:17px;color:var(--muted);max-width:62ch;margin:0 0 36px;}
+  .dek b{color:var(--ink);font-weight:600;}
+  h2{font-family:'Fraunces',serif;font-weight:600;font-size:23px;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance;}
+  .h2-sub{color:var(--muted);font-size:14.5px;margin:0 0 22px;}
+  section{margin-top:56px;}
+  section:first-of-type{margin-top:0;}
+  .therm{display:flex;height:38px;border-radius:8px;overflow:hidden;border:1px solid var(--line-strong);}
+  .therm-seg{display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;color:#fff;white-space:nowrap;}
+  .therm-seg.cold{background:var(--cold);}
+  .therm-seg.mid{background:var(--mid);}
+  .therm-seg.hot{background:var(--hot);}
+  .therm-legend{display:flex;gap:22px;margin-top:14px;flex-wrap:wrap;}
+  .therm-legend div{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);}
+  .dot{width:10px;height:10px;border-radius:50%;flex:none;}
+  .dot.cold{background:var(--cold);} .dot.mid{background:var(--mid);} .dot.hot{background:var(--hot);}
+  .rule-box{border:1px solid var(--line-strong);background:var(--card-bg);border-radius:10px;padding:22px 24px;}
+  .rule-box p{margin:0 0 10px;font-size:15px;}
+  .rule-box p:last-child{margin-bottom:0;}
+  .rule-formula{font-family:'IBM Plex Mono',monospace;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:12px 14px;margin:14px 0;line-height:1.7;}
+  .rule-formula .k{color:var(--hot);font-weight:600;}
+  .cold-card{background:var(--card-bg);border:1px solid var(--line-strong);border-left:4px solid var(--cold);border-radius:10px;padding:20px 22px;margin-bottom:14px;}
+  .cold-card .cur{font-family:'Fraunces',serif;font-size:17.5px;font-weight:500;line-height:1.35;}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11.5px;padding:3px 8px;border-radius:5px;background:var(--paper);border:1px solid var(--line);color:var(--muted);}
+  .tag.miss{color:var(--cold);border-color:var(--cold-bg);background:var(--cold-bg);}
+  .arrow-row{display:flex;gap:10px;align-items:flex-start;background:var(--hot-bg);border-radius:8px;padding:12px 14px;}
+  .arrow-row .arrow{color:var(--hot);font-weight:700;flex:none;line-height:1.5;}
+  .arrow-row .sug{font-family:'Fraunces',serif;font-size:16px;font-weight:500;color:var(--ink);line-height:1.4;}
+  .mid-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line);}
+  .mid-row:last-child{border-bottom:none;}
+  .mid-row .cur{font-size:14.5px;font-weight:600;}
+  .mid-row .fix{font-size:13.5px;color:var(--mid);}
+  @media (max-width:620px){ .mid-row{grid-template-columns:1fr;gap:6px;} }
+  .hot-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;}
+  @media (max-width:620px){ .hot-grid{grid-template-columns:1fr;} }
+  .hot-item{font-size:13.5px;padding:7px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;}
+  .hot-item .ck{color:var(--hot);flex:none;font-weight:700;}
+  .attn{margin-top:20px;background:var(--mid-bg);border-radius:8px;padding:14px 16px;font-size:14px;}
+  .attn b{color:var(--mid);}
+  .count-chip{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;padding:2px 9px;border-radius:20px;margin-left:8px;}
+  .count-chip.cold{background:var(--cold-bg);color:var(--cold);}
+  .count-chip.mid{background:var(--mid-bg);color:var(--mid);}
+  .count-chip.hot{background:var(--hot-bg);color:var(--hot);}
+  footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);}
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">Audit SEO · Reflex IA · 12 septembre 2026</p>
+  <h1>Le thermomètre des 79 titres publiés</h1>
+  <p class="dek">Classement de chaque titre selon l'intention de recherche qu'il capte — <b>froide</b> (curieux, loin de l'achat), <b>tiède</b> (compare, pas encore prêt) ou <b>chaude</b> (carte bleue à côté, prêt à s'abonner). Analyse seule — aucun fichier modifié.</p>
+
+  <section id="s-therm">
+    <h2>Vue d'ensemble</h2>
+    <p class="h2-sub">79 titres au total, répartis sur le blog + les comparatifs.</p>
+    <div class="therm" id="therm"></div>
+    <div class="therm-legend">
+      <div><span class="dot cold"></span> Froide — 12 titres (15%)</div>
+      <div><span class="dot mid"></span> Tiède — 19 titres (24%)</div>
+      <div><span class="dot hot"></span> Chaude — 48 titres (61%)</div>
+    </div>
+  </section>
+
+  <section id="s-rule">
+    <h2>La règle qui sépare chaud et froid</h2>
+    <div class="rule-box">
+      <p>Les 48 titres "chauds" partagent tous la même structure — et c'est exactement celle déjà écrite dans <code>SKILL_COMPARATIF_FACTORY.md</code>, qui explique pourquoi les 17 comparatifs sont quasi tous chauds alors que les articles blog les plus anciens sont ceux qui traînent en froid :</p>
+      <div class="rule-formula">
+        <span class="k">Outil(s) nommé(s)</span> + <span class="k">catégorie/type d'outil</span> + <span class="k">déclencheur commercial</span><br>
+        <span style="color:var(--muted)">(vs · ou · comparatif · avis · prix · lequel/quel choisir · meilleur · top N · remplacer)</span>
+      </div>
+      <p>Dès qu'un des trois manque, le titre glisse vers une intention informationnelle : sans outil nommé on ne capte pas la recherche "marque", sans catégorie on rate la recherche générique ("meilleur logiciel X"), sans déclencheur le lecteur reste en phase de découverte au lieu de comparer pour acheter.</p>
+    </div>
+  </section>
+
+  <section id="s-cold">
+    <h2>Zone froide <span class="count-chip cold">12 titres — priorité 1</span></h2>
+    <p class="h2-sub">Aucune intention d'achat captée : outil absent du titre, angle "comment faire" plutôt que "lequel choisir", ou sujet grand public sans levier d'affiliation.</p>
+    <div id="cold-list"></div>
+  </section>
+
+  <section id="s-mid">
+    <h2>Zone tiède <span class="count-chip mid">19 titres — priorité 2</span></h2>
+    <p class="h2-sub">L'outil est nommé mais le titre reste en mode tutoriel/workflow, ou un mot-clé de catégorie manque à l'appel. Correctifs rapides, pas de refonte.</p>
+    <div id="mid-list"></div>
+  </section>
+
+  <section id="s-hot">
+    <h2>Zone chaude <span class="count-chip hot">48 titres — déjà solides</span></h2>
+    <p class="h2-sub">Outil(s) + catégorie + déclencheur commercial déjà réunis. Rien à changer.</p>
+    <div class="hot-grid" id="hot-list"></div>
+    <div class="attn"><b>2 points d'attention mineurs</b> (déjà comptés en chaud, mot-clé catégorie absent du titre visible — présent seulement dans l'URL) : « ElevenLabs, Murf ou Play.ht : lequel choisir en 2026 ? » → ajouter « voix IA/TTS » ; « Suno, ElevenLabs ou Beatoven : lequel choisir en 2026 ? » → ajouter « musique IA ».</div>
+  </section>
+
+  <footer>
+    <p><b>État au 12/09/2026 — rapport de diagnostic.</b> Les 12 froids et 19 tièdes ont été retitrés le 12/09 (commit 4cc1b12), puis l'ensemble du corpus repassé le 13/09 pour la longueur et les signaux de CTR. Voir <code>artifacts/titres-avant-apres.html</code> pour l'état final.</p>
+  </footer>
+</div>
+
+<script>
+const COLD = [
+  {t:"5 automatisations IA pour libérer 5h par semaine", have:["catégorie: automatisations"], miss:["outil"], fix:"Make, Zapier ou n8n : 5 automatisations IA pour gagner 5h par semaine"},
+  {t:"Poster automatiquement sur LinkedIn : le pipeline RSS + IA + Make", have:["outil: Make"], miss:["déclencheur (reste en tutoriel)"], fix:"Make pour LinkedIn : automatiser ses posts avec RSS + IA (prix et guide 2026)"},
+  {t:"10 prompts puissants pour gagner 2h par jour (freelance)", have:[], miss:["outil","catégorie"], fix:"10 prompts ChatGPT pour freelances : gagner 2h par jour"},
+  {t:"Construire un assistant IA pour gérer vos emails", have:[], miss:["outil","déclencheur"], fix:"Assistant IA pour vos emails : Gmail + Make, le guide complet 2026"},
+  {t:"Waterfall Enrichment avec Clay : passer de 40% à 90% de match email", have:["outil: Clay"], miss:["catégorie (jargon 'waterfall')"], fix:"Clay : la technique d'enrichissement de données pour 90% de match email"},
+  {t:"ChatGPT pour débutants : le guide complet pour démarrer en 2026", have:["outil: ChatGPT"], miss:["déclencheur (outil gratuit = peu d'affiliation)"], fix:"ChatGPT gratuit ou Plus en 2026 : lequel choisir pour débuter ?"},
+  {t:"Second cerveau IA : retrouver toute info en 30 secondes", have:["catégorie: second cerveau/PKM"], miss:["outil"], fix:"Notion ou Obsidian : quel outil de second cerveau IA choisir ?"},
+  {t:"Maillage interne SEO : Claude Code répare 23 articles", have:["outil: Claude Code"], miss:["déclencheur (étude de cas, pas une comparaison)"], fix:"Claude Code pour le SEO : automatiser le maillage interne (cas réel 2026)"},
+  {t:"Prompt, Skill ou Agent IA : quand utiliser chacun ?", have:[], miss:["outil","déclencheur (concepts, pas des produits)"], fix:"Contenu pédagogique pur — pas de produit affilié derrière les 3 termes. Garder tel quel comme article de fond (maillage interne), ne pas prioriser la réécriture."},
+  {t:"Jasper Brand Voice : configurer la voix de marque en équipe", have:["outil: Jasper"], miss:["déclencheur (tutoriel post-achat)"], fix:"Jasper Brand Voice : configuration + prix du plan Business (2026)"},
+  {t:"Agent IA autonome pour générer des leads : mythe ou réalité", have:["catégorie: agents IA"], miss:["outil (CrewAI/AutoGPT/AgentGPT cités dans l'article, absents du titre)"], fix:"CrewAI, AutoGPT ou AgentGPT : quel agent IA pour générer des leads ?"},
+  {t:"Comment je publie un article SEO en 5 minutes grâce à mon système IA", have:["outil: Claude Code (implicite)"], miss:["outil explicite","déclencheur (étude de cas perso)"], fix:"Claude Code : publier un article SEO en 5 minutes (mon système 2026)"},
+];
+
+const MID = [
+  {t:"Créer une landing page avec l'IA en 2026 : les 7 meilleurs outils testés", fix:"Nommer 2-3 outils en tête (ex. Framer AI, Unbounce) plutôt que « les 7 meilleurs »"},
+  {t:"No-code & Low-code 2025 : J'ai testé 13 plateformes...", fix:"Passer en 2026 + nommer 2-3 plateformes (ex. Bubble, Webflow, Adalo)"},
+  {t:"Gamma App : Créer des Présentations... en Moins de 60 Secondes", fix:"« Gamma App 2026 : avis, prix et alternatives (Canva) »"},
+  {t:"Automatiser avec Make et l'IA : le workflow Gmail pas à pas", fix:"Ajouter un angle achat : « Make pour Gmail : tutoriel + prix du plan »"},
+  {t:"Veille concurrentielle automatique : Make + ChatGPT 2026", fix:"Ajouter « comparatif » ou « prix » pour sortir du pur tutoriel"},
+  {t:"Clay pour l'ABM : personaliser 1000 comptes comme si c'était un seul", fix:"« Clay pour l'ABM : la méthode (+ prix du plan Enterprise) »"},
+  {t:"Clay + n8n : pipeline de leads scoring et routing automatique", fix:"Ajouter un déclencheur prix/comparatif, sinon garder en contenu de maillage"},
+  {t:"Zapier débutant 2026 : premier Zap en 15 minutes (guide)", fix:"« Zapier gratuit ou payant en 2026 : le guide pour débuter » (angle pricing)"},
+  {t:"Reporting SEO automatisé : Semrush + Make + Claude (2026)", fix:"« Semrush + Make : automatiser son reporting SEO (prix réel du stack) »"},
+  {t:"Copy.ai pour agences : gérer 10 clients sans confusion", fix:"« Copy.ai pour agences : prix et organisation multi-clients »"},
+  {t:"Voiceflow vs Botpress : le comparatif technique 2026", fix:"Ajouter « chatbot IA » dans le titre visible (déjà dans l'URL seulement)"},
+  {t:"Writesonic + Make : 100 meta descriptions SEO en 30 min", fix:"Renforcer le produit : « ... avec le Bulk Generator de Writesonic »"},
+  {t:"Taskade pour freelances : organiser 5 clients sans se perdre", fix:"« Taskade pour freelances : prix et organisation de 5 clients »"},
+  {t:"Clay + Make : automatiser sa prospection LinkedIn en 2026", fix:"Ajouter « prix du stack » ou « vs Sales Navigator »"},
+  {t:"ElevenLabs vs Resemble AI : la pépite a changé de métier", fix:"« ElevenLabs vs Resemble AI : quel outil de clonage vocal en 2026 ? »"},
+  {t:"Midjourney peut-il rattraper Ideogram sur le texte en 2026 ?", fix:"« Midjourney vs Ideogram : quelle IA image choisir pour le texte ? »"},
+  {t:"Writesonic e-commerce : générer 200 fiches produits en 1h", fix:"« Writesonic e-commerce : prix et Bulk Generator pour 200 fiches produits »"},
+  {t:"Onboarding client IA : le workflow Notion + Make (2026)", fix:"« Notion + Make : prix et workflow d'onboarding client (2026) »"},
+  {t:"Relance commerciale IA : Make + Claude, méthode 2026", fix:"« Make + Claude : prix et méthode de relance commerciale (2026) »"},
+];
+
+const HOT = [
+  "Alternative Claude Anthropic 2026 : 12 modèles IA comparés — prix, perf, agents",
+  "Logiciel emailing automation 2026 : 6 outils testés pour solopreneurs",
+  "Plateformes IA-native 2026 : Gumloop, Lindy, Clay — Comparatif terrain honnête",
+  "6 outils IA pour automatiser sa newsletter en 2026 (testés)",
+  "OpenRouter vs Ollama : lequel choisir en 2026 ?",
+  "ChatGPT vs Claude vs Gemini : rédaction 2026",
+  "Content marketing IA : Jasper, Narrato ou pipeline custom ?",
+  "Apollo vs Clay vs Lemlist : prospection B2B 2026",
+  "Notion, Airtable ou Sheets : le vrai coût caché 2026",
+  "Quel LLM choisir en 2026 ? Coût, contexte, benchmarks",
+  "Avis Copy.ai 2026 : forces, failles et mon verdict",
+  "Notion AI, Coda AI ou Craft : quel assistant IA en 2026 ?",
+  "IA de code 2026 : Cursor, Windsurf ou Claude Code ?",
+  "Fathom, Fireflies ou Fellow : quelle IA de notes en 2026 ?",
+  "Avis Jasper AI 2026 : prix décortiqués et mon verdict",
+  "Writesonic 2026 : mon test complet, prix et limites",
+  "Semrush, Ahrefs ou SE Ranking : lequel choisir en 2026 ?",
+  "Taskade peut-il remplacer Notion, Trello et Slack ?",
+  "Prospection LinkedIn 2026 : Clay, Expandi ou Waalaxy ?",
+  "Copywriting IA 2026 : Jasper, Copy.ai ou Writesonic ?",
+  "Make vs n8n 2026 : lequel choisir pour automatiser ?",
+  "Copy.ai vs Jasper : le match publicités 2026",
+  "Taskade vs Notion : quel workspace IA choisir en 2026",
+  "Claude Projects vs Notion AI vs GPTs en équipe : le match",
+  "ManyChat vs Chatfuel 2026 : quel chatbot Instagram/DM ?",
+  "n8n vs Zapier vs Make : le guide pour choisir en 2026",
+  "Notion AI, Mem.ai ou Obsidian : quel PKM choisir en 2026 ?",
+  "Ebook IA : Jasper+Designrr peut-il battre ChatGPT+Canva ?",
+  "Shorts et Reels IA 2026 : Opus Clip, Quso ou Munch ?",
+  "HeyGen, Synthesia ou Colossyan : quel avatar IA parle vraiment français ?",
+  "Perplexity AI 2026 : vaut-il mieux que Google et ChatGPT pour la recherche pro ?",
+  "Top 8 des générateurs de carrousels IA en 2026",
+  "Top 8 des générateurs vidéo UGC par IA en 2026",
+  "Sintra AI vs Lindy AI vs GoHighLevel : agents IA 2026",
+  "Writesonic, Jasper ou Copy.ai : rédaction IA 2026",
+  "SEO IA 2026 : le match Surfer SEO, NeuronWriter, Semrush",
+  "Productivité IA 2026 : ClickUp, Notion ou Slack ?",
+  "ElevenLabs, Murf ou Play.ht : lequel choisir en 2026 ?",
+  "HubSpot, Zoho ou ActiveCampaign : quel CRM IA en 2026 ?",
+  "HeyGen, CapCut, Descript : le match vidéo IA 2026",
+  "Leonardo.ai, Firefly ou Midjourney : image IA 2026",
+  "Voiceflow vs Chatbase vs Botpress : chatbot IA 2026",
+  "Cursor, Windsurf ou GitHub Copilot : code IA 2026",
+  "Fathom, Fireflies, Fellow : le match notes IA 2026",
+  "Gemini, Claude ou GPT-5 : quel LLM choisir en 2026 ?",
+  "Suno, ElevenLabs ou Beatoven : lequel choisir en 2026 ?",
+  "Dify, n8n ou Flowise : agents IA autonomes 2026",
+  "Gumloop vs Lindy vs Clay : plateformes IA-native 2026",
+];
+
+const therm = document.getElementById('therm');
+[["cold",12],["mid",19],["hot",48]].forEach(([cls,n])=>{
+  const seg=document.createElement('div');
+  seg.className='therm-seg '+cls;
+  seg.style.width=(n/79*100)+'%';
+  seg.textContent=n;
+  therm.appendChild(seg);
+});
+
+const coldList=document.getElementById('cold-list');
+COLD.forEach(item=>{
+  const card=document.createElement('div');
+  card.className='cold-card';
+  const tags=[...item.have.map(h=>`<span class="tag">${h}</span>`),...item.miss.map(m=>`<span class="tag miss">manque: ${m}</span>`)].join('');
+  card.innerHTML=`<div class="cur">« ${item.t} »</div><div class="tags">${tags}</div><div class="arrow-row"><span class="arrow">→</span><span class="sug">${item.fix}</span></div>`;
+  coldList.appendChild(card);
+});
+
+const midList=document.getElementById('mid-list');
+MID.forEach(item=>{
+  const row=document.createElement('div');
+  row.className='mid-row';
+  row.innerHTML=`<div class="cur">« ${item.t} »</div><div class="fix">${item.fix}</div>`;
+  midList.appendChild(row);
+});
+
+const hotList=document.getElementById('hot-list');
+HOT.forEach(t=>{
+  const item=document.createElement('div');
+  item.className='hot-item';
+  item.innerHTML=`<span class="ck">✓</span><span>${t}</span>`;
+  hotList.appendChild(item);
+});
+</script>

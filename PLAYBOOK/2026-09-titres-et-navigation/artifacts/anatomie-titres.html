@@ -1,0 +1,253 @@
+<title>Anatomie des Titres</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+  :root{
+    --paper:#FAF7F2; --ink:#221D18; --muted:#726A5E;
+    --line:#E6DFD3; --line-strong:#D8CFBF;
+    --internal:#6C5CE7; --internal-bg:#EFEBFB;
+    --external:#0F766E; --external-bg:#E6F3F1;
+    --gap:#B23A2E; --gap-bg:#F7E7E2;
+    --win:#1F8A5A; --win-bg:#E5F4EC;
+    --card-bg:#FFFFFF;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#1B1712; --ink:#F3EDE3; --muted:#B7AC9B;
+      --line:#352E26; --line-strong:#453C30;
+      --internal:#B0A3F5; --internal-bg:#2A2440;
+      --external:#5EC9BB; --external-bg:#173330;
+      --gap:#E17A6C; --gap-bg:#3B231F;
+      --win:#6FCB9B; --win-bg:#173226;
+      --card-bg:#221D18;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#1B1712; --ink:#F3EDE3; --muted:#B7AC9B;
+    --line:#352E26; --line-strong:#453C30;
+    --internal:#B0A3F5; --internal-bg:#2A2440;
+    --external:#5EC9BB; --external-bg:#173330;
+    --gap:#E17A6C; --gap-bg:#3B231F;
+    --win:#6FCB9B; --win-bg:#173226;
+    --card-bg:#221D18;
+  }
+  *{box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:'Source Sans 3',system-ui,sans-serif;line-height:1.55;padding:0 20px;}
+  .wrap{max-width:880px;margin:0 auto;padding-block:48px 80px;}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(28px,4.5vw,40px);line-height:1.12;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance;}
+  .dek{font-size:17px;color:var(--muted);max-width:66ch;margin:0 0 28px;}
+  .dek b{color:var(--ink);font-weight:600;}
+  .legend{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:44px;padding:14px 18px;background:var(--card-bg);border:1px solid var(--line);border-radius:10px;}
+  .legend div{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted);}
+  .legend .sw{width:12px;height:12px;border-radius:3px;flex:none;}
+  .legend .sw.internal{background:var(--internal);}
+  .legend .sw.external{background:var(--external);}
+  .legend .sw.gap{background:var(--gap);}
+  h2{font-family:'Fraunces',serif;font-weight:600;font-size:23px;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance;}
+  .h2-sub{color:var(--muted);font-size:14.5px;margin:0 0 22px;max-width:68ch;}
+  section{margin-top:58px;}
+  section:first-of-type{margin-top:0;}
+  table{width:100%;border-collapse:collapse;font-size:14px;}
+  th{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:0 10px 8px;border-bottom:1px solid var(--line-strong);}
+  td{padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+  td.num{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;}
+  tr:last-child td{border-bottom:none;}
+  .ex{color:var(--muted);font-size:13px;font-style:italic;}
+  .tbl-wrap{overflow-x:auto;}
+  .stackbar{display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line-strong);margin:18px 0 8px;}
+  .stackbar div{display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:11.5px;font-weight:600;color:#fff;}
+  .verdict{background:var(--internal-bg);border-left:3px solid var(--internal);border-radius:0 8px 8px 0;padding:16px 20px;font-size:14.5px;margin-top:18px;}
+  .verdict b{color:var(--internal);}
+  .stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:20px 0;}
+  .stat{background:var(--external-bg);border-radius:10px;padding:14px 16px;}
+  .stat .n{font-family:'IBM Plex Mono',monospace;font-size:22px;font-weight:600;color:var(--external);display:block;line-height:1.1;}
+  .stat .l{font-size:12px;color:var(--muted);margin-top:4px;display:block;}
+  .formula-list{display:flex;flex-direction:column;gap:10px;margin-top:16px;}
+  .formula{background:var(--card-bg);border:1px solid var(--line-strong);border-radius:9px;padding:13px 16px;display:flex;gap:14px;align-items:baseline;}
+  .formula .rank{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--external);font-weight:600;flex:none;width:18px;}
+  .formula code{font-family:'IBM Plex Mono',monospace;font-size:13.5px;color:var(--ink);}
+  .formula .src{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;}
+  .match-row{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);align-items:flex-start;}
+  .match-row:last-child{border-bottom:none;}
+  .match-row .flag{flex:none;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;}
+  .match-row .flag.win{background:var(--win);}
+  .match-row .flag.gap{background:var(--gap);}
+  .match-row .body b{display:block;font-size:14.5px;margin-bottom:2px;}
+  .match-row .body span{font-size:13.5px;color:var(--muted);}
+  .formula-card{background:var(--internal-bg);border-radius:10px;padding:20px 22px;margin:16px 0;}
+  .formula-card .label{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--internal);margin-bottom:8px;}
+  .formula-card .eq{font-family:'IBM Plex Mono',monospace;font-size:14.5px;line-height:1.9;}
+  .formula-card .eq b{color:var(--internal);}
+  .yaml{background:var(--card-bg);border:1px solid var(--line-strong);border-radius:8px;padding:14px 16px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;line-height:1.7;overflow-x:auto;white-space:pre;}
+  .yaml .k{color:var(--internal);}
+  .yaml .c{color:var(--muted);}
+  .missing-box{background:var(--gap-bg);border-radius:8px;padding:14px 16px;margin-top:10px;font-size:13.5px;}
+  .missing-box b{color:var(--gap);}
+  .reco{counter-reset:reco;display:flex;flex-direction:column;gap:16px;margin-top:18px;}
+  .reco-item{counter-increment:reco;background:var(--card-bg);border:1px solid var(--line-strong);border-radius:10px;padding:18px 20px 18px 54px;position:relative;}
+  .reco-item::before{content:counter(reco);position:absolute;left:16px;top:18px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;}
+  .reco-item h3{font-family:'Fraunces',serif;font-size:16.5px;font-weight:600;margin:0 0 6px;}
+  .reco-item p{font-size:14px;margin:0 0 8px;color:var(--muted);}
+  .ba{display:flex;flex-direction:column;gap:5px;font-size:13.5px;margin-top:8px;}
+  .ba .before{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--gap);}
+  .ba .after{color:var(--ink);font-weight:600;}
+  .ba .after::before{content:"→ ";color:var(--win);}
+  footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);}
+  footer p{margin:0 0 8px;}
+  @media (max-width:480px){ .legend{flex-direction:column;gap:8px;} }
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">Audit titres · Reflex IA · Volet 2 — 13 septembre 2026</p>
+  <h1>Anatomie des titres</h1>
+  <p class="dek">Comment sont réellement construits les 77 H1 et leurs H2, comparé à ce que la littérature SEO documente comme convertissant le mieux pour du contenu affilié.</p>
+
+  <div class="legend">
+    <div><span class="sw internal"></span> Notre corpus (77 articles)</div>
+    <div><span class="sw external"></span> Littérature externe (Backlinko, HubSpot×Outbrain, CXL, NN/g)</div>
+    <div><span class="sw gap"></span> Écart actionnable</div>
+  </div>
+
+  <section id="s-h1">
+    <h2>Comment nos 77 H1 sont construits</h2>
+    <p class="h2-sub">Huit structures identifiées. Aucune ne dépasse 40 % isolément — mais regroupées par mécanisme, une seule famille domine largement.</p>
+    <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Structure</th><th>Exemple</th><th class="num">N</th><th class="num">%</th></tr></thead>
+      <tbody>
+        <tr><td>Liste 2-4 outils + "quel/lequel choisir ?"</td><td class="ex">Semrush, Ahrefs ou SE Ranking : lequel choisir en 2026 ?</td><td class="num">23</td><td class="num">30%</td></tr>
+        <tr><td>Tutoriel / pipeline, sans comparatif</td><td class="ex">Make pour Gmail : automatiser ses emails</td><td class="num">17</td><td class="num">22%</td></tr>
+        <tr><td>Liste virgule + qualificatif descriptif/chiffré</td><td class="ex">Notion, Airtable ou Sheets : le vrai coût caché 2026</td><td class="num">13</td><td class="num">17%</td></tr>
+        <tr><td>"X vs Y (vs Z)" sans "?"</td><td class="ex">ChatGPT vs Claude vs Gemini : rédaction 2026</td><td class="num">10</td><td class="num">13%</td></tr>
+        <tr><td>Top N des [catégorie]</td><td class="ex">Top 8 des générateurs de carrousels IA</td><td class="num">4</td><td class="num">5%</td></tr>
+        <tr><td>N outils "comparés" / chiffre-bénéfice</td><td class="ex">6 outils IA pour automatiser sa newsletter</td><td class="num">4</td><td class="num">5%</td></tr>
+        <tr><td>Question de capacité "peut-il/vaut-il… ?"</td><td class="ex">Taskade peut-il remplacer Notion, Trello et Slack ?</td><td class="num">3</td><td class="num">4%</td></tr>
+        <tr><td>Avis X / "mon test complet"</td><td class="ex">Avis Jasper AI 2026 : prix décortiqués</td><td class="num">3</td><td class="num">4%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="stackbar">
+      <div style="width:73%;background:var(--internal);">73% confrontation d'outils</div>
+      <div style="width:27%;background:var(--muted);">27% autre</div>
+    </div>
+    <div class="verdict">
+      <b>Verdict — la variation est réelle mais cosmétique.</b> En surface, la règle "varier le format" (SKILL_BLOG_FACTORY.md) est respectée : 8 structures, aucune écrasante. En profondeur, 56/77 titres (73%) reposent sur le même mécanisme — une confrontation d'outils, seule la ponctuation change ("vs" / "ou" / virgule, présence ou non du "?"). Bonne nouvelle : c'est <i>exactement</i> la structure la mieux documentée pour l'intention d'achat — la concentration n'est pas un défaut ici. Les 17 titres "tutoriel/pipeline" (22%) sont le vrai reliquat informationnel : légitime pour un article mono-outil qui ne peut pas être une comparaison, à condition de garder un déclencheur commercial (prix, plan).
+    </div>
+  </section>
+
+  <section id="s-external">
+    <h2>Ce que la littérature documente</h2>
+    <p class="h2-sub">Structures et données de CTR les mieux sourcées pour du contenu à intention d'achat (Backlinko, HubSpot × Outbrain — 3,3M titres analysés, CXL, Nielsen Norman Group).</p>
+    <div class="stat-row">
+      <div class="stat"><span class="n">+38%</span><span class="l">CTR avec crochets/parenthèses</span></div>
+      <div class="stat"><span class="n">+33%</span><span class="l">CTR titre 40-60 caractères</span></div>
+      <div class="stat"><span class="n">+20%</span><span class="l">chiffre impair vs pair</span></div>
+      <div class="stat"><span class="n">+15%</span><span class="l">CTR présence d'un chiffre</span></div>
+    </div>
+    <div class="formula-list">
+      <div class="formula"><span class="rank">1</span><div><code>[Outil A] vs [Outil B] : quel [catégorie] choisir en [année] ?</code><span class="src">Signal "commercial investigation" — Ahrefs, Single Grain</span></div></div>
+      <div class="formula"><span class="rank">2</span><div><code>Meilleur [outil] pour [cas d'usage] en [année]</code><span class="src">"Best X for Y" — promet une décision, cible le comparateur actif</span></div></div>
+      <div class="formula"><span class="rank">3</span><div><code>[Outil] : avis, prix et alternatives en [année]</code><span class="src">Review + Pricing + Alternatives combinés — Backlinko Title Tags</span></div></div>
+      <div class="formula"><span class="rank">4</span><div><code>Top N [catégorie] IA en [année]</code> — <b>N impair</b><span class="src">Listicle + chiffre impair = +20% CTR — HubSpot × Outbrain</span></div></div>
+      <div class="formula"><span class="rank">5</span><div><code>[Outil] avis (2026) : prix, alternatives</code><span class="src">Parenthèse comme "proof cue" — +38% CTR mesuré</span></div></div>
+      <div class="formula"><span class="rank">6</span><div><code>[Outil] : est-ce que ça vaut le coût en [année] ?</code><span class="src">Review + doute levé — cohérent avec doctrine Ahrefs</span></div></div>
+    </div>
+    <div class="verdict" style="background:var(--external-bg);border-left-color:var(--external);">
+      <b>Sur la variation des formats :</b> aucune source majeure ne tranche pour "varier" ou "répéter". Le risque documenté porte sur le <b>mot-clé cible</b> (deux pages sur la même requête exacte = cannibalisation), pas sur le <b>gabarit syntaxique</b> — répéter une structure "vs" qui convertit, avec des entités différentes, est même recommandé pour la reconnaissance de marque.
+    </div>
+  </section>
+
+  <section id="s-match">
+    <h2>Où on est aligné, où il reste un écart</h2>
+    <div class="match-row"><div class="flag win">✓</div><div class="body"><b>Structure dominante = la bonne</b><span>73% des titres utilisent déjà le mécanisme "confrontation d'outils", identifié comme le plus fort signal d'intention d'achat.</span></div></div>
+    <div class="match-row"><div class="flag win">✓</div><div class="body"><b>Aucun titre trop court</b><span>0/77 sous 40 caractères — le seuil bas de la fourchette optimale (40-60) est toujours respecté.</span></div></div>
+    <div class="match-row"><div class="flag gap">!</div><div class="body"><b>42% des titres dépassent 60 caractères</b><span>32/77 violent la propre limite écrite dans SKILL_BLOG_FACTORY.md et SKILL_COMPARATIF_FACTORY.md ("&lt;60 chars"). 58% seulement sont dans la fourchette optimale mesurée par Backlinko.</span></div></div>
+    <div class="match-row"><div class="flag gap">!</div><div class="body"><b>4 "Top N" sur 5 utilisent un chiffre pair</b><span>Top 8, Top 8, Top 6, Top 20 — un seul est impair (Top 9). La bascule pair→impair (+20% CTR documenté) coûte zéro contenu supplémentaire, c'est un pur choix de coupure.</span></div></div>
+    <div class="match-row"><div class="flag gap">!</div><div class="body"><b>Le combo "avis + prix + alternatives" reste rare en H1</b><span>Nos "Avis X" citent le prix mais mentionnent rarement les alternatives dans le titre visible.</span></div></div>
+    <div class="match-row"><div class="flag gap">!</div><div class="body"><b>Le crochet/parenthèse "proof cue" est sous-exploité</b><span>Quelques titres utilisent "(2026)" ou "(guide)" mais sans systématique — c'est le signal individuel le mieux chiffré (+38%).</span></div></div>
+  </section>
+
+  <section id="s-h2">
+    <h2>Et les sous-titres H2 ?</h2>
+    <p class="h2-sub">462 H2 sur les 60 fichiers blog/article (les 17 guides <code>compare_*</code> n'ont aucun H2 — leurs sections sont en H3/H4 figés par le template).</p>
+    <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Pattern H2</th><th class="num">Fréquence</th></tr></thead>
+      <tbody>
+        <tr><td>"Questions fréquentes" / FAQ</td><td class="num">54/60 (90%)</td></tr>
+        <tr><td>"Articles liés"</td><td class="num">29/60 (48%)</td></tr>
+        <tr><td>"Verdict par profil" et variantes</td><td class="num">22/60 (37%)</td></tr>
+        <tr><td>Tableau / vue comparative synthétique</td><td class="num">11/60 (18%)</td></tr>
+        <tr><td>Face-à-face "vs" en H2</td><td class="num">18/60 (30%)</td></tr>
+        <tr><td>H2 contenant "prix"/"coût"</td><td class="num">15/60 (25%)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="verdict">
+      <b>Verdict — les H2 sont déjà orientés achat, mais par accident, pas par règle.</b> Majoritairement : <i>« Pricing décortiqué plan par plan »</i>, <i>« Le vrai prix pour une agence de 10 clients »</i>, <i>« Ce que ça coûte vraiment »</i> — ce dernier revient quasi mot pour mot dans 15 articles différents. Aucune règle du skill n'exigeait explicitement un H2 à intention d'achat — ce bon réflexe existait dans les faits sans être codifié.
+    </div>
+    <div class="missing-box">
+      <b>Côté guides (compare_*)</b> : structure figée, pas de variation du tout — "Recommandations par profil" dans 16/17 fichiers, "Red flags à éviter" dans 14/17, formulation quasi identique à chaque fois.
+    </div>
+  </section>
+
+  <section id="s-skill">
+    <h2>Comment c'était câblé dans les skills</h2>
+    <p class="h2-sub">Deux règles superposées dans <code>SKILL_BLOG_FACTORY.md</code>, reprises à l'identique dans <code>SKILL_COMPARATIF_FACTORY.md</code>.</p>
+    <div class="formula-card">
+      <div class="label">Règle d'intention d'achat — ajoutée le 12/09/2026</div>
+      <div class="eq"><b>outil(s) nommé(s)</b> + <b>catégorie/type d'outil</b> + <b>déclencheur commercial</b><br><span style="color:var(--muted)">(vs · ou · comparatif · avis · prix · lequel/quel choisir · meilleur · top N · remplacer)</span></div>
+    </div>
+    <div class="formula-card" style="background:var(--external-bg);">
+      <div class="label" style="color:var(--external);">4 axes obligatoires — corrigés le 06/08/2026</div>
+      <div class="eq" style="color:var(--ink);">
+        1. Mot-clé principal dans les 50-60 premiers caractères<br>
+        2. Un déclencheur/bénéfice (chiffre, gain de temps, tension à résoudre)<br>
+        3. Un mot-déclencheur de clic ("2026", "comparatif", "avis"…)<br>
+        4. Varier le format d'un article à l'autre — grep avant de valider
+      </div>
+    </div>
+    <p style="font-size:14px;margin-top:18px;">Ce que le cron écrit réellement en frontmatter :</p>
+    <div class="yaml"><span class="c">title:</span> "&lt;60 chars, mot-clé + déclencheur, format varié"
+<span class="c">description:</span> "145-155 chars, promesse + bénéfice"
+<span class="k">usage:</span> "…"   <span class="c"># une des 8 valeurs — alimente les filtres du site</span>
+<span class="k">outils:</span> [<span class="c">"Outil A", "…"</span>]  <span class="c"># décide Outils IA vs Comparatifs</span></div>
+    <div class="missing-box">
+      <b>Écart relevé le 13/09 :</b> aucune ligne n'imposait le chiffre impair pour les listicles, le combo "avis + prix + alternatives", ou le crochet "proof cue" — trois signaux documentés et gratuits, absents de la checklist. Aucune règle non plus n'exigeait un H2 à intention d'achat.
+    </div>
+  </section>
+
+  <section id="s-reco">
+    <h2>Recommandations</h2>
+    <div class="reco">
+      <div class="reco-item">
+        <h3>Chiffre impair pour tout futur "Top N"</h3>
+        <p>Zéro coût de contenu : la coupure se choisit à la conception du comparatif. Ne pas retitrer les guides existants en retirant un outil réel.</p>
+        <div class="ba"><span class="before">Top 8 des générateurs de carrousels IA</span><span class="after">Top 7 des générateurs de carrousels IA + 1 pépite</span></div>
+      </div>
+      <div class="reco-item">
+        <h3>Combiner avis + prix + alternative dans les titres "Avis X"</h3>
+        <p>La formule à 3 éléments est la mieux documentée pour ce format ; nos titres n'en tiennent souvent que 2.</p>
+        <div class="ba"><span class="before">Avis Jasper AI 2026 : prix décortiqués et mon verdict</span><span class="after">Avis Jasper AI 2026 : prix, limites et alternatives</span></div>
+      </div>
+      <div class="reco-item">
+        <h3>Ajouter un crochet "proof cue" quand la place le permet</h3>
+        <p>Le signal individuel le plus chiffré (+38% CTR) et le moins coûteux — mais seulement s'il tient dans les 60 caractères.</p>
+        <div class="ba"><span class="before">Zapier gratuit ou payant en 2026 : le guide pour débuter</span><span class="after">Zapier gratuit ou Plus (2026) : lequel choisir ?</span></div>
+      </div>
+      <div class="reco-item">
+        <h3>Faire respecter la limite de 60 caractères déjà écrite</h3>
+        <p>42% des titres la dépassent — avant d'ajouter de nouvelles règles, faire tenir celle qui existe. Un contrôle mécanique est plus fiable qu'une consigne texte pour un cron sans relecture.</p>
+      </div>
+      <div class="reco-item">
+        <h3>Codifier la règle H2 à intention d'achat</h3>
+        <p>Elle fonctionne déjà dans 90% des cas mais par habitude, pas par contrainte. L'écrire garantit qu'elle survit au prochain changement de modèle ou de prompt.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>État au 13/09/2026 — les 5 recommandations ont été appliquées le jour même.</b> Analyse croisée de 77 titres H1, 462 H2 (60 fichiers blog/article) et 17 guides, comparés à Backlinko (4M résultats Google), HubSpot × Outbrain (3,3M titres), CXL et Nielsen Norman Group. Résultat final dans <code>artifacts/titres-avant-apres.html</code>.</p>
+  </footer>
+</div>
