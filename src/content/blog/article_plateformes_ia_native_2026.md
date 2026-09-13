@@ -1,5 +1,5 @@
 ---
-title: "Gumloop, Lindy ou Clay : le comparatif terrain 2026"
+title: "Gumloop, Lindy ou Clay : quelle plateforme IA-native choisir ?"
 description: "Gumloop, Lindy, Clay, Relay.app testés pendant 3 mois en conditions réelles. Pricing crédits, red flags documentés, quelle stack selon ton profil. Guide honnête."
 permalink: article-plateformes-ia-native-2026
 canonical: "https://reflex-ia.com/blog/article-plateformes-ia-native-2026"
