@@ -1,5 +1,5 @@
 ---
-title: "Coût réel des LLM en 2026 : Claude, DeepSeek et Mistral décryptés"
+title: "Coût réel des LLM (2026) : Claude, DeepSeek et Mistral"
 description: "Claude, GPT, Gemini, DeepSeek, Qwen, Mistral : comparatif LLM 2026, benchmarks réels, prix par token, contexte, et quel modèle choisir selon votre usage."
 permalink: comparatif-llm-2026-benchmarks-cout-contexte-usage
 date: 2026-08-02

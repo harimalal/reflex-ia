@@ -1,5 +1,5 @@
 ---
-title: "CrewAI, AutoGPT ou AgentGPT : quel agent IA pour générer des leads ?"
+title: "CrewAI, AutoGPT ou AgentGPT : quel agent IA pour leads ?"
 description: "CrewAI, AutoGPT ou AgentGPT peuvent-ils générer des leads en autonomie ? Pricing réel 2026, coûts cachés et verdict honnête sur la prospection B2B automatisée."
 permalink: agent-autonome-pour-generer-des-leads-mythe-ou-realite
 date: 2026-08-16

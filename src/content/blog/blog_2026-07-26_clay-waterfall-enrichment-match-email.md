@@ -1,5 +1,5 @@
 ---
-title: "Clay : la technique d'enrichissement de données pour 90% de match email"
+title: "Clay : enrichissement de données et 90% de match email"
 description: "Comment Clay cascade 50+ bases de données pour trouver 9 emails sur 10. Guide technique pour RevOps et growth teams qui en ont marre des rebonds."
 permalink: waterfall-enrichment-clay-match-email-90-pourcent
 date: 2026-07-26

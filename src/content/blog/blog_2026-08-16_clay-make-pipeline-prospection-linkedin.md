@@ -1,5 +1,5 @@
 ---
-title: "Clay + Make vs Sales Navigator : prospection LinkedIn en 2026"
+title: "Clay + Make vs Sales Navigator : prospection LinkedIn"
 description: "Le pipeline concret pour connecter Sales Navigator, Clay et Make : enrichissement, scoring, personnalisation IA et envoi automatisé. Coûts réels inclus."
 permalink: automatiser-la-prospection-linkedin-avec-l-ia-et-sales-navigator
 date: 2026-08-16

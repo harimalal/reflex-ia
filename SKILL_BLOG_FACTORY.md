@@ -173,6 +173,16 @@ Un titre fort réunit toujours 3 ingrédients : **outil(s) nommé(s)** + **caté
    - Avant de valider, comparer au titre des articles déjà publiés sur un sujet proche (grep les titres du dossier `src/content/blog/`) : si un autre article possède déjà un triplet d'outils ou une formule quasi identique en titre, changer l'angle ou la combinaison d'outils pour éviter la cannibalisation SEO.
    - Exception assumée : un article purement pédagogique/conceptuel sans outil payant identifiable (ex. explication de concepts) peut rester informationnel — ne pas forcer un faux angle achat qui trahirait le contenu.
 
+**Titre — 4 signaux mesurés (ajoutés le 13/09/2026, audit "anatomie des titres") :**
+Ces quatre signaux sont documentés chiffres à l'appui (Backlinko sur 4M de résultats, HubSpot × Outbrain sur 3,3M de titres). Ils coûtent zéro effort de contenu.
+1. **40-60 caractères, jamais plus** (+33% de CTR dans cette fourchette ; au-delà Google tronque). `npm run build` ÉCHOUE si un titre dépasse 60 — ce n'est plus une consigne mais un contrôle.
+2. **Chiffre impair pour les listicles** (+20% vs un chiffre pair) : préférer "Top 7" ou "Top 9" à "Top 8". ⚠️ La coupure se décide à la CONCEPTION du comparatif, en choisissant combien d'outils évaluer — ne JAMAIS retirer un outil réellement testé d'un article existant juste pour passer à un chiffre impair.
+3. **Une parenthèse "proof cue" quand la place le permet** (+38% de CTR) : `(2026)`, `(guide complet)`, `(prix réel)`. Jamais au prix de dépasser 60 caractères.
+4. **Pour un format "Avis X" : combiner avis + prix + alternatives** dans le titre — c'est la formule la mieux documentée pour ce type. N'annoncer "alternatives" QUE si l'article nomme réellement des outils concurrents, jamais sur une mention de passage.
+
+**Sous-titres H2 — au moins un H2 à intention d'achat (ajouté le 13/09/2026) :**
+Chaque article doit contenir au moins un H2 portant explicitement sur le prix, le coût ou le choix : "Prix et plans de X en 2026", "Ce que ça coûte vraiment pour [profil]", "X vaut-il son prix ?", "Verdict par profil". L'audit du 13/09 a montré que 25% seulement des articles avaient un H2 mentionnant le prix — c'était un bon réflexe acquis mais non écrit, donc non garanti. Éviter en revanche de recopier la même formule d'un article à l'autre ("Ce que ça coûte vraiment" apparaissait à l'identique dans 15 articles) : varier la formulation à sujet égal.
+
 ```yaml
 title: "<60 chars, mot-clé principal + déclencheur, format varié — voir 4 axes ci-dessus"
 description: "145-155 chars, promesse + bénéfice"

@@ -1,5 +1,5 @@
 ---
-title: "Top 6 des plateformes IA-native 2026 : Relay.app, Relevance, Zapier AI"
+title: "Top 6 des plateformes IA-native : Relay.app, Zapier AI"
 description: "Gumloop, Lindy AI, Clay, Relay.app, Relevance AI : 6 plateformes IA-native testées en 2026. Scores réels, pépite méconnue et 4 red flags documentés."
 permalink: gumloop-lindy-clay-plateformes-ia-native-2026
 date: 2026-08-16

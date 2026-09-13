@@ -1,5 +1,5 @@
 ---
-title: "ElevenLabs vs Resemble AI : quel outil de clonage vocal en 2026 ?"
+title: "ElevenLabs vs Resemble AI : quel clonage vocal en 2026 ?"
 description: "ElevenLabs vs Resemble AI 2026 : la pépite du clonage vocal ferme ses portes pour traquer les deepfakes. Pricing revérifié, verdict par profil créateur."
 permalink: elevenlabs-vs-resemble-ai-clonage-vocal-2026
 date: 2026-08-16

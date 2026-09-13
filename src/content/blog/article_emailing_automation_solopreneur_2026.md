@@ -1,5 +1,5 @@
 ---
-title: "Logiciel emailing automation 2026 : 6 outils testés pour solopreneurs"
+title: "Logiciel emailing automation (2026) : 6 outils testés"
 description: "Logiciel emailing automation, page de vente et formulaire : comparatif honnête de 6 outils testés en 2026. Quel choisir quand on débute ? Brevo, Systeme.io, MailerLite, ActiveCampaign…"
 permalink: article-emailing-automation-solopreneur-2026
 date: 2026-05-13

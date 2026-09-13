@@ -68,6 +68,13 @@ for (const file of files) {
   if (!/^outils:\s*\[/m.test(content)) {
     errors.push(`${file}: champ "outils" manquant — impossible de savoir si l'article va dans la rubrique Outils IA`);
   }
+
+  // 40-60 caractères : fourchette mesurée par Backlinko (+33% de CTR), et déjà la
+  // limite écrite dans les deux skills — 42% des titres la violaient avant contrôle.
+  const titre = content.match(/^title:\s*"(.+)"\s*$/m)?.[1];
+  if (titre && titre.length > 60) {
+    errors.push(`${file}: titre de ${titre.length} caractères (max 60) — sera tronqué dans Google : "${titre}"`);
+  }
 }
 
 // Deux articles qui évaluent le MÊME jeu d'outils se cannibalisent en SEO.
