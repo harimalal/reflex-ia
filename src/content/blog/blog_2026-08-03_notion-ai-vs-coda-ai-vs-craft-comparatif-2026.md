@@ -576,6 +576,7 @@ Craft est le choix idéal pour les créateurs solos, writers, journalistes et co
 <li><a href="/blog/second-cerveau-avec-ia-systeme-de-gestion-des-connaissances/">Second cerveau avec IA : système de gestion des connaissances</a> — comment construire un PKM complet autour de Notion AI et Obsidian</li>
 <li><a href="/blog/notion-vs-airtable-vs-google-sheets-donnees-2026/">Notion vs Airtable vs Google Sheets pour vos données</a> — quand la question porte sur la base de données, pas sur l'assistant</li>
 <li><a href="/blog/comparatif-llm-2026-benchmarks-cout-contexte-usage/">Comparatif LLM 2026 : benchmarks, coût, contexte</a> — choisir le bon LLM (GPT-5, Claude, Gemini) pour alimenter vos outils IA</li>
+<li><a href="/blog/notion-ai-proposition-commerciale-pandadoc-2026/">Notion AI peut-il remplacer un logiciel de proposition commerciale ?</a> — ce que Notion AI fait bien pour vos devis et propositions, et où il faut un outil dédié</li>
 </ul>
 
 </div>
