@@ -28,9 +28,9 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 | 12 | `comparatif_llm_modeles_2026.html` | LLM & modèles génériques 2026 | Publié le 2026-08-15 19:14 — compare_2026-08-15_gemini-claude-gpt5-llm-2026.md |
 | 13 | `comparatif_plateformes_ia_native.html` | Plateformes IA natives | Publié le 2026-08-16 17:04 — compare_2026-08-16_plateformes-ia-natives-gumloop-lindy-clay-2026.md |
 | 14 | `comparatif_plateformes_agents_ia_v2.html` | Plateformes & outils pour créer des agents IA autonomes (dev) | Publié le 2026-08-16 19:09 — compare_2026-08-16_dify-n8n-flowise-agents-ia-autonomes-2026.md |
-| 15 | `comparatif_nocode_lowcode.html` | App builders no-code/low-code | À publier |
-| 16 | `comparatif_emailing_automation_2026.html` | Emailing & automation marketing | À publier |
-| 17 | `comparatif_outils_tunnels_de_vente.html` | Tunnels de vente | À publier |
+| 15 | `comparatif_nocode_lowcode.html` | App builders no-code/low-code | Déjà publié le 2026-05-13 — voir `article_nocode_lowcode_comparatif.md` (même jeu d'outils : Bubble, Webflow, Glide, Adalo, Backendless, Zoho Creator, Thunkable, Mendix, Betty Blocks, Kintone, Quick Base) |
+| 16 | `comparatif_emailing_automation_2026.html` | Emailing & automation marketing | Déjà publié le 2026-05-13 — voir `article_emailing_automation_solopreneur_2026.md` (même jeu d'outils : ActiveCampaign, Brevo, GetResponse, Systeme.io, MailerLite, Klaviyo) |
+| 17 | `comparatif_outils_tunnels_de_vente.html` | Tunnels de vente | Publié le 2026-09-14 15:15 — compare_2026-09-14_outils-tunnels-de-vente-2026.md |
 | 18 | `comparatif_outils_creative_ads_statique.html` | Créatives publicitaires statiques | À publier |
 | 19 | `comparatif_outils_ia_creation_contenu_2026.html` | Création de contenu IA (généraliste) | À publier |
 | 20 | `comparatif_outils_upscaling_images.html` | Upscaling d'images | À publier |
