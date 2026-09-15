@@ -1,5 +1,6 @@
 ---
 title: "Semrush, Ahrefs ou SE Ranking : quel outil SEO choisir (2026) ?"
+sujet: "Outils SEO"
 description: "Semrush, Ahrefs ou SE Ranking en 2026 ? Données mots-clés, backlinks, alertes automatiques, IA SEO et pricing comparés — verdict honnête par profil et budget."
 permalink: semrush-vs-ahrefs-se-ranking-comparatif-seo
 date: 2026-08-05

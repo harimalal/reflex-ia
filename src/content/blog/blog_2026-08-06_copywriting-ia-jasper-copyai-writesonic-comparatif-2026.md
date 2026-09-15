@@ -1,5 +1,6 @@
 ---
 title: "Copywriting IA (2026) : Jasper, Copy.ai ou Writesonic ?"
+sujet: "Outils de copywriting IA"
 description: "Jasper mise sur le Brand Voice, Copy.ai devient une GTM platform, Writesonic intègre le GEO SEO. Lequel choisir en 2026 selon votre profil et budget ?"
 permalink: copywriting-ia-jasper-copyai-writesonic-comparatif-2026
 date: 2026-08-06

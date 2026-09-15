@@ -1,5 +1,6 @@
 ---
 title: "Make pour LinkedIn : automatiser ses publications avec l'IA (prix)"
+sujet: "Publications LinkedIn automatisées"
 description: "Configurer un pipeline RSS → ChatGPT → LinkedIn avec Make.com en 2026. Modules exacts, prompt testé, exemple de post généré. Tutoriel complet en 45 minutes."
 permalink: poster-automatiquement-linkedin-rss-ia-make-tutoriel
 date: 2026-05-15

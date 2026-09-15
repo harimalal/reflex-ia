@@ -1,5 +1,6 @@
 ---
 title: "Apollo vs Clay vs Lemlist : quel outil de prospection B2B (2026) ?"
+sujet: "Prospection B2B"
 description: "Comparatif honnête : Apollo.io ($49/mois), Clay ($185/mois) et Lemlist ($63/mois). Lequel génère vraiment des rendez-vous en prospection B2B en 2026 ?"
 permalink: apollo-ai-vs-clay-vs-lemlist-prospection-b2b
 date: 2026-07-26

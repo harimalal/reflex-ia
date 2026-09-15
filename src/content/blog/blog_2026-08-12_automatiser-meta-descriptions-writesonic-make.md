@@ -1,5 +1,6 @@
 ---
 title: "Writesonic : générer 100 meta descriptions SEO en masse (quel plan ?)"
+sujet: "Méta-descriptions SEO en masse"
 description: "Pipeline Writesonic + Make pour meta descriptions SEO en masse : bulk generator, coût réel, étapes Make. CTR +20% documenté, pièges et verdict."
 permalink: automatiser-meta-descriptions-writesonic-make
 date: 2026-08-12

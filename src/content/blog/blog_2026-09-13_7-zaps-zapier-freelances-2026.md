@@ -1,5 +1,6 @@
 ---
 title: "7 Zaps Zapier qui font gagner du temps aux freelances (2026)"
+sujet: "Zaps Zapier freelance"
 description: "7 recettes Zapier avancées pour freelances établis : facturation Stripe, relance impayés, prospection LinkedIn, onboarding client. Prix réel 2026 inclus."
 permalink: 7-zaps-zapier-freelances-2026
 date: 2026-09-13

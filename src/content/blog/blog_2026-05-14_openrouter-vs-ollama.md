@@ -1,5 +1,6 @@
 ---
 title: "OpenRouter vs Ollama : quel accès aux LLM choisir (2026) ?"
+sujet: "Accès aux LLM"
 description: "Comparatif exhaustif : coûts réels, latence, modèles, setup. Avis vérifiés Reddit + G2. Verdict clair par profil — indépendants, agence, dev automation."
 permalink: openrouter-vs-ollama
 canonical: "https://reflex-ia.com/blog/openrouter-vs-ollama"

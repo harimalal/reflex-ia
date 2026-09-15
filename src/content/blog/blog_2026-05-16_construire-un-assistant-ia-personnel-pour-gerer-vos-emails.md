@@ -1,5 +1,6 @@
 ---
 title: "Superhuman, Shortwave ou Spark AI : quel assistant email IA choisir ?"
+sujet: "Assistant email IA"
 description: "Superhuman, Shortwave ou Spark AI : lequel choisir pour votre inbox ? Et comment construire votre propre triage Gmail avec Make + GPT API. Comparatif honnête + guide pratique."
 permalink: construire-un-assistant-ia-personnel-pour-gerer-vos-emails
 date: 2026-05-16

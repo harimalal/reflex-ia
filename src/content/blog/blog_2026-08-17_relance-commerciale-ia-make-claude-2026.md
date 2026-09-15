@@ -1,5 +1,6 @@
 ---
 title: "Relance commerciale : automatiser avec l'IA, Make et Claude (prix)"
+sujet: "Relance commerciale automatisée"
 description: "Créer une séquence de relance commerciale avec Make et Claude en 2026 : 5 emails, personnalisation IA, 3× plus de réponses. Méthode, pricing et pièges."
 permalink: relance-commerciale-ia-make-claude-2026
 date: 2026-08-17

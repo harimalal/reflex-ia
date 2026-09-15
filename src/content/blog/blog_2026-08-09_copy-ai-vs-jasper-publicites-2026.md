@@ -1,5 +1,6 @@
 ---
 title: "Copy.ai vs Jasper : quel outil choisir pour ses publicités ?"
+sujet: "Publicités générées par IA"
 description: "Copy.ai vs Jasper pour les publicités IA : quels prix réels, quelle Brand Voice, quelle qualité de copies ? Verdict honnête pour choisir en 2026."
 permalink: copy-ai-vs-jasper-publicites-2026
 date: 2026-08-09

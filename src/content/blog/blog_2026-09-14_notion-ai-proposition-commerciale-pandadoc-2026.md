@@ -1,5 +1,6 @@
 ---
 title: "Notion AI peut-il remplacer un logiciel de proposition commerciale ?"
+sujet: "Propositions commerciales IA"
 description: "Notion AI vs PandaDoc et Better Proposals pour vos propositions commerciales : ce qui marche, ce qui manquera toujours, prix réels 2026 et verdict par profil."
 permalink: notion-ai-proposition-commerciale-pandadoc-2026
 date: 2026-09-14

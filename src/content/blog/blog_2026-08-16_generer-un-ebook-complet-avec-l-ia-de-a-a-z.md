@@ -1,5 +1,6 @@
 ---
 title: "Créer un ebook avec l'IA : Jasper+Designrr vs ChatGPT+Canva"
+sujet: "Création d'ebook IA"
 description: "Générer un ebook complet avec l'IA : Jasper + Designrr contre ChatGPT + Canva, workflow détaillé, pricing réel PDF/EPUB et verdict par profil créateur."
 permalink: generer-un-ebook-complet-avec-l-ia-de-a-a-z
 date: 2026-08-16

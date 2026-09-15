@@ -1,5 +1,6 @@
 ---
 title: "Zapier gratuit ou payant (2026) : le guide pour débuter"
+sujet: "Débuter avec Zapier"
 description: "Créer son premier Zap Zapier en 15 minutes : guide débutant 2026. Plans gratuits et payants, 7 automatisations utiles, erreurs à éviter. G2 : 4.5/5."
 permalink: zapier-debutant-premiere-automatisation
 date: 2026-08-07

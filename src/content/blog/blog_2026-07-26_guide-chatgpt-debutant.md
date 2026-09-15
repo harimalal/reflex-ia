@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT gratuit ou Plus (2026) : lequel choisir ?"
+sujet: "Abonnement ChatGPT"
 description: "Vous n'avez jamais utilisé ChatGPT ? Ce guide vous montre comment créer un compte, choisir le bon plan, écrire vos premiers prompts et éviter les erreurs classiques."
 permalink: guide-complet-pour-bien-demarrer-avec-chatgpt-debutant
 date: 2026-07-26

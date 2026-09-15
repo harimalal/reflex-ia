@@ -1,5 +1,6 @@
 ---
 title: "Taskade peut-il remplacer Notion, Trello et Slack ?"
+sujet: "Workspace IA tout-en-un"
 description: "Taskade peut-il remplacer Notion, Trello et Slack en 2026 ? Agents IA no-code, Genesis builder, pricing $6-16/mois — verdict honnête par profil d'usage."
 permalink: taskade-workspace-ia-agents-notion-trello-slack
 date: 2026-08-05

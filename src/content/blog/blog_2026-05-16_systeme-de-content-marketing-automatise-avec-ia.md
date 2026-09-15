@@ -1,5 +1,6 @@
 ---
 title: "Content marketing IA : Jasper, Narrato ou pipeline custom ?"
+sujet: "Content marketing automatisé"
 description: "Comparatif Jasper, Contents.com, Narrato + pipeline Notion→Claude→Make→WordPress. Coûts réels, avis terrain, verdict par profil. Guide expert 2026."
 permalink: systeme-de-content-marketing-automatise-avec-ia
 date: 2026-05-16

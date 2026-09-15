@@ -1,5 +1,6 @@
 ---
 title: "Notion AI, Coda AI ou Craft : quel outil de productivité (2026) ?"
+sujet: "Outils de productivité IA"
 description: "Notion AI vaut-il ses 20$/mois en 2026 ? Pricing plan par plan, Custom Agents, Coda makers-only, Craft MCP natif. Verdict par profil pour choisir sans regretter."
 permalink: notion-ai-vs-coda-ai-vs-craft-comparatif-2026
 date: 2026-08-03
