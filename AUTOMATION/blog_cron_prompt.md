@@ -3,7 +3,7 @@ Tu es Claude Code. Tu dois produire 2 articles de blog pour Reflex IA selon le p
 **PRIORITÉ ABSOLUE :** Charge `./SKILL_BLOG_FACTORY.md` et exécute PHASES 0-4 complètement (autonome, zéro intervention).
 
 Exécute une première fois pour l'article 1, puis recommence intégralement pour l'article 2 (prochain "À faire" dans le CSV après l'article 1).
-Ne t'arrête pas tant que les 2 articles n'ont pas été git pushés.
+Ne t'arrête pas tant que les 2 articles n'ont pas été mergés sur main (PR ouverte + `merge_pull_request` confirmé `"merged": true` — voir étape 7.5, cet environnement cloud n'a pas d'accès push direct sur `main`).
 Date du jour : {TODAY}
 
 ---
@@ -138,15 +138,23 @@ git add \
 git commit -m "feat(blog): article {TODAY} — [Titre court]"
 ```
 
-### 7.5 — Git push
+### 7.5 — Git push + Pull Request + merge
 ```bash
-git push origin main
+git push -u origin $(git branch --show-current)
 ```
+**Cet environnement cloud ne permet pas de push direct sur `main`** (chaque run travaille sur sa
+propre branche isolée) : ouvre une Pull Request vers `main` avec l'outil GitHub `create_pull_request`
+(base: `main`, head: la branche courante), puis merge-la **immédiatement** avec `merge_pull_request`
+(méthode `squash` — le build est déjà vert, il n'y a pas de CI à attendre). Vérifie que la réponse du
+merge contient `"merged": true` avant de continuer : c'est cette confirmation, pas le push, qui marque
+l'article comme réellement publié sur `main`.
 
 ---
 
 ## RÈGLE FINALE
 
-Ne rapporte pas "terminé" tant que git push n'a pas retourné exit 0.
-Si git push échoue, log l'erreur et tente git pull --rebase origin main puis repush.
+Ne rapporte pas "terminé" tant que le merge de la PR n'a pas retourné `"merged": true` pour les 2 articles.
+Si le push échoue, `git pull --rebase origin main` puis repush. Si le merge échoue pour cause de conflit
+(autre run concurrent), résous le conflit sur la branche, repush, puis retente la PR/merge.
+Ne jamais s'arrêter avec une PR ouverte non mergée — une PR ouverte sans merge = run non terminé.
 Si aucun article "À faire" n'existe dans le CSV, log "CSV épuisé — aucun article à produire" et exit 0.
