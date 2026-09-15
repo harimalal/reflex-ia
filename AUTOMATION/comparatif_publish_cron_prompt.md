@@ -27,22 +27,31 @@ TÂCHE DE CE RUN
       `npm run build` lance d'abord `scripts/check-internal-links.mjs` (liens internes morts ou
       routes inexistantes — ex: `/comparatifs/xxx/` n'existe pas, seul `/comparatifs/` plat existe)
       puis `astro build`. Si ça échoue, corrige le fichier `compare_[TODAY]_[slug].md` et relance
-      `npm run build` — ne push rien tant que ce n'est pas vert. Une fois vert, vérifie que la page
-      apparaît dans `dist/blog/[slug]/index.html`, puis :
+      `npm run build` — ne commit/push rien tant que ce n'est pas vert. Une fois vert, vérifie que
+      la page apparaît dans `dist/blog/[slug]/index.html`, puis :
       ```
       git add src/content/blog/compare_[TODAY]_[slug].md
       git commit -m "comparatif: [titre court]"
-      git push origin main
+      git push -u origin $(git branch --show-current)
       ```
-   h. Mets à jour la ligne correspondante dans `./Comparatif Outils/PUBLISH_QUEUE_COMPARATIFS.md` : statut passe de "À publier" à "Publié le [date] [heure] — compare_[TODAY]_[slug].md".
+      **Cet environnement cloud ne permet pas de push direct sur `main`** (chaque run travaille sur
+      sa propre branche isolée) : ouvre une Pull Request vers `main` avec l'outil GitHub
+      `create_pull_request` (base: `main`, head: la branche courante), puis merge-la **immédiatement**
+      avec `merge_pull_request` (méthode `squash` — le build est déjà vert, il n'y a pas de CI à
+      attendre). Vérifie que la réponse du merge contient `"merged": true` avant de continuer : c'est
+      cette confirmation, pas le push, qui marque le comparatif comme réellement publié sur `main`.
+      Si le merge échoue pour cause de conflit (autre run concurrent), `git pull --rebase origin main`,
+      résous, repush, puis retente la PR/merge.
+   h. Mets à jour la ligne correspondante dans `./Comparatif Outils/PUBLISH_QUEUE_COMPARATIFS.md` : statut passe de "À publier" à "Publié le [date] [heure] — compare_[TODAY]_[slug].md". Committer cette mise à jour de la file (même commit ou un commit séparé) fait aussi partie de la PR à merger — ne marque la ligne "Publié" qu'une fois le merge confirmé (`"merged": true`), jamais avant.
 
 INTERDICTIONS ABSOLUES
 - Ne jamais publier une ligne listée dans "Exclusions permanentes" (doublons signalés, fichiers de données d'affiliation, version v1 supersédée).
 - Ne jamais inventer de score, de prix ou d'avis absent du fichier HTML source — toutes les données viennent de Phase 0 (extraction), rien d'ajouté.
 - Ne jamais utiliser le format BLOG_FACTORY (tool-card, FAQ+JSON-LD, pricing-block, ratings-block, article-footer noir) pour un comparatif — uniquement la structure `cmp-*` de référence.
 - Ne jamais republier une ligne déjà marquée "Publié".
-- Ne jamais commit autre chose que le fichier `compare_*.md` de ce run (pas de `git add -A`, pas de fichiers de la session précédente).
+- Ne jamais commit autre chose que le fichier `compare_*.md` de ce run et la ligne de statut dans `PUBLISH_QUEUE_COMPARATIFS.md` (pas de `git add -A`, pas de fichiers de la session précédente).
 - Le build (`npm run build`, avec check-internal-links) doit être vert AVANT tout `git push`. Si le build échoue, ne push jamais — corrige le fichier et relance le build. Ne pousse que lorsque `npm run build` est vert.
+- Ne jamais s'arrêter avec une PR ouverte non mergée : cet environnement cloud n'a pas d'accès push direct sur `main`, donc la publication n'est terminée que quand `merge_pull_request` a retourné `"merged": true`. Une PR ouverte sans merge = run non terminé.
 
 FIN DE TÂCHE
-Termine par un résumé texte court : fichier source traité, slug publié, statut du build, statut de la file d'attente restante (nombre de lignes "À publier" restantes).
+Termine par un résumé texte court : fichier source traité, slug publié, statut du build, numéro et statut de merge de la PR, statut de la file d'attente restante (nombre de lignes "À publier" restantes).
