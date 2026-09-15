@@ -31,7 +31,7 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 | 15 | `comparatif_nocode_lowcode.html` | App builders no-code/low-code | Déjà publié le 2026-05-13 — voir `article_nocode_lowcode_comparatif.md` (même jeu d'outils : Bubble, Webflow, Glide, Adalo, Backendless, Zoho Creator, Thunkable, Mendix, Betty Blocks, Kintone, Quick Base) |
 | 16 | `comparatif_emailing_automation_2026.html` | Emailing & automation marketing | Déjà publié le 2026-05-13 — voir `article_emailing_automation_solopreneur_2026.md` (même jeu d'outils : ActiveCampaign, Brevo, GetResponse, Systeme.io, MailerLite, Klaviyo) |
 | 17 | `comparatif_outils_tunnels_de_vente.html` | Tunnels de vente | Publié le 2026-09-14 15:15 — compare_2026-09-14_outils-tunnels-de-vente-2026.md |
-| 18 | `comparatif_outils_creative_ads_statique.html` | Créatives publicitaires statiques | À publier |
+| 18 | `comparatif_outils_creative_ads_statique.html` | Créatives publicitaires statiques | Publié le 2026-09-15 15:14 — compare_2026-09-15_creative-pub-ia-admakeai-adcreative-predis-2026.md |
 | 19 | `comparatif_outils_ia_creation_contenu_2026.html` | Création de contenu IA (généraliste) | À publier |
 | 20 | `comparatif_outils_upscaling_images.html` | Upscaling d'images | À publier |
 | 21 | `comparatif_luma_agents_video_image_2026.html` | Agents créatifs multimodaux (Luma & co) | À publier |
