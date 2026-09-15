@@ -6,7 +6,7 @@ date: 2026-08-15
 outils: ["Zapier", "Make", "n8n"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [n8n, zapier, make, automatisation, workflow, no-code, IA agents]
 readingTime: "15 min"
 charte: rich

@@ -6,7 +6,7 @@ date: 2026-05-13
 outils: ["Claude", "ChatGPT", "Gemini"]
 usage: "Assistants IA"
 format: "article"
-categorie: "Claude Code"
+categorie: "Systèmes IA"
 author: "Hari Malala"
 tags: ["claude", "anthropic", "deepseek", "gemini", "llama", "qwen", "mistral", "llm", "comparatif ia"]
 charte: rich

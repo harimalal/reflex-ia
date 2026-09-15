@@ -6,7 +6,7 @@ date: 2026-07-26
 outils: ["ChatGPT"]
 usage: "Assistants IA"
 format: "article"
-categorie: "Bases & Hacks"
+categorie: "Systèmes IA"
 tags: ["chatgpt", "guide", "débutant", "gpt-4o", "openai", "prompt", "canvas"]
 readingTime: "8 min"
 charte: rich

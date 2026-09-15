@@ -1,11 +1,12 @@
 ---
 title: "Sintra AI vs Lindy AI vs GoHighLevel : quel agent IA choisir (2026) ?"
+sujet: "Agents IA autonomes"
 description: "Sintra AI, Lindy AI, GoHighLevel, Manus AI : 8 agents IA testés pour piloter un business en ligne en 2026. Scores vérifiés, pépite et red flags à éviter."
 permalink: agents-ia-business-en-ligne-2026
 date: 2026-08-05
 outils: ["Sintra AI", "Lindy AI", "GoHighLevel AI Employee", "Manus AI", "ChatGPT Agent", "Genspark AI", "Beam AI", "Artisan AI"]
 usage: "Automatisation & agents"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["agents ia", "ia business en ligne", "sintra ai", "lindy ai", "gohighlevel", "manus ai", "comparatif", "2026"]
 readingTime: "9 min"
 charte: rich

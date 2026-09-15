@@ -6,7 +6,7 @@ date: 2026-08-16
 outils: ["Opus Clip", "Quso (ex Vidyo.ai)", "Munch"]
 usage: "Image & vidéo"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [opus-clip, quso, vidyo-ai, munch, shorts, reels, tiktok, repurpose-video, automatisation]
 readingTime: "13 min"
 charte: rich

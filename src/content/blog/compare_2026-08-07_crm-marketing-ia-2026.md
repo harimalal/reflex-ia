@@ -1,11 +1,12 @@
 ---
 title: "HubSpot, Zoho ou ActiveCampaign : quel CRM IA (2026) ?"
+sujet: "CRM & marketing IA"
 description: "HubSpot, Zoho CRM, Salesforce, ActiveCampaign, Pipedrive : 9 outils CRM & marketing IA testés en 2026. Scores, pépite méconnue et red flags à éviter."
 permalink: crm-marketing-ia-2026
 date: 2026-08-07
 outils: ["HubSpot", "Zoho CRM", "Salesforce", "ActiveCampaign", "Pipedrive", "monday CRM", "Klaviyo", "Mailchimp", "Kit (ConvertKit)"]
 usage: "Prospection & CRM"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["crm ia", "marketing automation ia", "hubspot", "zoho crm", "activecampaign", "salesforce", "pipedrive", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich

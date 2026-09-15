@@ -6,7 +6,7 @@ date: 2026-08-12
 outils: ["Writesonic"]
 usage: "Rédaction & SEO"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: ["writesonic", "make", "seo", "meta description", "automatisation", "bulk generator", "pipeline seo"]
 readingTime: "14 min"
 charte: rich

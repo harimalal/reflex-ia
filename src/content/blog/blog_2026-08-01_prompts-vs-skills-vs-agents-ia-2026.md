@@ -6,7 +6,7 @@ date: 2026-08-01
 outils: []
 usage: "Assistants IA"
 format: "article"
-categorie: "Bases & Hacks"
+categorie: "Systèmes IA"
 tags: ["claude", "prompts", "skills", "agents ia", "automation", "2026", "guide"]
 readingTime: "15 min"
 charte: rich

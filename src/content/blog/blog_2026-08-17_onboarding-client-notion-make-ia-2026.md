@@ -6,7 +6,7 @@ date: 2026-08-17
 outils: ["Notion", "Make.com"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [onboarding client, automatisation, Notion, Make, freelance, consultant, workflow IA]
 readingTime: "13 min"
 charte: rich

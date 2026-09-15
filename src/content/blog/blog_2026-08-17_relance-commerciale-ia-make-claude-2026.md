@@ -6,7 +6,7 @@ date: 2026-08-17
 outils: ["Make.com"]
 usage: "Prospection & CRM"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [relance commerciale, automatisation, Make, Claude, cold email, séquence, B2B]
 readingTime: "12 min"
 charte: rich

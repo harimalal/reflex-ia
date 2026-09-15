@@ -6,7 +6,7 @@ date: 2026-05-15
 outils: ["Make"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: ["linkedin", "automatisation", "rss", "make", "ia", "publication", "chatgpt"]
 readingTime: "11 min"
 charte: rich

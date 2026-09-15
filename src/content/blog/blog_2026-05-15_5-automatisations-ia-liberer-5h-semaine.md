@@ -6,7 +6,7 @@ date: 2026-05-15
 outils: ["Make", "Zapier", "n8n"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: ["automatisation", "ia", "make", "gmail", "productivité", "workflow", "solopreneur"]
 readingTime: "15 min"
 charte: rich

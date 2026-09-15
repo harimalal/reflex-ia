@@ -6,7 +6,7 @@ date: 2026-09-15
 outils: ["Make", "Canva"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [make, canva, visuels réseaux sociaux, automatisation design, canva api, bulk create, pipeline créatif]
 readingTime: "19 min"
 charte: rich

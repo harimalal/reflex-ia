@@ -6,7 +6,7 @@ date: 2026-08-16
 outils: ["ChatGPT (Plus)", "Canva Pro", "Jasper", "Designrr"]
 usage: "Rédaction & SEO"
 format: "article"
-categorie: "Bases & Hacks"
+categorie: "Rédaction"
 tags: [ebook ia, chatgpt, canva, jasper, designrr, pdf, epub, lead magnet]
 readingTime: "19 min"
 charte: rich

@@ -6,7 +6,7 @@ date: 2026-09-15
 outils: ["Notion AI", "Make"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [notion ai, calendrier éditorial, planification de contenu, make, automatisation, brief seo, workflow éditorial]
 readingTime: "20 min"
 charte: rich

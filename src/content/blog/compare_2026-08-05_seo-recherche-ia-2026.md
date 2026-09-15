@@ -1,11 +1,12 @@
 ---
 title: "Surfer SEO vs NeuronWriter vs Semrush : quel outil SEO IA ?"
+sujet: "SEO & recherche IA"
 description: "Semrush, SE Ranking, NeuronWriter, Surfer SEO : 8 outils IA de SEO & recherche scorés en 2026. Pépite méconnue, red flags et classement par profil."
 permalink: seo-recherche-ia-2026
 date: 2026-08-05
 outils: ["Semrush", "SE Ranking", "NeuronWriter", "Surfer SEO", "Ahrefs", "GetGenie AI", "Perplexity AI", "Clearscope"]
 usage: "Rédaction & SEO"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["seo ia", "outils seo", "semrush", "ahrefs", "neuronwriter", "surfer seo", "comparatif", "2026"]
 readingTime: "9 min"
 charte: rich

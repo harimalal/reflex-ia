@@ -189,15 +189,27 @@ Un titre fort réunit **outil(s) nommé(s)** + **catégorie/type d'outil** + **d
 **Sous-titres H2 — au moins un H2 à intention d'achat (ajouté le 13/09/2026) :**
 Chaque article doit contenir au moins un H2 portant explicitement sur le prix, le coût ou le choix : "Prix et plans de X en 2026", "Ce que ça coûte vraiment pour [profil]", "X vaut-il son prix ?", "Verdict par profil". L'audit du 13/09 a montré que 25% seulement des articles avaient un H2 mentionnant le prix — c'était un bon réflexe acquis mais non écrit, donc non garanti. Éviter en revanche de recopier la même formule d'un article à l'autre ("Ce que ça coûte vraiment" apparaissait à l'identique dans 15 articles) : varier la formulation à sujet égal.
 
+**Champ `sujet` — le bandeau en haut de l'article (ajouté le 15/09/2026, retour utilisateur) :**
+OBLIGATOIRE sur tout nouvel article. C'est le texte affiché dans le bandeau sombre en haut de la page (`.header-badge`) — avant ce champ, il était généré automatiquement en prenant les 2 premiers mots du titre, ce qui produisait des bandeaux vagues et répétitifs d'un article à l'autre. `sujet` doit nommer le sujet concret en 2-4 mots :
+- Bon : "Tunnels de vente IA", "Agents IA natifs", "Clonage vocal IA", "Montage vidéo IA".
+- Mauvais : "Top 7", "Meilleurs outils", ou toute reprise brute d'un fragment du titre — **jamais "Top N", "meilleur(s)" ni aucun mot de classement dans ce champ**, ce n'est pas sa fonction (le déclencheur d'achat est déjà dans `title`).
+- Le sujet doit rester identifiable même sorti de son contexte : quelqu'un qui voit juste le bandeau doit comprendre de quoi parle la page.
+
+**Champ `categorie` — 9 valeurs valides, jamais une autre (corrigé le 15/09/2026, audit navigation) :**
+`categorie` alimente le fil d'Ariane et son lien cliquable sur la page article — le lien est généré en mettant la valeur en minuscules/tirets, donc toute valeur qui n'est pas EXACTEMENT l'une de celles-ci pointe vers une page inexistante (404 silencieux, personne ne le voit sauf le lecteur qui clique) :
+`Outils IA` · `Comparatifs` · `Guides` (réservé aux `format: "guide"`) · `Automatisation` · `Agents IA` · `Vendre` · `Productivité` · `Création de contenu` · `Création de sites` · `Systèmes IA` · `Rédaction`
+Ne jamais inventer une variante ("Automatisations" au pluriel, "Cas d'usage", "Stratégie", "Bases & Hacks", etc.) même si elle semble plus juste — si aucune des 9 ne convient, c'est le signal qu'il faut en discuter avant de publier, pas en créer une à la volée.
+
 ```yaml
 title: "<intention de recherche vérifiée, 40-60 chars cible / 70 max, mot-clé principal + déclencheur — voir 4 axes ci-dessus"
+sujet: "<sujet concret, 2-4 mots, jamais 'top'/'meilleur' — voir règle Champ sujet>"
 description: "145-155 chars, promesse + bénéfice"
 permalink: slug-kebab-case
 date: YYYY-MM-DD
 format: "article"          # OBLIGATOIRE — "article" ici ; "guide" est réservé aux comparatifs HTML
 usage: "…"                 # OBLIGATOIRE — une seule des 8 valeurs, voir ci-dessous
 outils: ["Outil A", "…"]   # OBLIGATOIRE — outils réellement ÉVALUÉS (pas simplement cités)
-categorie: "[Pilier du CSV]"
+categorie: "<une des 9 valeurs exactes ci-dessus>"
 tags: [de Phase 0 questions]
 readingTime: "XX min"
 charte: rich

@@ -37,6 +37,15 @@ img { max-width: 100%; height: auto; }
 .sh-subscribe { background: var(--ink); color: var(--white); padding: 8px 16px; border-radius: 20px; font-size: 12.5px; font-weight: 600; white-space: nowrap; flex-shrink: 0; transition: opacity .2s; }
 .sh-subscribe:hover { opacity: .85; }
 
+/* Menu mobile — bouton caché par défaut, apparaît sous 600px (voir media query) */
+.sh-burger { display: none; flex-direction: column; justify-content: center; gap: 4px; width: 32px; height: 32px; padding: 0; border: none; background: none; cursor: pointer; flex-shrink: 0; }
+.sh-burger span { display: block; width: 100%; height: 2px; background: var(--ink); border-radius: 2px; transition: transform .2s, opacity .2s; }
+.sh-burger.is-open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.sh-burger.is-open span:nth-child(2) { opacity: 0; }
+.sh-burger.is-open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+.sh-mobile-menu { display: none; }
+
 /* HERO */
 .hero { padding: 32px 0 56px; background: var(--white); }
 .hw { max-width: 1200px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: 0.8fr 1.5fr; gap: 44px; align-items: center; }
@@ -435,7 +444,20 @@ img { max-width: 100%; height: auto; }
 
 @media (max-width: 600px) {
   .sh-nav { display: none; }
+  .sh-subscribe { display: none; }
+  .sh-burger { display: flex; }
   .sh-inner { padding: 0 16px; gap: 16px; }
+  .sh-mobile-menu:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    padding: 8px 16px 16px;
+  }
+  .sh-mobile-menu a { padding: 12px 4px; font-size: 15px; font-weight: 500; color: #444; border-bottom: 1px solid var(--border); }
+  .sh-mobile-menu a.sh-active { color: var(--ink); font-weight: 700; }
+  .sh-mobile-menu a:last-child { border-bottom: none; }
+  .sh-mobile-subscribe { margin-top: 8px; background: var(--ink); color: var(--white) !important; border-radius: 20px; text-align: center; font-weight: 600 !important; }
   .hw, .sw { padding: 0 16px; }
   .h-btns { flex-direction: column; }
   .hb-dark, .hb-out { width: 100%; text-align: center; }

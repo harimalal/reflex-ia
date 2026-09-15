@@ -6,7 +6,7 @@ date: 2026-08-16
 outils: ["Writesonic"]
 usage: "Rédaction & SEO"
 format: "article"
-categorie: "Cas d'usage"
+categorie: "Rédaction"
 tags: [writesonic, e-commerce, fiches produits, bulk generator, shopify, copy-ai, ia-ecommerce]
 readingTime: "12 min"
 charte: rich
