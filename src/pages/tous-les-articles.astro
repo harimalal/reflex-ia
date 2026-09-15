@@ -52,7 +52,7 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
         return (
           <a href={articleUrl(post)} class="agn-card">
             <div class="agn-img" style={`background:${cs.gradient}`}>
-              <span class="agn-keywords">{extractKeywords(post.data.title)}</span>
+              <span class="agn-keywords">{post.data.sujet ?? extractKeywords(post.data.title)}</span>
             </div>
             <div class="agn-body">
               <span class="agn-meta" style={`color:${cs.color}`}>
