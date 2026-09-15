@@ -1,5 +1,6 @@
 ---
 title: "Gamma App vs Canva : avis, prix et présentations IA (2026)"
+sujet: "Présentations IA"
 description: "Gamma.app transforme un simple prompt en présentation soignée en moins de 60 secondes. Fonctionnalités, tarifs, comparatif PowerPoint — tout ce qu'il faut savoir en 2026."
 permalink: gamma-app-avis-outil-presentation-ia-2026
 date: 2026-04-08

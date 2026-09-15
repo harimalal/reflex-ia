@@ -1,5 +1,6 @@
 ---
 title: "Notion AI, Mem.ai ou Obsidian : quel second cerveau choisir (2026) ?"
+sujet: "Prise de notes IA"
 description: "Notion AI, Mem.ai ou Obsidian pour votre PKM ? Pricing réel, red flags et verdict par profil. Données vérifiées 2026, zéro blabla commercial."
 permalink: notion-ai-vs-memai-obsidian-pkm-2026
 date: 2026-08-15

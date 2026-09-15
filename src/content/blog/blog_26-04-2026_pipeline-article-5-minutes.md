@@ -1,5 +1,6 @@
 ---
 title: "Claude Code : publier un article SEO en 5 minutes (2026)"
+sujet: "Publication d'articles SEO"
 description: "Premier exemple live de mon système IA de création de contenu totalement automatisé, mais selon mes préférences. DeepSeek R1 + Claude Code + Cloudflare Pages — 2 100 mots, audité, déployé, sans ouvrir un seul logiciel, sans rien copier coller."
 permalink: systeme-ia-article-seo-5-minutes-automatique-gratuit-claude-code
 date: 2026-04-26

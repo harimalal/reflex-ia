@@ -1,5 +1,6 @@
 ---
 title: "Surfer SEO vs Frase vs MarketMuse : quel outil SEO choisir (2026) ?"
+sujet: "Optimisation de contenu SEO"
 description: "Surfer SEO, Frase, MarketMuse : content score, briefs IA et NLP comparés sur prix réels 2026, avis G2/Capterra et Reddit. Verdict selon votre volume."
 permalink: surfer-seo-vs-frase-vs-marketmuse-2026
 date: 2026-09-13

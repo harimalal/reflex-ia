@@ -1,5 +1,6 @@
 ---
 title: "Chatbot IA service client : Make, Chatbase ou Dante AI ?"
+sujet: "Chatbot service client"
 description: "Make (build), Chatbase et Dante AI pour le service client : prix 2026, fin de l'API Assistants OpenAI, coût réel par volume et verdict par profil."
 permalink: chatbot-ia-service-client-make-chatbase-dante-ai-2026
 date: 2026-09-14

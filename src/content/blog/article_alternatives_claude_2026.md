@@ -1,5 +1,6 @@
 ---
 title: "Alternatives à Claude (2026) : 12 modèles IA comparés"
+sujet: "Alternatives à Claude"
 description: "Alternatives à Claude moins chères en 2026 : DeepSeek, Gemini Flash, Llama 4, Qwen, Mistral. Benchmarks réels, prix API et cas d'usage Ops/automatisation. 21x moins cher sans sacrifier la qualité."
 permalink: article-alternatives-claude-2026
 date: 2026-05-13

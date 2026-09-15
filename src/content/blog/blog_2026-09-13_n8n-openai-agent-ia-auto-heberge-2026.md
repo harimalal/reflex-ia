@@ -1,5 +1,6 @@
 ---
 title: "n8n + OpenAI : agent IA auto-hébergé, le coût réel (2026)"
+sujet: "Agent IA auto-hébergé"
 description: "Construire un agent IA auto-hébergé avec n8n et OpenAI : architecture, mémoire, outils, coût réel mensuel (VPS + tokens), et pièges de production à éviter."
 permalink: n8n-openai-agent-ia-auto-heberge-cout-reel-2026
 date: 2026-09-13

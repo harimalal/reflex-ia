@@ -1,5 +1,6 @@
 ---
 title: "Automatiser l'onboarding client : Notion + Make (prix 2026)"
+sujet: "Onboarding client automatisé"
 description: "Automatiser l'onboarding client avec Notion et Make en 2026 : workflow 5 étapes, pricing réel, email IA Claude, 8h gagnées dès le premier mois."
 permalink: onboarding-client-notion-make-ia-2026
 date: 2026-08-17

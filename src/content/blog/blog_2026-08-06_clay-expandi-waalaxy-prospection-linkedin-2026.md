@@ -1,5 +1,6 @@
 ---
 title: "Prospection LinkedIn (2026) : Clay, Expandi ou Waalaxy ?"
+sujet: "Prospection LinkedIn"
 description: "Clay enrichit les prospects, Expandi automatise en cloud, Waalaxy simplifie le démarrage : trois rôles distincts dans la prospection LinkedIn 2026."
 permalink: clay-expandi-waalaxy-prospection-linkedin-2026
 date: 2026-08-06

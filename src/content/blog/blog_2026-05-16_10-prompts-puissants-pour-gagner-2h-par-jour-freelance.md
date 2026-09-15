@@ -1,5 +1,6 @@
 ---
 title: "10 prompts ChatGPT pour freelances : gagner 2h par jour"
+sujet: "Prompts ChatGPT freelance"
 description: "10 prompts IA testés pour freelances : propositions clients, emails, briefs, relances, rapports. Méthode R.I.T.E, templates Notion, temps gagné estimé par tâche."
 permalink: 10-prompts-puissants-pour-gagner-2h-par-jour-freelance
 date: 2026-05-16

@@ -1,5 +1,6 @@
 ---
 title: "Notion AI : automatiser son calendrier éditorial (2026)"
+sujet: "Calendrier éditorial automatisé"
 description: "Notion AI peut-il piloter ton calendrier éditorial ? Architecture avec Make, pricing réel 2026, comparatif CoSchedule/Airtable/Trello et verdict par profil."
 permalink: notion-ai-calendrier-editorial-automatise-2026
 date: 2026-09-15

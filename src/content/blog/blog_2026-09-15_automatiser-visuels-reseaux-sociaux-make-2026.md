@@ -1,5 +1,6 @@
 ---
 title: "Automatiser ses visuels réseaux sociaux avec Make (2026)"
+sujet: "Visuels réseaux sociaux"
 description: "Make peut-il générer tes visuels réseaux sociaux automatiquement ? Pipeline Canva, pricing réel 2026 et la vraie limite de l'API Canva Enterprise."
 permalink: automatiser-visuels-reseaux-sociaux-make-2026
 date: 2026-09-15

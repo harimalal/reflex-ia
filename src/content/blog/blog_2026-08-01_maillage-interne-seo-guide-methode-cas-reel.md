@@ -1,5 +1,6 @@
 ---
 title: "Claude Code pour le SEO : automatiser le maillage interne"
+sujet: "Maillage interne SEO"
 description: "Maillage interne SEO piloté par Claude Code : audit, clusters, réécriture par lots, liens vers les outils. Méthode complète, difficultés réelles, bilan chiffré."
 permalink: maillage-interne-seo-guide-methode-cas-reel
 canonical: "https://reflex-ia.com/blog/maillage-interne-seo-guide-methode-cas-reel"

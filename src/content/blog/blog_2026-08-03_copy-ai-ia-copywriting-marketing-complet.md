@@ -1,5 +1,6 @@
 ---
 title: "Avis Copy.ai 2026 : prix, forces et failles"
+sujet: "Copywriting avec Copy.ai"
 description: "Copy.ai 2026 : pricing décortiqué, workflows GTM testés, failles long-form. Comparatif Jasper/Writesonic. Verdict par profil pour ne pas regretter."
 permalink: copy-ai-ia-copywriting-marketing-complet
 date: 2026-08-03
