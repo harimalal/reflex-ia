@@ -1,11 +1,12 @@
 ---
 title: "Top 7 des générateurs de carrousels IA + 1 pépite"
+sujet: "Carrousels IA"
 description: "ContentDrips, WaveGen, PostNitro, Canva : 8 générateurs de carrousels IA comparés pour LinkedIn et Instagram, scores vérifiés, pépite et red flags 2026."
 permalink: comparatif-generateurs-carrousels-ia-2026
 date: 2026-08-02
 outils: ["ContentDrips", "WaveGen", "PostNitro", "Carouselli", "aiCarousels", "Gamma", "Canva", "Supergrow"]
 usage: "Image & vidéo"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["carrousel ia", "linkedin", "instagram", "contentdrips", "canva", "postnitro", "comparatif", "2026"]
 readingTime: "9 min"
 charte: rich

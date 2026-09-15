@@ -1,11 +1,12 @@
 ---
 title: "Top 9 des outils de rédaction IA : Writesonic, Anyword"
+sujet: "Rédaction & copywriting IA"
 description: "9 outils IA de rédaction & copywriting scorés et classés : Writesonic, TextCortex, Jasper, Copy.ai. Pépite méconnue, red flags et classement 2026."
 permalink: redaction-copywriting-ia-2026
 date: 2026-08-05
 outils: ["Writesonic", "TextCortex", "Jasper AI", "Copy.ai", "Anyword", "Rytr", "Frase.io", "Grammarly", "QuillBot"]
 usage: "Rédaction & SEO"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["rédaction ia", "copywriting ia", "writesonic", "textcortex", "jasper ai", "copy.ai", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich

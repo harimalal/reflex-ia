@@ -85,16 +85,19 @@ Si aucun comparatif source n'existe encore pour le sujet demandé : charger `CER
 - **`format: "guide"` est obligatoire** : c'est lui qui place le comparatif dans la rubrique Guides (et l'exclut de Comparatifs). Un comparatif sans ce champ disparaît de la rubrique.
 - **`usage` doit valoir exactement une de ces 8 valeurs** (le build échoue sinon) : `Rédaction & SEO` · `Automatisation & agents` · `Prospection & CRM` · `Productivité & organisation` · `Assistants IA` · `Image & vidéo` · `Code & sites web` · `Voix & audio`. Choisir d'après ce que le lecteur cherche à faire. Image et vidéo sont volontairement fusionnés ; la voix reste séparée (personne ne cherche du clonage vocal sous « Image & vidéo »).
 - **Le mot de catégorie doit être dans le titre VISIBLE, pas seulement dans le permalink** (audit du 12/09/2026 : `"ElevenLabs, Murf ou Play.ht : lequel choisir en 2026 ?"` a le déclencheur "lequel choisir" mais pas "voix IA"/TTS — mot-clé perdu). Un titre `"X, Y ou Z : lequel choisir en [année] ?"` sans catégorie est incomplet ; préférer `"X, Y ou Z : quel [catégorie] choisir en [année] ?"`.
+- **`categorie: "Guides"` — pas `"Comparatifs"` (corrigé le 15/09/2026, audit navigation).** Un comparatif au format guide vit dans la rubrique Guides ; lui laisser `categorie: "Comparatifs"` affiche un fil d'Ariane qui pointe vers la mauvaise rubrique. Les 9 valeurs valides de `categorie` (et pourquoi ça casse sinon) sont documentées dans `SKILL_BLOG_FACTORY.md`.
+- **Champ `sujet` obligatoire — le bandeau en haut de la page.** 2-4 mots concrets (`"Tunnels de vente IA"`, `"Clonage vocal IA"`, `"Agents IA autonomes"`), **jamais "Top N" ni "meilleur(s)"** — le déclencheur d'achat reste dans `title`, `sujet` ne fait que nommer le sujet. Détail complet dans `SKILL_BLOG_FACTORY.md`.
 
 ```yaml
 title: "<intention de recherche vérifiée, 40-60 chars cible / 70 max, mot-clé + déclencheur — voir 4 axes ci-dessus>"
+sujet: "<sujet concret, 2-4 mots, jamais 'top'/'meilleur'>"
 description: "145-155 chars, promesse + nb outils testés"
 permalink: slug-kebab-case
 date: YYYY-MM-DD
 format: "guide"            # OBLIGATOIRE — range le comparatif dans la rubrique Guides
 usage: "…"                 # OBLIGATOIRE — une des 8 valeurs, voir ci-dessous
 outils: ["Outil A", "…"]   # OBLIGATOIRE — les outils du tableau comparatif
-categorie: "Comparatifs"
+categorie: "Guides"        # PAS "Comparatifs" — le guide vit dans la rubrique Guides
 tags: [mots-clés catégorie]
 readingTime: "X min"
 charte: rich

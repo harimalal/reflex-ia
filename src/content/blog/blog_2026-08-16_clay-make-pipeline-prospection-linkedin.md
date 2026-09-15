@@ -6,7 +6,7 @@ date: 2026-08-16
 outils: ["Clay", "Make"]
 usage: "Prospection & CRM"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: ["clay", "make", "sales navigator", "prospection linkedin", "automatisation b2b", "personnalisation ia"]
 readingTime: "14 min"
 charte: rich

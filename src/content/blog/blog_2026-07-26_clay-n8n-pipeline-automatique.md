@@ -6,7 +6,7 @@ date: 2026-07-26
 outils: ["Clay", "n8n"]
 usage: "Prospection & CRM"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: ["clay", "n8n", "automation", "lead scoring", "crm", "workflow"]
 readingTime: "12 min"
 charte: rich

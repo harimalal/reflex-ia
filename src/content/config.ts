@@ -5,6 +5,12 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    // Sujet concret affiché dans le bandeau en haut de l'article (2-4 mots,
+    // ex. "Tunnels de vente IA", "Agents IA natifs") — jamais "Top N"/"meilleur",
+    // jamais un fragment du titre. Optionnel : les articles qui ne l'ont pas
+    // encore retombent sur l'ancien système (mots-clés extraits du titre).
+    // Ajouté le 15/09/2026, retour utilisateur sur le bandeau trop vague.
+    sujet: z.string().optional(),
     permalink: z.string().optional(),
     date: z.coerce.date(),
     charte: z.literal('rich').default('rich'),

@@ -7,7 +7,7 @@ usage: "Automatisation & agents"
 format: "article"
 charte: rich
 accent: "#A855F7"
-categorie: "Automatisations"
+categorie: "Automatisation"
 permalink: "automatiser-veille-concurrentielle-make-chatgpt"
 canonical: "https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt"
 author: "Hari Malala"

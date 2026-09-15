@@ -13,7 +13,7 @@ const { post } = Astro.props;
 const {
   title, description, date, keywords = [],
   author = 'Reflex IA', canonical, permalink,
-  categorie, accent, kicker, standfirst,
+  categorie, accent, kicker, standfirst, sujet,
   tags = [], hideHeader = false,
 } = post.data;
 
@@ -36,7 +36,9 @@ const catSlug = (categorie ?? '').toLowerCase()
   .replace(/[éè]/g, 'e')
   .replace(/à/g, 'a');
 
-const headerKeywords = extractKeywords(title);
+// `sujet` (concret, écrit à la main) prime toujours sur l'extraction automatique
+// depuis le titre, qui ne produisait qu'un fragment du titre, pas un vrai sujet.
+const headerKeywords = sujet ?? extractKeywords(title);
 
 const jsonLd = {
   "@context": "https://schema.org",

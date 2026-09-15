@@ -6,7 +6,7 @@ date: 2026-05-13
 outils: ["Brevo", "Mailchimp", "ActiveCampaign"]
 usage: "Prospection & CRM"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 author: "Hari Malala"
 tags: ["emailing", "marketing automation", "brevo", "activecampaign", "systeme.io", "mailerlite", "getresponse", "klaviyo", "solopreneur"]
 charte: rich

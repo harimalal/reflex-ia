@@ -6,7 +6,7 @@ date: 2026-09-14
 outils: ["Notion AI", "PandaDoc", "Better Proposals"]
 usage: "Prospection & CRM"
 format: "article"
-categorie: "Cas d'usage"
+categorie: "Vendre"
 tags: [notion ai, proposition commerciale, pandadoc, better proposals, devis, closing, signature électronique]
 readingTime: "19 min"
 charte: rich

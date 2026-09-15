@@ -1,11 +1,12 @@
 ---
 title: "Dify, n8n ou Flowise : quelle plateforme d'agents IA choisir (2026) ?"
+sujet: "Agents IA autonomes"
 description: "11 plateformes agents IA testées en 2026 : Dify, n8n, Flowise, CrewAI. Du no-code au code-first. Scores vérifiés, pépite open-source et red flags à éviter."
 permalink: dify-n8n-flowise-agents-ia-autonomes-2026
 date: 2026-08-16
 outils: ["Dify", "n8n", "Flowise", "Make", "CrewAI", "Gumloop", "Microsoft Agent Framework", "Zapier", "Relevance AI", "LangGraph", "Lindy"]
 usage: "Automatisation & agents"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["agents ia", "dify", "n8n", "flowise", "crewai", "plateforme agents ia", "no-code agents", "comparatif", "2026"]
 readingTime: "10 min"
 charte: rich

@@ -50,7 +50,17 @@ const isActive = (nav: string) => {
       <a href="/automatisation" class={`sh-link${isActive('automatisation') ? ' sh-active' : ''}`}>Automatisations</a>
     </nav>
     <a href="/#newsletter" class="sh-subscribe">S'abonner &rarr;</a>
+    <button type="button" class="sh-burger" id="shBurger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="shMobileMenu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+  <nav class="sh-mobile-menu" id="shMobileMenu" aria-label="Navigation mobile" hidden>
+    <a href="/comparatifs" class={isActive('comparatifs') ? 'sh-active' : ''}>Comparatifs</a>
+    <a href="/outils-ia" class={isActive('outils-ia') ? 'sh-active' : ''}>Outils IA</a>
+    <a href="/guides" class={isActive('guides') ? 'sh-active' : ''}>Guides</a>
+    <a href="/automatisation" class={isActive('automatisation') ? 'sh-active' : ''}>Automatisations</a>
+    <a href="/#newsletter" class="sh-mobile-subscribe">S'abonner &rarr;</a>
+  </nav>
 </header>
 
 <slot />
@@ -75,6 +85,34 @@ const isActive = (nav: string) => {
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {
+  const burger = document.getElementById('shBurger');
+  const mobileMenu = document.getElementById('shMobileMenu');
+
+  if (burger && mobileMenu) {
+    burger.addEventListener('click', function() {
+      const isOpen = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!isOpen));
+      mobileMenu.hidden = isOpen;
+      burger.classList.toggle('is-open', !isOpen);
+    });
+
+    // Ferme le menu si on clique un lien ou si l'écran repasse en desktop
+    mobileMenu.querySelectorAll('a').forEach((a) => {
+      a.addEventListener('click', function() {
+        burger.setAttribute('aria-expanded', 'false');
+        burger.classList.remove('is-open');
+        mobileMenu.hidden = true;
+      });
+    });
+    window.addEventListener('resize', function() {
+      if (window.innerWidth > 600 && !mobileMenu.hidden) {
+        burger.setAttribute('aria-expanded', 'false');
+        burger.classList.remove('is-open');
+        mobileMenu.hidden = true;
+      }
+    });
+  }
+
   const slidesContainer = document.querySelector('.carousel-slides');
   const slides = document.querySelectorAll('.carousel-slide');
   const dots = document.querySelectorAll('.dot');

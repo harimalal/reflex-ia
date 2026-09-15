@@ -1,11 +1,12 @@
 ---
 title: "Top 7 des outils de tunnels de vente + 1 pépite : Leadpages"
+sujet: "Tunnels de vente IA"
 description: "GoHighLevel, Systeme.io, ClickFunnels : 8 outils de tunnels de vente testés en 2026, scores vérifiés G2/Capterra, pépite Leadpages et red flags à éviter."
 permalink: outils-tunnels-de-vente-2026
 date: 2026-09-14
 outils: ["GoHighLevel", "Systeme.io", "ClickFunnels", "Kartra", "Leadpages", "Instapage", "Unbounce", "Kajabi"]
 usage: "Prospection & CRM"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["tunnel de vente", "sales funnel", "gohighlevel", "systeme.io", "clickfunnels", "landing page", "comparatif", "2026"]
 readingTime: "9 min"
 charte: rich

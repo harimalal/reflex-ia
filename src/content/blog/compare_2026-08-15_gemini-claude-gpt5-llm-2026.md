@@ -1,11 +1,12 @@
 ---
 title: "Top 21 des LLM (2026) : Gemini, Claude ou GPT-5 ?"
+sujet: "Modèles de langage (LLM)"
 description: "21 modèles LLM comparés en 2026 : Gemini, Claude Opus, GPT-5.2 et les meilleurs open source. Coûts API, agents IA et une pépite à 0,20$/M de tokens."
 permalink: gemini-claude-gpt5-llm-2026
 date: 2026-08-15
 outils: ["Gemini 3.1 Pro", "Claude Opus 4.6", "GPT-5.2", "Grok 4", "Claude Sonnet 4.6", "GPT-5 mini", "Claude Haiku 4.5", "Gemini 3 Flash", "Gemini 2.5 Pro", "GPT-5.2 Pro", "DeepSeek V4 Pro", "Llama 4 Maverick", "Qwen 3.5 (397B)", "GLM-5.1 (Zhipu AI)", "DeepSeek R1", "MiMo-V2.5 Pro", "Mistral Large 3", "Kimi K2.6", "Gemma 4 (26B)", "Phi-4 (14B)"]
 usage: "Assistants IA"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["llm", "modèles ia", "gemini", "claude", "gpt-5", "deepseek", "open source ia", "comparatif", "2026"]
 readingTime: "10 min"
 charte: rich

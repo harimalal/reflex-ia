@@ -6,7 +6,7 @@ date: 2026-08-07
 outils: ["Make.com", "n8n"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [make, n8n, automatisation, workflow, comparatif, open-source, self-hosted, RGPD]
 readingTime: "14 min"
 charte: rich

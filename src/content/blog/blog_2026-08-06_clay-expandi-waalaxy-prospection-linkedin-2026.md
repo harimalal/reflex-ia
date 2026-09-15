@@ -6,7 +6,7 @@ date: 2026-08-06
 outils: ["Clay", "Expandi", "Waalaxy"]
 usage: "Prospection & CRM"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [clay, expandi, waalaxy, linkedin, prospection, automatisation, b2b]
 readingTime: "17 min"
 charte: rich

@@ -6,7 +6,7 @@ date: 2026-07-26
 outils: ["Clay"]
 usage: "Prospection & CRM"
 format: "article"
-categorie: "Stratégie"
+categorie: "Vendre"
 tags: ["clay", "abm", "account based marketing", "personnalisation", "outreach", "b2b"]
 readingTime: "11 min"
 charte: rich

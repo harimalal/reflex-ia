@@ -6,7 +6,7 @@ date: 2026-08-07
 outils: ["Zapier"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [zapier, automatisation, débutant, no-code, workflow, zap, guide]
 readingTime: "12 min"
 charte: rich

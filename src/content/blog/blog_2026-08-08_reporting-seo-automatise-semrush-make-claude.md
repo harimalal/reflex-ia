@@ -6,7 +6,7 @@ date: 2026-08-08
 outils: ["Semrush"]
 usage: "Rédaction & SEO"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [reporting SEO, Semrush, Make, Claude, automatisation, agence SEO, Google Search Console]
 readingTime: "18 min"
 charte: rich

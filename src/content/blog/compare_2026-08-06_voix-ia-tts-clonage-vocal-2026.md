@@ -1,11 +1,12 @@
 ---
 title: "Clonage vocal : ElevenLabs, Murf ou Play.ht, lequel choisir (2026) ?"
+sujet: "Clonage vocal IA"
 description: "8 outils voix IA testés en 2026 : ElevenLabs, Murf AI, Play.ht, Resemble AI. Scores vérifiés, pépite méconnue et red flags à éviter avant de vous abonner."
 permalink: voix-ia-tts-clonage-vocal-2026
 date: 2026-08-06
 outils: ["ElevenLabs", "Play.ht", "Murf AI", "Speechify", "Resemble AI", "LOVO AI", "Descript", "WellSaid Labs"]
 usage: "Voix & audio"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["voix ia", "tts", "text to speech", "clonage vocal", "elevenlabs", "murf ai", "play.ht", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich

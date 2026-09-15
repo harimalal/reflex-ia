@@ -6,7 +6,7 @@ date: 2026-05-15
 outils: ["Make"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: ["make", "automatisation", "ia", "no-code", "workflow", "gmail", "chatgpt"]
 readingTime: "12 min"
 charte: rich

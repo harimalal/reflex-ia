@@ -1,11 +1,12 @@
 ---
 title: "Musique IA : Suno, ElevenLabs ou Beatoven, lequel choisir (2026) ?"
+sujet: "Musique générée par IA"
 description: "8 générateurs de musique IA testés : qualité audio, droits commerciaux, prix. Suno domine mais une pépite éthique à $2,5/mois mérite vraiment l'attention."
 permalink: suno-elevenlabs-beatoven-musique-ia-2026
 date: 2026-08-15
 outils: ["Suno", "ElevenLabs Music", "Beatoven.ai", "Soundraw", "Udio", "Soundful", "AIVA", "Boomy"]
 usage: "Voix & audio"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["musique ia", "génération musicale ia", "suno", "elevenlabs", "beatoven", "soundraw", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich

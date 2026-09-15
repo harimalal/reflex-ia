@@ -1,11 +1,12 @@
 ---
 title: "Leonardo.ai, Firefly ou Midjourney : quel outil IA d'images (2026) ?"
+sujet: "Génération d'images IA"
 description: "9 générateurs d'images IA testés en 2026 : Leonardo.ai, Adobe Firefly, Midjourney, Recraft... Scores vérifiés, pépite vectorielle et red flags à connaître."
 permalink: generateurs-images-ia-2026
 date: 2026-08-11
 outils: ["Leonardo.ai", "Adobe Firefly", "Midjourney", "Recraft", "Ideogram", "Freepik AI Suite", "Canva (Magic Media)", "NightCafe", "Playground AI"]
 usage: "Image & vidéo"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["generation image ia", "leonardo ai", "adobe firefly", "midjourney", "recraft", "comparatif", "2026"]
 readingTime: "8 min"
 charte: rich

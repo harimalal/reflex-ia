@@ -1,11 +1,12 @@
 ---
 title: "Top 7 des générateurs vidéo UGC par IA + 1 pépite"
+sujet: "Vidéo UGC par IA"
 description: "Creatify, HeyGen, Argil, Synthesia : 8 outils IA vidéo UGC comparés pour la pub et le e-commerce, scores vérifiés G2/Capterra, pépite et red flags 2026."
 permalink: comparatif-outils-ia-video-ugc-2026
 date: 2026-08-02
 outils: ["Creatify", "HeyGen", "Argil", "Captions", "Arcads", "MakeUGC", "TopView", "Synthesia"]
 usage: "Image & vidéo"
-categorie: "Comparatifs"
+categorie: "Guides"
 tags: ["video ugc ia", "avatar ia", "heygen", "creatify", "argil", "comparatif", "2026"]
 readingTime: "9 min"
 charte: rich

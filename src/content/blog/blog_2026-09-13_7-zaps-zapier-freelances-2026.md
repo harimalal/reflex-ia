@@ -6,7 +6,7 @@ date: 2026-09-13
 format: "article"
 usage: "Automatisation & agents"
 outils: ["Zapier"]
-categorie: "Cas d'usage"
+categorie: "Automatisation"
 tags: [zapier, freelance, automatisation, facturation, stripe, google sheets, prospection, no-code]
 readingTime: "20 min"
 charte: rich

@@ -6,7 +6,7 @@ date: 2026-05-16
 outils: ["ChatGPT"]
 usage: "Assistants IA"
 format: "article"
-categorie: "Bases & Hacks"
+categorie: "Systèmes IA"
 tags: ["prompts ia", "freelance", "bibliothèque prompts", "notion", "templates", "productivité"]
 readingTime: "9 min"
 charte: rich

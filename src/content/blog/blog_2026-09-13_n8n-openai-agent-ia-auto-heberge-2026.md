@@ -6,7 +6,7 @@ date: 2026-09-13
 outils: ["n8n", "OpenAI"]
 usage: "Automatisation & agents"
 format: "article"
-categorie: "Automatisations"
+categorie: "Automatisation"
 tags: [n8n, openai, agent ia, automatisation, self-hosted, ia agentique, langchain]
 readingTime: "19 min"
 charte: rich
