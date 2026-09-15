@@ -561,6 +561,7 @@ keywords: [notion ai proposition commerciale, pandadoc alternative, better propo
 <li><a href="/blog/onboarding-client-notion-make-ia-2026/">Onboarding client IA : le workflow Notion + Make (2026)</a> — Ce qui se passe une fois la proposition signée, de la signature au kickoff</li>
 <li><a href="/blog/relance-commerciale-ia-make-claude-2026/">Relance commerciale : automatiser avec l'IA, Make et Claude (prix)</a> — Pour la suite du cycle : relancer un prospect qui n'a pas encore signé</li>
 <li><a href="/blog/claude-projects-vs-notion-ai-vs-gpts-equipe/">Claude Projects vs Notion AI vs GPTs en équipe : le match</a> — Comparatif approfondi de Notion AI pour un usage collaboratif plus large</li>
+<li><a href="/blog/notion-ai-calendrier-editorial-automatise-2026/">Notion AI : automatiser son calendrier éditorial (2026)</a> — Un autre cas où Notion AI structure très bien mais a besoin de Make pour vraiment automatiser</li>
 </ul>
 
 </div></div>
