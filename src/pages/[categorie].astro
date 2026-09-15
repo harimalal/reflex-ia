@@ -136,7 +136,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
             return (
               <a href={articleUrl(post)} class="agn-card" data-category={usage} data-slug={post.data.permalink ?? post.slug}>
                 <div class="agn-img" style={`background:${cs.gradient}`}>
-                  <span class="agn-keywords">{extractKeywords(post.data.title)}</span>
+                  <span class="agn-keywords">{post.data.sujet ?? extractKeywords(post.data.title)}</span>
                 </div>
                 <div class="agn-body">
                   <span class="agn-meta" style={`color:${cs.color}`}>
