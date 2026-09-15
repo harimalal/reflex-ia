@@ -7,9 +7,12 @@ const blog = defineCollection({
     description: z.string(),
     // Sujet concret affiché dans le bandeau en haut de l'article (2-4 mots,
     // ex. "Tunnels de vente IA", "Agents IA natifs") — jamais "Top N"/"meilleur",
-    // jamais un fragment du titre. Optionnel : les articles qui ne l'ont pas
-    // encore retombent sur l'ancien système (mots-clés extraits du titre).
-    // Ajouté le 15/09/2026, retour utilisateur sur le bandeau trop vague.
+    // jamais un fragment du titre. Obligatoire sur tout nouvel article, guide
+    // ou non (voir SKILL_BLOG_FACTORY.md). Optionnel côté schéma seulement pour
+    // ne pas casser un futur article publié en dehors des skills ; un article
+    // sans ce champ retombe sur l'ancien système (mots-clés extraits du titre).
+    // Ajouté le 15/09/2026, retour utilisateur sur le bandeau trop vague ;
+    // étendu le même jour à tous les articles après audit (67 oublis corrigés).
     sujet: z.string().optional(),
     permalink: z.string().optional(),
     date: z.coerce.date(),
