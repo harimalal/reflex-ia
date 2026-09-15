@@ -524,6 +524,7 @@ keywords: [onboarding client ia, automatisation onboarding, notion make workflow
 <li><a href="/blog/n8n-vs-zapier-vs-make-guide-complet-2026/">n8n vs Zapier vs Make : le guide pour choisir en 2026</a> — Pour décider entre les trois outils selon ton profil et ton budget</li>
 <li><a href="/blog/reporting-seo-automatise-semrush-make-claude/">Reporting SEO automatisé : Semrush + Make + Claude (2026)</a> — Autre usage Make + Claude si tu gères du SEO pour tes clients</li>
 <li><a href="/blog/notion-ai-calendrier-editorial-automatise-2026/">Notion AI : automatiser son calendrier éditorial (2026)</a> — Même duo Notion + Make, appliqué cette fois à la planification de contenu plutôt qu'à l'accueil client</li>
+<li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — Make appliqué cette fois à la création de visuels plutôt qu'à l'accueil client</li>
 </ul>
 
 </div></div>
