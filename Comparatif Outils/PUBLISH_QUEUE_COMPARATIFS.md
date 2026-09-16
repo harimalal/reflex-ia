@@ -32,8 +32,8 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 | 16 | `comparatif_emailing_automation_2026.html` | Emailing & automation marketing | Déjà publié le 2026-05-13 — voir `article_emailing_automation_solopreneur_2026.md` (même jeu d'outils : ActiveCampaign, Brevo, GetResponse, Systeme.io, MailerLite, Klaviyo) |
 | 17 | `comparatif_outils_tunnels_de_vente.html` | Tunnels de vente | Publié le 2026-09-14 15:15 — compare_2026-09-14_outils-tunnels-de-vente-2026.md |
 | 18 | `comparatif_outils_creative_ads_statique.html` | Créatives publicitaires statiques | Publié le 2026-09-15 15:14 — compare_2026-09-15_creative-pub-ia-admakeai-adcreative-predis-2026.md |
-| 19 | `comparatif_outils_ia_creation_contenu_2026.html` | Création de contenu IA (généraliste) | À publier |
-| 20 | `comparatif_outils_upscaling_images.html` | Upscaling d'images | À publier |
+| 19 | `comparatif_outils_ia_creation_contenu_2026.html` | Création de contenu IA (généraliste) | Déjà publié le 2026-09-16 — voir `compare_2026-08-05_redaction-copywriting-ia-2026.md` (mêmes 5 outils : Jasper, Writesonic, Copy.ai, Anyword, Rytr, déjà couverts dans ce comparatif à 9 outils) |
+| 20 | `comparatif_outils_upscaling_images.html` | Upscaling d'images | Publié le 2026-09-16 — compare_2026-09-16_upscaling-images-ia-2026.md |
 | 21 | `comparatif_luma_agents_video_image_2026.html` | Agents créatifs multimodaux (Luma & co) | À publier |
 | 22 | `comparatif_bases_de_donnees.html` | Bases de données | À publier |
 
