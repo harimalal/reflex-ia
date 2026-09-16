@@ -310,6 +310,7 @@ keywords: ["meilleur crm ia 2026", "hubspot avis", "zoho crm avis", "activecampa
 <li><a href="/blog/agents-ia-business-en-ligne-2026/">Agents IA pour piloter un business en ligne</a> — quand un agent IA complet peut remplacer des tâches que votre CRM ne fera jamais seul.</li>
 <li><a href="/blog/seo-recherche-ia-2026/">SEO & Recherche IA 2026</a> — les outils pour attirer du trafic organique vers les pages que votre CRM devra ensuite convertir.</li>
 <li><a href="/blog/productivite-collaboration-ia-2026/">Productivité & Collaboration IA 2026</a> — ClickUp, Notion ou Slack : les outils qui complètent votre stack CRM pour orchestrer les équipes.</li>
+<li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — construire soi-même le pipeline email → CRM avec Make plutôt que de dépendre uniquement de l'IA native du CRM choisi ici.</li>
 </ul>
 
 </div>
