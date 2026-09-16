@@ -484,6 +484,7 @@ keywords: [automatiser visuels réseaux sociaux, make canva automatisation, api 
 <li><a href="/blog/relance-commerciale-ia-make-claude-2026/">Make + Claude : relance commerciale, prix et méthode</a> — Un autre pipeline Make orienté personnalisation par IA plutôt que design</li>
 <li><a href="/blog/onboarding-client-notion-make-ia-2026/">Automatiser l'onboarding client : Notion + Make (prix 2026)</a> — Même moteur Make, cas d'usage différent : accueil client plutôt que création visuelle</li>
 <li><a href="/blog/opus-clip-quso-munch-shorts-reels-ia-2026/">Shorts et Reels IA 2026 : Opus Clip, Quso ou Munch ?</a> — Le pendant vidéo de l'automatisation créative, pour les formats courts</li>
+<li><a href="/blog/repondre-avis-google-make-automatique-2026/">Make pour répondre aux avis Google automatiquement (2026)</a> — Un autre pipeline Make orienté image de marque, côté réputation plutôt que création</li>
 </ul>
 
 </div></div>

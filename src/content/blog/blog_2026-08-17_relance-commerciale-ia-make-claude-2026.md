@@ -419,6 +419,7 @@ keywords: [relance commerciale ia, automatisation relance, make claude séquence
 <li><a href="/blog/zapier-debutant-premiere-automatisation/">Zapier débutant 2026 : premier Zap en 15 minutes</a> — Alternative à Make pour ceux qui préfèrent commencer simplement</li>
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — Autre pipeline Make orienté création visuelle plutôt que personnalisation d'emails</li>
 <li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — Le pendant entrant de cette relance : transformer un email reçu en fiche CRM automatiquement</li>
+<li><a href="/blog/repondre-avis-google-make-automatique-2026/">Make pour répondre aux avis Google automatiquement (2026)</a> — Même logique de personnalisation IA validée par un humain, appliquée à la réputation plutôt qu'à la prospection</li>
 </ul>
 
 </div></div>
