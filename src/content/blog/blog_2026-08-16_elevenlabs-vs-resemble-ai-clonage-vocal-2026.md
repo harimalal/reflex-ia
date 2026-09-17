@@ -353,6 +353,7 @@ Le moteur qui faisait la réputation temps réel de Resemble AI n'a pas disparu.
 <li><a href="/blog/voiceflow-vs-botpress-agent-conversationnel/">Voiceflow vs Botpress : le comparatif technique 2026</a> — même logique d'agent conversationnel temps réel, appliquée aux frameworks de chatbot</li>
 <li><a href="/blog/suno-elevenlabs-beatoven-musique-ia-2026/">Suno, ElevenLabs ou Beatoven : lequel choisir en 2026 ?</a> — ElevenLabs comparé cette fois sur la génération musicale, pas la voix</li>
 <li><a href="/blog/opus-clip-quso-munch-shorts-reels-ia-2026/">Shorts et Reels IA 2026 : Opus Clip, Quso ou Munch ?</a> — pour les créateurs qui combinent voix clonée et montage vidéo automatisé</li>
+<li><a href="/blog/descript-vs-capcut-montage-video-ia/">Descript vs CapCut : quel outil de montage vidéo IA ?</a> — Overdub, le clonage vocal intégré à Descript, comparé à l'usage d'ElevenLabs en post-production</li>
 </ul>
 
 </div>
