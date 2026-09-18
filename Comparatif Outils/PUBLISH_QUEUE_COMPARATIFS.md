@@ -35,7 +35,7 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 | 19 | `comparatif_outils_ia_creation_contenu_2026.html` | Création de contenu IA (généraliste) | Déjà publié le 2026-09-16 — voir `compare_2026-08-05_redaction-copywriting-ia-2026.md` (mêmes 5 outils : Jasper, Writesonic, Copy.ai, Anyword, Rytr, déjà couverts dans ce comparatif à 9 outils) |
 | 20 | `comparatif_outils_upscaling_images.html` | Upscaling d'images | Publié le 2026-09-16 — compare_2026-09-16_upscaling-images-ia-2026.md |
 | 21 | `comparatif_luma_agents_video_image_2026.html` | Agents créatifs multimodaux (Luma & co) | Publié le 2026-09-17 — compare_2026-09-17_agents-creatifs-ia-canva-luma-kling-2026.md |
-| 22 | `comparatif_bases_de_donnees.html` | Bases de données | À publier |
+| 22 | `comparatif_bases_de_donnees.html` | Bases de données | Publié le 2026-09-18 — compare_2026-09-18_bases-donnees-supabase-firebase-mongodb-2026.md |
 
 Déjà publiés avant la mise en place de ce cron (pour référence, ne pas retraiter) : `comparatif_generateurs_carrousels_ia.html`, `comparatif_outils_ia_video_ugc.html`, `comparatif_agents_ia_business_en_ligne_2026.html`.
 
