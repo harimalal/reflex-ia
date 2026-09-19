@@ -526,6 +526,7 @@ keywords: [onboarding client ia, automatisation onboarding, notion make workflow
 <li><a href="/blog/reporting-seo-automatise-semrush-make-claude/">Reporting SEO automatisé : Semrush + Make + Claude (2026)</a> — Autre usage Make + Claude si tu gères du SEO pour tes clients</li>
 <li><a href="/blog/notion-ai-calendrier-editorial-automatise-2026/">Notion AI : automatiser son calendrier éditorial (2026)</a> — Même duo Notion + Make, appliqué cette fois à la planification de contenu plutôt qu'à l'accueil client</li>
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — Make appliqué cette fois à la création de visuels plutôt qu'à l'accueil client</li>
+<li><a href="/blog/notion-ai-bibliotheque-contrats-freelance-2026/">Notion AI : bibliothèque de contrats freelance (2026)</a> — Ce qui doit être prêt avant même l'onboarding : le contrat signé et les CGV envoyées au bon client</li>
 </ul>
 
 </div></div>

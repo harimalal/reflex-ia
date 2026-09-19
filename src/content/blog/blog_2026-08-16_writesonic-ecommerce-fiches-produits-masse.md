@@ -428,6 +428,7 @@ keywords: [writesonic e-commerce, fiches produits ia, bulk generator writesonic,
 <li><a href="/blog/writesonic-ia-redaction-seo-prix/">Writesonic 2026 : test complet — prix, GEO et limites</a> — La revue générale de la plateforme avec tous les plans détaillés</li>
 <li><a href="/blog/automatiser-meta-descriptions-writesonic-make/">Writesonic + Make : 100 meta descriptions SEO en 30 min</a> — Le workflow Make en détail pour automatiser la génération à grande échelle</li>
 <li><a href="/blog/copywriting-ia-jasper-copyai-writesonic-comparatif-2026/">Jasper vs Copy.ai vs Writesonic : copywriting IA 2026</a> — Pour choisir entre les trois outils sur l'ensemble des cas d'usage</li>
+<li><a href="/blog/generer-fiches-produits-shopify-make-2026/">Make pour générer ses fiches produits Shopify (2026)</a> — Pour un catalogue qui grossit en continu : le pipeline d'automatisation qui déclenche la génération et republie directement sur Shopify, plutôt qu'un générateur en masse lancé manuellement</li>
 </ul>
 
 </div>
