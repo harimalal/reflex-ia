@@ -560,6 +560,7 @@ Le vrai obstacle pour les non-techniques reste la configuration initiale. Créer
 <li><a href="/blog/notion-ai-vs-coda-ai-vs-craft-comparatif-2026/">Notion AI vs Coda AI vs Craft : comparatif workspace 2026</a> — Comparatif centré sur les apps de notes collaboratives et workspaces, avec pricing détaillé par profil.</li>
 <li><a href="/blog/second-cerveau-avec-ia-systeme-de-gestion-des-connaissances/">Second cerveau avec IA : système complet de gestion des connaissances</a> — Guide méthodologique pour construire un second cerveau fonctionnel, quel que soit l'outil choisi.</li>
 <li><a href="/blog/claude-projects-vs-notion-ai-vs-gpts-equipe/">Claude Projects vs Notion AI vs GPTs en équipe : le match</a> — Comment utiliser l'IA pour la mémoire partagée et la collaboration en équipe ou en agence.</li>
+<li><a href="/blog/notion-ai-bibliotheque-contrats-freelance-2026/">Notion AI : bibliothèque de contrats freelance (2026)</a> — Une application concrète et très structurée du second cerveau Notion : organiser et personnaliser ses documents juridiques.</li>
 </ul>
 
 </div></div>
