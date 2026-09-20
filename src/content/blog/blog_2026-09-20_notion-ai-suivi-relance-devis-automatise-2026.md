@@ -533,6 +533,7 @@ keywords: [notion ai devis, suivi de devis automatisé, relance devis ia, notion
 <li><a href="/blog/relance-commerciale-ia-make-claude-2026/">Relance commerciale : automatiser avec l'IA, Make et Claude</a> — Même logique de séquence à angles multiples, appliquée à la prospection à froid plutôt qu'au suivi post-devis.</li>
 <li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — Comment les nouveaux contacts arrivent dans le système que ce suivi de devis vient ensuite exploiter.</li>
 <li><a href="/blog/onboarding-client-notion-make-ia-2026/">Automatiser l'onboarding client : Notion + Make (prix 2026)</a> — Ce qui se passe une fois le devis accepté et la mission qui démarre.</li>
+<li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — La même tension relance automatique / lien humain, appliquée au suivi pédagogique plutôt qu'au suivi commercial.</li>
 </ul>
 
 </div></div>

@@ -613,6 +613,11 @@ keywords: [onboarding client ia, automatisation onboarding, notion make workflow
 }
 </script>
 
+<h2>Articles liés</h2>
+<ul>
+<li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — la même architecture Notion + Make appliquée au suivi d'une cohorte plutôt qu'à l'onboarding client B2B.</li>
+</ul>
+
 <footer class="article-footer">
 <div class="container">
 <p style="color: #fff;"><strong>En résumé :</strong> Make (10,59€/mois) + Notion (10€/user/mois) = onboarding client automatisé de la signature au kickoff, avec personnalisation IA via Claude. Setup en une journée, ROI récupéré dès le deuxième client. Le plan Free des deux outils permet de tester sans engagement.</p>
