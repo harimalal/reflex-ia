@@ -476,6 +476,7 @@ Description : client=Atelier Nova ; taux=65€/h ; durée=6h ; ref=REF-0847
 <li><a href="/blog/relance-commerciale-ia-make-claude-2026/">Relance commerciale : automatiser avec l'IA, Make et Claude (prix)</a> — la même logique de relance à paliers, appliquée à la prospection plutôt qu'au recouvrement.</li>
 <li><a href="/blog/7-zaps-zapier-freelances-2026/">7 zaps Zapier indispensables pour freelances (2026)</a> — une alternative no-code à Make pour d'autres automatisations administratives.</li>
 <li><a href="/blog/taskade-freelances-organiser-clients/">Taskade pour freelances : organiser ses clients avec l'IA</a> — pour structurer le suivi client au-delà de la seule facturation.</li>
+<li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — l'étape juste avant celle-ci : suivre et relancer le devis avant même qu'il devienne une facture.</li>
 </ul>
 
 </div></div>

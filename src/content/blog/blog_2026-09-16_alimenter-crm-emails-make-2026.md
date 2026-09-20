@@ -412,6 +412,7 @@ Bonjour, je m'appelle Karim Belhaj, je suis responsable digital chez Atelier Nov
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — un autre cas d'usage Make no-code, hors CRM.</li>
 <li><a href="/blog/crm-marketing-ia-2026/">HubSpot, Zoho ou ActiveCampaign : quel CRM IA (2026) ?</a> — pour choisir le CRM de destination avant de construire ce pipeline.</li>
 <li><a href="/blog/generer-fiches-produits-shopify-make-2026/">Make pour générer ses fiches produits Shopify (2026)</a> — la même architecture Make (donnée entrante → IA → écriture automatique) appliquée au catalogue produit plutôt qu'au CRM.</li>
+<li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — la suite logique une fois le contact entré en CRM : suivre le devis envoyé et relancer sans oubli.</li>
 </ul>
 
 </div></div>
