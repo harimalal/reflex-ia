@@ -420,6 +420,7 @@ keywords: [relance commerciale ia, automatisation relance, make claude séquence
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — Autre pipeline Make orienté création visuelle plutôt que personnalisation d'emails</li>
 <li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — Le pendant entrant de cette relance : transformer un email reçu en fiche CRM automatiquement</li>
 <li><a href="/blog/repondre-avis-google-make-automatique-2026/">Make pour répondre aux avis Google automatiquement (2026)</a> — Même logique de personnalisation IA validée par un humain, appliquée à la réputation plutôt qu'à la prospection</li>
+<li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — Même logique de séquence à paliers, appliquée au suivi post-devis plutôt qu'à la prospection à froid</li>
 </ul>
 
 </div></div>

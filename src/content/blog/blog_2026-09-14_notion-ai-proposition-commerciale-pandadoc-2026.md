@@ -564,6 +564,7 @@ keywords: [notion ai proposition commerciale, pandadoc alternative, better propo
 <li><a href="/blog/claude-projects-vs-notion-ai-vs-gpts-equipe/">Claude Projects vs Notion AI vs GPTs en équipe : le match</a> — Comparatif approfondi de Notion AI pour un usage collaboratif plus large</li>
 <li><a href="/blog/notion-ai-calendrier-editorial-automatise-2026/">Notion AI : automatiser son calendrier éditorial (2026)</a> — Un autre cas où Notion AI structure très bien mais a besoin de Make pour vraiment automatiser</li>
 <li><a href="/blog/notion-ai-bibliotheque-contrats-freelance-2026/">Notion AI : bibliothèque de contrats freelance (2026)</a> — Ce qui doit exister avant même la proposition commerciale : les contrats et CGV qui l'accompagnent</li>
+<li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — La suite logique : une fois la proposition envoyée, le système qui suit son statut et relance sans oubli</li>
 </ul>
 
 </div></div>

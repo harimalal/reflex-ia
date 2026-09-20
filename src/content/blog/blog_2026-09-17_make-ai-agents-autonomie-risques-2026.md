@@ -391,6 +391,7 @@ keywords: [make ai agents, agent ia autonome, ia agentique 2026, automatisation 
 <li><a href="/blog/agents-ia-business-en-ligne-2026/">Sintra AI vs Lindy AI vs GoHighLevel : quel agent IA choisir (2026) ?</a> — les agents IA prêts à l'emploi façon "employé virtuel", en alternative à un agent construit soi-même dans Make.</li>
 <li><a href="/blog/repondre-avis-google-make-automatique-2026/">Make pour répondre aux avis Google automatiquement (2026)</a> — un autre cas d'usage Make où la question de la validation humaine avant publication se pose aussi.</li>
 <li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — un pipeline Make classique, sans composante agentique, pour comparer les deux approches.</li>
+<li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — la même question de limite à ne pas franchir, posée cette fois pour le suivi coaching plutôt que pour les agents autonomes.</li>
 </ul>
 
 </div></div>

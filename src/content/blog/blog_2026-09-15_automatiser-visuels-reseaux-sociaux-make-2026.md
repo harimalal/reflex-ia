@@ -597,6 +597,11 @@ keywords: [automatiser visuels réseaux sociaux, make canva automatisation, api 
 }
 </script>
 
+<h2>Articles liés</h2>
+<ul>
+<li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — un autre pipeline Make no-code, orienté suivi client plutôt que création de visuels.</li>
+</ul>
+
 <footer class="article-footer">
 <div class="container">
 <p style="color: #fff;"><strong>En résumé :</strong> Make (Free/Core, 10,59$/mois) pilote l'app Canva native (Free/Pro, 15$/mois) pour générer des visuels réseaux sociaux à partir d'un simple tableau de données — sans clé API ni compte Enterprise. La vraie Connect API de Canva reste verrouillée aux structures de 30+ sièges ; pour un solopreneur ou une petite équipe, l'app Make et Bulk Create suffisent largement.</p>
