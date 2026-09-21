@@ -478,6 +478,7 @@ keywords: [automatiser programme de coaching, make coaching, suivi client coachi
 <li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — la même tension relance automatique / lien humain, appliquée au suivi commercial plutôt qu'au suivi pédagogique.</li>
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — un autre cas d'usage Make no-code, hors suivi client.</li>
 <li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make et les agents IA autonomes : jusqu'où déléguer (2026) ?</a> — la question de la limite à ne pas franchir en automatisation, posée cette fois pour les agents IA autonomes plutôt que pour le suivi coaching.</li>
+<li><a href="/blog/automatiser-reporting-client-make-2026/">Automatiser son reporting client avec Make (2026)</a> — un autre pipeline Make avec narration IA et seuil de validation humaine sur les cas sensibles, appliqué cette fois au reporting client plutôt qu'au suivi coaching.</li>
 </ul>
 
 </div></div>

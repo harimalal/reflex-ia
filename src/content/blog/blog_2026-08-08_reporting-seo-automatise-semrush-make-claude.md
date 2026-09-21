@@ -357,6 +357,7 @@ Ce chiffre explique pourquoi la Stack Expert est réservée aux grandes agences 
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n 2026 : lequel choisir pour automatiser ?</a> — pricing réels crédits vs VPS, agents IA, RGPD Cloud Act</li>
 <li><a href="/blog/automatiser-veille-concurrentielle-make-chatgpt/">Automatiser la veille concurrentielle avec Make + ChatGPT</a> — scénario complet, Google Sheets, alertes</li>
 <li><a href="/blog/zapier-debutant-premiere-automatisation/">Zapier débutant 2026 : premier Zap en 15 minutes</a> — alternative Make pour débutants, 7 Zaps utiles</li>
+<li><a href="/blog/automatiser-reporting-client-make-2026/">Automatiser son reporting client avec Make (2026)</a> — le même principe de pipeline Make appliqué au reporting client généraliste plutôt qu'au seul reporting SEO</li>
 </ul>
 
 </div></div>
