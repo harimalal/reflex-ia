@@ -386,6 +386,7 @@ keywords: [make vs n8n, make.com, n8n, automatisation, workflow automation, no-c
 <li><a href="/blog/automatiser-veille-concurrentielle-make-chatgpt/">Automatiser la veille concurrentielle avec Make et ChatGPT</a> — Cas pratique Make + IA sur un workflow de veille marché automatisé</li>
 <li><a href="/blog/generer-fiches-produits-shopify-make-2026/">Make pour générer ses fiches produits Shopify (2026)</a> — Un cas d'usage concret de Make sur un catalogue e-commerce, avec le point sur la migration API Shopify 2025-2026 qui a cassé certaines connexions existantes</li>
 <li><a href="/blog/automatiser-comptabilite-freelance-make-2026/">Automatiser sa comptabilité freelance avec Make (2026)</a> — Pour comparer Make à l'alternative auto-hébergée si le volume de documents comptables à traiter devient important</li>
+<li><a href="/blog/automatiser-reporting-client-make-2026/">Automatiser son reporting client avec Make (2026)</a> — Pour comparer Make à l'alternative auto-hébergée si le volume de clients et de sources de reporting devient important</li>
 </ul>
 
 </div>
