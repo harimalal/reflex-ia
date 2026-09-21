@@ -39,6 +39,8 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 
 Déjà publiés avant la mise en place de ce cron (pour référence, ne pas retraiter) : `comparatif_generateurs_carrousels_ia.html`, `comparatif_outils_ia_video_ugc.html`, `comparatif_agents_ia_business_en_ligne_2026.html`.
 
+File épuisée le 2026-09-21 17:04 — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md.
+
 ## Règle quand la file est épuisée
 
 Si toutes les lignes sont à "Publié", ne rien faire et ajouter une ligne "File épuisée le [date] — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md." Ne pas la répéter à chaque run du même jour.
