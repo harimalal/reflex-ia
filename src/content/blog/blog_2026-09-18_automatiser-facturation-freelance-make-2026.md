@@ -477,6 +477,7 @@ Description : client=Atelier Nova ; taux=65€/h ; durée=6h ; ref=REF-0847
 <li><a href="/blog/7-zaps-zapier-freelances-2026/">7 zaps Zapier indispensables pour freelances (2026)</a> — une alternative no-code à Make pour d'autres automatisations administratives.</li>
 <li><a href="/blog/taskade-freelances-organiser-clients/">Taskade pour freelances : organiser ses clients avec l'IA</a> — pour structurer le suivi client au-delà de la seule facturation.</li>
 <li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — l'étape juste avant celle-ci : suivre et relancer le devis avant même qu'il devienne une facture.</li>
+<li><a href="/blog/automatiser-comptabilite-freelance-make-2026/">Automatiser sa comptabilité freelance avec Make (2026)</a> — le pendant en aval de ce pipeline : catégoriser la dépense que cette facture couvre une fois encaissée.</li>
 </ul>
 
 </div></div>
