@@ -291,6 +291,7 @@ keywords: ["outils creatifs ia 2026", "luma ai agents avis", "kling ai 3.0 avis"
 <li><a href="/blog/generateurs-images-ia-2026/">Leonardo.ai, Firefly ou Midjourney : quel outil IA d'images</a> — le comparatif dédié aux générateurs d'images, pour creuser au-delà des 3 outils image de ce match.</li>
 <li><a href="/blog/video-ia-generation-montage-2026/">HeyGen, CapCut ou Descript : quel outil vidéo IA choisir</a> — l'angle montage et post-production, complémentaire du mode agent testé ici.</li>
 <li><a href="/blog/agents-ia-business-en-ligne-2026/">Sintra AI vs Lindy AI vs GoHighLevel : quel agent IA choisir</a> — pour comparer le mode agent créatif à celui des agents IA orientés business.</li>
+<li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — pour orchestrer la production de ces outils créatifs dans un pipeline complet, du brief client à la livraison.</li>
 </ul>
 
 </div>

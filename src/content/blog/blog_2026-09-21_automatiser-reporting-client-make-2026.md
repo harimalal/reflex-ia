@@ -460,6 +460,7 @@ Durée d'exécution : ~4 minutes pour l'ensemble du lot
 <li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — un autre pipeline Make avec narration IA et seuil de validation humaine sur les cas sensibles.</li>
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n 2026 : lequel choisir pour automatiser ?</a> — pour comparer Make à l'alternative auto-hébergée si le volume de clients et de sources devient important.</li>
 <li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make AI Agents : quelle autonomie, quels risques (2026)</a> — approfondir la question du seuil de validation humaine avant qu'un scénario Make n'agisse seul, appliquée ici à l'envoi d'un rapport client.</li>
+<li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — le même principe de pipeline Make appliqué en amont, de l'intake du brief jusqu'à la livraison, avant même l'étape de reporting.</li>
 </ul>
 
 </div></div>
