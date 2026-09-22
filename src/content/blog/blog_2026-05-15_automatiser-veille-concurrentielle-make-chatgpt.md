@@ -544,3 +544,10 @@ Réponds en 5 lignes maximum. Sois direct.
 
 </div>
 </div>
+
+<div class="article-body"><div class="container">
+<h2>Articles liés</h2>
+<ul>
+<li><a href="/blog/automatiser-veille-technologique-make-2026/">Automatiser sa veille technologique avec Make (2026)</a> — le même principe de pipeline Make, appliqué à la veille technologique et aux tendances IA plutôt qu'à la surveillance de concurrents précis.</li>
+</ul>
+</div></div>
