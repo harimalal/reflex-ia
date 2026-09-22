@@ -394,6 +394,7 @@ keywords: [make ai agents, agent ia autonome, ia agentique 2026, automatisation 
 <li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — la même question de limite à ne pas franchir, posée cette fois pour le suivi coaching plutôt que pour les agents autonomes.</li>
 <li><a href="/blog/automatiser-reporting-client-make-2026/">Automatiser son reporting client avec Make (2026)</a> — approfondir la question du seuil de validation humaine avant qu'un scénario Make n'agisse seul, appliquée ici à l'envoi d'un rapport client.</li>
 <li><a href="/blog/automatiser-veille-technologique-make-2026/">Automatiser sa veille technologique avec Make (2026)</a> — la même question de validation humaine posée pour un scénario qui priorise seul une information de veille avant diffusion.</li>
+<li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — la même limite de validation humaine posée sur l'approbation d'un livrable créatif, que Make peut notifier mais jamais décider seul.</li>
 </ul>
 
 </div></div>
