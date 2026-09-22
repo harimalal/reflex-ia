@@ -634,6 +634,13 @@ keywords: ["perplexity ai avis", "perplexity vs google", "perplexity vs chatgpt"
 }
 </script>
 
+<div class="article-body"><div class="container">
+<h2>Articles liés</h2>
+<ul>
+<li><a href="/blog/automatiser-veille-technologique-make-2026/">Automatiser sa veille technologique avec Make (2026)</a> — comment exploiter les Scheduled Tasks de Perplexity dans un pipeline Make pour transformer cette recherche IA en veille automatisée récurrente.</li>
+</ul>
+</div></div>
+
 <footer class="article-footer">
 <div class="container">
 <strong>Perplexity AI 2026 : vaut-il mieux que Google et ChatGPT ?</strong> · 3 outils testés · Sources : G2, Trustpilot, StatCounter, Towards AI, pages pricing officielles · Septembre 2026
