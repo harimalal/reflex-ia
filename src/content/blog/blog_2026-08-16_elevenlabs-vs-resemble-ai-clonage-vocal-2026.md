@@ -354,6 +354,7 @@ Le moteur qui faisait la réputation temps réel de Resemble AI n'a pas disparu.
 <li><a href="/blog/suno-elevenlabs-beatoven-musique-ia-2026/">Suno, ElevenLabs ou Beatoven : lequel choisir en 2026 ?</a> — ElevenLabs comparé cette fois sur la génération musicale, pas la voix</li>
 <li><a href="/blog/opus-clip-quso-munch-shorts-reels-ia-2026/">Shorts et Reels IA 2026 : Opus Clip, Quso ou Munch ?</a> — pour les créateurs qui combinent voix clonée et montage vidéo automatisé</li>
 <li><a href="/blog/descript-vs-capcut-montage-video-ia/">Descript vs CapCut : quel outil de montage vidéo IA ?</a> — Overdub, le clonage vocal intégré à Descript, comparé à l'usage d'ElevenLabs en post-production</li>
+<li><a href="/blog/runway-vs-kling-vs-veo3-generation-video-ia/">Runway vs Kling vs Veo 3 : quel générateur vidéo IA (2026) ?</a> — pour ajouter une voix clonée aux clips générés par Runway ou Kling, qui n'ont pas d'audio natif contrairement à Veo 3.1</li>
 </ul>
 
 </div>
