@@ -292,6 +292,7 @@ keywords: ["vidéo ia 2026", "meilleur outil vidéo ia", "heygen avis", "capcut 
 <li><a href="/blog/voix-ia-tts-clonage-vocal-2026/">ElevenLabs, Murf ou Play.ht : lequel choisir en 2026 ?</a> — la bande-son de tes vidéos : comparatif dédié aux outils de voix IA et clonage vocal.</li>
 <li><a href="/blog/systeme-de-content-marketing-automatise-avec-ia/">Système de content marketing automatisé avec IA</a> — intégrer tes vidéos dans une chaîne de contenu automatisée de bout en bout.</li>
 <li><a href="/blog/descript-vs-capcut-montage-video-ia/">Descript vs CapCut : quel outil de montage vidéo IA ?</a> — le duel approfondi entre les deux outils les plus recherchés de ce panorama, prix et avis vérifiés à l'appui.</li>
+<li><a href="/blog/runway-vs-kling-vs-veo3-generation-video-ia/">Runway vs Kling vs Veo 3 : quel générateur vidéo IA (2026) ?</a> — le duel dédié à la génération text-to-video pure (Runway, Kling, Veo 3.1), complémentaire de ce panorama montage/avatars.</li>
 </ul>
 
 </div>
