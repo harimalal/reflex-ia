@@ -503,6 +503,7 @@ keywords: [chatbot ia service client, make chatbot openai, chatbase avis prix 20
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n 2026 : lequel choisir pour automatiser ?</a> — Comparatif complet entre les deux plateformes citées dans cet article</li>
 <li><a href="/blog/voiceflow-vs-botpress-agent-conversationnel/">Voiceflow vs Botpress : quel chatbot IA choisir en 2026 ?</a> — Deux autres plateformes de chatbot orientées développeurs</li>
 <li><a href="/blog/zapier-debutant-premiere-automatisation/">Zapier pour débutants : automatiser sa première tâche</a> — Si Make te semble trop technique pour démarrer</li>
+<li><a href="/blog/automatiser-community-management-make-2026/">Automatiser son community management avec Make (2026)</a> — le même principe d'orchestration Make appliqué à la modération et l'accueil d'une communauté Discord/Slack plutôt qu'au support client.</li>
 </ul>
 
 </div></div>
