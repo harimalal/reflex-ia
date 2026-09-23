@@ -600,6 +600,7 @@ keywords: [automatiser visuels réseaux sociaux, make canva automatisation, api 
 <h2>Articles liés</h2>
 <ul>
 <li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — un autre pipeline Make no-code, orienté suivi client plutôt que création de visuels.</li>
+<li><a href="/blog/automatiser-community-management-make-2026/">Automatiser son community management avec Make (2026)</a> — un autre pipeline Make no-code, orienté modération et accueil de communauté plutôt que création de visuels.</li>
 </ul>
 
 <footer class="article-footer">
