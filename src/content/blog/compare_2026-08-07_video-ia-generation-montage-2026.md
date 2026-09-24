@@ -293,6 +293,7 @@ keywords: ["vidéo ia 2026", "meilleur outil vidéo ia", "heygen avis", "capcut 
 <li><a href="/blog/systeme-de-content-marketing-automatise-avec-ia/">Système de content marketing automatisé avec IA</a> — intégrer tes vidéos dans une chaîne de contenu automatisée de bout en bout.</li>
 <li><a href="/blog/descript-vs-capcut-montage-video-ia/">Descript vs CapCut : quel outil de montage vidéo IA ?</a> — le duel approfondi entre les deux outils les plus recherchés de ce panorama, prix et avis vérifiés à l'appui.</li>
 <li><a href="/blog/runway-vs-kling-vs-veo3-generation-video-ia/">Runway vs Kling vs Veo 3 : quel générateur vidéo IA (2026) ?</a> — le duel dédié à la génération text-to-video pure (Runway, Kling, Veo 3.1), complémentaire de ce panorama montage/avatars.</li>
+<li><a href="/blog/descript-vs-riverside-podcastle-podcast-ia/">Descript vs Riverside vs Podcastle : quelle suite IA podcast ?</a> — Descript comparé cette fois à des studios d'enregistrement podcast à distance plutôt qu'à d'autres outils de montage vidéo.</li>
 </ul>
 
 </div>

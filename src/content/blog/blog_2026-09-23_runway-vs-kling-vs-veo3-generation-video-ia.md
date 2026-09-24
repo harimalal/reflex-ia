@@ -471,6 +471,7 @@ Marge prévue : 15% de crédits supplémentaires pour les générations ratées 
 <li><a href="/blog/descript-vs-capcut-montage-video-ia/">Descript vs CapCut : quel outil de montage vidéo IA ?</a> — pour la phase de montage après génération, une fois les clips Runway/Kling/Veo produits.</li>
 <li><a href="/blog/elevenlabs-vs-resemble-ai-clonage-vocal-2026/">ElevenLabs vs Resemble AI : quel clonage vocal (2026) ?</a> — pour ajouter une voix off personnalisée aux clips générés par Runway ou Kling, qui n'ont pas d'audio natif.</li>
 <li><a href="/blog/opus-clip-quso-munch-shorts-reels-ia-2026/">Shorts et Reels IA (2026) : Opus Clip, Quso ou Munch ?</a> — pour transformer les clips générés en formats courts optimisés réseaux sociaux.</li>
+<li><a href="/blog/descript-vs-riverside-podcastle-podcast-ia/">Descript vs Riverside vs Podcastle : quelle suite IA podcast ?</a> — un autre duel à trois outils, sur la production podcast plutôt que la génération vidéo.</li>
 </ul>
 
 </div></div>
