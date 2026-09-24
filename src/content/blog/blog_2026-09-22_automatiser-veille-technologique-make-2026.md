@@ -473,6 +473,7 @@ Durée d'exécution : ~3 minutes pour l'ensemble du lot</p>
 <li><a href="/blog/poster-automatiquement-linkedin-rss-ia-make-tutoriel/">Make pour LinkedIn : automatiser ses publications avec l'IA (prix)</a> — la même logique de module RSS dans Make, appliquée à la distribution de contenu plutôt qu'à la collecte de veille.</li>
 <li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make AI Agents : quelle autonomie, quels risques (2026)</a> — pour aller plus loin sur la question de la validation humaine avant qu'un scénario Make ne priorise seul une information.</li>
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n (2026) : lequel choisir pour automatiser ?</a> — pour comparer Make à l'alternative auto-hébergée si le volume de sujets suivis et d'appels API devient important.</li>
+<li><a href="/blog/analyser-sentiment-avis-clients-make-2026/">Analyser le sentiment de ses avis clients avec Make (2026)</a> — un autre pipeline Make de collecte et priorisation IA, appliqué aux avis clients plutôt qu'à la veille technologique.</li>
 </ul>
 
 </div></div>

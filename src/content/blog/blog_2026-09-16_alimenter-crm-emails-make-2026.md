@@ -414,6 +414,7 @@ Bonjour, je m'appelle Karim Belhaj, je suis responsable digital chez Atelier Nov
 <li><a href="/blog/generer-fiches-produits-shopify-make-2026/">Make pour générer ses fiches produits Shopify (2026)</a> — la même architecture Make (donnée entrante → IA → écriture automatique) appliquée au catalogue produit plutôt qu'au CRM.</li>
 <li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — la suite logique une fois le contact entré en CRM : suivre le devis envoyé et relancer sans oubli.</li>
 <li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — la même logique de détection d'événements et d'écriture dans une base, appliquée cette fois au suivi d'une cohorte plutôt qu'à la capture de leads.</li>
+<li><a href="/blog/analyser-sentiment-avis-clients-make-2026/">Analyser le sentiment de ses avis clients avec Make (2026)</a> — la même architecture de classification IA, appliquée aux avis clients plutôt qu'aux emails entrants.</li>
 <li><a href="/blog/automatiser-reporting-client-make-2026/">Automatiser son reporting client avec Make (2026)</a> — la même logique de collecte automatisée par Make, appliquée aux métriques de performance plutôt qu'aux contacts commerciaux.</li>
 <li><a href="/blog/automatiser-comptabilite-freelance-make-2026/">Automatiser sa comptabilité freelance avec Make (2026)</a> — la même logique de capture par email, appliquée aux reçus comptables plutôt qu'aux contacts commerciaux.</li>
 </ul>

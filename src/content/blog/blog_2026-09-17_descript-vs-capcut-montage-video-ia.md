@@ -412,6 +412,7 @@ keywords: ["descript vs capcut", "descript avis 2026", "capcut pro prix", "monta
 <li><a href="/blog/opus-clip-quso-munch-shorts-reels-ia-2026/">Shorts et Reels IA 2026 : Opus Clip, Quso ou Munch ?</a> — pour automatiser le repurposing d'un contenu long en clips verticaux</li>
 <li><a href="/blog/elevenlabs-vs-resemble-ai-clonage-vocal-2026/">ElevenLabs vs Resemble AI : quel clonage vocal (2026) ?</a> — approfondir le clonage vocal au-delà d'Overdub pour de la voix off pro</li>
 <li><a href="/blog/runway-vs-kling-vs-veo3-generation-video-ia/">Runway vs Kling vs Veo 3 : quel générateur vidéo IA (2026) ?</a> — pour la génération de clips en amont du montage, avant d'importer les rushes dans Descript ou CapCut</li>
+<li><a href="/blog/descript-vs-riverside-podcastle-podcast-ia/">Descript vs Riverside vs Podcastle : quelle suite IA podcast ?</a> — Descript comparé cette fois à des studios d'enregistrement podcast plutôt qu'à un outil de montage vidéo grand public</li>
 </ul>
 
 </div>
