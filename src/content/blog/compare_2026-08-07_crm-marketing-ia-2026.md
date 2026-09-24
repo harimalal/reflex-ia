@@ -312,6 +312,7 @@ keywords: ["meilleur crm ia 2026", "hubspot avis", "zoho crm avis", "activecampa
 <li><a href="/blog/productivite-collaboration-ia-2026/">Productivité & Collaboration IA 2026</a> — ClickUp, Notion ou Slack : les outils qui complètent votre stack CRM pour orchestrer les équipes.</li>
 <li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — construire soi-même le pipeline email → CRM avec Make plutôt que de dépendre uniquement de l'IA native du CRM choisi ici.</li>
 <li><a href="/blog/repondre-avis-google-make-automatique-2026/">Make pour répondre aux avis Google automatiquement (2026)</a> — automatiser la gestion de la réputation en ligne, un autre pan de la relation client que ce comparatif de CRM ne couvre pas.</li>
+<li><a href="/blog/analyser-sentiment-avis-clients-make-2026/">Analyser le sentiment de ses avis clients avec Make (2026)</a> — dégager des tendances dans les avis et le feedback client, en complément d'un CRM plutôt qu'à sa place.</li>
 </ul>
 
 </div>

@@ -419,6 +419,7 @@ keywords: [répondre avis google automatiquement, make avis clients, automatiser
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — un autre cas d'usage Make no-code orienté image de marque.</li>
 <li><a href="/blog/crm-marketing-ia-2026/">HubSpot, Zoho ou ActiveCampaign : quel CRM IA (2026) ?</a> — pour la gestion de la relation client au-delà de la seule réponse aux avis.</li>
 <li><a href="/blog/automatiser-comptabilite-freelance-make-2026/">Automatiser sa comptabilité freelance avec Make (2026)</a> — un autre pipeline Make avec le même principe de seuil de confiance et de validation humaine sur les cas sensibles.</li>
+<li><a href="/blog/analyser-sentiment-avis-clients-make-2026/">Analyser le sentiment de ses avis clients avec Make (2026)</a> — la brique complémentaire qui dégage les tendances plutôt que de répondre à chaque avis individuellement.</li>
 </ul>
 
 </div></div>
