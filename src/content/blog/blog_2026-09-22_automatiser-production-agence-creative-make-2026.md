@@ -395,6 +395,7 @@ Avant automatisation : statut suivi dans un tableur partagé mis à jour manuell
 <li><a href="/blog/n8n-vs-zapier-vs-make-guide-complet-2026/">n8n vs Zapier vs Make : le guide complet pour choisir (2026)</a> — pour comparer les trois orchestrateurs avant de choisir celui qui porte le pipeline de l'agence.</li>
 <li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make AI Agents : quelle autonomie, quels risques (2026)</a> — pour approfondir la question du seuil de validation humaine avant qu'un scénario ne priorise seul une révision ou un brief.</li>
 <li><a href="/blog/agents-creatifs-ia-canva-luma-kling-2026/">Outils créatifs IA 2026 : le match Canva, Luma Agents, Kling AI</a> — pour les outils de génération d'assets qui viennent alimenter la partie production de ce pipeline.</li>
+<li><a href="/blog/automatiser-livre-blanc-b2b-make-2026/">Automatiser la création d'un livre blanc B2B avec Make (2026)</a> — la même logique de pipeline de contenu Make, appliquée à un format long destiné à la génération de leads.</li>
 </ul>
 
 </div></div>
