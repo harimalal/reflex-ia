@@ -1,3 +1,15 @@
+# Canonicalisation host/scheme — évite que Google explore et logue des
+# variantes www / http comme "pages avec redirection" non indexées (audit
+# GSC du 22/09/2026 : 144 URLs, en grande partie des variantes www./http://
+# de pages qui existent déjà en https://reflex-ia.com/...).
+# Ne couvre que les requêtes qui atteignent CE projet Cloudflare Pages sous
+# ces hosts — si www.reflex-ia.com est un domaine personnalisé séparé qui ne
+# pointe pas ici, la redirection doit aussi être vérifiée côté Cloudflare
+# (Custom domains du projet Pages).
+https://www.reflex-ia.com/* https://reflex-ia.com/:splat 301
+http://reflex-ia.com/* https://reflex-ia.com/:splat 301
+http://www.reflex-ia.com/* https://reflex-ia.com/:splat 301
+
 /blog /tous-les-articles 301
 /blog/ /tous-les-articles 301
 /tutoriels /comparatifs 301
