@@ -40,18 +40,19 @@ const categoryGradientMap: Record<string, { gradient: string; color: string }> =
 
 const defaultCatStyle = { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' };
 
-// Une couleur distincte par valeur de `usage` (8 valeurs fixes, voir SKILL_BLOG_FACTORY.md)
-// pour l'en-tête coloré des cartes guides de la section "Les comparatifs les plus utiles".
-// Teintes assez soutenues pour rester lisibles en texte blanc.
-const usageColorMap: Record<string, string> = {
-  'Rédaction & SEO':              '#6C5CE7',
-  'Automatisation & agents':      '#E8590C',
-  'Prospection & CRM':            '#0F9D74',
-  'Productivité & organisation':  '#C98D00',
-  'Assistants IA':                '#6D4C41',
-  'Image & vidéo':                '#D6336C',
-  'Code & sites web':             '#2568B0',
-  'Voix & audio':                 '#0E8074',
+// Un dégradé + une couleur distincts par valeur de `usage` (8 valeurs fixes, voir
+// SKILL_BLOG_FACTORY.md) pour la zone d'en-tête des cartes guides — même langage
+// visuel que categoryGradientMap ci-dessus (dégradé 135deg + badge blanc arrondi
+// par-dessus, comme .hv2-une / .hv2-test-head plus bas sur cette page).
+const usageStyleMap: Record<string, { gradient: string; color: string }> = {
+  'Rédaction & SEO':              { gradient: 'linear-gradient(135deg, #6C5CE7 0%, #A89BFF 100%)', color: '#6C5CE7' },
+  'Automatisation & agents':      { gradient: 'linear-gradient(135deg, #FF6B35 0%, #FF9A5C 100%)', color: '#FF6B35' },
+  'Prospection & CRM':            { gradient: 'linear-gradient(135deg, #0F9D74 0%, #4FCDA0 100%)', color: '#0F9D74' },
+  'Productivité & organisation':  { gradient: 'linear-gradient(135deg, #FFC107 0%, #FFE066 100%)', color: '#C98D00' },
+  'Assistants IA':                { gradient: 'linear-gradient(135deg, #6D4C41 0%, #A58775 100%)', color: '#6D4C41' },
+  'Image & vidéo':                { gradient: 'linear-gradient(135deg, #E84393 0%, #FF7DC6 100%)', color: '#E84393' },
+  'Code & sites web':             { gradient: 'linear-gradient(135deg, #3B8BD4 0%, #6EB3F7 100%)', color: '#2568B0' },
+  'Voix & audio':                 { gradient: 'linear-gradient(135deg, #0E8074 0%, #4EC2B4 100%)', color: '#0E8074' },
 };
 
 // Domaine officiel des outils qui apparaissent dans le top 4 d'au moins un guide —
@@ -167,14 +168,18 @@ function extractTopTools(body: string, max = 4) {
 
 const guideCards = allPosts
   .filter(p => p.data.format === 'guide')
-  .map(p => ({
-    permalink: p.data.permalink,
-    sujet: p.data.sujet ?? p.data.title,
-    usage: p.data.usage ?? '',
-    color: usageColorMap[p.data.usage ?? ''] ?? defaultCatStyle.color,
-    toolCount: p.data.outils?.length ?? 0,
-    tools: extractTopTools(p.body, 4),
-  }));
+  .map(p => {
+    const style = usageStyleMap[p.data.usage ?? ''] ?? defaultCatStyle;
+    return {
+      permalink: p.data.permalink,
+      sujet: p.data.sujet ?? p.data.title,
+      usage: p.data.usage ?? '',
+      gradient: style.gradient,
+      color: style.color,
+      toolCount: p.data.outils?.length ?? 0,
+      tools: extractTopTools(p.body, 4),
+    };
+  });
 
 function fmtDate(d: Date | string) {
   return new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -738,33 +743,34 @@ const canonicalUrl = new URL('/', Astro.site).toString();
 
       {guideCards.map((g) => (
         <a href={`/blog/${g.permalink}/`} class="hv2-gcard">
-          <div class="hv2-gcard-head" style={`background:${g.color}`}>
-            <span class="hv2-gcard-usage">{g.usage}</span>
+          <div class="hv2-gcard-head" style={`background:${g.gradient}`}>
+            <span class="hv2-gcard-usage-badge" style={`color:${g.color}`}>{g.usage}</span>
           </div>
           <div class="hv2-gcard-body">
             <h3 class="hv2-gcard-t">{g.sujet}</h3>
-            <div class="hv2-gcard-rank">
-              {g.tools.map((t) => (
-                <div class="hv2-gcard-tool" title={t.name}>
-                  <span class="hv2-gcard-toolname">{t.name}</span>
-                  <span class="hv2-gcard-logowrap">
+            <div class="hv2-gcard-list">
+              {g.tools.map((t, i) => (
+                <div class="hv2-gcard-row">
+                  <span class="hv2-gcard-rowrank">{i + 1}</span>
+                  <span class="hv2-gcard-rowlogo">
                     {t.logo && (
                       <img
-                        class="hv2-gcard-logo-img"
+                        class="hv2-gcard-rowlogo-img"
                         src={t.logo}
                         alt={t.name}
                         loading="lazy"
-                        width="30"
-                        height="30"
+                        width="22"
+                        height="22"
                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
                       />
                     )}
                     <span
-                      class="hv2-gcard-logo-fallback"
+                      class="hv2-gcard-rowlogo-fallback"
                       style={`background:${t.color};display:${t.logo ? 'none' : 'flex'}`}
                     >{t.initials}</span>
                   </span>
-                  <span class="hv2-gcard-toolscore">{t.score}/20</span>
+                  <span class="hv2-gcard-rowname">{t.name}</span>
+                  <span class="hv2-gcard-rowscore">{t.score}/20</span>
                 </div>
               ))}
             </div>
@@ -1454,13 +1460,18 @@ const canonicalUrl = new URL('/', Astro.site).toString();
   border-color: #ded9f7;
   box-shadow: 0 10px 26px rgba(23, 20, 60, .08);
 }
-.hv2-gcard-head { padding: 13px 18px; }
-.hv2-gcard-usage {
-  font-size: 10.5px;
+.hv2-gcard-head { padding: 22px 18px; display: flex; align-items: center; justify-content: center; }
+.hv2-gcard-usage-badge {
+  display: inline-flex;
+  align-items: center;
+  background: #fff;
+  font-size: 10px;
   font-weight: 700;
-  letter-spacing: .04em;
+  letter-spacing: .03em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, .92);
+  padding: 7px 14px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(23, 20, 60, .12);
 }
 .hv2-gcard-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
 .hv2-gcard-t {
@@ -1471,42 +1482,38 @@ const canonicalUrl = new URL('/', Astro.site).toString();
   line-height: 1.3;
   margin-bottom: 14px;
 }
-.hv2-gcard-rank { display: flex; gap: 8px; margin-bottom: 12px; }
-.hv2-gcard-tool { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; min-width: 0; }
-.hv2-gcard-toolname {
-  font-size: 8.5px;
-  font-weight: 600;
-  color: var(--text-secondary);
-  max-width: 100%;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+.hv2-gcard-list { display: flex; flex-direction: column; gap: 9px; margin-bottom: 14px; }
+.hv2-gcard-row { display: flex; align-items: center; gap: 8px; }
+.hv2-gcard-rowrank {
+  flex-shrink: 0;
+  width: 14px;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-align: center;
 }
-.hv2-gcard-logowrap {
-  position: relative;
-  width: 30px;
-  height: 30px;
-}
-.hv2-gcard-logo-img {
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
+.hv2-gcard-rowlogo { position: relative; flex-shrink: 0; width: 22px; height: 22px; }
+.hv2-gcard-rowlogo-img {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
   border: 1px solid var(--border);
   background: #fff;
   object-fit: contain;
-  padding: 4px;
+  padding: 3px;
 }
-.hv2-gcard-logo-fallback {
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
+.hv2-gcard-rowlogo-fallback {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
   color: #fff;
-  font-size: 11px;
+  font-size: 8.5px;
   font-weight: 700;
   align-items: center;
   justify-content: center;
 }
-.hv2-gcard-toolscore { font-size: 9.5px; font-weight: 700; color: var(--ink); }
+.hv2-gcard-rowname { flex: 1; min-width: 0; font-size: 12px; font-weight: 600; color: var(--ink); line-height: 1.3; }
+.hv2-gcard-rowscore { flex-shrink: 0; font-size: 11.5px; font-weight: 700; color: var(--text-secondary); }
 .hv2-gcard-count { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 14px; flex: 1; }
 .hv2-gcard-link {
   display: inline-flex;
