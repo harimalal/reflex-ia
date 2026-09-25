@@ -617,6 +617,7 @@ keywords: [onboarding client ia, automatisation onboarding, notion make workflow
 <ul>
 <li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — la même architecture Notion + Make appliquée au suivi d'une cohorte plutôt qu'à l'onboarding client B2B.</li>
 <li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — la même logique Notion + Make appliquée au pipeline complet d'une agence, de l'intake du brief à la livraison finale.</li>
+<li><a href="/blog/notion-ai-onboarding-rh-nouveaux-employes-2026/">Notion AI : automatiser l'onboarding RH de vos employés (2026)</a> — la même architecture Notion + Make, appliquée cette fois à l'accueil d'un employé plutôt qu'à celui d'un client.</li>
 </ul>
 
 <footer class="article-footer">

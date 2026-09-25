@@ -535,6 +535,7 @@ keywords: [notion ai devis, suivi de devis automatisé, relance devis ia, notion
 <li><a href="/blog/onboarding-client-notion-make-ia-2026/">Automatiser l'onboarding client : Notion + Make (prix 2026)</a> — Ce qui se passe une fois le devis accepté et la mission qui démarre.</li>
 <li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — La même tension relance automatique / lien humain, appliquée au suivi pédagogique plutôt qu'au suivi commercial.</li>
 <li><a href="/blog/automatiser-comptabilite-freelance-make-2026/">Automatiser sa comptabilité freelance avec Make (2026)</a> — Encore plus loin dans la chaîne : catégoriser la dépense ou la recette une fois le devis devenu facture réglée.</li>
+<li><a href="/blog/notion-ai-onboarding-rh-nouveaux-employes-2026/">Notion AI : automatiser l'onboarding RH de vos employés (2026)</a> — Même duo Notion AI + Make et même logique de statut suivi/relancé, appliquée à l'intégration d'un employé plutôt qu'au cycle commercial.</li>
 </ul>
 
 </div></div>
