@@ -421,6 +421,7 @@ keywords: [relance commerciale ia, automatisation relance, make claude séquence
 <li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — Le pendant entrant de cette relance : transformer un email reçu en fiche CRM automatiquement</li>
 <li><a href="/blog/repondre-avis-google-make-automatique-2026/">Make pour répondre aux avis Google automatiquement (2026)</a> — Même logique de personnalisation IA validée par un humain, appliquée à la réputation plutôt qu'à la prospection</li>
 <li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — Même logique de séquence à paliers, appliquée au suivi post-devis plutôt qu'à la prospection à froid</li>
+<li><a href="/blog/automatiser-livre-blanc-b2b-make-2026/">Automatiser la création d'un livre blanc B2B avec Make (2026)</a> — Un autre usage du module Anthropic Claude natif de Make, appliqué à la production de contenu long plutôt qu'à la prospection</li>
 </ul>
 
 </div></div>
