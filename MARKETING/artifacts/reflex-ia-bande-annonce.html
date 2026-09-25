@@ -1,0 +1,410 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
+<title>Reflex IA — Bande-annonce</title>
+<style>
+  :root{
+    --bg:#FAFAF8; --ink:#1A1A1A; --ink-dim:#6b6560; --line:rgba(26,26,26,0.10);
+    --font-display:Georgia,'Iowan Old Style','Times New Roman',serif;
+    --font-ui:-apple-system,'Segoe UI',sans-serif;
+    --font-mono:ui-monospace,'SF Mono','Cascadia Mono','Roboto Mono',Consolas,monospace;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;margin:0;}
+  body{ background:var(--bg); color:var(--ink); font-family:var(--font-ui); -webkit-font-smoothing:antialiased; overflow:hidden; }
+  #viewport{ position:fixed; inset:0; overflow:hidden; }
+  #world{ position:absolute; top:0; left:0; width:2350px; height:1250px; transform-origin:0 0;
+    transition:transform .8s cubic-bezier(.3,1.3,.4,1); will-change:transform; }
+  svg#stage{ width:2350px; height:1250px; display:block; }
+
+  .tile rect.card{ transition:stroke .3s ease, stroke-width .3s ease; }
+  .tile{ transform-box:fill-box; transform-origin:center; transition:transform .4s cubic-bezier(.3,1.3,.4,1); }
+  .tile.focus{ transform:scale(1.04); }
+  .tile.focus rect.card{ stroke-width:2.5; }
+
+  #overlay-close{
+    position:fixed; inset:0; background:var(--bg); display:flex; flex-direction:column;
+    align-items:center; justify-content:center; gap:16px; opacity:0; pointer-events:none;
+    transition:opacity .8s ease; z-index:40;
+  }
+  #overlay-close.show{ opacity:1; pointer-events:auto; }
+  #overlay-close .logo{ font-family:var(--font-ui); font-weight:800; font-size:clamp(28px,4.4vw,44px); letter-spacing:-.01em; }
+  #overlay-close .logo .dot{ color:#FF6B35; }
+  #overlay-close .tag{ font-family:var(--font-display); font-style:italic; font-size:clamp(16px,2vw,22px); color:var(--ink-dim); }
+  #overlay-close .cta{ margin-top:8px; font-family:var(--font-mono); font-size:13px; color:#6C5CE7; text-decoration:none;
+    border-bottom:1px solid #6C5CE7; padding-bottom:2px; }
+
+  .chapter{ position:fixed; top:clamp(20px,4vw,40px); left:clamp(20px,4vw,40px); z-index:30;
+    font-family:var(--font-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-dim); }
+  .chapter b{ color:var(--ink); font-weight:700; }
+  .counter{ position:fixed; top:clamp(20px,4vw,40px); right:clamp(20px,4vw,40px); z-index:30;
+    font-family:var(--font-mono); font-size:11px; color:var(--ink-dim); letter-spacing:.05em; }
+  .counter .now{ color:#6C5CE7; font-weight:700; }
+
+  .caption{ position:fixed; left:0; right:0; bottom:56px; z-index:30; text-align:center; padding:0 24px; pointer-events:none; }
+  .caption p{ display:inline-block; max-width:56ch; margin:0; font-family:var(--font-display); font-size:clamp(16px,1.9vw,21px);
+    color:var(--ink); background:rgba(250,250,248,0.92); backdrop-filter:blur(6px);
+    padding:11px 22px; border-radius:999px; border:1px solid var(--line);
+    opacity:0; transform:translateY(6px); transition:opacity .35s ease .08s, transform .35s ease .08s; }
+  .caption p.show{ opacity:1; transform:translateY(0); }
+
+  .chrome{ position:fixed; left:0; right:0; bottom:18px; display:flex; align-items:center; justify-content:center; gap:6px; z-index:30; }
+  .dot{ width:5px; height:5px; border-radius:50%; background:rgba(26,26,26,0.18); border:none; padding:0; cursor:pointer; transition:background .25s, transform .25s; }
+  .dot.active{ background:#6C5CE7; transform:scale(1.7); }
+  .dot:focus-visible{ outline:2px solid #6C5CE7; outline-offset:3px; }
+  .navbtn{ position:fixed; top:0; bottom:0; width:16%; background:transparent; border:none; cursor:pointer; z-index:25; }
+  .navbtn.prevbtn{ left:0; } .navbtn.nextbtn{ right:0; }
+  .navbtn:focus-visible{ outline:2px solid #6C5CE7; outline-offset:-4px; }
+  .kbdhint{ position:fixed; bottom:88px; left:0; right:0; text-align:center; z-index:29;
+    font-family:var(--font-mono); font-size:11px; color:var(--ink-dim); letter-spacing:.06em; opacity:0; transition:opacity .6s ease .5s; }
+  .kbdhint.show{ opacity:.75; }
+
+  @media (prefers-reduced-motion: reduce){ *{ transition-duration:.001ms !important; animation-duration:.001ms !important; } }
+</style>
+
+<div id="viewport">
+  <div id="world">
+    <svg id="stage" viewBox="0 0 2350 1250" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M60 0 L0 0 0 60" fill="none" stroke="rgba(26,26,26,0.035)" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect x="0" y="0" width="2350" height="1250" fill="url(#grid)"/>
+
+      <!-- ROW 0 — TITRE + PILIERS -->
+      <g id="tile-r0-c0" class="tile">
+        <rect class="card" x="60" y="60" width="340" height="260" rx="14" fill="#111" stroke="#111"/>
+        <text x="230" y="168" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="34" fill="#fff">REFLEX<tspan fill="#FF6B35">·</tspan>IA</text>
+        <text x="230" y="200" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#c9c5bd">L'IA simple, pour tout le monde.</text>
+      </g>
+      <g id="tile-r0-c1" class="tile">
+        <rect class="card" x="430" y="60" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="430" y="60" width="340" height="6" fill="#6C5CE7"/>
+        <text x="454" y="102" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#6C5CE7">PILIER</text>
+        <text x="454" y="138" font-family="Georgia,serif" font-weight="700" font-size="24" fill="var(--ink)">Comparatifs</text>
+        <text x="454" y="168" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">8+ comparatifs terrain,</text>
+        <text x="454" y="188" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">pas des fiches recopiées</text>
+      </g>
+      <g id="tile-r0-c2" class="tile">
+        <rect class="card" x="800" y="60" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="800" y="60" width="340" height="6" fill="#00B388"/>
+        <text x="824" y="102" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#00B388">PILIER</text>
+        <text x="824" y="138" font-family="Georgia,serif" font-weight="700" font-size="24" fill="var(--ink)">Tutoriels</text>
+        <text x="824" y="168" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">Le mode d'emploi concret,</text>
+        <text x="824" y="188" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">pas la théorie</text>
+      </g>
+      <g id="tile-r0-c3" class="tile">
+        <rect class="card" x="1170" y="60" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1170" y="60" width="340" height="6" fill="#FF6B35"/>
+        <text x="1194" y="102" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#FF6B35">PILIER</text>
+        <text x="1194" y="138" font-family="Georgia,serif" font-weight="700" font-size="24" fill="var(--ink)">Automatisation</text>
+        <text x="1194" y="168" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">Make · Zapier · n8n</text>
+        <text x="1194" y="188" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">Clay &amp; prospection B2B</text>
+      </g>
+      <g id="tile-r0-c4" class="tile">
+        <rect class="card" x="1540" y="60" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1540" y="60" width="340" height="6" fill="#8D6E63"/>
+        <text x="1564" y="102" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#8D6E63">PILIER</text>
+        <text x="1564" y="138" font-family="Georgia,serif" font-weight="700" font-size="24" fill="var(--ink)">Systèmes IA</text>
+        <text x="1564" y="168" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">Agents, RAG,</text>
+        <text x="1564" y="188" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">workflows déployables</text>
+      </g>
+      <g id="tile-r0-c5" class="tile">
+        <rect class="card" x="1910" y="60" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1910" y="60" width="340" height="6" fill="#1a1a2e"/>
+        <text x="1934" y="102" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#1a1a2e">PILIER</text>
+        <text x="1934" y="138" font-family="Georgia,serif" font-weight="700" font-size="24" fill="var(--ink)">Claude Code</text>
+        <text x="1934" y="168" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">Build in public,</text>
+        <text x="1934" y="188" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">chantiers documentés</text>
+      </g>
+
+      <!-- ROW 1 — COMPARATIFS PHARES -->
+      <g id="tile-r1-c0" class="tile">
+        <rect class="card" x="60" y="350" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="60" y="350" width="340" height="6" fill="#6C5CE7"/>
+        <text x="84" y="392" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#6C5CE7">COMPARATIF</text>
+        <text x="84" y="424" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Comparatif LLM 2026</text>
+        <text x="84" y="450" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">13 modèles, benchmarks,</text>
+        <text x="84" y="470" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">coût réel, contexte</text>
+      </g>
+      <g id="tile-r1-c1" class="tile">
+        <rect class="card" x="430" y="350" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="430" y="350" width="340" height="6" fill="#6C5CE7"/>
+        <text x="454" y="392" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#6C5CE7">COMPARATIF</text>
+        <text x="454" y="424" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">ChatGPT vs Claude</text>
+        <text x="454" y="446" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">vs Gemini</text>
+        <text x="454" y="472" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">pour la rédaction de contenu</text>
+      </g>
+      <g id="tile-r1-c2" class="tile">
+        <rect class="card" x="800" y="350" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="800" y="350" width="340" height="6" fill="#6C5CE7"/>
+        <text x="824" y="392" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#6C5CE7">COMPARATIF</text>
+        <text x="824" y="424" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Notion vs Airtable</text>
+        <text x="824" y="446" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">vs Google Sheets</text>
+        <text x="824" y="472" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">le vrai coût caché</text>
+      </g>
+      <g id="tile-r1-c3" class="tile">
+        <rect class="card" x="1170" y="350" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1170" y="350" width="340" height="6" fill="#6C5CE7"/>
+        <text x="1194" y="392" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#6C5CE7">COMPARATIF</text>
+        <text x="1194" y="424" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Prompts vs Skills</text>
+        <text x="1194" y="446" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">vs Agents IA</text>
+        <text x="1194" y="472" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">quand utiliser chacun</text>
+      </g>
+      <g id="tile-r1-c4" class="tile">
+        <rect class="card" x="1540" y="350" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1540" y="350" width="340" height="6" fill="#6C5CE7"/>
+        <text x="1564" y="392" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#6C5CE7">COMPARATIF</text>
+        <text x="1564" y="424" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">OpenRouter vs Ollama</text>
+        <text x="1564" y="450" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">changer de modèle</text>
+        <text x="1564" y="470" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">à la volée</text>
+      </g>
+      <g id="tile-r1-c5" class="tile">
+        <rect class="card" x="1910" y="350" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1910" y="350" width="340" height="6" fill="#6C5CE7"/>
+        <text x="1934" y="392" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#6C5CE7">COMPARATIF</text>
+        <text x="1934" y="424" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Alternatives à Claude</text>
+        <text x="1934" y="450" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">le tour du marché,</text>
+        <text x="1934" y="470" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">2026</text>
+      </g>
+
+      <!-- ROW 2 — AUTOMATISATIONS & SYSTÈMES -->
+      <g id="tile-r2-c0" class="tile">
+        <rect class="card" x="60" y="640" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="60" y="640" width="340" height="6" fill="#FF6B35"/>
+        <text x="84" y="682" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#FF6B35">AUTOMATISATION</text>
+        <text x="84" y="714" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Clay + n8n</text>
+        <text x="84" y="740" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">pipeline leads, scoring,</text>
+        <text x="84" y="760" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">routing automatique</text>
+      </g>
+      <g id="tile-r2-c1" class="tile">
+        <rect class="card" x="430" y="640" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="430" y="640" width="340" height="6" fill="#FF6B35"/>
+        <text x="454" y="682" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#FF6B35">AUTOMATISATION</text>
+        <text x="454" y="714" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Apollo vs Clay</text>
+        <text x="454" y="736" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">vs Lemlist</text>
+        <text x="454" y="762" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">prospection B2B</text>
+      </g>
+      <g id="tile-r2-c2" class="tile">
+        <rect class="card" x="800" y="640" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="800" y="640" width="340" height="6" fill="#FF6B35"/>
+        <text x="824" y="682" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#FF6B35">AUTOMATISATION</text>
+        <text x="824" y="714" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Make + IA</text>
+        <text x="824" y="740" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">le workflow Gmail,</text>
+        <text x="824" y="760" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">pas à pas</text>
+      </g>
+      <g id="tile-r2-c3" class="tile">
+        <rect class="card" x="1170" y="640" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1170" y="640" width="340" height="6" fill="#FF6B35"/>
+        <text x="1194" y="682" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#FF6B35">AUTOMATISATION</text>
+        <text x="1194" y="714" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">5 automatisations IA</text>
+        <text x="1194" y="740" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">5h libérées</text>
+        <text x="1194" y="760" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">par semaine</text>
+      </g>
+      <g id="tile-r2-c4" class="tile">
+        <rect class="card" x="1540" y="640" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1540" y="640" width="340" height="6" fill="#1a1a2e"/>
+        <text x="1564" y="682" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#1a1a2e">CLAUDE CODE</text>
+        <text x="1564" y="714" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Maillage interne SEO</text>
+        <text x="1564" y="740" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">23 articles reliés</text>
+        <text x="1564" y="760" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">par une IA, en une nuit</text>
+      </g>
+      <g id="tile-r2-c5" class="tile">
+        <rect class="card" x="1910" y="640" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1910" y="640" width="340" height="6" fill="#1a1a2e"/>
+        <text x="1934" y="682" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#1a1a2e">CLAUDE CODE</text>
+        <text x="1934" y="714" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">Pipeline article</text>
+        <text x="1934" y="736" font-family="Georgia,serif" font-weight="700" font-size="19" fill="var(--ink)">5 minutes</text>
+        <text x="1934" y="762" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">SEO automatique</text>
+      </g>
+
+      <!-- ROW 3 — PRODUCTIVITÉ / À VENIR / POSTURE / STATS / CITATION / CTA -->
+      <g id="tile-r3-c0" class="tile">
+        <rect class="card" x="60" y="930" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="60" y="930" width="340" height="6" fill="#FFC107"/>
+        <text x="84" y="972" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#a6790a">PRODUCTIVITÉ</text>
+        <text x="84" y="1000" font-family="Georgia,serif" font-weight="700" font-size="17" fill="var(--ink)">Guide ChatGPT débutant</text>
+        <text x="84" y="1026" font-family="Georgia,serif" font-weight="700" font-size="17" fill="var(--ink)">Second cerveau IA</text>
+        <text x="84" y="1052" font-family="Georgia,serif" font-weight="700" font-size="17" fill="var(--ink)">10 prompts freelance</text>
+      </g>
+      <g id="tile-r3-c1" class="tile">
+        <rect class="card" x="430" y="930" width="340" height="260" rx="14" fill="#fbfaf7" stroke="#c9c3b8" stroke-width="1.5" stroke-dasharray="6,4"/>
+        <text x="454" y="972" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#8a8270">À VENIR</text>
+        <text x="454" y="1000" font-family="ui-monospace,monospace" font-size="13" fill="var(--ink)">RAG · Multi-agents</text>
+        <text x="454" y="1024" font-family="ui-monospace,monospace" font-size="13" fill="var(--ink)">Fine-tuning · LangChain</text>
+        <text x="454" y="1048" font-family="ui-monospace,monospace" font-size="13" fill="var(--ink)">Hallucinations IA</text>
+        <text x="454" y="1072" font-family="ui-monospace,monospace" font-size="13" fill="var(--ink)">Prompt engineering</text>
+      </g>
+      <g id="tile-r3-c2" class="tile">
+        <rect class="card" x="800" y="930" width="340" height="260" rx="14" fill="#fff8f0" stroke="#E0A100" stroke-width="1.5" stroke-dasharray="6,4"/>
+        <text x="824" y="972" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#a6790a">CE QU'ON NE FAIT PAS</text>
+        <text x="824" y="1002" font-family="Georgia,serif" font-size="14" fill="var(--ink)">— pas de buzzword</text>
+        <text x="824" y="1026" font-family="Georgia,serif" font-size="14" fill="var(--ink)">— pas de hype</text>
+        <text x="824" y="1050" font-family="Georgia,serif" font-size="14" fill="var(--ink)">— pas d'avis sponsorisé</text>
+        <text x="836" y="1070" font-family="Georgia,serif" font-size="14" fill="var(--ink)">déguisé en avis neutre</text>
+      </g>
+      <g id="tile-r3-c3" class="tile">
+        <rect class="card" x="1170" y="930" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <rect x="1170" y="930" width="340" height="6" fill="#00B388"/>
+        <text x="1194" y="972" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#00B388">RÉSULTATS</text>
+        <text x="1194" y="1016" font-family="Georgia,serif" font-weight="700" font-size="30" fill="var(--ink)" id="num-outils">0</text>
+        <text x="1194" y="1034" font-family="ui-monospace,monospace" font-size="11" fill="var(--ink-dim)">outils testés</text>
+        <text x="1194" y="1070" font-family="Georgia,serif" font-weight="700" font-size="26" fill="var(--ink)" id="num-abonnes">0</text>
+        <text x="1194" y="1088" font-family="ui-monospace,monospace" font-size="11" fill="var(--ink-dim)">abonnés newsletter</text>
+      </g>
+      <g id="tile-r3-c4" class="tile">
+        <rect class="card" x="1540" y="930" width="340" height="260" rx="14" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <text x="1564" y="990" font-family="Georgia,serif" font-style="italic" font-size="17" fill="var(--ink)">« Pas de buzzword.</text>
+        <text x="1564" y="1016" font-family="Georgia,serif" font-style="italic" font-size="17" fill="var(--ink)">Pas d'hype.</text>
+        <text x="1564" y="1042" font-family="Georgia,serif" font-style="italic" font-size="17" fill="var(--ink)">Juste du</text>
+        <text x="1564" y="1068" font-family="Georgia,serif" font-style="italic" font-size="17" fill="var(--ink)">pragmatisme. »</text>
+      </g>
+      <g id="tile-r3-c5" class="tile">
+        <rect class="card" x="1910" y="930" width="340" height="260" rx="14" fill="#111" stroke="#111"/>
+        <text x="2080" y="1044" text-anchor="middle" font-family="ui-monospace,monospace" font-size="15" fill="#fff">reflex-ia.com</text>
+        <text x="2080" y="1070" text-anchor="middle" font-family="ui-monospace,monospace" font-size="20" fill="#FF6B35">&#8594;</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<div id="overlay-close">
+  <div class="logo">REFLEX<span class="dot">·</span>IA</div>
+  <div class="tag">L'IA simple, pour tout le monde.</div>
+  <a class="cta" href="https://www.reflex-ia.com/" target="_blank" rel="noopener">reflex-ia.com →</a>
+</div>
+
+<div class="chapter">Étape <span id="ch-num">01</span> — <b id="ch-label">Reflex IA</b></div>
+<div class="counter"><span class="now" id="ct-now">01</span> / 13</div>
+<div class="caption"><p id="cap"></p></div>
+<button class="navbtn prevbtn" aria-label="Précédent"></button>
+<button class="navbtn nextbtn" aria-label="Suivant"></button>
+<nav class="chrome" aria-label="Navigation"></nav>
+<div class="kbdhint" id="hint">→ ou clic à droite pour avancer · ← pour revenir</div>
+
+<script>
+(function(){
+  var STEPS = [
+    { cam:{x:230,y:190,s:3.15}, focus:['tile-r0-c0'], chapter:'Reflex IA', cap:'Reflex IA.' },
+    { cam:{x:1155,y:625,s:0.49}, focus:[], chapter:'Vue d’ensemble', cap:'Quatre mois. Vingt-trois articles. Zéro remplissage.' },
+    { cam:{x:1155,y:190,s:0.85}, focus:['tile-r0-c1','tile-r0-c2','tile-r0-c3','tile-r0-c4','tile-r0-c5'],
+      chapter:'Les piliers', cap:'Cinq piliers. Un seul objectif : des résultats qu’on peut vraiment utiliser.' },
+    { cam:{x:230,y:480,s:1.9}, focus:['tile-r1-c0'], chapter:'Comparatifs', cap:'Treize modèles passés au crible, sans complaisance.' },
+    { cam:{x:1155,y:770,s:0.85}, focus:['tile-r2-c0','tile-r2-c1','tile-r2-c2','tile-r2-c3'],
+      chapter:'Automatisation', cap:'Clay. Make. Zapier. n8n. L’automatisation, sans le jargon.' },
+    { cam:{x:1710,y:770,s:1.9}, focus:['tile-r2-c4'], chapter:'Claude Code', cap:'Vingt-trois articles reliés par une IA, en une nuit.' },
+    { cam:{x:1155,y:480,s:0.85}, focus:['tile-r1-c1','tile-r1-c2','tile-r1-c3','tile-r1-c4','tile-r1-c5'],
+      chapter:'Comparatifs', cap:'ChatGPT, Claude, Gemini, Notion, Airtable — le vrai comparatif, pas la promesse.' },
+    { cam:{x:230,y:1060,s:1.7}, focus:['tile-r3-c0'], chapter:'Productivité', cap:'Pour débuter, sans se perdre.' },
+    { cam:{x:970,y:1060,s:1.85}, focus:['tile-r3-c2'], chapter:'Ce qu’on ne fait pas', cap:'Pas de buzzword. Pas de hype. Juste du pragmatisme.' },
+    { cam:{x:600,y:1060,s:1.7}, focus:['tile-r3-c1'], chapter:'À venir', cap:'Et la suite arrive déjà.' },
+    { cam:{x:1340,y:1060,s:1.85}, focus:['tile-r3-c3'], chapter:'Résultats', countUp:true, cap:'Cent dix outils testés. Quatre mille deux cents abonnés.' },
+    { cam:{x:1155,y:625,s:0.49}, focus:[], chapter:'Vue d’ensemble', cap:'Tout ça, sur un seul blog.' },
+    { cam:{x:2080,y:1060,s:2.15}, focus:['tile-r3-c5'], overlayClose:true, chapter:'Clôture', cap:'Reflex IA. L’IA simple, pour tout le monde.' }
+  ];
+
+  var world = document.getElementById('world');
+  var viewport = document.getElementById('viewport');
+  var overlayClose = document.getElementById('overlay-close');
+  var capEl = document.getElementById('cap');
+  var chNum = document.getElementById('ch-num');
+  var chLabel = document.getElementById('ch-label');
+  var ctNow = document.getElementById('ct-now');
+  var hint = document.getElementById('hint');
+  var chrome = document.querySelector('.chrome');
+  var allTiles = Array.prototype.slice.call(document.querySelectorAll('.tile'));
+
+  var total = STEPS.length;
+  var i = -1;
+  var countUpDone = false;
+
+  STEPS.forEach(function(_, idx){
+    var b = document.createElement('button');
+    b.className = 'dot';
+    b.setAttribute('aria-label', 'Aller à l’étape ' + (idx+1));
+    b.addEventListener('click', function(){ go(idx); });
+    chrome.appendChild(b);
+  });
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.dot'));
+
+  function pad(n){ return (n+1) < 10 ? '0' + (n+1) : '' + (n+1); }
+
+  function setCamera(cam){
+    var w = viewport.clientWidth, h = viewport.clientHeight;
+    var tx = w/2 - cam.x*cam.s;
+    var ty = h/2 - cam.y*cam.s;
+    world.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + cam.s + ')';
+  }
+
+  function runCountUp(){
+    if(countUpDone) return; countUpDone = true;
+    var elA = document.getElementById('num-outils');
+    var elB = document.getElementById('num-abonnes');
+    var start = null, dur = 1200;
+    function frame(ts){
+      if(!start) start = ts;
+      var p = Math.min(1, (ts-start)/dur);
+      var ease = 1 - Math.pow(1-p, 3);
+      elA.textContent = Math.round(110*ease) + '+';
+      elB.textContent = Math.round(4200*ease).toLocaleString('fr-FR') + '+';
+      if(p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function go(next){
+    next = Math.max(0, Math.min(total-1, next));
+    if(next === i) return;
+    i = next;
+    var step = STEPS[i];
+
+    setCamera(step.cam);
+
+    allTiles.forEach(function(t){
+      var on = step.focus.indexOf(t.id) !== -1;
+      t.classList.toggle('focus', on);
+    });
+
+    overlayClose.classList.toggle('show', !!step.overlayClose);
+
+    capEl.classList.remove('show');
+    window.clearTimeout(capEl._t);
+    capEl._t = window.setTimeout(function(){
+      capEl.textContent = step.cap;
+      capEl.classList.add('show');
+    }, 90);
+
+    chNum.textContent = pad(i);
+    chLabel.textContent = step.chapter;
+    ctNow.textContent = pad(i);
+    dots.forEach(function(d, idx){ d.classList.toggle('active', idx === i); });
+    hint.classList.toggle('show', i === 0);
+
+    if(step.countUp) setTimeout(runCountUp, 350);
+  }
+
+  document.querySelector('.prevbtn').addEventListener('click', function(){ go(i-1); });
+  document.querySelector('.nextbtn').addEventListener('click', function(){ go(i+1); });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown'){ e.preventDefault(); go(i+1); }
+    if(e.key === 'ArrowLeft' || e.key === 'PageUp'){ e.preventDefault(); go(i-1); }
+    if(e.key === 'Home'){ go(0); }
+    if(e.key === 'End'){ go(total-1); }
+  });
+
+  var touchX = null;
+  document.addEventListener('touchstart', function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  document.addEventListener('touchend', function(e){
+    if(touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if(Math.abs(dx) > 50){ dx < 0 ? go(i+1) : go(i-1); }
+    touchX = null;
+  }, {passive:true});
+
+  window.addEventListener('resize', function(){ if(i>=0) setCamera(STEPS[i].cam); });
+
+  go(0);
+})();
+</script>
+
+</body></html>

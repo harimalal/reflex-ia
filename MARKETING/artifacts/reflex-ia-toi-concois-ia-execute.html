@@ -1,0 +1,416 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
+<title>Reflex IA — Toi conçois, l'IA exécute</title>
+<style>
+  :root{
+    --bg:#FAFAF8;
+    --ink:#1A1A1A;
+    --ink-dim:#6b6560;
+    --line:rgba(26,26,26,0.10);
+    --toi:#FF6B35;
+    --toi-soft:rgba(255,107,53,0.10);
+    --ia:#6C5CE7;
+    --ia-soft:rgba(108,92,231,0.10);
+    --merge:#00B388;
+    --amber:#E0A100;
+    --font-display:Georgia,'Iowan Old Style','Times New Roman',serif;
+    --font-ui:-apple-system,'Segoe UI',sans-serif;
+    --font-mono:ui-monospace,'SF Mono','Cascadia Mono','Roboto Mono',Consolas,monospace;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;margin:0;}
+  body{
+    background:var(--bg); color:var(--ink); font-family:var(--font-ui);
+    -webkit-font-smoothing:antialiased; overflow:hidden;
+  }
+  #viewport{ position:fixed; inset:0; overflow:hidden; }
+  #world{
+    position:absolute; top:0; left:0; width:2500px; height:1100px;
+    transform-origin:0 0; transition:transform 1.15s cubic-bezier(.22,.61,.36,1);
+    will-change:transform;
+  }
+  svg#stage{ width:2500px; height:1100px; display:block; }
+
+  .grp-fade{ opacity:0; transform:translateY(10px); transform-box:fill-box; transform-origin:center;
+    transition:opacity .6s ease, transform .6s ease; }
+  .grp-fade.active{ opacity:1; transform:translateY(0); }
+  .draw{ stroke-dasharray:2600; stroke-dashoffset:2600; transition:stroke-dashoffset 1.7s cubic-bezier(.2,.7,.2,1); }
+  .draw.active{ stroke-dashoffset:0; }
+  .draw-s{ stroke-dasharray:200; stroke-dashoffset:200; transition:stroke-dashoffset .8s ease; }
+  .draw-s.active{ stroke-dashoffset:0; }
+  .pop{ opacity:0; transform:scale(.7); transform-box:fill-box; transform-origin:center;
+    transition:opacity .45s ease, transform .45s cubic-bezier(.34,1.4,.64,1); }
+  .pop.active{ opacity:1; transform:scale(1); }
+
+  .jitter{ animation:jit 3.4s ease-in-out infinite; }
+  .jitter:nth-child(2n){ animation-duration:4.1s; animation-delay:.3s; }
+  .jitter:nth-child(3n){ animation-duration:3.7s; animation-delay:.6s; }
+  @keyframes jit{ 0%,100%{ transform:translateY(0) rotate(0deg); } 50%{ transform:translateY(-4px) rotate(2deg); } }
+
+  /* ── overlays ── */
+  #overlay-open{
+    position:fixed; inset:0; display:flex; align-items:center; justify-content:center;
+    flex-direction:column; text-align:center; pointer-events:none; padding:24px;
+    opacity:0; transition:opacity .8s ease;
+  }
+  #overlay-open.show{ opacity:1; }
+  #overlay-open .word{ font-family:var(--font-display); font-style:italic; font-weight:400;
+    font-size:clamp(26px,4.4vw,52px); color:var(--ink); text-wrap:balance; max-width:16ch; line-height:1.25; }
+  #overlay-open .word b{ font-style:normal; font-weight:700; }
+  #overlay-open .word .t1{ color:var(--toi); }
+  #overlay-open .word .t2{ color:var(--ia); }
+
+  #overlay-close{
+    position:fixed; inset:0; background:var(--bg); display:flex; flex-direction:column;
+    align-items:center; justify-content:center; gap:18px; opacity:0; pointer-events:none;
+    transition:opacity 1s ease; z-index:40;
+  }
+  #overlay-close.show{ opacity:1; pointer-events:auto; }
+  #overlay-close .logo{ font-family:var(--font-ui); font-weight:800; font-size:clamp(26px,4vw,40px); letter-spacing:-.01em; }
+  #overlay-close .logo .dot{ color:var(--toi); }
+  #overlay-close .tag{ font-family:var(--font-display); font-style:italic; font-size:clamp(16px,2vw,22px); color:var(--ink-dim); }
+  #overlay-close .cta{ margin-top:10px; font-family:var(--font-mono); font-size:13px; color:var(--ia); text-decoration:none;
+    border-bottom:1px solid var(--ia); padding-bottom:2px; }
+
+  /* ── chrome ── */
+  .chapter{
+    position:fixed; top:clamp(20px,4vw,40px); left:clamp(20px,4vw,40px); z-index:30;
+    font-family:var(--font-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-dim);
+  }
+  .chapter b{ color:var(--ink); font-weight:700; }
+  .counter{
+    position:fixed; top:clamp(20px,4vw,40px); right:clamp(20px,4vw,40px); z-index:30;
+    font-family:var(--font-mono); font-size:11px; color:var(--ink-dim); letter-spacing:.05em;
+  }
+  .counter .now{ color:var(--ia); font-weight:700; }
+
+  .caption{
+    position:fixed; left:0; right:0; bottom:56px; z-index:30; text-align:center; padding:0 24px;
+    pointer-events:none;
+  }
+  .caption p{
+    display:inline-block; max-width:56ch; margin:0; font-family:var(--font-display); font-size:clamp(15px,1.7vw,19px);
+    color:var(--ink); background:rgba(250,250,248,0.9); backdrop-filter:blur(6px);
+    padding:10px 20px; border-radius:999px; border:1px solid var(--line);
+    opacity:0; transform:translateY(6px); transition:opacity .5s ease .15s, transform .5s ease .15s;
+  }
+  .caption p.show{ opacity:1; transform:translateY(0); }
+
+  .chrome{ position:fixed; left:0; right:0; bottom:18px; display:flex; align-items:center; justify-content:center; gap:7px; z-index:30; }
+  .dot{ width:5px; height:5px; border-radius:50%; background:rgba(26,26,26,0.18); border:none; padding:0; cursor:pointer; transition:background .25s, transform .25s; }
+  .dot.active{ background:var(--ia); transform:scale(1.7); }
+  .dot:focus-visible{ outline:2px solid var(--ia); outline-offset:3px; }
+  .navbtn{ position:fixed; top:0; bottom:0; width:16%; background:transparent; border:none; cursor:pointer; z-index:25; }
+  .navbtn.prevbtn{ left:0; } .navbtn.nextbtn{ right:0; }
+  .navbtn:focus-visible{ outline:2px solid var(--ia); outline-offset:-4px; }
+  .kbdhint{
+    position:fixed; bottom:88px; left:0; right:0; text-align:center; z-index:29;
+    font-family:var(--font-mono); font-size:11px; color:var(--ink-dim); letter-spacing:.06em;
+    opacity:0; transition:opacity .6s ease .9s;
+  }
+  .kbdhint.show{ opacity:.75; }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ transition-duration:.001ms !important; animation-duration:.001ms !important; }
+  }
+</style>
+
+<div id="viewport">
+  <div id="world">
+    <svg id="stage" viewBox="0 0 2500 1100" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M60 0 L0 0 0 60" fill="none" stroke="rgba(26,26,26,0.035)" stroke-width="1"/>
+        </pattern>
+        <linearGradient id="mergeGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#FF6B35"/>
+          <stop offset="100%" stop-color="#6C5CE7"/>
+        </linearGradient>
+      </defs>
+      <rect x="0" y="0" width="2500" height="1100" fill="url(#grid)"/>
+
+      <!-- rails -->
+      <path id="rail-toi" class="draw" d="M100,260 L630,260 Q655,260 680,570 Q705,260 730,260 L1030,260 Q1055,260 1080,570 Q1105,260 1130,260 L1430,260 Q1455,260 1480,570 Q1505,260 1530,260 L1830,260 Q1855,260 1880,570 Q1905,260 1930,260 L2150,260 Q2175,260 2200,570 L2320,570" fill="none" stroke="var(--toi)" stroke-width="3"/>
+      <path id="rail-ia" class="draw" d="M100,880 L630,880 Q655,880 680,570 Q705,880 730,880 L1030,880 Q1055,880 1080,570 Q1105,880 1130,880 L1430,880 Q1455,880 1480,570 Q1505,880 1530,880 L1830,880 Q1855,880 1880,570 Q1905,880 1930,880 L2150,880 Q2175,880 2200,570 L2320,570" fill="none" stroke="var(--ia)" stroke-width="3"/>
+      <path id="rail-merge" class="draw-s" d="M2200,570 L2320,570" stroke="url(#mergeGrad)" stroke-width="6" stroke-linecap="round"/>
+
+      <text x="100" y="230" class="grp-fade" id="lbl-toi" font-family="Georgia,serif" font-style="italic" font-size="26" fill="var(--toi)">toi</text>
+      <text x="100" y="920" class="grp-fade" id="lbl-ia" font-family="Georgia,serif" font-style="italic" font-size="26" fill="var(--ia)">l'ia</text>
+
+      <!-- bruit cluster (on IA rail) -->
+      <g id="grp-bruit">
+        <g class="grp-fade jitter" style="transition-delay:.05s"><rect x="230" y="800" width="42" height="42" rx="6" fill="var(--ia-soft)" stroke="var(--ia)" stroke-width="1.2"/><text x="251" y="826" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" fill="var(--ia)">AI</text></g>
+        <g class="grp-fade jitter" style="transition-delay:.12s"><circle cx="330" cy="790" r="22" fill="var(--ia-soft)" stroke="var(--ia)" stroke-width="1.2"/><text x="330" y="795" text-anchor="middle" font-size="9" font-family="ui-monospace,monospace" fill="var(--ia)">HYPE</text></g>
+        <g class="grp-fade jitter" style="transition-delay:.18s"><rect x="380" y="840" width="46" height="30" rx="15" fill="var(--ia-soft)" stroke="var(--ia)" stroke-width="1.2"/><text x="403" y="859" text-anchor="middle" font-size="9" font-family="ui-monospace,monospace" fill="var(--ia)">buzz</text></g>
+        <g class="grp-fade jitter" style="transition-delay:.24s"><rect x="270" y="900" width="38" height="38" rx="8" fill="var(--ia-soft)" stroke="var(--ia)" stroke-width="1.2"/><text x="289" y="923" text-anchor="middle" font-size="9" font-family="ui-monospace,monospace" fill="var(--ia)">v2</text></g>
+        <g class="grp-fade jitter" style="transition-delay:.3s"><circle cx="365" cy="925" r="18" fill="var(--ia-soft)" stroke="var(--ia)" stroke-width="1.2"/><text x="365" y="929" text-anchor="middle" font-size="8" font-family="ui-monospace,monospace" fill="var(--ia)">NEW</text></g>
+        <g class="grp-fade jitter" style="transition-delay:.36s"><rect x="205" y="860" width="34" height="34" rx="17" fill="var(--ia-soft)" stroke="var(--ia)" stroke-width="1.2"/></g>
+        <g class="grp-fade jitter" style="transition-delay:.42s"><rect x="420" y="785" width="30" height="30" rx="6" fill="var(--ia-soft)" stroke="var(--ia)" stroke-width="1.2"/></g>
+        <text x="325" y="965" text-anchor="middle" class="grp-fade" style="transition-delay:.5s" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">le bruit</text>
+      </g>
+
+      <!-- conception icon (on TOI rail) -->
+      <g id="grp-conception">
+        <circle cx="320" cy="230" r="30" fill="var(--toi-soft)" stroke="var(--toi)" stroke-width="1.6" class="pop" style="transition-delay:.1s"/>
+        <path d="M320,205 L320,225 M300,230 L316,230 M324,230 L340,230 M308,212 L318,222 M332,222 L322,212" class="draw-s" stroke="var(--toi)" stroke-width="2" stroke-linecap="round" style="transition-delay:.25s"/>
+        <text x="320" y="285" text-anchor="middle" class="grp-fade" style="transition-delay:.4s" font-family="ui-monospace,monospace" font-size="12" fill="var(--ink-dim)">la conception</text>
+      </g>
+
+      <!-- STATION 1 — Comparatifs -->
+      <g id="station-1">
+        <g id="s1-plate" class="grp-fade">
+        <rect x="560" y="500" width="240" height="140" rx="10" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <text x="680" y="528" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="var(--ink-dim)">COMPARATIFS</text>
+        </g>
+        <g id="s1-detail">
+          <rect x="590" y="545" width="180" height="16" rx="4" fill="var(--merge)" opacity=".18" class="pop" style="transition-delay:.05s"/>
+          <rect x="590" y="545" width="180" height="16" rx="4" fill="none" stroke="var(--merge)" stroke-width="1.2" class="pop" style="transition-delay:.05s"/>
+          <rect x="590" y="568" width="130" height="16" rx="4" fill="none" stroke="var(--ink-dim)" stroke-width="1" opacity=".5" class="pop" style="transition-delay:.16s"/>
+          <rect x="590" y="591" width="95" height="16" rx="4" fill="none" stroke="var(--ink-dim)" stroke-width="1" opacity=".5" class="pop" style="transition-delay:.27s"/>
+          <text x="775" y="557" text-anchor="end" font-size="10" font-family="ui-monospace,monospace" fill="var(--merge)" class="pop" style="transition-delay:.38s">#1</text>
+        </g>
+      </g>
+
+      <!-- STATION 2 — Tutoriels -->
+      <g id="station-2">
+        <g id="s2-plate" class="grp-fade">
+        <rect x="960" y="500" width="240" height="140" rx="10" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <text x="1080" y="528" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="var(--ink-dim)">TUTORIELS</text>
+        </g>
+        <g id="s2-detail">
+          <rect x="995" y="547" width="14" height="14" rx="3" fill="none" stroke="var(--merge)" stroke-width="1.4" class="pop" style="transition-delay:.05s"/>
+          <path d="M998,554 L1001,558 L1006,549" class="draw-s" stroke="var(--merge)" stroke-width="1.6" fill="none" stroke-linecap="round" style="transition-delay:.2s"/>
+          <rect x="1017" y="548" width="140" height="12" rx="3" fill="var(--ink-dim)" opacity=".25" class="pop" style="transition-delay:.1s"/>
+          <rect x="995" y="573" width="14" height="14" rx="3" fill="none" stroke="var(--merge)" stroke-width="1.4" class="pop" style="transition-delay:.2s"/>
+          <path d="M998,580 L1001,584 L1006,575" class="draw-s" stroke="var(--merge)" stroke-width="1.6" fill="none" stroke-linecap="round" style="transition-delay:.35s"/>
+          <rect x="1017" y="574" width="140" height="12" rx="3" fill="var(--ink-dim)" opacity=".25" class="pop" style="transition-delay:.25s"/>
+          <rect x="995" y="599" width="14" height="14" rx="3" fill="none" stroke="var(--merge)" stroke-width="1.4" class="pop" style="transition-delay:.35s"/>
+          <path d="M998,606 L1001,610 L1006,601" class="draw-s" stroke="var(--merge)" stroke-width="1.6" fill="none" stroke-linecap="round" style="transition-delay:.5s"/>
+          <rect x="1017" y="600" width="110" height="12" rx="3" fill="var(--ink-dim)" opacity=".25" class="pop" style="transition-delay:.4s"/>
+        </g>
+      </g>
+
+      <!-- STATION 3 — Automatisations -->
+      <g id="station-3">
+        <g id="s3-plate" class="grp-fade">
+        <rect x="1360" y="500" width="240" height="140" rx="10" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <text x="1480" y="528" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="var(--ink-dim)">AUTOMATISATIONS &amp; SYSTÈMES</text>
+        </g>
+        <g id="s3-detail">
+          <circle cx="1410" cy="580" r="16" fill="var(--merge)" opacity=".15" stroke="var(--merge)" stroke-width="1.4" class="pop" style="transition-delay:.05s"/>
+          <path d="M1426,580 L1458,580" class="draw-s" stroke="var(--merge)" stroke-width="1.6" style="transition-delay:.2s"/>
+          <circle cx="1470" cy="580" r="16" fill="var(--merge)" opacity=".15" stroke="var(--merge)" stroke-width="1.4" class="pop" style="transition-delay:.35s"/>
+          <path d="M1486,580 L1518,580" class="draw-s" stroke="var(--merge)" stroke-width="1.6" style="transition-delay:.5s"/>
+          <circle cx="1530" cy="580" r="16" fill="var(--merge)" opacity=".15" stroke="var(--merge)" stroke-width="1.4" class="pop" style="transition-delay:.65s"/>
+        </g>
+      </g>
+
+      <!-- STATION 4 — Recommandations -->
+      <g id="station-4">
+        <g id="s4-plate" class="grp-fade">
+        <rect x="1760" y="500" width="240" height="140" rx="10" fill="#fff" stroke="var(--line)" stroke-width="1.5"/>
+        <text x="1880" y="528" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="var(--ink-dim)">RECOMMANDATIONS</text>
+        </g>
+        <g id="s4-detail">
+          <rect x="1790" y="555" width="58" height="26" rx="13" fill="none" stroke="var(--ink-dim)" stroke-width="1.2" opacity=".6" class="pop" style="transition-delay:.05s"/>
+          <text x="1819" y="572" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" fill="var(--ink-dim)" class="pop" style="transition-delay:.05s">Freelance</text>
+          <rect x="1852" y="552" width="56" height="32" rx="16" fill="var(--merge)" opacity=".16" stroke="var(--merge)" stroke-width="1.6" class="pop" style="transition-delay:.22s"/>
+          <text x="1880" y="572" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" font-weight="700" fill="var(--merge)" class="pop" style="transition-delay:.22s">Équipe</text>
+          <rect x="1912" y="555" width="68" height="26" rx="13" fill="none" stroke="var(--ink-dim)" stroke-width="1.2" opacity=".6" class="pop" style="transition-delay:.4s"/>
+          <text x="1946" y="572" text-anchor="middle" font-size="10" font-family="ui-monospace,monospace" fill="var(--ink-dim)" class="pop" style="transition-delay:.4s">Entreprise</text>
+        </g>
+      </g>
+
+      <!-- STOP PANEL -->
+      <g id="grp-stop" transform="rotate(-2 2020 110)">
+        <g id="stop-plate" class="grp-fade">
+        <rect x="1900" y="40" width="240" height="140" rx="8" fill="#fff8f0" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="6,4"/>
+        <text x="2020" y="66" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1" fill="var(--amber)">CE QU'ON NE FAIT PAS</text>
+        </g>
+        <text x="1925" y="95" class="pop" style="transition-delay:.1s" font-family="Georgia,serif" font-size="13" fill="var(--ink)">— pas de buzzword</text>
+        <text x="1925" y="120" class="pop" style="transition-delay:.25s" font-family="Georgia,serif" font-size="13" fill="var(--ink)">— pas de hype</text>
+        <text x="1925" y="145" class="pop" style="transition-delay:.4s" font-family="Georgia,serif" font-size="13" fill="var(--ink)">— pas d'avis sponsorisé</text>
+        <text x="1937" y="163" class="pop" style="transition-delay:.5s" font-family="Georgia,serif" font-size="13" fill="var(--ink)">déguisé en avis neutre</text>
+      </g>
+
+      <!-- GARE FINALE -->
+      <g id="grp-final">
+        <rect x="2150" y="440" width="150" height="120" rx="10" fill="#fff" stroke="var(--toi)" stroke-width="1.5" class="grp-fade" id="fin-plate" style="transition-delay:0s"/>
+        <text x="2225" y="480" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="30" fill="var(--toi)" id="num-outils">0</text>
+        <text x="2225" y="500" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="var(--ink-dim)">outils testés</text>
+
+        <rect x="2150" y="580" width="150" height="120" rx="10" fill="#fff" stroke="var(--ia)" stroke-width="1.5" class="grp-fade" id="fin-plate2" style="transition-delay:.1s"/>
+        <text x="2225" y="620" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="26" fill="var(--ia)" id="num-abonnes">0</text>
+        <text x="2225" y="642" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="var(--ink-dim)">abonnés newsletter</text>
+
+        <circle cx="2260" cy="595" r="4" fill="var(--merge)" class="grp-fade" id="live-dot" style="transition-delay:.3s"/>
+        <text x="2330" y="580" font-family="ui-monospace,monospace" font-size="10" fill="var(--ink-dim)" class="grp-fade" style="transition-delay:.3s">mis à jour chaque semaine</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<div id="overlay-open">
+  <p class="word"><span class="t1">Toi</span> à la conception. <b><span class="t2">L'IA</span></b>, toute l'exécution.</p>
+</div>
+
+<div id="overlay-close">
+  <div class="logo">REFLEX<span class="dot">·</span>IA</div>
+  <div class="tag">L'IA simple, pour tout le monde.</div>
+  <a class="cta" href="https://www.reflex-ia.com/" target="_blank" rel="noopener">reflex-ia.com →</a>
+</div>
+
+<div class="chapter">Étape <span id="ch-num">01</span> — <b id="ch-label">Ouverture</b></div>
+<div class="counter"><span class="now" id="ct-now">01</span> / 14</div>
+<div class="caption"><p id="cap"></p></div>
+<button class="navbtn prevbtn" aria-label="Précédent"></button>
+<button class="navbtn nextbtn" aria-label="Suivant"></button>
+<nav class="chrome" aria-label="Navigation"></nav>
+<div class="kbdhint" id="hint">→ ou clic à droite pour avancer · ← pour revenir</div>
+
+<script>
+(function(){
+  var STEPS = [
+    { cam:{x:450,y:570,s:0.55}, act:['rail-toi','rail-ia','lbl-toi','lbl-ia'], overlayOpen:true,
+      chapter:'Ouverture', cap:"Reflex IA part d'une idée simple. Toi à la conception, l'IA à l'exécution." },
+    { cam:{x:325,y:880,s:2.0}, act:['grp-bruit'],
+      chapter:'Le bruit', cap:"L'IA va vite. Les opportunités sont énormes. Mais avec elle, le bruit aussi." },
+    { cam:{x:320,y:255,s:2.0}, act:['grp-conception'],
+      chapter:'La conception', cap:"Toi, tu conçois. Tu imagines, tu crées, tu décides. Ça, on ne veut pas te l'enlever." },
+    { cam:{x:680,y:570,s:1.15}, act:['s1-plate'],
+      chapter:'Comparatifs', cap:'Première gare : les comparatifs terrain.' },
+    { cam:{x:680,y:565,s:2.2}, act:['s1-plate','s1-detail'],
+      chapter:'Comparatifs', cap:'Cent dix outils testés et plus, pas des fiches techniques recopiées.' },
+    { cam:{x:1080,y:570,s:1.15}, act:['s2-plate'],
+      chapter:'Tutoriels', cap:'Deuxième gare : les tutoriels.' },
+    { cam:{x:1080,y:565,s:2.2}, act:['s2-plate','s2-detail'],
+      chapter:'Tutoriels', cap:'Le mode d’emploi concret, pas la théorie.' },
+    { cam:{x:1480,y:570,s:1.15}, act:['s3-plate'],
+      chapter:'Automatisations', cap:'Troisième gare : les automatisations et les systèmes.' },
+    { cam:{x:1480,y:565,s:2.2}, act:['s3-plate','s3-detail'],
+      chapter:'Automatisations', cap:'Ceux qu’on peut vraiment déployer. Pas de concepts flous.' },
+    { cam:{x:1880,y:570,s:1.15}, act:['s4-plate'],
+      chapter:'Recommandations', cap:'Dernière gare : la recommandation par profil.' },
+    { cam:{x:1880,y:565,s:2.2}, act:['s4-plate','s4-detail'],
+      chapter:'Recommandations', cap:'Pas le même besoin pour un freelance et pour une équipe.' },
+    { cam:{x:2020,y:110,s:1.55}, act:['stop-plate'],
+      chapter:'Ce qu’on ne fait pas', cap:'Et ce qu’on ne fait pas : pas de buzzword, pas de hype, pas d’avis sponsorisé déguisé en avis neutre.' },
+    { cam:{x:2280,y:600,s:0.85}, act:['fin-plate','fin-plate2','live-dot'], countUp:true,
+      chapter:'Le résultat', cap:'Résultat : une communauté de plus de quatre mille deux cents personnes qui gagnent du temps chaque semaine.' },
+    { cam:{x:1250,y:570,s:0.24}, act:[], overlayClose:true,
+      chapter:'Clôture', cap:"L'IA simple, pour tout le monde. Bienvenue chez Reflex IA." }
+  ];
+
+  var world = document.getElementById('world');
+  var viewport = document.getElementById('viewport');
+  var overlayOpen = document.getElementById('overlay-open');
+  var overlayClose = document.getElementById('overlay-close');
+  var capEl = document.getElementById('cap');
+  var chNum = document.getElementById('ch-num');
+  var chLabel = document.getElementById('ch-label');
+  var ctNow = document.getElementById('ct-now');
+  var hint = document.getElementById('hint');
+  var chrome = document.querySelector('.chrome');
+  var allGroupIds = ['rail-toi','rail-ia','lbl-toi','lbl-ia','grp-bruit','grp-conception',
+    's1-plate','s1-detail','s2-plate','s2-detail','s3-plate','s3-detail','s4-plate','s4-detail',
+    'stop-plate','fin-plate','fin-plate2','live-dot'];
+
+  var total = STEPS.length;
+  var i = -1;
+  var countUpDone = false;
+
+  STEPS.forEach(function(_, idx){
+    var b = document.createElement('button');
+    b.className = 'dot';
+    b.setAttribute('aria-label', 'Aller à l’étape ' + (idx+1));
+    b.addEventListener('click', function(){ go(idx); });
+    chrome.appendChild(b);
+  });
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.dot'));
+
+  function pad(n){ return (n+1) < 10 ? '0' + (n+1) : '' + (n+1); }
+
+  function setCamera(cam){
+    var w = viewport.clientWidth, h = viewport.clientHeight;
+    var tx = w/2 - cam.x*cam.s;
+    var ty = h/2 - cam.y*cam.s;
+    world.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + cam.s + ')';
+  }
+
+  function runCountUp(){
+    if(countUpDone) return; countUpDone = true;
+    var elA = document.getElementById('num-outils');
+    var elB = document.getElementById('num-abonnes');
+    var start = null, dur = 1300;
+    function frame(ts){
+      if(!start) start = ts;
+      var p = Math.min(1, (ts-start)/dur);
+      var ease = 1 - Math.pow(1-p, 3);
+      var a = Math.round(110 * ease);
+      var b = Math.round(4200 * ease);
+      elA.textContent = a + '+';
+      elB.textContent = b.toLocaleString('fr-FR') + '+';
+      if(p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function go(next){
+    next = Math.max(0, Math.min(total-1, next));
+    if(next === i) return;
+    i = next;
+    var step = STEPS[i];
+
+    setCamera(step.cam);
+
+    allGroupIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if(!el) return;
+      var on = step.act.indexOf(id) !== -1;
+      el.classList.toggle('active', on);
+    });
+
+    overlayOpen.classList.toggle('show', !!step.overlayOpen);
+    overlayClose.classList.toggle('show', !!step.overlayClose);
+
+    capEl.classList.remove('show');
+    window.clearTimeout(capEl._t);
+    capEl._t = window.setTimeout(function(){
+      capEl.textContent = step.cap;
+      capEl.classList.add('show');
+    }, 120);
+
+    chNum.textContent = pad(i);
+    chLabel.textContent = step.chapter;
+    ctNow.textContent = pad(i);
+    dots.forEach(function(d, idx){ d.classList.toggle('active', idx === i); });
+    hint.classList.toggle('show', i === 0);
+
+    if(step.countUp) setTimeout(runCountUp, 500);
+  }
+
+  document.querySelector('.prevbtn').addEventListener('click', function(){ go(i-1); });
+  document.querySelector('.nextbtn').addEventListener('click', function(){ go(i+1); });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown'){ e.preventDefault(); go(i+1); }
+    if(e.key === 'ArrowLeft' || e.key === 'PageUp'){ e.preventDefault(); go(i-1); }
+    if(e.key === 'Home'){ go(0); }
+    if(e.key === 'End'){ go(total-1); }
+  });
+
+  var touchX = null;
+  document.addEventListener('touchstart', function(e){ touchX = e.touches[0].clientX; }, {passive:true});
+  document.addEventListener('touchend', function(e){
+    if(touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if(Math.abs(dx) > 50){ dx < 0 ? go(i+1) : go(i-1); }
+    touchX = null;
+  }, {passive:true});
+
+  window.addEventListener('resize', function(){ if(i>=0) setCamera(STEPS[i].cam); });
+
+  go(0);
+})();
+</script>
+
+</body></html>

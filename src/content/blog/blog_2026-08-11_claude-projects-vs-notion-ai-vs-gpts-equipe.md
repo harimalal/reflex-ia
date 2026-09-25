@@ -473,6 +473,7 @@ keywords: ["claude projects équipe", "notion ai mémoire partagée", "gpts pers
 <li><a href="/blog/chatgpt-vs-claude-vs-gemini-redaction-contenu/">ChatGPT vs Claude vs Gemini : rédaction 2026</a> — comparatif orienté qualité de rédaction, pas collaboration</li>
 <li><a href="/blog/taskade-vs-notion-workspace-ia-2026/">Taskade vs Notion : quel workspace IA choisir en 2026</a> — pour les équipes qui hésitent entre Notion et une alternative tout-en-un</li>
 <li><a href="/blog/reporting-seo-automatise-semrush-make-claude/">Reporting SEO automatisé : Semrush + Make + Claude (2026)</a> — un exemple concret d'usage de Claude en contexte d'équipe</li>
+<li><a href="/blog/notion-ai-bibliotheque-contrats-freelance-2026/">Notion AI : bibliothèque de contrats freelance (2026)</a> — un cas d'usage individuel où Notion AI personnalise des documents plutôt que de les co-rédiger en équipe</li>
 </ul>
 
 </div>

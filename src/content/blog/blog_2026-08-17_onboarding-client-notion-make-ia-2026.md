@@ -526,6 +526,8 @@ keywords: [onboarding client ia, automatisation onboarding, notion make workflow
 <li><a href="/blog/reporting-seo-automatise-semrush-make-claude/">Reporting SEO automatisé : Semrush + Make + Claude (2026)</a> — Autre usage Make + Claude si tu gères du SEO pour tes clients</li>
 <li><a href="/blog/notion-ai-calendrier-editorial-automatise-2026/">Notion AI : automatiser son calendrier éditorial (2026)</a> — Même duo Notion + Make, appliqué cette fois à la planification de contenu plutôt qu'à l'accueil client</li>
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — Make appliqué cette fois à la création de visuels plutôt qu'à l'accueil client</li>
+<li><a href="/blog/notion-ai-bibliotheque-contrats-freelance-2026/">Notion AI : bibliothèque de contrats freelance (2026)</a> — Ce qui doit être prêt avant même l'onboarding : le contrat signé et les CGV envoyées au bon client</li>
+<li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — Ce qui précède l'onboarding : suivre le devis envoyé et le relancer jusqu'à la signature</li>
 </ul>
 
 </div></div>
@@ -610,6 +612,13 @@ keywords: [onboarding client ia, automatisation onboarding, notion make workflow
   ]
 }
 </script>
+
+<h2>Articles liés</h2>
+<ul>
+<li><a href="/blog/automatiser-programme-coaching-make-2026/">Make pour automatiser un programme de coaching (2026)</a> — la même architecture Notion + Make appliquée au suivi d'une cohorte plutôt qu'à l'onboarding client B2B.</li>
+<li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — la même logique Notion + Make appliquée au pipeline complet d'une agence, de l'intake du brief à la livraison finale.</li>
+<li><a href="/blog/notion-ai-onboarding-rh-nouveaux-employes-2026/">Notion AI : automatiser l'onboarding RH de vos employés (2026)</a> — la même architecture Notion + Make, appliquée cette fois à l'accueil d'un employé plutôt qu'à celui d'un client.</li>
+</ul>
 
 <footer class="article-footer">
 <div class="container">

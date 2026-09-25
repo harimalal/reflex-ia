@@ -518,6 +518,9 @@ keywords: [shorts automatisés ia, opus clip 2026, quso vidyo ai, munch ai, repu
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n 2026 : lequel choisir pour automatiser ?</a> — Pour structurer ton pipeline de distribution automatisée au-delà du repurposing</li>
 <li><a href="/blog/automatiser-meta-descriptions-writesonic-make/">Writesonic + Make : 100 meta descriptions SEO en 30 min</a> — Complémentaire pour les créateurs qui produisent aussi du contenu écrit</li>
 <li><a href="/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows/">5 automatisations IA pour libérer 5h par semaine</a> — Vue d'ensemble sur les automatisations à fort impact pour les créateurs de contenu</li>
+<li><a href="/blog/descript-vs-capcut-montage-video-ia/">Descript vs CapCut : quel outil de montage vidéo IA ?</a> — pour monter la vidéo source avant de la repartir en clips avec Opus Clip ou Quso</li>
+<li><a href="/blog/runway-vs-kling-vs-veo3-generation-video-ia/">Runway vs Kling vs Veo 3 : quel générateur vidéo IA (2026) ?</a> — pour générer une vidéo source par IA quand il n'existe pas encore de contenu long à repartir en shorts</li>
+<li><a href="/blog/descript-vs-riverside-podcastle-podcast-ia/">Descript vs Riverside vs Podcastle : quelle suite IA podcast ?</a> — pour produire l'épisode long à repartir ensuite en clips courts avec Opus Clip ou Quso</li>
 </ul>
 
 </div>

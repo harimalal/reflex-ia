@@ -424,6 +424,7 @@ keywords: ["voiceflow vs botpress", "botpress self-hosting", "voiceflow nlu", "f
 <li><a href="/blog/taskade-vs-notion-workspace-ia-2026/">Taskade vs Notion : quel workspace IA choisir en 2026</a> — un autre comparatif structuré autour de l'architecture produit plutôt que du seul feature-check</li>
 <li><a href="/blog/agents-ia-business-en-ligne-2026/">Sintra AI vs Lindy AI vs GoHighLevel : agents IA 2026</a> — pour comparer des agents IA orientés business plutôt que framework de construction</li>
 <li><a href="/blog/copy-ai-vs-jasper-publicites-2026/">Copy.ai vs Jasper : le match publicités 2026</a> — même méthode de comparatif direct à deux outils, appliquée au copywriting IA</li>
+<li><a href="/blog/automatiser-community-management-make-2026/">Automatiser son community management avec Make (2026)</a> — pour la modération et l'animation d'une communauté Discord plutôt que le support client, avec Make et MEE6 en alternative aux plateformes d'agent conversationnel.</li>
 </ul>
 
 </div>

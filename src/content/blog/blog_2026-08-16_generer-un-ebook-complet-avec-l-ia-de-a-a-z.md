@@ -543,6 +543,7 @@ keywords: [ebook ia, chatgpt ebook, canva ebook, jasper ebook, designrr avis, cr
 <li><a href="/blog/copywriting-ia-jasper-copyai-writesonic-comparatif-2026/">Copywriting IA 2026 : Jasper, Copy.ai ou Writesonic ?</a> — si l'ebook n'est qu'une brique d'une stratégie de contenu plus large.</li>
 <li><a href="/blog/guide-complet-pour-bien-demarrer-avec-chatgpt-debutant/">Guide complet pour bien démarrer avec ChatGPT</a> — la base si tu pars du duo accessible ChatGPT + Canva.</li>
 <li><a href="/blog/claude-projects-vs-notion-ai-vs-gpts-equipe/">Claude Projects vs Notion AI vs GPTs en équipe</a> — pour structurer un ebook long dans un espace de travail dédié.</li>
+<li><a href="/blog/automatiser-livre-blanc-b2b-make-2026/">Automatiser la création d'un livre blanc B2B avec Make (2026)</a> — le même défi de production longue, avec un pipeline Make plutôt que le duo Jasper + Designrr.</li>
 </ul>
 
 </div>

@@ -405,6 +405,7 @@ keywords: [agent ia autonome, crewai, autogpt, agentgpt, lead generation ia, pro
 <li><a href="/blog/waterfall-enrichment-clay-match-email-90-pourcent/">Waterfall Enrichment avec Clay : 40% à 90% de match email</a> — La méthode pour des emails vérifiés</li>
 <li><a href="/blog/clay-n8n-pipeline-leads-scoring-routing-automatique/">Clay + n8n : pipeline de leads scoring et routing</a> — L'alternative pipeline à l'agent autonome</li>
 <li><a href="/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas/">Automatiser avec Make et l'IA : workflow pas à pas</a> — Pour orchestrer l'envoi sans coder</li>
+<li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make AI Agents : quelle autonomie, quels risques (2026) ?</a> — même question d'autonomie posée sur le module d'agents no-code de Make, avec les incidents documentés d'agents qui ont agi sans permission</li>
 </ul>
 
 </div>

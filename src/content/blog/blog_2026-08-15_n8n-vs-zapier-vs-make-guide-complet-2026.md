@@ -609,6 +609,7 @@ n8n a la communauté la plus technique — son forum officiel et GitHub sont peu
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n 2026 : comparatif détaillé</a> — Analyse approfondie du duel Make vs n8n : pricing crédits vs exécutions, agents IA, RGPD, verdict par usage.</li>
 <li><a href="/blog/zapier-debutant-premiere-automatisation/">Zapier débutant 2026 : votre premier Zap en 15 minutes</a> — Guide pas à pas pour créer votre première automatisation Zapier, avec les 7 Zaps les plus utiles pour démarrer.</li>
 <li><a href="/blog/reporting-seo-automatise-semrush-make-claude/">Reporting SEO automatisé avec Semrush + Make + Claude</a> — Pipeline concret d'automatisation de reporting SEO en utilisant Make comme orchestrateur central.</li>
+<li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — un cas d'usage concret de Make comme orchestrateur, appliqué au pipeline brief → production → livraison d'une agence.</li>
 </ul>
 
 </div></div>
