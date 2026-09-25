@@ -377,6 +377,7 @@ keywords: [make tri cv, automatiser recrutement ia, présélection candidats ia,
 <li><a href="/blog/n8n-vs-zapier-vs-make-guide-complet-2026/">n8n vs Zapier vs Make : quel outil d'automatisation choisir (2026) ?</a> — utile si le volume de recrutement grandit au point d'envisager une alternative technique à Make.</li>
 <li><a href="/blog/automatiser-la-prospection-linkedin-avec-l-ia-et-sales-navigator/">Clay vs Sales Navigator : quelle prospection LinkedIn (2026) ?</a> — même logique d'enrichissement de profils via IA, appliquée au sourcing de candidats sur LinkedIn plutôt qu'à la présélection de CV entrants.</li>
 <li><a href="/blog/onboarding-client-notion-make-ia-2026/">Automatiser l'onboarding client avec Notion, Make et l'IA (2026)</a> — pour la suite du parcours une fois un candidat recruté et transformé en collaborateur à intégrer.</li>
+<li><a href="/blog/notion-ai-onboarding-rh-nouveaux-employes-2026/">Notion AI : automatiser l'onboarding RH de vos employés (2026)</a> — l'étape juste après ce tri de CV : intégrer le candidat retenu une fois le contrat signé.</li>
 </ul>
 
 </div></div>
