@@ -54,16 +54,113 @@ const usageColorMap: Record<string, string> = {
   'Voix & audio':                 '#0E8074',
 };
 
-// Extrait les N premiers outils du vrai tableau de classement d'un guide (logo + initiales),
-// dans l'ordre où ils apparaissent — le tableau est toujours trié par score décroissant
-// (règle SKILL_COMPARATIF_FACTORY.md). Aucune donnée inventée : c'est le même contenu que
-// celui affiché dans l'article, juste la mini-preview.
+// Domaine officiel des outils qui apparaissent dans le top 4 d'au moins un guide —
+// sert uniquement à charger leur vrai logo via un service de logo-par-domaine
+// (le navigateur du visiteur charge l'image, on ne l'héberge pas nous-mêmes).
+// Un outil absent de cette liste retombe sur le badge coloré à initiales existant.
+const toolDomainMap: Record<string, string> = {
+  'ActiveCampaign': 'activecampaign.com',
+  'AdCreative.ai': 'adcreative.ai',
+  'AdMakeAI': 'admakeai.com',
+  'Adobe Firefly': 'adobe.com',
+  'Airtable': 'airtable.com',
+  'Argil': 'argil.ai',
+  "Beatoven.ai": 'beatoven.ai',
+  'Botpress': 'botpress.com',
+  'Canva Magic Studio': 'canva.com',
+  'CapCut': 'capcut.com',
+  'Captions': 'captions.ai',
+  'Carouselli': 'carouselli.app',
+  'Chatbase': 'chatbase.co',
+  'Claude Code': 'claude.com',
+  'Claude Opus 4.6': 'claude.com',
+  'Clay': 'clay.com',
+  'ClickFunnels': 'clickfunnels.com',
+  'ClickUp': 'clickup.com',
+  'ContentDrips': 'contentdrips.com',
+  'Copy.ai': 'copy.ai',
+  'Creatify': 'creatify.ai',
+  'Creatopy (The Brief)': 'creatopy.com',
+  'Cursor': 'cursor.com',
+  'Descript': 'descript.com',
+  'Dify': 'dify.ai',
+  'ElevenLabs': 'elevenlabs.io',
+  'ElevenLabs Music': 'elevenlabs.io',
+  'Fathom': 'fathom.video',
+  'Fellow': 'fellow.app',
+  'Firebase': 'firebase.google.com',
+  'Fireflies.ai': 'fireflies.ai',
+  'Flowise': 'flowiseai.com',
+  'GPT-5.2': 'openai.com',
+  'Gemini 3.1 Pro': 'google.com',
+  'GitHub Copilot': 'github.com',
+  'GoHighLevel': 'gohighlevel.com',
+  'GoHighLevel AI Employee': 'gohighlevel.com',
+  'Grain': 'grain.com',
+  'Grok 4': 'x.ai',
+  'Gumloop': 'gumloop.com',
+  'HeyGen': 'heygen.com',
+  'HubSpot': 'hubspot.com',
+  'Jasper AI': 'jasper.ai',
+  'Kartra': 'kartra.com',
+  'Kling AI 3.0': 'klingai.com',
+  'Leonardo.ai': 'leonardo.ai',
+  "Let's Enhance": 'letsenhance.io',
+  'Lindy AI': 'lindy.ai',
+  'Luma AI Agents': 'lumalabs.ai',
+  'Make': 'make.com',
+  'Manus AI': 'manus.im',
+  'ManyChat': 'manychat.com',
+  'Midjourney': 'midjourney.com',
+  'Monday.com': 'monday.com',
+  'MongoDB Atlas': 'mongodb.com',
+  'Murf AI': 'murf.ai',
+  'NeuronWriter': 'neuronwriter.com',
+  'Notion': 'notion.so',
+  'Play.ht': 'play.ht',
+  'PostNitro': 'postnitro.ai',
+  'Predis.ai': 'predis.ai',
+  'Recraft': 'recraft.ai',
+  'Relay.app': 'relay.app',
+  'Runway ML': 'runwayml.com',
+  'SE Ranking': 'seranking.com',
+  'Salesforce': 'salesforce.com',
+  'Semrush': 'semrush.com',
+  'Sintra AI': 'sintra.ai',
+  'Slack': 'slack.com',
+  'Soundraw': 'soundraw.io',
+  'Speechify': 'speechify.com',
+  'Suno': 'suno.com',
+  'Supabase': 'supabase.com',
+  'Surfer SEO': 'surferseo.com',
+  'Systeme.io': 'systeme.io',
+  'TextCortex': 'textcortex.com',
+  'Topaz Gigapixel AI': 'topazlabs.com',
+  'Upscayl': 'upscayl.org',
+  'VanceAI': 'vanceai.com',
+  'Voiceflow': 'voiceflow.com',
+  'Windsurf (Codeium)': 'windsurf.com',
+  'Writesonic': 'writesonic.com',
+  'Zoho CRM': 'zoho.com',
+  'n8n': 'n8n.io',
+};
+
+function logoUrl(name: string) {
+  const domain = toolDomainMap[name];
+  return domain ? `https://logo.clearbit.com/${domain}?size=64` : null;
+}
+
+// Extrait les 4 premiers outils du vrai tableau de classement d'un guide — logo,
+// nom et score /20 —, dans l'ordre où le tableau les affiche (règle
+// SKILL_COMPARATIF_FACTORY.md : trié par score décroissant). Regex scopée à
+// une seule ligne <tr> pour ne jamais associer le score d'un outil à un autre.
+// Aucune donnée inventée : c'est le même contenu que celui affiché dans l'article.
 function extractTopTools(body: string, max = 4) {
-  const re = /<div class="cmp-logo" style="background:(#[0-9A-Fa-f]{3,8});">([^<]*)<\/div><div><div class="cmp-tool-name-text">([^<]+)<\/div>/g;
-  const tools: { color: string; initials: string; name: string }[] = [];
+  const re = /<tr class="cmp-rank-\d+">[\s\S]*?<div class="cmp-logo" style="background:(#[0-9A-Fa-f]{3,8});">([^<]*)<\/div><div><div class="cmp-tool-name-text">([^<]+)<\/div>[\s\S]*?<strong>(\d+)(?:\/20)?<\/strong>/g;
+  const tools: { color: string; initials: string; name: string; score: string; logo: string | null }[] = [];
   let m: RegExpExecArray | null;
   while (tools.length < max && (m = re.exec(body))) {
-    tools.push({ color: m[1], initials: m[2], name: m[3] });
+    tools.push({ color: m[1], initials: m[2], name: m[3], score: m[4], logo: logoUrl(m[3]) });
   }
   return tools;
 }
@@ -647,10 +744,27 @@ const canonicalUrl = new URL('/', Astro.site).toString();
           <div class="hv2-gcard-body">
             <h3 class="hv2-gcard-t">{g.sujet}</h3>
             <div class="hv2-gcard-rank">
-              {g.tools.map((t, i) => (
+              {g.tools.map((t) => (
                 <div class="hv2-gcard-tool" title={t.name}>
-                  <span class="hv2-gcard-rankno" style={`background:${g.color}`}>{i + 1}</span>
-                  <span class="hv2-gcard-logo" style={`background:${t.color}`}>{t.initials}</span>
+                  <span class="hv2-gcard-toolname">{t.name}</span>
+                  <span class="hv2-gcard-logowrap">
+                    {t.logo && (
+                      <img
+                        class="hv2-gcard-logo-img"
+                        src={t.logo}
+                        alt={t.name}
+                        loading="lazy"
+                        width="30"
+                        height="30"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                      />
+                    )}
+                    <span
+                      class="hv2-gcard-logo-fallback"
+                      style={`background:${t.color};display:${t.logo ? 'none' : 'flex'}`}
+                    >{t.initials}</span>
+                  </span>
+                  <span class="hv2-gcard-toolscore">{t.score}/20</span>
                 </div>
               ))}
             </div>
@@ -1357,30 +1471,42 @@ const canonicalUrl = new URL('/', Astro.site).toString();
   line-height: 1.3;
   margin-bottom: 14px;
 }
-.hv2-gcard-rank { display: flex; gap: 10px; margin-bottom: 12px; }
-.hv2-gcard-tool { display: flex; flex-direction: column; align-items: center; gap: 5px; }
-.hv2-gcard-rankno {
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  color: #fff;
-  font-size: 9px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.hv2-gcard-rank { display: flex; gap: 8px; margin-bottom: 12px; }
+.hv2-gcard-tool { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; min-width: 0; }
+.hv2-gcard-toolname {
+  font-size: 8.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
-.hv2-gcard-logo {
+.hv2-gcard-logowrap {
+  position: relative;
+  width: 30px;
+  height: 30px;
+}
+.hv2-gcard-logo-img {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+  object-fit: contain;
+  padding: 4px;
+}
+.hv2-gcard-logo-fallback {
   width: 30px;
   height: 30px;
   border-radius: 8px;
   color: #fff;
   font-size: 11px;
   font-weight: 700;
-  display: flex;
   align-items: center;
   justify-content: center;
 }
+.hv2-gcard-toolscore { font-size: 9.5px; font-weight: 700; color: var(--ink); }
 .hv2-gcard-count { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 14px; flex: 1; }
 .hv2-gcard-link {
   display: inline-flex;
