@@ -417,6 +417,7 @@ Bonjour, je m'appelle Karim Belhaj, je suis responsable digital chez Atelier Nov
 <li><a href="/blog/analyser-sentiment-avis-clients-make-2026/">Analyser le sentiment de ses avis clients avec Make (2026)</a> — la même architecture de classification IA, appliquée aux avis clients plutôt qu'aux emails entrants.</li>
 <li><a href="/blog/automatiser-reporting-client-make-2026/">Automatiser son reporting client avec Make (2026)</a> — la même logique de collecte automatisée par Make, appliquée aux métriques de performance plutôt qu'aux contacts commerciaux.</li>
 <li><a href="/blog/automatiser-comptabilite-freelance-make-2026/">Automatiser sa comptabilité freelance avec Make (2026)</a> — la même logique de capture par email, appliquée aux reçus comptables plutôt qu'aux contacts commerciaux.</li>
+<li><a href="/blog/automatiser-suivi-candidatures-make-2026/">Automatiser le suivi des candidatures avec Make (2026)</a> — le même principe de déclenchement sur changement de statut, appliqué au recrutement plutôt qu'au CRM commercial.</li>
 </ul>
 
 </div></div>
