@@ -503,6 +503,7 @@ keywords: [notion ai onboarding rh, automatiser onboarding employés, intégrati
 <li><a href="/blog/notion-ai-suivi-relance-devis-automatise-2026/">Notion AI : suivi et relance de devis (2026)</a> — Même logique de statut suivi et relance automatique, appliquée au cycle commercial.</li>
 <li><a href="/blog/notion-ai-calendrier-editorial-automatise-2026/">Notion AI : automatiser son calendrier éditorial (2026)</a> — Un autre cas d'usage Notion AI + Make pour structurer un processus récurrent d'équipe.</li>
 <li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make AI Agents : quelle autonomie, quels risques (2026)</a> — Pourquoi garder un point de validation humaine sur un pipeline qui provisionne des comptes automatiquement.</li>
+<li><a href="/blog/automatiser-suivi-candidatures-make-2026/">Automatiser le suivi des candidatures avec Make (2026)</a> — L'étape juste avant celle-ci : suivre et relancer chaque candidature avant même la signature du contrat.</li>
 </ul>
 
 </div></div>

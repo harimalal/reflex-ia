@@ -398,6 +398,7 @@ keywords: [make ai agents, agent ia autonome, ia agentique 2026, automatisation 
 <li><a href="/blog/automatiser-veille-technologique-make-2026/">Automatiser sa veille technologique avec Make (2026)</a> — la même question de validation humaine posée pour un scénario qui priorise seul une information de veille avant diffusion.</li>
 <li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — la même limite de validation humaine posée sur l'approbation d'un livrable créatif, que Make peut notifier mais jamais décider seul.</li>
 <li><a href="/blog/notion-ai-onboarding-rh-nouveaux-employes-2026/">Notion AI : automatiser l'onboarding RH de vos employés (2026)</a> — la même question de point d'arrêt humain, posée cette fois sur le provisionnement automatique de comptes pour un nouvel employé.</li>
+<li><a href="/blog/automatiser-suivi-candidatures-make-2026/">Automatiser le suivi des candidatures avec Make (2026)</a> — pourquoi la relance d'un candidat externe reste une action déclenchée sur statut plutôt qu'une décision prise seule par une IA.</li>
 </ul>
 
 </div></div>

@@ -506,6 +506,7 @@ keywords: [notion ai calendrier éditorial, automatiser planification éditorial
 <li><a href="/blog/notion-ai-vs-memai-obsidian-pkm-2026/">Notion AI, Mem.ai ou Obsidian : quel PKM choisir en 2026 ?</a> — Si le calendrier éditorial n'est qu'une partie de ton système de notes plus large</li>
 <li><a href="/blog/notion-ai-proposition-commerciale-pandadoc-2026/">Notion AI peut-il remplacer un logiciel de proposition commerciale ?</a> — Un autre cas où Notion AI structure très bien mais ne remplace pas un outil dédié sur la dernière étape</li>
 <li><a href="/blog/notion-ai-onboarding-rh-nouveaux-employes-2026/">Notion AI : automatiser l'onboarding RH de vos employés (2026)</a> — Même duo Notion AI + Make pour structurer un processus récurrent d'équipe, appliqué cette fois à l'intégration RH</li>
+<li><a href="/blog/automatiser-newsletter-make-2026/">Automatiser sa newsletter avec Make (2026)</a> — La brique de production en aval du calendrier éditorial : collecte, brouillon IA et envoi vers Beehiiv ou Mailchimp</li>
 </ul>
 
 </div></div>

@@ -539,7 +539,7 @@ keywords: ["content marketing ia", "jasper", "contents.com", "automatisation con
   </tbody>
 </table>
 
-<p>Une fois ton contenu produit, encore faut-il le distribuer sans y passer tes journées : <a href="https://reflex-ia.com/blog/poster-automatiquement-linkedin-rss-ia-make-tutoriel">notre pipeline RSS + IA + Make pour poster automatiquement sur LinkedIn</a> branche directement sur ce système. Si tu construis ton pipeline custom avec Make, <a href="https://reflex-ia.com/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas">ce tutoriel pas à pas</a> pose les fondations techniques. Et pour la partie recherche/sourcing en amont, <a href="https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt">automatiser sa veille concurrentielle</a> alimente ce même pipeline avec des angles de contenu.</p>
+<p>Une fois ton contenu produit, encore faut-il le distribuer sans y passer tes journées : <a href="https://reflex-ia.com/blog/poster-automatiquement-linkedin-rss-ia-make-tutoriel">notre pipeline RSS + IA + Make pour poster automatiquement sur LinkedIn</a> branche directement sur ce système. Si tu construis ton pipeline custom avec Make, <a href="https://reflex-ia.com/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas">ce tutoriel pas à pas</a> pose les fondations techniques. Et pour la partie recherche/sourcing en amont, <a href="https://reflex-ia.com/blog/automatiser-veille-concurrentielle-make-chatgpt">automatiser sa veille concurrentielle</a> alimente ce même pipeline avec des angles de contenu. Si ce pipeline doit alimenter une newsletter plutôt qu'un blog, <a href="/blog/automatiser-newsletter-make-2026/">ce tutoriel Make dédié à la newsletter</a> détaille la même logique collecte → brouillon IA → relecture → envoi.</p>
 
 </div>
 </div>
