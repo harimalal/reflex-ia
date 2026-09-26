@@ -317,6 +317,7 @@ Vous faites tourner des modèles en local ou vous restez sur le cloud ? Curieux 
 <h2>Articles liés</h2>
 <ul>
 <li><a href="/blog/automatiser-veille-technologique-make-2026/">Automatiser sa veille technologique avec Make (2026)</a> — le même module RSS de Make, utilisé ici pour collecter une veille technologique plutôt que pour alimenter des publications LinkedIn.</li>
+<li><a href="/blog/automatiser-newsletter-make-2026/">Automatiser sa newsletter avec Make (2026)</a> — le même module RSS de Make, cette fois pour alimenter le brouillon d'une newsletter plutôt qu'une publication LinkedIn.</li>
 </ul>
 </div></div>
 
