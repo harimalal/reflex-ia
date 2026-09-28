@@ -307,6 +307,7 @@ keywords: ["meilleure base de donnees ia", "supabase vs firebase", "mongodb atla
 <li><a href="/blog/notion-vs-airtable-vs-google-sheets-donnees-2026/">Notion, Airtable ou Sheets : le vrai coût caché</a> — le détail des coûts cachés d'un tableur no-code avant de passer à un vrai backend.</li>
 <li><a href="/blog/article-nocode-lowcode-comparatif/">Bubble, Webflow ou Adalo : 13 plateformes no-code testées</a> — pour choisir le builder à brancher derrière votre base de données.</li>
 <li><a href="/blog/dify-n8n-flowise-agents-ia-autonomes-2026/">Dify, n8n ou Flowise : quelle plateforme d'agents IA choisir</a> — pour connecter vos agents IA directement à votre base.</li>
+<li><a href="/blog/agent-ia-rag-make-pme-2026/">Créer un agent IA RAG avec Make pour sa PME (2026)</a> — pgvector sur Supabase comme alternative à Pinecone pour la base vectorielle d'une architecture RAG.</li>
 </ul>
 
 </div>

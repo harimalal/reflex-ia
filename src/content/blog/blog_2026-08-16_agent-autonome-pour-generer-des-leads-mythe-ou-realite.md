@@ -406,6 +406,7 @@ keywords: [agent ia autonome, crewai, autogpt, agentgpt, lead generation ia, pro
 <li><a href="/blog/clay-n8n-pipeline-leads-scoring-routing-automatique/">Clay + n8n : pipeline de leads scoring et routing</a> — L'alternative pipeline à l'agent autonome</li>
 <li><a href="/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas/">Automatiser avec Make et l'IA : workflow pas à pas</a> — Pour orchestrer l'envoi sans coder</li>
 <li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make AI Agents : quelle autonomie, quels risques (2026) ?</a> — même question d'autonomie posée sur le module d'agents no-code de Make, avec les incidents documentés d'agents qui ont agi sans permission</li>
+<li><a href="/blog/agent-ia-rag-make-pme-2026/">Créer un agent IA RAG avec Make pour sa PME (2026)</a> — la même logique d'agent appliquée à une base de connaissances interne plutôt qu'à la génération de leads</li>
 </ul>
 
 </div>

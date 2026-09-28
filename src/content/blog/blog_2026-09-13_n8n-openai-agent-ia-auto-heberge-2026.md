@@ -341,6 +341,7 @@ keywords: [n8n agent ia, n8n openai, agent ia auto-hébergé, n8n ai agent, cons
 <li><a href="/blog/n8n-vs-zapier-vs-make-guide-complet-2026/">n8n vs Zapier vs Make : le guide pour choisir en 2026</a> — Vue d'ensemble des 3 outils avec calcul de coût par profil</li>
 <li><a href="/blog/clay-n8n-pipeline-leads-scoring-routing-automatique/">Clay + n8n : pipeline de lead scoring (architecture 2026)</a> — Un autre exemple d'architecture n8n orientée données, pour la prospection</li>
 <li><a href="/blog/agent-autonome-pour-generer-des-leads-mythe-ou-realite/">CrewAI, AutoGPT ou AgentGPT : quel agent IA pour leads ?</a> — Comparatif des frameworks d'agents autonomes dédiés, en alternative à n8n</li>
+<li><a href="/blog/agent-ia-rag-make-pme-2026/">Créer un agent IA RAG avec Make pour sa PME (2026)</a> — La même architecture d'agent connecté aux données internes, avec Make comme orchestrateur plutôt que n8n</li>
 </ul>
 
 </div>
