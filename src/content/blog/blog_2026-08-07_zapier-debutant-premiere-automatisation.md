@@ -421,6 +421,7 @@ keywords: [zapier débutant, premier zap, zapier gratuit, automatisation no-code
 <li><a href="/blog/automatiser-avec-make-et-ia-workflow-pas-a-pas/">Automatiser avec Make et l'IA : le workflow Gmail pas à pas</a> — Guide pratique pour construire un workflow Make avec une étape IA intégrée</li>
 <li><a href="/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows/">5 automatisations IA pour libérer 5h par semaine</a> — Les workflows les plus rentables à déployer en priorité</li>
 <li><a href="/blog/automatiser-veille-concurrentielle-make-chatgpt/">Automatiser la veille concurrentielle avec Make et ChatGPT</a> — Pipeline de veille marché qui s'applique aussi avec Zapier</li>
+<li><a href="/blog/automatiser-transcription-appels-zapier-2026/">Automatiser la transcription d'appels avec Zapier (2026)</a> — Un cas concret de Zap à 2 étapes, sans bot intrusif dans la réunion</li>
 </ul>
 
 </div>
