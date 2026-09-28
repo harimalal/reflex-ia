@@ -399,6 +399,7 @@ keywords: [make ai agents, agent ia autonome, ia agentique 2026, automatisation 
 <li><a href="/blog/automatiser-production-agence-creative-make-2026/">Agence créative : automatiser sa production avec Make (2026)</a> — la même limite de validation humaine posée sur l'approbation d'un livrable créatif, que Make peut notifier mais jamais décider seul.</li>
 <li><a href="/blog/notion-ai-onboarding-rh-nouveaux-employes-2026/">Notion AI : automatiser l'onboarding RH de vos employés (2026)</a> — la même question de point d'arrêt humain, posée cette fois sur le provisionnement automatique de comptes pour un nouvel employé.</li>
 <li><a href="/blog/automatiser-transcription-appels-zapier-2026/">Automatiser la transcription d'appels avec Zapier (2026)</a> — la question du consentement posée cette fois pour un bot IA qui rejoint une réunion sans validation explicite de chaque participant.</li>
+<li><a href="/blog/agent-ia-rag-make-pme-2026/">Créer un agent IA RAG avec Make pour sa PME (2026)</a> — l'architecture RAG complète d'un agent Make connecté aux données internes, un cran plus technique que les cas d'usage ci-dessus.</li>
 </ul>
 
 </div></div>

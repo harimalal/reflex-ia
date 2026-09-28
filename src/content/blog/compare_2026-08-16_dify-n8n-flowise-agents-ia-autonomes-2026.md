@@ -366,6 +366,7 @@ keywords: ["plateforme agents ia autonomes", "dify avis", "n8n agents ia", "flow
 <li><a href="/blog/gumloop-lindy-clay-plateformes-ia-native-2026/">Gumloop, Lindy, Clay : plateformes IA-natives 2026</a> — focus sur les trois plateformes no-code IA-natifs du marché, avec leur modèle de coût détaillé.</li>
 <li><a href="/blog/code-ia-cursor-windsurf-copilot-2026/">Cursor, Windsurf ou GitHub Copilot : assistants code IA 2026</a> — pour les développeurs qui codent leurs agents avec CrewAI ou LangGraph et cherchent aussi le meilleur environnement de développement.</li>
 <li><a href="/blog/make-ai-agents-autonomie-risques-2026/">Make AI Agents : quelle autonomie, quels risques (2026) ?</a> — zoom complet sur le module d'agents de Make classé 4e ici : mécanique, prix réel et incidents documentés d'agents IA qui ont agi sans permission.</li>
+<li><a href="/blog/agent-ia-rag-make-pme-2026/">Créer un agent IA RAG avec Make pour sa PME (2026)</a> — l'architecture RAG complète (base vectorielle, chunking, coût réel) pour connecter un agent à ses données internes.</li>
 </ul>
 
 </div>
