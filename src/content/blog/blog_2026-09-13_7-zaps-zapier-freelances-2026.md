@@ -307,6 +307,7 @@ Presque tous les guides Zapier pour débutants ne montrent que des Zaps déclenc
 <li><a href="/blog/make-vs-n8n-automatisation-2026/">Make vs n8n 2026 : lequel choisir pour automatiser ?</a> — Si le palier de tâches Zapier devient trop cher, les deux alternatives comparées en détail</li>
 <li><a href="/blog/n8n-vs-zapier-vs-make-guide-complet-2026/">n8n vs Zapier vs Make : le guide pour choisir en 2026</a> — Comparatif complet des trois plateformes sur prix, IA et cas d'usage</li>
 <li><a href="/blog/5-automatisations-ia-liberer-5h-par-semaine-workflows/">Make, Zapier ou n8n : 5 automatisations IA pour gagner 5h/semaine</a> — D'autres workflows chiffrés, tous outils confondus</li>
+<li><a href="/blog/automatiser-transcription-appels-zapier-2026/">Automatiser la transcription d'appels avec Zapier (2026)</a> — Un 8e Zap utile pour un freelance : transcrire ses appels clients sans bot visible</li>
 </ul>
 
 </div>

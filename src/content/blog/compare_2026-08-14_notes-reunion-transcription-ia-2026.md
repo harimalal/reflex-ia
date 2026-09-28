@@ -283,6 +283,7 @@ keywords: ["notes de réunion ia", "transcription ia 2026", "fathom avis", "fire
 <li><a href="/blog/productivite-collaboration-ia-2026/">Productivité IA 2026 : ClickUp, Notion ou Slack ?</a> — les outils de collaboration et de gestion du travail en équipe, en complément du notetaker de réunion.</li>
 <li><a href="/blog/crm-marketing-ia-2026/">HubSpot, Zoho ou ActiveCampaign : quel CRM IA en 2026 ?</a> — si Fireflies.ai t'a convaincu, ce comparatif aide à choisir le CRM dans lequel il va journaliser tes appels.</li>
 <li><a href="/blog/chatbot-agents-ia-conversationnels-2026/">Voiceflow vs Chatbase vs Botpress : chatbot IA 2026</a> — pour aller plus loin sur l'automatisation des interactions après la réunion.</li>
+<li><a href="/blog/automatiser-transcription-appels-zapier-2026/">Automatiser la transcription d'appels avec Zapier (2026)</a> — pour qui veut automatiser Otter.ai sans bot visible dans l'appel, via un Zap Zoom → Otter.ai.</li>
 </ul>
 
 </div>
