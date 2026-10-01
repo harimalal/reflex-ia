@@ -58,7 +58,7 @@ Catégories identifiées en recherche mais écartées du programme : RH/recrutem
 
 ---
 
-## Nouvelles catégories (tendance & croissance 2026 — ajoutées le 2026-10-01 sur demande)
+## Nouvelles catégories (tendance & croissance 2026 + métiers spécifiques — ajoutées le 2026-10-01 sur demande ; lignes 34-41 = métiers)
 
 Outils indicatifs, à confirmer par recherche marché (règle de fond ci-dessus). Titres : vérifier l'intention de recherche avant de les figer.
 
@@ -76,6 +76,14 @@ Outils indicatifs, à confirmer par recherche marché (règle de fond ci-dessus)
 | 31 | Finance & compta IA | `comparatif_finance_compta_ia_2026.html` | Pennylane, Indy, Qonto | À faire |
 | 32 | Newsletter & monétisation créateur | `comparatif_newsletter_monetisation_createur_2026.html` | Beehiiv, Kit, Substack, Ghost — recoupement possible avec `comparatif_emailing_automation_2026.html`, vérifier `outils` | À faire |
 | 33 | Design & prototypage IA | `comparatif_design_prototypage_ia_2026.html` | Figma Make, Canva AI, Framer, Uizard — distinct du comparatif générateurs d'images | À faire |
+| 34 | IA juridique pour avocats (France) | `comparatif_ia_juridique_avocats_2026.html` | Doctrine, Ordalie, Jimini AI, GenIA-L, Predictice — prix indicatifs à revérifier (Ordalie dès 69 € HT/mois, Jimini 175 € HT/mois/utilisateur, Doctrine dès 159 €/mois) ; angle : avocat solo / petit cabinet | À faire |
+| 35 | IA pour formateurs & organismes de formation | `comparatif_ia_formateurs_organismes_formation_2026.html` | Nolej, Twee, Gamma, Notion AI, Make — angle conformité Qualiopi (33 indicateurs au 01/11/2026) et AI Act (documentation des contenus IA) : à confirmer par recherche | À faire |
+| 36 | IA pour agents immobiliers | `comparatif_ia_agents_immobiliers_2026.html` | Keyzia, PriceHubble, Hektor, Noota, ReimagineHome, MeilleursAgents — SaaS de 49 € HT à 250 €+/mois ; trois familles : data, prospection, home staging | À faire |
+| 37 | IA pour restaurateurs | `comparatif_ia_restaurateurs_2026.html` | Malou, Repply, Qtable — avis Google, réservations téléphone, planning ; recoupement possible avec le sujet « Réponses avis Google », vérifier `outils` | À faire |
+| 38 | IA pour experts-comptables & cabinets | `comparatif_ia_experts_comptables_2026.html` | Outils à identifier par recherche — distinct du sujet « Comptabilité freelance IA » et de la catégorie 31 (Finance & compta IA) : viser les cabinets, pas les indépendants | À faire |
+| 39 | IA pour notaires | `comparatif_ia_notaires_2026.html` | Outils à identifier par recherche — risque de recoupement avec la catégorie IA juridique (vérifier `outils`, seuil 80 %) | À faire |
+| 40 | IA pour consultants & indépendants de conseil | `comparatif_ia_consultants_2026.html` | Outils à identifier par recherche (présentations, recherche, comptes rendus) — vérifier le recoupement avec les comparatifs productivité et notes de réunion | À faire |
+| 41 | IA pour artisans & commerces locaux | `comparatif_ia_artisans_commerces_locaux_2026.html` | Outils à identifier par recherche (contenu, newsletters, devis, avis) — vérifier le recoupement avec les sujets « Suivi de devis automatisé » et « Réponses avis Google » | À faire |
 
 ---
 
