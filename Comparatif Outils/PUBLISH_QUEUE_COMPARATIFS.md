@@ -48,6 +48,7 @@ File épuisée le 2026-09-26 17:04 — cron désactivable ou à réalimenter dep
 File épuisée le 2026-09-28 17:04 — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md.
 File épuisée le 2026-09-29 18:04 — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md.
 File épuisée le 2026-09-30 18:04 — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md.
+File épuisée le 2026-10-01 15:04 — cron désactivable ou à réalimenter depuis PROGRAMME_COMPARATIFS.md.
 
 ## Règle quand la file est épuisée
 
