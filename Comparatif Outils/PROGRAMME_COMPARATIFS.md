@@ -55,6 +55,28 @@ Ordre = potentiel d'affiliation pour les catégories 1-11 (issues directement de
 
 Catégories identifiées en recherche mais écartées du programme : RH/recrutement IA (Manatal, Paradox) et Juridique IA (Harvey, Spellbook) — tendance confirmée mais outils très orientés vente enterprise, quasi aucun programme d'affiliation public. À reconsidérer seulement sur demande explicite.
 
+
+---
+
+## Nouvelles catégories (tendance & croissance 2026 — ajoutées le 2026-10-01 sur demande)
+
+Outils indicatifs, à confirmer par recherche marché (règle de fond ci-dessus). Titres : vérifier l'intention de recherche avant de les figer.
+
+| # | Catégorie | Fichier cible | Outils phares identifiés | Statut |
+|---|-----------|---------------|--------------------------|--------|
+| 22 | App builders IA / vibe coding | `comparatif_app_builders_ia_2026.html` | Lovable, Bolt.new, v0, Replit Agent, Base44, Emergent — distinct de `comparatif_nocode_lowcode.html` (Bubble, Webflow…) | Fait — 01/10/2026 (HTML généré + publié) |
+| 23 | Agents de code autonomes | `comparatif_agents_code_autonomes_2026.html` | Claude Code, Cursor, Devin, Codex, Jules — différencier de `comparatif_affiliation_code_ia_2026.html` (assistants) | À faire |
+| 24 | Recherche IA & moteurs de réponse | `comparatif_recherche_ia_moteurs_reponse_2026.html` | Perplexity, Gemini, ChatGPT Search, Brave Leo — angle changement d'usage ; recoupement possible avec les articles « Recherche IA professionnelle », vérifier `outils` | À faire |
+| 25 | GEO / visibilité dans les IA | `comparatif_geo_visibilite_ia_2026.html` | Profound, Peec AI, Otterly, Semrush AI Toolkit — différencier de `comparatif_affiliation_seo_2026.html` | À faire |
+| 26 | Avatars IA & vidéo d'entreprise | `comparatif_avatars_ia_video_entreprise_2026.html` | HeyGen, Synthesia, D-ID — recoupement avec `comparatif_outils_ia_video_ugc.html` et `comparatif_affiliation_video_ia_2026.html`, vérifier `outils` (80 %) | À faire |
+| 27 | Prospection & SDR IA | `comparatif_prospection_sdr_ia_2026.html` | Clay, Apollo, Instantly, Lemlist, 11x | À faire |
+| 28 | Agents vocaux / téléphoniques IA | `comparatif_agents_vocaux_ia_2026.html` | Vapi, Retell, Synthflow, Bland | À faire |
+| 29 | Automatisation de réseaux sociaux | `comparatif_automatisation_reseaux_sociaux_2026.html` | Buffer, Metricool, Publer, Hootsuite — recoupement possible avec les sujets Community management IA / Visuels réseaux sociaux | À faire |
+| 30 | E-commerce & dropshipping IA | `comparatif_ecommerce_dropshipping_ia_2026.html` | Shopify Magic, Pietra, Printful — différencier de `comparatif_affiliation_ecommerce_photos_2026.html` | À faire |
+| 31 | Finance & compta IA | `comparatif_finance_compta_ia_2026.html` | Pennylane, Indy, Qonto | À faire |
+| 32 | Newsletter & monétisation créateur | `comparatif_newsletter_monetisation_createur_2026.html` | Beehiiv, Kit, Substack, Ghost — recoupement possible avec `comparatif_emailing_automation_2026.html`, vérifier `outils` | À faire |
+| 33 | Design & prototypage IA | `comparatif_design_prototypage_ia_2026.html` | Figma Make, Canva AI, Framer, Uizard — distinct du comparatif générateurs d'images | À faire |
+
 ---
 
 ## Comparatifs hors-liste (demande explicite, hors des 21 catégories affiliation)

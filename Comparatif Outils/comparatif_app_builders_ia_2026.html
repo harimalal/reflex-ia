@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Comparatif App builders IA 2026 — Lovable, Replit Agent, v0, Emergent, Bolt.new, Base44</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1080px; margin: 0 auto; }
+
+.header { margin-bottom: 20px; }
+.header h1 { font-size: 21px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.header p  { font-size: 13px; color: #666; }
+
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* ── Section heading — big centered H1-style ── */
+.sec-heading { text-align:center; margin:36px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* ── Table ── */
+table { width:100%; border-collapse:collapse; font-size:12px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-facilite  { background:#6C5CE7; }
+.p-puissance { background:#E84393; }
+.p-eco       { background:#FF6B35; }
+.p-prix      { background:#3B8BD4; }
+.p-off       { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:3px; }
+.score-fill { height:3px;border-radius:2px; }
+
+/* Prix cell */
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+/* Stars */
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap;letter-spacing:-.5px; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+/* Content pills */
+.ct { display:inline-block;font-size:9.5px;padding:2px 5px;border-radius:3px;margin:1px;color:#fff; }
+.ct-nocode { background:#6C5CE7; }
+.ct-backend{ background:#00B388; }
+.ct-mobile { background:#E53935; }
+.ct-ai     { background:#8D6E63; }
+.ct-crm    { background:#3B8BD4; }
+.ct-analytics { background:#FF6B35; }
+
+/* Badge/Verdict */
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* ── Content type cards ── */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* ── Profiles ── */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* ── Cards ── */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* ── Post ── */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.8;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+
+/* Source note */
+.src-note { font-size:10.5px; color:#999; margin-top:10px; line-height:1.6; }
+
+.ct-web{background:#6C5CE7}.ct-back{background:#00B388}.ct-ai{background:#8D6E63}.ct-ui{background:#E84393}.ct-proto{background:#FF6B35}.ct-full{background:#3B8BD4}
+</style></head><body><div class="page">
+<div class="header"><h1>Comparatif : App builders IA — créer une application sans coder en 2026</h1><p>6 outils analysés · 4 critères · Classement décroissant</p></div>
+<div class="tag-bar"><div class="tag"><div class="tag-dot" style="background:#6C5CE7"></div>Facilité (sans code) /5</div><div class="tag"><div class="tag-dot" style="background:#E84393"></div>Puissance & qualité du code /5</div><div class="tag"><div class="tag-dot" style="background:#FF6B35"></div>Écosystème & portabilité /5</div><div class="tag"><div class="tag-dot" style="background:#3B8BD4"></div>Prix prévisible /5</div></div>
+<table><thead><tr><th style="width:26px">#</th><th style="min-width:160px">Outil</th><th class="c"><span style="color:#6C5CE7">●</span> Facilité</th><th class="c"><span style="color:#E84393">●</span> Puissance</th><th class="c"><span style="color:#FF6B35">●</span> Écosystème</th><th class="c"><span style="color:#3B8BD4">●</span> Prix</th><th class="c">Score /20</th><th class="c">Gratuit · Prix standard</th><th class="c">⭐ Avis clients</th><th>Contenu clé</th><th class="c">Verdict</th></tr></thead><tbody>
+<tr class="rank-1"><td><div class="rn rn-1">1</div></td><td><div class="logo-cell"><div class="logo-box" style="background:#E8467C"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="11" font-weight="700">Lo</text></svg></div><div><div class="t-name">Lovable</div><div class="t-type">Chat → app web React + Supabase</div></div></div></td><td class="c"><div class="pip-row"><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-prix"></div><div class="pip p-prix"></div><div class="pip p-prix"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#FFC107"></div></div></td><td><div class="prix-wrap"><span class="prix-free">✅ 5 crédits/jour</span><span class="prix-paid">Pro 25$/mois</span></div></td><td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.6</span><span class="star-count">291 avis · G2</span></div></td><td><span class="ct ct-web">App web</span><span class="ct ct-back">Backend</span></td><td class="c"><span class="badge b-gold">🥇 Le plus accessible</span></td></tr>
+<tr class="rank-2"><td><div class="rn rn-2">2</div></td><td><div class="logo-cell"><div class="logo-box" style="background:#F26207"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="11" font-weight="700">Re</text></svg></div><div><div class="t-name">Replit Agent</div><div class="t-type">IDE cloud + agent + déploiement</div></div></div></td><td class="c"><div class="pip-row"><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-prix"></div><div class="pip p-prix"></div><div class="pip p-off"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td><div class="score-num">15</div><div class="score-bar"><div class="score-fill" style="width:75%;background:#FFC107"></div></div></td><td><div class="prix-wrap"><span class="prix-free">✅ Starter gratuit</span><span class="prix-paid">Core dès 20$/mois</span></div></td><td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.5</span><span class="star-count">409 avis · G2</span></div></td><td><span class="ct ct-web">App web</span><span class="ct ct-back">Backend</span><span class="ct ct-full">Full-stack</span></td><td class="c"><span class="badge b-gold">🥇 Le plus complet</span></td></tr>
+<tr class="rank-3"><td><div class="rn rn-3">3</div></td><td><div class="logo-cell"><div class="logo-box" style="background:#111111"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="11" font-weight="700">v0</text></svg></div><div><div class="t-name">v0</div><div class="t-type">UI React/Next.js par Vercel</div></div></div></td><td class="c"><div class="pip-row"><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-prix"></div><div class="pip p-prix"></div><div class="pip p-off"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td><div class="score-num">13</div><div class="score-bar"><div class="score-fill" style="width:65%;background:#4CAF50"></div></div></td><td><div class="prix-wrap"><span class="prix-free">✅ 5$ de crédits</span><span class="prix-paid">Premium 20$/mois</span></div></td><td><div class="stars-wrap"><span class="star-icons">★★★★★</span><span class="star-score">4.8</span><span class="star-count">55 avis · Product Hunt</span></div></td><td><span class="ct ct-ui">UI</span><span class="ct ct-web">App web</span></td><td class="c"><span class="badge b-silver">🥉 Roi de l'interface</span></td></tr>
+<tr class="rank-4"><td><div class="rn rn-4">4</div></td><td><div class="logo-cell"><div class="logo-box" style="background:#6D4AFF"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="11" font-weight="700">Em</text></svg></div><div><div class="t-name">Emergent</div><div class="t-type">Full-stack IA (YC S24)</div></div></div></td><td class="c"><div class="pip-row"><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-prix"></div><div class="pip p-prix"></div><div class="pip p-off"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td><div class="score-num">13</div><div class="score-bar"><div class="score-fill" style="width:65%;background:#2196F3"></div></div></td><td><div class="prix-wrap"><span class="prix-free">✅ 10 crédits</span><span class="prix-paid">Standard 20$/mois</span></div></td><td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.3</span><span class="star-count">peu d'avis · G2</span></div></td><td><span class="ct ct-full">Full-stack</span><span class="ct ct-back">Backend</span></td><td class="c"><span class="badge b-blue">💎 Pépite full-stack</span></td></tr>
+<tr class="rank-5"><td><div class="rn rn-5">5</div></td><td><div class="logo-cell"><div class="logo-box" style="background:#1A73E8"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="11" font-weight="700">Bo</text></svg></div><div><div class="t-name">Bolt.new</div><div class="t-type">Prototypage rapide dans le navigateur</div></div></div></td><td class="c"><div class="pip-row"><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-prix"></div><div class="pip p-prix"></div><div class="pip p-off"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#9e9e9e"></div></div></td><td><div class="prix-wrap"><span class="prix-free">✅ 1M tokens/mois</span><span class="prix-paid">Pro 25$/mois</span></div></td><td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.3</span><span class="star-count">G2 · G2</span></div></td><td><span class="ct ct-proto">Prototype</span><span class="ct ct-web">App web</span></td><td class="c"><span class="badge b-ok">✓ Rapide, tokens gourmands</span></td></tr>
+<tr><td><div class="rn rn-n">6</div></td><td><div class="logo-cell"><div class="logo-box" style="background:#FF7A00"><svg width="30" height="30" viewBox="0 0 30 30"><text x="15" y="20" text-anchor="middle" fill="white" font-size="11" font-weight="700">B4</text></svg></div><div><div class="t-name">Base44</div><div class="t-type">App builder tout-en-un (Wix)</div></div></div></td><td class="c"><div class="pip-row"><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div><div class="pip p-facilite"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-puissance"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-eco"></div><div class="pip p-eco"></div><div class="pip p-off"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td class="c"><div class="pip-row"><div class="pip p-prix"></div><div class="pip p-prix"></div><div class="pip p-off"></div><div class="pip p-off"></div><div class="pip p-off"></div></div></td><td><div class="score-num">12</div><div class="score-bar"><div class="score-fill" style="width:60%;background:#FF9800"></div></div></td><td><div class="prix-wrap"><span class="prix-free">✅ 25 crédits/mois</span><span class="prix-paid">Dès 16$/mois</span></div></td><td><div class="stars-wrap"><span class="star-icons">★★★★☆</span><span class="star-score">4.4</span><span class="star-count">39 avis · Product Hunt</span></div></td><td><span class="ct ct-web">App web</span><span class="ct ct-back">Backend</span></td><td class="c"><span class="badge b-warn">⚠️ Verrou fournisseur</span></td></tr>
+</tbody></table>
+<div class="sec-heading"><div class="sec-line"></div><div class="sec-inner"><h2>🛠️ Ce que les utilisateurs construisent avec ces outils</h2></div><div class="sec-sub">Les 6 usages courants, du MVP au projet avec paiements</div></div>
+<div class="ct-grid"><div class="ct-card" style="border-color:#6C5CE7"><div class="ct-card-top" style="background:#f5f3ff"><h4 style="color:#6C5CE7">Maquette et MVP web présentable</h4><div class="ct-tools-bar"><span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">Lovable</span><span class="ct-tool-tag" style="border-color:#6C5CE7;color:#6C5CE7">Base44</span></div></div><div class="ct-card-body"><ul><li>MVP de SaaS pour un fondateur non technique</li><li>Écrans de type CRUD (listes, formulaires, tableaux)</li><li>Authentification et base de données via Supabase</li></ul></div></div>
+<div class="ct-card" style="border-color:#E84393"><div class="ct-card-top" style="background:#fdf0f6"><h4 style="color:#E84393">Interfaces React / Next.js</h4><div class="ct-tools-bar"><span class="ct-tool-tag" style="border-color:#E84393;color:#E84393">v0</span></div></div><div class="ct-card-body"><ul><li>Composants et pages avec shadcn/ui</li><li>Import depuis Figma sur le plan Premium</li><li>Intégration directe dans l'écosystème Vercel</li></ul></div></div>
+<div class="ct-card" style="border-color:#FF6B35"><div class="ct-card-top" style="background:#fff4ef"><h4 style="color:#FF6B35">Prototype jetable en quelques minutes</h4><div class="ct-tools-bar"><span class="ct-tool-tag" style="border-color:#FF6B35;color:#FF6B35">Bolt.new</span></div></div><div class="ct-card-body"><ul><li>Démo à montrer à un client ou un investisseur</li><li>Test d'idée avant d'investir du temps</li><li>Itération rapide dans un onglet de navigateur</li></ul></div></div>
+<div class="ct-card" style="border-color:#00B388"><div class="ct-card-top" style="background:#effaf6"><h4 style="color:#00B388">Projet multi-langages et déploiement immédiat</h4><div class="ct-tools-bar"><span class="ct-tool-tag" style="border-color:#00B388;color:#00B388">Replit Agent</span></div></div><div class="ct-card-body"><ul><li>Projets qui ne sont pas qu'en React</li><li>Hébergement et déploiement intégrés</li><li>Contrôle du code dans un vrai IDE</li></ul></div></div>
+<div class="ct-card" style="border-color:#3B8BD4"><div class="ct-card-top" style="background:#eef6fd"><h4 style="color:#3B8BD4">App avec utilisateurs, flux et paiements</h4><div class="ct-tools-bar"><span class="ct-tool-tag" style="border-color:#3B8BD4;color:#3B8BD4">Emergent</span></div></div><div class="ct-card-body"><ul><li>Génération full-stack (front et back)</li><li>Applications avec workflows et paiements</li><li>Premier palier à 20$, puis 200$ pour le suivant</li></ul></div></div>
+<div class="ct-card" style="border-color:#8D6E63"><div class="ct-card-top" style="background:#f7f1ee"><h4 style="color:#8D6E63">Première app sans rien configurer</h4><div class="ct-tools-bar"><span class="ct-tool-tag" style="border-color:#8D6E63;color:#8D6E63">Base44</span><span class="ct-tool-tag" style="border-color:#8D6E63;color:#8D6E63">Lovable</span></div></div><div class="ct-card-body"><ul><li>Une seule facture, une seule plateforme</li><li>Base de données, auth et hébergement inclus</li><li>Export limité : le frontend seulement chez Base44</li></ul></div></div>
+</div>
+<div class="sec-heading"><div class="sec-line"></div><div class="sec-inner"><h2>🎯 Recommandations par profil</h2></div><div class="sec-sub">Quel outil choisir selon votre niveau et votre projet</div></div>
+<div class="profiles-grid"><div class="prof-card"><h4>Fondateur non technique, premier MVP</h4><span class="prof-tool">Lovable</span><span class="prof-tool">Base44</span><div class="prof-note">Lovable pour un rendu soigné ; Base44 pour tout avoir sur une plateforme, en acceptant le verrou fournisseur.</div></div>
+<div class="prof-card"><h4>Créateur qui veut mettre en ligne vite</h4><span class="prof-tool">Replit Agent</span><span class="prof-tool">Lovable</span><div class="prof-note">Replit déploie directement et gère plusieurs langages ; surveillez la facture à l'usage.</div></div>
+<div class="prof-card"><h4>Designer ou développeur front</h4><span class="prof-tool">v0</span><span class="prof-tool">Lovable</span><div class="prof-note">v0 pour la fidélité d'interface en React et Next.js ; Lovable si vous voulez aussi la base de données.</div></div>
+<div class="prof-card"><h4>Besoin de montrer une idée aujourd'hui</h4><span class="prof-tool">Bolt.new</span><span class="prof-tool">Lovable</span><div class="prof-note">Bolt pour la vitesse d'itération ; ne pas le prendre pour un système de production.</div></div>
+<div class="prof-card"><h4>Projet avec utilisateurs et paiements</h4><span class="prof-tool">Emergent</span><span class="prof-tool">Replit Agent</span><div class="prof-note">Emergent génère du full-stack ; Replit si vous voulez garder la main sur le code.</div></div>
+<div class="prof-card"><h4>Budget serré et peu d'itérations</h4><span class="prof-tool">Lovable</span><span class="prof-tool">v0</span><div class="prof-note">Les plans gratuits (5 crédits/jour chez Lovable, 5$ chez v0) permettent de tester avant de payer.</div></div>
+</div>
+<div class="sec-heading"><div class="sec-line"></div><div class="sec-inner"><h2>💎 La pépite &amp; 🚩 Les red flags</h2></div><div class="sec-sub">Ce que personne ne vous dit avant de payer</div></div>
+<div class="bottom-cards"><div class="card card-gem"><h3>💎 La pépite : Emergent</h3><ul><li>Passé par Y Combinator (S24), l'outil a levé une Série C de 130 M$ en juillet 2026. Les avis décrivent un front et un back générés de qualité « premium ». Il vise des apps avec utilisateurs, workflows et paiements, là où Bolt reste centré sur le frontend.</li><li>Sous-estimé en France car peu cité dans les classements, mais son vrai défaut est connu : le saut de 20$ (Standard, 100 crédits) à 200$ (Pro, 750 crédits) sans palier intermédiaire.</li></ul></div><div class="card card-red"><h3>🚩 Red flags à surveiller</h3><ul><li><strong>Bolt.new</strong> — 1,5/5 sur Trustpilot (202 avis, 84 % d'une étoile) contre 4,3/5 sur G2. Des utilisateurs rapportent 7 à 12 millions de tokens brûlés en un après-midi dans des boucles de correction d'erreurs.</li><li><strong>Base44</strong> — Export limité au frontend React : base de données, logique backend et authentification restent chez Base44. 2,8/5 sur Trustpilot (783 avis), avec des plaintes sur les crédits consommés pour corriger des bugs de l'IA.</li><li><strong>Replit Agent</strong> — Facturation à l'effort impossible à prédire avant l'exécution, sans plafond de dépense par défaut. Des factures de 3 à 4 fois l'abonnement sont documentées.</li><li><strong>Lovable</strong> — Les crédits fondent vite en phase d'itération et le coût d'un prompt n'est visible qu'après coup. Depuis août 2026, build, backend et IA intégrée puisent dans un seul solde de crédits.</li></ul></div></div>
+<div class="sec-heading"><div class="sec-line"></div><div class="sec-inner"><h2>✍️ Post LinkedIn / Instagram — prêt à copier-coller</h2></div><div class="sec-sub"></div></div>
+<div class="post-box"><button class="copy-btn" onclick="copyPost()">Copier</button><div class="post-content" id="post-text">J&#x27;ai comparé 6 app builders IA pour créer une application sans coder : Lovable, Replit Agent, v0, Emergent, Bolt.new et Base44.
+
+Ce qui change tout : la facturation. Les six facturent à la consommation, donc la facture dépend du nombre d&#x27;erreurs de l&#x27;IA.
+
+Le classement complet, la pépite et les red flags sont dans l&#x27;article.</div></div>
+<div class="src-note">Notes issues de G2, Product Hunt et Trustpilot (2026) et des pages de tarification officielles, consultées en octobre 2026. Les formules de crédits évoluent : vérifiez la page officielle avant de payer.</div>
+</div><script>function copyPost(){navigator.clipboard.writeText(document.getElementById('post-text').innerText)}</script></body></html>
