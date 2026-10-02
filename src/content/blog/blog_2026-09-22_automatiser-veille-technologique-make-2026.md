@@ -468,6 +468,7 @@ Durée d'exécution : ~3 minutes pour l'ensemble du lot</p>
 
 <h2>Articles liés</h2>
 <ul>
+<li><a href="/blog/automatiser-newsletter-hebdomadaire-make-mailchimp-2026/">Automatiser sa newsletter hebdomadaire avec Make (2026)</a> — Transformer ta veille en numéro hebdomadaire prêt à relire.</li>
 <li><a href="/blog/perplexity-ai-2026-vs-google-chatgpt-recherche-pro/">Perplexity vs Google et ChatGPT : quel moteur IA (2026) ?</a> — pour approfondir les plans, le Deep Research et les limites de Perplexity au-delà de son usage en veille automatisée.</li>
 <li><a href="/blog/automatiser-veille-concurrentielle-make-chatgpt/">Automatiser sa veille concurrentielle avec l'IA (Make, ChatGPT, prix)</a> — le même principe de pipeline Make appliqué à la surveillance de concurrents précis plutôt qu'aux tendances technologiques générales.</li>
 <li><a href="/blog/poster-automatiquement-linkedin-rss-ia-make-tutoriel/">Make pour LinkedIn : automatiser ses publications avec l'IA (prix)</a> — la même logique de module RSS dans Make, appliquée à la distribution de contenu plutôt qu'à la collecte de veille.</li>
