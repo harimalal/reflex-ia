@@ -37,6 +37,7 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 | 21 | `comparatif_luma_agents_video_image_2026.html` | Agents créatifs multimodaux (Luma & co) | Publié le 2026-09-17 — compare_2026-09-17_agents-creatifs-ia-canva-luma-kling-2026.md |
 | 22 | `comparatif_bases_de_donnees.html` | Bases de données | Publié le 2026-09-18 — compare_2026-09-18_bases-donnees-supabase-firebase-mongodb-2026.md |
 | 23 | `comparatif_app_builders_ia_2026.html` | App builders IA / vibe coding | Publié le 2026-10-01 — compare_2026-10-01_app-builders-ia-lovable-bolt-replit-2026.md |
+| 24 | `comparatif_agents_code_autonomes_2026.html` | Agents de code IA autonomes | Publié le 2026-10-02 — compare_2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026.md |
 
 Déjà publiés avant la mise en place de ce cron (pour référence, ne pas retraiter) : `comparatif_generateurs_carrousels_ia.html`, `comparatif_outils_ia_video_ugc.html`, `comparatif_agents_ia_business_en_ligne_2026.html`.
 
