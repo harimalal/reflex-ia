@@ -381,6 +381,7 @@ keywords: [make shopify fiches produits, automatiser fiches produits shopify ia,
 
 <h2>Articles liés</h2>
 <ul>
+<li><a href="/blog/automatiser-retours-sav-shopify-make-2026/">Automatiser les retours et le SAV Shopify avec Make (2026)</a> — Après le catalogue, le service client : retours, remboursements et suivi de colis.</li>
 <li><a href="/blog/writesonic-ecommerce-fiches-produits-masse-2026/">Writesonic e-commerce : prix et Bulk Generator (2026)</a> — l'angle "générateur de texte en masse" plutôt que pipeline automatisé, utile si le besoin est ponctuel et non récurrent.</li>
 <li><a href="/blog/alimenter-crm-emails-make-2026/">Make pour alimenter son CRM depuis les emails (2026)</a> — la même logique de pipeline Make (donnée entrante → IA → écriture automatique) appliquée à la prospection plutôt qu'au catalogue produit.</li>
 <li><a href="/blog/automatiser-visuels-reseaux-sociaux-make-2026/">Automatiser ses visuels réseaux sociaux avec Make (2026)</a> — un autre cas d'usage Make no-code orienté contenu de marque, pour habiller les fiches produits une fois générées.</li>
