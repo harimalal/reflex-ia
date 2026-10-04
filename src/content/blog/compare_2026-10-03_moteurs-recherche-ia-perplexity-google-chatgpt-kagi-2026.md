@@ -290,6 +290,7 @@ keywords: ["moteur de recherche ia", "meilleur moteur de recherche ia 2026", "pe
 <li><a href="/blog/perplexity-ai-2026-vs-google-chatgpt-recherche-pro/">Perplexity vs Google et ChatGPT : quel moteur IA (2026) ?</a> — le duel approfondi des trois leaders, à lire pour la recherche professionnelle.</li>
 <li><a href="/blog/automatiser-veille-technologique-make-2026/">Automatiser sa veille technologique avec Make (2026)</a> — pour transformer ces moteurs en veille automatique.</li>
 <li><a href="/blog/gemini-claude-gpt5-llm-2026/">Gemini, Claude ou GPT-5 : quel LLM choisir en 2026 ?</a> — si vous hésitez entre un moteur de recherche IA et un assistant généraliste.</li>
+<li><a href="/blog/geo-etre-cite-chatgpt-google-ia-guide-2026/">GEO : comment être cité par ChatGPT et Google IA (2026)</a> — être cité dans ces moteurs</li>
 </ul>
 
 </div>

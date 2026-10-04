@@ -461,6 +461,7 @@ keywords: ["semrush vs ahrefs", "semrush vs se ranking", "meilleur outil seo 202
 <li>Lead generator</li>
 <li>Permissions granulaires</li>
 <li>Support prioritaire</li>
+<li><a href="/blog/geo-etre-cite-chatgpt-google-ia-guide-2026/">GEO : comment être cité par ChatGPT et Google IA (2026)</a> — suivre sa visibilité dans les réponses IA</li>
 </ul>
 </div>
 </div>

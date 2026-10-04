@@ -638,6 +638,7 @@ keywords: ["perplexity ai avis", "perplexity vs google", "perplexity vs chatgpt"
 <h2>Articles liés</h2>
 <ul>
 <li><a href="/blog/automatiser-veille-technologique-make-2026/">Automatiser sa veille technologique avec Make (2026)</a> — comment exploiter les Scheduled Tasks de Perplexity dans un pipeline Make pour transformer cette recherche IA en veille automatisée récurrente.</li>
+<li><a href="/blog/notebooklm-gemini-notebook-avis-prix-limites-2026/">NotebookLM (Gemini Notebook) : avis, prix et limites (2026)</a> — analyser ses propres documents après la recherche</li>
 </ul>
 </div></div>
 
