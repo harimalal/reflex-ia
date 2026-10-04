@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Outils GEO 2026 — Comparatif</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: #1a1a1a; font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.page { background: #fff; padding: 32px 28px 52px; max-width: 1080px; margin: 0 auto; }
+
+.header { margin-bottom: 20px; }
+.header h1 { font-size: 21px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.header p  { font-size: 13px; color: #666; }
+
+.tag-bar { display:flex; gap:9px; flex-wrap:wrap; margin-bottom:22px; }
+.tag { display:flex; align-items:center; gap:5px; font-size:11.5px; color:#444; background:#f4f4f2; padding:5px 11px; border-radius:20px; border:1px solid #e8e8e5; }
+.tag-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+
+/* ── Section heading — big centered H1-style ── */
+.sec-heading { text-align:center; margin:36px 0 18px; position:relative; }
+.sec-line { position:absolute; top:50%; left:0; right:0; height:1px; background:#e0e0dc; z-index:0; }
+.sec-inner { position:relative; display:inline-block; background:#fff; padding:0 20px; z-index:1; }
+.sec-inner h2 { font-size:19px; font-weight:700; color:#111; display:inline-flex; align-items:center; gap:8px; letter-spacing:-.01em; }
+.sec-sub { font-size:12px; color:#888; margin-top:5px; }
+
+/* ── Table ── */
+table { width:100%; border-collapse:collapse; font-size:12px; }
+thead { background:#f7f7f5; }
+thead th { padding:10px 8px; font-weight:500; font-size:10px; color:#888; text-transform:uppercase; letter-spacing:.05em; border-bottom:1.5px solid #e8e8e5; white-space:nowrap; }
+th.c, td.c { text-align:center; }
+tbody tr { border-bottom:1px solid #eeeeeb; }
+tbody tr:hover { background:#fafaf8; }
+tbody tr:last-child { border-bottom:none; }
+td { padding:9px 8px; vertical-align:middle; }
+
+.rank-1,.rank-2 { background:linear-gradient(90deg,#fffbef,#fff); }
+.rank-3 { background:linear-gradient(90deg,#f0faf5,#fff); }
+.rank-4,.rank-5 { background:linear-gradient(90deg,#f0f5ff,#fff); }
+
+.rn { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0; }
+.rn-1,.rn-2 { background:#FFC107;color:#5c3c00; }
+.rn-3 { background:#4CAF50;color:#fff; }
+.rn-4,.rn-5 { background:#90CAF9;color:#0d3b6e; }
+.rn-n { background:#f0f0ed;color:#888; }
+
+.logo-cell { display:flex;align-items:center;gap:9px; }
+.logo-box { width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
+.t-name { font-weight:600;font-size:12.5px;color:#111; }
+.t-type { font-size:10px;color:#999;margin-top:1px; }
+
+.pip-row { display:flex;justify-content:center;gap:2.5px; }
+.pip { width:8px;height:8px;border-radius:50%; }
+.p-facilite  { background:#6C5CE7; }
+.p-puissance { background:#E84393; }
+.p-eco       { background:#FF6B35; }
+.p-prix      { background:#3B8BD4; }
+.p-off       { background:#e0e0dc; }
+
+.score-num { font-weight:700;font-size:14px;color:#111;text-align:center; }
+.score-bar { height:3px;background:#f0f0ed;border-radius:2px;margin-top:3px; }
+.score-fill { height:3px;border-radius:2px; }
+
+/* Prix cell */
+.prix-wrap { text-align:center; }
+.prix-free { display:inline-block;background:#E8F5E9;color:#1b5e20;border:1px solid #81c784;font-size:10px;padding:2px 7px;border-radius:10px;font-weight:600;white-space:nowrap; }
+.prix-paid { display:block;font-size:10px;color:#555;margin-top:3px;white-space:nowrap; }
+
+/* Stars */
+.stars-wrap { text-align:center; }
+.star-icons { font-size:11px;color:#FFC107;white-space:nowrap;letter-spacing:-.5px; }
+.star-score { font-size:11.5px;font-weight:700;color:#333;margin-left:2px; }
+.star-count { font-size:10px;color:#888;display:block;margin-top:1px; }
+
+/* Content pills */
+.ct { display:inline-block;font-size:9.5px;padding:2px 5px;border-radius:3px;margin:1px;color:#fff; }
+.ct-nocode { background:#6C5CE7; }
+.ct-backend{ background:#00B388; }
+.ct-mobile { background:#E53935; }
+.ct-ai     { background:#8D6E63; }
+.ct-crm    { background:#3B8BD4; }
+.ct-analytics { background:#FF6B35; }
+
+/* Badge/Verdict */
+.badge { display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:20px;font-size:10.5px;font-weight:500;white-space:nowrap; }
+.b-gold   { background:#FFF3CD;color:#7a5000;border:1px solid #ffd966; }
+.b-silver { background:#E8F5E9;color:#1b5e20;border:1px solid #81c784; }
+.b-blue   { background:#E3F2FD;color:#0d3b6e;border:1px solid #90CAF9; }
+.b-ok     { background:#f5f5f3;color:#555;border:1px solid #ddd; }
+.b-warn   { background:#FFF3E0;color:#7a4000;border:1px solid #ffcc80; }
+.b-red    { background:#FFEBEE;color:#7f0000;border:1px solid #ef9a9a; }
+
+/* ── Content type cards ── */
+.ct-grid { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.ct-card { border-radius:12px;overflow:hidden;border:1.5px solid #e8e8e5; }
+.ct-card-top { padding:12px 14px 10px; }
+.ct-card-top h4 { font-size:13px;font-weight:700;margin-bottom:8px; }
+.ct-tools-bar { display:flex;flex-wrap:wrap;gap:5px;margin-bottom:0; }
+.ct-tool-tag { background:#fff;border-radius:5px;padding:3px 8px;font-size:11px;font-weight:600;border:1.5px solid; }
+.ct-card-body { background:#fafaf8;border-top:1px solid #e8e8e5;padding:10px 14px; }
+.ct-card-body ul { list-style:none;padding:0; }
+.ct-card-body ul li { font-size:11px;color:#555;padding:3px 0;display:flex;align-items:flex-start;gap:5px;border-bottom:1px solid rgba(0,0,0,.05); }
+.ct-card-body ul li:last-child { border-bottom:none; }
+
+/* ── Profiles ── */
+.profiles-grid { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.prof-card { background:#f7f7f5;border-radius:10px;padding:13px 15px; }
+.prof-card h4 { font-size:12.5px;font-weight:600;margin-bottom:8px; }
+.prof-tool { display:inline-block;background:#fff;border:1px solid #e0e0dc;border-radius:4px;padding:2px 8px;margin:2px 2px 0 0;font-size:11px;color:#333; }
+.prof-note { font-size:10.5px;color:#888;margin-top:6px;line-height:1.5; }
+
+/* ── Cards ── */
+.bottom-cards { display:flex;gap:12px;flex-wrap:wrap; }
+.card { flex:1;min-width:220px;border-radius:12px;padding:16px 17px; }
+.card-gem { background:#fffbef;border:1.5px solid #ffd966; }
+.card-red { background:#fff8f8;border:1.5px solid #ffcdd2; }
+.card h3 { font-size:13px;font-weight:700;margin-bottom:10px; }
+.card ul { list-style:none;padding:0; }
+.card ul li { font-size:11.5px;color:#444;padding:5px 0;line-height:1.55;border-bottom:1px solid rgba(0,0,0,.05); }
+.card ul li:last-child { border-bottom:none; }
+
+/* ── Post ── */
+.post-box { background:#f7f7f5;border-radius:14px;padding:20px 22px;position:relative; }
+.post-label { font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;display:flex;align-items:center;gap:7px; }
+.post-content { font-size:12.5px;color:#222;line-height:1.8;white-space:pre-wrap; }
+.copy-btn { position:absolute;top:16px;right:16px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:5px 13px;font-size:11px;font-weight:500;color:#555;cursor:pointer;transition:all .15s; }
+.copy-btn:hover { background:#111;color:#fff;border-color:#111; }
+
+/* Source note */
+.src-note { font-size:10.5px; color:#999; margin-top:10px; line-height:1.6; }
+
+.ct-web{background:#6C5CE7}.ct-back{background:#00B388}.ct-ai{background:#8D6E63}.ct-ui{background:#E84393}.ct-proto{background:#FF6B35}.ct-full{background:#3B8BD4}
+</style></head><body><div class="page">
+<h1>Outils GEO 2026 : le comparatif</h1>
+
+
+<p>Vous cherchez votre entreprise dans ChatGPT, Perplexity ou Google Mode IA, et vous tombez sur vos concurrents. Impossible de savoir si c'est un hasard ou la règle : une réponse d'IA change d'une session à l'autre, et aucune Search Console ne vous dit combien de fois votre marque y est citée. C'est le terrain des outils GEO, pour <em>Generative Engine Optimization</em>.</p>
+
+<p>Le marché est jeune et les prix vont de 29$ à plus de 2 000$ par mois pour une promesse qui se ressemble : suivre des prompts, mesurer vos citations, comparer avec la concurrence. Deux acteurs du SEO, Semrush et Ahrefs, ont aussi greffé un module IA à leur suite, ce qui brouille encore le choix.</p>
+
+<p>J'ai comparé six outils sur quatre critères : la couverture des moteurs IA, l'actionnabilité, le rapport qualité-prix et la prise en main. Les informations viennent de pages de tarification, de comparatifs et d'avis G2 consultés en octobre 2026. Les scores sont un jugement éditorial, pas un test personnel, et la colonne Avis affiche « n.c. » quand aucune note vérifiable n'a été retrouvée. Pour la méthode derrière ces outils, voir le <a href="/blog/geo-etre-cite-chatgpt-google-ia-guide-2026/">guide GEO</a>.</p>
+
+<div class="needs-framework">
+<h3>4 critères pour choisir votre outil GEO</h3>
+<ul>
+<li><span class="need-number">1</span> <strong>Couverture des moteurs IA</strong> — combien de moteurs sont suivis (ChatGPT, Perplexity, Google AI Overviews et Mode IA, Gemini, Claude…) et lesquels coûtent un supplément.</li>
+<li><span class="need-number">2</span> <strong>Actionnabilité</strong> — l'outil se contente-t-il de mesurer, ou dit-il quoi publier et quelles sources viser pour être cité ?</li>
+<li><span class="need-number">3</span> <strong>Rapport qualité-prix</strong> — le prix réel pour un nombre de prompts utile, add-ons de moteurs compris.</li>
+<li><span class="need-number">4</span> <strong>Prise en main</strong> — le temps pour obtenir un premier tableau de bord fiable, sans formation ni intégrateur.</li>
+</ul>
+</div>
+
+<div class="cmp-tagbar">
+<div class="cmp-tag"><span class="cmp-tag-dot" style="background:#6C5CE7;"></span>Couverture des moteurs IA</div>
+<div class="cmp-tag"><span class="cmp-tag-dot" style="background:#E84393;"></span>Actionnabilité</div>
+<div class="cmp-tag"><span class="cmp-tag-dot" style="background:#FF6B35;"></span>Rapport qualité-prix</div>
+<div class="cmp-tag"><span class="cmp-tag-dot" style="background:#3B8BD4;"></span>Prise en main</div>
+</div>
+
+<div class="highlight-box">
+<strong>Le Top 3 :</strong> 🥇 Peec AI (16/20) — le meilleur équilibre prix, clarté et multi-moteurs. 🥈 Semrush AI Toolkit (15/20) — le plus actionnable, si vous payez déjà Semrush. 🥉 Ahrefs Brand Radar (14/20) — la porte d'entrée la plus simple pour un abonné Ahrefs.
+</div>
+
+<div class="gem-box">
+<h3>La pépite : Otterly.AI</h3>
+<p>Otterly.AI démarre à 29$ par mois pour 15 prompts, quand la plupart des concurrents commencent entre 70 et 250$. Il inclut des audits GEO d'URL et des recommandations, et les utilisateurs G2 saluent surtout l'interface et la réactivité du support.</p>
+<p>Son défaut : Gemini, Google Mode IA et Claude sont des add-ons payants (par exemple 9$ pour Gemini et 29$ pour Claude sur le plan Lite), et l'analyse de sentiment est parfois jugée trop sensible. Parfait pour tester le sujet avant d'investir.</p>
+</div>
+
+<div class="redflag-box">
+<h3>Red flags à éviter</h3>
+<div class="redflag-item"><strong>Profound</strong> — Le Starter à 99$ ne suit que ChatGPT : le vrai point d'entrée multi-moteurs est le Growth à 399$. Sur G2, la valeur est notée 3,2/5 et la mise en place 3,0/5, avec des plaintes sur la lenteur et les données perdues lors d'un changement de plan.</div>
+<div class="redflag-item"><strong>Ahrefs Brand Radar</strong> — Les prix diffèrent selon la page consultée (dès 199$, 398$ ou 699$ par mois selon les plateformes), en plus de l'abonnement Ahrefs. Un test indépendant a relevé 3 mentions ChatGPT rapportées contre 123 réelles : recoupez les chiffres.</div>
+<div class="redflag-item"><strong>Semrush AI Toolkit</strong> — Il faut déjà un abonnement Semrush, donc environ 99$ de plus par domaine. Un directeur marketing d'agence juge que l'outil ne vaut pas ce prix, ni pour une startup ni pour une grande marque.</div>
+<div class="redflag-item"><strong>Peec AI</strong> — Un outil de mesure, pas de conseil : peu de recommandations, pas d'outil de contenu, 50 prompts et 3 moteurs seulement sur le Starter. Les prix sont passés en euros, facturés à l'année, après une refonte en août 2026.</div>
+<div class="redflag-item"><strong>Scrunch</strong> — À partir de 250$ par mois, c'est un outil pour marques avec budget. Des utilisateurs G2 regrettent des analyses sans lecture narrative et une personnalisation limitée.</div>
+</div>
+
+<div style="overflow-x:auto;">
+<table class="cmp-table">
+<thead>
+<tr>
+<th>#</th><th>Outil</th><th>Couverture des moteurs IA</th><th>Actionnabilité</th><th>Rapport qualité-prix</th><th>Prise en main</th><th>Score /20</th><th>Essai · Prix</th><th>Avis</th><th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="cmp-rank-1">
+<td><span class="cmp-rn cmp-rn-1">1</span></td>
+<td><div class="cmp-tool-name"><div class="cmp-logo" style="background:#6C5CE7;">Pe</div><div><div class="cmp-tool-name-text">Peec AI</div><div class="cmp-tool-type">Suivi multi-moteurs, rapport qualité-prix</div></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div></div></td>
+<td><strong>16</strong></td>
+<td><span class="cmp-price-free">Essai gratuit</span><span class="cmp-price-paid">Starter dès 70 €/mois (annuel) · Pro 180 € · Advanced 360 €</span></td>
+<td>★★★★★ 4,8 (18 avis G2)</td>
+<td><span class="cmp-badge cmp-badge-gold">🥇 Le plus équilibré</span></td>
+</tr>
+<tr class="cmp-rank-2">
+<td><span class="cmp-rn cmp-rn-2">2</span></td>
+<td><div class="cmp-tool-name"><div class="cmp-logo" style="background:#FF642D;">Se</div><div><div class="cmp-tool-name-text">Semrush AI Toolkit</div><div class="cmp-tool-type">Add-on IA de la suite Semrush</div></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><strong>15</strong></td>
+<td><span class="cmp-price-free">—</span><span class="cmp-price-paid">Add-on ~99$/mois par domaine + abonnement Semrush (dès ~140$)</span></td>
+<td>★★★★☆ 4,5 (3 310 avis G2, plateforme)</td>
+<td><span class="cmp-badge cmp-badge-gold">🥈 Le plus actionnable</span></td>
+</tr>
+<tr class="cmp-rank-3">
+<td><span class="cmp-rn cmp-rn-3">3</span></td>
+<td><div class="cmp-tool-name"><div class="cmp-logo" style="background:#2F6FEB;">Ah</div><div><div class="cmp-tool-name-text">Ahrefs Brand Radar</div><div class="cmp-tool-type">Add-on IA de la suite Ahrefs</div></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><strong>14</strong></td>
+<td><span class="cmp-price-free">—</span><span class="cmp-price-paid">Dès 199$/mois (add-on) ; 398-699$ selon plateformes</span></td>
+<td>n.c.</td>
+<td><span class="cmp-badge cmp-badge-silver">🥉 Pour les clients Ahrefs</span></td>
+</tr>
+<tr class="cmp-rank-4">
+<td><span class="cmp-rn cmp-rn-4">4</span></td>
+<td><div class="cmp-tool-name"><div class="cmp-logo" style="background:#111827;">Pr</div><div><div class="cmp-tool-name-text">Profound</div><div class="cmp-tool-type">Plateforme entreprise de visibilité IA</div></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><strong>13</strong></td>
+<td><span class="cmp-price-free">—</span><span class="cmp-price-paid">Starter 99$ (ChatGPT seul) · Growth 399$ · Entreprise 2 000-5 000$+</span></td>
+<td>★★★★★ 4,6 (G2)</td>
+<td><span class="cmp-badge cmp-badge-blue">✓ Le plus complet</span></td>
+</tr>
+<tr class="cmp-rank-5">
+<td><span class="cmp-rn cmp-rn-5">5</span></td>
+<td><div class="cmp-tool-name"><div class="cmp-logo" style="background:#0EA5A4;">Sc</div><div><div class="cmp-tool-name-text">Scrunch</div><div class="cmp-tool-type">Plateforme de visibilité IA pour marques</div></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><strong>12</strong></td>
+<td><span class="cmp-price-free">Essai gratuit</span><span class="cmp-price-paid">Core 250$/mois · Entreprise sur devis</span></td>
+<td>★★★★★ 4,6 (73 avis G2)</td>
+<td><span class="cmp-badge cmp-badge-ok">✓ Pour les marques</span></td>
+</tr>
+<tr>
+<td><span class="cmp-rn cmp-rn-n">6</span></td>
+<td><div class="cmp-tool-name"><div class="cmp-logo" style="background:#F59E0B;">Ot</div><div><div class="cmp-tool-name-text">Otterly.AI</div><div class="cmp-tool-type">Suivi GEO d'entrée de gamme</div></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-c1"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-c2"></div><div class="cmp-pip cmp-pip-off"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div><div class="cmp-pip cmp-pip-c3"></div></div></td>
+<td><div class="cmp-pip-row"><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-c4"></div><div class="cmp-pip cmp-pip-off"></div></div></td>
+<td><strong>15</strong></td>
+<td><span class="cmp-price-free">—</span><span class="cmp-price-paid">Lite 29$/mois (15 prompts) · Standard 189$ · Premium 489$</span></td>
+<td>★★★★☆ 4,5 (G2, plus de 50 avis)</td>
+<td><span class="cmp-badge cmp-badge-blue">💎 Pépite</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p style="font-size:13px;color:#888;font-style:italic;">Prix, limites et notes relevés sur des pages de tarification, comparatifs et avis G2 publiés en 2026, consultés en octobre 2026 ; ils changent souvent, vérifiez la page officielle avant de payer. Les sources divergent sur les prix de Peec AI (de 70 € à 95$ pour le Starter selon la devise et la facturation) et d'Ahrefs Brand Radar. La note Semrush concerne la plateforme entière, pas le seul AI Toolkit ; « n.c. » = aucune note vérifiable. Les scores /5 sont un jugement éditorial, pas un test personnel. Otterly.AI (15/20) est présenté comme pépite, hors classement numéroté.</p>
+
+<div class="cmp-section-heading"><span><h3>Ce que les utilisateurs font avec ces outils</h3><p>Les 6 usages courants du suivi GEO</p></span></div>
+
+<div class="cmp-content-grid">
+
+<div class="cmp-content-card" style="border-color:#6C5CE7;">
+<div class="cmp-content-card-top" style="background:#f5f3ff;">
+<h4 style="color:#6C5CE7;">Mesurer sa part de voix dans les IA</h4>
+<span class="cmp-content-tag" style="border-color:#6C5CE7;color:#6C5CE7;">Peec AI</span>
+<span class="cmp-content-tag" style="border-color:#6C5CE7;color:#6C5CE7;">Ahrefs Brand Radar</span>
+</div>
+<div class="cmp-content-card-body">
+<ul>
+<li>Part de voix face aux concurrents sur un jeu de prompts</li>
+<li>Peec AI : suivi quotidien, utilisateurs illimités</li>
+<li>Brand Radar : base de plus de 239 millions de prompts</li>
+</ul>
+</div>
+</div>
+
+<div class="cmp-content-card" style="border-color:#E84393;">
+<div class="cmp-content-card-top" style="background:#fdf0f6;">
+<h4 style="color:#E84393;">Savoir quoi publier pour être cité</h4>
+<span class="cmp-content-tag" style="border-color:#E84393;color:#E84393;">Semrush AI Toolkit</span>
+<span class="cmp-content-tag" style="border-color:#E84393;color:#E84393;">Otterly.AI</span>
+</div>
+<div class="cmp-content-card-body">
+<ul>
+<li>Recommandations d'optimisation et audits GEO d'URL (Otterly.AI)</li>
+<li>Lecture croisée avec les données SEO existantes (Semrush)</li>
+</ul>
+</div>
+</div>
+
+<div class="cmp-content-card" style="border-color:#FF6B35;">
+<div class="cmp-content-card-top" style="background:#fff4ef;">
+<h4 style="color:#FF6B35;">Surveiller une marque à grande échelle</h4>
+<span class="cmp-content-tag" style="border-color:#FF6B35;color:#FF6B35;">Profound</span>
+<span class="cmp-content-tag" style="border-color:#FF6B35;color:#FF6B35;">Scrunch</span>
+</div>
+<div class="cmp-content-card-body">
+<ul>
+<li>Profound : tous les moteurs (Claude, Gemini, Copilot) en offre entreprise</li>
+<li>Scrunch : plateforme pensée pour les marques et leurs équipes</li>
+</ul>
+</div>
+</div>
+
+<div class="cmp-content-card" style="border-color:#3B8BD4;">
+<div class="cmp-content-card-top" style="background:#eef6fd;">
+<h4 style="color:#3B8BD4;">Tester le GEO avec un petit budget</h4>
+<span class="cmp-content-tag" style="border-color:#3B8BD4;color:#3B8BD4;">Otterly.AI</span>
+<span class="cmp-content-tag" style="border-color:#3B8BD4;color:#3B8BD4;">Peec AI</span>
+</div>
+<div class="cmp-content-card-body">
+<ul>
+<li>Otterly.AI Lite : 29$/mois pour 15 prompts</li>
+<li>Peec AI Starter : 50 prompts et 3 moteurs au choix</li>
+</ul>
+</div>
+</div>
+
+<div class="cmp-content-card" style="border-color:#6C5CE7;">
+<div class="cmp-content-card-top" style="background:#f5f3ff;">
+<h4 style="color:#6C5CE7;">Suivre plusieurs clients ou pays</h4>
+<span class="cmp-content-tag" style="border-color:#6C5CE7;color:#6C5CE7;">Peec AI</span>
+<span class="cmp-content-tag" style="border-color:#6C5CE7;color:#6C5CE7;">Otterly.AI</span>
+</div>
+<div class="cmp-content-card-body">
+<ul>
+<li>Peec AI Advanced : 5 projets, suivi multi-pays, Looker Studio</li>
+<li>Otterly.AI Standard : espaces de travail illimités</li>
+</ul>
+</div>
+</div>
+
+<div class="cmp-content-card" style="border-color:#E84393;">
+<div class="cmp-content-card-top" style="background:#fdf0f6;">
+<h4 style="color:#E84393;">Greffer le GEO sur son outil SEO</h4>
+<span class="cmp-content-tag" style="border-color:#E84393;color:#E84393;">Semrush AI Toolkit</span>
+<span class="cmp-content-tag" style="border-color:#E84393;color:#E84393;">Ahrefs Brand Radar</span>
+</div>
+<div class="cmp-content-card-body">
+<ul>
+<li>Un seul abonnement et un seul tableau de bord</li>
+<li>Brand Radar est inclus à partir du plan Lite d'Ahrefs selon un comparatif, vérifiez à l'achat</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+<div class="cmp-section-heading"><span><h3>Recommandations par profil</h3><p>Quel outil GEO choisir selon votre situation</p></span></div>
+
+<div class="cmp-profile-grid">
+
+<div class="cmp-profile-card">
+<h4>Solopreneur ou petite PME, budget serré</h4>
+<span class="cmp-profile-tool">Otterly.AI</span><span class="cmp-profile-tool">Peec AI</span>
+<p style="font-size:12px;color:#666;margin-top:6px;">Otterly.AI à 29$ pour tester, Peec AI dès 70 € pour 50 prompts quotidiens.</p>
+</div>
+
+<div class="cmp-profile-card">
+<h4>Déjà abonné à Semrush</h4>
+<span class="cmp-profile-tool">Semrush AI Toolkit</span>
+<p style="font-size:12px;color:#666;margin-top:6px;">Environ 99$ de plus par domaine, dans le même tableau de bord que votre SEO.</p>
+</div>
+
+<div class="cmp-profile-card">
+<h4>Déjà abonné à Ahrefs</h4>
+<span class="cmp-profile-tool">Ahrefs Brand Radar</span>
+<p style="font-size:12px;color:#666;margin-top:6px;">La mesure la moins chère pour démarrer, mais pas la plus profonde ; recoupez les chiffres.</p>
+</div>
+
+<div class="cmp-profile-card">
+<h4>Agence SEO avec plusieurs clients</h4>
+<span class="cmp-profile-tool">Peec AI</span><span class="cmp-profile-tool">Otterly.AI</span>
+<p style="font-size:12px;color:#666;margin-top:6px;">Projets multiples et suivi multi-pays chez Peec AI, espaces illimités chez Otterly.AI Standard.</p>
+</div>
+
+<div class="cmp-profile-card">
+<h4>Grande marque, équipe dédiée</h4>
+<span class="cmp-profile-tool">Profound</span><span class="cmp-profile-tool">Scrunch</span>
+<p style="font-size:12px;color:#666;margin-top:6px;">Couverture complète et pilotage à l'échelle, à des tarifs de 250$ à plusieurs milliers de dollars.</p>
+</div>
+
+<div class="cmp-profile-card">
+<h4>Vous débutez en GEO et voulez comprendre d'abord</h4>
+<span class="cmp-profile-tool">Otterly.AI</span>
+<p style="font-size:12px;color:#666;margin-top:6px;">Lisez d'abord le guide GEO, puis testez 15 prompts avant de choisir un abonnement plus lourd.</p>
+</div>
+
+</div>
+
+<h2>Comparatifs liés</h2>
+<ul>
+<li><a href="/blog/geo-etre-cite-chatgpt-google-ia-guide-2026/">GEO : comment être cité par ChatGPT et Google IA (2026)</a> — la méthode, avant de choisir un outil de suivi.</li>
+<li><a href="/blog/semrush-vs-ahrefs-se-ranking-comparatif-seo/">Semrush, Ahrefs ou SE Ranking : quel outil SEO choisir (2026) ?</a> — la suite SEO derrière les modules IA de Semrush et Ahrefs.</li>
+<li><a href="/blog/moteurs-recherche-ia-perplexity-google-chatgpt-kagi-2026/">Top 5 des moteurs de recherche IA en 2026 + 1 pépite</a> — les moteurs dans lesquels vous cherchez à être cité.</li>
+</ul>
+
+</div></body></html>
