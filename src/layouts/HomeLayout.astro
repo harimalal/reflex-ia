@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
+import NewsletterPopup from '../components/NewsletterPopup.astro';
 
 interface Props {
   title: string;
@@ -204,6 +205,8 @@ const isActive = (nav: string) => {
 
   </div>
 </footer>
+
+<NewsletterPopup />
 
 <style>
 /* ============================================================
