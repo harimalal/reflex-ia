@@ -885,13 +885,14 @@ const canonicalUrl = new URL('/', Astro.site).toString();
       </ul>
 
       <div class="hv2-nl-form-col">
-        <form class="hv2-nl-form" onsubmit="return false;">
+        <form class="hv2-nl-form" id="hv2-nl-form">
           <label class="hv2-sr" for="hv2-nl-email">Votre adresse e-mail</label>
-          <input id="hv2-nl-email" type="email" class="hv2-nl-input" placeholder="votre@email.com" />
+          <input id="hv2-nl-email" name="email" type="email" required class="hv2-nl-input" placeholder="votre@email.com" />
           <button type="submit" class="hv2-nl-btn">
             Recevoir la sélection du jeudi
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
           </button>
+          <p class="hv2-nl-status" id="hv2-nl-status" role="status" aria-live="polite"></p>
         </form>
         <div class="hv2-nl-proof">
           <span class="hv2-avatars">
@@ -1692,6 +1693,10 @@ const canonicalUrl = new URL('/', Astro.site).toString();
   transition: background .18s;
 }
 .hv2-nl-btn:hover { background: #000; }
+.hv2-nl-btn:disabled { opacity: .6; cursor: default; }
+.hv2-nl-status { font-size: 12.5px; margin: 0; min-height: 1em; }
+.hv2-nl-status[data-state="ok"] { color: #8FE3B0; }
+.hv2-nl-status[data-state="error"] { color: #FFB4B0; }
 .hv2-nl-proof {
   display: flex;
   align-items: center;
@@ -1744,6 +1749,40 @@ const canonicalUrl = new URL('/', Astro.site).toString();
       rIndex = (rIndex + 1) % rotatorWords.length;
       rotatorWords[rIndex].classList.add('is-active');
     }, 2200);
+  }
+
+  const nlForm = document.querySelector('#hv2-nl-form');
+  if (nlForm) {
+    const nlInput = nlForm.querySelector('#hv2-nl-email');
+    const nlBtn = nlForm.querySelector('.hv2-nl-btn');
+    const nlStatus = nlForm.querySelector('#hv2-nl-status');
+    nlForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = nlInput.value.trim();
+      nlBtn.disabled = true;
+      nlStatus.dataset.state = '';
+      nlStatus.textContent = 'Envoi en cours…';
+      try {
+        const res = await fetch('/api/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email }),
+        });
+        if (res.ok) {
+          nlStatus.dataset.state = 'ok';
+          nlStatus.textContent = 'Inscription confirmée, à jeudi !';
+          nlForm.reset();
+        } else {
+          nlStatus.dataset.state = 'error';
+          nlStatus.textContent = 'Adresse invalide ou erreur serveur. Réessayez.';
+        }
+      } catch {
+        nlStatus.dataset.state = 'error';
+        nlStatus.textContent = 'Connexion impossible. Réessayez.';
+      } finally {
+        nlBtn.disabled = false;
+      }
+    });
   }
 
   document.querySelectorAll('[data-scroll-next]').forEach((btn) => {
