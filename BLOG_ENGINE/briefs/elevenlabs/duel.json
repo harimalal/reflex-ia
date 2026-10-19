@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "id": "elevenlabs--duel",
+  "sujet": "ElevenLabs",
+  "type": "outil",
+  "variante": "duel",
+  "label": "Duel X contre Y",
+  "intent": "achat",
+  "standalone": true,
+  "statut": "existant (estimé) : elevenlabs-vs-resemble-ai-clonage-vocal-2026",
+  "titre": {
+    "candidats": [
+      {
+        "texte": "ElevenLabs vs Resemble AI : lequel choisir pour [usage_court] ?",
+        "longueur": 63,
+        "statut": "a_completer"
+      },
+      {
+        "texte": "ElevenLabs ou Resemble AI : comparatif et verdict (2026)",
+        "longueur": 56,
+        "statut": "ok"
+      }
+    ],
+    "a_verifier": "Intention de recherche réelle (autocomplete Google, PAA) AVANT de figer le titre ; cible 40-60 caractères, plafond 70."
+  },
+  "frontmatter": {
+    "title": "ElevenLabs vs Resemble AI : lequel choisir pour [usage_court] ?",
+    "sujet": "ElevenLabs",
+    "permalink": "elevenlabs-vs-resemble-ai-2026",
+    "date": "2026-10-19",
+    "format": "article",
+    "usage": "Voix & audio",
+    "outils": [
+      "ElevenLabs",
+      "Resemble AI"
+    ],
+    "categorie": "Outils IA"
+  },
+  "fichier": "src/content/blog/blog_2026-10-19_elevenlabs-vs-resemble-ai-2026.md",
+  "contraintes": {
+    "outils": {
+      "min": 2,
+      "max": 2,
+      "regle": "Exactement les deux outils du duel"
+    },
+    "mots_min": 5000,
+    "h2_achat": [
+      "Prix : ElevenLabs contre Resemble AI",
+      "Verdict par profil : ElevenLabs ou Resemble AI ?"
+    ],
+    "composants_obligatoires": [
+      "reading-bar",
+      "highlight-box",
+      "toc-box",
+      "needs-framework",
+      "pullquote (2 minimum)",
+      "reddit-quote (2 minimum)",
+      "gem-box",
+      "redflag-box",
+      "verdict-table",
+      "FAQ + JSON-LD",
+      "article-footer",
+      "maillage interne (3 liens minimum)",
+      "au moins un H2 à intention d'achat"
+    ],
+    "liens_internes_min": 3
+  },
+  "liens_internes": [
+    {
+      "variante": "avis",
+      "permalink": "avis-elevenlabs-2026",
+      "raison": "variante soeur du cluster"
+    },
+    {
+      "variante": "alternatives",
+      "permalink": "alternatives-elevenlabs-2026",
+      "raison": "variante soeur du cluster"
+    },
+    {
+      "permalink": "elevenlabs-vs-resemble-ai-clonage-vocal-2026",
+      "titre": "ElevenLabs vs Resemble AI : quel clonage vocal (2026) ?",
+      "raison": "évalue le même outil"
+    },
+    {
+      "permalink": "heygen-elevenlabs-doublage-video-ia-prix-2026",
+      "titre": "HeyGen ou ElevenLabs : quel doublage vidéo IA (prix 2026) ?",
+      "raison": "évalue le même outil"
+    },
+    {
+      "permalink": "voix-ia-tts-clonage-vocal-2026",
+      "titre": "Clonage vocal : ElevenLabs, Murf ou Play.ht, lequel choisir (2026) ?",
+      "raison": "évalue le même outil"
+    },
+    {
+      "permalink": "descript-vs-riverside-podcastle-podcast-ia",
+      "titre": "Descript vs Riverside vs Podcastle : quelle suite IA podcast ?",
+      "raison": "même usage (Voix & audio)"
+    },
+    {
+      "permalink": "vapi-avis-prix-agent-vocal-ia-alternatives-2026",
+      "titre": "Vapi : avis, prix réel par minute et alternatives (2026)",
+      "raison": "même usage (Voix & audio)"
+    },
+    {
+      "permalink": "suno-elevenlabs-beatoven-musique-ia-2026",
+      "titre": "Musique IA : Suno, ElevenLabs ou Beatoven, lequel choisir (2026) ?",
+      "raison": "même usage (Voix & audio)"
+    }
+  ],
+  "alertes": [
+    "Rivaux déduits des articles existants : à confirmer par la recherche marché, pas par la liste d'affiliation."
+  ],
+  "voie": "SKILL_BLOG_FACTORY.md (phases 0 à 4)",
+  "pipeline": [
+    {
+      "phase": "-1",
+      "nom": "Plan du moteur",
+      "outil": "node scripts/blog-engine.mjs plan",
+      "validation_humaine": "Choisir les variantes à produire et valider les titres (intention de recherche)"
+    },
+    {
+      "phase": "0",
+      "nom": "Questions mining",
+      "skill": "SKILL_BLOG_FACTORY.md — Phase 0",
+      "validation_humaine": "OK / Améliore"
+    },
+    {
+      "phase": "1",
+      "nom": "Recherche web réelle",
+      "skill": "SKILL_BLOG_FACTORY.md — Phase 1",
+      "validation_humaine": "OK / Trop pauvre"
+    },
+    {
+      "phase": "2",
+      "nom": "Rédaction",
+      "skill": "SKILL_BLOG_FACTORY.md — Phase 2",
+      "validation_humaine": "OK / Manque X"
+    },
+    {
+      "phase": "3",
+      "nom": "Contrôle automatique puis audit",
+      "outil": "node scripts/blog-engine.mjs check <fichier> puis SKILL_AUDIT_CONTENU.md (score >= 80)",
+      "validation_humaine": "OK / Re-score"
+    },
+    {
+      "phase": "4",
+      "nom": "Publication",
+      "skill": "npm run build vert AVANT git push",
+      "validation_humaine": "Aucune : build vert obligatoire"
+    }
+  ],
+  "derivees": [
+    {
+      "type": "post_linkedin",
+      "template": "AGENT/templates/TEMPLATE_POST_LINKEDIN.md",
+      "aide": "AGENT/knowledge-base/HOOKS.md"
+    },
+    {
+      "type": "thread_x",
+      "template": "AGENT/templates/TEMPLATE_THREAD_X.md",
+      "aide": "AGENT/knowledge-base/HOOKS.md"
+    }
+  ],
+  "garde_fous": [
+    "Le rival vient de la recherche marché ou de l'utilisateur, jamais d'une liste d'affiliation (règle PROGRAMME_COMPARATIFS)."
+  ]
+}

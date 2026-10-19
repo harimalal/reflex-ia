@@ -20,6 +20,7 @@ Repo : https://github.com/harimalal/reflex-ia
 - `AGENT/AGENT_REFLEXIA_MASTER.md` — framework agent complet avec skills, templates, knowledge-base
 - `Comparatif Outils/SKILL_QA.md` — checklist QA comparatifs
 - `Comparatif Outils/SKILL_RESEARCH.md` — protocole de recherche
+- `BLOG_ENGINE/MOTEUR.md` — moteur par sujet (outil / catégorie / tâche) : `node scripts/blog-engine.mjs plan|check|doc`, catalogue des variantes (`VARIANTES.md`), boucle de contrôle (`QA_BOUCLE.md`)
 
 ## Crons disponibles
 

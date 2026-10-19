@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "note": "Catalogue unique du moteur de blog. Le script scripts/blog-engine.mjs le lit ; BLOG_ENGINE/VARIANTES.md en est généré (node scripts/blog-engine.mjs doc). Les règles viennent de .claude/CLAUDE.md, SKILL_BLOG_FACTORY.md et scripts/check-internal-links.mjs : en cas de conflit, ces fichiers font foi.",
+  "regles": {
+    "usages": ["Rédaction & SEO", "Automatisation & agents", "Prospection & CRM", "Productivité & organisation", "Assistants IA", "Image & vidéo", "Code & sites web", "Voix & audio"],
+    "categories": ["Outils IA", "Comparatifs", "Guides", "Automatisation", "Agents IA", "Vendre", "Productivité", "Création de contenu", "Création de sites", "Systèmes IA", "Rédaction"],
+    "titre": { "cible_min": 40, "cible_max": 60, "max": 70 },
+    "description": { "min": 145, "max": 155 },
+    "jaccard_doublon": 0.8,
+    "jaccard_min_outils": 4,
+    "mots_min": 4000,
+    "mots_cible": 5000,
+    "liens_internes_min": 3,
+    "transitions_interdites": ["De plus", "En outre", "Par ailleurs"],
+    "ouvertures_interdites": ["Dans ce guide, nous allons"],
+    "mots_interdits_sujet": ["top", "meilleur", "meilleurs", "meilleure"]
+  },
+  "composants_obligatoires": [
+    "reading-bar", "highlight-box", "toc-box", "needs-framework", "pullquote (2 minimum)",
+    "reddit-quote (2 minimum)", "gem-box", "redflag-box", "verdict-table", "FAQ + JSON-LD",
+    "article-footer", "maillage interne (3 liens minimum)", "au moins un H2 à intention d'achat"
+  ],
+  "pipeline": [
+    { "phase": "-1", "nom": "Plan du moteur", "outil": "node scripts/blog-engine.mjs plan", "validation_humaine": "Choisir les variantes à produire et valider les titres (intention de recherche)" },
+    { "phase": "0", "nom": "Questions mining", "skill": "SKILL_BLOG_FACTORY.md — Phase 0", "validation_humaine": "OK / Améliore" },
+    { "phase": "1", "nom": "Recherche web réelle", "skill": "SKILL_BLOG_FACTORY.md — Phase 1", "validation_humaine": "OK / Trop pauvre" },
+    { "phase": "2", "nom": "Rédaction", "skill": "SKILL_BLOG_FACTORY.md — Phase 2", "validation_humaine": "OK / Manque X" },
+    { "phase": "3", "nom": "Contrôle automatique puis audit", "outil": "node scripts/blog-engine.mjs check <fichier> puis SKILL_AUDIT_CONTENU.md (score >= 80)", "validation_humaine": "OK / Re-score" },
+    { "phase": "4", "nom": "Publication", "skill": "npm run build vert AVANT git push", "validation_humaine": "Aucune : build vert obligatoire" }
+  ],
+  "derivees": {
+    "post_linkedin": { "template": "AGENT/templates/TEMPLATE_POST_LINKEDIN.md", "aide": "AGENT/knowledge-base/HOOKS.md" },
+    "thread_x": { "template": "AGENT/templates/TEMPLATE_THREAD_X.md", "aide": "AGENT/knowledge-base/HOOKS.md" },
+    "brief_visuel": { "template": "AGENT/templates/TEMPLATE_BRIEF_VISUEL.md", "aide": "AGENT/knowledge-base/CTAS.md" }
+  },
+  "profils_par_defaut": [],
+  "types": {
+    "outil": "Un outil précis (ex. ElevenLabs, Make, Notion AI)",
+    "categorie": "Une catégorie d'outils (ex. générateurs de carrousels IA, outils de transcription)",
+    "tache": "Une tâche que le lecteur veut accomplir (ex. transcrire des appels, relancer des prospects)"
+  },
+  "variantes": [
+    {
+      "id": "avis", "types": ["outil"], "famille": "comparatif", "priorite": 1, "intent": "achat", "standalone": true,
+      "label": "Avis complet d'un outil",
+      "format": "article", "categorie": "Outils IA",
+      "outils": { "min": 1, "max": 2, "regle": "L'outil + au plus 1 concurrent réellement évalué" },
+      "titres": ["Avis {X} ({annee}) : prix, limites et alternatives", "{X} vaut-il son prix ? Avis après test ({annee})", "Test de {X} en {annee} : avis, prix réel et limites"],
+      "slug": "avis-{x}-{annee}",
+      "h2_achat": ["Prix et plans de {X} en {annee}", "{X} vaut-il son prix ?", "Verdict par profil"],
+      "mots": 5000,
+      "liens": ["alternatives", "duel", "tuto", "usecase"],
+      "derivees": ["post_linkedin", "thread_x", "brief_visuel"],
+      "garde_fous": [
+        "Annoncer « alternatives » dans le titre seulement si au moins un concurrent est réellement évalué (champ outils).",
+        "Prix et limites sont des H2 de l'avis, pas des articles séparés (voir variantes prix et limites)."
+      ]
+    },
+    {
+      "id": "prix", "types": ["outil"], "famille": "comparatif", "priorite": 9, "intent": "achat", "standalone": false,
+      "label": "Prix et plans (section de l'avis par défaut)",
+      "format": "article", "categorie": "Outils IA",
+      "outils": { "min": 1, "max": 1, "regle": "L'outil seul" },
+      "titres": ["Prix de {X} en {annee} : plans, coût réel, gratuit ou payant ?"],
+      "slug": "prix-{x}-{annee}",
+      "h2_achat": ["Prix et plans de {X} en {annee}"],
+      "mots": 5000, "liens": ["avis", "alternatives"], "derivees": ["post_linkedin"],
+      "promouvoir_si": "L'autocomplete ou les PAA Google confirment que « prix {X} » est tapé, ET l'avis existe déjà avec un autre angle.",
+      "garde_fous": ["Ne pas publier en doublon de l'avis : même jeu d'outils, deux pages qui se cannibalisent."]
+    },
+    {
+      "id": "limites", "types": ["outil"], "famille": "evergreen", "priorite": 9, "intent": "info", "standalone": false,
+      "label": "Limites et red flags (section de l'avis)",
+      "format": "article", "categorie": "Outils IA",
+      "outils": { "min": 1, "max": 1, "regle": "L'outil seul" },
+      "titres": ["Les limites de {X} en {annee} : ce qu'il fait mal"],
+      "slug": "limites-{x}-{annee}",
+      "h2_achat": ["Les limites de {X} avant de payer"],
+      "mots": 4000, "liens": ["avis"], "derivees": ["thread_x"],
+      "garde_fous": ["Vit dans la redflag-box et un H2 de l'avis ; un article séparé seulement si la recherche le justifie."]
+    },
+    {
+      "id": "alternatives", "types": ["outil"], "famille": "comparatif", "priorite": 2, "intent": "achat", "standalone": true,
+      "label": "Alternatives à un outil",
+      "format": "article", "categorie": "Comparatifs",
+      "outils": { "min": 3, "max": 12, "regle": "L'outil + au moins 2 concurrents réellement évalués" },
+      "titres": ["Alternatives à {X} ({annee}) : {N} outils testés", "Top {N} alternatives à {X}, gratuites et payantes ({annee})"],
+      "slug": "alternatives-{x}-{annee}",
+      "h2_achat": ["Quel prix pour chaque alternative à {X} ?", "Quelle alternative choisir selon ton profil ?"],
+      "mots": 5000, "liens": ["avis", "duel", "top"], "derivees": ["post_linkedin", "thread_x", "brief_visuel"],
+      "garde_fous": [
+        "Jaccard sur le champ outils < 0,8 avec tout article existant (le build échoue sinon).",
+        "Différencier du top de catégorie : « alternatives à X » (point de départ = un outil) contre « Top N des… » (point de départ = la catégorie)."
+      ]
+    },
+    {
+      "id": "duel", "types": ["outil"], "famille": "comparatif", "priorite": 3, "intent": "achat", "standalone": true,
+      "label": "Duel X contre Y",
+      "format": "article", "categorie": "Outils IA",
+      "outils": { "min": 2, "max": 2, "regle": "Exactement les deux outils du duel" },
+      "titres": ["{X} vs {Y} : lequel choisir pour {usage_court} ?", "{X} ou {Y} : comparatif et verdict ({annee})"],
+      "slug": "{x}-vs-{y}-{annee}",
+      "h2_achat": ["Prix : {X} contre {Y}", "Verdict par profil : {X} ou {Y} ?"],
+      "mots": 5000, "liens": ["avis", "alternatives", "trio"], "derivees": ["post_linkedin", "thread_x"],
+      "requiert": ["rival"],
+      "garde_fous": ["Le rival vient de la recherche marché ou de l'utilisateur, jamais d'une liste d'affiliation (règle PROGRAMME_COMPARATIFS)."]
+    },
+    {
+      "id": "tuto", "types": ["outil"], "famille": "tutoriel", "priorite": 4, "intent": "info", "standalone": true,
+      "label": "Tutoriel pas à pas avec un outil",
+      "format": "article", "categorie": "(selon l'usage)",
+      "outils": { "min": 1, "max": 1, "regle": "L'outil du tutoriel" },
+      "titres": ["Comment {tache} avec {X} ({annee}) : tutoriel pas à pas", "{tache} avec {X} : méthode en {n} étapes"],
+      "slug": "tuto-{tache}-{x}-{annee}",
+      "h2_achat": ["Combien coûte cette méthode avec {X} ?", "{X} suffit-il ou faut-il un autre outil ?"],
+      "mots": 5000, "liens": ["avis", "usecase"], "derivees": ["thread_x", "brief_visuel"],
+      "requiert": ["tache"],
+      "garde_fous": ["Titre = la tâche + un seul outil. Jamais « Outil A + Outil B » (formule que personne ne tape, audit du 13/09/2026)."]
+    },
+    {
+      "id": "usecase", "types": ["outil"], "famille": "usecase", "priorite": 5, "intent": "info", "standalone": true,
+      "label": "Cas d'usage par profil",
+      "format": "article", "categorie": "Outils IA",
+      "outils": { "min": 1, "max": 2, "regle": "L'outil + au plus 1 complément réellement utilisé" },
+      "titres": ["{X} pour {profil} : cas d'usage et coût réel ({annee})"],
+      "slug": "{x}-pour-{profil}-{annee}",
+      "h2_achat": ["Ce que ça coûte vraiment pour {profil}"],
+      "mots": 5000, "liens": ["avis", "tuto"], "derivees": ["post_linkedin", "brief_visuel"],
+      "requiert": ["profil"],
+      "garde_fous": ["Aucune anecdote ni chiffre inventé : tout vient de la recherche Phase 1 (Reddit, G2, pricing officiels)."]
+    },
+    {
+      "id": "top", "types": ["categorie"], "famille": "comparatif", "priorite": 1, "intent": "achat", "standalone": true,
+      "label": "Top de la catégorie (panorama)",
+      "format": "article", "categorie": "Comparatifs",
+      "outils": { "min": 5, "max": 12, "regle": "Les outils réellement évalués (tool-card ou pricing-block)" },
+      "titres": ["Top {N-1} des {C} + 1 pépite ({annee})", "Meilleurs {C} ({annee}) : {N} outils testés"],
+      "titres_impairs": ["Top {N} des {C} ({annee})"],
+      "slug": "top-{c}-{annee}",
+      "h2_achat": ["Prix comparés des {C}", "Quel outil choisir selon ton profil ?"],
+      "mots": 5000, "liens": ["trio", "guide_achat", "gratuit", "pour_profil"], "derivees": ["post_linkedin", "thread_x", "brief_visuel"],
+      "voie": "Si un comparatif HTML de la catégorie existe dans « Comparatif Outils/ », publier via SKILL_COMPARATIF_FACTORY.md (format « guide », rubrique Guides). Sinon BLOG_FACTORY (format « article », rubrique Comparatifs).",
+      "garde_fous": [
+        "Un comparatif source ne se publie qu'UNE fois (jamais en blog_ puis en compare_).",
+        "Chiffre impair : 8 outils testés → « Top 7 … + 1 pépite » ; 9 outils → « Top 9 »."
+      ]
+    },
+    {
+      "id": "trio", "types": ["categorie"], "famille": "comparatif", "priorite": 3, "intent": "achat", "standalone": true,
+      "label": "Duel de 3 leaders analysés en profondeur",
+      "format": "article", "categorie": "Comparatifs",
+      "outils": { "min": 3, "max": 3, "regle": "Les 3 leaders de la catégorie" },
+      "titres": ["{A} vs {B} vs {D} : quel outil de {CS} choisir ? ({annee})", "{A} vs {B} vs {D} : lequel choisir ? ({annee})"],
+      "slug": "{a}-vs-{b}-vs-{d}-{annee}",
+      "h2_achat": ["Prix : {A}, {B} ou {D} ?", "Verdict par profil"],
+      "mots": 5000, "liens": ["top", "duel"], "derivees": ["post_linkedin", "thread_x"],
+      "requiert": ["leaders"],
+      "garde_fous": ["Un duel de 3 leaders et un panorama de 9 outils ne sont pas des doublons (Jaccard < 0,8) : différencier les titres (angle contre ampleur)."]
+    },
+    {
+      "id": "guide_achat", "types": ["categorie"], "famille": "evergreen", "priorite": 2, "intent": "info", "standalone": true,
+      "label": "Guide d'achat de la catégorie (critères et pièges)",
+      "format": "article", "categorie": "Comparatifs",
+      "outils": { "min": 0, "max": 0, "regle": "outils: [] (article conceptuel sans outil payant évalué)" },
+      "titres": ["Comment choisir un outil de {CS} : critères et pièges ({annee})"],
+      "slug": "choisir-{c}-{annee}",
+      "h2_achat": ["Quel budget prévoir pour un outil de {CS} ?"],
+      "mots": 4000, "liens": ["top", "gratuit"], "derivees": ["post_linkedin", "brief_visuel"],
+      "garde_fous": ["Ne pas forcer un faux angle achat si aucun outil n'est évalué (exception du CLAUDE.md)."]
+    },
+    {
+      "id": "gratuit", "types": ["categorie"], "famille": "comparatif", "priorite": 4, "intent": "achat", "standalone": true,
+      "label": "Meilleurs outils gratuits de la catégorie",
+      "format": "article", "categorie": "Comparatifs",
+      "outils": { "min": 3, "max": 10, "regle": "Les outils avec un vrai plan gratuit, limites vérifiées" },
+      "titres": ["Meilleur outil de {CS} gratuit ({annee}) : {N} options testées"],
+      "slug": "gratuit-{c}-{annee}",
+      "h2_achat": ["Que coûte le passage au plan payant ?"],
+      "mots": 5000, "liens": ["top", "pour_profil"], "derivees": ["post_linkedin", "thread_x"],
+      "garde_fous": ["Vérifier la limite du plan gratuit sur la page pricing officielle ; un jeu d'outils identique au top impose de différencier les outils."]
+    },
+    {
+      "id": "pour_profil", "types": ["categorie"], "famille": "usecase", "priorite": 5, "intent": "achat", "standalone": true,
+      "label": "Meilleur outil de la catégorie pour un profil",
+      "format": "article", "categorie": "Comparatifs",
+      "outils": { "min": 3, "max": 8, "regle": "Les outils réellement évalués pour ce profil" },
+      "titres": ["Meilleur outil de {CS} pour {profil} ({annee})"],
+      "slug": "{c}-pour-{profil}-{annee}",
+      "h2_achat": ["Budget réaliste pour {profil}"],
+      "mots": 5000, "liens": ["top", "gratuit"], "derivees": ["post_linkedin", "brief_visuel"],
+      "requiert": ["profil"],
+      "garde_fous": ["Le profil change le classement : sinon c'est un doublon du top."]
+    },
+    {
+      "id": "fr", "types": ["categorie"], "famille": "evergreen", "priorite": 6, "intent": "info", "standalone": true, "conditionnelle": true,
+      "label": "La catégorie en français (si la langue compte)",
+      "format": "article", "categorie": "Comparatifs",
+      "outils": { "min": 3, "max": 8, "regle": "Les outils testés en français" },
+      "titres": ["{Cm} en français : quels outils parlent vraiment français ? ({annee})", "{Cm} en français : le comparatif ({annee})"],
+      "slug": "{c}-francais-{annee}",
+      "h2_achat": ["Quel outil en français rapporte le mieux pour son prix ?"],
+      "mots": 5000, "liens": ["top"], "derivees": ["thread_x"],
+      "garde_fous": ["À produire seulement si la qualité en français distingue réellement les outils (sinon doublon du top)."]
+    },
+    {
+      "id": "tuto_tache", "types": ["tache"], "famille": "tutoriel", "priorite": 1, "intent": "info", "standalone": true,
+      "label": "Méthode pas à pas pour accomplir la tâche",
+      "format": "article", "categorie": "(selon l'usage)",
+      "outils": { "min": 0, "max": 2, "regle": "Les outils réellement utilisés dans la méthode" },
+      "titres": ["Comment {T} avec l'IA : méthode en {n} étapes ({annee})", "Comment {T} : méthode pas à pas ({annee})"],
+      "slug": "comment-{t}-{annee}",
+      "h2_achat": ["Combien coûte cette méthode au mois ?"],
+      "mots": 5000, "liens": ["workflow", "prompts", "usecase_tache"], "derivees": ["thread_x", "brief_visuel"],
+      "garde_fous": ["La tâche est la requête : vérifier qu'on la tape vraiment (autocomplete, PAA)."]
+    },
+    {
+      "id": "workflow", "types": ["tache"], "famille": "tutoriel", "priorite": 3, "intent": "info", "standalone": true,
+      "label": "Automatisation de la tâche",
+      "format": "article", "categorie": "Automatisation",
+      "outils": { "min": 1, "max": 2, "regle": "L'outil d'automatisation + au plus 1 outil de service" },
+      "titres": ["{Tm} avec {outil} : workflow automatisé ({annee})", "{Tm} avec {outil} : workflow pas à pas ({annee})"],
+      "slug": "automatiser-{t}-{annee}",
+      "h2_achat": ["Coût mensuel du workflow"],
+      "mots": 5000, "liens": ["tuto_tache", "prompts"], "derivees": ["thread_x", "brief_visuel"],
+      "requiert": ["outil"],
+      "garde_fous": ["Titre = la tâche + UN outil, jamais « Outil A + Outil B »."]
+    },
+    {
+      "id": "usecase_tache", "types": ["tache"], "famille": "usecase", "priorite": 4, "intent": "info", "standalone": true,
+      "label": "Cas d'usage de la tâche par profil",
+      "format": "article", "categorie": "(selon l'usage)",
+      "outils": { "min": 1, "max": 2, "regle": "Les outils réellement utilisés" },
+      "titres": ["{Tm} en tant que {profil} : la méthode ({annee})"],
+      "slug": "{t}-pour-{profil}-{annee}",
+      "h2_achat": ["Ce que ça coûte pour {profil}"],
+      "mots": 5000, "liens": ["tuto_tache"], "derivees": ["post_linkedin"],
+      "requiert": ["profil"],
+      "garde_fous": ["Aucun chiffre ni témoignage inventé : tout vient de la recherche Phase 1."]
+    },
+    {
+      "id": "prompts", "types": ["tache"], "famille": "evergreen", "priorite": 5, "intent": "info", "standalone": true,
+      "label": "Prompts et modèles prêts à copier",
+      "format": "article", "categorie": "(selon l'usage)",
+      "outils": { "min": 1, "max": 2, "regle": "Les assistants IA pour lesquels les prompts sont testés" },
+      "titres": ["Prompts pour {T} avec {outil} : modèles à copier ({annee})", "Prompts pour {T} : modèles à copier ({annee})"],
+      "slug": "prompts-{t}-{annee}",
+      "h2_achat": ["Quel outil choisir pour ces prompts, et à quel prix ?"],
+      "mots": 4000, "liens": ["tuto_tache", "workflow"], "derivees": ["post_linkedin", "brief_visuel"],
+      "requiert": ["outil"],
+      "garde_fous": ["Chaque prompt est testé avant publication ; aucun résultat inventé."]
+    }
+  ]
+}

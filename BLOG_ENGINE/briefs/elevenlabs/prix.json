@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "id": "elevenlabs--prix",
+  "sujet": "ElevenLabs",
+  "type": "outil",
+  "variante": "prix",
+  "label": "Prix et plans (section de l'avis par défaut)",
+  "intent": "achat",
+  "standalone": false,
+  "statut": "existant (estimé) : heygen-elevenlabs-doublage-video-ia-prix-2026",
+  "titre": {
+    "candidats": [
+      {
+        "texte": "Prix de ElevenLabs en 2026 : plans, coût réel, gratuit ou payant ?",
+        "longueur": 66,
+        "statut": "avertissement"
+      }
+    ],
+    "a_verifier": "Intention de recherche réelle (autocomplete Google, PAA) AVANT de figer le titre ; cible 40-60 caractères, plafond 70."
+  },
+  "frontmatter": {
+    "title": "Prix de ElevenLabs en 2026 : plans, coût réel, gratuit ou payant ?",
+    "sujet": "ElevenLabs",
+    "permalink": "prix-elevenlabs-2026",
+    "date": "2026-10-19",
+    "format": "article",
+    "usage": "Voix & audio",
+    "outils": [
+      "ElevenLabs"
+    ],
+    "categorie": "Outils IA"
+  },
+  "fichier": "src/content/blog/blog_2026-10-19_prix-elevenlabs-2026.md",
+  "contraintes": {
+    "outils": {
+      "min": 1,
+      "max": 1,
+      "regle": "L'outil seul"
+    },
+    "mots_min": 5000,
+    "h2_achat": [
+      "Prix et plans de ElevenLabs en 2026"
+    ],
+    "composants_obligatoires": [
+      "reading-bar",
+      "highlight-box",
+      "toc-box",
+      "needs-framework",
+      "pullquote (2 minimum)",
+      "reddit-quote (2 minimum)",
+      "gem-box",
+      "redflag-box",
+      "verdict-table",
+      "FAQ + JSON-LD",
+      "article-footer",
+      "maillage interne (3 liens minimum)",
+      "au moins un H2 à intention d'achat"
+    ],
+    "liens_internes_min": 3
+  },
+  "liens_internes": [
+    {
+      "variante": "avis",
+      "permalink": "avis-elevenlabs-2026",
+      "raison": "variante soeur du cluster"
+    },
+    {
+      "variante": "alternatives",
+      "permalink": "alternatives-elevenlabs-2026",
+      "raison": "variante soeur du cluster"
+    },
+    {
+      "permalink": "elevenlabs-vs-resemble-ai-clonage-vocal-2026",
+      "titre": "ElevenLabs vs Resemble AI : quel clonage vocal (2026) ?",
+      "raison": "évalue le même outil"
+    },
+    {
+      "permalink": "heygen-elevenlabs-doublage-video-ia-prix-2026",
+      "titre": "HeyGen ou ElevenLabs : quel doublage vidéo IA (prix 2026) ?",
+      "raison": "évalue le même outil"
+    },
+    {
+      "permalink": "voix-ia-tts-clonage-vocal-2026",
+      "titre": "Clonage vocal : ElevenLabs, Murf ou Play.ht, lequel choisir (2026) ?",
+      "raison": "évalue le même outil"
+    },
+    {
+      "permalink": "descript-vs-riverside-podcastle-podcast-ia",
+      "titre": "Descript vs Riverside vs Podcastle : quelle suite IA podcast ?",
+      "raison": "même usage (Voix & audio)"
+    },
+    {
+      "permalink": "vapi-avis-prix-agent-vocal-ia-alternatives-2026",
+      "titre": "Vapi : avis, prix réel par minute et alternatives (2026)",
+      "raison": "même usage (Voix & audio)"
+    },
+    {
+      "permalink": "suno-elevenlabs-beatoven-musique-ia-2026",
+      "titre": "Musique IA : Suno, ElevenLabs ou Beatoven, lequel choisir (2026) ?",
+      "raison": "même usage (Voix & audio)"
+    }
+  ],
+  "alertes": [
+    "Section de l'article « avis » par défaut. L'autocomplete ou les PAA Google confirment que « prix {X} » est tapé, ET l'avis existe déjà avec un autre angle."
+  ],
+  "voie": "SKILL_BLOG_FACTORY.md (phases 0 à 4)",
+  "pipeline": [
+    {
+      "phase": "-1",
+      "nom": "Plan du moteur",
+      "outil": "node scripts/blog-engine.mjs plan",
+      "validation_humaine": "Choisir les variantes à produire et valider les titres (intention de recherche)"
+    },
+    {
+      "phase": "0",
+      "nom": "Questions mining",
+      "skill": "SKILL_BLOG_FACTORY.md — Phase 0",
+      "validation_humaine": "OK / Améliore"
+    },
+    {
+      "phase": "1",
+      "nom": "Recherche web réelle",
+      "skill": "SKILL_BLOG_FACTORY.md — Phase 1",
+      "validation_humaine": "OK / Trop pauvre"
+    },
+    {
+      "phase": "2",
+      "nom": "Rédaction",
+      "skill": "SKILL_BLOG_FACTORY.md — Phase 2",
+      "validation_humaine": "OK / Manque X"
+    },
+    {
+      "phase": "3",
+      "nom": "Contrôle automatique puis audit",
+      "outil": "node scripts/blog-engine.mjs check <fichier> puis SKILL_AUDIT_CONTENU.md (score >= 80)",
+      "validation_humaine": "OK / Re-score"
+    },
+    {
+      "phase": "4",
+      "nom": "Publication",
+      "skill": "npm run build vert AVANT git push",
+      "validation_humaine": "Aucune : build vert obligatoire"
+    }
+  ],
+  "derivees": [
+    {
+      "type": "post_linkedin",
+      "template": "AGENT/templates/TEMPLATE_POST_LINKEDIN.md",
+      "aide": "AGENT/knowledge-base/HOOKS.md"
+    }
+  ],
+  "garde_fous": [
+    "Ne pas publier en doublon de l'avis : même jeu d'outils, deux pages qui se cannibalisent."
+  ]
+}
