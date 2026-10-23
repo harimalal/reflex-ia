@@ -25,10 +25,10 @@ Sources : socialpilot.co/blog/twitter-algorithm · posteverywhere.ai/blog/how-th
 - Pas d'URL.
 
 ### Fil (4 à 7 posts)
-1. Accroche : l'écart ou le chiffre le plus fort. Doit tenir seule. Pas d'URL, pas de « 🧵 ».
-2. à n-2. Un chiffre par post, numérotés `2/`, `3/`…
-3. Avant-dernier : la règle à retenir.
-4. Dernier : statut des chiffres + sources + lien vers l'article.
+- **Post 1 (accroche)** : l'écart ou le chiffre le plus fort. Doit tenir seul. Pas d'URL, pas de « 🧵 ».
+- **Posts du milieu** : un chiffre par post, numérotés `2/`, `3/`…
+- **Avant-dernier** : la règle à retenir.
+- **Dernier** : statut des chiffres + sources + lien vers l'article.
 
 ---
 
