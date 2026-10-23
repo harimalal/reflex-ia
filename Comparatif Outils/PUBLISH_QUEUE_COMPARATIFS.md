@@ -41,6 +41,7 @@ Mode d'exécution : `AUTOMATION/comparatif_publish_cron.sh`, lancé par crontab 
 | 25 | `comparatif_recherche_ia_moteurs_reponse_2026.html` | Recherche IA & moteurs de réponse | Publié le 2026-10-03 — compare_2026-10-03_moteurs-recherche-ia-perplexity-google-chatgpt-kagi-2026.md |
 | 26 | `comparatif_geo_visibilite_ia_2026.html` | GEO / visibilité dans les IA | Publié le 2026-10-04 — compare_2026-10-04_outils-geo-peec-ai-semrush-ahrefs-visibilite-ia-2026.md |
 | 27 | `comparatif_avatars_ia_video_entreprise_2026.html` | Avatars IA & vidéo d'entreprise | Publié le 2026-10-05 — compare_2026-10-05_avatars-ia-video-entreprise-2026.md |
+| 28 | `comparatif_agents_ia_autonomes_openclaw_hermes_manus_2026.html` | Agents IA autonomes (OpenClaw, Hermes Agent, Manus, Dust…) | Publié le 2026-10-23 — compare_2026-10-23_agents-ia-autonomes-openclaw-hermes-manus-2026.md |
 
 Déjà publiés avant la mise en place de ce cron (pour référence, ne pas retraiter) : `comparatif_generateurs_carrousels_ia.html`, `comparatif_outils_ia_video_ugc.html`, `comparatif_agents_ia_business_en_ligne_2026.html`.
 
