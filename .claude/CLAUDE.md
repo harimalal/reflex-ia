@@ -20,7 +20,7 @@ Repo : https://github.com/harimalal/reflex-ia
 - `AGENT/AGENT_REFLEXIA_MASTER.md` — framework agent complet avec skills, templates, knowledge-base
 - `Comparatif Outils/SKILL_QA.md` — checklist QA comparatifs
 - `Comparatif Outils/SKILL_RESEARCH.md` — protocole de recherche
-- `CONTENT_FACTORY/SKILL_CONTENT_FACTORY.md` — posts réseaux depuis un article (fiche d'atomes → fabriques `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md` → contrôle `node scripts/content-qa.mjs CONTENT/[dossier]`, qui doit être vert) ; sorties dans `CONTENT/`
+- `CONTENT_FACTORY/SKILL_CONTENT_FACTORY.md` — posts réseaux depuis un article (fiche d'atomes → fabriques `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`, `SKILL_POST_CARROUSEL.md` (rendu `node scripts/render-carousel.mjs`) → contrôle `node scripts/content-qa.mjs CONTENT/[dossier]`, qui doit être vert) ; sorties dans `CONTENT/`
 - `CONTENT_FACTORY/SKILL_VOIX_REFLEXIA.md` — voix de marque (le bâtisseur qui prouve), à charger pour tout contenu publié ; plan et analyse dans `CONTENT_FACTORY/`
 
 ## Crons disponibles

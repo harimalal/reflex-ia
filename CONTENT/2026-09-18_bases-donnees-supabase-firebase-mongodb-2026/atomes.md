@@ -1,0 +1,9 @@
+# Fiche d'atomes — Supabase vs Firebase vs MongoDB Atlas : bases de données 2026
+Source : src/content/blog/compare_2026-09-18_bases-donnees-supabase-firebase-mongodb-2026.md · statut : compilé
+- A1 · Scores /20 : Supabase 17, Firebase 16, MongoDB Atlas 15, Airtable 14, Notion 14, Xano 13, Baserow 13, Neon 13
+- A2 · 8 outils comparés sur 4 critères
+- A3 · Supabase : Postgres, auth, stockage, temps réel ; gratuit généreux, Pro dès 25 $/mois
+- A4 · Firebase : plan Spark gratuit, Blaze à l'usage ; G2 4,5 sur 306 avis
+- A5 · MongoDB Atlas : M0 gratuit, dédié dès 57 $/mois ; un utilisateur G2 rapporte une facture de 3 000 $/mois
+- A6 · Baserow (pépite) : open source, cloud gratuit, dès ~5 $/mois, contre ~20 $ par utilisateur chez Airtable
+URL : https://reflexi-ai.com/blog/bases-donnees-supabase-firebase-mongodb-2026/

@@ -1,0 +1,55 @@
+{
+  "source": "src/content/blog/compare_2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026.md",
+  "tools": {
+    "Claude Code": { "color": "#D97757", "short": "CC" },
+    "OpenAI Codex": { "color": "#10A37F", "short": "Cx" },
+    "OpenHands": { "color": "#E0A21B", "short": "OH" },
+    "Google Jules": { "color": "#4285F4", "short": "Ju" },
+    "GitHub Copilot": { "color": "#24292F", "short": "GC" },
+    "Devin": { "color": "#3E6BFA", "short": "Dv" }
+  },
+  "slides": [
+    { "type": "cover", "kicker": "Agents de code · guide 2026", "title": "Quel **agent de code IA** choisir en 2026 ?", "sub": "6 agents comparés sur 4 critères : prix réels, pépite open source et pièges de facturation.", "tools": ["Claude Code", "OpenAI Codex", "OpenHands", "Google Jules", "GitHub Copilot", "Devin"] },
+    { "type": "cards", "kicker": "Le piège", "title": "Les prix d'entrée se ressemblent. **La facture, non.**", "items": [
+      { "t": "10 à 25 $ par mois", "d": "Le ticket d'entrée de la plupart des agents comparés." },
+      { "t": "Crédits au jeton", "d": "Codex et Copilot : le coût suit la taille des tâches." },
+      { "t": "Unités de calcul (ACU)", "d": "Devin : environ 15 minutes de travail actif par ACU." },
+      { "t": "Fenêtre de 5 h + plafond hebdo", "d": "Claude Code : les limites frappent les gros utilisateurs." }
+    ] },
+    { "type": "criteria", "kicker": "Avant de comparer", "title": "4 critères pour **éviter le mauvais choix.**", "items": [
+      { "t": "Autonomie", "d": "Du dépôt à la pull request, sans rester devant l'écran." },
+      { "t": "Fiabilité", "d": "La part de tâches réellement terminées correctement." },
+      { "t": "Contrôle & sécurité", "d": "Bac à sable, revue avant fusion, code et clés chez soi." },
+      { "t": "Prix prévisible", "d": "Forfait, crédits ou ACU : le coût quand l'usage monte." }
+    ] },
+    { "type": "podium", "kicker": "Le classement 2026", "title": "3 agents, **3 forces.**", "items": [
+      { "n": "Claude Code", "s": "16/20", "d": "Le plus abouti" },
+      { "n": "OpenAI Codex", "s": "15/20", "d": "Le plus asynchrone" },
+      { "n": "Google Jules", "s": "14/20", "d": "Le meilleur gratuit" }
+    ], "src": "Scores Reflex IA sur 20 : synthèse de sources publiques consultées en octobre 2026 (compilé, pas testé)." },
+    { "type": "zoom", "kicker": "La pépite", "tool": "OpenHands", "score": "15/20", "title": "L'open source **à garder sur votre radar.**", "points": [
+      "Licence MIT, plus de 86 000 étoiles sur GitHub",
+      "Tourne dans un bac à sable Docker sur votre infrastructure",
+      "Vous payez le modèle, pas la plateforme",
+      "Série A de 18,8 M$ en juin 2026"
+    ], "warn": "La qualité du résultat dépend du modèle que vous branchez." },
+    { "type": "rows", "kicker": "Les coûts cachés", "title": "Le prix d'entrée **ne dit pas tout.**", "items": [
+      { "n": "Claude Code", "d": "Fenêtre de 5 h + plafond hebdomadaire, même sur Max à 200 $/mois." },
+      { "n": "OpenAI Codex", "d": "Crédits au jeton depuis le 2 avril 2026 : coût difficile à prévoir." },
+      { "n": "GitHub Copilot", "d": "Crédits IA au jeton depuis le 1er juin 2026." },
+      { "n": "Devin", "d": "2,25 $ par ACU : un correctif typique coûte 4,50 à 6,75 $." }
+    ], "tip": "**Le réflexe :** calculez le coût par tâche terminée, pas seulement le prix mensuel." },
+    { "type": "profiles", "kicker": "Le bon outil pour le bon usage", "title": "Quel agent **selon votre besoin ?**", "items": [
+      { "p": "Développeur solo, le meilleur agent", "tools": ["Claude Code"] },
+      { "p": "Freelance ou startup à budget serré", "tools": ["Google Jules", "GitHub Copilot"] },
+      { "p": "Garder le contrôle du code", "tools": ["OpenHands"] },
+      { "p": "Grosse file de tickets répétitifs", "tools": ["Devin"] },
+      { "p": "Débutant qui teste sans risque", "tools": ["Google Jules", "OpenHands"] }
+    ] },
+    { "type": "final", "title": "Ne déléguez pas **à l'aveugle.**", "points": [
+      "Cadrez la tâche avant de la confier.",
+      "Isolez l'environnement d'exécution.",
+      "Vérifiez les tests et la pull request avant de fusionner."
+    ], "cta": "Lire le comparatif complet", "src": "Prix et limites relevés en octobre 2026, ils changent souvent." }
+  ]
+}

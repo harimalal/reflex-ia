@@ -2,7 +2,7 @@
 # Charger pour : produire des posts réseaux à partir d'un article, d'un comparatif, d'une thématique ou d'un titre.
 # Charge aussi : SKILL_VOIX_REFLEXIA.md (toujours) + la fabrique de chaque plateforme demandée.
 
-Fabriques disponibles : `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`. À venir : Instagram, TikTok, Pinterest.
+Fabriques disponibles : `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`, `SKILL_POST_CARROUSEL.md` (Instagram, LinkedIn PDF, Pinterest, TikTok photo, depuis un seul `carrousel.json`). À venir : vidéo TikTok / Reels (motion, temps 2).
 
 ---
 
