@@ -207,6 +207,8 @@ Un humain ne connecte pas toujours ses idées de façon explicite. Parfois on pa
 
 ## Ton cible pour ce projet
 
+> Depuis le 2026-10-23, la voix de marque est définie dans `CONTENT_FACTORY/SKILL_VOIX_REFLEXIA.md` (le bâtisseur qui prouve, marquage testé / compilé / supposé). Ce fichier garde les anti-patterns IA ; pour le ton, la charte de voix prime.
+
 **Expert chill.** Quelqu'un qui sait de quoi il parle mais qui ne cherche pas à l'impressionner. Qui dit "c'est pas top" plutôt que "présente des limitations significatives". Qui assume ses opinions. Qui peut écrire deux phrases techniques parfaites puis une phrase de registre oral sans que ça choque.
 
 **Pas :** le consultant qui se couvre, l'expert qui sur-qualifie tout, le rédacteur SEO qui remplit pour le compteur de mots.
