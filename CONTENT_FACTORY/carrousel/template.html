@@ -101,6 +101,49 @@ h2 { font-weight: 900; font-size: calc(72px * var(--k)); line-height: 1.04; lett
 .cta .go { margin-left: auto; width: 66px; height: 66px; border-radius: 50%; background: #efeaff; color: var(--accent); display: grid; place-items: center; font-size: 36px; font-weight: 900; flex: none; }
 .src { font-size: 23px; color: var(--muted); line-height: 1.3; }
 .bg-dark .src { color: rgba(255,255,255,.55); }
+
+/* Illustrations (SVG dessinées, pas de capture inventée) */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; flex: 1; }
+.split .card { padding: 24px 26px; gap: 8px; }
+.split .card b { font-size: calc(34px * var(--k)); }
+.split .card p { font-size: calc(27px * var(--k)); }
+.split .cards { gap: 16px; }
+.split > .cards { grid-template-columns: 1fr; flex: none; }
+.split > .checks { flex: none; }
+.illus { width: 100%; height: auto; display: block; filter: drop-shadow(0 18px 30px rgba(20,20,60,.14)); }
+.cover-art { position: absolute; right: -40px; bottom: calc(var(--safe-b) + 0px); width: 680px; z-index: 0; }
+.slide.has-art .chips { display: grid; grid-template-columns: 1fr; gap: 14px; max-width: 420px; }
+.slide.has-art .chip { font-size: 30px; padding: 10px 20px 10px 10px; }
+.slide.has-art .chip .logo { width: 54px; height: 54px; font-size: 21px; }
+.titlerow { display: grid; grid-template-columns: 1fr 250px; gap: 24px; align-items: center; }
+.titlerow .illus { filter: drop-shadow(0 10px 18px rgba(20,20,60,.12)); }
+.ic { width: 72px; height: 72px; border-radius: 20px; display: grid; place-items: center; flex: none; }
+.ic svg { width: 40px; height: 40px; }
+.row.prof .p { display: flex; align-items: center; gap: 16px; }
+.row.prof .p .ic { width: 50px; height: 50px; border-radius: 14px; }
+.row.prof .p .ic svg { width: 28px; height: 28px; }
+
+.logo.brand { background: #fff; box-shadow: 0 4px 14px rgba(20,20,60,.10); }
+.logo.brand svg, .logo.brand img { width: 74%; height: 74%; object-fit: contain; }
+.logo.lg { width: 116px; height: 116px; border-radius: 28px; font-size: 42px; }
+/* Perspective : les illustrations sont posées en 3D, plus grandes, en débord */
+.persp { transform: perspective(1600px) rotateY(-16deg) rotateX(6deg); transform-origin: left center; }
+.cover-art .persp { transform: perspective(1600px) rotateY(-22deg) rotateX(8deg) rotate(-2deg); }
+.split.wide { grid-template-columns: 0.9fr 1.1fr; margin-right: calc(-0.5 * var(--safe-r)); }
+/* Maquette d'application générique (pas une capture) */
+.app { background: #fff; border-radius: 26px; overflow: hidden; box-shadow: 0 30px 60px rgba(20,20,60,.22); border: 1px solid rgba(15,16,32,.06); width: 100%; }
+.app .bar { display: flex; align-items: center; gap: 14px; padding: 16px 20px; background: #f6f6fb; border-bottom: 1px solid rgba(15,16,32,.06); }
+.app .bar i { width: 13px; height: 13px; border-radius: 50%; display: inline-block; }
+.app .bar .logo { width: 44px; height: 44px; border-radius: 12px; font-size: 17px; }
+.app .bar b { font-size: 26px; font-weight: 800; }
+.app .body { display: grid; grid-template-columns: 0.8fr 1.6fr; min-height: 360px; }
+.app .side { background: #fafafe; border-right: 1px solid rgba(15,16,32,.06); padding: 18px 14px; display: flex; flex-direction: column; gap: 10px; }
+.app .side span { font-size: 21px; font-weight: 600; color: #4b4c62; padding: 8px 12px; border-radius: 10px; }
+.app .side span.on { background: #ece9ff; color: #4b3fc1; }
+.app .main { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.app .main .ln { display: flex; align-items: center; gap: 14px; background: #f7f7fb; border-radius: 14px; padding: 14px 16px; font-size: 22px; font-weight: 600; color: #2b2c40; }
+.app .main .ln em { margin-left: auto; font-style: normal; font-size: 18px; font-weight: 800; padding: 4px 12px; border-radius: 99px; background: #e3f8ef; color: #0d8a5f; }
+.app .main .ln u { width: 12px; height: 12px; border-radius: 50%; display: inline-block; text-decoration: none; }
 </style>
 </head>
 <body>
@@ -117,20 +160,113 @@ h2 { font-weight: 900; font-size: calc(72px * var(--k)); line-height: 1.04; lett
   var T = D.tools || {};
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   function rich(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</span>'); }
-  function logo(n, cls) { var t = T[n] || {}; var ini = t.short || n.split(/\s+/).map(function (w) { return w[0]; }).join('').slice(0, 2).toUpperCase(); return '<span class="logo ' + (cls || '') + '" style="background:' + (t.color || '#6C5CE7') + '">' + esc(ini) + '</span>'; }
+  function logo(n, cls) {
+    var t = T[n] || {};
+    if (t.img) return '<span class="logo brand ' + (cls || '') + '"><img src="' + t.img + '" alt=""></span>';
+    if (t.path) return '<span class="logo brand ' + (cls || '') + '"><svg viewBox="0 0 24 24"><path fill="' + (t.color || '#111') + '" d="' + t.path + '"/></svg></span>';
+    var ini = t.short || n.split(/\s+/).map(function (w) { return w[0]; }).join('').slice(0, 2).toUpperCase();
+    return '<span class="logo ' + (cls || '') + '" style="background:' + (t.color || '#6C5CE7') + '">' + esc(ini) + '</span>';
+  }
+
+  var PAL = ['#6C5CE7', '#E84393', '#00B388', '#3B8BD4', '#FF6B35', '#0097A7', '#C28A00'];
+  var ICONS = {
+    bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    check: '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+    lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    coins: '<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v5c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 11v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>',
+    code: '<path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>',
+    cloud: '<path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/>',
+    flask: '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6A2 2 0 0 0 19 18l-5-9V3"/>',
+    server: '<rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/>',
+    list: '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
+    user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+    users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/>',
+    building: '<rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M11 21v-3h2v3"/>',
+    doc: '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>',
+    mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+    db: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+    mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+    chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    shield: '<path d="M12 3 5 6v6c0 4.5 3 7.7 7 9 4-1.3 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',
+    loop: '<path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/>'
+  };
+  function icon(name, i) {
+    if (!name || !ICONS[name]) return '';
+    var c = PAL[(i || 0) % PAL.length];
+    return '<span class="ic" style="background:' + c + '1f;color:' + c + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + '</svg></span>';
+  }
+  function txt(x, y, t, o) { o = o || {}; return '<text x="' + x + '" y="' + y + '" font-family="Inter Display, Inter, Arial, sans-serif" font-size="' + (o.s || 22) + '" font-weight="' + (o.w || 600) + '" fill="' + (o.c || '#0f1020') + '"' + (o.a ? ' text-anchor="' + o.a + '"' : '') + '>' + esc(t) + '</text>'; }
+  function ILL(il) {
+    var k = il.kind, L = il.lines || [];
+    var open = function (w, h, label) { return '<svg class="illus" viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + esc(label || il.label || 'Illustration') + '">'; };
+    if (k === 'laptop') {
+      var o = open(560, 430, il.label);
+      o += '<rect x="40" y="20" width="460" height="290" rx="18" fill="#1d1e3c"/><rect x="40" y="20" width="460" height="38" rx="18" fill="#2a2b55"/><rect x="40" y="40" width="460" height="18" fill="#2a2b55"/>';
+      o += '<circle cx="66" cy="39" r="6" fill="#ff6b6b"/><circle cx="86" cy="39" r="6" fill="#ffd166"/><circle cx="106" cy="39" r="6" fill="#06d6a0"/>';
+      var cols = ['#a29bfe', '#74b9ff', '#55efc4', '#fdcb6e', '#fab1a0', '#81ecec'];
+      for (var i = 0; i < 9; i++) { var w = [220, 300, 180, 260, 140, 320, 200, 240, 160][i]; o += '<rect x="' + (70 + (i % 3 === 1 ? 24 : 0)) + '" y="' + (80 + i * 23) + '" width="' + w + '" height="10" rx="5" fill="' + cols[i % 6] + '" opacity=".85"/>'; }
+      o += '<path d="M10 318h520l-34 40H44z" fill="#d7d9e4"/><rect x="230" y="318" width="80" height="8" rx="4" fill="#b9bccb"/>';
+      o += '<g><rect x="290" y="190" width="250" height' + '="150" rx="20" fill="#fff"/>' + txt(315, 232, L[0] || 'Pull request prête', { s: 23, w: 800 }) + '<rect x="315" y="250" width="92" height="34" rx="17" fill="#e3f8ef"/>' + txt(361, 274, L[1] || 'Ouverte', { s: 18, w: 700, c: '#0d8a5f', a: 'middle' }) + txt(315, 318, L[2] || '+12 fichiers', { s: 19, w: 600, c: '#6a6b80' }) + '</g>';
+      return o + '</svg>';
+    }
+    if (k === 'app') {
+      var o = '<div class="app"><div class="bar"><i style="background:#ff6b6b"></i><i style="background:#ffd166"></i><i style="background:#06d6a0"></i>' + (il.tool ? logo(il.tool) : '') + '<b>' + esc(il.title || il.tool || '') + '</b></div><div class="body"><div class="side">' + (il.side || []).map(function (x, j) { return '<span' + (j === 0 ? ' class="on"' : '') + '>' + esc(x) + '</span>'; }).join('') + '</div><div class="main">';
+      L.forEach(function (t, j) { var parts = String(t).split('|'); o += '<div class="ln"><u style="background:' + PAL[j % PAL.length] + '"></u>' + esc(parts[0]) + (parts[1] ? '<em>' + esc(parts[1]) + '</em>' : '') + '</div>'; });
+      return o + '</div></div></div>';
+    }
+    if (k === 'flow') {
+      var n = L.length, h = 40 + n * 118, o = open(460, h, il.label);
+      o += '<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#6C5CE7"/></marker></defs>';
+      L.forEach(function (t, i) {
+        var y = 20 + i * 118, c = PAL[i % PAL.length], last = i === n - 1;
+        o += '<rect x="20" y="' + y + '" width="420" height="78" rx="20" fill="' + (last ? '#1d1e3c' : '#fff') + '"/>';
+        o += '<circle cx="62" cy="' + (y + 39) + '" r="18" fill="' + c + '"/>' + txt(62, y + 46, String(i + 1), { s: 20, w: 900, c: '#fff', a: 'middle' });
+        o += txt(96, y + 49, t, { s: 29, w: 800, c: last ? '#fff' : '#0f1020' });
+        if (!last) o += '<line x1="230" y1="' + (y + 82) + '" x2="230" y2="' + (y + 112) + '" stroke="#6C5CE7" stroke-width="3" marker-end="url(#ar)"/>';
+      });
+      return o + '</svg>';
+    }
+    if (k === 'terminal') {
+      var o = open(520, 360, il.label);
+      o += '<rect x="10" y="10" width="500" height="340" rx="20" fill="#16172f"/><rect x="10" y="10" width="500" height="46" rx="20" fill="#24254a"/><rect x="10" y="36" width="500" height="20" fill="#24254a"/>';
+      o += '<circle cx="40" cy="33" r="7" fill="#ff6b6b"/><circle cx="62" cy="33" r="7" fill="#ffd166"/><circle cx="84" cy="33" r="7" fill="#06d6a0"/>' + txt(260, 41, il.title || 'terminal', { s: 21, w: 700, c: '#9fa3c9', a: 'middle' });
+      L.forEach(function (t, i) { var last = i === L.length - 1; o += txt(36, 108 + i * 62, (last ? '✓ ' : '› ') + t, { s: 31, w: 700, c: last ? '#55efc4' : '#dfe2ff' }); });
+      return o + '</svg>';
+    }
+    if (k === 'bill') {
+      var o = open(300, 340, il.label);
+      o += '<path d="M40 20h220v270l-18-12-18 12-18-12-18 12-18-12-18 12-18-12-18 12-18-12-18 12-18-12-22 12z" fill="#fff"/>';
+      o += txt(150, 62, il.title || 'Facture', { s: 22, w: 800, a: 'middle' });
+      for (var i = 0; i < 4; i++) o += '<rect x="66" y="' + (88 + i * 34) + '" width="' + [110, 90, 120, 80][i] + '" height="10" rx="5" fill="#dfe2ea"/><rect x="200" y="' + (88 + i * 34) + '" width="36" height="10" rx="5" fill="#c9cddb"/>';
+      o += '<line x1="62" y1="236" x2="238" y2="236" stroke="#0f1020" stroke-width="2" stroke-dasharray="6 6"/>' + txt(150, 270, L[0] || '? $', { s: 30, w: 900, c: '#e5383b', a: 'middle' });
+      return o + '</svg>';
+    }
+    if (k === 'checks') {
+      var o = open(460, 60 + L.length * 70, il.label);
+      o += '<rect x="10" y="10" width="440" height="' + (40 + L.length * 70) + '" rx="22" fill="#fff"/>';
+      L.forEach(function (t, i) { var y = 40 + i * 70; o += '<circle cx="54" cy="' + (y + 22) + '" r="18" fill="#19a974"/><path d="m45 ' + (y + 22) + ' 6 6 12-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' + txt(88, y + 30, t, { s: 23, w: 700 }); });
+      return o + '</svg>';
+    }
+    return '';
+  }
   var html = '', N = D.slides.length;
   D.slides.forEach(function (s, i) {
     var dark = s.type === 'final';
-    var b = '<section class="slide ' + (dark ? 'bg-dark' : 'bg-' + (i % 7)) + '"><div class="top"><span class="brand">REFLEX<i></i>IA</span><span class="count">' + (i + 1) + '/' + N + '</span></div>';
+    var art = s.illus ? ILL(s.illus) : '';
+    var b = '<section class="slide ' + (dark ? 'bg-dark' : 'bg-' + (i % 7)) + (art && s.type === 'cover' ? ' has-art' : '') + '">' + (art && s.type === 'cover' ? '<div class="cover-art"><div class="persp">' + art + '</div></div>' : '') + '<div class="top"><span class="brand">REFLEX<i></i>IA</span><span class="count">' + (i + 1) + '/' + N + '</span></div>';
     if (s.kicker) b += '<span class="kicker">' + esc(s.kicker) + '</span>';
     var H = i === 0 ? 'h1' : 'h2';
-    if (s.title && s.type !== 'zoom') b += '<' + H + '>' + rich(s.title) + '</' + H + '>';
+    var corner = art && (s.type === 'rows' || s.type === 'profiles' || s.type === 'criteria');
+    if (s.title && s.type !== 'zoom') b += corner ? '<div class="titlerow"><' + H + '>' + rich(s.title) + '</' + H + '>' + art + '</div>' : '<' + H + '>' + rich(s.title) + '</' + H + '>';
+    var sideArt = art && (s.type === 'cards' || s.type === 'zoom' || s.type === 'final');
     if (s.type === 'cover') {
       if (s.sub) b += '<p class="sub">' + rich(s.sub) + '</p>';
       b += '<div class="chips">' + s.tools.map(function (n) { return '<span class="chip">' + logo(n) + esc(n) + '</span>'; }).join('') + '</div>';
     } else if (s.type === 'cards' || s.type === 'criteria') {
       if (s.sub) b += '<p class="sub">' + rich(s.sub) + '</p>';
-      b += '<div class="cards">' + s.items.map(function (c, j) { return '<div class="card">' + (s.type === 'criteria' ? '<span class="num">' + (j + 1) + '</span>' : '') + '<b>' + rich(c.t) + '</b><p>' + rich(c.d) + '</p></div>'; }).join('') + '</div>';
+      var cards = '<div class="cards">' + s.items.map(function (c, j) { return '<div class="card">' + (c.ic ? icon(c.ic, j) : (s.type === 'criteria' ? '<span class="num">' + (j + 1) + '</span>' : '')) + '<b>' + rich(c.t) + '</b><p>' + rich(c.d) + '</p></div>'; }).join('') + '</div>';
+      b += sideArt ? '<div class="split wide">' + cards + '<div class="persp">' + art + '</div></div>' : cards;
     } else if (s.type === 'podium') {
       if (s.sub) b += '<p class="sub">' + rich(s.sub) + '</p>';
       var order = [1, 0, 2];
@@ -139,14 +275,15 @@ h2 { font-weight: 900; font-size: calc(72px * var(--k)); line-height: 1.04; lett
       b += '<div class="head">' + logo(s.tool, 'lg') + '<span class="tname">' + esc(s.tool) + '</span>' + (s.score ? '<span class="scorebox">' + esc(s.score) + '</span>' : '') + '</div>';
       b += '<h2>' + rich(s.title) + '</h2>';
       if (s.sub) b += '<p class="sub">' + rich(s.sub) + '</p>';
-      b += '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';
+      var ul = '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';
+      b += sideArt ? '<div class="split wide">' + ul + '<div class="persp">' + art + '</div></div>' : ul;
     } else if (s.type === 'rows') {
       b += '<div class="rows">' + s.items.map(function (r) { return '<div class="row"><span class="l">' + logo(r.n) + esc(r.n) + '</span><span class="r">' + rich(r.d) + '</span></div>'; }).join('') + '</div>';
     } else if (s.type === 'profiles') {
-      b += '<div class="rows">' + s.items.map(function (r) { return '<div class="row prof"><span class="p">' + esc(r.p) + '</span><span class="arrow">→</span><span class="tools">' + r.tools.map(function (n) { return '<span class="t">' + logo(n) + esc(n) + '</span>'; }).join('') + '</span></div>'; }).join('') + '</div>';
+      b += '<div class="rows">' + s.items.map(function (r) { return '<div class="row prof"><span class="p">' + icon(r.ic, s.items.indexOf(r)) + '<span>' + esc(r.p) + '</span></span><span class="arrow">→</span><span class="tools">' + r.tools.map(function (n) { return '<span class="t">' + logo(n) + esc(n) + '</span>'; }).join('') + '</span></div>'; }).join('') + '</div>';
     } else if (dark) {
       if (s.sub) b += '<p class="sub">' + rich(s.sub) + '</p>';
-      if (s.points) b += '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';
+      if (s.points) { var fl = '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>'; b += sideArt ? '<div class="split wide">' + fl + '<div class="persp">' + art + '</div></div>' : fl; }
       b += '<div class="cta"><span class="doc">≡</span><div><b>' + esc(s.cta || 'Lire le comparatif complet') + '</b><span>reflexi-ai.com</span></div><span class="go">→</span></div>';
     }
     if (s.warn) b += '<div class="warn"><div>' + rich(s.warn) + '</div></div>';

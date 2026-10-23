@@ -18,6 +18,18 @@ catch { console.error('Playwright manquant : npm install --no-save playwright');
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const template = fs.readFileSync(path.join(root, 'CONTENT_FACTORY/carrousel/template.html'), 'utf8');
 const data = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+// Logos : fichier fourni (CONTENT_FACTORY/carrousel/logos/<slug>.svg|png) > Simple Icons (npm install --no-save simple-icons) > initiales
+let si = {};
+try { si = (await import('simple-icons')).default ?? (await import('simple-icons')); } catch { /* initiales seulement */ }
+const logoDir = path.join(root, 'CONTENT_FACTORY/carrousel/logos');
+for (const [name, t] of Object.entries(data.tools || {})) {
+  const slug = t.logo || t.si;
+  const file = slug && ['svg', 'png'].map((e) => path.join(logoDir, `${slug}.${e}`)).find((f) => fs.existsSync(f));
+  if (file) { t.img = `data:image/${file.endsWith('svg') ? 'svg+xml' : 'png'};base64,${fs.readFileSync(file).toString('base64')}`; continue; }
+  const icon = t.si && si['si' + t.si[0].toUpperCase() + t.si.slice(1)];
+  if (icon) { t.path = icon.path; t.color = '#' + icon.hex; }
+  else if (t.si) console.warn(`Logo introuvable pour ${name} (${t.si}) : initiales utilisées. Déposez ${t.si}.svg dans CONTENT_FACTORY/carrousel/logos/`);
+}
 const SIZES = { instagram: [1080, 1350], linkedin: [1080, 1350], pinterest: [1080, 1620], tiktok: [1080, 1920] };
 const formats = (only || 'instagram,pinterest,tiktok,linkedin').split(',');
 const outDir = path.join(path.dirname(jsonPath), 'carrousel');
@@ -42,7 +54,8 @@ for (const fmt of formats) {
   // Contrôle : aucun texte ne doit dépasser de sa slide
   const overflow = await page.$$eval('.slide', (els) => els.map((s, i) => {
     const r = s.getBoundingClientRect();
-    const bad = [...s.querySelectorAll('*')].some((e) => { const b = e.getBoundingClientRect(); return b.bottom > r.bottom + 1 || b.right > r.right + 1; });
+    const hasText = (e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
+    const bad = [...s.querySelectorAll('*')].filter((e) => hasText(e) && !e.closest('.cover-art, defs, .persp')).some((e) => { const b = e.getBoundingClientRect(); return b.bottom > r.bottom + 1 || b.right > r.right + 1; });
     return bad ? i + 1 : 0;
   }).filter(Boolean));
   console.log(`${fmt} : ${overflow.length ? '✗ débordement slides ' + overflow.join(', ') : '✓'} → ${dir}`);
