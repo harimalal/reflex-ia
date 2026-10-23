@@ -118,6 +118,6 @@ Statut : **vérifié** = confirmé par une source primaire ou plusieurs sources 
 1. Hari valide ou modifie le corpus.
 2. Analyse du corpus (grille + carte) → proposition de 2-3 directions de voix, avec un même post écrit dans chaque direction.
 3. Choix d'une direction → `SKILL_VOIX_REFLEXIA.md`.
-4. Fabriques de format (LinkedIn et X d'abord, puis Instagram, TikTok, Pinterest) + gate QA, testées sur un article existant.
+4. ~~Fabriques LinkedIn et X + gate QA~~ : faites le 2026-10-23 (`SKILL_CONTENT_FACTORY.md`, `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`, `scripts/content-qa.mjs`), testées sur l'article OpenClaw. Reste : Instagram, TikTok, Pinterest.
 5. Migration fond / forme des comparatifs.
 6. Temps 2 : visuels, carrousels, motion, design system.

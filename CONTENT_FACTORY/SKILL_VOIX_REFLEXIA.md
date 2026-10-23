@@ -59,7 +59,7 @@ Toujours une phrase de limite en fin de contenu court : « Chiffres compilés, p
 
 La tension vient **du chiffre ou de l'écart**, jamais de l'adjectif.
 
-- Bon : « Gratuit. Facture : 200 à 260 $ par mois. » · « 1 à 3 $ ou 200 $ : même agent, un réglage d'écart. » · « Mon système a comparé 6 agents. Un seul tient sous 20 $. »
+- Bon : « Gratuit. Facture : 200 à 260 $ par mois. » · « 1 à 3 $ ou 200 à 260 $ par mois : même agent, selon le modèle et un réglage. » · « Mon système a comparé 6 agents. Un seul tient sous 20 $. »
 - Mauvais : « Cet outil va tout changer », « INCROYABLE », « Je ne paierai plus jamais… », « 10x votre productivité ».
 
 Une accroche ne promet rien que le contenu ne prouve.
