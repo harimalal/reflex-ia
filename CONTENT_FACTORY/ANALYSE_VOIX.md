@@ -96,6 +96,30 @@ Grammaire : on montre le système qui produit, ce qu'il a trouvé, la règle qu'
 - A garantit la charge de la preuve : chaque post marque testé / compilé et dit sa limite.
 - B donne les accroches qui arrêtent le scroll, sans adjectif hype.
 
+## Liens des créateurs
+
+Seulement les liens confirmés par le profil du créateur (page GitHub, site) ou par une source qui le cite. Case vide = non trouvé, pas inexistant.
+
+| Créateur | X | YouTube | LinkedIn | Autre |
+|---|---|---|---|---|
+| Simon Willison | https://x.com/simonw | | | https://simonwillison.net/ |
+| Cole Medin | | https://www.youtube.com/@ColeMedin | | https://github.com/coleam00 |
+| The AI Maker (Wyndo) | | | | https://aimaker.substack.com/ |
+| IndyDevDan | | https://www.youtube.com/@indydevdan | | https://agenticengineer.com/ |
+| Ethan Mollick | https://x.com/emollick | | https://www.linkedin.com/in/emollick/ | https://www.oneusefulthing.org/ |
+| Rachel Woods | https://x.com/rachel_l_woods | | | https://theaiexchange.com/ |
+| Nate B. Jones | | https://www.youtube.com/@natebjones | | https://natesnewsletter.substack.com/ |
+| Allie K. Miller | https://x.com/alliekmiller | | https://www.linkedin.com/in/alliekmiller/ | https://alliekmiller.com/ |
+| Marjolaine Grondin | | | | https://www.lebootcampia.com/ |
+| Estherium | | | | https://www.tiktok.com/@estherium__ |
+| Meydeey | | https://www.youtube.com/channel/UCQTHcO_4IWr_Mn1FhSidOlA | | https://meydeey.com/ |
+| Melvynx | https://x.com/melvynxdev | https://www.youtube.com/@melvynxdev | https://www.linkedin.com/in/melvyn-malherbe/ | https://melvynx.com/ |
+| Anthony Marandon | | https://www.youtube.com/@AnthonyMarandon | | https://anthonymarandon.fr/ |
+| Ludovic Salenne | | https://www.youtube.com/@LudovicSalenne | https://www.linkedin.com/in/ludovicsalenne/ | https://www.ludosln.net/ |
+| Justine Morin | | https://www.youtube.com/@justinemorin1 | https://www.linkedin.com/in/justinemorin1/ | https://www.instagram.com/justine.morin1/ |
+| ExplorIA (Henri) | | https://www.youtube.com/@Explor_IA | | https://www.skool.com/exploria/about |
+| Yaëlle David | | | https://www.linkedin.com/in/yaelledavid/ | |
+
 ## Sources
 
 - Simon Willison : https://simonwillison.net/2022/Nov/6/what-to-blog-about/ · https://simonwillison.net/2024/Dec/22/link-blog/ · https://simonwillison.net/2026/Jan/25/claude-code-transcripts
