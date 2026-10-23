@@ -6,16 +6,20 @@ Fabriques disponibles : `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`. À venir : 
 
 ---
 
-## Entrées
+## Entrées (révisé le 2026-10-23 : la démo d'abord)
 
-| Entrée | Ce qu'on fait |
-|---|---|
-| Article ou comparatif publié (`src/content/blog/*.md`) | Phase 1 directement. |
-| Thématique ou titre sans article | Phases 0-1 de `SKILL_BLOG_FACTORY.md` d'abord (questions + recherche web). Aucun post sans faits vérifiés. |
+| Entrée | Priorité | Ce qu'on fait |
+|---|---|---|
+| **Fiche de test de Hari** (`CONTENT/tests/AAAA-MM-JJ_[outil-sujet]/fiche-test.md`, modèle `CONTENT/tests/_MODELE_FICHE_TEST.md`) | **Principale** | Hari note ce qu'il a testé, en vrac ou en vocal transcrit. On la structure sans rien ajouter, on liste les questions manquantes, puis Phase 2. |
+| Réflexion de Hari (une question qu'il se pose, une comparaison en cours) | Principale | Même fiche, section « Réflexion », sans résultat inventé. |
+| Article ou comparatif publié | Secondaire | Sert de contexte (prix, alternatives) pour compléter une démo, ou produit des posts « compilés » via la fiche d'atomes (Phase 1). |
+| Thématique ou titre sans article ni test | À éviter | Phases 0-1 de `SKILL_BLOG_FACTORY.md` d'abord. Mieux : demander à Hari de tester. |
+
+**Règle absolue :** Claude ne remplit jamais une fiche de test à la place de Hari. Une info manquante (verdict, ressenti, coût, volume) devient une question dans la section « À compléter par Hari », et le post garde un repère `[À VALIDER : …]` que le contrôle refuse tant qu'il n'est pas remplacé.
 
 ---
 
-## Phase 1 — Fiche d'atomes
+## Phase 1 — Fiche d'atomes (seulement si la source est un article)
 
 Fichier : `CONTENT/AAAA-MM-JJ_[permalink]/atomes.md`.
 
@@ -41,7 +45,7 @@ URL : https://reflexi-ai.com/blog/[permalink]/
 
 Pour chaque plateforme demandée, charger sa fabrique et écrire `CONTENT/AAAA-MM-JJ_[permalink]/[plateforme].md` au format attendu par le script (blocs ```post sous un titre `### ID · type`).
 
-Par défaut, pour une source : LinkedIn ×2, X ×1 fil + 2 posts seuls. Répartition des couches de voix : au plus 1 post contre-hype sur 4.
+Pour une démo : LinkedIn ×1 (démo critiquée), X ×1 post seul + 1 fil si le test a plusieurs étapes. Pour un article : LinkedIn ×2, X ×1 fil + 2 posts seuls. Au plus 1 post contre-hype sur 4.
 
 ---
 
@@ -51,7 +55,7 @@ Par défaut, pour une source : LinkedIn ×2, X ×1 fil + 2 posts seuls. Réparti
 node scripts/content-qa.mjs CONTENT/AAAA-MM-JJ_[permalink]
 ```
 
-Le script vérifie : chaque nombre présent dans atomes.md, mots bannis, emoji en tête de ligne, longueurs par plateforme, marquage testé / compilé / supposé, liens à la bonne place. Rouge = corriger et relancer. Ne jamais livrer un dossier rouge.
+Le script vérifie : chaque nombre présent dans fiche-test.md ou atomes.md, aucun repère `[À VALIDER` restant, mots bannis, emoji en tête de ligne, longueurs par plateforme, marquage testé / compilé / supposé, liens à la bonne place. Rouge = corriger et relancer. Ne jamais livrer un dossier rouge.
 
 Puis relecture humaine des points que le script ne voit pas (checklist de `SKILL_VOIX_REFLEXIA.md`) : opinion justifiée, solution la plus simple, compétence transmise, accroche qui tient sur un chiffre.
 

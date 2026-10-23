@@ -35,6 +35,12 @@ Conséquences pour la recherche voix :
 - Mots à bannir probablement : « révolutionnaire », « game changer », « 10x », toute promesse non mesurée.
 - Point de cohérence : `SKILL_HUMAN_WRITING.md` impose la posture « je teste pour moi », alors que les comparatifs sont des synthèses de sources. La charte devra trancher le marquage testé / compilé partout.
 
+## Révision du 2026-10-23 : la démo d'abord
+
+Retour de Hari : les posts partent d'une **démo et de sa critique** (positive ou négative), pas d'un chiffre compilé. Exemple fondateur : carrousels en batch avec Manus, très bon résultat en 1 clic, tous formats, mais 4 100 crédits consommés sans confirmation. Sujets de tests en cours : Dust, Qapten, Hermes.
+
+Conséquences : l'entrée principale de la Content Factory devient la **fiche de test** remplie par Hari (`CONTENT/tests/`) ; les articles deviennent une source de contexte. La charte de voix, les fabriques et le contrôle ont été mis à jour le même jour.
+
 ## Architecture
 
 ```

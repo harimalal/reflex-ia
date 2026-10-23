@@ -1,7 +1,7 @@
 # SKILL_POST_X.md — Fabrique X
-# Charger avec : SKILL_VOIX_REFLEXIA.md + la fiche d'atomes de la source.
+# Charger avec : SKILL_VOIX_REFLEXIA.md + la fiche de test (ou la fiche d'atomes si la source est un article).
 
-Rôle du réseau pour Reflex IA : la grammaire du labo en format court. Un chiffre par post, les sources visibles.
+Rôle du réseau pour Reflex IA : la démo en version courte. Le résultat, puis le « mais ». Un fil quand le test a plusieurs étapes.
 
 ---
 
@@ -20,15 +20,15 @@ Sources : socialpilot.co/blog/twitter-algorithm · posteverywhere.ai/blog/how-th
 ## Deux formats
 
 ### Post seul
-- ≤ 280 caractères, un fait chiffré + ce qu'il implique.
+- ≤ 280 caractères : ce que j'ai testé + le résultat + le « mais » (ou un fait compilé + ce qu'il implique, si la source est un article).
 - Marquage du statut obligatoire, même court (« compilé de sources »).
 - Pas d'URL.
 
 ### Fil (4 à 7 posts)
-- **Post 1 (accroche)** : l'écart ou le chiffre le plus fort. Doit tenir seul. Pas d'URL, pas de « 🧵 ».
-- **Posts du milieu** : un chiffre par post, numérotés `2/`, `3/`…
+- **Post 1 (accroche)** : le résultat ou la surprise de la démo. Doit tenir seul. Pas d'URL, pas de « 🧵 ».
+- **Posts du milieu** : une étape ou un constat du test par post, numérotés `2/`, `3/`…
 - **Avant-dernier** : la règle à retenir.
-- **Dernier** : statut des chiffres + sources + lien vers l'article.
+- **Dernier** : portée du test (+ sources et lien vers l'article s'il y en a un).
 
 ---
 
@@ -37,7 +37,8 @@ Sources : socialpilot.co/blog/twitter-algorithm · posteverywhere.ai/blog/how-th
 - ≤ 280 caractères par post, espaces compris.
 - Aucun emoji en tête de ligne, aucun mot banni.
 - Pas de hashtag dans un fil ; 0 à 1 dans un post seul.
-- Tout nombre vient de la fiche d'atomes.
+- Tout nombre vient de la fiche de test ou de la fiche d'atomes.
+- Aucun repère `[À VALIDER : …]` à la publication.
 
 ## Format du fichier `x.md`
 

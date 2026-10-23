@@ -5,13 +5,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dir = process.argv[2];
-if (!dir || !fs.existsSync(path.join(dir, 'atomes.md'))) {
-  console.error('Usage : node scripts/content-qa.mjs CONTENT/AAAA-MM-JJ_slug (le dossier doit contenir atomes.md)');
+const SOURCES = ['fiche-test.md', 'atomes.md'];
+if (!dir || !SOURCES.some((f) => fs.existsSync(path.join(dir, f)))) {
+  console.error('Usage : node scripts/content-qa.mjs CONTENT/[dossier] (le dossier doit contenir fiche-test.md ou atomes.md)');
   process.exit(2);
 }
 
 const BANNED = [/révolutionnaire/i, /game[ -]?changer/i, /incroyable/i, /magique/i, /ultime/i, /\b10x\b/i, /\bsecret/i, /fait tout à votre place/i];
-const STATUS = /(compilé|compilés|compilées|testé|testés|mesuré|mesurés|supposé|hypothèse)/i;
+const STATUS = /(compilé|compilés|compilées|testé|testés|mesuré|mesurés|supposé|hypothèse|j'ai (testé|lancé|essayé)|un seul (essai|test)|sur mon cas|mon test)/i;
 const URL = /https?:\/\/|www\./i;
 const EMOJI_START = /^\s*\p{Extended_Pictographic}/mu;
 const NUM = /\d+(?:[\s  ]\d{3})*(?:[.,]\d+)?/g;
@@ -23,8 +24,8 @@ const numbersIn = (text) => {
   return (clean.match(NUM) || []).map(norm);
 };
 
-const atomes = fs.readFileSync(path.join(dir, 'atomes.md'), 'utf8');
-const known = new Set(numbersIn(atomes));
+const sourceText = SOURCES.filter((f) => fs.existsSync(path.join(dir, f))).map((f) => fs.readFileSync(path.join(dir, f), 'utf8')).join('\n');
+const known = new Set(numbersIn(sourceText));
 
 // Sections "### ID · type" contenant des blocs ```post et ```comment
 function parse(file) {
@@ -48,7 +49,9 @@ const warn = (id, msg) => { warnings++; out.push(`  ! ${id} : ${msg}`); };
 function common(id, body) {
   for (const b of BANNED) if (b.test(body)) err(id, `mot banni (${b.source})`);
   if (EMOJI_START.test(body)) err(id, 'emoji en tête de ligne');
-  for (const n of numbersIn(body)) if (!known.has(n)) err(id, `nombre absent de atomes.md : ${n}`);
+  for (const n of numbersIn(body.replace(/\[À VALIDER[^\]]*\]/gi, ''))) if (!known.has(n)) err(id, `nombre absent de fiche-test.md / atomes.md : ${n}`);
+  const todo = body.match(/\[À VALIDER[^\]]*\]/gi);
+  if (todo) for (const t of todo) err(id, `à compléter par Hari : ${t}`);
 }
 
 const files = fs.readdirSync(dir).filter((f) => /^(linkedin|x)\.md$/.test(f));
@@ -60,7 +63,7 @@ for (const f of files) {
     const all = s.posts.join('\n');
     if (!s.posts.length) { err(s.id, 'aucun bloc ```post'); continue; }
     common(s.id, all);
-    if (!STATUS.test(all)) err(s.id, 'statut des chiffres absent (compilé / testé / supposé)');
+    if (!STATUS.test(all)) err(s.id, 'statut absent (testé / compilé / supposé, ou portée du test : « un seul essai », « sur mon cas »)');
     const tags = (all.match(/#[\p{L}\d_]+/gu) || []).filter((t) => !/^#\d+$/.test(t));
 
     if (f === 'linkedin.md') {

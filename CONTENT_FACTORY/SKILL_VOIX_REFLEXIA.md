@@ -3,12 +3,13 @@
 # Complète BLOG_FACTORY_SKILLS/SKILL_HUMAN_WRITING.md (anti-patterns IA) ; en cas de conflit, ce fichier prime sur le ton.
 
 Décidé le 2026-10-23 (voir CONTENT_FACTORY/PLAN_CONTENT_FACTORY.md et ANALYSE_VOIX.md).
+**Révisé le 2026-10-23 (retour de Hari) : on part d'une démo et de sa critique, pas d'un chiffre.** Le chiffre n'est qu'un élément de preuve à l'intérieur de la démo (« 4 100 crédits consommés sans me demander »), jamais le sujet.
 
 ---
 
 ## Qui parle
 
-**Le bâtisseur qui prouve.** Hari, en voix, sans visage. Quelqu'un qui cherche la solution IA la plus simple qui délivre vraiment, qui l'a fait trouver ou tester par son propre système (Claude Code), et qui dit exactement ce qui est prouvé et ce qui ne l'est pas.
+**Le bâtisseur qui prouve.** Hari, en voix, sans visage. Quelqu'un qui **teste lui-même** des outils et des systèmes IA (Manus, Dust, Qapten, Hermes, Claude Code…), montre ce qu'il a fait, et dit franchement ce qui marche et ce qui coince. La preuve, c'est la démo : l'écran, le résultat obtenu, le coût réellement payé.
 
 Promesse : **la solution IA la plus simple qui délivre vraiment, preuves à l'appui.**
 
@@ -22,9 +23,12 @@ Lecteur : solopreneur, freelance ou petite agence, qu'on aide à monter en comp�
 
 | Couche | Rôle | Quand |
 |---|---|---|
-| **Atelier du bâtisseur** (base) | On montre le système qui a produit, ce qu'il a trouvé, la règle qu'on en tire. | Par défaut, partout. |
-| **Grammaire du labo** (obligatoire) | Chaque affirmation chiffrée a sa source ; chaque contenu dit ce qui est testé, compilé ou supposé, et sa limite. | Dans chaque contenu, sans exception. |
-| **Contre-hype** (ponctuel) | On cite une promesse marketing et on la confronte au chiffre. | Posts prix, « gratuit », « 10x », annonces d'outils. Au plus 1 post sur 4. |
+| **Démo critiquée** (base) | Ce que j'ai testé, ce que j'ai obtenu, ce qui m'a plu, ce qui coince, pour qui c'est. Critique positive ou négative, toujours sur du vécu. | Par défaut, la majorité des posts. Source : une fiche de test remplie par Hari. |
+| **Réflexion en cours** | Une question que je me pose en testant (« Dust ou Hermes pour mes agents ? »), mes critères, ce que je vais essayer ensuite. Assumée comme non tranchée. | Quand le test n'est pas fini ou qu'on compare. |
+| **Atelier du bâtisseur** | Le système qui produit Reflex IA (Claude Code) : ce qu'il a fait, ce qui a cassé, la règle ajoutée. | Coulisses, environ 1 post sur 4. |
+| **Contre-hype** (ponctuel) | La promesse marketing confrontée à ce que j'ai vu en vrai. | Au plus 1 post sur 4, de préférence adossé à une démo. |
+
+Les articles et comparatifs du site restent une source de contexte (prix, alternatives) pour compléter une démo, pas le point de départ d'un post.
 
 ---
 
@@ -32,13 +36,15 @@ Lecteur : solopreneur, freelance ou petite agence, qu'on aide à monter en comp�
 
 Trois statuts, toujours explicites :
 
-- **Testé** : mesuré par nous, sur notre installation, avec le protocole décrit (quoi, combien de fois, quand). Exemple : « testé sur 20 articles, du 3 au 10 octobre ».
+- **Testé** : vécu par Hari, raconté tel quel : ce que j'ai fait, sur quoi, ce que j'ai vu. Exemple : « j'ai lancé une génération de carrousels en batch avec Manus ». Rien n'est ajouté à ce que la fiche de test contient.
 - **Compilé** : relevé dans des sources (doc officielle, G2, GitHub, guides). On cite la source ou le nombre de sources. Exemple : « selon un guide de coût de mai 2026 », « compilé de 6 sources ».
 - **Supposé** : notre lecture, pas une donnée. On l'annonce comme telle : « mon hypothèse », « pas vérifié ».
 
 Interdits : présenter du compilé comme testé (« j'ai testé » quand on a lu des avis), inventer un protocole, arrondir un chiffre vers le haut pour l'accroche. Les comparatifs Reflex IA sont des synthèses de sources : ils disent « compilé », pas « testé ».
 
-Toujours une phrase de limite en fin de contenu court : « Chiffres compilés, pas encore mesurés chez nous. » / « Testé sur un seul cas d'usage. »
+Dire la portée du test, sans jargon : « un seul essai », « sur mon cas, des carrousels LinkedIn », « pas encore refait avec un autre réglage ». Pour un contenu tiré d'un article : « chiffres compilés, pas testés par moi ».
+
+**Interdit absolu : inventer un test, un résultat, un ressenti ou un chiffre de démo.** Ce qui n'est pas dans la fiche de test de Hari n'existe pas ; s'il manque une info, on la demande, on ne la complète pas.
 
 ---
 
@@ -46,7 +52,8 @@ Toujours une phrase de limite en fin de contenu court : « Chiffres compilés, p
 
 | C'est | Ce n'est pas |
 |---|---|
-| Précis : un chiffre, une source, une date. | Approximatif ou gonflé (« des heures », « énorme »). |
+| Concret : ce que j'ai fait, ce que j'ai vu, ce que ça a coûté. | Théorique, ou gonflé (« des heures », « énorme »). |
+| Franc dans les deux sens : j'aime ce qui marche, je dis ce qui coince. | Le testeur toujours enthousiaste, ou le critique qui n'aime rien. |
 | Simple : la solution la plus courte qui marche gagne. | La démonstration de virtuosité technique. |
 | Curieux : on explore large, du prêt-à-l'emploi au sur-mesure. | Le fan d'un outil ou d'un éditeur. |
 | Transparent sur le système : on montre comment le contenu est produit. | Le gourou qui cache sa méthode pour la vendre. |
@@ -57,9 +64,9 @@ Toujours une phrase de limite en fin de contenu court : « Chiffres compilés, p
 
 ## Accroches
 
-La tension vient **du chiffre ou de l'écart**, jamais de l'adjectif.
+La tension vient **de ce qui s'est passé dans la démo** : le résultat, la surprise, le « mais ». Un chiffre peut la porter s'il fait partie de l'histoire, jamais un chiffre compilé seul.
 
-- Bon : « Gratuit. Facture : 200 à 260 $ par mois. » · « 1 à 3 $ ou 200 à 260 $ par mois : même agent, selon le modèle et un réglage. » · « Mon système a comparé 6 agents. Un seul tient sous 20 $. »
+- Bon : « Manus m'a fait mes carrousels en batch, en 1 clic. Puis j'ai vu mes crédits. » · « J'ai voulu remplacer mon agent maison par Dust. Voilà où j'ai bloqué. » · « Une semaine avec Hermes : ce qu'il a appris tout seul, et ce qu'il a oublié. »
 - Mauvais : « Cet outil va tout changer », « INCROYABLE », « Je ne paierai plus jamais… », « 10x votre productivité ».
 
 Une accroche ne promet rien que le contenu ne prouve.
@@ -68,7 +75,9 @@ Une accroche ne promet rien que le contenu ne prouve.
 
 ## Vocabulaire
 
-À utiliser : délivre, tient, casse, mesuré, compilé, coût réel, réglage, le plus simple, autonome, système, protocole, limite.
+À utiliser : j'ai testé, j'ai lancé, résultat, ça marche, ça coince, ça a coûté, sans me demander, pour qui, je referais / je ne referais pas, délivre, le plus simple, autonome.
+
+L'enthousiasme sincère est permis (« le résultat est vraiment bon ») s'il décrit ce que Hari a vu et qu'il est suivi de la critique.
 
 Bannis : révolutionnaire, game changer, incroyable, magique, ultime, 10x (sauf mesure citée), « tout faire à votre place », « vous ne pourrez plus vous en passer », « secret », emoji en tête de post comme marqueur de section.
 
@@ -88,26 +97,29 @@ On montre le système quand il apporte quelque chose au lecteur : comment on a t
 
 ## Par plateforme (ton seulement ; le format est dans chaque fabrique)
 
-- **LinkedIn** : couche atelier dominante, une leçon claire, phrase de limite à la fin.
-- **X** : grammaire du labo, un chiffre par message, sources en fin de fil.
-- **Instagram** : contre-hype ou « qui doit prendre quoi », une idée par slide.
-- **TikTok** : voix off sur écran, accroche chiffrée dans les 2 premières secondes, on montre l'outil ou le système qui tourne.
-- **Pinterest** : le plus neutre, titre utile et cherchable, chiffres clés de l'article.
+- **LinkedIn** : démo critiquée racontée, ce qui marche / ce qui coince / pour qui, portée du test à la fin.
+- **X** : la démo en version courte (le résultat + le « mais »), ou un fil qui suit le test étape par étape.
+- **Instagram** : carrousel « j'ai testé X » : avant / pendant / résultat / ce qui coince / verdict.
+- **TikTok** : la démo filmée en écran, voix off, le résultat dans les 2 premières secondes, puis le « mais ».
+- **Pinterest** : le plus neutre, la méthode ou le résultat de la démo, vers l'article si un article existe.
 
 ---
 
 ## Exemples de référence
 
-Les trois posts « coût réel d'OpenClaw » de `CONTENT_FACTORY/ANALYSE_VOIX.md` (directions A, B, C). La voix cible les combine : structure de C, preuve de A, accroche de B quand le sujet est un prix.
+- Démo critiquée : `CONTENT/tests/2026-10-23_manus-carrousels-batch/` (Manus, carrousels en batch : résultat très bon en 1 clic, 4 100 crédits consommés sans demande de confirmation).
+- Posts tirés d'un article (format secondaire) : `CONTENT/2026-10-23_combien-coute-openclaw-prix-reel-alternatives-2026/`.
 
 ---
 
 ## Checklist avant publication
 
-- [ ] Chaque chiffre a sa source, ou est marqué testé avec protocole.
-- [ ] Le statut testé / compilé / supposé est explicite.
-- [ ] Une phrase de limite est présente.
-- [ ] L'accroche tient sur un chiffre ou un écart, sans adjectif banni.
+- [ ] Le post part d'une démo réelle de Hari (fiche de test), ou d'une réflexion qu'il a exprimée.
+- [ ] Rien n'est ajouté à la fiche : pas de résultat, ressenti, verdict ou chiffre inventé.
+- [ ] Il y a du positif ET du négatif, ou la raison pour laquelle il n'y en a pas.
+- [ ] Chaque chiffre vient de la fiche de test, ou d'une source citée (compilé).
+- [ ] On sait ce qui est testé par Hari et ce qui est compilé ; la portée du test est dite.
+- [ ] L'accroche tient sur ce qui s'est passé dans la démo (résultat, surprise, « mais »), sans adjectif banni.
 - [ ] Une opinion tranchée et justifiée.
 - [ ] La solution proposée est la plus simple qui délivre (sinon, dire pourquoi le sur-mesure).
 - [ ] Le lecteur repart avec une compétence ou une règle réutilisable.

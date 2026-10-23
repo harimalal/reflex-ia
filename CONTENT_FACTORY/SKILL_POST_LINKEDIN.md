@@ -1,5 +1,5 @@
 # SKILL_POST_LINKEDIN.md — Fabrique LinkedIn
-# Charger avec : SKILL_VOIX_REFLEXIA.md + la fiche d'atomes de la source.
+# Charger avec : SKILL_VOIX_REFLEXIA.md + la fiche de test (ou la fiche d'atomes si la source est un article).
 
 Rôle du réseau pour Reflex IA : installer la voix « le bâtisseur qui prouve » auprès des solopreneurs, freelances et petites agences. Une leçon par post.
 
@@ -17,9 +17,25 @@ Sources : nealschaffer.com/linkedin-post · socialk.it/en/blog/linkedin-best-pra
 
 ---
 
-## Trois modèles
+## Modèles
 
-### 1. Atelier (base, ≥ 1 post sur 2)
+### 0. Démo critiquée (base, la majorité des posts) — source : fiche de test
+1. Accroche : ce qui s'est passé (le résultat ou la surprise), ≤ 140 car. Ex. : « Manus m'a fait mes carrousels en batch, en 1 clic. Puis j'ai regardé mes crédits. »
+2. Ce que j'ai testé, en 1-2 phrases (l'outil, ce que je voulais obtenir).
+3. Ce qui marche (vécu, concret).
+4. Ce qui coince (vécu, concret, chiffre s'il y en a un dans la fiche).
+5. Pour qui / je referais ou pas (verdict de Hari, tiré de la fiche).
+6. Portée du test (« un seul essai », « sur mon cas »).
+7. Question ouverte facultative, concrète.
+
+### 0 bis. Réflexion en cours — source : fiche de test, section Réflexion
+1. Accroche : la question que je me pose (« Dust ou Hermes pour mes agents ? »).
+2. Mon contexte et mes critères.
+3. Ce que j'ai vu jusqu'ici (sans conclure plus loin que la fiche).
+4. Ce que je teste ensuite.
+5. Appel aux retours d'expérience des lecteurs.
+
+### 1. Atelier (coulisses du système, ~1 post sur 4)
 1. Accroche : le chiffre ou l'écart le plus fort (≤ 140 car.).
 2. Ce que le système a trouvé (1-2 phrases, « mon système de contenu (Claude Code) a… » si vrai).
 3. 3 à 4 tirets « – », un chiffre par tiret.
@@ -27,7 +43,7 @@ Sources : nealschaffer.com/linkedin-post · socialk.it/en/blog/linkedin-best-pra
 5. Phrase de limite (statut des chiffres).
 6. Question ouverte facultative, concrète (pas « qu'en pensez-vous ? »).
 
-### 2. Verdict par profil
+### 2. Verdict par profil (source : article)
 1. Accroche : la question d'achat (« X ou Y pour [profil] ? ») ou l'écart de prix.
 2. 3 profils max, une ligne chacun : profil → choix → pourquoi en un chiffre.
 3. Règle « le plus simple qui délivre ».
@@ -49,7 +65,8 @@ Sources : nealschaffer.com/linkedin-post · socialk.it/en/blog/linkedin-best-pra
 - Aucun emoji en tête de ligne, aucun mot banni (voir charte).
 - 0 à 3 hashtags en fin de post, précis (#OpenClaw plutôt que #IA).
 - Pas d'URL dans le corps. Le commentaire avec le lien est fourni à part dans le fichier (bloc ```comment).
-- Tout nombre vient de la fiche d'atomes.
+- Tout nombre vient de la fiche de test ou de la fiche d'atomes.
+- Aucun repère `[À VALIDER : …]` à la publication.
 
 ## Format du fichier `linkedin.md`
 
@@ -65,7 +82,8 @@ Le détail et les sources : https://reflexi-ai.com/blog/[permalink]/
 
 ## Checklist
 
-- [ ] Accroche ≤ 140 caractères, portée par un chiffre ou un écart.
+- [ ] Accroche ≤ 140 caractères, portée par ce qui s'est passé dans la démo.
+- [ ] Positif et négatif présents, tirés de la fiche.
 - [ ] Une seule leçon.
 - [ ] Statut des chiffres explicite + phrase de limite.
 - [ ] Pas d'URL dans le corps ; commentaire fourni.
