@@ -12,6 +12,29 @@ Extension de la Blog Factory : à partir d'un article, d'un comparatif, d'une th
 | Corpus créateurs | Proposé par Claude, validé par Hari avant analyse. |
 | Posts | Un fond, des angles natifs : environ 70 % de posts tirés d'un article (preuve, trafic), 30 % de posts natifs (veille, coulisses du système, opinions) qui installent la voix. |
 
+## Positionnement (énoncé de Hari, 2026-10-23)
+
+> « J'ai une approche pragmatique de l'IA, avec la curiosité de trouver des solutions IA qui permettent de développer de nouvelles compétences, sa créativité, ses activités et son business. Solutions prêtes à l'emploi, ou à construire sur mesure, mais avec une approche scientifique dans la charge de preuve. La solution la plus simple et la plus autonome pour délivrer. »
+
+Reformulation de travail : **la solution IA la plus simple qui délivre vraiment, preuves à l'appui.**
+
+Cinq piliers :
+
+1. **Pragmatique** : on part du résultat à livrer, pas de l'outil.
+2. **Curieux** : on explore large, du prêt-à-l'emploi au sur-mesure (Claude Code, agents).
+3. **Charge de la preuve** : hypothèse, test, mesure, sources, limites dites. On distingue toujours ce qui est *testé* de ce qui est *compilé* de sources.
+4. **Simple et autonome** : entre deux solutions qui délivrent, la plus simple et celle qui demande le moins de surveillance gagne.
+5. **Montée en compétence** : le lecteur gagne une compétence (créative, métier, business), pas seulement un outil. C'est le pont des cibles 1-2 vers la cible 3.
+
+Règle de décision signature (à tester dans la charte) : *prêt-à-l'emploi d'abord ; automatisation ensuite ; système sur mesure seulement quand la preuve montre qu'il délivre mieux.*
+
+Conséquences pour la recherche voix :
+
+- La grille d'analyse ajoute un critère « charge de la preuve » : le créateur montre-t-il ses mesures, ses échecs, ses sources, la différence entre testé et supposé ?
+- Hypothèses de traits à confronter au corpus : registre de labo de terrain (hypothèse → test → résultat → verdict) ; chiffres et sources systématiques ; droit au « pas prouvé » ; « expert chill » conservé pour ne pas devenir froid.
+- Mots à bannir probablement : « révolutionnaire », « game changer », « 10x », toute promesse non mesurée.
+- Point de cohérence : `SKILL_HUMAN_WRITING.md` impose la posture « je teste pour moi », alors que les comparatifs sont des synthèses de sources. La charte devra trancher le marquage testé / compilé partout.
+
 ## Architecture
 
 ```
