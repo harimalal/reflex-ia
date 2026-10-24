@@ -5,4 +5,5 @@ Source : src/content/blog/blog_2026-09-24_descript-vs-riverside-podcastle-podcas
 - A3 · Podcastle devient Async (async.com) ; 11,99 $/mois en annuel, 19,99 $ en mensuel ; G2 4,5 sur 80+ avis
 - A4 · Podcastle/Async intègre l'hébergement et la distribution
 - A5 · Les trois ont un plan gratuit sans carte bancaire
+- A6 · Riverside : transcription sur plus de 100 langues, contre 25 pour Descript ; Async propose en plus doublage et clonage vocal multilingue
 URL : https://reflexi-ai.com/blog/descript-vs-riverside-podcastle-podcast-ia/

@@ -41,6 +41,12 @@ URL : https://reflexi-ai.com/blog/[permalink]/
 
 ---
 
+## Phase 1a — Fiche de position (avant toute rédaction)
+
+Écrire `CONTENT/AAAA-MM-JJ_[sujet]/positions.md` (modèle `CONTENT_FACTORY/MODELE_FICHE_POSITION.md`) : thèse, verdict par outil (ça vaut la peine ?), vrais cas d'usage, vrais red flags, pépites. **On part de la position, les faits de atomes.md l'étayent** (règle de `SKILL_STYLE_ECRITURE.md` §0). Position issue d'un article = « lecture de sources compilées », à faire valider par Hari ; issue d'une fiche de test = « testé ».
+
+---
+
 ## Phase 1b — Brief créatif (pour tout carrousel ou vidéo)
 
 Avant d'écrire un `carrousel.json`, charger `SKILL_DIRECTION_ARTISTIQUE.md` : trouver la tension du sujet, choisir l'archétype, le concept d'accroche, la dominante et le fond, écrire les prompts d'image, en s'écartant des 5 derniers carrousels du registre (`CONTENT_FACTORY/carrousel/registre.json`). Le socle (surtitre, stabilo, CTA, marges, mentions) ne change pas ; tout le reste varie avec le sujet.

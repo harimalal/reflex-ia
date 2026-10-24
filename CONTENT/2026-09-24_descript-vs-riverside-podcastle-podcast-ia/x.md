@@ -1,27 +1,27 @@
 # X — Podcast IA
 
-### X-FIL-1 · coût réel
+### X-FIL-1 · position
 ```post
-Descript gratuit : 60 minutes de média. Mais les 100 crédits IA partent avant les minutes.
+Ne choisissez pas votre outil de podcast sur un classement. Choisissez sur ce qui casse votre flux.
 ```
 ```post
-2/ Les crédits IA sont séparés des minutes. Studio Sound peut vider le compteur avant le quota de temps, et les 100 crédits du plan gratuit ne se renouvellent pas.
+2/ Invité à la connexion fragile : Riverside. Un enregistrement local par participant, jusqu'en 4K.
 ```
 ```post
-3/ Riverside : 29 $ par mois, 4K, 15 heures de pistes séparées. L'enregistrement est illimité, pas les pistes téléchargeables.
+3/ Montage qui prend des heures : Descript. On coupe en supprimant du texte. Attention : les crédits IA sont séparés des minutes.
 ```
 ```post
-4/ Podcastle, devenu Async : enregistrement, hébergement et diffusion inclus. 11,99 $ par mois en annuel, 19,99 $ en mensuel.
+4/ Solo qui démarre : Podcastle, devenu Async. Enregistrement, hébergement et diffusion dans un seul outil.
 ```
 ```post
-5/ La règle : les trois ont un plan gratuit sans carte bancaire. Enregistrez le même épisode sur chacun avant de payer.
+5/ Ma pépite : la transcription de Riverside, plus de 100 langues contre 25 pour Descript. Décisif avec des invités étrangers.
 ```
 ```post
-6/ Prix compilés des pages officielles, pas testés par moi. Le comparatif : https://reflexi-ai.com/blog/descript-vs-riverside-podcastle-podcast-ia/
+6/ Position construite sur des sources compilées, pas testée côte à côte par moi. Le comparatif : https://reflexi-ai.com/blog/descript-vs-riverside-podcastle-podcast-ia/
 ```
-### X-1 · changement de nom
+### X-1 · red flag
 ```post
-Podcastle s'appelle désormais Async. 11,99 $ par mois en annuel, hébergement et distribution inclus.
+Aucun des trois outils de podcast ne transcrit parfaitement les noms propres et le jargon.
 
-Un nom change, pas le piège : vérifiez les crédits avant le prix. (Compilé.)
+Relecture obligatoire, quel que soit le prix. (Position, sources compilées.)
 ```

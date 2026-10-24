@@ -57,6 +57,7 @@ function common(id, body) {
 
 const files = fs.readdirSync(dir).filter((f) => /^(linkedin|x)\.md$/.test(f));
 const carFile = path.join(dir, 'carrousel.json');
+if (files.length && !fs.existsSync(path.join(dir, 'positions.md')) && !fs.existsSync(path.join(dir, 'fiche-test.md'))) { warnings++; out.push('  ! positions.md absent : écrire la position avant les posts (SKILL_STYLE_ECRITURE.md §0)'); }
 if (!files.length && !fs.existsSync(carFile)) { console.error('Aucun fichier linkedin.md, x.md ou carrousel.json dans ' + dir); process.exit(2); }
 
 for (const f of files) {

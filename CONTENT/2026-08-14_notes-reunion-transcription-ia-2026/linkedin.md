@@ -1,23 +1,26 @@
 # LinkedIn — Notes de réunion IA
 
-### LI-1 · verdict par profil
+### LI-1 · position
 ```post
-Fathom est gratuit et illimité. Fellow coûte 7 $ par utilisateur. Ils ne font pas le même métier.
+Ne payez pas pour qu'on transcrive vos réunions. Payez pour ce qui arrive après.
 
-J'ai compilé 8 outils de notes de réunion IA. L'erreur courante : les comparer sur la transcription, alors que la vraie question est ce qui se passe après l'appel.
+Ma position, après avoir compilé 8 outils de notes de réunion IA : la transcription est devenue une commodité. Fathom la donne gratuite et illimitée, avec résumés et clips. Un outil qui vous la facture seule ne vaut pas la peine.
 
-– Fathom (18/20) : transcription, résumés et clips illimités, gratuits à vie. Premium à 19 $ par mois.
-– Fireflies.ai (18/20) : il écrit directement dans le CRM (Salesforce, HubSpot, Pipedrive). Pro à 10 $ par mois en annuel.
-– Fellow (16/20) : l'ordre du jour avant, les notes pendant, les actions suivies après. 7 $ par mois et par utilisateur.
+Là où l'argent se justifie :
+– Équipe commerciale : Fireflies.ai. Il écrit les appels dans Salesforce, HubSpot ou Pipedrive. Le gain : plus de saisie à la main dans le CRM.
+– Réunions récurrentes à piloter : Fellow. Ordre du jour avant, notes pendant, actions suivies après. C'est ma pépite : Fathom et Fireflies ne gèrent pas la préparation.
+– Solo ou freelance : Fathom, et rien d'autre.
 
-L'enjeu : une décision qu'on ne retrouve pas, c'est une réunion à refaire.
+Les vrais red flags :
+– Otter.ai : les minutes de transcription mensuelles sont passées de 6 000 à 1 200 pour un prix en hausse, avec une class action déposée en août 2025.
+– Un abonnement justifié par « la meilleure précision », sans preuve sur votre langue et votre jargon.
 
-La règle que j'en tire : choisir l'outil selon l'endroit où la réunion se perd. Dans l'appel, Fathom. Dans le CRM, Fireflies. Dans le suivi, Fellow.
+La règle : le plus simple qui délivre. Le gratuit d'abord, le payant quand un besoin précis apparaît.
 
-Scores, notes G2 et prix compilés des pages officielles et des avis. Pas testés par moi sur une équipe.
+Position construite sur des sources compilées (pages officielles, G2, Capterra). Pas testée par moi sur une équipe.
 
 #IA #Productivité
 ```
 ```comment
-Le comparatif des 8 outils, avec le verdict par profil : https://reflexi-ai.com/blog/notes-reunion-transcription-ia-2026/
+Les 8 outils comparés, avec le verdict par profil : https://reflexi-ai.com/blog/notes-reunion-transcription-ia-2026/
 ```

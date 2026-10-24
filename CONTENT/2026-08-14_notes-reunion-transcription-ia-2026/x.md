@@ -1,27 +1,27 @@
 # X — Notes de réunion IA
 
-### X-FIL-1 · verdict par profil
+### X-FIL-1 · position
 ```post
-Fathom est gratuit et illimité. Fellow coûte 7 $ par utilisateur. Ils ne font pas le même métier.
+Ne payez pas pour transcrire vos réunions. Fathom le fait gratuitement, sans limite. Payez pour ce qui arrive après.
 ```
 ```post
-2/ Fathom capture : transcription, résumés et clips d'appel illimités, gratuits à vie. Premium à 19 $ par mois.
+2/ Ma position : la transcription est une commodité. Un outil qui la facture seule ne vaut pas la peine. Fathom : gratuit, illimité, avec résumés et clips.
 ```
 ```post
-3/ Fireflies.ai relie l'appel au CRM : Salesforce, HubSpot, Pipedrive. Pro à 10 $ par mois en annuel.
+3/ Équipe commerciale : Fireflies.ai. Il écrit les appels dans Salesforce, HubSpot ou Pipedrive. Le gain : plus de saisie à la main dans le CRM.
 ```
 ```post
-4/ Fellow couvre tout le cycle : ordre du jour avant, notes pendant, actions suivies après. Team à 7 $ par mois et par utilisateur.
+4/ Ma pépite : Fellow. Ordre du jour avant, notes pendant, actions suivies après. Fathom et Fireflies ne gèrent pas la préparation.
 ```
 ```post
-5/ La règle : choisir selon l'endroit où la réunion se perd. Dans l'appel, dans le CRM, ou dans le suivi.
+5/ Red flag : Otter.ai. Les minutes de transcription mensuelles sont passées de 6 000 à 1 200, pour un prix en hausse.
 ```
 ```post
-6/ Scores et prix compilés, pas testés par moi. Les 8 outils comparés : https://reflexi-ai.com/blog/notes-reunion-transcription-ia-2026/
+6/ Position construite sur des sources compilées, pas testée par moi. Les 8 outils comparés : https://reflexi-ai.com/blog/notes-reunion-transcription-ia-2026/
 ```
-### X-1 · contre-hype
+### X-1 · pépite
 ```post
-Otter.ai : les minutes de transcription mensuelles sont passées de 6 000 à 1 200, pour un prix en hausse.
+Ma pépite des notes de réunion : Fellow. Pas pour la transcription, pour l'ordre du jour avant l'appel et les actions suivies après.
 
-Moins pour plus cher n'est pas une offre. C'est un recul. (Compilé, selon notre comparatif.)
+Désigné meilleur outil pour transcrire et résumer par Wirecutter (NYT). (Position, sources compilées.)
 ```

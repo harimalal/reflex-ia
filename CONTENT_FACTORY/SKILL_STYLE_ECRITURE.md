@@ -1,27 +1,38 @@
 # SKILL_STYLE_ECRITURE.md — Écrire direct, avec une accroche et de l'émotion, sans caricature
 # Charger avec : SKILL_VOIX_REFLEXIA.md (qui parle, preuve, mots bannis) avant d'écrire un post LinkedIn, X ou une légende de carrousel.
-# Origine : demande de Hari, 2026-10-24. « Du direct, mais avec un enjeu et une accroche. Susciter une émotion, sans caricature. »
+# Origine : demande de Hari, 2026-10-24. « Du direct, avec un enjeu et une accroche, une émotion sans caricature. » Puis : « Partir d'une position qui me soit propre, les faits étayent. »
 # Statut : méthode d'écriture (supposée, à corriger par RECHERCHE_POSTS/ quand le corpus sera analysé). La voix, elle, est décidée (SKILL_VOIX_REFLEXIA.md).
 
 La voix dit **qui** parle (le bâtisseur qui prouve). Ce fichier dit **comment** une phrase est construite pour qu'on la lise jusqu'au bout.
 
 ---
 
-## 1. Le squelette : H · P · M · R · L
+## 0. Règle d'or (retour de Hari, 2026-10-24) : on part d'une position, les faits l'étayent
 
-| Lettre | Rôle | Longueur | Règle |
+Un post ne commence pas par un chiffre ni par un classement. Il commence par **ce que Hari pense** de l'outil ou du sujet : est-ce que ça vaut la peine, pour quel cas d'usage, quels sont les vrais red flags, quelle est la pépite (qualité, productivité, gain de temps). Les faits (prix, notes, limites) viennent **après**, pour étayer la position. Jamais l'inverse.
+
+- La position est écrite **avant** le post, dans une `positions.md` (modèle : `CONTENT_FACTORY/MODELE_FICHE_POSITION.md`).
+- Elle suit la règle de décision de la voix : *prêt-à-l'emploi d'abord ; automatisation ensuite ; sur mesure seulement si la preuve le justifie.*
+- Elle est **ma lecture** : statut « supposé / lecture de sources compilées » tant que Hari n'a pas testé. Elle ne devient « testé » que si la fiche de test le dit. Une position n'invente ni test ni ressenti.
+- Quand Hari n'a pas tranché, la position est une **proposition** que Hari valide ou renverse avant publication. Les faits ne changent pas ; le verdict peut changer.
+- Un fait qui ne sert aucune position n'entre pas dans le post.
+
+## 1. Le squelette : Position · Appui · Pour qui · Red flag / Pépite · Règle · Limite
+
+| Étape | Rôle | Longueur | Règle |
 |---|---|---|---|
-| **H**ook | Ce qui s'est passé, avec la tension dedans | 1 phrase, ≤ 140 caractères | Un fait vécu, pas une question vague. Voir §2. |
-| **P**reuve | Ce que j'ai fait / vu, concret | 1 à 3 lignes | Verbes d'action, chiffre de la fiche s'il y en a un. |
-| **M**ais | Ce qui coince, ou ce qui surprend | 1 à 2 lignes | Le contre-poids. Sans lui, c'est de la pub. |
-| **R**ègle | Ce que le lecteur emporte (la compétence) | 1 ligne | Une règle réutilisable, pas un conseil flou. |
-| **L**imite | Portée du test, statut (testé / compilé / supposé) | 1 ligne | Obligatoire. Elle fait partie du style : c'est elle qui rend le reste crédible. |
+| **Position** | Ce que je pense, en une phrase tranchée | ≤ 140 caractères | Un verdict ou une règle, pas un thème. « Ne payez pas pour… », « Commencez par… ». |
+| **Appui** | Les 1 ou 2 faits qui la soutiennent | 1 à 3 lignes | Le fait vient après la position. Un seul chiffre fort vaut mieux que cinq. |
+| **Pour qui** | Les vrais cas d'usage : qui, quel outil, quel gain (qualité, productivité, temps) | 3 lignes max | Une ligne par profil. |
+| **Red flag / Pépite** | Ce qui doit faire fuir, et la trouvaille que peu citent | 1 à 3 lignes | Au moins l'un des deux. Le red flag est concret (qui, quoi, combien), la pépite dit son gain. |
+| **Règle** | Ce que le lecteur emporte | 1 ligne | Réutilisable demain. |
+| **Limite** | Statut et portée | 1 ligne | « Position construite sur des sources compilées, pas testée par moi. » Obligatoire. |
 
-Un **enjeu** est dit une fois, en clair, dans H, P ou M : ce que le lecteur perd ou gagne (de l'argent, du temps, un risque). Sans enjeu, le lecteur ne voit pas pourquoi ça le concerne.
+L'**enjeu** (ce que le lecteur perd ou gagne) est dit une fois, dans la position ou l'appui.
 
 ## 2. Sept accroches, une seule par post
 
-Toutes partent de la fiche de test ou de la fiche d'atomes. Les crochets sont des trous à remplir avec ce qui s'est réellement passé ; **jamais un exemple recopié sans fait derrière**.
+Chaque accroche énonce la **position** de la fiche de position ; les moules 2, 4 et 7 ne s'emploient que si le fait appuie cette position. Les crochets sont des trous à remplir avec ce qui s'est réellement passé ; **jamais un exemple recopié sans fait derrière**.
 
 | # | Accroche | Moule | Quand |
 |---|---|---|---|

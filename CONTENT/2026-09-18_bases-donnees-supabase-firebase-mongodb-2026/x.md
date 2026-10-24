@@ -1,27 +1,27 @@
 # X — Bases de données
 
-### X-FIL-1 · coût réel
+### X-FIL-1 · position
 ```post
-MongoDB Atlas a un plan gratuit. Un utilisateur G2 rapporte quand même 3 000 $ de facture par mois.
+Pour une première app : Supabase en gratuit. Ne choisissez pas votre base sur sa puissance, choisissez sur la façon dont elle facture.
 ```
 ```post
-2/ Le lien entre stockage et puissance de calcul force parfois une montée en gamme non désirée. Dédié dès 57 $ par mois.
+2/ Supabase : Postgres, authentification, stockage et temps réel dans un seul outil. C'est le choix par défaut des builders IA.
 ```
 ```post
-3/ Firebase : facturation à l'opération. Plusieurs avis G2 signalent des pics de coûts quand le trafic grimpe.
+3/ Red flag : une base qui lie stockage et calcul. Un utilisateur G2 rapporte 3 000 $ par mois sur MongoDB Atlas, pour un usage qu'un petit cluster aurait dû couvrir.
 ```
 ```post
-4/ Supabase : Postgres, authentification, stockage et temps réel dans un seul outil. Pro dès 25 $ par mois. 17/20 dans mon classement compilé.
+4/ Firebase : très bien pour le mobile et le temps réel. Mais facturé à l'opération : surveillez la note dès que le trafic grimpe.
 ```
 ```post
-5/ La règle : avant de choisir une base, lisez comment elle facture, pas ce qu'elle offre gratuitement.
+5/ Ma pépite : Baserow, pour sortir d'un tableur no-code. Open source, auto-hébergeable, dès 5 $ par mois.
 ```
 ```post
-6/ Avis et prix compilés (G2, pages officielles). Les 3 000 $ viennent d'un seul témoignage. Les 8 bases comparées : https://reflexi-ai.com/blog/bases-donnees-supabase-firebase-mongodb-2026/
+6/ Position construite sur des sources compilées, pas testée par moi. Les 3 000 $ viennent d'un seul témoignage. Les 8 bases : https://reflexi-ai.com/blog/bases-donnees-supabase-firebase-mongodb-2026/
 ```
-### X-1 · pépite
+### X-1 · red flag
 ```post
-Airtable : environ 20 $ par utilisateur. Baserow : dès 5 $ par mois, open source, auto-hébergeable.
+Neon : Postgres serverless, branches instantanées. Mais plateforme jeune, plus de 5 h d'indisponibilité en mai 2025, aucune authentification native.
 
-Des utilisateurs Capterra documentent des migrations depuis Airtable en moins de 30 minutes. (Compilé.)
+Je ne le prendrais pas comme seule brique. (Position, sources compilées.)
 ```

@@ -9,4 +9,5 @@ Source : src/content/blog/compare_2026-09-18_bases-donnees-supabase-firebase-mon
 - A7 · Baserow : migrations réussies depuis Airtable en moins de 30 minutes, documentées par plusieurs utilisateurs Capterra ; open source, auto-hébergeable
 - A8 · Firebase : facturation à l'opération (plan Blaze), plusieurs avis G2 signalent des pics de coûts quand le trafic grimpe
 - A9 · MongoDB Atlas : le lien entre stockage et puissance de calcul force parfois des montées en gamme non désirées
+- A10 · Neon : plateforme jeune, rachetée par Databricks en 2025, plus de 5 h d'indisponibilité en mai 2025, aucune authentification ni stockage natif ; Xano : grille tarifaire changée plusieurs fois en deux ans
 URL : https://reflexi-ai.com/blog/bases-donnees-supabase-firebase-mongodb-2026/

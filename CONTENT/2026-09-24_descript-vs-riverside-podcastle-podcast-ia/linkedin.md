@@ -1,23 +1,28 @@
 # LinkedIn — Podcast IA
 
-### LI-1 · coût réel
+### LI-1 · position
 ```post
-Descript vous donne 60 minutes gratuites. Mais ce sont les crédits IA qui partent en premier.
+Ne choisissez pas votre outil de podcast sur un classement. Choisissez sur ce qui casse votre flux.
 
-J'ai compilé trois outils de podcast IA : Descript, Riverside et Podcastle, devenu Async. Ils ne font pas le même métier, et ils ne comptent pas la même chose.
+Ma position, après avoir compilé Descript, Riverside et Podcastle (devenu Async) : il n'y a pas de gagnant. Chacun règle un problème précis.
 
-– Riverside enregistre : 29 $ par mois, 4K, 15 heures de pistes séparées. Pas plus.
-– Descript monte : on édite l'audio comme un texte. Les crédits IA (100 sur le plan gratuit, non renouvelables) sont séparés des minutes de média.
-– Podcastle (Async) fait tout, de l'enregistrement à l'hébergement. Le moins cher : 11,99 $ par mois en annuel.
+– L'invité dont la connexion gâche l'interview : Riverside. Un enregistrement local par participant, jusqu'en 4K.
+– Le montage qui prend des heures : Descript. On édite l'audio comme un texte. C'est le gain de temps le plus net des trois.
+– Le solo qui démarre avec un petit budget : Podcastle/Async. Enregistrement, hébergement et diffusion dans un seul outil.
 
-L'enjeu : payer pour un quota, puis être bloqué par un autre compteur.
+Ma pépite : la transcription de Riverside, plus de 100 langues contre 25 pour Descript. Décisif si vous recevez des invités étrangers.
 
-La règle que j'en tire : les trois ont un plan gratuit sans carte bancaire. Enregistrez le même épisode sur chacun, puis comparez le rendu et ce qui a été consommé.
+Les vrais red flags :
+– Croire qu'une transcription n'a pas besoin de relecture. Noms propres et jargon restent la zone d'erreur sur les trois.
+– Sous-estimer les crédits IA de Descript, séparés des minutes.
+– Choisir sur un comparatif non daté : Podcastle s'appelle maintenant Async.
 
-Prix compilés des pages officielles et des avis G2, pas testés côte à côte par moi.
+La règle : enregistrez le même épisode sur les trois plans gratuits, sans carte bancaire, avant de payer.
+
+Position construite sur des sources compilées. Pas testée par moi côte à côte.
 
 #Podcast #IA
 ```
 ```comment
-Le comparatif complet, avec prix et verdict par profil : https://reflexi-ai.com/blog/descript-vs-riverside-podcastle-podcast-ia/
+Le comparatif complet, avec verdict par profil : https://reflexi-ai.com/blog/descript-vs-riverside-podcastle-podcast-ia/
 ```
