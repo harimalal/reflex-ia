@@ -2,13 +2,13 @@ import cv2, numpy as np, json, sys, os
 ASP=os.environ.get('ASP','34'); A=0.75 if ASP=='34' else 0.8; OH=1440 if ASP=='34' else 1350
 import importlib
 S=importlib.import_module(os.environ.get('CFG','cfg')).S
-K=4
+K=int(os.environ.get('K','4')); SUF=os.environ.get('SUF','edsr4')
 def clean(n):
-    c=S[n]; img=cv2.imread(f'up/s{n}_edsr4.png'); H,W=img.shape[:2]
+    c=S[n]; img=cv2.imread(f'up/s{n}_{SUF}.png'); H,W=img.shape[:2]
     dx,dy=c['dx'],c['dy']
     R=lambda r:(int((r[0]+dx)*K),int((r[1]+dy)*K),int((r[2]+dx)*K),int((r[3]+dy)*K))
     # 0) coins arrondis de la planche : on les comble avec le fond voisin
-    cb=int(16*K); corners=[(0,0),(W-cb,0),(0,H-cb),(W-cb,H-cb)]
+    cb=int(16*K); corners=[(0,0),(W-cb,0),(0,H-cb),(W-cb,H-cb)] if c.get('corners',True) else []
     gap=(img.min(axis=2)>=244).astype(np.uint8)
     cm=np.zeros((H,W),np.uint8)
     for (x0,y0) in corners: cm[y0:y0+cb,x0:x0+cb]=gap[y0:y0+cb,x0:x0+cb]
@@ -39,9 +39,9 @@ def clean(n):
         m=np.zeros((H,W),np.float32); m[y0:y1,x0:x1]=1; m=cv2.GaussianBlur(m,(0,0),2.5)
         img=(img*(1-m[...,None])+col*m[...,None]).astype(np.uint8)
     # 3) liseré de bord (bordure claire de la planche, pixels de remplissage) : on prolonge la colonne intérieure
-    l,r,t,b=(5,9,3,6)
-    if l: img[:, :l*K]=img[:, l*K:l*K+1]
-    if r: img[:, W-r*K:]=img[:, W-r*K-1:W-r*K]
+    l,r,t,b=c.get('edge',(5,9,3,6))
+    if l: img[:, :l*K]=img[:, l*K+10:l*K+11]
+    if r: img[:, W-r*K:]=img[:, W-r*K-11:W-r*K-10]
     if t: img[:t*K]=img[t*K:t*K+1]
     if b: img[H-b*K:]=img[H-b*K-1:H-b*K]
     Wn=int(round(H*A/K))*K; pl=(Wn-W)//2; pr=Wn-W-pl
@@ -78,7 +78,8 @@ def html(n,W,H,pad):
 .chip{{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:14px;background:rgba(255,255,255,.78);color:#0b0b14;font-weight:700;box-shadow:0 4px 14px rgba(20,20,60,.06)}}
 .dk .chip{{background:rgba(255,255,255,.04);border:2px solid rgba(255,255,255,.35);color:#fff;box-shadow:none}}
 .hl{{padding:0 .14em;color:inherit}}
-.hlbox{{position:absolute;background:#FFD93B;border-radius:.2em .34em .24em .38em;z-index:1}}
+.hlbox{{position:absolute;background:rgba(255,217,59,.58);border-radius:.2em .34em .24em .38em;z-index:1}}
+.dk .hlbox{{background:#FFD93B}}
 .a{{z-index:2}}.dk .hl{{color:#0b0b14}}
 </style></head><body><div class="s{dark}"><img src="plates/p{n}_{ASP}.png" alt=""></div>
 <script>
