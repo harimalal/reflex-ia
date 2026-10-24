@@ -22,6 +22,7 @@ Repo : https://github.com/harimalal/reflex-ia
 - `Comparatif Outils/SKILL_RESEARCH.md` — protocole de recherche
 - `CONTENT_FACTORY/SKILL_CONTENT_FACTORY.md` — posts réseaux depuis un article (fiche d'atomes → fabriques `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`, `SKILL_POST_CARROUSEL.md` (rendu `node scripts/render-carousel.mjs`) → contrôle `node scripts/content-qa.mjs CONTENT/[dossier]`, qui doit être vert) ; sorties dans `CONTENT/`
 - `CONTENT_FACTORY/SKILL_DIRECTION_ARTISTIQUE.md` — brief créatif des carrousels (archétype, concept d'accroche, dominante, prompts d'image, registre anti-répétition `CONTENT_FACTORY/carrousel/registre.json`), à écrire AVANT les slides
+- `CONTENT_FACTORY/SKILL_STYLE_ECRITURE.md` — style d'écriture des posts (squelette hook·preuve·mais·règle·limite, sept accroches, émotion sans caricature, grille de relecture) ; `CONTENT_FACTORY/RECHERCHE_POSTS/` — protocole d'analyse des posts qui ont le mieux marché chez les créateurs retenus
 - `CONTENT_FACTORY/SKILL_VOIX_REFLEXIA.md` — voix de marque (le bâtisseur qui prouve), à charger pour tout contenu publié ; plan et analyse dans `CONTENT_FACTORY/`
 
 ## Crons disponibles

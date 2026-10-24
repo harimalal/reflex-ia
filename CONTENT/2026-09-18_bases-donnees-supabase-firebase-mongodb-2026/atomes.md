@@ -6,4 +6,7 @@ Source : src/content/blog/compare_2026-09-18_bases-donnees-supabase-firebase-mon
 - A4 · Firebase : plan Spark gratuit, Blaze à l'usage ; G2 4,5 sur 306 avis
 - A5 · MongoDB Atlas : M0 gratuit, dédié dès 57 $/mois ; un utilisateur G2 rapporte une facture de 3 000 $/mois
 - A6 · Baserow (pépite) : open source, cloud gratuit, dès ~5 $/mois, contre ~20 $ par utilisateur chez Airtable
+- A7 · Baserow : migrations réussies depuis Airtable en moins de 30 minutes, documentées par plusieurs utilisateurs Capterra ; open source, auto-hébergeable
+- A8 · Firebase : facturation à l'opération (plan Blaze), plusieurs avis G2 signalent des pics de coûts quand le trafic grimpe
+- A9 · MongoDB Atlas : le lien entre stockage et puissance de calcul force parfois des montées en gamme non désirées
 URL : https://reflexi-ai.com/blog/bases-donnees-supabase-firebase-mongodb-2026/
