@@ -1,108 +1,91 @@
-# SKILL_POST_CARROUSEL.md — Fabrique carrousels (Instagram, LinkedIn, Pinterest, TikTok)
+# SKILL_POST_CARROUSEL.md — Fabrique carrousels (Instagram, LinkedIn PDF, Pinterest, TikTok photo)
 # Charger avec : SKILL_VOIX_REFLEXIA.md + la fiche d'atomes (article) ou la fiche de test (démo).
 
-Un seul fichier de données (`carrousel.json`) produit les 4 déclinaisons. Gabarit : `CONTENT_FACTORY/carrousel/template.html` (style des carrousels Reflex IA validés par Hari le 2026-10-23 : fonds pastel, badge REFLEX·IA, compteur n/8, titre noir très gras avec surligneur jaune, cartes blanches, podium, dernière slide sombre avec appel à lire le comparatif).
+Un seul fichier `carrousel.json` produit les 4 déclinaisons. Gabarit v2 : `CONTENT_FACTORY/carrousel/template.html`. Exemple de référence : `CONTENT/2026-09-24_descript-vs-riverside-podcastle-podcast-ia/`.
+
+```bash
+npm install --no-save playwright simple-icons @iconify-json/logos @lobehub/icons-static-svg   # une fois
+node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json              # 4 formats
+node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json instagram    # un seul
+```
+Le script sort ✗ si un texte ou une image sort de la zone sûre (code de sortie 1). Corriger le contenu, pas le gabarit.
 
 ---
 
-## Formats rendus
+## Règles de design (retours de Hari, 2026-10-24)
 
-| Déclinaison | Dimensions | Sortie | Remarque |
-|---|---|---|---|
-| Instagram | 1080 × 1350 (4:5) | PNG par slide | Format portrait du carrousel |
-| LinkedIn | 1080 × 1350 | 1 PDF (carrousel document) | Le PDF se publie comme document |
-| Pinterest | 1080 × 1620 (2:3) | PNG par slide | Chaque slide peut devenir une épingle ; la 1re et le podium en priorité |
-| TikTok | 1080 × 1920 (9:16) | PNG par slide (mode photo) | Marge basse de 300 px et droite de 150 px laissées vides pour l'interface TikTok |
+- **Surtitre** (`kicker`) : obligatoire sur chaque slide, violet plein #6C5CE7 + texte blanc, **identique partout**, y compris sur la slide sombre.
+- **Surlignage** (`**mot**`) : façon stabilo. Couleur semi-transparente, sur toute la hauteur de ligne, bords arrondis, en multiply sur fond clair. Une seule zone surlignée par titre. **Les couleurs alternent** de slide en slide (jaune, bleu, orange, rose, vert) selon le fond, jamais tout en jaune. Forçable avec `"hl": "#hex"`.
+- **Aucune image recadrée ni coupée.** Les images et maquettes sont en « contain » dans une zone flexible, avec des marges de 84 px minimum. Si le contenu ne tient pas, le texte est réduit par paliers (jusqu'à 60 %) ; s'il reste de la place, il est agrandi (jusqu'à ×1,25 sur une slide à maquette, ×1,7 sur une slide de lignes ou de cartes).
+- **Mise en page par format** : le gabarit lit les dimensions et applique l'échelle de texte et les zones sûres de chaque réseau.
 
-Dimensions standard retenues pour la mise en page ; vérifier les recommandations de chaque réseau avant une campagne payante.
+| Format | Dimensions | Zone sûre (haut / bas / côtés) | Échelle texte | Sortie |
+|---|---|---|---|---|
+| Instagram | 1080 × 1350 (4:5) | 84 / 84 / 84 | 1,00 | PNG |
+| LinkedIn | 1080 × 1350 | 84 / 84 / 84 | 1,00 | PDF (document) |
+| Pinterest | 1080 × 1620 (2:3) | 100 / 100 / 84 | 1,06 | PNG |
+| TikTok (photo) | 1080 × 1920 (9:16) | 200 / 380 / 84 gauche, 150 droite | 1,12 | PNG |
 
-```bash
-npm install --no-save playwright          # une fois, ne modifie pas package.json
-node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json            # 4 formats
-node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json instagram  # un seul
-```
-
-Le script signale toute slide où un texte déborde (✗). Corriger le texte, pas la taille de police.
+Sur TikTok, le bas et la colonne de droite sont réservés à l'interface de l'app, et les lignes passent en pile (nom au-dessus du texte). Zones sûres à confirmer avant une campagne payante : valeurs standard, pas des données officielles.
 
 ---
 
 ## Structure type en 8 slides (comparatif)
 
-| # | Type JSON | Contenu |
+| # | Type | Contenu |
 |---|---|---|
-| 1 | `cover` | La question d'achat (« Quel X choisir en 2026 ? »), sous-titre, les outils en pastilles |
-| 2 | `cards` | Le contexte ou le piège (« Un copilote suggère, un agent exécute », « Les prix se ressemblent, la facture non ») |
-| 3 | `criteria` | Les 4 critères du comparatif |
-| 4 | `podium` | Top 3 avec scores /20 + `src` obligatoire |
-| 5 | `zoom` | La pépite ou le n°1 : points forts + `warn` (sa limite) |
-| 6 | `rows` | Coûts cachés ou alternatives, une ligne par outil + `tip` |
-| 7 | `profiles` | Quel outil selon le profil (5 lignes max) |
-| 8 | `final` | Règle à retenir + appel « Lire le comparatif complet » |
+| 1 | `cover` | Question d'achat, sous-titre, `mocks` (3 interfaces en perspective) ou `art` (image 3D), puces logos |
+| 2 | `rows` | Les approches : une ligne par outil (logo + phrase) |
+| 3-5 | `zoom` | Un outil par slide : `tool` + `badge` (note G2), `mock` ou `ui`, 3 points forts, `warn` = sa limite |
+| 6 | `rows` | Prix + `tip` |
+| 7 | `cards` | Les pièges (3 cartes avec icône `ic`) |
+| 8 | `final` | Profils → outils (`items`) + appel « Lire le comparatif complet » |
 
-## Variante démo (fiche de test) — à privilégier
+Autres types : `criteria` (cartes numérotées), `cards` à 2 ou 4 éléments (grille 2 colonnes).
 
-1 `cover` le résultat ou la surprise (« Manus m'a fait mes carrousels en 1 clic. Puis j'ai vu mes crédits. ») · 2 `cards` ce que je voulais / ce que j'ai fait · 3 `zoom` ce qui marche · 4 `rows` ce qui coince (coût réel) · 5 `cards` pour qui / pas pour qui · 6 `final` mon verdict + ce que je teste ensuite. Captures d'écran du test : à ajouter au gabarit au temps 2 (motion).
+## Interfaces des outils
 
----
+- `mock` : maquette HTML **redessinée** par nous : `riverside`, `descript`, `async` (voir `template.html`). Fidèle à la structure connue de l'outil, textes en français, **jamais présentée comme une capture** : chaque slide qui en porte une affiche `src` : « Interface redessinée à titre d'illustration, pas une capture d'écran. »
+- `ui` : chemin d'une **vraie capture** (PNG/JPG, relatif au JSON), fournie par Hari. À privilégier dès qu'elle existe : mettre `"ui": "assets/descript.png"` à la place de `mock`.
+- Pour ajouter un outil : écrire une fonction `mockNom()` dans `template.html` (1280 × 720) et l'enregistrer dans `MOCKS`.
+
+## Logos
+
+Ordre de recherche du rendu : fichier fourni `CONTENT_FACTORY/carrousel/logos/<slug>.svg|png` (clé `logo`) > Lobe Icons (clé `lh`, outils IA : Claude, OpenAI, Devin, OpenHands, Manus, Hermes, Perplexity…) > Iconify « logos » (clé `il` : Descript, Supabase, Notion, Zapier, n8n…) > Simple Icons (clé `si`) > initiales colorées. Le script liste les logos manquants. Pas dans les bibliothèques : Riverside, Podcastle/Async, Gumloop, Lindy, Clay, Relay.app. À fournir (kit presse officiel), jamais redessinés.
+
+## Images générées (3D, décors)
+
+Seulement sans texte : le texte et les chiffres restent en HTML. Générateurs essayés le 2026-10-24 : ElevenLabs (gpt-image-2, ~0,04 $ l'image, crédits épuisés), Canva (ne renvoie qu'une miniature 161 × 200 depuis ici), Gamma (image hébergée sur un domaine bloqué depuis le conteneur). Aucun n'était exploitable ce jour-là ; le gabarit marche sans image 3D grâce aux maquettes. Une image se passe en `"art": "assets/x.png"` (cover) ; format paysage accepté, elle n'est jamais recadrée.
+
+## Règles de contenu
+
+- Chaque chiffre, score et prix vient de la fiche d'atomes ou de la fiche de test. Notes : celles de l'article (G2), jamais un score /20 inventé pour le visuel.
+- Pas de « tests terrain » pour un comparatif compilé : `src` dit « compilé ».
+- Domaine : **reflexi-ai.com**.
+- 8 slides max, 5 lignes max sur une slide `rows`/`final`, titres de 4 à 10 mots.
 
 ## Schéma `carrousel.json`
 
 ```json
-{
-  "source": "chemin de l'article ou de la fiche",
-  "tools": { "Nom": { "color": "#hex", "short": "Ab" } },
+{ "source": "chemin de l'article",
+  "tools": { "Nom": { "il": "slug", "short": "Ab", "color": "#hex" } },
   "slides": [
-    { "type": "cover", "kicker": "…", "title": "Texte **surligné**", "sub": "…", "tools": ["Nom"], "illus": { "kind": "laptop", "lines": ["…"] } },
-    { "type": "cards|criteria", "title": "…", "items": [{ "t": "titre", "d": "texte" }] },
-    { "type": "podium", "title": "…", "items": [{ "n": "1er", "s": "16/20", "d": "…" }, { "…": "2e" }, { "…": "3e" }], "src": "…" },
-    { "type": "zoom", "tool": "Nom", "score": "15/20", "title": "…", "points": ["…"], "warn": "…" },
-    { "type": "rows", "title": "…", "items": [{ "n": "Nom", "d": "…" }], "tip": "…" },
-    { "type": "profiles", "title": "…", "items": [{ "p": "profil", "tools": ["Nom"] }] },
-    { "type": "final", "title": "…", "points": ["…"], "cta": "Lire le comparatif complet", "src": "…" }
-  ]
-}
+    { "type": "cover", "kicker": "…", "title": "Texte **surligné**", "sub": "…", "mocks": ["riverside", "descript", "async"], "tools": ["Nom"] },
+    { "type": "rows", "kicker": "…", "title": "…", "items": [{ "n": "Nom", "d": "**Mot** et texte" }], "tip": "…" },
+    { "type": "zoom", "kicker": "…", "tool": "Nom", "badge": "4,6/5 G2", "title": "…", "mock": "descript", "points": ["…"], "warn": "…", "src": "…" },
+    { "type": "cards", "kicker": "…", "title": "…", "items": [{ "ic": "coins", "t": "…", "d": "…" }] },
+    { "type": "final", "kicker": "…", "title": "…", "items": [{ "p": "profil", "tools": ["Nom"] }], "cta": "Lire le comparatif complet", "src": "…" }
+  ] }
 ```
-
-`**texte**` = surligneur jaune. Un surlignage par titre, sur les mots qui portent l'idée.
-
----
-
-## Illustrations et icônes (ajouté le 2026-10-23, retour de Hari)
-
-Chaque slide porte une illustration en plus du texte et des badges, dessinée en SVG dans le gabarit (aucune image externe, aucune capture inventée). Elles montrent un mécanisme, pas un décor : le chemin d'une facture, l'agent qui exécute une tâche, la revue avant fusion.
-
-| Clé `illus.kind` | Ce qu'elle montre | Slides conseillées | Données |
-|---|---|---|---|
-| `laptop` | Écran de code + carte de résultat (ex. PR prête) | `cover` (en débord à droite) | `lines` : 3 libellés de la carte |
-| `flow` | Étapes reliées par des flèches, la dernière en sombre | `cards` | `lines` : 3 à 4 étapes courtes |
-| `terminal` | Fenêtre de terminal, la dernière ligne en vert ✓ | `zoom`, `final` | `title`, `lines` : 3 à 4 lignes |
-| `bill` | Ticket de facture avec un total | `rows` (coin du titre) | `title`, `lines[0]` : le total (« ? $ ») |
-| `checks` | Liste de cases validées | `final`, `zoom` | `lines` |
-| `app` | Fenêtre d'application générique avec le logo de l'outil, barre latérale et lignes d'état | `zoom` | `tool`, `title`, `side` (menu), `lines` (« libellé\|badge ») |
-
-Perspective : les illustrations des slides en deux colonnes et de la couverture sont posées en 3D (rotation, ombre portée, léger débord à droite) pour des éléments plus grands, comme sur les carrousels de référence. Le contrôle de débordement ignore ces illustrations et ne vérifie que les textes.
-
-Placement automatique : `cover` en débord bas-droite ; `cards`, `zoom`, `final` en deux colonnes (texte | illustration) ; `rows`, `profiles`, `criteria` dans le coin du titre.
-
-Icônes : clé `ic` sur un élément de `criteria`/`cards` (remplace le numéro) ou de `profiles`. Valeurs : bolt, check, lock, coins, code, cloud, flask, server, list, user, users, building, doc, mail, db, mic, chart, target, shield, loop. Une couleur de la palette par position.
-
-Règles : les libellés d'une illustration ne contiennent aucun chiffre qui ne soit pas dans la fiche ; une illustration générique (terminal, facture) reste générique, elle n'imite pas l'interface d'un outil précis. Les vraies captures d'écran viendront des fiches de test.
-
----
-
-## Règles
-
-- **Chaque chiffre, score et prix vient de la fiche d'atomes ou de la fiche de test.** Les scores sont ceux de l'article, jamais arrondis ni réévalués pour le visuel.
-- **Le podium porte toujours une ligne `src`** : « Scores Reflex IA sur 20 : synthèse de sources publiques (compilé, pas testé) ». Jamais « tests terrain » ou « tests réels » pour un comparatif compilé.
-- Domaine écrit : **reflexi-ai.com** (pas « reflex-ia.com »).
-- Logos : vrais logos des outils. Ordre de recherche du rendu : fichier fourni dans `CONTENT_FACTORY/carrousel/logos/<slug>.svg|png` (kit presse officiel), puis Simple Icons (`npm install --no-save simple-icons`, clé `si` dans `tools`), puis initiales colorées en dernier recours. Le script signale chaque logo manquant. OpenAI, Devin, OpenHands, Descript, Riverside, Clay, Lindy, Gumloop, Manus ne sont pas dans Simple Icons : fichiers à fournir.
-- Pas de captures d'interface inventées : une capture vient d'un vrai test (fiche de test), sinon pas de capture.
-- 8 slides max ; 5 lignes max par slide `rows`/`profiles` ; titres de 4 à 10 mots.
-- Rendu sans débordement (✓ sur les 4 formats) avant livraison.
+Icônes `ic` : bolt, check, lock, coins, code, cloud, user, users, doc, mic, clock, tag, calendar, warn, shield, target, loop, list.
 
 ## Checklist
 
-- [ ] Données uniquement issues de la fiche (atomes ou test).
-- [ ] Ligne `src` sur le podium et sur la dernière slide.
-- [ ] Aucune mention « testé » si la source est compilée.
-- [ ] 4 formats rendus, aucun ✗.
+- [ ] Surtitre sur chaque slide, même couleur.
+- [ ] Couleurs de surlignage alternées, une zone par titre.
+- [ ] Aucun ✗ au rendu, 4 formats vérifiés à l'œil (marges, rien de coupé).
+- [ ] Logos réels là où ils existent ; manquants signalés à Hari.
+- [ ] Interfaces : `src` « illustration » présent, ou vraie capture.
+- [ ] Données uniquement issues de la fiche ; statut « compilé » ou « testé » correct.
+
+Note : l'ancien mode `illus` (schémas SVG) est retiré. Le carrousel `CONTENT/2026-10-02_agents-code…` a été fait avec lui : ses PNG restent valides, à regénérer avec le gabarit v2.
