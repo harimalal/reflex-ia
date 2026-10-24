@@ -25,6 +25,20 @@ Test de caricature : lire le post à voix haute. Si Hari ne le dirait pas comme 
 
 ---
 
+## L'angle : prendre position (consigne de Hari, 24/10/2026)
+
+Un post sur un outil n'est pas une fiche de faits sourcés. Il donne un avis, et chaque fait sert cet avis. Les sources restent dans atomes.md ; dans le post, une seule ligne de statut en fin suffit (« prix compilés, pas testés chez nous »).
+
+Chaque post outil répond, dans cet ordre ou presque :
+1. Mon avis, en une phrase, dès les 2 premières lignes (« je ne le prendrais pas pour un indépendant »).
+2. À quoi il sert vraiment, sans le discours marketing.
+3. Ce qu'on paie, exactement (et ce qu'on ne paie pas sur cette ligne).
+4. Le coût réel caché : ce que la page de prix ne montre pas (minutes facturées par langue, temps de réglage, abonnement obligatoire à côté, vérification).
+5. Les red flags : notes tirées de 1 à 10 avis, support lent, palier suivant très cher, promesse que l'éditeur lui-même dément.
+6. Ça vaut le coup si… / sinon : un verdict par profil.
+
+Toujours sur les faits : un avis sans chiffre de la fiche derrière ne passe pas. Une prise de position n'est ni une attaque ni de l'indignation : « ce n'est pas une arnaque, c'est une ligne qu'on lit trop vite ».
+
 ## Grille de relecture (note sur 10, publier à 8 ou plus)
 
 | Critère | Points | Question |

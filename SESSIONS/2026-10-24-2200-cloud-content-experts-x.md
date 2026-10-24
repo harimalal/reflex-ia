@@ -16,3 +16,16 @@ Limites constatées
 - Aucun connecteur LinkedIn ni X : publication manuelle.
 - content-qa du dossier Manus rouge sur les 2 repères [À VALIDER] déjà présents (verdict et leçon de Hari).
 - npm run build vert.
+
+## Suite — captions LinkedIn et X sur 4 articles (24/10/2026)
+
+Demande : captions (texte seul, pas de visuels) pour plusieurs articles du blog, « étonne-moi ». Consigne ajoutée en cours de route : prendre position (à quoi sert l'outil, ce qu'on paie, si ça vaut le coup, red flags, coûts cachés) en restant sur les faits, sans aligner les sources dans le post.
+
+Dossiers créés (atomes.md, linkedin.md ×2, x.md : 1 fil + 2 posts seuls), tous au vert avec content-qa :
+- CONTENT/2026-10-24_vapi-avis-prix-agent-vocal-ia-alternatives-2026/
+- CONTENT/2026-10-24_geo-etre-cite-chatgpt-google-ia-guide-2026/
+- CONTENT/2026-10-24_notebooklm-gemini-notebook-avis-prix-limites-2026/
+- CONTENT/2026-10-24_heygen-elevenlabs-doublage-video-ia-prix-2026/
+
+Règle ajoutée : SKILL_EDITEUR.md, section « L'angle : prendre position ».
+Publication : manuelle (pas de connecteur LinkedIn ni X).
