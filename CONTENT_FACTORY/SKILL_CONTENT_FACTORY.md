@@ -41,6 +41,12 @@ URL : https://reflexi-ai.com/blog/[permalink]/
 
 ---
 
+## Phase 1b — Brief créatif (pour tout carrousel ou vidéo)
+
+Avant d'écrire un `carrousel.json`, charger `SKILL_DIRECTION_ARTISTIQUE.md` : trouver la tension du sujet, choisir l'archétype, le concept d'accroche, la dominante et le fond, écrire les prompts d'image, en s'écartant des 5 derniers carrousels du registre (`CONTENT_FACTORY/carrousel/registre.json`). Le socle (surtitre, stabilo, CTA, marges, mentions) ne change pas ; tout le reste varie avec le sujet.
+
+---
+
 ## Phase 2 — Fabriques
 
 Pour chaque plateforme demandée, charger sa fabrique et écrire `CONTENT/AAAA-MM-JJ_[permalink]/[plateforme].md` au format attendu par le script (blocs ```post sous un titre `### ID · type`).
@@ -55,7 +61,7 @@ Pour une démo : LinkedIn ×1 (démo critiquée), X ×1 post seul + 1 fil si le 
 node scripts/content-qa.mjs CONTENT/AAAA-MM-JJ_[permalink]
 ```
 
-Le script vérifie : chaque nombre présent dans fiche-test.md ou atomes.md, aucun repère `[À VALIDER` restant, mots bannis, emoji en tête de ligne, longueurs par plateforme, marquage testé / compilé / supposé, liens à la bonne place. Rouge = corriger et relancer. Ne jamais livrer un dossier rouge.
+Le script vérifie aussi le `brief` du carrousel (champs, enchaînement = types des slides, dominante = `hl`, concept et dominante différents des derniers du registre). Le script vérifie : chaque nombre présent dans fiche-test.md ou atomes.md, aucun repère `[À VALIDER` restant, mots bannis, emoji en tête de ligne, longueurs par plateforme, marquage testé / compilé / supposé, liens à la bonne place. Rouge = corriger et relancer. Ne jamais livrer un dossier rouge.
 
 Puis relecture humaine des points que le script ne voit pas (checklist de `SKILL_VOIX_REFLEXIA.md`) : opinion justifiée, solution la plus simple, compétence transmise, accroche qui tient sur un chiffre.
 

@@ -3,6 +3,7 @@
 // Rouge (exit 1) = au moins une erreur. Règles : CONTENT_FACTORY/SKILL_POST_*.md et SKILL_VOIX_REFLEXIA.md
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const dir = process.argv[2];
 const SOURCES = ['fiche-test.md', 'atomes.md'];
@@ -55,7 +56,8 @@ function common(id, body) {
 }
 
 const files = fs.readdirSync(dir).filter((f) => /^(linkedin|x)\.md$/.test(f));
-if (!files.length) { console.error('Aucun fichier linkedin.md ou x.md dans ' + dir); process.exit(2); }
+const carFile = path.join(dir, 'carrousel.json');
+if (!files.length && !fs.existsSync(carFile)) { console.error('Aucun fichier linkedin.md, x.md ou carrousel.json dans ' + dir); process.exit(2); }
 
 for (const f of files) {
   out.push(`${f}`);
@@ -91,6 +93,43 @@ for (const f of files) {
       }
       out.push(`  · ${s.id} : ${s.posts.map((p) => len(p)).join(' / ')} car.`);
     }
+  }
+}
+
+// Brief créatif du carrousel (SKILL_DIRECTION_ARTISTIQUE.md) : champs, cohérence avec les slides, écart avec le registre
+if (fs.existsSync(carFile)) {
+  out.push('carrousel.json');
+  const car = JSON.parse(fs.readFileSync(carFile, 'utf8'));
+  const b = car.brief;
+  const ARCH = ['panorama', 'classement', 'duel', 'cout-reel', 'demo-critiquee', 'pepite', 'pieges', 'tutoriel'];
+  const PAL = ['#FFD93B', '#5FB0FF', '#FF9552', '#FF6FB1', '#2FD4A0'];
+  if (!b) warn('brief', 'carrousel sans brief créatif (ancien gabarit) : à compléter avant toute nouvelle production');
+  else {
+    for (const k of ['angle', 'archetype', 'concept', 'dominante', 'fond', 'sequence']) if (!b[k] || (Array.isArray(b[k]) && !b[k].length)) err('brief', `champ « ${k} » manquant`);
+    if (b.archetype && !ARCH.includes(b.archetype)) err('brief', `archétype inconnu : ${b.archetype} (${ARCH.join(', ')})`);
+    if (b.dominante && !PAL.includes(b.dominante.toUpperCase())) err('brief', `dominante hors charte : ${b.dominante}`);
+    if (b.dominante && car.hl && b.dominante.toUpperCase() !== car.hl.toUpperCase()) err('brief', `dominante ${b.dominante} différente de hl ${car.hl}`);
+    const types = (car.slides || []).map((x) => x.type);
+    if (b.sequence && JSON.stringify(b.sequence) !== JSON.stringify(types)) err('brief', `sequence ≠ types des slides (${types.join(', ')})`);
+    if (types.filter((t) => t === 'final').length !== 1 || types[types.length - 1] !== 'final') err('brief', 'une seule slide final, à la fin');
+    if (types.length > 8) err('brief', `${types.length} slides (max 8)`);
+    if ((b.prompts || []).length > 5) err('brief', `${b.prompts.length} images (max 5)`);
+    for (const p of b.prompts || []) if (/\b(text|logo|watermark)\b/i.test(p.prompt || '') && !/\bno (text|letters|numbers|logos?|watermark)/i.test(p.prompt)) err('brief', `prompt « ${p.role} » : ne pas demander de texte ou de logo dans l'image`);
+    const regFile = path.join(path.dirname(fileURLToPath(import.meta.url)), '../CONTENT_FACTORY/carrousel/registre.json');
+    const reg = fs.existsSync(regFile) ? JSON.parse(fs.readFileSync(regFile, 'utf8')).carrousels : [];
+    const me = path.basename(path.resolve(dir));
+    const idx = reg.findIndex((r) => r.dossier === me);
+    if (idx < 0) warn('brief', 'carrousel absent de CONTENT_FACTORY/carrousel/registre.json (à ajouter après le rendu)');
+    const before = (idx < 0 ? reg : reg.slice(0, idx));
+    const words = (t) => new Set((t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{4,}/g) || []);
+    const sim = (a, c) => { const A = words(a), C = words(c); if (!A.size || !C.size) return 0; let n = 0; for (const w of A) if (C.has(w)) n++; return n / Math.min(A.size, C.size); };
+    for (const r of before.slice(-5)) if (b.concept && sim(b.concept, r.concept) >= 0.6) err('brief', `concept trop proche de « ${r.dossier} » : ${r.concept}`);
+    for (const r of before.slice(-3)) if (b.dominante && r.dominante && b.dominante.toUpperCase() === r.dominante.toUpperCase()) err('brief', `dominante ${b.dominante} déjà utilisée par « ${r.dossier} »`);
+    for (const r of before.slice(-2)) {
+      if (b.fond && r.fond && sim(b.fond, r.fond) >= 0.8) warn('brief', `fond proche de « ${r.dossier} »`);
+      if (r.archetype === b.archetype && JSON.stringify(r.sequence) === JSON.stringify(b.sequence)) warn('brief', `même archétype et même enchaînement que « ${r.dossier} »`);
+    }
+    out.push(`  · brief : ${b.archetype}, dominante ${b.dominante}, ${types.length} slides`);
   }
 }
 

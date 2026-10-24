@@ -1,5 +1,5 @@
 # SKILL_POST_CARROUSEL.md — Fabrique carrousels (Instagram, LinkedIn PDF, Pinterest, TikTok photo)
-# Charger avec : SKILL_VOIX_REFLEXIA.md + la fiche d'atomes (article) ou la fiche de test (démo).
+# Charger avec : SKILL_VOIX_REFLEXIA.md + SKILL_DIRECTION_ARTISTIQUE.md (brief créatif, à écrire AVANT les slides) + la fiche d'atomes (article) ou la fiche de test (démo).
 
 Un seul fichier `carrousel.json` produit les 4 déclinaisons. Gabarit v2 : `CONTENT_FACTORY/carrousel/template.html`. Exemples de référence : `CONTENT/2026-09-24_descript-vs-riverside-podcastle-podcast-ia/` (podcast) et `CONTENT/2026-09-18_bases-donnees-supabase-firebase-mongodb-2026/` (bases de données : 4 logos réels, 3 maquettes, slide pépite).
 
@@ -15,7 +15,7 @@ Le script sort ✗ si un texte ou une image sort de la zone sûre (code de sorti
 ## Règles de design (retours de Hari, 2026-10-24)
 
 - **Surtitre** (`kicker`) : obligatoire sur chaque slide, violet plein #6C5CE7 + texte blanc, **identique partout**, y compris sur la slide sombre.
-- **Surlignage** (`**mot**`) : façon stabilo. Couleur semi-transparente, sur toute la hauteur de ligne, bords arrondis, en multiply sur fond clair (sur la slide sombre : fond presque plein, texte foncé). Une seule zone surlignée par titre. **Une seule couleur pour toutes les slides d'un carrousel, différente d'un carrousel à l'autre** (retour de Hari, 2026-10-24, remplace l'alternance slide par slide). Le script tire la couleur au sort parmi la charte (jaune #FFD93B, bleu #5FB0FF, orange #FF9552, rose #FF6FB1, vert #2FD4A0) au premier rendu et l'écrit dans le JSON (clé `hl`) : les 4 formats et les re-rendus restent identiques. Pour en changer, modifier ou supprimer `hl`. Ne pas mettre `hl` sur une slide isolée.
+- **Surlignage** (`**mot**`) : façon stabilo. Couleur semi-transparente, sur toute la hauteur de ligne, bords arrondis, en multiply sur fond clair (sur la slide sombre : fond presque plein, texte foncé). Une seule zone surlignée par titre. **Une seule couleur pour toutes les slides d'un carrousel, différente d'un carrousel à l'autre** (retour de Hari, 2026-10-24, remplace l'alternance slide par slide). Avec un brief, la couleur est la `dominante` du brief (la première de la charte absente des 3 derniers carrousels) et se met dans `hl`. Sans brief (ancien), le script tire la couleur au sort parmi la charte (jaune #FFD93B, bleu #5FB0FF, orange #FF9552, rose #FF6FB1, vert #2FD4A0) au premier rendu et l'écrit dans le JSON (clé `hl`) : les 4 formats et les re-rendus restent identiques. Pour en changer, modifier ou supprimer `hl`. Ne pas mettre `hl` sur une slide isolée.
 - **Aucune image recadrée ni coupée.** Les images et maquettes sont en « contain » dans une zone flexible, avec des marges de 84 px minimum. Une maquette garde au moins 78 % de sa hauteur naturelle (jamais une vignette) : si elle ne tient pas, le texte est réduit puis, à défaut, le rendu sort ✗ et il faut raccourcir les points. Si le contenu ne tient pas, le texte est réduit par paliers (jusqu'à 60 %) ; s'il reste de la place, il est agrandi (jusqu'à ×1,25 sur une slide à maquette, ×1,7 sur une slide de lignes ou de cartes).
 - **Mise en page par format** : le gabarit lit les dimensions et applique l'échelle de texte et les zones sûres de chaque réseau.
 
@@ -30,16 +30,20 @@ Sur TikTok, le bas et la colonne de droite sont réservés à l'interface de l'a
 
 ---
 
-## Structure type en 8 slides (comparatif)
+## Structure des slides : fixée par l'archétype du brief
+
+Plus de structure unique. L'enchaînement vient de l'archétype choisi dans `SKILL_DIRECTION_ARTISTIQUE.md` (panorama, classement, duel, coût réel, démo critiquée, pépite, pièges, tutoriel). Le tableau ci-dessous est l'enchaînement `classement` / `panorama`, celui des deux carrousels de référence.
 
 | # | Type | Contenu |
 |---|---|---|
-| 1 | `cover` | Question d'achat, sous-titre, `mocks` (3 interfaces en perspective) ou `art` (image 3D), puces logos |
-| 2 | `rows` | Les approches : une ligne par outil (logo + phrase) |
+| 1 | `cover` | Question d'achat, sous-titre, `mocks` (3 interfaces en perspective) ou `art` (image 3D du brief), puces logos |
+| 2 | `rows` ou `criteria` | Les approches, ou les critères |
 | 3-5 | `zoom` | Un outil par slide : `tool` + `badge` (note G2), `mock` ou `ui`, 3 points forts, `warn` = sa limite |
 | 6 | `rows` | Prix + `tip` |
-| 7 | `cards` | Les pièges (3 cartes avec icône `ic`) |
+| 7 | `cards` | Les pièges ou la pépite (3 cartes avec icône `ic`) |
 | 8 | `final` | Profils → outils (`items`) + appel « Lire le comparatif complet » |
+
+Ne pas appliquer ce tableau par défaut : écrire d'abord le brief, puis les slides dans l'ordre de `brief.sequence`.
 
 Autres types : `criteria` (cartes numérotées), `cards` à 2 ou 4 éléments (grille 2 colonnes).
 
@@ -69,6 +73,7 @@ Seulement sans texte : le texte et les chiffres restent en HTML. Générateurs e
 ```json
 { "source": "chemin de l'article",
   "hl": "#2FD4A0",
+  "brief": { "angle": "la tension du sujet", "archetype": "cout-reel", "concept": "…", "dominante": "#2FD4A0", "fond": "…", "sequence": ["cover", "rows", "cards", "zoom", "final"], "prompts": [{ "role": "hero", "fichier": "assets/hero.png", "prompt": "…" }] },
   "tools": { "Nom": { "il": "slug", "short": "Ab", "color": "#hex" } },
   "slides": [
     { "type": "cover", "kicker": "…", "title": "Texte **surligné**", "sub": "…", "mocks": ["riverside", "descript", "async"], "tools": ["Nom"] },
@@ -82,6 +87,7 @@ Icônes `ic` : bolt, check, lock, coins, code, cloud, user, users, doc, mic, clo
 
 ## Checklist
 
+- [ ] Brief écrit et conforme (`SKILL_DIRECTION_ARTISTIQUE.md` §7), ligne ajoutée à `CONTENT_FACTORY/carrousel/registre.json`.
 - [ ] Surtitre sur chaque slide, même couleur.
 - [ ] Une seule couleur de surlignage sur tout le carrousel (clé `hl` du JSON), une zone par titre.
 - [ ] Aucun ✗ au rendu, 4 formats vérifiés à l'œil (marges, rien de coupé).
