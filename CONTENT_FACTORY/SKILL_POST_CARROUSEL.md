@@ -25,6 +25,7 @@ Le script sort ✗ si un texte ou une image sort de la zone sûre (code de sorti
 | LinkedIn | 1080 × 1350 | 84 / 84 / 84 | 1,00 | PDF (document) |
 | Pinterest | 1080 × 1620 (2:3) | 100 / 100 / 84 | 1,06 | PNG |
 | TikTok (photo) | 1080 × 1920 (9:16) | 200 / 380 / 84 gauche, 150 droite | 1,12 | PNG |
+| X | 1600 × 900 (16:9, paysage) | 64 / 64 / 72 | 0,82 | PNG, slides marquées `"x": true` (couverture par défaut), 4 au plus |
 
 Sur TikTok, le bas et la colonne de droite sont réservés à l'interface de l'app, et les lignes passent en pile (nom au-dessus du texte). Zones sûres à confirmer avant une campagne payante : valeurs standard, pas des données officielles.
 
@@ -55,7 +56,7 @@ Ordre de recherche du rendu : fichier fourni `CONTENT_FACTORY/carrousel/logos/<s
 
 ## Images générées (3D, décors)
 
-Seulement sans texte : le texte et les chiffres restent en HTML. Générateurs essayés le 2026-10-24 : ElevenLabs (gpt-image-2, ~0,04 $ l'image, crédits épuisés), Canva (ne renvoie qu'une miniature 161 × 200 depuis ici), Gamma (image hébergée sur un domaine bloqué depuis le conteneur). Aucun n'était exploitable ce jour-là ; le gabarit marche sans image 3D grâce aux maquettes. Une image se passe en `"art": "assets/x.png"` (cover) ; format paysage accepté, elle n'est jamais recadrée.
+Seulement sans texte : le texte et les chiffres restent en HTML (mode hybride, détaillé dans `SKILL_DIRECTEUR_VISUEL.md`). Le champ `art` est accepté sur `cover`, `zoom`, `rows`, `cards` et `final`. Générateurs essayés le 2026-10-24 : ElevenLabs (gpt-image-2, ~0,04 $ l'image, crédits épuisés), Canva (ne renvoie qu'une miniature 161 × 200 depuis ici), Gamma (image hébergée sur un domaine bloqué depuis le conteneur). Aucun n'était exploitable ce jour-là ; le gabarit marche sans image 3D grâce aux maquettes. Une image se passe en `"art": "assets/x.png"` (cover) ; format paysage accepté, elle n'est jamais recadrée.
 
 ## Règles de contenu
 

@@ -30,3 +30,14 @@ Vous avez un agent qui vous demande avant de dépenser ? Lequel ?
 ```comment
 Manus face à OpenClaw, Hermes Agent, Dust et Perplexity Computer : https://reflexi-ai.com/blog/agents-ia-autonomes-openclaw-hermes-manus-2026/
 ```
+```revue
+Éditeur (SKILL_EDITEUR.md), 2026-10-24 : 7/10, à reprendre avant publication.
+- Accroche 3/3 : le fait et le « mais » sur une ligne de 82 caractères.
+- Priorité 1/2 : la ligne 2 décrit le test mais ne dit pas pourquoi ça concerne le lecteur. Piste : « Si vous lancez un agent sur un lot, regardez ça avant de cliquer. »
+- Preuve 2/2 : testé et compilé séparés, portée dite.
+- Émotion 1/1 : agacement assumé, vécu.
+- Leçon 0/1 : la leçon est encore un repère [À VALIDER] ; elle ne compte qu'une fois écrite ou validée par Hari.
+- Voix 1/1.
+Accroches alternatives : aucune, BIBLIOTHEQUE_ACCROCHES.md n'existe pas encore (corpus à collecter).
+Visuel : carrousel.json du dossier, 5 slides (PDF LinkedIn dans carrousel/linkedin/).
+```

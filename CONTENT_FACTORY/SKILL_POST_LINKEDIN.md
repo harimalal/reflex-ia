@@ -68,6 +68,10 @@ Sources : nealschaffer.com/linkedin-post · socialk.it/en/blog/linkedin-best-pra
 - Tout nombre vient de la fiche de test ou de la fiche d'atomes.
 - Aucun repère `[À VALIDER : …]` à la publication.
 
+## Visuel
+
+Choix et production : `SKILL_DIRECTEUR_VISUEL.md`. Carrousel en PDF (`linkedin`) ou image seule 4:5 (une slide `instagram`). Une capture réelle de la démo passe avant tout visuel fabriqué.
+
 ## Format du fichier `linkedin.md`
 
 ````

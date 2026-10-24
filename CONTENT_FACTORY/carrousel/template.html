@@ -5,7 +5,8 @@
 <title>Carrousel Reflex IA</title>
 <style>
 /* Gabarit v2 des carrousels Reflex IA. Rendu par scripts/render-carousel.mjs.
-   Un seul fichier de données, quatre formats : la mise en page s'adapte aux dimensions (voir FORMATS plus bas).
+   Un seul fichier de données, cinq formats : la mise en page s'adapte aux dimensions (voir FORMATS plus bas).
+   Format x (1600x900, paysage) : texte à gauche, visuel à droite ; seules les slides marquées "x": true sont rendues (la couverture par défaut).
    Règles : surtitre identique partout, surligneur semi-transparent en couleurs alternées,
    images jamais recadrées (contain + marges), aucun texte hors de la zone sûre. */
 :root {
@@ -111,6 +112,16 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
 .cta span { display: block; font-size: 24px; color: var(--muted); margin-top: 4px; }
 .cta .go { margin-left: auto; width: 62px; height: 62px; border-radius: 50%; background: #efeaff; color: var(--purple); display: grid; place-items: center; font-size: 34px; font-weight: 900; flex: none; }
 .src { font-size: 21px; color: var(--muted); line-height: 1.3; }
+
+/* Paysage (X 16:9) : texte en colonne gauche, visuel ou contenu à droite sur toute la hauteur */
+.slide.wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-auto-rows: min-content; align-content: center; column-gap: 64px; row-gap: calc(22px * var(--k)); }
+.slide.wide > *:not(.deco) { grid-column: 1; }
+.slide.wide > .top { grid-column: 1 / -1; }
+.slide.wide > .body { grid-column: 2; grid-row: 2 / span 20; align-self: stretch; height: calc(var(--h) - var(--mt) - var(--mb) - 90px); }
+.slide.wide.solo .count { display: none; }
+/* Couverture sans image ni maquette : le texte prend toute la largeur */
+.slide.wide.noart { grid-template-columns: minmax(0, 1fr); align-content: center; }
+.slide.wide.noart > .body { grid-column: 1; grid-row: auto; height: auto; flex: none; }
 .bg-dark .src { color: rgba(255,255,255,.6); }
 
 /* Maquettes d'interface redessinées (1280x720), mises à l'échelle par le script pour tenir dans la zone */
@@ -134,7 +145,8 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
     instagram: { w: 1080, h: 1350, k: 1,    mt: 84,  mb: 84,  mx: 84, mr: 84 },
     linkedin:  { w: 1080, h: 1350, k: 1,    mt: 84,  mb: 84,  mx: 84, mr: 84 },
     pinterest: { w: 1080, h: 1620, k: 1.06, mt: 100, mb: 100, mx: 84, mr: 84 },
-    tiktok:    { w: 1080, h: 1920, k: 1.12, mt: 200, mb: 380, mx: 84, mr: 150 }
+    tiktok:    { w: 1080, h: 1920, k: 1.12, mt: 200, mb: 380, mx: 84, mr: 150 },
+    x:         { w: 1600, h: 900,  k: 0.82, mt: 64,  mb: 64,  mx: 72, mr: 72 }
   };
   var f = FORMATS[(new URLSearchParams(location.search).get('format')) || window.FORMAT || 'instagram'] || FORMATS.instagram;
   var st = document.documentElement.style;
@@ -268,7 +280,8 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
   var html = '', N = D.slides.length;
   D.slides.forEach(function (s, i) {
     var dark = s.type === 'final';
-    var b = '<section data-cap="' + ({ cover: 1, zoom: 1.25, final: 1.5, rows: 1.7, cards: 1.7, criteria: 1.7 }[s.type] || 1.3) + '" class="slide ' + (dark ? 'bg-dark' : 'bg-' + (i % 7)) + '"' + (s.hl ? ' style="--hlc:' + s.hl + '"' : '') + '>';
+    var wide = f.w > f.h;
+    var b = '<section data-cap="' + ({ cover: 1, zoom: 1.25, final: 1.5, rows: 1.7, cards: 1.7, criteria: 1.7 }[s.type] || 1.3) + '" class="slide ' + (wide ? 'wide ' + (N === 1 ? 'solo ' : '') + (s.type === 'cover' && !s.mocks && !s.art ? 'noart ' : '') : '') + (dark ? 'bg-dark' : 'bg-' + ((s.bg != null ? s.bg : i) % 7)) + '"' + (s.hl ? ' style="--hlc:' + s.hl + '"' : '') + '>';
     b += '<div class="deco d1"></div><div class="deco d2"></div>';
     b += '<div class="top"><span class="brand">REFLEX<i></i>IA</span><span class="count">' + (i + 1) + '/' + N + '</span></div>';
     if (!s.kicker) console.warn('Slide ' + (i + 1) + ' sans surtitre (kicker)');
@@ -281,14 +294,17 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
       if (s.mocks) b += mockStack(s.mocks); else if (s.art) b += image(s.art);
       if (s.tools) b += '<div class="chips">' + s.tools.map(function (n) { return '<span class="chip">' + logo(n, 'sm') + esc(n) + '</span>'; }).join('') + '</div>';
     } else if (s.type === 'cards' || s.type === 'criteria') {
+      if (s.art) b += image(s.art);
       b += '<div class="cards ' + (s.items.length === 3 ? 'one' : '') + '">' + s.items.map(function (c, j) {
         return '<div class="card">' + (c.ic ? icon(c.ic, j) : (s.type === 'criteria' ? '<span class="num">' + (j + 1) + '</span>' : '')) + '<b>' + rich(c.t) + '</b><p>' + rich(c.d) + '</p></div>'; }).join('') + '</div>';
     } else if (s.type === 'zoom') {
-      if (s.mock) b += mock(s.mock); else if (s.ui) b += image(s.ui, 'tilt');
+      if (s.mock) b += mock(s.mock); else if (s.ui) b += image(s.ui, 'tilt'); else if (s.art) b += image(s.art);
       b += '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';
     } else if (s.type === 'rows') {
+      if (s.art) b += image(s.art);
       b += '<div class="rows">' + s.items.map(function (r) { return '<div class="row"><span class="l">' + logo(r.n, 'sm') + esc(r.n) + '</span><span class="r">' + rich(r.d) + '</span></div>'; }).join('') + '</div>';
     } else if (s.type === 'final') {
+      if (s.art) b += image(s.art);
       if (s.items) b += '<div class="rows">' + s.items.map(function (r) {
         return '<div class="row prof"><span class="p">' + esc(r.p) + '</span><span class="arrow">→</span><span class="tools">' + r.tools.map(function (n) { return '<span class="t">' + logo(n, 'sm') + esc(n) + '</span>'; }).join('') + '</span></div>'; }).join('') + '</div>';
       if (s.points) b += '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';

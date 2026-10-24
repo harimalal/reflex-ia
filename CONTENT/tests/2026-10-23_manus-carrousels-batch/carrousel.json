@@ -1,0 +1,28 @@
+{
+  "source": "CONTENT/tests/2026-10-23_manus-carrousels-batch/fiche-test.md",
+  "tools": { "Manus": { "lh": "manus", "short": "Ma", "color": "#14151f" } },
+  "slides": [
+    { "type": "cover", "x": true, "kicker": "Démo · Manus", "title": "Mes carrousels en batch, en **1 clic**. Puis j'ai vu mes crédits.",
+      "sub": "Ce que j'ai testé, ce qui marche, ce qui coince.", "tools": ["Manus"] },
+    { "type": "cards", "kicker": "Ce qui marche", "title": "Le résultat est **vraiment bon**.",
+      "items": [
+        { "ic": "bolt", "t": "1 clic", "d": "Tout le lot se lance d'un coup, sans faire les carrousels un par un." },
+        { "ic": "doc", "t": "Tous les formats", "d": "Ils sortent en même temps." },
+        { "ic": "check", "t": "La qualité", "d": "Le résultat est vraiment bon." }
+      ] },
+    { "type": "cards", "x": true, "kicker": "Ce qui coince", "title": "4 100 crédits partis, **sans me demander**.",
+      "items": [
+        { "ic": "coins", "t": "4 100 crédits", "d": "Consommés sur un seul lot." },
+        { "ic": "warn", "t": "Aucune confirmation", "d": "Pas de « ça va coûter tant, on y va ? » avant de lancer." }
+      ] },
+    { "type": "rows", "kicker": "L'échelle", "title": "Mon lot, c'est **près de 14 jours** de plan gratuit.",
+      "items": [
+        { "n": "Plan gratuit", "d": "**300 crédits** par jour, selon les sources" },
+        { "n": "Mon lot", "d": "**4 100 crédits**, lancés en 1 clic" }
+      ],
+      "src": "300 crédits par jour : compilé de sources, pas vérifié sur mon compte." },
+    { "type": "final", "kicker": "Portée du test", "title": "Votre agent vous demande-t-il **avant de dépenser** ?",
+      "points": ["Un seul essai, sur mon cas.", "Le chiffre du plan gratuit est compilé, pas vérifié sur mon compte."],
+      "cta": "Manus face aux autres agents IA autonomes" }
+  ]
+}

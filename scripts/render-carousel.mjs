@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Rend un carrousel Reflex IA en PNG (Instagram, Pinterest, TikTok) et en PDF (LinkedIn).
-// Usage : node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json [instagram,pinterest,tiktok,linkedin]
+// Rend un carrousel Reflex IA en PNG (Instagram, Pinterest, TikTok, X) et en PDF (LinkedIn).
+// Usage : node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json [instagram,pinterest,tiktok,linkedin,x]
+// X (1600x900) : seulement les slides marquées "x": true (la couverture si aucune), 4 au plus.
 // Prérequis (sans toucher package.json) : npm install --no-save playwright simple-icons @iconify-json/logos @lobehub/icons-static-svg
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,8 +22,10 @@ const require = createRequire(import.meta.url);
 const template = fs.readFileSync(path.join(root, 'CONTENT_FACTORY/carrousel/template.html'), 'utf8');
 const jsonDir = path.dirname(jsonPath);
 const data = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
-const SIZES = { instagram: [1080, 1350], linkedin: [1080, 1350], pinterest: [1080, 1620], tiktok: [1080, 1920] };
-const formats = (only || 'instagram,pinterest,tiktok,linkedin').split(',');
+const SIZES = { instagram: [1080, 1350], linkedin: [1080, 1350], pinterest: [1080, 1620], tiktok: [1080, 1920], x: [1600, 900] };
+const formats = (only || 'instagram,pinterest,tiktok,linkedin,x').split(',');
+const unknown = formats.filter((f) => !SIZES[f]);
+if (unknown.length) { console.error(`Format inconnu : ${unknown.join(', ')}`); process.exit(2); }
 const outDir = path.join(jsonDir, 'carrousel');
 
 const mime = (f) => ({ '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp' }[path.extname(f).toLowerCase()]);
@@ -62,7 +65,13 @@ let failed = false;
 for (const fmt of formats) {
   const [w, h] = SIZES[fmt];
   const page = await browser.newPage({ viewport: { width: w, height: h } });
-  const html = template.replace('/*DATA*/', `window.CAROUSEL = ${JSON.stringify(data)}; window.FORMAT = ${JSON.stringify(fmt)};`);
+  let d = data;
+  if (fmt === 'x') {
+    const marked = data.slides.filter((s) => s.x);
+    if (marked.length > 4) { console.error('X : 4 images au plus par post, ' + marked.length + ' slides marquées "x"'); process.exit(2); }
+    d = { ...data, slides: (marked.length ? marked : [data.slides[0]]).map((s) => ({ ...s, bg: data.slides.indexOf(s) })) };
+  }
+  const html = template.replace('/*DATA*/', `window.CAROUSEL = ${JSON.stringify(d)}; window.FORMAT = ${JSON.stringify(fmt)};`);
   await page.setContent(html, { waitUntil: 'load' });
   await page.waitForFunction('window.__ready === true', null, { timeout: 30000 });
   const dir = path.join(outDir, fmt);

@@ -21,6 +21,7 @@ Repo : https://github.com/harimalal/reflex-ia
 - `Comparatif Outils/SKILL_QA.md` — checklist QA comparatifs
 - `Comparatif Outils/SKILL_RESEARCH.md` — protocole de recherche
 - `CONTENT_FACTORY/SKILL_CONTENT_FACTORY.md` — posts réseaux depuis un article (fiche d'atomes → fabriques `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`, `SKILL_POST_CARROUSEL.md` (rendu `node scripts/render-carousel.mjs`) → contrôle `node scripts/content-qa.mjs CONTENT/[dossier]`, qui doit être vert) ; sorties dans `CONTENT/`
+- `CONTENT_FACTORY/SKILL_ANALYSTE_CORPUS.md`, `SKILL_DIRECTEUR_VISUEL.md`, `SKILL_EDITEUR.md` — les experts de la Content Factory (corpus des créateurs → bibliothèque d'accroches, visuel par post dont format X 16:9 et mode hybride, éditeur noté sur 10) ; collecte LinkedIn/X sur l'ordinateur de Hari : `CONTENT_FACTORY/corpus/PROMPT_COLLECTE_CHROME.md`
 - `CONTENT_FACTORY/SKILL_VOIX_REFLEXIA.md` — voix de marque (le bâtisseur qui prouve), à charger pour tout contenu publié ; plan et analyse dans `CONTENT_FACTORY/`
 
 ## Crons disponibles

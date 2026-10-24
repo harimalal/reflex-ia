@@ -2,7 +2,19 @@
 # Charger pour : produire des posts réseaux à partir d'un article, d'un comparatif, d'une thématique ou d'un titre.
 # Charge aussi : SKILL_VOIX_REFLEXIA.md (toujours) + la fabrique de chaque plateforme demandée.
 
-Fabriques disponibles : `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`, `SKILL_POST_CARROUSEL.md` (Instagram, LinkedIn PDF, Pinterest, TikTok photo, depuis un seul `carrousel.json`). À venir : vidéo TikTok / Reels (motion, temps 2).
+Fabriques disponibles : `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md`, `SKILL_POST_CARROUSEL.md` (Instagram, LinkedIn PDF, Pinterest, TikTok photo, X 16:9, depuis un seul `carrousel.json`). À venir : vidéo TikTok / Reels (motion, temps 2).
+
+## Les cinq experts (ajouté le 2026-10-24)
+
+| # | Expert | Fichier | Quand |
+|---|---|---|---|
+| 1 | Analyste du corpus | `SKILL_ANALYSTE_CORPUS.md` | Une fois par trimestre : apprend des surperformeurs des créateurs validés, produit `BIBLIOTHEQUE_ACCROCHES.md`. Collecte sur l'ordinateur de Hari (`corpus/PROMPT_COLLECTE_CHROME.md`). |
+| 2 | Rédacteurs LinkedIn et X | `SKILL_POST_LINKEDIN.md`, `SKILL_POST_X.md` | Phase 2, à partir de la fiche de test ; s'appuient sur la bibliothèque d'accroches si elle existe. |
+| 3 | Directeur visuel | `SKILL_DIRECTEUR_VISUEL.md` | Phase 2 bis : un visuel par post, au bon format (capture, carrousel, slide seule, mode hybride). |
+| 4 | Éditeur | `SKILL_EDITEUR.md` | Phase 2 ter : note sur 10, réécrit, propose 2 accroches alternatives ; publier à 8 ou plus. |
+| 5 | Contrôle | `scripts/content-qa.mjs` | Phase 3 : chiffres, mots bannis, longueurs, liens. |
+
+Publication (Phase 4) : manuelle tant qu'aucun outil de programmation n'est branché (aucun connecteur LinkedIn ni X disponible au 2026-10-24).
 
 ---
 
@@ -48,6 +60,14 @@ Pour chaque plateforme demandée, charger sa fabrique et écrire `CONTENT/AAAA-M
 Pour une démo : LinkedIn ×1 (démo critiquée), X ×1 post seul + 1 fil si le test a plusieurs étapes. Pour un article : LinkedIn ×2, X ×1 fil + 2 posts seuls. Au plus 1 post contre-hype sur 4.
 
 ---
+
+## Phase 2 bis — Visuel
+
+Charger `SKILL_DIRECTEUR_VISUEL.md`. Un visuel par post (ou aucun, si c'est une réflexion). Carrousel ou slide : `carrousel.json` dans le même dossier, rendu avec `node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json linkedin,instagram,x`.
+
+## Phase 2 ter — Édition
+
+Charger `SKILL_EDITEUR.md`. Bloc ```revue sous chaque post (note, critères perdus, accroches alternatives). En dessous de 8/10 : réécrire avant le contrôle.
 
 ## Phase 3 — Contrôle (gate QA)
 

@@ -40,6 +40,10 @@ Sources : socialpilot.co/blog/twitter-algorithm · posteverywhere.ai/blog/how-th
 - Tout nombre vient de la fiche de test ou de la fiche d'atomes.
 - Aucun repère `[À VALIDER : …]` à la publication.
 
+## Visuel
+
+Facultatif, mais une démo gagne à montrer son résultat. Pas de document PDF sur X, 4 images au plus par post. Choix et production : `SKILL_DIRECTEUR_VISUEL.md`. Format : PNG 1600 × 900 rendu par `node scripts/render-carousel.mjs CONTENT/[dossier]/carrousel.json x` (slides marquées `"x": true`, couverture par défaut). Le texte du post doit tenir seul, sans le visuel.
+
 ## Format du fichier `x.md`
 
 ````
