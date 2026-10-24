@@ -1,0 +1,194 @@
+{
+  "source": "src/content/blog/compare_2026-09-18_bases-donnees-supabase-firebase-mongodb-2026.md",
+  "tools": {
+    "Supabase": {
+      "il": "supabase-icon",
+      "short": "Sb",
+      "color": "#3ECF8E"
+    },
+    "Firebase": {
+      "il": "firebase-icon",
+      "short": "Fb",
+      "color": "#FFA000"
+    },
+    "MongoDB Atlas": {
+      "il": "mongodb-icon",
+      "short": "Mo",
+      "color": "#13AA52"
+    },
+    "Baserow": {
+      "si": "baserow",
+      "short": "Bs",
+      "color": "#5190EF"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Bases de données · comparatif 2026",
+      "title": "Quelle base de données pour **votre prochaine app ?**",
+      "sub": "8 outils comparés sur 4 critères, de Supabase à MongoDB Atlas.",
+      "mocks": [
+        "supabase",
+        "firebase",
+        "mongodb"
+      ],
+      "tools": [
+        "Supabase",
+        "Firebase",
+        "MongoDB Atlas"
+      ]
+    },
+    {
+      "type": "criteria",
+      "kicker": "Le comparatif",
+      "title": "**4 critères** pour choisir.",
+      "items": [
+        {
+          "t": "Prise en main",
+          "d": "Une première table qui marche, sans configuration serveur."
+        },
+        {
+          "t": "Puissance",
+          "d": "Tenir la charge sans migrer six mois plus tard."
+        },
+        {
+          "t": "Écosystème",
+          "d": "Connecteurs et builders IA déjà compatibles (Lovable, Bolt.new, Make)."
+        },
+        {
+          "t": "Prix",
+          "d": "Le coût réel pour un créateur solo, une fois le gratuit dépassé."
+        }
+      ]
+    },
+    {
+      "type": "zoom",
+      "kicker": "Le n°1",
+      "tool": "Supabase",
+      "badge": "17/20 · 4,8/5 G2",
+      "title": "Postgres, auth et stockage **dans un seul outil.**",
+      "mock": "supabase",
+      "points": [
+        "Postgres, auth, stockage et temps réel réunis",
+        "Choix par défaut des builders IA en 2026",
+        "API générée depuis le schéma"
+      ],
+      "warn": "Un peu plus de configuration qu'un tableur no-code.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran. Scores et notes compilés (G2, 2026)."
+    },
+    {
+      "type": "zoom",
+      "kicker": "Le plus mature",
+      "tool": "Firebase",
+      "badge": "16/20 · 4,5/5 G2",
+      "title": "Le choix **mobile et temps réel.**",
+      "mock": "firebase",
+      "points": [
+        "Le plus éprouvé, SDK mobiles excellents",
+        "Temps réel et auth en quelques lignes",
+        "Plan Spark gratuit pour démarrer"
+      ],
+      "warn": "Facturation à l'opération (Blaze) : pics de coûts signalés dans plusieurs avis G2.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran. 306 avis G2."
+    },
+    {
+      "type": "zoom",
+      "kicker": "La puissance",
+      "tool": "MongoDB Atlas",
+      "badge": "15/20 · 4,5/5 G2",
+      "title": "Les **gros volumes**, prouvés.",
+      "mock": "mongodb",
+      "points": [
+        "NoSQL éprouvé à très grande échelle",
+        "Recherche vectorielle, sharding, réplication",
+        "Niveau M0 gratuit"
+      ],
+      "warn": "Stockage et calcul liés : une facture de 3 000 $ par mois rapportée sur G2.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran."
+    },
+    {
+      "type": "rows",
+      "kicker": "Prix",
+      "title": "Combien ça coûte **vraiment ?**",
+      "items": [
+        {
+          "n": "Supabase",
+          "d": "Gratuit généreux, **Pro dès 25 $** par mois."
+        },
+        {
+          "n": "Firebase",
+          "d": "Plan Spark gratuit, puis **Blaze** : facturé à l'usage."
+        },
+        {
+          "n": "MongoDB Atlas",
+          "d": "M0 gratuit, **dédié dès 57 $** par mois."
+        },
+        {
+          "n": "Baserow",
+          "d": "Gratuit, puis **dès ~5 $** par mois."
+        }
+      ],
+      "tip": "**À vérifier :** les prix et la facturation changent souvent, ouvrez la page officielle avant de vous engager.",
+      "src": "Tarifs compilés des pages officielles, consultées en août 2026."
+    },
+    {
+      "type": "cards",
+      "kicker": "La pépite",
+      "tool": "Baserow",
+      "badge": "13/20 · 4,7/5 G2",
+      "title": "La **pépite** que peu de comparatifs citent.",
+      "items": [
+        {
+          "ic": "coins",
+          "t": "Dès ~5 $ par mois",
+          "d": "Airtable facture environ 20 $ par utilisateur pour un usage comparable."
+        },
+        {
+          "ic": "shield",
+          "t": "Open source",
+          "d": "Auto-hébergeable : les données restent chez vous."
+        },
+        {
+          "ic": "loop",
+          "t": "Migration rapide",
+          "d": "Moins de 30 minutes, selon plusieurs utilisateurs Capterra venus d'Airtable."
+        }
+      ]
+    },
+    {
+      "type": "final",
+      "kicker": "Le verdict",
+      "title": "Quelle base **selon votre profil ?**",
+      "hl": "#FFD93B",
+      "items": [
+        {
+          "p": "Créateur solo, petit budget",
+          "tools": [
+            "Baserow"
+          ]
+        },
+        {
+          "p": "Dev indé, vibe coder",
+          "tools": [
+            "Supabase"
+          ]
+        },
+        {
+          "p": "Startup mobile-first",
+          "tools": [
+            "Firebase"
+          ]
+        },
+        {
+          "p": "Entreprise, gros volumes",
+          "tools": [
+            "MongoDB Atlas"
+          ]
+        }
+      ],
+      "cta": "Lire le comparatif des 8 bases",
+      "src": "Scores, notes et prix compilés en 2026, pas testés par Reflex IA."
+    }
+  ]
+}

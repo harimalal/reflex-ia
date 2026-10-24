@@ -1,7 +1,7 @@
 # SKILL_POST_CARROUSEL.md — Fabrique carrousels (Instagram, LinkedIn PDF, Pinterest, TikTok photo)
 # Charger avec : SKILL_VOIX_REFLEXIA.md + la fiche d'atomes (article) ou la fiche de test (démo).
 
-Un seul fichier `carrousel.json` produit les 4 déclinaisons. Gabarit v2 : `CONTENT_FACTORY/carrousel/template.html`. Exemple de référence : `CONTENT/2026-09-24_descript-vs-riverside-podcastle-podcast-ia/`.
+Un seul fichier `carrousel.json` produit les 4 déclinaisons. Gabarit v2 : `CONTENT_FACTORY/carrousel/template.html`. Exemples de référence : `CONTENT/2026-09-24_descript-vs-riverside-podcastle-podcast-ia/` (podcast) et `CONTENT/2026-09-18_bases-donnees-supabase-firebase-mongodb-2026/` (bases de données : 4 logos réels, 3 maquettes, slide pépite).
 
 ```bash
 npm install --no-save playwright simple-icons @iconify-json/logos @lobehub/icons-static-svg   # une fois
@@ -16,7 +16,7 @@ Le script sort ✗ si un texte ou une image sort de la zone sûre (code de sorti
 
 - **Surtitre** (`kicker`) : obligatoire sur chaque slide, violet plein #6C5CE7 + texte blanc, **identique partout**, y compris sur la slide sombre.
 - **Surlignage** (`**mot**`) : façon stabilo. Couleur semi-transparente, sur toute la hauteur de ligne, bords arrondis, en multiply sur fond clair. Une seule zone surlignée par titre. **Les couleurs alternent** de slide en slide (jaune, bleu, orange, rose, vert) selon le fond, jamais tout en jaune. Forçable avec `"hl": "#hex"`.
-- **Aucune image recadrée ni coupée.** Les images et maquettes sont en « contain » dans une zone flexible, avec des marges de 84 px minimum. Si le contenu ne tient pas, le texte est réduit par paliers (jusqu'à 60 %) ; s'il reste de la place, il est agrandi (jusqu'à ×1,25 sur une slide à maquette, ×1,7 sur une slide de lignes ou de cartes).
+- **Aucune image recadrée ni coupée.** Les images et maquettes sont en « contain » dans une zone flexible, avec des marges de 84 px minimum. Une maquette garde au moins 78 % de sa hauteur naturelle (jamais une vignette) : si elle ne tient pas, le texte est réduit puis, à défaut, le rendu sort ✗ et il faut raccourcir les points. Si le contenu ne tient pas, le texte est réduit par paliers (jusqu'à 60 %) ; s'il reste de la place, il est agrandi (jusqu'à ×1,25 sur une slide à maquette, ×1,7 sur une slide de lignes ou de cartes).
 - **Mise en page par format** : le gabarit lit les dimensions et applique l'échelle de texte et les zones sûres de chaque réseau.
 
 | Format | Dimensions | Zone sûre (haut / bas / côtés) | Échelle texte | Sortie |
@@ -45,7 +45,7 @@ Autres types : `criteria` (cartes numérotées), `cards` à 2 ou 4 éléments (g
 
 ## Interfaces des outils
 
-- `mock` : maquette HTML **redessinée** par nous : `riverside`, `descript`, `async` (voir `template.html`). Fidèle à la structure connue de l'outil, textes en français, **jamais présentée comme une capture** : chaque slide qui en porte une affiche `src` : « Interface redessinée à titre d'illustration, pas une capture d'écran. »
+- `mock` : maquette HTML **redessinée** par nous : `riverside`, `descript`, `async` (podcast), `supabase`, `firebase`, `mongodb` (bases de données) (voir `template.html`). Fidèle à la structure connue de l'outil, textes en français, **jamais présentée comme une capture** : chaque slide qui en porte une affiche `src` : « Interface redessinée à titre d'illustration, pas une capture d'écran. »
 - `ui` : chemin d'une **vraie capture** (PNG/JPG, relatif au JSON), fournie par Hari. À privilégier dès qu'elle existe : mettre `"ui": "assets/descript.png"` à la place de `mock`.
 - Pour ajouter un outil : écrire une fonction `mockNom()` dans `template.html` (1280 × 720) et l'enregistrer dans `MOCKS`.
 
