@@ -1,46 +1,178 @@
 {
   "source": "src/content/blog/blog_2026-09-24_descript-vs-riverside-podcastle-podcast-ia.md",
   "tools": {
-    "Descript": { "il": "descript-icon", "short": "De", "color": "#2f6bff" },
-    "Riverside": { "short": "Ri", "color": "#14151f" },
-    "Podcastle (Async)": { "short": "As", "color": "#7c4dff" }
+    "Descript": {
+      "il": "descript-icon",
+      "short": "De",
+      "color": "#2f6bff"
+    },
+    "Riverside": {
+      "short": "Ri",
+      "color": "#14151f"
+    },
+    "Podcastle (Async)": {
+      "short": "As",
+      "color": "#7c4dff"
+    }
   },
   "slides": [
-    { "type": "cover", "kicker": "Podcast IA · comparatif 2026", "title": "Descript, Riverside ou Podcastle : quel outil pour **votre podcast ?**",
-      "sub": "Enregistrer, monter, publier : trois approches, des prix et des pièges.", "mocks": ["riverside", "descript", "async"], "tools": ["Descript", "Riverside", "Podcastle (Async)"] },
-    { "type": "rows", "kicker": "Trois approches", "title": "Même objectif, **trois métiers** différents.",
+    {
+      "type": "cover",
+      "kicker": "Podcast IA · comparatif 2026",
+      "title": "Descript, Riverside ou Podcastle : quel outil pour **votre podcast ?**",
+      "sub": "Enregistrer, monter, publier : trois approches, des prix et des pièges.",
+      "mocks": [
+        "riverside",
+        "descript",
+        "async"
+      ],
+      "tools": [
+        "Descript",
+        "Riverside",
+        "Podcastle (Async)"
+      ]
+    },
+    {
+      "type": "rows",
+      "kicker": "Trois approches",
+      "title": "Même objectif, **trois métiers** différents.",
       "items": [
-        { "n": "Riverside", "d": "**Enregistre.** Studio à distance, 4K, un enregistrement local par participant." },
-        { "n": "Descript", "d": "**Monte.** On édite l'audio comme un document texte." },
-        { "n": "Podcastle (Async)", "d": "**Fait tout.** Enregistrement, montage, hébergement et diffusion." }
-      ] },
-    { "type": "zoom", "kicker": "Enregistrer", "tool": "Riverside", "badge": "4,8/5 G2", "title": "L'enregistrement **studio** à distance.", "mock": "riverside",
-      "points": ["Un enregistrement local par participant, qui résiste à une mauvaise connexion", "4K et 48 kHz en standard, sans installation côté invité", "Clips courts pour les réseaux générés automatiquement"],
-      "warn": "Montage texte moins abouti que Descript. Pistes séparées téléchargeables : 15 h en Pro, 20 h en Grow.", "src": "Interface redessinée à titre d'illustration, pas une capture d'écran. 1 738 avis G2." },
-    { "type": "zoom", "kicker": "Monter", "tool": "Descript", "badge": "4,6/5 G2", "title": "Le montage comme **un document texte.**", "mock": "descript",
-      "points": ["On coupe les hésitations et les silences en supprimant du texte", "Studio Sound nettoie un enregistrement de mauvaise qualité", "Overdub corrige une phrase sans tout reprendre"],
-      "warn": "Les crédits IA sont séparés des minutes : ils peuvent s'épuiser avant le quota.", "src": "Interface redessinée à titre d'illustration, pas une capture d'écran. 800+ avis G2." },
-    { "type": "zoom", "kicker": "Tout en un", "tool": "Podcastle (Async)", "badge": "4,5/5 G2", "title": "La solution **tout-en-un.**", "mock": "async",
-      "points": ["Enregistrement local jusqu'à 10 participants", "Hébergement et distribution inclus", "Magic Dust nettoie un enregistrement bruité"],
-      "warn": "Renommé Async en janvier 2026 : échantillon d'avis restreint (80+ sur G2).", "src": "Interface redessinée à titre d'illustration, pas une capture d'écran." },
-    { "type": "rows", "kicker": "Prix", "title": "Pour un épisode **par semaine.**",
+        {
+          "n": "Riverside",
+          "d": "**Enregistre.** Studio à distance, 4K, un enregistrement local par participant."
+        },
+        {
+          "n": "Descript",
+          "d": "**Monte.** On édite l'audio comme un document texte."
+        },
+        {
+          "n": "Podcastle (Async)",
+          "d": "**Fait tout.** Enregistrement, montage, hébergement et diffusion."
+        }
+      ]
+    },
+    {
+      "type": "zoom",
+      "kicker": "Enregistrer",
+      "tool": "Riverside",
+      "badge": "4,8/5 G2",
+      "title": "L'enregistrement **studio** à distance.",
+      "mock": "riverside",
+      "points": [
+        "Un enregistrement local par participant, qui résiste à une mauvaise connexion",
+        "4K et 48 kHz en standard, sans installation côté invité",
+        "Clips courts pour les réseaux générés automatiquement"
+      ],
+      "warn": "Montage texte moins abouti que Descript. Pistes séparées téléchargeables : 15 h en Pro, 20 h en Grow.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran. 1 738 avis G2."
+    },
+    {
+      "type": "zoom",
+      "kicker": "Monter",
+      "tool": "Descript",
+      "badge": "4,6/5 G2",
+      "title": "Le montage comme **un document texte.**",
+      "mock": "descript",
+      "points": [
+        "On coupe les hésitations et les silences en supprimant du texte",
+        "Studio Sound nettoie un enregistrement de mauvaise qualité",
+        "Overdub corrige une phrase sans tout reprendre"
+      ],
+      "warn": "Les crédits IA sont séparés des minutes : ils peuvent s'épuiser avant le quota.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran. 800+ avis G2."
+    },
+    {
+      "type": "zoom",
+      "kicker": "Tout en un",
+      "tool": "Podcastle (Async)",
+      "badge": "4,5/5 G2",
+      "title": "La solution **tout-en-un.**",
+      "mock": "async",
+      "points": [
+        "Enregistrement local jusqu'à 10 participants",
+        "Hébergement et distribution inclus",
+        "Magic Dust nettoie un enregistrement bruité"
+      ],
+      "warn": "Renommé Async en janvier 2026 : échantillon d'avis restreint (80+ sur G2).",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran."
+    },
+    {
+      "type": "rows",
+      "kicker": "Prix",
+      "title": "Pour un épisode **par semaine.**",
       "items": [
-        { "n": "Riverside", "d": "**24 à 29 $** par mois (Pro). Gratuit : 2 h par mois." },
-        { "n": "Descript", "d": "**24 à 35 $** par mois (Creator), par utilisateur. Surveiller les crédits IA." },
-        { "n": "Podcastle (Async)", "d": "**11,99 à 19,99 $** par mois (Essentials), le moins cher des trois." }
-      ], "tip": "**Le réflexe :** les trois ont un plan gratuit sans carte. Enregistrez le même épisode sur chacun.", "src": "Tarifs compilés des pages officielles en 2026, ils changent souvent." },
-    { "type": "cards", "kicker": "Les pièges", "title": "Ce que **personne** ne résout complètement.",
+        {
+          "n": "Riverside",
+          "d": "**24 à 29 $** par mois (Pro). Gratuit : 2 h par mois."
+        },
+        {
+          "n": "Descript",
+          "d": "**24 à 35 $** par mois (Creator), par utilisateur. Surveiller les crédits IA."
+        },
+        {
+          "n": "Podcastle (Async)",
+          "d": "**11,99 à 19,99 $** par mois (Essentials), le moins cher des trois."
+        }
+      ],
+      "tip": "**Le réflexe :** les trois ont un plan gratuit sans carte. Enregistrez le même épisode sur chacun.",
+      "src": "Tarifs compilés des pages officielles en 2026, ils changent souvent."
+    },
+    {
+      "type": "cards",
+      "kicker": "Les pièges",
+      "title": "Ce que **personne** ne résout complètement.",
       "items": [
-        { "ic": "coins", "t": "Des crédits IA à part", "d": "Descript : les fonctions avancées vident les crédits avant les minutes." },
-        { "ic": "clock", "t": "Un téléchargement plafonné", "d": "Riverside : l'enregistrement est illimité, pas les pistes séparées." },
-        { "ic": "user", "t": "Une relecture obligatoire", "d": "Aucun des trois ne transcrit parfaitement les noms propres et le jargon." }
-      ] },
-    { "type": "final", "kicker": "Le verdict", "title": "Quel outil **selon votre profil ?**", "hl": "#FFD93B",
+        {
+          "ic": "coins",
+          "t": "Des crédits IA à part",
+          "d": "Descript : les fonctions avancées vident les crédits avant les minutes."
+        },
+        {
+          "ic": "clock",
+          "t": "Un téléchargement plafonné",
+          "d": "Riverside : l'enregistrement est illimité, pas les pistes séparées."
+        },
+        {
+          "ic": "user",
+          "t": "Une relecture obligatoire",
+          "d": "Aucun des trois ne transcrit parfaitement les noms propres et le jargon."
+        }
+      ]
+    },
+    {
+      "type": "final",
+      "kicker": "Le verdict",
+      "title": "Quel outil **selon votre profil ?**",
       "items": [
-        { "p": "Podcast vidéo avec invités", "tools": ["Riverside"] },
-        { "p": "Créateur qui monte beaucoup", "tools": ["Descript"] },
-        { "p": "Solo qui démarre, petit budget", "tools": ["Podcastle (Async)"] },
-        { "p": "Studio ou agence", "tools": ["Riverside", "Descript"] }
-      ], "cta": "Lire le comparatif complet", "src": "Notes G2 et prix compilés en 2026, pas testés par Reflex IA." }
-  ]
+        {
+          "p": "Podcast vidéo avec invités",
+          "tools": [
+            "Riverside"
+          ]
+        },
+        {
+          "p": "Créateur qui monte beaucoup",
+          "tools": [
+            "Descript"
+          ]
+        },
+        {
+          "p": "Solo qui démarre, petit budget",
+          "tools": [
+            "Podcastle (Async)"
+          ]
+        },
+        {
+          "p": "Studio ou agence",
+          "tools": [
+            "Riverside",
+            "Descript"
+          ]
+        }
+      ],
+      "cta": "Lire le comparatif complet",
+      "src": "Notes G2 et prix compilés en 2026, pas testés par Reflex IA."
+    }
+  ],
+  "hl": "#5FB0FF"
 }

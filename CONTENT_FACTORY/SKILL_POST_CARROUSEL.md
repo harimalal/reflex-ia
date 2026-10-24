@@ -15,7 +15,7 @@ Le script sort ✗ si un texte ou une image sort de la zone sûre (code de sorti
 ## Règles de design (retours de Hari, 2026-10-24)
 
 - **Surtitre** (`kicker`) : obligatoire sur chaque slide, violet plein #6C5CE7 + texte blanc, **identique partout**, y compris sur la slide sombre.
-- **Surlignage** (`**mot**`) : façon stabilo. Couleur semi-transparente, sur toute la hauteur de ligne, bords arrondis, en multiply sur fond clair. Une seule zone surlignée par titre. **Les couleurs alternent** de slide en slide (jaune, bleu, orange, rose, vert) selon le fond, jamais tout en jaune. Forçable avec `"hl": "#hex"`.
+- **Surlignage** (`**mot**`) : façon stabilo. Couleur semi-transparente, sur toute la hauteur de ligne, bords arrondis, en multiply sur fond clair (sur la slide sombre : fond presque plein, texte foncé). Une seule zone surlignée par titre. **Une seule couleur pour toutes les slides d'un carrousel, différente d'un carrousel à l'autre** (retour de Hari, 2026-10-24, remplace l'alternance slide par slide). Le script tire la couleur au sort parmi la charte (jaune #FFD93B, bleu #5FB0FF, orange #FF9552, rose #FF6FB1, vert #2FD4A0) au premier rendu et l'écrit dans le JSON (clé `hl`) : les 4 formats et les re-rendus restent identiques. Pour en changer, modifier ou supprimer `hl`. Ne pas mettre `hl` sur une slide isolée.
 - **Aucune image recadrée ni coupée.** Les images et maquettes sont en « contain » dans une zone flexible, avec des marges de 84 px minimum. Une maquette garde au moins 78 % de sa hauteur naturelle (jamais une vignette) : si elle ne tient pas, le texte est réduit puis, à défaut, le rendu sort ✗ et il faut raccourcir les points. Si le contenu ne tient pas, le texte est réduit par paliers (jusqu'à 60 %) ; s'il reste de la place, il est agrandi (jusqu'à ×1,25 sur une slide à maquette, ×1,7 sur une slide de lignes ou de cartes).
 - **Mise en page par format** : le gabarit lit les dimensions et applique l'échelle de texte et les zones sûres de chaque réseau.
 
@@ -68,6 +68,7 @@ Seulement sans texte : le texte et les chiffres restent en HTML. Générateurs e
 
 ```json
 { "source": "chemin de l'article",
+  "hl": "#2FD4A0",
   "tools": { "Nom": { "il": "slug", "short": "Ab", "color": "#hex" } },
   "slides": [
     { "type": "cover", "kicker": "…", "title": "Texte **surligné**", "sub": "…", "mocks": ["riverside", "descript", "async"], "tools": ["Nom"] },
@@ -82,7 +83,7 @@ Icônes `ic` : bolt, check, lock, coins, code, cloud, user, users, doc, mic, clo
 ## Checklist
 
 - [ ] Surtitre sur chaque slide, même couleur.
-- [ ] Couleurs de surlignage alternées, une zone par titre.
+- [ ] Une seule couleur de surlignage sur tout le carrousel (clé `hl` du JSON), une zone par titre.
 - [ ] Aucun ✗ au rendu, 4 formats vérifiés à l'œil (marges, rien de coupé).
 - [ ] Logos réels là où ils existent ; manquants signalés à Hari.
 - [ ] Interfaces : `src` « illustration » présent, ou vraie capture.

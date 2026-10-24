@@ -21,6 +21,14 @@ const require = createRequire(import.meta.url);
 const template = fs.readFileSync(path.join(root, 'CONTENT_FACTORY/carrousel/template.html'), 'utf8');
 const jsonDir = path.dirname(jsonPath);
 const data = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+// Surligneur : une seule couleur par carrousel, tirée au sort parmi la charte au premier rendu puis écrite dans le JSON
+// (clé `hl`) pour que les 4 formats et les rendus suivants restent identiques. Pour la changer : supprimer ou modifier `hl`.
+const HL_PALETTE = ['#FFD93B', '#5FB0FF', '#FF9552', '#FF6FB1', '#2FD4A0'];
+if (!data.hl) {
+  data.hl = HL_PALETTE[Math.floor(Math.random() * HL_PALETTE.length)];
+  fs.writeFileSync(jsonPath, JSON.stringify({ ...JSON.parse(fs.readFileSync(jsonPath, 'utf8')), hl: data.hl }, null, 2) + '\n');
+  console.log(`Surligneur tiré au sort : ${data.hl} (enregistré dans ${path.basename(jsonPath)})`);
+}
 const SIZES = { instagram: [1080, 1350], linkedin: [1080, 1350], pinterest: [1080, 1620], tiktok: [1080, 1920] };
 const formats = (only || 'instagram,pinterest,tiktok,linkedin').split(',');
 const outDir = path.join(jsonDir, 'carrousel');

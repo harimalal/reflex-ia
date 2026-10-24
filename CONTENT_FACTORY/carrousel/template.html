@@ -6,7 +6,7 @@
 <style>
 /* Gabarit v2 des carrousels Reflex IA. Rendu par scripts/render-carousel.mjs.
    Un seul fichier de données, quatre formats : la mise en page s'adapte aux dimensions (voir FORMATS plus bas).
-   Règles : surtitre identique partout, surligneur semi-transparent en couleurs alternées,
+   Règles : surtitre identique partout, surligneur semi-transparent d'une seule couleur par carrousel (tirée au sort d'un carrousel à l'autre),
    images jamais recadrées (contain + marges), aucun texte hors de la zone sûre. */
 :root {
   --w: 1080px; --h: 1350px; --k: 1;
@@ -25,14 +25,15 @@ body { background: #ddd; font-family: var(--font); color: var(--ink); }
 .slide > .d1 { width: 560px; height: 560px; right: -190px; top: -210px; }
 .slide > .d2 { width: 400px; height: 400px; left: -150px; bottom: -160px; }
 .slide > *:not(.deco) { position: relative; z-index: 1; }
-.bg-0 { background: linear-gradient(150deg, #ece7ff 0%, #f6f1ff 55%, #e6eeff 100%); --hlc: #FFD93B; }
-.bg-1 { background: linear-gradient(150deg, #ffe9f2 0%, #fff3f7 60%, #f6eaff 100%); --hlc: #5FB0FF; }
-.bg-2 { background: linear-gradient(150deg, #e3f8ef 0%, #f1fbf6 60%, #e8f4ff 100%); --hlc: #FF9552; }
-.bg-3 { background: linear-gradient(150deg, #e4f0ff 0%, #f2f7ff 60%, #ece9ff 100%); --hlc: #FF6FB1; }
-.bg-4 { background: linear-gradient(150deg, #ffeedd 0%, #fff6ec 60%, #ffeaf0 100%); --hlc: #2FD4A0; }
-.bg-5 { background: linear-gradient(150deg, #e2f3ff 0%, #f0f9ff 60%, #e9f0ff 100%); --hlc: #FFD93B; }
-.bg-6 { background: linear-gradient(150deg, #efe6ff 0%, #f7f2ff 60%, #ffeef6 100%); --hlc: #2FD4A0; }
-.bg-dark { background: radial-gradient(circle at 85% 8%, #2a2b6b 0%, var(--dark) 56%); color: #fff; --hlc: #FFD93B; }
+.bg-0 { background: linear-gradient(150deg, #ece7ff 0%, #f6f1ff 55%, #e6eeff 100%); }
+.bg-1 { background: linear-gradient(150deg, #ffe9f2 0%, #fff3f7 60%, #f6eaff 100%); }
+.bg-2 { background: linear-gradient(150deg, #e3f8ef 0%, #f1fbf6 60%, #e8f4ff 100%); }
+.bg-3 { background: linear-gradient(150deg, #e4f0ff 0%, #f2f7ff 60%, #ece9ff 100%); }
+.bg-4 { background: linear-gradient(150deg, #ffeedd 0%, #fff6ec 60%, #ffeaf0 100%); }
+.bg-5 { background: linear-gradient(150deg, #e2f3ff 0%, #f0f9ff 60%, #e9f0ff 100%); }
+.bg-6 { background: linear-gradient(150deg, #efe6ff 0%, #f7f2ff 60%, #ffeef6 100%); }
+.bg-dark { background: radial-gradient(circle at 85% 8%, #2a2b6b 0%, var(--dark) 56%); color: #fff; }
+.bg-dark .hl { background: color-mix(in srgb, var(--hlc) 94%, transparent); color: var(--ink); }
 .bg-dark > .deco { background: rgba(255,255,255,.05); }
 
 .top { display: flex; justify-content: space-between; align-items: center; }
@@ -128,6 +129,8 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
 <script>
 (function () {
   var D = window.CAROUSEL; if (!D) return;
+  /* Une seule couleur de surligneur pour tout le carrousel (D.hl, tirée au sort par le script au premier rendu) */
+  if (D.hl) document.documentElement.style.setProperty('--hlc', D.hl);
   /* FORMATS : dimensions réelles de chaque réseau + zones sûres (px) et échelle du texte.
      TikTok : bandeau bas et colonne droite réservés à l'interface de l'app. */
   var FORMATS = {
