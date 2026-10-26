@@ -1,0 +1,65 @@
+{
+  "source": "src/content/blog/compare_2026-08-12_code-ia-cursor-windsurf-copilot-2026.md",
+  "style": "originaux",
+  "hl": "#FFD93B",
+  "formats": ["instagram", "linkedin"],
+  "brief": {
+    "angle": "Les assistants de code se vendent sur des benchmarks ; le bon choix se fait gratuitement, sur son propre projet, et plusieurs outils réputés cachent un piège.",
+    "archetype": "pieges",
+    "concept": "un éditeur de code où un agent modifie trois fichiers d'un coup, et une liste de pièges en rouge avant le podium",
+    "dominante": "#FFD93B",
+    "fond": "pastels dans l'ordre des modèles de Hari, couverture lavande, éditeur sombre qui déborde à droite",
+    "sequence": ["cover", "rows", "list", "podium", "zoom", "profiles", "final"],
+    "prompts": []
+  },
+  "tools": {
+    "Cursor": { "lh": "cursor", "il": "cursor-icon", "short": "Cu", "color": "#000000" },
+    "Windsurf": { "lh": "windsurf", "si": "windsurf", "short": "Ws", "color": "#0B100F" },
+    "Claude Code": { "lh": "claudecode", "short": "CC", "color": "#D97757" },
+    "GitHub Copilot": { "il": "github-copilot", "lh": "githubcopilot", "short": "GC", "color": "#000000" },
+    "Amazon Q": { "lh": "aws", "il": "aws", "short": "Q", "color": "#FF9900" },
+    "Cody": { "il": "sourcegraph", "short": "Cy", "color": "#A112FF" },
+    "JetBrains AI": { "il": "jetbrains-icon", "si": "jetbrains", "short": "JB", "color": "#000000" },
+    "Tabnine": { "short": "Tb", "color": "#6C5CE7" }
+  },
+  "slides": [
+    { "type": "cover", "title": "Coder avec l'IA : **lequel payer** en 2026 ?",
+      "sub": "8 assistants de code comparés. Les benchmarks ne disent pas tout, et certains cachent un piège.",
+      "tiles": ["Cursor", "Windsurf", "Claude Code", "GitHub Copilot", "Amazon Q", "JetBrains AI"], "mock": "cursor" },
+    { "type": "rows", "title": "Ma position : **essayez gratuit,** sur votre code.",
+      "sub": "Un benchmark ne dit rien de votre projet. Payez seulement quand l'agent fait vraiment le travail.",
+      "items": [
+        { "n": "Commencer", "ic": "bolt", "d": "Windsurf : agentique, **gratuit à vie.**" },
+        { "n": "Passer au payant", "ic": "code", "d": "Quand l'agent modifie **plusieurs fichiers** à votre place." },
+        { "n": "Fuir", "ic": "warn", "d": "Les outils sans essai ou **réservés aux entreprises.**" }
+      ], "src": "Position construite sur des sources compilées (G2, JetBrains Marketplace, Reddit), pas testée par Reflex IA." },
+    { "type": "list", "title": "Les **red flags** à connaître.",
+      "items": [
+        { "n": "Cody", "kind": "flag", "tag": "Red flag", "points": ["Plus de plan individuel depuis 2025", "Enterprise dès 59 $ par utilisateur"] },
+        { "n": "JetBrains AI", "kind": "flag", "tag": "Red flag", "points": ["2,1/5 sur 1 397 avis Marketplace", "3 crédits gratuits par mois"] },
+        { "n": "Tabnine", "kind": "flag", "tag": "Red flag", "points": ["Plus d'essai gratuit", "Dès 39 $ par utilisateur"] },
+        { "n": "GitHub Copilot", "kind": "flag", "tag": "À surveiller", "points": ["Baisse de précision signalée", "35-40 % de suggestions acceptées"] }
+      ] },
+    { "type": "podium", "title": "Le **podium 2026.**",
+      "items": [
+        { "tool": "Cursor", "score": "17/20", "d": "Comprend **tout le projet.**" },
+        { "tool": "Windsurf", "score": "17/20", "d": "Même niveau, gratuit à vie." },
+        { "tool": "Claude Code", "score": "16/20", "d": "Le meilleur en autonomie." }
+      ], "src": "Notes compilées de G2, JetBrains Marketplace et retours développeurs (août 2026)." },
+    { "type": "zoom", "tool": "Cursor", "badge": "4,7/5 G2", "title": "Cursor : quand l'agent **fait le travail.**", "mock": "cursor",
+      "points": ["Il lit tout le projet avant de modifier", "Refactoring sur plusieurs fichiers d'un coup", "42-45 % de suggestions acceptées"],
+      "warn": "20 $ par mois : rentable seulement si vous codez plusieurs heures par jour.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran." },
+    { "type": "profiles", "title": "Quel assistant pour **quel profil ?**",
+      "items": [
+        { "p": "Débutant, budget serré", "ic": "user", "tools": ["Windsurf"] },
+        { "p": "Développeur solo qui code tous les jours", "ic": "code", "tools": ["Cursor"] },
+        { "p": "Tâches longues dans le terminal", "ic": "clock", "tools": ["Claude Code"] },
+        { "p": "Équipe déjà sur GitHub", "ic": "users", "tools": ["GitHub Copilot"] },
+        { "p": "Infrastructure AWS (ma pépite)", "ic": "cloud", "tools": ["Amazon Q"] }
+      ] },
+    { "type": "final", "title": "En résumé : **votre projet, pas le benchmark.**",
+      "points": ["Windsurf gratuit pour commencer.", "Cursor ou Claude Code quand l'agent fait le travail.", "Amazon Q si vous vivez sur AWS.", "Pas d'outil sans essai pour un solo."],
+      "cta": "Lire le comparatif des 8 assistants", "src": "Position construite sur des sources compilées, pas testée par Reflex IA." }
+  ]
+}

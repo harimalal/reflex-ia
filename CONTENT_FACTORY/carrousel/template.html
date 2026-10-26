@@ -130,7 +130,7 @@ body[data-style="originaux"] .art.bleed { overflow: visible; }
 .olist { display: flex; flex-direction: column; gap: 16px; }
 .orow { background: rgba(255,255,255,.92); border-radius: 26px; box-shadow: 0 10px 30px rgba(40,30,90,.07); padding: calc(22px * var(--k)) calc(26px * var(--k)); display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: 24px; align-items: center; }
 .orow .l { display: flex; flex-direction: column; gap: 10px; }
-.orow .nm { display: flex; align-items: center; gap: 14px; font-weight: 900; font-size: calc(32px * var(--k)); }
+.orow .nm { overflow-wrap: anywhere; display: flex; align-items: center; gap: 14px; font-weight: 900; font-size: calc(32px * var(--k)); }
 .orow .tg { align-self: flex-start; border-radius: 999px; padding: 5px 14px; font-weight: 800; font-size: calc(19px * var(--k)); }
 .orow .tg.gem { background: #d9f5ea; color: #0d6b49; } .orow .tg.flag { background: #ffe0d6; color: #b42318; }
 .orow .checks { gap: 8px; } .orow .checks li { font-size: calc(23px * var(--k)); gap: 12px; } .orow .checks li::before { width: 30px; height: 30px; font-size: 17px; }
@@ -456,7 +456,25 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
         '<div style="display:flex;gap:10px;margin-bottom:22px">' + ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven'].map(function (d, i) { return '<span style="flex:1;text-align:center;border-radius:12px;padding:10px 0;font-size:17px;font-weight:700;' + (i === 2 ? 'background:#23232b;color:#fff' : 'background:#f4f4f6;color:#555') + '">' + d + '</span>'; }).join('') + '</div>' +
         slot('Vinyasa', '9h00 · 60 min', false) + slot('Yin yoga', '12h30 · 45 min', true) + slot('Hatha', '18h00 · 60 min', false) + slot('Méditation', '19h30 · 30 min', false) + '</div></div>';
   }
-  var MOCKS = { riverside: mockRiverside, descript: mockDescript, async: mockAsync, supabase: mockSupabase, firebase: mockFirebase, mongodb: mockMongo, make: mockMake, n8n: mockN8n, lovable: mockLovable };
+  /* IDE IA : Cursor (arborescence, code, panneau agent qui modifie plusieurs fichiers) */
+  function mockCursor() {
+    var kw = function (t) { return '<span style="color:#c792ea">' + t + '</span>'; }, fn = function (t) { return '<span style="color:#82aaff">' + t + '</span>'; }, st = function (t) { return '<span style="color:#c3e88d">' + t + '</span>'; }, cm = function (t) { return '<span style="color:#6b7394">' + t + '</span>'; };
+    var lines = [kw('import') + ' { db } ' + kw('from') + ' ' + st("'./db'"), '', kw('export async function') + ' ' + fn('reserver') + '(cours, client) {', '  ' + kw('const') + ' places = ' + kw('await') + ' db.' + fn('places') + '(cours.id)', '  ' + kw('if') + ' (places &lt;= 0) ' + kw('throw new') + ' ' + fn('Error') + '(' + st("'Complet'") + ')', '<span style="background:rgba(80,200,120,.16);display:block">+ ' + kw('await') + ' db.' + fn('reservations') + '.' + fn('add') + '({ cours, client })</span>', '<span style="background:rgba(80,200,120,.16);display:block">+ ' + kw('await') + ' ' + fn('envoyerRappel') + '(client, cours.date)</span>', '  ' + kw('return') + ' { ok: ' + kw('true') + ' }', '}', '', cm('// tests mis à jour par l’agent')];
+    var code = lines.map(function (l, i) { return '<div style="display:flex;gap:18px"><span style="color:#4b5270;width:26px;text-align:right">' + (i + 1) + '</span><span>' + (l || '&nbsp;') + '</span></div>'; }).join('');
+    var file = function (n, on, mod) { return '<div style="padding:8px 14px;border-radius:8px;font-size:16px;display:flex;justify-content:space-between;' + (on ? 'background:#2a2f45;color:#fff' : 'color:#9aa3c2') + '">' + n + (mod ? '<span style="color:#e2b93d;font-weight:700">M</span>' : '') + '</div>'; };
+    var diff = function (n, a, d) { return '<div style="display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #2a2f45;font-size:16px"><span style="color:#d6dbf0">' + n + '</span><span><span style="color:#5fd38d">+' + a + '</span> <span style="color:#f07178">−' + d + '</span></span></div>'; };
+    return '<div class="mk" style="background:#181b28;color:#d6dbf0;font-family:ui-monospace,Menlo,Consolas,monospace">' +
+      '<div class="abs" style="left:0;right:0;top:0;height:46px;background:#12141f;border-bottom:1px solid #262a3d;display:flex;align-items:center;gap:10px;padding:0 18px;font-family:var(--font);font-size:15px;color:#9aa3c2"><i style="width:12px;height:12px;border-radius:50%;background:#ff5f57"></i><i style="width:12px;height:12px;border-radius:50%;background:#febc2e"></i><i style="width:12px;height:12px;border-radius:50%;background:#28c840"></i><span style="margin-left:14px">studio-yoga — reservation.ts</span></div>' +
+      '<div class="abs" style="left:0;top:46px;bottom:0;width:230px;background:#151827;border-right:1px solid #262a3d;padding:14px 10px;font-family:var(--font)">' + file('src', false) + file('reservation.ts', true, true) + file('rappels.ts', false, true) + file('db.ts', false) + file('reservation.test.ts', false, true) + '</div>' +
+      '<div class="abs" style="left:250px;top:70px;width:640px;font-size:17px;line-height:1.85">' + code + '</div>' +
+      '<div class="abs" style="right:0;top:46px;bottom:0;width:370px;background:#151827;border-left:1px solid #262a3d;padding:18px;font-family:var(--font)">' +
+        '<div style="font-size:15px;font-weight:700;color:#9aa3c2;margin-bottom:12px">AGENT</div>' +
+        '<div style="background:#2a2f45;border-radius:12px;padding:12px 14px;font-size:16px;line-height:1.4;margin-bottom:14px">Ajoute un rappel email à chaque réservation, et mets les tests à jour.</div>' +
+        '<div style="font-size:16px;line-height:1.45;color:#c3c9e0;margin-bottom:12px">J’ai modifié 3 fichiers et lancé les tests : 12 réussis.</div>' +
+        diff('reservation.ts', 2, 0) + diff('rappels.ts', 18, 3) + diff('reservation.test.ts', 24, 6) +
+        '<div style="display:flex;gap:10px;margin-top:16px"><span style="flex:1;text-align:center;background:#5fd38d;color:#0f2a1a;border-radius:10px;padding:10px;font-size:16px;font-weight:800">Accepter</span><span style="flex:1;text-align:center;background:#2a2f45;border-radius:10px;padding:10px;font-size:16px;font-weight:700">Refuser</span></div></div></div>';
+  }
+  var MOCKS = { riverside: mockRiverside, descript: mockDescript, async: mockAsync, supabase: mockSupabase, firebase: mockFirebase, mongodb: mockMongo, make: mockMake, n8n: mockN8n, lovable: mockLovable, cursor: mockCursor };
   function mock(kind) { return '<div class="art tilt mockart" data-mock="' + kind + '"><div class="mockbox">' + MOCKS[kind]() + '</div></div>'; }
   function mockStack(kinds) {
     var inner = kinds.map(function (k, i) { return '<div class="mockbox" data-i="' + i + '">' + MOCKS[k]() + '</div>'; }).join('');
