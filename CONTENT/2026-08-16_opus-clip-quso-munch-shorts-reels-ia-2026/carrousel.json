@@ -1,0 +1,176 @@
+{
+  "source": "src/content/blog/blog_2026-08-16_opus-clip-quso-munch-shorts-reels-ia-2026.md",
+  "style": "originaux",
+  "hl": "#FFD93B",
+  "formats": [
+    "instagram",
+    "linkedin"
+  ],
+  "brief": {
+    "angle": "Un outil de shorts IA ne remplace pas le montage, il en retire la plus grosse part : on l'achète pour gagner des heures, pas pour publier sans relire.",
+    "archetype": "tutoriel",
+    "concept": "une pellicule de film découpée aux ciseaux en trois écrans de smartphone verticaux, en 3D douce",
+    "dominante": "#FFD93B",
+    "fond": "tons par rôle : lavande pour la couverture, pêche pour le gain de temps et le coût, menthe pour la méthode, rose pour les pièges",
+    "sequence": [
+      "hero",
+      "avantapres",
+      "cards",
+      "stat",
+      "steps",
+      "profiles",
+      "final"
+    ],
+    "prompts": [
+      {
+        "role": "hero",
+        "fichier": "assets/hero.png",
+        "prompt": "gpt-image-2 via ElevenLabs : pellicule découpée en trois smartphones, 3D clay pastel, fond lavande, sans texte."
+      },
+      {
+        "role": "flottant",
+        "fichier": "assets/credits.png",
+        "prompt": "gpt-image-2 via ElevenLabs : pile de pièces et smartphone, 3D clay pastel, fond pêche, sans texte."
+      }
+    ]
+  },
+  "tools": {
+    "Opus Clip": {
+      "short": "Op",
+      "color": "#111827"
+    },
+    "Quso": {
+      "short": "Qu",
+      "color": "#6C5CE7"
+    },
+    "Munch": {
+      "short": "Mu",
+      "color": "#0f766e"
+    }
+  },
+  "slides": [
+    {
+      "type": "hero",
+      "tone": "lavande",
+      "title": "Vos shorts par l'IA : **gagnez des heures,** pas votre relecture.",
+      "sub": "Opus Clip, Quso ou Munch : ce que ces outils font vraiment, et pour qui.",
+      "art": "assets/hero.png"
+    },
+    {
+      "type": "avantapres",
+      "tone": "peche",
+      "title": "Une vidéo d'une heure, **découpée en clips.**",
+      "before": {
+        "t": "À la main",
+        "points": [
+          "3 à 8 heures de montage",
+          "Repérer, couper, sous-titrer",
+          "Recadrer pour chaque réseau"
+        ]
+      },
+      "after": {
+        "t": "Avec l'IA",
+        "points": [
+          "30 à 90 minutes visées",
+          "Clips proposés et sous-titrés",
+          "70 à 80 % du montage en moins"
+        ]
+      },
+      "tip": "**Ma position :** ces outils retirent la plus grosse part du montage. Ils ne la suppriment pas."
+    },
+    {
+      "type": "cards",
+      "tone": "bleu",
+      "title": "Trois outils, **trois usages.**",
+      "items": [
+        {
+          "ic": "bolt",
+          "t": "Opus Clip : le point d'entrée",
+          "d": "Le meilleur rapport crédits-prix en annuel. Capterra 3,6/5, le prix reste le point critiqué."
+        },
+        {
+          "ic": "calendar",
+          "t": "Quso : clipper et planifier",
+          "d": "La publication planifiée incluse dès 15 $/mois en annuel. G2 4,2/5."
+        },
+        {
+          "ic": "target",
+          "t": "Munch : les tendances",
+          "d": "S'appuie sur vos analytics et les tendances. Dès 49 $/mois, sans plan gratuit."
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "tone": "rose",
+      "title": "Le piège : **compter des crédits,** pas des clips.",
+      "value": "10 à 25",
+      "unit": "crédits pour un seul clip fini sur Quso",
+      "context": "Clip, sous-titres et recadrage se paient à part : les **75 crédits** gratuits donnent 3 à 7 clips, pas 75.",
+      "art": "assets/credits.png"
+    },
+    {
+      "type": "steps",
+      "tone": "menthe",
+      "title": "La méthode qui **tient la route.**",
+      "items": [
+        {
+          "t": "Une vidéo talking-head",
+          "d": "Gaming, sport ou musique donnent des résultats médiocres."
+        },
+        {
+          "t": "Laissez l'IA proposer",
+          "d": "Clips, sous-titres, formats verticaux."
+        },
+        {
+          "t": "Relisez chaque clip",
+          "d": "30 secondes : une coupe au milieu d'une phrase change le sens."
+        },
+        {
+          "t": "Payez à l'année",
+          "d": "Ma pépite : Opus Clip Pro à 14,5 $/mois, moins cher que le Starter mensuel."
+        }
+      ]
+    },
+    {
+      "type": "profiles",
+      "tone": "lavande",
+      "title": "Quel outil pour **quel créateur ?**",
+      "items": [
+        {
+          "p": "Je commence, une vidéo par semaine",
+          "ic": "user",
+          "tools": [
+            "Opus Clip"
+          ]
+        },
+        {
+          "p": "Je veux aussi planifier mes posts",
+          "ic": "calendar",
+          "tools": [
+            "Quso"
+          ]
+        },
+        {
+          "p": "Équipe, 3 mois d'analytics, gros volume",
+          "ic": "users",
+          "tools": [
+            "Munch"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "final",
+      "title": "En résumé : **l'IA coupe,** vous relisez.",
+      "points": [
+        "Opus Clip en annuel pour démarrer.",
+        "Quso si la planification compte.",
+        "Munch seulement avec historique et volume.",
+        "30 secondes de relecture par clip, toujours."
+      ],
+      "cta": "Lire le comparatif des outils de shorts IA",
+      "src": "Position construite sur des sources compilées, pas testée par Reflex IA."
+    }
+  ]
+}

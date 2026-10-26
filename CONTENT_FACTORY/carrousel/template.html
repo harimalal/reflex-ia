@@ -142,7 +142,7 @@ body[data-style="originaux"] .t-rose { background: linear-gradient(160deg, #fdef
 body[data-style="originaux"] .t-menthe { background: linear-gradient(160deg, #e8f7f2 0%, #f3fbf8 55%, #e6f6f0 100%); }
 body[data-style="originaux"] .t-bleu { background: linear-gradient(160deg, #e8f3fb 0%, #f3f8fd 55%, #e4effa 100%); }
 body[data-style="originaux"] .t-peche { background: linear-gradient(160deg, #fcf3eb 0%, #fff8f2 55%, #fbeee3 100%); }
-.bigstat { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: calc(18px * var(--k)); }
+.bigstat { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: calc(18px * var(--k)); }
 .bigstat .n { font-weight: 900; font-size: calc(190px * var(--k)); line-height: .95; letter-spacing: -.05em; background: linear-gradient(90deg, #3a1fd6, #6C5CE7); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .bigstat .u { font-size: calc(40px * var(--k)); font-weight: 800; line-height: 1.2; }
 .bigstat .ctx { font-size: calc(30px * var(--k)); line-height: 1.4; color: #3c3d52; max-width: 90%; }
@@ -169,6 +169,7 @@ body[data-style="originaux"] .t-peche { background: linear-gradient(160deg, #fcf
 .qt:before { content: "“"; position: absolute; left: 22px; top: -18px; font-size: 120px; font-weight: 900; color: #ffd93b; line-height: 1; }
 .qt p { font-size: calc(32px * var(--k)); line-height: 1.38; font-weight: 600; }
 .qt span { display: block; margin-top: 14px; font-size: calc(22px * var(--k)); color: #6a6b80; font-weight: 600; }
+.bigstat + .art { flex: 0 0 34%; min-height: 0; }
 .slide.hero .art img { max-width: 112%; max-height: 112%; }
 
 .top { display: flex; justify-content: space-between; align-items: center; }
@@ -558,6 +559,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
       if (s.pictos) b += '<div class="pictos">' + s.pictos.map(function (p, j) { return '<span class="picto"><span class="ic"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[p.ic] || '') + '</svg></span>' + esc(p.t) + '</span>'; }).join('') + '</div>';
     } else if (s.type === 'stat') {
       b += '<div class="bigstat"><span class="n">' + esc(s.value) + '</span><span class="u">' + rich(s.unit || '') + '</span>' + (s.context ? '<p class="ctx">' + rich(s.context) + '</p>' : '') + '</div>';
+      if (s.art) b += image(s.art, 'plain');
     } else if (s.type === 'avantapres') {
       var col = function (c, k) { return '<div class="col ' + k + '"><span class="hd">' + esc(c.t) + '</span><ul>' + c.points.map(function (p) { return '<li><span>' + rich(p) + '</span></li>'; }).join('') + '</ul></div>'; };
       b += '<div class="ba">' + col(s.before, 'b') + col(s.after, 'a') + '</div>';
