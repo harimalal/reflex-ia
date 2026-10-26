@@ -15,7 +15,7 @@
     "sequence": [
       "cover",
       "avantapres",
-      "cards",
+      "table",
       "stat",
       "steps",
       "profiles",
@@ -25,12 +25,27 @@
       {
         "role": "hero",
         "fichier": "assets/hero-photo.png",
-        "prompt": "gpt-image-2 via ElevenLabs : ordinateur et smartphone photoréalistes, éditeur vidéo clair, fond lavande."
+        "prompt": "gpt-image-2 via ElevenLabs, photoréaliste, sous-titres en français"
       },
       {
         "role": "flottant",
         "fichier": "assets/phones-photo.png",
-        "prompt": "gpt-image-2 via ElevenLabs : trois smartphones photoréalistes avec des shorts sous-titrés, fond pêche."
+        "prompt": "gpt-image-2 via ElevenLabs, photoréaliste, sous-titres en français"
+      },
+      {
+        "role": "flottant",
+        "fichier": "assets/planning.png",
+        "prompt": "gpt-image-2 via ElevenLabs, photoréaliste, sous-titres en français"
+      },
+      {
+        "role": "flottant",
+        "fichier": "assets/credits-photo.png",
+        "prompt": "gpt-image-2 via ElevenLabs, photoréaliste, sous-titres en français"
+      },
+      {
+        "role": "flottant",
+        "fichier": "assets/methode.png",
+        "prompt": "gpt-image-2 via ElevenLabs, photoréaliste, sous-titres en français"
       }
     ]
   },
@@ -85,26 +100,40 @@
       "art": "assets/phones-photo.png"
     },
     {
-      "type": "cards",
+      "type": "table",
       "tone": "bleu",
       "title": "Trois outils, **trois usages.**",
-      "items": [
-        {
-          "ic": "bolt",
-          "t": "Opus Clip : le point d'entrée",
-          "d": "Le meilleur rapport crédits-prix en annuel. Capterra 3,6/5, le prix reste le point critiqué."
-        },
-        {
-          "ic": "calendar",
-          "t": "Quso : clipper et planifier",
-          "d": "La publication planifiée incluse dès 15 $/mois en annuel. G2 4,2/5."
-        },
-        {
-          "ic": "target",
-          "t": "Munch : les tendances",
-          "d": "S'appuie sur vos analytics et les tendances. Dès 49 $/mois, sans plan gratuit."
-        }
-      ]
+      "cols": [
+        "Outil",
+        "Gratuit",
+        "Prix / mois",
+        "Note",
+        "Pour"
+      ],
+      "rows": [
+        [
+          "Opus Clip",
+          "60 crédits",
+          "**14,5 $** (an)",
+          "3,6 Capterra",
+          "Démarrer"
+        ],
+        [
+          "Quso",
+          "75 crédits",
+          "**15 $** (an)",
+          "4,2 G2",
+          "Planifier"
+        ],
+        [
+          "Munch",
+          "Non",
+          "**49 $**",
+          "4,4 G2",
+          "Analytics"
+        ]
+      ],
+      "art": "assets/planning.png"
     },
     {
       "type": "stat",
@@ -112,7 +141,9 @@
       "title": "Le piège : **compter des crédits,** pas des clips.",
       "value": "10 à 25",
       "unit": "crédits pour un seul clip fini sur Quso",
-      "context": "Clip, sous-titres et recadrage se paient à part : les **75 crédits** gratuits donnent 3 à 7 clips, pas 75."
+      "context": "Clip, sous-titres et recadrage se paient à part : les **75 crédits** gratuits donnent 3 à 7 clips, pas 75.",
+      "art": "assets/credits-photo.png",
+      "photo": true
     },
     {
       "type": "steps",
@@ -135,7 +166,9 @@
           "t": "Payez à l'année",
           "d": "Ma pépite : Opus Clip Pro à 14,5 $/mois, moins cher que le Starter mensuel."
         }
-      ]
+      ],
+      "art": "assets/methode.png",
+      "photo": true
     },
     {
       "type": "profiles",
@@ -163,7 +196,8 @@
             "Munch"
           ]
         }
-      ]
+      ],
+      "art": "assets/setup.png"
     },
     {
       "type": "final",
@@ -174,8 +208,9 @@
         "Munch seulement avec historique et volume.",
         "30 secondes de relecture par clip, toujours."
       ],
-      "cta": "Lire le comparatif des outils de shorts IA",
-      "src": "Position construite sur des sources compilées, pas testée par Reflex IA."
+      "cta": "Lire le comparatif shorts IA",
+      "src": "Position construite sur des sources compilées, pas testée par Reflex IA.",
+      "art": "assets/final.png"
     }
   ]
 }

@@ -177,10 +177,25 @@ body[data-style="originaux"] .t-peche { background: linear-gradient(160deg, #fcf
 .qt:before { content: "“"; position: absolute; left: 22px; top: -18px; font-size: 120px; font-weight: 900; color: #ffd93b; line-height: 1; }
 .qt p { font-size: calc(32px * var(--k)); line-height: 1.38; font-weight: 600; }
 .qt span { display: block; margin-top: 14px; font-size: calc(22px * var(--k)); color: #6a6b80; font-weight: 600; }
-.bigstat + .art { flex: 0 0 34%; min-height: 0; }
+.bigstat + .art { flex: 1 1 0; }
+.bigstat:has(+ .art) { flex: 0 0 auto; }
 .art.edge { margin: 0 calc(-1 * var(--mr)) calc(-1 * var(--mb)) calc(-1 * var(--mx)); }
 .art.edge img { border-radius: 0; box-shadow: none; max-width: 100%; max-height: 100%; }
 .slide.hero .art img { max-width: 112%; max-height: 112%; }
+
+/* Tableau premium (type "table") : en-tête violet, lignes blanches, logo dans la 1re colonne, colonne mise en avant */
+.ptable { width: 100%; border-collapse: separate; border-spacing: 0 12px; }
+.ptable th { text-align: left; font-size: calc(19px * var(--k)); font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #fff; background: #6C5CE7; padding: 14px 16px; }
+.ptable th:first-child { border-radius: 16px 0 0 16px; } .ptable th:last-child { border-radius: 0 16px 16px 0; }
+.ptable td { background: rgba(255,255,255,.95); padding: calc(18px * var(--k)) 16px; font-size: calc(23px * var(--k)); line-height: 1.25; color: #2b2c3a; box-shadow: 0 6px 18px rgba(40,30,90,.06); }
+.ptable td:first-child { border-radius: 18px 0 0 18px; font-weight: 900; font-size: calc(26px * var(--k)); }
+.ptable td:last-child { border-radius: 0 18px 18px 0; }
+.ptable td { white-space: nowrap; }
+.ptable td .cell { display: flex; align-items: center; gap: 12px; }
+.ptable td b.hi { background: #FFD93B; border-radius: 8px; padding: 2px 8px; }
+.ptable td .no { color: #b42318; font-weight: 800; } .ptable td .yes { color: #0d6b49; font-weight: 800; }
+body[data-style="originaux"] .body > .art { flex: 1 1 0; min-height: 0; }
+body[data-style="originaux"] .body > .art img { max-width: 100%; max-height: 100%; }
 
 .top { display: flex; justify-content: space-between; align-items: center; }
 .brand { background: #fff; border-radius: 14px; padding: 12px 20px; font-weight: 900; font-size: 26px; letter-spacing: .02em; color: var(--ink); box-shadow: 0 4px 16px rgba(20,20,60,.08); }
@@ -546,7 +561,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
   var html = '', N = D.slides.length;
   D.slides.forEach(function (s, i) {
     var dark = s.type === 'final', orig = D.style === 'originaux';
-    var b = '<section data-cap="' + ({ cover: 1, duel: 1, zoom: 1.25, final: 1.5, rows: 1.7, cards: 1.7, criteria: 1.7, compare: 1.5, profiles: 1.6, podium: 1.2, list: 1.5, stat: 1.5, avantapres: 1.8, steps: 1.6, quote: 1.8, hero: 1 }[s.type] || 1.3) + '" class="slide ' + (s.type === 'duel' ? 'duel ' : '') + (dark ? 'bg-dark' : (orig && s.tone ? 't-' + s.tone : (orig ? 'o-' : 'bg-') + (i % 7))) + (s.type === 'hero' ? ' hero' : '') + '"' + (s.hl ? ' style="--hlc:' + s.hl + '"' : '') + '>';
+    var b = '<section data-cap="' + ({ cover: 1, duel: 1, zoom: 1.25, final: 1.5, rows: 1.7, cards: 1.7, criteria: 1.7, compare: 1.5, profiles: 1.6, podium: 1.2, list: 1.5, table: 1.4, stat: 1.5, avantapres: 1.8, steps: 1.6, quote: 1.8, hero: 1 }[s.type] || 1.3) + '" class="slide ' + (s.type === 'duel' ? 'duel ' : '') + (dark ? 'bg-dark' : (orig && s.tone ? 't-' + s.tone : (orig ? 'o-' : 'bg-') + (i % 7))) + (s.type === 'hero' ? ' hero' : '') + '"' + (s.hl ? ' style="--hlc:' + s.hl + '"' : '') + '>';
     b += '<div class="deco d1"></div><div class="deco d2"></div>';
     b += '<div class="top"><span class="brand">REFLEX<i></i>IA</span><span class="count">' + (i + 1) + '/' + N + '</span></div>';
     if (!s.kicker && !orig) console.warn('Slide ' + (i + 1) + ' sans surtitre (kicker)');
@@ -559,7 +574,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
     if (s.type === 'cover' && s.tiles) {
       b += '<div class="covtiles' + (s.art ? ' photo' : '') + '">' + (s.mock ? mock(s.mock).replace('art tilt mockart', 'art mockart bleed') : '')  + '<div class="tiles">' + s.tiles.map(function (n) { return '<span class="tile">' + logo(n) + esc(n) + '</span>'; }).join('') + '</div></div>';
     } else if (s.type === 'cover') {
-      if (s.mocks) b += mockStack(s.mocks); else if (s.art) b += image(s.art, 'plain');
+      if (s.mocks) b += mockStack(s.mocks); else if (s.art) b += image(s.art, s.photo ? '' : 'plain');
       if (s.tools) b += '<div class="chips">' + s.tools.map(function (n) { return '<span class="chip">' + logo(n, 'sm') + esc(n) + '</span>'; }).join('') + '</div>';
     } else if (s.type === 'duel') {
       var dc = function (n, mode, cls) { return '<div class="dcard ' + cls + '">' + logo(n, 'big') + '<span class="nm">' + esc(n) + '</span><span class="mode">' + esc(mode) + '</span></div>'; };
@@ -567,19 +582,23 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
         + '<span class="spark" style="left:0;top:4%"><i style="width:38px;left:0;top:28px;background:#2fd4a0;transform:rotate(20deg)"></i><i style="width:30px;left:18px;top:2px;background:#2fd4a0;transform:rotate(62deg)"></i></span>'
         + '<span class="spark" style="right:0;top:0"><i style="width:40px;right:0;top:40px;background:#6C5CE7;transform:rotate(-28deg)"></i><i style="width:30px;right:30px;top:6px;background:#6C5CE7;transform:rotate(-62deg)"></i></span></div>';
       if (s.pictos) b += '<div class="pictos">' + s.pictos.map(function (p, j) { return '<span class="picto"><span class="ic"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[p.ic] || '') + '</svg></span>' + esc(p.t) + '</span>'; }).join('') + '</div>';
+    } else if (s.type === 'table') {
+      b += '<table class="ptable"><thead><tr>' + s.cols.map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + s.rows.map(function (r) {
+        return '<tr>' + r.map(function (c, j) { return '<td>' + (j === 0 ? '<span class="cell">' + logo(c, 'sm') + esc(c) + '</span>' : rich(c).replace(/^Non\b/, '<span class="no">Non</span>')) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table>';
+      if (s.art) b += image(s.art, s.photo ? '' : 'plain');
     } else if (s.type === 'stat') {
       b += '<div class="bigstat"><span class="n">' + esc(s.value) + '</span><span class="u">' + rich(s.unit || '') + '</span>' + (s.context ? '<p class="ctx">' + rich(s.context) + '</p>' : '') + '</div>';
-      if (s.art) b += image(s.art, 'plain');
+      if (s.art) b += image(s.art, s.photo ? '' : 'plain');
     } else if (s.type === 'avantapres') {
       var col = function (c, k) { return '<div class="col ' + k + '"><span class="hd">' + esc(c.t) + '</span><ul>' + c.points.map(function (p) { return '<li><span>' + rich(p) + '</span></li>'; }).join('') + '</ul></div>'; };
       b += '<div class="ba">' + col(s.before, 'b') + col(s.after, 'a') + '</div>';
-      if (s.art) b += image(s.art, 'plain');
+      if (s.art) b += image(s.art, s.photo ? '' : 'plain');
     } else if (s.type === 'steps') {
       b += '<div class="steps">' + s.items.map(function (it, j) { return '<div class="stp"><span class="dot"><b>' + (j + 1) + '</b><i></i></span><div class="tx"><b>' + rich(it.t) + '</b><p>' + rich(it.d) + '</p></div></div>'; }).join('') + '</div>';
     } else if (s.type === 'quote') {
       b += '<div class="quotes">' + s.items.map(function (q) { return '<div class="qt"><p>' + rich(q.q) + '</p><span>' + esc(q.who) + '</span></div>'; }).join('') + '</div>';
     } else if (s.type === 'hero') {
-      if (s.art) b += image(s.art, 'plain');
+      if (s.art) b += image(s.art, s.photo ? '' : 'plain');
     } else if (s.type === 'podium') {
       var pc = function (it, g) { return '<div class="pcol g' + g + '"><div class="pcard">' + logo(it.tool) + '<span class="nm">' + esc(it.tool) + '</span><span class="sc">' + esc(it.score) + '</span><p>' + rich(it.d) + '</p></div><div class="step"><span class="medal">' + g + '</span></div></div>'; };
       b += '<div class="podium">' + pc(s.items[1], 2) + pc(s.items[0], 1) + pc(s.items[2], 3) + '</div>';
@@ -603,6 +622,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
         return '<div class="row prof"><span class="p">' + esc(r.p) + '</span><span class="arrow">→</span><span class="tools">' + r.tools.map(function (n) { return '<span class="t">' + logo(n, 'sm') + esc(n) + '</span>'; }).join('') + '</span></div>'; }).join('') + '</div>';
       if (s.points) b += '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';
     }
+    if (s.art && ['cards', 'steps', 'profiles', 'final', 'rows', 'list'].indexOf(s.type) >= 0) b += image(s.art, s.photo ? '' : 'plain');
     b += '</div>';
     if (s.type === 'cover' && s.tiles && s.art) b += '<div class="bleedimg"><img src="' + s.art + '" alt=""></div>';
     if (s.warn) b += '<div class="warn"><div>' + rich(s.warn) + '</div></div>';
@@ -619,7 +639,9 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
   function fits(slide) {
     var body = slide.querySelector('.body'), br = body.getBoundingClientRect();
     var bad = body.scrollHeight > body.clientHeight + 1;
-    body.querySelectorAll('.art').forEach(function (a) { if (a.clientHeight < 300) bad = true; if (a.classList.contains('mockart') && !a.classList.contains('bleed') && a.clientHeight < a.clientWidth * 9 / 16 * 0.78) bad = true; /* une maquette garde au moins ~78 % de sa hauteur naturelle : lisible, pas une vignette */ });
+    if (body.scrollWidth > body.clientWidth + 1) bad = true;
+    var orig = document.body.dataset.style === 'originaux';
+    body.querySelectorAll('.art').forEach(function (a) { if (a.clientHeight < 300) bad = true; if (orig && a.parentNode === body && a.clientHeight < body.clientHeight * 0.45) bad = true; /* style originaux : l'image photo garde au moins 45 % de la zone, le texte ne l'écrase pas */ if (a.classList.contains('mockart') && !a.classList.contains('bleed') && a.clientHeight < a.clientWidth * 9 / 16 * 0.78) bad = true; /* une maquette garde au moins ~78 % de sa hauteur naturelle : lisible, pas une vignette */ });
     var sr = slide.getBoundingClientRect(), cs = getComputedStyle(slide);
     var minX = sr.left + parseFloat(cs.paddingLeft) - 2, maxX = sr.right - parseFloat(cs.paddingRight) + 2, maxY = sr.bottom - parseFloat(cs.paddingBottom) + 2;
     slide.querySelectorAll(':scope > *:not(.deco)').forEach(function (e) { var r = e.getBoundingClientRect(); if (!r.width && !r.height) return; if (e.classList.contains('bleedimg')) return; if (r.right > maxX || r.left < minX || r.bottom > maxY) bad = true; });
