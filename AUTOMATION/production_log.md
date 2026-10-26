@@ -326,3 +326,5 @@ deux skills et CLAUDE.md.
 - 2026-10-26 — Carrousel avatars IA vidéo d'entreprise (compare_2026-10-05) en slides entières IA (sunburst) : 8 slides + PDF dans `CONTENT/2026-10-05_avatars-ia-video-entreprise-2026/carrousel-ia/`, 0,41 $, texte juste du 1er coup, pastilles à initiales au lieu de faux logos. Dépenses d'images d'octobre : 1,67 $.
 
 - 2026-10-26 — Carrousel outils GEO (compare_2026-10-04) en slides entières IA (sunburst) : 10 slides + PDF dans `CONTENT/2026-10-04_outils-geo-peec-ai-semrush-ahrefs-visibilite-ia-2026/carrousel-ia/`, 2 558 crédits ElevenLabs (≈ 0,51 €), texte juste du 1er coup, logos des sites collés. Dépenses d'images d'octobre : ≈ 2,38 €.
+
+- 2026-10-26 — Carrousel agents IA autonomes (compare_2026-10-23, URL reflex-ia.com/blog/agents-ia-autonomes-openclaw-hermes-manus-2026/) en slides entières IA (sunburst) : 11 slides + PDF dans `CONTENT/2026-10-23_agents-ia-autonomes-openclaw-hermes-manus-2026/carrousel-ia/`, 2 814 crédits ElevenLabs (≈ 0,56 €), texte juste du 1er coup, logos des sites collés. Dépenses d'images d'octobre : ≈ 2,95 €.

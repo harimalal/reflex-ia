@@ -1,0 +1,2 @@
+# Storyboard 11 slides (4:5), pagination n/11
+1 Cover (logos OpenClaw, Hermes Agent, Manus) · 2 Trois familles (où tourne l'agent) · 3 4 critères (zigzag) · 4 Classement /20 (échelle + étiquettes de famille) · 5 « Gratuit » de 6 $ à 200 $+ · 6 OpenClaw le plus exposé (341 / 2 857) · 7 Manus ticket de crédits (4,3 G2 / 1,2 Trustpilot) · 8 Perplexity Computer et Dust (crédits) · 9 Pépite Paperclip (organigramme) · 10 Profils · 11 Résumé + CTA reflex-ia.com
