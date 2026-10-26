@@ -125,7 +125,8 @@ if (fs.existsSync(carFile)) {
     const words = (t) => new Set((t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{4,}/g) || []);
     const sim = (a, c) => { const A = words(a), C = words(c); if (!A.size || !C.size) return 0; let n = 0; for (const w of A) if (C.has(w)) n++; return n / Math.min(A.size, C.size); };
     for (const r of before.slice(-5)) if (b.concept && sim(b.concept, r.concept) >= 0.6) err('brief', `concept trop proche de « ${r.dossier} » : ${r.concept}`);
-    for (const r of before.slice(-3)) if (b.dominante && r.dominante && b.dominante.toUpperCase() === r.dominante.toUpperCase()) err('brief', `dominante ${b.dominante} déjà utilisée par « ${r.dossier} »`);
+    // style « originaux » : surligneur jaune fixe par design (DESIGN_SYSTEM_ORIGINAUX.md), la règle de dominante ne s'applique pas
+    if (car.style !== 'originaux') for (const r of before.slice(-3)) if (b.dominante && r.dominante && b.dominante.toUpperCase() === r.dominante.toUpperCase()) err('brief', `dominante ${b.dominante} déjà utilisée par « ${r.dossier} »`);
     for (const r of before.slice(-2)) {
       if (b.fond && r.fond && sim(b.fond, r.fond) >= 0.8) warn('brief', `fond proche de « ${r.dossier} »`);
       if (r.archetype === b.archetype && JSON.stringify(r.sequence) === JSON.stringify(b.sequence)) warn('brief', `même archétype et même enchaînement que « ${r.dossier} »`);

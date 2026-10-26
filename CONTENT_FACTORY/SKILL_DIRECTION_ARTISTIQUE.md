@@ -87,7 +87,7 @@ Le générateur n'est pas fixé (choix de Hari à venir, images puis vidéo) : l
 
 Le contrôle refuse (rouge) :
 - un `concept` qui reprend à 60 % ou plus les mots d'un des 5 derniers ;
-- une `dominante` identique à celle d'un des 3 derniers.
+- une `dominante` identique à celle d'un des 3 derniers (sauf en style « originaux », où le jaune est fixe : la variété passe alors par le concept, l'archétype et les visuels).
 
 Il avertit si le `fond` ou l'`archetype` + `sequence` sont identiques à l'un des 2 derniers.
 
