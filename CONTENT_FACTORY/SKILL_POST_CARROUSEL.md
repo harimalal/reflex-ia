@@ -12,6 +12,11 @@ Le script sort ✗ si un texte ou une image sort de la zone sûre (code de sorti
 
 ---
 
+## Style « originaux » (2026-10-26, à privilégier)
+
+`"style": "originaux"` dans le JSON applique le design system des modèles de Hari (`carrousel/DESIGN_SYSTEM_ORIGINAUX.md`) : pas de surtitre, surligneur jaune (`"hl": "#FFD93B"`), fonds pastel dans l'ordre lavande, rose, menthe, bleu ciel, pêche, bleu, lavande-rose, fin bleu nuit, pastilles rondes, coches violettes, maquettes qui débordent du cadre. `"formats": ["instagram", "linkedin"]` limite le rendu au 4:5 (priorité actuelle de Hari).
+Types ajoutés : `duel` (couverture centrée : `title` avec `**Outil**` en trait de feutre, `title2` en violet, `tools`, `modes`, `pictos`), `compare` (deux colonnes à coches : `cols[{tool, points}]`), `profiles` (profil avec icône → outil, sur fond clair). Maquettes ajoutées : `make`, `n8n`. Exemple : `CONTENT/2026-08-07_make-vs-n8n-automatisation-2026/`.
+
 ## Règles de design (retours de Hari, 2026-10-24)
 
 - **Surtitre** (`kicker`) : obligatoire sur chaque slide, violet plein #6C5CE7 + texte blanc, **identique partout**, y compris sur la slide sombre.

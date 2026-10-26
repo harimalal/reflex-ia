@@ -1,0 +1,231 @@
+{
+  "source": "src/content/blog/blog_2026-08-07_make-vs-n8n-automatisation-2026.md",
+  "style": "originaux",
+  "hl": "#FFD93B",
+  "formats": [
+    "instagram",
+    "linkedin"
+  ],
+  "brief": {
+    "angle": "Make et n8n font le même métier, mais pas pour les mêmes personnes : la simplicité d'abord, n8n quand quelqu'un peut le maintenir.",
+    "archetype": "duel",
+    "concept": "deux cartes inclinées face à face avec un rond VS, puis les éditeurs des deux outils qui débordent du cadre",
+    "dominante": "#FFD93B",
+    "fond": "pastels dans l'ordre des modèles de Hari : lavande, rose, menthe, bleu ciel, pêche, bleu, lavande-rose, fin bleu nuit",
+    "sequence": [
+      "duel",
+      "compare",
+      "criteria",
+      "rows",
+      "zoom",
+      "zoom",
+      "profiles",
+      "final"
+    ],
+    "prompts": []
+  },
+  "tools": {
+    "Make": {
+      "lh": "make",
+      "si": "make",
+      "short": "Mk",
+      "color": "#6D00CC"
+    },
+    "n8n": {
+      "lh": "n8n",
+      "il": "n8n-icon",
+      "short": "n8",
+      "color": "#EA4B71"
+    }
+  },
+  "slides": [
+    {
+      "type": "duel",
+      "title": "**Make** ou **n8n**",
+      "title2": "pour automatiser en 2026 ?",
+      "sub": "Même métier, deux philosophies. Et **deux factures très différentes.**",
+      "tools": [
+        "Make",
+        "n8n"
+      ],
+      "modes": [
+        "No-code cloud",
+        "Open source"
+      ],
+      "pictos": [
+        {
+          "ic": "bolt",
+          "t": "Prise en main"
+        },
+        {
+          "ic": "coins",
+          "t": "Coût réel"
+        },
+        {
+          "ic": "code",
+          "t": "Agents IA"
+        },
+        {
+          "ic": "lock",
+          "t": "Données"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Make ou n8n : **quelle différence ?**",
+      "sub": "Ils connectent vos applications. Ils ne facturent pas, ne s'hébergent pas et ne pensent pas de la même façon.",
+      "cols": [
+        {
+          "tool": "Make",
+          "points": [
+            "Interface glisser-déposer",
+            "2 000+ intégrations natives",
+            "Facturé à chaque module exécuté",
+            "Hébergé par Make, rien à maintenir"
+          ]
+        },
+        {
+          "tool": "n8n",
+          "points": [
+            "Open source, auto-hébergeable",
+            "400+ intégrations + nœud HTTP universel",
+            "Exécutions illimitées en auto-hébergé",
+            "Agents IA avancés : mémoire, outils, MCP"
+          ]
+        }
+      ],
+      "tip": "Le bon choix dépend surtout de **qui maintiendra vos workflows dans un an.**"
+    },
+    {
+      "type": "criteria",
+      "title": "**4 critères** pour choisir.",
+      "items": [
+        {
+          "ic": "bolt",
+          "t": "Prise en main",
+          "d": "Un workflow en une heure, ou une installation Docker à maintenir."
+        },
+        {
+          "ic": "coins",
+          "t": "Coût réel",
+          "d": "Le prix à votre volume, pas le prix affiché sur la page."
+        },
+        {
+          "ic": "code",
+          "t": "Agents IA",
+          "d": "Une étape IA dans un scénario, ou un agent qui raisonne."
+        },
+        {
+          "ic": "lock",
+          "t": "Données et RGPD",
+          "d": "Qui héberge, où, et sous quelle loi."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "title": "Ma position : **commencez par Make.**",
+      "sub": "Passez à n8n le jour où l'une de ces trois conditions est vraie.",
+      "items": [
+        {
+          "n": "Un serveur maintenu",
+          "ic": "cloud",
+          "d": "Quelqu'un sait le tenir. Sinon, des workflows qui tombent **sans alerte.**"
+        },
+        {
+          "n": "De vrais agents IA",
+          "ic": "code",
+          "d": "Mémoire, outils, **MCP** dans un seul nœud."
+        },
+        {
+          "n": "Des données sensibles",
+          "ic": "lock",
+          "d": "Santé, RH, finance : **serveur européen à vous.**"
+        }
+      ],
+      "src": "Position construite sur des sources compilées (grilles officielles, G2, Reddit), pas testée par Reflex IA."
+    },
+    {
+      "type": "zoom",
+      "tool": "Make",
+      "badge": "4,6/5 G2",
+      "title": "Make : **le plus simple** pour démarrer.",
+      "mock": "make",
+      "points": [
+        "Premier workflow en moins d'une heure",
+        "2 000+ intégrations natives",
+        "Plan Free permanent, sans carte bancaire"
+      ],
+      "warn": "Le piège des crédits : 15 modules qui vérifient vos emails toutes les 5 minutes, c'est environ 130 000 crédits par mois, 13 fois le plan Core.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran."
+    },
+    {
+      "type": "zoom",
+      "tool": "n8n",
+      "badge": "4,8/5 G2",
+      "title": "n8n : la puissance, **si vous savez la tenir.**",
+      "mock": "n8n",
+      "points": [
+        "Exécutions illimitées pour 5 à 7 € de serveur",
+        "Agent IA : mémoire, outils, MCP",
+        "Ma pépite : le nœud HTTP, n'importe quelle API"
+      ],
+      "warn": "Sans personne pour le maintenir, un n8n auto-hébergé laisse tomber vos workflows sans prévenir.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran."
+    },
+    {
+      "type": "profiles",
+      "title": "Quel outil pour **quel profil ?**",
+      "items": [
+        {
+          "p": "Freelance non technique",
+          "ic": "user",
+          "tools": [
+            "Make"
+          ]
+        },
+        {
+          "p": "Équipe avec un dev ou un ops",
+          "ic": "users",
+          "tools": [
+            "n8n"
+          ]
+        },
+        {
+          "p": "Données santé, RH, finance",
+          "ic": "shield",
+          "tools": [
+            "n8n"
+          ]
+        },
+        {
+          "p": "Agents IA complexes",
+          "ic": "code",
+          "tools": [
+            "n8n"
+          ]
+        },
+        {
+          "p": "Tester sans engagement",
+          "ic": "target",
+          "tools": [
+            "Make"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "final",
+      "title": "En résumé : **la simplicité d'abord.**",
+      "points": [
+        "Make : démarrer vite, sans serveur.",
+        "n8n : volume, agents IA, données sensibles.",
+        "Avant de payer Make : modules × fréquence × 30 jours.",
+        "Pas d'auto-hébergement sans quelqu'un pour le maintenir."
+      ],
+      "cta": "Lire le comparatif Make vs n8n",
+      "src": "Position construite sur des sources compilées, pas testée par Reflex IA."
+    }
+  ]
+}

@@ -30,7 +30,7 @@ if (!data.hl) {
   console.log(`Surligneur tiré au sort : ${data.hl} (enregistré dans ${path.basename(jsonPath)})`);
 }
 const SIZES = { instagram: [1080, 1350], linkedin: [1080, 1350], pinterest: [1080, 1620], tiktok: [1080, 1920] };
-const formats = (only || 'instagram,pinterest,tiktok,linkedin').split(',');
+const formats = (only || (data.formats || ['instagram', 'pinterest', 'tiktok', 'linkedin']).join(',')).split(','); // clé "formats" du JSON : par défaut les 4
 const outDir = path.join(jsonDir, 'carrousel');
 
 const mime = (f) => ({ '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp' }[path.extname(f).toLowerCase()]);
