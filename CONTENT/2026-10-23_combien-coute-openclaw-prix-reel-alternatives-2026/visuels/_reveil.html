@@ -1,0 +1,60 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--u:1px;--ink:#0f1020;--mut:#6a6b80;--or:#ff7a2f;--red:#ef4444;--gr:#19a974}
+body{font-family:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif;color:var(--ink)}
+.s{position:relative;width:calc(1600*var(--u));height:var(--H);overflow:hidden;padding:calc(56*var(--u)) calc(72*var(--u)) calc(44*var(--u));display:flex;flex-direction:column;gap:calc(26*var(--u));background:linear-gradient(150deg,#ffe6d2 0%,#fff3e8 55%,#ffe3dc 100%)}
+.s:before{content:"";position:absolute;right:calc(-180*var(--u));top:calc(-220*var(--u));width:calc(720*var(--u));height:calc(720*var(--u));border-radius:50%;background:rgba(255,255,255,.45)}
+.top{display:flex;justify-content:space-between;align-items:center;position:relative}
+.brand{background:#fff;border-radius:calc(16*var(--u));padding:calc(12*var(--u)) calc(22*var(--u));font-weight:900;font-size:calc(30*var(--u));letter-spacing:.02em;box-shadow:0 4px 16px rgba(20,20,60,.08)}
+.brand i{display:inline-block;width:.5em;height:.5em;border-radius:50%;background:#e5383b;margin:0 .1em .08em}
+.kick{background:#6C5CE7;color:#fff;font-weight:800;font-size:calc(24*var(--u));letter-spacing:.05em;text-transform:uppercase;border-radius:calc(10*var(--u));padding:calc(10*var(--u)) calc(18*var(--u))}
+h1{font-size:calc(70*var(--u));line-height:1.12;letter-spacing:-.02em;font-weight:900;position:relative;text-wrap:balance}
+h1 .hl{background:color-mix(in srgb,#FF9552 62%,transparent);border-radius:.2em .34em .24em .38em;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone;mix-blend-mode:multiply}
+.sub{font-size:calc(30*var(--u));color:#3c3d52;font-weight:500;margin-top:calc(-8*var(--u));position:relative}
+.cols{flex:1;min-height:0;display:flex;gap:calc(28*var(--u));align-items:stretch;position:relative}
+.p{flex:1;min-width:0;background:rgba(255,255,255,.9);border-radius:calc(34*var(--u));box-shadow:0 14px 36px rgba(122,58,16,.14);padding:calc(30*var(--u));display:flex;flex-direction:column;gap:calc(18*var(--u))}
+.chip{align-self:flex-start;border-radius:calc(12*var(--u));padding:calc(8*var(--u)) calc(16*var(--u));font-weight:800;font-size:calc(26*var(--u))}
+.p.a .chip{background:#ffe0d6;color:#b42318}.p.b .chip{background:#d9f5ea;color:#0d6b49}
+.mid{flex:1;min-height:0;display:flex;align-items:stretch;gap:calc(26*var(--u))}
+.stack{display:flex;flex-direction:column-reverse;gap:calc(5*var(--u));width:calc(190*var(--u));height:100%}
+.blk{flex:1;min-height:0;border-radius:calc(8*var(--u));background:linear-gradient(90deg,#ff9552,#ef4444)}
+.p.b .blk{background:linear-gradient(90deg,#2fd4a0,#19a974)}
+.lab{align-self:flex-end;font-size:calc(30*var(--u));font-weight:700;line-height:1.2;padding-bottom:calc(6*var(--u))}
+.lab small{display:block;font-size:calc(24*var(--u));font-weight:500;color:var(--mut);margin-top:calc(6*var(--u))}
+.mul{display:flex;align-items:center;gap:calc(14*var(--u));font-size:calc(30*var(--u));font-weight:800;color:#3c3d52}
+.mul svg{width:calc(40*var(--u));height:calc(40*var(--u))}
+.res{border-radius:calc(22*var(--u));padding:calc(18*var(--u)) calc(24*var(--u));font-weight:900;font-size:calc(48*var(--u));line-height:1.05;letter-spacing:-.02em}
+.res small{display:block;font-size:calc(24*var(--u));font-weight:600;margin-top:calc(6*var(--u));letter-spacing:0}
+.p.a .res{background:linear-gradient(90deg,#ff9552,#ef4444);color:#fff}.p.b .res{background:#19a974;color:#fff}
+.arrow{align-self:center;font-size:calc(70*var(--u));font-weight:900;color:#ff7a2f}
+.foot{display:flex;justify-content:space-between;gap:calc(24*var(--u));font-size:calc(21*var(--u));color:var(--mut);line-height:1.35;position:relative}
+.foot b{color:var(--ink)}.foot span:last-child{white-space:nowrap}
+.fx .sub{display:none}.fx h1{font-size:calc(64*var(--u))}
+</style></head><body>
+<div class="s" id="s">
+ <div class="top"><span class="brand">REFLEX<i></i>IA</span><span class="kick">OpenClaw · coût réel</span></div>
+ <h1>Chaque réveil renvoie <span class="hl">tout le contexte.</span></h1>
+ <p class="sub">Un agent qui se réveille toutes les 10 minutes, même la nuit : 144 fois par jour.</p>
+ <div class="cols">
+  <div class="p a"><span class="chip">Réglages par défaut</span>
+   <div class="mid"><div class="stack" id="sa"></div><div class="lab">de l'ordre de 100 000 tokens<br>par réveil<small>chaque bloc = 10 000 tokens</small></div></div>
+   <div class="mul"><svg viewBox="0 0 24 24" fill="none" stroke="#6a6b80" stroke-width="2.2" stroke-linecap="round"><path d="M18 14.5A7.5 7.5 0 0 1 9.5 6a7.5 7.5 0 1 0 8.5 8.5z"/></svg>× 144 réveils par jour</div>
+   <div class="res">14,4 millions de tokens<small>par jour</small></div></div>
+  <div class="arrow">→</div>
+  <div class="p b"><span class="chip">isolatedSession + lightContext</span>
+   <div class="mid"><div class="stack" id="sb"></div><div class="lab">quelques milliers de tokens<br>par réveil<small>ici 3 000, une hypothèse</small></div></div>
+   <div class="mul"><svg viewBox="0 0 24 24" fill="none" stroke="#6a6b80" stroke-width="2.2" stroke-linecap="round"><path d="M18 14.5A7.5 7.5 0 0 1 9.5 6a7.5 7.5 0 1 0 8.5 8.5z"/></svg>× 144 réveils par jour</div>
+   <div class="res">432 000 tokens<small>par jour, soit environ 33 fois moins</small></div></div>
+ </div>
+ <div class="foot"><span><b>144</b> = un réveil toutes les 10 minutes. <b>100 000</b> : ordre de grandeur d'un guide de mai 2026. <b>3 000</b> : hypothèse pour « quelques milliers ». Position construite sur des sources compilées.</span><span><b>reflexi-ai.com</b></span></div>
+</div>
+<script>
+var fmt=location.hash.slice(1)||'x', u=fmt==='x'?1:0.675, H=fmt==='x'?900:2000;
+document.documentElement.style.setProperty('--u',u+'px'); if(fmt==='x')document.body.classList.add('fx');
+document.documentElement.style.setProperty('--H',(fmt==='x'?900*u:1350)+'px');
+document.getElementById('s').style.height=(fmt==='x'?900:1350)+'px';
+if(fmt!=='x'){document.querySelector('.s').style.width='1080px';}
+var a=document.getElementById('sa'),b=document.getElementById('sb'),i;
+for(i=0;i<10;i++)a.insertAdjacentHTML('beforeend','<div class="blk"></div>');
+b.insertAdjacentHTML('beforeend','<div class="blk" style="flex:none;height:3%;min-height:8px"></div>');
+</script></body></html>

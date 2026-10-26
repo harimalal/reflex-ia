@@ -1,0 +1,37 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0f1020;--mut:#6a6b80}
+body{font-family:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif;color:var(--ink)}
+.s{position:relative;width:1600px;height:900px;overflow:hidden;padding:56px 72px 44px;display:flex;flex-direction:column;gap:30px;background:linear-gradient(150deg,#ffe6d2 0%,#fff3e8 55%,#ffe3dc 100%)}
+.s:before{content:"";position:absolute;right:-180px;top:-220px;width:720px;height:720px;border-radius:50%;background:rgba(255,255,255,.45)}
+.top{display:flex;justify-content:space-between;align-items:center;position:relative}
+.brand{background:#fff;border-radius:16px;padding:12px 22px;font-weight:900;font-size:30px;letter-spacing:.02em;box-shadow:0 4px 16px rgba(20,20,60,.08)}
+.brand i{display:inline-block;width:.5em;height:.5em;border-radius:50%;background:#e5383b;margin:0 .1em .08em}
+.kick{background:#6C5CE7;color:#fff;font-weight:800;font-size:24px;letter-spacing:.05em;text-transform:uppercase;border-radius:10px;padding:10px 18px}
+h1{font-size:64px;line-height:1.1;letter-spacing:-.02em;font-weight:900;position:relative}
+h1 .hl{background:color-mix(in srgb,#FF9552 62%,transparent);border-radius:.2em .34em .24em .38em;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone;mix-blend-mode:multiply}
+.row{flex:1;min-height:0;display:flex;gap:26px;position:relative}
+.c{flex:1;min-width:0;background:rgba(255,255,255,.92);border-radius:34px;box-shadow:0 14px 36px rgba(122,58,16,.14);padding:34px 32px;display:flex;flex-direction:column;gap:18px}
+.ic{width:104px;height:104px;border-radius:30px;display:grid;place-items:center}
+.ic svg{width:60px;height:60px}
+.n{font-size:26px;font-weight:900;color:var(--mut);letter-spacing:.06em}
+.c h2{font-size:38px;line-height:1.14;font-weight:900;letter-spacing:-.01em}
+.c p{font-size:27px;line-height:1.35;color:#3c3d52}
+.c p b{color:var(--ink)}
+.tag{margin-top:auto;align-self:flex-start;border-radius:12px;padding:9px 16px;font-size:23px;font-weight:800}
+.foot{display:flex;justify-content:space-between;font-size:21px;color:var(--mut);position:relative}
+.foot b{color:var(--ink)}
+</style></head><body>
+<div class="s">
+ <div class="top"><span class="brand">REFLEX<i></i>IA</span><span class="kick">OpenClaw · avant de brancher</span></div>
+ <h1>Trois réglages <span class="hl">avant la première facture.</span></h1>
+ <div class="row">
+  <div class="c"><div class="ic" style="background:#ffe0d6;color:#ef4444"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.5 3 7.7 7 9 4-1.3 7-4.5 7-9V6z"/><path d="M9 12h6"/></svg></div>
+   <span class="n">1</span><h2>Plafonner la dépense chez le fournisseur d'API</h2><p>Avant de brancher une messagerie. Sans plafond, <b>une boucle de 900 appels</b> a été signalée.</p><span class="tag" style="background:#ffe0d6;color:#b42318">Le garde-fou n°1</span></div>
+  <div class="c"><div class="ic" style="background:#d9f5ea;color:#19a974"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+   <span class="n">2</span><h2>Alléger chaque réveil</h2><p><b>isolatedSession + lightContext</b> : de l'ordre de 100 000 tokens à quelques milliers par réveil.</p><span class="tag" style="background:#d9f5ea;color:#0d6b49">Ma pépite</span></div>
+  <div class="c"><div class="ic" style="background:#fff0d6;color:#e08a00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v5M12 18h.01"/></svg></div>
+   <span class="n">3</span><h2>Lire une skill avant de l'installer</h2><p><b>341 skills malveillantes sur 2 857</b> auditées sur ClawHub, selon Koi Security.</p><span class="tag" style="background:#fff0d6;color:#9a5b00">Le piège discret</span></div>
+ </div>
+ <div class="foot"><span>Position construite sur des sources compilées, pas mesurée sur notre installation.</span><span><b>reflexi-ai.com</b></span></div>
+</div></body></html>
