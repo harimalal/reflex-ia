@@ -1,0 +1,70 @@
+{
+  "source": "src/content/blog/compare_2026-10-01_app-builders-ia-lovable-bolt-replit-2026.md",
+  "style": "originaux",
+  "hl": "#FFD93B",
+  "formats": ["instagram", "linkedin"],
+  "brief": {
+    "angle": "Les app builders IA se ressemblent en démo ; ils se séparent sur deux choses qu'on ne voit pas : pouvoir repartir avec son projet, et prévoir sa facture.",
+    "archetype": "classement",
+    "concept": "podium à trois marches or, argent, bronze, avec les logos et les notes au-dessus, et une app de réservation générée qui déborde du cadre en couverture",
+    "dominante": "#FFD93B",
+    "fond": "pastels dans l'ordre des modèles de Hari, couverture lavande avec tuiles de logos",
+    "sequence": ["cover", "rows", "criteria", "podium", "zoom", "list", "profiles", "final"],
+    "prompts": []
+  },
+  "tools": {
+    "Lovable": { "lh": "lovable", "il": "lovable-icon", "short": "Lo", "color": "#FF3D77" },
+    "Replit": { "lh": "replit", "il": "replit-icon", "short": "Re", "color": "#F26207" },
+    "v0": { "lh": "v0", "il": "v0", "short": "v0", "color": "#000000" },
+    "Bolt.new": { "il": "bolt-icon", "short": "Bo", "color": "#1389FD" },
+    "Emergent": { "short": "Em", "color": "#14151f" },
+    "Base44": { "short": "B4", "color": "#FF6B35" }
+  },
+  "slides": [
+    { "type": "cover", "title": "Créer votre app **sans coder** : lequel choisir ?",
+      "sub": "6 app builders IA comparés en 2026. Même promesse, des factures et des sorties très différentes.",
+      "tiles": ["Lovable", "Replit", "v0", "Emergent", "Bolt.new", "Base44"], "mock": "lovable" },
+    { "type": "rows", "title": "Ma position : **choisissez la sortie,** pas la démo.",
+      "sub": "En démo, ils se valent tous. Ce qui les sépare se voit au premier bug, puis au moment de partir.",
+      "items": [
+        { "n": "Pouvoir repartir", "ic": "doc", "d": "Exporter **tout le projet** : code, base de données, connexion." },
+        { "n": "Prévoir la facture", "ic": "coins", "d": "Tous facturent **à la consommation** : chaque erreur de l'IA se paie." },
+        { "n": "Poser un plafond", "ic": "shield", "d": "Avant de construire, **pas après** la première facture." }
+      ], "src": "Position construite sur des sources compilées (G2, Product Hunt, Trustpilot, pages de prix), pas testée par Reflex IA." },
+    { "type": "criteria", "title": "**4 critères** pour choisir.",
+      "items": [
+        { "ic": "bolt", "t": "Facilité sans code", "d": "De l'idée écrite en français à une première app, sans terminal." },
+        { "ic": "code", "t": "Qualité du code", "d": "Dépasser l'écran de démo : logique, base de données, code repris." },
+        { "ic": "loop", "t": "Portabilité", "d": "Exporter son projet complet au lieu de rester enfermé." },
+        { "ic": "coins", "t": "Prix prévisible", "d": "Ce que coûte l'IA quand elle tourne en boucle sur un bug." }
+      ] },
+    { "type": "podium", "title": "Le **podium 2026.**",
+      "items": [
+        { "tool": "Lovable", "score": "15/20", "d": "Le plus simple, code **exportable**." },
+        { "tool": "Replit", "score": "15/20", "d": "Le plus complet, facture imprévisible." },
+        { "tool": "v0", "score": "13/20", "d": "La meilleure interface React." }
+      ], "src": "Notes compilées de G2, Product Hunt et Trustpilot. Égalité Lovable / Replit départagée par la facilité." },
+    { "type": "zoom", "tool": "Lovable", "badge": "4,6/5 G2", "title": "Lovable : **le premier MVP** le plus simple.", "mock": "lovable",
+      "points": ["Une app web à partir d'une phrase en français", "Code React propre, que vous pouvez exporter", "5 crédits gratuits par jour pour tester"],
+      "warn": "Les crédits fondent en itération, et le coût d'un prompt n'apparaît qu'après coup.",
+      "src": "Interface redessinée à titre d'illustration, pas une capture d'écran." },
+    { "type": "list", "title": "La pépite et **les red flags.**",
+      "items": [
+        { "n": "Emergent", "kind": "gem", "tag": "Ma pépite", "points": ["Front et back générés", "Pour une app avec paiements", "Mais saut de 20 à 200 $"] },
+        { "n": "Bolt.new", "kind": "flag", "tag": "Red flag", "points": ["7 à 12 millions de tokens en boucles", "1,5/5 sur Trustpilot"] },
+        { "n": "Base44", "kind": "flag", "tag": "Red flag", "points": ["Export limité au frontend", "Backend et connexion restent chez eux"] },
+        { "n": "Replit", "kind": "flag", "tag": "À surveiller", "points": ["Facturé à l'effort, sans plafond", "Factures de 3 à 4 fois l'abonnement"] }
+      ] },
+    { "type": "profiles", "title": "Quel outil pour **quel projet ?**",
+      "items": [
+        { "p": "Premier MVP, non technique", "ic": "user", "tools": ["Lovable"] },
+        { "p": "Tout en ligne, plusieurs langages", "ic": "cloud", "tools": ["Replit"] },
+        { "p": "Interface React soignée", "ic": "code", "tools": ["v0"] },
+        { "p": "App avec utilisateurs et paiements", "ic": "coins", "tools": ["Emergent"] },
+        { "p": "Montrer une idée aujourd'hui", "ic": "bolt", "tools": ["Bolt.new"] }
+      ] },
+    { "type": "final", "title": "En résumé : **la sortie avant la démo.**",
+      "points": ["Lovable pour un premier MVP exportable.", "Replit pour tout faire, avec un plafond de dépense.", "Bolt.new pour une démo, pas pour la production.", "Avant de construire : export complet et plafond."],
+      "cta": "Lire le comparatif des 6 app builders", "src": "Position construite sur des sources compilées, pas testée par Reflex IA." }
+  ]
+}
