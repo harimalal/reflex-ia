@@ -324,3 +324,5 @@ deux skills et CLAUDE.md.
 - 2026-10-26 — Carrousel shorts IA, version « slide entière IA » (`carrousel-ia/`) : 8 slides 4:5 générées d'un bloc par gpt-image-2.5-sunburst (≈ 0,05 $ pièce, 4× moins cher que gpt-image-2), texte vérifié slide par slide, PDF LinkedIn. Dépenses d'images d'octobre : 1,26 $. Logos d'outils encore génériques (à remplacer par les officiels).
 
 - 2026-10-26 — Carrousel avatars IA vidéo d'entreprise (compare_2026-10-05) en slides entières IA (sunburst) : 8 slides + PDF dans `CONTENT/2026-10-05_avatars-ia-video-entreprise-2026/carrousel-ia/`, 0,41 $, texte juste du 1er coup, pastilles à initiales au lieu de faux logos. Dépenses d'images d'octobre : 1,67 $.
+
+- 2026-10-26 — Carrousel outils GEO (compare_2026-10-04) en slides entières IA (sunburst) : 10 slides + PDF dans `CONTENT/2026-10-04_outils-geo-peec-ai-semrush-ahrefs-visibilite-ia-2026/carrousel-ia/`, 2 558 crédits ElevenLabs (≈ 0,51 €), texte juste du 1er coup, logos des sites collés. Dépenses d'images d'octobre : ≈ 2,38 €.
