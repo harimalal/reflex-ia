@@ -127,6 +127,18 @@ if (fs.existsSync(carFile)) {
     for (const r of before.slice(-5)) if (b.concept && sim(b.concept, r.concept) >= 0.6) err('brief', `concept trop proche de « ${r.dossier} » : ${r.concept}`);
     // style « originaux » : surligneur jaune fixe par design (DESIGN_SYSTEM_ORIGINAUX.md), la règle de dominante ne s'applique pas
     if (car.style !== 'originaux') for (const r of before.slice(-3)) if (b.dominante && r.dominante && b.dominante.toUpperCase() === r.dominante.toUpperCase()) err('brief', `dominante ${b.dominante} déjà utilisée par « ${r.dossier} »`);
+    // Structure : refuser une suite de types trop proche des 3 derniers (mêmes types aux mêmes positions)
+    for (const r of before.slice(-3)) {
+      const q = r.sequence || [];
+      if (!q.length || !b.sequence) continue;
+      const same = b.sequence.filter((t, i) => q[i] === t && t !== 'final').length;
+      const base = Math.max(b.sequence.length, q.length) - 1;
+      if (base > 0 && same / base >= 0.6) err('brief', `structure trop proche de « ${r.dossier} » (${same}/${base} slides du même type à la même place) : changer l'archétype ou les types`);
+    }
+    if (car.style === 'originaux' && (car.slides || []).filter((x) => x.type !== 'final' && x.type !== 'cover' && x.type !== 'duel').length >= 4) {
+      const kinds = new Set((car.slides || []).map((x) => x.type));
+      if (kinds.size < 5) warn('brief', `${kinds.size} types de slide différents seulement : viser 5 ou plus`);
+    }
     for (const r of before.slice(-2)) {
       if (b.fond && r.fond && sim(b.fond, r.fond) >= 0.8) warn('brief', `fond proche de « ${r.dossier} »`);
       if (r.archetype === b.archetype && JSON.stringify(r.sequence) === JSON.stringify(b.sequence)) warn('brief', `même archétype et même enchaînement que « ${r.dossier} »`);

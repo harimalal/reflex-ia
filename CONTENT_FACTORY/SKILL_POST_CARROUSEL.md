@@ -1,3 +1,4 @@
+# Processus : voir SKILL_CAROUSEL_FACTORY_V2.md. Ce fichier = référence technique du gabarit.
 # SKILL_POST_CARROUSEL.md — Fabrique carrousels (Instagram, LinkedIn PDF, Pinterest, TikTok photo)
 # Charger avec : SKILL_VOIX_REFLEXIA.md + SKILL_DIRECTION_ARTISTIQUE.md (brief créatif, à écrire AVANT les slides) + la fiche d'atomes (article) ou la fiche de test (démo).
 
@@ -15,7 +16,7 @@ Le script sort ✗ si un texte ou une image sort de la zone sûre (code de sorti
 ## Style « originaux » (2026-10-26, à privilégier)
 
 `"style": "originaux"` dans le JSON applique le design system des modèles de Hari (`carrousel/DESIGN_SYSTEM_ORIGINAUX.md`) : pas de surtitre, surligneur jaune (`"hl": "#FFD93B"`), fonds pastel dans l'ordre lavande, rose, menthe, bleu ciel, pêche, bleu, lavande-rose, fin bleu nuit, pastilles rondes, coches violettes, maquettes qui débordent du cadre. `"formats": ["instagram", "linkedin"]` limite le rendu au 4:5 (priorité actuelle de Hari).
-Types ajoutés : `duel` (couverture centrée : `title` avec `**Outil**` en trait de feutre, `title2` en violet, `tools`, `modes`, `pictos`), `compare` (deux colonnes à coches : `cols[{tool, points}]`), `profiles` (profil avec icône → outil, sur fond clair). Types ajoutés ensuite : `podium` (`items[{tool, score, d}]`, 1er au centre, 2e à gauche, 3e à droite), `list` (« autres outils » : `items[{n, tag, kind: gem|flag, points}]`), couverture à tuiles (`cover` + `tiles` + `mock`, maquette qui déborde à droite). Maquettes ajoutées : `make`, `n8n`, `lovable`. Exemple podium : `CONTENT/2026-10-01_app-builders-ia-lovable-bolt-replit-2026/`. Exemple : `CONTENT/2026-08-07_make-vs-n8n-automatisation-2026/`.
+Types ajoutés : `duel` (couverture centrée : `title` avec `**Outil**` en trait de feutre, `title2` en violet, `tools`, `modes`, `pictos`), `compare` (deux colonnes à coches : `cols[{tool, points}]`), `profiles` (profil avec icône → outil, sur fond clair). Types v2 : `stat` (`value`, `unit`, `context`), `avantapres` (`before`/`after` : `{t, points}`), `steps` (`items[{t, d}]`), `quote` (`items[{q, who}]`, avis réels sourcés uniquement), `hero` (`art` pleine page) ; clé `tone` par slide (lavande, rose, menthe, bleu, peche). Types ajoutés ensuite : `podium` (`items[{tool, score, d}]`, 1er au centre, 2e à gauche, 3e à droite), `list` (« autres outils » : `items[{n, tag, kind: gem|flag, points}]`), couverture à tuiles (`cover` + `tiles` + `mock`, maquette qui déborde à droite). Maquettes ajoutées : `make`, `n8n`, `lovable`. Exemple podium : `CONTENT/2026-10-01_app-builders-ia-lovable-bolt-replit-2026/`. Exemple : `CONTENT/2026-08-07_make-vs-n8n-automatisation-2026/`.
 
 ## Règles de design (retours de Hari, 2026-10-24)
 
