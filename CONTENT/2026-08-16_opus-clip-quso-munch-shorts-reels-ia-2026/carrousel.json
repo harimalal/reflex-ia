@@ -9,11 +9,11 @@
   "brief": {
     "angle": "Un outil de shorts IA ne remplace pas le montage, il en retire la plus grosse part : on l'achète pour gagner des heures, pas pour publier sans relire.",
     "archetype": "tutoriel",
-    "concept": "une pellicule de film découpée aux ciseaux en trois écrans de smartphone verticaux, en 3D douce",
+    "concept": "ordinateur et smartphone photoréalistes avec un éditeur de clips verticaux, qui débordent du cadre ; trois smartphones avec des shorts sous-titrés",
     "dominante": "#FFD93B",
     "fond": "tons par rôle : lavande pour la couverture, pêche pour le gain de temps et le coût, menthe pour la méthode, rose pour les pièges",
     "sequence": [
-      "hero",
+      "cover",
       "avantapres",
       "cards",
       "stat",
@@ -24,13 +24,13 @@
     "prompts": [
       {
         "role": "hero",
-        "fichier": "assets/hero.png",
-        "prompt": "gpt-image-2 via ElevenLabs : pellicule découpée en trois smartphones, 3D clay pastel, fond lavande, sans texte."
+        "fichier": "assets/hero-photo.png",
+        "prompt": "gpt-image-2 via ElevenLabs : ordinateur et smartphone photoréalistes, éditeur vidéo clair, fond lavande."
       },
       {
         "role": "flottant",
-        "fichier": "assets/credits.png",
-        "prompt": "gpt-image-2 via ElevenLabs : pile de pièces et smartphone, 3D clay pastel, fond pêche, sans texte."
+        "fichier": "assets/phones-photo.png",
+        "prompt": "gpt-image-2 via ElevenLabs : trois smartphones photoréalistes avec des shorts sous-titrés, fond pêche."
       }
     ]
   },
@@ -50,11 +50,16 @@
   },
   "slides": [
     {
-      "type": "hero",
+      "type": "cover",
       "tone": "lavande",
       "title": "Vos shorts par l'IA : **gagnez des heures,** pas votre relecture.",
       "sub": "Opus Clip, Quso ou Munch : ce que ces outils font vraiment, et pour qui.",
-      "art": "assets/hero.png"
+      "tiles": [
+        "Opus Clip",
+        "Quso",
+        "Munch"
+      ],
+      "art": "assets/hero-photo.png"
     },
     {
       "type": "avantapres",
@@ -76,7 +81,8 @@
           "70 à 80 % du montage en moins"
         ]
       },
-      "tip": "**Ma position :** ces outils retirent la plus grosse part du montage. Ils ne la suppriment pas."
+      "tip": "**Ma position :** ces outils retirent la plus grosse part du montage. Ils ne la suppriment pas.",
+      "art": "assets/phones-photo.png"
     },
     {
       "type": "cards",
@@ -106,8 +112,7 @@
       "title": "Le piège : **compter des crédits,** pas des clips.",
       "value": "10 à 25",
       "unit": "crédits pour un seul clip fini sur Quso",
-      "context": "Clip, sous-titres et recadrage se paient à part : les **75 crédits** gratuits donnent 3 à 7 clips, pas 75.",
-      "art": "assets/credits.png"
+      "context": "Clip, sous-titres et recadrage se paient à part : les **75 crédits** gratuits donnent 3 à 7 clips, pas 75."
     },
     {
       "type": "steps",

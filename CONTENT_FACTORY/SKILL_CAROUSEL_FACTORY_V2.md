@@ -47,6 +47,8 @@ Suites de départ (à adapter, jamais copier deux fois de suite) :
 
 ## Images générées (étape 5)
 
+**Style retenu par Hari (2026-10-26) : photoréaliste, pas de 3D « clay » basique ni d'illustration plate.** Appareils réels (ordinateur, smartphone) montrant une interface claire avec du contenu photo (personnes, paysages, produits), sur fond studio de la couleur de la slide, lumière douce, ombres réelles. En couverture : `cover` + `tiles` + `art` → les tuiles de logos sous le titre, l'image détourée en débord en bas à droite (comme les modèles de Hari). Modèle : gpt-image-2 via ElevenLabs (~185 crédits, ~0,037 $ l'image en 1280×720). Le texte visible dans les écrans générés est décoratif ; ne jamais y mettre un chiffre ou une marque d'outil réel.
+
 - Uniquement : objet d'accroche (`hero`), éléments flottants, fonds. **Jamais** de texte, chiffre, logo ou interface d'outil réel (une capture réelle de Hari passe en `"ui"`).
 - Gabarit de prompt : SKILL_DIRECTION_ARTISTIQUE.md §5 (bloc de style commun à tout le carrousel).
 - Coût : environ 0,05 $ (moyenne qualité) à 0,17 $ (hero haute qualité) par image ; 2 à 4 images par carrousel ; plafond `ART_BUDGET_USD` (25 $ par mois par défaut) suivi dans `carrousel/depenses-images.json`.

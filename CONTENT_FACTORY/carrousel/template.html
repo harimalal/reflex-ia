@@ -107,6 +107,14 @@ body[data-style="originaux"] .art.bleed { overflow: visible; }
 .tiles { position: absolute; left: 0; bottom: 0; width: 54%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; z-index: 2; }
 .tile { aspect-ratio: 1; background: #fff; border-radius: 26px; box-shadow: 0 10px 26px rgba(40,30,90,.09); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: calc(22px * var(--k)); text-align: center; line-height: 1.1; padding: 8px; }
 .tile .logo { width: 52%; height: auto; aspect-ratio: 1; box-shadow: none; border-radius: 22%; font-size: 30px; }
+.bleedimg { position: absolute !important; right: -70px; bottom: -30px; width: 86%; height: 50%; z-index: 0 !important; display: flex; align-items: flex-end; justify-content: flex-end; pointer-events: none; }
+.bleedimg img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.covtiles.photo { flex: none; }
+.slide:has(.covtiles.photo) .body { justify-content: flex-start; }
+.slide:has(.covtiles.photo) .bleedimg { height: 54%; width: 100%; }
+.covtiles.photo .tiles { position: static; width: 100%; grid-template-columns: repeat(3, 1fr); }
+.covtiles.photo .tile { aspect-ratio: auto; flex-direction: row; justify-content: flex-start; padding: 16px 20px; font-size: calc(26px * var(--k)); }
+.covtiles.photo .tile .logo { width: 56px; height: 56px; flex: none; }
 .covtiles .mockart { position: absolute; left: 34%; right: -40%; top: 0; bottom: 18%; }
 /* Podium : 2 à gauche, 1 au centre, 3 à droite ; cartes au-dessus des marches */
 .podium { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1.08fr 1fr; align-items: end; gap: 0; }
@@ -170,6 +178,8 @@ body[data-style="originaux"] .t-peche { background: linear-gradient(160deg, #fcf
 .qt p { font-size: calc(32px * var(--k)); line-height: 1.38; font-weight: 600; }
 .qt span { display: block; margin-top: 14px; font-size: calc(22px * var(--k)); color: #6a6b80; font-weight: 600; }
 .bigstat + .art { flex: 0 0 34%; min-height: 0; }
+.art.edge { margin: 0 calc(-1 * var(--mr)) calc(-1 * var(--mb)) calc(-1 * var(--mx)); }
+.art.edge img { border-radius: 0; box-shadow: none; max-width: 100%; max-height: 100%; }
 .slide.hero .art img { max-width: 112%; max-height: 112%; }
 
 .top { display: flex; justify-content: space-between; align-items: center; }
@@ -547,7 +557,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
     if (s.sub) b += '<p class="sub">' + rich(s.sub) + '</p>';
     b += '<div class="body">';
     if (s.type === 'cover' && s.tiles) {
-      b += '<div class="covtiles">' + (s.mock ? mock(s.mock).replace('art tilt mockart', 'art mockart bleed') : '') + '<div class="tiles">' + s.tiles.map(function (n) { return '<span class="tile">' + logo(n) + esc(n) + '</span>'; }).join('') + '</div></div>';
+      b += '<div class="covtiles' + (s.art ? ' photo' : '') + '">' + (s.mock ? mock(s.mock).replace('art tilt mockart', 'art mockart bleed') : '')  + '<div class="tiles">' + s.tiles.map(function (n) { return '<span class="tile">' + logo(n) + esc(n) + '</span>'; }).join('') + '</div></div>';
     } else if (s.type === 'cover') {
       if (s.mocks) b += mockStack(s.mocks); else if (s.art) b += image(s.art, 'plain');
       if (s.tools) b += '<div class="chips">' + s.tools.map(function (n) { return '<span class="chip">' + logo(n, 'sm') + esc(n) + '</span>'; }).join('') + '</div>';
@@ -563,6 +573,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
     } else if (s.type === 'avantapres') {
       var col = function (c, k) { return '<div class="col ' + k + '"><span class="hd">' + esc(c.t) + '</span><ul>' + c.points.map(function (p) { return '<li><span>' + rich(p) + '</span></li>'; }).join('') + '</ul></div>'; };
       b += '<div class="ba">' + col(s.before, 'b') + col(s.after, 'a') + '</div>';
+      if (s.art) b += image(s.art, 'plain');
     } else if (s.type === 'steps') {
       b += '<div class="steps">' + s.items.map(function (it, j) { return '<div class="stp"><span class="dot"><b>' + (j + 1) + '</b><i></i></span><div class="tx"><b>' + rich(it.t) + '</b><p>' + rich(it.d) + '</p></div></div>'; }).join('') + '</div>';
     } else if (s.type === 'quote') {
@@ -593,6 +604,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
       if (s.points) b += '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';
     }
     b += '</div>';
+    if (s.type === 'cover' && s.tiles && s.art) b += '<div class="bleedimg"><img src="' + s.art + '" alt=""></div>';
     if (s.warn) b += '<div class="warn"><div>' + rich(s.warn) + '</div></div>';
     if (s.tip) b += '<div class="tip"><div>' + rich(s.tip) + '</div></div>';
     if (s.type === 'final') b += '<div class="cta"><span class="doc">≡</span><div><b>' + esc(s.cta || 'Lire le comparatif complet') + '</b><span>reflexi-ai.com</span></div><span class="go">→</span></div>';
@@ -610,7 +622,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
     body.querySelectorAll('.art').forEach(function (a) { if (a.clientHeight < 300) bad = true; if (a.classList.contains('mockart') && !a.classList.contains('bleed') && a.clientHeight < a.clientWidth * 9 / 16 * 0.78) bad = true; /* une maquette garde au moins ~78 % de sa hauteur naturelle : lisible, pas une vignette */ });
     var sr = slide.getBoundingClientRect(), cs = getComputedStyle(slide);
     var minX = sr.left + parseFloat(cs.paddingLeft) - 2, maxX = sr.right - parseFloat(cs.paddingRight) + 2, maxY = sr.bottom - parseFloat(cs.paddingBottom) + 2;
-    slide.querySelectorAll(':scope > *:not(.deco)').forEach(function (e) { var r = e.getBoundingClientRect(); if (!r.width && !r.height) return; if (r.right > maxX || r.left < minX || r.bottom > maxY) bad = true; });
+    slide.querySelectorAll(':scope > *:not(.deco)').forEach(function (e) { var r = e.getBoundingClientRect(); if (!r.width && !r.height) return; if (e.classList.contains('bleedimg')) return; if (r.right > maxX || r.left < minX || r.bottom > maxY) bad = true; });
     return !bad;
   }
   function run() {
