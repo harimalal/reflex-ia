@@ -1,0 +1,190 @@
+{
+  "source": "src/content/blog/blog_2026-10-03_vapi-avis-prix-agent-vocal-ia-alternatives-2026.md",
+  "style": "originaux",
+  "hl": "#FFD93B",
+  "formats": [
+    "instagram",
+    "linkedin"
+  ],
+  "brief": {
+    "angle": "Vapi affiche 0,05 $ la minute, mais ce n'est que la part de l'assembleur : la facture réelle se mesure sur un relevé, pas sur la page tarifaire.",
+    "archetype": "cout-reel",
+    "concept": "un téléphone qui sonne à côté d'une pile de cinq couches de coût colorées, une par fournisseur",
+    "dominante": "#FFD93B",
+    "fond": "tons par rôle : bleu pour la couverture et le flux, rose pour le chiffre et les red flags, menthe pour la méthode, pêche pour l'exemple",
+    "sequence": [
+      "hero",
+      "stat",
+      "rows",
+      "steps",
+      "list",
+      "avantapres",
+      "final"
+    ],
+    "prompts": [
+      {
+        "role": "hero",
+        "fichier": "assets/hero.png",
+        "prompt": "Illustration SVG faite à la main : téléphone qui sonne, onde vocale, pile de cinq couches de coût colorées. Aucun texte."
+      }
+    ]
+  },
+  "tools": {
+    "Vapi": {
+      "short": "Va",
+      "color": "#0E7490"
+    },
+    "Make": {
+      "lh": "make",
+      "si": "make",
+      "short": "Mk",
+      "color": "#6D00CC"
+    },
+    "Retell": {
+      "short": "Re",
+      "color": "#111827"
+    },
+    "Bland": {
+      "short": "Bl",
+      "color": "#1f2937"
+    }
+  },
+  "slides": [
+    {
+      "type": "hero",
+      "tone": "bleu",
+      "title": "Vapi : **0,05 $ la minute,** vraiment ?",
+      "sub": "Ce qu'un agent vocal IA coûte vraiment, et comment le mesurer avant de vendre.",
+      "art": "assets/hero.png"
+    },
+    {
+      "type": "stat",
+      "tone": "rose",
+      "title": "Le prix affiché n'est **que le début.**",
+      "value": "0,33 $",
+      "unit": "la minute, coût complet au plus haut",
+      "context": "De **0,08 à 0,33 $** selon la pile, contre 0,05 $ affichés : Vapi n'est que l'assembleur."
+    },
+    {
+      "type": "rows",
+      "tone": "bleu",
+      "title": "Où va **chaque minute.**",
+      "sub": "Calculateur par défaut de Vapi, selon les comparatifs de 2026.",
+      "items": [
+        {
+          "n": "Vapi",
+          "ic": "cloud",
+          "d": "**0,05 $** : l'hébergement de l'appel."
+        },
+        {
+          "n": "Écoute",
+          "ic": "mic",
+          "d": "Environ **0,0095 $** (transcription Deepgram)."
+        },
+        {
+          "n": "Modèle",
+          "ic": "code",
+          "d": "**0,0077 à 0,0452 $** (OpenAI)."
+        },
+        {
+          "n": "Voix",
+          "ic": "users",
+          "d": "**0,0146 à 0,0238 $** (ElevenLabs)."
+        }
+      ],
+      "src": "Prix compilés des comparatifs de prix d'octobre 2026, pas mesurés par Reflex IA."
+    },
+    {
+      "type": "steps",
+      "tone": "menthe",
+      "title": "Ma position : **mesurez avant de vendre.**",
+      "items": [
+        {
+          "t": "Utilisez les 10 $ offerts",
+          "d": "Environ 60 minutes d'appels de test, sans rien payer."
+        },
+        {
+          "t": "Passez de vrais appels",
+          "d": "Avec votre script, votre accent, vos noms propres."
+        },
+        {
+          "t": "Lisez le relevé ligne par ligne",
+          "d": "Hébergement, transcription, modèle, voix, téléphonie."
+        },
+        {
+          "t": "Fixez votre prix sur ce relevé",
+          "d": "Jamais sur la page tarifaire."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "tone": "rose",
+      "title": "Les **red flags.**",
+      "items": [
+        {
+          "n": "Prix affiché",
+          "kind": "flag",
+          "tag": "Red flag",
+          "points": [
+            "Relevé souvent 3 à 6 fois plus élevé",
+            "Chaque brique facturée à part"
+          ]
+        },
+        {
+          "n": "Fournisseurs",
+          "kind": "flag",
+          "tag": "Red flag",
+          "points": [
+            "Huit tiers : huit pannes possibles",
+            "Huit calendriers de facturation"
+          ]
+        },
+        {
+          "n": "Avis G2",
+          "kind": "flag",
+          "tag": "À relativiser",
+          "points": [
+            "4,5/5, mais sur 1 à 2 avis",
+            "Support lent rapporté sur Trustpilot"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "avantapres",
+      "tone": "peche",
+      "title": "Vapi seul, ou **avec Make.**",
+      "sub": "Un assistant qui répond sans agir n'est qu'un répondeur coûteux.",
+      "before": {
+        "t": "Vapi seul",
+        "points": [
+          "Il répond",
+          "Il ne note rien",
+          "Vous rappelez ensuite"
+        ]
+      },
+      "after": {
+        "t": "Vapi + Make",
+        "points": [
+          "Il prend le rendez-vous",
+          "Il remplit le CRM",
+          "Il envoie le SMS"
+        ]
+      },
+      "tip": "**Le piège :** un seul appel Make pendant la conversation, sinon l'appelant entend un silence."
+    },
+    {
+      "type": "final",
+      "title": "En résumé : **le relevé, pas la page.**",
+      "points": [
+        "Profil technique, quelques dizaines d'appels : Vapi + Make.",
+        "Non technique : une solution gérée.",
+        "Gros volume : Retell ou Bland, après test.",
+        "Votre prix se fixe sur 100 vraies minutes."
+      ],
+      "cta": "Lire l'avis complet sur Vapi",
+      "src": "Position construite sur des sources compilées, pas testée par Reflex IA."
+    }
+  ]
+}
