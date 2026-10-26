@@ -55,6 +55,8 @@ Une accroche faite d'interfaces d'écran en perspective (le cas des deux premier
 - **Dominante** : une des cinq couleurs de la charte (jaune #FFD93B, bleu #5FB0FF, orange #FF9552, rose #FF6FB1, vert #2FD4A0). C'est aussi la couleur du stabilo (`hl` du JSON = `dominante`). On prend la première couleur qui n'a pas servi dans les 3 derniers carrousels du registre.
 - **Fond** : une phrase d'ambiance (lumière, matière, décor) : « halo chaud sur dégradé violet pâle, grain léger », « nuit bleutée, reflets froids », « papier crème, ombres longues ». Différent des 2 derniers.
 - Le violet #6C5CE7 reste l'accent commun, jamais la dominante.
+- **Thème de fond** : clé `theme` du JSON. Défaut (violet, rose, vert, bleu) ou `"chaud"` (pêche, sable, rose chaud, slide finale bordeaux). À choisir avec la dominante : orange et jaune vont avec `chaud`, bleu et vert avec le défaut.
+- **Sans générateur d'image** : le visuel d'accroche et les schémas peuvent être dessinés en SVG/HTML par Claude (reçu, pièces, jauge, grille de 144 points…), rendus en PNG transparent avec Playwright et passés en `"art"` (couverture) ou `"ui"` (zoom). Exemple : `CONTENT/2026-10-23_combien-coute-openclaw-prix-reel-alternatives-2026/assets/`. Plus plat qu'une image 3D générée ; aucun texte dans l'illustration sauf des graduations exactes.
 
 ## 5. Écrire les prompts d'image (`brief.prompts`)
 

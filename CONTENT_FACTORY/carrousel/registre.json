@@ -1,8 +1,67 @@
 {
   "note": "Un carrousel par entrée, du plus ancien au plus récent. Lu par scripts/content-qa.mjs (règle anti-répétition, voir SKILL_DIRECTION_ARTISTIQUE.md §6). Ajouter une entrée après chaque rendu.",
   "carrousels": [
-    { "dossier": "2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026", "date": "2026-10-23", "archetype": "classement", "concept": "schémas SVG des agents de code (ancien gabarit, à regénérer)", "dominante": null, "fond": "dégradé violet pâle", "sequence": [] },
-    { "dossier": "2026-09-24_descript-vs-riverside-podcastle-podcast-ia", "date": "2026-10-24", "archetype": "panorama", "concept": "trois fenêtres d'interface en perspective", "dominante": "#5FB0FF", "fond": "dégradé violet pâle", "sequence": ["cover", "rows", "zoom", "zoom", "zoom", "rows", "cards", "final"] },
-    { "dossier": "2026-09-18_bases-donnees-supabase-firebase-mongodb-2026", "date": "2026-10-24", "archetype": "classement", "concept": "trois fenêtres d'interface en perspective", "dominante": "#2FD4A0", "fond": "dégradé violet pâle", "sequence": ["cover", "criteria", "zoom", "zoom", "zoom", "rows", "cards", "final"] }
+    {
+      "dossier": "2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026",
+      "date": "2026-10-23",
+      "archetype": "classement",
+      "concept": "schémas SVG des agents de code (ancien gabarit, à regénérer)",
+      "dominante": null,
+      "fond": "dégradé violet pâle",
+      "sequence": []
+    },
+    {
+      "dossier": "2026-09-24_descript-vs-riverside-podcastle-podcast-ia",
+      "date": "2026-10-24",
+      "archetype": "panorama",
+      "concept": "trois fenêtres d'interface en perspective",
+      "dominante": "#5FB0FF",
+      "fond": "dégradé violet pâle",
+      "sequence": [
+        "cover",
+        "rows",
+        "zoom",
+        "zoom",
+        "zoom",
+        "rows",
+        "cards",
+        "final"
+      ]
+    },
+    {
+      "dossier": "2026-09-18_bases-donnees-supabase-firebase-mongodb-2026",
+      "date": "2026-10-24",
+      "archetype": "classement",
+      "concept": "trois fenêtres d'interface en perspective",
+      "dominante": "#2FD4A0",
+      "fond": "dégradé violet pâle",
+      "sequence": [
+        "cover",
+        "criteria",
+        "zoom",
+        "zoom",
+        "zoom",
+        "rows",
+        "cards",
+        "final"
+      ]
+    },
+    {
+      "dossier": "2026-10-23_combien-coute-openclaw-prix-reel-alternatives-2026",
+      "date": "2026-10-26",
+      "archetype": "cout-reel",
+      "concept": "reçu de caisse qui déborde, pile de pièces, jauge dans le rouge et battement de coeur",
+      "dominante": "#FF9552",
+      "fond": "tons chauds pêche et sable, halo orange derrière la couverture",
+      "sequence": [
+        "cover",
+        "rows",
+        "zoom",
+        "cards",
+        "rows",
+        "cards",
+        "final"
+      ]
+    }
   ]
 }

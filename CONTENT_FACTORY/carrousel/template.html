@@ -36,6 +36,18 @@ body { background: #ddd; font-family: var(--font); color: var(--ink); }
 .bg-dark .hl { background: color-mix(in srgb, var(--hlc) 94%, transparent); color: var(--ink); }
 .bg-dark > .deco { background: rgba(255,255,255,.05); }
 
+
+/* Thèmes de fond (clé "theme" du JSON, voir SKILL_DIRECTION_ARTISTIQUE.md §4) : défaut = violet/rose/vert/bleu ; "chaud" = pêche, sable, rose chaud */
+body[data-theme="chaud"] .bg-0 { background: linear-gradient(150deg, #ffe6d2 0%, #fff1e6 55%, #ffe3dc 100%); }
+body[data-theme="chaud"] .bg-1 { background: linear-gradient(150deg, #fff0d6 0%, #fff8ea 60%, #ffe9d9 100%); }
+body[data-theme="chaud"] .bg-2 { background: linear-gradient(150deg, #ffe3e0 0%, #fff0ee 60%, #ffeede 100%); }
+body[data-theme="chaud"] .bg-3 { background: linear-gradient(150deg, #ffeacc 0%, #fff5e6 60%, #ffe6e6 100%); }
+body[data-theme="chaud"] .bg-4 { background: linear-gradient(150deg, #ffe0d1 0%, #fff0e8 60%, #fff0d9 100%); }
+body[data-theme="chaud"] .bg-5 { background: linear-gradient(150deg, #fff1da 0%, #fff9ef 60%, #ffe8dc 100%); }
+body[data-theme="chaud"] .bg-6 { background: linear-gradient(150deg, #ffe4da 0%, #fff2ec 60%, #ffecd8 100%); }
+body[data-theme="chaud"] .bg-dark { background: radial-gradient(circle at 85% 8%, #5a2a2a 0%, #2b1517 56%); }
+body[data-theme="chaud"] { --purple: #6C5CE7; }
+
 .top { display: flex; justify-content: space-between; align-items: center; }
 .brand { background: #fff; border-radius: 14px; padding: 12px 20px; font-weight: 900; font-size: 26px; letter-spacing: .02em; color: var(--ink); box-shadow: 0 4px 16px rgba(20,20,60,.08); }
 .brand i { display: inline-block; width: 13px; height: 13px; border-radius: 50%; background: var(--red); margin: 0 4px 3px; }
@@ -131,6 +143,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
   var D = window.CAROUSEL; if (!D) return;
   /* Une seule couleur de surligneur pour tout le carrousel (D.hl, tirée au sort par le script au premier rendu) */
   if (D.hl) document.documentElement.style.setProperty('--hlc', D.hl);
+  if (D.theme) document.body.setAttribute('data-theme', D.theme);
   /* FORMATS : dimensions réelles de chaque réseau + zones sûres (px) et échelle du texte.
      TikTok : bandeau bas et colonne droite réservés à l'interface de l'app. */
   var FORMATS = {
@@ -171,6 +184,12 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
     if (!name || !ICONS[name]) return '';
     var c = PAL[(i || 0) % PAL.length];
     return '<span class="ic" style="background:' + c + '1f;color:' + c + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + '</svg></span>';
+  }
+  /* Pastille d'icône pour une ligne qui n'est pas un outil (clé "ic" d'un item de rows) */
+  function ricon(name, i) {
+    if (!ICONS[name]) return '';
+    var c = PAL[(i || 0) % PAL.length];
+    return '<span class="logo sm" style="background:' + c + '1f;color:' + c + ';box-shadow:none"><svg viewBox="0 0 24 24" width="62%" height="62%" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + '</svg></span>';
   }
   function image(src, cls) { return '<div class="art ' + (cls || '') + '"><img src="' + src + '" alt=""></div>'; }
 
@@ -327,7 +346,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
     if (s.sub) b += '<p class="sub">' + rich(s.sub) + '</p>';
     b += '<div class="body">';
     if (s.type === 'cover') {
-      if (s.mocks) b += mockStack(s.mocks); else if (s.art) b += image(s.art);
+      if (s.mocks) b += mockStack(s.mocks); else if (s.art) b += image(s.art, 'plain');
       if (s.tools) b += '<div class="chips">' + s.tools.map(function (n) { return '<span class="chip">' + logo(n, 'sm') + esc(n) + '</span>'; }).join('') + '</div>';
     } else if (s.type === 'cards' || s.type === 'criteria') {
       b += '<div class="cards ' + (s.items.length === 3 ? 'one' : '') + '">' + s.items.map(function (c, j) {
@@ -336,7 +355,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
       if (s.mock) b += mock(s.mock); else if (s.ui) b += image(s.ui, 'tilt');
       b += '<ul class="checks">' + s.points.map(function (p) { return '<li>' + rich(p) + '</li>'; }).join('') + '</ul>';
     } else if (s.type === 'rows') {
-      b += '<div class="rows">' + s.items.map(function (r) { return '<div class="row"><span class="l">' + logo(r.n, 'sm') + esc(r.n) + '</span><span class="r">' + rich(r.d) + '</span></div>'; }).join('') + '</div>';
+      b += '<div class="rows">' + s.items.map(function (r, j) { return '<div class="row"><span class="l">' + (r.ic ? ricon(r.ic, j) : logo(r.n, 'sm')) + esc(r.n) + '</span><span class="r">' + rich(r.d) + '</span></div>'; }).join('') + '</div>';
     } else if (s.type === 'final') {
       if (s.items) b += '<div class="rows">' + s.items.map(function (r) {
         return '<div class="row prof"><span class="p">' + esc(r.p) + '</span><span class="arrow">→</span><span class="tools">' + r.tools.map(function (n) { return '<span class="t">' + logo(n, 'sm') + esc(n) + '</span>'; }).join('') + '</span></div>'; }).join('') + '</div>';
@@ -365,7 +384,7 @@ h2 { font-size: calc(68px * var(--kt, var(--k))); }
   }
   function run() {
     document.querySelectorAll('.slide').forEach(function (slide, idx) {
-      var z = 1, cap = parseFloat(slide.dataset.cap);
+      var z = 1, cap = parseFloat(slide.dataset.cap) * Math.max(1, Math.sqrt(f.h / 1350)); /* formats plus hauts : le contenu peut grandir davantage */
       var apply = function () { slide.style.setProperty('--k', (f.k * z).toFixed(3)); slide.style.setProperty('--kt', (f.k * Math.min(z, 1.1)).toFixed(3)); scaleMocks(slide); };
       scaleMocks(slide);
       if (fits(slide)) {

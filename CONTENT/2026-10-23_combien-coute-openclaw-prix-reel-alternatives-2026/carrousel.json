@@ -1,0 +1,198 @@
+{
+  "source": "src/content/blog/blog_2026-10-23_combien-coute-openclaw-prix-reel-alternatives-2026.md",
+  "hl": "#FF9552",
+  "theme": "chaud",
+  "brief": {
+    "angle": "OpenClaw est gratuit, mais la facture dépend d'un réglage que presque personne ne touche : le heartbeat.",
+    "archetype": "cout-reel",
+    "concept": "reçu de caisse qui déborde, pile de pièces, jauge dans le rouge et battement de coeur",
+    "dominante": "#FF9552",
+    "fond": "tons chauds pêche et sable, halo orange derrière la couverture",
+    "sequence": [
+      "cover",
+      "rows",
+      "zoom",
+      "cards",
+      "rows",
+      "cards",
+      "final"
+    ],
+    "prompts": [
+      {
+        "role": "hero",
+        "fichier": "assets/hero.png",
+        "prompt": "Illustration SVG faite à la main (aucun générateur d'image) : reçu de caisse incliné avec une barre de total orange, pile de pièces dorées, jauge en zone rouge, carte de battement de coeur. Aucun texte."
+      },
+      {
+        "role": "flottant",
+        "fichier": "assets/heartbeat.png",
+        "prompt": "Diagramme fait à la main : 24 colonnes × 6 lignes = 144 réveils par jour, la nuit (00h à 06h) en bleu nuit. Seules les graduations d'heures sont du texte."
+      }
+    ]
+  },
+  "tools": {
+    "OpenClaw": {
+      "short": "OC",
+      "color": "#E5383B"
+    },
+    "Hermes Agent": {
+      "lh": "hermesagent",
+      "short": "He",
+      "color": "#6C5CE7"
+    },
+    "Manus": {
+      "lh": "manus",
+      "short": "Ma",
+      "color": "#14151f"
+    }
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Agents IA · coût réel",
+      "title": "OpenClaw est gratuit. **Votre facture, non.**",
+      "sub": "Même agent : 1 à 3 $ par mois, ou 200 à 260 $. Selon le modèle et un réglage.",
+      "art": "assets/hero.png",
+      "tools": [
+        "OpenClaw"
+      ]
+    },
+    {
+      "type": "rows",
+      "kicker": "Où va l'argent",
+      "title": "Le modèle, **pas le serveur.**",
+      "items": [
+        {
+          "n": "Logiciel",
+          "d": "**0 $** : licence MIT, le logiciel est gratuit.",
+          "ic": "code"
+        },
+        {
+          "n": "Serveur",
+          "d": "**4 à 25 $** par mois, 0 $ sur une machine qu'on a déjà.",
+          "ic": "cloud"
+        },
+        {
+          "n": "Modèle",
+          "d": "**Plus de 90 %** du total, selon un guide de coût.",
+          "ic": "coins"
+        }
+      ],
+      "src": "Chiffres compilés de guides de coût publics, pas mesurés sur notre installation."
+    },
+    {
+      "type": "zoom",
+      "kicker": "Le coupable",
+      "tool": "OpenClaw",
+      "title": "Le **heartbeat** : l'agent se réveille seul.",
+      "ui": "assets/heartbeat.png",
+      "points": [
+        "Toutes les 10 minutes, 144 réveils par jour",
+        "Chaque réveil renvoie tout son contexte au modèle",
+        "Même la nuit, même sans aucune demande"
+      ],
+      "warn": "Environ 100 000 tokens par réveil avec les réglages par défaut.",
+      "src": "144 = arithmétique (24 h × 6). Schéma fait à la main, pas une capture d'écran."
+    },
+    {
+      "type": "cards",
+      "kicker": "Les vrais red flags",
+      "title": "Ce qui fait **exploser** la note.",
+      "items": [
+        {
+          "ic": "coins",
+          "t": "Modèle premium, réglages par défaut",
+          "d": "200 à 260 $ par mois avec Claude Opus ou GPT-5.4 (une source)."
+        },
+        {
+          "ic": "shield",
+          "t": "Aucun plafond de dépense",
+          "d": "Une boucle de 900 appels a été signalée dans le tracker d'OpenClaw."
+        },
+        {
+          "ic": "warn",
+          "t": "Des skills malveillantes",
+          "d": "341 sur 2 857 auditées sur ClawHub, selon Koi Security."
+        },
+        {
+          "ic": "tag",
+          "t": "Un hébergement qui renchérit",
+          "d": "4 $ au départ, 10 à 12 $ au renouvellement."
+        }
+      ]
+    },
+    {
+      "type": "rows",
+      "kicker": "Le budget réel",
+      "title": "Combien ça **coûte vraiment.**",
+      "items": [
+        {
+          "n": "Modèle léger",
+          "d": "**1 à 3 $** par mois avec Gemini 2.5 Flash Lite.",
+          "ic": "bolt"
+        },
+        {
+          "n": "Usage léger",
+          "d": "**6 à 13 $** par mois : le budget visé.",
+          "ic": "clock"
+        },
+        {
+          "n": "Usage intensif",
+          "d": "**100 à 500 $** et plus par mois, soit 1 200 à 6 000 $ par an.",
+          "ic": "coins"
+        }
+      ],
+      "tip": "**Le réflexe :** fixez la limite de dépense chez le fournisseur d'API avant de brancher une messagerie.",
+      "src": "Estimations compilées de plusieurs guides, souvent publiés par des hébergeurs ou des vendeurs d'API."
+    },
+    {
+      "type": "cards",
+      "kicker": "La pépite",
+      "title": "Le contexte pèse plus que **le modèle.**",
+      "items": [
+        {
+          "ic": "loop",
+          "t": "isolatedSession",
+          "d": "Chaque réveil repart d'une session isolée, sans l'historique."
+        },
+        {
+          "ic": "bolt",
+          "t": "lightContext",
+          "d": "Le contexte envoyé au modèle est réduit au minimum."
+        },
+        {
+          "ic": "target",
+          "t": "Quelques milliers de tokens",
+          "d": "Un réveil passe de l'ordre de 100 000 tokens à quelques milliers."
+        }
+      ]
+    },
+    {
+      "type": "final",
+      "kicker": "Mon verdict",
+      "title": "Quel agent **selon votre profil ?**",
+      "items": [
+        {
+          "p": "À l'aise avec un terminal",
+          "tools": [
+            "OpenClaw"
+          ]
+        },
+        {
+          "p": "Zéro serveur à gérer",
+          "tools": [
+            "Manus"
+          ]
+        },
+        {
+          "p": "Facture qui monte : régler, puis tester",
+          "tools": [
+            "Hermes Agent"
+          ]
+        }
+      ],
+      "cta": "Lire le coût réel complet",
+      "src": "Position construite sur des sources compilées, pas testée par Reflex IA."
+    }
+  ]
+}

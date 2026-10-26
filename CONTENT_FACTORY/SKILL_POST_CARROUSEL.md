@@ -45,6 +45,8 @@ Plus de structure unique. L'enchaînement vient de l'archétype choisi dans `SKI
 
 Ne pas appliquer ce tableau par défaut : écrire d'abord le brief, puis les slides dans l'ordre de `brief.sequence`.
 
+Une ligne de `rows` peut porter `"ic": "coins"` pour une pastille d'icône quand ce n'est pas un outil (au lieu d'initiales).
+
 Autres types : `criteria` (cartes numérotées), `cards` à 2 ou 4 éléments (grille 2 colonnes).
 
 ## Interfaces des outils
