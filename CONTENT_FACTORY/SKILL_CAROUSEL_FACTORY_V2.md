@@ -1,4 +1,5 @@
 # SKILL_CAROUSEL_FACTORY_V2.md — Carrousels Reflex IA, bons du premier coup, jamais deux fois pareils
+# ⚠ Remplacé par SKILL_CAROUSEL_FACTORY_V3.md (2026-10-27) pour l'image et le rendu : slides entières générées, contrôle visuel, logos réels. Garder ce V2 pour la fiche de faits, la position et le registre.
 # Fusion (2026-10-26) du skill de Hari « REFLEX·IA Carousel Factory v1.1 » et du système Claude Code de ce repo.
 # Exécuté dans Claude Code. Remplace la partie « processus » de SKILL_POST_CARROUSEL.md (qui reste la référence technique du gabarit).
 

@@ -1,0 +1,43 @@
+# Journal des carrousels « slides entières IA » (méthode V3)
+
+Un bloc par carrousel. Méthode : `../SKILL_CAROUSEL_FACTORY_V3.md` · étude des modèles : `ETUDE_MODELES_IMAGE.md` · références : `references/`. Coûts en crédits ElevenLabs et en € (0,0002 €/crédit), régénérations comprises. Total d'octobre : `depenses-images.json`.
+Colonne « Modèle » : tous en `gpt-image-2.5-sunburst` 4:5 1K qualité haute (255,84 crédits la slide), sauf mention.
+
+| # | Date | Carrousel | Article source (reflex-ia.com/blog/…) | Slides | Générations | Crédits | € | Flow ElevenLabs |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 26/10 | Shorts IA (Opus Clip, Quso, Munch) | `opus-clip-quso-munch-shorts-reels-ia-2026` | 8 | 7 sunburst + 2 `gpt-image-2` (+ essais HTML) | ≈ 6 279–6 930 | 1,26 | 2wfG9d11sXg6a7K10EM5, N71S0hm7Ig7tBVklfXSQ |
+| 2 | 26/10 | Avatars IA vidéo (HeyGen, Synthesia, Colossyan) | `avatars-ia-video-entreprise-2026` | 11 | 12 | 3 070 | 0,61 | Exy6kIZznHBwnmy78VcT |
+| 3 | 26/10 | Outils GEO (Peec AI, Semrush, Ahrefs) | `outils-geo-peec-ai-semrush-ahrefs-visibilite-ia-2026` | 10 | 10 | 2 558 | 0,51 | kETYNZcKqkYjcdE2GxGI |
+| 4 | 26/10 | Agents IA autonomes (OpenClaw, Hermes, Manus) — v1 puis v2 (workflows et interfaces, sans ordinateur ni plante) | `agents-ia-autonomes-openclaw-hermes-manus-2026` | 11 | 22 | 5 628 | 1,13 | IjBTk2AtUi6RmPc9KEww |
+| 5 | 27/10 | Agents de code (Claude Code, Codex, Devin) — angle « déléguer le code, garder l'idée », 5 slides refaites | `agents-code-ia-autonomes-claude-code-codex-devin-2026` | 11 | 16 | 4 093 | 0,82 | uwhJdUYozXG6aPhM8Nqg |
+| 6 | 27/10 | Pubs IA (AdMakeAI, AdCreative.ai, Predis.ai) | `creative-pub-ia-admakeai-adcreative-predis-2026` | 11 | 12 | 3 070 | 0,61 | wi06rXhZv3UQAGLWJNq0 (slides), 3oWhhWKp4usqIgWStHT7 (logos) |
+| | | **Total** | | **62** | **≈ 79** | **≈ 24 700** | **4,94** | |
+
+Dossiers : `CONTENT/<date>_<slug>/carrousel-ia/` (PNG 1080×1350 dans `instagram/`, PDF dans `linkedin/`, `README.md`). Les anciens carrousels HTML du registre (Make vs n8n, podcast, bases de données, OpenClaw coût, app builders, Cursor, Vapi) restent dans `CONTENT/<dossier>/carrousel/`.
+
+## Détail par carrousel
+
+### 1 · Shorts IA — 26/10
+Premier essai de la méthode : 4 images argile refusées → images photoréalistes HTML refusées → slides entières `gpt-image-2` (2 slides, 0,195 € pièce) → `sunburst`. Slide 5 régénérée (faux chiffres d'analytics, texte anglais). Logos d'Opus Clip, Quso, Munch : imitations génériques (aucune source). 55 % des crédits partis dans les essais. Leçon : choisir `sunburst` et la slide entière dès le départ.
+
+### 2 · Avatars IA vidéo — 26/10
+8 slides puis 4 nouvelles (couverture, critères, HeyGen, red flags) sur demande ; renumérotation n/8 → n/11. Logos HeyGen (48 px, doux), Synthesia, Colossyan (256 px) collés par chroma-key (premier usage de la technique). Perte : l'ancienne couverture (0,05 €).
+
+### 3 · Outils GEO — 26/10
+10 slides sans régénération. Logos Peec AI, Semrush, Ahrefs, Otterly.AI (180–256 px). Restent décoratifs : logos ChatGPT / Perplexity / Google de la slide 2.
+
+### 4 · Agents IA autonomes — 26/10
+v1 jugée trop chargée en ordinateurs et plantes, critères pas assez expliqués. v2 : 11 slides régénérées avec la clause « no laptops, no plants, no mugs, no notebooks, no desk objects », workflows 3D en verre, 4 critères en encarts. À vérifier : logos Hermes, Claude Code, Codex, Gemini CLI (slide 9) et Slack / Notion / Drive (slides 2 et 8) dessinés par le modèle.
+
+### 5 · Agents de code — 27/10
+Angle jugé « pas concret pour tous » (le ticket) → « déléguer le code, garder la main sur l'idée et la conception ». Slides 1, 2, 4, 6, 9 refaites (couverture avec ordinateur à interface réelle, trois workflows verticaux automatisation / assistant / agent, classement avec icônes d'outils, interface Claude Code + limites, pépite OpenHands en 3 étapes). Anciennes versions dans `carrousel-ia/ancienne-version/`. Icônes Claude, OpenAI, Devin, OpenHands, Jules ; GitHub (32 px, doux) pour Copilot.
+
+### 6 · Pubs IA — 27/10
+Dernier carrousel de la série, 8 logos réels collés (Creatopy, Omneky, Canva, PicsArt, QuickAds, AdMakeAI, AdCreative.ai, Predis.ai). Couverture régénérée : « AdCreative,ai » ; le « 39 » au 9 inversé repeint en local. Prompts conservés dans `prompts.md`, plan des logos dans `plan-logos.json`, assemblage reproductible avec `scripts/carousel-compose.py` (sortie identique au pixel). Pourcentages 92 / 78 / 61 et « 76 » des maquettes (slides 3 et 7) illustratifs. Scores /20 éditoriaux, outils non testés par Reflex IA.
+
+## À faire / ouvert
+
+- Remplacer `reflexi-ai.com` par `reflex-ia.com` dans CLAUDE.md, le skill V2 et 14 fichiers texte (posts LinkedIn / X, atomes) — en attente de l'accord de Hari.
+- Refaire GEO, Avatars, Shorts dans le style le plus récent (workflows et interfaces, sans ordinateur partout).
+- Tester `flux-3-image` 2K sur une couverture (résolution native).
+- Posts LinkedIn / X des carrousels 2 à 6.

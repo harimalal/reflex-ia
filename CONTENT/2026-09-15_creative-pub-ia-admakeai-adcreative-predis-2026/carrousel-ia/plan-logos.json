@@ -1,0 +1,14 @@
+{
+  "slides": 11,
+  "groups": {
+    "1": [{"order": "x", "logos": ["admakeai", "adcreative", "predis"]}],
+    "5": [
+      {"order": "x", "ymax": 560, "logos": ["adcreative", "admakeai", "predis"]},
+      {"order": "y", "ymin": 560, "logos": ["creatopy", "omneky", "canva", "picsart", "quickads"]}
+    ],
+    "6": [{"order": "x", "logos": ["admakeai"]}],
+    "7": [{"order": "x", "logos": ["adcreative", "predis"]}],
+    "8": [{"order": "x", "logos": ["omneky"]}],
+    "9": [{"order": "y", "logos": ["quickads", "creatopy", "picsart", "canva"]}]
+  }
+}
