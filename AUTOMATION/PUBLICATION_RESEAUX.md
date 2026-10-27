@@ -12,9 +12,9 @@ Base Notion : **Publications réseaux Reflex IA** (sous « Reflex IA — Base É
 Brouillon · À valider · Modifs demandées · Validé · Programmé · Erreur de publication · Publié
 
 ## État au 27/10/2026 (rien ne publie encore)
-- Hôte `api.notion.com` refusé par le réseau de l'environnement Claude : impossible de téléverser les images dans Notion (à autoriser dans les paramètres de l'environnement). Le dépôt est privé, donc pas d'URL publique pour les images.
-- Aucun connecteur LinkedIn ni Instagram : la publication demande un canal à choisir (outil de programmation avec API, Make ou n8n, ou API directes). Tant qu'il n'est pas branché, le scan quotidien ne peut que lire les statuts et préparer.
-- Première ligne : carrousel pubs IA, au statut Brouillon (textes écrits par Claude, à relire).
+- Téléversement vers Notion opérationnel (hôte `api.notion.com` autorisé) : `notion-create-file-upload`, puis `curl -F file=@… -H "authorization: Bearer …"` sur l'URL renvoyée, puis `notion-update-page` avec `{"type":"file_upload","file_upload":{"id":…}}` dans les propriétés Visuels et PDF LinkedIn. Les jetons expirent en 10 minutes.
+- Première ligne : carrousel pubs IA, 11 slides et PDF joints, statut **À valider** (textes écrits par Claude, à relire).
+- Aucun connecteur LinkedIn ni Instagram : la publication demande un canal à choisir (outil de programmation avec API, Make ou n8n, ou API directes). Tant qu'il n'est pas branché, le scan ne peut que lire les statuts et préparer. Le dépôt est privé : pas d'URL publique pour les images.
 
 ## Règles
 Validation humaine avant toute publication ; aucun chiffre hors de la fiche de faits ; mention « scores éditoriaux, outils non testés » conservée ; clés d'API dans les secrets de l'environnement, jamais dans le dépôt.
