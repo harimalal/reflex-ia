@@ -7,7 +7,10 @@ Pour chaque slide brute (832×1040, générée par sunburst) :
   3. y colle le vrai logo (fond blanc arrondi + logo à 80 % du côté) ;
 puis exporte les PNG et le PDF LinkedIn.
 
-Usage : python3 scripts/carousel-compose.py <dossier_brut> <dossier_carrousel-ia> <plan.json>
+Usage : python3 scripts/carousel-compose.py <dossier_brut> <dossier_carrousel-ia> <plan.json> [dossier_2k]
+  [dossier_2k] optionnel : versions 2160×2700 des mêmes slides (s01.png…, agrandies avec Real-ESRGAN, voir le skill V3).
+  Les carrés magenta sont détectés sur le brut ; les logos sont collés à l'échelle 2K ; la sortie instagram/ (1080×1350)
+  est réduite depuis le 2K, hires/ (JPEG 2160×2700) et le PDF LinkedIn sont en 2K.
   <dossier_brut>   s01.png … sNN.png (sorties brutes, après contrôle visuel)
   <dossier_carrousel-ia>  contient logos/<nom>.png ; reçoit instagram/ et linkedin/
   plan.json : {"slides": N, "groups": {"1": [{"order": "x", "logos": ["a","b","c"]}], ...}}
@@ -45,10 +48,13 @@ def assign(boxes, groups):
     return items
 
 
-def main(raw, out, plan_path):
+def main(raw, out, plan_path, hires=None):
     plan = json.load(open(plan_path))
+    big = OUT_W * 2 if hires else OUT_W
+    big_h = OUT_H * 2 if hires else OUT_H
+    fb = big / RAW_W
     n_slides = plan["slides"]
-    for d in ("instagram", "linkedin"):
+    for d in ("instagram", "linkedin") + (("hires",) if hires else ()):
         __import__("os").makedirs(f"{out}/{d}", exist_ok=True)
     for n in range(1, n_slides + 1):
         src = f"{raw}/s{n:02d}.png"
@@ -57,25 +63,33 @@ def main(raw, out, plan_path):
         reste = len(magenta_boxes(src)) - len(items) if groups else len(magenta_boxes(src))
         if reste:
             print(f"⚠ slide {n} : {reste} carré(s) magenta sans logo")
-        im = Image.open(src).convert("RGB").resize((OUT_W, OUT_H), Image.LANCZOS)
-        im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
+        if hires:
+            im = Image.open(f"{hires}/s{n:02d}.png").convert("RGB")
+            assert im.size == (big, big_h), f"{hires}/s{n:02d}.png doit faire {big}×{big_h}"
+        else:
+            im = Image.open(src).convert("RGB").resize((OUT_W, OUT_H), Image.LANCZOS)
+            im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
         d = ImageDraw.Draw(im)
         for (x, y, w, h), name in items:
-            x0, y0, x1, y1 = [int(round(v * F)) for v in (x - 3, y - 3, x + w + 3, y + h + 3)]
+            x0, y0, x1, y1 = [int(round(v * fb)) for v in (x - 3, y - 3, x + w + 3, y + h + 3)]
             W, H = x1 - x0, y1 - y0
             d.rounded_rectangle((x0, y0, x1, y1), radius=int(min(W, H) * .22), fill=(255, 255, 255))
             lg = Image.open(f"{out}/logos/{name}.png").convert("RGBA")
             s = int(min(W, H) * .80)
             lg = lg.resize((s, s), Image.LANCZOS)
             im.paste(lg, (x0 + (W - s) // 2, y0 + (H - s) // 2), lg)
+        if hires:
+            im.save(f"{out}/hires/slide-{n:02d}.jpg", quality=92, optimize=True)
+            im = im.resize((OUT_W, OUT_H), Image.LANCZOS)
         im.save(f"{out}/instagram/slide-{n:02d}.png")
         print(f"slide {n:02d} ✓ {len(items)} logo(s)")
-    pages = [Image.open(f"{out}/instagram/slide-{n:02d}.png").convert("RGB") for n in range(1, n_slides + 1)]
-    pages[0].save(f"{out}/linkedin/carrousel-linkedin.pdf", save_all=True, append_images=pages[1:], resolution=100)
+    src_dir, ext = (f"{out}/hires", "jpg") if hires else (f"{out}/instagram", "png")
+    pages = [Image.open(f"{src_dir}/slide-{n:02d}.{ext}").convert("RGB") for n in range(1, n_slides + 1)]
+    pages[0].save(f"{out}/linkedin/carrousel-linkedin.pdf", save_all=True, append_images=pages[1:], resolution=200 if hires else 100)
     print(f"PDF ✓ {n_slides} pages")
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 4:
+    if len(sys.argv) not in (4, 5):
         sys.exit(__doc__)
     main(*sys.argv[1:])

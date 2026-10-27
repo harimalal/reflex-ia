@@ -6,3 +6,7 @@ Illustration adaptée au message : 1 fenêtre de générateur de pubs · 2 workf
 Logos collés par chroma-key (favicons des sites, 180-256 px) : AdMakeAI (48 px seulement, un peu doux), AdCreative.ai, Predis.ai, Creatopy, Omneky, Canva, AdMaker by PicsArt, QuickAds.
 À savoir : scores /20 éditoriaux (outils non testés par Reflex IA) ; les pourcentages 92 / 78 / 61 et le « 76 » des maquettes d'interface (slides 3 et 7) sont illustratifs, pas des mesures.
 Flows ElevenLabs : wi06rXhZv3UQAGLWJNq0 (slides), 3oWhhWKp4usqIgWStHT7 (logos).
+
+## Version 2K (27/10)
+Slides brutes agrandies en 2160×2700 avec Real-ESRGAN (gratuit, `scripts/carousel-upscale.py`), logos recollés à l'échelle 2K (`scripts/carousel-compose.py … <dossier_2k>`) : `hires/slide-NN.jpg` (JPEG q92) et `linkedin/carrousel-linkedin-2k.pdf`. Les PNG 1080×1350 et le PDF d'origine sont inchangés. Aucune génération supplémentaire (0 crédit).
+Essai de refaire un texte en HTML (slide 10) : même résolution que l'image, seul gain = texte exact ; non retenu en routine.

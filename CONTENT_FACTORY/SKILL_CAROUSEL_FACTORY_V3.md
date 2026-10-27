@@ -32,6 +32,7 @@ Ce qui reste verrouillé : aucune donnée inventée (tout vient de l'article), p
 | 4 | Storyboard : 8 à 11 slides, texte exact en français (25 mots max par slide), un message par slide | dans `atomes.md` / README | un chiffre absent de `atomes.md` |
 | 5 | Générer : 1 flow, 1 nœud par slide, `gpt-image-2.5-sunburst`, 4:5, 1K, qualité haute, `generations_count: 1` | `carrousel-ia/prompts.md` (prompts envoyés) | — |
 | 6 | **Contrôle visuel de chaque slide brute** (checklist ci-dessous) ; régénérer ou corriger localement | — | une faute de texte, un chiffre faux, un logo déformé |
+| 6 bis | **Option 2K** : agrandir les slides contrôlées avec Real-ESRGAN (gratuit, ≈ 130 s la slide sur CPU) : `scripts/carousel-upscale.py` | `hires/`, PDF 2K | — |
 | 7 | Logos : favicons → carrés magenta → `scripts/carousel-compose.py` | `logos/*.png`, `plan-logos.json`, `instagram/`, `linkedin/` | un carré magenta resté nu |
 | 8 | README, dépenses, registre, journal | `README.md`, `depenses-images.json`, `registre.json`, `LOG_CARROUSELS_IA.md`, `AUTOMATION/production_log.md` | — |
 | 9 | Commit en français, push, envoi des 11 PNG + PDF à Hari (message court : coût et points à vérifier seulement) | — | — |
@@ -128,7 +129,7 @@ Réponse à une faute :
 
 Carrousel de 11 slides sans perte : 2 814 crédits ≈ 0,56 €. Compter **toutes** les générations (régénérations comprises) dans `CONTENT_FACTORY/carrousel/depenses-images.json` (clé `AAAA-MM`, en €) et dans `LOG_CARROUSELS_IA.md`. Étude détaillée des modèles : `CONTENT_FACTORY/carrousel/ETUDE_MODELES_IMAGE.md`.
 
-Limites connues : sortie 832×1040 agrandie (petits textes un peu moins nets qu'un 2K natif) ; texte jamais garanti à 100 % à la génération (d'où l'étape 6) ; logos de 48 px doux.
+Limites connues : sortie 832×1040 (petits textes flous au zoom ; l'option 2K gratuite de l'étape 6 bis les rend nets sans régénérer, test du 27/10 sur le carrousel pubs IA) ; texte jamais garanti à 100 % à la génération (d'où l'étape 6) ; logos de 48 px doux.
 
 ## Livrables et message final
 
