@@ -332,3 +332,5 @@ deux skills et CLAUDE.md.
 - 2026-10-27 — Carrousel agents de code IA (compare_2026-10-02, reflex-ia.com/blog/agents-code-ia-autonomes-claude-code-codex-devin-2026/) refait en slides entières IA (sunburst) avec illustration adaptée au message (terminal, workflow, podium, courbes, jauges, camembert, frise, architecture, tableau) : 11 slides + PDF dans `carrousel-ia/`, 2 814 crédits (≈ 0,56 €), logos des sites collés. Dépenses d'images d'octobre : ≈ 4,07 €.
 
 - 2026-10-27 — Carrousel agents de code : révision sur retour de Hari (angle « déléguer le code, garder l'idée »), 5 slides refaites (1, 2, 4, 6, 9) : 1 279 crédits (≈ 0,26 €), icônes d'outils collées par chroma-key. Dépenses d'images d'octobre : ≈ 4,33 €.
+
+- 2026-10-27 — Carrousel pubs IA (reflex-ia.com/blog/creative-pub-ia-admakeai-adcreative-predis-2026/) : 11 slides entières IA (sunburst) + PDF dans `CONTENT/2026-09-15_creative-pub-ia-admakeai-adcreative-predis-2026/carrousel-ia/`, 12 générations = 3 070 crédits (≈ 0,61 €), logos des sites collés. Dépenses d'images d'octobre : ≈ 4,94 €.
