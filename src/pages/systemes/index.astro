@@ -1,18 +1,18 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import SystemDiagram from '../../components/SystemDiagram.astro';
+import Vitrine from '../../components/Vitrine.astro';
 import CartDrawer from '../../components/CartDrawer.astro';
-import { systemes, pack, categories, euro, totalSepare } from '../../data/systemes';
+import { systemes, pack, euro, totalSepare, reassurance } from '../../data/systemes';
+import { chargerVitrine } from '../../data/vitrine';
 import '../../styles/systemes.css';
 
 const canonicalUrl = new URL('/systemes', Astro.site).toString();
-const nbRessources = (s: (typeof systemes)[number]) => s.livrables.length + 2;
-const economie = totalSepare - pack.prix;
+const { blog, compare } = await chargerVitrine();
 ---
 
 <BaseLayout
   title="AI Factory : les systèmes IA qui produisent Reflex IA, en kit"
-  description="Blog Factory, Comparatif Factory, Content Factory, Carousel Factory, Vidéo Factory : les systèmes Claude Code de Reflex IA, documentés en vidéo, en slides et en fichiers."
+  description="Blog Factory, Comparatif Factory, Content Factory, Carousel Factory, Vidéo Factory : les systèmes Claude Code de Reflex IA, prêts à l'emploi."
   canonical={canonicalUrl}
   activeNav="systemes"
 >
@@ -28,156 +28,54 @@ const economie = totalSepare - pack.prix;
   </div>
 
   <main>
-    <section class="sy-hero">
+    <section class="sy-hero sy-hero-slim">
       <div class="sy-wrap">
         <p class="sy-kicker">AI Factory · par Reflex IA</p>
         <h1>132 articles publiés par des systèmes IA. <em>Prends l'usine.</em></h1>
-        <p class="sy-lead">
-          Blog, comparatifs, posts, carrousels, vidéos : chaque système qui produit Reflex IA est documenté en vidéo, en slides et en fichiers réels. Tu les branches à Claude Code, tu lances le premier run.
-        </p>
-        <div class="sy-hero-cta">
-          <a class="sy-add sy-add-lg" href="#catalogue">Voir les systèmes</a>
-          <button type="button" class="sy-ghost-btn" data-add={pack.slug} data-label={`Pack complet · ${euro(pack.prix)}`}>Pack complet · {euro(pack.prix)}</button>
-        </div>
-        <div class="sy-stats sy-stats-hero">
-          <div class="sy-stat"><strong>132</strong><span>articles et comparatifs en ligne</span></div>
-          <div class="sy-stat"><strong>3 / jour</strong><span>publications lancées en cron</span></div>
-          <div class="sy-stat"><strong>62</strong><span>slides de carrousel générées et contrôlées</span></div>
-          <div class="sy-stat"><strong>43</strong><span>comparatifs sources produits</span></div>
-        </div>
-        <p class="sy-fine">Chiffres relevés dans le dépôt Reflex IA le 29/10/2026. Ils comptent de la production, pas du trafic ni des revenus.</p>
+        <p class="sy-lead">Les systèmes Claude Code qui produisent Reflex IA, prêts à l'emploi. Clique sur un système pour tout voir.</p>
       </div>
     </section>
 
-    <section class="sy-sec sy-sec-tight">
-      <div class="sy-wrap">
-        <p class="sy-kicker">La chaîne</p>
-        <h2 class="sy-h2">Un contenu, <em>plusieurs formats.</em></h2>
-        <div class="sy-chain">
-          {categories.map((c, i) => (
-            <>
-              <div class="sy-chain-step">
-                <b>{String(i + 1).padStart(2, '0')}</b>
-                <h3>{c.titre}</h3>
-                <p>{c.sous}</p>
-                <div class="sy-chain-dots">
-                  {systemes.filter((s) => s.categorie === c.id).map((s) => <span style={`--c:${s.couleur}`}>{s.nom}</span>)}
-                </div>
+    <section class="sy-wrap sy-squares">
+      <div class="sq-grid">
+        {systemes.map((s) => (
+          <article class="sq" style={`--c:${s.couleur}`}>
+            <div class="sq-visual">
+              <Vitrine motif={s.motif} couleur={s.couleur} blog={blog} compare={compare} />
+              {s.statut === 'bientot' && <span class="sy-badge sq-badge">Bientôt</span>}
+            </div>
+            <div class="sq-info">
+              <h3><a class="sq-link" href={`/systemes/${s.slug}`}>{s.nom}</a></h3>
+              <div class="sq-flow"><span>{s.entree}</span><i></i><span class="is-out">{s.sortie}</span></div>
+              <div class="sq-row">
+                <span class="sq-price">{euro(s.prix)}</span>
+                <button type="button" class="sq-add" data-add={s.slug} data-label={s.statut === 'bientot' ? 'Précommander' : 'Ajouter'}>{s.statut === 'bientot' ? 'Précommander' : 'Ajouter'}</button>
               </div>
-              {i < categories.length - 1 && <div class="sy-chain-arrow" aria-hidden="true">&rarr;</div>}
-            </>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <section id="catalogue" class="sy-wrap sy-catalogue">
-      {categories.map((c) => {
-        const liste = systemes.filter((s) => s.categorie === c.id);
-        return (
-          <div class="sy-cat">
-            <div class="sy-cat-head">
-              <h2>{c.titre}</h2>
-              <p>{c.sous}</p>
             </div>
-            <div class={`sy-grid${liste.length === 2 ? ' is-2' : ''}`}>
-              {liste.map((s) => (
-                <article class="sy-card" style={`--c:${s.couleur}`}>
-                  <div class="sy-card-art">
-                    <SystemDiagram couleur={s.couleur} entree={s.entree} sortie={s.sortie} etapes={s.etapes.length} motif={s.motif} titre={`Schéma du système ${s.nom}`} />
-                  </div>
-                  <div class="sy-card-body">
-                    <div class="sy-tagrow">
-                      <span class="sy-tag">{s.tag}</span>
-                      {s.statut === 'bientot' && <span class="sy-badge">Bientôt</span>}
-                    </div>
-                    <h3><a class="sy-card-link" href={`/systemes/${s.slug}`}>{s.nom}</a></h3>
-                    <p>{s.accroche}</p>
-                    <ul class="sy-points">
-                      {s.points.map((p) => <li>{p}</li>)}
-                    </ul>
-                    <p class="sy-res">{nbRessources(s)} ressources : vidéo, slides, tutoriel et fichiers</p>
-                    <div class="sy-card-foot">
-                      <span class="sy-price">{euro(s.prix)}</span>
-                      <button type="button" class="sy-add" data-add={s.slug} data-label={s.statut === 'bientot' ? 'Précommander' : 'Ajouter au panier'}>{s.statut === 'bientot' ? 'Précommander' : 'Ajouter au panier'}</button>
-                    </div>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        );
-      })}
+          </article>
+        ))}
 
-      <article class="sy-pack" style={`--c:${pack.couleur}`}>
-        <div>
-          <span class="sy-tag">{pack.tag}</span>
-          <h3><a class="sy-card-link" href={`/systemes/${pack.slug}`}>{pack.nom}</a></h3>
-          <p>{pack.promesse}</p>
-          <ul class="sy-pack-list">
-            {systemes.map((s) => <li><i style={`background:${s.couleur}`}></i>{s.nom}</li>)}
-          </ul>
-          <div class="sy-card-foot" style="gap:18px; justify-content:flex-start; flex-wrap:wrap">
-            <span class="sy-price">{euro(pack.prix)}<s>{euro(totalSepare)}</s></span>
-            <button type="button" class="sy-add" data-add={pack.slug} data-label="Ajouter le pack">Ajouter le pack</button>
-          </div>
-          <p class="sy-pack-save">{economie} € d'économie par rapport aux systèmes achetés séparément.</p>
-        </div>
-        <div class="sy-pack-art">
-          <SystemDiagram couleur="#E84393" entree="Ton positionnement" sortie="Ton usine" etapes={systemes.length} motif="pack" titre="Schéma de l'usine complète" />
-        </div>
-      </article>
-    </section>
-
-    <section class="sy-sec">
-      <div class="sy-wrap">
-        <p class="sy-kicker">Dans chaque pack</p>
-        <h2 class="sy-h2">Quatre choses, <em>pas un PDF.</em></h2>
-        <div class="sy-how sy-how-4">
-          <div><b>01</b><h3>Une vidéo courte</h3><p>Le système qui tourne, du premier ordre au livrable.</p></div>
-          <div><b>02</b><h3>Des slides pas à pas</h3><p>Une slide par étape : ce qu'elle fait, ce qu'elle produit.</p></div>
-          <div><b>03</b><h3>Le tutoriel de lancement</h3><p>Trois étapes, les phrases exactes à donner à Claude Code.</p></div>
-          <div><b>04</b><h3>Les fichiers réels</h3><p>Les skills, scripts et prompts que j'utilise, avec leurs règles.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sy-sec">
-      <div class="sy-wrap">
-        <p class="sy-kicker">Ou en accès continu (hypothèse)</p>
-        <h2 class="sy-h2">Une école : <em>du gratuit, et 49 € par mois pour tout.</em></h2>
-        <p class="sy-lead">Plutôt qu'acheter chaque système, tu rejoins une communauté. Les systèmes bougent avec Claude Code : l'abonnement te donne les mises à jour au fil de l'eau.</p>
-        <div class="sy-two">
-          <div class="sy-box">
-            <h3>Gratuit</h3>
-            <ul class="sy-plain">
-              <li>La vidéo courte de chaque système</li>
-              <li>Les slides pas à pas</li>
-              <li>Les articles du site</li>
-            </ul>
-          </div>
-          <div class="sy-box is-yes">
-            <h3>Membre · 49 € / mois</h3>
+        <article class="sq sq-pack" style={`--c:${pack.couleur}`}>
+          <div class="sq-pack-body">
+            <span class="sq-pack-tag">Pack complet</span>
+            <h3><a class="sq-link" href={`/systemes/${pack.slug}`}>{pack.nom}</a></h3>
             <ul>
-              <li>Les fichiers réels de tous les systèmes</li>
-              <li>Les mises à jour quand ils changent</li>
-              <li>Tes questions, avec réponse de ma part</li>
-              <li>Les nouveaux systèmes dès leur sortie</li>
+              {systemes.map((s) => <li><i style={`background:${s.couleur}`}></i>{s.nom}</li>)}
             </ul>
           </div>
-        </div>
-        <p class="sy-fine">Systèmes achetés séparément : {euro(totalSepare)}. L'abonnement les égale en {Math.ceil(totalSepare / 49)} mois, et l'accès continue ensuite. Proposition à trancher : l'école ne remplace pas la boutique, elle la complète.</p>
+          <div class="sq-info">
+            <div class="sq-row">
+              <span class="sq-price">{euro(pack.prix)}<s>{euro(totalSepare)}</s></span>
+              <button type="button" class="sq-add" data-add={pack.slug} data-label="Ajouter">Ajouter</button>
+            </div>
+          </div>
+        </article>
       </div>
-    </section>
 
-    <section class="sy-sec">
-      <div class="sy-wrap">
-        <p class="sy-kicker">Pourquoi te fier à ces systèmes</p>
-        <h2 class="sy-h2">La preuve, c'est <em>ce site.</em></h2>
-        <p class="sy-lead">
-          Reflex IA est produit avec ces systèmes. Les fichiers que tu achètes sont ceux que j'utilise, avec les règles ajoutées après chaque erreur. Ce qui n'est pas encore éprouvé, comme la Vidéo Factory, est marqué « Bientôt » et ne se vend pas comme prêt.
-        </p>
-      </div>
+      <ul class="sy-trust">
+        {reassurance.map((r) => <li>{r}</li>)}
+      </ul>
+      <p class="sy-fine" style="text-align:center">Chiffres relevés dans le dépôt Reflex IA le 29/10/2026 : de la production, pas du trafic ni des revenus. Articles, slides et posts des aperçus : ceux du site.</p>
     </section>
   </main>
 

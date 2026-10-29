@@ -23,6 +23,9 @@ export interface Systeme {
   motif: Motif;
   statut?: 'bientot';
   lancer: Lancer[];
+  titreVente: string;
+  douleurs: string[];
+  bonus: { nom: string; detail: string }[];
   nom: string;
   tag: string;
   accroche: string;
@@ -47,6 +50,13 @@ export interface Systeme {
 export const systemes: Systeme[] = [
   {
     slug: 'blog-factory',
+    titreVente: "Des articles de 5 000 mots, sourcés et audités, sans partir d'une page blanche.",
+    douleurs: ["Tu passes des heures à chercher quoi écrire, puis où trouver des chiffres fiables.", "Tes textes sonnent IA et tu n'oses pas les publier tels quels.", "Tu publies, puis tu découvres un lien mort ou une donnée approximative."],
+    bonus: [
+      { nom: "Le CSV de sujets (modèle)", detail: "Le tableau qui alimente le cron : sujets, statuts, ordre de passage." },
+      { nom: "Les 4 schémas de synthèse", detail: "Architecture, pipeline, avant/après, valeur : les SVG utilisés dans les articles." },
+      { nom: "L'audit SEO complet", detail: "Le rapport de référence du site, avec ses constats et ses corrections." },
+    ],
     categorie: 'produire',
     motif: 'article',
     nom: 'Blog Factory',
@@ -119,6 +129,13 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'comparatif-factory',
+    titreVente: "Des comparatifs notés critère par critère, que personne d'autre n'a copiés.",
+    douleurs: ["Tes comparatifs recopient les mêmes listes que tous les autres.", "Tu n'as pas de méthode pour noter honnêtement, sans te laisser guider par l'affiliation.", "Tu republies deux fois le même sujet et tes pages se cannibalisent."],
+    bonus: [
+      { nom: "3 comparatifs HTML complets", detail: "Des exemples prêts à ouvrir, pour voir le résultat final avant ton premier run." },
+      { nom: "Le programme de catégories", detail: "La liste des catégories à traiter, avec leur statut." },
+      { nom: "La liste d'exclusions et sa logique", detail: "Les sujets qu'on écarte, et pourquoi." },
+    ],
     categorie: 'produire',
     motif: 'tableau',
     nom: 'Comparatif Factory',
@@ -190,6 +207,13 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'content-factory',
+    titreVente: "Des posts tirés d'un vrai test, avec un contrôle qui refuse les chiffres inventés.",
+    douleurs: ["Tu publies un lien et personne ne clique.", "Tes posts gonflent un chiffre pour accrocher, et tu le regrettes après.", "Ta voix change d'un post à l'autre."],
+    bonus: [
+      { nom: "La bibliothèque d'accroches", detail: "Les accroches, appels à l'action et formulations signature, classés." },
+      { nom: "Le protocole d'analyse des posts qui marchent", detail: "La méthode pour étudier un créateur et en tirer des règles." },
+      { nom: "8 dossiers de posts réels", detail: "Les posts LinkedIn et X de huit contenus, pour voir ce que le système sort." },
+    ],
     categorie: 'diffuser',
     motif: 'post',
     nom: 'Content Factory',
@@ -260,6 +284,13 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'carousel-factory',
+    titreVente: "Des carrousels qui ressemblent à du design, pour environ 0,56 € les 11 slides.",
+    douleurs: ["Les carrousels en gabarit se ressemblent tous.", "Les images IA écrivent des mots faux dans tes slides.", "Les logos sortent déformés ou génériques."],
+    bonus: [
+      { nom: "21 visuels de référence", detail: "Les rendus que le processus vise, à donner au modèle comme cible." },
+      { nom: "L'étude des modèles d'image", detail: "Ce qui a été comparé avant de choisir le modèle, avec les coûts." },
+      { nom: "Le journal des 6 carrousels", detail: "Prompts, crédits dépensés et corrections, carrousel par carrousel." },
+    ],
     categorie: 'diffuser',
     motif: 'carrousel',
     nom: 'Carousel Factory',
@@ -331,6 +362,13 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'video-factory',
+    titreVente: "Chaque test, aussi en vidéo courte, voix off et sous-titres compris.",
+    douleurs: ["Faire une vidéo prend plus de temps que le contenu qu'elle illustre.", "Tu as des démos à raconter et pas de temps pour les monter.", "Tes posts sont écrits, tes vidéos n'existent pas."],
+    bonus: [
+      { nom: "Ta mise à jour à la sortie", detail: "Tu reçois le kit final sans repayer." },
+      { nom: "Le tarif de précommande, garanti", detail: "Le prix reste celui d'aujourd'hui, même s'il monte à la sortie." },
+      { nom: "Les premières vidéos produites", detail: "Dès qu'elles existent, tu les vois avant tout le monde." },
+    ],
     categorie: 'diffuser',
     motif: 'video',
     statut: 'bientot',
@@ -347,7 +385,7 @@ export const systemes: Systeme[] = [
       { titre: 'Compose, sous-titre, exporte', texte: 'Animation en HTML, sous-titres, puis export en 9:16 et 16:9.' },
     ],
     entree: 'Une fiche de test',
-    sortie: 'Vidéo + sous-titres',
+    sortie: 'Vidéo courte',
     points: ['Voix off ElevenLabs, sous-titres inclus', 'Formats vertical et horizontal', 'Branché sur la Content Factory'],
     etapes: [
       { titre: 'Le script', texte: 'Depuis la fiche de test ou la fiche d\'atomes : une démo, son « mais », un verdict. 25 à 45 secondes, un seul message.', livre: 'script.md' },
@@ -378,6 +416,13 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'agent-reflexia',
+    titreVente: "Un agent de contenu avec une identité et une méthode, pas une page blanche.",
+    douleurs: ["Ton agent répond bien, mais n'a ni identité ni méthode.", "Tu repars de zéro à chaque session.", "Tu ne sais pas quels skills écrire en premier."],
+    bonus: [
+      { nom: "La fiche de position (modèle)", detail: "Pour écrire ta thèse avant de produire quoi que ce soit." },
+      { nom: "Le plan de la Content Factory", detail: "Les décisions de cible, de voix et de positionnement, avec leur raisonnement." },
+      { nom: "L'analyse de voix", detail: "Ce qui fait la voix de Reflex IA, trait par trait." },
+    ],
     categorie: 'faire-tourner',
     motif: 'agent',
     nom: 'Agent REFLEX\'IA',
@@ -448,6 +493,13 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'pilote-automatique',
+    titreVente: "Un site qui publie tout seul, et un build qui refuse ce qui est cassé.",
+    douleurs: ["Tu dois penser à publier chaque jour.", "Un cron qui plante publie un site cassé.", "Tu ne sais plus ce qui a été produit hier."],
+    bonus: [
+      { nom: "Retour d'expérience : indexation SEO", detail: "L'incident d'indexation, ce qui l'a causé et la règle ajoutée." },
+      { nom: "Retour d'expérience : titres et navigation", detail: "L'audit des titres et de la navigation, avec les corrections." },
+      { nom: "Le flux de publication réseaux", detail: "Statuts, base de suivi et scan des contenus validés." },
+    ],
     categorie: 'faire-tourner',
     motif: 'horloge',
     nom: 'Pilote automatique',
@@ -518,6 +570,13 @@ export const systemes: Systeme[] = [
 
 export const pack: Systeme = {
   slug: 'usine-complete',
+    titreVente: "Toute l'usine de Reflex IA, dans l'ordre où je la monterais.",
+    douleurs: [],
+    bonus: [
+      { nom: "Les bonus de chaque système", detail: "Tous les bonus des pages individuelles, inclus." },
+      { nom: "L'ordre de montage commenté", detail: "Quoi installer d'abord, quoi attendre, quoi ne pas toucher." },
+      { nom: "Les mises à jour", detail: "Chaque évolution des systèmes, sans repayer." },
+    ],
   categorie: 'pack',
   motif: 'pack',
   nom: 'L\'usine complète',
@@ -559,3 +618,17 @@ export const parSlug = (slug: string): Systeme | undefined => tous.find((s) => s
 export const euro = (n: number): string => `${n} €`;
 
 export const totalSepare = systemes.reduce((t, s) => t + s.prix, 0);
+
+export const garantie = {
+  titre: 'Garantie 14 jours',
+  texte: 'Si le kit ne démarre pas chez toi après avoir suivi le tutoriel, tu m\'écris et je te rembourse.',
+};
+
+export const reassurance = ['Paiement unique', 'Garantie 14 jours', 'Mises à jour incluses', 'Prêt à l\'emploi'];
+
+export const faqCommune = [
+  { q: 'Quel niveau technique faut-il ?', r: 'Savoir copier des fichiers dans un dossier et ouvrir Claude Code. Le tutoriel te donne les phrases exactes à lui dire.' },
+  { q: 'Je reçois quoi, et comment ?', r: 'Après le paiement, un e-mail avec le lien de téléchargement : les fichiers, la vidéo et les slides. Rien à installer en plus que Claude Code.' },
+  { q: 'Et si ça ne marche pas chez moi ?', r: 'Tu es couvert par la garantie 14 jours : tu m\'écris, je te rembourse.' },
+  { q: 'Les mises à jour sont incluses ?', r: 'Oui. Quand un système change, tu reçois la nouvelle version sans repayer.' },
+];

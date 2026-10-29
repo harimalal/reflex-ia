@@ -1,8 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SystemDiagram from '../../components/SystemDiagram.astro';
+import Vitrine from '../../components/Vitrine.astro';
 import CartDrawer from '../../components/CartDrawer.astro';
-import { tous, systemes, pack, parSlug, euro, totalSepare } from '../../data/systemes';
+import { tous, systemes, pack, parSlug, euro, totalSepare, garantie, reassurance, faqCommune } from '../../data/systemes';
+import { chargerVitrine, carrousels } from '../../data/vitrine';
 import '../../styles/systemes.css';
 
 export function getStaticPaths() {
@@ -12,24 +14,27 @@ export function getStaticPaths() {
 const { slug } = Astro.params;
 const s = parSlug(slug as string)!;
 const estPack = s.slug === pack.slug;
-const autres = systemes.filter((x) => x.slug !== s.slug);
+const bientot = s.statut === 'bientot';
+const autres = tous.filter((x) => x.slug !== s.slug);
 const canonicalUrl = new URL(`/systemes/${s.slug}`, Astro.site).toString();
 const nbEtapes = estPack ? systemes.length : s.etapes.length;
-const bientot = s.statut === 'bientot';
+const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Ajouter au panier';
+const { blog, compare } = await chargerVitrine();
 const ordre = ['agent-reflexia', 'blog-factory', 'comparatif-factory', 'content-factory', 'carousel-factory', 'video-factory', 'pilote-automatique'];
 const montage = [...systemes].sort((a, b) => ordre.indexOf(a.slug) - ordre.indexOf(b.slug));
-const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Ajouter au panier';
+const nbBonus = estPack ? systemes.reduce((t, x) => t + x.bonus.length, 0) : s.bonus.length;
+const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les règles à force d\'erreurs'];
 ---
 
 <BaseLayout
-  title={`${s.nom} : ${s.accroche}`}
+  title={`${s.nom} : ${s.titreVente}`}
   description={s.promesse}
   canonical={canonicalUrl}
   activeNav="systemes"
 >
   <meta slot="head" name="robots" content="noindex, nofollow" />
 
-  <div class="sy-proto"><strong>Maquette.</strong> Prix, vidéos et paiement simulés.</div>
+  <div class="sy-proto"><strong>Maquette.</strong> Prix, vidéos, garantie et paiement simulés.</div>
 
   <div class="sy-bar">
     <div class="sy-bar-in">
@@ -39,24 +44,40 @@ const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Aj
   </div>
 
   <main style={`--c:${s.couleur}`}>
+    <!-- 1. Accroche -->
     <div class="sy-wrap">
       <section class="sy-prod">
         <div>
-          <div class="sy-tagrow"><span class="sy-tag">{s.tag}</span>{bientot && <span class="sy-badge">Bientôt</span>}</div>
-          <h1>{s.accroche}</h1>
+          <div class="sy-tagrow"><span class="sy-tag">{s.tag}</span>{bientot && <span class="sy-badge">Bientôt</span>}<span class="sy-badge sy-badge-ok">Prêt à l'emploi</span></div>
+          <h1>{s.titreVente}</h1>
           <p class="sy-lead">{s.promesse}</p>
+          <ul class="sy-hero-points">
+            {s.points.map((p) => <li>{p}</li>)}
+            <li>{nbBonus} bonus offerts</li>
+          </ul>
           <div class="sy-buy">
             <span class="sy-price">{euro(s.prix)}{estPack && <small>au lieu de {euro(totalSepare)}</small>}</span>
             <button type="button" class="sy-add" data-add={s.slug} data-label={labelAjout}>{labelAjout}</button>
-            {!estPack && <a class="sy-ghost" href="#demo">Voir la démo</a>}
           </div>
-          <p class="sy-note">{bientot ? 'Précommande : aucun fichier avant la sortie, voir « Ce que ça ne fait pas ».' : 'Paiement unique. Fichiers téléchargeables, vidéo, slides et tutoriel inclus.'}</p>
+          <ul class="sy-trust sy-trust-left">
+            {reassurance.map((r) => <li>{r}</li>)}
+          </ul>
         </div>
         <div class="sy-prod-art">
-          <SystemDiagram couleur={estPack ? '#E84393' : s.couleur} entree={s.entree} sortie={s.sortie} etapes={nbEtapes} motif={s.motif} titre={`Schéma du système ${s.nom}`} />
+          {estPack
+            ? <SystemDiagram couleur="#E84393" entree={s.entree} sortie={s.sortie} etapes={nbEtapes} motif="pack" titre={`Schéma de ${s.nom}`} />
+            : <Vitrine motif={s.motif} couleur={s.couleur} blog={blog} compare={compare} grand />}
         </div>
       </section>
     </div>
+
+    {s.preuves.length > 0 && (
+      <section class="sy-strip">
+        <div class="sy-wrap sy-strip-in">
+          {s.preuves.map((p) => <div><strong>{p.valeur}</strong><span>{p.label}</span></div>)}
+        </div>
+      </section>
+    )}
 
     {estPack ? (
       <section class="sy-sec">
@@ -69,27 +90,39 @@ const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Aj
                 <summary>
                   <span class="sy-res-n">{String(i + 1).padStart(2, '0')}</span>
                   <span class="sy-res-name">{x.nom}{x.statut === 'bientot' && <em class="sy-badge">Bientôt</em>}</span>
-                  <span class="sy-res-count">{x.livrables.length + 2} ressources</span>
+                  <span class="sy-res-count">{x.livrables.length + 2} ressources + {x.bonus.length} bonus</span>
                 </summary>
                 <p class="sy-res-acc">{x.accroche} <a class="sy-ghost" href={`/systemes/${x.slug}`} style="font-size:13px; margin-left:6px">Voir la page</a></p>
                 <ul>
                   <li><b>Vidéo courte</b><span>Le système qui tourne, de bout en bout.</span></li>
                   <li><b>Slides pas à pas</b><span>{x.etapes.length} étapes expliquées.</span></li>
                   {x.livrables.map((l) => <li><b>{l.nom}</b><span>{l.detail}</span></li>)}
+                  {x.bonus.map((b) => <li class="is-bonus"><b>Bonus · {b.nom}</b><span>{b.detail}</span></li>)}
                 </ul>
               </details>
             ))}
           </div>
-          <p class="sy-fine">Ordre conseillé : l'agent donne le cadre, la Blog Factory et la Comparatif Factory produisent, la Content Factory, la Carousel Factory et la Vidéo Factory diffusent, le pilote automatique les fait tourner seuls.</p>
         </div>
       </section>
     ) : (
       <>
+        <!-- 2. Problème -->
+        <section class="sy-sec">
+          <div class="sy-wrap">
+            <p class="sy-kicker">Tu te reconnais ?</p>
+            <h2 class="sy-h2">Ce qui te fait perdre du temps, <em>avant même de produire.</em></h2>
+            <div class="sy-pains">
+              {s.douleurs.map((d) => <div class="sy-pain"><span>×</span><p>{d}</p></div>)}
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Solution + démo -->
         <section class="sy-sec" id="demo">
           <div class="sy-wrap">
-            <p class="sy-kicker">La démo</p>
-            <h2 class="sy-h2">Le système en vidéo, <em>puis étape par étape.</em></h2>
-            <p class="sy-lead">Une vidéo courte pour voir le résultat tourner. Les slides à côté détaillent chaque étape et ce qu'elle produit.</p>
+            <p class="sy-kicker">La solution</p>
+            <h2 class="sy-h2">{s.nom} : <em>le système, déjà monté.</em></h2>
+            <p class="sy-lead">Une vidéo courte pour le voir tourner. Les slides à côté détaillent chaque étape et ce qu'elle produit.</p>
 
             <div class="sy-demo">
               <div>
@@ -105,6 +138,7 @@ const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Aj
                   )}
                 </div>
                 <p class="sy-tape">{s.video ? 'Vidéo de démonstration.' : 'Emplacement de la vidéo, à enregistrer.'}</p>
+                <div class="sy-schema"><SystemDiagram couleur={s.couleur} entree={s.entree} sortie={s.sortie} etapes={nbEtapes} motif={s.motif} titre={`Schéma du système ${s.nom}`} /></div>
               </div>
 
               <div class="sy-slides" data-slides>
@@ -132,6 +166,59 @@ const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Aj
           </div>
         </section>
 
+        <!-- 4. Exemples de ce qu'il produit -->
+        {(s.motif === 'carrousel') && (
+          <section class="sy-sec">
+            <div class="sy-wrap">
+              <p class="sy-kicker">Ce que ça produit</p>
+              <h2 class="sy-h2">Des slides entières, <em>générées puis contrôlées.</em></h2>
+              <div class="sy-gallery">
+                {[...carrousels.code.slice(0, 3), ...carrousels.pubs.slice(0, 3), ...carrousels.auto.slice(0, 3)].map((src) => <img src={src} alt="Slide de carrousel Reflex IA" loading="lazy" />)}
+              </div>
+              <p class="sy-fine">Slides réelles de trois carrousels publiés par Reflex IA.</p>
+            </div>
+          </section>
+        )}
+        {(s.motif === 'article' || s.motif === 'tableau') && (
+          <section class="sy-sec">
+            <div class="sy-wrap">
+              <p class="sy-kicker">Ce que ça produit</p>
+              <h2 class="sy-h2">{s.motif === 'article' ? 'Des articles' : 'Des comparatifs'} <em>déjà en ligne sur reflex-ia.com.</em></h2>
+              <div class="sy-examples">
+                {(s.motif === 'article' ? blog : compare).map((a) => (
+                  <div class="sy-ex" style={`--a:${a.accent}`}><i></i><small>{a.kicker}</small><b>{a.titre}</b><span>{a.lecture}</span></div>
+                ))}
+              </div>
+              <p class="sy-fine">Les derniers publiés avec ce système.</p>
+            </div>
+          </section>
+        )}
+
+        <!-- 5. Prêt à l'emploi -->
+        <section class="sy-sec sy-ready" id="tutoriel">
+          <div class="sy-wrap">
+            <p class="sy-kicker">Prêt à l'emploi</p>
+            <h2 class="sy-h2">Tu copies, tu ouvres Claude Code, <em>tu lances.</em></h2>
+            <div class="sy-not">
+              {pasAFaire.map((x) => <span><s>{x}</s></span>)}
+              <b>C'est déjà fait.</b>
+            </div>
+            <ol class="sy-tuto">
+              {s.lancer.map((l, i) => (
+                <li>
+                  <span class="sy-tuto-n">{i + 1}</span>
+                  <div>
+                    <h3>{l.titre}</h3>
+                    <p>{l.texte}</p>
+                    {l.cmd && <pre class="sy-cmd"><code>{l.cmd}</code></pre>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <!-- 6. Ce que tu reçois -->
         <section class="sy-sec">
           <div class="sy-wrap">
             <p class="sy-kicker">{bientot ? 'Ce que contiendra le kit' : 'Ce que tu reçois'}</p>
@@ -143,73 +230,35 @@ const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Aj
             <p class="sy-fine">Il te faut : {s.prerequis.join(' · ')}.</p>
           </div>
         </section>
-
-        {s.preuves.length > 0 && (
-        <section class="sy-sec">
-          <div class="sy-wrap">
-            <p class="sy-kicker">Ce qu'il a déjà produit</p>
-            <h2 class="sy-h2">Utilisé sur Reflex IA, <em>pas monté pour la vitrine.</em></h2>
-            <div class="sy-stats">
-              {s.preuves.map((p) => <div class="sy-stat"><strong>{p.valeur}</strong><span>{p.label}</span></div>)}
-            </div>
-            <p class="sy-fine">Chiffres relevés dans le dépôt Reflex IA le 29/10/2026. Ils mesurent de la production, pas du trafic ni des revenus.</p>
-          </div>
-        </section>
-        )}
-
-        <section class="sy-sec">
-          <div class="sy-wrap">
-            <p class="sy-kicker">Pour qui</p>
-            <h2 class="sy-h2">{s.nom} <em>est fait pour toi si…</em></h2>
-            <div class="sy-two">
-              <div class="sy-box is-yes"><h3>C'est pour toi</h3><ul>{s.pourQui.map((x) => <li>{x}</li>)}</ul></div>
-              <div class="sy-box is-no"><h3>Ce n'est pas pour toi</h3><ul>{s.pasPourQui.map((x) => <li>{x}</li>)}</ul></div>
-            </div>
-            <div class="sy-limits">
-              <h3>Ce que ça ne fait pas</h3>
-              <ul>{s.limites.map((x) => <li>{x}</li>)}</ul>
-            </div>
-          </div>
-        </section>
-
-        <section class="sy-sec">
-          <div class="sy-wrap">
-            <p class="sy-kicker">Questions</p>
-            <h2 class="sy-h2">Avant d'acheter</h2>
-            <div class="sy-faq">
-              {s.faq.map((f) => <details><summary>{f.q}</summary><p>{f.r}</p></details>)}
-            </div>
-          </div>
-        </section>
       </>
     )}
 
-    <section class="sy-sec" id="tutoriel">
+    <!-- 7. Bonus -->
+    <section class="sy-sec">
       <div class="sy-wrap">
-        <p class="sy-kicker">Le tutoriel</p>
-        <h2 class="sy-h2">{estPack ? 'Monte l\'usine' : `Lance ${s.nom}`} <em>en trois étapes.</em></h2>
-        <ol class="sy-tuto">
-          {s.lancer.map((l, i) => (
-            <li>
-              <span class="sy-tuto-n">{i + 1}</span>
-              <div>
-                <h3>{l.titre}</h3>
-                <p>{l.texte}</p>
-                {l.cmd && <pre class="sy-cmd"><code>{l.cmd}</code></pre>}
-              </div>
-            </li>
+        <p class="sy-kicker">Offerts avec {estPack ? 'le pack' : s.nom}</p>
+        <h2 class="sy-h2">{estPack ? 'Les bonus de chaque système, ' : `${s.bonus.length} bonus `}<em>inclus.</em></h2>
+        <div class="sy-bonus">
+          {(estPack ? s.bonus : s.bonus).map((b, i) => (
+            <div class="sy-bonus-card">
+              <span class="sy-bonus-tag">Bonus {i + 1}</span>
+              <h3>{b.nom}</h3>
+              <p>{b.detail}</p>
+              <span class="sy-bonus-free">Offert</span>
+            </div>
           ))}
-        </ol>
+        </div>
       </div>
     </section>
 
-    <section class="sy-sec">
+    <!-- 8. Garantie -->
+    <section class="sy-sec sy-sec-tight">
       <div class="sy-wrap">
-        <div class="sy-final">
-          <h2>{estPack ? 'Toute la chaîne, en un seul achat.' : `Monter ${s.nom} chez toi.`}</h2>
-          <p class="sy-lead" style="margin: 0 auto">{estPack ? `${euro(pack.prix)} au lieu de ${euro(totalSepare)} pour tous les systèmes séparés.` : `${euro(s.prix)}, paiement unique.`}</p>
-          <div class="sy-buy">
-            <button type="button" class="sy-add" data-add={s.slug} data-label={labelAjout}>{labelAjout}</button>
+        <div class="sy-guarantee">
+          <div class="sy-seal"><b>14</b><span>jours</span></div>
+          <div>
+            <h3>{garantie.titre}</h3>
+            <p>{garantie.texte}</p>
           </div>
         </div>
       </div>
@@ -218,27 +267,69 @@ const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Aj
     {!estPack && (
       <section class="sy-sec">
         <div class="sy-wrap">
-          <p class="sy-kicker">Les autres systèmes</p>
-          <h2 class="sy-h2">Ils s'enchaînent.</h2>
-          <div class="sy-others">
-            {autres.map((x) => (
-              <div class="sy-mini" style={`--c:${x.couleur}`}>
-                <span class="sy-tag">{x.tag}</span>
-                <b>{x.nom}</b>
-                <span>{euro(x.prix)}</span>
-                <a href={`/systemes/${x.slug}`} aria-label={`Voir ${x.nom}`}></a>
-              </div>
-            ))}
-            <div class="sy-mini" style={`--c:${pack.couleur}`}>
-              <span class="sy-tag">{pack.tag}</span>
-              <b>{pack.nom}</b>
-              <span>{euro(pack.prix)} le pack complet</span>
-              <a href={`/systemes/${pack.slug}`} aria-label={`Voir ${pack.nom}`}></a>
-            </div>
+          <p class="sy-kicker">Pour qui</p>
+          <h2 class="sy-h2">{s.nom} <em>est fait pour toi si…</em></h2>
+          <div class="sy-two">
+            <div class="sy-box is-yes"><h3>C'est pour toi</h3><ul>{s.pourQui.map((x) => <li>{x}</li>)}</ul></div>
+            <div class="sy-box is-no"><h3>Ce n'est pas pour toi</h3><ul>{s.pasPourQui.map((x) => <li>{x}</li>)}</ul></div>
           </div>
+          <div class="sy-limits">
+            <h3>Ce que ça ne fait pas</h3>
+            <ul>{s.limites.map((x) => <li>{x}</li>)}</ul>
+          </div>
+          <p class="sy-fine">Ces limites sont écrites ici parce qu'un acheteur qui les connaît avant est un acheteur qui ne demande pas de remboursement après.</p>
         </div>
       </section>
     )}
+
+    <!-- 9. FAQ -->
+    <section class="sy-sec">
+      <div class="sy-wrap">
+        <p class="sy-kicker">Questions</p>
+        <h2 class="sy-h2">Avant d'acheter</h2>
+        <div class="sy-faq">
+          {[...s.faq, ...faqCommune].map((f) => <details><summary>{f.q}</summary><p>{f.r}</p></details>)}
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Appel final -->
+    <section class="sy-sec">
+      <div class="sy-wrap">
+        <div class="sy-final">
+          <h2>{estPack ? 'Toute la chaîne, en un seul achat.' : s.titreVente}</h2>
+          <ul class="sy-stack">
+            <li><span>{s.nom}{estPack ? ' : tous les systèmes' : ''}</span><em>inclus</em></li>
+            <li><span>Vidéo courte, slides et tutoriel de lancement</span><em>inclus</em></li>
+            <li><span>{nbBonus} bonus</span><em>offerts</em></li>
+            <li><span>Mises à jour</span><em>incluses</em></li>
+            <li><span>{garantie.titre}</span><em>incluse</em></li>
+          </ul>
+          <p class="sy-final-price">{euro(s.prix)}{estPack && <s>{euro(totalSepare)}</s>}</p>
+          <p class="sy-note">Paiement unique.</p>
+          <div class="sy-buy">
+            <button type="button" class="sy-add sy-add-lg" data-add={s.slug} data-label={labelAjout}>{labelAjout}</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sy-sec">
+      <div class="sy-wrap">
+        <p class="sy-kicker">Les autres systèmes</p>
+        <h2 class="sy-h2">Ils s'enchaînent.</h2>
+        <div class="sy-others">
+          {autres.map((x) => (
+            <div class="sy-mini" style={`--c:${x.couleur}`}>
+              <span class="sy-tag">{x.tag}</span>
+              <b>{x.nom}</b>
+              <span>{euro(x.prix)}</span>
+              <a href={`/systemes/${x.slug}`} aria-label={`Voir ${x.nom}`}></a>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
   </main>
 
   <div class="sy-sticky" style={`--c:${s.couleur}`}>
