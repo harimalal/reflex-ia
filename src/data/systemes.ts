@@ -377,7 +377,7 @@ export const systemes: Systeme[] = [
     accroche: 'Une vidéo courte avec voix off et sous-titres, tirée d\'un article ou d\'un test.',
     promesse:
       'Le prochain maillon de la chaîne : le même contenu, en vidéo verticale ou horizontale. Script depuis ta fiche, voix off générée, animation composée, sous-titres, export aux formats des réseaux.',
-    couleur: 'var(--blue)',
+    couleur: 'var(--yellow)',
     prix: 197,
     lancer: [
       { titre: 'Pars de ta fiche', texte: 'La fiche de test ou la fiche d\'atomes de la Content Factory sert de scénario. Rien n\'est ajouté à ce qu\'elle contient.' },

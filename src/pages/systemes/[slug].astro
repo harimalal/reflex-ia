@@ -4,7 +4,7 @@ import SystemDiagram from '../../components/SystemDiagram.astro';
 import Vitrine from '../../components/Vitrine.astro';
 import CartDrawer from '../../components/CartDrawer.astro';
 import { tous, systemes, pack, parSlug, euro, totalSepare, garantie, reassurance, faqCommune } from '../../data/systemes';
-import { chargerVitrine, carrousels } from '../../data/vitrine';
+import { eventails, carrousels } from '../../data/vitrine';
 import '../../styles/systemes.css';
 
 export function getStaticPaths() {
@@ -15,11 +15,21 @@ const { slug } = Astro.params;
 const s = parSlug(slug as string)!;
 const estPack = s.slug === pack.slug;
 const bientot = s.statut === 'bientot';
-const autres = tous.filter((x) => x.slug !== s.slug);
 const canonicalUrl = new URL(`/systemes/${s.slug}`, Astro.site).toString();
 const nbEtapes = estPack ? systemes.length : s.etapes.length;
 const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Ajouter au panier';
-const { blog, compare } = await chargerVitrine();
+const galerie = s.motif === 'carrousel' ? [...carrousels.code.slice(0, 3), ...carrousels.pubs.slice(0, 3), ...carrousels.auto.slice(0, 3)] : (eventails[s.motif]?.images ?? []);
+const formeGalerie = s.motif === 'carrousel' ? 'p' : (eventails[s.motif]?.forme ?? 'p');
+const titresGalerie: Record<string, [string, string]> = {
+  article: ['Des articles', 'déjà en ligne sur reflex-ia.com.'],
+  tableau: ['Des comparatifs', 'déjà en ligne sur reflex-ia.com.'],
+  post: ['Des posts', 'avec leurs visuels.'],
+  carrousel: ['Des slides entières,', 'générées puis contrôlées.'],
+  video: ['Le style visé,', 'tiré de la bande-annonce Reflex IA.'],
+  agent: ['La méthode,', 'telle qu\'elle est présentée.'],
+  horloge: ['Le système en action,', 'retours d\'expérience publiés.'],
+};
+const [g1, g2] = titresGalerie[s.motif] ?? ['Ce que ça produit', ''];
 const ordre = ['agent-reflexia', 'blog-factory', 'comparatif-factory', 'content-factory', 'carousel-factory', 'video-factory', 'pilote-automatique'];
 const montage = [...systemes].sort((a, b) => ordre.indexOf(a.slug) - ordre.indexOf(b.slug));
 const nbBonus = estPack ? systemes.reduce((t, x) => t + x.bonus.length, 0) : s.bonus.length;
@@ -60,13 +70,13 @@ const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les r
             <button type="button" class="sy-add" data-add={s.slug} data-label={labelAjout}>{labelAjout}</button>
           </div>
           <ul class="sy-trust sy-trust-left">
-            {reassurance.map((r) => <li>{r}</li>)}
+            {reassurance.filter((r) => r !== 'Prêt à l\'emploi').map((r) => <li>{r}</li>)}
           </ul>
         </div>
         <div class="sy-prod-art">
           {estPack
             ? <SystemDiagram couleur="#E84393" entree={s.entree} sortie={s.sortie} etapes={nbEtapes} motif="pack" titre={`Schéma de ${s.nom}`} />
-            : <Vitrine motif={s.motif} couleur={s.couleur} blog={blog} compare={compare} grand />}
+            : <Vitrine motif={s.motif} couleur={s.couleur} video={s.motif === 'video'} grand />}
         </div>
       </section>
     </div>
@@ -167,29 +177,15 @@ const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les r
         </section>
 
         <!-- 4. Exemples de ce qu'il produit -->
-        {(s.motif === 'carrousel') && (
+        {galerie.length > 0 && (
           <section class="sy-sec">
             <div class="sy-wrap">
               <p class="sy-kicker">Ce que ça produit</p>
-              <h2 class="sy-h2">Des slides entières, <em>générées puis contrôlées.</em></h2>
-              <div class="sy-gallery">
-                {[...carrousels.code.slice(0, 3), ...carrousels.pubs.slice(0, 3), ...carrousels.auto.slice(0, 3)].map((src) => <img src={src} alt="Slide de carrousel Reflex IA" loading="lazy" />)}
+              <h2 class="sy-h2">{g1} <em>{g2}</em></h2>
+              <div class={`sy-gallery sy-gallery-${formeGalerie}${galerie.length > 3 ? ' is-many' : ''}`}>
+                {galerie.map((src) => <img src={src} alt="" loading="lazy" />)}
               </div>
-              <p class="sy-fine">Slides réelles de trois carrousels publiés par Reflex IA.</p>
-            </div>
-          </section>
-        )}
-        {(s.motif === 'article' || s.motif === 'tableau') && (
-          <section class="sy-sec">
-            <div class="sy-wrap">
-              <p class="sy-kicker">Ce que ça produit</p>
-              <h2 class="sy-h2">{s.motif === 'article' ? 'Des articles' : 'Des comparatifs'} <em>déjà en ligne sur reflex-ia.com.</em></h2>
-              <div class="sy-examples">
-                {(s.motif === 'article' ? blog : compare).map((a) => (
-                  <div class="sy-ex" style={`--a:${a.accent}`}><i></i><small>{a.kicker}</small><b>{a.titre}</b><span>{a.lecture}</span></div>
-                ))}
-              </div>
-              <p class="sy-fine">Les derniers publiés avec ce système.</p>
+              {bientot && <p class="sy-fine">Images de la bande-annonce Reflex IA : la Vidéo Factory n'a pas encore produit ses propres vidéos.</p>}
             </div>
           </section>
         )}
@@ -277,7 +273,6 @@ const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les r
             <h3>Ce que ça ne fait pas</h3>
             <ul>{s.limites.map((x) => <li>{x}</li>)}</ul>
           </div>
-          <p class="sy-fine">Ces limites sont écrites ici parce qu'un acheteur qui les connaît avant est un acheteur qui ne demande pas de remboursement après.</p>
         </div>
       </section>
     )}
@@ -299,11 +294,9 @@ const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les r
         <div class="sy-final">
           <h2>{estPack ? 'Toute la chaîne, en un seul achat.' : s.titreVente}</h2>
           <ul class="sy-stack">
-            <li><span>{s.nom}{estPack ? ' : tous les systèmes' : ''}</span><em>inclus</em></li>
-            <li><span>Vidéo courte, slides et tutoriel de lancement</span><em>inclus</em></li>
+            <li><span>{s.nom}{estPack ? ' : tous les systèmes' : ''}, vidéo, slides et tutoriel</span><em>inclus</em></li>
             <li><span>{nbBonus} bonus</span><em>offerts</em></li>
-            <li><span>Mises à jour</span><em>incluses</em></li>
-            <li><span>{garantie.titre}</span><em>incluse</em></li>
+            <li><span>Mises à jour et {garantie.titre.toLowerCase()}</span><em>incluses</em></li>
           </ul>
           <p class="sy-final-price">{euro(s.prix)}{estPack && <s>{euro(totalSepare)}</s>}</p>
           <p class="sy-note">Paiement unique.</p>
@@ -314,22 +307,6 @@ const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les r
       </div>
     </section>
 
-    <section class="sy-sec">
-      <div class="sy-wrap">
-        <p class="sy-kicker">Les autres systèmes</p>
-        <h2 class="sy-h2">Ils s'enchaînent.</h2>
-        <div class="sy-others">
-          {autres.map((x) => (
-            <div class="sy-mini" style={`--c:${x.couleur}`}>
-              <span class="sy-tag">{x.tag}</span>
-              <b>{x.nom}</b>
-              <span>{euro(x.prix)}</span>
-              <a href={`/systemes/${x.slug}`} aria-label={`Voir ${x.nom}`}></a>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
   </main>
 
   <div class="sy-sticky" style={`--c:${s.couleur}`}>

@@ -2,12 +2,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Vitrine from '../../components/Vitrine.astro';
 import CartDrawer from '../../components/CartDrawer.astro';
-import { systemes, pack, euro, totalSepare, reassurance } from '../../data/systemes';
-import { chargerVitrine } from '../../data/vitrine';
+import { systemes, pack, euro, totalSepare } from '../../data/systemes';
 import '../../styles/systemes.css';
 
 const canonicalUrl = new URL('/systemes', Astro.site).toString();
-const { blog, compare } = await chargerVitrine();
 ---
 
 <BaseLayout
@@ -30,9 +28,7 @@ const { blog, compare } = await chargerVitrine();
   <main>
     <section class="sy-hero sy-hero-slim">
       <div class="sy-wrap">
-        <p class="sy-kicker">AI Factory · par Reflex IA</p>
         <h1>132 articles publiés par des systèmes IA. <em>Prends l'usine.</em></h1>
-        <p class="sy-lead">Les systèmes Claude Code qui produisent Reflex IA, prêts à l'emploi. Clique sur un système pour tout voir.</p>
       </div>
     </section>
 
@@ -41,12 +37,12 @@ const { blog, compare } = await chargerVitrine();
         {systemes.map((s) => (
           <article class="sq" style={`--c:${s.couleur}`}>
             <div class="sq-visual">
-              <Vitrine motif={s.motif} couleur={s.couleur} blog={blog} compare={compare} />
+              <Vitrine motif={s.motif} couleur={s.couleur} video={s.motif === 'video'} />
+              <span class="sq-tag">{s.tag}</span>
               {s.statut === 'bientot' && <span class="sy-badge sq-badge">Bientôt</span>}
             </div>
             <div class="sq-info">
               <h3><a class="sq-link" href={`/systemes/${s.slug}`}>{s.nom}</a></h3>
-              <div class="sq-flow"><span>{s.entree}</span><i></i><span class="is-out">{s.sortie}</span></div>
               <div class="sq-row">
                 <span class="sq-price">{euro(s.prix)}</span>
                 <button type="button" class="sq-add" data-add={s.slug} data-label={s.statut === 'bientot' ? 'Précommander' : 'Ajouter'}>{s.statut === 'bientot' ? 'Précommander' : 'Ajouter'}</button>
@@ -59,9 +55,7 @@ const { blog, compare } = await chargerVitrine();
           <div class="sq-pack-body">
             <span class="sq-pack-tag">Pack complet</span>
             <h3><a class="sq-link" href={`/systemes/${pack.slug}`}>{pack.nom}</a></h3>
-            <ul>
-              {systemes.map((s) => <li><i style={`background:${s.couleur}`}></i>{s.nom}</li>)}
-            </ul>
+            <p>Les {systemes.length} systèmes, en un seul achat.</p>
           </div>
           <div class="sq-info">
             <div class="sq-row">
@@ -71,11 +65,6 @@ const { blog, compare } = await chargerVitrine();
           </div>
         </article>
       </div>
-
-      <ul class="sy-trust">
-        {reassurance.map((r) => <li>{r}</li>)}
-      </ul>
-      <p class="sy-fine" style="text-align:center">Chiffres relevés dans le dépôt Reflex IA le 29/10/2026 : de la production, pas du trafic ni des revenus. Articles, slides et posts des aperçus : ceux du site.</p>
     </section>
   </main>
 
