@@ -15,6 +15,10 @@ const estPack = s.slug === pack.slug;
 const autres = systemes.filter((x) => x.slug !== s.slug);
 const canonicalUrl = new URL(`/systemes/${s.slug}`, Astro.site).toString();
 const nbEtapes = estPack ? systemes.length : s.etapes.length;
+const bientot = s.statut === 'bientot';
+const ordre = ['agent-reflexia', 'blog-factory', 'comparatif-factory', 'content-factory', 'carousel-factory', 'video-factory', 'pilote-automatique'];
+const montage = [...systemes].sort((a, b) => ordre.indexOf(a.slug) - ordre.indexOf(b.slug));
+const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Ajouter au panier';
 ---
 
 <BaseLayout
@@ -25,11 +29,11 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
 >
   <meta slot="head" name="robots" content="noindex, nofollow" />
 
-  <div class="sy-proto"><strong>Maquette.</strong> Prix et vidéos provisoires, paiement non branché.</div>
+  <div class="sy-proto"><strong>Maquette.</strong> Prix, vidéos et paiement simulés.</div>
 
   <div class="sy-bar">
     <div class="sy-bar-in">
-      <div class="sy-crumb"><a href="/">Reflex IA</a><span>/</span><a href="/systemes">Systèmes</a><span>/</span><b class="sy-crumb-keep">{s.nom}</b></div>
+      <div class="sy-crumb"><a href="/">Reflex IA</a><span>/</span><a href="/systemes">AI Factory</a><span>/</span><b class="sy-crumb-keep">{s.nom}</b></div>
       <button type="button" class="sy-cartbtn" data-open-cart>Panier <span class="sy-count" data-count hidden>0</span></button>
     </div>
   </div>
@@ -38,18 +42,18 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
     <div class="sy-wrap">
       <section class="sy-prod">
         <div>
-          <span class="sy-tag">{s.tag}</span>
+          <div class="sy-tagrow"><span class="sy-tag">{s.tag}</span>{bientot && <span class="sy-badge">Bientôt</span>}</div>
           <h1>{s.accroche}</h1>
           <p class="sy-lead">{s.promesse}</p>
           <div class="sy-buy">
             <span class="sy-price">{euro(s.prix)}{estPack && <small>au lieu de {euro(totalSepare)}</small>}</span>
-            <button type="button" class="sy-add" data-add={s.slug} data-label={estPack ? 'Ajouter le pack' : 'Ajouter au panier'}>Ajouter au panier</button>
+            <button type="button" class="sy-add" data-add={s.slug} data-label={labelAjout}>{labelAjout}</button>
             {!estPack && <a class="sy-ghost" href="#demo">Voir la démo</a>}
           </div>
-          <p class="sy-note">Paiement unique. Fichiers téléchargeables, vidéo et slides inclus.</p>
+          <p class="sy-note">{bientot ? 'Précommande : aucun fichier avant la sortie, voir « Ce que ça ne fait pas ».' : 'Paiement unique. Fichiers téléchargeables, vidéo, slides et tutoriel inclus.'}</p>
         </div>
         <div class="sy-prod-art">
-          <SystemDiagram couleur={estPack ? '#E84393' : s.couleur} entree={s.entree} sortie={s.sortie} etapes={nbEtapes} titre={`Schéma du système ${s.nom}`} />
+          <SystemDiagram couleur={estPack ? '#E84393' : s.couleur} entree={s.entree} sortie={s.sortie} etapes={nbEtapes} motif={s.motif} titre={`Schéma du système ${s.nom}`} />
         </div>
       </section>
     </div>
@@ -58,16 +62,25 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
       <section class="sy-sec">
         <div class="sy-wrap">
           <p class="sy-kicker">Ce que contient le pack</p>
-          <h2 class="sy-h2">Les six systèmes, <em>dans l'ordre où je les monterais.</em></h2>
-          <div class="sy-list">
-            {systemes.map((x, i) => (
-              <div>
-                <b>{String(i + 1).padStart(2, '0')} · {x.nom}</b>
-                <span>{x.accroche} <a class="sy-ghost" href={`/systemes/${x.slug}`} style="font-size:13px; margin-left:6px">Voir</a></span>
-              </div>
+          <h2 class="sy-h2">Tous les systèmes, <em>dans l'ordre où je les monterais.</em></h2>
+          <div class="sy-res-all">
+            {montage.map((x, i) => (
+              <details open={i === 0} style={`--c:${x.couleur}`}>
+                <summary>
+                  <span class="sy-res-n">{String(i + 1).padStart(2, '0')}</span>
+                  <span class="sy-res-name">{x.nom}{x.statut === 'bientot' && <em class="sy-badge">Bientôt</em>}</span>
+                  <span class="sy-res-count">{x.livrables.length + 2} ressources</span>
+                </summary>
+                <p class="sy-res-acc">{x.accroche} <a class="sy-ghost" href={`/systemes/${x.slug}`} style="font-size:13px; margin-left:6px">Voir la page</a></p>
+                <ul>
+                  <li><b>Vidéo courte</b><span>Le système qui tourne, de bout en bout.</span></li>
+                  <li><b>Slides pas à pas</b><span>{x.etapes.length} étapes expliquées.</span></li>
+                  {x.livrables.map((l) => <li><b>{l.nom}</b><span>{l.detail}</span></li>)}
+                </ul>
+              </details>
             ))}
           </div>
-          <p class="sy-fine">Ordre conseillé : l'agent donne le cadre, la Blog Factory et la Comparatif Factory produisent, la Content Factory et la Carousel Factory diffusent, le pilote automatique les fait tourner seuls.</p>
+          <p class="sy-fine">Ordre conseillé : l'agent donne le cadre, la Blog Factory et la Comparatif Factory produisent, la Content Factory, la Carousel Factory et la Vidéo Factory diffusent, le pilote automatique les fait tourner seuls.</p>
         </div>
       </section>
     ) : (
@@ -121,8 +134,8 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
 
         <section class="sy-sec">
           <div class="sy-wrap">
-            <p class="sy-kicker">Ce que tu reçois</p>
-            <h2 class="sy-h2">Les fichiers réels, <em>pas une version édulcorée.</em></h2>
+            <p class="sy-kicker">{bientot ? 'Ce que contiendra le kit' : 'Ce que tu reçois'}</p>
+            <h2 class="sy-h2">{bientot ? <>Le kit prévu, <em>pas encore livrable.</em></> : <>Les fichiers réels, <em>pas une version édulcorée.</em></>}</h2>
             <div class="sy-list">
               {s.livrables.map((l) => <div><b>{l.nom}</b><span>{l.detail}</span></div>)}
               <div><b>Vidéo + slides</b><span>La démo courte et les slides pas à pas de cette page, à garder.</span></div>
@@ -131,6 +144,7 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
           </div>
         </section>
 
+        {s.preuves.length > 0 && (
         <section class="sy-sec">
           <div class="sy-wrap">
             <p class="sy-kicker">Ce qu'il a déjà produit</p>
@@ -141,6 +155,7 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
             <p class="sy-fine">Chiffres relevés dans le dépôt Reflex IA le 29/10/2026. Ils mesurent de la production, pas du trafic ni des revenus.</p>
           </div>
         </section>
+        )}
 
         <section class="sy-sec">
           <div class="sy-wrap">
@@ -169,13 +184,32 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
       </>
     )}
 
+    <section class="sy-sec" id="tutoriel">
+      <div class="sy-wrap">
+        <p class="sy-kicker">Le tutoriel</p>
+        <h2 class="sy-h2">{estPack ? 'Monte l\'usine' : `Lance ${s.nom}`} <em>en trois étapes.</em></h2>
+        <ol class="sy-tuto">
+          {s.lancer.map((l, i) => (
+            <li>
+              <span class="sy-tuto-n">{i + 1}</span>
+              <div>
+                <h3>{l.titre}</h3>
+                <p>{l.texte}</p>
+                {l.cmd && <pre class="sy-cmd"><code>{l.cmd}</code></pre>}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
     <section class="sy-sec">
       <div class="sy-wrap">
         <div class="sy-final">
           <h2>{estPack ? 'Toute la chaîne, en un seul achat.' : `Monter ${s.nom} chez toi.`}</h2>
-          <p class="sy-lead" style="margin: 0 auto">{estPack ? `${euro(pack.prix)} au lieu de ${euro(totalSepare)} pour les six séparés.` : `${euro(s.prix)}, paiement unique.`}</p>
+          <p class="sy-lead" style="margin: 0 auto">{estPack ? `${euro(pack.prix)} au lieu de ${euro(totalSepare)} pour tous les systèmes séparés.` : `${euro(s.prix)}, paiement unique.`}</p>
           <div class="sy-buy">
-            <button type="button" class="sy-add" data-add={s.slug} data-label={estPack ? 'Ajouter le pack' : 'Ajouter au panier'}>Ajouter au panier</button>
+            <button type="button" class="sy-add" data-add={s.slug} data-label={labelAjout}>{labelAjout}</button>
           </div>
         </div>
       </div>
@@ -198,7 +232,7 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
             <div class="sy-mini" style={`--c:${pack.couleur}`}>
               <span class="sy-tag">{pack.tag}</span>
               <b>{pack.nom}</b>
-              <span>{euro(pack.prix)} les six</span>
+              <span>{euro(pack.prix)} le pack complet</span>
               <a href={`/systemes/${pack.slug}`} aria-label={`Voir ${pack.nom}`}></a>
             </div>
           </div>
@@ -209,7 +243,7 @@ const nbEtapes = estPack ? systemes.length : s.etapes.length;
 
   <div class="sy-sticky" style={`--c:${s.couleur}`}>
     <span class="sy-price">{euro(s.prix)}</span>
-    <button type="button" class="sy-add" data-add={s.slug} data-label={estPack ? 'Ajouter le pack' : 'Ajouter au panier'}>Ajouter au panier</button>
+    <button type="button" class="sy-add" data-add={s.slug} data-label={labelAjout}>{labelAjout}</button>
   </div>
 
   <CartDrawer />

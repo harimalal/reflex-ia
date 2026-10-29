@@ -8,8 +8,21 @@ export interface Etape {
   livre: string;
 }
 
+export type CategorieId = 'produire' | 'diffuser' | 'faire-tourner' | 'pack';
+export type Motif = 'article' | 'tableau' | 'post' | 'carrousel' | 'video' | 'agent' | 'horloge' | 'pack';
+
+export interface Lancer {
+  titre: string;
+  texte: string;
+  cmd?: string;
+}
+
 export interface Systeme {
   slug: string;
+  categorie: CategorieId;
+  motif: Motif;
+  statut?: 'bientot';
+  lancer: Lancer[];
   nom: string;
   tag: string;
   accroche: string;
@@ -34,13 +47,20 @@ export interface Systeme {
 export const systemes: Systeme[] = [
   {
     slug: 'blog-factory',
+    categorie: 'produire',
+    motif: 'article',
     nom: 'Blog Factory',
     tag: 'Articles SEO',
     accroche: 'Un article de blog de 5 000 mots et plus, sourcé, contrôlé et publié, sans que tu interviennes.',
     promesse:
       "Le système qui écrit les articles de reflex-ia.com. Tu donnes un sujet, Claude Code cherche les vraies questions, enquête sur le web, rédige, s'auditionne lui-même et publie.",
     couleur: 'var(--accent)',
-    prix: 79,
+    prix: 197,
+    lancer: [
+      { titre: "Copie le kit dans ton dépôt", texte: "Dépose SKILL_BLOG_FACTORY.md, le dossier des skills compagnons et le script de garde-fous à la racine de ton projet." },
+      { titre: "Ouvre Claude Code dans ce dépôt", texte: "Cloud ou en ligne de commande, peu importe. Il lit le skill tout seul." },
+      { titre: "Donne un sujet", texte: "Claude Code exécute les phases 0 à 4 sans te demander de validation, et s'arrête sur un build vert.", cmd: "Crée un article sur [ton sujet]" },
+    ],
     entree: 'Un sujet',
     sortie: 'Article publié',
     points: ['5 phases, du sujet à la publication', 'Chaque donnée vient d\'une recherche web', 'Audit noté sur 100, seuil à 80'],
@@ -99,13 +119,20 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'comparatif-factory',
+    categorie: 'produire',
+    motif: 'tableau',
     nom: 'Comparatif Factory',
     tag: 'Comparatifs',
     accroche: 'Un comparatif d\'outils chiffré, avec scores par critère, red flags et pépite, publié chaque jour.',
     promesse:
       'Le système qui produit les comparatifs de reflex-ia.com : recherche de marché, tableau noté, contrôle qualité, puis reformatage et publication, avec des garde-fous contre les doublons.',
     couleur: 'var(--purple)',
-    prix: 69,
+    prix: 197,
+    lancer: [
+      { titre: "Copie le kit dans ton dépôt", texte: "Le skill de publication, le cerveau des comparatifs, la checklist de contrôle et la file de publication." },
+      { titre: "Donne une catégorie d'outils", texte: "Il fait la recherche, produit le HTML noté, puis le reformate.", cmd: "Lance un comparatif [catégorie d'outils]" },
+      { titre: "Publie, ou laisse le cron le faire", texte: "Le build refuse si le jeu d'outils recoupe un comparatif déjà en ligne.", cmd: "Publie ce comparatif sur le site" },
+    ],
     entree: 'Une catégorie',
     sortie: 'Comparatif publié',
     points: ['Recherche, tableau noté, QA, publication', 'Garde-fou anti-doublon dans le build', 'Un comparatif par jour en cron'],
@@ -163,13 +190,20 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'content-factory',
+    categorie: 'diffuser',
+    motif: 'post',
     nom: 'Content Factory',
     tag: 'Posts réseaux',
     accroche: 'Des posts LinkedIn, X et carrousels tirés d\'un test réel, avec un contrôle qui refuse les chiffres inventés.',
     promesse:
       'Le système qui transforme une démo ou un article en posts. Il ne remplit rien à ta place : chaque chiffre doit se retrouver dans ta fiche de test, sinon le contrôle passe au rouge.',
     couleur: 'var(--green)',
-    prix: 59,
+    prix: 197,
+    lancer: [
+      { titre: "Copie le kit et remplis ta fiche de test", texte: "Le modèle de fiche est fourni. Tu notes ce que tu as testé, rien d'autre." },
+      { titre: "Demande les posts", texte: "Claude Code charge la voix de marque, puis la fabrique du format demandé (LinkedIn, X, carrousel).", cmd: "Écris le post LinkedIn depuis ma fiche de test" },
+      { titre: "Passe le contrôle", texte: "Le script vérifie les chiffres, la longueur et les mots interdits. Rouge, rien ne sort.", cmd: "node scripts/content-qa.mjs CONTENT/[dossier]" },
+    ],
     entree: 'Ta fiche de test',
     sortie: 'Posts prêts',
     points: ['Part d\'une démo réelle, pas d\'un chiffre', 'Voix de marque et style d\'écriture inclus', 'Contrôle qualité automatique'],
@@ -226,13 +260,20 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'carousel-factory',
+    categorie: 'diffuser',
+    motif: 'carrousel',
     nom: 'Carousel Factory',
     tag: 'Carrousels IA',
     accroche: 'Un carrousel de 11 slides illustrées par IA pour environ 0,56 €, contrôlé slide par slide.',
     promesse:
       'Le processus de carrousels de Reflex IA : chaque slide est générée en entier par un modèle d\'image, vérifiée à l\'œil, puis les vrais logos sont collés. Format 4:5, PDF pour LinkedIn.',
     couleur: 'var(--orange)',
-    prix: 49,
+    prix: 197,
+    lancer: [
+      { titre: "Prépare l'environnement", texte: "Copie le kit, installe Pillow, NumPy et OpenCV, connecte ElevenLabs à Claude Code." },
+      { titre: "Donne l'article source", texte: "Il écrit la position et le storyboard avant la première image, puis génère une slide par nœud.", cmd: "Fais un carrousel depuis [article] avec SKILL_CAROUSEL_FACTORY_V3" },
+      { titre: "Relis chaque slide, exporte", texte: "Une faute de texte ou un logo déformé : tu régénères. Puis les logos réels sont collés et le PDF est créé." },
+    ],
     entree: 'Un article',
     sortie: 'Carrousel + PDF',
     points: ['Slides entières générées par l\'IA', 'Environ 0,051 € la slide', 'Vrais logos collés par chroma-key'],
@@ -289,14 +330,68 @@ export const systemes: Systeme[] = [
     ],
   },
   {
+    slug: 'video-factory',
+    categorie: 'diffuser',
+    motif: 'video',
+    statut: 'bientot',
+    nom: 'Vidéo Factory',
+    tag: 'Vidéos courtes',
+    accroche: 'Une vidéo courte avec voix off et sous-titres, tirée d\'un article ou d\'un test.',
+    promesse:
+      'Le prochain maillon de la chaîne : le même contenu, en vidéo verticale ou horizontale. Script depuis ta fiche, voix off générée, animation composée, sous-titres, export aux formats des réseaux.',
+    couleur: 'var(--blue)',
+    prix: 197,
+    lancer: [
+      { titre: 'Pars de ta fiche', texte: 'La fiche de test ou la fiche d\'atomes de la Content Factory sert de scénario. Rien n\'est ajouté à ce qu\'elle contient.' },
+      { titre: 'Écris le script et génère la voix', texte: 'Un message par vidéo, la voix off générée avec ElevenLabs, le résultat dans les deux premières secondes.' },
+      { titre: 'Compose, sous-titre, exporte', texte: 'Animation en HTML, sous-titres, puis export en 9:16 et 16:9.' },
+    ],
+    entree: 'Une fiche de test',
+    sortie: 'Vidéo + sous-titres',
+    points: ['Voix off ElevenLabs, sous-titres inclus', 'Formats vertical et horizontal', 'Branché sur la Content Factory'],
+    etapes: [
+      { titre: 'Le script', texte: 'Depuis la fiche de test ou la fiche d\'atomes : une démo, son « mais », un verdict. 25 à 45 secondes, un seul message.', livre: 'script.md' },
+      { titre: 'La voix off', texte: 'La voix est générée avec le connecteur ElevenLabs déjà utilisé pour les carrousels, puis relue à l\'oreille.', livre: 'voix.mp3' },
+      { titre: 'L\'animation', texte: 'Les écrans, les chiffres et les captures sont composés en animation HTML, plan par plan, au rythme de la voix.', livre: 'Composition animée' },
+      { titre: 'Les sous-titres', texte: 'Sous-titres calés sur la voix, lisibles sans le son.', livre: 'Sous-titres incrustés' },
+      { titre: 'L\'export', texte: 'Un même montage en 9:16 pour TikTok, Reels et Shorts, et en 16:9 pour YouTube et LinkedIn.', livre: 'MP4 par format' },
+    ],
+    livrables: [
+      { nom: 'SKILL_VIDEO_FACTORY', detail: 'Le processus : script, voix, animation, sous-titres, export.' },
+      { nom: 'Modèles de script', detail: 'Un squelette hook, preuve, mais, règle, adapté à la vidéo courte.' },
+      { nom: 'Gabarits d\'animation', detail: 'Des compositions HTML prêtes à remplir : écran, chiffre clé, verdict.' },
+      { nom: 'Le branchement Content Factory', detail: 'La fiche de test alimente aussi les vidéos, pas seulement les posts.' },
+    ],
+    preuves: [],
+    prerequis: ['Claude Code', 'Un compte ElevenLabs', 'La Content Factory (la fiche de test est le point de départ)'],
+    pourQui: ['Tu veux décliner chaque test en vidéo courte sans monter à la main', 'Tu as déjà des démos à raconter'],
+    pasPourQui: ['Tu cherches un avatar qui parle à l\'écran : ce système fait de la voix off sur écran'],
+    limites: [
+      'En préparation. Le plan de la Content Factory prévoit la vidéo comme prochaine étape, et ce kit n\'a pas encore produit de vidéo publiée de bout en bout.',
+      'Je daterai la sortie quand les premières vidéos auront tourné. Précommander ne te donne aucun fichier avant.',
+      'Les voix générées se relisent : un nom propre mal prononcé se corrige à la main.',
+    ],
+    faq: [
+      { q: 'Pourquoi le vendre avant qu\'il soit prêt ?', r: 'Pour que la maquette montre la chaîne complète. Dans la version finale, il ne sera vendu qu\'une fois testé de bout en bout.' },
+      { q: 'Il remplace un monteur ?', r: 'Il remplace le montage de vidéos courtes sur écran avec voix off. Pas un tournage ni un montage créatif.' },
+    ],
+  },
+  {
     slug: 'agent-reflexia',
+    categorie: 'faire-tourner',
+    motif: 'agent',
     nom: 'Agent REFLEX\'IA',
     tag: 'Agent complet',
     accroche: 'Un agent de contenu clé en main : identité, 6 skills, 5 templates et sa bibliothèque d\'accroches.',
     promesse:
       'Le fichier maître qui donne une identité et une méthode à ton agent : valeurs, posture, skills de veille à analyse, templates, bibliothèques réutilisables et guides pratiques.',
     couleur: 'var(--blue)',
-    prix: 39,
+    prix: 97,
+    lancer: [
+      { titre: "Copie le dossier AGENT", texte: "Le fichier maître, les skills, les templates, les bibliothèques et les guides." },
+      { titre: "Remplace l'identité", texte: "Écris ta raison d'être, tes valeurs et ta posture dans le fichier maître. Le guide de démarrage rapide t'y aide." },
+      { titre: "Lance l'agent", texte: "Le fichier maître le dit lui-même : lire, charger les skills, exécuter.", cmd: "Lis AGENT_REFLEXIA_MASTER.md, charge les skills et exécute le planning de la semaine" },
+    ],
     entree: 'Ton positionnement',
     sortie: 'Agent configuré',
     points: ['6 skills de la veille à l\'analyse', '5 templates prêts à remplir', '5 bibliothèques réutilisables'],
@@ -353,13 +448,20 @@ export const systemes: Systeme[] = [
   },
   {
     slug: 'pilote-automatique',
+    categorie: 'faire-tourner',
+    motif: 'horloge',
     nom: 'Pilote automatique',
     tag: 'Automatisation',
     accroche: 'Les crons et les garde-fous de build qui font publier un site sans toi, sans qu\'il casse.',
     promesse:
       'Ce qui fait tourner Reflex IA au quotidien : des tâches planifiées qui produisent, un journal de production, et des contrôles de build qui bloquent un push défectueux.',
     couleur: 'var(--brown)',
-    prix: 59,
+    prix: 97,
+    lancer: [
+      { titre: "Copie les crons et les scripts", texte: "Les prompts de cron, le journal de production, les scripts de build et le modèle de CLAUDE.md." },
+      { titre: "Branche les garde-fous sur le build", texte: "Un lien mort, un champ manquant ou un doublon bloque le push.", cmd: "npm run build" },
+      { titre: "Planifie, ou lance à la main", texte: "Pour un lancement manuel : lis le fichier de cron et exécute les phases décrites." },
+    ],
     entree: 'Une file de sujets',
     sortie: 'Site à jour',
     points: ['Prompts de cron autonomes', 'Build qui refuse les liens morts et les doublons', 'Journal de production et mémoire de session'],
@@ -416,16 +518,23 @@ export const systemes: Systeme[] = [
 
 export const pack: Systeme = {
   slug: 'usine-complete',
+  categorie: 'pack',
+  motif: 'pack',
   nom: 'L\'usine complète',
-  tag: 'Pack',
-  accroche: 'Les six systèmes ensemble, avec leur ordre de montage.',
+  tag: 'Pack complet',
+  accroche: 'Toutes les factories et leur ordre de montage, en un seul achat.',
   promesse:
-    'Tout ce qui fait tourner Reflex IA : des articles, des comparatifs, des posts, des carrousels, un agent et le pilote automatique qui les enchaîne.',
+    'Tout ce qui fait tourner Reflex IA : des articles, des comparatifs, des posts, des carrousels, des vidéos, un agent et le pilote automatique qui les enchaîne.',
   couleur: 'var(--ink)',
-  prix: 249,
+  prix: 497,
+  lancer: [
+    { titre: 'Pose le cadre', texte: 'Copie le dossier de l\'agent et écris ton identité. Tout le reste s\'y appuie.' },
+    { titre: 'Monte les factories une à une', texte: 'Blog et comparatifs d\'abord, puis posts et carrousels, la vidéo à sa sortie. Un premier run à chaque étape avant de passer à la suivante.' },
+    { titre: 'Branche le pilote automatique', texte: 'Quand chaque factory tourne à la main, planifie les crons et laisse les garde-fous du build faire le tri.' },
+  ],
   entree: 'Ton positionnement',
-  sortie: 'Ta propre usine',
-  points: ['Les 6 systèmes', 'Un ordre de montage conseillé', 'Moins cher que les six séparés'],
+  sortie: 'Ton usine',
+  points: ['Tous les systèmes, vidéo comprise à sa sortie', 'Un ordre de montage conseillé', 'Moins cher que chaque système séparé'],
   etapes: [],
   livrables: [],
   preuves: [],
@@ -436,6 +545,12 @@ export const pack: Systeme = {
   faq: [],
   inclus: systemes.map((s) => s.slug),
 };
+
+export const categories: { id: CategorieId; titre: string; sous: string }[] = [
+  { id: 'produire', titre: 'Produire', sous: 'Les contenus longs, ceux qui ramènent du trafic.' },
+  { id: 'diffuser', titre: 'Diffuser', sous: 'Chaque contenu devient posts, carrousels et vidéos.' },
+  { id: 'faire-tourner', titre: 'Faire tourner', sous: 'Le cadre et l\'automatisation qui les enchaînent.' },
+];
 
 export const tous: Systeme[] = [...systemes, pack];
 
