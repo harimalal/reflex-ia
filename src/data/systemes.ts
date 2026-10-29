@@ -1,0 +1,446 @@
+// Catalogue des systèmes vendus (maquette).
+// Les faits viennent du dépôt Reflex IA (relevés le 2026-10-29). Les PRIX et les VIDÉOS sont provisoires :
+// `prix` est à décider, `video` reste vide tant que la vidéo n'est pas enregistrée.
+
+export interface Etape {
+  titre: string;
+  texte: string;
+  livre: string;
+}
+
+export interface Systeme {
+  slug: string;
+  nom: string;
+  tag: string;
+  accroche: string;
+  promesse: string;
+  couleur: string;
+  prix: number;
+  entree: string;
+  sortie: string;
+  points: string[];
+  etapes: Etape[];
+  livrables: { nom: string; detail: string }[];
+  preuves: { valeur: string; label: string }[];
+  prerequis: string[];
+  pourQui: string[];
+  pasPourQui: string[];
+  limites: string[];
+  faq: { q: string; r: string }[];
+  video?: string;
+  inclus?: string[];
+}
+
+export const systemes: Systeme[] = [
+  {
+    slug: 'blog-factory',
+    nom: 'Blog Factory',
+    tag: 'Articles SEO',
+    accroche: 'Un article de blog de 5 000 mots et plus, sourcé, contrôlé et publié, sans que tu interviennes.',
+    promesse:
+      "Le système qui écrit les articles de reflex-ia.com. Tu donnes un sujet, Claude Code cherche les vraies questions, enquête sur le web, rédige, s'auditionne lui-même et publie.",
+    couleur: 'var(--accent)',
+    prix: 79,
+    entree: 'Un sujet',
+    sortie: 'Article publié',
+    points: ['5 phases, du sujet à la publication', 'Chaque donnée vient d\'une recherche web', 'Audit noté sur 100, seuil à 80'],
+    etapes: [
+      {
+        titre: 'Questions mining',
+        texte: 'Le système cherche les 10 à 15 vraies questions de ton audience : Questions fréquentes de Google, posts Reddit dont le titre est une question, angles que les articles existants ratent.',
+        livre: 'Fichier de questions classées',
+      },
+      {
+        titre: 'Recherche web réelle',
+        texte: 'Pour chaque outil ou sujet : notes G2 et Capterra, prix officiels, retours Reddit. Rien ne passe dans l\'article sans source.',
+        livre: 'Fichier de recherche sourcé',
+      },
+      {
+        titre: 'Rédaction complète',
+        texte: 'L\'article de 5 000 mots et plus, avec la liste de composants obligatoires de la charte, les liens vers tes autres articles et un schéma de synthèse quand le sujet s\'y prête.',
+        livre: 'Article au format Markdown',
+      },
+      {
+        titre: 'Audit qualité',
+        texte: 'Une grille de scoring sur 100, une chasse aux tournures qui sentent l\'IA, une vérification des données. Sous 80, il corrige avant de continuer.',
+        livre: 'Rapport d\'audit',
+      },
+      {
+        titre: 'Publication',
+        texte: 'Commit, build du site, contrôle des liens internes. Un lien mort ou un champ manquant fait échouer le build : rien n\'est publié cassé.',
+        livre: 'Article en ligne',
+      },
+    ],
+    livrables: [
+      { nom: 'SKILL_BLOG_FACTORY', detail: 'Le skill complet : 5 phases, objectifs non négociables, erreurs à ne pas faire.' },
+      { nom: 'Les 6 skills compagnons', detail: 'Recherche, rédaction humaine, SEO et GEO, audit de contenu, mise en page d\'article, cerveau de la méthode.' },
+      { nom: 'BLOG_FACTORY_PROCESSUS', detail: 'Le déroulé du processus, étape par étape.' },
+      { nom: 'Le script de garde-fous', detail: 'check-internal-links : liens morts, routes inventées, titres trop longs, doublons d\'outils.' },
+      { nom: 'Le prompt de cron', detail: 'Pour lancer la production tout seul, à heure fixe.' },
+    ],
+    preuves: [
+      { valeur: '132', label: 'articles et comparatifs en ligne sur reflex-ia.com' },
+      { valeur: '99', label: 'articles blog produits avec ce système' },
+      { valeur: '2 / jour', label: 'cadence du cron de production' },
+    ],
+    prerequis: ['Claude Code (cloud ou CLI)', 'Un site statique avec des articles en Markdown (Astro dans notre cas)', 'Un dépôt Git'],
+    pourQui: ['Tu veux publier régulièrement sans écrire chaque article', 'Tu acceptes de relire et de garder la main sur les sujets', 'Ton site est en Markdown ou tu es prêt à adapter la sortie'],
+    pasPourQui: ['Tu cherches un bouton qui ranke sur Google tout seul', 'Tu veux publier sans jamais relire'],
+    limites: [
+      'Le système est écrit pour la structure d\'Astro et la charte de Reflex IA : il faut l\'adapter à ton site (composants, champs de frontmatter).',
+      'Il ne garantit aucun classement Google. Il garantit un process : sources, audit, build.',
+      'Les chiffres cités sont compilés depuis des sources web. Il ne teste pas les outils à ta place.',
+    ],
+    faq: [
+      { q: 'Il faut savoir coder ?', r: 'Pas pour le lancer : tu donnes un sujet à Claude Code. Pour l\'adapter à ton site, il faut être à l\'aise avec des fichiers et Git, ou me demander le service d\'installation.' },
+      { q: 'Ça marche hors d\'Astro ?', r: 'Le process (questions, recherche, rédaction, audit) oui. La phase de publication et la charte de composants sont à réécrire pour ton générateur de site.' },
+      { q: 'Combien ça coûte à faire tourner ?', r: 'Le système consomme ton abonnement Claude Code. Le coût dépend de ton forfait, je n\'ai pas de chiffre par article à te promettre.' },
+    ],
+  },
+  {
+    slug: 'comparatif-factory',
+    nom: 'Comparatif Factory',
+    tag: 'Comparatifs',
+    accroche: 'Un comparatif d\'outils chiffré, avec scores par critère, red flags et pépite, publié chaque jour.',
+    promesse:
+      'Le système qui produit les comparatifs de reflex-ia.com : recherche de marché, tableau noté, contrôle qualité, puis reformatage et publication, avec des garde-fous contre les doublons.',
+    couleur: 'var(--purple)',
+    prix: 69,
+    entree: 'Une catégorie',
+    sortie: 'Comparatif publié',
+    points: ['Recherche, tableau noté, QA, publication', 'Garde-fou anti-doublon dans le build', 'Un comparatif par jour en cron'],
+    etapes: [
+      {
+        titre: 'Recherche de marché',
+        texte: 'Plusieurs recherches par outil : notes des plateformes d\'avis, prix officiel, retours Reddit, points faibles. La liste d\'outils vient de la recherche, pas d\'une liste toute faite.',
+        livre: 'Dossier de recherche',
+      },
+      {
+        titre: 'Le tableau noté',
+        texte: 'Quatre critères adaptés à la catégorie, un score sur 5 honnête par critère, un tri décroissant, une pépite et les red flags. Un outil sans note vérifiable affiche « n.c. ».',
+        livre: 'Comparatif HTML autonome',
+      },
+      {
+        titre: 'Contrôle qualité',
+        texte: 'Une checklist avant livraison : structure complète, aucun chiffre sans source, aucun placeholder. Le plan est validé avant d\'écrire, l\'output après.',
+        livre: 'Checklist passée',
+      },
+      {
+        titre: 'Reformatage pour le site',
+        texte: 'Le HTML devient une page Markdown à la charte du site, avec titre, description, outils, usage et maillage vers tes autres comparatifs.',
+        livre: 'Page comparatif',
+      },
+      {
+        titre: 'Publication sans doublon',
+        texte: 'Avant de publier, le système compare le jeu d\'outils aux articles existants. Si 80 % ou plus des outils se recoupent, le build refuse.',
+        livre: 'Comparatif en ligne',
+      },
+    ],
+    livrables: [
+      { nom: 'SKILL_COMPARATIF_FACTORY', detail: 'Reformatage et publication, avec la règle de titre et de métadonnées.' },
+      { nom: 'CERVEAU_v2 + SKILL_COMPARATIF', detail: 'Le système de génération de comparatifs HTML autonomes et son design system.' },
+      { nom: 'SKILL_RESEARCH + SKILL_QA', detail: 'Le protocole de recherche et la checklist de contrôle.' },
+      { nom: 'File de publication', detail: 'Le tableau qui ordonne les comparatifs à publier et le programme des catégories.' },
+      { nom: 'Le prompt de cron', detail: 'Publication quotidienne, avec génération à la demande quand la file est vide.' },
+    ],
+    preuves: [
+      { valeur: '43', label: 'comparatifs HTML sources produits' },
+      { valeur: '28', label: 'comparatifs publiés sur le site' },
+      { valeur: '1 / jour', label: 'cadence du cron de publication' },
+    ],
+    prerequis: ['Claude Code (cloud ou CLI)', 'Un accès à la recherche web', 'Un site avec une rubrique comparatifs'],
+    pourQui: ['Tu veux un contenu à fort potentiel de recherche d\'achat', 'Tu veux des scores honnêtes plutôt que des listes d\'affiliés', 'Tu publies sur un site que tu maîtrises'],
+    pasPourQui: ['Tu veux des tests faits à la main : ces comparatifs sont des synthèses de sources', 'Tu cherches un outil de monétisation clé en main'],
+    limites: [
+      'Les comparatifs sont compilés depuis des sources web, pas testés un à un. Le système le dit dans ses notes de méthode.',
+      'La qualité des scores dépend de la qualité des sources trouvées ce jour-là.',
+      'Le reformatage cible la charte de Reflex IA : à adapter à ton design.',
+    ],
+    faq: [
+      { q: 'C\'est du contenu d\'affiliation ?', r: 'Le système n\'impose rien. Chez nous, les liens d\'affiliation sont déclarés et ne dictent pas les scores. Tu règles ça toi-même.' },
+      { q: 'Je peux m\'en servir sans le site ?', r: 'Oui : l\'étape 2 produit un comparatif HTML autonome que tu peux envoyer ou héberger où tu veux.' },
+    ],
+  },
+  {
+    slug: 'content-factory',
+    nom: 'Content Factory',
+    tag: 'Posts réseaux',
+    accroche: 'Des posts LinkedIn, X et carrousels tirés d\'un test réel, avec un contrôle qui refuse les chiffres inventés.',
+    promesse:
+      'Le système qui transforme une démo ou un article en posts. Il ne remplit rien à ta place : chaque chiffre doit se retrouver dans ta fiche de test, sinon le contrôle passe au rouge.',
+    couleur: 'var(--green)',
+    prix: 59,
+    entree: 'Ta fiche de test',
+    sortie: 'Posts prêts',
+    points: ['Part d\'une démo réelle, pas d\'un chiffre', 'Voix de marque et style d\'écriture inclus', 'Contrôle qualité automatique'],
+    etapes: [
+      {
+        titre: 'La fiche de test',
+        texte: 'Tu notes ce que tu as testé, en vrac ou en vocal transcrit. Le système la structure sans rien ajouter et liste les questions qui manquent.',
+        livre: 'fiche-test.md',
+      },
+      {
+        titre: 'La fiche d\'atomes',
+        texte: 'Si la source est un article : 5 à 10 faits chiffrés, avec leur statut (testé, compilé, supposé). Un chiffre absent de cette fiche n\'apparaîtra dans aucun post.',
+        livre: 'atomes.md',
+      },
+      {
+        titre: 'Les fabriques de format',
+        texte: 'Un skill par format : LinkedIn, X, carrousel. Chacun connaît sa longueur, sa structure, ses règles d\'accroche et son appel à l\'action.',
+        livre: 'Posts par plateforme',
+      },
+      {
+        titre: 'La couche voix',
+        texte: 'Une charte de voix (le bâtisseur qui prouve), un style d\'écriture et des mots bannis, appliqués à tout ce qui sort.',
+        livre: 'Texte relu à la voix',
+      },
+      {
+        titre: 'Le contrôle',
+        texte: 'Un script vérifie chaque chiffre, la longueur, les mots interdits et le marquage testé ou compilé. Rouge, rien ne sort.',
+        livre: 'Contrôle au vert',
+      },
+    ],
+    livrables: [
+      { nom: 'SKILL_CONTENT_FACTORY', detail: 'L\'orchestration : entrées, phases, règles absolues.' },
+      { nom: 'Fabriques LinkedIn, X et carrousel', detail: 'Un skill par format.' },
+      { nom: 'Voix et style', detail: 'SKILL_VOIX, SKILL_STYLE_ECRITURE et le protocole d\'analyse des posts qui marchent.' },
+      { nom: 'content-qa.mjs', detail: 'Le script de contrôle qui doit être vert.' },
+      { nom: 'Modèle de fiche de test', detail: 'Pour que ta matière de départ soit toujours au bon format.' },
+    ],
+    preuves: [
+      { valeur: '17', label: 'dossiers de contenu produits avec ce système' },
+      { valeur: '3', label: 'formats couverts : LinkedIn, X, carrousel' },
+    ],
+    prerequis: ['Claude Code (cloud ou CLI)', 'Node.js pour le script de contrôle', 'Des démos ou des tests à raconter'],
+    pourQui: ['Tu testes des outils et tu veux en tirer des posts sans inventer', 'Tu veux garder une voix cohérente d\'un post à l\'autre'],
+    pasPourQui: ['Tu veux des posts génériques sans matière de départ', 'Tu veux programmer la publication : le système prépare, il ne poste pas'],
+    limites: [
+      'Le système refuse de fabriquer un résultat ou un ressenti : sans fiche de test, il te pose des questions.',
+      'La charte de voix est celle de Reflex IA : tu devras écrire la tienne, le kit te montre comment.',
+      'Pas de vidéo TikTok ou Reels dans ce kit pour l\'instant.',
+    ],
+    faq: [
+      { q: 'Pourquoi partir d\'une démo ?', r: 'Parce que c\'est ce qui rend un post crédible : ce que tu as fait, ce que tu as vu, ce que ça a coûté. Un chiffre compilé seul n\'accroche pas.' },
+      { q: 'Il écrit à ma place ?', r: 'Il met en forme ce que tu as vécu. Il ne rajoute ni résultat ni verdict.' },
+    ],
+  },
+  {
+    slug: 'carousel-factory',
+    nom: 'Carousel Factory',
+    tag: 'Carrousels IA',
+    accroche: 'Un carrousel de 11 slides illustrées par IA pour environ 0,56 €, contrôlé slide par slide.',
+    promesse:
+      'Le processus de carrousels de Reflex IA : chaque slide est générée en entier par un modèle d\'image, vérifiée à l\'œil, puis les vrais logos sont collés. Format 4:5, PDF pour LinkedIn.',
+    couleur: 'var(--orange)',
+    prix: 49,
+    entree: 'Un article',
+    sortie: 'Carrousel + PDF',
+    points: ['Slides entières générées par l\'IA', 'Environ 0,051 € la slide', 'Vrais logos collés par chroma-key'],
+    etapes: [
+      {
+        titre: 'Position et storyboard',
+        texte: 'Avant toute image : la thèse, les verdicts, la pépite. Puis 8 à 11 slides, le texte exact, 25 mots maximum par slide, un message par slide.',
+        livre: 'positions.md + storyboard',
+      },
+      {
+        titre: 'Direction artistique',
+        texte: 'Un archétype, une dominante de couleur, un format d\'illustration par message. Un registre garde la trace des suites déjà utilisées pour ne pas se répéter.',
+        livre: 'registre.json mis à jour',
+      },
+      {
+        titre: 'Génération',
+        texte: 'Un flow, un nœud par slide, le modèle gpt-image-2.5-sunburst via ElevenLabs, en 4:5. Une génération par slide.',
+        livre: 'Slides brutes',
+      },
+      {
+        titre: 'Contrôle visuel',
+        texte: 'Chaque slide est relue : une faute de texte, un chiffre faux ou un logo déformé et elle est régénérée ou corrigée localement.',
+        livre: 'Slides validées',
+      },
+      {
+        titre: 'Logos et export',
+        texte: 'Les vrais logos sont collés sur des carrés repères par un script, puis export PNG pour Instagram et PDF pour LinkedIn.',
+        livre: 'PNG + PDF',
+      },
+    ],
+    livrables: [
+      { nom: 'SKILL_CAROUSEL_FACTORY_V3', detail: 'Le processus complet, avec bible de style et formats d\'illustration par message.' },
+      { nom: 'SKILL_DIRECTION_ARTISTIQUE', detail: 'Le brief créatif à écrire avant les slides.' },
+      { nom: 'Les scripts', detail: 'carousel-compose (logos, PNG, PDF), carousel-fixtext, carousel-upscale.' },
+      { nom: 'L\'étude des modèles d\'image', detail: 'Ce qu\'on a comparé avant de choisir, et le journal des 6 carrousels.' },
+      { nom: 'Visuels de référence', detail: 'Les modèles de rendu visés.' },
+    ],
+    preuves: [
+      { valeur: '6', label: 'carrousels produits avec ce processus' },
+      { valeur: '62', label: 'slides générées et contrôlées' },
+      { valeur: '4,94 €', label: 'dépensés en images sur octobre 2026' },
+    ],
+    prerequis: ['Claude Code', 'Un compte ElevenLabs (forfait de crédits)', 'Python avec Pillow, NumPy et OpenCV'],
+    pourQui: ['Tu publies des carrousels et tu veux des visuels qui ressemblent à du design, pas à un gabarit', 'Tu acceptes de relire chaque slide'],
+    pasPourQui: ['Tu veux un export sans contrôle : le texte généré par image peut contenir des fautes', 'Tu veux 100 carrousels par jour : le contrôle est manuel'],
+    limites: [
+      'Le texte est produit par le modèle d\'image : il est vérifié slide par slide, et parfois régénéré. Le texte juste du premier coup n\'est pas garanti.',
+      'Les logos sont collés après coup, parce que le modèle les déforme.',
+      'Le coût est en crédits ElevenLabs : 25 000 crédits pour 5 €, soit environ 0,0002 € le crédit. Vérifie ton tarif en vigueur.',
+    ],
+    faq: [
+      { q: 'Pourquoi pas du HTML ?', r: 'On l\'a fait (version 2 du skill, gardée dans le kit). Le rendu restait plat. Les slides entières d\'un modèle d\'image ont la lumière et les ombres des modèles qu\'on visait.' },
+      { q: '0,56 €, c\'est garanti ?', r: 'C\'est le coût de nos 11 slides générées en une fois : 2 814 crédits. Chaque régénération ajoute des crédits.' },
+    ],
+  },
+  {
+    slug: 'agent-reflexia',
+    nom: 'Agent REFLEX\'IA',
+    tag: 'Agent complet',
+    accroche: 'Un agent de contenu clé en main : identité, 6 skills, 5 templates et sa bibliothèque d\'accroches.',
+    promesse:
+      'Le fichier maître qui donne une identité et une méthode à ton agent : valeurs, posture, skills de veille à analyse, templates, bibliothèques réutilisables et guides pratiques.',
+    couleur: 'var(--blue)',
+    prix: 39,
+    entree: 'Ton positionnement',
+    sortie: 'Agent configuré',
+    points: ['6 skills de la veille à l\'analyse', '5 templates prêts à remplir', '5 bibliothèques réutilisables'],
+    etapes: [
+      {
+        titre: 'Identité de l\'agent',
+        texte: 'Un fichier maître définit qui parle : raison d\'être, six valeurs, posture. L\'agent sait ce qu\'il défend avant d\'écrire.',
+        livre: 'AGENT_MASTER',
+      },
+      {
+        titre: 'Veille et planification',
+        texte: 'Deux skills pour trouver les sujets et les planifier : recherche, puis calendrier et priorités.',
+        livre: 'Skills 01 et 02',
+      },
+      {
+        titre: 'Production et SEO',
+        texte: 'Deux skills pour produire le contenu à partir de templates, puis l\'optimiser pour la recherche.',
+        livre: 'Skills 03 et 04',
+      },
+      {
+        titre: 'Publication et analyse',
+        texte: 'Deux skills pour publier, puis mesurer et ajuster avec un rapport hebdomadaire.',
+        livre: 'Skills 05 et 06',
+      },
+      {
+        titre: 'Bibliothèques et guides',
+        texte: 'Accroches, appels à l\'action, analogies, hashtags, formulations signature, plus un guide de démarrage rapide, un planning hebdo, des procédures et un glossaire.',
+        livre: 'Knowledge-base + opérations',
+      },
+    ],
+    livrables: [
+      { nom: 'AGENT_REFLEXIA_MASTER', detail: 'Le fichier maître : identité, valeurs, vue d\'ensemble.' },
+      { nom: '6 skills opérationnels', detail: 'Veille, planification, production, SEO, publication, analyse.' },
+      { nom: '5 templates', detail: 'Article, thread X, post LinkedIn, rapport hebdo, brief visuel.' },
+      { nom: '5 bibliothèques', detail: 'Accroches, appels à l\'action, analogies, hashtags, formulations.' },
+      { nom: '4 guides d\'opérations', detail: 'Démarrage rapide, planning hebdo, procédures, glossaire.' },
+    ],
+    preuves: [
+      { valeur: '6', label: 'skills opérationnels' },
+      { valeur: '5', label: 'templates' },
+      { valeur: '5', label: 'bibliothèques réutilisables' },
+    ],
+    prerequis: ['Claude Code ou un autre agent qui lit des fichiers Markdown', 'Un positionnement à écrire (le kit t\'aide à le formuler)'],
+    pourQui: ['Tu démarres un agent de contenu et tu veux une structure plutôt qu\'une page blanche', 'Tu veux comprendre comment s\'organisent des skills entre eux'],
+    pasPourQui: ['Tu veux un agent qui tourne sans que tu aies à définir ton positionnement', 'Tu cherches l\'usine complète de production : voir le pack complet'],
+    limites: [
+      'C\'est un framework de fichiers, pas un logiciel. Il donne une méthode à ton agent, il ne le branche pas à tes comptes.',
+      'L\'identité fournie est celle de Reflex IA : à remplacer par la tienne.',
+    ],
+    faq: [
+      { q: 'Ça remplace la Blog Factory ?', r: 'Non. L\'agent est le cadre (identité, planning, templates). Les factories sont des chaînes de production précises qui s\'y branchent.' },
+      { q: 'Il faut Claude Code ?', r: 'C\'est fait pour, mais les fichiers sont du Markdown : un autre agent capable de les lire peut les utiliser.' },
+    ],
+  },
+  {
+    slug: 'pilote-automatique',
+    nom: 'Pilote automatique',
+    tag: 'Automatisation',
+    accroche: 'Les crons et les garde-fous de build qui font publier un site sans toi, sans qu\'il casse.',
+    promesse:
+      'Ce qui fait tourner Reflex IA au quotidien : des tâches planifiées qui produisent, un journal de production, et des contrôles de build qui bloquent un push défectueux.',
+    couleur: 'var(--brown)',
+    prix: 59,
+    entree: 'Une file de sujets',
+    sortie: 'Site à jour',
+    points: ['Prompts de cron autonomes', 'Build qui refuse les liens morts et les doublons', 'Journal de production et mémoire de session'],
+    etapes: [
+      {
+        titre: 'La file de sujets',
+        texte: 'Un tableau de sujets à faire, des exclusions permanentes, et une file de comparatifs à publier dans l\'ordre.',
+        livre: 'CSV de sujets + file',
+      },
+      {
+        titre: 'Le cron',
+        texte: 'Un prompt autonome, sans supervision et sans mémoire des sessions précédentes : tout ce dont il a besoin est dans des fichiers qu\'il lit en premier.',
+        livre: 'Prompts de cron',
+      },
+      {
+        titre: 'Les garde-fous',
+        texte: 'Le build vérifie les liens internes, les routes inventées, les champs obligatoires, la longueur des titres et les doublons d\'outils. Une erreur bloque le push.',
+        livre: 'Scripts de build',
+      },
+      {
+        titre: 'Le journal',
+        texte: 'Chaque run écrit ce qu\'il a produit dans un journal de production et dans un fichier de session. La prochaine session sait où reprendre.',
+        livre: 'production_log + SESSIONS',
+      },
+      {
+        titre: 'Le fichier de contexte',
+        texte: 'Un CLAUDE.md qui porte les règles absolues, avec la date et la cause de chaque règle. Chaque erreur coûteuse devient une règle écrite.',
+        livre: 'CLAUDE.md',
+      },
+    ],
+    livrables: [
+      { nom: 'Prompts de cron', detail: 'Blog (2 par jour) et comparatif (1 par jour), avec leurs étapes de publication.' },
+      { nom: 'Scripts de build', detail: 'check-internal-links, index de recherche, correctif de sitemap.' },
+      { nom: 'Journal et sessions', detail: 'Le modèle de production_log et la convention SESSIONS/.' },
+      { nom: 'Modèle de CLAUDE.md', detail: 'Un fichier de contexte avec la structure des règles absolues.' },
+    ],
+    preuves: [
+      { valeur: '3', label: 'publications par jour en cron (2 articles + 1 comparatif)' },
+      { valeur: '16', label: 'sessions journalisées dans SESSIONS/' },
+    ],
+    prerequis: ['Claude Code avec accès aux tâches planifiées', 'Un dépôt Git et un hébergement qui déploie au push', 'Node.js'],
+    pourQui: ['Tu as déjà un système de production et tu veux le faire tourner seul', 'Tu veux des garde-fous plutôt que des relectures'],
+    pasPourQui: ['Tu n\'as pas encore de production à automatiser : commence par une factory', 'Tu veux laisser tourner sans jamais regarder le journal'],
+    limites: [
+      'Un cron autonome se trompe : c\'est pour ça que le build bloque. Les garde-fous attrapent les erreurs de structure, pas les erreurs de jugement.',
+      'Les règles livrées sont celles de Reflex IA. Les tiennes naîtront de tes propres erreurs, le kit te donne le mécanisme.',
+    ],
+    faq: [
+      { q: 'Où ça tourne ?', r: 'Dans Claude Code (sessions cloud planifiées) ou en local. Le déploiement dépend de ton hébergeur : chez nous, Cloudflare Pages au push.' },
+      { q: 'Que se passe-t-il si le cron plante ?', r: 'Le build échoue et rien n\'est publié. Le journal garde la trace de ce qui s\'est passé.' },
+    ],
+  },
+];
+
+export const pack: Systeme = {
+  slug: 'usine-complete',
+  nom: 'L\'usine complète',
+  tag: 'Pack',
+  accroche: 'Les six systèmes ensemble, avec leur ordre de montage.',
+  promesse:
+    'Tout ce qui fait tourner Reflex IA : des articles, des comparatifs, des posts, des carrousels, un agent et le pilote automatique qui les enchaîne.',
+  couleur: 'var(--ink)',
+  prix: 249,
+  entree: 'Ton positionnement',
+  sortie: 'Ta propre usine',
+  points: ['Les 6 systèmes', 'Un ordre de montage conseillé', 'Moins cher que les six séparés'],
+  etapes: [],
+  livrables: [],
+  preuves: [],
+  prerequis: [],
+  pourQui: ['Tu veux monter toute la chaîne, pas un seul maillon'],
+  pasPourQui: [],
+  limites: [],
+  faq: [],
+  inclus: systemes.map((s) => s.slug),
+};
+
+export const tous: Systeme[] = [...systemes, pack];
+
+export const parSlug = (slug: string): Systeme | undefined => tous.find((s) => s.slug === slug);
+
+export const euro = (n: number): string => `${n} €`;
+
+export const totalSepare = systemes.reduce((t, s) => t + s.prix, 0);

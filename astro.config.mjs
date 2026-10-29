@@ -6,7 +6,7 @@ export default defineConfig({
   site: 'https://reflex-ia.com',
   output: 'static',
   integrations: [sitemap({
-    filter: (page) => !page.includes('/landing/') && !page.includes('/preview-home/'),
+    filter: (page) => !page.includes('/landing/') && !page.includes('/preview-home/') && !page.includes('/systemes/'),
   })],
   markdown: {
     remarkPlugins: [remarkHeadingId],

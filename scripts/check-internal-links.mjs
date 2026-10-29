@@ -15,7 +15,7 @@ const CATEGORY_SLUGS = new Set([
 const STATIC_SLUGS = new Set([
   '', 'manifeste', 'contact', 'cgu', 'confidentialite',
   'mentions-legales', 'politique-affiliation', 'auteur',
-  'tous-les-articles', 'landing',
+  'tous-les-articles', 'landing', 'systemes',
 ]);
 
 function extractPermalink(content) {

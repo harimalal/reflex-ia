@@ -1,0 +1,149 @@
+---
+import { tous, pack } from '../data/systemes';
+
+const catalogue = tous.map((s) => ({ slug: s.slug, nom: s.nom, prix: s.prix, couleur: s.couleur }));
+const donnees = JSON.stringify({ catalogue, pack: pack.slug, individuels: tous.filter((s) => s.slug !== pack.slug).map((s) => s.slug) });
+---
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+<aside class="cart" id="cart" aria-label="Panier" aria-hidden="true">
+  <div class="cart-head">
+    <h2>Ton panier</h2>
+    <button type="button" class="cart-close" data-close-cart aria-label="Fermer le panier">&times;</button>
+  </div>
+  <ul class="cart-list" id="cartList"></ul>
+  <p class="cart-empty" id="cartEmpty">Rien dans le panier pour l'instant.</p>
+  <p class="cart-upsell" id="cartUpsell" hidden></p>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">0 €</strong></div>
+    <button type="button" class="cart-pay" id="cartPay" disabled>Passer commande</button>
+    <p class="cart-proto" id="cartProto" hidden>
+      Maquette : le paiement n'est pas encore branché.
+    </p>
+  </div>
+</aside>
+
+<script type="application/json" id="cartData" set:html={donnees} />
+
+<script>
+  const KEY = 'reflexia_cart_v1';
+  const data = JSON.parse(document.getElementById('cartData')!.textContent || '{}');
+  const bySlug: Record<string, { slug: string; nom: string; prix: number; couleur: string }> = {};
+  for (const p of data.catalogue) bySlug[p.slug] = p;
+  const PACK: string = data.pack;
+  const SINGLES: string[] = data.individuels;
+
+  const read = (): string[] => {
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY) || '[]');
+      return Array.isArray(v) ? v.filter((s) => bySlug[s]) : [];
+    } catch {
+      return [];
+    }
+  };
+  const write = (items: string[]) => {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(items));
+    } catch {
+      /* stockage indisponible : le panier reste valable pour la page en cours */
+    }
+  };
+
+  let items = read();
+
+  const euro = (n: number) => `${n} €`;
+  const $ = (id: string) => document.getElementById(id)!;
+
+  function add(slug: string) {
+    if (!bySlug[slug] || items.includes(slug)) return;
+    if (slug === PACK) items = [PACK];
+    else if (items.includes(PACK)) return;
+    else items = [...items, slug];
+    write(items);
+    render();
+    openCart();
+  }
+  function remove(slug: string) {
+    items = items.filter((s) => s !== slug);
+    write(items);
+    render();
+  }
+
+  function render() {
+    const list = $('cartList');
+    list.innerHTML = '';
+    let total = 0;
+    for (const slug of items) {
+      const p = bySlug[slug];
+      total += p.prix;
+      const li = document.createElement('li');
+      li.innerHTML = `<span class="cart-dot" style="background:${p.couleur}"></span><span class="cart-name">${p.nom}</span><span class="cart-price">${euro(p.prix)}</span><button type="button" aria-label="Retirer ${p.nom}" data-remove="${slug}">&times;</button>`;
+      list.appendChild(li);
+    }
+    $('cartTotal').textContent = euro(total);
+    $('cartEmpty').hidden = items.length > 0;
+    ($('cartPay') as HTMLButtonElement).disabled = items.length === 0;
+    if (items.length === 0) $('cartProto').hidden = true;
+
+    // Suggestion du pack quand le panier individuel dépasse son prix
+    const upsell = $('cartUpsell');
+    const singles = items.filter((s) => SINGLES.includes(s));
+    const packPrix = bySlug[PACK].prix;
+    if (!items.includes(PACK) && singles.length >= 2 && total >= packPrix) {
+      upsell.hidden = false;
+      upsell.innerHTML = `Ces ${singles.length} systèmes coûtent ${euro(total)}. <button type="button" data-swap-pack>L'usine complète (${SINGLES.length} systèmes) est à ${euro(packPrix)}</button>.`;
+    } else if (items.includes(PACK)) {
+      upsell.hidden = false;
+      upsell.textContent = `Le pack inclut déjà les ${SINGLES.length} systèmes : rien d'autre à ajouter.`;
+    } else {
+      upsell.hidden = true;
+    }
+
+    document.querySelectorAll<HTMLElement>('[data-count]').forEach((el) => {
+      el.textContent = String(items.length);
+      el.hidden = items.length === 0;
+    });
+    document.querySelectorAll<HTMLButtonElement>('[data-add]').forEach((btn) => {
+      const slug = btn.dataset.add!;
+      const covered = items.includes(PACK) && slug !== PACK;
+      const inCart = items.includes(slug) || covered;
+      btn.classList.toggle('is-added', inCart);
+      btn.disabled = inCart;
+      btn.textContent = items.includes(slug) ? 'Dans le panier' : covered ? 'Inclus dans le pack' : btn.dataset.label || 'Ajouter au panier';
+    });
+  }
+
+  function openCart() {
+    $('cart').classList.add('is-open');
+    $('cart').setAttribute('aria-hidden', 'false');
+    $('cartOverlay').hidden = false;
+  }
+  function closeCart() {
+    $('cart').classList.remove('is-open');
+    $('cart').setAttribute('aria-hidden', 'true');
+    $('cartOverlay').hidden = true;
+  }
+
+  document.addEventListener('click', (e) => {
+    const t = (e.target as HTMLElement).closest<HTMLElement>('[data-add],[data-remove],[data-open-cart],[data-close-cart],[data-swap-pack],#cartOverlay,#cartPay');
+    if (!t) return;
+    if (t.dataset.add) add(t.dataset.add);
+    else if (t.dataset.remove) remove(t.dataset.remove);
+    else if ('openCart' in t.dataset) openCart();
+    else if ('closeCart' in t.dataset || t.id === 'cartOverlay') closeCart();
+    else if ('swapPack' in t.dataset) {
+      items = [PACK];
+      write(items);
+      render();
+    } else if (t.id === 'cartPay') $('cartProto').hidden = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeCart();
+  });
+  window.addEventListener('storage', () => {
+    items = read();
+    render();
+  });
+
+  render();
+</script>

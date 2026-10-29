@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SystemDiagram from '../../components/SystemDiagram.astro';
+import CartDrawer from '../../components/CartDrawer.astro';
+import { systemes, pack, euro, totalSepare } from '../../data/systemes';
+import '../../styles/systemes.css';
+
+const canonicalUrl = new URL('/systemes', Astro.site).toString();
+---
+
+<BaseLayout
+  title="Les systèmes IA qui produisent Reflex IA, en kit"
+  description="Blog Factory, Comparatif Factory, Content Factory, Carousel Factory : les systèmes Claude Code qui font tourner Reflex IA, documentés en vidéo et en slides."
+  canonical={canonicalUrl}
+  activeNav="systemes"
+>
+  <meta slot="head" name="robots" content="noindex, nofollow" />
+
+  <div class="sy-proto"><strong>Maquette.</strong> Prix et vidéos provisoires, paiement non branché.</div>
+
+  <div class="sy-bar">
+    <div class="sy-bar-in">
+      <div class="sy-crumb"><a href="/">Reflex IA</a><span>/</span><b>Systèmes</b></div>
+      <button type="button" class="sy-cartbtn" data-open-cart>Panier <span class="sy-count" data-count hidden>0</span></button>
+    </div>
+  </div>
+
+  <main>
+    <section class="sy-hero">
+      <div class="sy-wrap">
+        <p class="sy-kicker">Les systèmes de Reflex IA</p>
+        <h1>Ce qui produit ce site, <em>tu peux le monter chez toi.</em></h1>
+        <p class="sy-lead">
+          Chaque article, comparatif, post et carrousel de Reflex IA sort d'un système construit dans Claude Code. Je les documente un par un : une vidéo courte, des slides pas à pas, et les fichiers à brancher.
+        </p>
+        <div class="sy-chips">
+          <span class="sy-chip">Une vidéo courte par système</span>
+          <span class="sy-chip">Des slides étape par étape</span>
+          <span class="sy-chip">Les fichiers réels, pas une version simplifiée</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sy-wrap" style="padding-bottom: 64px">
+      <div class="sy-grid">
+        {systemes.map((s) => (
+          <article class="sy-card" style={`--c:${s.couleur}`}>
+            <div class="sy-card-art">
+              <SystemDiagram couleur={s.couleur} entree={s.entree} sortie={s.sortie} etapes={s.etapes.length} titre={`Schéma du système ${s.nom}`} />
+            </div>
+            <div class="sy-card-body">
+              <span class="sy-tag">{s.tag}</span>
+              <h3><a class="sy-card-link" href={`/systemes/${s.slug}`}>{s.nom}</a></h3>
+              <p>{s.accroche}</p>
+              <ul class="sy-points">
+                {s.points.map((p) => <li>{p}</li>)}
+              </ul>
+              <div class="sy-card-foot">
+                <span class="sy-price">{euro(s.prix)}</span>
+                <button type="button" class="sy-add" data-add={s.slug} data-label="Ajouter au panier">Ajouter au panier</button>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <article class="sy-pack" style={`--c:${pack.couleur}`}>
+        <div>
+          <span class="sy-tag">{pack.tag}</span>
+          <h3><a class="sy-card-link" href={`/systemes/${pack.slug}`}>{pack.nom}</a></h3>
+          <p>{pack.promesse}</p>
+          <ul class="sy-pack-list">
+            {systemes.map((s) => <li><i style={`background:${s.couleur}`}></i>{s.nom}</li>)}
+          </ul>
+          <div class="sy-card-foot" style="gap:18px; justify-content:flex-start; flex-wrap:wrap">
+            <span class="sy-price">{euro(pack.prix)}<s>{euro(totalSepare)}</s></span>
+            <button type="button" class="sy-add" data-add={pack.slug} data-label="Ajouter le pack">Ajouter le pack</button>
+          </div>
+        </div>
+        <div class="sy-pack-art">
+          <SystemDiagram couleur="#E84393" entree="Ton positionnement" sortie="Ton usine" etapes={systemes.length} titre="Schéma de l'usine complète" />
+        </div>
+      </article>
+    </section>
+
+    <section class="sy-sec">
+      <div class="sy-wrap">
+        <p class="sy-kicker">Ou en accès continu (hypothèse)</p>
+        <h2 class="sy-h2">Une école : <em>du gratuit, et 49 € par mois pour tout.</em></h2>
+        <p class="sy-lead">Plutôt qu'acheter chaque système, tu rejoins une communauté. Les systèmes bougent avec Claude Code : l'abonnement te donne les mises à jour au fil de l'eau.</p>
+        <div class="sy-two">
+          <div class="sy-box">
+            <h3>Gratuit</h3>
+            <ul class="sy-plain">
+              <li>La vidéo courte de chaque système</li>
+              <li>Les slides pas à pas</li>
+              <li>Les articles du site</li>
+            </ul>
+          </div>
+          <div class="sy-box is-yes">
+            <h3>Membre · 49 € / mois</h3>
+            <ul>
+              <li>Les fichiers réels des six systèmes</li>
+              <li>Les mises à jour quand ils changent</li>
+              <li>Tes questions, avec réponse de ma part</li>
+              <li>Les nouveaux systèmes dès leur sortie</li>
+            </ul>
+          </div>
+        </div>
+        <p class="sy-fine">Six systèmes achetés séparément : {euro(totalSepare)}. L'abonnement les égale en {Math.ceil(totalSepare / 49)} mois, et l'accès continue ensuite. Proposition à trancher : l'école ne remplace pas la boutique ci-dessus, elle la complète.</p>
+      </div>
+    </section>
+
+    <section class="sy-sec">
+      <div class="sy-wrap">
+        <p class="sy-kicker">Comment ça se passe</p>
+        <h2 class="sy-h2">Trois temps, <em>pas de formation de 12 heures.</em></h2>
+        <div class="sy-how" style="margin-top: 28px">
+          <div><b>01</b><h3>Tu choisis un système</h3><p>Chaque carte ouvre sa page détaillée. Tu vois la vidéo et les étapes avant de payer.</p></div>
+          <div><b>02</b><h3>Tu reçois le kit</h3><p>Les fichiers à glisser dans ton dépôt, la vidéo courte et les slides qui expliquent chaque étape.</p></div>
+          <div><b>03</b><h3>Tu le branches à Claude Code</h3><p>Un premier run pour vérifier que tout tourne. Ensuite tu adaptes à ton site, à ta voix, à tes règles.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sy-sec">
+      <div class="sy-wrap">
+        <p class="sy-kicker">Pourquoi te fier à ces systèmes</p>
+        <h2 class="sy-h2">La preuve, c'est <em>ce site.</em></h2>
+        <p class="sy-lead">
+          Reflex IA est produit avec ces systèmes. 132 articles et comparatifs sont en ligne. Les fichiers que tu achètes sont ceux que j'utilise, avec les règles ajoutées après chaque erreur.
+        </p>
+        <p class="sy-fine">Chiffres relevés dans le dépôt Reflex IA le 29/10/2026. Ils comptent des pages publiées, pas des résultats de trafic ou de revenus : je n'en promets aucun.</p>
+      </div>
+    </section>
+  </main>
+
+  <CartDrawer />
+</BaseLayout>

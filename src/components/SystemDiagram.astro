@@ -1,0 +1,77 @@
+---
+// Image du système : une source à gauche, les étapes numérotées au milieu, le livrable à droite.
+// Générée depuis les données du système (aucun fichier image à maintenir).
+interface Props {
+  couleur: string;
+  entree: string;
+  sortie: string;
+  etapes: number;
+  titre: string;
+}
+
+const { couleur, entree, sortie, etapes, titre } = Astro.props;
+
+const W = 480;
+const H = 200;
+const cy = 92;
+const x0 = 92;
+const x1 = W - 92;
+const n = Math.max(etapes, 1);
+const pas = n > 1 ? (x1 - x0) / (n - 1) : 0;
+const noeuds = Array.from({ length: n }, (_, i) => ({ x: n > 1 ? x0 + 28 + i * ((x1 - x0 - 56) / (n - 1)) : W / 2, i: i + 1 }));
+---
+
+<svg class="sd" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={titre} style={`--c:${couleur}`}>
+  <rect x="0" y="0" width={W} height={H} rx="18" class="sd-bg" />
+  <circle cx="440" cy="30" r="70" class="sd-glow" />
+
+  <!-- Source -->
+  <g transform={`translate(26 ${cy - 30})`}>
+    <rect width="52" height="60" rx="8" class="sd-doc" />
+    <rect x="9" y="12" width="34" height="4" rx="2" class="sd-line" />
+    <rect x="9" y="22" width="26" height="4" rx="2" class="sd-line" />
+    <rect x="9" y="32" width="30" height="4" rx="2" class="sd-line" />
+    <rect x="9" y="42" width="18" height="4" rx="2" class="sd-line" />
+  </g>
+
+  <!-- Fil -->
+  <line x1="80" y1={cy} x2={W - 80} y2={cy} class="sd-wire" />
+
+  <!-- Étapes -->
+  {noeuds.map((p) => (
+    <g>
+      <circle cx={p.x} cy={cy} r="17" class="sd-node" />
+      <text x={p.x} y={cy + 5} text-anchor="middle" class="sd-num">{p.i}</text>
+    </g>
+  ))}
+
+  <!-- Livrable -->
+  <g transform={`translate(${W - 78} ${cy - 30})`}>
+    <rect x="8" y="-6" width="52" height="60" rx="8" class="sd-stack" />
+    <rect x="0" y="0" width="52" height="60" rx="8" class="sd-out" />
+    <path d="M14 31 l9 9 l17 -19" class="sd-check" />
+  </g>
+
+  <text x="24" y={cy + 52} text-anchor="start" class="sd-label">{entree}</text>
+  <text x={W - 24} y={cy + 52} text-anchor="end" class="sd-label sd-label-out">{sortie}</text>
+
+  <!-- Pied : ce qui se passe entre les deux -->
+  <text x={W / 2} y={H - 18} text-anchor="middle" class="sd-foot">{n} étapes, contrôlées avant de sortir</text>
+</svg>
+
+<style>
+  .sd { display: block; width: 100%; height: auto; }
+  .sd-bg { fill: color-mix(in srgb, var(--c) 7%, #fff); stroke: color-mix(in srgb, var(--c) 22%, #fff); }
+  .sd-glow { fill: color-mix(in srgb, var(--c) 14%, transparent); }
+  .sd-doc { fill: #fff; stroke: color-mix(in srgb, var(--c) 40%, #fff); stroke-width: 1.5; }
+  .sd-line { fill: color-mix(in srgb, var(--c) 35%, #fff); }
+  .sd-wire { stroke: var(--c); stroke-width: 2; stroke-dasharray: 5 6; opacity: .55; }
+  .sd-node { fill: #fff; stroke: var(--c); stroke-width: 2.5; }
+  .sd-num { font: 700 15px 'JetBrains Mono', monospace; fill: var(--c); }
+  .sd-stack { fill: color-mix(in srgb, var(--c) 30%, #fff); }
+  .sd-out { fill: var(--c); }
+  .sd-check { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  .sd-label { font: 600 13px Inter, sans-serif; fill: #333; }
+  .sd-label-out { fill: var(--c); }
+  .sd-foot { font: 500 12px 'JetBrains Mono', monospace; fill: #888; }
+</style>
