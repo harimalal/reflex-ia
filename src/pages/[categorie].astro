@@ -246,7 +246,8 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
     // Google ignore le fragment, donc aucune URL filtrée n'est explorée.
     function setHash(filter) {
       const hash = filter && filter !== 'all' ? '#f=' + encodeURIComponent(filter) : '';
-      history.replaceState(null, '', location.pathname + location.search + hash);
+      // on abandonne aussi un éventuel ?f= hérité : l'URL ne garde que le hash
+      history.replaceState(null, '', location.pathname + hash);
     }
 
     document.querySelectorAll('.filter-btn').forEach((btn) => {
