@@ -15,7 +15,7 @@ const { slug } = Astro.params;
 const s = parSlug(slug as string)!;
 const estPack = s.slug === pack.slug;
 const bientot = s.statut === 'bientot';
-const canonicalUrl = new URL(`/systemes/${s.slug}`, Astro.site).toString();
+const canonicalUrl = new URL(`/systemes/${s.slug}/`, Astro.site).toString();
 const nbEtapes = estPack ? systemes.length : s.etapes.length;
 const labelAjout = estPack ? 'Ajouter le pack' : bientot ? 'Précommander' : 'Ajouter au panier';
 const galerie = s.motif === 'carrousel' ? [...carrousels.code.slice(0, 3), ...carrousels.pubs.slice(0, 3), ...carrousels.auto.slice(0, 3)] : (eventails[s.motif]?.images ?? []);
@@ -48,7 +48,7 @@ const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les r
 
   <div class="sy-bar">
     <div class="sy-bar-in">
-      <div class="sy-crumb"><a href="/">Reflex IA</a><span>/</span><a href="/systemes">AI Factory</a><span>/</span><b class="sy-crumb-keep">{s.nom}</b></div>
+      <div class="sy-crumb"><a href="/">Reflex IA</a><span>/</span><a href="/systemes/">AI Factory</a><span>/</span><b class="sy-crumb-keep">{s.nom}</b></div>
       <button type="button" class="sy-cartbtn" data-open-cart>Panier <span class="sy-count" data-count hidden>0</span></button>
     </div>
   </div>
@@ -102,7 +102,7 @@ const pasAFaire = ['Écrire le skill', 'Inventer les prompts', 'Découvrir les r
                   <span class="sy-res-name">{x.nom}{x.statut === 'bientot' && <em class="sy-badge">Bientôt</em>}</span>
                   <span class="sy-res-count">{x.livrables.length + 2} ressources + {x.bonus.length} bonus</span>
                 </summary>
-                <p class="sy-res-acc">{x.accroche} <a class="sy-ghost" href={`/systemes/${x.slug}`} style="font-size:13px; margin-left:6px">Voir la page</a></p>
+                <p class="sy-res-acc">{x.accroche} <a class="sy-ghost" href={`/systemes/${x.slug}/`} style="font-size:13px; margin-left:6px">Voir la page</a></p>
                 <ul>
                   <li><b>Vidéo courte</b><span>Le système qui tourne, de bout en bout.</span></li>
                   <li><b>Slides pas à pas</b><span>{x.etapes.length} étapes expliquées.</span></li>

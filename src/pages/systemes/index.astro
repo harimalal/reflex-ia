@@ -5,7 +5,7 @@ import CartDrawer from '../../components/CartDrawer.astro';
 import { systemes, pack, euro, totalSepare } from '../../data/systemes';
 import '../../styles/systemes.css';
 
-const canonicalUrl = new URL('/systemes', Astro.site).toString();
+const canonicalUrl = new URL('/systemes/', Astro.site).toString();
 ---
 
 <BaseLayout
@@ -42,7 +42,7 @@ const canonicalUrl = new URL('/systemes', Astro.site).toString();
               {s.statut === 'bientot' && <span class="sy-badge sq-badge">Bientôt</span>}
             </div>
             <div class="sq-info">
-              <h3><a class="sq-link" href={`/systemes/${s.slug}`}>{s.nom}</a></h3>
+              <h3><a class="sq-link" href={`/systemes/${s.slug}/`}>{s.nom}</a></h3>
               <div class="sq-row">
                 <span class="sq-price">{euro(s.prix)}</span>
                 <button type="button" class="sq-add" data-add={s.slug} data-label={s.statut === 'bientot' ? 'Précommander' : 'Ajouter'}>{s.statut === 'bientot' ? 'Précommander' : 'Ajouter'}</button>
@@ -54,7 +54,7 @@ const canonicalUrl = new URL('/systemes', Astro.site).toString();
         <article class="sq sq-pack" style={`--c:${pack.couleur}`}>
           <div class="sq-pack-body">
             <span class="sq-pack-tag">Pack complet</span>
-            <h3><a class="sq-link" href={`/systemes/${pack.slug}`}>{pack.nom}</a></h3>
+            <h3><a class="sq-link" href={`/systemes/${pack.slug}/`}>{pack.nom}</a></h3>
             <p>Les {systemes.length} systèmes, en un seul achat.</p>
           </div>
           <div class="sq-info">
