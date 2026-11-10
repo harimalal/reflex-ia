@@ -26,6 +26,7 @@ Repo : https://github.com/harimalal/reflex-ia
 - `CONTENT_FACTORY/SKILL_DIRECTION_ARTISTIQUE.md` — brief créatif des carrousels (archétype, concept d'accroche, dominante, prompts d'image, registre anti-répétition `CONTENT_FACTORY/carrousel/registre.json`), à écrire AVANT les slides
 - `CONTENT_FACTORY/SKILL_STYLE_ECRITURE.md` — style d'écriture des posts (squelette hook·preuve·mais·règle·limite, sept accroches, émotion sans caricature, grille de relecture) ; `CONTENT_FACTORY/RECHERCHE_POSTS/` — protocole d'analyse des posts qui ont le mieux marché chez les créateurs retenus
 - `CONTENT_FACTORY/SKILL_VOIX_REFLEXIA.md` — voix de marque (le bâtisseur qui prouve), à charger pour tout contenu publié ; plan et analyse dans `CONTENT_FACTORY/`
+- `PLAYBOOK/2026-11-seo-indexation-gsc/PLAYBOOK.md` — **procédure d'indexation Search Console à suivre** : audit du code avant de croire le rapport, 5 correctifs (slash final, filtres `#f=`, index de recherche stable, redirections sans chaîne, maillage ciblé), mesures avant/après, test sur la preview Cloudflare, pièges ; journal `SESSION_LOG.md` dans le même dossier
 
 ## Crons disponibles
 
