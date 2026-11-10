@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
 import NewsletterPopup from '../components/NewsletterPopup.astro';
+import { withTrailingSlash } from '../lib/url';
 
 interface Props {
   title: string;
@@ -10,7 +11,9 @@ interface Props {
   activeNav?: string;
 }
 
-const { title, description = 'Reflex IA analyse, évalue, compare et décortique tous les outils IA.', canonical, activeNav } = Astro.props;
+const { title, description = 'Reflex IA analyse, évalue, compare et décortique tous les outils IA.', canonical: canonicalProp, activeNav } = Astro.props;
+// Slash final garanti : l'URL canonique doit correspondre à celle du sitemap.
+const canonical = canonicalProp ? withTrailingSlash(canonicalProp) : undefined;
 
 // Les menus déroulants sont déduits du contenu : une famille d'usage n'y apparaît
 // que si la rubrique contient au moins un article, donc jamais de menu vide.
@@ -72,52 +75,52 @@ const isActive = (nav: string) => {
     <nav class="hh-nav" aria-label="Navigation principale">
 
       <div class="hh-item hh-has-menu">
-        <a href="/comparatifs" class={`hh-link${isActive('comparatifs') ? ' hh-current' : ''}`}>
+        <a href="/comparatifs/" class={`hh-link${isActive('comparatifs') ? ' hh-current' : ''}`}>
           Comparatifs
           <svg class="hh-chev" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">
             <path d="M4 6.5 8 10.5 12 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
         <div class="hh-menu">
-          <a href="/comparatifs">Tous les comparatifs</a>
+          <a href="/comparatifs/">Tous les comparatifs</a>
           {navMenus.comparatifs.map((u) => <a href={menuHref('comparatifs', u)}>{u}</a>)}
         </div>
       </div>
 
       <div class="hh-item hh-has-menu">
-        <a href="/outils-ia" class={`hh-link${isActive('outils-ia') ? ' hh-current' : ''}`}>
+        <a href="/outils-ia/" class={`hh-link${isActive('outils-ia') ? ' hh-current' : ''}`}>
           Outils IA
           <svg class="hh-chev" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">
             <path d="M4 6.5 8 10.5 12 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
         <div class="hh-menu">
-          <a href="/outils-ia">Tous les outils IA</a>
+          <a href="/outils-ia/">Tous les outils IA</a>
           {navMenus['outils-ia'].map((u) => <a href={menuHref('outils-ia', u)}>{u}</a>)}
         </div>
       </div>
 
       <div class="hh-item hh-has-menu">
-        <a href="/guides" class={`hh-link${isActive('guides') ? ' hh-current' : ''}`}>
+        <a href="/guides/" class={`hh-link${isActive('guides') ? ' hh-current' : ''}`}>
           Guides
           <svg class="hh-chev" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">
             <path d="M4 6.5 8 10.5 12 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
         <div class="hh-menu">
-          <a href="/guides">Tous les guides</a>
+          <a href="/guides/">Tous les guides</a>
           {navMenus.guides.map((u) => <a href={menuHref('guides', u)}>{u}</a>)}
         </div>
       </div>
 
       <div class="hh-item">
-        <a href="/automatisation" class={`hh-link${isActive('automatisation') ? ' hh-current' : ''}`}>Automatisations</a>
+        <a href="/automatisation/" class={`hh-link${isActive('automatisation') ? ' hh-current' : ''}`}>Automatisations</a>
       </div>
 
     </nav>
 
     <div class="hh-actions">
-      <a href="/tous-les-articles" class="hh-search" aria-label="Rechercher un article">
+      <a href="/tous-les-articles/" class="hh-search" aria-label="Rechercher un article">
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
           <circle cx="11" cy="11" r="7" />
           <path d="M16.5 16.5 21 21" />
@@ -137,10 +140,10 @@ const isActive = (nav: string) => {
 
   </div>
   <nav class="hh-mobile-menu" id="hhMobileMenu" aria-label="Navigation mobile" hidden>
-    <a href="/comparatifs" class={isActive('comparatifs') ? 'hh-current' : ''}>Comparatifs</a>
-    <a href="/outils-ia" class={isActive('outils-ia') ? 'hh-current' : ''}>Outils IA</a>
-    <a href="/guides" class={isActive('guides') ? 'hh-current' : ''}>Guides</a>
-    <a href="/automatisation" class={isActive('automatisation') ? 'hh-current' : ''}>Automatisations</a>
+    <a href="/comparatifs/" class={isActive('comparatifs') ? 'hh-current' : ''}>Comparatifs</a>
+    <a href="/outils-ia/" class={isActive('outils-ia') ? 'hh-current' : ''}>Outils IA</a>
+    <a href="/guides/" class={isActive('guides') ? 'hh-current' : ''}>Guides</a>
+    <a href="/automatisation/" class={isActive('automatisation') ? 'hh-current' : ''}>Automatisations</a>
     <a href="/#newsletter" class="hh-mobile-cta">Newsletter gratuite</a>
   </nav>
 </header>
@@ -176,26 +179,26 @@ const isActive = (nav: string) => {
 
     <nav class="hf-col" aria-label="Explorer">
       <p class="hf-head">Explorer</p>
-      <a href="/comparatifs">Comparatifs</a>
-      <a href="/outils-ia">Outils IA</a>
-      <a href="/guides">Guides</a>
-      <a href="/automatisation">Automatisations</a>
+      <a href="/comparatifs/">Comparatifs</a>
+      <a href="/outils-ia/">Outils IA</a>
+      <a href="/guides/">Guides</a>
+      <a href="/automatisation/">Automatisations</a>
     </nav>
 
     <nav class="hf-col" aria-label="Ressources">
       <p class="hf-head">Ressources</p>
       <a href="/#methodologie">M&eacute;thodologie</a>
-      <a href="/manifeste">&Agrave; propos</a>
+      <a href="/manifeste/">&Agrave; propos</a>
       <a href="/#newsletter">Newsletter</a>
     </nav>
 
     <nav class="hf-col" aria-label="L&eacute;gal">
       <p class="hf-head">L&eacute;gal</p>
-      <a href="/mentions-legales">Mentions l&eacute;gales</a>
-      <a href="/confidentialite">Confidentialit&eacute;</a>
-      <a href="/cgu">CGU</a>
-      <a href="/politique-affiliation">Affiliation</a>
-      <a href="/contact">Contact</a>
+      <a href="/mentions-legales/">Mentions l&eacute;gales</a>
+      <a href="/confidentialite/">Confidentialit&eacute;</a>
+      <a href="/cgu/">CGU</a>
+      <a href="/politique-affiliation/">Affiliation</a>
+      <a href="/contact/">Contact</a>
     </nav>
 
     <div class="hf-legal">
