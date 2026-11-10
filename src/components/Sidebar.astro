@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { liensAlireAussi } from '../data/maillage-indexation';
 
 interface Props {
   currentPostId?: string;
@@ -8,9 +9,22 @@ interface Props {
 
 const { currentPostId, currentCategorie } = Astro.props;
 
-const allPosts = (await getCollection('blog'))
+const collection = await getCollection('blog');
+const allPosts = collection
   .filter(p => p.id.startsWith('blog_') || p.id.startsWith('compare_'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+
+// « À lire aussi » : maillage ciblé vers les articles explorés mais non indexés
+// (table src/data/maillage-indexation.ts). Vide sur la plupart des pages.
+const current = collection.find(p => p.id === currentPostId);
+const alireAussi = current
+  ? liensAlireAussi(current.data.permalink ?? current.slug)
+      .map(({ cible, ancre }) => {
+        const post = collection.find(p => (p.data.permalink ?? p.slug) === cible);
+        return post ? { href: `/blog/${cible}/`, ancre, categorie: post.data.categorie } : null;
+      })
+      .filter((x): x is { href: string; ancre: string; categorie: string | undefined } => x !== null)
+  : [];
 
 // Articles recommandés : même catégorie en priorité, puis les plus récents
 const sameCat = allPosts.filter(p => p.id !== currentPostId && p.data.categorie === currentCategorie);
@@ -48,6 +62,19 @@ const latestPosts = allPosts.filter(p => p.id !== currentPostId).slice(0, 4);
       </a>
     ))}
   </div>
+
+  <!-- À LIRE AUSSI (maillage ciblé, uniquement sur les pages listées dans la table) -->
+  {alireAussi.length > 0 && (
+    <div class="sb-section">
+      <div class="sb-title">À lire aussi</div>
+      {alireAussi.map(l => (
+        <a href={l.href} class="rec-article">
+          {l.categorie && <div class="rec-tag">{l.categorie}</div>}
+          <div class="rec-title">{l.ancre}</div>
+        </a>
+      ))}
+    </div>
+  )}
 
   <!-- ARTICLES RECOMMANDÉS (seulement si on est sur une page article) -->
   {rec.length > 0 && (
