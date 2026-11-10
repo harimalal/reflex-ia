@@ -5,9 +5,11 @@
  * la recherche n'a besoin que de répondre "cet article contient-il ce mot ?".
  * Stocker le texte serait inutile (1,7 Mo) — l'index inversé tient dans ~270 Ko.
  *
- * Le fichier est nommé avec un hash de son contenu : sans ça, Cloudflare servirait
- * un index périmé après chaque publication (3 par jour) et les visiteurs
- * chercheraient dans un corpus fantôme.
+ * Le fichier a un nom STABLE (search-index.json) : un nom avec hash change à chaque
+ * build, Google explore l'ancienne URL puis reçoit un 404 après le déploiement suivant.
+ * Le hash du contenu sert de version dans l'URL de fetch (`?v=<hash>`) : un nouvel
+ * index invalide le cache des navigateurs et de Cloudflare sans changer de fichier.
+ * robots.txt interdit /search-index*.json à l'exploration.
  */
 import { readFileSync, writeFileSync, readdirSync, unlinkSync, mkdirSync } from 'fs';
 import { createHash } from 'crypto';
@@ -78,15 +80,16 @@ common.sort();
 
 const payload = JSON.stringify({ slugs, terms: out, common });
 const hash = createHash('sha256').update(payload).digest('hex').slice(0, 8);
-const filename = `search-index.${hash}.json`;
+const filename = 'search-index.json';
 
+// Nettoie les anciens index versionnés dans le nom (ancien format search-index.<hash>.json)
 for (const f of readdirSync(PUBLIC_DIR)) {
-  if (/^search-index\.[a-f0-9]{8}\.json$/.test(f) && f !== filename) unlinkSync(join(PUBLIC_DIR, f));
+  if (/^search-index\.[a-f0-9]{8}\.json$/.test(f)) unlinkSync(join(PUBLIC_DIR, f));
 }
 
 writeFileSync(join(PUBLIC_DIR, filename), payload);
 mkdirSync('src/lib', { recursive: true });
-writeFileSync(MANIFEST, JSON.stringify({ url: `/${filename}` }, null, 2) + '\n');
+writeFileSync(MANIFEST, JSON.stringify({ url: `/${filename}?v=${hash}` }, null, 2) + '\n');
 
 const kb = (payload.length / 1024).toFixed(0);
-console.log(`search-index : ${Object.keys(out).length} termes · ${files.length} articles · ${kb} Ko → /${filename} (${common.length} mots trop fréquents neutralisés)`);
+console.log(`search-index : ${Object.keys(out).length} termes · ${files.length} articles · ${kb} Ko → /${filename}?v=${hash} (${common.length} mots trop fréquents neutralisés)`);
