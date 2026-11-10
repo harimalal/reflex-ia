@@ -1,0 +1,49 @@
+$ curl -sI /guides/  (preview)
+HTTP/1.1 200 OK
+
+$ curl -sI /cgu  (sans slash)
+HTTP/1.1 404 Not Found
+Date: Tue, 10 Nov 2026 00:19:37 GMT
+
+$ sitemap-0.xml : nombre de <loc> / sans slash final
+total: 153  sans slash: 0
+
+$ JSON-LD breadcrumb "item" sans slash final (pages article)
+occurrences: 0
+
+$ canonical sans slash (pages hors articles)
+
+$ liens internes sans slash (fichiers html concernes)
+3 fichiers
+
+$ rg href="...?f=..." dist
+0 occurrences
+
+$ fichiers search-index
+search-index.json
+references dans le HTML: search-index.json?v=d7b4d2ce 
+
+$ cat dist/robots.txt
+User-agent: *
+Allow: /
+Disallow: /*?f=
+Disallow: /search-index*.json
+
+Sitemap: https://reflex-ia.com/sitemap-index.xml
+
+$ dist/_redirects (cibles)
+/blog /tous-les-articles/ 301
+/blog/ /tous-les-articles/ 301
+/tutoriels /comparatifs/ 301
+/build-in-public /manifeste/ 301
+/claude-code /outils-ia/ 301
+/claude-code/ /outils-ia/ 301
+
+$ clic sur le filtre « Image & vidéo » sur /guides/
+URL apres clic : /guides/#f=Image%20%26%20vid%C3%A9o
+
+$ liens du menu accueil (4 premiers)
+/comparatifs/#f=Automatisation%20%26%20agents
+/comparatifs/#f=R%C3%A9daction%20%26%20SEO
+/comparatifs/#f=Prospection%20%26%20CRM
+/comparatifs/#f=Productivit%C3%A9%20%26%20organisation
