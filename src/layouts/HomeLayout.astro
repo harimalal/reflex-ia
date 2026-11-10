@@ -33,7 +33,8 @@ const navMenus = {
   'outils-ia': usagesOf((p) => !isGuide(p) && p.data.outils?.length >= 1 && p.data.outils.length <= 2),
   comparatifs: usagesOf((p) => !isGuide(p)),
 };
-const menuHref = (slug: string, usage: string) => `/${slug}/?f=${encodeURIComponent(usage)}`;
+// Hash (#f=) et non query (?f=) : Google ignore le fragment, donc aucune URL filtrée à explorer.
+const menuHref = (slug: string, usage: string) => `/${slug}/#f=${encodeURIComponent(usage)}`;
 
 const path = Astro.url.pathname;
 const isActive = (nav: string) => {
