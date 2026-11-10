@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { extractKeywords } from '../lib/keywords';
+import { ciblesIndexation } from '../data/maillage-indexation';
 
 const allPosts = (await getCollection('blog'))
   .filter(p => p.data.categorie)
@@ -28,6 +29,11 @@ const dateStr = (d: Date) =>
   new Intl.DateTimeFormat('fr-FR', { day:'numeric', month:'short', year:'numeric' }).format(d);
 
 const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slug}/`;
+
+// « À lire aussi » : articles à pousser (explorés mais non indexés), dans l'ordre de la table
+const alireAussi = ciblesIndexation
+  .map((permalink) => allPosts.find((p) => (p.data.permalink ?? p.slug) === permalink))
+  .filter((p): p is typeof allPosts[0] => p !== undefined);
 ---
 
 <BaseLayout
@@ -45,6 +51,20 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
 
     <h1 class="page-heading">Tous les articles</h1>
     <p class="page-sub">{allPosts.length} articles · Comparatifs, tutoriels, guides</p>
+
+    {alireAussi.length > 0 && (
+      <section class="alire-aussi" aria-labelledby="alire-aussi-titre">
+        <h2 id="alire-aussi-titre" class="alire-aussi-titre">À lire aussi</h2>
+        <ul class="alire-aussi-liste">
+          {alireAussi.map((post) => (
+            <li>
+              <a href={articleUrl(post)}>{post.data.title}</a>
+              <span class="alire-aussi-cat">{post.data.categorie}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     <div class="articles-grid-new">
       {allPosts.map((post) => {
@@ -89,6 +109,20 @@ const articleUrl = (p: typeof allPosts[0]) => `/blog/${p.data.permalink ?? p.slu
     margin: 0 0 16px 0;
     text-align: center;
   }
+
+  .alire-aussi {
+    max-width: 880px;
+    margin: 0 auto 56px;
+    padding: 24px 28px;
+    border: 1px solid #ececf3;
+    border-radius: 16px;
+    background: #fafaff;
+  }
+  .alire-aussi-titre { font-size: 18px; font-weight: 700; color: #111; margin: 0 0 14px 0; }
+  .alire-aussi-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .alire-aussi-liste a { font-size: 15px; font-weight: 600; color: #111; text-decoration: none; }
+  .alire-aussi-liste a:hover { color: var(--purple); text-decoration: underline; }
+  .alire-aussi-cat { margin-left: 8px; font-size: 12px; color: #888; }
 
   .page-sub {
     font-size: 15px;
