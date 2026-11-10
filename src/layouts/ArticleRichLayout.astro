@@ -3,6 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
 import { extractKeywords } from '../lib/keywords';
+import { withTrailingSlash } from '../lib/url';
 import '../styles/article-components.css';
 
 interface Props {
@@ -19,9 +20,13 @@ const {
 
 const slug = permalink ?? post.slug;
 const derivedUrl = new URL(`/blog/${slug}/`, Astro.site).toString();
-const canonicalUrl = (canonical && new URL(canonical).hostname === new URL(Astro.site!).hostname)
-  ? canonical
-  : derivedUrl;
+// Slash final forcé : les `canonical:` du frontmatter n'en ont pas, alors que la page
+// est servie en /blog/xxx/ et que le sitemap contient le slash.
+const canonicalUrl = withTrailingSlash(
+  (canonical && new URL(canonical).hostname === new URL(Astro.site!).hostname)
+    ? canonical
+    : derivedUrl
+);
 const accentColor = accent ?? '#6C5CE7';
 
 const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
@@ -70,7 +75,7 @@ const breadcrumbJsonLd = {
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Accueil", "item": new URL('/', Astro.site).toString() },
-    ...(categorie ? [{ "@type": "ListItem", "position": 2, "name": categorie, "item": new URL(`/${catSlug}`, Astro.site).toString() }] : []),
+    ...(categorie ? [{ "@type": "ListItem", "position": 2, "name": categorie, "item": new URL(`/${catSlug}/`, Astro.site).toString() }] : []),
     { "@type": "ListItem", "position": categorie ? 3 : 2, "name": title, "item": canonicalUrl },
   ],
 };
@@ -93,7 +98,7 @@ const breadcrumbJsonLd = {
           <span>›</span>
           {categorie && (
             <>
-              <a href={`/${catSlug}`}>{categorie}</a>
+              <a href={`/${catSlug}/`}>{categorie}</a>
               <span>›</span>
             </>
           )}
@@ -135,7 +140,7 @@ const breadcrumbJsonLd = {
           <div class="author-box-avatar" aria-hidden="true">HM</div>
           <div class="author-box-text">
             <p class="author-box-name">Écrit par {author}</p>
-            <p class="author-box-bio">Je teste et documente les outils IA pour indépendants et petites équipes. <a href="/auteur">En savoir plus sur moi →</a></p>
+            <p class="author-box-bio">Je teste et documente les outils IA pour indépendants et petites équipes. <a href="/auteur/">En savoir plus sur moi →</a></p>
           </div>
         </div>
       )}

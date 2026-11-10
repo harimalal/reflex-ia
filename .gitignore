@@ -3,7 +3,7 @@ node_modules/
 
 # Index de recherche régénéré à chaque build (336 Ko) — le versionner ferait
 # grossir le dépôt de ~1 Mo/jour au rythme de 3 publications quotidiennes.
-public/search-index.*.json
+public/search-index*.json
 src/lib/search-index.json
 .env
 .env.*

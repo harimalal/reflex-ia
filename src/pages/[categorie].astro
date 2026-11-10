@@ -242,6 +242,14 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
       if (grid) grid.hidden = visible === 0;
     }
 
+    // Le filtre actif est partageable via le hash (#f=...), jamais via la query string :
+    // Google ignore le fragment, donc aucune URL filtrée n'est explorée.
+    function setHash(filter) {
+      const hash = filter && filter !== 'all' ? '#f=' + encodeURIComponent(filter) : '';
+      // on abandonne aussi un éventuel ?f= hérité : l'URL ne garde que le hash
+      history.replaceState(null, '', location.pathname + hash);
+    }
+
     document.querySelectorAll('.filter-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('.filter-btn').forEach((b) => {
@@ -251,6 +259,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
         btn.classList.add('active');
         btn.setAttribute('aria-pressed', 'true');
         currentFilter = btn.getAttribute('data-filter');
+        setHash(currentFilter);
         applyFilters();
       });
     });
@@ -271,12 +280,18 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
       });
     }
 
-    // Les menus déroulants du header pointent vers /rubrique/?f=Famille d'usage
-    const wanted = new URLSearchParams(location.search).get('f');
-    if (wanted) {
+    // Les menus déroulants du header pointent vers /rubrique/#f=<famille d'usage>.
+    // L'ancien format en query string reste lu pour les liens déjà partagés.
+    function applyWantedFilter() {
+      const wanted =
+        new URLSearchParams(location.hash.slice(1)).get('f') ||
+        new URLSearchParams(location.search).get('f');
+      if (!wanted) return;
       const target = [...document.querySelectorAll('.filter-btn')].find((b) => b.dataset.filter === wanted);
       if (target) target.click();
     }
+    applyWantedFilter();
+    window.addEventListener('hashchange', applyWantedFilter);
 
     document.getElementById('reset-search')?.addEventListener('click', () => {
       if (searchInput) searchInput.value = '';
@@ -286,6 +301,7 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
         b.setAttribute('aria-pressed', String(isAll));
       });
       currentFilter = 'all';
+      setHash('all');
       applyFilters();
       searchInput?.focus();
     });
@@ -402,5 +418,6 @@ const articleUrl = (p: typeof posts[0]) => `/blog/${p.data.permalink ?? p.slug}/
     transition: all .2s;
   }
   .filter-btn:hover { background: var(--btn-color, #111); color: #fff; }
+  .filter-btn:focus-visible { outline: 3px solid var(--btn-color, #111); outline-offset: 3px; }
   .filter-btn.active { background: var(--btn-color, #111); border-color: var(--btn-color, #111); color: #fff; }
 </style>
