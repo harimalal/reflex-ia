@@ -10,16 +10,18 @@ https://www.reflex-ia.com/* https://reflex-ia.com/:splat 301
 http://reflex-ia.com/* https://reflex-ia.com/:splat 301
 http://www.reflex-ia.com/* https://reflex-ia.com/:splat 301
 
-/blog /tous-les-articles 301
-/blog/ /tous-les-articles 301
-/tutoriels /comparatifs 301
-/tutoriels/* /comparatifs 301
-/build-in-public /manifeste 301
-/build-in-public/* /manifeste 301
+/blog /tous-les-articles/ 301
+/blog/ /tous-les-articles/ 301
+/tutoriels /comparatifs/ 301
+/tutoriels/* /comparatifs/ 301
+/build-in-public /manifeste/ 301
+/build-in-public/* /manifeste/ 301
 
 # Corrections 404 — 2026-09-12
 /claude-code /outils-ia/ 301
+/claude-code/ /outils-ia/ 301
 /automatisations /comparatifs/ 301
+/automatisations/ /comparatifs/ 301
 /plateformes-ia-native-2026-gumloop-lindy-clay /blog/gumloop-lindy-clay-plateformes-ia-native-2026/ 301
 /templates/second-cerveau-ia /outils-ia/ 301
 /templates/second-cerveau-ia/ /outils-ia/ 301
