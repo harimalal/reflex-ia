@@ -1,0 +1,64 @@
+$ curl -sI /guides/  (preview)
+HTTP/1.1 200 OK
+
+$ curl -sI /cgu  (sans slash)
+HTTP/1.1 200 OK
+Vary: Origin
+
+$ sitemap-0.xml : nombre de <loc> / sans slash final
+total: 153  sans slash: 0
+
+$ JSON-LD breadcrumb "item" sans slash final (pages article)
+occurrences: 140
+     40 "item":"https://reflex-ia.com/automatisation"
+     32 "item":"https://reflex-ia.com/outils-ia"
+     28 "item":"https://reflex-ia.com/guides"
+     14 "item":"https://reflex-ia.com/systemes-ia"
+      6 "item":"https://reflex-ia.com/comparatifs"
+      3 "item":"https://reflex-ia.com/vendre"
+
+$ canonical sans slash (pages hors articles)
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/video-factory"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/usine-complete"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/pilote-automatique"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/content-factory"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/comparatif-factory"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/carousel-factory"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/blog-factory"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes/agent-reflexia"
+      1 <link rel="canonical" href="https://reflex-ia.com/systemes"
+      1 <link rel="canonical" href="https://reflex-ia.com/politique-affiliation"
+      1 <link rel="canonical" href="https://reflex-ia.com/mentions-legales"
+      1 <link rel="canonical" href="https://reflex-ia.com/manifeste"
+
+$ liens internes sans slash (fichiers html concernes)
+164 fichiers
+
+$ rg href="...?f=..." dist
+23 occurrences
+
+$ fichiers search-index
+search-index.d7b4d2ce.json
+references dans le HTML: search-index.d7b4d2ce.json 
+
+$ cat dist/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://reflex-ia.com/sitemap-index.xml
+
+$ dist/_redirects (cibles)
+/blog /tous-les-articles 301
+/blog/ /tous-les-articles 301
+/tutoriels /comparatifs 301
+/build-in-public /manifeste 301
+/claude-code /outils-ia/ 301
+
+$ clic sur le filtre « Image & vidéo » sur /guides/
+URL apres clic : /guides/
+
+$ liens du menu accueil (4 premiers)
+/comparatifs/?f=Automatisation%20%26%20agents
+/comparatifs/?f=R%C3%A9daction%20%26%20SEO
+/comparatifs/?f=Prospection%20%26%20CRM
+/comparatifs/?f=Productivit%C3%A9%20%26%20organisation
