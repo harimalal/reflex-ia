@@ -356,3 +356,5 @@ deux skills et CLAUDE.md.
 - 2026-11-17 — Post LinkedIn / X, une slide 4:5 « système d'agents IA du devis au paiement » (freelance), style skill d'origine, 5 logos réels (`CONTENT/2026-11-17_systeme-agentique-freelance/post-ia/`). Coût ≈ 0,12 €. Dépenses d'images de novembre : ≈ 5,23 €.
 
 - 2026-11-17 — Post une slide refait en schéma « métro » sans robots (`CONTENT/2026-11-17_systeme-agentique-freelance/schema-workflow/`) : Claude Code relie outils, agents et livrables, HTML/SVG rendu 2160×2700, 0 crédit d'image.
+
+- 2026-11-17 — Use case « Système IA / Consultant » (veille → posts LinkedIn, en boucle, un modèle par agent), 3 slides HTML/SVG 2160×2700 : schéma métro + prompt Claude Code en 2 parties détaillées + appel « SYSTÈME IA » (`CONTENT/2026-11-17_systeme-agentique-consultant/`). 0 crédit d'image.
