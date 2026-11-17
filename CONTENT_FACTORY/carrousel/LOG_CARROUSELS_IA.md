@@ -38,6 +38,9 @@ Dernier carrousel de la série, 8 logos réels collés (Creatopy, Omneky, Canva,
 ### 7 · Claude Code vs Hermes Agent — 17/11
 Demande de Hari : un carrousel sur les agents autonomes (Claude Code, Hermes Agent, alternatives) ; angle choisi : le duel. 10 slides, faits tirés des deux articles existants. Les logos dessinés par le modèle (Hermes différent d'une slide à l'autre) ont fait régénérer les slides 2, 3, 6, 7 et 10 avec emplacements magenta : 3 838 crédits au total (≈ 0,77 €). Logos réels collés : Claude Code, Hermes (48 px, pixellisé), OpenHands, Jules, Paperclip (32 px). Script de composition ajusté (coins magenta).
 
+### 8 · Use case agent IA, agence immobilière — 17/11
+Demande de Hari (hub) : un carrousel use case sur un business précis, un ICP et une douleur, avec entrées, harnais (skills, agents), outils et connexions, sorties. Cas retenu : agence immobilière indépendante, douleur = demandes sans réponse qualifiée rapide + visites planifiées à la main. 10 slides, scénario illustratif non testé, sans chiffre de résultat ni logo de marque. Slide 7 refaite (le négociateur était dessiné en robot) : 11 générations = 2 814 crédits (≈ 0,56 €).
+
 ## À faire / ouvert
 
 - Agrandissement 2K gratuit (Real-ESRGAN) : fait pour le carrousel pubs IA (`hires/` + PDF 2K) ; à appliquer aux 5 autres carrousels (≈ 130 s la slide, 51 slides ≈ 1 h 50) si Hari valide le rendu.
