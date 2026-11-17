@@ -1,17 +1,22 @@
-# Système IA — Consultant : de la veille au post, en boucle (3 slides 4:5, 2160×2700)
+# Système IA — contenu LinkedIn : du sujet au post planifié (4 slides 4:5, 2160×2700)
 
-Déclinaison du format « Système IA / Freelance » (schéma métro + prompt à copier-coller) pour un **consultant solo qui publie sur LinkedIn**. Nouveautés : **un modèle adapté à chaque agent** (Haiku pour la veille, Sonnet pour la rédaction, Opus pour l'analyse) et **une boucle hebdomadaire** : l'agent Analyse lit les métriques et met à jour le fichier de règles (`learnings.md`) que les autres agents relisent.
-**Version 2 (retour de Hari, 17/11)** : schéma refait en **boucle** (ligne circulaire Veille → Idées → Rédaction → Posts → Vous → Métriques → Analyse → Règles, avec Claude Code au centre qui alimente les trois agents en « voix + règles » et reçoit les « règles apprises ») pour montrer qui alimente quoi ; « Système IA » non surligné ; cas d'usage dans un badge blanc ; ICP retiré du titre et listés en badges blancs en bas (Consultant, Coach, Formateur, Freelance, Dirigeant de TPE, Expert indépendant) ; appel « Commentez SYSTÈME IA » en petit sticker scotché.
-Slides : 1 schéma métro · 2 prompt 1/2 (outils, Notion, harnais) · 3 prompt 2/2 (agents, boucle, test) + appel « Commentez SYSTÈME IA ».
-Fabrication : HTML/SVG, 0 crédit d'image (`build-usecase.py`, rendu `node render.cjs <html> <png>`). Texte brut des prompts : `prompt-claude-code.md`. Fichiers : `hires/` JPEG 2160×2700 · `instagram/` PNG 1080×1350 · `carrousel-systeme-ia-consultant.pdf`.
+**Version 3 (retour de Hari, 17/11)** : le schéma de boucle précédent était illisible. Nouveau schéma de flux complet, du haut vers le bas :
+1. **Entrées** : veille automatique (agent Veille : newsletters Gmail + web), idée de l'utilisateur, contenu à lui (URL, blog, newsletter, transcript, via l'agent Sources) → tous alimentent le **pipeline de sujets** (base Notion).
+2. **Claude Code, chef d'orchestre**, avec les **9 sous-agents** (modèle adapté à chacun) : Veille, Sources (haiku), Stratège (sonnet), Post, Carrousel texte (sonnet), Légende + hashtags (haiku), Relecteur (sonnet), Planificateur (haiku), Analyste (opus) ; le Harnais (voix, ligne, règles apprises, garde-fous) alimente tous les agents.
+3. **Décisions** (losanges) : sujet retenu ? (l'utilisateur choisit 1 sur 3) ; conforme ? (Relecteur) ; vous validez ?
+4. **Boucles** : révision (non → retour aux rédacteurs, 2 tours max, en orange) ; apprentissage hebdo (Vous publiez → Métriques → Analyste → Règles → Harnais, en violet).
+5. **Sorties** : le pack livré pour chaque sujet : post LinkedIn, carrousel texte (8 slides), légende, hashtags (5), planification (Agenda), rangés dans Notion et Agenda.
+Bas de slide : ICP pertinents en badges blancs. Slides 2 à 4 : prompt à copier-coller en 3 parties (outils/Notion/harnais · 9 sous-agents · orchestration/boucle/test), CTA « Commentez SYSTÈME IA » en sticker scotché sur la dernière.
+
+Fabrication : HTML/SVG, 0 crédit d'image (`build-v3.py`, rendu `node render.cjs <html> <png>`). Prompts en texte brut : `prompt-claude-code.md`. Fichiers : `hires/` JPEG 2160×2700 · `instagram/` PNG 1080×1350 · `carrousel-systeme-ia-linkedin.pdf`. Ancienne version (boucle en anneau) : `ancienne-version-v2/`.
 
 ## Vérifications faites (sources web, 17/11/2026)
-- Notion : serveur MCP hébergé, commande `claude mcp add --transport http notion https://mcp.notion.com/mcp`, authentification via `/mcp` (doc Notion). Fonctionne aussi en offre gratuite selon des sources secondaires, à confirmer.
-- Sous-agents Claude Code : fichiers `.claude/agents/`, champs `name`, `description`, `tools`, `model` (alias `haiku`, `sonnet`, `opus`, `inherit`).
-- Connecteurs claude.ai (Gmail, Google Agenda, Drive) : repris dans Claude Code avec le même compte, **mais des bugs sont signalés** (Gmail qui n'apparaît pas dans `/mcp`). Le prompt prévoit le cas.
+- Notion : serveur MCP hébergé, `claude mcp add --transport http notion https://mcp.notion.com/mcp`, authentification via `/mcp`. Fonctionne en offre gratuite selon des sources secondaires, à confirmer.
+- Sous-agents Claude Code : `.claude/agents/`, champs `name`, `description`, `tools`, `model` (alias haiku, sonnet, opus).
+- Connecteurs claude.ai (Gmail, Agenda) repris dans Claude Code avec le même compte, **mais des bugs sont signalés** (Gmail absent de `/mcp`) : le prompt prévoit le cas.
 
 ## Points à vérifier
-- Prompt non testé dans Claude Code ; comportement réel des connecteurs et de `/loop` à confirmer.
-- Claude Code lui-même n'est pas gratuit (abonnement Claude ou API) ; « tous gratuits » désigne Gmail, Notion (offre gratuite), Agenda et la recherche web intégrée.
-- Aucune publication LinkedIn automatique (pas de connecteur utilisé) : l'utilisateur publie lui-même ; les métriques sont saisies à la main dans Notion.
-- Scénario illustratif non testé, aucun gain chiffré.
+- Prompt non testé dans Claude Code ; `/loop` et tâche planifiée à confirmer pour la veille du lundi et l'analyse du vendredi.
+- Aucun outil de publication LinkedIn : l'utilisateur publie lui-même et saisit les métriques à la main. Le carrousel est livré en texte (le design reste à faire).
+- Claude Code n'est pas gratuit (abonnement ou API) ; « gratuits » = Gmail, Agenda, Notion (offre gratuite), web intégré.
+- 9 sous-agents et leurs modèles : proposition du scénario, non testée ; aucun gain chiffré.

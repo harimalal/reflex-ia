@@ -358,3 +358,5 @@ deux skills et CLAUDE.md.
 - 2026-11-17 — Post une slide refait en schéma « métro » sans robots (`CONTENT/2026-11-17_systeme-agentique-freelance/schema-workflow/`) : Claude Code relie outils, agents et livrables, HTML/SVG rendu 2160×2700, 0 crédit d'image.
 
 - 2026-11-17 — Use case « Système IA / Consultant » (veille → posts LinkedIn, en boucle, un modèle par agent), 3 slides HTML/SVG 2160×2700 : schéma métro + prompt Claude Code en 2 parties détaillées + appel « SYSTÈME IA » (`CONTENT/2026-11-17_systeme-agentique-consultant/`). 0 crédit d'image.
+
+- 2026-11-17 — Système IA contenu LinkedIn refait en schéma de flux complet (entrées, 9 sous-agents, décisions, boucles de révision et d'apprentissage, pack livré) + prompt Claude Code en 3 parties, 4 slides HTML/SVG 2160×2700 (`CONTENT/2026-11-17_systeme-agentique-consultant/`). 0 crédit d'image.
