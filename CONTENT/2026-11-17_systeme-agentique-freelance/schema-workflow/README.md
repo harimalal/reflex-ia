@@ -14,3 +14,5 @@ Fichiers : `hires/` JPEG q95 2160×2700 · `instagram/` PNG 1080×1350.
 **Version 3 (retour de Hari, 17/11)** : titre « Système IA / Freelance » avec « du devis au paiement » sur une ligne en dessous ; logo Reflex IA centré en haut ; pastilles avec icônes (coche verte = livrables validés, croix rouge = douleur) au lieu des mots ; mention « scénario illustratif » du bas supprimée.
 
 **Version 4 (retour de Hari, 17/11)** : titre recentré et agrandi (« Système IA » surligné, « Freelance », puis « du devis au paiement ») ; pastille ICP supprimée (le client type est dans le titre) ; coche verte et croix rouge sur une seule ligne centrée.
+
+**Version 5 (retour de Hari, 17/11)** : espaces verticaux rééquilibrés (≈ 30 px entre chaque bloc : logo, titre, sous-titre, pastilles, étiquettes, schéma, listes) ; légendes sous les étiquettes de colonnes retirées, libellés des stations placés au-dessus des lignes Demandes et Paiements.
