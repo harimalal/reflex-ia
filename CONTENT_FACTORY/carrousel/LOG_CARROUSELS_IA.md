@@ -58,3 +58,5 @@ Cas d'usage : le rendu 3D partout a 10 fois plus d'impact mais « trop de 3D » 
 
 ### Use case freelance — 17/11 (`CONTENT/2026-11-17_usecase-agents-freelance/`)
 Style **hybride choisi par Hari** (mise en page plate, 3D réservée aux icônes, badges et logos), 11 slides 2160×2700, API Google Nano Banana 2.1, 5 logos réels : ≈ 0,9 € (15 images 2K dont 4 tests plat/hybride et 2 tests du style d'origine 3D partout, rangés dans `ancienne-version-3d-partout/`). Dépenses d'images de novembre : ≈ 4,51 €.
+
+Use case freelance, **version « skill d'origine » (3D partout)** demandée par Hari le 17/11 : 11 slides 2160×2700 dans `CONTENT/2026-11-17_usecase-agents-freelance/carrousel-ia-3d-skill-origine/` (10 images 2K ≈ 0,6 €). La version hybride reste dans `carrousel-ia/`. Dépenses d'images de novembre : ≈ 5,11 €.

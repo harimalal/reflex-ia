@@ -350,3 +350,5 @@ deux skills et CLAUDE.md.
 - 2026-11-17 — Carrousel boutique Shopify refait sur retour de Hari : 2K natif agrandi à 2160×2700, style « juste milieu » (fonds pastel avec cercles et motifs, cartes à ombre douce, quelques icônes 3D légères), API Google Nano Banana 2.1 : ≈ 0,99 € (17 images). Dépenses d'images de novembre : ≈ 3,61 €.
 
 - 2026-11-17 — Carrousel use case agent IA, freelance (`CONTENT/2026-11-17_usecase-agents-freelance/`) : 11 slides en style hybride (plat + icônes/badges/logos 3D), 2160×2700, API Google Nano Banana 2.1, 5 logos réels. Coût ≈ 0,9 €. Dépenses d'images de novembre : ≈ 4,51 €.
+
+- 2026-11-17 — Carrousel freelance refait dans le style d'origine du skill V3 (3D partout), 11 slides 2160×2700 + PDF (`CONTENT/2026-11-17_usecase-agents-freelance/carrousel-ia-3d-skill-origine/`). Coût ≈ 0,6 €. Dépenses d'images de novembre : ≈ 5,11 €.

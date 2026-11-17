@@ -1,0 +1,11 @@
+{
+  "slides": 11,
+  "groups": {
+    "1": [{"order": "x", "logos": ["gmail", "notion", "qonto"]}],
+    "5": [{"order": "x", "ymax": 1100, "logos": ["gmail", "notion", "qonto"]},
+          {"order": "x", "ymin": 1100, "logos": ["claude"]}],
+    "6": [{"order": "y", "logos": ["gmail", "notion", "qonto", "google-agenda"]}],
+    "8": [{"order": "x", "logos": ["claude"]}],
+    "10": [{"order": "y", "logos": ["gmail", "gmail", "notion"]}]
+  }
+}

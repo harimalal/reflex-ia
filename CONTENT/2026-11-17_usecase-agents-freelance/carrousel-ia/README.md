@@ -7,6 +7,7 @@ Ordre : 1 couverture (3 logos) · 2 le quotidien · 3 ce que vous gagnez · 4 de
 
 ## Fichiers
 `instagram/` PNG 1080×1350 · `hires/` JPEG q95 2160×2700 · `linkedin/carrousel-linkedin.pdf` (2K) · `brut/` sorties IA 2K sans logos (emplacements magenta) · `ancienne-version-3d-partout/` : test des slides 1 et 3 dans le style d'origine du skill V3 (3D partout), pour comparaison.
+Version complète dans le style d'origine : `../carrousel-ia-3d-skill-origine/`.
 
 ## Coût (estimé ; tarifs Google relevés sur des sites tiers, à vérifier)
 15 images 2K Nano Banana 2.1 (4 tests plat/hybride + 9 slides + 2 tests style d'origine) ≈ **0,9 €**.
