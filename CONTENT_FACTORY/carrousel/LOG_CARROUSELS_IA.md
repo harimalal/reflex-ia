@@ -45,6 +45,9 @@ Demande de Hari (hub) : un carrousel use case (business précis, ICP, douleur ; 
 Autre ICP que l'immobilier, ICP + bénéfice en grand sur la 1re slide, slide « un SKILL.md par agent » (test de format demandé par Hari). Quota ElevenLabs épuisé après 3 slides : bascule sur l'**API Google (Nano Banana 2.1)** après test comparatif avec Nano Banana Pro (même prompt, texte français sans faute des deux côtés, 2.1 retenu : meilleur rendu et 3 fois moins cher). 11 slides en design plat, 8 logos réels (dont Shopify, Gmail, Colissimo, Notion, Slack, Claude). Coût de la v1 (1K, plat) ≈ 0,77 € (≈ 0,49 € Nano Banana 2.1, 0,13 € test Pro, 0,15 € Sunburst). Script `scripts/carousel-generate-google.py`.
 **v2 (retour de Hari : résolution doublée, retrouver la finition premium)** : refonte en **2K natif** agrandi à 2160×2700, style « juste milieu » (fonds dégradés pastel avec cercles et motifs de la version 3D, cartes à ombre douce, quelques icônes 3D légères), 11 slides + 4 corrigées : ≈ 0,99 €. Total carrousel ≈ 1,76 €.
 
+### Décision de style — 17/11 (retours de Hari)
+Cas d'usage : le rendu 3D partout a 10 fois plus d'impact mais « trop de 3D » ; le plat est 5 fois mieux (contenu compris) ; le « juste milieu » (dégradés, cercles, icônes 3D mates) est « average » et abandonné. **Le skill V3 d'origine (3D) est conservé tel quel** ; le plat est enregistré dans `SKILL_CAROUSEL_FACTORY_V3_PLAT.md` avec la variante hybride à tester (mise en page plate, icônes / badges / logos en 3D).
+
 ## À faire / ouvert
 
 - Agrandissement 2K gratuit (Real-ESRGAN) : fait pour le carrousel pubs IA (`hires/` + PDF 2K) ; à appliquer aux 5 autres carrousels (≈ 130 s la slide, 51 slides ≈ 1 h 50) si Hari valide le rendu.

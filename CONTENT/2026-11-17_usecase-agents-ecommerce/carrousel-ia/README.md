@@ -17,3 +17,6 @@ Versions écartées : `ancienne-version-nb21-1k/` (plat, 1K), `ancienne-version-
 - Scénario illustratif non testé ; outils cités à titre d'exemple ; droits d'accès = hypothèses ; aucun gain chiffré.
 - Logos : Shopify 144 px, Colissimo 256 px, Notion 256 px, Gmail 96 px, Claude 248 px ; **Slack 35 px, très doux** (slide 10). Les logos sont agrandis depuis ces sources.
 - Défauts de génération corrigés par régénération : badge de la couverture (point en trop), pictogrammes de type emoji et puce qui débordait (slide 7), fiches qui se chevauchaient (slide 9), coches délavées (slide 11). Restent : la frise de la slide 4 répète le numéro dans la pastille et dans le texte ; quelques petites formes décoratives flottantes à la slide 2.
+
+## Retour de Hari (17/11, après cette version)
+Cette version « juste milieu » est jugée **« average »** : la 3D partout avait 10 fois plus d'impact, le plat 5 fois mieux. À refaire en **plat avec icônes, badges et logos en 3D** (variante hybride du skill `SKILL_CAROUSEL_FACTORY_V3_PLAT.md`) si Hari le demande.
