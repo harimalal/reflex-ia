@@ -16,3 +16,5 @@ Fichiers : `hires/` JPEG q95 2160×2700 · `instagram/` PNG 1080×1350.
 **Version 4 (retour de Hari, 17/11)** : titre recentré et agrandi (« Système IA » surligné, « Freelance », puis « du devis au paiement ») ; pastille ICP supprimée (le client type est dans le titre) ; coche verte et croix rouge sur une seule ligne centrée.
 
 **Version 5 (retour de Hari, 17/11)** : espaces verticaux rééquilibrés (≈ 30 px entre chaque bloc : logo, titre, sous-titre, pastilles, étiquettes, schéma, listes) ; légendes sous les étiquettes de colonnes retirées, libellés des stations placés au-dessus des lignes Demandes et Paiements.
+
+**Slide 2** : le prompt à copier-coller dans Claude Code (`slide-2-prompt.*`, texte brut dans `prompt-claude-code.md`) et appel « Commentez SYSTÈME IA pour recevoir le tuto détaillé ». PDF 2 pages : `carrousel-2-slides.pdf`. Source : `build-slide2.py`.
