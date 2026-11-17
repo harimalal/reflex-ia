@@ -340,3 +340,5 @@ deux skills et CLAUDE.md.
 - 2026-11-17 — Carrousel « Claude Code ou Hermes Agent ? » : 10 slides entières IA (sunburst) + PDF dans `CONTENT/2026-11-17_claude-code-vs-hermes-agent/carrousel-ia/`, 15 générations = 3 838 crédits (≈ 0,77 €), 5 logos réels collés (Hermes 48 px et Paperclip 32 px : doux). Dépenses d'images de novembre : ≈ 0,77 €.
 
 - 2026-11-17 — Carrousel use case agent IA (agence immobilière) : 10 slides entières IA (sunburst) + PDF dans `CONTENT/2026-11-17_usecase-agents-immobilier/carrousel-ia/`, 11 générations = 2 814 crédits (≈ 0,56 €), scénario illustratif non testé. Dépenses d'images de novembre : ≈ 1,33 €.
+
+- 2026-11-17 — Carrousel use case agent IA (agence immobilière) refait sur retour de Hari : 10 slides en design plat (sans 3D), vrais outils nommés avec logos (Gmail, Google Agenda, HubSpot, SeLoger, Leboncoin, Claude), bénéfices puis vue d'ensemble : 2 558 crédits (≈ 0,51 €) en plus de la v1. Dépenses d'images de novembre : ≈ 1,84 €.

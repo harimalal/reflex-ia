@@ -31,8 +31,11 @@ def magenta_boxes(path):
     a = np.array(Image.open(path).convert("RGB")).astype(int)
     m = ((a[:, :, 0] > 200) & (a[:, :, 1] < 90) & (a[:, :, 2] > 200)).astype(np.uint8)
     n, _, st, _ = cv2.connectedComponentsWithStats(m)
-    return [tuple(int(v) for v in st[i][:4]) for i in range(1, n)
-            if st[i][4] > 800 and st[i][2] > 30 and st[i][3] > 30]
+    boxes = [tuple(int(v) for v in st[i][:4]) for i in range(1, n)
+             if st[i][4] > 800 and st[i][2] > 30 and st[i][3] > 30]
+    # ignore un îlot magenta enfermé dans un autre carré (pictogramme dessiné dans l'emplacement)
+    inside = lambda a, b: a != b and b[0] <= a[0] and b[1] <= a[1] and a[0] + a[2] <= b[0] + b[2] and a[1] + a[3] <= b[1] + b[3]
+    return [b for b in boxes if not any(inside(b, o) for o in boxes)]
 
 
 def assign(boxes, groups):

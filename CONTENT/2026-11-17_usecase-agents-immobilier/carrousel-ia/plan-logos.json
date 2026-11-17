@@ -1,1 +1,11 @@
-{"slides": 10, "groups": {}}
+{
+  "slides": 10,
+  "groups": {
+    "1": [{"order": "x", "logos": ["gmail", "google-agenda", "hubspot"]}],
+    "5": [{"order": "x", "ymax": 500, "logos": ["gmail", "google-agenda", "hubspot"]},
+          {"order": "x", "ymin": 500, "logos": ["claude"]}],
+    "6": [{"order": "y", "logos": ["gmail", "google-agenda", "hubspot", "seloger", "leboncoin"]}],
+    "8": [{"order": "x", "logos": ["claude"]}],
+    "9": [{"order": "y", "logos": ["hubspot", "gmail", "google-agenda"]}]
+  }
+}

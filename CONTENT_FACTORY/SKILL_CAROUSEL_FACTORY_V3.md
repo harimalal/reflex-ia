@@ -66,6 +66,7 @@ Règles de prompt apprises :
 - **Logos** : demander « exactly N solid flat pure magenta (#FF00FF) rounded squares, nothing inside, no gradient, no outline, no shadow » à l'endroit de chaque logo, et écrire le nom de l'outil à côté (orthographe exacte).
 - **Pagination** : `n/N` du carrousel complet dès la première génération (renuméroter après coup coûte une retouche).
 - **Fonds par slide, dans l'ordre des modèles** : lavande → pêche/rose → bleu clair → menthe → bleu → rose → … → **bleu nuit (#0B1433) pour le résumé**. Une couleur de fond par slide, jamais deux slides voisines identiques.
+- **Moins de 3D (retour de Hari du 17/11)** : le rendu 3D en verre dépoli « fait trop IA ». Pour les carrousels de cas d'usage et d'explication, préférer un **design plat** : aplats de couleur unis (pas de dégradé, pas de cercles translucides), cartes blanches à contour fin, icônes à traits, pas de robots ni de mascottes. Bloc de style plat dans `CONTENT/2026-11-17_usecase-agents-immobilier/carrousel-ia/prompts.md`. Ne reprendre le 3D que si Hari le redemande.
 - **Surligneur jaune toujours** (pas de couleur par carrousel : retour de Hari du 26/10, aligné sur ses modèles).
 
 ## Diversification : un format d'illustration par message
