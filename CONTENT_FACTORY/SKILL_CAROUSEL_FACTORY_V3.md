@@ -132,6 +132,9 @@ Carrousel de 11 slides sans perte : 2 814 crédits ≈ 0,56 €. Compter **toute
 
 Limites connues : sortie 832×1040 (petits textes flous au zoom ; l'option 2K gratuite de l'étape 6 bis les rend nets sans régénérer, test du 27/10 sur le carrousel pubs IA) ; texte jamais garanti à 100 % à la génération (d'où l'étape 6) ; logos de 48 px doux.
 
+## Alternative retenue le 17/11 : API Google (Nano Banana) au lieu d'ElevenLabs
+Quota ElevenLabs épuisé (10 039 crédits sur le plan) ; la clé `GOOGLE_API_KEY` de l'environnement et l'hôte `generativelanguage.googleapis.com` suffisent. Test comparatif sur la même slide : texte français sans faute avec `gemini-nano-banana-2.1` et `gemini-3-pro-image` ; **2.1 retenu** (rendu plus aéré, ≈ 0,034 $ l'image en 1K soit ≈ 0,04 € avec la réflexion, contre ≈ 0,13 € pour Pro). Sortie 928×1152. Commande : `python3 -I scripts/carousel-generate-google.py <prompts.json> <brut> [modèle] [slides]`, puis `carousel-compose.py` (lit la largeur réelle). Les prompts V3 (bible de style) fonctionnent tels quels ; les emplacements magenta aussi (le modèle y dessine parfois un pictogramme, recouvert par le script). Tarifs Google relevés sur des sites tiers : à vérifier sur la page officielle. Garder une génération par slide, refaire une slide seule en cas de défaut (pictogrammes de type emoji, par exemple : ajouter « chips contain text only »).
+
 ## Livrables et message final
 
 11 PNG 1080×1350 + PDF LinkedIn + README du dossier + prompts. Le message à Hari tient en quelques lignes : lien des fichiers, coût en crédits et €, points à vérifier (logos doux, pourcentages illustratifs, logos dessinés par le modèle). **Ne pas décrire une liste de changements que Hari voit lui-même** (consigne du 27/10).

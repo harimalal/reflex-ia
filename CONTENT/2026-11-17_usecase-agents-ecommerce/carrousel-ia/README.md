@@ -1,18 +1,17 @@
-# Carrousel « Boutique Shopify : des réponses clients prêtes en un clic » — EN COURS (3 slides sur 11 faites)
+# Carrousel « Boutique Shopify : des réponses clients prêtes en un clic » — 11 slides, design plat, Nano Banana 2.1
 
-**Bloqué : quota de crédits ElevenLabs épuisé** (message `quota_exceeded`, plan de 10 039 crédits, 55 restants au moment du lancement). Seules les slides 1, 3 et 11 ont été générées ; la slide 9 (SKILL.md par agent) a été faite en HTML (0 crédit). Reste à générer, dès que des crédits sont disponibles : 7 slides IA = 1 791 crédits ≈ 0,36 €.
+Généré avec l'**API Google, modèle `gemini-nano-banana-2.1`** (4:5, 1K, 928×1152, agrandi à 1080×1350), après épuisement du quota ElevenLabs. Script : `scripts/carousel-generate-google.py` ; prompts : `prompts-nano-banana-2.1.json`.
+Cas : ICP = boutique en ligne (Shopify) de 2 à 10 personnes ; douleur = les mêmes questions clients (colis, retours, remboursements). Éléments : `../atomes.md`, position : `../positions.md`. 1re slide : ICP et bénéfice en grand (retour de Hari).
+Ordre : 1 couverture (3 logos) · 2 le quotidien (boîte mail) · 3 ce que vous gagnez · 4 de la question à la réponse (frise) · 5 l'organisation en un coup d'œil (entrées / agents / sorties, 4 logos) · 6 en entrée : vos outils (4 logos + droits) · 7 le harnais · 8 l'équipe d'agents (relais) · 9 un SKILL.md par agent (test de format demandé) · 10 en sortie (3 logos) · 11 CTA reflex-ia.com.
+Versions écartées : `ancienne-version-sunburst/` (slides 1, 3, 11 faites avec Sunburst avant l'épuisement du quota), `source-html/slide-09-skillmd.html` (slide SKILL.md faite en HTML, test), `test-nano-banana-pro-s02.png` (test Nano Banana Pro).
 
-Flow ElevenLabs : DLNRilbNEXBK9zZbNOPt (les nœuds existent déjà, avec leurs prompts). Nœuds à lancer avec `creative_run_flow_nodes` (`generations_count: 1`) : s02 `ilOtoGmSu5UwXckvR4mk` · s04 `bNAV5fweiwef5U724aj5` · s05 `YxrZM7NG8EVze3qC1MPc` · s06 `FrvHe20xt9fTYrK4TuGj` · s07 `gqsjTBzbp7IIyvD9SyX7` · s08 `x92eNTCWCbeLa8bMET9g` · s10 `m1P08xZcOLsRxthZpkqp`. (Le nœud s09 `lgjcNrlDStvfXAwDCyd4` n'est pas à lancer : remplacé par la version HTML.) Puis télécharger les PNG dans `brut/sNN.png`, vérifier chaque slide, et composer les logos avec `plan-logos.json` (à compléter : s05 3 logos en bande haute + Claude ; s06 gmail, shopify, colissimo, notion ; s08 claude ; s10 gmail, slack, colissimo).
-
-## Fait
-- 1 couverture : ICP + bénéfice en grand (« Boutique Shopify : des réponses clients prêtes en un clic »), 3 logos réels collés (Shopify, Gmail, Colissimo).
-- 3 « Ce que vous gagnez » · 11 CTA reflex-ia.com.
-- 9 « Un SKILL.md par agent » : test de format demandé par Hari, **fait en HTML** (`source-html/slide-09-skillmd.html`, rendu Playwright, polices Inter et DejaVu Sans Mono) : texte exact, sans crédit. Trois fiches (`agent-tri`, `agent-commande`, `agent-reponse`) avec `name:`, `description:` et trois étapes.
+## Coût (estimé, tarifs Google relevés sur des sites tiers : à vérifier sur la page officielle)
+- Nano Banana 2.1 : 12 images (1 test + 10 slides + la slide 8 refaite) ≈ 13 440 tokens d'image (30 $/M) + réflexion + entrée ≈ 0,53 $ ≈ **0,49 €**.
+- Test Nano Banana Pro (1 image) ≈ 0,14 $ ≈ 0,13 €. 3 slides Sunburst (ElevenLabs) = 768 crédits ≈ 0,15 €.
+- Total carrousel ≈ **0,77 €**.
 
 ## Points à vérifier
-- Scénario illustratif non testé ; outils cités à titre d'exemple (Shopify, Gmail, Colissimo, Notion, Slack, Claude) ; droits d'accès = hypothèses du scénario.
-- Logos : Shopify (144 px), Colissimo (256 px), Notion (256 px), Gmail (96 px), Claude (248 px) corrects ; **Slack 35 px, très doux** (utilisé seulement à la slide 10, à remplacer par le kit presse).
-- La slide 9 est faite en HTML alors que les autres sont des images IA : le rendu sera plus « net » ; à homogénéiser si Hari valide le format.
-
-## Coût
-3 générations = 768 crédits (≈ 0,15 €) ; 7 à venir = 1 791 crédits.
+- Scénario illustratif non testé ; outils cités à titre d'exemple ; droits d'accès = hypothèses. Aucun chiffre de gain.
+- Logos : Shopify 144 px, Colissimo 256 px, Notion 256 px, Gmail 96 px, Claude 248 px corrects ; **Slack 35 px, très doux** (slide 10).
+- Légers défauts de génération acceptés : le surlignage jaune du titre de la slide 5 ne couvre pas « en » ; la frise de la slide 4 répète le numéro dans la pastille et dans le texte.
+- Slide 8 refaite une fois (pictogrammes de type emoji dans les puces).

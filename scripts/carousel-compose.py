@@ -61,6 +61,7 @@ def main(raw, out, plan_path, hires=None):
         __import__("os").makedirs(f"{out}/{d}", exist_ok=True)
     for n in range(1, n_slides + 1):
         src = f"{raw}/s{n:02d}.png"
+        fb = big / Image.open(src).width  # échelle réelle (832 px Sunburst, 928 px Nano Banana…)
         groups = plan.get("groups", {}).get(str(n), [])
         items = assign(magenta_boxes(src), groups) if groups else []
         reste = len(magenta_boxes(src)) - len(items) if groups else len(magenta_boxes(src))
@@ -74,7 +75,7 @@ def main(raw, out, plan_path, hires=None):
             im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
         d = ImageDraw.Draw(im)
         for (x, y, w, h), name in items:
-            x0, y0, x1, y1 = [int(round(v * fb)) for v in (x - 4, y - 4, x + w + 4, y + h + 4)]
+            x0, y0, x1, y1 = [int(round(v * fb)) for v in (x - 6, y - 6, x + w + 6, y + h + 9)]
             W, H = x1 - x0, y1 - y0
             d.rounded_rectangle((x0, y0, x1, y1), radius=int(min(W, H) * .13), fill=(255, 255, 255))
             lg = Image.open(f"{out}/logos/{name}.png").convert("RGBA")

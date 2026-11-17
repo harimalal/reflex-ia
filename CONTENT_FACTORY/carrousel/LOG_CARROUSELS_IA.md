@@ -41,6 +41,9 @@ Demande de Hari : un carrousel sur les agents autonomes (Claude Code, Hermes Age
 ### 8 · Use case agent IA, agence immobilière — 17/11
 Demande de Hari (hub) : un carrousel use case (business précis, ICP, douleur ; entrées, harnais, skills, agents, outils et connexions, sorties). Cas : agence immobilière indépendante, douleur = demandes sans réponse qualifiée rapide + visites planifiées à la main. v1 (3D, outils en catégories) : 2 814 crédits. Retour de Hari : vrais outils nommés avec logos, bénéfice utilisateur d'abord, vue d'ensemble sur 1 slide (entrées / agents / sorties), « moins de 3D, ça fait trop IA ». v2 : 10 slides en design plat (aplats unis, icônes à traits, pas de 3D), 5 logos réels collés (Gmail, Google Agenda, HubSpot, SeLoger, Leboncoin) + Claude : 2 558 crédits. Total carrousel 5 372 crédits (≈ 1,07 €). Ancienne version : `ancienne-version-3d/`. Scénario illustratif non testé, sans chiffre de résultat.
 
+### 9 · Use case agent IA, boutique Shopify — 17/11
+Autre ICP que l'immobilier, ICP + bénéfice en grand sur la 1re slide, slide « un SKILL.md par agent » (test de format demandé par Hari). Quota ElevenLabs épuisé après 3 slides : bascule sur l'**API Google (Nano Banana 2.1)** après test comparatif avec Nano Banana Pro (même prompt, texte français sans faute des deux côtés, 2.1 retenu : meilleur rendu et 3 fois moins cher). 11 slides en design plat, 8 logos réels (dont Shopify, Gmail, Colissimo, Notion, Slack, Claude). Coût ≈ 0,77 € (≈ 0,49 € Nano Banana 2.1, 0,13 € test Pro, 0,15 € Sunburst). Script `scripts/carousel-generate-google.py`.
+
 ## À faire / ouvert
 
 - Agrandissement 2K gratuit (Real-ESRGAN) : fait pour le carrousel pubs IA (`hires/` + PDF 2K) ; à appliquer aux 5 autres carrousels (≈ 130 s la slide, 51 slides ≈ 1 h 50) si Hari valide le rendu.
