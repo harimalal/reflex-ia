@@ -1,6 +1,7 @@
 # Système IA — Consultant : de la veille au post, en boucle (3 slides 4:5, 2160×2700)
 
 Déclinaison du format « Système IA / Freelance » (schéma métro + prompt à copier-coller) pour un **consultant solo qui publie sur LinkedIn**. Nouveautés : **un modèle adapté à chaque agent** (Haiku pour la veille, Sonnet pour la rédaction, Opus pour l'analyse) et **une boucle hebdomadaire** : l'agent Analyse lit les métriques et met à jour le fichier de règles (`learnings.md`) que les autres agents relisent.
+**Version 2 (retour de Hari, 17/11)** : schéma refait en **boucle** (ligne circulaire Veille → Idées → Rédaction → Posts → Vous → Métriques → Analyse → Règles, avec Claude Code au centre qui alimente les trois agents en « voix + règles » et reçoit les « règles apprises ») pour montrer qui alimente quoi ; « Système IA » non surligné ; cas d'usage dans un badge blanc ; ICP retiré du titre et listés en badges blancs en bas (Consultant, Coach, Formateur, Freelance, Dirigeant de TPE, Expert indépendant) ; appel « Commentez SYSTÈME IA » en petit sticker scotché.
 Slides : 1 schéma métro · 2 prompt 1/2 (outils, Notion, harnais) · 3 prompt 2/2 (agents, boucle, test) + appel « Commentez SYSTÈME IA ».
 Fabrication : HTML/SVG, 0 crédit d'image (`build-usecase.py`, rendu `node render.cjs <html> <png>`). Texte brut des prompts : `prompt-claude-code.md`. Fichiers : `hires/` JPEG 2160×2700 · `instagram/` PNG 1080×1350 · `carrousel-systeme-ia-consultant.pdf`.
 

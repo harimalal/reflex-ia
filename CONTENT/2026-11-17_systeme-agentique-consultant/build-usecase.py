@@ -17,70 +17,81 @@ h1{{position:absolute;left:60px;width:960px;text-align:center;font-weight:900;wh
 img{{position:absolute}}'''
 BG = '<div class="bg" style="width:420px;height:420px;right:-120px;top:-150px"></div><div class="bg" style="width:300px;height:300px;right:-60px;top:70px"></div><div class="badge">REFLEX<i></i>IA</div>'
 
-# ------------------------------------------------------------------ SLIDE 1 : schéma métro
-YL = [600, 760, 920]
-LINES = [("Veille", "Haiku", BLUE, YL[0], "above"), ("Rédaction", "Sonnet", GREEN, YL[1], "above"), ("Analyse", "Opus", PURPLE, YL[2], "below")]
-HX0, HX1, VX0, VX1, OX = 290, 490, 905, 1020, 705
-TOP, BOT = YL[0] - 72, YL[2] + 72
+# ------------------------------------------------------------------ SLIDE 1 : carte de métro en boucle (qui alimente quoi)
+RX0, RX1, RY0, RY1 = 150, 930, 415, 850
+RM, CX = (RY0 + RY1) // 2, (RX0 + RX1) // 2
 svg, html = [], []
+def seg(x1, y1, x2, y2, col): svg.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{col}" stroke-width="14" stroke-linecap="round"/>')
+seg(RX0, RY0, RX1, RY0, BLUE); seg(RX1, RY0, RX1, RY1, GREEN); seg(RX1, RY1, RX0, RY1, NAVY); seg(RX0, RY1, RX0, RY0, PURPLE)
+def chev(x, y, d):  # petit triangle blanc : sens de circulation
+    pts = {"r": f"{x-6},{y-8} {x+8},{y} {x-6},{y+8}", "l": f"{x+6},{y-8} {x-8},{y} {x+6},{y+8}", "d": f"{x-8},{y-6} {x+8},{y-6} {x},{y+8}", "u": f"{x-8},{y+6} {x+8},{y+6} {x},{y-8}"}[d]
+    svg.append(f'<polygon points="{pts}" fill="#fff"/>')
+chev(830, RY0, "r"); chev(RX1, 500, "d"); chev(470, RY1, "l"); chev(RX0, 690, "u")
 def st(x, y, r, col, sw=8): svg.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="{col}" stroke-width="{sw}"/>')
-def lab(x, y, name, pos="below", w=100, off=0):
-    top = f"top:{y + off}px" if pos == "below" else f"bottom:{1350 - (y - off)}px"
-    html.append(f'<div class="lab" style="left:{x - w // 2}px;width:{w}px;{top}"><b>{name}</b></div>')
 def img(x, y, n, s): html.append(f'<img src="{L[n]}" style="left:{x - s // 2}px;top:{y - s // 2}px;width:{s}px;height:{s}px">')
-for _, _, col, y, _ in LINES: svg.append(f'<line x1="105" y1="{y}" x2="{VX0}" y2="{y}" stroke="{col}" stroke-width="14" stroke-linecap="round"/>')
-# boucle (retour vers le harnais)
-lx = OX + 88
-svg.append(f'<path d="M{lx} {YL[2] + 40} V{BOT + 20} H{(HX0 + HX1) // 2} V{BOT + 6}" stroke="{PURPLE}" stroke-width="5" stroke-dasharray="4 9" stroke-linecap="round" fill="none"/><path d="M{(HX0 + HX1) // 2 - 11} {BOT + 14} L{(HX0 + HX1) // 2} {BOT - 2} L{(HX0 + HX1) // 2 + 11} {BOT + 14} Z" fill="{PURPLE}"/>')
-html.append(f'<div class="loop" style="left:{(HX0 + HX1) // 2 + 205}px;top:{BOT + 7}px">↻ boucle chaque semaine : le harnais s’améliore</div>')
-html.append(f'<div class="hub" style="left:{HX0}px;top:{TOP}px;width:{HX1 - HX0}px;height:{BOT - TOP}px"></div>')
-html.append(f'<div class="val" style="left:{VX0}px;top:{TOP}px;width:{VX1 - VX0}px;height:{BOT - TOP}px"></div>')
-for _, _, col, y, _ in LINES:
-    for x in (HX0, HX1, VX0): html.append(f'<div class="port" style="left:{x - 11}px;top:{y - 11}px;border-color:{col}"></div>')
-tools = {0: [(105, "gmail", "Gmail"), (210, "web", "Web")], 1: [(105, "notion", "Notion")], 2: [(105, "notion", "Notion")]}
-for i, (_, _, col, y, pos) in enumerate(LINES):
-    for x, n, t in tools[i]:
-        st(x, y, 35, col); img(x, y, n, 44 if n != "web" else 40); lab(x, y, t, w=90, off=44)
-skills = {0: ["Collecter les sources", "Trier et noter"], 1: ["Choisir l’angle", "Écrire le post"], 2: ["Comparer les posts", "Tirer les règles"]}
-for i, (_, _, col, y, pos) in enumerate(LINES):
-    for x, t in zip((545, 645), skills[i]): st(x, y, 15, col, 7); lab(x, y, t, pos=pos, w=100, off=28)
-outs = {0: ("notion", "Idées classées", "dans Notion"), 1: ("notion", "3 posts à valider", "dans Notion"), 2: ("claude", "Règles mises<br>à jour", "dans le harnais")}
-for i, (_, _, col, y, _) in enumerate(LINES):
-    n, t, s = outs[i]
-    html.append(f'<div class="oc" style="left:{OX}px;top:{y - 38}px;border-color:{col}"><img src="{L[n]}"><div><b>{t}</b><i>{s}</i></div></div>')
-for name, model, col, y, _ in LINES: html.append(f'<div class="pill" style="left:68px;top:{y - 80}px;background:{col}">{name} · {model}</div>')
-for x, n, t in [(68, "1", "OUTILS"), (HX0, "2", "CLAUDE CODE"), (520, "3", "AGENTS"), (OX, "4", "LIVRABLES"), (VX0 - 6, "5", "VOUS")]:
-    html.append(f'<div class="tag" style="left:{x}px"><span class="n">{n}</span>{t}</div>')
-html.append(f'<div class="hubin" style="left:{HX0}px;top:{TOP + 16}px;width:{HX1 - HX0}px"><img src="{L["claude"]}" style="width:58px;height:58px"><b>Claude Code</b><i>chef d’orchestre</i><u>HARNAIS</u><span>Ma voix</span><span>Ma ligne éditoriale</span><span>Règles apprises</span><span>Garde-fous</span><u style="margin-top:10px">MODÈLES</u><span>Haiku · Sonnet · Opus</span></div>')
-html.append(f'<div class="valin" style="left:{VX0}px;top:{TOP + 20}px;width:{VX1 - VX0}px"><svg width="58" height="58" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#fff" opacity=".14"/><circle cx="32" cy="24" r="10" fill="#fff"/><path d="M12 54c2-12 10-18 20-18s18 6 20 18z" fill="#fff"/></svg><b>Vous validez</b><em>✓</em><i>avant<br>publication</i><s></s><i>puis l’agent planifie :</i><div class="lg"><img src="{L["google-agenda"]}"><img src="{L["notion"]}"></div></div>')
-def row(n, t, d, c=NAVY): return f'<div class="r"><img src="{L[n]}"><div><b>{t}</b><i>{d}</i></div></div>' if n else f'<div class="r"><span class="dot" style="border-color:{c};{"background:"+c if c == "#18C27A" else ""}"></span><div><b>{t}</b><i>{d}</i></div></div>'
+def lab(x, y, name, sub="", where="below", w=110):
+    align = "center"; left = x - w // 2
+    if where == "below": pos = f"top:{y + 44}px"
+    elif where == "above": pos = f"bottom:{1350 - (y - 44)}px"
+    elif where == "right": pos, left, align = f"top:{y - 14}px", x + 30, "left"
+    else: pos, left, align = f"top:{y - 14}px", x - 30 - w, "right"
+    html.append(f'<div class="lab" style="left:{left}px;width:{w}px;{pos};text-align:{align}"><b>{name}</b>' + (f'<i>{sub}</i>' if sub else '') + '</div>')
+def pill(x, y, text, col): html.append(f'<div class="pill" style="left:{x}px;top:{y - 15}px;background:{col}">{text}</div>')
+def interchange(x, y, n, num, title, sub, where):
+    svg.append(f'<circle cx="{x}" cy="{y}" r="36" fill="#fff" stroke="{NAVY}" stroke-width="9"/>')
+    img(x, y, n, 40); html.append(f'<div class="num" style="left:{x + 30}px;top:{y - 48}px">{num}</div>')
+    lab(x, y + (6 if where == "below" else -6), title, sub, where, w=120)
+interchange(RX1, RY0, "notion", 1, "Idées", "base Notion", "above"); interchange(RX1, RY1, "notion", 2, "Posts", "base Notion", "below")
+interchange(RX0, RY1, "notion", 3, "Métriques", "saisies par vous", "below"); interchange(RX0, RY0, "claude", 4, "Règles", "learnings.md", "above")
+st(300, RY0, 35, BLUE); img(300, RY0, "gmail", 44); lab(300, RY0, "Gmail", where="above", w=90)
+st(410, RY0, 35, BLUE); img(410, RY0, "web", 40); lab(410, RY0, "Web", where="above", w=90)
+st(700, RY0, 15, BLUE, 7); lab(700, RY0, "Trier et noter", where="above", w=110)
+st(RX1, 575, 15, GREEN, 7); lab(RX1, 575, "Choisir l’angle", where="left", w=130)
+st(RX1, 725, 15, GREEN, 7); lab(RX1, 725, "Écrire le post", where="left", w=130)
+svg.append(f'<circle cx="800" cy="{RY1}" r="30" fill="#fff" stroke="{NAVY}" stroke-width="8"/><circle cx="800" cy="{RY1 - 7}" r="7" fill="{NAVY}"/><path d="M788 {RY1 + 14}c1-9 6-13 12-13s11 4 12 13z" fill="{NAVY}"/>')
+lab(800, RY1, "Vous validez", where="below", w=110)
+st(680, RY1, 35, NAVY); img(680, RY1, "google-agenda", 44); lab(680, RY1, "Agenda", "rappel", where="below", w=90)
+st(560, RY1, 15, NAVY, 7); lab(560, RY1, "Vous publiez", "sur LinkedIn", where="below", w=110)
+st(RX0, 745, 15, PURPLE, 7); lab(RX0, 745, "Comparer les posts", where="right", w=130)
+st(RX0, 545, 15, PURPLE, 7); lab(RX0, 545, "Tirer les règles", where="right", w=130)
+pill(CX - 75, RY0, "Veille · Haiku", BLUE); pill(RX1 - 95, RM, "Rédaction · Sonnet", GREEN)
+pill(RX0 - 78, RM, "Analyse · Opus", PURPLE); pill(360, RY1, "Vous", NAVY)
+HX0, HX1, HY0, HY1 = 385, 695, 557, 707
+html.append(f'<div class="hub" style="left:{HX0}px;top:{HY0}px;width:{HX1 - HX0}px;height:{HY1 - HY0}px"><div class="hh"><img src="{L["claude"]}"><div><b>Claude Code</b><i>chef d’orchestre</i></div></div><div class="hc"><span>Ma voix</span><span>Ma ligne</span><span>Règles apprises</span><span>Garde-fous</span></div></div>')
+def arrow(x1, y1, x2, y2, col, dash="6 8", w=4):
+    import math
+    a = math.atan2(y2 - y1, x2 - x1); hx, hy = x2 - 12 * math.cos(a), y2 - 12 * math.sin(a)
+    px, py = -math.sin(a) * 8, math.cos(a) * 8
+    svg.append(f'<line x1="{x1}" y1="{y1}" x2="{hx:.1f}" y2="{hy:.1f}" stroke="{col}" stroke-width="{w}" stroke-dasharray="{dash}" stroke-linecap="round"/><polygon points="{x2},{y2} {hx + px:.1f},{hy + py:.1f} {hx - px:.1f},{hy - py:.1f}" fill="{col}"/>')
+arrow(CX, HY0, CX, RY0 + 22, NAVY); arrow(HX1, RM, RX1 - 98, RM, NAVY); arrow(HX0, RM, RX0 + 82, RM, NAVY)
+arrow(RX0 + 28, RY0 + 26, HX0 + 4, HY0 + 22, PURPLE, "3 8", 5)
+html.append(f'<div class="fl" style="left:{CX + 12}px;top:{RY0 + 40}px">voix + règles</div><div class="fl" style="left:{HX1 + 10}px;top:{RM - 28}px">voix + règles</div><div class="fl" style="left:{RX0 + 92}px;top:{RM - 28}px">voix + règles</div><div class="fl" style="left:{RX0 + 140}px;top:{RY0 + 69}px;color:{PURPLE}">règles apprises</div>')
+def row(n, t, d, c=NAVY): return f'<div class="r"><img src="{L[n]}"><div><b>{t}</b><i>{d}</i></div></div>' if n else f'<div class="r"><span class="dot" style="border-color:{c}"></span><div><b>{t}</b><i>{d}</i></div></div>'
 cols = [("OUTILS", "tous gratuits", [("gmail", "Gmail", "newsletters de veille"), ("web", "Web", "recherche intégrée"), ("notion", "Notion", "idées, posts, métriques"), ("google-agenda", "Agenda", "rappels de publication")]),
-        ("AGENTS", "1 modèle chacun", [("claude", "Claude Code", "orchestre et garde votre voix"), (None, "Veille · Haiku", "collecte et trie vite", BLUE), (None, "Rédaction · Sonnet", "écrit dans votre voix", GREEN), (None, "Analyse · Opus", "tire les règles de la semaine", PURPLE)]),
-        ("LIVRABLES", "où les trouver", [("notion", "Idées classées", "base Notion « Idées »"), ("notion", "3 posts à valider", "base Notion « Posts »"), ("claude", "Règles mises à jour", "fichier learnings.md"), (None, "Vous validez", "rien n’est publié sans vous", "#18C27A")])]
+        ("AGENTS", "1 modèle chacun", [("claude", "Claude Code", "orchestre, garde votre voix"), (None, "Veille · Haiku", "collecte et trie vite", BLUE), (None, "Rédaction · Sonnet", "écrit dans votre voix", GREEN), (None, "Analyse · Opus", "tire les règles", PURPLE)]),
+        ("BOUCLE", "qui alimente quoi", [(None, "Veille → Idées", "sujets triés", BLUE), (None, "Idées → Rédaction", "3 posts à valider", GREEN), (None, "Métriques → Analyse", "ce qui a marché", PURPLE), (None, "Règles → Claude Code", "relues par tous", NAVY)])]
 for i, (t, c, rows) in enumerate(cols):
     html.append(f'<div class="card" style="left:{60 + i * 330}px"><div class="h"><b>{t}</b><i>{c}</i></div>' + "".join(row(*r) for r in rows) + '</div>')
-SCHEMA_CSS = f'''.tag{{position:absolute;top:466px;height:32px;padding:0 16px 0 4px;border-radius:16px;background:{NAVY};color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;gap:9px;letter-spacing:.3px}}.tag .n{{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:14px}}
-.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center}}.chip{{height:40px;padding:0 18px;border-radius:20px;font-size:19px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none}}
-.pill{{position:absolute;height:28px;padding:0 14px;border-radius:14px;color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center}}
-.lab{{position:absolute;text-align:center;line-height:1.12;font-size:16px}}.lab b{{display:block;font-weight:800}}
-.loop{{position:absolute;transform:translateX(-50%);white-space:nowrap;font-size:14px;font-weight:800;color:{PURPLE};background:#fff;border:2px solid {PURPLE};border-radius:14px;padding:3px 12px;top:{BOT + 7}px}}
-.hub{{position:absolute;background:#fff;border:5px solid {NAVY};border-radius:44px;box-shadow:0 10px 30px rgba(11,20,51,.15)}}
-.hubin{{position:absolute;display:flex;flex-direction:column;align-items:center;text-align:center}}.hubin img{{position:static}}.hubin b{{font-size:24px;font-weight:900;margin-top:6px}}.hubin i{{font-style:normal;font-size:15px;color:{GREY};margin-bottom:8px}}.hubin u{{text-decoration:none;font-size:13px;font-weight:800;letter-spacing:1.2px;background:{NAVY};color:#fff;padding:3px 12px;border-radius:12px;margin-bottom:6px}}
-.hubin span{{display:block;width:166px;padding:4px 0;margin:3px 0;border-radius:15px;background:#EEF0FB;font-weight:700;font-size:15px}}
-.val{{position:absolute;background:{NAVY};border-radius:40px;box-shadow:0 10px 30px rgba(11,20,51,.25)}}
-.valin{{position:absolute;display:flex;flex-direction:column;align-items:center;text-align:center;color:#fff}}.valin b{{font-size:22px;font-weight:900;margin-top:10px;line-height:1.1}}.valin em{{font-style:normal;margin-top:12px;width:40px;height:40px;border-radius:50%;background:#18C27A;color:#fff;font-size:24px;display:flex;align-items:center;justify-content:center;font-weight:900}}.valin i{{font-style:normal;font-size:14px;opacity:.85;margin-top:8px;line-height:1.2}}
-.valin s{{display:block;width:60px;height:2px;background:rgba(255,255,255,.3);margin:20px 0 10px}}.valin .lg{{display:flex;gap:8px;margin-top:10px}}.valin .lg img{{position:static;width:44px;height:44px;background:#fff;border-radius:12px;padding:5px}}
-.port{{position:absolute;width:22px;height:22px;border-radius:50%;background:#fff;border:6px solid}}
-.oc{{position:absolute;width:176px;height:76px;background:#fff;border:4px solid;border-radius:18px;display:flex;align-items:center;gap:8px;padding:0 8px;box-shadow:0 6px 16px rgba(11,20,51,.12)}}.oc img{{position:static;width:34px;height:34px;flex:none}}.oc b{{display:block;font-size:15px;font-weight:800;line-height:1.1}}.oc i{{display:block;font-style:normal;font-size:13px;color:{GREY};margin-top:3px}}
-.card{{position:absolute;top:{BOT + 54}px;width:300px;height:250px;background:#fff;border-radius:26px;padding:12px 16px;box-shadow:0 8px 24px rgba(11,20,51,.1)}}
-.card .h{{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}}.card .h b{{font-size:15px;font-weight:900;letter-spacing:1px;background:{NAVY};color:#fff;padding:4px 12px;border-radius:12px}}.card .h i{{font-style:normal;font-size:14px;color:{GREY}}}
-.card .r{{display:flex;align-items:center;gap:10px;height:48px}}.card .r img{{position:static;width:32px;height:32px;flex:none}}.card .dot{{width:32px;height:32px;flex:none;border-radius:50%;background:#fff;border:7px solid {NAVY}}}.card .r b{{display:block;font-size:17px;font-weight:800;line-height:1.1}}.card .r i{{display:block;font-style:normal;font-size:14px;color:{GREY};margin-top:2px;line-height:1.15}}
-svg.map{{position:absolute;left:0;top:0}}'''
-schema = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Système IA Consultant — schéma workflow</title><style>{BASE_CSS}{SCHEMA_CSS}
-h1{{top:118px;font-size:88px;line-height:1.12;letter-spacing:-2.5px}}.sub{{top:322px;font-size:46px;letter-spacing:-1px}}</style>
-{BG}<h1><span>Système IA</span><br>Consultant</h1><div class="sub">de la veille au post, en boucle</div>
-<div class="row" style="top:396px"><div class="chip" style="background:#9FE3BF">{CHK}3 posts prêts à valider chaque semaine</div><div class="chip" style="background:#FFC9C4">{CRS}pas d’idées, pas le temps d’écrire</div></div>
-<svg class="map" width="1080" height="1350" viewBox="0 0 1080 1350">{''.join(svg)}</svg>{''.join(html)}</html>'''
+ICPS = ["Consultant", "Coach", "Formateur", "Freelance", "Dirigeant de TPE", "Expert indépendant"]
+icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'
+SCHEMA_CSS = f""".chip{{height:40px;padding:0 18px;border-radius:20px;font-size:19px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none}}.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center}}
+.uc{{position:absolute;left:50%;transform:translateX(-50%);top:200px;height:46px;padding:0 26px;border-radius:23px;background:#fff;font-size:24px;font-weight:800;display:flex;align-items:center;white-space:nowrap;box-shadow:0 4px 14px rgba(11,20,51,.08)}}
+.pill{{position:absolute;height:30px;padding:0 14px;border-radius:15px;color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;white-space:nowrap;box-shadow:0 0 0 4px #EDEBFF}}
+.lab{{position:absolute;line-height:1.12;font-size:16px}}.lab b{{display:block;font-weight:800}}.lab i{{display:block;font-style:normal;font-size:13px;color:{GREY};margin-top:2px}}
+.num{{position:absolute;width:24px;height:24px;border-radius:50%;background:{NAVY};color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;border:3px solid #fff;margin-left:-12px}}
+.hub{{position:absolute;background:#fff;border:5px solid {NAVY};border-radius:30px;box-shadow:0 10px 30px rgba(11,20,51,.15);padding:12px 16px}}.hh{{display:flex;align-items:center;gap:12px}}.hh img{{position:static;width:50px;height:50px}}.hh b{{display:block;font-size:24px;font-weight:900}}.hh i{{display:block;font-style:normal;font-size:15px;color:{GREY}}}
+.hc{{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}}.hc span{{background:#EEF0FB;border-radius:14px;padding:4px 11px;font-weight:700;font-size:14.5px}}
+.fl{{position:absolute;font-size:14px;font-style:italic;font-weight:600;color:#3B4270;white-space:nowrap}}
+.card{{position:absolute;top:962px;width:300px;height:236px;background:#fff;border-radius:24px;padding:11px 16px;box-shadow:0 8px 24px rgba(11,20,51,.1)}}
+.card .h{{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}}.card .h b{{font-size:14px;font-weight:900;letter-spacing:1px;background:{NAVY};color:#fff;padding:4px 12px;border-radius:12px}}.card .h i{{font-style:normal;font-size:14px;color:{GREY}}}
+.card .r{{display:flex;align-items:center;gap:10px;height:44px}}.card .r img{{position:static;width:30px;height:30px;flex:none}}.card .dot{{width:30px;height:30px;flex:none;border-radius:50%;background:#fff;border:7px solid {NAVY}}}.card .r b{{display:block;font-size:16px;font-weight:800;line-height:1.1}}.card .r i{{display:block;font-style:normal;font-size:13.5px;color:{GREY};margin-top:1px;line-height:1.1}}
+.icps{{position:absolute;left:0;width:1080px;top:1228px;display:flex;justify-content:center;align-items:center;gap:10px}}.icps .for{{font-size:14px;font-weight:900;letter-spacing:1.5px;color:{GREY};margin-right:4px}}.icps .icp{{background:#fff;border-radius:20px;padding:9px 16px;font-size:17px;font-weight:700;box-shadow:0 3px 10px rgba(11,20,51,.07);white-space:nowrap}}
+svg.map{{position:absolute;left:0;top:0}}"""
+schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Système IA : veille et posts LinkedIn, schéma workflow</title><style>{BASE_CSS}{SCHEMA_CSS}
+h1{{top:88px;font-size:100px;line-height:1.02;letter-spacing:-3px}}</style>
+{BG}<h1>Système IA</h1><div class="uc">Veille et posts LinkedIn, en boucle</div>
+<div class="row" style="top:262px"><div class="chip" style="background:#9FE3BF">{CHK}3 posts prêts à valider chaque semaine</div><div class="chip" style="background:#FFC9C4">{CRS}pas d’idées, pas le temps d’écrire</div></div>
+<svg class="map" width="1080" height="1350" viewBox="0 0 1080 1350">{''.join(svg)}</svg>{''.join(html)}{icp_html}</html>"""
 (here / "schema.html").write_text(schema, encoding="utf-8")
 
 # ------------------------------------------------------------------ SLIDES 2 et 3 : prompt à copier-coller
@@ -94,18 +105,20 @@ PART2 = f'''<p>{sec("ÉTAPE 4 · AGENTS", C_AGE)} (un fichier chacun dans .claud
 <p>{sec("ÉTAPE 5 · BOUCLE", C_LOOP)}<br>Lundi : veille → rédaction → je valide → rappel de publication dans Google Agenda. Vendredi : analyse met à jour learnings.md. Propose-moi comment planifier ces deux passages (/loop ou tâche planifiée). Aucune publication automatique : je publie moi-même.</p>
 <p>{sec("ÉTAPE 6 · TEST", C_TEST)}<br>Fais un premier tour à blanc, montre-moi chaque livrable et attends mon feu vert. Vérifie qu’aucun agent ne peut envoyer ni publier sans moi. Termine par la liste de ce qui reste à régler.</p>'''
 CTA_SVG = f'<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 10h48a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H30L16 58V46H8a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="{NAVY}"/><circle cx="20" cy="28" r="3.6" fill="#FFD93B"/><circle cx="32" cy="28" r="3.6" fill="#FFD93B"/><circle cx="44" cy="28" r="3.6" fill="#FFD93B"/></svg>'
+CTA_SVG_S = CTA_SVG.replace('width="64" height="64"', 'width="34" height="34"')
 def prompt_page(body, sub, term_h, cta, num):
     return f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Système IA Consultant — prompt {num}/2</title><style>{BASE_CSS}
 h1{{top:108px;font-size:76px;line-height:1.1;letter-spacing:-2px}}.sub{{top:280px;font-size:32px;letter-spacing:-.4px}}
 .term{{position:absolute;left:60px;top:344px;width:960px;height:{term_h}px;background:{NAVY};border-radius:34px;box-shadow:0 18px 44px rgba(11,20,51,.28);padding:0 40px}}
 .bar{{height:68px;display:flex;align-items:center;gap:10px;color:#fff}}.bar .d{{width:14px;height:14px;border-radius:50%}}.bar img{{position:static;width:30px;height:30px;margin-left:14px}}.bar b{{font-size:20px;font-weight:800;margin-left:2px}}.bar .cp{{margin-left:auto;font-size:17px;font-weight:700;background:rgba(255,255,255,.14);padding:7px 16px;border-radius:14px}}
-.code{{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;color:#EEF0FB;font-size:22px;line-height:1.42;font-weight:500}}.code p{{margin-bottom:13px}}.code b{{font-weight:800}}.code em{{font-style:normal;color:#8A92B8;margin-right:6px}}.code code{{font-family:inherit;background:rgba(255,255,255,.12);border-radius:6px;padding:1px 6px;color:#fff}}
-.cta{{position:absolute;left:60px;top:{344 + term_h + 28}px;width:960px;height:{1290 - (344 + term_h + 28)}px;border-radius:38px;background:#FFD93B;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(11,20,51,.16)}}
-.cta .t{{display:flex;align-items:center;gap:18px;font-weight:900;font-size:58px;letter-spacing:-1.2px}}.cta .s{{font-size:32px;font-weight:700;margin-top:10px}}</style>
+.code{{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;color:#EEF0FB;font-size:23px;line-height:1.42;font-weight:500}}.code p{{margin-bottom:13px}}.code b{{font-weight:800}}.code em{{font-style:normal;color:#8A92B8;margin-right:6px}}.code code{{font-family:inherit;background:rgba(255,255,255,.12);border-radius:6px;padding:1px 6px;color:#fff}}
+.cta{{position:absolute;left:50%;top:{344 + term_h - 4}px;margin-left:-230px;width:460px;padding:20px 24px 18px;border-radius:12px;background:#FFD93B;text-align:center;transform:rotate(-3deg);box-shadow:0 14px 26px rgba(11,20,51,.28),0 2px 0 rgba(255,255,255,.5) inset}}
+.cta .t{{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;font-size:30px;letter-spacing:-.6px;white-space:nowrap}}.cta .s{{font-size:20px;font-weight:700;margin-top:4px}}
+.tape{{position:absolute;top:-16px;width:96px;height:32px;background:rgba(236,226,196,.82);box-shadow:0 2px 6px rgba(11,20,51,.18);border-left:2px dotted rgba(11,20,51,.12);border-right:2px dotted rgba(11,20,51,.12)}}</style>
 {BG}<h1>Collez ce prompt<br>dans <span>Claude Code</span></h1><div class="sub">{sub}</div>
 <div class="term"><div class="bar"><i class="d" style="background:#FF5F57"></i><i class="d" style="background:#FEBC2E"></i><i class="d" style="background:#28C840"></i><img src="{L["claude"]}"><b>Claude Code</b><span class="cp">Copier · {num}/2</span></div><div class="code">{body}</div></div>
-{('<div class="cta"><div class="t">' + CTA_SVG + 'Commentez « SYSTÈME IA »</div><div class="s">pour recevoir le tuto détaillé</div></div>') if cta else ''}
-<script>const c=document.querySelector('.code'),t=document.querySelector('.term');let f=22;while(c.getBoundingClientRect().bottom>t.getBoundingClientRect().bottom-30&&f>14){{f-=.5;c.style.fontSize=f+'px'}}document.title+=' f='+f</script></html>'''
+{('<div class="cta"><i class="tape" style="left:-34px;transform:rotate(-38deg)"></i><i class="tape" style="right:-34px;transform:rotate(38deg)"></i><div class="t">' + CTA_SVG_S + 'Commentez « SYSTÈME IA »</div><div class="s">pour recevoir le tuto détaillé</div></div>') if cta else ''}
+<script>const c=document.querySelector('.code'),t=document.querySelector('.term');let f=23;while(c.getBoundingClientRect().bottom>t.getBoundingClientRect().bottom-30&&f>14){{f-=.5;c.style.fontSize=f+'px'}}document.title+=' f='+f</script></html>'''
 (here / "prompt-1.html").write_text(prompt_page(PART1, "1/2 · outils, Notion et harnais", 946, False, 1), encoding="utf-8")
-(here / "prompt-2.html").write_text(prompt_page(PART2, "2/2 · agents, boucle et test", 690, True, 2), encoding="utf-8")
+(here / "prompt-2.html").write_text(prompt_page(PART2, "2/2 · agents, boucle et test", 830, True, 2), encoding="utf-8")
 print("ok")
