@@ -1,0 +1,38 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><style>
+@font-face{font-family:"InterX";src:url("file:///usr/share/fonts/opentype/inter/Inter-Black.otf");font-weight:900}
+@font-face{font-family:"InterX";src:url("file:///usr/share/fonts/opentype/inter/Inter-Bold.otf");font-weight:700}
+@font-face{font-family:"InterX";src:url("file:///usr/share/fonts/opentype/inter/Inter-Medium.otf");font-weight:500}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;background:#E9EEF7;font-family:"InterX",sans-serif;color:#0B1433;position:relative;overflow:hidden}
+.badge{position:absolute;left:54px;top:46px;background:#fff;border-radius:40px;padding:16px 30px;font-weight:900;font-size:34px;letter-spacing:.5px;display:flex;align-items:center;gap:6px}
+.badge i{width:13px;height:13px;border-radius:50%;background:#E5342B;display:inline-block}
+.pg{position:absolute;right:54px;top:52px;background:#D9DFEA;border-radius:30px;padding:12px 26px;font-weight:700;font-size:28px;color:#4B5568}
+h1{position:absolute;left:54px;top:152px;font-size:100px;line-height:1.02;font-weight:900;letter-spacing:-3px}
+h1 .hl{background:#FFD93B;border-radius:20px;padding:0 22px;margin-left:-22px;display:inline-block;line-height:1.08}
+.sub{position:absolute;left:54px;top:394px;font-size:30px;color:#4B5568;font-weight:500}
+.cards{position:absolute;left:54px;right:54px;top:452px;display:flex;flex-direction:column;gap:14px}
+.card{background:#fff;border:2px solid #CFD6E4;border-radius:22px;overflow:hidden}
+.tab{display:flex;align-items:center;gap:10px;padding:10px 22px;border-bottom:2px solid #E3E8F1;font-family:"DejaVu Sans Mono",monospace;font-size:22px;font-weight:700;color:#3B3F9E;background:#F4F6FB}
+.tab::before{content:"";width:12px;height:12px;border-radius:50%;background:#FF6B5E;box-shadow:20px 0 0 #FFC93B,40px 0 0 #3DCB6F;margin-right:46px}
+.fm{background:#EEF1F8;padding:10px 22px;font-family:"DejaVu Sans Mono",monospace;font-size:22px;line-height:1.45}
+.fm b{color:#3B3F9E}
+.st{padding:10px 22px 12px;font-family:"DejaVu Sans Mono",monospace;font-size:22px;line-height:1.45}
+.st span{color:#1B8A4E;font-weight:700}
+.foot{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:22px;color:#6B7485}
+</style><body>
+<div class="badge">REFLEX<i></i>IA</div><div class="pg">9/11</div>
+<h1>Un SKILL.md<br><span class="hl">par agent</span></h1>
+<div class="sub">Chaque agent a sa fiche : nom, rôle, étapes</div>
+<div class="cards">
+ <div class="card"><div class="tab">agent-tri/SKILL.md</div>
+  <div class="fm"><b>name:</b> identifier-la-question<br><b>description:</b> comprendre la demande et la classer</div>
+  <div class="st"><span>1.</span> Lire le message du client<br><span>2.</span> Classer : colis, retour, remboursement<br><span>3.</span> Passer la main si cas sensible</div></div>
+ <div class="card"><div class="tab">agent-commande/SKILL.md</div>
+  <div class="fm"><b>name:</b> verifier-la-commande<br><b>description:</b> retrouver la commande et le colis</div>
+  <div class="st"><span>1.</span> Chercher la commande dans Shopify<br><span>2.</span> Lire le suivi Colissimo<br><span>3.</span> Noter le statut du colis</div></div>
+ <div class="card"><div class="tab">agent-reponse/SKILL.md</div>
+  <div class="fm"><b>name:</b> rediger-la-reponse<br><b>description:</b> répondre dans le ton de la marque</div>
+  <div class="st"><span>1.</span> Appliquer la FAQ et la politique de retours<br><span>2.</span> Rédiger le brouillon<br><span>3.</span> Envoyer à validation</div></div>
+</div>
+<div class="foot">Format illustratif, à adapter à votre outil</div>
+</body></html>
