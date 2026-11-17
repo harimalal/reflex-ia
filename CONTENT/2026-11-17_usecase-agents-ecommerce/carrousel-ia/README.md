@@ -1,17 +1,19 @@
-# Carrousel « Boutique Shopify : des réponses clients prêtes en un clic » — 11 slides, design plat, Nano Banana 2.1
+# Carrousel « Boutique Shopify : des réponses clients prêtes en un clic » — 11 slides, 2160×2700, style « juste milieu »
 
-Généré avec l'**API Google, modèle `gemini-nano-banana-2.1`** (4:5, 1K, 928×1152, agrandi à 1080×1350), après épuisement du quota ElevenLabs. Script : `scripts/carousel-generate-google.py` ; prompts : `prompts-nano-banana-2.1.json`.
-Cas : ICP = boutique en ligne (Shopify) de 2 à 10 personnes ; douleur = les mêmes questions clients (colis, retours, remboursements). Éléments : `../atomes.md`, position : `../positions.md`. 1re slide : ICP et bénéfice en grand (retour de Hari).
-Ordre : 1 couverture (3 logos) · 2 le quotidien (boîte mail) · 3 ce que vous gagnez · 4 de la question à la réponse (frise) · 5 l'organisation en un coup d'œil (entrées / agents / sorties, 4 logos) · 6 en entrée : vos outils (4 logos + droits) · 7 le harnais · 8 l'équipe d'agents (relais) · 9 un SKILL.md par agent (test de format demandé) · 10 en sortie (3 logos) · 11 CTA reflex-ia.com.
-Versions écartées : `ancienne-version-sunburst/` (slides 1, 3, 11 faites avec Sunburst avant l'épuisement du quota), `source-html/slide-09-skillmd.html` (slide SKILL.md faite en HTML, test), `test-nano-banana-pro-s02.png` (test Nano Banana Pro).
+**API Google, modèle `gemini-nano-banana-2.1`**, 2K natif (1856×2304) agrandi à **2160×2700** (le double du 1080×1350), logos collés à cette taille. Script : `scripts/carousel-generate-google.py` (taille 2K : variable `imageSize`) puis `scripts/carousel-compose.py <brut> <sortie> <plan> <dossier_2k>` ; prompts : `prompts-nano-banana-2.1-2k.json`.
+Style (retours de Hari du 17/11) : **juste milieu entre le plat et le 3D** — fonds en dégradé pastel avec grands cercles translucides, trames de points et arcs fins (comme la version 3D) ; cartes blanches à ombre douce ; **quelques rendus 3D légers** (icônes douces mates sur les slides 3, 4, 7 et la couverture) ; texte très lisible ; surligneur jaune.
+Cas : ICP = boutique en ligne (Shopify) de 2 à 10 personnes ; douleur = les mêmes questions clients. 1re slide : ICP et bénéfice en grand. Éléments : `../atomes.md`, `../positions.md`.
+Ordre : 1 couverture (3 logos) · 2 le quotidien (boîte mail) · 3 ce que vous gagnez · 4 de la question à la réponse · 5 l'organisation en un coup d'œil (4 logos) · 6 en entrée : vos outils (4 logos + droits) · 7 le harnais · 8 l'équipe d'agents (1 logo) · 9 un SKILL.md par agent · 10 en sortie (3 logos) · 11 CTA reflex-ia.com.
 
-## Coût (estimé, tarifs Google relevés sur des sites tiers : à vérifier sur la page officielle)
-- Nano Banana 2.1 : 12 images (1 test + 10 slides + la slide 8 refaite) ≈ 13 440 tokens d'image (30 $/M) + réflexion + entrée ≈ 0,53 $ ≈ **0,49 €**.
-- Test Nano Banana Pro (1 image) ≈ 0,14 $ ≈ 0,13 €. 3 slides Sunburst (ElevenLabs) = 768 crédits ≈ 0,15 €.
-- Total carrousel ≈ **0,77 €**.
+## Fichiers
+`instagram/` PNG 1080×1350 · `hires/` JPEG q95 2160×2700 (les PNG sans perte ne sont pas dans le dépôt, ~50 Mo : à régénérer par `carousel-compose.py` avec le dossier 2K) · `linkedin/carrousel-linkedin.pdf` (2K, ≈ 10 Mo).
+Versions écartées : `ancienne-version-nb21-1k/` (plat, 1K), `ancienne-version-sunburst/`, `source-html/slide-09-skillmd.html`, `test-nano-banana-pro-s02.png`.
+
+## Coût (estimé ; tarifs Google relevés sur des sites tiers, à vérifier)
+- Version 2K « juste milieu » : 17 images 2K Nano Banana 2.1 (2 tests + 11 slides + 4 corrigées) ≈ 28 560 tokens d'image (30 $/M) + réflexion + entrée ≈ 1,07 $ ≈ **0,99 €**.
+- Versions précédentes de ce carrousel : ≈ 0,77 € (1K plat, test Pro, 3 slides Sunburst). Total carrousel ≈ **1,76 €**.
 
 ## Points à vérifier
-- Scénario illustratif non testé ; outils cités à titre d'exemple ; droits d'accès = hypothèses. Aucun chiffre de gain.
-- Logos : Shopify 144 px, Colissimo 256 px, Notion 256 px, Gmail 96 px, Claude 248 px corrects ; **Slack 35 px, très doux** (slide 10).
-- Légers défauts de génération acceptés : le surlignage jaune du titre de la slide 5 ne couvre pas « en » ; la frise de la slide 4 répète le numéro dans la pastille et dans le texte.
-- Slide 8 refaite une fois (pictogrammes de type emoji dans les puces).
+- Scénario illustratif non testé ; outils cités à titre d'exemple ; droits d'accès = hypothèses ; aucun gain chiffré.
+- Logos : Shopify 144 px, Colissimo 256 px, Notion 256 px, Gmail 96 px, Claude 248 px ; **Slack 35 px, très doux** (slide 10). Les logos sont agrandis depuis ces sources.
+- Défauts de génération corrigés par régénération : badge de la couverture (point en trop), pictogrammes de type emoji et puce qui débordait (slide 7), fiches qui se chevauchaient (slide 9), coches délavées (slide 11). Restent : la frise de la slide 4 répète le numéro dans la pastille et dans le texte ; quelques petites formes décoratives flottantes à la slide 2.

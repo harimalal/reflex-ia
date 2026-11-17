@@ -75,7 +75,8 @@ def main(raw, out, plan_path, hires=None):
             im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
         d = ImageDraw.Draw(im)
         for (x, y, w, h), name in items:
-            x0, y0, x1, y1 = [int(round(v * fb)) for v in (x - 6, y - 6, x + w + 6, y + h + 9)]
+            k = Image.open(src).width / 928  # marges proportionnelles à la résolution du brut
+            x0, y0, x1, y1 = [int(round(v * fb)) for v in (x - 6 * k, y - 6 * k, x + w + 6 * k, y + h + 9 * k)]
             W, H = x1 - x0, y1 - y0
             d.rounded_rectangle((x0, y0, x1, y1), radius=int(min(W, H) * .13), fill=(255, 255, 255))
             lg = Image.open(f"{out}/logos/{name}.png").convert("RGBA")
@@ -83,13 +84,13 @@ def main(raw, out, plan_path, hires=None):
             lg = lg.resize((s, s), Image.LANCZOS)
             im.paste(lg, (x0 + (W - s) // 2, y0 + (H - s) // 2), lg)
         if hires:
-            im.save(f"{out}/hires/slide-{n:02d}.jpg", quality=92, optimize=True)
+            im.save(f"{out}/hires/slide-{n:02d}.png", optimize=True)
             im = im.resize((OUT_W, OUT_H), Image.LANCZOS)
         im.save(f"{out}/instagram/slide-{n:02d}.png")
         print(f"slide {n:02d} ✓ {len(items)} logo(s)")
-    src_dir, ext = (f"{out}/hires", "jpg") if hires else (f"{out}/instagram", "png")
+    src_dir, ext = (f"{out}/hires", "png") if hires else (f"{out}/instagram", "png")
     pages = [Image.open(f"{src_dir}/slide-{n:02d}.{ext}").convert("RGB") for n in range(1, n_slides + 1)]
-    pages[0].save(f"{out}/linkedin/carrousel-linkedin.pdf", save_all=True, append_images=pages[1:], resolution=200 if hires else 100)
+    pages[0].save(f"{out}/linkedin/carrousel-linkedin.pdf", save_all=True, append_images=pages[1:], resolution=200 if hires else 100, quality=95)
     print(f"PDF ✓ {n_slides} pages")
 
 
