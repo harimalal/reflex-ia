@@ -55,3 +55,6 @@ Cas d'usage : le rendu 3D partout a 10 fois plus d'impact mais « trop de 3D » 
 - Refaire GEO, Avatars, Shorts dans le style le plus récent (workflows et interfaces, sans ordinateur partout).
 - Tester `flux-3-image` 2K sur une couverture (résolution native).
 - Posts LinkedIn / X des carrousels 2 à 6.
+
+### Use case freelance — 17/11 (`CONTENT/2026-11-17_usecase-agents-freelance/`)
+Style **hybride choisi par Hari** (mise en page plate, 3D réservée aux icônes, badges et logos), 11 slides 2160×2700, API Google Nano Banana 2.1, 5 logos réels : ≈ 0,9 € (15 images 2K dont 4 tests plat/hybride et 2 tests du style d'origine 3D partout, rangés dans `ancienne-version-3d-partout/`). Dépenses d'images de novembre : ≈ 4,51 €.

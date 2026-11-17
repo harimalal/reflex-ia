@@ -68,3 +68,6 @@ Texte mot à mot, accents, pagination `n/N`, nombre d'emplacements magenta. Déf
 ## Exemples livrés
 - Agence immobilière : `CONTENT/2026-11-17_usecase-agents-immobilier/` (v1 3D, v2 plat = **version préférée**).
 - Boutique Shopify : `CONTENT/2026-11-17_usecase-agents-ecommerce/` (plat 1K, puis « juste milieu » 2K jugé « average »).
+
+## Retour d'usage — hybride validé (17/11, carrousel freelance)
+La variante hybride (mise en page plate, 3D réservée aux icônes, badges et logos) a été choisie par Hari pour le cas freelance après un test de 2 slides (plat pur vs hybride). Un test du style d'origine (3D partout) a été fait en parallèle pour comparaison : `CONTENT/2026-11-17_usecase-agents-freelance/carrousel-ia/ancienne-version-3d-partout/`. Prompts de référence : bloc « hybride » ci-dessus ; réglages utiles : puces « texte seul », « cartes qui ne se chevauchent pas », badge « rien après IA ».

@@ -348,3 +348,5 @@ deux skills et CLAUDE.md.
 - 2026-11-17 — Carrousel use case agent IA, boutique Shopify terminé (`CONTENT/2026-11-17_usecase-agents-ecommerce/`) : 11 slides en design plat via l'API Google (Nano Banana 2.1) après épuisement du quota ElevenLabs, slide SKILL.md par agent incluse, 8 logos réels. Coût ≈ 0,77 €. Dépenses d'images de novembre : ≈ 2,62 € (ElevenLabs ≈ 2,0 €, API Google ≈ 0,62 €).
 
 - 2026-11-17 — Carrousel boutique Shopify refait sur retour de Hari : 2K natif agrandi à 2160×2700, style « juste milieu » (fonds pastel avec cercles et motifs, cartes à ombre douce, quelques icônes 3D légères), API Google Nano Banana 2.1 : ≈ 0,99 € (17 images). Dépenses d'images de novembre : ≈ 3,61 €.
+
+- 2026-11-17 — Carrousel use case agent IA, freelance (`CONTENT/2026-11-17_usecase-agents-freelance/`) : 11 slides en style hybride (plat + icônes/badges/logos 3D), 2160×2700, API Google Nano Banana 2.1, 5 logos réels. Coût ≈ 0,9 €. Dépenses d'images de novembre : ≈ 4,51 €.
