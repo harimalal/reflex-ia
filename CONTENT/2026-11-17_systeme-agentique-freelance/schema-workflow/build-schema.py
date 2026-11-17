@@ -57,9 +57,9 @@ page = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Système 
 *{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Inter,sans-serif;color:{NAVY};background:linear-gradient(160deg,#F1ECFF 0%,#E3E4FF 55%,#EEF2FF 100%)}}
 .bg{{position:absolute;border-radius:50%;background:rgba(255,255,255,.35)}}
 .badge{{position:absolute;left:50%;transform:translateX(-50%);top:36px;height:50px;padding:0 24px;border-radius:30px;background:#fff;font-weight:900;font-size:26px;display:flex;align-items:center;gap:7px;box-shadow:0 4px 14px rgba(11,20,51,.1)}}.badge i{{width:11px;height:11px;border-radius:50%;background:#FF3B4E}}
-h1{{position:absolute;left:60px;top:104px;width:960px;font-weight:900;font-size:92px;line-height:1.04;letter-spacing:-2px;white-space:nowrap;color:#000}}h1 span{{background:#FFD93B;border-radius:18px;padding:0 14px;margin-left:-14px}}
-.sub{{position:absolute;left:60px;top:300px;white-space:nowrap;font-weight:800;font-size:54px;letter-spacing:-1px;color:{NAVY}}}
-.row{{position:absolute;left:60px;display:flex;gap:12px}}.chip{{height:40px;padding:0 18px;border-radius:20px;font-size:19px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none}}
+h1{{position:absolute;left:60px;top:98px;width:960px;text-align:center;font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-2.5px;white-space:nowrap;color:#000}}h1 span{{background:#FFD93B;border-radius:22px;padding:0 18px}}
+.sub{{position:absolute;left:60px;width:960px;text-align:center;top:318px;white-space:nowrap;font-weight:800;font-size:54px;letter-spacing:-1px;color:{NAVY}}}
+.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center}}.chip{{height:40px;padding:0 18px;border-radius:20px;font-size:19px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none}}
 .tag{{position:absolute;top:{410 + DY}px;height:32px;padding:0 16px 0 4px;border-radius:16px;background:{NAVY};color:#fff;font-weight:800;font-size:15px;display:flex;align-items:center;gap:9px;letter-spacing:.3px}}.tag .n{{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:14px}}
 .cap{{position:absolute;top:{447 + DY}px;font-size:14px;color:{GREY};width:200px;line-height:1.2}}
 .pill{{position:absolute;height:28px;padding:0 14px;border-radius:14px;color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center}}
@@ -82,10 +82,9 @@ svg.map{{position:absolute;left:0;top:0}}</style>
 <div class="badge">REFLEX<i></i>IA</div>
 <h1><span>Système IA</span><br>Freelance</h1>
 <div class="sub">du devis au paiement</div>
-<div class="row" style="top:372px"><div class="chip" style="background:#fff">ICP : freelance solo</div><div class="chip" style="background:#9FE3BF"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="#18C27A"/><path d="M8 14.5l4 4 8-9" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>devis et relances prêts à valider</div></div>
-<div class="row" style="top:418px"><div class="chip" style="background:#FFC9C4"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="#E5384D"/><path d="M9 9l10 10M19 9L9 19" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>devis le soir, relances à la main</div></div>
+<div class="row" style="top:394px"><div class="chip" style="background:#9FE3BF"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="#18C27A"/><path d="M8 14.5l4 4 8-9" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>devis et relances prêts à valider</div><div class="chip" style="background:#FFC9C4"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="#E5384D"/><path d="M9 9l10 10M19 9L9 19" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>devis le soir, relances à la main</div></div>
 <svg class="map" width="1080" height="1350" viewBox="0 0 1080 1350">{''.join(svg)}</svg>
 {''.join(html)}
-<script>const h=document.querySelector('h1');let s=88;while(h.scrollWidth>960&&s>40){{s-=1;h.style.fontSize=s+'px'}}</script></html>'''
+<script>const h=document.querySelector('h1');let s=104;while(h.scrollWidth>960&&s>40){{s-=1;h.style.fontSize=s+'px'}}</script></html>'''
 (here / "schema-workflow.html").write_text(page, encoding="utf-8")
 print("ok")

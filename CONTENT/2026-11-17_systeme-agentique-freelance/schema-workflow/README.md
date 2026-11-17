@@ -12,3 +12,5 @@ Fichiers : `hires/` JPEG q95 2160×2700 · `instagram/` PNG 1080×1350.
 - Le schéma ne montre pas le « Récap du vendredi » (3 livrables au lieu de 4).
 
 **Version 3 (retour de Hari, 17/11)** : titre « Système IA / Freelance » avec « du devis au paiement » sur une ligne en dessous ; logo Reflex IA centré en haut ; pastilles avec icônes (coche verte = livrables validés, croix rouge = douleur) au lieu des mots ; mention « scénario illustratif » du bas supprimée.
+
+**Version 4 (retour de Hari, 17/11)** : titre recentré et agrandi (« Système IA » surligné, « Freelance », puis « du devis au paiement ») ; pastille ICP supprimée (le client type est dans le titre) ; coche verte et croix rouge sur une seule ligne centrée.
