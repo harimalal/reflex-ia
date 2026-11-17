@@ -354,3 +354,5 @@ deux skills et CLAUDE.md.
 - 2026-11-17 — Carrousel freelance refait dans le style d'origine du skill V3 (3D partout), 11 slides 2160×2700 + PDF (`CONTENT/2026-11-17_usecase-agents-freelance/carrousel-ia-3d-skill-origine/`). Coût ≈ 0,6 €. Dépenses d'images de novembre : ≈ 5,11 €.
 
 - 2026-11-17 — Post LinkedIn / X, une slide 4:5 « système d'agents IA du devis au paiement » (freelance), style skill d'origine, 5 logos réels (`CONTENT/2026-11-17_systeme-agentique-freelance/post-ia/`). Coût ≈ 0,12 €. Dépenses d'images de novembre : ≈ 5,23 €.
+
+- 2026-11-17 — Post une slide refait en schéma « métro » sans robots (`CONTENT/2026-11-17_systeme-agentique-freelance/schema-workflow/`) : Claude Code relie outils, agents et livrables, HTML/SVG rendu 2160×2700, 0 crédit d'image.
