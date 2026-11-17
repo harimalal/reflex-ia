@@ -10,3 +10,5 @@ Fichiers : `hires/` JPEG q95 2160×2700 · `instagram/` PNG 1080×1350.
 - Scénario illustratif non testé, outils cités à titre d'exemple, aucun gain chiffré.
 - « Claude Code relie les outils » = connecteurs (ex. MCP) ; les droits d'accès de chaque outil restent des hypothèses.
 - Le schéma ne montre pas le « Récap du vendredi » (3 livrables au lieu de 4).
+
+**Version 3 (retour de Hari, 17/11)** : titre « Système IA / Freelance » avec « du devis au paiement » sur une ligne en dessous ; logo Reflex IA centré en haut ; pastilles avec icônes (coche verte = livrables validés, croix rouge = douleur) au lieu des mots ; mention « scénario illustratif » du bas supprimée.
