@@ -35,6 +35,9 @@ Angle jugé « pas concret pour tous » (le ticket) → « déléguer le code, g
 ### 6 · Pubs IA — 27/10
 Dernier carrousel de la série, 8 logos réels collés (Creatopy, Omneky, Canva, PicsArt, QuickAds, AdMakeAI, AdCreative.ai, Predis.ai). Couverture régénérée : « AdCreative,ai » ; le « 39 » au 9 inversé repeint en local. Prompts conservés dans `prompts.md`, plan des logos dans `plan-logos.json`, assemblage reproductible avec `scripts/carousel-compose.py` (sortie identique au pixel). Pourcentages 92 / 78 / 61 et « 76 » des maquettes (slides 3 et 7) illustratifs. Scores /20 éditoriaux, outils non testés par Reflex IA.
 
+### 7 · Claude Code vs Hermes Agent — 17/11
+Demande de Hari : un carrousel sur les agents autonomes (Claude Code, Hermes Agent, alternatives) ; angle choisi : le duel. 10 slides, faits tirés des deux articles existants. Les logos dessinés par le modèle (Hermes différent d'une slide à l'autre) ont fait régénérer les slides 2, 3, 6, 7 et 10 avec emplacements magenta : 3 838 crédits au total (≈ 0,77 €). Logos réels collés : Claude Code, Hermes (48 px, pixellisé), OpenHands, Jules, Paperclip (32 px). Script de composition ajusté (coins magenta).
+
 ## À faire / ouvert
 
 - Agrandissement 2K gratuit (Real-ESRGAN) : fait pour le carrousel pubs IA (`hires/` + PDF 2K) ; à appliquer aux 5 autres carrousels (≈ 130 s la slide, 51 slides ≈ 1 h 50) si Hari valide le rendu.

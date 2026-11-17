@@ -71,9 +71,9 @@ def main(raw, out, plan_path, hires=None):
             im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=60, threshold=2))
         d = ImageDraw.Draw(im)
         for (x, y, w, h), name in items:
-            x0, y0, x1, y1 = [int(round(v * fb)) for v in (x - 3, y - 3, x + w + 3, y + h + 3)]
+            x0, y0, x1, y1 = [int(round(v * fb)) for v in (x - 4, y - 4, x + w + 4, y + h + 4)]
             W, H = x1 - x0, y1 - y0
-            d.rounded_rectangle((x0, y0, x1, y1), radius=int(min(W, H) * .22), fill=(255, 255, 255))
+            d.rounded_rectangle((x0, y0, x1, y1), radius=int(min(W, H) * .13), fill=(255, 255, 255))
             lg = Image.open(f"{out}/logos/{name}.png").convert("RGBA")
             s = int(min(W, H) * .80)
             lg = lg.resize((s, s), Image.LANCZOS)

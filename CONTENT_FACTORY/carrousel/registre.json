@@ -1,249 +1,269 @@
 {
-  "note": "Un carrousel par entrée, du plus ancien au plus récent. Lu par scripts/content-qa.mjs (règle anti-répétition, voir SKILL_DIRECTION_ARTISTIQUE.md §6). Ajouter une entrée après chaque rendu.",
-  "carrousels": [
-    {
-      "dossier": "2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026",
-      "date": "2026-10-27",
-      "archetype": "formats variés par message",
-      "concept": "slides entières IA (sunburst) : terminal, workflow, podium 3D, courbes, jauges, camembert, frise, architecture, tableau",
-      "dominante": "#D97757",
-      "fond": "dégradés pastel variés, final charbon-terracotta",
-      "sequence": [
-        "cover",
-        "compare",
-        "cards",
-        "podium",
-        "chart",
-        "gauge",
-        "stat",
-        "timeline",
-        "diagram",
-        "table",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-09-24_descript-vs-riverside-podcastle-podcast-ia",
-      "date": "2026-10-24",
-      "archetype": "panorama",
-      "concept": "trois fenêtres d'interface en perspective",
-      "dominante": "#5FB0FF",
-      "fond": "dégradé violet pâle",
-      "sequence": [
-        "cover",
-        "rows",
-        "zoom",
-        "zoom",
-        "zoom",
-        "rows",
-        "cards",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-09-18_bases-donnees-supabase-firebase-mongodb-2026",
-      "date": "2026-10-24",
-      "archetype": "classement",
-      "concept": "trois fenêtres d'interface en perspective",
-      "dominante": "#2FD4A0",
-      "fond": "dégradé violet pâle",
-      "sequence": [
-        "cover",
-        "criteria",
-        "zoom",
-        "zoom",
-        "zoom",
-        "rows",
-        "cards",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-10-23_combien-coute-openclaw-prix-reel-alternatives-2026",
-      "date": "2026-10-26",
-      "archetype": "cout-reel",
-      "concept": "reçu de caisse qui déborde, pile de pièces, jauge dans le rouge et battement de coeur",
-      "dominante": "#FF9552",
-      "fond": "tons chauds pêche et sable, halo orange derrière la couverture",
-      "sequence": [
-        "cover",
-        "rows",
-        "zoom",
-        "cards",
-        "rows",
-        "cards",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-08-07_make-vs-n8n-automatisation-2026",
-      "date": "2026-10-26",
-      "archetype": "duel",
-      "concept": "deux cartes inclinées face à face avec un rond VS, puis les éditeurs des deux outils qui débordent du cadre",
-      "dominante": "#FFD93B",
-      "fond": "pastels dans l'ordre des modèles de Hari : lavande, rose, menthe, bleu ciel, pêche, bleu, lavande-rose, fin bleu nuit",
-      "sequence": [
-        "duel",
-        "compare",
-        "criteria",
-        "rows",
-        "zoom",
-        "zoom",
-        "profiles",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-10-01_app-builders-ia-lovable-bolt-replit-2026",
-      "date": "2026-10-26",
-      "archetype": "classement",
-      "concept": "podium à trois marches or, argent, bronze, avec les logos et les notes au-dessus, et une app de réservation générée qui déborde du cadre en couverture",
-      "dominante": "#FFD93B",
-      "fond": "pastels dans l'ordre des modèles de Hari, couverture lavande avec tuiles de logos",
-      "sequence": [
-        "cover",
-        "rows",
-        "criteria",
-        "podium",
-        "zoom",
-        "list",
-        "profiles",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-08-12_code-ia-cursor-windsurf-copilot-2026",
-      "date": "2026-10-26",
-      "archetype": "pieges",
-      "concept": "un éditeur de code où un agent modifie trois fichiers d'un coup, et une liste de pièges en rouge avant le podium",
-      "dominante": "#FFD93B",
-      "fond": "pastels dans l'ordre des modèles de Hari, couverture lavande, éditeur sombre qui déborde à droite",
-      "sequence": [
-        "cover",
-        "rows",
-        "list",
-        "podium",
-        "zoom",
-        "profiles",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-10-03_vapi-avis-prix-agent-vocal-ia-alternatives-2026",
-      "date": "2026-10-26",
-      "archetype": "cout-reel",
-      "concept": "un téléphone qui sonne à côté d'une pile de cinq couches de coût colorées, une par fournisseur",
-      "dominante": "#FFD93B",
-      "fond": "tons par rôle : bleu pour la couverture et le flux, rose pour le chiffre et les red flags, menthe pour la méthode, pêche pour l'exemple",
-      "sequence": [
-        "hero",
-        "stat",
-        "rows",
-        "steps",
-        "list",
-        "avantapres",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-08-16_opus-clip-quso-munch-shorts-reels-ia-2026",
-      "date": "2026-10-26",
-      "archetype": "tutoriel",
-      "concept": "ordinateur et smartphone photoréalistes avec un éditeur de clips verticaux, qui débordent du cadre ; trois smartphones avec des shorts sous-titrés",
-      "dominante": "#FFD93B",
-      "fond": "tons par rôle : lavande pour la couverture, pêche pour le gain de temps et le coût, menthe pour la méthode, rose pour les pièges",
-      "sequence": [
-        "cover",
-        "avantapres",
-        "cards",
-        "stat",
-        "steps",
-        "profiles",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-10-05_avatars-ia-video-entreprise-2026",
-      "date": "2026-10-26",
-      "archetype": "décryptage de facturation",
-      "concept": "slides entières IA (sunburst) : plafond avant prix, pastilles à initiales, scènes photoréalistes d'avatars",
-      "dominante": "#6C5CE7",
-      "fond": "dégradés pastel variés, final indigo",
-      "sequence": [
-        "cover",
-        "cards",
-        "table",
-        "cards",
-        "stat",
-        "stat",
-        "cards",
-        "cards",
-        "cards",
-        "rows",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-10-04_outils-geo-peec-ai-semrush-ahrefs-visibilite-ia-2026",
-      "date": "2026-10-26",
-      "archetype": "garde-fou d'achat",
-      "concept": "slides entières IA (sunburst) : barres de score, escalier de prix, chiffres-clés, logos officiels des sites collés",
-      "dominante": "#6C5CE7",
-      "fond": "dégradés pastel variés, final indigo",
-      "sequence": [
-        "cover",
-        "cards",
-        "rows",
-        "stat",
-        "stat",
-        "stat",
-        "cards",
-        "rows",
-        "rows",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-10-23_agents-ia-autonomes-openclaw-hermes-manus-2026",
-      "date": "2026-10-26",
-      "archetype": "carte des risques",
-      "concept": "slides entières IA (sunburst) : trois familles d'agents, ticket de crédits, organigramme, accent rouge sécurité",
-      "dominante": "#E5484D",
-      "fond": "dégradés pastel variés, final charbon-carmin",
-      "sequence": [
-        "cover",
-        "cards",
-        "rows",
-        "rows",
-        "stat",
-        "stat",
-        "table",
-        "cards",
-        "cards",
-        "rows",
-        "final"
-      ]
-    },
-    {
-      "dossier": "2026-09-15_creative-pub-ia-admakeai-adcreative-predis-2026",
-      "date": "2026-10-27",
-      "archetype": "volume réel vs prix d'appel",
-      "concept": "slides entières IA (sunburst) : fenêtre de générateur de pubs, matrice de variantes, podium, barres crédits vs téléchargements, avant/après de prix de la pépite, red flags",
-      "dominante": "#7C5CFF",
-      "fond": "dégradés pastel variés (lavande, pêche, bleu, menthe, rose), final nuit indigo",
-      "sequence": [
-        "cover",
-        "flow",
-        "cards",
-        "cards",
-        "podium",
-        "stat",
-        "split",
-        "stat",
-        "rows",
-        "table",
-        "final"
-      ]
-    }
-  ]
+ "note": "Un carrousel par entrée, du plus ancien au plus récent. Lu par scripts/content-qa.mjs (règle anti-répétition, voir SKILL_DIRECTION_ARTISTIQUE.md §6). Ajouter une entrée après chaque rendu.",
+ "carrousels": [
+  {
+   "dossier": "2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026",
+   "date": "2026-10-27",
+   "archetype": "formats variés par message",
+   "concept": "slides entières IA (sunburst) : terminal, workflow, podium 3D, courbes, jauges, camembert, frise, architecture, tableau",
+   "dominante": "#D97757",
+   "fond": "dégradés pastel variés, final charbon-terracotta",
+   "sequence": [
+    "cover",
+    "compare",
+    "cards",
+    "podium",
+    "chart",
+    "gauge",
+    "stat",
+    "timeline",
+    "diagram",
+    "table",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-09-24_descript-vs-riverside-podcastle-podcast-ia",
+   "date": "2026-10-24",
+   "archetype": "panorama",
+   "concept": "trois fenêtres d'interface en perspective",
+   "dominante": "#5FB0FF",
+   "fond": "dégradé violet pâle",
+   "sequence": [
+    "cover",
+    "rows",
+    "zoom",
+    "zoom",
+    "zoom",
+    "rows",
+    "cards",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-09-18_bases-donnees-supabase-firebase-mongodb-2026",
+   "date": "2026-10-24",
+   "archetype": "classement",
+   "concept": "trois fenêtres d'interface en perspective",
+   "dominante": "#2FD4A0",
+   "fond": "dégradé violet pâle",
+   "sequence": [
+    "cover",
+    "criteria",
+    "zoom",
+    "zoom",
+    "zoom",
+    "rows",
+    "cards",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-10-23_combien-coute-openclaw-prix-reel-alternatives-2026",
+   "date": "2026-10-26",
+   "archetype": "cout-reel",
+   "concept": "reçu de caisse qui déborde, pile de pièces, jauge dans le rouge et battement de coeur",
+   "dominante": "#FF9552",
+   "fond": "tons chauds pêche et sable, halo orange derrière la couverture",
+   "sequence": [
+    "cover",
+    "rows",
+    "zoom",
+    "cards",
+    "rows",
+    "cards",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-08-07_make-vs-n8n-automatisation-2026",
+   "date": "2026-10-26",
+   "archetype": "duel",
+   "concept": "deux cartes inclinées face à face avec un rond VS, puis les éditeurs des deux outils qui débordent du cadre",
+   "dominante": "#FFD93B",
+   "fond": "pastels dans l'ordre des modèles de Hari : lavande, rose, menthe, bleu ciel, pêche, bleu, lavande-rose, fin bleu nuit",
+   "sequence": [
+    "duel",
+    "compare",
+    "criteria",
+    "rows",
+    "zoom",
+    "zoom",
+    "profiles",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-10-01_app-builders-ia-lovable-bolt-replit-2026",
+   "date": "2026-10-26",
+   "archetype": "classement",
+   "concept": "podium à trois marches or, argent, bronze, avec les logos et les notes au-dessus, et une app de réservation générée qui déborde du cadre en couverture",
+   "dominante": "#FFD93B",
+   "fond": "pastels dans l'ordre des modèles de Hari, couverture lavande avec tuiles de logos",
+   "sequence": [
+    "cover",
+    "rows",
+    "criteria",
+    "podium",
+    "zoom",
+    "list",
+    "profiles",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-08-12_code-ia-cursor-windsurf-copilot-2026",
+   "date": "2026-10-26",
+   "archetype": "pieges",
+   "concept": "un éditeur de code où un agent modifie trois fichiers d'un coup, et une liste de pièges en rouge avant le podium",
+   "dominante": "#FFD93B",
+   "fond": "pastels dans l'ordre des modèles de Hari, couverture lavande, éditeur sombre qui déborde à droite",
+   "sequence": [
+    "cover",
+    "rows",
+    "list",
+    "podium",
+    "zoom",
+    "profiles",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-10-03_vapi-avis-prix-agent-vocal-ia-alternatives-2026",
+   "date": "2026-10-26",
+   "archetype": "cout-reel",
+   "concept": "un téléphone qui sonne à côté d'une pile de cinq couches de coût colorées, une par fournisseur",
+   "dominante": "#FFD93B",
+   "fond": "tons par rôle : bleu pour la couverture et le flux, rose pour le chiffre et les red flags, menthe pour la méthode, pêche pour l'exemple",
+   "sequence": [
+    "hero",
+    "stat",
+    "rows",
+    "steps",
+    "list",
+    "avantapres",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-08-16_opus-clip-quso-munch-shorts-reels-ia-2026",
+   "date": "2026-10-26",
+   "archetype": "tutoriel",
+   "concept": "ordinateur et smartphone photoréalistes avec un éditeur de clips verticaux, qui débordent du cadre ; trois smartphones avec des shorts sous-titrés",
+   "dominante": "#FFD93B",
+   "fond": "tons par rôle : lavande pour la couverture, pêche pour le gain de temps et le coût, menthe pour la méthode, rose pour les pièges",
+   "sequence": [
+    "cover",
+    "avantapres",
+    "cards",
+    "stat",
+    "steps",
+    "profiles",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-10-05_avatars-ia-video-entreprise-2026",
+   "date": "2026-10-26",
+   "archetype": "décryptage de facturation",
+   "concept": "slides entières IA (sunburst) : plafond avant prix, pastilles à initiales, scènes photoréalistes d'avatars",
+   "dominante": "#6C5CE7",
+   "fond": "dégradés pastel variés, final indigo",
+   "sequence": [
+    "cover",
+    "cards",
+    "table",
+    "cards",
+    "stat",
+    "stat",
+    "cards",
+    "cards",
+    "cards",
+    "rows",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-10-04_outils-geo-peec-ai-semrush-ahrefs-visibilite-ia-2026",
+   "date": "2026-10-26",
+   "archetype": "garde-fou d'achat",
+   "concept": "slides entières IA (sunburst) : barres de score, escalier de prix, chiffres-clés, logos officiels des sites collés",
+   "dominante": "#6C5CE7",
+   "fond": "dégradés pastel variés, final indigo",
+   "sequence": [
+    "cover",
+    "cards",
+    "rows",
+    "stat",
+    "stat",
+    "stat",
+    "cards",
+    "rows",
+    "rows",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-10-23_agents-ia-autonomes-openclaw-hermes-manus-2026",
+   "date": "2026-10-26",
+   "archetype": "carte des risques",
+   "concept": "slides entières IA (sunburst) : trois familles d'agents, ticket de crédits, organigramme, accent rouge sécurité",
+   "dominante": "#E5484D",
+   "fond": "dégradés pastel variés, final charbon-carmin",
+   "sequence": [
+    "cover",
+    "cards",
+    "rows",
+    "rows",
+    "stat",
+    "stat",
+    "table",
+    "cards",
+    "cards",
+    "rows",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-09-15_creative-pub-ia-admakeai-adcreative-predis-2026",
+   "date": "2026-10-27",
+   "archetype": "volume réel vs prix d'appel",
+   "concept": "slides entières IA (sunburst) : fenêtre de générateur de pubs, matrice de variantes, podium, barres crédits vs téléchargements, avant/après de prix de la pépite, red flags",
+   "dominante": "#7C5CFF",
+   "fond": "dégradés pastel variés (lavande, pêche, bleu, menthe, rose), final nuit indigo",
+   "sequence": [
+    "cover",
+    "flow",
+    "cards",
+    "cards",
+    "podium",
+    "stat",
+    "split",
+    "stat",
+    "rows",
+    "table",
+    "final"
+   ]
+  },
+  {
+   "dossier": "2026-11-17_claude-code-vs-hermes-agent",
+   "date": "2026-11-17",
+   "archetype": "duel puis profils",
+   "concept": "slides entières IA (sunburst) : face-à-face avec deux logos, workflow où tourne l'agent, escalier de prix et tuiles, risques par outil, arbre de décision par profil, logos réels collés",
+   "dominante": "#14B8A6",
+   "fond": "pastels variés (lavande, pêche, bleu, menthe, abricot, ciel, rose, menthe, lilas), final bleu nuit",
+   "sequence": [
+    "cover",
+    "split",
+    "flow",
+    "cards",
+    "cards",
+    "gauge",
+    "rows",
+    "cards",
+    "decision",
+    "final"
+   ]
+  }
+ ]
 }
