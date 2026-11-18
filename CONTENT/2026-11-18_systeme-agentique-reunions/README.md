@@ -1,0 +1,13 @@
+# Système IA — Réunions : de la discussion aux actions suivies (9 pages 4:5, 2160×2700)
+
+Quatrième cas du format « Système IA », avec une **logique propre au sujet : le temps de la réunion** (avant, pendant, après, suivi) et non un pipeline de lots.
+**Schéma en 4 bandes** : 1 AVANT (invitation Agenda + actions ouvertes → Préparateur haiku → ordre du jour) · 2 PENDANT (vous menez la réunion, transcript ou notes) · 3 APRÈS (Synthétiseur → Extracteur → Rédacteur, tous sonnet ; Vérificateur sonnet contre le transcript ; décisions « Fidèle et complet ? » (retour 2 tours max) et « Vous validez ? » ; Planificateur haiku ; base Actions) · 4 SUIVI (Relanceur haiku : « Faite à temps ? » oui → clôturée ; non → relance, 2 max, puis report à la prochaine réunion = boucle qui revient dans « Avant »). Rail violet vertical = harnais lu par tous les agents. Boucle mensuelle : Analyste (opus) → règles de réunion.
+**Pages** : 1 schéma · 2 entrées et outils · 3 les 8 agents · 4 le processus (7 étapes, 3 décisions) · 5 les livrables (7 items) · 6 à 8 prompt à copier-coller en 3 parties (CTA sur la 8) · 9 texte du post + 5 hashtags.
+**Fonds variés Reflex IA** : ciel (schéma), rose, sable, menthe, pêche, lavande, ciel, bleu nuit (page du CTA), menthe.
+Fabrication : HTML/SVG, 0 crédit d'image (`build-reunions.py`, rendu `node render.cjs`). Prompts : `prompt-claude-code.md` ; texte du post : `texte-du-post.md`. PDF : `carrousel-reunions.pdf` (9 pages) et `…-sans-texte-du-post.pdf` (8 pages).
+
+## Points à vérifier
+- Prompt et système non testés dans Claude Code ; connecteur Gmail parfois absent de `/mcp` ; planification (veille de réunion, échéances) à confirmer (`/loop` ou tâche planifiée).
+- **Transcript** : produit par l'outil de visio de l'utilisateur (ou ses notes) puis collé ou déposé en fichier ; le système ne se connecte pas à Zoom, Teams ou Meet. L'enregistrement des participants relève du consentement et du RGPD, à encadrer par l'utilisateur.
+- Aucun envoi automatique : brouillons Gmail uniquement, l'utilisateur relit et envoie ; les relances sont des brouillons.
+- Le statut des actions est mis à jour à la main dans Notion (hypothèse) ; aucun gain chiffré.

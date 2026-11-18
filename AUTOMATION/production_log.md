@@ -364,3 +364,5 @@ deux skills et CLAUDE.md.
 - 2026-11-18 — Système IA « Veille concurrentielle » (sites, newsletters, offres, réseaux sociaux), 9 pages HTML/SVG 2160×2700 : schéma de flux, entrées/outils, 8 agents, processus, livrables, prompt Claude Code en 3 parties, texte du post (`CONTENT/2026-11-17_systeme-agentique-veille-concurrents/`). 0 crédit d'image.
 
 - 2026-11-18 — Système IA « Prospection : de la demande au rendez-vous » (score chaud/tiède/froid, relances, boucle de scoring), 9 pages HTML/SVG 2160×2700 avec fonds variés aux couleurs Reflex IA (`CONTENT/2026-11-18_systeme-agentique-prospection/`). 0 crédit d'image.
+
+- 2026-11-18 — Système IA « Réunions : de la discussion aux actions suivies » (schéma en 4 bandes avant/pendant/après/suivi, 8 agents, relances, boucle mensuelle), 9 pages HTML/SVG 2160×2700, fonds variés Reflex IA (`CONTENT/2026-11-18_systeme-agentique-reunions/`). 0 crédit d'image.
