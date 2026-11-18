@@ -45,7 +45,7 @@ def path_arrow(pts, col=NAVY, dash=None, w=4, head=True):
     if head: svg.append(f'<polygon points="{x2},{y2} {bx + px:.1f},{by + py:.1f} {bx - px:.1f},{by - py:.1f}" fill="{col}"/>')
 def tagpill(x, y, text, w=None): html.append(f'<div class="tg" style="left:{x}px;top:{y}px">{text}</div>')
 def card(x, y, w, h, title, sub, col, model=None, icons=(), cls=""):
-    if __import__("os").environ.get("CARDLINE", "1") == "0" and y < 1150: cls += " nb"
+    if __import__("os").environ.get("CARDLINE", "0") == "0" and y < 1150: cls += " nb"
     ic = "".join(f'<img class="ic" src="{L[n]}">' for n in icons)
     m = f'<em class="mdl" style="background:{col}">{model}</em>' if model else ""
     html.append(f'<div class="cd {cls}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;border-color:color-mix(in srgb,{col} 70%,#fff)">{ic}<div class="tx"><b>{title}{m}</b><i>{sub}</i></div></div>')
@@ -65,7 +65,7 @@ if os.environ.get("MARKER", "1") == "1":
     MCSS = ("@font-face{font-family:'PM';font-weight:" + str(_w) + ";src:url(data:font/woff2;base64," + _f + ") format('woff2')}"
             "h1 .st{font-family:'PM',Inter,sans-serif;font-weight:" + str(_w) + ";letter-spacing:0;font-size:" + os.environ.get("MSIZE", "52") + "px;color:#1E1B5E;display:inline-block;position:relative;z-index:0;line-height:1.2;margin-top:-6px}"
             "h1 .st::before{content:'';position:absolute;left:-10px;right:-10px;bottom:12px;height:13px;background:rgba(255,217,59,.8);border-radius:4px;z-index:-1}")
-OUTL = os.environ.get("OUTLINE", "1") == "1"
+OUTL = os.environ.get("OUTLINE", "0") == "1"
 PCT = 13 if OUTL else 18
 d2, d3, d4, dS, dL = 14, 28, 42, 56, 62          # espaces ajoutés entre les sections
 def band(y0, y1, col, num, name):
@@ -148,7 +148,7 @@ svg.map{{position:absolute;left:0;top:0}}svg.map path,svg.map line{{stroke-width
 .cd{{box-shadow:none;border-width:1.2px}}.cd.nb{{border-color:transparent !important;box-shadow:0 1px 5px rgba(11,20,51,.07)}}.cd .tx b{{font-weight:600;font-size:16px}}.cd.sm .tx b,.cd.one .tx b{{font-size:14px}}.cd .tx i{{color:#7C83A6}}.mdl{{font-weight:700;font-size:10.5px;padding:1px 7px;opacity:.85}}
 .pc{{box-shadow:none}}.pc b{{font-weight:600;font-size:15px}}.ct2{{font-weight:700;font-size:13px}}.dm{{font-weight:600}}.sl{{font-weight:600}}.loopl{{font-weight:700}}
 svg.map path,svg.map line{{stroke-width:1.5px;opacity:.65}}svg.map polygon{{stroke-width:1.5px;opacity:.8}}"""
-schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : de la discussion aux actions suivies, schéma de flux</title><style>{BASE_CSS}{bgcss(__import__('os').environ.get('SCHEMA_BG','sky'))}{SCHEMA_CSS}{MCSS}
+schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : de la discussion aux actions suivies, schéma de flux</title><style>{BASE_CSS}{bgcss(__import__('os').environ.get('SCHEMA_BG','light'))}{SCHEMA_CSS}{MCSS}
 h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2px}}h1 .st{{font-size:52px;font-weight:600;letter-spacing:-1.2px;color:#1B2250}}h1 .hl{{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;margin-bottom:2px;box-shadow:0 6px 18px rgba(11,20,51,.12)}}</style>
 {BG}<h1><span class="hl">Réunions :</span><br><span class="st">de la discussion aux actions suivies</span></h1>
 <div class="row"><div class="chip" style="background:#9FE3BF">{CHK}compte rendu et actions prêts à valider</div><div class="chip" style="background:#FFC9C4">{CRS}décisions oubliées, actions jamais suivies</div></div>
@@ -222,8 +222,12 @@ INFO_CSS = f"""h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2p
 .cap{{position:absolute;left:60px;top:290px;width:960px;background:#fff;border-radius:26px;box-shadow:0 10px 26px rgba(11,20,51,.12);padding:30px 38px;font-size:23px;line-height:1.38}}.cap .arrow + p{{margin-top:14px}}.cap p{{margin-bottom:12px}}.cap .q{{font-style:italic;color:#3B4270}}.cap .arrow{{margin-bottom:5px}}.cap .arrow b{{color:#1E1B5E}}
 .hashes{{position:absolute;left:60px;width:960px;display:flex;gap:12px;flex-wrap:wrap}}.hashes span{{background:#fff;border-radius:22px;padding:9px 16px;font-size:21px;font-weight:800;color:#1E1B5E;box-shadow:0 4px 12px rgba(11,20,51,.08)}}
 """
+INFO_CSS += """
+.row,.tl,.ag,.st7,.lv,.pc{box-shadow:none}.row{border-left-width:4px}.ag{border-left-width:4px}.st7{border-left-width:4px !important}.lv{border-left-width:4px}
+.row .t b,.tl b,.lv .t b,.st7 .t b{font-weight:700}.ag .n{font-weight:700}.sec{font-weight:800}.mdl2{opacity:.85}
+"""
 def info_page(t1, t2, body, name, title, bg=None):
-    h = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>{title}</title><style>{BASE_CSS}{INFO_CSS}{bgcss(bg)}</style>
+    h = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>{title}</title><style>{BASE_CSS}{INFO_CSS}{bgcss(bg)}{MCSS}</style>
 {BG}<h1><span class="hl">{t1}</span><br><span class="st">{t2}</span></h1>{body}
 <script>const h=document.querySelector('h1'),b=h.querySelector('.hl');let s=70;while((h.scrollWidth>960||b.offsetWidth>720)&&s>40){{s-=1;h.style.fontSize=s+'px'}}</script></html>'''
     (here / name).write_text(h, encoding="utf-8")

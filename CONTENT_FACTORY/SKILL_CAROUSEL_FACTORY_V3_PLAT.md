@@ -71,3 +71,6 @@ Texte mot à mot, accents, pagination `n/N`, nombre d'emplacements magenta. Déf
 
 ## Retour d'usage — hybride validé (17/11, carrousel freelance)
 La variante hybride (mise en page plate, 3D réservée aux icônes, badges et logos) a été choisie par Hari pour le cas freelance après un test de 2 slides (plat pur vs hybride). Un test du style d'origine (3D partout) a été fait en parallèle pour comparaison : `CONTENT/2026-11-17_usecase-agents-freelance/carrousel-ia/ancienne-version-3d-partout/`. Prompts de référence : bloc « hybride » ci-dessus ; réglages utiles : puces « texte seul », « cartes qui ne se chevauchent pas », badge « rien après IA ».
+
+## Nouveau modèle pour les cas d'usage « Système IA » (18/11/2026)
+Les carrousels de cas d'usage (système IA, agents par métier) se font désormais avec **`SKILL_CAROUSEL_SYSTEME_IA.md`** (HTML/SVG, 0 crédit d'image, modèle validé par Hari). Ce skill-ci (images IA plates / hybrides) et le skill V3 d'origine (3D) restent pour les carrousels illustrés par IA, dont la comparaison d'outils.

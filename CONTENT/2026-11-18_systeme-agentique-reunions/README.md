@@ -27,3 +27,6 @@ Fond de slide clair retenu. Titres de section (AVANT, PENDANT, APRÈS, SUIVI, SO
 **Schéma v6 (18/11)** : sous-titre en écriture manuscrite au feutre (police Kalam gras, licence OFL, fichier `fonts/`) avec un trait de surligneur jaune derrière, légèrement penché. Options : `MFONT=kalam|gochi|pm` (pm = Permanent Marker, tout en capitales, écarté car trop lourd), `MARKER=0` pour revenir au sous-titre d'origine. Fichier `variantes-schema/schema-v6-sous-titre-feutre.jpg`. Appliqué au schéma seulement (page 1).
 
 **Schéma v7 (18/11)** : sous-titre au feutre écrit **droit** (plus de rotation), surlignage jaune **fin** (13 px) et droit. Fichier `variantes-schema/schema-v7-sous-titre-droit.jpg`.
+
+## Version validée (18/11) — modèle de référence
+Page 1 = schéma v7 (fond clair, sections de couleurs distinctes sans contour, titres centrés, sous-titre au feutre droit). Pages 2 à 5 harmonisées (bords fins, sans ombre, sous-titre au feutre). PDF `carrousel-reunions.pdf` (9 pages) et `…-sans-texte-du-post.pdf` (8 pages) mis à jour ; première version rangée dans `ancienne-version-v1/`. Modèle documenté dans `CONTENT_FACTORY/SKILL_CAROUSEL_SYSTEME_IA.md`.
