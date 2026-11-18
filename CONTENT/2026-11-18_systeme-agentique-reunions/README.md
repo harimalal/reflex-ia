@@ -25,3 +25,5 @@ Fond de slide clair retenu. Titres de section (AVANT, PENDANT, APRÈS, SUIVI, SO
 **Schéma v5 (18/11)** : cartes sans contour dans les sections (blanc sur fond teinté, ombre très légère) ; sections sans contour non plus. Génération : `SCHEMA_BG=light OUTLINE=0 CARDLINE=0 python3 build-reunions.py`. Fichier `variantes-schema/schema-v5-cartes-sans-contour.jpg`. Les cartes de la boucle mensuelle (hors sections) gardent leur trait fin pour rester visibles sur le fond clair.
 
 **Schéma v6 (18/11)** : sous-titre en écriture manuscrite au feutre (police Kalam gras, licence OFL, fichier `fonts/`) avec un trait de surligneur jaune derrière, légèrement penché. Options : `MFONT=kalam|gochi|pm` (pm = Permanent Marker, tout en capitales, écarté car trop lourd), `MARKER=0` pour revenir au sous-titre d'origine. Fichier `variantes-schema/schema-v6-sous-titre-feutre.jpg`. Appliqué au schéma seulement (page 1).
+
+**Schéma v7 (18/11)** : sous-titre au feutre écrit **droit** (plus de rotation), surlignage jaune **fin** (13 px) et droit. Fichier `variantes-schema/schema-v7-sous-titre-droit.jpg`.

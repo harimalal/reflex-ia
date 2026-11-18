@@ -63,8 +63,8 @@ if os.environ.get("MARKER", "1") == "1":
     _name, _w = {"kalam": ("kalam-latin-700-normal.woff2", 700), "gochi": ("gochi-hand-latin-400-normal.woff2", 400), "pm": ("permanent-marker-latin-400-normal.woff2", 400)}[os.environ.get("MFONT", "kalam")]
     _f = base64.b64encode((here / "fonts" / _name).read_bytes()).decode()
     MCSS = ("@font-face{font-family:'PM';font-weight:" + str(_w) + ";src:url(data:font/woff2;base64," + _f + ") format('woff2')}"
-            "h1 .st{font-family:'PM',Inter,sans-serif;font-weight:" + str(_w) + ";letter-spacing:0;font-size:" + os.environ.get("MSIZE", "52") + "px;color:#1E1B5E;display:inline-block;position:relative;z-index:0;transform:rotate(-1.6deg);line-height:1.2;margin-top:-6px}"
-            "h1 .st::before{content:'';position:absolute;left:-18px;right:-14px;bottom:10px;height:26px;background:rgba(255,217,59,.78);border-radius:5px 16px 7px 14px;transform:skewX(-9deg) rotate(.6deg);z-index:-1}")
+            "h1 .st{font-family:'PM',Inter,sans-serif;font-weight:" + str(_w) + ";letter-spacing:0;font-size:" + os.environ.get("MSIZE", "52") + "px;color:#1E1B5E;display:inline-block;position:relative;z-index:0;line-height:1.2;margin-top:-6px}"
+            "h1 .st::before{content:'';position:absolute;left:-10px;right:-10px;bottom:12px;height:13px;background:rgba(255,217,59,.8);border-radius:4px;z-index:-1}")
 OUTL = os.environ.get("OUTLINE", "1") == "1"
 PCT = 13 if OUTL else 18
 d2, d3, d4, dS, dL = 14, 28, 42, 56, 62          # espaces ajoutés entre les sections
