@@ -1,0 +1,8 @@
+def colband(x, w, y0, y1, col, num, name):
+    html_bg.append(f'<div class="band" style="left:{x}px;top:{y0}px;width:{w}px;height:{y1 - y0}px;border:0;background:color-mix(in srgb,{col} {PCT}%,#fff)"></div>')
+    html.append(f'<div class="tabrow" style="left:{x}px;width:{w}px;top:{y0 - 17}px"><span class="ct2" style="background:{col}">{name}</span></div>')
+    html.append(f'<div class="numc" style="left:{x + 10}px;top:{y0 - 13}px;background:{col}">{num}</div>')
+AMBERD = "#E0921A"; SLATE = "#5B6285"
+band(296, 414, PURPLE, 1, "RÉCEPTION"); band(476, 578, TEAL, 2, "LECTURE ET TRI")
+colband(50, 310, 640, 830, BLUE, 3, "SIMPLE"); colband(385, 310, 640, 830, AMBERD, 4, "À SURVEILLER"); colband(720, 310, 640, 830, RED, 5, "SENSIBLE")
+band(892, 994, SLATE, 6, "CONTRÔLE ET ENVOI")

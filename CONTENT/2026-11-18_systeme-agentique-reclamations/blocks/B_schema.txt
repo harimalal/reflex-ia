@@ -1,0 +1,57 @@
+role(296, 414, "Données", "d’entrée"); role(476, 994, "Système", "agent IA")
+# ---- 1. RÉCEPTION
+card(92, 328, 290, 58, "Réclamation reçue", "e-mail, label « réclamations »", PURPLE, icons=("gmail",))
+card(414, 328, 300, 58, "Commandes et suivi", "export CSV déposé dans Drive", PURPLE, icons=("google-drive",))
+card(746, 328, 268, 58, "Vos règles", "barème, ton, délais", PURPLE, icons=("doc",))
+path_arrow([(237, 386), (237, 500)], PURPLE)
+path_arrow([(564, 386), (564, 442), (300, 442), (300, 500)], PURPLE)
+path_arrow([(880, 386), (880, 442), (665, 442), (665, 500)], PURPLE)
+# ---- 2. LECTURE ET TRI
+card(92, 500, 290, 58, "Lecteur", "motif, commande, ton", TEAL, model="haiku")
+card(415, 500, 270, 58, "Classeur de gravité", "simple, à surveiller, sensible", TEAL, model="sonnet")
+diamond(800, 529, "Quelle", "gravité ?", d=88)
+path_arrow([(382, 529), (415, 529)], TEAL); path_arrow([(685, 529), (756, 529)], NAVY)
+path_arrow([(800, 573), (800, 610), (115, 610), (115, 672)], NAVY)
+path_arrow([(450, 610), (450, 672)], NAVY); path_arrow([(785, 610), (785, 672)], NAVY)
+smalllab(124, 590, "simple", BLUE); smalllab(459, 590, "à surveiller", AMBERD); smalllab(808, 590, "sensible", RED)
+# ---- 3 à 5. TROIS COULOIRS
+card(62, 672, 286, 58, "Cas courants", "retard, suivi, adresse", BLUE)
+card(62, 746, 286, 58, "Répondeur courant", "réponse type personnalisée", BLUE, model="haiku")
+path_arrow([(205, 730), (205, 746)], BLUE)
+card(397, 672, 286, 58, "Cas à geste", "défaut, remboursement, erreur", AMBERD)
+card(397, 746, 286, 58, "Négociateur", "geste dans votre barème", AMBERD, model="sonnet")
+path_arrow([(540, 730), (540, 746)], AMBERD)
+card(732, 672, 286, 58, "Cas sensibles", "menace d’avis, litige, ton dur", RED)
+card(732, 746, 286, 58, "Préparateur de dossier", "chronologie, options, 1 page", RED, model="sonnet")
+path_arrow([(875, 730), (875, 746)], RED)
+# ---- 6. CONTRÔLE ET ENVOI
+card(92, 916, 262, 58, "Contrôleur", "ton, promesses hors barème", SLATE, model="sonnet")
+diamond(416, 945, "Dans le", "barème ?", d=84)
+card(490, 916, 262, 58, "Vous relisez", "puis vous envoyez (Gmail)", SLATE, icons=("user",))
+card(780, 916, 234, 58, "Vous décidez", "réponse ou appel", SLATE, icons=("user",))
+path_arrow([(354, 945), (374, 945)], SLATE); path_arrow([(458, 945), (490, 945)], NAVY); smalllab(466, 924, "oui", NAVY)
+path_arrow([(120, 804), (120, 916)], BLUE)
+path_arrow([(540, 804), (540, 862), (300, 862), (300, 916)], AMBERD)
+path_arrow([(875, 804), (875, 916)], RED)
+path_arrow([(416, 987), (416, 1022), (897, 1022), (897, 974)], ORANGE, "7 7", 4)
+smalllab(440, 1002, "non : hors barème, vous décidez", ORANGE)
+# ---- 7. SORTIES
+PT, PB = 1056, 1174
+html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
+html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
+html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">7</div>')
+role(PT, PB, "Livrables", "en sortie")
+path_arrow([(700, 974), (700, PT + 30)], GREEN, w=5); smalllab(712, 1030, "livre le pack", GREEN)
+pk = [("Fiche réclamation", "motif, gravité, statut", "notion", "Notion"), ("Brouillon de réponse", "à relire, jamais envoyé", "gmail", "Gmail · brouillon"), ("Dossier sensible", "chronologie et options", "notion", "Notion · Dossiers"), ("Rappel de suivi", "J+3 : client satisfait ?", "google-agenda", "Agenda"), ("Gestes proposés", "dans votre barème", "notion", "Notion")]
+for i, (t, s_, n, w_) in enumerate(pk):
+    html.append(f'<div class="pc" style="left:{66 + i * 189}px;top:{PT + 30}px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+# ---- BOUCLE mensuelle
+DY = 1214
+card(800, DY, 220, 52, "Vous suivez", "retours et avis", NAVY, icons=("user",))
+card(545, DY, 230, 52, "Retours", "motifs et causes", NAVY, icons=("notion",))
+card(290, DY, 230, 52, "Analyste", "causes récurrentes", PURPLE, model="opus")
+card(60, DY, 208, 52, "Règles", "barème, modèles", PURPLE, icons=("claude",))
+path_arrow([(908, PB), (908, DY)], NAVY)
+for a, b in [(800, 775), (545, 520), (290, 268)]: path_arrow([(a, DY + 26), (b, DY + 26)], PURPLE)
+smalllab(70, DY - 20, "boucle mensuelle : les causes qui reviennent deviennent des règles", PURPLE)
+legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> hors barème : vous décidez <span class="sep"></span><span style="color:{PURPLE}">· · ▶</span> boucle mensuelle <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'

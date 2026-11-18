@@ -1,0 +1,20 @@
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("gmail"), "Réclamation reçue", "e-mail du client, label « réclamations »"), it(lg("google-drive"), "Commandes et suivi", "export CSV de la boutique déposé dans Drive"),
+    it(lg("doc"), "Vos règles", "barème de gestes, ton, délais (CLAUDE.md)"), it(lg("doc"), "Vos modèles", "réponses types : retard, erreur, défaut")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("gmail"), "Gmail", "lecture et brouillons, jamais d’envoi", "s"), it(lg("google-drive"), "Google Drive", "export des commandes", "s"),
+    it(lg("notion"), "Notion", "bases Réclamations et Dossiers", "s"), it(lg("google-agenda"), "Google Agenda", "rappels de suivi à J+3", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 7 AGENTS",
+   [ag("Lecteur", "haiku", "motif, commande, ton · fiche Notion"), ag("Classeur de gravité", "sonnet", "simple, à surveiller ou sensible"),
+    ag("Répondeur courant", "haiku", "réponse type personnalisée"), ag("Négociateur", "sonnet", "geste dans votre barème, jamais au-dessus")],
+   [ag("Préparateur de dossier", "sonnet", "cas sensible : chronologie et options"), ag("Contrôleur", "sonnet", "ton, faits, promesses hors barème"),
+    ag("Analyste", "opus", "causes récurrentes, chaque mois"), '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun n’envoie</div>'])
+e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, PURPLE), "Lire et classer", "motif, commande, gravité", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Router", "3 couloirs selon la gravité", "", tag("DÉCISION", DEC)),
+    it(num(3, PURPLE), "Répondre", "réponse type ou geste du barème", "", tag("AUTO", TEAL)), it(num(4, PURPLE), "Préparer le dossier", "cas sensible, sans réponse auto", "", tag("AUTO", TEAL))],
+   [it(num(5, PURPLE), "Contrôler", "dans le barème ? sinon vous décidez", "", tag("DÉCISION", DEC)), it(num(6, PURPLE), "Relire et envoyer", "vous seul envoyez, rappel à J+3", "", tag("VOUS", NAVY)),
+    it(num(7, PURPLE), "Apprendre, chaque mois", "causes → règles, après accord", "", tag("BOUCLE", PURPLE)), '<div class="it note">2 décisions · 1 boucle</div>'])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("notion"), "Fiche réclamation", "motif, gravité, statut · Notion"), it(lg("gmail"), "Brouillon de réponse", "à relire · brouillon Gmail"),
+    it(lg("notion"), "Dossier sensible", "chronologie, options · Notion"), it(lg("google-agenda"), "Rappel de suivi", "J+3 : client satisfait ? · Agenda")],
+   [it(lg("notion"), "Gestes proposés", "dans votre barème · Notion"), it(lg("notion"), "Rapport mensuel", "causes récurrentes · Notion"),
+    it(lg("doc"), "Règles mises à jour", "après accord · learnings.md"), '<div class="it note">Rien n’est envoyé sans vous : vous relisez et envoyez.</div>'])

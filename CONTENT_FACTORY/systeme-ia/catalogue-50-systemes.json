@@ -405,15 +405,15 @@
   "icp": "E-commerçant",
   "douleur": "Les réclamations mal traitées finissent en avis 1 étoile",
   "niveau": 3,
-  "agents": 4,
-  "structure": "Tri en 3 branches selon la gravité",
+  "agents": 7,
+  "structure": "3 couloirs verticaux selon la gravité + contrôle hors barème",
   "outils": "Gmail, Notion",
-  "creation": "À faire",
+  "creation": "Créé",
   "publie": false,
-  "pdf": "",
-  "note": "",
-  "texte": "Une réclamation mal gérée devient un avis 1 étoile.\n\nUn agent classe par gravité, propose la réponse, escalade les cas sensibles vers vous.\n\nCommentez « SYSTÈME IA » pour recevoir le système complet.",
-  "hashtags": "#ServiceClient #Ecommerce #SystèmeIA #ClaudeCode #AgentsIA #IA"
+  "pdf": "https://github.com/harimalal/reflex-ia/blob/claude/post-systeme-agentique/CONTENT/2026-11-18_systeme-agentique-reclamations/carrousel-reclamations.pdf",
+  "note": "PDF 5 pages : texte du post en image (dernière page)",
+  "texte": "« Réponds à ce client mécontent. Sois poli et rassurant. »\n\nÇa, c’est un prompt. Il répond pareil à un colis en retard et à une menace d’avis 1 étoile. Il ne connaît ni la commande, ni votre barème de gestes commerciaux, et il peut promettre un remboursement que vous n’auriez jamais accordé. Ce n’est pas un système de réclamations.\n\nUne réclamation mal gérée ne se voit pas dans votre boîte mail. Elle se voit dans vos avis.\n\nUn vrai système commence par un tri, puis trois couloirs :\n\n→ Des entrées claires : l’e-mail du client, l’export des commandes, votre barème de gestes, vos modèles de réponse\n\n→ Des outils connectés : Gmail, Google Drive, Notion, Google Agenda\n\n→ 7 agents spécialisés, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code\n\n→ Un processus avec des décisions : chaque réclamation est classée simple, à surveiller ou sensible. Simple : une réponse type personnalisée. À surveiller : un geste proposé dans votre barème. Sensible : aucune réponse automatique, un dossier d’une page, et c’est vous qui décidez\n\n→ Un contrôle : toute réponse qui sort du barème repart chez vous, jamais chez le client\n\n→ Des livrables précis : fiche réclamation, brouillon de réponse, dossier sensible, rappel de suivi à J+3\n\n→ Une boucle : chaque mois, les causes qui reviennent (transporteur, produit, description) deviennent des règles\n\nL’objectif : répondre vite et juste à chaque client, sans rien promettre à votre place et sans rien envoyer sans vous.\n\nLe carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code.\n\nVous voulez le système IA complet ? Commentez « SYSTÈME IA ».",
+  "hashtags": "#ServiceClient #Ecommerce #ClaudeCode #AgentsIA #IA"
  },
  {
   "ordre": 27,

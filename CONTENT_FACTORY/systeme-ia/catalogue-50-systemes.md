@@ -36,7 +36,7 @@ Source de vérité : la base Notion « Systèmes IA ». Ce fichier est la copie 
 23. **Réunions : discussion → actions suivies** — Équipe de PME — Les décisions prises en réunion s'évaporent · 4 agent(s) · 4 bandes : avant, pendant, après, suivi · Google Agenda, Notion, Gmail · Créé
 24. **Compta : justificatifs → clôture** — Indépendant — Justificatifs introuvables, clôture à la dernière minute · 5 agent(s) · Deux flux qui convergent · Gmail, Drive, Notion · Créé
 25. **Nouveau client : signature → démarrage** — Freelance — Infos manquantes, relances à la main, démarrage qui traîne · 5 agent(s) · Parcours jalonné J0 à J+5 + cycle d'attente · Gmail, Google Agenda, Notion · Créé
-26. **Gestion des réclamations** — E-commerçant — Les réclamations mal traitées finissent en avis 1 étoile · 4 agent(s) · Tri en 3 branches selon la gravité · Gmail, Notion · À faire
+26. **Gestion des réclamations** — E-commerçant — Les réclamations mal traitées finissent en avis 1 étoile · 7 agent(s) · Tri en 3 branches selon la gravité · Gmail, Notion · Créé
 27. **Planning de contenu du mois** — Community manager — Le planning du mois est refait chaque semaine · 4 agent(s) · Cycle mensuel avec relecture · Notion, Drive · À faire
 28. **Stock et réapprovisionnement** — Commerçant — Ruptures et surstocks, vous gérez à l'instinct · 4 agent(s) · Boucle de surveillance avec seuil · Supabase, Gmail · À faire
 29. **Tri des candidats** — RH de PME — 200 CV pour 1 poste, 2 jours de lecture · 4 agent(s) · Entonnoir avec notation · Gmail, Drive, Notion · À faire
