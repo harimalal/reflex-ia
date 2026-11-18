@@ -1,7 +1,7 @@
 # SKILL_CARROUSEL_REFLEXIA.md — Point d'entrée unique : générer un carrousel Reflex IA
 
 **Charger ce fichier en premier**, avant tout carrousel Reflex IA. Il dit quel skill de rendu utiliser, ce qui est commun à tous, et dans quel ordre travailler. Les skills détaillés restent dans leurs fichiers ; ce fichier ne les remplace pas.
-Mis en ordre le 2026-11-18 (après 5 familles de carrousels produites en 4 mois). Registre cockpit : skill `reflexia-carrousel` (ce fichier) et un skill par famille (voir §5).
+Mis en ordre le 2026-11-18 (après 4 familles de carrousels produites en 4 mois). Registre cockpit : skill `reflexia-carrousel` (ce fichier) et un skill par famille (voir §5).
 
 ## 1. Quel skill pour quel carrousel ? (étape 0, obligatoire)
 
