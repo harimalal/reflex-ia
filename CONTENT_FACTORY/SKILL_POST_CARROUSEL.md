@@ -1,3 +1,4 @@
+> Point d'entrée et aiguillage : `SKILL_CARROUSEL_REFLEXIA.md` (à charger en premier pour tout carrousel Reflex IA).
 # Processus : voir SKILL_CAROUSEL_FACTORY_V2.md. Ce fichier = référence technique du gabarit.
 # SKILL_POST_CARROUSEL.md — Fabrique carrousels (Instagram, LinkedIn PDF, Pinterest, TikTok photo)
 # Charger avec : SKILL_VOIX_REFLEXIA.md + SKILL_DIRECTION_ARTISTIQUE.md (brief créatif, à écrire AVANT les slides) + la fiche d'atomes (article) ou la fiche de test (démo).

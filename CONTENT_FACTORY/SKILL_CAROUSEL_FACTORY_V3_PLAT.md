@@ -1,3 +1,4 @@
+> Point d'entrée et aiguillage : `SKILL_CARROUSEL_REFLEXIA.md` (à charger en premier pour tout carrousel Reflex IA).
 # SKILL_CAROUSEL_FACTORY_V3_PLAT.md — Carrousels Reflex IA « cas d'usage » en design plat (API Google)
 # Créé le 2026-11-17 d'après les retours de Hari sur 4 carrousels. Complète `SKILL_CAROUSEL_FACTORY_V3.md`, qui **reste inchangé** et reste la référence du rendu 3D (comparatifs d'outils, 1re version des carrousels d'août à octobre).
 # Exécuté dans Claude Code avec la clé `GOOGLE_API_KEY` de l'environnement (ou, à défaut, le connecteur ElevenLabs du V3).

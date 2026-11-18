@@ -1,3 +1,4 @@
+> Point d'entrée et aiguillage : `SKILL_CARROUSEL_REFLEXIA.md` (à charger en premier pour tout carrousel Reflex IA).
 # SKILL — Carrousel Reflex IA « Système IA » (cas d'usage : schéma de flux + prompt à copier-coller)
 
 **Statut : modèle validé par Hari le 18/11/2026** (« je valide fort »), à partir du cas « Réunions ». Source du gabarit : `CONTENT_FACTORY/systeme-ia/gabarit-systeme-ia.py` (cas modèle `CONTENT/2026-11-18_systeme-agentique-reunions/`).

@@ -1,3 +1,4 @@
+> Point d'entrée et aiguillage : `SKILL_CARROUSEL_REFLEXIA.md` (à charger en premier pour tout carrousel Reflex IA).
 # SKILL_DIRECTION_ARTISTIQUE.md — Brief créatif des carrousels (et, plus tard, des vidéos)
 # Charger avant d'écrire un `carrousel.json`, avec SKILL_VOIX_REFLEXIA.md et SKILL_POST_CARROUSEL.md.
 # Origine : retour de Hari, 2026-10-24. Le gabarit fixait la structure ; rien ne portait la variété par sujet et par angle. Ses carrousels de référence changent d'accroche, de fond et d'approche, avec un socle commun.
