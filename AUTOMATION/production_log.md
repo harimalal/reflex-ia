@@ -370,3 +370,5 @@ deux skills et CLAUDE.md.
 - 2026-11-18 — Modèle « Système IA » validé par Hari et enregistré : skill `CONTENT_FACTORY/SKILL_CAROUSEL_SYSTEME_IA.md`, gabarit `CONTENT_FACTORY/systeme-ia/`; cas Réunions refait (9 pages, pages 2 à 5 harmonisées, PDF mis à jour).
 
 - 2026-11-18 — Système IA « Compta : du justificatif perdu à la clôture » (flux parallèles qui convergent, table de rapprochement, 3 cas, noms d'agents en couleur foncée), 4 slides HTML/SVG 2160×2700 + PDF (`CONTENT/2026-11-18_systeme-agentique-compta/`). 0 crédit d'image.
+
+- 2026-11-18 — Système IA « Nouveau client : de la signature au démarrage » (parcours jalonné J0 à J+5, cycle d'attente du client, 7 agents), 4 slides HTML/SVG 2160×2700 + PDF (`CONTENT/2026-11-18_systeme-agentique-onboarding/`). 0 crédit d'image.

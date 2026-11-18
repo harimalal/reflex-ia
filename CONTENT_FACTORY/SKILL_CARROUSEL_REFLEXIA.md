@@ -60,7 +60,7 @@ Les **autres clients** (EndoReconversion, Les Confits) ont leur propre skill `co
 - **A** : make-vs-n8n (08-07), code IA Cursor/Windsurf/Copilot (08-12), Opus Clip/Quso/Munch (08-16), bases de données (09-18), Descript vs Riverside vs Podcastle (09-24), app builders (10-01), agents de code autonomes (10-02), Vapi (10-03), coût d'OpenClaw (10-23) ; versions IA : Opus Clip, pub IA (09-15), agents de code (10-02), GEO (10-04), avatars IA (10-05), agents autonomes OpenClaw/Hermes/Manus (10-23).
 - **B** : Claude Code vs Hermes Agent (17/11).
 - **C** : agence immobilière (v1 3D, v2 plat), boutique Shopify (plat 1K, juste milieu 2K), freelance (hybride, 3D d'origine).
-- **D** : freelance (schéma métro), contenu LinkedIn, veille concurrentielle, prospection, réunions (**référence**), compta.
+- **D** : freelance (schéma métro), contenu LinkedIn, veille concurrentielle, prospection, réunions (**référence**), compta, onboarding client.
 
 ## 7. Points ouverts
 - Domaine `reflexi-ai.com` encore présent dans le V2 et dans `CLAUDE.md` : à corriger par Hari.
