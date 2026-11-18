@@ -69,3 +69,8 @@ Dossier dans `CONTENT/`, README (logique, pages, points à vérifier), ligne dan
 
 ## Cas réalisés avec ce modèle ou ses versions précédentes
 Contenu LinkedIn (consultant) · Veille concurrentielle (+ variante horizontale) · Prospection · Réunions (**référence validée**) · Compta (flux qui convergent, noms d'agents en couleur foncée, 4 slides) · Onboarding client (parcours jalonné et cycle d'attente, 4 slides). Les trois premiers (LinkedIn, veille, prospection) n'ont pas encore le format 4 slides ni l'harmonisation du 18/11 (fond clair, sections sans contour, sous-titre au feutre) : à faire sur demande.
+
+## Texte du post et base Notion (règle du 18/11)
+- Le texte du post est écrit **avec** le carrousel (`texte-du-post.md`). Il ouvre par une **consigne vague entre guillemets** (ex. « Range mes factures… »), puis « Ça, c'est un prompt / une requête. Ce n'est pas un système. », puis la liste → entrées, outils, N agents, décisions, livrables, boucle → objectif → renvoi au carrousel → CTA « Commentez « SYSTÈME IA » ».
+- Ce texte est **laissé dans le PDF sous forme d'image** (dernière page) et **recopié tel quel** dans la base Notion « Systèmes IA — 50 carrousels Reflex IA » (colonnes `Texte du post` et `Hashtags`). Jamais de texte inventé à part : les colonnes « Accroche prévue (brouillon) » et « Hashtags prévus (brouillon) » restent indicatives.
+- À chaque carrousel terminé : `Création` = Créé, `Lien PDF` renseigné, `Publié` coché à la main par Hari.
