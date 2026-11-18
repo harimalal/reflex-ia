@@ -20,3 +20,5 @@ Fabrication : HTML/SVG, 0 crédit d'image (`build-v3.py`, rendu `node render.cjs
 - Aucun outil de publication LinkedIn : l'utilisateur publie lui-même et saisit les métriques à la main. Le carrousel est livré en texte (le design reste à faire).
 - Claude Code n'est pas gratuit (abonnement ou API) ; « gratuits » = Gmail, Agenda, Notion (offre gratuite), web intégré.
 - 9 sous-agents et leurs modèles : proposition du scénario, non testée ; aucun gain chiffré.
+
+**Version 4 (retour de Hari, 18/11)** : titre du cas d'usage en très gros (« Contenu LinkedIn : du sujet au post planifié ») ; « Système IA » devient un logo sticker en forme de puce électronique, en haut à gauche, sur les 4 slides (défini dans `build-v3.py`, variable `CHIP`).
