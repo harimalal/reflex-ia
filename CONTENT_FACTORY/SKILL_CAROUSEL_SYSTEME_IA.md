@@ -24,7 +24,7 @@ PDF : `carrousel-….pdf` (9 pages) et `…-sans-texte-du-post.pdf` (8 pages à 
 1. **Fond de slide clair** (`SCHEMA_BG=light`, quasi blanc bleuté) ; variantes `sky` (dégradé bleu pâle) et `white`.
 2. **Traits fins** : flèches 1,5 px à 65 % d'opacité, losanges 1,5 px, cartes sans ombre.
 3. **Une couleur distincte par section** (jamais deux sections de la même couleur) : bleu, rose, turquoise, violet, vert ; le fond de chaque section = sa couleur à 13 % sur blanc (`color-mix`), les cartes de la section reprennent sa couleur.
-4. **Titres de section centrés** sur le bord haut de leur bande (sans numéro), bien espacés (≥ 45 px entre sections). **Chaque section est numérotée dans une pastille ronde de sa couleur, coin haut gauche** (1, 2, 3…, la dernière section SORTIES incluse).
+4. **Titres de section centrés** sur le bord haut de leur bande (sans numéro) **et précédés de leur rôle : « DONNÉES D'ENTRÉE », « SYSTÈME AGENT IA » ou « LIVRABLES EN SORTIE »** (ex. « SYSTÈME AGENT IA · APRÈS »), bien espacés (≥ 45 px entre sections). **Chaque section est numérotée dans une pastille ronde de sa couleur, coin haut gauche** (1, 2, 3…, la dernière section SORTIES incluse).
 5. **Sans contour** : sections sans trait (`OUTLINE=0`) et cartes sans trait dans les sections (`CARDLINE=0`, blanc sur fond teinté, ombre très légère). Les cartes hors sections (ex. boucle du bas) gardent un trait fin pour rester visibles.
 6. **Pas de grand trait vertical violet** : le harnais est rappelé dans la légende (« ■ harnais : lu par tous les agents »).
 7. **Textes légers** : titres de cartes en gras moyen (600), sous-textes gris clair, pastilles de modèle petites.
