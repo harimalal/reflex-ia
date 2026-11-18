@@ -17,3 +17,5 @@ Traits plus fins (cartes 2 px, bandes 2 px, flèches et losanges 2,4 px au lieu 
 
 ## Schéma v2 (18/11, 2e retour de Hari) — `variantes-schema/schema-v2-fond-clair-*.jpg`
 Fond de slide clair retenu. Titres de section (AVANT, PENDANT, APRÈS, SUIVI, SORTIES) **centrés sur le bord haut de leur bande** ; **espaces entre sections augmentés** (+14 px par section, diagramme réduit à 94 %) ; **trait vertical violet supprimé** (le harnais est rappelé dans la légende : « ■ harnais : lu par tous les agents »). Deux versions : `avec-contour` et `sans-contour` (bandes sans trait, fond teinté à 18 %). Génération : `SCHEMA_BG=light OUTLINE=1|0 python3 build-reunions.py`, rendu de `schema-v3.html`.
+
+**Schéma v3 (18/11)** : une couleur distincte par section : AVANT bleu, PENDANT rose, APRÈS turquoise, SUIVI violet, SORTIES vert (les cartes de chaque section reprennent sa couleur). Fichiers `variantes-schema/schema-v3-couleurs-distinctes-*.jpg`.

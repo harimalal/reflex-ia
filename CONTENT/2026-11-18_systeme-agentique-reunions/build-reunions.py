@@ -55,7 +55,7 @@ def diamond(cx, cy, l1, l2, d=88):
 def smalllab(x, y, text, col=NAVY): html.append(f'<div class="sl" style="left:{x}px;top:{y}px;color:{col}">{text}</div>')
 
 CTR = (210, 540, 870)
-RED = "#E5384D"; TEAL = "#0E9AA7"
+RED = "#E5384D"; TEAL = "#0E9AA7"; ROSE = "#E5538A"
 import os
 OUTL = os.environ.get("OUTLINE", "1") == "1"
 PCT = 13 if OUTL else 18
@@ -64,21 +64,21 @@ def band(y0, y1, col, num, name):
     bd = f"border-color:{col};" if OUTL else "border:0;"
     html_bg.append(f'<div class="band" style="left:50px;top:{y0}px;width:980px;height:{y1 - y0}px;{bd}background:color-mix(in srgb,{col} {PCT}%,#fff)"></div>')
     html.append(f'<div class="tabrow" style="top:{y0 - 17}px"><span class="ct2" style="background:{col}">{num} · {name}</span></div>')
-band(296, 406, BLUE, 1, "AVANT"); band(438 + d2, 510 + d2, NAVY, 2, "PENDANT"); band(540 + d3, 842 + d3, GREEN, 3, "APRÈS"); band(872 + d4, 990 + d4, TEAL, 4, "SUIVI")
+band(296, 406, BLUE, 1, "AVANT"); band(438 + d2, 510 + d2, ROSE, 2, "PENDANT"); band(540 + d3, 842 + d3, TEAL, 3, "APRÈS"); band(872 + d4, 990 + d4, PURPLE, 4, "SUIVI")
 # ---- 1. AVANT
 card(92, 320, 250, 66, "Invitation Agenda", "date, participants, ordre du jour", BLUE, icons=("google-agenda",))
 card(382, 320, 330, 66, "Préparateur", "ordre du jour + points en suspens", BLUE, model="haiku")
 card(752, 320, 262, 66, "Actions ouvertes", "base Actions, y compris les reports", BLUE, icons=("notion",))
 path_arrow([(342, 353), (382, 353)], BLUE); path_arrow([(752, 353), (712, 353)], BLUE)
 # ---- 2. PENDANT
-card(92, 458 + d2, 300, 44, "Vous menez la réunion", "avec l’ordre du jour", NAVY, icons=("user",), cls="one")
-card(430, 458 + d2, 340, 44, "Transcript ou notes", "collés ou déposés par vous", NAVY, icons=("doc",), cls="one")
+card(92, 458 + d2, 300, 44, "Vous menez la réunion", "avec l’ordre du jour", ROSE, icons=("user",), cls="one")
+card(430, 458 + d2, 340, 44, "Transcript ou notes", "collés ou déposés par vous", ROSE, icons=("doc",), cls="one")
 path_arrow([(420, 386), (420, 431), (242, 431), (242, 458 + d2)], BLUE); path_arrow([(392, 480 + d2), (430, 480 + d2)], NAVY)
 path_arrow([(690, 502 + d2), (690, 546), (227, 546), (227, 568 + d3)], NAVY)
 # ---- 3. APRÈS
-card(92, 568 + d3, 270, 64, "Synthétiseur", "décisions et points ouverts", GREEN, model="sonnet")
-card(402, 568 + d3, 270, 64, "Extracteur", "actions : quoi, qui, quand", GREEN, model="sonnet")
-card(712, 568 + d3, 302, 64, "Rédacteur", "compte rendu + e-mail de suivi", GREEN, model="sonnet")
+card(92, 568 + d3, 270, 64, "Synthétiseur", "décisions et points ouverts", TEAL, model="sonnet")
+card(402, 568 + d3, 270, 64, "Extracteur", "actions : quoi, qui, quand", TEAL, model="sonnet")
+card(712, 568 + d3, 302, 64, "Rédacteur", "compte rendu + e-mail de suivi", TEAL, model="sonnet")
 path_arrow([(362, 600 + d3), (402, 600 + d3)], NAVY); path_arrow([(672, 600 + d3), (712, 600 + d3)], NAVY)
 for cx in (227, 537, 863): path_arrow([(cx, 632 + d3), (cx, 654 + d3)], NAVY)
 card(92, 654 + d3, 922, 38, "Vérificateur", "relit le transcript : rien d’inventé, responsable et échéance présents, sinon « à confirmer »", ORANGE, model="sonnet", cls="wide")
@@ -93,11 +93,11 @@ path_arrow([(390, 796 + d3), (390, 822 + d3), (84, 822 + d3), (84, 752 + d3)], O
 smalllab(100, 732 + d3, "non", ORANGE); smalllab(400, 800 + d3, "non", ORANGE)
 html.append(f'<div class="loopl" style="left:150px;top:{813 + d3}px;color:{ORANGE}">retour à l’agent concerné · 2 tours max</div>')
 # ---- 4. SUIVI
-card(700, 892 + d4, 314, 66, "Relanceur", "relance les retards (2 max), sinon report à la prochaine réunion", TEAL, model="haiku")
+card(700, 892 + d4, 314, 66, "Relanceur", "relance les retards (2 max), sinon report à la prochaine réunion", PURPLE, model="haiku")
 path_arrow([(902, 788 + d3), (902, 892 + d4)], NAVY); smalllab(762, 818 + d3, "à chaque échéance", NAVY)
 diamond(620, 925 + d4, "Faite à", "temps ?"); path_arrow([(700, 925 + d4), (664, 925 + d4)], NAVY)
 path_arrow([(576, 925 + d4), (322, 925 + d4)], NAVY); smalllab(440, 905 + d4, "oui", NAVY)
-card(92, 892 + d4, 230, 66, "Action clôturée", "statut « fait » dans Notion", TEAL, icons=("notion",))
+card(92, 892 + d4, 230, 66, "Action clôturée", "statut « fait » dans Notion", PURPLE, icons=("notion",))
 path_arrow([(620, 969 + d4), (620, 982 + d4), (857, 982 + d4), (857, 958 + d4)], ORANGE, "7 7", 4); smalllab(672, 962 + d4, "non : relance (2 max)", ORANGE)
 path_arrow([(1014, 924 + d4), (1046, 924 + d4), (1046, 353), (1014, 353)], PURPLE, "3 8", 5)
 # ---- SORTIES
