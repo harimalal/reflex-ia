@@ -21,3 +21,5 @@ Fond de slide clair retenu. Titres de section (AVANT, PENDANT, APRÈS, SUIVI, SO
 **Schéma v3 (18/11)** : une couleur distincte par section : AVANT bleu, PENDANT rose, APRÈS turquoise, SUIVI violet, SORTIES vert (les cartes de chaque section reprennent sa couleur). Fichiers `variantes-schema/schema-v3-couleurs-distinctes-*.jpg`.
 
 **Schéma v4 (18/11)** : allégé : cartes sans ombre et à bordure fine (1,2 px, couleur éclaircie), textes en gras moyen (600) et un peu plus petits, pastilles de modèle plus discrètes, flèches plus fines et plus légères. Fichiers `variantes-schema/schema-v4-allege-*.jpg`.
+
+**Schéma v5 (18/11)** : cartes sans contour dans les sections (blanc sur fond teinté, ombre très légère) ; sections sans contour non plus. Génération : `SCHEMA_BG=light OUTLINE=0 CARDLINE=0 python3 build-reunions.py`. Fichier `variantes-schema/schema-v5-cartes-sans-contour.jpg`. Les cartes de la boucle mensuelle (hors sections) gardent leur trait fin pour rester visibles sur le fond clair.
