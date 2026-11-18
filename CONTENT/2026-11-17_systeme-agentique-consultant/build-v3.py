@@ -106,7 +106,7 @@ legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision
 ICPS = ["Consultant", "Coach", "Formateur", "Freelance", "Dirigeant de TPE", "Expert indépendant"]
 icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'
 SCHEMA_CSS = f""".uc{{position:absolute;left:50%;transform:translateX(-50%);top:174px;height:40px;padding:0 24px;border-radius:20px;background:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;white-space:nowrap;box-shadow:0 4px 14px rgba(11,20,51,.08)}}
-.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center;top:252px}}.dg{{position:absolute;left:0;top:0;width:1080px;height:1350px;transform:translate(0,30px) scale(.97);transform-origin:540px 280px}}.chip{{height:36px;padding:0 16px;border-radius:18px;font-size:18px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none;width:26px;height:26px}}
+.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center;top:266px}}.dg{{position:absolute;left:0;top:0;width:1080px;height:1350px;transform:translate(0,40px) scale(.97);transform-origin:540px 280px}}.chip{{height:36px;padding:0 16px;border-radius:18px;font-size:18px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none;width:26px;height:26px}}
 .tg{{position:absolute;height:30px;padding:0 14px;border-radius:15px;background:{NAVY};color:#fff;font-size:14px;font-weight:900;letter-spacing:.8px;display:flex;align-items:center}}
 .cd{{position:absolute;background:#fff;border:3px solid;border-radius:16px;display:flex;align-items:center;gap:10px;padding:0 12px;box-shadow:0 5px 14px rgba(11,20,51,.09)}}.cd .ic{{position:static;width:32px;height:32px;flex:none}}
 .cd .tx b{{display:flex;align-items:center;gap:7px;font-size:17px;font-weight:800;line-height:1.1;white-space:nowrap}}.cd .tx i{{display:block;font-style:normal;font-size:13px;color:{GREY};margin-top:3px;line-height:1.15}}
@@ -123,10 +123,10 @@ SCHEMA_CSS = f""".uc{{position:absolute;left:50%;transform:translateX(-50%);top:
 .icps{{position:absolute;left:0;width:1080px;top:1264px;display:flex;justify-content:center;align-items:center;gap:10px}}.icps .for{{font-size:13px;font-weight:900;letter-spacing:1.5px;color:{GREY};margin-right:4px}}.icps .icp{{background:#fff;border-radius:19px;padding:8px 15px;font-size:16px;font-weight:700;box-shadow:0 3px 10px rgba(11,20,51,.07);white-space:nowrap}}
 svg.map{{position:absolute;left:0;top:0}}"""
 schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Contenu LinkedIn : du sujet au post planifié, schéma de flux</title><style>{BASE_CSS}{SCHEMA_CSS}
-h1{{top:82px;font-size:74px;line-height:1.04;letter-spacing:-2.2px}}</style>
-{BG}<h1>Contenu LinkedIn :<br>du sujet au post planifié</h1>
+h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2px}}h1 .hl{{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;margin-bottom:2px;box-shadow:0 6px 18px rgba(11,20,51,.12)}}</style>
+{BG}<h1><span class="hl">Contenu LinkedIn :</span><br>du sujet au post planifié</h1>
 <div class="row"><div class="chip" style="background:#9FE3BF">{CHK}pack de publication prêt à valider</div><div class="chip" style="background:#FFC9C4">{CRS}pas d’idées, pas le temps d’écrire</div></div>
-<div class="dg">{''.join(html_bg)}<svg class="map" width="1080" height="1350" viewBox="0 0 1080 1350">{''.join(svg)}</svg>{''.join(html)}</div>{legend_html}{icp_html}<script>const h=document.querySelector('h1');let s=74;while(h.scrollWidth>960&&s>40){{s-=1;h.style.fontSize=s+'px'}}</script></html>"""
+<div class="dg">{''.join(html_bg)}<svg class="map" width="1080" height="1350" viewBox="0 0 1080 1350">{''.join(svg)}</svg>{''.join(html)}</div>{legend_html}{icp_html}<script>const h=document.querySelector('h1');let s=70;while(h.scrollWidth>960&&s>40){{s-=1;h.style.fontSize=s+'px'}}</script></html>"""
 (here / "schema-v3.html").write_text(schema, encoding="utf-8")
 print("schema ok")
 

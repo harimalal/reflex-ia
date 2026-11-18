@@ -22,3 +22,5 @@ Fabrication : HTML/SVG, 0 crédit d'image (`build-v3.py`, rendu `node render.cjs
 - 9 sous-agents et leurs modèles : proposition du scénario, non testée ; aucun gain chiffré.
 
 **Version 4 (retour de Hari, 18/11)** : titre du cas d'usage en très gros (« Contenu LinkedIn : du sujet au post planifié ») ; « Système IA » devient un logo sticker en forme de puce électronique, en haut à gauche, sur les 4 slides (défini dans `build-v3.py`, variable `CHIP`).
+
+**Version 5 (18/11)** : première ligne du titre (« Contenu LinkedIn : ») en bleu nuit foncé dans un badge blanc, pour qu'elle ressorte sur le fond de la page.
