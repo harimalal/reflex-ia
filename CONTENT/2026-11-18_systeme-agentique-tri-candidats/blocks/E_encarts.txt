@@ -6,15 +6,15 @@ e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
 e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 7 AGENTS",
    [ag("Lecteur", "haiku", "faits du CV, sans nom ni photo"), ag("Filtre éliminatoire", "haiku", "critères obligatoires, un par un"),
     ag("Évaluateur", "sonnet", "note chaque critère, cite le CV"), ag("Contrôleur de biais", "sonnet", "aucun critère interdit n’a pesé")],
-   [ag("Synthétiseur", "sonnet", "fiche d’une page par profil retenu"), ag("Rédacteur", "haiku", "invitations et refus, en brouillon"),
+   [ag("Synthétiseur", "sonnet", "dashboard et fiche d’une page par profil"), ag("Rédacteur", "haiku", "invitations et refus, en brouillon"),
     ag("Analyste", "opus", "grille et critères, chaque mois"), '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun n’envoie</div>'])
 e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
    [it(num(1, PURPLE), "Lire et anonymiser", "faits du CV, sans identité", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Filtrer", "critères obligatoires remplis ?", "", tag("DÉCISION", DEC)),
     it(num(3, PURPLE), "Noter", "chaque critère, avec la phrase du CV", "", tag("AUTO", TEAL)), it(num(4, PURPLE), "Contrôler les biais", "aucun critère interdit", "", tag("AUTO", TEAL))],
-   [it(num(5, PURPLE), "Retenir", "note suffisante ? fiche d’une page", "", tag("DÉCISION", DEC)), it(num(6, PURPLE), "Choisir", "vous validez les écartés et les invités", "", tag("VOUS", NAVY)),
+   [it(num(5, PURPLE), "Retenir", "note suffisante ? classement, dashboard", "", tag("DÉCISION", DEC)), it(num(6, PURPLE), "Choisir", "vous traitez la liste du dashboard", "", tag("VOUS", NAVY)),
     it(num(7, PURPLE), "Rédiger", "invitations et refus en brouillon", "", tag("AUTO", TEAL)), it(num(8, PURPLE), "Apprendre, chaque mois", "retours d’entretien → grille", "", tag("BOUCLE", PURPLE))])
 e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
-   [it(lg("notion"), "Tableau candidats", "note par critère, motif · Notion"), it(lg("notion"), "Shortlist", "1 page par profil retenu · Notion"),
+   [it(lg("notion"), "Dashboard Notion", "chiffres, liste classée, à traiter · Notion"), it(lg("notion"), "Shortlist", "1 page par profil retenu · Notion"),
     it(lg("gmail"), "Invitations", "vous envoyez · brouillons Gmail"), it(lg("google-agenda"), "Entretiens", "3 créneaux proposés · Agenda")],
    [it(lg("gmail"), "Refus en brouillon", "vous vérifiez avant envoi · Gmail"), it(lg("notion"), "Rapport mensuel", "critères qui ont compté · Notion"),
     it(lg("doc"), "Grille mise à jour", "après accord · learnings.md"), '<div class="it note">Rien n’est envoyé ni écarté sans vous.</div>'])

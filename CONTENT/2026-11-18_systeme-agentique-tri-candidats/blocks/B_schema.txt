@@ -1,6 +1,6 @@
 role(296, 414, "Données", "d’entrée"); role(476, 944, "Système", "agent IA")
 # ---- 1. RÉCEPTION (largeur pleine : tous les CV)
-card(92, 328, 290, 58, "Candidatures reçues", "CV joints, label « candidatures »", BLUE, icons=("gmail",))
+card(92, 328, 290, 58, "Candidatures reçues", "toute la pile, traitée d’un coup", BLUE, icons=("gmail",))
 card(414, 328, 300, 58, "Fiche de poste", "critères obligatoires et souhaités", BLUE, icons=("doc",))
 card(746, 328, 268, 58, "Vos règles", "lues par tous les agents", BLUE, icons=("doc",))
 path_arrow([(237, 386), (237, 506)], BLUE)
@@ -18,7 +18,7 @@ diamond(856, 713, "Note", "suffisante ?", d=84)
 path_arrow([(452, 713), (484, 713)], AMBERD); path_arrow([(736, 713), (814, 713)], NAVY)
 path_arrow([(856, 755), (856, 800), (347, 800), (347, 862)], NAVY); smalllab(866, 772, "oui", NAVY)
 # ---- 4. SHORTLIST ET MESSAGES
-card(252, 862, 190, 58, "Synthétiseur", "1 page par profil", PURPLE, model="sonnet")
+card(252, 862, 190, 58, "Synthétiseur", "dashboard et fiches", PURPLE, model="sonnet")
 card(470, 862, 162, 58, "Votre choix", "qui inviter", PURPLE, icons=("user",))
 card(660, 862, 168, 58, "Rédacteur", "invitations et refus", PURPLE, model="haiku")
 path_arrow([(442, 891), (470, 891)], PURPLE); path_arrow([(632, 891), (660, 891)], PURPLE)
@@ -34,7 +34,7 @@ html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" styl
 html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">5</div>')
 role(PT, PB, "Livrables", "en sortie")
 path_arrow([(743, 920), (743, PT + 30)], GREEN, w=5); smalllab(755, 972, "livre le pack", GREEN)
-pk = [("Tableau candidats", "note par critère, motif", "notion", "Notion · Candidats"), ("Shortlist", "1 page par profil retenu", "notion", "Notion · Shortlist"), ("Invitations", "vous envoyez", "gmail", "Gmail · brouillons"), ("Entretiens", "3 créneaux proposés", "google-agenda", "Agenda"), ("Refus en brouillon", "vous vérifiez avant envoi", "gmail", "Gmail · brouillons")]
+pk = [("Dashboard Notion", "chiffres, liste classée", "notion", "Notion · Dashboard"), ("Shortlist", "1 page par profil retenu", "notion", "Notion · Shortlist"), ("Invitations", "vous envoyez", "gmail", "Gmail · brouillons"), ("Entretiens", "3 créneaux proposés", "google-agenda", "Agenda"), ("Refus en brouillon", "vous vérifiez avant envoi", "gmail", "Gmail · brouillons")]
 for i, (t, s_, n, w_) in enumerate(pk):
     html.append(f'<div class="pc" style="left:{66 + i * 189}px;top:{PT + 30}px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
 # ---- BOUCLE mensuelle

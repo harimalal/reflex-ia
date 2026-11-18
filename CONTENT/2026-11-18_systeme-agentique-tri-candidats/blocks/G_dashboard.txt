@@ -1,0 +1,42 @@
+
+# ============================================================ SLIDE DASHBOARD NOTION (exemple fictif : chiffres et références inventés)
+DKB = "#2F6FED"
+DASH_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.nt{position:absolute;left:50px;top:232px;width:980px;height:1086px;background:#fff;border-radius:30px;box-shadow:0 18px 44px rgba(11,20,51,.18);padding:0 34px}
+.nt .top{height:68px;display:flex;align-items:center;gap:14px;border-bottom:1.5px solid #ECEDF3}.nt .top img{position:static;width:30px;height:30px}
+.nt .top b{font-size:23px;font-weight:700}.nt .top .tagx{margin-left:auto;font-size:13.5px;font-weight:700;color:#7C83A6;background:#F2F4FA;border-radius:12px;padding:6px 12px}
+.tiles{display:flex;gap:14px;margin-top:24px}.tile{flex:1;border-radius:18px;padding:14px 16px 12px}
+.tile .n{font-size:54px;font-weight:800;line-height:1;letter-spacing:-1.5px}.tile .l{font-size:14.5px;color:#4A5170;margin-top:6px;line-height:1.2;font-weight:500}
+.fun{margin-top:22px;display:flex;height:18px;border-radius:9px;overflow:hidden}.fcap{margin-top:7px;font-size:14px;font-weight:600;color:#6B7295;display:flex;justify-content:space-between}
+.h2{margin-top:24px;font-size:19px;font-weight:700;display:flex;align-items:center;gap:10px}.h2 span{font-size:13px;font-weight:600;color:#7C83A6}
+.tb{margin-top:8px;font-size:15px}.tr{display:flex;align-items:center;height:48px;border-bottom:1px solid #EEF0F6}.tr.hd{height:32px;font-size:12.5px;font-weight:700;color:#8A91B0;letter-spacing:.5px;border-bottom:1.5px solid #E3E6F0}
+.c1{width:42px;font-weight:700;color:#8A91B0}.c2{width:86px;font-weight:700}.c3{width:186px;display:flex;align-items:center;gap:8px;font-weight:700;padding-right:18px}.c4{width:282px}.c5{width:170px;color:#6B7295}.c6{width:146px}
+.sb{height:9px;border-radius:5px;background:#E8EBF5;flex:1;overflow:hidden}.sb i{display:block;height:100%;background:""" + GREEN + """;border-radius:5px}
+.ch{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:10px}
+.more{height:26px;font-size:13.5px;color:#8A91B0;display:flex;align-items:center}
+.todo{margin-top:16px;border-radius:20px;background:#F6F7FB;padding:14px 22px 10px}.todo .t{font-size:19px;font-weight:700;margin-bottom:6px}
+.td{display:flex;align-items:center;gap:14px;height:41px;font-size:17px}.td .bx{width:20px;height:20px;border:2.5px solid #B8BED6;border-radius:6px;flex:none}.td .ct{margin-left:auto;font-size:13px;font-weight:700;padding:3px 10px;border-radius:10px;background:#fff;color:#1E1B5E}
+.foot{margin-top:10px;text-align:center;font-size:13px;font-weight:600;color:#8A91B0}
+"""
+def tile(n, l, col, ncol=None):
+    return f'<div class="tile" style="background:color-mix(in srgb,{col} 13%,#fff)"><div class="n" style="color:{ncol or "color-mix(in srgb," + col + " 60%,#0B1433)"}">{n}</div><div class="l">{l}</div></div>'
+ROWS = [(1, "C-087", 18.5, "6 ans de recrutement en PME", "disponibilité", "Proposé"), (2, "C-142", 18.0, "ATS et sourcing maîtrisés", "prétentions", "Proposé"),
+        (3, "C-019", 17.5, "recrutement multi-sites", "—", "Proposé"), (4, "C-176", 17.0, "cabinet RH puis PME", "mobilité", "Proposé"),
+        (5, "C-064", 16.5, "entretiens structurés, onboarding", "durée des missions", "Proposé"), (6, "C-131", 16.0, "anglais courant, pratique RH", "—", "Proposé"),
+        (7, "C-008", 15.5, "profil atypique, reconversion", "expérience RH courte", "Atypique"), (8, "C-155", 15.0, "recrutement de volume, retail", "niveau de séniorité", "Proposé")]
+CHIP = {"Proposé": (GREEN, "color-mix(in srgb,#12A56B 16%,#fff)"), "Atypique": (AMBERD, "color-mix(in srgb,#E0921A 18%,#fff)"), "Réserve": (SLATE, "#EEF0F6")}
+def trow(r):
+    k, ref, sc, pf, av, st = r; fg, bg = CHIP[st]
+    return f'<div class="tr"><div class="c1">{k}</div><div class="c2">{ref}</div><div class="c3">{str(sc).replace(".", ",")}<div class="sb"><i style="width:{sc / 20 * 100:.0f}%"></i></div></div><div class="c4">{pf}</div><div class="c5">{av}</div><div class="c6"><span class="ch" style="color:{fg};background:{bg}">{st}</span></div></div>'
+tiles = '<div class="tiles">' + tile(200, "CV reçus, toute la pile traitée d’un coup", DKB) + tile(126, "écartés : critère obligatoire manquant", RED) + tile(52, "écartés : note insuffisante", AMBERD) + tile(22, "retenus, dont 10 en shortlist", GREEN) + '</div>'
+fun = '<div class="fun"><i style="width:63%;background:' + RED + '"></i><i style="width:26%;background:' + AMBERD + '"></i><i style="width:11%;background:' + GREEN + '"></i></div><div class="fcap" style="justify-content:center">200 reçus → 74 passent le filtre → 22 retenus → 10 en shortlist</div>'
+table = '<div class="h2">Candidats classés<span>top 8 sur 10 · références anonymes</span></div><div class="tb"><div class="tr hd"><div class="c1">#</div><div class="c2">RÉF.</div><div class="c3">SCORE /20</div><div class="c4">POINTS FORTS</div><div class="c5">À VÉRIFIER</div><div class="c6">STATUT</div></div>' + "".join(trow(r) for r in ROWS) + '<div class="more">+ 2 autres profils en shortlist · 12 retenus en réserve</div></div>'
+todo = '<div class="todo"><div class="t">À traiter par vous</div>' + "".join(f'<div class="td"><i class="bx"></i><span>{t}</span>{("<span class=ct>" + c + "</span>") if c else ""}</div>' for t, c in [("Relire les refus en brouillon : valider ou réintégrer", "178 refus"), ("Choisir qui inviter parmi la shortlist", "10 profils"), ("Envoyer les invitations (brouillons Gmail prêts)", ""), ("Confirmer les 3 créneaux d’entretien proposés (Agenda)", "")]) + '</div>'
+dash = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Tri des candidats : le dashboard Notion</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{DASH_CSS}</style>
+{BG}<h1><span class="hl">Le dashboard Notion</span><br><span class="st">chiffres, liste classée, à traiter</span></h1>
+<div class="nt"><div class="top"><img src="{L["notion"]}"><b>Tri des candidats · Chargé(e) de recrutement</b><span class="tagx">exemple fictif</span></div>{tiles}{fun}{table}{todo}<div class="foot">Chiffres et références inventés pour illustrer · rien n’est envoyé ni écarté sans vous</div></div></html>'''
+(here / "dashboard.html").write_text(dash, encoding="utf-8")
+print("dashboard ok")

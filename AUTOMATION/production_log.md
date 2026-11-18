@@ -375,4 +375,4 @@ deux skills et CLAUDE.md.
 
 - 2026-11-18 — Système IA « Réclamations clients : du mail furieux à la bonne réponse » (routage en 3 couloirs simple / à surveiller / sensible, contrôle « dans le barème ? », 7 agents), 4 slides HTML/SVG 2160×2700 + page du texte du post en image, PDF 5 pages (`CONTENT/2026-11-18_systeme-agentique-reclamations/`). 0 crédit d'image.
 
-- 2026-11-18 — Système IA « Tri des candidats : du tas de CV à la shortlist » (entonnoir, filtre éliminatoire, notation avec contrôle des biais, écartés en refus brouillon à valider, 7 agents), 4 slides HTML/SVG + page du texte du post, PDF 5 pages (`CONTENT/2026-11-18_systeme-agentique-tri-candidats/`). 0 crédit d'image.
+- 2026-11-18 — Système IA « Tri des candidats : du tas de CV à la shortlist » (entonnoir, filtre éliminatoire, notation avec contrôle des biais, écartés en refus brouillon à valider, 7 agents), slide dashboard Notion + texte du post refait, PDF 6 pages (`CONTENT/2026-11-18_systeme-agentique-tri-candidats/`). 0 crédit d'image.

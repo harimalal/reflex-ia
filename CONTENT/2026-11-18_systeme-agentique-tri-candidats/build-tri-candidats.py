@@ -90,7 +90,7 @@ def role(y0, y1, l1, l2):
     html.append(f'<div class="rl" style="top:{y0}px;height:{y1 - y0}px"><span>{l1}<br>{l2}</span></div>')
 role(296, 414, "Données", "d’entrée"); role(476, 944, "Système", "agent IA")
 # ---- 1. RÉCEPTION (largeur pleine : tous les CV)
-card(92, 328, 290, 58, "Candidatures reçues", "CV joints, label « candidatures »", BLUE, icons=("gmail",))
+card(92, 328, 290, 58, "Candidatures reçues", "toute la pile, traitée d’un coup", BLUE, icons=("gmail",))
 card(414, 328, 300, 58, "Fiche de poste", "critères obligatoires et souhaités", BLUE, icons=("doc",))
 card(746, 328, 268, 58, "Vos règles", "lues par tous les agents", BLUE, icons=("doc",))
 path_arrow([(237, 386), (237, 506)], BLUE)
@@ -108,7 +108,7 @@ diamond(856, 713, "Note", "suffisante ?", d=84)
 path_arrow([(452, 713), (484, 713)], AMBERD); path_arrow([(736, 713), (814, 713)], NAVY)
 path_arrow([(856, 755), (856, 800), (347, 800), (347, 862)], NAVY); smalllab(866, 772, "oui", NAVY)
 # ---- 4. SHORTLIST ET MESSAGES
-card(252, 862, 190, 58, "Synthétiseur", "1 page par profil", PURPLE, model="sonnet")
+card(252, 862, 190, 58, "Synthétiseur", "dashboard et fiches", PURPLE, model="sonnet")
 card(470, 862, 162, 58, "Votre choix", "qui inviter", PURPLE, icons=("user",))
 card(660, 862, 168, 58, "Rédacteur", "invitations et refus", PURPLE, model="haiku")
 path_arrow([(442, 891), (470, 891)], PURPLE); path_arrow([(632, 891), (660, 891)], PURPLE)
@@ -124,7 +124,7 @@ html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" styl
 html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">5</div>')
 role(PT, PB, "Livrables", "en sortie")
 path_arrow([(743, 920), (743, PT + 30)], GREEN, w=5); smalllab(755, 972, "livre le pack", GREEN)
-pk = [("Tableau candidats", "note par critère, motif", "notion", "Notion · Candidats"), ("Shortlist", "1 page par profil retenu", "notion", "Notion · Shortlist"), ("Invitations", "vous envoyez", "gmail", "Gmail · brouillons"), ("Entretiens", "3 créneaux proposés", "google-agenda", "Agenda"), ("Refus en brouillon", "vous vérifiez avant envoi", "gmail", "Gmail · brouillons")]
+pk = [("Dashboard Notion", "chiffres, liste classée", "notion", "Notion · Dashboard"), ("Shortlist", "1 page par profil retenu", "notion", "Notion · Shortlist"), ("Invitations", "vous envoyez", "gmail", "Gmail · brouillons"), ("Entretiens", "3 créneaux proposés", "google-agenda", "Agenda"), ("Refus en brouillon", "vous vérifiez avant envoi", "gmail", "Gmail · brouillons")]
 for i, (t, s_, n, w_) in enumerate(pk):
     html.append(f'<div class="pc" style="left:{66 + i * 189}px;top:{PT + 30}px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
 # ---- BOUCLE mensuelle
@@ -170,20 +170,20 @@ print("schema ok")
 # ============================================================ SLIDES 2 à 4 : prompt à copier-coller (3 parties)
 def sec(name, col): return f'<b style="color:{col}">{name}</b>'
 C1, C2, C3, C4, C5, C6 = "#8DB8FF", "#C4B5FD", "#FFD93B", "#5EE6A0", "#FFB066", "#D8B4FE"
-PART1 = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : de la pile de CV reçus à une shortlist argumentée, avec un entonnoir (filtre éliminatoire, notation, contrôle des biais), des sous-agents, des décisions et une boucle d’apprentissage. Avance étape par étape et demande ma validation avant d’enregistrer quoi que ce soit. Aucun e-mail ne part sans moi et aucun candidat n’est écarté sans moi : tu proposes, je décide.</p>
+PART1 = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : il traite toute la pile de CV d’un coup, avec le même processus du premier au dernier, et rend un dashboard Notion ; de la pile de CV reçus à une shortlist argumentée, avec un entonnoir (filtre éliminatoire, notation, contrôle des biais), des sous-agents, des décisions et une boucle d’apprentissage. Avance étape par étape et demande ma validation avant d’enregistrer quoi que ce soit. Aucun e-mail ne part sans moi et aucun candidat n’est écarté sans moi : tu proposes, je décide.</p>
 <p>{sec("ÉTAPE 1 · OUTILS GRATUITS", C1)}<br>Avec /mcp, vérifie ce qui est connecté : Gmail, Google Agenda, Notion. S’il manque Notion, lance <code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code> puis authentifie-toi via /mcp. Si Gmail n’apparaît pas, dis-le-moi et propose une alternative. Explique-moi comment créer le label Gmail « candidatures » où arrivent les CV en pièces jointes. Teste chaque connexion : lis 3 mails du label, lis une page Notion et mes événements de la semaine.</p>
-<p>{sec("ÉTAPE 2 · NOTION", C2)}<br>Crée 2 bases :<br>• Candidats : référence anonyme, poste, faits du CV, critères obligatoires (remplis ou non), note par critère avec la phrase du CV qui la justifie, décision (écarté, retenu), statut (reçu, noté, shortlist, entretien, refus envoyé)<br>• Postes : intitulé, critères obligatoires, critères souhaités et leur poids, date limite</p>
+<p>{sec("ÉTAPE 2 · NOTION", C2)}<br>Crée 2 bases :<br>• Candidats : référence anonyme, poste, faits du CV, critères obligatoires (remplis ou non), note par critère avec la phrase du CV qui la justifie, décision (écarté, retenu), statut (reçu, noté, shortlist, entretien, refus envoyé)<br>• Postes : intitulé, critères obligatoires, critères souhaités et leur poids, date limite<br>Crée aussi une page « Dashboard » : les chiffres de l’entonnoir (CV reçus, écartés par motif, retenus, shortlist), la vue des candidats classée par score, et une liste « À traiter par moi » avec cases à cocher.</p>
 <p>{sec("ÉTAPE 3 · HARNAIS ET GARDE-FOUS", C3)}<br>Pose-moi 7 questions : l’intitulé du poste, les critères obligatoires, les critères souhaités et leur poids, ce qui est interdit de prendre en compte (âge, genre, origine, santé, situation familiale, photo, adresse), la taille de la shortlist, le ton de mes messages, mes modèles d’invitation et de refus. Puis écris CLAUDE.md (grille, règles : jamais d’envoi, jamais de décision seul, notes toujours justifiées par une phrase du CV, rien d’inventé) et learnings.md vide. Rappelle-moi que les données de candidats relèvent du RGPD : information des candidats et durée de conservation sont à cadrer par moi. Montre-moi les deux fichiers avant de les enregistrer.</p>'''
 PART2 = f'''<p>{sec("ÉTAPE 4 · SOUS-AGENTS", C4)} (un fichier chacun dans .claude/agents/ ; renseigne name, description, tools utiles et model)<br>
 • lecteur (haiku) : lit chaque CV du label, extrait les faits (expérience, formations, compétences), retire nom, photo, âge, adresse, crée la fiche anonyme dans Candidats. Outils : Gmail (lecture), Notion.<br>
 • filtre-eliminatoire (haiku) : vérifie un à un les critères obligatoires de la fiche de poste ; écarte seulement en proposant, avec le motif. Outils : Notion.<br>
 • evaluateur (sonnet) : note chaque critère souhaité et cite la phrase du CV qui justifie la note ; si rien ne la justifie, note « non démontré ». Outils : Notion.<br>
 • controleur-biais (sonnet) : relit chaque note et signale tout critère interdit qui aurait pesé ; renvoie à l’évaluateur (2 tours max). Lecture seule.<br>
-• synthetiseur (sonnet) : écrit une fiche d’une page par profil retenu (points forts, points à vérifier, questions d’entretien). Outils : Notion.<br>
+• synthetiseur (sonnet) : écrit une fiche d’une page par profil retenu (points forts, points à vérifier, questions d’entretien) et met à jour la page Dashboard : chiffres, liste classée, liste « À traiter par moi ». Outils : Notion.<br>
 • redacteur (haiku) : rédige, en brouillons Gmail, les invitations pour les profils que je choisis et les refus pour les écartés, après ma validation de la liste ; propose 3 créneaux d’entretien. Outils : Gmail (brouillons), Agenda, Notion.<br>
 • analyste (opus) : chaque mois, lit les retours d’entretien, repère les critères qui ont réellement compté, propose 3 ajustements de la grille. Outils : Notion.<br>
 Tous lisent CLAUDE.md et learnings.md. Aucun n’a le droit d’envoyer un e-mail.</p>'''
-PART3 = f'''<p>{sec("ÉTAPE 5 · ORCHESTRATION", C5)}<br>1. Un CV arrive dans le label : lecteur crée la fiche anonyme.<br>2. filtre-eliminatoire vérifie les critères obligatoires. Non rempli : proposé écarté, avec le motif.<br>3. evaluateur note, controleur-biais contrôle. Note insuffisante : proposé écarté, avec le motif.<br>4. Je relis la liste des écartés et leurs motifs : JE VALIDE OU JE RÉINTÈGRE. Aucun refus ne part sans cette validation.<br>5. synthetiseur écrit les fiches des profils retenus ; JE CHOISIS qui inviter ; redacteur prépare invitations (avec créneaux) et refus en brouillons ; J’ENVOIE moi-même.</p>
+PART3 = f'''<p>{sec("ÉTAPE 5 · ORCHESTRATION", C5)}<br>1. Tu traites TOUTE la pile du label d’un coup, avec exactement le même processus du premier au dernier CV : lecteur crée la fiche anonyme.<br>2. filtre-eliminatoire vérifie les critères obligatoires. Non rempli : proposé écarté, avec le motif.<br>3. evaluateur note, controleur-biais contrôle. Note insuffisante : proposé écarté, avec le motif.<br>4. Je relis la liste des écartés et leurs motifs : JE VALIDE OU JE RÉINTÈGRE. Aucun refus ne part sans cette validation.<br>5. synthetiseur écrit les fiches des profils retenus et met à jour le Dashboard (chiffres, liste classée, liste à traiter pour moi) ; JE CHOISIS qui inviter ; redacteur prépare invitations (avec créneaux) et refus en brouillons ; J’ENVOIE moi-même.</p>
 <p>{sec("ÉTAPE 6 · BOUCLE", C6)}<br>Chaque mois, analyste lit les retours d’entretien, propose 3 ajustements de la grille ; après mon accord, ils vont dans learnings.md, relu par tous les agents. Propose-moi comment lancer le traitement (à la demande ou /loop). Aucun envoi automatique.</p>
 <p>{sec("ÉTAPE 7 · TEST", C3)}<br>Fais un premier tour à blanc avec 5 faux CV : un qui remplit tout, un qui manque un critère obligatoire, un très bon mais atypique, un avec une photo et un âge, un incomplet. Montre chaque livrable et attends mon feu vert. Vérifie qu’aucun agent ne peut envoyer un e-mail et qu’aucune note ne s’appuie sur un critère interdit. Termine par la liste de ce qui reste à régler.</p>'''
 CTA_SVG = f'<svg width="34" height="34" viewBox="0 0 64 64"><path d="M8 10h48a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H30L16 58V46H8a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="{NAVY}"/><circle cx="20" cy="28" r="3.6" fill="#FFD93B"/><circle cx="32" cy="28" r="3.6" fill="#FFD93B"/><circle cx="44" cy="28" r="3.6" fill="#FFD93B"/></svg>'
@@ -243,18 +243,19 @@ def info_page(t1, t2, body, name, title, bg=None):
     (here / name).write_text(h, encoding="utf-8")
 
 CAPTION = [
- ("q", "« Trie ces CV et garde les meilleurs. »"),
- ("p", "Ça, c’est un prompt. Il lit en diagonale, note au hasard, oublie le 140e CV, et peut écarter un bon profil sur un critère qui n’aurait jamais dû compter. Ce n’est pas un système de recrutement."),
- ("p", "Un mauvais tri ne se voit pas. On ne saura jamais qui on a écarté à tort."),
- ("p", "Un vrai système est un entonnoir, avec un humain à la sortie :"),
+ ("q", "« Voici un CV et la fiche de poste. Évalue ce candidat sur nos critères et justifie ta note. »"),
+ ("p", "Ça, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque CV. Sur une pile de 200, le premier et le 140e ne sont pas traités pareil : la grille dérive, on oublie ce qu’on avait décidé, et à la fin il n’y a ni classement, ni suivi, ni trace de qui a été écarté."),
+ ("p", "Un système traite toute la pile d’un coup, avec le même processus du premier au dernier CV, et rend un dashboard Notion : les chiffres, la liste classée des candidats et ce qu’il vous reste à faire."),
+ ("p", "C’est un entonnoir, avec un humain à la sortie :"),
  ("a", "<b>Des entrées claires</b> : les CV reçus par e-mail, la fiche de poste avec ses critères obligatoires et souhaités, votre grille, vos modèles de messages"),
  ("a", "<b>Des outils connectés</b> : Gmail, Notion, Google Agenda"),
  ("a", "<b>7 agents spécialisés</b>, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code"),
- ("a", "<b>Un processus avec des décisions</b> : lecture sans nom ni photo, filtre sur les critères obligatoires, notation critère par critère avec la phrase du CV qui la justifie, puis un contrôleur qui vérifie qu’aucun critère interdit n’a pesé"),
+ ("a", "<b>Un processus avec des décisions</b> : lecture sans nom ni photo, filtre sur les critères obligatoires, notation critère par critère avec la phrase du CV qui la justifie, contrôle qu’aucun critère interdit n’a pesé"),
+ ("a", "<b>Un dashboard Notion en sortie</b> : les chiffres de l’entonnoir, la liste classée des candidats, votre liste à traiter"),
  ("a", "<b>Un humain à la sortie</b> : aucun candidat n’est écarté et aucun message ne part sans votre validation"),
- ("a", "<b>Des livrables précis</b> : tableau des candidats, shortlist d’une page par profil, invitations avec créneaux, refus courtois, tous en brouillon"),
+ ("a", "<b>Des livrables précis</b> : fiche d’une page par profil, invitations avec créneaux, refus courtois, tous en brouillon"),
  ("a", "<b>Une boucle</b> : chaque mois, les retours d’entretien affinent la grille"),
- ("p", "L’objectif : ne plus passer deux jours sur une pile de CV, sans écarter personne à votre place. Les données de candidats relèvent du RGPD : information des candidats et durée de conservation restent à cadrer par vous."),
+ ("p", "L’objectif : ne plus passer deux jours sur une pile de CV, sans écarter personne à votre place. Données de candidats : RGPD, information et durée de conservation à cadrer par vous."),
  ("p", "Le carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code."),
  ("p", "Vous voulez le système IA complet ? Commentez « SYSTÈME IA »."),
 ]
@@ -314,15 +315,15 @@ e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
 e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 7 AGENTS",
    [ag("Lecteur", "haiku", "faits du CV, sans nom ni photo"), ag("Filtre éliminatoire", "haiku", "critères obligatoires, un par un"),
     ag("Évaluateur", "sonnet", "note chaque critère, cite le CV"), ag("Contrôleur de biais", "sonnet", "aucun critère interdit n’a pesé")],
-   [ag("Synthétiseur", "sonnet", "fiche d’une page par profil retenu"), ag("Rédacteur", "haiku", "invitations et refus, en brouillon"),
+   [ag("Synthétiseur", "sonnet", "dashboard et fiche d’une page par profil"), ag("Rédacteur", "haiku", "invitations et refus, en brouillon"),
     ag("Analyste", "opus", "grille et critères, chaque mois"), '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun n’envoie</div>'])
 e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
    [it(num(1, PURPLE), "Lire et anonymiser", "faits du CV, sans identité", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Filtrer", "critères obligatoires remplis ?", "", tag("DÉCISION", DEC)),
     it(num(3, PURPLE), "Noter", "chaque critère, avec la phrase du CV", "", tag("AUTO", TEAL)), it(num(4, PURPLE), "Contrôler les biais", "aucun critère interdit", "", tag("AUTO", TEAL))],
-   [it(num(5, PURPLE), "Retenir", "note suffisante ? fiche d’une page", "", tag("DÉCISION", DEC)), it(num(6, PURPLE), "Choisir", "vous validez les écartés et les invités", "", tag("VOUS", NAVY)),
+   [it(num(5, PURPLE), "Retenir", "note suffisante ? classement, dashboard", "", tag("DÉCISION", DEC)), it(num(6, PURPLE), "Choisir", "vous traitez la liste du dashboard", "", tag("VOUS", NAVY)),
     it(num(7, PURPLE), "Rédiger", "invitations et refus en brouillon", "", tag("AUTO", TEAL)), it(num(8, PURPLE), "Apprendre, chaque mois", "retours d’entretien → grille", "", tag("BOUCLE", PURPLE))])
 e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
-   [it(lg("notion"), "Tableau candidats", "note par critère, motif · Notion"), it(lg("notion"), "Shortlist", "1 page par profil retenu · Notion"),
+   [it(lg("notion"), "Dashboard Notion", "chiffres, liste classée, à traiter · Notion"), it(lg("notion"), "Shortlist", "1 page par profil retenu · Notion"),
     it(lg("gmail"), "Invitations", "vous envoyez · brouillons Gmail"), it(lg("google-agenda"), "Entretiens", "3 créneaux proposés · Agenda")],
    [it(lg("gmail"), "Refus en brouillon", "vous vérifiez avant envoi · Gmail"), it(lg("notion"), "Rapport mensuel", "critères qui ont compté · Notion"),
     it(lg("doc"), "Grille mise à jour", "après accord · learnings.md"), '<div class="it note">Rien n’est envoyé ni écarté sans vous.</div>'])
@@ -331,12 +332,12 @@ detail = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Tri des
 (here / "info-detail.html").write_text(detail, encoding="utf-8")
 
 # ---- prompt unique (version compacte mais complète)
-PROMPT_ALL = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : de la pile de CV à une shortlist argumentée. Va étape par étape, demande ma validation avant d’enregistrer, n’envoie aucun e-mail et n’écarte aucun candidat sans moi.</p>
+PROMPT_ALL = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : toute la pile de CV traitée d’un coup, même processus du premier au dernier, avec un dashboard Notion. Va étape par étape, demande ma validation avant d’enregistrer, n’envoie aucun e-mail et n’écarte aucun candidat sans moi.</p>
 <p>{sec("1 · OUTILS", C1)}<br>Avec /mcp, vérifie Gmail, Google Agenda et Notion. Notion manquant : <code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code> puis /mcp. Gmail absent : dis-le-moi. Aide-moi à créer le label « candidatures ». Teste chaque connexion.</p>
-<p>{sec("2 · NOTION", C2)}<br>Crée 2 bases : Candidats (référence anonyme, faits du CV, critères obligatoires, note par critère avec la phrase du CV, décision, statut) et Postes (intitulé, critères obligatoires, critères souhaités et poids).</p>
+<p>{sec("2 · NOTION", C2)}<br>Crée 2 bases : Candidats (référence anonyme, faits du CV, critères obligatoires, note par critère avec la phrase du CV, décision, statut) et Postes (intitulé, critères obligatoires, critères souhaités et poids), plus une page Dashboard : chiffres de l’entonnoir, candidats classés par score, liste « À traiter par moi ».</p>
 <p>{sec("3 · HARNAIS", C3)}<br>Pose-moi 7 questions (poste, critères obligatoires, critères souhaités et poids, critères interdits comme l’âge ou l’origine, taille de la shortlist, ton, modèles), puis écris CLAUDE.md (grille, jamais d’envoi, jamais de décision seul, notes justifiées par une phrase du CV) et un learnings.md vide. RGPD : à cadrer par moi. Montre-les-moi avant.</p>
 <p>{sec("4 · 7 SOUS-AGENTS", C4)} dans .claude/agents/ (name, description, tools, model)<br>lecteur (haiku) : faits du CV, sans identité · filtre-eliminatoire (haiku) : critères obligatoires · evaluateur (sonnet) : note et cite le CV · controleur-biais (sonnet) : aucun critère interdit · synthetiseur (sonnet) : 1 page par profil retenu · redacteur (haiku) : invitations et refus en brouillon · analyste (opus) : 3 ajustements par mois. Tous lisent CLAUDE.md et learnings.md.</p>
-<p>{sec("5 · ORCHESTRATION", C5)}<br>CV reçu : lecteur, puis filtre-eliminatoire. Non rempli : proposé écarté. evaluateur note, controleur-biais contrôle. Note insuffisante : proposé écarté. Je valide la liste des écartés, puis synthetiseur écrit les fiches, je choisis qui inviter, redacteur prépare invitations et refus en brouillons, j’envoie moi-même. Chaque mois : analyste, ajustements après mon accord.</p>
+<p>{sec("5 · ORCHESTRATION", C5)}<br>Toute la pile d’un coup, même processus pour chaque CV : lecteur, puis filtre-eliminatoire. Non rempli : proposé écarté. evaluateur note, controleur-biais contrôle. Note insuffisante : proposé écarté. Je valide la liste des écartés, puis synthetiseur écrit les fiches et met à jour le Dashboard, je choisis qui inviter, redacteur prépare invitations et refus en brouillons, j’envoie moi-même. Chaque mois : analyste, ajustements après mon accord.</p>
 <p>{sec("6 · TEST", C3)}<br>Fais un tour à blanc avec 5 faux CV (complet, critère obligatoire manquant, atypique, avec photo et âge, incomplet), montre chaque livrable et attends mon feu vert. Termine par la liste de ce qui reste à régler.</p>'''
 PROMPT_CSS = """
 h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
@@ -383,4 +384,47 @@ cta = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Tri des ca
 <div class="list"><div>{CK}Le prompt complet, version détaillée</div><div>{CK}Le tuto pas à pas</div><div>{CK}Le schéma en haute définition</div></div>
 <div class="site"><span>Découvrir Reflex IA · reflex-ia.com</span></div></html>'''
 (here / "cta.html").write_text(cta, encoding="utf-8")
+
+# ============================================================ SLIDE DASHBOARD NOTION (exemple fictif : chiffres et références inventés)
+DKB = "#2F6FED"
+DASH_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.nt{position:absolute;left:50px;top:232px;width:980px;height:1086px;background:#fff;border-radius:30px;box-shadow:0 18px 44px rgba(11,20,51,.18);padding:0 34px}
+.nt .top{height:68px;display:flex;align-items:center;gap:14px;border-bottom:1.5px solid #ECEDF3}.nt .top img{position:static;width:30px;height:30px}
+.nt .top b{font-size:23px;font-weight:700}.nt .top .tagx{margin-left:auto;font-size:13.5px;font-weight:700;color:#7C83A6;background:#F2F4FA;border-radius:12px;padding:6px 12px}
+.tiles{display:flex;gap:14px;margin-top:24px}.tile{flex:1;border-radius:18px;padding:14px 16px 12px}
+.tile .n{font-size:54px;font-weight:800;line-height:1;letter-spacing:-1.5px}.tile .l{font-size:14.5px;color:#4A5170;margin-top:6px;line-height:1.2;font-weight:500}
+.fun{margin-top:22px;display:flex;height:18px;border-radius:9px;overflow:hidden}.fcap{margin-top:7px;font-size:14px;font-weight:600;color:#6B7295;display:flex;justify-content:space-between}
+.h2{margin-top:24px;font-size:19px;font-weight:700;display:flex;align-items:center;gap:10px}.h2 span{font-size:13px;font-weight:600;color:#7C83A6}
+.tb{margin-top:8px;font-size:15px}.tr{display:flex;align-items:center;height:48px;border-bottom:1px solid #EEF0F6}.tr.hd{height:32px;font-size:12.5px;font-weight:700;color:#8A91B0;letter-spacing:.5px;border-bottom:1.5px solid #E3E6F0}
+.c1{width:42px;font-weight:700;color:#8A91B0}.c2{width:86px;font-weight:700}.c3{width:186px;display:flex;align-items:center;gap:8px;font-weight:700;padding-right:18px}.c4{width:282px}.c5{width:170px;color:#6B7295}.c6{width:146px}
+.sb{height:9px;border-radius:5px;background:#E8EBF5;flex:1;overflow:hidden}.sb i{display:block;height:100%;background:""" + GREEN + """;border-radius:5px}
+.ch{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:10px}
+.more{height:26px;font-size:13.5px;color:#8A91B0;display:flex;align-items:center}
+.todo{margin-top:16px;border-radius:20px;background:#F6F7FB;padding:14px 22px 10px}.todo .t{font-size:19px;font-weight:700;margin-bottom:6px}
+.td{display:flex;align-items:center;gap:14px;height:41px;font-size:17px}.td .bx{width:20px;height:20px;border:2.5px solid #B8BED6;border-radius:6px;flex:none}.td .ct{margin-left:auto;font-size:13px;font-weight:700;padding:3px 10px;border-radius:10px;background:#fff;color:#1E1B5E}
+.foot{margin-top:10px;text-align:center;font-size:13px;font-weight:600;color:#8A91B0}
+"""
+def tile(n, l, col, ncol=None):
+    return f'<div class="tile" style="background:color-mix(in srgb,{col} 13%,#fff)"><div class="n" style="color:{ncol or "color-mix(in srgb," + col + " 60%,#0B1433)"}">{n}</div><div class="l">{l}</div></div>'
+ROWS = [(1, "C-087", 18.5, "6 ans de recrutement en PME", "disponibilité", "Proposé"), (2, "C-142", 18.0, "ATS et sourcing maîtrisés", "prétentions", "Proposé"),
+        (3, "C-019", 17.5, "recrutement multi-sites", "—", "Proposé"), (4, "C-176", 17.0, "cabinet RH puis PME", "mobilité", "Proposé"),
+        (5, "C-064", 16.5, "entretiens structurés, onboarding", "durée des missions", "Proposé"), (6, "C-131", 16.0, "anglais courant, pratique RH", "—", "Proposé"),
+        (7, "C-008", 15.5, "profil atypique, reconversion", "expérience RH courte", "Atypique"), (8, "C-155", 15.0, "recrutement de volume, retail", "niveau de séniorité", "Proposé")]
+CHIP = {"Proposé": (GREEN, "color-mix(in srgb,#12A56B 16%,#fff)"), "Atypique": (AMBERD, "color-mix(in srgb,#E0921A 18%,#fff)"), "Réserve": (SLATE, "#EEF0F6")}
+def trow(r):
+    k, ref, sc, pf, av, st = r; fg, bg = CHIP[st]
+    return f'<div class="tr"><div class="c1">{k}</div><div class="c2">{ref}</div><div class="c3">{str(sc).replace(".", ",")}<div class="sb"><i style="width:{sc / 20 * 100:.0f}%"></i></div></div><div class="c4">{pf}</div><div class="c5">{av}</div><div class="c6"><span class="ch" style="color:{fg};background:{bg}">{st}</span></div></div>'
+tiles = '<div class="tiles">' + tile(200, "CV reçus, toute la pile traitée d’un coup", DKB) + tile(126, "écartés : critère obligatoire manquant", RED) + tile(52, "écartés : note insuffisante", AMBERD) + tile(22, "retenus, dont 10 en shortlist", GREEN) + '</div>'
+fun = '<div class="fun"><i style="width:63%;background:' + RED + '"></i><i style="width:26%;background:' + AMBERD + '"></i><i style="width:11%;background:' + GREEN + '"></i></div><div class="fcap" style="justify-content:center">200 reçus → 74 passent le filtre → 22 retenus → 10 en shortlist</div>'
+table = '<div class="h2">Candidats classés<span>top 8 sur 10 · références anonymes</span></div><div class="tb"><div class="tr hd"><div class="c1">#</div><div class="c2">RÉF.</div><div class="c3">SCORE /20</div><div class="c4">POINTS FORTS</div><div class="c5">À VÉRIFIER</div><div class="c6">STATUT</div></div>' + "".join(trow(r) for r in ROWS) + '<div class="more">+ 2 autres profils en shortlist · 12 retenus en réserve</div></div>'
+todo = '<div class="todo"><div class="t">À traiter par vous</div>' + "".join(f'<div class="td"><i class="bx"></i><span>{t}</span>{("<span class=ct>" + c + "</span>") if c else ""}</div>' for t, c in [("Relire les refus en brouillon : valider ou réintégrer", "178 refus"), ("Choisir qui inviter parmi la shortlist", "10 profils"), ("Envoyer les invitations (brouillons Gmail prêts)", ""), ("Confirmer les 3 créneaux d’entretien proposés (Agenda)", "")]) + '</div>'
+dash = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Tri des candidats : le dashboard Notion</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{DASH_CSS}</style>
+{BG}<h1><span class="hl">Le dashboard Notion</span><br><span class="st">chiffres, liste classée, à traiter</span></h1>
+<div class="nt"><div class="top"><img src="{L["notion"]}"><b>Tri des candidats · Chargé(e) de recrutement</b><span class="tagx">exemple fictif</span></div>{tiles}{fun}{table}{todo}<div class="foot">Chiffres et références inventés pour illustrer · rien n’est envoyé ni écarté sans vous</div></div></html>'''
+(here / "dashboard.html").write_text(dash, encoding="utf-8")
+print("dashboard ok")
+
 print("nouveau format ok")

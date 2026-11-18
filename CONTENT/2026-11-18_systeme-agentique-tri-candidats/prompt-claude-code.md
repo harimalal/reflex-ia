@@ -3,7 +3,7 @@
 ## Partie 1/3
 
 ```
-Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : de la pile de CV reçus à une shortlist argumentée, avec un entonnoir (filtre éliminatoire, notation, contrôle des biais), des sous-agents, des décisions et une boucle d’apprentissage. Avance étape par étape et demande ma validation avant d’enregistrer quoi que ce soit. Aucun e-mail ne part sans moi et aucun candidat n’est écarté sans moi : tu proposes, je décide.
+Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : il traite toute la pile de CV d’un coup, avec le même processus du premier au dernier, et rend un dashboard Notion ; de la pile de CV reçus à une shortlist argumentée, avec un entonnoir (filtre éliminatoire, notation, contrôle des biais), des sous-agents, des décisions et une boucle d’apprentissage. Avance étape par étape et demande ma validation avant d’enregistrer quoi que ce soit. Aucun e-mail ne part sans moi et aucun candidat n’est écarté sans moi : tu proposes, je décide.
 
 
 ÉTAPE 1 · OUTILS GRATUITS
@@ -14,6 +14,7 @@ Avec /mcp, vérifie ce qui est connecté : Gmail, Google Agenda, Notion. S’il 
 Crée 2 bases :
 • Candidats : référence anonyme, poste, faits du CV, critères obligatoires (remplis ou non), note par critère avec la phrase du CV qui la justifie, décision (écarté, retenu), statut (reçu, noté, shortlist, entretien, refus envoyé)
 • Postes : intitulé, critères obligatoires, critères souhaités et leur poids, date limite
+Crée aussi une page « Dashboard » : les chiffres de l’entonnoir (CV reçus, écartés par motif, retenus, shortlist), la vue des candidats classée par score, et une liste « À traiter par moi » avec cases à cocher.
 
 
 ÉTAPE 3 · HARNAIS ET GARDE-FOUS
@@ -33,7 +34,7 @@ Pose-moi 7 questions : l’intitulé du poste, les critères obligatoires, les c
 
 • controleur-biais (sonnet) : relit chaque note et signale tout critère interdit qui aurait pesé ; renvoie à l’évaluateur (2 tours max). Lecture seule.
 
-• synthetiseur (sonnet) : écrit une fiche d’une page par profil retenu (points forts, points à vérifier, questions d’entretien). Outils : Notion.
+• synthetiseur (sonnet) : écrit une fiche d’une page par profil retenu (points forts, points à vérifier, questions d’entretien) et met à jour la page Dashboard : chiffres, liste classée, liste « À traiter par moi ». Outils : Notion.
 
 • redacteur (haiku) : rédige, en brouillons Gmail, les invitations pour les profils que je choisis et les refus pour les écartés, après ma validation de la liste ; propose 3 créneaux d’entretien. Outils : Gmail (brouillons), Agenda, Notion.
 
@@ -46,11 +47,11 @@ Tous lisent CLAUDE.md et learnings.md. Aucun n’a le droit d’envoyer un e-mai
 
 ```
 ÉTAPE 5 · ORCHESTRATION
-1. Un CV arrive dans le label : lecteur crée la fiche anonyme.
+1. Tu traites TOUTE la pile du label d’un coup, avec exactement le même processus du premier au dernier CV : lecteur crée la fiche anonyme.
 2. filtre-eliminatoire vérifie les critères obligatoires. Non rempli : proposé écarté, avec le motif.
 3. evaluateur note, controleur-biais contrôle. Note insuffisante : proposé écarté, avec le motif.
 4. Je relis la liste des écartés et leurs motifs : JE VALIDE OU JE RÉINTÈGRE. Aucun refus ne part sans cette validation.
-5. synthetiseur écrit les fiches des profils retenus ; JE CHOISIS qui inviter ; redacteur prépare invitations (avec créneaux) et refus en brouillons ; J’ENVOIE moi-même.
+5. synthetiseur écrit les fiches des profils retenus et met à jour le Dashboard (chiffres, liste classée, liste à traiter pour moi) ; JE CHOISIS qui inviter ; redacteur prépare invitations (avec créneaux) et refus en brouillons ; J’ENVOIE moi-même.
 
 
 ÉTAPE 6 · BOUCLE

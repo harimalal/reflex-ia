@@ -1,7 +1,7 @@
 # Prompt compact (affiché sur la slide)
 
 ```
-Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : de la pile de CV à une shortlist argumentée. Va étape par étape, demande ma validation avant d’enregistrer, n’envoie aucun e-mail et n’écarte aucun candidat sans moi.
+Tu es mon chef d’orchestre. Mets en place mon système IA de tri de candidatures : toute la pile de CV traitée d’un coup, même processus du premier au dernier, avec un dashboard Notion. Va étape par étape, demande ma validation avant d’enregistrer, n’envoie aucun e-mail et n’écarte aucun candidat sans moi.
 
 
 1 · OUTILS
@@ -9,7 +9,7 @@ Avec /mcp, vérifie Gmail, Google Agenda et Notion. Notion manquant : claude mcp
 
 
 2 · NOTION
-Crée 2 bases : Candidats (référence anonyme, faits du CV, critères obligatoires, note par critère avec la phrase du CV, décision, statut) et Postes (intitulé, critères obligatoires, critères souhaités et poids).
+Crée 2 bases : Candidats (référence anonyme, faits du CV, critères obligatoires, note par critère avec la phrase du CV, décision, statut) et Postes (intitulé, critères obligatoires, critères souhaités et poids), plus une page Dashboard : chiffres de l’entonnoir, candidats classés par score, liste « À traiter par moi ».
 
 
 3 · HARNAIS
@@ -21,7 +21,7 @@ lecteur (haiku) : faits du CV, sans identité · filtre-eliminatoire (haiku) : c
 
 
 5 · ORCHESTRATION
-CV reçu : lecteur, puis filtre-eliminatoire. Non rempli : proposé écarté. evaluateur note, controleur-biais contrôle. Note insuffisante : proposé écarté. Je valide la liste des écartés, puis synthetiseur écrit les fiches, je choisis qui inviter, redacteur prépare invitations et refus en brouillons, j’envoie moi-même. Chaque mois : analyste, ajustements après mon accord.
+Toute la pile d’un coup, même processus pour chaque CV : lecteur, puis filtre-eliminatoire. Non rempli : proposé écarté. evaluateur note, controleur-biais contrôle. Note insuffisante : proposé écarté. Je valide la liste des écartés, puis synthetiseur écrit les fiches et met à jour le Dashboard, je choisis qui inviter, redacteur prépare invitations et refus en brouillons, j’envoie moi-même. Chaque mois : analyste, ajustements après mon accord.
 
 
 6 · TEST
