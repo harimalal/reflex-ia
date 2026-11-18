@@ -58,6 +58,13 @@ def smalllab(x, y, text, col=NAVY): html.append(f'<div class="sl" style="left:{x
 CTR = (210, 540, 870)
 RED = "#E5384D"; TEAL = "#0E9AA7"; ROSE = "#E5538A"
 import os
+MCSS = ""
+if os.environ.get("MARKER", "1") == "1":
+    _name, _w = {"kalam": ("kalam-latin-700-normal.woff2", 700), "gochi": ("gochi-hand-latin-400-normal.woff2", 400), "pm": ("permanent-marker-latin-400-normal.woff2", 400)}[os.environ.get("MFONT", "kalam")]
+    _f = base64.b64encode((here / "fonts" / _name).read_bytes()).decode()
+    MCSS = ("@font-face{font-family:'PM';font-weight:" + str(_w) + ";src:url(data:font/woff2;base64," + _f + ") format('woff2')}"
+            "h1 .st{font-family:'PM',Inter,sans-serif;font-weight:" + str(_w) + ";letter-spacing:0;font-size:" + os.environ.get("MSIZE", "52") + "px;color:#1E1B5E;display:inline-block;position:relative;z-index:0;transform:rotate(-1.6deg);line-height:1.2;margin-top:-6px}"
+            "h1 .st::before{content:'';position:absolute;left:-18px;right:-14px;bottom:10px;height:26px;background:rgba(255,217,59,.78);border-radius:5px 16px 7px 14px;transform:skewX(-9deg) rotate(.6deg);z-index:-1}")
 OUTL = os.environ.get("OUTLINE", "1") == "1"
 PCT = 13 if OUTL else 18
 d2, d3, d4, dS, dL = 14, 28, 42, 56, 62          # espaces ajoutés entre les sections
@@ -141,7 +148,7 @@ svg.map{{position:absolute;left:0;top:0}}svg.map path,svg.map line{{stroke-width
 .cd{{box-shadow:none;border-width:1.2px}}.cd.nb{{border-color:transparent !important;box-shadow:0 1px 5px rgba(11,20,51,.07)}}.cd .tx b{{font-weight:600;font-size:16px}}.cd.sm .tx b,.cd.one .tx b{{font-size:14px}}.cd .tx i{{color:#7C83A6}}.mdl{{font-weight:700;font-size:10.5px;padding:1px 7px;opacity:.85}}
 .pc{{box-shadow:none}}.pc b{{font-weight:600;font-size:15px}}.ct2{{font-weight:700;font-size:13px}}.dm{{font-weight:600}}.sl{{font-weight:600}}.loopl{{font-weight:700}}
 svg.map path,svg.map line{{stroke-width:1.5px;opacity:.65}}svg.map polygon{{stroke-width:1.5px;opacity:.8}}"""
-schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : de la discussion aux actions suivies, schéma de flux</title><style>{BASE_CSS}{bgcss(__import__('os').environ.get('SCHEMA_BG','sky'))}{SCHEMA_CSS}
+schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : de la discussion aux actions suivies, schéma de flux</title><style>{BASE_CSS}{bgcss(__import__('os').environ.get('SCHEMA_BG','sky'))}{SCHEMA_CSS}{MCSS}
 h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2px}}h1 .st{{font-size:52px;font-weight:600;letter-spacing:-1.2px;color:#1B2250}}h1 .hl{{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;margin-bottom:2px;box-shadow:0 6px 18px rgba(11,20,51,.12)}}</style>
 {BG}<h1><span class="hl">Réunions :</span><br><span class="st">de la discussion aux actions suivies</span></h1>
 <div class="row"><div class="chip" style="background:#9FE3BF">{CHK}compte rendu et actions prêts à valider</div><div class="chip" style="background:#FFC9C4">{CRS}décisions oubliées, actions jamais suivies</div></div>
