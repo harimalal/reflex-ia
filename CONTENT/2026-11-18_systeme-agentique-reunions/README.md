@@ -11,3 +11,6 @@ Fabrication : HTML/SVG, 0 crédit d'image (`build-reunions.py`, rendu `node rend
 - **Transcript** : produit par l'outil de visio de l'utilisateur (ou ses notes) puis collé ou déposé en fichier ; le système ne se connecte pas à Zoom, Teams ou Meet. L'enregistrement des participants relève du consentement et du RGPD, à encadrer par l'utilisateur.
 - Aucun envoi automatique : brouillons Gmail uniquement, l'utilisateur relit et envoie ; les relances sont des brouillons.
 - Le statut des actions est mis à jour à la main dans Notion (hypothèse) ; aucun gain chiffré.
+
+## Variantes du schéma (18/11, demande de Hari)
+Traits plus fins (cartes 2 px, bandes 2 px, flèches et losanges 2,4 px au lieu de 3 à 5 px) ; **chaque bande a pour fond la couleur de son trait en version claire** (13 % de la couleur sur blanc, `color-mix`). Trois fonds de slide testés dans `variantes-schema/` : `fond-ciel` (dégradé bleu pâle d'origine), `fond-clair` (quasi blanc bleuté), `fond-blanc`. Générer une variante : `SCHEMA_BG=light|white|sky python3 build-reunions.py` puis rendre `schema-v3.html`. Les autres pages du carrousel ne sont pas modifiées.
