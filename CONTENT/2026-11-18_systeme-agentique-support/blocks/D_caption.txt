@@ -1,0 +1,17 @@
+CAPTION = [
+ ("q", "« Voici le message d’un client et notre base de connaissances. Rédige la meilleure réponse possible. »"),
+ ("p", "Ça, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque ticket. Au 40e du matin, le ton a changé, on oublie de vérifier le compte, un cas sensible part avec une réponse type, et personne ne voit ce qui reste en attente."),
+ ("p", "Un système traite tout ce qui arrive, avec le même processus du premier au dernier ticket, et rend un poste de pilotage : un fil Slack pour les cas à décider, un tableau Notion des tickets, des brouillons Gmail prêts à envoyer."),
+ ("p", "Il trie d’abord, puis choisit le bon niveau :"),
+ ("a", "<b>Des entrées claires</b> : les questions reçues par e-mail, votre base de connaissances, les données du compte en lecture seule, vos règles (ton, remboursements, limites)"),
+ ("a", "<b>Des outils connectés</b> : Gmail, Notion, Slack, et Supabase si vos données y sont"),
+ ("a", "<b>6 agents spécialisés</b>, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code"),
+ ("a", "<b>Un processus avec des décisions</b> : un routeur classe chaque ticket en niveau 1 (réponse type), niveau 2 (diagnostic du compte) ou niveau 3 (cas sensible), puis un contrôleur vérifie les faits et que rien ne dépasse vos règles"),
+ ("a", "<b>Un poste de pilotage</b> : Slack pour décider, Notion pour suivre, Gmail pour envoyer"),
+ ("a", "<b>Un humain qui garde la main</b> : rien n’est envoyé sans vous, et ce qui sort de vos règles remonte chez vous"),
+ ("a", "<b>Une boucle</b> : chaque mois, les questions qui reviennent deviennent des articles"),
+ ("p", "L’objectif : un support qui tient quand la base clients grandit, sans rien promettre à votre place. Données clients : RGPD, accès et droits à cadrer par vous."),
+ ("p", "Le carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code."),
+ ("p", "Vous voulez le système IA complet ? Commentez « SYSTÈME IA »."),
+]
+HASH = ["#SupportClient", "#SaaS", "#ClaudeCode", "#AgentsIA", "#IA"]

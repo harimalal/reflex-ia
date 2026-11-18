@@ -1,0 +1,20 @@
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("gmail"), "Question reçue", "e-mail du client, label « support »"), it(lg("notion"), "FAQ et docs", "articles, FAQ, changelog"),
+    it(lg("db"), "Données du compte", "lecture seule, tables autorisées"), it(lg("doc"), "Vos règles", "ton, remboursements, limites (CLAUDE.md)")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("gmail"), "Gmail", "lecture et brouillons, jamais d’envoi", "s"), it(lg("notion"), "Notion", "tickets et base de savoir", "s"),
+    it(lg("chat"), "Slack", "cas à décider (droits à vérifier)", "s"), it(lg("db"), "Supabase", "lecture seule, si vos données y sont", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 6 AGENTS",
+   [ag("Routeur", "sonnet", "niveau 1, 2 ou 3 pour chaque ticket"), ag("Répondeur", "haiku", "niveau 1 · réponse type, en brouillon"),
+    ag("Enquêteur", "sonnet", "niveau 2 · diagnostic du compte"), ag("Préparateur", "sonnet", "niveau 3 · résumé Slack, sans réponse")],
+   [ag("Contrôleur", "sonnet", "faits, ton, promesses hors règles"), ag("Analyste", "opus", "questions qui reviennent, chaque mois"),
+    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun n’envoie</div>'])
+e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, PURPLE), "Trier", "niveau 1, 2 ou 3, fiche créée", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Router", "un seul niveau par ticket", "", tag("DÉCISION", DEC)),
+    it(num(3, PURPLE), "Répondre", "réponse type ou diagnostic du compte", "", tag("AUTO", TEAL)), it(num(4, PURPLE), "Escalader", "niveau 3 : résumé Slack, pas de réponse", "", tag("AUTO", TEAL))],
+   [it(num(5, PURPLE), "Contrôler", "dans les règles ? sinon vous décidez", "", tag("DÉCISION", DEC)), it(num(6, PURPLE), "Relire et envoyer", "vous seul envoyez", "", tag("VOUS", NAVY)),
+    it(num(7, PURPLE), "Piloter", "tableau Notion mis à jour", "", tag("AUTO", TEAL)), it(num(8, PURPLE), "Apprendre, chaque mois", "questions qui reviennent → articles", "", tag("BOUCLE", PURPLE))])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("gmail"), "Réponse en brouillon", "à relire · brouillon Gmail"), it(lg("chat"), "Fil Slack", "cas à décider, avec contexte · Slack"),
+    it(lg("notion"), "Fiche ticket", "motif, niveau, statut · Notion"), it(lg("db"), "Diagnostic du compte", "cause probable · Notion")],
+   [it(lg("notion"), "Tableau des tickets", "par statut, vue Tableau · Notion"), it(lg("notion"), "Rapport mensuel", "questions qui reviennent · Notion"),
+    it(lg("doc"), "Articles proposés", "base de savoir, après accord"), '<div class="it note">Rien n’est envoyé sans vous : vous relisez et envoyez.</div>'])

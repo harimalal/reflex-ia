@@ -1,0 +1,47 @@
+role(296, 414, "Données", "d’entrée"); role(476, 916, "Système", "agent IA")
+# ---- 1. RÉCEPTION
+card(72, 328, 212, 58, "Question reçue", "e-mail ou formulaire", BLUE, icons=("gmail",))
+card(304, 328, 224, 58, "FAQ et docs", "lues par le Répondeur", BLUE, icons=("notion",))
+card(548, 328, 224, 58, "Données du compte", "lues par l’Enquêteur", BLUE, icons=("db",))
+card(792, 328, 218, 58, "Vos règles", "lues par tous", BLUE, icons=("doc",))
+path_arrow([(151, 386), (151, 576)], BLUE)
+# ---- 2. TRAITEMENT : un routeur, trois niveaux
+card(66, 576, 170, 58, "Routeur", "niveau et urgence", TEAL, model="sonnet")
+diamond(322, 605, "Quel", "niveau ?", d=88)
+path_arrow([(236, 605), (278, 605)], TEAL)
+path_arrow([(366, 605), (388, 605)], NAVY, head=False)
+path_arrow([(388, 535), (388, 675)], NAVY, head=False)
+card(420, 506, 184, 58, "Répondeur", "niveau 1 · réponse type", TEAL, model="haiku")
+card(420, 576, 184, 58, "Enquêteur", "niveau 2 · diagnostic", TEAL, model="sonnet")
+card(420, 646, 184, 58, "Préparateur", "niveau 3 · résumé Slack", TEAL, model="sonnet")
+for y_ in (535, 605, 675): path_arrow([(388, y_), (420, y_)], NAVY)
+card(640, 506, 168, 128, "Contrôleur", "faits, ton, règles", TEAL, model="sonnet")
+path_arrow([(604, 535), (640, 535)], TEAL); path_arrow([(604, 605), (640, 605)], TEAL)
+# ---- 3. VOUS
+card(280, 828, 324, 58, "Slack · #support", "résumé, contexte, options", PURPLE, icons=("chat",))
+card(636, 828, 176, 58, "Vous décidez", "répondre ou agir", PURPLE, icons=("user",))
+card(840, 828, 180, 58, "Vous relisez", "vous envoyez", PURPLE, icons=("user",))
+path_arrow([(470, 704), (470, 828)], TEAL)
+path_arrow([(604, 857), (636, 857)], PURPLE)
+path_arrow([(724, 634), (724, 828)], ORANGE, "7 7", 4); smalllab(736, 740, "hors règles", ORANGE)
+path_arrow([(808, 570), (930, 570), (930, 828)], NAVY); smalllab(830, 548, "dans les règles", NAVY)
+# ---- 4. SORTIES
+PT, PB = 978, 1096
+html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
+html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
+html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">4</div>')
+role(PT, PB, "Livrables", "en sortie")
+path_arrow([(930, 886), (930, PT + 30)], GREEN, w=5); smalllab(940, 936, "livre le pack", GREEN)
+pk = [("Réponse en brouillon", "à relire, jamais envoyée", "gmail", "Gmail · brouillons"), ("Fil Slack", "cas à décider, avec contexte", "chat", "Slack · #support"), ("Fiche ticket", "motif, niveau, statut", "notion", "Notion · Tickets"), ("Diagnostic du compte", "cause probable, données lues", "db", "Notion · Tickets")]
+for i, (t, s_, n, w_) in enumerate(pk):
+    html.append(f'<div class="pc" style="left:{66 + i * 235}px;top:{PT + 30}px;width:220px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+# ---- BOUCLE mensuelle
+DY = 1136
+card(800, DY, 220, 52, "Vous suivez", "tickets et retours", NAVY, icons=("user",))
+card(545, DY, 230, 52, "Retours", "questions qui reviennent", NAVY, icons=("notion",))
+card(290, DY, 230, 52, "Analyste", "articles à écrire", PURPLE, model="opus")
+card(60, DY, 208, 52, "Base de savoir", "articles, règles", PURPLE, icons=("claude",))
+path_arrow([(908, PB), (908, DY)], NAVY)
+for a, b in [(800, 775), (545, 520), (290, 268)]: path_arrow([(a, DY + 26), (b, DY + 26)], PURPLE)
+smalllab(70, DY - 20, "boucle mensuelle : les questions qui reviennent enrichissent la base de savoir", PURPLE)
+legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> hors règles : vous décidez <span class="sep"></span><span style="color:{PURPLE}">· · ▶</span> boucle mensuelle <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'

@@ -1,0 +1,50 @@
+
+# ============================================================ SLIDE OUTPUT VISUEL : Slack, Notion, Gmail (exemple fictif)
+PIL_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.pn{position:absolute;left:50px;width:980px;border-radius:26px;padding:30px 16px 14px}
+.pt{position:absolute;top:-16px;left:50%;transform:translateX(-50%);height:32px;padding:0 18px;border-radius:16px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;white-space:nowrap}
+.card2{background:#fff;border-radius:16px;overflow:hidden;height:100%}
+.hd2{height:42px;display:flex;align-items:center;gap:10px;padding:0 18px;border-bottom:1px solid #E8E8F0;font-weight:800;font-size:17px}.hd2 img{position:static;width:22px;height:22px}
+.hd2 i{font-style:normal;font-weight:600;color:#8A91B0;font-size:14px;margin-left:auto}
+.mg{display:flex;gap:12px;padding:11px 18px 2px}
+.av{width:38px;height:38px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center;background:#fff;border:1.5px solid #E3E4F2}.av img{position:static;width:24px;height:24px}
+.av.u{background:#0B1433;border:0;color:#fff;font-weight:800;font-size:15px}
+.mb{flex:1;min-width:0}.mb .nm{font-weight:800;font-size:15px}.mb .nm em{font-style:normal;font-weight:700;font-size:10.5px;background:#E8E8F0;color:#5B6285;padding:1px 6px;border-radius:5px;margin-left:6px}.mb .nm span{font-weight:500;color:#8A91B0;font-size:13px;margin-left:8px}
+.mb p{font-size:14.5px;line-height:1.32;margin-top:2px;color:#262B4A}.mb p b{font-weight:800}
+.lk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#1264A3;background:#EAF4FB;border-radius:8px;padding:3px 9px;margin:5px 8px 0 0}.lk img{position:static;width:15px;height:15px}
+.bd{display:flex;gap:12px;height:100%}.col{flex:1;background:#F6F7FB;border-radius:14px;padding:10px}.col .ch2{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;margin-bottom:8px}.col .ch2 span{font-size:12.5px;font-weight:800;color:#fff;border-radius:9px;padding:1px 8px}
+.tk{background:#fff;border-radius:10px;padding:8px 10px;margin-bottom:7px;box-shadow:0 1px 4px rgba(11,20,51,.08)}.tk b{display:block;font-size:14px;font-weight:700;line-height:1.2}.tk i{display:inline-block;font-style:normal;font-size:12px;font-weight:700;border-radius:7px;padding:1px 7px;margin-top:4px}
+.gm .row2{display:flex;align-items:center;gap:12px;height:44px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14px}.gm .row2 .s{width:132px;font-weight:800;flex:none}.gm .row2 .su{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4A5170}.gm .row2 .su b{color:#0B1433;font-weight:700}
+.gm .row2 .d{color:#D93025;font-weight:700;font-size:12.5px;flex:none}.gm .row2 .v{flex:none;font-size:12px;font-weight:800;color:#12A56B;background:color-mix(in srgb,#12A56B 14%,#fff);border-radius:9px;padding:2px 8px}
+.fnote{position:absolute;left:0;width:1080px;top:1322px;text-align:center;font-size:13px;font-weight:600;color:#6B7295}
+"""
+def link(t, ic=None): return f'<span class="lk">{("<img src=" + chr(34) + L[ic] + chr(34) + ">") if ic else ""}{t}</span>'
+slack = f'''<div class="pn" style="top:250px;height:392px;background:color-mix(in srgb,{PURPLE} 13%,#fff)"><span class="pt" style="background:{PURPLE}">SLACK · LES CAS À DÉCIDER</span><div class="card2">
+<div class="hd2"><img src="{L["chat"]}">support-escalades<i>2 à traiter</i></div>
+<div class="mg"><div class="av"><img src="{L["claude"]}"></div><div class="mb"><div class="nm">Système IA<em>APP</em><span>09:42</span></div><p><b>Niveau 3 · ticket #1042 · menace de résiliation</b></p><p>Client depuis 14 mois, plan Pro. 3 échecs d’export ce mois (lus dans le compte). Demande un remboursement et un appel.</p><p>Options : 1. remboursement partiel · 2. appel sous 2 h · 3. correctif + geste</p>{link("Fiche Notion", "notion")}{link("Brouillon Gmail", "gmail")}</div></div>
+<div class="mg"><div class="av"><img src="{L["claude"]}"></div><div class="mb"><div class="nm">Système IA<em>APP</em><span>10:05</span></div><p><b>Hors règles · ticket #1047</b></p><p>Le brouillon promettait un remboursement de 100 %, au-dessus de votre limite. Le Contrôleur l’a renvoyé chez vous.</p>{link("Fiche Notion", "notion")}</div></div>
+<div class="mg"><div class="av u">V</div><div class="mb"><div class="nm">Vous<span>10:11</span></div><p>Je prends le #1042 : appel à 14 h. Pour le #1047, je valide un remboursement partiel.</p></div></div>
+</div></div>'''
+def tk(t, tag, col): return f'<div class="tk"><b>{t}</b><i style="color:{col};background:color-mix(in srgb,{col} 14%,#fff)">{tag}</i></div>'
+def cl(t, n, col, items): return f'<div class="col"><div class="ch2">{t}<span style="background:{col}">{n}</span></div>{"".join(items)}</div>'
+notion = f'''<div class="pn" style="top:666px;height:336px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LES TICKETS EN TABLEAU</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Tickets<i>vue Tableau · par statut</i></div><div style="padding:10px"><div class="bd">
+{cl("Réponse prête", 12, GREEN, [tk("#1051 Facture en double", "Niveau 1", BLUE), tk("#1049 Mot de passe oublié", "Niveau 1", BLUE), tk("#1048 Changer d’offre", "Niveau 1", BLUE)])}
+{cl("À décider", 3, RED, [tk("#1042 Menace de résiliation", "Niveau 3 · Slack", RED), tk("#1047 Remboursement hors règles", "Hors règles", AMBERD), tk("#1044 Bug d’export récurrent", "Niveau 2", TEAL)])}
+{cl("Résolus aujourd’hui", 27, SLATE, [tk("#1040 Question de facturation", "Niveau 1", BLUE), tk("#1039 Accès pour l’équipe", "Niveau 1", BLUE), tk("#1037 Export CSV", "Niveau 2", TEAL)])}
+</div></div></div></div>'''
+def gr(s, su, sn): return f'<div class="row2"><span class="s">{s}</span><span class="su"><b>{su}</b> {sn}</span><span class="d">Brouillon</span><span class="v">vérifié</span></div>'
+gmail = f'''<div class="pn gm" style="top:1026px;height:276px;background:color-mix(in srgb,{AMBERD} 14%,#fff)"><span class="pt" style="background:{AMBERD}">GMAIL · LES BROUILLONS À ENVOYER</span><div class="card2">
+<div class="hd2"><img src="{L["gmail"]}">Brouillons<i>12 prêts · vous relisez, vous envoyez</i></div>
+{gr("Atelier-Nova", "Re: Export CSV bloqué", "— Bonjour, nous avons identifié la cause de l’échec…")}
+{gr("Studio Lumen", "Re: Facture en double", "— Bonjour, nous avons annulé le doublon et…")}
+{gr("Cabinet Roche", "Re: Changer d’offre", "— Voici les différences entre Pro et Équipe…")}
+{gr("Maison Delta", "Re: Mot de passe oublié", "— Je vous envoie le lien de réinitialisation…")}
+</div></div>'''
+pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Support client : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
+{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">Slack, Notion, brouillons Gmail</span></h1>{slack}{notion}{gmail}<div class="fnote">Exemple fictif : clients, tickets et horaires inventés pour illustrer · rien n’est envoyé sans vous</div></html>'''
+(here / "pilotage.html").write_text(pil, encoding="utf-8")
+print("pilotage ok")
