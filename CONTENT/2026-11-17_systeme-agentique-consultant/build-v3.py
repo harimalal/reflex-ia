@@ -106,7 +106,7 @@ legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision
 ICPS = ["Consultant", "Coach", "Formateur", "Freelance", "Dirigeant de TPE", "Expert indépendant"]
 icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'
 SCHEMA_CSS = f""".uc{{position:absolute;left:50%;transform:translateX(-50%);top:174px;height:40px;padding:0 24px;border-radius:20px;background:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;white-space:nowrap;box-shadow:0 4px 14px rgba(11,20,51,.08)}}
-.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center;top:266px}}.dg{{position:absolute;left:0;top:0;width:1080px;height:1350px;transform:translate(0,40px) scale(.97);transform-origin:540px 280px}}.chip{{height:36px;padding:0 16px;border-radius:18px;font-size:18px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none;width:26px;height:26px}}
+.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center;top:258px}}.dg{{position:absolute;left:0;top:0;width:1080px;height:1350px;transform:translate(0,34px) scale(.97);transform-origin:540px 280px}}.chip{{height:36px;padding:0 16px;border-radius:18px;font-size:18px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none;width:26px;height:26px}}
 .tg{{position:absolute;height:30px;padding:0 14px;border-radius:15px;background:{NAVY};color:#fff;font-size:14px;font-weight:900;letter-spacing:.8px;display:flex;align-items:center}}
 .cd{{position:absolute;background:#fff;border:3px solid;border-radius:16px;display:flex;align-items:center;gap:10px;padding:0 12px;box-shadow:0 5px 14px rgba(11,20,51,.09)}}.cd .ic{{position:static;width:32px;height:32px;flex:none}}
 .cd .tx b{{display:flex;align-items:center;gap:7px;font-size:17px;font-weight:800;line-height:1.1;white-space:nowrap}}.cd .tx i{{display:block;font-style:normal;font-size:13px;color:{GREY};margin-top:3px;line-height:1.15}}
@@ -123,8 +123,8 @@ SCHEMA_CSS = f""".uc{{position:absolute;left:50%;transform:translateX(-50%);top:
 .icps{{position:absolute;left:0;width:1080px;top:1264px;display:flex;justify-content:center;align-items:center;gap:10px}}.icps .for{{font-size:13px;font-weight:900;letter-spacing:1.5px;color:{GREY};margin-right:4px}}.icps .icp{{background:#fff;border-radius:19px;padding:8px 15px;font-size:16px;font-weight:700;box-shadow:0 3px 10px rgba(11,20,51,.07);white-space:nowrap}}
 svg.map{{position:absolute;left:0;top:0}}"""
 schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Contenu LinkedIn : du sujet au post planifié, schéma de flux</title><style>{BASE_CSS}{SCHEMA_CSS}
-h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2px}}h1 .hl{{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;margin-bottom:2px;box-shadow:0 6px 18px rgba(11,20,51,.12)}}</style>
-{BG}<h1><span class="hl">Contenu LinkedIn :</span><br>du sujet au post planifié</h1>
+h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2px}}h1 .st{{font-size:52px;font-weight:600;letter-spacing:-1.2px;color:#1B2250}}h1 .hl{{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;margin-bottom:2px;box-shadow:0 6px 18px rgba(11,20,51,.12)}}</style>
+{BG}<h1><span class="hl">Contenu LinkedIn :</span><br><span class="st">du sujet au post planifié</span></h1>
 <div class="row"><div class="chip" style="background:#9FE3BF">{CHK}pack de publication prêt à valider</div><div class="chip" style="background:#FFC9C4">{CRS}pas d’idées, pas le temps d’écrire</div></div>
 <div class="dg">{''.join(html_bg)}<svg class="map" width="1080" height="1350" viewBox="0 0 1080 1350">{''.join(svg)}</svg>{''.join(html)}</div>{legend_html}{icp_html}<script>const h=document.querySelector('h1');let s=70;while(h.scrollWidth>960&&s>40){{s-=1;h.style.fontSize=s+'px'}}</script></html>"""
 (here / "schema-v3.html").write_text(schema, encoding="utf-8")
@@ -174,3 +174,114 @@ def txt(h):
     return c.replace('&amp;', '&').replace('›', '').strip()
 open(here / "prompt-claude-code.md", "w", encoding="utf-8").write("# Prompt à coller dans Claude Code : Système IA contenu LinkedIn (3 parties)\n\n" + "".join(f"## Partie {i}/3\n\n```\n{txt((here / f'prompt-v3-{i}.html').read_text(encoding='utf-8'))}\n```\n\n" for i in (1, 2, 3)) + "Appel à l'action (dernière slide) : commenter « SYSTÈME IA » pour recevoir le tuto détaillé (le tuto reste à écrire).\nPrompt non testé dans Claude Code.\n")
 print("prompts ok")
+
+# ============================================================ PAGES D'INFORMATION : entrées/outils, agents, processus, livrables, texte du post
+L["doc"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4h16l8 8v28H11z"/><path d="M27 4v8h8M17 21h14M17 27h14M17 33h9"/></svg>').decode()
+INFO_CSS = f"""h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2px}}h1 .st{{font-size:52px;font-weight:600;letter-spacing:-1.2px;color:#1B2250}}h1 .hl{{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;margin-bottom:2px;box-shadow:0 6px 18px rgba(11,20,51,.12)}}
+.sec{{position:absolute;left:60px;height:32px;padding:0 16px;border-radius:16px;background:{NAVY};color:#fff;font-size:14px;font-weight:900;letter-spacing:.9px;display:flex;align-items:center}}
+.row{{position:absolute;left:60px;width:960px;background:#fff;border-radius:18px;border-left:8px solid;box-shadow:0 5px 14px rgba(11,20,51,.08);display:flex;align-items:center;gap:16px;padding:0 20px}}
+.row img{{position:static;width:40px;height:40px;flex:none}}.row .t b{{display:block;font-size:21px;font-weight:800;line-height:1.1}}.row .t i{{display:block;font-style:normal;font-size:16px;color:{GREY};margin-top:4px;line-height:1.25}}
+.tl{{position:absolute;width:300px;height:112px;background:#fff;border-radius:18px;box-shadow:0 5px 14px rgba(11,20,51,.08);display:flex;align-items:center;gap:12px;padding:0 14px}}.tl img{{position:static;width:38px;height:38px;flex:none}}.tl b{{display:block;font-size:18px;font-weight:800;line-height:1.1}}.tl i{{display:block;font-style:normal;font-size:13.5px;color:{GREY};margin-top:3px;line-height:1.2}}
+.mdl2{{font-style:normal;font-size:12px;font-weight:800;color:#fff;padding:2px 9px;border-radius:9px;margin-left:8px;vertical-align:2px}}
+.ag{{position:absolute;left:60px;width:960px;height:94px;background:#fff;border-radius:16px;border-left:8px solid;box-shadow:0 5px 14px rgba(11,20,51,.08);display:flex;align-items:center;padding:0 18px;gap:18px}}
+.ag .n{{width:230px;flex:none;font-size:22px;font-weight:900;line-height:1.1}}.ag .d{{flex:1;font-size:16.5px;line-height:1.28}}.ag .o{{width:150px;flex:none;font-size:13.5px;color:{GREY};line-height:1.25;border-left:2px solid #E3E4F5;padding-left:12px}}.ag .o b{{display:block;font-size:11.5px;letter-spacing:.8px;color:{NAVY}}}
+.st7{{position:absolute;left:60px;width:960px;background:#fff;border-radius:18px;box-shadow:0 5px 14px rgba(11,20,51,.08);display:flex;align-items:center;gap:18px;padding:0 20px}}
+.st7 .num{{width:54px;height:54px;border-radius:50%;flex:none;color:#fff;font-size:26px;font-weight:900;display:flex;align-items:center;justify-content:center}}
+.st7 .t{{flex:1}}.st7 .t b{{display:block;font-size:22px;font-weight:800;line-height:1.1}}.st7 .t i{{display:block;font-style:normal;font-size:16px;color:{GREY};margin-top:4px;line-height:1.25}}
+.tg2{{flex:none;font-size:12.5px;font-weight:900;letter-spacing:.8px;color:#fff;border-radius:12px;padding:5px 11px;white-space:nowrap}}
+.lv{{position:absolute;left:60px;width:960px;height:112px;background:#fff;border-radius:18px;border-left:8px solid {GREEN};box-shadow:0 5px 14px rgba(11,20,51,.08);display:flex;align-items:center;gap:16px;padding:0 20px}}
+.lv .n{{width:40px;height:40px;border-radius:50%;background:{GREEN};color:#fff;font-weight:900;font-size:21px;display:flex;align-items:center;justify-content:center;flex:none}}.lv .t{{flex:1}}.lv .t b{{display:block;font-size:22px;font-weight:800;line-height:1.1}}.lv .t i{{display:block;font-style:normal;font-size:16px;color:{GREY};margin-top:4px;line-height:1.25}}
+.lv .w{{width:210px;flex:none;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;line-height:1.2;border-left:2px solid #E3E4F5;padding-left:14px}}.lv .w img{{position:static;width:28px;height:28px;flex:none}}
+.how{{position:absolute;left:60px;width:960px;background:{NAVY};color:#fff;border-radius:22px;padding:18px 26px;font-size:18px;line-height:1.4;box-shadow:0 10px 24px rgba(11,20,51,.25)}}.how b{{color:#FFD93B}}
+.note{{position:absolute;left:0;width:1080px;text-align:center;font-size:15px;font-weight:700;color:{GREY}}}
+.cap{{position:absolute;left:60px;top:290px;width:960px;background:#fff;border-radius:26px;box-shadow:0 10px 26px rgba(11,20,51,.12);padding:30px 38px;font-size:24px;line-height:1.4}}.cap .arrow + p{{margin-top:14px}}.cap p{{margin-bottom:12px}}.cap .q{{font-style:italic;color:#3B4270}}.cap .arrow{{margin-bottom:5px}}.cap .arrow b{{color:#1E1B5E}}
+.hashes{{position:absolute;left:60px;width:960px;display:flex;gap:12px;flex-wrap:wrap}}.hashes span{{background:#fff;border-radius:22px;padding:10px 20px;font-size:24px;font-weight:800;color:#1E1B5E;box-shadow:0 4px 12px rgba(11,20,51,.08)}}
+"""
+def info_page(t1, t2, body, name, title):
+    h = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>{title}</title><style>{BASE_CSS}{INFO_CSS}</style>
+{BG}<h1><span class="hl">{t1}</span><br><span class="st">{t2}</span></h1>{body}
+<script>const h=document.querySelector('h1'),b=h.querySelector('.hl');let s=70;while((h.scrollWidth>960||b.offsetWidth>760)&&s>40){{s-=1;h.style.fontSize=s+'px'}}</script></html>'''
+    (here / name).write_text(h, encoding="utf-8")
+
+# ---- page 2 : entrées + outils
+inp = [("gmail", "Veille automatique", "newsletters du label « veille » (Gmail) et recherche web, chaque lundi"),
+       ("user", "Votre idée", "une phrase, déposée dans Notion ou donnée à Claude Code"),
+       ("link", "Votre contenu", "URL, article de blog, newsletter, transcript : l’agent en tire 3 sujets"),
+       ("doc", "Votre contexte", "métier, cible, ton, 3 sujets, 3 sujets interdits, fréquence (fichier CLAUDE.md)"),
+       ("notion", "Vos métriques", "vues, réactions, commentaires, saisis par vous chaque vendredi")]
+b = '<div class="sec" style="top:268px">DONNÉES D’ENTRÉE</div>'
+for i, (ic, t, d) in enumerate(inp):
+    b += f'<div class="row" style="top:{312 + i * 108}px;height:96px;border-color:{BLUE}"><img src="{L[ic]}"><div class="t"><b>{t}</b><i>{d}</i></div></div>'
+b += '<div class="sec" style="top:874px">OUTILS CONNECTÉS</div>'
+tools2 = [("claude", "Claude Code", "orchestre les agents"), ("gmail", "Gmail", "lecture + brouillons, jamais d’envoi"), ("notion", "Notion", "3 bases : Pipeline, Posts, Métriques"),
+          ("google-agenda", "Google Agenda", "3 créneaux, événement après accord"), ("web", "Web", "recherche et lecture de pages intégrées"), ("doc", "2 fichiers", "CLAUDE.md = vos règles · learnings.md = règles apprises")]
+for i, (ic, t, d) in enumerate(tools2):
+    b += f'<div class="tl" style="left:{60 + (i % 3) * 330}px;top:{918 + (i // 3) * 124}px"><img src="{L[ic]}"><div><b>{t}</b><i>{d}</i></div></div>'
+b += '<div class="note" style="top:1196px">Gratuits : Gmail, Notion (offre gratuite), Agenda, web. Claude Code : abonnement Claude ou API.</div>'
+info_page("Ce qui entre", "données et outils", b, "info-entrees.html", "Système IA : données d’entrée et outils")
+
+# ---- page 3 : agents
+AG = [("Veille", "haiku", BLUE, "Lit vos newsletters (label « veille ») et le web, ajoute chaque sujet au pipeline avec sa source.", "Gmail, web"),
+      ("Sources", "haiku", BLUE, "Lit l’URL, le blog ou la newsletter que vous donnez et en tire 3 sujets.", "Pages web, Notion"),
+      ("Stratège", "sonnet", AMBER, "Parmi les sujets « nouveau », en propose 3 avec angle et format. Vous en choisissez 1.", "Notion"),
+      ("Post", "sonnet", GREEN, "Rédige le post LinkedIn dans votre voix : accroche, corps, question finale.", "Notion"),
+      ("Carrousel", "sonnet", GREEN, "Rédige un carrousel texte de 8 slides : un titre + 2 lignes chacune.", "Notion"),
+      ("Légende", "haiku", GREEN, "Écrit la légende d’accompagnement et 5 hashtags ciblés.", "Notion"),
+      ("Relecteur", "sonnet", ORANGE, "Contrôle voix, garde-fous, chiffres, sources ; renvoie ce qui est à corriger.", "Lecture seule"),
+      ("Planificateur", "haiku", NAVY, "Propose 3 créneaux selon votre Agenda et crée l’événement après votre accord.", "Agenda, Notion"),
+      ("Analyste", "opus", PURPLE, "Compare vos métriques, propose 3 règles datées ; après accord, elles vont dans learnings.md.", "Notion")]
+b = ""
+for i, (n, m, c, d, o) in enumerate(AG):
+    b += f'<div class="ag" style="top:{272 + i * 102}px;border-color:{c}"><div class="n">{n}<em class="mdl2" style="background:{c}">{m}</em></div><div class="d">{d}</div><div class="o"><b>OUTILS</b>{o}</div></div>'
+b += '<div class="note" style="top:1198px">Tous lisent CLAUDE.md et learnings.md avant d’écrire. Aucun ne peut envoyer un mail ni publier.</div>'
+b += '<div class="note" style="top:1228px;font-weight:600">Claude Code orchestre : il lance chaque agent au bon moment et transmet le résultat au suivant.</div>'
+info_page("Les 9 agents", "qui fait quoi", b, "info-agents.html", "Système IA : les agents et ce qu’ils font")
+
+# ---- page 4 : processus
+ST = [("Alimenter le pipeline", "Veille et Sources ajoutent des sujets (source, lien, note sur 5). Vous pouvez aussi déposer une idée.", "AUTO", BLUE),
+      ("Choisir le sujet", "Le Stratège en propose 3 avec angle et format. Vous en choisissez 1, sinon il en propose 3 autres.", "DÉCISION · VOUS", AMBER),
+      ("Rédiger en parallèle", "Post, Carrousel et Légende travaillent en même temps, avec votre voix et les règles apprises.", "AUTO", GREEN),
+      ("Relire", "Le Relecteur contrôle voix, garde-fous, chiffres, sources. Non conforme : retour au rédacteur, 2 tours maximum.", "DÉCISION · AUTO", AMBER),
+      ("Valider", "Vous relisez le pack. Un commentaire renvoie à l’étape 3 ; sinon vous validez.", "DÉCISION · VOUS", AMBER),
+      ("Planifier", "Le Planificateur propose 3 créneaux selon votre Agenda et crée l’événement après votre accord.", "AUTO", NAVY),
+      ("Apprendre, chaque vendredi", "Vous publiez et saisissez les métriques. L’Analyste propose 3 règles ; après accord, elles rejoignent learnings.md.", "BOUCLE", PURPLE)]
+b = ""
+for i, (t, d, g, c) in enumerate(ST):
+    b += f'<div class="st7" style="top:{272 + i * 148}px;height:136px;border-left:8px solid {c}"><div class="num" style="background:{c}">{i + 1}</div><div class="t"><b>{t}</b><i>{d}</i></div><span class="tg2" style="background:{c}">{g}</span></div>'
+info_page("Le processus", "7 étapes, 3 décisions", b, "info-process.html", "Système IA : description du processus")
+
+# ---- page 5 : livrables
+LV = [("Post LinkedIn", "accroche, corps, question finale, dans votre voix", "notion", "Notion · base Posts"),
+      ("Carrousel texte", "8 slides : un titre + 2 lignes chacune", "notion", "Notion · base Posts"),
+      ("Légende", "texte d’accompagnement du carrousel", "notion", "Notion · base Posts"),
+      ("5 hashtags", "ciblés sur le sujet retenu", "notion", "Notion · base Posts"),
+      ("Planification", "3 créneaux proposés, vous choisissez : date, heure, rappel", "google-agenda", "Agenda · événement"),
+      ("Règles apprises", "3 règles datées, ajoutées après votre accord (chaque vendredi)", "doc", "Fichier learnings.md")]
+b = ""
+for i, (t, d, ic, w) in enumerate(LV):
+    b += f'<div class="lv" style="top:{272 + i * 124}px"><div class="n">{i + 1}</div><div class="t"><b>{t}</b><i>{d}</i></div><div class="w"><img src="{L[ic]}">{w}</div></div>'
+b += '<div class="how" style="top:1038px"><b>Comment les recevoir :</b> un pack par sujet = une ligne dans la base <b>Posts</b> de Notion (post, carrousel, légende, hashtags, date), avec le statut brouillon → validé → planifié → publié. L’événement apparaît dans votre Agenda.<br><b>Rien n’est publié sans vous :</b> vous copiez le pack et vous publiez vous-même sur LinkedIn.</div>'
+info_page("Ce que vous recevez", "les livrables et où les trouver", b, "info-livrables.html", "Système IA : les livrables")
+
+# ---- page finale : texte du post (description + hashtags)
+CAPTION = [
+ ("q", "« Fais-moi un post LinkedIn sur tel sujet. Agis comme un expert. Prends un ton expert mais vulgarisé. »"),
+ ("p", "Ça, c’est un prompt. Ce n’est pas un système."),
+ ("p", "Un vrai système IA de contenu, c’est :"),
+ ("a", "<b>Des données d’entrée</b> : une veille automatique, vos idées, vos propres contenus (blog, newsletter, URL)"),
+ ("a", "<b>Des outils connectés</b> : Gmail, Notion, Google Agenda, le web"),
+ ("a", "<b>9 agents spécialisés</b>, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code"),
+ ("a", "<b>Un processus avec des décisions</b> : vous choisissez le sujet, un relecteur contrôle, vous validez"),
+ ("a", "<b>Des livrables précis</b> : post, carrousel texte, légende, hashtags, date de publication, rangés dans Notion et Agenda"),
+ ("a", "<b>Une boucle</b> : chaque vendredi, vos métriques améliorent les règles"),
+ ("p", "L’objectif : du contenu automatisé par l’IA, de qualité, dans votre voix. Et rien n’est publié sans vous."),
+ ("p", "Le carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code."),
+ ("p", "Vous voulez le tuto détaillé ? Commentez « SYSTÈME IA »."),
+]
+HASH = ["#IA", "#ClaudeCode", "#AgentsIA", "#AutomatisationIA", "#LinkedIn"]
+cap = '<div class="cap">' + "".join(f'<p class="{k}">{t}</p>' if k != "a" else f'<p class="arrow">→ {t}</p>' for k, t in CAPTION) + '</div>'
+cap += '<div class="hashes" style="top:1224px">' + "".join(f"<span>{h}</span>" for h in HASH) + '</div>'
+info_page("Le texte du post", "description et hashtags", cap, "info-texte-post.html", "Système IA : texte du post et hashtags")
+plain = "\n\n".join(re.sub(r"<[^>]+>", "", t) if k != "a" else "→ " + re.sub(r"<[^>]+>", "", t) for k, t in CAPTION)
+(here / "texte-du-post.md").write_text("# Texte du post LinkedIn (à publier avec le carrousel)\n\n" + plain + "\n\n" + " ".join(HASH) + "\n", encoding="utf-8")
+print("info pages ok")
