@@ -360,3 +360,5 @@ deux skills et CLAUDE.md.
 - 2026-11-17 — Use case « Système IA / Consultant » (veille → posts LinkedIn, en boucle, un modèle par agent), 3 slides HTML/SVG 2160×2700 : schéma métro + prompt Claude Code en 2 parties détaillées + appel « SYSTÈME IA » (`CONTENT/2026-11-17_systeme-agentique-consultant/`). 0 crédit d'image.
 
 - 2026-11-17 — Système IA contenu LinkedIn refait en schéma de flux complet (entrées, 9 sous-agents, décisions, boucles de révision et d'apprentissage, pack livré) + prompt Claude Code en 3 parties, 4 slides HTML/SVG 2160×2700 (`CONTENT/2026-11-17_systeme-agentique-consultant/`). 0 crédit d'image.
+
+- 2026-11-18 — Système IA « Veille concurrentielle » (sites, newsletters, offres, réseaux sociaux), 9 pages HTML/SVG 2160×2700 : schéma de flux, entrées/outils, 8 agents, processus, livrables, prompt Claude Code en 3 parties, texte du post (`CONTENT/2026-11-17_systeme-agentique-veille-concurrents/`). 0 crédit d'image.
