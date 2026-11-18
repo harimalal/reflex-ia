@@ -12,3 +12,6 @@ Fabrication : HTML/SVG, 0 crédit d'image (`build-veille.py`, rendu `node render
 - Seulement des informations publiques ; s'inscrire aux newsletters avec une adresse dédiée est une action de l'utilisateur, jamais des agents. Vérifier les conditions d'utilisation des sites surveillés.
 - Détection de changement de page : le collecteur compare à la version enregistrée dans Notion (résumé), pas à un historique complet.
 - Aucun gain chiffré ; 8 agents et modèles = proposition de scénario.
+
+## Variante horizontale du schéma (18/11, demande de Hari)
+`schema-horizontal.html` (script `build-horizontal.py`, sortie `hires/schema-variante-horizontale.jpg`, PDF `carrousel-veille-concurrents-schema-horizontal.pdf`) : lecture de gauche à droite, **entrées** (sites, newsletters, réseaux) → **Claude Code** : 3 collecteurs → **mémoire partagée Notion** (Signaux, Concurrents) → 5 agents en chaîne (Analyste → Stratège → Rédacteur → Relecteur → Planificateur) qui lisent la mémoire (pointillés noirs) et sont alimentés par le **harnais** (rail violet) → **sorties** à droite (6 livrables) ; boucle de correction (orange) et boucle d'apprentissage en bas (violet). La version verticale reste la page 1 du PDF principal.
