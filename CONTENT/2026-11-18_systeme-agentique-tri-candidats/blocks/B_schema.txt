@@ -1,0 +1,49 @@
+role(296, 414, "Données", "d’entrée"); role(476, 944, "Système", "agent IA")
+# ---- 1. RÉCEPTION (largeur pleine : tous les CV)
+card(92, 328, 290, 58, "Candidatures reçues", "CV joints, label « candidatures »", BLUE, icons=("gmail",))
+card(414, 328, 300, 58, "Fiche de poste", "critères obligatoires et souhaités", BLUE, icons=("doc",))
+card(746, 328, 268, 58, "Vos règles", "lues par tous les agents", BLUE, icons=("doc",))
+path_arrow([(237, 386), (237, 506)], BLUE)
+path_arrow([(655, 386), (655, 506)], BLUE)
+# ---- 2. LECTURE ET FILTRE (l'entonnoir se rétrécit)
+card(132, 506, 250, 58, "Lecteur", "faits du CV, sans nom ni photo", TEAL, model="haiku")
+card(414, 506, 250, 58, "Filtre éliminatoire", "critères obligatoires", TEAL, model="haiku")
+diamond(740, 535, "Critères", "remplis ?", d=88)
+path_arrow([(382, 535), (414, 535)], TEAL); path_arrow([(664, 535), (696, 535)], NAVY)
+path_arrow([(740, 579), (740, 622), (342, 622), (342, 684)], NAVY); smalllab(750, 592, "oui", NAVY)
+# ---- 3. NOTATION
+card(192, 684, 260, 58, "Évaluateur", "note chaque critère, cite le CV", AMBERD, model="sonnet")
+card(484, 684, 252, 58, "Contrôleur de biais", "aucun critère interdit", AMBERD, model="sonnet")
+diamond(856, 713, "Note", "suffisante ?", d=84)
+path_arrow([(452, 713), (484, 713)], AMBERD); path_arrow([(736, 713), (814, 713)], NAVY)
+path_arrow([(856, 755), (856, 800), (347, 800), (347, 862)], NAVY); smalllab(866, 772, "oui", NAVY)
+# ---- 4. SHORTLIST ET MESSAGES
+card(252, 862, 190, 58, "Synthétiseur", "1 page par profil", PURPLE, model="sonnet")
+card(470, 862, 162, 58, "Votre choix", "qui inviter", PURPLE, icons=("user",))
+card(660, 862, 168, 58, "Rédacteur", "invitations et refus", PURPLE, model="haiku")
+path_arrow([(442, 891), (470, 891)], PURPLE); path_arrow([(632, 891), (660, 891)], PURPLE)
+# ---- les écartés : refus en brouillon, jamais sans vous
+path_arrow([(784, 535), (960, 535), (960, 891), (828, 891)], ORANGE, "7 7", 4)
+path_arrow([(898, 713), (960, 713)], ORANGE, "7 7", 4, head=False)
+smalllab(800, 513, "non : écarté", ORANGE); smalllab(906, 692, "non", ORANGE)
+html.append(f'<div class="loopl" style="left:968px;top:790px;color:{ORANGE};background:transparent;font-size:12.5px;line-height:1.15;white-space:normal;width:70px">refus<br>en<br>brouillon</div>')
+# ---- 5. SORTIES
+PT, PB = 1010, 1128
+html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
+html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
+html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">5</div>')
+role(PT, PB, "Livrables", "en sortie")
+path_arrow([(743, 920), (743, PT + 30)], GREEN, w=5); smalllab(755, 972, "livre le pack", GREEN)
+pk = [("Tableau candidats", "note par critère, motif", "notion", "Notion · Candidats"), ("Shortlist", "1 page par profil retenu", "notion", "Notion · Shortlist"), ("Invitations", "vous envoyez", "gmail", "Gmail · brouillons"), ("Entretiens", "3 créneaux proposés", "google-agenda", "Agenda"), ("Refus en brouillon", "vous vérifiez avant envoi", "gmail", "Gmail · brouillons")]
+for i, (t, s_, n, w_) in enumerate(pk):
+    html.append(f'<div class="pc" style="left:{66 + i * 189}px;top:{PT + 30}px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+# ---- BOUCLE mensuelle
+DY = 1170
+card(800, DY, 220, 52, "Vous suivez", "entretiens, embauches", NAVY, icons=("user",))
+card(545, DY, 230, 52, "Retours", "ce qui a marché", NAVY, icons=("notion",))
+card(290, DY, 230, 52, "Analyste", "grille et critères", PURPLE, model="opus")
+card(60, DY, 208, 52, "Règles", "grille, critères", PURPLE, icons=("claude",))
+path_arrow([(908, PB), (908, DY)], NAVY)
+for a, b in [(800, 775), (545, 520), (290, 268)]: path_arrow([(a, DY + 26), (b, DY + 26)], PURPLE)
+smalllab(70, DY - 20, "boucle mensuelle : les retours d’entretien affinent la grille", PURPLE)
+legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> écarté : refus en brouillon, vous validez <span class="sep"></span><span style="color:{PURPLE}">· · ▶</span> boucle mensuelle <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'

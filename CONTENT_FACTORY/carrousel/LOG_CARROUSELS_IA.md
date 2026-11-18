@@ -67,3 +67,5 @@ Hari valide le modèle du cas « Réunions » (schéma HTML/SVG, fond clair, sec
 - 18/11 — Format « Système IA » passé à **4 slides** (schéma, détail en encarts, prompt unique, CTA premium en dernière slide) ; PDF = slides uniquement, texte du post en fichier séparé. Cas Réunions refait (`CONTENT/2026-11-18_systeme-agentique-reunions/`).
 
 - 18/11 — Système IA « Réclamations clients » (routage en 3 couloirs selon la gravité, 7 agents), 4 slides + page du texte du post en image (PDF 5 pages), HTML/SVG, 0 crédit d'image (`CONTENT/2026-11-18_systeme-agentique-reclamations/`).
+
+- 18/11 — Système IA « Tri des candidats » (entonnoir qui se rétrécit, écartés en refus brouillon à valider, 7 agents), 4 slides + texte du post en image (PDF 5 pages), 0 crédit d'image (`CONTENT/2026-11-18_systeme-agentique-tri-candidats/`).

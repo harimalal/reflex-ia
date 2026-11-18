@@ -1,0 +1,17 @@
+CAPTION = [
+ ("q", "« Trie ces CV et garde les meilleurs. »"),
+ ("p", "Ça, c’est un prompt. Il lit en diagonale, note au hasard, oublie le 140e CV, et peut écarter un bon profil sur un critère qui n’aurait jamais dû compter. Ce n’est pas un système de recrutement."),
+ ("p", "Un mauvais tri ne se voit pas. On ne saura jamais qui on a écarté à tort."),
+ ("p", "Un vrai système est un entonnoir, avec un humain à la sortie :"),
+ ("a", "<b>Des entrées claires</b> : les CV reçus par e-mail, la fiche de poste avec ses critères obligatoires et souhaités, votre grille, vos modèles de messages"),
+ ("a", "<b>Des outils connectés</b> : Gmail, Notion, Google Agenda"),
+ ("a", "<b>7 agents spécialisés</b>, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code"),
+ ("a", "<b>Un processus avec des décisions</b> : lecture sans nom ni photo, filtre sur les critères obligatoires, notation critère par critère avec la phrase du CV qui la justifie, puis un contrôleur qui vérifie qu’aucun critère interdit n’a pesé"),
+ ("a", "<b>Un humain à la sortie</b> : aucun candidat n’est écarté et aucun message ne part sans votre validation"),
+ ("a", "<b>Des livrables précis</b> : tableau des candidats, shortlist d’une page par profil, invitations avec créneaux, refus courtois, tous en brouillon"),
+ ("a", "<b>Une boucle</b> : chaque mois, les retours d’entretien affinent la grille"),
+ ("p", "L’objectif : ne plus passer deux jours sur une pile de CV, sans écarter personne à votre place. Les données de candidats relèvent du RGPD : information des candidats et durée de conservation restent à cadrer par vous."),
+ ("p", "Le carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code."),
+ ("p", "Vous voulez le système IA complet ? Commentez « SYSTÈME IA »."),
+]
+HASH = ["#Recrutement", "#RH", "#ClaudeCode", "#AgentsIA", "#IA"]

@@ -453,15 +453,15 @@
   "icp": "RH de PME",
   "douleur": "200 CV pour 1 poste, 2 jours de lecture",
   "niveau": 3,
-  "agents": 4,
-  "structure": "Entonnoir avec notation",
-  "outils": "Gmail, Drive, Notion",
-  "creation": "À faire",
+  "agents": 7,
+  "structure": "Entonnoir qui se rétrécit + couloir des écartés",
+  "outils": "Gmail, Notion, Google Agenda",
+  "creation": "Créé",
   "publie": false,
-  "pdf": "",
-  "note": "",
-  "texte": "200 CV, 1 poste, 2 jours de lecture.\n\nUn agent lit les CV, un second note sur vos critères, un troisième prépare la shortlist et les mails de refus.\n\nCommentez « SYSTÈME IA » pour recevoir le système complet.",
-  "hashtags": "#Recrutement #RH #SystèmeIA #ClaudeCode #AgentsIA #IA"
+  "pdf": "https://github.com/harimalal/reflex-ia/blob/claude/post-systeme-agentique/CONTENT/2026-11-18_systeme-agentique-tri-candidats/carrousel-tri-candidats.pdf",
+  "note": "PDF 5 pages : texte du post en image (dernière page)",
+  "texte": "« Trie ces CV et garde les meilleurs. »\n\nÇa, c’est un prompt. Il lit en diagonale, note au hasard, oublie le 140e CV, et peut écarter un bon profil sur un critère qui n’aurait jamais dû compter. Ce n’est pas un système de recrutement.\n\nUn mauvais tri ne se voit pas. On ne saura jamais qui on a écarté à tort.\n\nUn vrai système est un entonnoir, avec un humain à la sortie :\n\n→ Des entrées claires : les CV reçus par e-mail, la fiche de poste avec ses critères obligatoires et souhaités, votre grille, vos modèles de messages\n\n→ Des outils connectés : Gmail, Notion, Google Agenda\n\n→ 7 agents spécialisés, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code\n\n→ Un processus avec des décisions : lecture sans nom ni photo, filtre sur les critères obligatoires, notation critère par critère avec la phrase du CV qui la justifie, puis un contrôleur qui vérifie qu’aucun critère interdit n’a pesé\n\n→ Un humain à la sortie : aucun candidat n’est écarté et aucun message ne part sans votre validation\n\n→ Des livrables précis : tableau des candidats, shortlist d’une page par profil, invitations avec créneaux, refus courtois, tous en brouillon\n\n→ Une boucle : chaque mois, les retours d’entretien affinent la grille\n\nL’objectif : ne plus passer deux jours sur une pile de CV, sans écarter personne à votre place. Les données de candidats relèvent du RGPD : information des candidats et durée de conservation restent à cadrer par vous.\n\nLe carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code.\n\nVous voulez le système IA complet ? Commentez « SYSTÈME IA ».",
+  "hashtags": "#Recrutement #RH #ClaudeCode #AgentsIA #IA"
  },
  {
   "ordre": 30,
