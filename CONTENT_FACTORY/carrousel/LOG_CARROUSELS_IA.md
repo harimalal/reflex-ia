@@ -63,3 +63,5 @@ Use case freelance, **version « skill d'origine » (3D partout)** demandée par
 
 ### Décision de style — 18/11 : modèle « Système IA » validé
 Hari valide le modèle du cas « Réunions » (schéma HTML/SVG, fond clair, sections de couleurs distinctes sans contour, titres centrés, traits fins, sous-titre au feutre droit avec surligneur fin). Enregistré dans `CONTENT_FACTORY/SKILL_CAROUSEL_SYSTEME_IA.md` avec le gabarit `CONTENT_FACTORY/systeme-ia/`. Valable pour les posts « Système IA » et pour les carrousels de cas d'usage « agents » (pas pour la comparaison d'outils, qui reste sur le skill V3 d'origine).
+
+- 18/11 — Format « Système IA » passé à **4 slides** (schéma, détail en encarts, prompt unique, CTA premium en dernière slide) ; PDF = slides uniquement, texte du post en fichier séparé. Cas Réunions refait (`CONTENT/2026-11-18_systeme-agentique-reunions/`).

@@ -8,17 +8,15 @@
 - **Pas pour la comparaison d'outils** (ex. « Claude Code vs Hermes Agent ») : ce type reste sur le skill d'origine `SKILL_CAROUSEL_FACTORY_V3.md` (images IA 3D, inchangé).
 - Les skills `SKILL_CAROUSEL_FACTORY_V3.md` (3D partout) et `SKILL_CAROUSEL_FACTORY_V3_PLAT.md` (plat / hybride, images IA) restent pour les carrousels illustrés par IA.
 
-## Format : 9 pages 4:5 (2160×2700), HTML/SVG, 0 crédit d'image
-| # | Page | Contenu |
+## Format : 4 slides 4:5 (2160×2700), HTML/SVG, 0 crédit d'image — format retenu le 18/11/2026
+| # | Slide | Contenu |
 |---|---|---|
-| 1 | Schéma | puce « SYSTÈME IA » (sticker, haut gauche), badge REFLEX•IA centré, titre du cas en badge blanc (texte bleu nuit), sous-titre manuscrit au feutre, pastille ✔ (résultat) et ✘ (douleur), schéma, légende, badges ICP « POUR … » |
-| 2 | Entrées et outils | données d'entrée (5 max) + outils connectés (6 cartes) + mention des outils gratuits |
-| 3 | Les agents | une ligne par agent : nom, modèle (haiku / sonnet / opus), rôle, outils |
-| 4 | Le processus | 7 étapes numérotées, étiquetées AUTO / VOUS / DÉCISION / BOUCLE |
-| 5 | Les livrables | liste numérotée des livrables + où les trouver + « comment les recevoir » |
-| 6-8 | Prompt à copier-coller | 3 parties dans une fenêtre type terminal Claude Code, bouton « Copier n/3 » ; sticker « Commentez SYSTÈME IA » scotché sur la dernière |
-| 9 | Texte du post | description + 5 hashtags (page à copier, pas une slide) |
-PDF : `carrousel-….pdf` (9 pages) et `…-sans-texte-du-post.pdf` (8 pages à publier comme document LinkedIn).
+| 1 | Schéma | puce « SYSTÈME IA » (sticker, haut gauche), badge REFLEX•IA centré, titre du cas en badge blanc, sous-titre au feutre, pastilles ✔/✘, schéma, légende, badges ICP |
+| 2 | Le détail de chaque section | **une seule slide, 4 encarts empilés** (un par groupe, couleur du groupe à 13 %, titre sur le bord haut) : données d'entrée et outils · agents (nom + modèle + rôle) · processus (étapes numérotées + AUTO/VOUS/DÉCISION/BOUCLE) · livrables et où les trouver. Même niveau de détail que les anciennes pages, textes en 14,5 à 17 px (espace 1080×1350), une phrase courte par ligne, 2 colonnes |
+| 3 | Un seul prompt | **tout le prompt Claude Code sur une seule slide**, version compacte mais complète (outils, bases Notion, harnais, sous-agents, orchestration, test), fenêtre type terminal, texte auto-ajusté (22 px) |
+| 4 | CTA premium (dernière) | fond bleu nuit, « Recevez le système IA complet, en un commentaire », maquette de champ de commentaire avec le **mot-clé**, flèche, « Je vous envoie, en message » + 3 coches, pastille jaune `reflex-ia.com`. **Pas de sticker scotché** |
+**PDF = uniquement ces 4 slides** (ce que LinkedIn charge automatiquement comme document). Le **texte du post** (description + 5 hashtags) est un fichier séparé à coller dans le post (`texte-du-post.md`) : un PDF ne peut pas le charger. Le prompt **détaillé en 3 parties** (`prompt-claude-code.md`) sert de livrable envoyé à ceux qui commentent le mot-clé. Mot-clé : `CTA_KW` (défaut « SYSTÈME IA » ; pour un outil d'auto-réponse, préférer un mot unique sans accent).
+Anciens formats (9 pages avec pages de détail et prompt en 3 slides) rangés dans `ancienne-version-*/` des dossiers de cas.
 
 ## Style validé (schéma, page 1)
 1. **Fond de slide clair** (`SCHEMA_BG=light`, quasi blanc bleuté) ; variantes `sky` (dégradé bleu pâle) et `white`.
@@ -30,7 +28,7 @@ PDF : `carrousel-….pdf` (9 pages) et `…-sans-texte-du-post.pdf` (8 pages à 
 7. **Textes légers** : titres de cartes en gras moyen (600), sous-textes gris clair, pastilles de modèle petites.
 8. **Sous-titre manuscrit au feutre** : police Kalam gras (`MFONT=kalam`, licence OFL, fichier `fonts/`), **ligne droite**, surligneur jaune **fin** (13 px) derrière. Alternatives écartées : Permanent Marker (tout en capitales, trop lourd), Gochi Hand.
 9. **Pas de robots ni de mascottes** pour représenter l'IA ; logos réels (Gmail, Notion, Google Agenda, Claude) ; icônes SVG simples dessinées à la main (globe, lien, personne, document).
-10. Pages 2 à 5 : mêmes principes (bords fins de 4 px, sans ombre, textes en gras moyen, sous-titre au feutre) ; **fond différent à chaque page**, tiré des couleurs Reflex IA (pêche, menthe, ciel, rose, lavande, sable) ; page du dernier prompt en **bleu nuit**. *Harmonisation des pages 2 à 5 faite le 18/11 sur le cas Réunions, à confirmer par Hari.*
+10. Slides 2 à 4 : même esprit (cartes blanches sans contour sur fond teinté, textes en gras moyen, sous-titre au feutre) ; fonds : schéma et détail **clair**, prompt **lavande**, CTA **bleu nuit** (couleurs Reflex IA). *Mise en page des slides 2 à 4 faite le 18/11 sur le cas Réunions, à confirmer par Hari.*
 
 ## Logique du schéma : à adapter au sujet (ne pas copier le cas précédent)
 - **Contenu LinkedIn / veille** : flux vertical entrées → pipeline (base Notion) → agents → pack livré + boucle hebdo (cas dans `CONTENT/2026-11-17_systeme-agentique-consultant/` et `…-veille-concurrents/`, dont une **variante horizontale** avec mémoire partagée au centre : `build-horizontal.py`).
@@ -51,15 +49,15 @@ PDF : `carrousel-….pdf` (9 pages) et `…-sans-texte-du-post.pdf` (8 pages à 
 ## Fabrication
 ```
 cd CONTENT_FACTORY/systeme-ia        # ou copier le dossier dans CONTENT/<date>_systeme-agentique-<cas>/
-python3 gabarit-systeme-ia.py          # génère schema-v3.html, info-*.html, prompt-v3-*.html, prompt-claude-code.md, texte-du-post.md
+python3 gabarit-systeme-ia.py          # génère schema-v3.html, info-detail.html, prompt-unique.html, cta.html, prompt-claude-code.md (3 parties), prompt-compact.md, texte-du-post.md (les anciennes pages info-*.html et prompt-v3-*.html sont générées mais ne sont plus publiées)
 NODE_PATH=$(npm root -g) node render.cjs "$PWD/schema-v3.html" schema.png   # rendu Playwright 2160×2700 (à répéter pour chaque page)
 ```
 Variables : `SCHEMA_BG=light|sky|white|peach|mint|rose|lav|sand|night` · `OUTLINE=0|1` · `CARDLINE=0|1` · `MARKER=1|0` · `MFONT=kalam|gochi|pm` · `MSIZE=52`.
-**Pour un nouveau cas** : copier le gabarit, puis remplacer uniquement les zones propres au sujet : `ICPS`, titre et pastilles ✔/✘, **le bloc du schéma** (entre `CTR = …` et `legend_html`), `PART1-3` (prompt), `inp` / `tools2` (page 2), `AG` (agents), `ST` (processus), `LV` (livrables), `CAPTION` et `HASH`. Les logos sont lus dans `logos/` (ajouter les PNG nécessaires, 256 px de préférence).
-Assemblage : JPEG q95 (`hires/`), PNG 1080×1350 (`instagram/`), PDF 9 pages et PDF 8 pages (Pillow, 200 dpi). Ne jamais supprimer l'ancienne version : la ranger dans `ancienne-version-<n>/`.
+**Pour un nouveau cas** : copier le gabarit, puis remplacer uniquement les zones propres au sujet : `ICPS`, titre et pastilles ✔/✘, **le bloc du schéma** (entre `CTR = …` et `legend_html`), `PART1-3` (prompt détaillé), `PROMPT_ALL` (prompt compact de la slide 3), les encarts `e1` à `e4` (slide de détail), le texte du CTA, `CAPTION` et `HASH`. Les logos sont lus dans `logos/` (ajouter les PNG nécessaires, 256 px de préférence).
+Assemblage : JPEG q95 (`hires/`), PNG 1080×1350 (`instagram/`), PDF de 4 pages (Pillow, 200 dpi) : schema-v3, info-detail, prompt-unique, cta. Ne jamais supprimer l'ancienne version : la ranger dans `ancienne-version-<n>/`.
 
 ## Contrôle visuel avant livraison (regarder chaque page, pas seulement la planche)
-Texte qui déborde d'une carte ou d'un badge · flèches qui traversent un titre de section · titres de section non centrés · deux sections de même couleur · logo masqué · accents et apostrophes · page de texte du post qui déborde · hashtags sur une seule ligne · carte « Règles » ou « Vous regardez » coupée.
+Slide de détail : aucun texte coupé dans les encarts (une ligne par description), sous-titre qui ne touche pas le premier encart · slide prompt : texte entier visible dans le terminal · slide CTA : mot-clé lisible, blocs bien répartis · texte qui déborde d'une carte ou d'un badge · flèches qui traversent un titre de section · titres de section non centrés · deux sections de même couleur · logo masqué · accents et apostrophes · page de texte du post qui déborde · hashtags sur une seule ligne · carte « Règles » ou « Vous regardez » coupée.
 
 ## Livraison et cockpit
 Dossier dans `CONTENT/`, README (logique, pages, points à vérifier), ligne dans `AUTOMATION/production_log.md`, livrable dans le cockpit (`deliverables`), commit sur la branche du carrousel. Envoyer à Hari : planche des 9 pages, schéma en grand, PDF complet et PDF 8 pages. Signaler : prompt non testé, connecteurs à vérifier, hypothèses, ce qui n'est pas fait.

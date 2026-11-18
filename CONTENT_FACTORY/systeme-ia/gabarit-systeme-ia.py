@@ -323,3 +323,112 @@ info_page("Le texte du post", "description et hashtags", cap, "info-texte-post.h
 plain = "\n\n".join(re.sub(r"<[^>]+>", "", t) if k != "a" else "→ " + re.sub(r"<[^>]+>", "", t) for k, t in CAPTION)
 (here / "texte-du-post.md").write_text("# Texte du post LinkedIn : réunions (à publier avec le carrousel)\n\n" + plain + "\n\n" + " ".join(HASH) + "\n", encoding="utf-8")
 print("info pages ok")
+
+
+# ============================================================ NOUVEAU FORMAT (18/11) : 4 slides = schéma, détail en encarts, prompt unique, CTA premium
+CTA_KW = os.environ.get("CTA_KW", "SYSTÈME IA")
+NEW_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.en{position:absolute;left:50px;width:980px;border-radius:26px;padding:28px 16px 14px}
+.et{position:absolute;top:-16px;left:50%;transform:translateX(-50%);height:32px;padding:0 18px;border-radius:16px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;white-space:nowrap}
+.cols{display:flex;gap:12px;height:100%}.c{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0}
+.it{background:#fff;border-radius:14px;padding:4px 12px;display:flex;align-items:center;gap:10px;flex:1;min-height:0;min-width:0}
+.it img{position:static;width:26px;height:26px;flex:none}
+.it .t{flex:1;min-width:0}.it b{display:block;font-size:17px;font-weight:600;line-height:1.15;white-space:nowrap}
+.it i{display:block;font-style:normal;font-size:14.5px;color:#6B7295;line-height:1.2;margin-top:1px;white-space:nowrap}
+.it.s .t{display:flex;align-items:baseline;gap:8px}.it.s b{font-size:16px;display:inline}.it.s i{display:inline;font-size:14px;margin:0}
+.md{font-style:normal;font-size:11px;font-weight:700;color:#fff;padding:1px 7px;border-radius:8px;margin-left:7px;vertical-align:2px}
+.no{width:28px;height:28px;border-radius:50%;color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.tg3{flex:none;font-size:11px;font-weight:800;color:#fff;padding:3px 9px;border-radius:9px;letter-spacing:.4px}
+.it.note{background:transparent;justify-content:center;text-align:center;font-weight:600;font-size:15px;color:#3B4270}
+"""
+def lg(n): return f'<img src="{L[n]}">'
+def it(lead, name, desc, cls="", chip=""): return f'<div class="it {cls}">{lead}<div class="t"><b>{name}</b><i>{desc}</i></div>{chip}</div>'
+def en(y, h, col, title, L_, R_):
+    return f'<div class="en" style="top:{y}px;height:{h}px;background:color-mix(in srgb,{col} 13%,#fff)"><span class="et" style="background:{col}">{title}</span><div class="cols"><div class="c">{"".join(L_)}</div><div class="c">{"".join(R_)}</div></div></div>'
+def mdl(m, c): return f'<em class="md" style="background:{c}">{m}</em>'
+def tag(t, c): return f'<span class="tg3" style="background:{c}">{t}</span>'
+def num(n, c): return f'<span class="no" style="background:{c}">{n}</span>'
+DEC = "#D98200"
+EH, EG, EY0 = 250, 22, 252
+EY = [EY0 + k * (EH + EG) for k in range(4)]
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("google-agenda"), "Invitation Agenda", "date, participants, ordre du jour"), it(lg("doc"), "Transcript ou notes", "collés ou déposés par vous (.txt, .vtt)"),
+    it(lg("notion"), "Actions ouvertes", "statuts à jour dans la base Actions"), it(lg("doc"), "Votre contexte", "types de réunions, rôles, règles de relance")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("gmail"), "Gmail", "brouillons, jamais d’envoi", "s"), it(lg("notion"), "Notion", "bases Réunions et Actions", "s"),
+    it(lg("google-agenda"), "Google Agenda", "lecture et rappels", "s"), it(lg("link"), "Outil de visio", "produit le transcript (non connecté)", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 8 AGENTS",
+   [it("", f"Préparateur{mdl('haiku', TEAL)}", "ordre du jour + points en suspens"), it("", f"Synthétiseur{mdl('sonnet', TEAL)}", "décisions et points ouverts"),
+    it("", f"Extracteur{mdl('sonnet', TEAL)}", "actions : quoi, qui, pour quand"), it("", f"Rédacteur{mdl('sonnet', TEAL)}", "compte rendu + e-mail (brouillon)")],
+   [it("", f"Vérificateur{mdl('sonnet', TEAL)}", "relit le transcript, rien d’inventé"), it("", f"Planificateur{mdl('haiku', TEAL)}", "rappels d’échéance dans Agenda"),
+    it("", f"Relanceur{mdl('haiku', TEAL)}", "relances des retards (2 max), brouillons"), it("", f"Analyste{mdl('opus', TEAL)}", "3 règles de réunion par mois")])
+e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, PURPLE), "Préparer", "ordre du jour + actions ouvertes", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Mener la réunion", "vous menez, puis déposez le transcript", "", tag("VOUS", NAVY)),
+    it(num(3, PURPLE), "Synthétiser et rédiger", "décisions, actions, compte rendu, e-mail", "", tag("AUTO", TEAL)), it(num(4, PURPLE), "Vérifier", "rien d’inventé ; sinon retour, 2 tours max", "", tag("DÉCISION", DEC))],
+   [it(num(5, PURPLE), "Valider et envoyer", "vous validez, puis envoyez vous-même", "", tag("DÉCISION", DEC)), it(num(6, PURPLE), "Suivre les échéances", "fait : clôture ; retard : relance (2 max)", "", tag("DÉCISION", DEC)),
+    it(num(7, PURPLE), "Apprendre, chaque mois", "3 règles proposées, ajoutées après accord", "", tag("BOUCLE", PURPLE)), '<div class="it note">3 décisions · 1 boucle mensuelle</div>'])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("notion"), "Ordre du jour", "avant la réunion · Notion, base Réunions"), it(lg("notion"), "Compte rendu", "1 page, décisions · Notion, base Réunions"),
+    it(lg("gmail"), "E-mail de suivi", "à relire et envoyer · brouillon Gmail"), it(lg("notion"), "Actions suivies", "qui, quand, statut · Notion, base Actions")],
+   [it(lg("google-agenda"), "Rappels d’échéance", "veille de chaque échéance · Agenda"), it(lg("gmail"), "Relances", "retards, 2 max · brouillons Gmail"),
+    it(lg("doc"), "Règles de réunion", "3 par mois, après accord · learnings.md"), '<div class="it note">Rien n’est envoyé sans vous : vous relisez et envoyez.</div>'])
+detail = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : le détail de chaque section</title><style>{BASE_CSS}{bgcss("light")}{MCSS}{NEW_CSS}</style>
+{BG}<h1><span class="hl">Le détail</span><br><span class="st">de chaque section</span></h1>{e1}{e2}{e3}{e4}</html>'''
+(here / "info-detail.html").write_text(detail, encoding="utf-8")
+
+# ---- prompt unique (version compacte mais complète)
+PROMPT_ALL = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de réunions : de la discussion aux actions suivies. Va étape par étape, demande ma validation avant d’enregistrer quoi que ce soit et n’envoie aucun mail.</p>
+<p>{sec("1 · OUTILS", C1)}<br>Avec /mcp, vérifie Gmail, Google Agenda et Notion. Notion manquant : <code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code> puis /mcp. Gmail absent : dis-le-moi. Le transcript : je le colle ou je dépose un .txt ou .vtt. Teste chaque connexion.</p>
+<p>{sec("2 · NOTION", C2)}<br>Crée 2 bases : Réunions (titre, date, participants, ordre du jour, compte rendu, statut) et Actions (action, réunion, responsable, échéance, statut, relances, à confirmer).</p>
+<p>{sec("3 · HARNAIS", C3)}<br>Pose-moi 6 questions (types de réunions, rôles, longueur du compte rendu, nombre max d’actions, ton, règles de relance), puis écris CLAUDE.md (une action = un responsable + une échéance, rien d’inventé, jamais d’envoi) et un learnings.md vide. Montre-les-moi avant.</p>
+<p>{sec("4 · 8 SOUS-AGENTS", C4)} dans .claude/agents/ (name, description, tools, model)<br>preparateur (haiku) : ordre du jour · synthetiseur (sonnet) : décisions · extracteur (sonnet) : actions · redacteur (sonnet) : compte rendu + brouillon Gmail · verificateur (sonnet) : relit le transcript, lecture seule · planificateur (haiku) : rappels Agenda · relanceur (haiku) : relances en brouillon, 2 max · analyste (opus) : 3 règles par mois. Tous lisent CLAUDE.md et learnings.md.</p>
+<p>{sec("5 · ORCHESTRATION", C5)}<br>Avant : preparateur. Après : synthetiseur, extracteur, redacteur, puis verificateur (non conforme : retour, 2 tours max), je valide et j’envoie moi-même, planificateur. À chaque échéance : relanceur. Chaque mois : analyste, règles ajoutées à learnings.md après mon accord.</p>
+<p>{sec("6 · TEST", C3)}<br>Fais un tour à blanc avec un faux transcript, montre chaque livrable et attends mon feu vert. Termine par la liste de ce qui reste à régler.</p>'''
+PROMPT_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.term{position:absolute;left:50px;top:232px;width:980px;height:1086px;background:#0B1433;border-radius:30px;box-shadow:0 18px 44px rgba(11,20,51,.25);padding:0 34px}
+.bar{height:58px;display:flex;align-items:center;gap:9px;color:#fff}.bar .d{width:13px;height:13px;border-radius:50%}.bar img{position:static;width:26px;height:26px;margin-left:12px}.bar b{font-size:18px;font-weight:800}.bar .cp{margin-left:auto;font-size:15px;font-weight:700;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:12px}
+.code{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;color:#EEF0FB;font-size:22px;line-height:1.4;font-weight:500}.code p{margin-bottom:12px}.code b{font-weight:800}.code em{font-style:normal;color:#8A92B8;margin-right:6px}.code code{font-family:inherit;background:rgba(255,255,255,.12);border-radius:6px;padding:1px 6px;color:#fff}
+"""
+prompt1 = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : le prompt à coller dans Claude Code</title><style>{BASE_CSS}{bgcss("lav")}{MCSS}{PROMPT_CSS}</style>
+{BG}<h1><span class="hl">Un seul prompt</span><br><span class="st">à coller dans Claude Code</span></h1>
+<div class="term"><div class="bar"><i class="d" style="background:#FF5F57"></i><i class="d" style="background:#FEBC2E"></i><i class="d" style="background:#28C840"></i><img src="{L["claude"]}"><b>Claude Code</b><span class="cp">Copier</span></div><div class="code">{PROMPT_ALL}</div></div>
+<script>const c=document.querySelector('.code'),t=document.querySelector('.term');let f=24;while(c.getBoundingClientRect().bottom>t.getBoundingClientRect().bottom-30&&f>13){{f-=.5;c.style.fontSize=f+'px'}}document.title+=' f='+f</script></html>'''
+(here / "prompt-unique.html").write_text(prompt1, encoding="utf-8")
+(here / "prompt-compact.md").write_text("# Prompt compact (affiché sur la slide)\n\n```\n" + txt(prompt1) + "\n```\n\nVersion détaillée en 3 parties : prompt-claude-code.md\n", encoding="utf-8")
+
+# ---- slide finale : CTA premium
+CTA_CSS = """
+h1{top:172px;font-size:62px;line-height:1.12;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+h1 .st{font-size:40px !important;color:#fff !important;margin-top:2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.stp{position:absolute;left:90px;display:flex;align-items:center;gap:16px;color:#fff;font-size:36px;font-weight:800;letter-spacing:-.5px}
+.stp span{width:50px;height:50px;border-radius:50%;background:#FFD93B;color:#0B1433;font-size:26px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.cbox{position:absolute;left:90px;width:900px;top:480px;height:170px;background:#fff;border-radius:36px;box-shadow:0 20px 50px rgba(0,0,0,.35);display:flex;align-items:center;gap:22px;padding:0 26px}
+.cbox .av{width:78px;height:78px;border-radius:50%;flex:none}.cbox .av img{position:static;width:78px;height:78px}
+.cbox .inp{flex:1;height:108px;border-radius:48px;background:#EEF1FA;display:flex;align-items:center;padding:0 34px;gap:8px}
+.cbox .kw{font-size:56px;font-weight:900;color:#1E1B5E;letter-spacing:.5px;white-space:nowrap}.cbox .cur{width:5px;height:60px;background:#2F6FED;border-radius:3px}
+.cbox .snd{height:70px;padding:0 28px;border-radius:35px;background:#2F6FED;color:#fff;font-size:26px;font-weight:800;display:flex;align-items:center}
+.arr{position:absolute;left:0;width:1080px;top:676px;display:flex;justify-content:center}
+.list{position:absolute;left:90px;width:900px;top:872px;border-radius:36px;background:rgba(255,255,255,.1);padding:34px 44px;display:flex;flex-direction:column;gap:30px}
+.list div{display:flex;align-items:center;gap:20px;color:#fff;font-size:35px;font-weight:600;line-height:1.15}
+.list svg{flex:none}
+.site{position:absolute;left:0;width:1080px;top:1214px;text-align:center}
+.site span{display:inline-block;background:#FFD93B;color:#0B1433;font-size:34px;font-weight:900;padding:18px 44px;border-radius:44px;letter-spacing:-.3px}
+"""
+CK = '<svg width="46" height="46" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="#18C27A"/><path d="M8 14.5l4 4 8-9" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+ARROW = '<svg width="70" height="86" viewBox="0 0 70 86"><path d="M35 4v60M12 44l23 26 23-26" stroke="#FFD93B" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+cta = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : recevez le système IA complet</title><style>{BASE_CSS}{bgcss("night")}{MCSS}{CTA_CSS}</style>
+{BG}<h1><span class="hl">Recevez le système IA</span><br><span class="st">complet, en un commentaire</span></h1>
+<div class="stp" style="top:392px"><span>1</span>Commentez ce mot-clé sous le post</div>
+<div class="cbox"><div class="av"><img src="{L["user"]}"></div><div class="inp"><span class="kw">{CTA_KW}</span><i class="cur"></i></div><div class="snd">Publier</div></div>
+<div class="arr">{ARROW}</div>
+<div class="stp" style="top:790px"><span>2</span>Je vous envoie, en message</div>
+<div class="list"><div>{CK}Le prompt complet, version détaillée</div><div>{CK}Le tuto pas à pas</div><div>{CK}Le schéma en haute définition</div></div>
+<div class="site"><span>Découvrir Reflex IA · reflex-ia.com</span></div></html>'''
+(here / "cta.html").write_text(cta, encoding="utf-8")
+print("nouveau format ok")
