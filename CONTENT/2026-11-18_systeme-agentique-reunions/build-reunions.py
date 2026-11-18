@@ -56,70 +56,73 @@ def smalllab(x, y, text, col=NAVY): html.append(f'<div class="sl" style="left:{x
 
 CTR = (210, 540, 870)
 RED = "#E5384D"; TEAL = "#0E9AA7"
+import os
+OUTL = os.environ.get("OUTLINE", "1") == "1"
+PCT = 13 if OUTL else 18
+d2, d3, d4, dS, dL = 14, 28, 42, 56, 62          # espaces ajoutés entre les sections
 def band(y0, y1, col, num, name):
-    html_bg.append(f'<div class="band" style="left:76px;top:{y0}px;width:954px;height:{y1 - y0}px;border-color:{col};background:color-mix(in srgb,{col} 13%,#fff)"></div>')
-    html.append(f'<div class="ctab" style="left:96px;top:{y0 - 17}px;background:{col}">{num} · {name}</div>')
-# rail du harnais (lu par tous les agents)
-html_bg.append(f'<div class="strip" style="left:44px;top:296px;height:894px"><span>HARNAIS · rôles · règles de réunion · garde-fous : lu par tous les agents</span></div>')
-band(296, 406, BLUE, 1, "AVANT"); band(438, 510, NAVY, 2, "PENDANT"); band(540, 842, GREEN, 3, "APRÈS"); band(872, 990, TEAL, 4, "SUIVI")
+    bd = f"border-color:{col};" if OUTL else "border:0;"
+    html_bg.append(f'<div class="band" style="left:50px;top:{y0}px;width:980px;height:{y1 - y0}px;{bd}background:color-mix(in srgb,{col} {PCT}%,#fff)"></div>')
+    html.append(f'<div class="tabrow" style="top:{y0 - 17}px"><span class="ct2" style="background:{col}">{num} · {name}</span></div>')
+band(296, 406, BLUE, 1, "AVANT"); band(438 + d2, 510 + d2, NAVY, 2, "PENDANT"); band(540 + d3, 842 + d3, GREEN, 3, "APRÈS"); band(872 + d4, 990 + d4, TEAL, 4, "SUIVI")
 # ---- 1. AVANT
 card(92, 320, 250, 66, "Invitation Agenda", "date, participants, ordre du jour", BLUE, icons=("google-agenda",))
 card(382, 320, 330, 66, "Préparateur", "ordre du jour + points en suspens", BLUE, model="haiku")
 card(752, 320, 262, 66, "Actions ouvertes", "base Actions, y compris les reports", BLUE, icons=("notion",))
 path_arrow([(342, 353), (382, 353)], BLUE); path_arrow([(752, 353), (712, 353)], BLUE)
 # ---- 2. PENDANT
-card(92, 458, 300, 44, "Vous menez la réunion", "avec l’ordre du jour", NAVY, icons=("user",), cls="one")
-card(430, 458, 340, 44, "Transcript ou notes", "collés ou déposés par vous", NAVY, icons=("doc",), cls="one")
-path_arrow([(547, 386), (547, 424), (242, 424), (242, 458)], BLUE); path_arrow([(392, 480), (430, 480)], NAVY)
-path_arrow([(600, 502), (600, 524), (227, 524), (227, 568)], NAVY)
+card(92, 458 + d2, 300, 44, "Vous menez la réunion", "avec l’ordre du jour", NAVY, icons=("user",), cls="one")
+card(430, 458 + d2, 340, 44, "Transcript ou notes", "collés ou déposés par vous", NAVY, icons=("doc",), cls="one")
+path_arrow([(420, 386), (420, 431), (242, 431), (242, 458 + d2)], BLUE); path_arrow([(392, 480 + d2), (430, 480 + d2)], NAVY)
+path_arrow([(690, 502 + d2), (690, 546), (227, 546), (227, 568 + d3)], NAVY)
 # ---- 3. APRÈS
-card(92, 568, 270, 64, "Synthétiseur", "décisions et points ouverts", GREEN, model="sonnet")
-card(402, 568, 270, 64, "Extracteur", "actions : quoi, qui, quand", GREEN, model="sonnet")
-card(712, 568, 302, 64, "Rédacteur", "compte rendu + e-mail de suivi", GREEN, model="sonnet")
-path_arrow([(362, 600), (402, 600)], NAVY); path_arrow([(672, 600), (712, 600)], NAVY)
-for cx in (227, 537, 863): path_arrow([(cx, 632), (cx, 654)], NAVY)
-card(92, 654, 922, 38, "Vérificateur", "relit le transcript : rien d’inventé, responsable et échéance présents, sinon « à confirmer »", ORANGE, model="sonnet", cls="wide")
-path_arrow([(227, 692), (227, 708)], NAVY)
-diamond(227, 752, "Fidèle et", "complet ?"); path_arrow([(271, 752), (346, 752)], NAVY); smalllab(300, 732, "oui", NAVY)
-diamond(390, 752, "Vous", "validez ?"); path_arrow([(434, 752), (500, 752)], NAVY); smalllab(455, 732, "oui", NAVY)
-card(500, 716, 250, 72, "Planificateur", "rappels Agenda à chaque échéance", NAVY, model="haiku", icons=("google-agenda",))
-path_arrow([(750, 752), (790, 752)], NAVY)
-card(790, 716, 224, 72, "Base Actions", "action · responsable · échéance · statut", NAVY, icons=("notion",))
-path_arrow([(183, 752), (84, 752), (84, 600), (92, 600)], ORANGE, "7 7", 4)
-path_arrow([(390, 796), (390, 822), (84, 822), (84, 752)], ORANGE, "7 7", 4, head=False)
-smalllab(100, 732, "non", ORANGE); smalllab(400, 800, "non", ORANGE)
-html.append(f'<div class="loopl" style="left:150px;top:813px;color:{ORANGE}">retour à l’agent concerné · 2 tours max</div>')
+card(92, 568 + d3, 270, 64, "Synthétiseur", "décisions et points ouverts", GREEN, model="sonnet")
+card(402, 568 + d3, 270, 64, "Extracteur", "actions : quoi, qui, quand", GREEN, model="sonnet")
+card(712, 568 + d3, 302, 64, "Rédacteur", "compte rendu + e-mail de suivi", GREEN, model="sonnet")
+path_arrow([(362, 600 + d3), (402, 600 + d3)], NAVY); path_arrow([(672, 600 + d3), (712, 600 + d3)], NAVY)
+for cx in (227, 537, 863): path_arrow([(cx, 632 + d3), (cx, 654 + d3)], NAVY)
+card(92, 654 + d3, 922, 38, "Vérificateur", "relit le transcript : rien d’inventé, responsable et échéance présents, sinon « à confirmer »", ORANGE, model="sonnet", cls="wide")
+path_arrow([(227, 692 + d3), (227, 708 + d3)], NAVY)
+diamond(227, 752 + d3, "Fidèle et", "complet ?"); path_arrow([(271, 752 + d3), (346, 752 + d3)], NAVY); smalllab(300, 732 + d3, "oui", NAVY)
+diamond(390, 752 + d3, "Vous", "validez ?"); path_arrow([(434, 752 + d3), (500, 752 + d3)], NAVY); smalllab(455, 732 + d3, "oui", NAVY)
+card(500, 716 + d3, 250, 72, "Planificateur", "rappels Agenda à chaque échéance", NAVY, model="haiku", icons=("google-agenda",))
+path_arrow([(750, 752 + d3), (790, 752 + d3)], NAVY)
+card(790, 716 + d3, 224, 72, "Base Actions", "action · responsable · échéance · statut", NAVY, icons=("notion",))
+path_arrow([(183, 752 + d3), (84, 752 + d3), (84, 600 + d3), (92, 600 + d3)], ORANGE, "7 7", 4)
+path_arrow([(390, 796 + d3), (390, 822 + d3), (84, 822 + d3), (84, 752 + d3)], ORANGE, "7 7", 4, head=False)
+smalllab(100, 732 + d3, "non", ORANGE); smalllab(400, 800 + d3, "non", ORANGE)
+html.append(f'<div class="loopl" style="left:150px;top:{813 + d3}px;color:{ORANGE}">retour à l’agent concerné · 2 tours max</div>')
 # ---- 4. SUIVI
-card(700, 892, 314, 66, "Relanceur", "relance les retards (2 max), sinon report à la prochaine réunion", TEAL, model="haiku")
-path_arrow([(902, 788), (902, 892)], NAVY); smalllab(762, 818, "à chaque échéance", NAVY)
-diamond(620, 925, "Faite à", "temps ?"); path_arrow([(700, 925), (664, 925)], NAVY)
-path_arrow([(576, 925), (322, 925)], NAVY); smalllab(440, 905, "oui", NAVY)
-card(92, 892, 230, 66, "Action clôturée", "statut « fait » dans Notion", TEAL, icons=("notion",))
-path_arrow([(620, 969), (620, 982), (857, 982), (857, 958)], ORANGE, "7 7", 4); smalllab(672, 962, "non : relance (2 max)", ORANGE)
-path_arrow([(1014, 924), (1042, 924), (1042, 353), (1014, 353)], PURPLE, "3 8", 5)
+card(700, 892 + d4, 314, 66, "Relanceur", "relance les retards (2 max), sinon report à la prochaine réunion", TEAL, model="haiku")
+path_arrow([(902, 788 + d3), (902, 892 + d4)], NAVY); smalllab(762, 818 + d3, "à chaque échéance", NAVY)
+diamond(620, 925 + d4, "Faite à", "temps ?"); path_arrow([(700, 925 + d4), (664, 925 + d4)], NAVY)
+path_arrow([(576, 925 + d4), (322, 925 + d4)], NAVY); smalllab(440, 905 + d4, "oui", NAVY)
+card(92, 892 + d4, 230, 66, "Action clôturée", "statut « fait » dans Notion", TEAL, icons=("notion",))
+path_arrow([(620, 969 + d4), (620, 982 + d4), (857, 982 + d4), (857, 958 + d4)], ORANGE, "7 7", 4); smalllab(672, 962 + d4, "non : relance (2 max)", ORANGE)
+path_arrow([(1014, 924 + d4), (1046, 924 + d4), (1046, 353), (1014, 353)], PURPLE, "3 8", 5)
 # ---- SORTIES
-PT, PB = 1022, 1140
-html_bg.append(f'<div class="pk" style="left:82px;top:{PT}px;width:948px;height:{PB - PT}px"></div>')
-html.append(f'<div class="ctab green" style="left:100px;top:{PT - 17}px">SORTIES <span>ce que vous recevez pour chaque réunion</span></div>')
-path_arrow([(960, 990), (960, PT + 22)], GREEN, w=5); smalllab(972, 996, "livre le pack", GREEN)
+PT, PB = 1022 + dS, 1140 + dS
+html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
+html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES <span style="font-weight:600;letter-spacing:0;opacity:.9">&nbsp; ce que vous recevez pour chaque réunion</span></span></div>')
+path_arrow([(960, 990 + d4), (960, PT + 22)], GREEN, w=5); smalllab(972, 1000 + d4, "livre le pack", GREEN)
 pk = [("Ordre du jour", "avant la réunion", "notion", "Notion · Réunions"), ("Compte rendu", "1 page, décisions", "notion", "Notion · Réunions"), ("E-mail de suivi", "à relire et envoyer", "gmail", "Gmail · brouillon"), ("Actions suivies", "qui, quand, statut", "notion", "Notion · Actions"), ("Rappels, relances", "échéances, 2 max", "google-agenda", "Agenda · Gmail")]
 for i, (t, s_, n, w_) in enumerate(pk):
-    html.append(f'<div class="pc" style="left:{96 + i * 181}px;top:{PT + 30}px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+    html.append(f'<div class="pc" style="left:{66 + i * 189}px;top:{PT + 30}px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
 # ---- BOUCLE mensuelle
-DY = 1162
+DY = 1162 + dL
 card(800, DY, 220, 52, "Vous regardez", "faites ou en retard", NAVY, icons=("user",))
 card(545, DY, 230, 52, "Statuts", "base Actions", NAVY, icons=("notion",))
 card(290, DY, 230, 52, "Analyste", "règles de réunion", PURPLE, model="opus")
-card(92, DY, 176, 52, "Règles", "après accord", PURPLE, icons=("claude",))
+card(60, DY, 208, 52, "Règles", "après accord", PURPLE, icons=("claude",))
 path_arrow([(908, PB), (908, DY)], NAVY)
-for a, b in [(800, 775), (545, 520), (290, 268), (92, 70)]: path_arrow([(a, DY + 26), (b, DY + 26)], PURPLE)
-smalllab(100, 1143, "boucle mensuelle : les résultats améliorent les règles", PURPLE)
-legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> retour pour correction <span class="sep"></span><span style="color:{PURPLE}">· · ▶</span> boucle de suivi et d’apprentissage</div>'
+for a, b in [(800, 775), (545, 520), (290, 268)]: path_arrow([(a, DY + 26), (b, DY + 26)], PURPLE)
+smalllab(70, DY - 20, "boucle mensuelle : les résultats améliorent les règles", PURPLE)
+legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> retour pour correction <span class="sep"></span><span style="color:{PURPLE}">· · ▶</span> boucle de suivi et d’apprentissage <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'
 ICPS = ["Dirigeant de TPE", "Chef de projet", "Consultant", "Agence", "Manager", "Association"]
 icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'
 SCHEMA_CSS = f""".uc{{position:absolute;left:50%;transform:translateX(-50%);top:174px;height:40px;padding:0 24px;border-radius:20px;background:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;white-space:nowrap;box-shadow:0 4px 14px rgba(11,20,51,.08)}}
-.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center;top:258px}}.dg{{position:absolute;left:0;top:0;width:1080px;height:1350px;transform:translate(0,34px) scale(.97);transform-origin:540px 280px}}.chip{{height:36px;padding:0 16px;border-radius:18px;font-size:18px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none;width:26px;height:26px}}
-.band{{position:absolute;border:2px solid;border-radius:26px}}.strip{{position:absolute;width:26px;border-radius:13px;background:{PURPLE};display:flex;align-items:center;justify-content:center}}.strip span{{writing-mode:vertical-rl;transform:rotate(180deg);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.6px;white-space:nowrap}}.cd.one{{padding:0 10px}}.cd.one .tx b{{font-size:15px;white-space:nowrap}}.cd.one .tx i{{font-size:12px;margin-top:1px}}.sp{{position:absolute;height:16px;padding:0 8px;border-radius:8px;color:#fff;font-size:11px;font-weight:900;letter-spacing:.6px;display:flex;align-items:center}}.cd.br .tx i{{font-size:13.5px;line-height:1.3;margin-top:5px}}.tg{{position:absolute;height:30px;padding:0 14px;border-radius:15px;background:{NAVY};color:#fff;font-size:14px;font-weight:900;letter-spacing:.8px;display:flex;align-items:center}}
+.row{{position:absolute;left:60px;width:960px;display:flex;gap:14px;justify-content:center;top:258px}}.dg{{position:absolute;left:0;top:0;width:1080px;height:1350px;transform:translate(0,28px) scale(.94);transform-origin:540px 280px}}.chip{{height:36px;padding:0 16px;border-radius:18px;font-size:18px;display:flex;align-items:center;gap:9px;font-weight:700}}.chip svg{{flex:none;width:26px;height:26px}}
+.band{{position:absolute;border:2px solid;border-radius:26px}}.tabrow{{position:absolute;left:50px;width:980px;height:34px;display:flex;justify-content:center;pointer-events:none}}.ct2{{height:34px;padding:0 18px;border-radius:17px;color:#fff;font-size:14px;font-weight:900;letter-spacing:.6px;display:flex;align-items:center;white-space:nowrap}}.strip{{position:absolute;width:26px;border-radius:13px;background:{PURPLE};display:flex;align-items:center;justify-content:center}}.strip span{{writing-mode:vertical-rl;transform:rotate(180deg);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.6px;white-space:nowrap}}.cd.one{{padding:0 10px}}.cd.one .tx b{{font-size:15px;white-space:nowrap}}.cd.one .tx i{{font-size:12px;margin-top:1px}}.sp{{position:absolute;height:16px;padding:0 8px;border-radius:8px;color:#fff;font-size:11px;font-weight:900;letter-spacing:.6px;display:flex;align-items:center}}.cd.br .tx i{{font-size:13.5px;line-height:1.3;margin-top:5px}}.tg{{position:absolute;height:30px;padding:0 14px;border-radius:15px;background:{NAVY};color:#fff;font-size:14px;font-weight:900;letter-spacing:.8px;display:flex;align-items:center}}
 .cd{{position:absolute;background:#fff;border:2px solid;border-radius:16px;display:flex;align-items:center;gap:10px;padding:0 12px;box-shadow:0 5px 14px rgba(11,20,51,.09)}}.cd .ic{{position:static;width:32px;height:32px;flex:none}}
 .cd .tx b{{display:flex;align-items:center;gap:7px;font-size:17px;font-weight:800;line-height:1.1;white-space:nowrap}}.cd .tx i{{display:block;font-style:normal;font-size:13px;color:{GREY};margin-top:3px;line-height:1.15}}
 .mdl{{font-style:normal;font-size:11px;font-weight:800;color:#fff;padding:2px 8px;border-radius:9px;letter-spacing:.4px}}
@@ -129,10 +132,10 @@ SCHEMA_CSS = f""".uc{{position:absolute;left:50%;transform:translateX(-50%);top:
 .dm{{position:absolute;text-align:center;font-size:12.5px;font-weight:800;line-height:1.15;display:flex;align-items:center;justify-content:center;height:40px;color:{NAVY}}}
 .sl{{position:absolute;font-size:13.5px;font-weight:700;font-style:italic;white-space:nowrap;line-height:1.15}}
 .loopl{{position:absolute;font-size:13px;font-weight:800;white-space:nowrap;background:#EDEBFF;padding:0 6px}}
-.pk{{position:absolute;border:2px solid {GREEN};border-radius:30px;background:color-mix(in srgb,{GREEN} 13%,#fff)}}
+.pk{{position:absolute;border:{'2px solid '+GREEN if OUTL else '0'};border-radius:30px;background:color-mix(in srgb,{GREEN} {PCT}%,#fff)}}
 .pc{{position:absolute;width:176px;height:80px;background:#fff;border-radius:14px;padding:8px 10px;box-shadow:0 4px 12px rgba(11,20,51,.08)}}.pc b{{display:block;font-size:16px;font-weight:800;line-height:1.1}}.pc i{{display:block;font-style:normal;font-size:12.5px;color:{GREY};margin-top:2px}}.pc span{{display:flex;align-items:center;gap:6px;margin-top:5px;font-size:12.5px;font-weight:700;color:{NAVY}}}.pc span img{{position:static;width:18px;height:18px}}
-.lg{{position:absolute;left:0;width:1080px;top:1230px;text-align:center;font-size:13.5px;font-weight:700;color:{GREY}}}.lg .sep{{display:inline-block;width:18px}}
-.icps{{position:absolute;left:0;width:1080px;top:1264px;display:flex;justify-content:center;align-items:center;gap:10px}}.icps .for{{font-size:13px;font-weight:900;letter-spacing:1.5px;color:{GREY};margin-right:4px}}.icps .icp{{background:#fff;border-radius:19px;padding:8px 15px;font-size:16px;font-weight:700;box-shadow:0 3px 10px rgba(11,20,51,.07);white-space:nowrap}}
+.lg{{position:absolute;left:0;width:1080px;top:1254px;text-align:center;font-size:13.5px;font-weight:700;color:{GREY}}}.lg .sep{{display:inline-block;width:18px}}
+.icps{{position:absolute;left:0;width:1080px;top:1284px;display:flex;justify-content:center;align-items:center;gap:10px}}.icps .for{{font-size:13px;font-weight:900;letter-spacing:1.5px;color:{GREY};margin-right:4px}}.icps .icp{{background:#fff;border-radius:19px;padding:8px 15px;font-size:16px;font-weight:700;box-shadow:0 3px 10px rgba(11,20,51,.07);white-space:nowrap}}
 svg.map{{position:absolute;left:0;top:0}}svg.map path,svg.map line{{stroke-width:2.4px}}svg.map polygon{{stroke-width:2.4px}}"""
 schema = f"""<!doctype html><html lang="fr"><meta charset="utf-8"><title>Réunions : de la discussion aux actions suivies, schéma de flux</title><style>{BASE_CSS}{bgcss(__import__('os').environ.get('SCHEMA_BG','sky'))}{SCHEMA_CSS}
 h1{{top:90px;font-size:70px;line-height:1.12;letter-spacing:-2.2px}}h1 .st{{font-size:52px;font-weight:600;letter-spacing:-1.2px;color:#1B2250}}h1 .hl{{display:inline-block;background:#fff;color:#1E1B5E;border-radius:22px;padding:0 26px 4px;margin-bottom:2px;box-shadow:0 6px 18px rgba(11,20,51,.12)}}</style>

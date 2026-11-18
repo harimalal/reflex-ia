@@ -14,3 +14,6 @@ Fabrication : HTML/SVG, 0 crédit d'image (`build-reunions.py`, rendu `node rend
 
 ## Variantes du schéma (18/11, demande de Hari)
 Traits plus fins (cartes 2 px, bandes 2 px, flèches et losanges 2,4 px au lieu de 3 à 5 px) ; **chaque bande a pour fond la couleur de son trait en version claire** (13 % de la couleur sur blanc, `color-mix`). Trois fonds de slide testés dans `variantes-schema/` : `fond-ciel` (dégradé bleu pâle d'origine), `fond-clair` (quasi blanc bleuté), `fond-blanc`. Générer une variante : `SCHEMA_BG=light|white|sky python3 build-reunions.py` puis rendre `schema-v3.html`. Les autres pages du carrousel ne sont pas modifiées.
+
+## Schéma v2 (18/11, 2e retour de Hari) — `variantes-schema/schema-v2-fond-clair-*.jpg`
+Fond de slide clair retenu. Titres de section (AVANT, PENDANT, APRÈS, SUIVI, SORTIES) **centrés sur le bord haut de leur bande** ; **espaces entre sections augmentés** (+14 px par section, diagramme réduit à 94 %) ; **trait vertical violet supprimé** (le harnais est rappelé dans la légende : « ■ harnais : lu par tous les agents »). Deux versions : `avec-contour` et `sans-contour` (bandes sans trait, fond teinté à 18 %). Génération : `SCHEMA_BG=light OUTLINE=1|0 python3 build-reunions.py`, rendu de `schema-v3.html`.
