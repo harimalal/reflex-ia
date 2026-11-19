@@ -1,0 +1,10 @@
+# Test du kit : comptable qui fait du contenu éducatif (profil FICTIF)
+
+Parcours complet, simulé avec un faux profil (Claire Morel, Cabinet Morel, Lyon : fictif) :
+1. `ressources/` : faux site, faux posts LinkedIn, faux flyer.
+2. `profil.md` : fiche écrite par Claude, avec 3 questions (réponses simulées).
+3. `styles/` : 3 exemples très différents (A sobre, B scientifique, C percutant) + `planche-3-styles.png`. **Choix simulé : A sobre** (bleu nuit et doré du flyer).
+4. `carrousels/` : 4 carrousels avec 4 structures (liste, idées reçues, étapes, comparatif), même design, images + PDF.
+
+Le contenu comptable est général et illustratif : à faire valider par un professionnel avant tout usage réel.
+Limite : la planche de styles et les carrousels sont plus simples que les schémas Reflex IA (pas d'illustration).

@@ -1,0 +1,30 @@
+---
+name: carrousel
+description: Connaître une personne depuis ses ressources, lui proposer 3 styles, puis créer des carrousels (images + PDF) en variant la structure avec son design. À utiliser pour « fais-moi un carrousel », « refais 3 styles », « connais-moi ».
+---
+
+# Skill carrousel
+
+## Mode 1 — Connaître (une fois)
+1. Lire `ressources/*` et les liens donnés (sites publics seulement). Si LinkedIn/Instagram n'est pas lisible : demander de coller les textes.
+2. Écrire `profil.md` : qui, pour qui, problème résolu, promesse, offres, ton, identité visuelle repérée (couleurs, logo), sujets éducatifs naturels, ce qui manque.
+3. Poser 3 questions maximum (utiles seulement : offre dans le CTA ? sujets interdits ? handle à afficher ?). Attendre les réponses.
+
+## Mode 2 — Choisir un style (une fois)
+1. Écrire 3 mini-specs (`styles/spec-1..3.json`) sur 3 sujets différents du domaine de la personne, 3 structures différentes, comme si 3 auteurs distincts publiaient.
+2. Choisir 3 designs réellement différents parmi `designs/` (sobre, scientifique, percutant) ou en créer un adapté à l'identité repérée (même format JSON). Un design = couleurs, polices, casse des titres, décor.
+3. Générer chaque échantillon : `python3 moteur/carrousel.py <spec> <design> styles/<nom> --echantillon`. Montrer une planche. La personne choisit 1 sur 3 (jamais plus de 3 choix). Copier le design choisi en `design.json`.
+
+## Mode 3 — Produire (à chaque demande)
+1. Lire `profil.md`, `design.json`, `learnings.md` si présent, et la liste des carrousels déjà faits dans `sorties/`.
+2. Choisir la structure la plus adaptée au sujet parmi : `liste` (points numérotés), `mythes` (idée reçue / en réalité), `etapes` (frise verticale), `comparatif` (deux colonnes). **Ne pas reprendre la structure du carrousel précédent.**
+3. Écrire `sorties/<date>-<sujet>/spec.json` (champs : structure, titre, accroche, etiquette, auteur, points, cta_titre, cta_texte, cta_action, mention). Contenu éducatif, sourcé ou général, jamais inventé.
+4. Générer : `python3 moteur/carrousel.py spec.json design.json sorties/<date>-<sujet>`.
+5. Relire les images (texte coupé ? lisible ?). Corriger la spec et regénérer, 2 tours maximum.
+6. Rendre : chemin du PDF et des images, structure utilisée, et points à faire vérifier par la personne.
+
+## Installation (si le rendu échoue)
+`npm install -g playwright && npx playwright install chromium` et `pip install pillow`. Vérifier avec `python3 moteur/carrousel.py exemple-comptable/specs/01-liste.json designs/sobre.json /tmp/test`.
+
+## Limites assumées
+Le rendu est volontairement simple (texte et mise en page, pas d'illustration). Pour des schémas (flux, hub, colonnes), voir les cas « Système IA » de Reflex IA.
