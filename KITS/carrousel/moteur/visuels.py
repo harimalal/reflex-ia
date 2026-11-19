@@ -139,7 +139,7 @@ def vis_venn(d, titre, a, b, centre, icone_a, icone_b, icone):
              + _t(215, 150, a, 30, 800, I, "middle") + _t(585, 150, b, 30, 800, I, "middle")
              + f'<g transform="translate(191 176) scale(1.2)">{icone(icone_a)}</g><g transform="translate(554 176) scale(1.2)">{icone(icone_b)}</g>'
              + f'<g transform="translate(372 122) scale(1.1)">{icone("check")}</g>' + _t(400, 232, centre[0], 22, 800, I, "middle") + _t(400, 258, centre[1], 22, 800, I, "middle"))
-    return _bloc(d, titre, _svg(W - 72, 380, inner).replace('viewBox="0 0 836 380"', 'viewBox="0 0 800 380"'))
+    return _bloc(d, titre, '<div style="display:flex;justify-content:center">' + _svg(580, 276, inner).replace('viewBox="0 0 580 276"', 'viewBox="0 0 800 380"') + '</div>')
 
 # ---------------------------------------------------------------- hero de couverture (cartes inclinées)
 def hero(d, type_="dashboard", icone=None):
