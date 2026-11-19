@@ -9,3 +9,5 @@ Parcours complet, simulé avec un faux profil (Claire Morel, Cabinet Morel, Lyon
 Le contenu comptable est général et illustratif : à faire valider par un professionnel avant tout usage réel.
 Ajouts du 2e passage : `marque.json` (monogramme M, LinkedIn, site, mail en pied de page et sur la dernière page) et des infographies dans les espaces vides (pictogrammes, frise d'icônes en couverture, check-list, à retenir).
 Limite : la planche de styles et les carrousels sont plus simples que les schémas Reflex IA (pas d'illustration).
+
+3e passage (premium) : fond dégradé et formes, couverture avec tableau de bord illustré, et un bloc infographique par point : facture annotée, calcul HT/TVA/TTC, relevé rapproché, parcours devis-paiement, calendrier d'échéances, schéma « qui fait quoi », diagramme relevé/facture, graphique de lissage d'acompte, calcul de déduction, semaine type, graphique de temps de clôture. Tous les chiffres sont des exemples fictifs signalés.

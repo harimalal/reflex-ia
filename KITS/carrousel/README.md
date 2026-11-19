@@ -8,7 +8,7 @@
 3. **Collez le prompt** de `00-prompt-demarrage.md`. Claude lit tout, écrit votre fiche de positionnement (`profil.md`) et vous pose **3 questions au maximum**.
 4. **Choisissez 1 style sur 3.** Claude vous montre 3 exemples de carrousels sur votre domaine, avec 3 designs vraiment différents. Vous dites « le 2 ». C'est votre design pour toujours (`design.json`).
 Claude crée aussi `marque.json` : votre nom, votre logo (ou un monogramme) et vos contacts (LinkedIn, site, mail) s'affichent en pied de page de chaque carrousel et sur la dernière page.
-5. **Demandez un carrousel** : « fais-moi un carrousel sur … ». Claude choisit une structure (liste, idées reçues, étapes, comparatif…), en change d'un carrousel à l'autre, garde votre design, et vous rend les images et le PDF dans `sorties/`. Les pages contiennent uniquement des infographies (pictogrammes, flèches, frises, check-lists), pas de photos.
+5. **Demandez un carrousel** : « fais-moi un carrousel sur … ». Claude choisit une structure (liste, idées reçues, étapes, comparatif…), en change d'un carrousel à l'autre, garde votre design, et vous rend les images et le PDF dans `sorties/`. Les pages contiennent des infographies premium, pas de photos : facture illustrée et annotée, exemples chiffrés, graphiques, relevé rapproché, calendrier, schémas de parcours, diagrammes. Les chiffres d'exemple sont signalés « Exemple chiffré fictif ».
 
 ## Ce qu'il faut
 - Claude Code (abonnement Claude ou clé API) ; Node et Playwright pour l'image (Claude les installe pour vous si besoin : dites-lui « prépare l'installation »).

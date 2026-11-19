@@ -35,5 +35,54 @@
  "cta_texte": "Je peux vous donner un modèle de liste de contrôle à imprimer.",
  "cta_action": "Écrivez « clôture » en message privé",
  "mention": "Contenu éducatif général. À adapter à votre situation.",
- "retenir": "Un peu chaque semaine vaut mieux qu’une grosse journée en fin d’année."
+ "retenir": "Un peu chaque semaine vaut mieux qu’une grosse journée en fin d’année.",
+ "vis_slides": [
+  {
+   "type": "semaine",
+   "titre": "Votre semaine type",
+   "jours": [
+    [
+     "LUN",
+     "—"
+    ],
+    [
+     "MAR",
+     "—"
+    ],
+    [
+     "MER",
+     "—"
+    ],
+    [
+     "JEU",
+     "—"
+    ],
+    [
+     "VEN",
+     "10 min"
+    ]
+   ],
+   "en_avant": "VEN",
+   "texte": "10 minutes le vendredi suffisent pour classer la semaine."
+  },
+  {
+   "type": "barres",
+   "titre": "Temps passé à la clôture",
+   "items": [
+    [
+     "Tout en fin d’année",
+     8,
+     false
+    ],
+    [
+     "Étalé sur l’année",
+     2,
+     true
+    ]
+   ],
+   "unite": "h",
+   "legende": "Même travail, mieux réparti (exemple).",
+   "h": 300
+  }
+ ]
 }

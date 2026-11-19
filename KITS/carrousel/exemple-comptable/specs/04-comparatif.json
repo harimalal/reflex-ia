@@ -36,5 +36,41 @@
  "icones_colonnes": [
   "document",
   "bank"
+ ],
+ "vis_slides": [
+  {
+   "type": "flux",
+   "titre": "Le parcours d’une dépense",
+   "etapes": [
+    [
+     "euro",
+     "Achat"
+    ],
+    [
+     "document",
+     "Facture"
+    ],
+    [
+     "bank",
+     "Relevé"
+    ],
+    [
+     "folder",
+     "Classement"
+    ]
+   ]
+  },
+  {
+   "type": "venn",
+   "titre": "Ensemble : un dossier complet",
+   "a": "Facture",
+   "b": "Relevé",
+   "centre": [
+    "dossier",
+    "complet"
+   ],
+   "icone_a": "document",
+   "icone_b": "bank"
+  }
  ]
 }

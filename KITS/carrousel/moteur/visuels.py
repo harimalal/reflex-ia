@@ -1,0 +1,153 @@
+"""Bibliothèque d'infographies premium (SVG / HTML) pour le moteur de carrousels.
+Chaque fonction : vis_xxx(d, ...) -> HTML d'un bloc de 908 px de large. d = design (couleurs, polices).
+Les chiffres sont des EXEMPLES : le moteur ajoute la mention « Exemple chiffré » sur les blocs concernés."""
+import html as H
+e = lambda s: H.escape(str(s), quote=False)
+W = 908
+
+def _t(x, y, txt, size=26, w=600, fill="#000", anchor="start", fam=None, extra=""):
+    f = f' font-family="{fam}"' if fam else ""
+    return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{w}" fill="{fill}" text-anchor="{anchor}"{f} {extra}>{e(txt)}</text>'
+
+def _svg(w, h, inner, defs=""):
+    return (f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" style="display:block;overflow:visible">'
+            f'<defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0B1433" flood-opacity=".14"/></filter>{defs}</defs>{inner}</svg>')
+
+def _tagfictif(d, txt="Exemple chiffré fictif"):
+    return f'<div style="display:inline-block;font-size:20px;font-weight:700;letter-spacing:.5px;color:{d["muted"]};border:2px dashed {d["muted"]};border-radius:999px;padding:4px 16px;opacity:.85">{e(txt)}</div>'
+
+def _bloc(d, titre, contenu, fictif=False, h=None):
+    hh = f"height:{h}px;" if h else ""
+    return (f'<div style="width:{W}px;{hh}background:{d["card"]};border-radius:{d.get("rayon", 12) + 14}px;padding:30px 36px;box-shadow:0 16px 40px rgba(11,20,51,.12);border:1px solid rgba(0,0,0,.05);position:relative">'
+            f'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px"><div style="font-weight:800;font-size:23px;letter-spacing:2px;color:{d["accent"]};text-transform:uppercase">{e(titre)}</div>{_tagfictif(d) if fictif else ""}</div>{contenu}</div>')
+
+# ---------------------------------------------------------------- facture illustrée avec annotations
+def vis_document(d, titre="Une facture, point par point", notes=("Numéro et date", "Désignation claire", "Montant TTC")):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    sheet = (f'<g filter="url(#sh)"><rect x="40" y="20" width="470" height="470" rx="14" fill="#fff"/></g>'
+             f'<rect x="40" y="20" width="470" height="78" rx="14" fill="{I}"/><rect x="40" y="70" width="470" height="28" fill="{I}"/>'
+             + _t(66, 70, "FACTURE", 30, 800, "#fff") + _t(484, 62, "N° 2026-018", 24, 700, "#fff", "end") + _t(484, 88, "12 / 03 / 2026", 20, 500, "#D5D9E8", "end")
+             + _t(66, 140, "Cabinet / Prestataire", 20, 700, I) + _t(66, 166, "Adresse · SIRET", 18, 500, M) + _t(300, 140, "Client", 20, 700, I) + _t(300, 166, "Nom · Adresse", 18, 500, M)
+             + f'<rect x="66" y="196" width="418" height="38" rx="8" fill="{A}" opacity=".16"/>' + _t(80, 222, "Désignation", 19, 700, I) + _t(470, 222, "Montant", 19, 700, I, "end"))
+    for k, (a, b) in enumerate((("Prestation de conseil", "800,00 €"), ("Déplacement", "120,00 €"), ("Matériel", "80,00 €"))):
+        y = 270 + k * 46
+        sheet += _t(80, y, a, 20, 500, I) + _t(470, y, b, 20, 600, I, "end") + f'<line x1="66" y1="{y + 14}" x2="484" y2="{y + 14}" stroke="{M}" stroke-opacity=".25"/>'
+    sheet += (f'<rect x="190" y="410" width="294" height="56" rx="12" fill="{A}"/>' + _t(210, 446, "Total TTC", 20, 700, d["sur_accent"]) + _t(470, 447, "1 200,00 €", 25, 800, d["sur_accent"], "end"))
+    call = ""
+    pos = [(95, 110), (265, 265), (440, 440)]
+    for n, (txt, (px, py)) in enumerate(zip(notes, pos)):
+        y = 90 + n * 150
+        call += (f'<path d="M{510} {py} C 560 {py}, 560 {y + 28}, 600 {y + 28}" stroke="{A}" stroke-width="3" fill="none" stroke-dasharray="2 8" stroke-linecap="round"/>'
+                 f'<circle cx="618" cy="{y + 28}" r="22" fill="{A}"/>' + _t(618, y + 36, str(n + 1), 24, 800, d["sur_accent"], "middle")
+                 + _t(654, y + 36, txt, 22, 700, I))
+        call += f'<circle cx="{px if False else 510}" cy="{py}" r="7" fill="{A}"/>'
+    return _bloc(d, titre, _svg(W - 72, 510, sheet + call))
+
+# ---------------------------------------------------------------- calcul chiffré
+def vis_calcul(d, titre, lignes, total, note=""):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    rows = "".join(f'<div style="display:flex;align-items:baseline;gap:14px;font-size:34px;margin-top:20px"><span style="font-weight:600">{e(a)}</span>'
+                   f'<span style="flex:1;border-bottom:3px dotted {M};opacity:.45;transform:translateY(-6px)"></span><span style="font-weight:700;font-variant-numeric:tabular-nums">{e(b)}</span></div>' for a, b in lignes)
+    tot = (f'<div style="display:flex;justify-content:space-between;align-items:center;margin-top:34px;background:{A};color:{d["sur_accent"]};border-radius:18px;padding:22px 30px">'
+           f'<span style="font-weight:800;font-size:32px">{e(total[0])}</span><span style="font-weight:900;font-size:56px;font-family:{d["titres"]}">{e(total[1])}</span></div>')
+    nt = f'<div style="margin-top:18px;font-size:26px;color:{M}">{e(note)}</div>' if note else ""
+    return _bloc(d, titre, rows + tot + nt, fictif=True)
+
+# ---------------------------------------------------------------- relevé bancaire rapproché
+def vis_releve(d, titre="Rapprochement : chaque ligne a sa pièce"):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    lignes = [("03/03", "VIREMENT CLIENT DUPONT", "+ 1 200,00 €", True), ("05/03", "CARTE · PAPETERIE LUMIÈRE", "− 42,50 €", True), ("09/03", "PRÉLÈVEMENT ASSURANCE", "− 89,00 €", True), ("14/03", "CARTE · RESTAURANT", "− 64,00 €", False)]
+    inner = ""
+    for k, (dt, lib, mt, ok) in enumerate(lignes):
+        y = 20 + k * 116; col = A if ok else "#E0921A"
+        inner += (f'<rect x="0" y="{y}" width="836" height="96" rx="16" fill="#fff" stroke="rgba(0,0,0,.07)"/>' + _t(26, y + 40, dt, 22, 700, M) + _t(26, y + 72, lib, 21, 700, I)
+                  + _t(560, y + 58, mt, 28, 800, I, "end", extra='style="font-variant-numeric:tabular-nums"')
+                  + f'<circle cx="640" cy="{y + 48}" r="22" fill="{col}"/>'
+                  + (f'<path d="M629 {y + 48} l8 8 15 -17" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' if ok else _t(640, y + 58, "?", 30, 800, "#fff", "middle"))
+                  + _t(676, y + 56, "facture trouvée" if ok else "pièce manquante", 22, 700, col))
+    return _bloc(d, titre, _svg(836, 480, inner), fictif=True)
+
+# ---------------------------------------------------------------- flux (étapes illustrées)
+def vis_flux(d, titre, etapes, icone):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    n = len(etapes); step = (W - 72) / n; inner = ""
+    for k, (ic, lab) in enumerate(etapes):
+        cx = step * k + step / 2
+        inner += (f'<circle cx="{cx}" cy="90" r="64" fill="#fff" stroke="{A}" stroke-width="5" filter="url(#sh)"/><g transform="translate({cx - 34} 56) scale(1.42)">{icone(ic)}</g>'
+                  + "".join(_t(cx, 192 + q * 28, part, 23, 700 if q == 0 else 500, I if q == 0 else M, "middle") for q, part in enumerate(lab.split("|"))))
+        if k < n - 1:
+            x1 = cx + 72; x2 = cx + step - 72
+            inner += f'<path d="M{x1} 90 L{x2} 90" stroke="{M}" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/><path d="M{x2 - 12} 78 L{x2} 90 L{x2 - 12} 102" stroke="{M}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+        inner += f'<circle cx="{cx - 52}" cy="30" r="17" fill="{A}"/>' + _t(cx - 52, 37, str(k + 1), 20, 800, d["sur_accent"], "middle")
+    return _bloc(d, titre, _svg(W - 72, 240, inner))
+
+# ---------------------------------------------------------------- barres
+def vis_barres(d, titre, items, unite="€", legende="", h=360, fictif=True):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    vmax = max(v for _, v, _ in items); n = len(items); bw = min(120, (W - 72) / n - 36); step = (W - 72) / n; inner = ""
+    for k, (lab, v, hi) in enumerate(items):
+        cx = step * k + step / 2; bh = (h - 120) * v / vmax; y = h - 70 - bh
+        col = A if hi else M
+        inner += (f'<rect x="{cx - bw / 2}" y="{y}" width="{bw}" height="{bh}" rx="12" fill="{col}" opacity="{1 if hi else .45}"/>'
+                  + _t(cx, y - 14, f"{v:,}".replace(",", " ") + (" " + unite if unite else ""), 28, 800, I, "middle") + _t(cx, h - 30, lab, 21, 700, M, "middle"))
+    inner += f'<line x1="0" y1="{h - 70}" x2="{W - 72}" y2="{h - 70}" stroke="{M}" stroke-opacity=".4" stroke-width="2"/>'
+    return _bloc(d, titre, _svg(W - 72, h, inner) + (f'<div style="margin-top:6px;font-size:25px;color:{M}">{e(legende)}</div>' if legende else ""), fictif=fictif)
+
+# ---------------------------------------------------------------- anneau
+def vis_donut(d, pct, centre, sous, taille=200):
+    A, M = d["accent"], d["muted"]; r = taille / 2 - 18; c = 2 * 3.14159 * r
+    return (f'<svg width="{taille}" height="{taille}" viewBox="0 0 {taille} {taille}"><circle cx="{taille / 2}" cy="{taille / 2}" r="{r}" fill="none" stroke="{M}" stroke-opacity=".22" stroke-width="20"/>'
+            f'<circle cx="{taille / 2}" cy="{taille / 2}" r="{r}" fill="none" stroke="{A}" stroke-width="20" stroke-linecap="round" stroke-dasharray="{c * pct / 100} {c}" transform="rotate(-90 {taille / 2} {taille / 2})"/>'
+            f'<text x="{taille / 2}" y="{taille / 2 + 14}" text-anchor="middle" font-size="46" font-weight="800" fill="{d["ink"]}" font-family="{d["titres"]}">{e(centre)}</text></svg>'
+            f'<div style="text-align:center;font-weight:700;font-size:24px;margin-top:6px;color:{d["ink"]}">{e(sous)}</div>')
+
+# ---------------------------------------------------------------- semaine type
+def vis_semaine(d, titre, jours, mis_en_avant, texte):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    tiles = ""
+    for j, mn in jours:
+        on = j == mis_en_avant
+        tiles += (f'<div style="flex:1;text-align:center;border-radius:20px;padding:20px 6px;background:{A if on else "rgba(0,0,0,.04)"};color:{d["sur_accent"] if on else I};'
+                  f'{"box-shadow:0 12px 26px rgba(0,0,0,.18);transform:translateY(-8px)" if on else ""}"><div style="font-weight:800;font-size:24px;letter-spacing:1px">{j}</div>'
+                  f'<div style="font-weight:900;font-size:40px;margin-top:8px;font-family:{d["titres"]}">{e(mn)}</div></div>')
+    return _bloc(d, titre, f'<div style="display:flex;gap:14px">{tiles}</div><div style="margin-top:20px;font-size:28px;color:{M}">{e(texte)}</div>', fictif=True)
+
+# ---------------------------------------------------------------- calendrier d'échéances
+def vis_calendrier(d, titre, mois, jours_semaine, marques, legende):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    cw = (W - 72) / 7; inner = ""
+    for k, j in enumerate(("L", "M", "M", "J", "V", "S", "D")): inner += _t(cw * k + cw / 2, 28, j, 22, 800, M, "middle")
+    day = 1 - 2  # le mois commence un mercredi (exemple)
+    for r in range(5):
+        for c in range(7):
+            day += 1
+            if day < 1 or day > 30: continue
+            x = cw * c + cw / 2; y = 90 + r * 66; mk = marques.get(day)
+            if mk: inner += f'<circle cx="{x}" cy="{y - 8}" r="29" fill="{A if mk == 1 else "#E0921A"}"/>' + _t(x, y + 2, str(day), 26, 800, "#fff", "middle")
+            else: inner += _t(x, y + 2, str(day), 25, 600, I, "middle", extra='opacity=".7"')
+    return _bloc(d, f"{titre} · {mois}", _svg(W - 72, 430, inner) + f'<div style="margin-top:4px;font-size:25px;color:{M}">{e(legende)}</div>', fictif=True)
+
+# ---------------------------------------------------------------- venn
+def vis_venn(d, titre, a, b, centre, icone_a, icone_b, icone):
+    A, I, M = d["accent"], d["ink"], d["muted"]
+    inner = (f'<circle cx="300" cy="190" r="170" fill="{A}" opacity=".22"/><circle cx="500" cy="190" r="170" fill="{M}" opacity=".28"/>'
+             f'<circle cx="300" cy="190" r="170" fill="none" stroke="{A}" stroke-width="4"/><circle cx="500" cy="190" r="170" fill="none" stroke="{M}" stroke-width="4"/>'
+             + _t(215, 150, a, 30, 800, I, "middle") + _t(585, 150, b, 30, 800, I, "middle")
+             + f'<g transform="translate(191 176) scale(1.2)">{icone(icone_a)}</g><g transform="translate(554 176) scale(1.2)">{icone(icone_b)}</g>'
+             + f'<g transform="translate(372 122) scale(1.1)">{icone("check")}</g>' + _t(400, 232, centre[0], 22, 800, I, "middle") + _t(400, 258, centre[1], 22, 800, I, "middle"))
+    return _bloc(d, titre, _svg(W - 72, 380, inner).replace('viewBox="0 0 836 380"', 'viewBox="0 0 800 380"'))
+
+# ---------------------------------------------------------------- hero de couverture (cartes inclinées)
+def hero(d, type_="dashboard", icone=None):
+    A, I, M, card = d["accent"], d["ink"], d["muted"], d["card"]
+    if type_ == "dashboard":
+        inner = (f'<g transform="rotate(-6 250 230)" filter="url(#sh)"><rect x="40" y="90" width="330" height="250" rx="22" fill="{card}"/>'
+                 + "".join(f'<rect x="{70 + k * 56}" y="{300 - h}" width="38" height="{h}" rx="8" fill="{A}" opacity="{.35 + k * .13}"/>' for k, h in enumerate((70, 110, 90, 150, 190)))
+                 + _t(70, 128, "Mon suivi", 24, 800, I) + f'<rect x="70" y="140" width="120" height="8" rx="4" fill="{M}" opacity=".4"/></g>'
+                 f'<g transform="rotate(5 560 300)" filter="url(#sh)"><rect x="380" y="150" width="300" height="270" rx="22" fill="{card}"/><circle cx="470" cy="280" r="62" fill="none" stroke="{M}" stroke-opacity=".25" stroke-width="22"/>'
+                 f'<circle cx="470" cy="280" r="62" fill="none" stroke="{A}" stroke-width="22" stroke-linecap="round" stroke-dasharray="290 400" transform="rotate(-90 470 280)"/>'
+                 + _t(470, 292, "75 %", 30, 800, I, "middle") + _t(550, 252, "Pièces", 22, 700, I) + _t(550, 282, "classées", 22, 700, M) + f'<rect x="550" y="304" width="100" height="10" rx="5" fill="{A}"/><rect x="550" y="326" width="70" height="10" rx="5" fill="{M}" opacity=".4"/></g>'
+                 f'<g filter="url(#sh)"><circle cx="720" cy="120" r="52" fill="{A}"/></g><g transform="translate(694 94) scale(1.08)">{icone("check")}</g>')
+    else:
+        inner = ""
+    return _svg(800, 460, inner).replace('width="800" height="460"', 'width="860" height="494"')

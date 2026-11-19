@@ -9,25 +9,112 @@
    "mythe": "« La comptabilité, c’est l’affaire de mon comptable. »",
    "realite": "Vous restez responsable de vos justificatifs : le comptable ne peut déclarer que ce qu’il reçoit.",
    "retenir": "Envoyez vos pièces dès qu’elles arrivent.",
-   "icone": "person"
+   "icone": "person",
+   "vis": {
+    "type": "flux",
+    "titre": "Qui fait quoi",
+    "etapes": [
+     [
+      "person",
+      "Vous|les pièces"
+     ],
+     [
+      "calculator",
+      "Comptable|les comptes"
+     ],
+     [
+      "document",
+      "Déclarations"
+     ],
+     [
+      "check",
+      "Conformité"
+     ]
+    ]
+   }
   },
   {
    "mythe": "« Ma banque garde tout, je n’ai rien à conserver. »",
    "realite": "Le relevé montre qu’un paiement a eu lieu, pas à quoi il correspond. Sans la facture, la dépense peut être contestée.",
    "retenir": "Gardez la facture, pas seulement le relevé.",
-   "icone": "bank"
+   "icone": "bank",
+   "vis": {
+    "type": "venn",
+    "titre": "Relevé et facture : deux pièces complémentaires",
+    "a": "Relevé",
+    "b": "Facture",
+    "centre": [
+     "dépense",
+     "prouvée"
+    ],
+    "icone_a": "bank",
+    "icone_b": "document"
+   }
   },
   {
    "mythe": "« Un acompte, c’est de l’argent perdu. »",
    "realite": "C’est un paiement à valoir sur ce que vous devez : il évite une grosse échéance d’un coup en fin d’année.",
    "retenir": "Un acompte lisse la dépense sur l’année.",
-   "icone": "euro"
+   "icone": "euro",
+   "vis": {
+    "type": "barres",
+    "titre": "Acompte : lisser la dépense",
+    "items": [
+     [
+      "Sans acompte",
+      1200,
+      false
+     ],
+     [
+      "T1",
+      300,
+      true
+     ],
+     [
+      "T2",
+      300,
+      true
+     ],
+     [
+      "T3",
+      300,
+      true
+     ],
+     [
+      "T4",
+      300,
+      true
+     ]
+    ],
+    "unite": "€",
+    "legende": "Même total, étalé sur l’année (exemple).",
+    "h": 330
+   }
   },
   {
    "mythe": "« Plus je dépense, moins je paie : j’achète pour économiser. »",
    "realite": "Une dépense déductible réduit ce qui est taxé, mais reste une dépense : vous gardez moins d’argent, pas plus.",
    "retenir": "Une dépense déductible reste une dépense.",
-   "icone": "calculator"
+   "icone": "calculator",
+   "vis": {
+    "type": "calcul",
+    "titre": "Déduire une dépense : l’effet réel",
+    "lignes": [
+     [
+      "Dépense",
+      "1 000 €"
+     ],
+     [
+      "Économie d’impôt (ex. à 25 %)",
+      "− 250 €"
+     ]
+    ],
+    "total": [
+     "Reste à votre charge",
+     "750 €"
+    ],
+    "note": "Déductible ne veut pas dire gratuit."
+   }
   }
  ],
  "cta_titre": "Une idée reçue à vérifier ?",

@@ -8,27 +8,92 @@
   {
    "t": "Les factures de vos clients",
    "d": "Une facture émise, c’est un chiffre d’affaires à déclarer. Gardez-les classées par mois.",
-   "icone": "document"
+   "icone": "document",
+   "vis": {
+    "type": "document",
+    "titre": "Une facture, point par point",
+    "notes": [
+     "Numéro et date",
+     "Désignation claire",
+     "Montant TTC"
+    ]
+   }
   },
   {
    "t": "Les factures de vos achats",
    "d": "Sans facture, une dépense peut être contestée. Le ticket de carte ne suffit pas toujours.",
-   "icone": "document"
+   "icone": "document",
+   "vis": {
+    "type": "calcul",
+    "titre": "Décomposer une facture d’achat",
+    "lignes": [
+     [
+      "Prix hors taxe",
+      "400,00 €"
+     ],
+     [
+      "TVA à 20 %",
+      "80,00 €"
+     ]
+    ],
+    "total": [
+     "Total TTC",
+     "480,00 €"
+    ],
+    "note": "La facture prouve chaque ligne : gardez-la."
+   }
   },
   {
    "t": "Vos relevés bancaires",
    "d": "Téléchargez-les chaque mois, au même endroit. Ils servent à tout rapprocher.",
-   "icone": "bank"
+   "icone": "bank",
+   "vis": {
+    "type": "releve",
+    "titre": "Rapprochement : chaque ligne a sa pièce"
+   }
   },
   {
    "t": "Vos contrats et devis signés",
    "d": "Ils expliquent pourquoi une somme est entrée ou sortie, des mois plus tard.",
-   "icone": "pen"
+   "icone": "pen",
+   "vis": {
+    "type": "flux",
+    "titre": "Du devis au paiement : 4 pièces à garder",
+    "etapes": [
+     [
+      "pen",
+      "Devis signé"
+     ],
+     [
+      "document",
+      "Facture"
+     ],
+     [
+      "bank",
+      "Paiement"
+     ],
+     [
+      "folder",
+      "Archivage"
+     ]
+    ]
+   }
   },
   {
    "t": "Vos courriers officiels",
    "d": "Impôts, cotisations, assurance : un courrier ignoré devient vite une pénalité.",
-   "icone": "mail"
+   "icone": "mail",
+   "vis": {
+    "type": "calendrier",
+    "titre": "Courriers à échéance",
+    "mois": "exemple",
+    "marques": {
+     "5": 1,
+     "15": 1,
+     "28": 2
+    },
+    "legende": "Les dates entourées sont à traiter, en orange l’urgent."
+   }
   }
  ],
  "cta_titre": "Une question sur vos documents ?",
