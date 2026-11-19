@@ -615,13 +615,13 @@
   "niveau": 4,
   "agents": 6,
   "structure": "Chaîne avec boucle de conformité",
-  "outils": "Drive, recherche web, Notion",
-  "creation": "À faire",
+  "outils": "Recherche web, Notion, Drive",
+  "creation": "Créé",
   "publie": false,
-  "pdf": "",
-  "note": "",
-  "texte": "Un dossier de subvention, c'est 40 heures de bénévoles.\n\nUn agent lit l'appel, un second cadre le projet, un troisième rédige, un contrôleur vérifie chaque critère.\n\nCommentez « SYSTÈME IA » pour recevoir le système complet.",
-  "hashtags": "#Association #Financement #SystèmeIA #ClaudeCode #AgentsIA #IA"
+  "pdf": "https://github.com/harimalal/reflex-ia/blob/claude/post-systeme-agentique/CONTENT/2026-11-20_systeme-agentique-subvention/carrousel-subvention.pdf",
+  "note": "PDF 6 pages : slide output visuel (exemple fictif) et texte du post ; prompt non testé, pièces et seuils à fixer",
+  "texte": "« Voici l’appel à projets et la présentation de notre association. Rédige le dossier de demande de subvention. »\n\nÇa, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque appel à projets. Au troisième dossier, un critère est oublié, le budget ne colle plus avec le texte, et une pièce manque le jour du dépôt.\n\nUn système traite chaque appel à projets avec le même processus du premier au dernier, et rend un poste de pilotage : le tableau des dossiers, la conformité critère par critère, le dossier complet avec sa checklist de pièces.\n\nIl prépare, rédige, puis vérifie avant de vous rendre le dossier :\n\n→ Des entrées claires : l’appel à projets, le projet de l’association, le budget et les pièces, vos règles\n\n→ Des outils connectés : la recherche web de Claude Code, Notion et Drive\n\n→ 6 agents spécialisés, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code\n\n→ Une boucle de conformité : le Vérificateur compare le dossier aux critères de l’appel, et le dossier repart au Rédacteur tant que ce n’est pas conforme, 3 tours au plus\n\n→ Un budget cohérent : un budgétiste vérifie que les chiffres collent avec le texte\n\n→ Un humain aux points clés : vous validez le plan, vous relisez, vous déposez\n\n→ Des preuves : chaque chiffre de contexte est sourcé, sinon marqué « à confirmer »\n\nL’objectif : un dossier complet, cohérent et conforme aux critères, sans garantie d’obtenir la subvention. Pièces officielles et données de l’association : à vérifier par vous.\n\nLe carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code.\n\nVous voulez le système IA complet ? Commentez « SYSTÈME IA ».",
+  "hashtags": "#Subvention #Association #ClaudeCode #AgentsIA #IA"
  },
  {
   "ordre": 40,

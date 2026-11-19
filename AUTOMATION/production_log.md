@@ -386,3 +386,5 @@ deux skills et CLAUDE.md.
 - 2026-11-19 — Système IA « Webinaire de A à Z » (ligne du temps en 3 phases avant / pendant / après relayées en serpentin, contrôleur avant envoi, 6 agents), slide output visuel (Notion tableau et questions, brouillons Gmail, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-19_systeme-agentique-webinaire/`).
 
 - 2026-11-19 — Système IA « Lancement de produit » (compte à rebours J-30 à J+7, 4 points de contrôle humains, 7 agents, logo Claude Code sur chaque agent, enveloppe pointillée marron autour du système agentique + accolade), slide output visuel (Notion, aperçu Netlify, Gmail, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-19_systeme-agentique-lancement/`).
+
+- 2026-11-20 — Système IA « Dossier de subvention » (chaîne avec boucle de conformité vérificateur ⇄ rédacteur, plan validé par l'humain, 6 agents, pointillé marron 2x plus épais), slide output visuel (Notion, conformité, dossier Drive, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-20_systeme-agentique-subvention/`).

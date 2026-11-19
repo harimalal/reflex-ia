@@ -1,0 +1,20 @@
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("doc"), "Appel à projets", "critères, pièces, date limite"), it(lg("notion"), "Projet de l’association", "objectifs, actions, bilans"),
+    it(lg("google-drive"), "Budget et pièces", "devis, comptes, statuts"), it(lg("doc"), "Vos règles", "ton, montants, mentions (CLAUDE.md)")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("web"), "Recherche web", "intégrée, données de contexte", "s"), it(lg("notion"), "Notion", "plan, dossier, notes", "s"),
+    it(lg("google-drive"), "Drive", "pièces et budget", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s"), it(lg("user"), "Vous", "validez et déposez", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 6 AGENTS",
+   [ag("Analyste", "opus", "critères, pièces, dates"), ag("Chercheur", "sonnet", "contexte et chiffres sourcés"),
+    ag("Rédacteur", "sonnet", "sections du dossier"), ag("Budgétiste", "sonnet", "budget et cohérence")],
+   [ag("Vérificateur", "sonnet", "conformité, critère par critère"), ag("Assembleur", "haiku", "pièces, checklist, export"),
+    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun ne dépose</div>'])
+e3 = en(EY[2], EH, ROSE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, ROSE), "Analyser", "critères, pièces, dates", "", tag("AUTO", TEAL)), it(num(2, ROSE), "Chercher", "contexte et chiffres, sourcés", "", tag("AUTO", TEAL)),
+    it(num(3, ROSE), "Valider le plan", "vous décidez de l’angle", "", tag("VOUS", NAVY)), it(num(4, ROSE), "Rédiger", "sections et budget", "", tag("AUTO", TEAL))],
+   [it(num(5, ROSE), "Vérifier", "conforme ? sinon retour, 3 tours", "", tag("DÉCISION", DEC)), it(num(6, ROSE), "Assembler", "pièces et checklist", "", tag("AUTO", TEAL)),
+    it(num(7, ROSE), "Relire", "contenu et chiffres", "", tag("VOUS", NAVY)), it(num(8, ROSE), "Déposer", "vous seul déposez", "", tag("VOUS", NAVY))])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("notion"), "Dossier complet", "texte et annexes · Notion"), it(lg("google-drive"), "Budget prévisionnel", "chiffres cohérents · Drive"),
+    it(lg("notion"), "Checklist des pièces", "présentes, à fournir · Notion"), it(lg("notion"), "Notes de conformité", "critère par critère · Notion")],
+   [it(lg("notion"), "Tableau des dossiers", "par appel et échéance · Notion"), it(lg("notion"), "Journal des corrections", "ce qui change à chaque tour"),
+    it(lg("doc"), "learnings.md", "écarts à ne plus refaire, après accord"), '<div class="it note">Rien n’est déposé sans vous : vous relisez et déposez.</div>'])

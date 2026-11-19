@@ -81,3 +81,5 @@ Contenu LinkedIn (consultant) · Veille concurrentielle (+ variante horizontale)
 - **Chaque cas** : le schéma doit aussi montrer cet output dans ses sorties (pack de livrables) et la slide de détail le décrire (« où les trouver »), pour que les trois pages disent la même chose.
 
 - **Règles du 19/11 (retour de Hari)** : mettre le **logo Claude Code sur chaque agent** (schéma et détail) ; entourer le système agentique d'une **enveloppe en pointillé fin, marron Claude Code (#B5623F)**, en gardant l'accolade « Système agent IA » sur le côté ; versions de test noir et blanc / style Claude Code écartées (pas retenues). Cas fait : Lancement de produit (compte à rebours, 4 points de contrôle).
+
+- **Règle du 20/11 (retour de Hari)** : l'enveloppe en pointillé autour du système agentique est **2 fois plus épaisse (trait 3,2) avec des tirets plus longs (18/10)**, marron Claude Code (#B5623F). Cas fait : Dossier de subvention.

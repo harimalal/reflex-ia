@@ -1,0 +1,52 @@
+
+# ============================================================ SLIDE OUTPUT VISUEL : Notion tableau, conformité, dossier Drive (exemple fictif)
+PIL_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.pn{position:absolute;left:50px;width:980px;border-radius:26px;padding:30px 16px 14px}
+.pt{position:absolute;top:-16px;left:50%;transform:translateX(-50%);height:32px;padding:0 18px;border-radius:16px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;white-space:nowrap}
+.card2{background:#fff;border-radius:16px;overflow:hidden;height:100%}
+.hd2{height:42px;display:flex;align-items:center;gap:10px;padding:0 18px;border-bottom:1px solid #E8E8F0;font-weight:800;font-size:17px}.hd2 img{position:static;width:22px;height:22px}
+.hd2 i{font-style:normal;font-weight:600;color:#8A91B0;font-size:14px;margin-left:auto}
+.tr{display:grid;grid-template-columns:2.4fr 1.6fr .9fr 1.3fr;gap:14px;align-items:center;height:41px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14.5px}
+.tr.th{height:32px;font-size:12px;font-weight:800;letter-spacing:.6px;color:#8A91B0;text-transform:uppercase;background:#FAFAFD}.tr b{font-weight:700}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;border-radius:10px;padding:2px 10px 2px 8px;width:fit-content}.pill i{width:9px;height:9px;border-radius:50%;display:block}
+.ev{display:flex;gap:18px;padding:12px 18px}.ev .rows{flex:1}.ev .side{width:340px;flex:none}
+.sr{display:flex;align-items:center;gap:12px;height:40px;font-size:14.5px;font-weight:700}.sr .lb{width:210px;flex:none}.sr .bar{flex:1;height:12px;background:#EEF0F7;border-radius:7px;overflow:hidden}.sr .bar i{display:block;height:100%;border-radius:7px}.sr .sc{width:44px;text-align:right;font-weight:800}
+.tour{background:#F6F7FB;border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:13.5px;line-height:1.3;color:#262B4A}.tour b{display:block;font-weight:800;font-size:14.5px;margin-bottom:2px;color:#0B1433}.tour.wa{background:color-mix(in srgb,#E0921A 14%,#fff)}
+.thr{font-size:12.5px;font-weight:700;color:#6B7295;margin-top:2px}
+.fl{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;height:41px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14.5px;font-weight:600}.fl img{position:static;width:22px;height:22px}.fl em{font-style:normal;font-weight:500;color:#8A91B0;margin-left:8px;font-size:13px}
+.fnote{position:absolute;left:0;width:1080px;top:1322px;text-align:center;font-size:13px;font-weight:600;color:#6B7295}
+"""
+OKG = "#12A56B"
+def pill(t, col): return f'<span class="pill" style="color:{col};background:color-mix(in srgb,{col} 14%,#fff)"><i style="background:{col}"></i>{t}</span>'
+def row(a, f, d, st, col): return f'<div class="tr"><b>{a}</b><span>{f}</span><span>{d}</span>{pill(st, col)}</div>'
+tableau = f'''<div class="pn" style="top:250px;height:282px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LE TABLEAU DES DOSSIERS</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Dossiers<i>3 appels en cours</i></div>
+<div class="tr th"><span>Appel à projets</span><span>Financeur</span><span>Échéance</span><span>Statut</span></div>
+{row("Jeunesse et sport 2027", "Fonds Horizon", "15 déc.", "Prêt à relire", OKG)}
+{row("Culture de proximité", "Région Nord-Ouest", "8 janv.", "En rédaction", AMBERD)}
+{row("Numérique inclusif", "Fondation Pivot", "30 nov.", "Plan à valider", BLUE)}
+{row("Lien social en quartier", "Ville (exemple)", "20 janv.", "À venir", SLATE)}
+</div></div>'''
+def sr(lb, v, col=OKG): return f'<div class="sr"><span class="lb">{lb}</span><span class="bar"><i style="width:{v * 10}%;background:{col}"></i></span><span class="sc">{str(v).replace(".", ",")}</span></div>'
+conf = f'''<div class="pn" style="top:576px;height:324px;background:color-mix(in srgb,{ROSE} 12%,#fff)"><span class="pt" style="background:{ROSE}">CONFORMITÉ · CE QUE VÉRIFIE LE VÉRIFICATEUR</span><div class="card2">
+<div class="hd2"><img src="{L["claude"]}">Fonds Horizon · Jeunesse et sport 2027<i>tour 2 sur 3 · 4 critères sur 5 conformes</i></div>
+<div class="ev"><div class="rows">{sr("Objectifs alignés avec l’appel", 9.0)}{sr("Public visé précisé", 8.5)}{sr("Budget cohérent", 8.0)}{sr("Indicateurs de résultat", 8.5)}{sr("Cofinancement indiqué", 7.0, AMBERD)}<div class="thr">Seuil : 8 / 10 par critère · 3 tours maximum</div></div>
+<div class="side"><div class="tour"><b>Tour 1</b>3 corrections : cofinancement absent, indicateurs vagues, total du budget différent de la somme des lignes</div><div class="tour wa"><b>Tour 2 · à vous de décider</b>1 point restant : le cofinancement dépend d’un accord que vous seul pouvez confirmer</div></div></div></div></div>'''
+def fl(n, e, st, col): return f'<div class="fl"><img src="{L["doc"]}"><span>{n}<em>{e}</em></span>{pill(st, col)}</div>'
+drive = f'''<div class="pn" style="top:934px;height:368px;background:color-mix(in srgb,{GREEN} 13%,#fff)"><span class="pt" style="background:{GREEN}">DRIVE · LE DOSSIER ET SA CHECKLIST</span><div class="card2">
+<div class="hd2"><img src="{L["google-drive"]}">Dossier Fonds Horizon<i>6 pièces sur 7 prêtes</i></div>
+{fl("Dossier de demande", "14 pages", "Prêt à relire", OKG)}
+{fl("Budget prévisionnel", "tableur", "Prêt à relire", OKG)}
+{fl("Lettre de motivation", "1 page", "Prêt à relire", OKG)}
+{fl("Statuts de l’association", "fournis", "Présent", SLATE)}
+{fl("Comptes de l’année passée", "fournis", "Présent", SLATE)}
+{fl("RIB", "fourni", "Présent", SLATE)}
+{fl("Attestation d’assurance", "manquante", "À fournir", RED)}
+</div></div>'''
+pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Dossier de subvention : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
+{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">le tableau, la conformité, le dossier</span></h1>{tableau}{conf}{drive}<div class="fnote">Exemple fictif : appels, financeurs, notes et pièces inventés pour illustrer · rien n’est déposé sans vous</div></html>'''
+(here / "pilotage.html").write_text(pil, encoding="utf-8")
+print("pilotage ok")
