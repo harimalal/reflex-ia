@@ -78,51 +78,11 @@ def band(y0, y1, col, num, name, typ=""):
 L["db"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.2" stroke-linejoin="round"><ellipse cx="22" cy="11" rx="14" ry="6"/><path d="M8 11v22c0 3.3 6.3 6 14 6s14-2.7 14-6V11M8 22c0 3.3 6.3 6 14 6s14-2.7 14-6"/></svg>').decode()
 L["chat"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.6" stroke-linecap="round"><path d="M17 7l-4 30M31 7l-4 30M7 17h31M5 28h31"/></svg>').decode()
 AMBERD = "#E0921A"; SLATE = "#5B6285"
-band(296, 414, BLUE, 1, "ENTRÉES"); band(476, 594, TEAL, 2, "ANALYSER"); band(656, 866, ROSE, 3, "RÉDIGER EN BOUCLE"); band(928, 1046, PURPLE, 4, "FINALISER ET ENVOYER")
 def role(y0, y1, l1, l2):
     xl, xr, r = 24, 42, 12; xm = (xl + xr) / 2; ym = (y0 + y1) / 2
     svg.append(f'<path d="M{xr} {y0 + 3} Q{xm} {y0 + 3} {xm} {y0 + 3 + r} L{xm} {ym - r} Q{xm} {ym} {xl} {ym} Q{xm} {ym} {xm} {ym + r} L{xm} {y1 - 3 - r} Q{xm} {y1 - 3} {xr} {y1 - 3}" stroke="#1E1B5E" fill="none" stroke-linecap="round" class="brace"/>')
     html.append(f'<div class="rl" style="top:{y0}px;height:{y1 - y0}px"><span>{l1}<br>{l2}</span></div>')
-role(296, 414, "Données", "d’entrée"); role(476, 1046, "Système", "agent IA")
-# ---- 1. ENTRÉES
-card(72, 328, 212, 58, "Idées de la semaine", "notes, liens, sujets", BLUE, icons=("notion",))
-card(304, 328, 224, 58, "Anciens numéros", "ton, structure", BLUE, icons=("doc",))
-card(548, 328, 224, 58, "Actualité du métier", "sources suivies", BLUE, icons=("web",))
-card(792, 328, 218, 58, "Vos règles", "lues par tous", BLUE, icons=("doc",))
-path_arrow([(151, 386), (151, 508)], BLUE)
-# ---- 2. ANALYSER
-card(66, 508, 260, 58, "Veilleur", "actualité, sources", TEAL, model="sonnet", icons=("claude",))
-card(366, 508, 260, 58, "Éditeur", "angle et plan du numéro", TEAL, model="opus", icons=("claude",))
-card(666, 508, 344, 58, "Vous validez l’angle", "sujet et plan", PURPLE, icons=("user",))
-path_arrow([(326, 537), (366, 537)], TEAL); path_arrow([(626, 537), (666, 537)], PURPLE)
-path_arrow([(838, 566), (838, 625), (150, 625), (150, 720)], NAVY); smalllab(170, 632, "plan validé", NAVY)
-# ---- 3. RÉDIGER EN BOUCLE
-card(90, 720, 255, 58, "Rédacteur", "texte du numéro", ROSE, model="sonnet", icons=("claude",))
-card(375, 720, 235, 58, "Correcteur", "style, ton, langue", ROSE, model="sonnet", icons=("claude",))
-card(640, 720, 240, 58, "Vérificateur", "faits et liens", ROSE, model="sonnet", icons=("claude",))
-path_arrow([(345, 749), (375, 749)], ROSE); path_arrow([(610, 749), (640, 749)], ROSE); path_arrow([(880, 749), (902, 749)], ROSE)
-diamond(944, 749, "Prête", "?", d=84)
-path_arrow([(944, 707), (944, 690), (300, 690), (300, 720)], ORANGE, "7 7", 4); smalllab(480, 695, "non : on corrige, 3 tours max", ORANGE)
-path_arrow([(944, 791), (944, 830), (166, 830), (166, 960)], GREEN, w=5); smalllab(560, 806, "oui : prête, on assemble", GREEN)
-# ---- 4. FINALISER
-card(66, 960, 260, 58, "Assembleur", "mise en forme, objets", PURPLE, model="haiku", icons=("claude",))
-card(366, 960, 260, 58, "Vous relisez", "texte et liens", PURPLE, icons=("user",))
-card(666, 960, 344, 58, "Vous envoyez", "vous seul envoyez à la liste", PURPLE, icons=("user",))
-path_arrow([(326, 989), (366, 989)], PURPLE); path_arrow([(626, 989), (666, 989)], PURPLE)
-# ---- Enveloppe pointillée (2x plus épaisse, tirets plus longs) autour du système agentique
-svg.append('<rect x="47" y="442" width="993" height="620" rx="30" fill="none" stroke="#B5623F" stroke-width="3.2" stroke-dasharray="18 10" opacity=".95"/>')
-html.append('<div class="encl" style="left:70px;top:429px">SYSTÈME AGENTIQUE · CLAUDE CODE</div>')
-# ---- 5. SORTIES
-PT, PB = 1108, 1226
-html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
-html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
-html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">5</div>')
-role(PT, PB, "Livrables", "en sortie")
-path_arrow([(838, 1018), (838, PT + 30)], GREEN, w=5); smalllab(852, 1070, "livre le pack", GREEN)
-pk = [("Newsletter prête", "texte final", "notion", "Notion · Numéros"), ("Brouillon du mail", "dans Gmail, non envoyé", "gmail", "Gmail"), ("3 objets au choix", "titres du mail", "notion", "Notion · Numéros"), ("Notes de vérification", "faits et liens", "notion", "Notion · Numéros")]
-for i, (t, s_, n, w_) in enumerate(pk):
-    html.append(f'<div class="pc" style="left:{66 + i * 235}px;top:{PT + 30}px;width:220px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
-legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> corrections : retour au Rédacteur <span class="sep"></span><span style="color:#B5623F">┅</span> système agentique <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'
+import sys as _s; _s.path.insert(0, str(here)); import layouts; layouts.apply(globals(), 'v3', {'inputs': [('Idées de la semaine', 'notes, liens, sujets', 'notion'), ('Anciens numéros', 'ton, structure', 'doc'), ('Actualité du métier', 'sources suivies', 'web'), ('Vos règles', 'lues par tous', 'doc')], 'a1': ('Veilleur', 'actualité, sources', 'sonnet'), 'a2': ('Éditeur', 'angle et plan du numéro', 'opus'), 'hv': ('Vous validez l’angle', 'sujet et plan'), 'w': ('Rédacteur', 'texte du numéro', 'sonnet'), 'c': ('Correcteur', 'style, ton, langue', 'sonnet'), 'v': ('Vérificateur', 'faits et liens', 'sonnet'), 'dec': ('Prête', '?'), 'yes': 'oui : prête, on assemble', 'asm': ('Assembleur', 'mise en forme, objets', 'haiku'), 'h2': ('Vous relisez', 'texte et liens'), 'h3': ('Vous envoyez', 'vous seul envoyez'), 'b4': 'FINALISER ET ENVOYER', 'outs': [('Newsletter prête', 'texte final', 'notion', 'Notion · Numéros'), ('Brouillon du mail', 'dans Gmail, non envoyé', 'gmail', 'Gmail'), ('3 objets au choix', 'titres du mail', 'notion', 'Notion · Numéros'), ('Notes de vérification', 'faits et liens', 'notion', 'Notion · Numéros')]})
 ICPS = ["Consultant", "Coach", "Indépendant", "Commerçant", "Association"]
 icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'
 SCHEMA_CSS = f""".uc{{position:absolute;left:50%;transform:translateX(-50%);top:174px;height:40px;padding:0 24px;border-radius:20px;background:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;white-space:nowrap;box-shadow:0 4px 14px rgba(11,20,51,.08)}}

@@ -78,59 +78,11 @@ def band(y0, y1, col, num, name, typ=""):
 L["db"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.2" stroke-linejoin="round"><ellipse cx="22" cy="11" rx="14" ry="6"/><path d="M8 11v22c0 3.3 6.3 6 14 6s14-2.7 14-6V11M8 22c0 3.3 6.3 6 14 6s14-2.7 14-6"/></svg>').decode()
 L["chat"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.6" stroke-linecap="round"><path d="M17 7l-4 30M31 7l-4 30M7 17h31M5 28h31"/></svg>').decode()
 AMBERD = "#E0921A"; SLATE = "#5B6285"
-band(296, 402, BLUE, 1, "ENTRÉES"); band(454, 558, TEAL, 2, "J-30 · CADRER"); band(610, 714, ROSE, 3, "J-14 · CRÉER"); band(766, 870, AMBERD, 4, "J-7 · VÉRIFIER"); band(922, 1026, PURPLE, 5, "JOUR J · LANCER ET MESURER")
 def role(y0, y1, l1, l2):
     xl, xr, r = 24, 42, 12; xm = (xl + xr) / 2; ym = (y0 + y1) / 2
     svg.append(f'<path d="M{xr} {y0 + 3} Q{xm} {y0 + 3} {xm} {y0 + 3 + r} L{xm} {ym - r} Q{xm} {ym} {xl} {ym} Q{xm} {ym} {xm} {ym + r} L{xm} {y1 - 3 - r} Q{xm} {y1 - 3} {xr} {y1 - 3}" stroke="#1E1B5E" fill="none" stroke-linecap="round" class="brace"/>')
     html.append(f'<div class="rl" style="top:{y0}px;height:{y1 - y0}px"><span>{l1}<br>{l2}</span></div>')
-role(296, 402, "Données", "d’entrée"); role(454, 1026, "Système", "agent IA")
-# ---- 1. ENTRÉES
-card(72, 322, 212, 58, "Produit et offre", "pour qui, à quel prix", BLUE, icons=("doc",))
-card(304, 322, 224, 58, "Public et liste", "contacts à prévenir", BLUE, icons=("gmail",))
-card(548, 322, 224, 58, "Vos contenus", "page, visuels existants", BLUE, icons=("notion",))
-card(792, 322, 218, 58, "Vos règles", "lues par tous", BLUE, icons=("doc",))
-path_arrow([(200, 380), (200, 484)], BLUE)
-# ---- Le compte à rebours : une pastille par étape, flèche du temps à gauche
-def jalon(T, txt, col):
-    html.append(f'<div class="jl" style="left:64px;top:{T + 26}px;background:{col}">{txt}</div>')
-    path_arrow([(116, T + 56), (150, T + 56)], col)
-for T, txt, col in [(454, "J-30", TEAL), (610, "J-14", ROSE), (766, "J-7", AMBERD), (922, "J0", PURPLE)]: jalon(T, txt, col)
-for T in (454, 610, 766): path_arrow([(90, T + 80), (90, T + 136)], NAVY, w=5)
-# ---- CADRER
-card(150, 484, 230, 58, "Stratège", "angle, promesse", TEAL, model="opus", icons=("claude",))
-card(410, 484, 240, 58, "Planificateur", "calendrier de lancement", TEAL, model="sonnet", icons=("claude",))
-card(810, 484, 200, 58, "Vous validez", "contrôle 1 : cadrage", PURPLE, icons=("user",))
-path_arrow([(380, 513), (410, 513)], TEAL); path_arrow([(650, 513), (810, 513)], PURPLE)
-# ---- CRÉER
-card(150, 640, 180, 58, "Rédacteur", "page, mails, posts", ROSE, model="sonnet", icons=("claude",))
-card(350, 640, 190, 58, "Illustrateur", "visuels, légendes", ROSE, model="haiku", icons=("claude",))
-card(560, 640, 220, 58, "Développeur", "page et aperçu", ROSE, model="sonnet", icons=("claude",))
-card(810, 640, 200, 58, "Vous validez", "contrôle 2 : contenus", PURPLE, icons=("user",))
-for a, b, c in [(330, 350, ROSE), (540, 560, ROSE), (780, 810, PURPLE)]: path_arrow([(a, 669), (b, 669)], c)
-# ---- VÉRIFIER
-card(150, 796, 260, 58, "Contrôleur", "cohérence, promesses, liens", AMBERD, model="sonnet", icons=("claude",))
-card(440, 796, 240, 58, "Vous testez", "page, paiement, mails", PURPLE, icons=("user",))
-card(810, 796, 200, 58, "Vous validez", "contrôle 3 : feu vert", PURPLE, icons=("user",))
-path_arrow([(410, 825), (440, 825)], AMBERD); path_arrow([(680, 825), (810, 825)], PURPLE)
-# ---- LANCER ET MESURER
-card(150, 952, 250, 58, "Vous publiez", "mise en ligne, annonce", PURPLE, icons=("user",))
-card(430, 952, 250, 58, "Analyste", "bilan à J+7", PURPLE, model="opus", icons=("claude",))
-path_arrow([(400, 981), (430, 981)], PURPLE)
-smalllab(700, 972, "contrôle 4 : vous seul publiez", PURPLE)
-# ---- Enveloppe pointillée fine autour du système agentique
-svg.append('<rect x="47" y="424" width="993" height="622" rx="30" fill="none" stroke="#0B1433" stroke-width="1.4" stroke-dasharray="9 7" opacity=".55"/>')
-html.append('<div class="encl" style="left:70px;top:411px">SYSTÈME AGENTIQUE · CLAUDE CODE</div>')
-# ---- SORTIES
-PT, PB = 1078, 1196
-html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
-html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
-html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">6</div>')
-role(PT, PB, "Livrables", "en sortie")
-path_arrow([(330, 1010), (330, PT + 30)], GREEN, w=5); smalllab(344, 1020, "livre le pack", GREEN)
-path_arrow([(660, 1010), (660, PT + 30)], GREEN, w=5)
-pk = [("Plan de lancement", "compte à rebours", "notion", "Notion · Lancement"), ("Page et aperçu", "version de test", "link", "Netlify · aperçu"), ("Bilan de lancement", "chiffres et leçons", "notion", "Notion · Lancement"), ("Mails et posts", "brouillons à relire", "gmail", "Gmail · brouillons")]
-for i, (t, s_, n, w_) in enumerate(pk):
-    html.append(f'<div class="pc" style="left:{66 + i * 235}px;top:{PT + 30}px;width:220px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+import sys as _s; _s.path.insert(0, str(here)); import layouts; layouts.apply(globals(), 'cols', {'keep_legend': True, 'inputs': [('Produit et offre', 'pour qui, à quel prix', 'doc'), ('Public et liste', 'contacts à prévenir', 'gmail'), ('Vos contenus', 'page, visuels existants', 'notion'), ('Vos règles', 'lues par tous', 'doc')], 'stages': [{'name': 'J-30 · CADRER', 'col': '#0E9AA7', 'items': [('Stratège', 'angle, promesse', 'a', 'opus'), ('Planificateur', 'calendrier de lancement', 'a', 'sonnet'), ('Vous validez', 'contrôle 1 : cadrage', 'h', None)]}, {'name': 'J-14 · CRÉER', 'col': '#E5538A', 'items': [('Rédacteur', 'page, mails, posts', 'a', 'sonnet'), ('Illustrateur', 'visuels, légendes', 'a', 'haiku'), ('Développeur', 'page et aperçu', 'a', 'sonnet'), ('Vous validez', 'contrôle 2 : contenus', 'h', None)]}, {'name': 'J-7 · VÉRIFIER · J0 · LANCER', 'col': '#E0921A', 'items': [('Contrôleur', 'cohérence, promesses, liens', 'a', 'sonnet'), ('Vous testez', 'page, paiement, mails', 'h', None), ('Vous validez', 'contrôle 3 : feu vert', 'h', None), ('Vous publiez', 'contrôle 4 : vous seul publiez', 'h', None), ('Analyste', 'bilan à J+7', 'a', 'opus')]}], 'outs': [('Plan de lancement', 'compte à rebours', 'notion', 'Notion · Lancement'), ('Page et aperçu', 'version de test', 'link', 'Netlify · aperçu'), ('Bilan de lancement', 'chiffres et leçons', 'notion', 'Notion · Lancement'), ('Mails et posts', 'brouillons à relire', 'gmail', 'Gmail · brouillons')]})
 legend_html = f'<div class="lg"><span style="color:{NAVY}">┄</span> système agentique <span class="sep"></span><span style="color:{PURPLE}">▶</span> point de contrôle : vous validez <span class="sep"></span><span style="color:{GREEN}">▶</span> pack livré <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'
 ICPS = ["Fondateur", "Startup", "Créateur", "Éditeur d’app", "Indépendant"]
 icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'

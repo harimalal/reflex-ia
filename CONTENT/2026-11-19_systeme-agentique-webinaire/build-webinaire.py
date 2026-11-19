@@ -78,47 +78,11 @@ def band(y0, y1, col, num, name, typ=""):
 L["db"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.2" stroke-linejoin="round"><ellipse cx="22" cy="11" rx="14" ry="6"/><path d="M8 11v22c0 3.3 6.3 6 14 6s14-2.7 14-6V11M8 22c0 3.3 6.3 6 14 6s14-2.7 14-6"/></svg>').decode()
 L["chat"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.6" stroke-linecap="round"><path d="M17 7l-4 30M31 7l-4 30M7 17h31M5 28h31"/></svg>').decode()
 AMBERD = "#E0921A"; SLATE = "#5B6285"
-band(296, 414, BLUE, 1, "ENTRÉES"); band(476, 604, TEAL, 2, "AVANT · J-14 À J-1"); band(676, 804, ROSE, 3, "PENDANT · JOUR J"); band(876, 1004, PURPLE, 4, "APRÈS · J+1 À J+7")
 def role(y0, y1, l1, l2):
     xl, xr, r = 24, 42, 12; xm = (xl + xr) / 2; ym = (y0 + y1) / 2
     svg.append(f'<path d="M{xr} {y0 + 3} Q{xm} {y0 + 3} {xm} {y0 + 3 + r} L{xm} {ym - r} Q{xm} {ym} {xl} {ym} Q{xm} {ym} {xm} {ym + r} L{xm} {y1 - 3 - r} Q{xm} {y1 - 3} {xr} {y1 - 3}" stroke="#1E1B5E" fill="none" stroke-linecap="round" class="brace"/>')
     html.append(f'<div class="rl" style="top:{y0}px;height:{y1 - y0}px"><span>{l1}<br>{l2}</span></div>')
-role(296, 414, "Données", "d’entrée"); role(476, 1004, "Système", "agent IA")
-# ---- 1. ENTRÉES
-card(72, 328, 212, 58, "Sujet et date", "public, durée, offre", BLUE, icons=("doc",))
-card(304, 328, 224, 58, "Liste des inscrits", "export, dossier Drive", BLUE, icons=("google-drive",))
-card(548, 328, 224, 58, "Vos contenus", "slides, page, replay", BLUE, icons=("notion",))
-card(792, 328, 218, 58, "Vos règles", "lues par tous", BLUE, icons=("doc",))
-path_arrow([(180, 386), (180, 512)], BLUE)
-# ---- 2. AVANT : chaîne vers la validation
-card(130, 512, 200, 58, "Planificateur", "rétro-planning, agenda", TEAL, model="sonnet")
-card(360, 512, 200, 58, "Rédacteur", "page, mails de rappel", TEAL, model="sonnet")
-card(590, 512, 190, 58, "Contrôleur", "dates, liens, promesses", TEAL, model="haiku")
-card(810, 512, 200, 58, "Vous validez", "et vous envoyez", PURPLE, icons=("user",))
-for a, b in [(330, 360), (560, 590), (780, 810)]: path_arrow([(a, 541), (b, 541)], TEAL)
-# ---- 3. PENDANT : le live, c'est vous
-card(130, 712, 200, 58, "Vous animez", "le live, c’est vous", PURPLE, icons=("user",))
-card(360, 712, 250, 58, "Scribe", "questions, points clés", ROSE, model="sonnet")
-card(640, 712, 250, 58, "Questions du live", "à traiter après", ROSE, icons=("notion",))
-for a, b in [(330, 360), (610, 640)]: path_arrow([(a, 741), (b, 741)], ROSE)
-path_arrow([(910, 570), (910, 640), (230, 640), (230, 712)], NAVY); smalllab(250, 616, "le jour J", NAVY)
-# ---- 4. APRÈS : relances et bilan
-card(130, 912, 230, 58, "Relanceur", "présents, absents, replay", PURPLE, model="haiku")
-card(390, 912, 220, 58, "Vous validez", "et vous envoyez", PURPLE, icons=("user",))
-card(640, 912, 230, 58, "Analyste", "bilan chiffré, leçons", PURPLE, model="opus")
-for a, b in [(360, 390), (610, 640)]: path_arrow([(a, 941), (b, 941)], PURPLE)
-path_arrow([(765, 770), (765, 840), (245, 840), (245, 912)], NAVY); smalllab(262, 818, "après le live", NAVY)
-# ---- 5. SORTIES
-PT, PB = 1076, 1194
-html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
-html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
-html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">5</div>')
-role(PT, PB, "Livrables", "en sortie")
-path_arrow([(410, 970), (410, PT + 30)], GREEN, w=5); smalllab(424, 1018, "livre le pack", GREEN)
-path_arrow([(800, 970), (800, PT + 30)], GREEN, w=5)
-pk = [("Rétro-planning", "jalons et rappels", "google-agenda", "Google Agenda"), ("Page et mails", "inscription, rappels", "gmail", "Gmail · brouillons"), ("Questions du live", "à traiter après", "notion", "Notion · Webinaire"), ("Bilan et relances", "présents, absents, leçons", "notion", "Notion · Gmail")]
-for i, (t, s_, n, w_) in enumerate(pk):
-    html.append(f'<div class="pc" style="left:{66 + i * 235}px;top:{PT + 30}px;width:220px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+import sys as _s; _s.path.insert(0, str(here)); import layouts; layouts.apply(globals(), 'cols', {'keep_legend': True, 'inputs': [('Sujet et date', 'public, durée, offre', 'doc'), ('Liste des inscrits', 'export, dossier Drive', 'google-drive'), ('Vos contenus', 'slides, page, replay', 'notion'), ('Vos règles', 'lues par tous', 'doc')], 'relay': ['le jour J', 'après le live'], 'stages': [{'name': 'AVANT · J-14 À J-1', 'col': '#0E9AA7', 'items': [('Planificateur', 'rétro-planning, agenda', 'a', 'sonnet'), ('Rédacteur', 'page, mails de rappel', 'a', 'sonnet'), ('Contrôleur', 'dates, liens, promesses', 'a', 'haiku'), ('Vous validez', 'et vous envoyez', 'h', None)]}, {'name': 'PENDANT · JOUR J', 'col': '#E5538A', 'items': [('Vous animez', 'le live, c’est vous', 'h', None), ('Scribe', 'questions, points clés', 'a', 'sonnet'), ('Questions du live', 'à traiter après', 'n', 'notion')]}, {'name': 'APRÈS · J+1 À J+7', 'col': '#8B5CF6', 'items': [('Relanceur', 'présents, absents, replay', 'a', 'haiku'), ('Vous validez', 'et vous envoyez', 'h', None), ('Analyste', 'bilan chiffré, leçons', 'a', 'opus')]}], 'outs': [('Rétro-planning', 'jalons et rappels', 'google-agenda', 'Google Agenda'), ('Page et mails', 'inscription, rappels', 'gmail', 'Gmail · brouillons'), ('Questions du live', 'à traiter après', 'notion', 'Notion · Webinaire'), ('Bilan et relances', 'présents, absents, leçons', 'notion', 'Notion · Gmail')]})
 legend_html = f'<div class="lg"><span style="color:{NAVY}">▶</span> relais d’une phase à l’autre <span class="sep"></span><span style="color:{GREEN}">▶</span> pack livré <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'
 ICPS = ["Formateur", "Coach", "Consultant", "Organisme de formation", "Créateur de contenu"]
 icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'

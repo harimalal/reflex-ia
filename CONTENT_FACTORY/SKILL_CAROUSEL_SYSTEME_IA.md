@@ -83,3 +83,12 @@ Contenu LinkedIn (consultant) · Veille concurrentielle (+ variante horizontale)
 - **Règles du 19/11 (retour de Hari)** : mettre le **logo Claude Code sur chaque agent** (schéma et détail) ; entourer le système agentique d'une **enveloppe en pointillé fin, marron Claude Code (#B5623F)**, en gardant l'accolade « Système agent IA » sur le côté ; versions de test noir et blanc / style Claude Code écartées (pas retenues). Cas fait : Lancement de produit (compte à rebours, 4 points de contrôle).
 
 - **Règle du 20/11 (retour de Hari)** : l'enveloppe en pointillé autour du système agentique est **2 fois plus épaisse (trait 3,2) avec des tirets plus longs (18/10)**, marron Claude Code (#B5623F). Cas fait : Dossier de subvention.
+
+- **Règle du 19/11 (retour de Hari) : varier la configuration du schéma (slide 1)**. Les structures en bandes horizontales empilées étaient répétitives. Même logique, autre disposition : `CONTENT/_outils/layouts.py` (appel `layouts.apply(globals(), "<nom>", S)` dans le build, `S` = données : entrées, agents, décision, sorties). **Choisir UNE seule configuration par carrousel, la plus pertinente pour le sujet**, et changer d'un carrousel à l'autre.
+  - `v1` **couloirs verticaux** : agents à gauche, « Vous » à droite, zigzag de haut en bas, entrées / harnais / sorties en colonnes sur les côtés. Pour une chaîne avec boucle et beaucoup de points humains. Garde l'enveloppe pointillée (pas d'accolade).
+  - `v2` **serpent 2×2 de blocs** : Entrées → Analyser → Rédiger → Finaliser enchaînés, sorties en bandeau. Pour un processus en grandes étapes lisibles.
+  - `v3` **trois colonnes verticales** : Préparer / Produire en boucle / Finaliser et livrer, sorties en colonne. Pour une boucle de qualité au centre.
+  - `cols` (3 phases, sans boucle de décision, `S["stages"]`) : une colonne par phase, entrées en bandeau, sorties en bandeau. Ex. avant / pendant / après.
+  - `grid` (4 phases) : serpent 2×2 par phases, entrées et sorties en bandeaux.
+  - Règles communes : enveloppe pointillée marron Claude Code épaisse (3,2 ; 18/10) conservée ; logo Claude Code sur chaque agent ; humains en violet ; le reste du carrousel ne change pas.
+  - Refait le 19/11 sur les 6 derniers (Webinaire, Lancement, Subvention, Rapport client, Newsletter, Article = 5 posts) : **retour de Hari « garder la config 3 partout »** → trois colonnes (`v3`, ou `cols` pour les phases) ; script `CONTENT/_outils/redo_slide1.py` (seule la slide 1 et le PDF changent).

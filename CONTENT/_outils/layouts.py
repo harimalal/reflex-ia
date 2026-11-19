@@ -2,9 +2,10 @@
 apply(g, nom, S) dessine dans les listes svg/html/html_bg du build (g = globals() du build). Mêmes données, autre configuration."""
 
 def apply(g, name, S):
-    g["legend_html"] = ('<div class="lg"><span style="color:%s">◆</span> décision <span class="sep"></span><span style="color:%s">- - ▶</span> corrections : retour au Rédacteur '
+    if S.get("keep_legend") is None:
+      g["legend_html"] = ('<div class="lg"><span style="color:%s">◆</span> décision <span class="sep"></span><span style="color:%s">- - ▶</span> corrections : retour au Rédacteur '
                         '<span class="sep"></span><span style="color:#B5623F">┅</span> système agentique <span class="sep"></span><span style="color:%s">■</span> harnais : lu par tous les agents</div>') % (g["AMBER"], g["ORANGE"], g["PURPLE"])
-    {"v1": v1, "v2": v2, "v3": v3}[name](g, S)
+    {"v1": v1, "v2": v2, "v3": v3, "cols": phases_cols, "grid": phases_grid}[name](g, S)
 
 def _panel(g, x, y, w, h, col, num, label):
     g["html_bg"].append(f'<div class="band" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;border:0;background:color-mix(in srgb,{col} {g["PCT"]}%,#fff)"></div>')
@@ -19,7 +20,7 @@ def _outs(g, S, x, y, w, cols, gap=12):
 
 def _encl(g, d, label_xy):
     g["svg"].append(f'<path d="{d}" fill="none" stroke="#B5623F" stroke-width="3.2" stroke-dasharray="18 10" stroke-linejoin="round" opacity=".95"/>')
-    g["html"].append(f'<div class="encl" style="left:{label_xy[0]}px;top:{label_xy[1]}px">SYSTÈME AGENTIQUE · CLAUDE CODE</div>')
+    g["html"].append(f'<div class="encl" style="position:absolute;height:24px;padding:0 12px;border-radius:12px;background:#fff;color:#0B1433;font-size:11.5px;font-weight:700;letter-spacing:.7px;display:flex;align-items:center;box-shadow:0 2px 8px rgba(11,20,51,.1);left:{label_xy[0]}px;top:{label_xy[1]}px">SYSTÈME AGENTIQUE · CLAUDE CODE</div>')
 
 def _inputs(g, S, x, y, w, pitch):
     for i, (t, s_, ic) in enumerate(S["inputs"]):
@@ -149,3 +150,70 @@ def v3(g, S):
     gx = xs[0] + CW + 15
     arrow([(xs[0] + 18 + cw, 943), (gx, 943), (gx, 409), (xs[1] + 18, 409)], N, w=4); g["smalllab"](xs[0] + 30, 1002, "plan validé : on rédige", N)
     _encl(g, f"M42 636 L379 636 L379 292 L1038 292 L1038 640 L709 640 L709 1238 L42 1238 Z", (60, 1226))
+
+
+# ================================================================ variantes par phases (sans boucle de décision) : S["stages"] = [dict(name, col, items=[(titre, sous-titre, kind, model|icône)])]
+def _item(g, x, y, w, it, col, h=54):
+    t, sub, kind, extra = it
+    if kind == "a": g["card"](x, y, w, h, t, sub, col, model=extra, icons=("claude",))
+    elif kind == "h": g["card"](x, y, w, h, t, sub, g["PURPLE"], icons=("user",))
+    else: g["card"](x, y, w, h, t, sub, col, icons=(extra,))
+
+def _strip_inputs(g, S):
+    _panel(g, 50, 296, 980, 106, g["BLUE"], 1, "ENTRÉES")
+    for i, (t, s_, ic) in enumerate(S["inputs"]):
+        g["card"](66 + i * 241, 334, 226, 58, t, s_, g["BLUE"], icons=(ic,))
+
+def _strip_outs(g, S, y, num):
+    _panel(g, 50, y, 980, 118, g["GREEN"], num, "SORTIES")
+    for i, (t, s_, n, w_) in enumerate(S["outs"]):
+        g["html"].append(f'<div class="pc" style="left:{66 + i * 241}px;top:{y + 30}px;width:226px"><b>{t}</b><i>{s_}</i><span><img src="{g["L"][n]}">{w_}</span></div>')
+
+def phases_cols(g, S):
+    arrow, N, G = g["path_arrow"], g["NAVY"], g["GREEN"]
+    _strip_inputs(g, S)
+    st = S["stages"]; n = len(st); CW = 306; GAP = 31; PY, PH = 462, 560
+    xs = [50 + i * (CW + GAP) for i in range(n)]
+    _encl(g, f"M38 {PY - 22} L1042 {PY - 22} L1042 {PY + PH + 14} L38 {PY + PH + 14} Z", (60, PY - 35))
+    first, last = {}, {}
+    for k, sg in enumerate(st):
+        _panel(g, xs[k], PY, CW, PH, sg["col"], k + 2, sg["name"])
+        for i, it in enumerate(sg["items"]):
+            m_ = len(sg["items"]); pit = min(120, (PH - 44 - 54 - 16) // max(1, m_ - 1))
+            y = PY + 44 + i * pit
+            _item(g, xs[k] + 18, y, CW - 36, it, sg["col"])
+            if i < m_ - 1: arrow([(xs[k] + CW // 2, y + 54), (xs[k] + CW // 2, y + pit)], sg["col"])
+            if i == 0: first[k] = y + 27
+            last[k] = y + 27
+    arrow([(PY - 22 + 0 and 0 or 550, 402), (550, PY)], g["BLUE"], w=5) if False else arrow([(540, 402), (540, PY - 22)], g["BLUE"], w=5)
+    for k in range(n - 1):
+        gx = xs[k] + CW + GAP // 2 + 0
+        arrow([(xs[k] + CW - 18, last[k]), (gx, last[k]), (gx, first[k + 1]), (xs[k + 1] + 18, first[k + 1])], N, w=4)
+        if S.get("relay"): g["smalllab"](xs[k] + 20, last[k] + 38, S["relay"][k], N)
+    for k in (0, 2) if n == 3 else ():
+        pass
+    arrow([(xs[1] + CW // 2, PY + PH + 14), (xs[1] + CW // 2, PY + PH + 60)], G, w=5)
+    _strip_outs(g, S, PY + PH + 62, n + 2)
+
+def phases_grid(g, S):
+    arrow, N, G = g["path_arrow"], g["NAVY"], g["GREEN"]
+    _strip_inputs(g, S)
+    st = S["stages"]; BW = 468; LX, RX = 50, 562
+    r1, r2 = 452, 808; h1, h2 = 330, 262
+    pos = [(LX, r1, h1), (RX, r1, h1), (RX, r2, h2), (LX, r2, h2)]
+    for k, sg in enumerate(st):
+        x, y, h = pos[k]
+        _panel(g, x, y, BW, h, sg["col"], k + 2, sg["name"])
+        for i, it in enumerate(sg["items"]):
+            yy = y + 40 + i * 74
+            _item(g, x + 22, yy, BW - 44, it, sg["col"])
+            if i < len(sg["items"]) - 1: arrow([(x + BW // 2, yy + 54), (x + BW // 2, yy + 74)], sg["col"])
+    _encl(g, f"M{LX - 12} {r1 - 24} L{RX + BW + 12} {r1 - 24} L{RX + BW + 12} {r2 + h2 + 12} L{LX - 12} {r2 + h2 + 12} Z", (70, r1 - 37))
+    arrow([(540, 402), (540, r1 - 24)], g["BLUE"], w=5) if False else arrow([(LX + BW // 2, 402), (LX + BW // 2, r1)], g["BLUE"], w=5)
+    arrow([(LX + BW, r1 + 150), (RX, r1 + 150)], N, w=5)
+    arrow([(RX + BW // 2, r1 + h1), (RX + BW // 2, r2)], N, w=5)
+    arrow([(RX, r2 + 120), (LX + BW, r2 + 120)], N, w=5)
+    if S.get("relay"):
+        for (x, y, t) in S["relay"]: g["smalllab"](x, y, t, N)
+    arrow([(LX + BW // 2, r2 + h2 + 12), (LX + BW // 2, r2 + h2 + 46)], G, w=5)
+    _strip_outs(g, S, r2 + h2 + 48, 6)
