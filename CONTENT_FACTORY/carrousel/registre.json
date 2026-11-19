@@ -453,6 +453,54 @@
     "cta",
     "texte"
    ]
+  },
+  {
+   "dossier": "2026-11-21_systeme-agentique-rapport-client",
+   "date": "2026-11-21",
+   "archetype": "chaîne avec boucle de fiabilité Contrôleur/Vérificateur ⇄ Rédacteur, plan validé par l'humain, 6 agents",
+   "concept": "schéma HTML/SVG ; slide output Notion, contrôle des chiffres, Drive et Gmail (exemple fictif) ; texte du post en image",
+   "dominante": "#E5538A",
+   "fond": "clair (schéma, détail), ciel (pilotage), sable (prompt), bleu nuit (CTA), menthe (texte)",
+   "sequence": [
+    "schema",
+    "detail",
+    "pilotage",
+    "prompt",
+    "cta",
+    "texte"
+   ]
+  },
+  {
+   "dossier": "2026-11-22_systeme-agentique-newsletter",
+   "date": "2026-11-22",
+   "archetype": "chaîne avec boucle de vérification Vérificateur ⇄ Rédacteur, angle validé par l'humain, 6 agents",
+   "concept": "schéma HTML/SVG ; slide output Notion, vérification, Notion et Gmail (exemple fictif) ; texte du post en image",
+   "dominante": "#E5538A",
+   "fond": "clair (schéma, détail), ciel (pilotage), sable (prompt), bleu nuit (CTA), menthe (texte)",
+   "sequence": [
+    "schema",
+    "detail",
+    "pilotage",
+    "prompt",
+    "cta",
+    "texte"
+   ]
+  },
+  {
+   "dossier": "2026-11-23_systeme-agentique-article-5-posts",
+   "date": "2026-11-23",
+   "archetype": "une source vers 5 sorties avec boucle de fidélité Vérificateur ⇄ Rédacteur, angles validés par l'humain, 6 agents",
+   "concept": "schéma HTML/SVG ; slide output Notion, fidélité, posts et calendrier (exemple fictif) ; texte du post en image",
+   "dominante": "#E5538A",
+   "fond": "clair (schéma, détail), ciel (pilotage), sable (prompt), bleu nuit (CTA), menthe (texte)",
+   "sequence": [
+    "schema",
+    "detail",
+    "pilotage",
+    "prompt",
+    "cta",
+    "texte"
+   ]
   }
  ]
 }

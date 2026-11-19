@@ -388,3 +388,9 @@ deux skills et CLAUDE.md.
 - 2026-11-19 — Système IA « Lancement de produit » (compte à rebours J-30 à J+7, 4 points de contrôle humains, 7 agents, logo Claude Code sur chaque agent, enveloppe pointillée marron autour du système agentique + accolade), slide output visuel (Notion, aperçu Netlify, Gmail, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-19_systeme-agentique-lancement/`).
 
 - 2026-11-20 — Système IA « Dossier de subvention » (chaîne avec boucle de conformité vérificateur ⇄ rédacteur, plan validé par l'humain, 6 agents, pointillé marron 2x plus épais), slide output visuel (Notion, conformité, dossier Drive, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-20_systeme-agentique-subvention/`).
+
+- 2026-11-21 — Système IA « Rapport client mensuel » (chaîne avec boucle de fiabilité Contrôleur/Vérificateur ⇄ Rédacteur, plan validé par l'humain, 6 agents), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-21_systeme-agentique-rapport-client/`).
+
+- 2026-11-22 — Système IA « Newsletter hebdomadaire » (chaîne avec boucle de vérification Vérificateur ⇄ Rédacteur, angle validé par l'humain, 6 agents), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-22_systeme-agentique-newsletter/`).
+
+- 2026-11-23 — Système IA « 1 article = 5 posts » (une source vers 5 sorties avec boucle de fidélité Vérificateur ⇄ Rédacteur, angles validés par l'humain, 6 agents), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-23_systeme-agentique-article-5-posts/`).
