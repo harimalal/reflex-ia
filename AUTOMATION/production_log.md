@@ -384,3 +384,5 @@ deux skills et CLAUDE.md.
 - 2026-11-19 — Système IA « Pilotage de projet en agence » (hub central et 5 satellites, double sens mission/rapport, alerte seuil → humain, 6 agents), slide output visuel (Notion portefeuille, alertes, brouillons Gmail, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-19_systeme-agentique-agence/`).
 
 - 2026-11-19 — Système IA « Webinaire de A à Z » (ligne du temps en 3 phases avant / pendant / après relayées en serpentin, contrôleur avant envoi, 6 agents), slide output visuel (Notion tableau et questions, brouillons Gmail, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-19_systeme-agentique-webinaire/`).
+
+- 2026-11-19 — Système IA « Lancement de produit » (compte à rebours J-30 à J+7, 4 points de contrôle humains, 7 agents, logo Claude Code sur chaque agent, enveloppe pointillée marron autour du système agentique + accolade), slide output visuel (Notion, aperçu Netlify, Gmail, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-19_systeme-agentique-lancement/`).

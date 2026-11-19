@@ -19,4 +19,21 @@ rep = [
 for a, b in rep:
     assert a in src, a
     src = src.replace(a, b)
+rep2 = [
+ ("Webinaire : le détail de chaque section", "Lancement de produit : le détail de chaque section"),
+ ("Webinaire : le prompt à coller dans Claude Code", "Lancement de produit : le prompt à coller dans Claude Code"),
+ ("Webinaire : recevez le système IA complet", "Lancement de produit : recevez le système IA complet"),
+ ("Webinaire : votre poste de pilotage", "Lancement de produit : votre poste de pilotage"),
+ ("Système IA webinaire (3 parties)", "Système IA lancement de produit (3 parties)"),
+ ("# Texte du post LinkedIn : webinaire de A à Z (à publier avec le carrousel)", "# Texte du post LinkedIn : lancement de produit (à publier avec le carrousel)"),
+ ('Système IA — webinaire', 'Système IA — lancement de produit'),
+]
+for a, b in rep2:
+    if a in src: src = src.replace(a, b)
+src = cut(src, "PART1 = f'''", "CTA_SVG = f'", rd("C_parts.txt"))
+src = cut(src, "CAPTION = [", "cap = '<div class=\"cap\">'", rd("D_caption.txt"))
+src = cut(src, "e1 = en(EY[0]", "detail = f'''", rd("E_encarts.txt"))
+src = cut(src, "PROMPT_ALL = f'''", "PROMPT_CSS = \"\"\"", rd("F_promptall.txt"))
+i = src.index("# ============================================================ SLIDE OUTPUT VISUEL"); k = src.rindex('print("nouveau format ok")')
+src = src[:i] + rd("H_pilotage.txt") + "\n" + src[k:]
 bs.write_text(src, encoding="utf-8"); print("patch ok")

@@ -1,4 +1,4 @@
-role(296, 402, "Données", "d’entrée")
+role(296, 402, "Données", "d’entrée"); role(454, 1026, "Système", "agent IA")
 # ---- 1. ENTRÉES
 card(72, 322, 212, 58, "Produit et offre", "pour qui, à quel prix", BLUE, icons=("doc",))
 card(304, 322, 224, 58, "Public et liste", "contacts à prévenir", BLUE, icons=("gmail",))
@@ -33,7 +33,7 @@ card(430, 952, 250, 58, "Analyste", "bilan à J+7", PURPLE, model="opus", icons=
 path_arrow([(400, 981), (430, 981)], PURPLE)
 smalllab(700, 972, "contrôle 4 : vous seul publiez", PURPLE)
 # ---- Enveloppe pointillée fine autour du système agentique
-svg.append('<rect x="40" y="424" width="1000" height="622" rx="30" fill="none" stroke="#0B1433" stroke-width="1.4" stroke-dasharray="9 7" opacity=".55"/>')
+svg.append('<rect x="47" y="424" width="993" height="622" rx="30" fill="none" stroke="#B5623F" stroke-width="1.8" stroke-dasharray="9 7" opacity=".95"/>')
 html.append('<div class="encl" style="left:70px;top:411px">SYSTÈME AGENTIQUE · CLAUDE CODE</div>')
 # ---- SORTIES
 PT, PB = 1078, 1196

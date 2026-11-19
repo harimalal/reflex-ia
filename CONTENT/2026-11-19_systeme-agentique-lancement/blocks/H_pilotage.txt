@@ -1,0 +1,46 @@
+
+# ============================================================ SLIDE OUTPUT VISUEL : Notion compte à rebours, aperçu Netlify, brouillons Gmail (exemple fictif)
+PIL_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.pn{position:absolute;left:50px;width:980px;border-radius:26px;padding:30px 16px 14px}
+.pt{position:absolute;top:-16px;left:50%;transform:translateX(-50%);height:32px;padding:0 18px;border-radius:16px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;white-space:nowrap}
+.card2{background:#fff;border-radius:16px;overflow:hidden;height:100%}
+.hd2{height:42px;display:flex;align-items:center;gap:10px;padding:0 18px;border-bottom:1px solid #E8E8F0;font-weight:800;font-size:17px}.hd2 img{position:static;width:22px;height:22px}
+.hd2 i{font-style:normal;font-weight:600;color:#8A91B0;font-size:14px;margin-left:auto}
+.tl{display:flex;gap:8px;padding:14px 18px 8px}.tl div{flex:1;border-radius:12px;padding:8px 10px;font-size:12.5px;font-weight:600;line-height:1.3;color:#262B4A}.tl div b{display:block;font-weight:800;font-size:13.5px;color:#0B1433}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;padding:6px 18px 12px}.ck div{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;height:34px;background:#F6F7FB;border-radius:10px;padding:0 12px}.ck em{font-style:normal;font-weight:800;width:22px;text-align:center}
+.br{margin:12px 18px;border:1.5px solid #E3E4F2;border-radius:14px;overflow:hidden;height:calc(100% - 24px)}.br .bar{height:38px;background:#F1F2F8;display:flex;align-items:center;gap:7px;padding:0 14px}.br .bar i{width:11px;height:11px;border-radius:50%;background:#D4D7E6;display:block}.br .bar span{margin-left:10px;background:#fff;border-radius:9px;padding:3px 12px;font-size:12.5px;font-weight:600;color:#6B7295;flex:1;max-width:340px}.br .bar b{margin-left:auto;font-size:11.5px;font-weight:800;color:#fff;background:#E0921A;border-radius:8px;padding:3px 9px}
+.hero{padding:22px 34px 14px;background:linear-gradient(135deg,#EEF3FF,#F5EEFF)}.hero h2{font-size:30px;font-weight:800;letter-spacing:-.8px;line-height:1.1}.hero p{font-size:14.5px;color:#4A5170;margin:6px 0 12px}.hero .bt{display:inline-block;background:#2F6FED;color:#fff;font-weight:800;font-size:14px;border-radius:12px;padding:8px 18px}
+.ft{display:flex;gap:12px;padding:12px 34px}.ft div{flex:1;background:#F6F7FB;border-radius:12px;padding:10px 12px;font-size:13px;font-weight:600;color:#262B4A}.ft b{display:block;font-size:14px;font-weight:800;color:#0B1433}
+.gm .row2{display:flex;align-items:center;gap:12px;height:44px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14px}.gm .row2 .s{width:96px;font-weight:800;flex:none}.gm .row2 .su{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4A5170}.gm .row2 .su b{color:#0B1433;font-weight:700}
+.gm .row2 .d{color:#D93025;font-weight:700;font-size:12.5px;flex:none}.gm .row2 .v{flex:none;font-size:12px;font-weight:800;color:#12A56B;background:color-mix(in srgb,#12A56B 14%,#fff);border-radius:9px;padding:2px 8px}
+.fnote{position:absolute;left:0;width:1080px;top:1322px;text-align:center;font-size:13px;font-weight:600;color:#6B7295}
+"""
+OKG = "#12A56B"
+def ms(d, t, col): return f'<div style="background:color-mix(in srgb,{col} 15%,#fff)"><b>{d}</b>{t}</div>'
+def ck(i, t, col): return f'<div><em style="color:{col}">{i}</em>{t}</div>'
+compte = f'''<div class="pn" style="top:250px;height:262px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LE COMPTE À REBOURS</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Lancement · Atelier Pulse<i>point de contrôle 3 sur 4 à valider</i></div>
+<div class="tl">{ms("J-30 · contrôle 1", "validé ✓", OKG)}{ms("J-14 · contrôle 2", "validé ✓", OKG)}{ms("J-7 · contrôle 3", "à valider", AMBERD)}{ms("Jour J · contrôle 4", "à venir", SLATE)}{ms("J+7", "bilan à venir", SLATE)}</div>
+<div class="ck">{ck("✔", "Même promesse sur la page, les mails, les posts", OKG)}{ck("✔", "Même prix partout", OKG)}{ck("!", "2 liens à corriger sur la page", AMBERD)}{ck("…", "Test du paiement : à faire par vous", SLATE)}</div>
+</div></div>'''
+apercu = f'''<div class="pn" style="top:556px;height:376px;background:color-mix(in srgb,{PURPLE} 12%,#fff)"><span class="pt" style="background:{PURPLE}">NETLIFY · L’APERÇU DE LA PAGE</span><div class="card2"><div class="br">
+<div class="bar"><i></i><i></i><i></i><span>pulse-apercu.netlify.app</span><b>APERÇU · NON PUBLIÉ</b></div>
+<div class="hero"><h2>Suivez votre temps<br>sans y penser</h2><p>Atelier Pulse, l’appli de suivi du temps pour indépendants.</p><span class="bt">Essayer 14 jours</span></div>
+<div class="ft"><div><b>Un clic</b>pour démarrer un chrono</div><div><b>Un récap</b>chaque vendredi par e-mail</div><div><b>Vos factures</b>prêtes à partir des heures</div></div>
+</div></div></div>'''
+def gr(s, su, sn): return f'<div class="row2"><span class="s">{s}</span><span class="su"><b>{su}</b> {sn}</span><span class="d">Brouillon</span><span class="v">vérifié</span></div>'
+gmail = f'''<div class="pn gm" style="top:976px;height:326px;background:color-mix(in srgb,{AMBERD} 14%,#fff)"><span class="pt" style="background:{AMBERD}">GMAIL · LES MAILS EN BROUILLON</span><div class="card2">
+<div class="hd2"><img src="{L["gmail"]}">Brouillons<i>5 prêts · vous relisez, vous envoyez</i></div>
+{gr("J-7", "Teasing", "— Bonjour, dans une semaine, quelque chose de nouveau arrive…")}
+{gr("J-1", "Rappel", "— Bonjour, c’est demain : voici ce que vous allez découvrir…")}
+{gr("Jour J", "Annonce", "— Bonjour, Atelier Pulse est disponible, voici le lien d’essai…")}
+{gr("J+1", "Remerciement", "— Bonjour, merci d’avoir essayé, voici comment aller plus loin…")}
+{gr("J+3", "Relance", "— Bonjour, une question sur votre essai ? Voici de l’aide…")}
+</div></div>'''
+pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Lancement de produit : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
+{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">le compte à rebours, l’aperçu, les mails</span></h1>{compte}{apercu}{gmail}<div class="fnote">Exemple fictif : produit, page et dates inventés pour illustrer · rien n’est publié ni envoyé sans vous</div></html>'''
+(here / "pilotage.html").write_text(pil, encoding="utf-8")
+print("pilotage ok")

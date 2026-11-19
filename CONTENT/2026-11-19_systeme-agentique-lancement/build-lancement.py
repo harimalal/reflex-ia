@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Système IA — webinaire : schéma de flux complet (entrées → Claude Code et sous-agents → pack livré, décisions et boucles)
+"""Système IA — lancement de produit : schéma de flux complet (entrées → Claude Code et sous-agents → pack livré, décisions et boucles)
 + 3 slides de prompt à copier-coller. Rendu : node render.cjs <html> <png> (Playwright, 2160×2700)."""
 import base64, math, pathlib, re
 here = pathlib.Path(__file__).parent
@@ -83,7 +83,7 @@ def role(y0, y1, l1, l2):
     xl, xr, r = 24, 42, 12; xm = (xl + xr) / 2; ym = (y0 + y1) / 2
     svg.append(f'<path d="M{xr} {y0 + 3} Q{xm} {y0 + 3} {xm} {y0 + 3 + r} L{xm} {ym - r} Q{xm} {ym} {xl} {ym} Q{xm} {ym} {xm} {ym + r} L{xm} {y1 - 3 - r} Q{xm} {y1 - 3} {xr} {y1 - 3}" stroke="#1E1B5E" fill="none" stroke-linecap="round" class="brace"/>')
     html.append(f'<div class="rl" style="top:{y0}px;height:{y1 - y0}px"><span>{l1}<br>{l2}</span></div>')
-role(296, 402, "Données", "d’entrée")
+role(296, 402, "Données", "d’entrée"); role(454, 1026, "Système", "agent IA")
 # ---- 1. ENTRÉES
 card(72, 322, 212, 58, "Produit et offre", "pour qui, à quel prix", BLUE, icons=("doc",))
 card(304, 322, 224, 58, "Public et liste", "contacts à prévenir", BLUE, icons=("gmail",))
@@ -118,7 +118,7 @@ card(430, 952, 250, 58, "Analyste", "bilan à J+7", PURPLE, model="opus", icons=
 path_arrow([(400, 981), (430, 981)], PURPLE)
 smalllab(700, 972, "contrôle 4 : vous seul publiez", PURPLE)
 # ---- Enveloppe pointillée fine autour du système agentique
-svg.append('<rect x="40" y="424" width="1000" height="622" rx="30" fill="none" stroke="#0B1433" stroke-width="1.4" stroke-dasharray="9 7" opacity=".55"/>')
+svg.append('<rect x="47" y="424" width="993" height="622" rx="30" fill="none" stroke="#0B1433" stroke-width="1.4" stroke-dasharray="9 7" opacity=".55"/>')
 html.append('<div class="encl" style="left:70px;top:411px">SYSTÈME AGENTIQUE · CLAUDE CODE</div>')
 # ---- SORTIES
 PT, PB = 1078, 1196
@@ -165,21 +165,22 @@ print("schema ok")
 # ============================================================ SLIDES 2 à 4 : prompt à copier-coller (3 parties)
 def sec(name, col): return f'<b style="color:{col}">{name}</b>'
 C1, C2, C3, C4, C5, C6 = "#8DB8FF", "#C4B5FD", "#FFD93B", "#5EE6A0", "#FFB066", "#D8B4FE"
-PART1 = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de webinaire : il suit le webinaire de bout en bout (avant, pendant, après), avec le même processus du premier jour au dernier, et rend un tableau Notion (étapes, questions, bilan). Avance étape par étape et demande ma validation avant d’enregistrer quoi que ce soit. Rien n’est envoyé sans moi : tu proposes, je décide. C’est moi qui anime le live.</p>
-<p>{sec("ÉTAPE 1 · OUTILS", C1)}<br>Avec /mcp, vérifie ce qui est connecté : Notion, Gmail, Google Agenda et Google Drive. S’il manque Notion, lance <code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code> puis authentifie-toi via /mcp. Gmail : lecture et brouillons, aucun envoi. Aide-moi à placer l’export des inscrits et du chat de mon outil de webinaire dans un dossier Drive (je te dirai quel outil j’utilise). Teste chaque connexion : un événement test dans l’Agenda, un brouillon test, une page Notion, un fichier du dossier Drive.</p>
-<p>{sec("ÉTAPE 2 · NOTION", C2)}<br>Crée 2 bases :<br>• Webinaires : titre, date, statut (en préparation, prêt, terminé), inscrits, présents, questions, lien du replay. Ajoute une vue Tableau.<br>• Questions : question, qui l’a posée, statut (à traiter, réponse proposée, traité), réponse proposée</p>
-<p>{sec("ÉTAPE 3 · HARNAIS", C3)}<br>Pose-moi 7 questions : le sujet et le public, la date et la durée, mon outil de webinaire et ce qu’il peut exporter, mon ton, le calendrier des rappels (par exemple J-14, J-7, J-1, le jour même), les promesses interdites (offre, prix, garanties), qui valide les envois. Puis écris CLAUDE.md (jamais d’envoi, jamais de promesse hors règles, rien d’inventé) et learnings.md vide. Rappelle-moi que la liste des inscrits contient des données personnelles : consentement et droits à cadrer par moi. Montre-moi les deux fichiers avant de les enregistrer.</p>'''
+PART1 = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de lancement de produit : il conduit le lancement de J-30 à J+7, avec le même processus à chaque étape, s’arrête à 4 points de contrôle où je valide, et rend un tableau Notion (compte à rebours, contrôles, bilan). Avance étape par étape et demande ma validation avant d’enregistrer quoi que ce soit. Rien n’est publié ni envoyé sans moi : tu proposes, je décide.</p>
+<p>{sec("ÉTAPE 1 · OUTILS", C1)}<br>Avec /mcp, vérifie ce qui est connecté : Notion, Gmail, Netlify et Unsplash. S’il manque Notion, lance <code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code> puis authentifie-toi via /mcp. Gmail : lecture et brouillons, aucun envoi. Netlify : tu peux créer un aperçu (déploiement de prévisualisation) mais jamais une mise en production. Si Unsplash n’apparaît pas, dis-le-moi : je choisirai les visuels et vérifierai leur licence. Teste chaque connexion.</p>
+<p>{sec("ÉTAPE 2 · NOTION", C2)}<br>Crée 2 bases :<br>• Lancement : étape, date, statut, point de contrôle (à valider, validé), commentaire. Ajoute une vue Tableau.<br>• Contenus : type (page, mail, post, visuel), statut, lien</p>
+<p>{sec("ÉTAPE 3 · HARNAIS", C3)}<br>Pose-moi 7 questions : le produit et sa promesse, le public, le prix et l’offre, la date de lancement, mon ton, les promesses interdites, ce que je teste moi-même (page, paiement, mails). Puis écris CLAUDE.md (jamais d’envoi, jamais de mise en ligne, jamais de promesse de résultat, « à confirmer » sinon) et learnings.md vide. Rappelle-moi que paiement, mentions légales et données de ma liste de contacts sont à cadrer par moi. Montre-moi les deux fichiers avant de les enregistrer.</p>'''
 PART2 = f'''<p>{sec("ÉTAPE 4 · SOUS-AGENTS", C4)} (un fichier chacun dans .claude/agents/ ; renseigne name, description, tools utiles et model)<br>
-• planificateur (sonnet) : construit le rétro-planning à partir de la date et crée les jalons dans l’Agenda. Outils : Google Agenda, Notion.<br>
-• redacteur (sonnet) : rédige la page d’inscription et les mails de rappel dans mon ton, en brouillon Gmail. Outils : Gmail (brouillons), Drive, Notion.<br>
-• controleur (haiku) : relit tout avant mon feu vert : dates, fuseau, liens, promesses hors règles. Lecture seule.<br>
-• scribe (sonnet) : après le live, lit l’export du chat et la transcription fournis, liste les questions et les points clés dans Notion. Outils : Drive (lecture), Notion.<br>
-• relanceur (haiku) : prépare les brouillons pour les présents (merci, replay) et les absents (replay), avec les liens fournis. Outils : Gmail (brouillons), Drive.<br>
-• analyste (opus) : chiffre le webinaire (inscrits, présents, questions) et propose des leçons pour le prochain. Outils : Notion, Drive (lecture).<br>
-Tous lisent CLAUDE.md et learnings.md. Aucun n’a le droit d’envoyer un e-mail.</p>'''
-PART3 = f'''<p>{sec("ÉTAPE 5 · ORCHESTRATION", C5)}<br>1. AVANT : planificateur crée le rétro-planning, redacteur écrit la page et les mails, controleur relit. JE VALIDE ET J’ENVOIE moi-même.<br>2. PENDANT : J’ANIME. Après le live, scribe lit l’export du chat et classe les questions dans Notion.<br>3. APRÈS : relanceur prépare les brouillons, analyste chiffre le bilan. JE RELIS ET J’ENVOIE moi-même.<br>4. À chaque phase, tu mets à jour le tableau Notion pour que je voie ce qui est fait, ce qui reste et ce qui m’attend.</p>
-<p>{sec("ÉTAPE 6 · BOUCLE", C6)}<br>Après chaque webinaire, propose des lignes pour learnings.md (heure, durée, taux de présence, questions fréquentes) ; après mon accord, tu les ajoutes. Tous les agents la liront. Aucun envoi automatique.</p>
-<p>{sec("ÉTAPE 7 · TEST", C3)}<br>Fais un premier tour à blanc avec un faux webinaire et 10 faux inscrits. Montre le rétro-planning, la page et les mails, les brouillons de relance, les questions classées et le tableau Notion, et attends mon feu vert. Vérifie qu’aucun agent ne peut envoyer un e-mail et qu’aucune promesse hors règles ne figure dans un brouillon. Termine par la liste de ce qui reste à régler.</p>'''
+• strategue (opus) : pose le positionnement et la promesse à partir de mon produit et de mon public. Outils : Notion.<br>
+• planificateur (sonnet) : construit le compte à rebours de J-30 à J+7 avec les tâches et les dates. Outils : Notion.<br>
+• redacteur (sonnet) : rédige la page, les mails et les posts, avec la même promesse partout, en brouillon. Outils : Gmail (brouillons), Notion.<br>
+• illustrateur (haiku) : choisit les visuels et écrit les légendes. Outils : Unsplash, Notion.<br>
+• developpeur (sonnet) : construit la page et la met en aperçu de test. Outils : Netlify (aperçu seulement).<br>
+• controleur (sonnet) : vérifie que promesse, prix et dates sont identiques partout, que les liens marchent et qu’aucune promesse hors règles ne figure dans un contenu. Lecture seule.<br>
+• analyste (opus) : à J+7, chiffre le lancement et propose des leçons. Outils : Notion.<br>
+Tous lisent CLAUDE.md et learnings.md. Aucun n’a le droit de publier ni d’envoyer.</p>'''
+PART3 = f'''<p>{sec("ÉTAPE 5 · ORCHESTRATION", C5)}<br>1. J-30 CADRER : strategue, planificateur. POINT DE CONTRÔLE 1 : JE VALIDE cadrage et dates.<br>2. J-14 CRÉER : redacteur, illustrateur, developpeur. POINT DE CONTRÔLE 2 : JE VALIDE contenus et page.<br>3. J-7 VÉRIFIER : controleur, puis JE TESTE page, paiement et mails. POINT DE CONTRÔLE 3 : JE VALIDE le feu vert.<br>4. JOUR J : JE PUBLIE moi-même (POINT DE CONTRÔLE 4). J+7 : analyste fait le bilan.<br>Tu ne passes jamais à l’étape suivante sans mon contrôle, et tu mets à jour le tableau Notion à chaque étape.</p>
+<p>{sec("ÉTAPE 6 · BOUCLE", C6)}<br>Après le bilan, propose des lignes pour learnings.md ; après mon accord, tu les ajoutes. Tous les agents la liront. Aucune publication automatique.</p>
+<p>{sec("ÉTAPE 7 · TEST", C3)}<br>Fais un premier tour à blanc avec un faux produit. Montre le plan, l’aperçu de la page, les brouillons et le tableau Notion, et attends mon feu vert. Vérifie qu’aucun agent ne peut publier ni envoyer, et que la promesse et le prix sont identiques partout. Termine par la liste de ce qui reste à régler.</p>'''
 CTA_SVG = f'<svg width="34" height="34" viewBox="0 0 64 64"><path d="M8 10h48a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H30L16 58V46H8a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="{NAVY}"/><circle cx="20" cy="28" r="3.6" fill="#FFD93B"/><circle cx="32" cy="28" r="3.6" fill="#FFD93B"/><circle cx="44" cy="28" r="3.6" fill="#FFD93B"/></svg>'
 def prompt_page(body, sub, term_h, cta, num, tot, bg=None):
     return f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Système IA — prompt {num}/{tot}</title><style>{BASE_CSS}{bgcss(bg)}
@@ -201,7 +202,7 @@ def txt(h):
     c = re.search(r'<div class="code">(.*?)</div></div>', h, re.S).group(1)
     c = c.replace('<br>', '\n').replace('</p>', '\n\n'); c = re.sub(r'<[^>]+>', '', c)
     return c.replace('&amp;', '&').replace('›', '').strip()
-open(here / "prompt-claude-code.md", "w", encoding="utf-8").write("# Prompt à coller dans Claude Code : Système IA webinaire (3 parties)\n\n" + "".join(f"## Partie {i}/3\n\n```\n{txt((here / f'prompt-v3-{i}.html').read_text(encoding='utf-8'))}\n```\n\n" for i in (1, 2, 3)) + "Appel à l'action (dernière slide) : commenter « SYSTÈME IA » pour recevoir le tuto détaillé (le tuto reste à écrire).\nPrompt non testé dans Claude Code.\n")
+open(here / "prompt-claude-code.md", "w", encoding="utf-8").write("# Prompt à coller dans Claude Code : Système IA lancement de produit (3 parties)\n\n" + "".join(f"## Partie {i}/3\n\n```\n{txt((here / f'prompt-v3-{i}.html').read_text(encoding='utf-8'))}\n```\n\n" for i in (1, 2, 3)) + "Appel à l'action (dernière slide) : commenter « SYSTÈME IA » pour recevoir le tuto détaillé (le tuto reste à écrire).\nPrompt non testé dans Claude Code.\n")
 print("prompts ok")
 
 # ============================================================ PAGES D'INFORMATION : entrées/outils, agents, processus, livrables, texte du post
@@ -237,22 +238,22 @@ def info_page(t1, t2, body, name, title, bg=None):
     (here / name).write_text(h, encoding="utf-8")
 
 CAPTION = [
- ("q", "« Voici le sujet de mon webinaire et sa date. Prépare-moi l’e-mail d’invitation. »"),
- ("p", "Ça, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque étape : l’invitation, les rappels, le mail aux absents, le bilan. Une étape oubliée, et des inscrits ne sont pas rappelés, ou les absents ne sont jamais relancés."),
- ("p", "Un système suit tout le webinaire, avec le même processus du premier jour au dernier, et rend un tableau Notion : le rétro-planning, les questions du live à traiter, les brouillons prêts à envoyer."),
- ("p", "Il prend le relais à chaque phase :"),
- ("a", "<b>Des entrées claires</b> : le sujet et la date, la liste des inscrits, vos contenus, vos règles (ton, calendrier des rappels)"),
- ("a", "<b>Des outils connectés</b> : Google Agenda, Gmail, Notion et Drive"),
- ("a", "<b>6 agents spécialisés</b>, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code"),
- ("a", "<b>Une ligne du temps</b> : avant (rétro-planning, page d’inscription, rappels), pendant (questions du chat), après (replay, relances, bilan)"),
- ("a", "<b>Un contrôle avant envoi</b> : un contrôleur vérifie dates, liens et promesses avant que vous validiez"),
- ("a", "<b>Un humain qui garde la main</b> : c’est vous qui animez, rien n’est envoyé sans vous"),
- ("a", "<b>Un tableau Notion</b> : étapes, questions, bilan chiffré"),
- ("p", "L’objectif : un webinaire où aucune étape ne se perd, de l’invitation au bilan. Outil de webinaire, export des inscrits et du chat : à vérifier chez vous."),
+ ("q", "« Voici mon produit et sa promesse. Prépare-moi un plan de lancement et la page de vente. »"),
+ ("p", "Ça, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque étape du lancement. Et personne ne vérifie que la page, les mails et les posts racontent la même chose, ni que tout est prêt le jour J."),
+ ("p", "Un système conduit tout le lancement, avec le même processus de J-30 à J+7, et rend un tableau Notion : le compte à rebours, les points de contrôle à valider, les brouillons prêts."),
+ ("p", "Il avance étape par étape, et s’arrête à chaque point de contrôle :"),
+ ("a", "<b>Des entrées claires</b> : le produit et sa promesse, votre liste de contacts, vos contenus, vos règles (ton, prix, promesses interdites)"),
+ ("a", "<b>Des outils connectés</b> : Notion, Gmail, Netlify (un aperçu de la page, pas la mise en ligne) et Unsplash"),
+ ("a", "<b>7 agents spécialisés</b>, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code"),
+ ("a", "<b>Un compte à rebours</b> : cadrer à J-30, créer à J-14, vérifier à J-7, lancer et mesurer au jour J et J+7"),
+ ("a", "<b>4 points de contrôle</b> : vous validez chaque étape avant la suivante"),
+ ("a", "<b>Un contrôleur</b> : même promesse et même prix partout, liens qui marchent"),
+ ("a", "<b>Un humain qui garde la main</b> : vous testez, vous publiez, rien ne part sans vous"),
+ ("p", "L’objectif : un lancement où chaque étape est vérifiée avant la suivante, sans promesse de résultat. Paiement, mentions légales, mise en ligne : à vérifier chez vous."),
  ("p", "Le carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code."),
  ("p", "Vous voulez le système IA complet ? Commentez « SYSTÈME IA »."),
 ]
-HASH = ["#Webinaire", "#Formation", "#ClaudeCode", "#AgentsIA", "#IA"]
+HASH = ["#LancementProduit", "#Startup", "#ClaudeCode", "#AgentsIA", "#IA"]
 cap = '<div class="cap">' + "".join(f'<p class="{k}">{t}</p>' if k != "a" else f'<p class="arrow">→ {t}</p>' for k, t in CAPTION) + '</div>'
 cap += '<div class="hashes" style="top:1224px">' + "".join(f"<span>{h}</span>" for h in HASH) + '</div>'
 info_page("Le texte du post", "description et hashtags", cap, "info-texte-post.html", "Système IA : texte du post et hashtags", "mint")
@@ -262,7 +263,7 @@ _h = _p.read_text(encoding="utf-8")
 _h = _h.replace("</html>", "<script>const cp=document.querySelector('.cap');let fz=23;while(cp.getBoundingClientRect().bottom>1195&&fz>14){fz-=.5;cp.style.fontSize=fz+'px'}document.title+=' f='+fz</script></html>")
 _p.write_text(_h, encoding="utf-8")
 plain = "\n\n".join(re.sub(r"<[^>]+>", "", t) if k != "a" else "→ " + re.sub(r"<[^>]+>", "", t) for k, t in CAPTION)
-(here / "texte-du-post.md").write_text("# Texte du post LinkedIn : webinaire de A à Z (à publier avec le carrousel)\n\n" + plain + "\n\n" + " ".join(HASH) + "\n", encoding="utf-8")
+(here / "texte-du-post.md").write_text("# Texte du post LinkedIn : lancement de produit (à publier avec le carrousel)\n\n" + plain + "\n\n" + " ".join(HASH) + "\n", encoding="utf-8")
 print("info pages ok")
 
 
@@ -301,37 +302,37 @@ def it(lead, name, desc, cls="", chip="", ncol=None):
 DKT = f"color-mix(in srgb,{TEAL} 58%,#0B1433)"
 def ag(n, m, d): return it(lg("claude"), f"{n}{mdl(m, TEAL)}", d, ncol=DKT)
 e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
-   [it(lg("doc"), "Sujet et date", "public, durée, offre du webinaire"), it(lg("google-drive"), "Liste des inscrits", "export de votre outil, dossier Drive"),
-    it(lg("notion"), "Vos contenus", "page, slides, replay"), it(lg("doc"), "Vos règles", "ton, calendrier des rappels (CLAUDE.md)")],
-   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("google-agenda"), "Google Agenda", "jalons et rappels", "s"), it(lg("gmail"), "Gmail", "brouillons, jamais d’envoi", "s"),
-    it(lg("notion"), "Notion", "tableau, questions, bilan", "s"), it(lg("google-drive"), "Drive", "inscrits, slides, replay", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s")])
-e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 6 AGENTS",
-   [ag("Planificateur", "sonnet", "rétro-planning, agenda"), ag("Rédacteur", "sonnet", "page d’inscription, mails de rappel"),
-    ag("Contrôleur", "haiku", "dates, liens, promesses"), ag("Scribe", "sonnet", "questions et points clés du live")],
-   [ag("Relanceur", "haiku", "présents, absents, replay"), ag("Analyste", "opus", "bilan chiffré, leçons"),
-    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun n’envoie</div>'])
+   [it(lg("doc"), "Produit et promesse", "ce qu’il fait, pour qui, à quel prix"), it(lg("gmail"), "Public et liste", "contacts à prévenir, label « lancement »"),
+    it(lg("notion"), "Vos contenus", "page, visuels existants"), it(lg("doc"), "Vos règles", "ton, prix, promesses interdites (CLAUDE.md)")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("notion"), "Notion", "plan, tableau, bilan", "s"), it(lg("gmail"), "Gmail", "brouillons, jamais d’envoi", "s"),
+    it(lg("link"), "Netlify", "aperçu, mise en ligne par vous", "s"), it(lg("link"), "Unsplash", "visuels (droits à vérifier)", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 7 AGENTS",
+   [ag("Stratège", "opus", "positionnement, promesse"), ag("Planificateur", "sonnet", "compte à rebours, tâches"),
+    ag("Rédacteur", "sonnet", "page, mails, posts"), ag("Illustrateur", "haiku", "visuels et légendes")],
+   [ag("Développeur", "sonnet", "page et aperçu de test"), ag("Contrôleur", "sonnet", "cohérence, promesses, liens"), ag("Analyste", "opus", "bilan à J+7, leçons"),
+    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun ne publie</div>'])
 e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
-   [it(num(1, PURPLE), "Planifier", "rétro-planning dans l’Agenda", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Rédiger", "page et mails de rappel", "", tag("AUTO", TEAL)),
-    it(num(3, PURPLE), "Contrôler", "dates, liens, promesses", "", tag("DÉCISION", DEC)), it(num(4, PURPLE), "Valider et envoyer", "vous seul envoyez", "", tag("VOUS", NAVY))],
-   [it(num(5, PURPLE), "Animer", "le live, c’est vous", "", tag("VOUS", NAVY)), it(num(6, PURPLE), "Noter", "questions et points clés du live", "", tag("AUTO", TEAL)),
-    it(num(7, PURPLE), "Relancer", "brouillons, vous envoyez", "", tag("AUTO", TEAL)), it(num(8, PURPLE), "Faire le bilan", "chiffres et leçons", "", tag("AUTO", TEAL))])
+   [it(num(1, PURPLE), "Cadrer", "positionnement et promesse", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Planifier", "compte à rebours J-30 à J+7", "", tag("AUTO", TEAL)),
+    it(num(3, PURPLE), "Contrôle 1", "vous validez cadrage et dates", "", tag("VOUS", NAVY)), it(num(4, PURPLE), "Créer", "page, mails, posts, visuels", "", tag("AUTO", TEAL))],
+   [it(num(5, PURPLE), "Contrôle 2", "vous validez contenus et page", "", tag("VOUS", NAVY)), it(num(6, PURPLE), "Vérifier", "même promesse, même prix, liens", "", tag("DÉCISION", DEC)),
+    it(num(7, PURPLE), "Tester et publier", "contrôles 3 et 4 : vous seul", "", tag("VOUS", NAVY)), it(num(8, PURPLE), "Mesurer", "bilan à J+7", "", tag("AUTO", TEAL))])
 e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
-   [it(lg("google-agenda"), "Rétro-planning", "jalons et rappels · Agenda"), it(lg("gmail"), "Page et mails de rappel", "brouillons validés · Gmail"),
-    it(lg("notion"), "Questions du live", "à traiter après · Notion"), it(lg("gmail"), "Relances en brouillon", "présents, absents · Gmail")],
-   [it(lg("notion"), "Tableau du webinaire", "chiffres et étapes · Notion"), it(lg("notion"), "Bilan chiffré", "inscrits, présents, leçons · Notion"),
-    it(lg("doc"), "learnings.md", "leçons pour le prochain, après accord"), '<div class="it note">Rien n’est envoyé sans vous : vous relisez et envoyez.</div>'])
-detail = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Webinaire : le détail de chaque section</title><style>{BASE_CSS}{bgcss("light")}{MCSS}{NEW_CSS}</style>
+   [it(lg("notion"), "Plan de lancement", "compte à rebours · Notion"), it(lg("link"), "Page et aperçu", "version de test · Netlify"),
+    it(lg("gmail"), "Mails et posts", "brouillons · Gmail"), it(lg("link"), "Visuels", "choisis, avec légendes · Unsplash")],
+   [it(lg("notion"), "Tableau de lancement", "points de contrôle · Notion"), it(lg("notion"), "Bilan de lancement", "chiffres et leçons · Notion"),
+    it(lg("doc"), "learnings.md", "leçons du lancement, après accord"), '<div class="it note">Rien n’est publié sans vous : vous testez et publiez.</div>'])
+detail = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Lancement de produit : le détail de chaque section</title><style>{BASE_CSS}{bgcss("light")}{MCSS}{NEW_CSS}</style>
 {BG}<h1><span class="hl">Le détail</span><br><span class="st">de chaque section</span></h1>{e1}{e2}{e3}{e4}</html>'''
 (here / "info-detail.html").write_text(detail, encoding="utf-8")
 
 # ---- prompt unique (version compacte mais complète)
-PROMPT_ALL = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de webinaire : avant, pendant, après, même processus du premier jour au dernier, avec un tableau Notion. Va étape par étape, demande ma validation avant d’enregistrer, n’envoie aucun e-mail.</p>
-<p>{sec("1 · OUTILS", C1)}<br>Avec /mcp, vérifie Notion, Gmail, Google Agenda et Drive. Notion manquant : <code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code> puis /mcp. Gmail : brouillons seulement. Teste chaque connexion.</p>
-<p>{sec("2 · NOTION", C2)}<br>Crée la base Webinaires (titre, date, statut, inscrits, présents, questions, lien) et la base Questions (question, qui, statut, réponse proposée).</p>
-<p>{sec("3 · HARNAIS", C3)}<br>Pose-moi 7 questions (sujet et public, date et durée, mon outil de webinaire et ses exports, ton, calendrier des rappels, promesses interdites, qui valide), puis écris CLAUDE.md (jamais d’envoi, jamais de promesse hors règles) et un learnings.md vide. Montre-les-moi avant.</p>
-<p>{sec("4 · 6 SOUS-AGENTS", C4)} dans .claude/agents/ (name, description, tools, model)<br>planificateur (sonnet) : rétro-planning dans l’Agenda · redacteur (sonnet) : page et mails de rappel · controleur (haiku) : dates, liens, promesses · scribe (sonnet) : questions et points clés du live · relanceur (haiku) : présents, absents, replay en brouillon · analyste (opus) : bilan chiffré et leçons. Tous lisent CLAUDE.md et learnings.md.</p>
-<p>{sec("5 · ORCHESTRATION", C5)}<br>Avant : planificateur, redacteur, controleur, puis je valide et j’envoie. Pendant : j’anime ; scribe note les questions depuis l’export du chat. Après : relanceur prépare les brouillons, analyste le bilan ; je relis et j’envoie. Notion est mis à jour à chaque phase.</p>
-<p>{sec("6 · TEST", C3)}<br>Fais un tour à blanc avec un faux webinaire et 10 faux inscrits, montre chaque livrable et le tableau Notion, et attends mon feu vert. Termine par la liste de ce qui reste à régler.</p>'''
+PROMPT_ALL = f'''<p><em>›</em> Tu es mon chef d’orchestre. Mets en place mon système IA de lancement de produit : de J-30 à J+7, même processus à chaque étape, avec 4 points de contrôle où je valide, et un tableau Notion. Va étape par étape, demande ma validation avant d’enregistrer, ne publie ni n’envoie rien.</p>
+<p>{sec("1 · OUTILS", C1)}<br>Avec /mcp, vérifie Notion, Gmail, Netlify et Unsplash. Notion manquant : <code>claude mcp add --transport http notion https://mcp.notion.com/mcp</code> puis /mcp. Gmail : brouillons seulement. Netlify : aperçu seulement, jamais de mise en production. Teste chaque connexion.</p>
+<p>{sec("2 · NOTION", C2)}<br>Crée la base Lancement (étape, date, statut, point de contrôle validé ou non) et la base Contenus (type, statut, lien).</p>
+<p>{sec("3 · HARNAIS", C3)}<br>Pose-moi 7 questions (produit et promesse, public, prix et offre, date de lancement, ton, promesses interdites, ce que je teste moi-même), puis écris CLAUDE.md (jamais d’envoi, jamais de mise en ligne, jamais de promesse de résultat) et un learnings.md vide. Montre-les-moi avant.</p>
+<p>{sec("4 · 7 SOUS-AGENTS", C4)} dans .claude/agents/ (name, description, tools, model)<br>strategue (opus) : positionnement, promesse · planificateur (sonnet) : compte à rebours · redacteur (sonnet) : page, mails, posts · illustrateur (haiku) : visuels, légendes · developpeur (sonnet) : page et aperçu · controleur (sonnet) : même promesse, même prix, liens · analyste (opus) : bilan à J+7. Tous lisent CLAUDE.md et learnings.md.</p>
+<p>{sec("5 · ORCHESTRATION", C5)}<br>J-30 : strategue, planificateur, contrôle 1 (je valide). J-14 : redacteur, illustrateur, developpeur, contrôle 2 (je valide). J-7 : controleur, je teste, contrôle 3. Jour J : je publie. J+7 : analyste. Je dois valider chaque contrôle avant l’étape suivante.</p>
+<p>{sec("6 · TEST", C3)}<br>Fais un tour à blanc avec un faux produit, montre le plan, l’aperçu, les brouillons et le tableau Notion, et attends mon feu vert. Termine par la liste de ce qui reste à régler.</p>'''
 PROMPT_CSS = """
 h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
 h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
@@ -340,7 +341,7 @@ h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !impo
 .bar{height:58px;display:flex;align-items:center;gap:9px;color:#fff}.bar .d{width:13px;height:13px;border-radius:50%}.bar img{position:static;width:26px;height:26px;margin-left:12px}.bar b{font-size:18px;font-weight:800}.bar .cp{margin-left:auto;font-size:15px;font-weight:700;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:12px}
 .code{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;color:#EEF0FB;font-size:22px;line-height:1.4;font-weight:500}.code p{margin-bottom:12px}.code b{font-weight:800}.code em{font-style:normal;color:#8A92B8;margin-right:6px}.code code{font-family:inherit;background:rgba(255,255,255,.12);border-radius:6px;padding:1px 6px;color:#fff}
 """
-prompt1 = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Webinaire : le prompt à coller dans Claude Code</title><style>{BASE_CSS}{bgcss("sand")}{MCSS}{PROMPT_CSS}</style>
+prompt1 = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Lancement de produit : le prompt à coller dans Claude Code</title><style>{BASE_CSS}{bgcss("sand")}{MCSS}{PROMPT_CSS}</style>
 {BG}<h1><span class="hl">Un seul prompt</span><br><span class="st">à coller dans Claude Code</span></h1>
 <div class="term"><div class="bar"><i class="d" style="background:#FF5F57"></i><i class="d" style="background:#FEBC2E"></i><i class="d" style="background:#28C840"></i><img src="{L["claude"]}"><b>Claude Code</b><span class="cp">Copier</span></div><div class="code">{PROMPT_ALL}</div></div>
 <script>const c=document.querySelector('.code'),t=document.querySelector('.term');let f=24;while(c.getBoundingClientRect().bottom>t.getBoundingClientRect().bottom-30&&f>13){{f-=.5;c.style.fontSize=f+'px'}}document.title+=' f='+f</script></html>'''
@@ -368,7 +369,7 @@ h1 .st{font-size:40px !important;color:#fff !important;margin-top:2px}h1 .st::be
 """
 CK = '<svg width="46" height="46" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="#18C27A"/><path d="M8 14.5l4 4 8-9" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 ARROW = '<svg width="70" height="86" viewBox="0 0 70 86"><path d="M35 4v60M12 44l23 26 23-26" stroke="#FFD93B" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-cta = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Webinaire : recevez le système IA complet</title><style>{BASE_CSS}{bgcss("night")}{MCSS}{CTA_CSS}</style>
+cta = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Lancement de produit : recevez le système IA complet</title><style>{BASE_CSS}{bgcss("night")}{MCSS}{CTA_CSS}</style>
 {BG}<h1><span class="hl">Recevez le système IA</span><br><span class="st">complet, en un commentaire</span></h1>
 <div class="stp" style="top:392px"><span>1</span>Commentez ce mot-clé sous le post</div>
 <div class="cbox"><div class="av"><img src="{L["user"]}"></div><div class="inp"><span class="kw">{CTA_KW}</span><i class="cur"></i></div><div class="snd">Publier</div></div>
@@ -381,7 +382,8 @@ cta = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Webinaire 
 
 
 
-# ============================================================ SLIDE OUTPUT VISUEL : Notion tableau du webinaire, questions, brouillons Gmail (exemple fictif)
+
+# ============================================================ SLIDE OUTPUT VISUEL : Notion compte à rebours, aperçu Netlify, brouillons Gmail (exemple fictif)
 PIL_CSS = """
 h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
 h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
@@ -391,46 +393,39 @@ h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !impo
 .card2{background:#fff;border-radius:16px;overflow:hidden;height:100%}
 .hd2{height:42px;display:flex;align-items:center;gap:10px;padding:0 18px;border-bottom:1px solid #E8E8F0;font-weight:800;font-size:17px}.hd2 img{position:static;width:22px;height:22px}
 .hd2 i{font-style:normal;font-weight:600;color:#8A91B0;font-size:14px;margin-left:auto}
-.kp{display:flex;gap:12px;padding:14px 18px 10px}.kp div{flex:1;background:#F6F7FB;border-radius:14px;padding:10px 14px}.kp b{font-size:32px;font-weight:800;display:block;line-height:1.1;letter-spacing:-1px}.kp span{font-size:13px;color:#6B7295;font-weight:700}
-.tl{display:flex;gap:8px;padding:2px 18px 14px}.tl div{flex:1;border-radius:12px;padding:8px 10px;font-size:12.5px;font-weight:600;line-height:1.3;color:#262B4A}.tl div b{display:block;font-weight:800;font-size:13.5px;color:#0B1433}
-.tr{display:grid;grid-template-columns:3.4fr 1fr 1.5fr;gap:14px;align-items:center;height:41px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14.5px}
-.tr.th{height:32px;font-size:12px;font-weight:800;letter-spacing:.6px;color:#8A91B0;text-transform:uppercase;background:#FAFAFD}
-.tr b{font-weight:700}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;border-radius:10px;padding:2px 10px 2px 8px;width:fit-content}.pill i{width:9px;height:9px;border-radius:50%;display:block}
-.gm .row2{display:flex;align-items:center;gap:12px;height:44px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14px}.gm .row2 .s{width:150px;font-weight:800;flex:none}.gm .row2 .su{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4A5170}.gm .row2 .su b{color:#0B1433;font-weight:700}
+.tl{display:flex;gap:8px;padding:14px 18px 8px}.tl div{flex:1;border-radius:12px;padding:8px 10px;font-size:12.5px;font-weight:600;line-height:1.3;color:#262B4A}.tl div b{display:block;font-weight:800;font-size:13.5px;color:#0B1433}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;padding:6px 18px 12px}.ck div{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;height:34px;background:#F6F7FB;border-radius:10px;padding:0 12px}.ck em{font-style:normal;font-weight:800;width:22px;text-align:center}
+.br{margin:12px 18px;border:1.5px solid #E3E4F2;border-radius:14px;overflow:hidden;height:calc(100% - 24px)}.br .bar{height:38px;background:#F1F2F8;display:flex;align-items:center;gap:7px;padding:0 14px}.br .bar i{width:11px;height:11px;border-radius:50%;background:#D4D7E6;display:block}.br .bar span{margin-left:10px;background:#fff;border-radius:9px;padding:3px 12px;font-size:12.5px;font-weight:600;color:#6B7295;flex:1;max-width:340px}.br .bar b{margin-left:auto;font-size:11.5px;font-weight:800;color:#fff;background:#E0921A;border-radius:8px;padding:3px 9px}
+.hero{padding:22px 34px 14px;background:linear-gradient(135deg,#EEF3FF,#F5EEFF)}.hero h2{font-size:30px;font-weight:800;letter-spacing:-.8px;line-height:1.1}.hero p{font-size:14.5px;color:#4A5170;margin:6px 0 12px}.hero .bt{display:inline-block;background:#2F6FED;color:#fff;font-weight:800;font-size:14px;border-radius:12px;padding:8px 18px}
+.ft{display:flex;gap:12px;padding:12px 34px}.ft div{flex:1;background:#F6F7FB;border-radius:12px;padding:10px 12px;font-size:13px;font-weight:600;color:#262B4A}.ft b{display:block;font-size:14px;font-weight:800;color:#0B1433}
+.gm .row2{display:flex;align-items:center;gap:12px;height:44px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14px}.gm .row2 .s{width:96px;font-weight:800;flex:none}.gm .row2 .su{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4A5170}.gm .row2 .su b{color:#0B1433;font-weight:700}
 .gm .row2 .d{color:#D93025;font-weight:700;font-size:12.5px;flex:none}.gm .row2 .v{flex:none;font-size:12px;font-weight:800;color:#12A56B;background:color-mix(in srgb,#12A56B 14%,#fff);border-radius:9px;padding:2px 8px}
 .fnote{position:absolute;left:0;width:1080px;top:1322px;text-align:center;font-size:13px;font-weight:600;color:#6B7295}
 """
 OKG = "#12A56B"
-def pill(t, col): return f'<span class="pill" style="color:{col};background:color-mix(in srgb,{col} 14%,#fff)"><i style="background:{col}"></i>{t}</span>'
-def kp(v, t): return f'<div><b>{v}</b><span>{t}</span></div>'
 def ms(d, t, col): return f'<div style="background:color-mix(in srgb,{col} 15%,#fff)"><b>{d}</b>{t}</div>'
-tableau = f'''<div class="pn" style="top:250px;height:262px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LE TABLEAU DU WEBINAIRE</span><div class="card2">
-<div class="hd2"><img src="{L["notion"]}">Atelier : vendre sa première formation<i>jeudi 12 novembre · terminé</i></div>
-<div class="kp">{kp("214", "inscrits")}{kp("98", "présents")}{kp("116", "absents à relancer")}{kp("31", "questions posées")}</div>
-<div class="tl">{ms("J-14", "page en ligne", OKG)}{ms("J-7", "rappel 1 envoyé", OKG)}{ms("J-1", "rappel 2 envoyé", OKG)}{ms("Jour J", "live animé", OKG)}{ms("J+1", "relances prêtes", AMBERD)}{ms("J+7", "bilan à venir", AMBERD)}</div>
+def ck(i, t, col): return f'<div><em style="color:{col}">{i}</em>{t}</div>'
+compte = f'''<div class="pn" style="top:250px;height:262px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LE COMPTE À REBOURS</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Lancement · Atelier Pulse<i>point de contrôle 3 sur 4 à valider</i></div>
+<div class="tl">{ms("J-30 · contrôle 1", "validé ✓", OKG)}{ms("J-14 · contrôle 2", "validé ✓", OKG)}{ms("J-7 · contrôle 3", "à valider", AMBERD)}{ms("Jour J · contrôle 4", "à venir", SLATE)}{ms("J+7", "bilan à venir", SLATE)}</div>
+<div class="ck">{ck("✔", "Même promesse sur la page, les mails, les posts", OKG)}{ck("✔", "Même prix partout", OKG)}{ck("!", "2 liens à corriger sur la page", AMBERD)}{ck("…", "Test du paiement : à faire par vous", SLATE)}</div>
 </div></div>'''
-def qr(q, qui, st, col): return f'<div class="tr"><b>{q}</b><span>{qui}</span>{pill(st, col)}</div>'
-questions = f'''<div class="pn" style="top:570px;height:364px;background:color-mix(in srgb,{ROSE} 12%,#fff)"><span class="pt" style="background:{ROSE}">NOTION · LES QUESTIONS DU LIVE À TRAITER</span><div class="card2">
-<div class="hd2"><img src="{L["notion"]}">Questions<i>31 au total · 9 à traiter</i></div>
-<div class="tr th"><span>Question</span><span>Posée par</span><span>Statut</span></div>
-{qr("Comment fixer le prix de ma première formation ?", "Camille", "Réponse proposée", OKG)}
-{qr("Faut-il une page de vente dès le premier jour ?", "Karim", "Réponse proposée", OKG)}
-{qr("Quel outil pour héberger les vidéos ?", "Inès", "À traiter", RED)}
-{qr("Combien de temps prévoir pour le contenu ?", "Julien", "Réponse proposée", OKG)}
-{qr("Peut-on vendre à l’étranger dès le départ ?", "Sofia", "À traiter", RED)}
-{qr("Comment relancer ceux qui hésitent ?", "Marc", "Traité", SLATE)}
-</div></div>'''
+apercu = f'''<div class="pn" style="top:556px;height:376px;background:color-mix(in srgb,{PURPLE} 12%,#fff)"><span class="pt" style="background:{PURPLE}">NETLIFY · L’APERÇU DE LA PAGE</span><div class="card2"><div class="br">
+<div class="bar"><i></i><i></i><i></i><span>pulse-apercu.netlify.app</span><b>APERÇU · NON PUBLIÉ</b></div>
+<div class="hero"><h2>Suivez votre temps<br>sans y penser</h2><p>Atelier Pulse, l’appli de suivi du temps pour indépendants.</p><span class="bt">Essayer 14 jours</span></div>
+<div class="ft"><div><b>Un clic</b>pour démarrer un chrono</div><div><b>Un récap</b>chaque vendredi par e-mail</div><div><b>Vos factures</b>prêtes à partir des heures</div></div>
+</div></div></div>'''
 def gr(s, su, sn): return f'<div class="row2"><span class="s">{s}</span><span class="su"><b>{su}</b> {sn}</span><span class="d">Brouillon</span><span class="v">vérifié</span></div>'
-gmail = f'''<div class="pn gm" style="top:996px;height:292px;background:color-mix(in srgb,{AMBERD} 14%,#fff)"><span class="pt" style="background:{AMBERD}">GMAIL · LES BROUILLONS À ENVOYER</span><div class="card2">
-<div class="hd2"><img src="{L["gmail"]}">Brouillons<i>4 prêts · vous relisez, vous envoyez</i></div>
-{gr("98 présents", "Merci d’être venu", "— Bonjour, voici le replay, les slides et les réponses aux questions…")}
-{gr("116 absents", "Vous n’avez pas pu venir ?", "— Bonjour, le replay est disponible, voici le lien…")}
-{gr("12 participants actifs", "Merci pour votre question", "— Bonjour, voici une réponse plus détaillée à votre question…")}
-{gr("2 intervenants", "Merci pour votre intervention", "— Bonjour, voici le bilan du live et les liens utiles…")}
+gmail = f'''<div class="pn gm" style="top:976px;height:326px;background:color-mix(in srgb,{AMBERD} 14%,#fff)"><span class="pt" style="background:{AMBERD}">GMAIL · LES MAILS EN BROUILLON</span><div class="card2">
+<div class="hd2"><img src="{L["gmail"]}">Brouillons<i>5 prêts · vous relisez, vous envoyez</i></div>
+{gr("J-7", "Teasing", "— Bonjour, dans une semaine, quelque chose de nouveau arrive…")}
+{gr("J-1", "Rappel", "— Bonjour, c’est demain : voici ce que vous allez découvrir…")}
+{gr("Jour J", "Annonce", "— Bonjour, Atelier Pulse est disponible, voici le lien d’essai…")}
+{gr("J+1", "Remerciement", "— Bonjour, merci d’avoir essayé, voici comment aller plus loin…")}
+{gr("J+3", "Relance", "— Bonjour, une question sur votre essai ? Voici de l’aide…")}
 </div></div>'''
-pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Webinaire : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
-{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">le tableau, les questions, les brouillons</span></h1>{tableau}{questions}{gmail}<div class="fnote">Exemple fictif : participants, questions et chiffres inventés pour illustrer · rien n’est envoyé sans vous</div></html>'''
+pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Lancement de produit : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
+{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">le compte à rebours, l’aperçu, les mails</span></h1>{compte}{apercu}{gmail}<div class="fnote">Exemple fictif : produit, page et dates inventés pour illustrer · rien n’est publié ni envoyé sans vous</div></html>'''
 (here / "pilotage.html").write_text(pil, encoding="utf-8")
 print("pilotage ok")
 
