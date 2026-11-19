@@ -550,14 +550,14 @@
   "douleur": "Un webinaire = 3 semaines de travail",
   "niveau": 4,
   "agents": 6,
-  "structure": "Ligne du temps : avant, pendant, après",
+  "structure": "Ligne du temps en 3 phases : avant, pendant, après",
   "outils": "Google Agenda, Gmail, Notion, Drive",
-  "creation": "À faire",
+  "creation": "Créé",
   "publie": false,
-  "pdf": "",
-  "note": "",
-  "texte": "Un webinaire coûte 3 semaines. Ça devrait en coûter 3 jours.\n\nPage d'inscription, mails de rappel, support, relance des absents et replay : chaque étape a son agent.\n\nCommentez « SYSTÈME IA » pour recevoir le système complet.",
-  "hashtags": "#Webinaire #Formation #SystèmeIA #ClaudeCode #AgentsIA #IA"
+  "pdf": "https://github.com/harimalal/reflex-ia/blob/claude/post-systeme-agentique/CONTENT/2026-11-19_systeme-agentique-webinaire/carrousel-webinaire.pdf",
+  "note": "PDF 6 pages : slide output visuel Notion + Gmail (exemple fictif) et texte du post ; prompt non testé, exports de l'outil de webinaire à vérifier",
+  "texte": "« Voici le sujet de mon webinaire et sa date. Prépare-moi l’e-mail d’invitation. »\n\nÇa, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque étape : l’invitation, les rappels, le mail aux absents, le bilan. Une étape oubliée, et des inscrits ne sont pas rappelés, ou les absents ne sont jamais relancés.\n\nUn système suit tout le webinaire, avec le même processus du premier jour au dernier, et rend un tableau Notion : le rétro-planning, les questions du live à traiter, les brouillons prêts à envoyer.\n\nIl prend le relais à chaque phase :\n\n→ Des entrées claires : le sujet et la date, la liste des inscrits, vos contenus, vos règles (ton, calendrier des rappels)\n\n→ Des outils connectés : Google Agenda, Gmail, Notion et Drive\n\n→ 6 agents spécialisés, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code\n\n→ Une ligne du temps : avant (rétro-planning, page d’inscription, rappels), pendant (questions du chat), après (replay, relances, bilan)\n\n→ Un contrôle avant envoi : un contrôleur vérifie dates, liens et promesses avant que vous validiez\n\n→ Un humain qui garde la main : c’est vous qui animez, rien n’est envoyé sans vous\n\n→ Un tableau Notion : étapes, questions, bilan chiffré\n\nL’objectif : un webinaire où aucune étape ne se perd, de l’invitation au bilan. Outil de webinaire, export des inscrits et du chat : à vérifier chez vous.\n\nLe carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code.\n\nVous voulez le système IA complet ? Commentez « SYSTÈME IA ».",
+  "hashtags": "#Webinaire #Formation #ClaudeCode #AgentsIA #IA"
  },
  {
   "ordre": 36,

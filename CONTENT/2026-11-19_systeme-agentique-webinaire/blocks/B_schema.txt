@@ -1,0 +1,37 @@
+role(296, 414, "Données", "d’entrée"); role(476, 1004, "Système", "agent IA")
+# ---- 1. ENTRÉES
+card(72, 328, 212, 58, "Sujet et date", "public, durée, offre", BLUE, icons=("doc",))
+card(304, 328, 224, 58, "Liste des inscrits", "export, dossier Drive", BLUE, icons=("google-drive",))
+card(548, 328, 224, 58, "Vos contenus", "slides, page, replay", BLUE, icons=("notion",))
+card(792, 328, 218, 58, "Vos règles", "lues par tous", BLUE, icons=("doc",))
+path_arrow([(180, 386), (180, 512)], BLUE)
+# ---- 2. AVANT : chaîne vers la validation
+card(130, 512, 200, 58, "Planificateur", "rétro-planning, agenda", TEAL, model="sonnet")
+card(360, 512, 200, 58, "Rédacteur", "page, mails de rappel", TEAL, model="sonnet")
+card(590, 512, 190, 58, "Contrôleur", "dates, liens, promesses", TEAL, model="haiku")
+card(810, 512, 200, 58, "Vous validez", "et vous envoyez", PURPLE, icons=("user",))
+for a, b in [(330, 360), (560, 590), (780, 810)]: path_arrow([(a, 541), (b, 541)], TEAL)
+# ---- 3. PENDANT : le live, c'est vous
+card(130, 712, 200, 58, "Vous animez", "le live, c’est vous", PURPLE, icons=("user",))
+card(360, 712, 250, 58, "Scribe", "questions, points clés", ROSE, model="sonnet")
+card(640, 712, 250, 58, "Questions du live", "à traiter après", ROSE, icons=("notion",))
+for a, b in [(330, 360), (610, 640)]: path_arrow([(a, 741), (b, 741)], ROSE)
+path_arrow([(910, 570), (910, 640), (230, 640), (230, 712)], NAVY); smalllab(250, 616, "le jour J", NAVY)
+# ---- 4. APRÈS : relances et bilan
+card(130, 912, 230, 58, "Relanceur", "présents, absents, replay", PURPLE, model="haiku")
+card(390, 912, 220, 58, "Vous validez", "et vous envoyez", PURPLE, icons=("user",))
+card(640, 912, 230, 58, "Analyste", "bilan chiffré, leçons", PURPLE, model="opus")
+for a, b in [(360, 390), (610, 640)]: path_arrow([(a, 941), (b, 941)], PURPLE)
+path_arrow([(765, 770), (765, 840), (245, 840), (245, 912)], NAVY); smalllab(262, 818, "après le live", NAVY)
+# ---- 5. SORTIES
+PT, PB = 1076, 1194
+html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
+html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
+html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">5</div>')
+role(PT, PB, "Livrables", "en sortie")
+path_arrow([(410, 970), (410, PT + 30)], GREEN, w=5); smalllab(424, 1018, "livre le pack", GREEN)
+path_arrow([(800, 970), (800, PT + 30)], GREEN, w=5)
+pk = [("Rétro-planning", "jalons et rappels", "google-agenda", "Google Agenda"), ("Page et mails", "inscription, rappels", "gmail", "Gmail · brouillons"), ("Questions du live", "à traiter après", "notion", "Notion · Webinaire"), ("Bilan et relances", "présents, absents, leçons", "notion", "Notion · Gmail")]
+for i, (t, s_, n, w_) in enumerate(pk):
+    html.append(f'<div class="pc" style="left:{66 + i * 235}px;top:{PT + 30}px;width:220px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+legend_html = f'<div class="lg"><span style="color:{NAVY}">▶</span> relais d’une phase à l’autre <span class="sep"></span><span style="color:{GREEN}">▶</span> pack livré <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'

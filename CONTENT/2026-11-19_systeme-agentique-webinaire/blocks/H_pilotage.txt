@@ -1,0 +1,53 @@
+
+# ============================================================ SLIDE OUTPUT VISUEL : Notion tableau du webinaire, questions, brouillons Gmail (exemple fictif)
+PIL_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.pn{position:absolute;left:50px;width:980px;border-radius:26px;padding:30px 16px 14px}
+.pt{position:absolute;top:-16px;left:50%;transform:translateX(-50%);height:32px;padding:0 18px;border-radius:16px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;white-space:nowrap}
+.card2{background:#fff;border-radius:16px;overflow:hidden;height:100%}
+.hd2{height:42px;display:flex;align-items:center;gap:10px;padding:0 18px;border-bottom:1px solid #E8E8F0;font-weight:800;font-size:17px}.hd2 img{position:static;width:22px;height:22px}
+.hd2 i{font-style:normal;font-weight:600;color:#8A91B0;font-size:14px;margin-left:auto}
+.kp{display:flex;gap:12px;padding:14px 18px 10px}.kp div{flex:1;background:#F6F7FB;border-radius:14px;padding:10px 14px}.kp b{font-size:32px;font-weight:800;display:block;line-height:1.1;letter-spacing:-1px}.kp span{font-size:13px;color:#6B7295;font-weight:700}
+.tl{display:flex;gap:8px;padding:2px 18px 14px}.tl div{flex:1;border-radius:12px;padding:8px 10px;font-size:12.5px;font-weight:600;line-height:1.3;color:#262B4A}.tl div b{display:block;font-weight:800;font-size:13.5px;color:#0B1433}
+.tr{display:grid;grid-template-columns:3.4fr 1fr 1.5fr;gap:14px;align-items:center;height:41px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14.5px}
+.tr.th{height:32px;font-size:12px;font-weight:800;letter-spacing:.6px;color:#8A91B0;text-transform:uppercase;background:#FAFAFD}
+.tr b{font-weight:700}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;border-radius:10px;padding:2px 10px 2px 8px;width:fit-content}.pill i{width:9px;height:9px;border-radius:50%;display:block}
+.gm .row2{display:flex;align-items:center;gap:12px;height:44px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14px}.gm .row2 .s{width:150px;font-weight:800;flex:none}.gm .row2 .su{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4A5170}.gm .row2 .su b{color:#0B1433;font-weight:700}
+.gm .row2 .d{color:#D93025;font-weight:700;font-size:12.5px;flex:none}.gm .row2 .v{flex:none;font-size:12px;font-weight:800;color:#12A56B;background:color-mix(in srgb,#12A56B 14%,#fff);border-radius:9px;padding:2px 8px}
+.fnote{position:absolute;left:0;width:1080px;top:1322px;text-align:center;font-size:13px;font-weight:600;color:#6B7295}
+"""
+OKG = "#12A56B"
+def pill(t, col): return f'<span class="pill" style="color:{col};background:color-mix(in srgb,{col} 14%,#fff)"><i style="background:{col}"></i>{t}</span>'
+def kp(v, t): return f'<div><b>{v}</b><span>{t}</span></div>'
+def ms(d, t, col): return f'<div style="background:color-mix(in srgb,{col} 15%,#fff)"><b>{d}</b>{t}</div>'
+tableau = f'''<div class="pn" style="top:250px;height:262px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LE TABLEAU DU WEBINAIRE</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Atelier : vendre sa première formation<i>jeudi 12 novembre · terminé</i></div>
+<div class="kp">{kp("214", "inscrits")}{kp("98", "présents")}{kp("116", "absents à relancer")}{kp("31", "questions posées")}</div>
+<div class="tl">{ms("J-14", "page en ligne", OKG)}{ms("J-7", "rappel 1 envoyé", OKG)}{ms("J-1", "rappel 2 envoyé", OKG)}{ms("Jour J", "live animé", OKG)}{ms("J+1", "relances prêtes", AMBERD)}{ms("J+7", "bilan à venir", AMBERD)}</div>
+</div></div>'''
+def qr(q, qui, st, col): return f'<div class="tr"><b>{q}</b><span>{qui}</span>{pill(st, col)}</div>'
+questions = f'''<div class="pn" style="top:570px;height:364px;background:color-mix(in srgb,{ROSE} 12%,#fff)"><span class="pt" style="background:{ROSE}">NOTION · LES QUESTIONS DU LIVE À TRAITER</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Questions<i>31 au total · 9 à traiter</i></div>
+<div class="tr th"><span>Question</span><span>Posée par</span><span>Statut</span></div>
+{qr("Comment fixer le prix de ma première formation ?", "Camille", "Réponse proposée", OKG)}
+{qr("Faut-il une page de vente dès le premier jour ?", "Karim", "Réponse proposée", OKG)}
+{qr("Quel outil pour héberger les vidéos ?", "Inès", "À traiter", RED)}
+{qr("Combien de temps prévoir pour le contenu ?", "Julien", "Réponse proposée", OKG)}
+{qr("Peut-on vendre à l’étranger dès le départ ?", "Sofia", "À traiter", RED)}
+{qr("Comment relancer ceux qui hésitent ?", "Marc", "Traité", SLATE)}
+</div></div>'''
+def gr(s, su, sn): return f'<div class="row2"><span class="s">{s}</span><span class="su"><b>{su}</b> {sn}</span><span class="d">Brouillon</span><span class="v">vérifié</span></div>'
+gmail = f'''<div class="pn gm" style="top:996px;height:292px;background:color-mix(in srgb,{AMBERD} 14%,#fff)"><span class="pt" style="background:{AMBERD}">GMAIL · LES BROUILLONS À ENVOYER</span><div class="card2">
+<div class="hd2"><img src="{L["gmail"]}">Brouillons<i>4 prêts · vous relisez, vous envoyez</i></div>
+{gr("98 présents", "Merci d’être venu", "— Bonjour, voici le replay, les slides et les réponses aux questions…")}
+{gr("116 absents", "Vous n’avez pas pu venir ?", "— Bonjour, le replay est disponible, voici le lien…")}
+{gr("12 participants actifs", "Merci pour votre question", "— Bonjour, voici une réponse plus détaillée à votre question…")}
+{gr("2 intervenants", "Merci pour votre intervention", "— Bonjour, voici le bilan du live et les liens utiles…")}
+</div></div>'''
+pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Webinaire : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
+{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">le tableau, les questions, les brouillons</span></h1>{tableau}{questions}{gmail}<div class="fnote">Exemple fictif : participants, questions et chiffres inventés pour illustrer · rien n’est envoyé sans vous</div></html>'''
+(here / "pilotage.html").write_text(pil, encoding="utf-8")
+print("pilotage ok")

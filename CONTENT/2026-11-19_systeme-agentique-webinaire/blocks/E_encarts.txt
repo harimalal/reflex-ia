@@ -1,0 +1,20 @@
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("doc"), "Sujet et date", "public, durée, offre du webinaire"), it(lg("google-drive"), "Liste des inscrits", "export de votre outil, dossier Drive"),
+    it(lg("notion"), "Vos contenus", "page, slides, replay"), it(lg("doc"), "Vos règles", "ton, calendrier des rappels (CLAUDE.md)")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("google-agenda"), "Google Agenda", "jalons et rappels", "s"), it(lg("gmail"), "Gmail", "brouillons, jamais d’envoi", "s"),
+    it(lg("notion"), "Notion", "tableau, questions, bilan", "s"), it(lg("google-drive"), "Drive", "inscrits, slides, replay", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 6 AGENTS",
+   [ag("Planificateur", "sonnet", "rétro-planning, agenda"), ag("Rédacteur", "sonnet", "page d’inscription, mails de rappel"),
+    ag("Contrôleur", "haiku", "dates, liens, promesses"), ag("Scribe", "sonnet", "questions et points clés du live")],
+   [ag("Relanceur", "haiku", "présents, absents, replay"), ag("Analyste", "opus", "bilan chiffré, leçons"),
+    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun n’envoie</div>'])
+e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, PURPLE), "Planifier", "rétro-planning dans l’Agenda", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Rédiger", "page et mails de rappel", "", tag("AUTO", TEAL)),
+    it(num(3, PURPLE), "Contrôler", "dates, liens, promesses", "", tag("DÉCISION", DEC)), it(num(4, PURPLE), "Valider et envoyer", "vous seul envoyez", "", tag("VOUS", NAVY))],
+   [it(num(5, PURPLE), "Animer", "le live, c’est vous", "", tag("VOUS", NAVY)), it(num(6, PURPLE), "Noter", "questions et points clés du live", "", tag("AUTO", TEAL)),
+    it(num(7, PURPLE), "Relancer", "brouillons, vous envoyez", "", tag("AUTO", TEAL)), it(num(8, PURPLE), "Faire le bilan", "chiffres et leçons", "", tag("AUTO", TEAL))])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("google-agenda"), "Rétro-planning", "jalons et rappels · Agenda"), it(lg("gmail"), "Page et mails de rappel", "brouillons validés · Gmail"),
+    it(lg("notion"), "Questions du live", "à traiter après · Notion"), it(lg("gmail"), "Relances en brouillon", "présents, absents · Gmail")],
+   [it(lg("notion"), "Tableau du webinaire", "chiffres et étapes · Notion"), it(lg("notion"), "Bilan chiffré", "inscrits, présents, leçons · Notion"),
+    it(lg("doc"), "learnings.md", "leçons pour le prochain, après accord"), '<div class="it note">Rien n’est envoyé sans vous : vous relisez et envoyez.</div>'])
