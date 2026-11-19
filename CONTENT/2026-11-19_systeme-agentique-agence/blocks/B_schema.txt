@@ -1,0 +1,40 @@
+role(296, 414, "Données", "d’entrée"); role(476, 1054, "Système", "agent IA")
+# ---- 1. ENTRÉES
+card(72, 328, 212, 58, "Projets et jalons", "plan, budget, livrables", BLUE, icons=("notion",))
+card(304, 328, 224, 58, "Agenda de l’équipe", "charge, disponibilités", BLUE, icons=("google-agenda",))
+card(548, 328, 224, 58, "Mails des projets", "lus par le hub", BLUE, icons=("gmail",))
+card(792, 328, 218, 58, "Vos règles", "lues par tous", BLUE, icons=("doc",))
+path_arrow([(655, 386), (655, 640)], BLUE, w=5)
+# ---- 2. LE HUB ET SES 5 SATELLITES (missions vers les satellites, rapports vers le hub)
+def spoke(pts, col=TEAL):
+    path_arrow(pts, col); path_arrow(pts[::-1], col)
+card(420, 640, 240, 100, "Chef de projet", "le hub : distribue, relit, alerte", TEAL, model="opus")
+card(66, 510, 250, 58, "Planificateur", "jalons, charge, agenda", TEAL, model="sonnet")
+card(764, 510, 250, 58, "Rapporteur", "point client, en brouillon", TEAL, model="sonnet")
+card(66, 690, 250, 58, "Relanceur", "retards, pièces manquantes", TEAL, model="haiku")
+card(764, 690, 250, 58, "Scribe", "comptes rendus, décisions", TEAL, model="sonnet")
+card(415, 806, 250, 58, "Gardien", "budget, délais, risques", TEAL, model="sonnet")
+spoke([(420, 665), (191, 665), (191, 568)])
+spoke([(660, 665), (889, 665), (889, 568)])
+spoke([(420, 719), (316, 719)])
+spoke([(660, 719), (764, 719)])
+spoke([(540, 740), (540, 806)])
+smalllab(210, 628, "missions et rapports", TEAL)
+# ---- 3. VOUS
+card(66, 978, 250, 58, "Relances à envoyer", "vous relisez, vous envoyez", PURPLE, icons=("user",))
+card(415, 978, 250, 58, "Risque à arbitrer", "vous décidez : replanifier ?", PURPLE, icons=("user",))
+card(764, 978, 250, 58, "Point client", "vous relisez, vous envoyez", PURPLE, icons=("user",))
+path_arrow([(191, 748), (191, 978)], PURPLE)
+path_arrow([(640, 864), (640, 978)], ORANGE, "7 7", 4); smalllab(652, 912, "seuil dépassé : alerte", ORANGE)
+path_arrow([(889, 748), (889, 978)], PURPLE)
+# ---- 4. SORTIES
+PT, PB = 1116, 1234
+html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
+html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
+html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">4</div>')
+role(PT, PB, "Livrables", "en sortie")
+path_arrow([(889, 1036), (889, PT + 30)], GREEN, w=5); smalllab(902, 1074, "livre le pack", GREEN)
+pk = [("Portefeuille", "un statut par projet", "notion", "Notion · Projets"), ("Relances en brouillon", "retards, pièces manquantes", "gmail", "Gmail · brouillons"), ("Point client", "avancement, risques, suite", "gmail", "Gmail · brouillons"), ("Comptes rendus", "décisions et actions", "notion", "Notion · Comptes rendus")]
+for i, (t, s_, n, w_) in enumerate(pk):
+    html.append(f'<div class="pc" style="left:{66 + i * 235}px;top:{PT + 30}px;width:220px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+legend_html = f'<div class="lg"><span style="color:{TEAL}">◀▶</span> mission et rapport <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> seuil dépassé : vous arbitrez <span class="sep"></span><span style="color:{GREEN}">▶</span> pack livré <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'

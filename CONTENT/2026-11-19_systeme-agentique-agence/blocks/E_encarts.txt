@@ -1,0 +1,20 @@
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("notion"), "Projets et jalons", "plan, budget, livrables (Notion)"), it(lg("google-agenda"), "Agenda de l’équipe", "charge et disponibilités"),
+    it(lg("gmail"), "Mails des projets", "échanges avec les clients, label « projets »"), it(lg("doc"), "Vos règles", "seuils d’alerte, ton, jour du point (CLAUDE.md)")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("notion"), "Notion", "portefeuille, alertes, comptes rendus", "s"), it(lg("google-agenda"), "Google Agenda", "jalons et charge (lecture)", "s"),
+    it(lg("gmail"), "Gmail", "lecture et brouillons, jamais d’envoi", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s"), it(lg("user"), "Vous", "arbitrez et envoyez", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LE HUB ET 5 SATELLITES",
+   [ag("Chef de projet", "opus", "le hub : distribue, relit, alerte"), ag("Planificateur", "sonnet", "jalons, charge, agenda"),
+    ag("Gardien", "sonnet", "budget, délais, risques"), ag("Relanceur", "haiku", "retards, pièces manquantes")],
+   [ag("Rapporteur", "sonnet", "point client en brouillon"), ag("Scribe", "sonnet", "comptes rendus, décisions"),
+    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun n’envoie</div>'])
+e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, PURPLE), "Collecter", "projets, agenda, mails", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Distribuer", "une mission par satellite", "", tag("AUTO", TEAL)),
+    it(num(3, PURPLE), "Surveiller", "sous les seuils : vert, sinon alerte", "", tag("DÉCISION", DEC)), it(num(4, PURPLE), "Arbitrer", "risque : vous décidez", "", tag("VOUS", NAVY))],
+   [it(num(5, PURPLE), "Replanifier", "jalons mis à jour après votre choix", "", tag("AUTO", TEAL)), it(num(6, PURPLE), "Relancer", "retards et pièces, en brouillon", "", tag("AUTO", TEAL)),
+    it(num(7, PURPLE), "Rapporter", "point client et comptes rendus", "", tag("AUTO", TEAL)), it(num(8, PURPLE), "Relire et envoyer", "vous seul envoyez", "", tag("VOUS", NAVY))])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("notion"), "Portefeuille", "un statut par projet · Notion"), it(lg("gmail"), "Relances en brouillon", "retards, pièces · Gmail"),
+    it(lg("gmail"), "Point client", "avancement, risques · Gmail"), it(lg("notion"), "Comptes rendus", "décisions et actions · Notion")],
+   [it(lg("notion"), "Alertes de risque", "résumé et options · Notion"), it(lg("google-agenda"), "Agenda mis à jour", "jalons replanifiés · Agenda"),
+    it(lg("doc"), "learnings.md", "leçons des projets, après accord"), '<div class="it note">Rien n’est envoyé sans vous : vous relisez et envoyez.</div>'])

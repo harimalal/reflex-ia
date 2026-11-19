@@ -1,0 +1,17 @@
+CAPTION = [
+ ("q", "« Voici l’état d’un projet : tâches, budget, mails du client. Dis-moi où on en est et ce qu’il faut faire cette semaine. »"),
+ ("p", "Ça, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque projet. À 12 projets en parallèle, un retard passe inaperçu, une relance part trop tard, et un client reste sans nouvelles."),
+ ("p", "Un système passe en revue tous vos projets d’un coup, avec le même processus du premier au dernier, et rend un poste de pilotage Notion : le portefeuille (vert, orange, rouge), les alertes qui demandent votre décision, les brouillons prêts à envoyer."),
+ ("p", "Un chef de projet IA distribue le travail à 5 agents :"),
+ ("a", "<b>Des entrées claires</b> : projets et jalons, agenda de l’équipe, mails des projets, vos règles (seuils d’alerte, ton)"),
+ ("a", "<b>Des outils connectés</b> : Notion, Gmail et Google Agenda"),
+ ("a", "<b>6 agents spécialisés</b>, chacun avec son rôle et le modèle d’IA adapté : un hub et 5 satellites, orchestrés par Claude Code"),
+ ("a", "<b>Un hub</b> : le Chef de projet envoie une mission à chaque satellite (planning, budget et délais, relances, point client, comptes rendus) et relit leurs rapports"),
+ ("a", "<b>Des alertes qui remontent chez vous</b> : dès qu’un budget ou un délai dépasse vos seuils, c’est vous qui arbitrez"),
+ ("a", "<b>Un humain qui garde la main</b> : rien n’est envoyé au client sans vous"),
+ ("a", "<b>Un poste de pilotage Notion</b> : portefeuille, alertes, brouillons"),
+ ("p", "L’objectif : savoir chaque lundi où en sont tous les projets, sans lire 12 fils de mails. Seuils d’alerte et règles : à fixer par vous."),
+ ("p", "Le carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code."),
+ ("p", "Vous voulez le système IA complet ? Commentez « SYSTÈME IA »."),
+]
+HASH = ["#GestionDeProjet", "#Agence", "#ClaudeCode", "#AgentsIA", "#IA"]

@@ -1,0 +1,55 @@
+
+# ============================================================ SLIDE OUTPUT VISUEL : Notion portefeuille, alertes, brouillons Gmail (exemple fictif)
+PIL_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.pn{position:absolute;left:50px;width:980px;border-radius:26px;padding:30px 16px 14px}
+.pt{position:absolute;top:-16px;left:50%;transform:translateX(-50%);height:32px;padding:0 18px;border-radius:16px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;white-space:nowrap}
+.card2{background:#fff;border-radius:16px;overflow:hidden;height:100%}
+.hd2{height:42px;display:flex;align-items:center;gap:10px;padding:0 18px;border-bottom:1px solid #E8E8F0;font-weight:800;font-size:17px}.hd2 img{position:static;width:22px;height:22px}
+.hd2 i{font-style:normal;font-weight:600;color:#8A91B0;font-size:14px;margin-left:auto}
+.tr{display:grid;grid-template-columns:2.5fr 1.05fr 1.5fr .8fr .9fr;gap:14px;align-items:center;height:41px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14.5px}
+.tr.th{height:32px;font-size:12px;font-weight:800;letter-spacing:.6px;color:#8A91B0;text-transform:uppercase;background:#FAFAFD}
+.tr b{font-weight:700}.tr b em{font-style:normal;font-weight:500;color:#8A91B0;margin-left:6px;font-size:13px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;border-radius:10px;padding:2px 10px 2px 8px;width:fit-content}.pill i{width:9px;height:9px;border-radius:50%;display:block}
+.pb{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700}.pb span{flex:1;height:9px;background:#EEF0F7;border-radius:6px;overflow:hidden}.pb span i{display:block;height:100%;border-radius:6px}.pb em{font-style:normal;width:36px;text-align:right}
+.al{display:flex;gap:14px;padding:11px 18px;border-bottom:1px solid #F0F1F6}.al .bar{width:6px;border-radius:4px;flex:none}.al .bd2{flex:1}.al .t{font-size:15.5px;font-weight:800}.al .t em{font-style:normal;font-weight:700;font-size:12px;border-radius:8px;padding:1px 8px;margin-left:8px}.al p{font-size:14px;line-height:1.35;color:#262B4A;margin-top:2px}
+.lk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:#1264A3;background:#EAF4FB;border-radius:8px;padding:3px 9px;margin:6px 8px 0 0}.lk img{position:static;width:15px;height:15px}
+.gm .row2{display:flex;align-items:center;gap:12px;height:44px;border-bottom:1px solid #F0F1F6;padding:0 18px;font-size:14px}.gm .row2 .s{width:132px;font-weight:800;flex:none}.gm .row2 .su{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4A5170}.gm .row2 .su b{color:#0B1433;font-weight:700}
+.gm .row2 .d{color:#D93025;font-weight:700;font-size:12.5px;flex:none}.gm .row2 .v{flex:none;font-size:12px;font-weight:800;color:#12A56B;background:color-mix(in srgb,#12A56B 14%,#fff);border-radius:9px;padding:2px 8px}
+.fnote{position:absolute;left:0;width:1080px;top:1322px;text-align:center;font-size:13px;font-weight:600;color:#6B7295}
+"""
+def link(t, ic=None): return f'<span class="lk">{("<img src=" + chr(34) + L[ic] + chr(34) + ">") if ic else ""}{t}</span>'
+def pill(t, col): return f'<span class="pill" style="color:{col};background:color-mix(in srgb,{col} 14%,#fff)"><i style="background:{col}"></i>{t}</span>'
+def pbar(v, col): return f'<div class="pb"><span><i style="width:{v}%;background:{col}"></i></span><em>{v} %</em></div>'
+OKG = "#12A56B"
+def row(p, c, st, col, av, bu, jal): return f'<div class="tr"><b>{p}<em>{c}</em></b>{pill(st, col)}{pbar(av, col)}<span>{bu} %</span><span>{jal}</span></div>'
+portf = f'''<div class="pn" style="top:250px;height:360px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LE PORTEFEUILLE DES PROJETS</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Projets<i>12 projets · 8 verts · 3 oranges · 1 rouge</i></div>
+<div class="tr th"><span>Projet</span><span>Statut</span><span>Avancement</span><span>Budget</span><span>Jalon</span></div>
+{row("Refonte du site", "Maison Delta", "Vert", OKG, 72, 61, "12 déc.")}
+{row("Campagne de lancement", "Studio Lumen", "Orange", AMBERD, 48, 70, "2 déc.")}
+{row("Identité visuelle", "Atelier Nova", "Rouge", RED, 35, 92, "27 nov.")}
+{row("Application mobile", "Cabinet Roche", "Vert", OKG, 88, 80, "5 déc.")}
+{row("Site e-commerce", "Maison Ardent", "Vert", OKG, 20, 18, "19 déc.")}
+{row("Charte de marque", "Studio Orme", "Orange", AMBERD, 60, 79, "30 nov.")}
+</div></div>'''
+alertes = f'''<div class="pn" style="top:654px;height:282px;background:color-mix(in srgb,{RED} 9%,#fff)"><span class="pt" style="background:{RED}">À DÉCIDER · LES ALERTES DU GARDIEN</span><div class="card2">
+<div class="hd2"><img src="{L["claude"]}">Alertes de risque<i>2 à arbitrer</i></div>
+<div class="al"><span class="bar" style="background:{RED}"></span><div class="bd2"><div class="t">Atelier Nova · budget<em style="color:{RED};background:color-mix(in srgb,{RED} 14%,#fff)">Rouge</em></div><p>92 % du budget consommé pour 35 % d’avancement. Options : 1. avenant · 2. périmètre réduit · 3. replanification du jalon du 27 nov.</p>{link("Fiche Notion", "notion")}{link("Brouillon au client", "gmail")}</div></div>
+<div class="al" style="border:0"><span class="bar" style="background:{AMBERD}"></span><div class="bd2"><div class="t">Studio Lumen · délai<em style="color:{AMBERD};background:color-mix(in srgb,{AMBERD} 16%,#fff)">Orange</em></div><p>Retour client attendu depuis 6 jours : le jalon du 2 déc. est menacé. La relance est prête en brouillon.</p>{link("Fiche Notion", "notion")}{link("Relance Gmail", "gmail")}</div></div>
+</div></div>'''
+def gr(s, su, sn): return f'<div class="row2"><span class="s">{s}</span><span class="su"><b>{su}</b> {sn}</span><span class="d">Brouillon</span><span class="v">vérifié</span></div>'
+gmail = f'''<div class="pn gm" style="top:986px;height:316px;background:color-mix(in srgb,{AMBERD} 14%,#fff)"><span class="pt" style="background:{AMBERD}">GMAIL · LES BROUILLONS À ENVOYER</span><div class="card2">
+<div class="hd2"><img src="{L["gmail"]}">Brouillons<i>9 prêts · vous relisez, vous envoyez</i></div>
+{gr("Maison Delta", "Point de la semaine", "— Bonjour, voici l’avancement du projet et les prochaines étapes…")}
+{gr("Cabinet Roche", "Point de la semaine", "— Bonjour, la version de test est prête, voici ce qui reste à valider…")}
+{gr("Studio Lumen", "Relance : retour attendu", "— Bonjour, pour tenir le jalon du 2 déc., il nous manque votre retour…")}
+{gr("Atelier Nova", "Relance : pièces manquantes", "— Bonjour, il nous manque les visuels pour poursuivre le travail…")}
+{gr("Maison Ardent", "Point de la semaine", "— Bonjour, le design des pages est validé, voici la suite du planning…")}
+</div></div>'''
+pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Pilotage d’agence : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
+{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">portefeuille, alertes, brouillons</span></h1>{portf}{alertes}{gmail}<div class="fnote">Exemple fictif : clients, projets, budgets et dates inventés pour illustrer · rien n’est envoyé sans vous</div></html>'''
+(here / "pilotage.html").write_text(pil, encoding="utf-8")
+print("pilotage ok")
