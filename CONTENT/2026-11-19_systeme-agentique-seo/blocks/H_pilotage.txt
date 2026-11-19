@@ -1,0 +1,46 @@
+
+# ============================================================ SLIDE OUTPUT VISUEL : Notion, file d’articles, évaluation, article (exemple fictif)
+PIL_CSS = """
+h1{top:92px;font-size:58px;line-height:1.1;letter-spacing:-1.8px}
+h1 .hl{display:inline-block;background:#fff;color:#1E1B5E;border-radius:20px;padding:0 24px 3px;box-shadow:0 6px 18px rgba(11,20,51,.12)}
+h1 .st{font-size:38px !important;margin-top:-2px}h1 .st::before{bottom:7px !important;height:11px !important}
+.pn{position:absolute;left:50px;width:980px;border-radius:26px;padding:30px 16px 14px}
+.pt{position:absolute;top:-16px;left:50%;transform:translateX(-50%);height:32px;padding:0 18px;border-radius:16px;color:#fff;font-size:14px;font-weight:800;letter-spacing:.7px;display:flex;align-items:center;white-space:nowrap}
+.card2{background:#fff;border-radius:16px;overflow:hidden;height:100%}
+.hd2{height:42px;display:flex;align-items:center;gap:10px;padding:0 18px;border-bottom:1px solid #E8E8F0;font-weight:800;font-size:17px}.hd2 img{position:static;width:22px;height:22px}
+.hd2 i{font-style:normal;font-weight:600;color:#8A91B0;font-size:14px;margin-left:auto}
+.bd{display:flex;gap:12px;height:100%}.col{flex:1;background:#F6F7FB;border-radius:14px;padding:10px}.col .ch2{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;margin-bottom:8px}.col .ch2 span{font-size:12.5px;font-weight:800;color:#fff;border-radius:9px;padding:1px 8px}
+.tk{background:#fff;border-radius:10px;padding:8px 10px;margin-bottom:7px;box-shadow:0 1px 4px rgba(11,20,51,.08)}.tk b{display:block;font-size:14px;font-weight:700;line-height:1.2}.tk i{display:inline-block;font-style:normal;font-size:12px;font-weight:700;border-radius:7px;padding:1px 7px;margin-top:4px}
+.ev{display:flex;gap:18px;padding:12px 18px}.ev .rows{flex:1}.ev .side{width:340px;flex:none}
+.sr{display:flex;align-items:center;gap:12px;height:40px;font-size:14.5px;font-weight:700}.sr .lb{width:190px;flex:none}.sr .bar{flex:1;height:12px;background:#EEF0F7;border-radius:7px;overflow:hidden}.sr .bar i{display:block;height:100%;border-radius:7px}.sr .sc{width:44px;text-align:right;font-weight:800}
+.tour{background:#F6F7FB;border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:13.5px;line-height:1.3;color:#262B4A}.tour b{display:block;font-weight:800;font-size:14.5px;margin-bottom:2px;color:#0B1433}.tour.ok{background:color-mix(in srgb,#12A56B 12%,#fff)}
+.thr{font-size:12.5px;font-weight:700;color:#6B7295;margin-top:2px}
+.art{display:flex;gap:18px;padding:14px 18px}.art .tx{flex:1;min-width:0}.art h3{font-size:21px;font-weight:800;letter-spacing:-.4px;line-height:1.2}.art .mt{font-size:12.5px;color:#8A91B0;font-weight:600;margin:4px 0 8px}.art p{font-size:14.5px;line-height:1.42;color:#262B4A;margin-bottom:7px}
+.art .h2{font-size:16.5px;font-weight:800;margin:8px 0 3px;color:#0B1433}.art sup{font-size:10px;font-weight:800;color:#1264A3}.cf{background:#FFE9C7;color:#9A5B00;border-radius:5px;padding:0 4px;font-weight:700}
+.art .im{width:270px;flex:none}.art .ph{height:112px;border-radius:12px;background:linear-gradient(135deg,#7FB3FF,#C4B5FD 55%,#FFD6A5)}.art .cp{font-size:11.5px;color:#6B7295;margin:6px 0 8px;line-height:1.3}
+.st2{display:flex;gap:6px;flex-wrap:wrap}.st2 span{font-size:12px;font-weight:800;border-radius:9px;padding:3px 9px}
+.fnote{position:absolute;left:0;width:1080px;top:1322px;text-align:center;font-size:13px;font-weight:600;color:#6B7295}
+"""
+def tk(t, tag, col): return f'<div class="tk"><b>{t}</b><i style="color:{col};background:color-mix(in srgb,{col} 14%,#fff)">{tag}</i></div>'
+def cl(t, n, col, items): return f'<div class="col"><div class="ch2">{t}<span style="background:{col}">{n}</span></div>{"".join(items)}</div>'
+board = f'''<div class="pn" style="top:250px;height:276px;background:color-mix(in srgb,{BLUE} 13%,#fff)"><span class="pt" style="background:{BLUE}">NOTION · LA FILE D’ARTICLES</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Articles<i>vue Tableau · par statut</i></div><div style="padding:10px"><div class="bd">
+{cl("Plan à valider", 4, AMBERD, [tk("Choisir un logiciel de facturation", "Plan prêt · à valider", AMBERD), tk("Facture électronique : calendrier", "Plan prêt · à valider", AMBERD)])}
+{cl("En relecture", 3, GREEN, [tk("Devis ou facture : les différences", "Note 8,4 · tour 2", GREEN), tk("Mentions obligatoires, facture", "Note 8,2 · tour 1", GREEN)])}
+{cl("Publiés ce mois", 6, SLATE, [tk("Relancer une facture impayée", "Note 8,8 · 2 tours", SLATE), tk("Facturer en micro-entreprise", "Note 8,4 · 3 tours", SLATE)])}
+</div></div></div></div>'''
+def sr(lb, v, col=GREEN): return f'<div class="sr"><span class="lb">{lb}</span><span class="bar"><i style="width:{v * 10}%;background:{col}"></i></span><span class="sc">{str(v).replace(".", ",")}</span></div>'
+evalu = f'''<div class="pn" style="top:570px;height:330px;background:color-mix(in srgb,{ROSE} 12%,#fff)"><span class="pt" style="background:{ROSE}">ÉVALUATION · CE QUE NOTE L’ÉVALUATEUR</span><div class="card2">
+<div class="hd2"><img src="{L["claude"]}">Choisir un logiciel de facturation<i>tour 2 sur 3 · 8,4 / 10 · validé</i></div>
+<div class="ev"><div class="rows">{sr("Intention couverte", 9.0)}{sr("Faits sourcés", 8.0)}{sr("Ton et voix", 8.5)}{sr("Lisibilité", 8.5)}{sr("Mots-clés naturels", 8.0)}<div class="thr">Seuil : 8 / 10 · 3 tours maximum</div></div>
+<div class="side"><div class="tour"><b>Tour 1 · 6,8 / 10</b>3 corrections : introduction trop longue, 2 chiffres sans source, titres répétitifs</div><div class="tour ok"><b>Tour 2 · 8,4 / 10 · validé</b>aucune correction bloquante, passage à la vérification</div></div></div></div></div>'''
+article = f'''<div class="pn" style="top:944px;height:358px;background:color-mix(in srgb,{GREEN} 13%,#fff)"><span class="pt" style="background:{GREEN}">L’ARTICLE · PRÊT À RELIRE</span><div class="card2">
+<div class="hd2"><img src="{L["notion"]}">Article · brouillon vérifié<i>1 point à confirmer</i></div>
+<div class="art"><div class="tx"><h3>Choisir un logiciel de facturation : le guide 2026</h3><div class="mt">Méta : 148 caractères · 3 liens internes · 1 480 mots</div>
+<p>Une facture doit mentionner la date, le numéro, l’identité des deux parties et le détail des prestations.<sup>[1]</sup> La facturation électronique devient obligatoire par étapes à partir de septembre 2026 <span class="cf">à confirmer</span></p>
+<div class="h2">Trois critères pour choisir</div><p>La conformité, l’export vers votre comptable et le prix à l’usage.<sup>[2]</sup></p><p>Comparez au moins trois outils pendant un mois d’essai gratuit.<sup>[3]</sup></p></div>
+<div class="im"><div class="ph"></div><div class="cp">Image 1 sur 3 · Unsplash · texte alternatif rédigé · crédit indiqué</div><div class="st2"><span style="color:{BLUE};background:color-mix(in srgb,{BLUE} 14%,#fff)">5 sources</span><span style="color:#0C7A52;background:color-mix(in srgb,#12A56B 14%,#fff)">4 vérifiées</span><span style="color:#9A5B00;background:#FFE9C7">1 à confirmer</span></div></div></div></div></div>'''
+pil = f'''<!doctype html><html lang="fr"><meta charset="utf-8"><title>Article SEO : votre poste de pilotage</title><style>{BASE_CSS}{bgcss("sky")}{MCSS}{PIL_CSS}</style>
+{BG}<h1><span class="hl">Votre poste de pilotage</span><br><span class="st">la file, les notes, l’article à relire</span></h1>{board}{evalu}{article}<div class="fnote">Exemple fictif : articles, notes, chiffres et dates inventés pour illustrer · rien n’est publié sans vous</div></html>'''
+(here / "pilotage.html").write_text(pil, encoding="utf-8")
+print("pilotage ok")

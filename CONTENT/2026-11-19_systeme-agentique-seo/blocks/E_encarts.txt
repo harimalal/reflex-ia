@@ -1,0 +1,20 @@
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("web"), "Mot-clé et sujet", "requête cible, intention, angle"), it(lg("link"), "Résultats Google", "les pages qui se classent, lues"),
+    it(lg("notion"), "Votre site", "articles existants pour le maillage"), it(lg("doc"), "Vos règles", "ton, mots interdits, longueur (CLAUDE.md)")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("web"), "Recherche web", "intégrée à Claude Code", "s"), it(lg("notion"), "Notion", "plan, brouillon, notes", "s"),
+    it(lg("link"), "Unsplash", "images (droits à vérifier)", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s"), it(lg("user"), "Publication", "par vous, dans votre site", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 6 AGENTS",
+   [ag("Chercheur", "sonnet", "SERP, questions, plans concurrents"), ag("Stratège", "opus", "angle, plan, titres"),
+    ag("Rédacteur", "sonnet", "brouillon dans votre voix"), ag("Évaluateur", "sonnet", "note sur 10, 3 corrections")],
+   [ag("Vérificateur", "sonnet", "chaque chiffre et sa source"), ag("Illustrateur", "haiku", "images, alt, balises méta"),
+    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun ne publie</div>'])
+e3 = en(EY[2], EH, ROSE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, ROSE), "Chercher", "ce qui se classe, ce qui manque", "", tag("AUTO", TEAL)), it(num(2, ROSE), "Planifier", "angle, plan, titres", "", tag("AUTO", TEAL)),
+    it(num(3, ROSE), "Valider le plan", "vous seul décidez de l’angle", "", tag("VOUS", NAVY)), it(num(4, ROSE), "Rédiger", "brouillon dans votre voix", "", tag("AUTO", TEAL))],
+   [it(num(5, ROSE), "Noter", "≥ 8/10 ? sinon corrections, 3 tours", "", tag("DÉCISION", DEC)), it(num(6, ROSE), "Vérifier", "chiffres et sources, ou « à confirmer »", "", tag("AUTO", TEAL)),
+    it(num(7, ROSE), "Illustrer", "images, texte alternatif, méta", "", tag("AUTO", TEAL)), it(num(8, ROSE), "Relire et publier", "vous seul publiez", "", tag("VOUS", NAVY))])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("notion"), "Article prêt à relire", "texte, titres, méta · Notion"), it(lg("notion"), "Fiche de preuves", "chaque chiffre, sa source · Notion"),
+    it(lg("link"), "Images et alt", "choisies, avec légende · Unsplash"), it(lg("notion"), "Notes d’évaluation", "note par critère, tours · Notion")],
+   [it(lg("notion"), "File d’articles", "par statut, vue Tableau · Notion"), it(lg("notion"), "Journal des corrections", "ce qui change à chaque tour"),
+    it(lg("doc"), "learnings.md", "écarts à ne plus refaire, après accord"), '<div class="it note">Rien n’est publié sans vous : vous relisez et publiez.</div>'])

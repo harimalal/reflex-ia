@@ -582,14 +582,14 @@
   "douleur": "Un article de qualité, c'est 1 jour de travail",
   "niveau": 4,
   "agents": 6,
-  "structure": "Boucle rédacteur / évaluateur",
+  "structure": "Boucle rédacteur / évaluateur (3 tours max) avec validation du plan",
   "outils": "Recherche web, Notion, Unsplash",
-  "creation": "À faire",
+  "creation": "Créé",
   "publie": false,
-  "pdf": "",
-  "note": "",
-  "texte": "Un article SEO, c'est 1 jour de travail ?\n\nUn agent cherche, un second plan, un troisième rédige, un évaluateur note et renvoie en correction jusqu'au seuil.\n\nCommentez « SYSTÈME IA » pour recevoir le système complet.",
-  "hashtags": "#SEO #Rédaction #SystèmeIA #ClaudeCode #AgentsIA #IA"
+  "pdf": "https://github.com/harimalal/reflex-ia/blob/claude/post-systeme-agentique/CONTENT/2026-11-19_systeme-agentique-seo/carrousel-seo.pdf",
+  "note": "PDF 6 pages : slide output visuel Notion (exemple fictif) et texte du post ; prompt non testé, Unsplash à vérifier",
+  "texte": "« Voici un mot-clé et les 5 premiers résultats Google. Rédige un article de 1 500 mots qui répond à l’intention de recherche. »\n\nÇa, c’est un prompt, et un bon. Mais il faut le relancer à la main pour chaque mot-clé. Au 20e article, le ton dérive, un chiffre n’a plus de source, et personne ne relit avec la même grille.\n\nUn système traite toute votre liste de mots-clés, avec le même processus du premier au dernier, et rend un poste de pilotage Notion : la file des articles, les notes de chaque tour, les articles prêts à relire avec leurs sources.\n\nIl prépare, écrit, puis note avant de vous rendre l’article :\n\n→ Des entrées claires : un mot-clé, les résultats qui se classent déjà, votre site, vos règles (ton, mots interdits, longueur)\n\n→ Des outils connectés : la recherche web de Claude Code, Notion, et Unsplash pour les images\n\n→ 6 agents spécialisés, chacun avec son rôle et le modèle d’IA adapté, orchestrés par Claude Code\n\n→ Une boucle de qualité : le Rédacteur écrit, l’Évaluateur note sur 10 avec 3 corrections maximum, et l’article repart jusqu’à 8/10, 3 tours au plus\n\n→ Un humain aux deux points clés : vous validez le plan avant l’écriture, vous relisez et publiez à la fin\n\n→ Des preuves : chaque chiffre est vérifié et sourcé, sinon marqué « à confirmer »\n\n→ Un poste de pilotage Notion : file d’articles, notes, fiche de preuves\n\nL’objectif : des articles utiles, sourcés et dans votre voix, sans promesse de position dans Google. Rien n’est publié sans vous.\n\nLe carrousel détaille chaque brique, avec le prompt à copier-coller dans Claude Code.\n\nVous voulez le système IA complet ? Commentez « SYSTÈME IA ».",
+  "hashtags": "#SEO #RédactionWeb #ClaudeCode #AgentsIA #IA"
  },
  {
   "ordre": 38,

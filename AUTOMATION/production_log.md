@@ -378,3 +378,5 @@ deux skills et CLAUDE.md.
 - 2026-11-18 — Système IA « Tri des candidats : du tas de CV à la shortlist » (entonnoir, filtre éliminatoire, notation avec contrôle des biais, écartés en refus brouillon à valider, 7 agents), slide dashboard Notion + texte du post refait, PDF 6 pages (`CONTENT/2026-11-18_systeme-agentique-tri-candidats/`). 0 crédit d'image.
 
 - 2026-11-18 — Système IA « Support client avec escalade » (routeur + 3 niveaux en parallèle, contrôleur, hors règles → humain, 6 agents), première slide « output visuel » (Slack, Notion, Gmail, exemple fictif), texte du post en prompt standard vs système, PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-18_systeme-agentique-support/`).
+
+- 2026-11-19 — Système IA « Article SEO de A à Z » (boucle Rédacteur ⇄ Évaluateur avec note ≥ 8/10 et 3 tours max, plan validé par l'humain, vérification des sources, 6 agents), slide output visuel (Notion : file d'articles, évaluation, article à relire, exemple fictif), PDF 6 pages, 0 crédit d'image (`CONTENT/2026-11-19_systeme-agentique-seo/`).

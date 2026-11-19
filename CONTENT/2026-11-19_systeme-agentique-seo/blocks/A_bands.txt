@@ -1,0 +1,4 @@
+L["db"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.2" stroke-linejoin="round"><ellipse cx="22" cy="11" rx="14" ry="6"/><path d="M8 11v22c0 3.3 6.3 6 14 6s14-2.7 14-6V11M8 22c0 3.3 6.3 6 14 6s14-2.7 14-6"/></svg>').decode()
+L["chat"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.6" stroke-linecap="round"><path d="M17 7l-4 30M31 7l-4 30M7 17h31M5 28h31"/></svg>').decode()
+AMBERD = "#E0921A"; SLATE = "#5B6285"
+band(296, 414, BLUE, 1, "ENTRÉES"); band(476, 594, TEAL, 2, "PRÉPARER"); band(656, 866, ROSE, 3, "ÉCRIRE EN BOUCLE"); band(928, 1046, PURPLE, 4, "FINIR ET PUBLIER")
