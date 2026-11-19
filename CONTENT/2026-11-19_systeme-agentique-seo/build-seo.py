@@ -78,47 +78,11 @@ def band(y0, y1, col, num, name, typ=""):
 L["db"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.2" stroke-linejoin="round"><ellipse cx="22" cy="11" rx="14" ry="6"/><path d="M8 11v22c0 3.3 6.3 6 14 6s14-2.7 14-6V11M8 22c0 3.3 6.3 6 14 6s14-2.7 14-6"/></svg>').decode()
 L["chat"] = "data:image/svg+xml;base64," + base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none" stroke="#0B1433" stroke-width="3.6" stroke-linecap="round"><path d="M17 7l-4 30M31 7l-4 30M7 17h31M5 28h31"/></svg>').decode()
 AMBERD = "#E0921A"; SLATE = "#5B6285"
-band(296, 414, BLUE, 1, "ENTRÉES"); band(476, 594, TEAL, 2, "PRÉPARER"); band(656, 866, ROSE, 3, "ÉCRIRE EN BOUCLE"); band(928, 1046, PURPLE, 4, "FINIR ET PUBLIER")
 def role(y0, y1, l1, l2):
     xl, xr, r = 24, 42, 12; xm = (xl + xr) / 2; ym = (y0 + y1) / 2
     svg.append(f'<path d="M{xr} {y0 + 3} Q{xm} {y0 + 3} {xm} {y0 + 3 + r} L{xm} {ym - r} Q{xm} {ym} {xl} {ym} Q{xm} {ym} {xm} {ym + r} L{xm} {y1 - 3 - r} Q{xm} {y1 - 3} {xr} {y1 - 3}" stroke="#1E1B5E" fill="none" stroke-linecap="round" class="brace"/>')
     html.append(f'<div class="rl" style="top:{y0}px;height:{y1 - y0}px"><span>{l1}<br>{l2}</span></div>')
-role(296, 414, "Données", "d’entrée"); role(476, 1046, "Système", "agent IA")
-# ---- 1. ENTRÉES
-card(72, 328, 212, 58, "Mot-clé et sujet", "intention de recherche", BLUE, icons=("web",))
-card(304, 328, 224, 58, "Résultats Google", "lus par le Chercheur", BLUE, icons=("link",))
-card(548, 328, 224, 58, "Votre site", "lu par le Stratège", BLUE, icons=("notion",))
-card(792, 328, 218, 58, "Vos règles", "lues par tous", BLUE, icons=("doc",))
-path_arrow([(151, 386), (151, 508)], BLUE)
-# ---- 2. PRÉPARER
-card(66, 508, 260, 58, "Chercheur", "SERP, questions, concurrents", TEAL, model="sonnet")
-card(366, 508, 260, 58, "Stratège", "angle, plan, titres", TEAL, model="opus")
-card(666, 508, 344, 58, "Vous validez le plan", "angle et titres, avant d’écrire", PURPLE, icons=("user",))
-path_arrow([(326, 537), (366, 537)], TEAL); path_arrow([(626, 537), (666, 537)], PURPLE)
-path_arrow([(838, 566), (838, 625), (150, 625), (150, 720)], NAVY); smalllab(170, 632, "plan validé", NAVY)
-# ---- 3. BOUCLE RÉDACTEUR / ÉVALUATEUR
-card(90, 720, 255, 58, "Rédacteur", "brouillon, dans votre voix", ROSE, model="sonnet")
-card(500, 720, 250, 58, "Évaluateur", "note sur 10, 3 corrections", ROSE, model="sonnet")
-path_arrow([(345, 749), (500, 749)], ROSE); smalllab(376, 722, "brouillon", ROSE)
-path_arrow([(750, 749), (796, 749)], ROSE)
-diamond(840, 749, "Note", "≥ 8 ?", d=88)
-path_arrow([(840, 705), (840, 690), (300, 690), (300, 720)], ORANGE, "7 7", 4); smalllab(520, 695, "non : on corrige, 3 tours max", ORANGE)
-path_arrow([(840, 793), (840, 830), (166, 830), (166, 960)], GREEN, w=5); smalllab(560, 806, "oui : note ≥ 8, on passe à la finition", GREEN)
-# ---- 4. FINIR ET PUBLIER
-card(66, 960, 260, 58, "Vérificateur", "chiffres et sources", PURPLE, model="sonnet")
-card(366, 960, 260, 58, "Illustrateur", "images, alt, balises méta", PURPLE, model="haiku")
-card(666, 960, 344, 58, "Vous relisez et publiez", "vous seul publiez", PURPLE, icons=("user",))
-path_arrow([(326, 989), (366, 989)], PURPLE); path_arrow([(626, 989), (666, 989)], PURPLE)
-# ---- 5. SORTIES
-PT, PB = 1108, 1226
-html_bg.append(f'<div class="pk" style="left:50px;top:{PT}px;width:980px;height:{PB - PT}px"></div>')
-html.append(f'<div class="tabrow" style="top:{PT - 17}px"><span class="ct2" style="background:{GREEN}">SORTIES</span></div>')
-html.append(f'<div class="numc" style="left:60px;top:{PT - 13}px;background:{GREEN}">5</div>')
-role(PT, PB, "Livrables", "en sortie")
-path_arrow([(838, 1018), (838, PT + 30)], GREEN, w=5); smalllab(852, 1066, "livre le pack", GREEN)
-pk = [("Article prêt à relire", "texte, titres, méta", "notion", "Notion · Articles"), ("Fiche de preuves", "chaque chiffre, sa source", "notion", "Notion · Articles"), ("Images et alt", "choisies, avec légende", "link", "Unsplash"), ("Notes d’évaluation", "note par critère, tours", "notion", "Notion · Articles")]
-for i, (t, s_, n, w_) in enumerate(pk):
-    html.append(f'<div class="pc" style="left:{66 + i * 235}px;top:{PT + 30}px;width:220px"><b>{t}</b><i>{s_}</i><span><img src="{L[n]}">{w_}</span></div>')
+import sys as _s; _s.path.insert(0, str(here)); import layouts; layouts.apply(globals(), 'v5', {'keep_legend': True, 'inputs': [('Mot-clé et sujet', 'intention de recherche', 'web'), ('Résultats Google', 'lus par le Chercheur', 'link'), ('Votre site', 'lu par le Stratège', 'notion'), ('Vos règles', 'lues par tous', 'doc')], 'stages': [{'name': 'PRÉPARER', 'col': '#0E9AA7', 'items': [('Chercheur', 'SERP, questions, concurrents', 'a', 'sonnet'), ('Stratège', 'angle, plan, titres', 'a', 'opus'), ('Vous validez le plan', 'angle et titres, avant d’écrire', 'h', None)]}, {'name': 'ÉCRIRE EN BOUCLE', 'col': '#E5538A', 'items': [('Rédacteur', 'brouillon, dans votre voix', 'a', 'sonnet'), ('Évaluateur', 'note sur 10, 3 corrections', 'a', 'sonnet'), ('Note ≥ 8 ?', 'non : retour, 3 tours max', 'd', None)]}, {'name': 'FINIR ET PUBLIER', 'col': '#8B5CF6', 'items': [('Vérificateur', 'chiffres et sources', 'a', 'sonnet'), ('Illustrateur', 'images, alt, balises méta', 'a', 'haiku'), ('Vous relisez et publiez', 'vous seul publiez', 'h', None)]}], 'outs': [('Article prêt à relire', 'texte, titres, méta', 'notion', 'Notion · Articles'), ('Fiche de preuves', 'chaque chiffre, sa source', 'notion', 'Notion · Articles'), ('Images et alt', 'choisies, avec légende', 'link', 'Unsplash'), ('Notes d’évaluation', 'note par critère, tours', 'notion', 'Notion · Articles')]})
 legend_html = f'<div class="lg"><span style="color:{AMBER}">◆</span> décision <span class="sep"></span><span style="color:{ORANGE}">- - ▶</span> corrections : retour au Rédacteur <span class="sep"></span><span style="color:{GREEN}">▶</span> note suffisante <span class="sep"></span><span style="color:{PURPLE}">■</span> harnais : lu par tous les agents</div>'
 ICPS = ["Rédacteur web", "Blogueur", "Agence SEO", "Indépendant", "Équipe contenu"]
 icp_html = '<div class="icps"><span class="for">POUR</span>' + "".join(f'<span class="icp">{x}</span>' for x in ICPS) + '</div>'

@@ -91,4 +91,8 @@ Contenu LinkedIn (consultant) · Veille concurrentielle (+ variante horizontale)
   - `cols` (3 phases, sans boucle de décision, `S["stages"]`) : une colonne par phase, entrées en bandeau, sorties en bandeau. Ex. avant / pendant / après.
   - `grid` (4 phases) : serpent 2×2 par phases, entrées et sorties en bandeaux.
   - Règles communes : enveloppe pointillée marron Claude Code épaisse (3,2 ; 18/10) conservée ; logo Claude Code sur chaque agent ; humains en violet ; le reste du carrousel ne change pas.
-  - Refait le 19/11 sur les 6 derniers (Webinaire, Lancement, Subvention, Rapport client, Newsletter, Article = 5 posts) : **retour de Hari « garder la config 3 partout »** → trois colonnes (`v3`, ou `cols` pour les phases) ; script `CONTENT/_outils/redo_slide1.py` (seule la slide 1 et le PDF changent).
+  - `v4` **frise verticale** : une ligne centrale, les étapes alternent à gauche et à droite, étapes datées ou numérotées ; entrées et sorties en bandeaux. Pour un parcours séquentiel long.
+  - `v5` **escalier** : les étapes (2 cartes par ligne) se décalent vers la droite, harnais en haut à droite. Pour 3 étapes avec une boucle.
+  - Les configurations `cols`, `grid`, `v4`, `v5` lisent `S["stages"]` (cartes `a` agent, `h` humain, `n` bloc, `d` décision) ; `v1`/`v2`/`v3` lisent la forme « boucle » (a1, a2, hv, w, c, v, dec, asm, h2, h3).
+  - **Règle de rotation** : ne pas répéter la même configuration sur deux carrousels de suite ; sur les 8 derniers, toutes différentes. Le hub de l'Agence (original) compte comme une configuration.
+  - Refait le 19/11 sur les 8 derniers, **uniquement la slide 1 et le PDF** (retour de Hari) : Agence = hub (inchangé), Lancement = `grid`, SEO = `v5`, Webinaire = `cols`, Subvention = `v1`, Rapport client = `v2`, Newsletter = `v3`, Article = 5 posts = `v4`. Script : `CONTENT/_outils/redo_slide1.py`.

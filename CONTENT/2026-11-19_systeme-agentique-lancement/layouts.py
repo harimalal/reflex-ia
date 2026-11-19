@@ -5,7 +5,15 @@ def apply(g, name, S):
     if S.get("keep_legend") is None:
       g["legend_html"] = ('<div class="lg"><span style="color:%s">◆</span> décision <span class="sep"></span><span style="color:%s">- - ▶</span> corrections : retour au Rédacteur '
                         '<span class="sep"></span><span style="color:#B5623F">┅</span> système agentique <span class="sep"></span><span style="color:%s">■</span> harnais : lu par tous les agents</div>') % (g["AMBER"], g["ORANGE"], g["PURPLE"])
-    {"v1": v1, "v2": v2, "v3": v3, "cols": phases_cols, "grid": phases_grid}[name](g, S)
+    if name in ("v4", "v5", "cols", "grid") and "stages" not in S: S = dict(S, stages=stages_from_loop(S))
+    {"v1": v1, "v2": v2, "v3": v3, "cols": phases_cols, "grid": phases_grid, "v4": frise, "v5": cascade}[name](g, S)
+
+def stages_from_loop(S):
+    T, R, P = "#0E9AA7", "#E5538A", "#8B5CF6"
+    a = lambda x: (x[0], x[1], "a", x[2]); h = lambda x: (x[0], x[1], "h", None)
+    return [dict(name="ANALYSER", col=T, items=[a(S["a1"]), a(S["a2"]), h(S["hv"])]),
+            dict(name="RÉDIGER EN BOUCLE", col=R, items=[a(S["w"]), a(S["c"]), a(S["v"]), (S["dec"][0] + " ?", "non : retour, 3 tours max", "d", None)]),
+            dict(name=S["b4"], col=P, items=[a(S["asm"]), h(S["h2"]), h(S["h3"])])]
 
 def _panel(g, x, y, w, h, col, num, label):
     g["html_bg"].append(f'<div class="band" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;border:0;background:color-mix(in srgb,{col} {g["PCT"]}%,#fff)"></div>')
@@ -157,6 +165,7 @@ def _item(g, x, y, w, it, col, h=54):
     t, sub, kind, extra = it
     if kind == "a": g["card"](x, y, w, h, t, sub, col, model=extra, icons=("claude",))
     elif kind == "h": g["card"](x, y, w, h, t, sub, g["PURPLE"], icons=("user",))
+    elif kind == "d": g["card"](x, y, w, h, "◆ " + t, sub, "#E0921A", icons=())
     else: g["card"](x, y, w, h, t, sub, col, icons=(extra,))
 
 def _strip_inputs(g, S):
@@ -217,3 +226,57 @@ def phases_grid(g, S):
         for (x, y, t) in S["relay"]: g["smalllab"](x, y, t, N)
     arrow([(LX + BW // 2, r2 + h2 + 12), (LX + BW // 2, r2 + h2 + 46)], G, w=5)
     _strip_outs(g, S, r2 + h2 + 48, 6)
+
+
+def frise(g, S):
+    """frise verticale : une ligne centrale, les étapes alternent à gauche et à droite"""
+    arrow, N, G = g["path_arrow"], g["NAVY"], g["GREEN"]
+    _strip_inputs(g, S)
+    y = 432; dots = []
+    pit, ch, gap = 56, 48, 36
+    _encl(g, "M38 420 L1042 420 L1042 1110 L38 1110 Z", (70, 407))
+    g["svg"].append('<line x1="540" y1="426" x2="540" y2="1106" stroke="#C9CFEA" stroke-width="6" stroke-linecap="round"/>')
+    arrow([(540, 402), (540, 432)], g["BLUE"], w=5)
+    i = 0
+    for k, sg in enumerate(S["stages"]):
+        g["html"].append(f'<div style="position:absolute;left:380px;top:{y}px;width:320px;display:flex;justify-content:center"><span class="ct2" style="background:{sg["col"]}">{k + 2} · {sg["name"]}</span></div>')
+        y += gap
+        for it in sg["items"]:
+            left = i % 2 == 0
+            x = 62 if left else 598
+            _item(g, x, y, 420, it, sg["col"], h=ch)
+            cy = y + ch // 2
+            g["svg"].append(f'<path d="M{x + 420 if left else x} {cy} L540 {cy}" stroke="{sg["col"]}" stroke-width="3" opacity=".7"/><circle cx="540" cy="{cy}" r="9" fill="{sg["col"]}" stroke="#fff" stroke-width="3"/>')
+            y += pit; i += 1
+    _strip_outs(g, S, 1126, len(S["stages"]) + 2)
+    arrow([(540, 1110), (540, 1138)], G, w=5)
+
+def cascade(g, S):
+    """escalier : les étapes se décalent vers la droite, deux cartes par ligne ; harnais en haut à droite"""
+    arrow, N, G, P = g["path_arrow"], g["NAVY"], g["GREEN"], g["PURPLE"]
+    _strip_inputs(g, S)
+    st = S["stages"]; n = len(st); PW = 650; offs = [50 + k * (330 // max(1, n - 1)) for k in range(n)]
+    y = 452; tops = []
+    _encl(g, "M38 424 L1042 424 L1042 1118 L38 1118 Z", (70, 411))
+    arrow([(150, 402), (150, y + 36)], g["BLUE"], w=5) if False else arrow([(offs[0] + 100, 402), (offs[0] + 100, 424)], g["BLUE"], w=5)
+    for k, sg in enumerate(st):
+        rows = (len(sg["items"]) + 1) // 2; ph = 42 + rows * 72
+        _panel(g, offs[k], y, PW, ph, sg["col"], k + 2, sg["name"])
+        for i, it in enumerate(sg["items"]):
+            cx = offs[k] + 20 + (i % 2) * 310; cy = y + 34 + (i // 2) * 72
+            _item(g, cx, cy, 300, it, sg["col"], h=54)
+        tops.append((y, ph))
+        y += ph + 44
+    for k in range(n - 1):
+        yb = tops[k][0] + tops[k][1]
+        x = offs[k + 1] + 60
+        arrow([(x, yb), (x, tops[k + 1][0])], N, w=5)
+    # harnais (en haut à droite, vide à côté de l'étape 1)
+    _panel(g, 790, 470, 240, 190, P, None, "HARNAIS")
+    g["card"](802, 502, 216, 52, "CLAUDE.md", "règles, interdits", P, icons=("doc",)); g["card"](802, 566, 216, 52, "learnings.md", "ce qui est corrigé", P, icons=("doc",))
+    g["html"].append('<div style="position:absolute;left:802px;top:624px;width:216px;font-size:12.5px;line-height:1.3;font-weight:600;color:#262B4A">Lus par tous les agents</div>')
+    last = tops[-1]
+    # note à gauche, sous l'escalier
+    g["html"].append(f'<div style="position:absolute;left:62px;top:{tops[min(2, n - 1)][0] + 24}px;width:290px;font-size:14px;line-height:1.4;font-weight:600;color:#262B4A">Chaque étape passe la main à la suivante. Vous gardez la décision aux points humains : rien ne sort sans vous.</div>')
+    arrow([(offs[-1] + 325, last[0] + last[1]), (offs[-1] + 325, 1126)], G, w=5)
+    _strip_outs(g, S, 1126, n + 2)
