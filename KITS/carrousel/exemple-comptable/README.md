@@ -7,4 +7,5 @@ Parcours complet, simulé avec un faux profil (Claire Morel, Cabinet Morel, Lyon
 4. `carrousels/` : 4 carrousels avec 4 structures (liste, idées reçues, étapes, comparatif), même design, images + PDF.
 
 Le contenu comptable est général et illustratif : à faire valider par un professionnel avant tout usage réel.
+Ajouts du 2e passage : `marque.json` (monogramme M, LinkedIn, site, mail en pied de page et sur la dernière page) et des infographies dans les espaces vides (pictogrammes, frise d'icônes en couverture, check-list, à retenir).
 Limite : la planche de styles et les carrousels sont plus simples que les schémas Reflex IA (pas d'illustration).

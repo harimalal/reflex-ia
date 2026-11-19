@@ -12,21 +12,29 @@
   {
    "critere": "CE QU’ELLE PROUVE",
    "a": "La nature et le montant de la dépense.",
-   "b": "Qu’une somme est bien entrée ou sortie."
+   "b": "Qu’une somme est bien entrée ou sortie.",
+   "icone": "magnifier"
   },
   {
    "critere": "POUR LA COMPTABILITÉ",
    "a": "C’est la pièce justificative.",
-   "b": "Sert à contrôler, ne remplace pas la facture."
+   "b": "Sert à contrôler, ne remplace pas la facture.",
+   "icone": "calculator"
   },
   {
    "critere": "COMMENT LA GARDER",
    "a": "Classée par mois, avec la date.",
-   "b": "Téléchargée chaque mois, au même endroit."
+   "b": "Téléchargée chaque mois, au même endroit.",
+   "icone": "folder"
   }
  ],
  "cta_titre": "Un doute sur une pièce ?",
  "cta_texte": "Envoyez-moi un exemple (sans données sensibles), je vous dis ce qu’il faut garder.",
  "cta_action": "Message privé",
- "mention": "Contenu éducatif général. À adapter à votre situation."
+ "mention": "Contenu éducatif général. À adapter à votre situation.",
+ "retenir": "Gardez les deux : la facture justifie, le relevé confirme.",
+ "icones_colonnes": [
+  "document",
+  "bank"
+ ]
 }

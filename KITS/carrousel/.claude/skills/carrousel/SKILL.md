@@ -8,7 +8,8 @@ description: Connaître une personne depuis ses ressources, lui proposer 3 style
 ## Mode 1 — Connaître (une fois)
 1. Lire `ressources/*` et les liens donnés (sites publics seulement). Si LinkedIn/Instagram n'est pas lisible : demander de coller les textes.
 2. Écrire `profil.md` : qui, pour qui, problème résolu, promesse, offres, ton, identité visuelle repérée (couleurs, logo), sujets éducatifs naturels, ce qui manque.
-3. Poser 3 questions maximum (utiles seulement : offre dans le CTA ? sujets interdits ? handle à afficher ?). Attendre les réponses.
+3. Écrire `marque.json` (voir `exemple-comptable/marque.json`) : nom, initiale ou fichier logo (`logo`), texte de pied de page (handle LinkedIn), contacts (linkedin, site, mail). Le moteur l'affiche en pied de chaque page (logo + nom + contact) et sur la page finale. Logo : utiliser le fichier fourni dans `ressources/`, sinon un monogramme.
+4. Poser 3 questions maximum (utiles seulement : offre dans le CTA ? sujets interdits ? handle et contacts à afficher ?). Attendre les réponses.
 
 ## Mode 2 — Choisir un style (une fois)
 1. Écrire 3 mini-specs (`styles/spec-1..3.json`) sur 3 sujets différents du domaine de la personne, 3 structures différentes, comme si 3 auteurs distincts publiaient.
@@ -18,7 +19,7 @@ description: Connaître une personne depuis ses ressources, lui proposer 3 style
 ## Mode 3 — Produire (à chaque demande)
 1. Lire `profil.md`, `design.json`, `learnings.md` si présent, et la liste des carrousels déjà faits dans `sorties/`.
 2. Choisir la structure la plus adaptée au sujet parmi : `liste` (points numérotés), `mythes` (idée reçue / en réalité), `etapes` (frise verticale), `comparatif` (deux colonnes). **Ne pas reprendre la structure du carrousel précédent.**
-3. Écrire `sorties/<date>-<sujet>/spec.json` (champs : structure, titre, accroche, etiquette, auteur, points, cta_titre, cta_texte, cta_action, mention). Contenu éducatif, sourcé ou général, jamais inventé.
+3. Écrire `sorties/<date>-<sujet>/spec.json` (champs : structure, titre, accroche, etiquette, points, retenir, cta_titre, cta_texte, cta_action, mention). Chaque point peut avoir une `icone` (document, bank, euro, calendar, check, cross, warning, clock, folder, mail, calculator, chart, magnifier, bulb, person, link, pen) ; sinon le moteur en choisit une. **Que des infographies, jamais de photo** : pictogrammes, flèches, frises, check-lists. Contenu éducatif, sourcé ou général, jamais inventé.
 4. Générer : `python3 moteur/carrousel.py spec.json design.json sorties/<date>-<sujet>`.
 5. Relire les images (texte coupé ? lisible ?). Corriger la spec et regénérer, 2 tours maximum.
 6. Rendre : chemin du PDF et des images, structure utilisée, et points à faire vérifier par la personne.
