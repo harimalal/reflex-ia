@@ -1,0 +1,20 @@
+e1 = en(EY[0], EH, BLUE, "DONNÉES D’ENTRÉE ET OUTILS",
+   [it(lg("doc"), "Produit et promesse", "ce qu’il fait, pour qui, à quel prix"), it(lg("gmail"), "Public et liste", "contacts à prévenir, label « lancement »"),
+    it(lg("notion"), "Vos contenus", "page, visuels existants"), it(lg("doc"), "Vos règles", "ton, prix, promesses interdites (CLAUDE.md)")],
+   [it(lg("claude"), "Claude Code", "orchestre (abonnement ou API)", "s"), it(lg("notion"), "Notion", "plan, tableau, bilan", "s"), it(lg("gmail"), "Gmail", "brouillons, jamais d’envoi", "s"),
+    it(lg("link"), "Netlify", "aperçu, mise en ligne par vous", "s"), it(lg("link"), "Unsplash", "visuels (droits à vérifier)", "s"), it(lg("doc"), "2 fichiers", "CLAUDE.md · learnings.md", "s")])
+e2 = en(EY[1], EH, TEAL, "SYSTÈME AGENT IA · LES 7 AGENTS",
+   [ag("Stratège", "opus", "positionnement, promesse"), ag("Planificateur", "sonnet", "compte à rebours, tâches"),
+    ag("Rédacteur", "sonnet", "page, mails, posts"), ag("Illustrateur", "haiku", "visuels et légendes")],
+   [ag("Développeur", "sonnet", "page et aperçu de test"), ag("Contrôleur", "sonnet", "cohérence, promesses, liens"), ag("Analyste", "opus", "bilan à J+7, leçons"),
+    '<div class="it note">Tous lisent CLAUDE.md et learnings.md · aucun ne publie</div>'])
+e3 = en(EY[2], EH, PURPLE, "SYSTÈME AGENT IA · LE PROCESSUS",
+   [it(num(1, PURPLE), "Cadrer", "positionnement et promesse", "", tag("AUTO", TEAL)), it(num(2, PURPLE), "Planifier", "compte à rebours J-30 à J+7", "", tag("AUTO", TEAL)),
+    it(num(3, PURPLE), "Contrôle 1", "vous validez cadrage et dates", "", tag("VOUS", NAVY)), it(num(4, PURPLE), "Créer", "page, mails, posts, visuels", "", tag("AUTO", TEAL))],
+   [it(num(5, PURPLE), "Contrôle 2", "vous validez contenus et page", "", tag("VOUS", NAVY)), it(num(6, PURPLE), "Vérifier", "même promesse, même prix, liens", "", tag("DÉCISION", DEC)),
+    it(num(7, PURPLE), "Tester et publier", "contrôles 3 et 4 : vous seul", "", tag("VOUS", NAVY)), it(num(8, PURPLE), "Mesurer", "bilan à J+7", "", tag("AUTO", TEAL))])
+e4 = en(EY[3], EH, GREEN, "LIVRABLES EN SORTIE · OÙ LES TROUVER",
+   [it(lg("notion"), "Plan de lancement", "compte à rebours · Notion"), it(lg("link"), "Page et aperçu", "version de test · Netlify"),
+    it(lg("gmail"), "Mails et posts", "brouillons · Gmail"), it(lg("link"), "Visuels", "choisis, avec légendes · Unsplash")],
+   [it(lg("notion"), "Tableau de lancement", "points de contrôle · Notion"), it(lg("notion"), "Bilan de lancement", "chiffres et leçons · Notion"),
+    it(lg("doc"), "learnings.md", "leçons du lancement, après accord"), '<div class="it note">Rien n’est publié sans vous : vous testez et publiez.</div>'])
