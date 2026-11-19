@@ -30,7 +30,8 @@
       "check",
       "Conformité"
      ]
-    ]
+    ],
+    "explication": "Vous fournissez les pièces, le comptable en tire les comptes et les déclarations."
    }
   },
   {
@@ -48,7 +49,8 @@
      "prouvée"
     ],
     "icone_a": "bank",
-    "icone_b": "document"
+    "icone_b": "document",
+    "explication": "Le relevé prouve le paiement, la facture prouve la nature de la dépense. Ensemble, elles prouvent la dépense."
    }
   },
   {
@@ -88,7 +90,8 @@
     ],
     "unite": "€",
     "legende": "Même total, étalé sur l’année (exemple).",
-    "h": 330
+    "h": 330,
+    "explication": "Un acompte répartit le paiement sur l’année au lieu d’une seule grosse échéance."
    }
   },
   {
@@ -113,7 +116,8 @@
      "Reste à votre charge",
      "750 €"
     ],
-    "note": "Déductible ne veut pas dire gratuit."
+    "note": "Déductible ne veut pas dire gratuit.",
+    "explication": "Déduire une dépense réduit l’impôt d’une partie seulement de son montant : le reste reste à votre charge."
    }
   }
  ],

@@ -16,7 +16,8 @@
      "Numéro et date",
      "Désignation claire",
      "Montant TTC"
-    ]
+    ],
+    "explication": "Une facture valide indique au minimum un numéro, une date, ce qui a été vendu et le montant à payer."
    }
   },
   {
@@ -40,7 +41,8 @@
      "Total TTC",
      "480,00 €"
     ],
-    "note": "La facture prouve chaque ligne : gardez-la."
+    "note": "La facture prouve chaque ligne : gardez-la.",
+    "explication": "Le total à payer se compose du prix hors taxe et de la TVA : chaque ligne doit figurer sur la facture."
    }
   },
   {
@@ -49,7 +51,8 @@
    "icone": "bank",
    "vis": {
     "type": "releve",
-    "titre": "Rapprochement : chaque ligne a sa pièce"
+    "titre": "Rapprochement : chaque ligne a sa pièce",
+    "explication": "Chaque ligne de votre relevé doit correspondre à une facture. Une ligne sans pièce est à retrouver."
    }
   },
   {
@@ -76,7 +79,8 @@
       "folder",
       "Archivage"
      ]
-    ]
+    ],
+    "explication": "Chaque étape produit une pièce. Gardez-les toutes : elles racontent l’histoire de la dépense."
    }
   },
   {
@@ -92,7 +96,8 @@
      "15": 1,
      "28": 2
     },
-    "legende": "Les dates entourées sont à traiter, en orange l’urgent."
+    "legende": "Les dates entourées sont à traiter, en orange l’urgent.",
+    "explication": "Notez la date de chaque courrier officiel dès sa réception : un oubli peut coûter une pénalité."
    }
   }
  ],

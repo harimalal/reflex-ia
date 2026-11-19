@@ -89,7 +89,7 @@ def zone(y0, y1, html_):
 
 def render_vis(d, v):
     ic = lambda n: icone_g(n, d["accent"])
-    t = v["type"]
+    t = v["type"]; V.EXPL[0] = v.get("explication", "")
     if t == "document": return V.vis_document(d, v.get("titre", "Une facture, point par point"), tuple(v.get("notes", ("Numéro et date", "Désignation claire", "Montant TTC"))))
     if t == "calcul": return V.vis_calcul(d, v["titre"], v["lignes"], v["total"], v.get("note", ""))
     if t == "releve": return V.vis_releve(d, v.get("titre", "Rapprochement : chaque ligne a sa pièce"))
@@ -102,7 +102,7 @@ def render_vis(d, v):
 
 def cover(d, s, M):
     return (f'<div class="pad" style="top:110px"><span class="tag">{e(s.get("etiquette", "À savoir"))}</span></div>'
-            f'<div class="pad h" style="top:200px;font-size:88px">{e(s["titre"])}</div>'
+            f'<div class="pad h" style="top:200px;font-size:96px">{e(s["titre"])}</div>'
             f'<div class="pad txt mut" style="top:650px;font-size:36px">{e(s.get("accroche", ""))}</div>'
             + place(745, V.hero(d, "dashboard", lambda n: icone_g(n, d["accent"]).replace(d["accent"], d["sur_accent"])), x=140)
             + f'<div style="position:absolute;right:86px;top:1195px;font-size:26px;font-weight:700;color:var(--acc)">Glissez →</div>')
@@ -128,7 +128,7 @@ def s_liste(d, s, M):
     out = []
     for k, p in enumerate(s["points"]):
         ic = p.get("icone") or auto_icone(p["t"], p["d"])
-        b = (f'<div class="pad" style="top:110px;right:300px"><div class="num" style="font-size:84px">{k + 1:02d}</div><div class="h mid" style="margin-top:8px;font-size:42px">{e(p["t"])}</div>'
+        b = (f'<div class="pad" style="top:110px;right:300px"><div class="num" style="font-size:84px">{k + 1:02d}</div><div class="h mid" style="margin-top:8px;font-size:52px;line-height:1.1">{e(p["t"])}</div>'
              f'<div class="txt mut" style="margin-top:14px;font-size:31px">{e(p["d"])}</div></div>'
              f'<div style="position:absolute;right:86px;top:120px">{rond(ic, 190, d)}</div>')
         if p.get("vis"): b += zone(500, 1215, render_vis(d, p["vis"]))
@@ -139,7 +139,7 @@ def s_mythes(d, s, M):
     out = []
     for p in s["points"]:
         b = (f'<div class="pad" style="top:110px"><span class="tag" style="background:var(--muted)">Idée reçue</span></div>'
-             f'<div class="pad h" style="top:190px;font-size:54px;text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:4px">{e(p["mythe"])}</div>'
+             f'<div class="pad h" style="top:190px;font-size:60px;text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:4px">{e(p["mythe"])}</div>'
              f'<div class="pad card" style="top:430px;border-left:14px solid var(--acc);padding:26px 34px"><div style="font-weight:800;font-size:24px;letter-spacing:2px;color:var(--acc)">EN RÉALITÉ</div>'
              f'<div class="txt" style="margin-top:10px;font-size:31px">{e(p["realite"])}</div></div>')
         if p.get("vis"): b += zone(690, 1215, render_vis(d, p["vis"]))
@@ -150,13 +150,13 @@ def s_etapes(d, s, M):
     pts = s["points"]; out = []; per = 3; N = len(pts); vs = s.get("vis_slides", [])
     for si, k in enumerate(range(0, N, per)):
         grp = pts[k:k + per]
-        b = '<div style="position:absolute;left:150px;top:150px;height:%dpx;width:6px;background:var(--acc);opacity:.35;border-radius:3px"></div>' % (len(grp) * 220 - 40)
+        b = '<div style="position:absolute;left:150px;top:150px;height:%dpx;width:6px;background:var(--acc);opacity:.35;border-radius:3px"></div>' % (len(grp) * 235 - 100)
         for j, p in enumerate(grp):
-            y = 110 + j * 220; ic = p.get("icone") or auto_icone(p["t"], p["d"])
+            y = 110 + j * 235; ic = p.get("icone") or auto_icone(p["t"], p["d"])
             b += (f'<div style="position:absolute;left:112px;top:{y + 6}px;width:82px;height:82px;border-radius:50%;background:var(--acc);color:{d["sur_accent"]};font-weight:800;font-size:40px;display:flex;align-items:center;justify-content:center;font-family:{d["titres"]};box-shadow:0 8px 20px rgba(0,0,0,.2)">{k + j + 1}</div>'
-                  f'<div style="position:absolute;left:250px;right:230px;top:{y}px"><div class="h mid" style="font-size:40px">{e(p["t"])}</div><div class="txt mut" style="margin-top:8px;font-size:30px">{e(p["d"])}</div></div>'
+                  f'<div style="position:absolute;left:250px;right:230px;top:{y}px"><div class="h mid" style="font-size:42px;line-height:1.1">{e(p["t"])}</div><div class="txt mut" style="margin-top:8px;font-size:29px">{e(p["d"])}</div></div>'
                   f'<div style="position:absolute;right:86px;top:{y}px">{rond(ic, 110, d)}</div>')
-        yv = 110 + len(grp) * 220 + 10
+        yv = 110 + len(grp) * 235 + 10
         fin = 1040 if (len(grp) < per and s.get("retenir")) else 1215
         if si < len(vs) and vs[si]: b += zone(yv, fin, render_vis(d, vs[si]))
         if len(grp) < per and s.get("retenir"): b += retenir(d, s["retenir"], 1050)

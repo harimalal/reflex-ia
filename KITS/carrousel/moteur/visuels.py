@@ -16,10 +16,14 @@ def _svg(w, h, inner, defs=""):
 def _tagfictif(d, txt="Exemple chiffré fictif"):
     return f'<div style="display:inline-block;font-size:20px;font-weight:700;letter-spacing:.5px;color:{d["muted"]};border:2px dashed {d["muted"]};border-radius:999px;padding:4px 16px;opacity:.85">{e(txt)}</div>'
 
+EXPL = [""]
 def _bloc(d, titre, contenu, fictif=False, h=None):
     hh = f"height:{h}px;" if h else ""
+    ex = EXPL[0]; EXPL[0] = ""
+    expl = f'<div style="font-size:27px;line-height:1.35;color:{d["muted"]};margin:-6px 0 20px">{e(ex)}</div>' if ex else '<div style="height:10px"></div>'
     return (f'<div style="width:{W}px;{hh}background:{d["card"]};border-radius:{d.get("rayon", 12) + 14}px;padding:30px 36px;box-shadow:0 16px 40px rgba(11,20,51,.12);border:1px solid rgba(0,0,0,.05);position:relative">'
-            f'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px"><div style="font-weight:800;font-size:23px;letter-spacing:2px;color:{d["accent"]};text-transform:uppercase">{e(titre)}</div>{_tagfictif(d) if fictif else ""}</div>{contenu}</div>')
+            f'{"<div style=position:absolute;top:-18px;right:30px;background:" + d["bg"] + ";padding:0 6px;border-radius:999px>" + _tagfictif(d) + "</div>" if fictif else ""}'
+            f'<div style="font-weight:800;font-size:36px;line-height:1.15;color:{d["ink"]};font-family:{d["titres"]};text-transform:none;letter-spacing:-.5px;margin-bottom:14px">{e(titre)}</div>{expl}{contenu}</div>')
 
 # ---------------------------------------------------------------- facture illustrée avec annotations
 def vis_document(d, titre="Une facture, point par point", notes=("Numéro et date", "Désignation claire", "Montant TTC")):
@@ -62,9 +66,9 @@ def vis_releve(d, titre="Rapprochement : chaque ligne a sa pièce"):
         y = 20 + k * 116; col = A if ok else "#E0921A"
         inner += (f'<rect x="0" y="{y}" width="836" height="96" rx="16" fill="#fff" stroke="rgba(0,0,0,.07)"/>' + _t(26, y + 40, dt, 22, 700, M) + _t(26, y + 72, lib, 21, 700, I)
                   + _t(560, y + 58, mt, 28, 800, I, "end", extra='style="font-variant-numeric:tabular-nums"')
-                  + f'<circle cx="640" cy="{y + 48}" r="22" fill="{col}"/>'
-                  + (f'<path d="M629 {y + 48} l8 8 15 -17" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' if ok else _t(640, y + 58, "?", 30, 800, "#fff", "middle"))
-                  + _t(676, y + 56, "facture trouvée" if ok else "pièce manquante", 22, 700, col))
+                  + f'<circle cx="608" cy="{y + 48}" r="20" fill="{col}"/>'
+                  + (f'<path d="M598 {y + 48} l7 7 14 -15" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' if ok else _t(608, y + 57, "?", 26, 800, "#fff", "middle"))
+                  + _t(640, y + 56, "facture trouvée" if ok else "pièce manquante", 20, 700, col))
     return _bloc(d, titre, _svg(836, 480, inner), fictif=True)
 
 # ---------------------------------------------------------------- flux (étapes illustrées)
