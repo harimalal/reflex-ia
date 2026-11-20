@@ -185,7 +185,7 @@ def s_comparatif(d, s, M):
         yv = 220 + len(grp) * 250 + 10
         fin = 1040 if (k + 2 >= len(rows) and s.get("retenir")) else 1215
         if si < len(vs) and vs[si]: b += zone(yv, fin, render_vis(d, vs[si]))
-        if k + 2 >= len(rows) and s.get("retenir"): b += retenir(d, s["retenir"], 1050)
+        if k + 2 >= len(rows) and s.get("retenir"): b += retenir(d, s["retenir"], 1050 if (si < len(vs) and vs[si]) else yv + 30)
         out.append(b)
     return out
 
