@@ -12,7 +12,7 @@
   {
    "t": "Marcher chaque jour",
    "d": "30 minutes de marche, c’est un vrai début. Pas besoin de matériel.",
-   "icone": "clock",
+   "icone": "marche",
    "vis": {
     "type": "calcul",
     "titre": "30 minutes, ça s’additionne",
@@ -37,7 +37,7 @@
   {
    "t": "Composer son assiette",
    "d": "Moitié légumes, un quart protéines, un quart féculents. Simple à retenir.",
-   "icone": "apple",
+   "icone": "brocoli",
    "vis": {
     "type": "assiette",
     "titre": "L’assiette en 30 secondes",
@@ -46,17 +46,20 @@
      [
       "Légumes",
       50,
-      "à volonté, variés"
+      "à volonté, variés",
+      "brocoli"
      ],
      [
       "Protéines",
       25,
-      "viande, poisson, œufs, légumineuses"
+      "poisson, viande, œufs",
+      "poisson"
      ],
      [
       "Féculents",
       25,
-      "riz, pâtes, pain complet"
+      "riz, pâtes, pain complet",
+      "pain"
      ]
     ]
    }
@@ -64,7 +67,7 @@
   {
    "t": "Muscler 2 fois par semaine",
    "d": "Le muscle se perd avec l’âge si on ne le sollicite pas. 30 minutes suffisent.",
-   "icone": "dumbbell",
+   "icone": "soulever",
    "vis": {
     "type": "semaine",
     "titre": "Votre semaine type",
@@ -72,23 +75,28 @@
     "jours": [
      [
       "LUN",
-      "Marche"
+      "Marche",
+      "marche"
      ],
      [
       "MAR",
-      "Force"
+      "Force",
+      "soulever"
      ],
      [
       "JEU",
-      "Force"
+      "Force",
+      "soulever"
      ],
      [
       "SAM",
-      "Marche"
+      "Marche",
+      "marche"
      ],
      [
       "DIM",
-      "Repos"
+      "Repos",
+      "lit"
      ]
     ],
     "en_avant": "MAR",
@@ -98,14 +106,14 @@
   {
    "t": "Protéger son sommeil",
    "d": "Dormir peu favorise la fatigue et les fringales. Un rituel simple aide.",
-   "icone": "moon",
+   "icone": "lit",
    "vis": {
     "type": "flux",
     "titre": "Un rituel du soir en 4 temps",
     "explication": "Quatre gestes qui préparent le corps à dormir, toujours dans le même ordre.",
     "etapes": [
      [
-      "clock",
+      "pain",
       "Dîner léger"
      ],
      [
@@ -113,11 +121,11 @@
       "Écrans off|1 h avant"
      ],
      [
-      "heart",
+      "coeur",
       "Lecture|ou étirements"
      ],
      [
-      "check",
+      "lit",
       "Coucher|heure fixe"
      ]
     ]
@@ -126,7 +134,7 @@
   {
    "t": "Mesurer son tour de taille",
    "d": "La balance ne dit pas tout. Le tour de taille suit mieux le ventre.",
-   "icone": "tape",
+   "icone": "metre",
    "vis": {
     "type": "jauge",
     "titre": "Où vous situez-vous ?",
@@ -153,8 +161,20 @@
     ],
     "valeur": 98,
     "unite": "cm",
-    "note": "Mesurez au niveau du nombril, debout, toujours à la même heure."
+    "note": "Mesurez au niveau du nombril, debout, toujours à la même heure.",
+    "illu": "homme"
    }
   }
- ]
+ ],
+ "hero": {
+  "centre": "homme",
+  "autour": [
+   "poisson",
+   "brocoli",
+   "haltere",
+   "balance",
+   "metre"
+  ],
+  "badge": "40+"
+ }
 }

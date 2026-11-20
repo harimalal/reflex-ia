@@ -2,6 +2,7 @@
 Chaque fonction : vis_xxx(d, ...) -> HTML d'un bloc de 908 px de large. d = design (couleurs, polices).
 Les chiffres sont des EXEMPLES : le moteur ajoute la mention « Exemple chiffré » sur les blocs concernés."""
 import html as H
+import illustrations as IL
 e = lambda s: H.escape(str(s), quote=False)
 W = 908
 
@@ -109,12 +110,13 @@ def vis_donut(d, pct, centre, sous, taille=200):
 def vis_semaine(d, titre, jours, mis_en_avant, texte):
     A, I, M = d["accent"], d["ink"], d["muted"]
     tiles = ""
-    for j, mn in jours:
-        on = j == mis_en_avant
-        tiles += (f'<div style="flex:1;text-align:center;border-radius:20px;padding:20px 6px;background:{A if on else "rgba(0,0,0,.04)"};color:{d["sur_accent"] if on else I};'
-                  f'{"box-shadow:0 12px 26px rgba(0,0,0,.18);transform:translateY(-8px)" if on else ""}"><div style="font-weight:800;font-size:24px;letter-spacing:1px">{j}</div>'
-                  f'<div style="font-weight:900;font-size:40px;margin-top:8px;font-family:{d["titres"]}">{e(mn)}</div></div>')
-    return _bloc(d, titre, f'<div style="display:flex;gap:14px">{tiles}</div><div style="margin-top:20px;font-size:28px;color:{M}">{e(texte)}</div>', fictif=True)
+    for jr in jours:
+        j, mn = jr[0], jr[1]; il = jr[2] if len(jr) > 2 else None; on = j == mis_en_avant
+        pic = f'<div style="display:flex;justify-content:center;margin-top:10px">{IL.svg(il, 70, d)}</div>' if il else ""
+        tiles += (f'<div style="flex:1;text-align:center;border-radius:20px;padding:18px 6px;background:{A if on else "rgba(128,128,128,.12)"};color:{d["sur_accent"] if on else I};'
+                  f'{"box-shadow:0 12px 26px rgba(0,0,0,.18);transform:translateY(-8px)" if on else ""}"><div style="font-weight:800;font-size:22px;letter-spacing:1px">{j}</div>{pic}'
+                  f'<div style="font-weight:900;font-size:{26 if il else 40}px;margin-top:8px;font-family:{d["titres"]}">{e(mn)}</div></div>')
+    return _bloc(d, titre, f'<div style="display:flex;gap:12px">{tiles}</div><div style="margin-top:20px;font-size:28px;color:{M}">{e(texte)}</div>', fictif=True)
 
 # ---------------------------------------------------------------- calendrier d'échéances
 def vis_calendrier(d, titre, mois, jours_semaine, marques, legende):
@@ -170,11 +172,13 @@ def vis_assiette(d, titre, parts, centre=""):
     leg = ""
     for k, p in enumerate(parts):
         y = 90 + k * 90
-        leg += (f'<circle cx="440" cy="{y}" r="16" fill="{cols[k % 4]}"/>' + _t(472, y + 4, p[0], 30, 800, I) + (_t(472, y + 34, p[2], 22, 500, M) if len(p) > 2 else ""))
+        il = p[3] if len(p) > 3 else None
+        pic = f'<g transform="translate(420 {y - 34}) scale(.68)">{IL.illu(il, d)}</g>' if il else f'<circle cx="440" cy="{y}" r="16" fill="{cols[k % 4]}"/>'
+        leg += (pic + f'<rect x="418" y="{y + 36}" width="76" height="6" rx="3" fill="{cols[k % 4]}"/>' * (1 if il else 0) + _t(504 if il else 472, y + 2, p[0], 30, 800, I) + (_t(504 if il else 472, y + 32, p[2], 22, 500, M) if len(p) > 2 and p[2] else ""))
     return _bloc(d, titre, _svg(W - 72, 390, inner + leg))
 
 # ---------------------------------------------------------------- jauge à zones
-def vis_jauge(d, titre, zones, valeur, unite="", note=""):
+def vis_jauge(d, titre, zones, valeur, unite="", note="", illu=None):
     I, M = d["ink"], d["muted"]; lo = zones[0][1]; hi = zones[-1][2]; w = W - 72 - 40; inner = ""
     sc = lambda x: 20 + w * (x - lo) / (hi - lo)
     for lab, a, b, col in zones:
@@ -182,4 +186,17 @@ def vis_jauge(d, titre, zones, valeur, unite="", note=""):
     x = sc(valeur)
     inner += f'<path d="M{x} 100 l-16 -30 h32z" fill="{I}"/>' + _t(x, 52, f"{valeur} {unite}", 34, 800, I, "middle") + f'<circle cx="{x}" cy="133" r="12" fill="#fff" stroke="{I}" stroke-width="5"/>'
     for lab, a, b, col in zones[:-1]: inner += _t(sc(b), 244, f"{b}", 20, 700, M, "middle")
+    if illu: inner += f'<g transform="translate({W - 72 - 150} -4) scale(1.3)">{IL.illu(illu, d)}</g>'
     return _bloc(d, titre, _svg(W - 72, 270, inner) + (f'<div style="margin-top:8px;font-size:25px;color:{M}">{e(note)}</div>' if note else ""), fictif=True)
+
+
+# ---------------------------------------------------------------- hero « scène » : personnage central + autocollants autour
+def hero_scene(d, h, IL_):
+    A, A2, card = d["accent"], d.get("accent2", d["accent"]), d["card"]
+    inner = f'<circle cx="400" cy="250" r="210" fill="{A}" opacity=".16"/><circle cx="400" cy="250" r="168" fill="{card}" stroke="{A}" stroke-width="6" filter="url(#sh)"/>'
+    inner += f'<g transform="translate(262 112) scale(2.76)">{IL_.illu(h.get("centre", "homme"), d)}</g>'
+    pos = [(110, 110), (690, 90), (70, 330), (730, 330), (400, 462)]
+    for (x, y), nm in zip(pos, h.get("autour", [])):
+        inner += f'<circle cx="{x}" cy="{y}" r="66" fill="{card}" stroke="{A2}" stroke-width="5" filter="url(#sh)"/><g transform="translate({x - 42} {y - 42}) scale(.84)">{IL_.illu(nm, d)}</g>'
+    if h.get("badge"): inner += f'<g transform="rotate(-12 640 210)"><circle cx="640" cy="210" r="62" fill="{A2}"/>' + _t(640, 228, h["badge"], 50, 900, d["sur_accent"], "middle", fam=d["titres"]) + '</g>'
+    return _svg(800, 540, inner).replace('width="800" height="540"', 'width="700" height="473"')

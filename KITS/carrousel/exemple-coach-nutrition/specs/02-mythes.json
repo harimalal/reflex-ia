@@ -19,23 +19,24 @@
     "explication": "Quatre leviers qui travaillent ensemble pour réduire le tour de taille.",
     "etapes": [
      [
-      "apple",
+      "brocoli",
       "Assiette"
      ],
      [
-      "dumbbell",
+      "haltere",
       "Muscles"
      ],
      [
-      "moon",
+      "lit",
       "Sommeil"
      ],
      [
-      "check",
+      "homme",
       "Ventre en moins"
      ]
     ]
-   }
+   },
+   "illu": "homme"
   },
   {
    "mythe": "« Je mange presque rien, donc ça doit fondre. »",
@@ -49,20 +50,24 @@
      [
       "Légumes",
       50,
-      "à volonté"
+      "à volonté, variés",
+      "brocoli"
      ],
      [
       "Protéines",
       25,
-      "à chaque repas"
+      "poisson, viande, œufs",
+      "poisson"
      ],
      [
       "Féculents",
       25,
-      "en quantité raisonnable"
+      "riz, pâtes, pain complet",
+      "pain"
      ]
     ]
-   }
+   },
+   "illu": "estomac"
   },
   {
    "mythe": "« À 40 ans, c’est foutu : le métabolisme est cassé. »",
@@ -74,19 +79,20 @@
     "explication": "Une séance, du repos, puis de la progression : le muscle se reconstruit.",
     "etapes": [
      [
-      "dumbbell",
+      "soulever",
       "Séance"
      ],
      [
-      "moon",
+      "lit",
       "Récupération"
      ],
      [
-      "chart",
+      "montre",
       "Progrès"
      ]
     ]
-   }
+   },
+   "illu": "coeur"
   },
   {
    "mythe": "« Les glucides du soir font grossir. »",
@@ -104,7 +110,19 @@
     "icone_a": "calculator",
     "icone_b": "apple",
     "explication": "Ce n’est ni l’un ni l’autre seul : l’équilibre de la journée compte."
-   }
+   },
+   "illu": "pain"
   }
- ]
+ ],
+ "hero": {
+  "centre": "homme",
+  "autour": [
+   "poisson",
+   "brocoli",
+   "haltere",
+   "balance",
+   "metre"
+  ],
+  "badge": "40+"
+ }
 }

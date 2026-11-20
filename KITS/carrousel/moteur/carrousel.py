@@ -5,6 +5,7 @@ Structures : liste | mythes | etapes | comparatif. Même design pour tous les ca
 import html as H, json, pathlib, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import visuels as V
+import illustrations as IL
 here = pathlib.Path(__file__).resolve().parent
 e = lambda s: H.escape(str(s), quote=False)
 
@@ -46,8 +47,9 @@ def auto_icone(*textes):
 def ico(name, size, color, sw=3):
     return f'<svg width="{size}" height="{size}" viewBox="0 0 48 48" fill="none" stroke="{color}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round">{ICONES.get(name, ICONES["check"])}</svg>'
 def rond(name, taille, d, fond=None, bord=True):
+    inner = IL.svg(name, int(taille * .66), d) if name in IL.ILLU else ico(name, int(taille * .56), "var(--acc)")
     return (f'<div style="width:{taille}px;height:{taille}px;border-radius:50%;background:{fond or "var(--card)"};'
-            f'{"border:4px solid var(--acc);" if bord else ""}display:flex;align-items:center;justify-content:center;flex:none">{ico(name, int(taille * .56), d["accent2"] if False else "var(--acc)")}</div>')
+            f'{"border:4px solid var(--acc);" if bord else ""}display:flex;align-items:center;justify-content:center;flex:none">{inner}</div>')
 
 def icone_g(name, color, sw=3):
     return f'<g fill="none" stroke="{color}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round">{ICONES.get(name, ICONES["check"])}</g>'
@@ -68,14 +70,14 @@ def contact_ligne(c, d):
     return f'<div style="display:flex;align-items:center;gap:18px;margin-top:14px">{badge}<span style="font-size:30px;font-weight:600">{e(c["texte"])}</span></div>'
 
 def css(d):
-    deco = {"grille": "background-image:linear-gradient(rgba(0,0,0,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px);background-size:54px 54px;",
+    deco = {"diagonales": "", "grille": "background-image:linear-gradient(rgba(0,0,0,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px);background-size:54px 54px;",
             "bande": f"border-left:28px solid {d['accent']};", "aucun": ""}[d.get("deco", "aucun")]
     return f""":root{{--bg:{d['bg']};--ink:{d['ink']};--muted:{d['muted']};--acc:{d['accent']};--acc2:{d['accent2']};--card:{d['card']}}}
-*{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;position:relative;overflow:hidden;background:linear-gradient(165deg,var(--bg) 0%,{d.get('bg2', d['bg'])} 100%);color:var(--ink);font-family:{d['corps']};{deco}}}
-.h{{font-family:{d['titres']};font-weight:{d.get('poids', 700)};text-transform:{d.get('casse', 'none')};letter-spacing:{d.get('espacement', '-1px')};line-height:1.08}}
+*{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;position:relative;overflow:hidden;background:{'repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 2px,transparent 2px 28px),' if d.get('deco') == 'diagonales' else ''}linear-gradient(165deg,var(--bg) 0%,{d.get('bg2', d['bg'])} 100%);color:var(--ink);font-family:{d['corps']};{deco}}}
+.h{{font-style:{'italic' if d.get('italique') else 'normal'};font-family:{d['titres']};font-weight:{d.get('poids', 700)};text-transform:{d.get('casse', 'none')};letter-spacing:{d.get('espacement', '-1px')};line-height:1.08}}
 .pad{{position:absolute;left:86px;right:86px}}
 .foot{{position:absolute;left:86px;right:86px;bottom:50px;display:flex;justify-content:space-between;font-size:24px;color:var(--muted);font-weight:600}}
-.tag{{display:inline-block;background:var(--acc);color:{d['sur_accent']};font-weight:800;font-size:24px;letter-spacing:2px;padding:10px 22px;border-radius:{d.get('rayon', 12)}px;text-transform:uppercase}}
+.tag{{display:inline-block;background:var(--acc);color:{d['sur_accent']};font-weight:800;font-size:24px;letter-spacing:2px;padding:10px 22px;border-radius:{d.get('rayon', 12)}px;text-transform:uppercase;{'transform:skewX(-10deg);' if d.get('italique') else ''}}}
 .card{{background:var(--card);border-radius:{d.get('rayon', 12) + 8}px;padding:34px 38px;box-shadow:0 14px 34px rgba(11,20,51,.11);border:1px solid rgba(0,0,0,.05)}}.blob{{position:absolute;border-radius:50%;background:var(--acc);opacity:.09}}
 .num{{font-family:{d['titres']};font-weight:{d.get('poids', 700)};color:var(--acc);font-size:96px;line-height:1}}
 .big{{font-size:64px}}.mid{{font-size:44px}}.txt{{font-size:34px;line-height:1.38;color:var(--ink)}}.mut{{color:var(--muted)}}
@@ -85,7 +87,8 @@ def page(d, body, n, total, M, cover=False):
     pied = f'<span style="color:var(--muted);font-weight:500"> · {e(M["pied"])}</span>' if M.get("pied") else ""
     foot = (f'<div class="foot" style="align-items:center"><span style="display:flex;align-items:center;gap:14px;color:var(--ink)">{logo(M, d, 46)}<b>{e(M["nom"])}</b>{pied}</span>'
             f'<span>{"" if cover else f"{n} / {total}"}</span></div>')
-    blobs = '<div class="blob" style="width:520px;height:520px;right:-170px;top:-170px"></div><div class="blob" style="width:300px;height:300px;left:-120px;bottom:60px;opacity:.06"></div>'
+    slash = ('<div style="position:absolute;right:-70px;top:34px;width:260px;height:30px;background:var(--acc);transform:rotate(-38deg)"></div><div style="position:absolute;right:-70px;top:84px;width:260px;height:12px;background:var(--acc2);transform:rotate(-38deg)"></div>') if d.get('deco') == 'diagonales' else ''
+    blobs = slash + '<div class="blob" style="width:520px;height:520px;right:-170px;top:-170px"></div><div class="blob" style="width:300px;height:300px;left:-120px;bottom:60px;opacity:.06"></div>'
     return f'<!doctype html><html lang="fr"><meta charset="utf-8"><style>{css(d)}</style>{blobs}{body}{foot}</html>'
 
 def place(y, html_, x=86):
@@ -95,7 +98,7 @@ def zone(y0, y1, html_):
     return f'<div style="position:absolute;left:86px;right:86px;top:{y0}px;height:{y1 - y0}px;display:flex;align-items:center;justify-content:center">{html_}</div>'
 
 def render_vis(d, v):
-    ic = lambda n: icone_g(n, d["accent"])
+    ic = lambda n: IL.g48(n, d) if n in IL.ILLU else icone_g(n, d["accent"])
     t = v["type"]; V.EXPL[0] = v.get("explication", "")
     if t == "document": return V.vis_document(d, v.get("titre", "Une facture, point par point"), tuple(v.get("notes", ("Numéro et date", "Désignation claire", "Montant TTC"))))
     if t == "calcul": return V.vis_calcul(d, v["titre"], v["lignes"], v["total"], v.get("note", ""))
@@ -105,7 +108,7 @@ def render_vis(d, v):
     if t == "semaine": return V.vis_semaine(d, v["titre"], v["jours"], v["en_avant"], v.get("texte", ""))
     if t == "calendrier": return V.vis_calendrier(d, v["titre"], v["mois"], None, {int(k): x for k, x in v["marques"].items()}, v.get("legende", ""))
     if t == "assiette": return V.vis_assiette(d, v["titre"], [tuple(x) for x in v["parts"]], v.get("centre", ""))
-    if t == "jauge": return V.vis_jauge(d, v["titre"], [tuple(x) for x in v["zones"]], v["valeur"], v.get("unite", ""), v.get("note", ""))
+    if t == "jauge": return V.vis_jauge(d, v["titre"], [tuple(x) for x in v["zones"]], v["valeur"], v.get("unite", ""), v.get("note", ""), v.get("illu"))
     if t == "venn": return V.vis_venn(d, v["titre"], v["a"], v["b"], v["centre"], v.get("icone_a", "document"), v.get("icone_b", "bank"), ic)
     return ""
 
@@ -113,7 +116,7 @@ def cover(d, s, M):
     return (f'<div class="pad" style="top:110px"><span class="tag">{e(s.get("etiquette", "À savoir"))}</span></div>'
             f'<div class="pad h" style="top:200px;font-size:96px">{e(s["titre"])}</div>'
             f'<div class="pad txt mut" style="top:650px;font-size:36px">{e(s.get("accroche", ""))}</div>'
-            + place(745, V.hero(d, "dashboard", lambda n: icone_g(n, d["accent"]).replace(d["accent"], d["sur_accent"])), x=140)
+            + (place(745, V.hero_scene(d, s["hero"], IL), x=190) if s.get("hero") else place(745, V.hero(d, "dashboard", lambda n: icone_g(n, d["accent"]).replace(d["accent"], d["sur_accent"])), x=140))
             + f'<div style="position:absolute;right:86px;top:1195px;font-size:26px;font-weight:700;color:var(--acc)">Glissez →</div>')
 
 def cta(d, s, M):
@@ -149,8 +152,8 @@ def s_mythes(d, s, M):
     for p in s["points"]:
         b = (f'<div class="pad" style="top:110px"><span class="tag" style="background:var(--muted)">Idée reçue</span></div>'
              f'<div class="pad h" style="top:190px;font-size:60px;text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:4px">{e(p["mythe"])}</div>'
-             f'<div class="pad card" style="top:430px;border-left:14px solid var(--acc);padding:26px 34px"><div style="font-weight:800;font-size:24px;letter-spacing:2px;color:var(--acc)">EN RÉALITÉ</div>'
-             f'<div class="txt" style="margin-top:10px;font-size:31px">{e(p["realite"])}</div></div>')
+             f'<div class="pad card" style="top:430px;border-left:14px solid var(--acc);padding:26px 34px;display:flex;align-items:center;gap:24px"><div><div style="font-weight:800;font-size:24px;letter-spacing:2px;color:var(--acc)">EN RÉALITÉ</div>'
+             f'<div class="txt" style="margin-top:10px;font-size:31px">{e(p["realite"])}</div></div>' + (IL.svg(p["illu"], 150, d) if p.get("illu") else "") + '</div>')
         if p.get("vis"): b += zone(690, 1215, render_vis(d, p["vis"]))
         out.append(b)
     return out

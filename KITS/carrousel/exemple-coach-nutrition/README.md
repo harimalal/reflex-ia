@@ -9,3 +9,5 @@ Parcours simulé avec un faux profil (Marc Delorme, « Forme 40 » : fictif) :
 Nouveaux blocs du moteur pour ce cas : `assiette` (répartition) et `jauge` (zones colorées). Nouvelles icônes : pomme, haltère, lune, cœur, goutte, mètre.
 
 **Contenu santé : à faire valider par un professionnel** (repères cités : 150 min d'activité modérée par semaine pour les adultes, repères de tour de taille chez l'homme 94 et 102 cm, assiette moitié légumes). Aucune promesse de résultat. Tous les chiffres d'exemple sont signalés fictifs.
+
+2e passage : style adapté aux codes de la niche (design `coach-homme` : fond anthracite, orange et vert citron, titres en italique majuscule, bandes diagonales, étiquettes inclinées) et illustrations à plat : homme avec mètre ruban, poisson, brocoli, pain, œuf, poulet, haltère, balance, mètre, montre cardio, cœur, estomac, lit. Couverture en scène (personnage central + objets + badge 40+). Style retenu : `coach-homme` (choix simulé, à valider).

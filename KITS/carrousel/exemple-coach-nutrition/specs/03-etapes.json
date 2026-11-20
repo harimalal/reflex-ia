@@ -13,27 +13,27 @@
   {
    "t": "Faire le point",
    "d": "Tour de taille, photo, énergie : notez votre départ.",
-   "icone": "tape"
+   "icone": "metre"
   },
   {
    "t": "Ajuster l’assiette",
    "d": "Moitié légumes, un quart protéines, un quart féculents.",
-   "icone": "apple"
+   "icone": "brocoli"
   },
   {
    "t": "Bouger chaque jour",
    "d": "30 minutes de marche, 5 jours sur 7.",
-   "icone": "clock"
+   "icone": "marche"
   },
   {
    "t": "Muscler 2 fois",
    "d": "Deux séances de 30 minutes, charges légères.",
-   "icone": "dumbbell"
+   "icone": "soulever"
   },
   {
    "t": "Suivre chaque semaine",
    "d": "Une mesure par semaine, jamais tous les jours.",
-   "icone": "chart"
+   "icone": "montre"
   }
  ],
  "vis_slides": [
@@ -44,23 +44,28 @@
    "jours": [
     [
      "LUN",
-     "Marche"
+     "Marche",
+     "marche"
     ],
     [
      "MAR",
-     "Force"
+     "Force",
+     "soulever"
     ],
     [
      "JEU",
-     "Force"
+     "Force",
+     "soulever"
     ],
     [
      "SAM",
-     "Marche"
+     "Marche",
+     "marche"
     ],
     [
      "DIM",
-     "Repos"
+     "Repos",
+     "lit"
     ]
    ],
    "en_avant": "MAR",
@@ -92,7 +97,19 @@
    ],
    "valeur": 100,
    "unite": "cm",
-   "note": ""
+   "note": "",
+   "illu": "homme"
   }
- ]
+ ],
+ "hero": {
+  "centre": "homme",
+  "autour": [
+   "poisson",
+   "brocoli",
+   "haltere",
+   "balance",
+   "metre"
+  ],
+  "badge": "40+"
+ }
 }
