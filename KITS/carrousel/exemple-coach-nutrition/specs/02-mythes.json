@@ -1,0 +1,110 @@
+{
+ "structure": "mythes",
+ "etiquette": "Idées reçues",
+ "titre": "4 idées reçues sur le ventre après 40 ans",
+ "accroche": "Elles vous font perdre du temps et de la motivation.",
+ "auteur": "Forme 40",
+ "mention": "Contenu éducatif général. Ne remplace pas l’avis d’un médecin.",
+ "cta_titre": "Une idée reçue à vérifier ?",
+ "cta_texte": "Dites-moi laquelle en commentaire, j’y répondrai dans un prochain carrousel.",
+ "cta_action": "Commentez « idée reçue »",
+ "points": [
+  {
+   "mythe": "« Je ferai des abdos et le ventre fondra. »",
+   "realite": "On ne choisit pas où l’on perd du gras. Les abdos renforcent le muscle, mais la perte de ventre dépend de l’ensemble de vos habitudes.",
+   "icone": "dumbbell",
+   "vis": {
+    "type": "flux",
+    "titre": "Ce qui agit vraiment",
+    "explication": "Quatre leviers qui travaillent ensemble pour réduire le tour de taille.",
+    "etapes": [
+     [
+      "apple",
+      "Assiette"
+     ],
+     [
+      "dumbbell",
+      "Muscles"
+     ],
+     [
+      "moon",
+      "Sommeil"
+     ],
+     [
+      "check",
+      "Ventre en moins"
+     ]
+    ]
+   }
+  },
+  {
+   "mythe": "« Je mange presque rien, donc ça doit fondre. »",
+   "realite": "Manger trop peu fatigue, fait perdre du muscle et finit souvent en craquage. Mieux vaut manger assez, régulièrement, avec des protéines.",
+   "icone": "apple",
+   "vis": {
+    "type": "assiette",
+    "titre": "Manger assez, mais bien",
+    "explication": "Une assiette équilibrée rassasie et protège vos muscles.",
+    "parts": [
+     [
+      "Légumes",
+      50,
+      "à volonté"
+     ],
+     [
+      "Protéines",
+      25,
+      "à chaque repas"
+     ],
+     [
+      "Féculents",
+      25,
+      "en quantité raisonnable"
+     ]
+    ]
+   }
+  },
+  {
+   "mythe": "« À 40 ans, c’est foutu : le métabolisme est cassé. »",
+   "realite": "Le métabolisme ralentit un peu avec l’âge, surtout avec la perte de muscle. Or le muscle se travaille à tout âge.",
+   "icone": "heart",
+   "vis": {
+    "type": "flux",
+    "titre": "Le cercle qui fait progresser",
+    "explication": "Une séance, du repos, puis de la progression : le muscle se reconstruit.",
+    "etapes": [
+     [
+      "dumbbell",
+      "Séance"
+     ],
+     [
+      "moon",
+      "Récupération"
+     ],
+     [
+      "chart",
+      "Progrès"
+     ]
+    ]
+   }
+  },
+  {
+   "mythe": "« Les glucides du soir font grossir. »",
+   "realite": "Ce qui compte, c’est le total sur la journée, pas l’heure. Un dîner équilibré aide aussi à mieux dormir.",
+   "icone": "moon",
+   "vis": {
+    "type": "venn",
+    "titre": "Quantité et qualité",
+    "a": "Quantité",
+    "b": "Qualité",
+    "centre": [
+     "équilibre",
+     "sur la journée"
+    ],
+    "icone_a": "calculator",
+    "icone_b": "apple",
+    "explication": "Ce n’est ni l’un ni l’autre seul : l’équilibre de la journée compte."
+   }
+  }
+ ]
+}

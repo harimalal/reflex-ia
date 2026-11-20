@@ -1,0 +1,98 @@
+{
+ "structure": "etapes",
+ "etiquette": "Méthode",
+ "titre": "Reprendre la forme en 5 étapes sur 4 semaines",
+ "accroche": "Une progression douce, que vous pouvez tenir.",
+ "auteur": "Forme 40",
+ "mention": "Contenu éducatif général. Ne remplace pas l’avis d’un médecin.",
+ "cta_titre": "Besoin d’un plan pour vous ?",
+ "cta_texte": "Je peux vous envoyer une fiche de suivi à imprimer.",
+ "cta_action": "Écrivez « suivi » en message privé",
+ "retenir": "Mieux vaut peu, mais chaque semaine, que beaucoup une seule fois.",
+ "points": [
+  {
+   "t": "Faire le point",
+   "d": "Tour de taille, photo, énergie : notez votre départ.",
+   "icone": "tape"
+  },
+  {
+   "t": "Ajuster l’assiette",
+   "d": "Moitié légumes, un quart protéines, un quart féculents.",
+   "icone": "apple"
+  },
+  {
+   "t": "Bouger chaque jour",
+   "d": "30 minutes de marche, 5 jours sur 7.",
+   "icone": "clock"
+  },
+  {
+   "t": "Muscler 2 fois",
+   "d": "Deux séances de 30 minutes, charges légères.",
+   "icone": "dumbbell"
+  },
+  {
+   "t": "Suivre chaque semaine",
+   "d": "Une mesure par semaine, jamais tous les jours.",
+   "icone": "chart"
+  }
+ ],
+ "vis_slides": [
+  {
+   "type": "semaine",
+   "titre": "Votre semaine type",
+   "explication": "Un rythme simple : marche, deux séances de force, un jour de repos.",
+   "jours": [
+    [
+     "LUN",
+     "Marche"
+    ],
+    [
+     "MAR",
+     "Force"
+    ],
+    [
+     "JEU",
+     "Force"
+    ],
+    [
+     "SAM",
+     "Marche"
+    ],
+    [
+     "DIM",
+     "Repos"
+    ]
+   ],
+   "en_avant": "MAR",
+   "texte": "Gardez la même semaine pendant 4 semaines."
+  },
+  {
+   "type": "jauge",
+   "titre": "Suivre son tour de taille",
+   "explication": "Une mesure par semaine suffit : cherchez la tendance, pas le chiffre du jour.",
+   "zones": [
+    [
+     "Repère favorable",
+     80,
+     94,
+     "#2FA66A"
+    ],
+    [
+     "Vigilance",
+     94,
+     102,
+     "#E0921A"
+    ],
+    [
+     "À surveiller",
+     102,
+     120,
+     "#E5384D"
+    ]
+   ],
+   "valeur": 100,
+   "unite": "cm",
+   "note": ""
+  }
+ ]
+}

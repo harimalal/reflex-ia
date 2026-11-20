@@ -1,0 +1,160 @@
+{
+ "structure": "liste",
+ "etiquette": "Reprise en main",
+ "titre": "5 habitudes pour perdre le ventre après 40 ans",
+ "accroche": "Pas de régime extrême. Des gestes simples, répétés.",
+ "auteur": "Forme 40",
+ "mention": "Contenu éducatif général. Ne remplace pas l’avis d’un médecin.",
+ "cta_titre": "Envie d’un coup de main ?",
+ "cta_texte": "Écrivez-moi en message privé : on regarde votre situation et on choisit la première habitude.",
+ "cta_action": "Écrivez « FORME » en message privé",
+ "points": [
+  {
+   "t": "Marcher chaque jour",
+   "d": "30 minutes de marche, c’est un vrai début. Pas besoin de matériel.",
+   "icone": "clock",
+   "vis": {
+    "type": "calcul",
+    "titre": "30 minutes, ça s’additionne",
+    "explication": "Une marche quotidienne dépasse déjà le repère général d’activité modérée pour les adultes.",
+    "lignes": [
+     [
+      "Une marche",
+      "30 min"
+     ],
+     [
+      "Jours par semaine",
+      "× 5"
+     ]
+    ],
+    "total": [
+     "Par semaine",
+     "150 min"
+    ],
+    "note": "Repère général d’activité modérée (OMS), à adapter avec un professionnel."
+   }
+  },
+  {
+   "t": "Composer son assiette",
+   "d": "Moitié légumes, un quart protéines, un quart féculents. Simple à retenir.",
+   "icone": "apple",
+   "vis": {
+    "type": "assiette",
+    "titre": "L’assiette en 30 secondes",
+    "explication": "Un repère visuel pour servir une assiette équilibrée, sans rien peser.",
+    "parts": [
+     [
+      "Légumes",
+      50,
+      "à volonté, variés"
+     ],
+     [
+      "Protéines",
+      25,
+      "viande, poisson, œufs, légumineuses"
+     ],
+     [
+      "Féculents",
+      25,
+      "riz, pâtes, pain complet"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Muscler 2 fois par semaine",
+   "d": "Le muscle se perd avec l’âge si on ne le sollicite pas. 30 minutes suffisent.",
+   "icone": "dumbbell",
+   "vis": {
+    "type": "semaine",
+    "titre": "Votre semaine type",
+    "explication": "Deux séances courtes de force, deux jours de marche active, le reste en récupération.",
+    "jours": [
+     [
+      "LUN",
+      "Marche"
+     ],
+     [
+      "MAR",
+      "Force"
+     ],
+     [
+      "JEU",
+      "Force"
+     ],
+     [
+      "SAM",
+      "Marche"
+     ],
+     [
+      "DIM",
+      "Repos"
+     ]
+    ],
+    "en_avant": "MAR",
+    "texte": "Commencez par 2 séances de 30 minutes, à votre rythme."
+   }
+  },
+  {
+   "t": "Protéger son sommeil",
+   "d": "Dormir peu favorise la fatigue et les fringales. Un rituel simple aide.",
+   "icone": "moon",
+   "vis": {
+    "type": "flux",
+    "titre": "Un rituel du soir en 4 temps",
+    "explication": "Quatre gestes qui préparent le corps à dormir, toujours dans le même ordre.",
+    "etapes": [
+     [
+      "clock",
+      "Dîner léger"
+     ],
+     [
+      "moon",
+      "Écrans off|1 h avant"
+     ],
+     [
+      "heart",
+      "Lecture|ou étirements"
+     ],
+     [
+      "check",
+      "Coucher|heure fixe"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Mesurer son tour de taille",
+   "d": "La balance ne dit pas tout. Le tour de taille suit mieux le ventre.",
+   "icone": "tape",
+   "vis": {
+    "type": "jauge",
+    "titre": "Où vous situez-vous ?",
+    "explication": "Repères généraux pour un homme adulte. Ce n’est pas un diagnostic : parlez-en à votre médecin.",
+    "zones": [
+     [
+      "Repère favorable",
+      80,
+      94,
+      "#2FA66A"
+     ],
+     [
+      "Vigilance",
+      94,
+      102,
+      "#E0921A"
+     ],
+     [
+      "À surveiller",
+      102,
+      120,
+      "#E5384D"
+     ]
+    ],
+    "valeur": 98,
+    "unite": "cm",
+    "note": "Mesurez au niveau du nombril, debout, toujours à la même heure."
+   }
+  }
+ ]
+}

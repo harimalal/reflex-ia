@@ -155,3 +155,31 @@ def hero(d, type_="dashboard", icone=None):
     else:
         inner = ""
     return _svg(800, 460, inner).replace('width="800" height="460"', 'width="860" height="494"')
+
+
+# ---------------------------------------------------------------- assiette (répartition)
+def vis_assiette(d, titre, parts, centre=""):
+    import math
+    A, M, I = d["accent"], d["muted"], d["ink"]; cols = [A, d.get("accent2", M), M, I]
+    cx, cy, r = 190, 190, 160; ang = -90; inner = f'<circle cx="{cx}" cy="{cy}" r="{r + 24}" fill="{d["card"]}" stroke="{M}" stroke-opacity=".3" stroke-width="3" filter="url(#sh)"/>'
+    for k, (lab, pct) in enumerate([(p[0], p[1]) for p in parts]):
+        a2 = ang + 360 * pct / 100; x1 = cx + r * math.cos(math.radians(ang)); y1 = cy + r * math.sin(math.radians(ang)); x2 = cx + r * math.cos(math.radians(a2)); y2 = cy + r * math.sin(math.radians(a2))
+        inner += f'<path d="M{cx} {cy} L{x1:.1f} {y1:.1f} A{r} {r} 0 {1 if pct > 50 else 0} 1 {x2:.1f} {y2:.1f} Z" fill="{cols[k % 4]}" stroke="{d["card"]}" stroke-width="6"/>'
+        mid = math.radians((ang + a2) / 2); inner += _t(cx + r * .6 * math.cos(mid), cy + r * .6 * math.sin(mid) + 10, f"{pct} %", 30, 800, d["sur_accent"] if k == 0 else "#fff", "middle")
+        ang = a2
+    leg = ""
+    for k, p in enumerate(parts):
+        y = 90 + k * 90
+        leg += (f'<circle cx="440" cy="{y}" r="16" fill="{cols[k % 4]}"/>' + _t(472, y + 4, p[0], 30, 800, I) + (_t(472, y + 34, p[2], 22, 500, M) if len(p) > 2 else ""))
+    return _bloc(d, titre, _svg(W - 72, 390, inner + leg))
+
+# ---------------------------------------------------------------- jauge à zones
+def vis_jauge(d, titre, zones, valeur, unite="", note=""):
+    I, M = d["ink"], d["muted"]; lo = zones[0][1]; hi = zones[-1][2]; w = W - 72 - 40; inner = ""
+    sc = lambda x: 20 + w * (x - lo) / (hi - lo)
+    for lab, a, b, col in zones:
+        inner += f'<rect x="{sc(a)}" y="110" width="{sc(b) - sc(a)}" height="46" fill="{col}"' + (' rx="23"' if (a == lo or b == hi) else "") + '/>' + _t((sc(a) + sc(b)) / 2, 202, lab, 22, 700, I, "middle")
+    x = sc(valeur)
+    inner += f'<path d="M{x} 100 l-16 -30 h32z" fill="{I}"/>' + _t(x, 52, f"{valeur} {unite}", 34, 800, I, "middle") + f'<circle cx="{x}" cy="133" r="12" fill="#fff" stroke="{I}" stroke-width="5"/>'
+    for lab, a, b, col in zones[:-1]: inner += _t(sc(b), 244, f"{b}", 20, 700, M, "middle")
+    return _bloc(d, titre, _svg(W - 72, 270, inner) + (f'<div style="margin-top:8px;font-size:25px;color:{M}">{e(note)}</div>' if note else ""), fictif=True)

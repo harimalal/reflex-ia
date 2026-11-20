@@ -25,6 +25,6 @@ Claude crée aussi `marque.json` : votre nom, votre logo (ou un monogramme) et v
 - *« C'est toujours la même structure »* → dites « change de structure » ; Claude a 4 structures aujourd'hui.
 
 ## Contenu du kit
-`00-prompt-demarrage.md` · `CLAUDE.md` (règles lues par Claude) · `.claude/skills/carrousel/` (la méthode) · `moteur/` (le rendu) · `designs/` (3 styles de base) · `exemple-comptable/` (un test complet) · `ressources/` (à remplir) · `sorties/` (vos carrousels).
+`00-prompt-demarrage.md` · `CLAUDE.md` (règles lues par Claude) · `.claude/skills/carrousel/` (la méthode) · `moteur/` (le rendu) · `designs/` (3 styles de base) · `exemple-comptable/` et `exemple-coach-nutrition/` (deux tests complets, métiers différents) · `ressources/` (à remplir) · `sorties/` (vos carrousels).
 
 > Statut : **testé une fois, sur un profil fictif de comptable**. Pas encore testé par un vrai utilisateur ni sur un autre domaine.

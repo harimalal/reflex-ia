@@ -28,8 +28,14 @@ ICONES = {
  "link": '<path d="M20 28a8 8 0 0 0 11 0l7-7a8 8 0 0 0-11-11l-3 3M28 20a8 8 0 0 0-11 0l-7 7a8 8 0 0 0 11 11l3-3"/>',
  "pen": '<path d="M8 40l4-12L34 6l8 8-22 22zM30 10l8 8"/>',
  "arrow": '<path d="M6 24h34M30 14l10 10-10 10"/>',
+ "apple": '<path d="M24 14c-4-4-14-3-14 8 0 9 6 20 11 20 2 0 2-1 3-1s1 1 3 1c5 0 11-11 11-20 0-11-10-12-14-8z"/><path d="M24 14c0-4 2-8 7-9"/>',
+ "dumbbell": '<path d="M4 19v10M10 12v24M38 12v24M44 19v10M10 24h28"/>',
+ "moon": '<path d="M38 28A16 16 0 1 1 20 8a13 13 0 0 0 18 20z"/>',
+ "heart": '<path d="M24 42S6 31 6 18a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 13-18 24-18 24z"/>',
+ "drop": '<path d="M24 5C16 16 10 22 10 30a14 14 0 0 0 28 0c0-8-6-14-14-25z"/>',
+ "tape": '<path d="M4 17h40v14H4zM12 17v7M20 17v9M28 17v7M36 17v9"/>',
 }
-MOTS = [("factur", "document"), ("relev", "bank"), ("banque", "bank"), ("acompte", "euro"), ("argent", "euro"), ("€", "euro"), ("contrat", "pen"), ("devis", "pen"),
+MOTS = [("assiette", "apple"), ("protéin", "apple"), ("repas", "apple"), ("sommeil", "moon"), ("dormi", "moon"), ("soir", "moon"), ("muscl", "dumbbell"), ("force", "dumbbell"), ("séance", "dumbbell"), ("tour de taille", "tape"), ("mesur", "tape"), ("marche", "clock"), ("eau", "drop"), ("santé", "heart"), ("factur", "document"), ("relev", "bank"), ("banque", "bank"), ("acompte", "euro"), ("argent", "euro"), ("€", "euro"), ("contrat", "pen"), ("devis", "pen"),
         ("courrier", "mail"), ("mail", "mail"), ("clôture", "calendar"), ("date", "calendar"), ("pièce", "folder"), ("dossier", "folder"), ("rassembl", "folder"),
         ("chiffre", "chart"), ("vérif", "magnifier"), ("relire", "magnifier"), ("chercher", "magnifier"), ("rapproch", "bank"), ("dépens", "calculator"), ("compt", "calculator")]
 def auto_icone(*textes):
@@ -56,7 +62,8 @@ def logo(m, d, taille=44):
             f'font-family:{d["titres"]};font-weight:700;font-size:{int(taille * .55)}px">{e(m.get("initiale", "•"))}</div>')
 def contact_ligne(c, d):
     t = c.get("type", "lien")
-    badge = (f'<div style="width:46px;height:46px;border-radius:10px;background:#0A66C2;color:#fff;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center;flex:none">in</div>'
+    if t == "instagram": badge = '<div style="width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#F9A03F,#E1306C,#7B3FE4);color:#fff;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;flex:none">IG</div>'
+    else: badge = (f'<div style="width:46px;height:46px;border-radius:10px;background:#0A66C2;color:#fff;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center;flex:none">in</div>'
              if t == "linkedin" else f'<div style="width:46px;height:46px;display:flex;align-items:center;justify-content:center;flex:none">{ico({"site": "link", "mail": "mail", "tel": "clock"}.get(t, "link"), 40, "var(--acc)")}</div>')
     return f'<div style="display:flex;align-items:center;gap:18px;margin-top:14px">{badge}<span style="font-size:30px;font-weight:600">{e(c["texte"])}</span></div>'
 
@@ -97,6 +104,8 @@ def render_vis(d, v):
     if t == "barres": return V.vis_barres(d, v["titre"], [tuple(x) for x in v["items"]], v.get("unite", "€"), v.get("legende", ""), v.get("h", 330))
     if t == "semaine": return V.vis_semaine(d, v["titre"], v["jours"], v["en_avant"], v.get("texte", ""))
     if t == "calendrier": return V.vis_calendrier(d, v["titre"], v["mois"], None, {int(k): x for k, x in v["marques"].items()}, v.get("legende", ""))
+    if t == "assiette": return V.vis_assiette(d, v["titre"], [tuple(x) for x in v["parts"]], v.get("centre", ""))
+    if t == "jauge": return V.vis_jauge(d, v["titre"], [tuple(x) for x in v["zones"]], v["valeur"], v.get("unite", ""), v.get("note", ""))
     if t == "venn": return V.vis_venn(d, v["titre"], v["a"], v["b"], v["centre"], v.get("icone_a", "document"), v.get("icone_b", "bank"), ic)
     return ""
 
