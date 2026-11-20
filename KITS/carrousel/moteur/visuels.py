@@ -18,13 +18,14 @@ def _tagfictif(d, txt="Exemple chiffré fictif"):
     return f'<div style="display:inline-block;font-size:20px;font-weight:700;letter-spacing:.5px;color:{d["muted"]};border:2px dashed {d["muted"]};border-radius:999px;padding:4px 16px;opacity:.85">{e(txt)}</div>'
 
 EXPL = [""]
-def _bloc(d, titre, contenu, fictif=False, h=None):
+def _bloc(d, titre, contenu, fictif=False, h=None, tagtxt="Exemple chiffré fictif"):
     hh = f"height:{h}px;" if h else ""
     ex = EXPL[0]; EXPL[0] = ""
     expl = f'<div style="font-size:27px;line-height:1.35;color:{d["muted"]};margin:-6px 0 20px">{e(ex)}</div>' if ex else '<div style="height:10px"></div>'
+    tag = f'<div style="position:absolute;top:-18px;right:30px;background:{d["bg"]};padding:0 6px;border-radius:999px">{_tagfictif(d, tagtxt)}</div>' if fictif else ""
+    ttl = f'<div style="font-weight:800;font-size:36px;line-height:1.15;color:{d["ink"]};font-family:{d["titres"]};text-transform:none;letter-spacing:-.5px;margin-bottom:14px">{e(titre)}</div>' if titre else ""
     return (f'<div style="width:{W}px;{hh}background:{d["card"]};border-radius:{d.get("rayon", 12) + 14}px;padding:30px 36px;box-shadow:0 16px 40px rgba(11,20,51,.12);border:1px solid rgba(0,0,0,.05);position:relative">'
-            f'{"<div style=position:absolute;top:-18px;right:30px;background:" + d["bg"] + ";padding:0 6px;border-radius:999px>" + _tagfictif(d) + "</div>" if fictif else ""}'
-            f'<div style="font-weight:800;font-size:36px;line-height:1.15;color:{d["ink"]};font-family:{d["titres"]};text-transform:none;letter-spacing:-.5px;margin-bottom:14px">{e(titre)}</div>{expl}{contenu}</div>')
+            + tag + ttl + expl + contenu + '</div>')
 
 # ---------------------------------------------------------------- facture illustrée avec annotations
 def vis_document(d, titre="Une facture, point par point", notes=("Numéro et date", "Désignation claire", "Montant TTC")):
@@ -195,8 +196,66 @@ def hero_scene(d, h, IL_):
     A, A2, card = d["accent"], d.get("accent2", d["accent"]), d["card"]
     inner = f'<circle cx="400" cy="250" r="210" fill="{A}" opacity=".16"/><circle cx="400" cy="250" r="168" fill="{card}" stroke="{A}" stroke-width="6" filter="url(#sh)"/>'
     inner += f'<g transform="translate(262 112) scale(2.76)">{IL_.illu(h.get("centre", "homme"), d)}</g>'
-    pos = [(110, 110), (690, 90), (70, 330), (730, 330), (400, 462)]
+    pos = [(112, 104), (688, 84), (72, 330), (728, 330), (400, 466)]
     for (x, y), nm in zip(pos, h.get("autour", [])):
-        inner += f'<circle cx="{x}" cy="{y}" r="66" fill="{card}" stroke="{A2}" stroke-width="5" filter="url(#sh)"/><g transform="translate({x - 42} {y - 42}) scale(.84)">{IL_.illu(nm, d)}</g>'
+        inner += f'<circle cx="{x}" cy="{y}" r="74" fill="{card}" stroke="{A2}" stroke-width="5" filter="url(#sh)"/><g transform="translate({x - 52} {y - 52}) scale(1.04)">{IL_.illu(nm, d)}</g>'
     if h.get("badge"): inner += f'<g transform="rotate(-12 640 210)"><circle cx="640" cy="210" r="62" fill="{A2}"/>' + _t(640, 228, h["badge"], 50, 900, d["sur_accent"], "middle", fam=d["titres"]) + '</g>'
-    return _svg(800, 540, inner).replace('width="800" height="540"', 'width="700" height="473"')
+    return _svg(800, 560, inner).replace('width="800" height="560"', 'width="700" height="490"')
+
+
+# ---------------------------------------------------------------- classement illustré (barres + aliments)
+def vis_classement(d, titre, items, unite="g", note=""):
+    A, A2, I, M = d["accent"], d.get("accent2", d["accent"]), d["ink"], d["muted"]; vmax = max(x[1] for x in items); rows = ""
+    medals = ["#F5B301", "#AEB8C6", "#C98A4B"]
+    for k, (nom, val, il) in enumerate(items):
+        col = medals[k] if k < 3 else M
+        rows += (f'<div style="display:flex;align-items:center;gap:18px;margin-top:{0 if k == 0 else 10}px;background:{"rgba(128,128,128,.07)" if k % 2 == 0 else "transparent"};border-radius:22px;padding:8px 16px">'
+                 f'<div style="width:52px;height:52px;border-radius:50%;background:{col};color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;justify-content:center;flex:none;font-family:{d["titres"]};box-shadow:0 6px 14px rgba(0,0,0,.18)">{k + 1}</div>'
+                 f'<div style="flex:none">{IL.svg(il, 92, d)}</div>'
+                 f'<div style="flex:1"><div style="font-weight:800;font-size:31px;color:{I}">{e(nom)}</div>'
+                 f'<div style="height:22px;border-radius:11px;background:rgba(128,128,128,.18);margin-top:8px;overflow:hidden"><div style="height:100%;width:{100 * val / vmax:.0f}%;border-radius:11px;background:linear-gradient(90deg,{A2},{A})"></div></div></div>'
+                 f'<div style="font-weight:900;font-size:40px;color:{I};font-family:{d["titres"]};min-width:110px;text-align:right">{val}<span style="font-size:24px;color:{M};font-weight:700"> {e(unite)}</span></div></div>')
+    return _bloc(d, titre, rows + (f'<div style="margin-top:14px;font-size:24px;color:{M}">{e(note)}</div>' if note else ""), fictif=bool(note), tagtxt="Ordres de grandeur")
+
+# ---------------------------------------------------------------- tier list
+def vis_tier(d, titre, tiers):
+    I, M = d["ink"], d["muted"]; rows = ""
+    for k, (lettre, lab, col, ills) in enumerate(tiers):
+        pics = "".join(f'<div style="flex:none">{IL.svg(n, 118, d)}</div>' for n in ills)
+        rows += (f'<div style="display:flex;margin-top:{0 if k == 0 else 14}px;border-radius:22px;overflow:hidden;box-shadow:0 8px 20px rgba(11,20,51,.10);background:{d["card"]};border:1px solid rgba(0,0,0,.05)">'
+                 f'<div style="width:176px;flex:none;background:linear-gradient(160deg,{col},{col}CC);color:#fff;padding:10px 16px;display:flex;flex-direction:column;justify-content:center">'
+                 f'<div style="font-weight:900;font-size:62px;line-height:1;font-family:{d["titres"]}">{lettre}</div><div style="font-weight:700;font-size:20px;line-height:1.1;margin-top:4px">{e(lab)}</div></div>'
+                 f'<div style="flex:1;display:flex;align-items:center;gap:12px;padding:12px 18px;min-height:144px">{pics}</div></div>')
+    return _bloc(d, titre, rows)
+
+# ---------------------------------------------------------------- versus : deux options face à face, critères avec coches
+def _mark(kind):
+    if kind == "ok": return '<svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" fill="#2FA66A"/><path d="M13 24l7 7 13-15" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    if kind == "no": return '<svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" fill="#E5384D"/><path d="M15 15l16 16M31 15L15 31" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>'
+    return '<svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" fill="#E0921A"/><path d="M14 23h18" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>'
+
+def vis_versus(d, titre, a, b, criteres):
+    I, M, A, A2 = d["ink"], d["muted"], d["accent"], d.get("accent2", d["accent"])
+    def carte(x, col):
+        pics = "".join(f'<div style="margin:0 -6px">{IL.svg(n, 150, d)}</div>' for n in x[1])
+        return (f'<div style="flex:1;border-radius:24px;padding:18px 12px 16px;text-align:center;background:linear-gradient(180deg,{col}22,{d["card"]});border:3px solid {col};box-shadow:0 10px 24px rgba(11,20,51,.10)">'
+                f'<div style="display:flex;justify-content:center;align-items:flex-end;min-height:150px">{pics}</div>'
+                f'<div style="font-weight:900;font-size:30px;margin-top:10px;color:{I};font-family:{d["titres"]};line-height:1.1">{e(x[0])}</div>'
+                + (f'<div style="font-size:22px;color:{M};margin-top:4px">{e(x[2])}</div>' if len(x) > 2 else "") + '</div>')
+    top = (f'<div style="display:flex;align-items:center;gap:0">{carte(a, A)}<div style="width:74px;height:74px;border-radius:50%;background:{I};color:{d["bg"]};font-weight:900;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 -22px;z-index:2;flex:none;box-shadow:0 8px 18px rgba(0,0,0,.25)">VS</div>{carte(b, A2)}</div>')
+    rows = "".join(f'<div style="display:flex;align-items:center;justify-content:space-between;margin-top:14px;background:rgba(128,128,128,.08);border-radius:18px;padding:12px 28px"><div>{_mark(ma)}</div>'
+                   f'<div style="font-weight:800;font-size:30px;color:{I};text-align:center;flex:1">{e(lab)}</div><div>{_mark(mb)}</div></div>' for lab, ma, mb in criteres)
+    return _bloc(d, titre, top + f'<div style="margin-top:14px">{rows}</div>')
+
+# ---------------------------------------------------------------- schéma du corps avec légendes
+def vis_schema_corps(d, titre, centre, callouts):
+    A, I, M = d["accent"], d["ink"], d["muted"]; PT = {"ventre": (419, 331), "ventre_g": (340, 345), "ventre_d": (500, 345), "ventre_h": (470, 300), "coeur": (382, 208), "bras": (580, 290), "bras_g": (258, 292), "tete": (419, 78), "jambes": (419, 470)}
+    out = f'<g transform="translate(189 24) scale(4.6)">{IL.illu(centre, d)}</g>'; txt = ""
+    for k, c in enumerate(callouts):
+        left = c["cote"] == "g"; y = c["y"]; px, py = PT[c["point"]]; x0 = 220 if left else 616
+        out += (f'<path d="M{x0} {y + 20} H{max(x0 + 24, px - 80) if left else min(x0 - 24, px + 80)} L{px} {py}" stroke="{A}" stroke-width="3" fill="none" stroke-dasharray="3 7" stroke-linecap="round"/>'
+                f'<circle cx="{px}" cy="{py}" r="9" fill="{A}" stroke="#fff" stroke-width="3"/>')
+        txt += (f'<div style="position:absolute;{"left:0" if left else "right:0"};top:{y}px;width:216px;{"text-align:right" if left else ""}"><div style="display:flex;align-items:center;gap:10px;{"flex-direction:row-reverse" if left else ""}">'
+                f'<div style="width:40px;height:40px;border-radius:50%;background:{A};color:{d["sur_accent"]};font-weight:900;font-size:22px;display:flex;align-items:center;justify-content:center;flex:none">{k + 1}</div>'
+                f'<div style="font-weight:900;font-size:27px;color:{I};line-height:1.1">{e(c["titre"])}</div></div><div style="font-size:23px;line-height:1.3;color:{M};margin-top:8px">{e(c["texte"])}</div></div>')
+    return _bloc(d, titre, f'<div style="position:relative;width:836px;height:600px"><svg width="836" height="600" viewBox="0 0 836 600" style="position:absolute;left:0;top:0;overflow:visible">{out}</svg>{txt}</div>')

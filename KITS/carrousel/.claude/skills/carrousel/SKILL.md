@@ -26,6 +26,10 @@ description: Connaître une personne depuis ses ressources, lui proposer 3 style
 5. Relire les images (texte coupé ? lisible ?). Corriger la spec et regénérer, 2 tours maximum.
 6. Rendre : chemin du PDF et des images, structure utilisée, et points à faire vérifier par la personne.
 
+## Structure « infographique » (la plus riche)
+`structure: "infographique"` : chaque slide = un `kicker`, un `titre`, un `texte` court et un bloc `vis` plein écran. Blocs : `classement` (top illustré avec barres et aliments), `tier` (tier list S à D avec aliments), `versus` (deux options face à face avec critères coche / croix), `schema` (personnage central avec légendes numérotées ; centre `homme_corps`), plus `assiette`, `jauge`, `semaine`, `flux`, `barres`, `calcul`, `document`, `releve`, `calendrier`, `venn`. Aliments en rendu « 3D » (dégradés, reflets) : poulet, steak, saumon, poisson, œuf, brocoli, avocat, pomme, banane, carotte, pain, riz, noix, yaourt, soda, pizza, frites, donut, bière, gourde.
+**Ton clair** : design `coach-clair` (fond clair, texte bleu nuit, orange et vert) ; à choisir quand la personne veut un ton clair, sinon `coach-homme` (sombre). Chaque chiffre de classement est un ordre de grandeur (étiqueté « Ordres de grandeur ») à faire vérifier.
+
 ## Installation (si le rendu échoue)
 `npm install -g playwright && npx playwright install chromium` et `pip install pillow`. Vérifier avec `python3 moteur/carrousel.py exemple-comptable/specs/01-liste.json designs/sobre.json /tmp/test`.
 

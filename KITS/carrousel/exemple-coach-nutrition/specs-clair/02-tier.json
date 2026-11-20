@@ -1,0 +1,160 @@
+{
+ "structure": "infographique",
+ "etiquette": "Tier list",
+ "titre": "Tier list : ce qu’il y a dans votre assiette",
+ "accroche": "Du meilleur choix au plus rare, sans interdire.",
+ "auteur": "Forme 40",
+ "mention": "Contenu éducatif général. Ne remplace pas l’avis d’un médecin.",
+ "hero": {
+  "centre": "homme",
+  "autour": [
+   "pizza",
+   "brocoli",
+   "soda",
+   "saumon",
+   "pain"
+  ],
+  "badge": "40+"
+ },
+ "slides": [
+  {
+   "kicker": "La tier list",
+   "titre": "Du plus utile au plus rare",
+   "vis": {
+    "type": "tier",
+    "titre": "",
+    "tiers": [
+     [
+      "S",
+      "À privilégier",
+      "#2FA66A",
+      [
+       "brocoli",
+       "saumon",
+       "oeuf",
+       "avocat"
+      ]
+     ],
+     [
+      "A",
+      "Très bien",
+      "#7CBF3F",
+      [
+       "poulet",
+       "yaourt",
+       "noix",
+       "pomme"
+      ]
+     ],
+     [
+      "B",
+      "Correct",
+      "#E8B100",
+      [
+       "riz",
+       "pain",
+       "banane",
+       "steak"
+      ]
+     ],
+     [
+      "C",
+      "À limiter",
+      "#F2761B",
+      [
+       "pizza",
+       "frites"
+      ]
+     ],
+     [
+      "D",
+      "Rarement",
+      "#E5384D",
+      [
+       "soda",
+       "donut",
+       "biere"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Le schéma",
+   "titre": "Votre assiette en un coup d’œil",
+   "texte": "Un repère visuel, sans balance.",
+   "vis": {
+    "type": "assiette",
+    "titre": "",
+    "parts": [
+     [
+      "Légumes",
+      50,
+      "à volonté, variés",
+      "brocoli"
+     ],
+     [
+      "Protéines",
+      25,
+      "poisson, œufs, viande, légumineuses",
+      "saumon"
+     ],
+     [
+      "Féculents",
+      25,
+      "riz, pâtes, pain complet",
+      "riz"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Comparatif",
+   "titre": "Dîner : A ou B ?",
+   "vis": {
+    "type": "versus",
+    "titre": "",
+    "a": [
+     "Pizza et soda",
+     [
+      "pizza",
+      "soda"
+     ]
+    ],
+    "b": [
+     "Poisson, légumes, riz",
+     [
+      "saumon",
+      "brocoli",
+      "riz"
+     ]
+    ],
+    "criteres": [
+     [
+      "Rassasiant",
+      "mid",
+      "ok"
+     ],
+     [
+      "Protéines",
+      "mid",
+      "ok"
+     ],
+     [
+      "Peu de sucres rapides",
+      "no",
+      "ok"
+     ],
+     [
+      "Facile à faire",
+      "ok",
+      "mid"
+     ]
+    ]
+   }
+  }
+ ],
+ "cta_titre": "Une question sur votre assiette ?",
+ "cta_texte": "Dites-moi ce que vous mangez le plus : je vous réponds en message.",
+ "cta_action": "Écrivez « ASSIETTE » en message privé"
+}

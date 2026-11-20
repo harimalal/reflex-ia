@@ -1,0 +1,135 @@
+{
+ "structure": "infographique",
+ "etiquette": "Schéma",
+ "titre": "Le ventre après 40 ans : ce qui se joue",
+ "accroche": "Quatre leviers, un seul objectif : l’énergie.",
+ "auteur": "Forme 40",
+ "mention": "Contenu éducatif général. Ne remplace pas l’avis d’un médecin.",
+ "hero": {
+  "centre": "homme",
+  "autour": [
+   "brocoli",
+   "haltere",
+   "balance",
+   "montre",
+   "metre"
+  ],
+  "badge": "40+"
+ },
+ "slides": [
+  {
+   "kicker": "Le schéma",
+   "titre": "Ce qui agit sur votre ventre",
+   "texte": "Aucun n’est magique ; ensemble, ils comptent.",
+   "vis": {
+    "type": "schema",
+    "titre": "",
+    "centre": "homme_corps",
+    "callouts": [
+     {
+      "titre": "Sommeil",
+      "texte": "Un rythme régulier aide l’appétit.",
+      "cote": "g",
+      "y": 30,
+      "point": "tete"
+     },
+     {
+      "titre": "Alimentation",
+      "texte": "Assiette équilibrée, assez de protéines.",
+      "cote": "g",
+      "y": 330,
+      "point": "ventre_g"
+     },
+     {
+      "titre": "Mouvement",
+      "texte": "Marche chaque jour, force 2 fois par semaine.",
+      "cote": "d",
+      "y": 30,
+      "point": "bras"
+     },
+     {
+      "titre": "Suivi",
+      "texte": "Une mesure par semaine, pas tous les jours.",
+      "cote": "d",
+      "y": 330,
+      "point": "ventre_d"
+     }
+    ]
+   }
+  },
+  {
+   "kicker": "Se situer",
+   "titre": "Où en êtes-vous ?",
+   "vis": {
+    "type": "jauge",
+    "titre": "Tour de taille (repère général)",
+    "explication": "Repères généraux pour un homme adulte. Ce n’est pas un diagnostic : parlez-en à votre médecin.",
+    "zones": [
+     [
+      "Repère favorable",
+      80,
+      94,
+      "#2FA66A"
+     ],
+     [
+      "Vigilance",
+      94,
+      102,
+      "#E0921A"
+     ],
+     [
+      "À surveiller",
+      102,
+      120,
+      "#E5384D"
+     ]
+    ],
+    "valeur": 98,
+    "unite": "cm",
+    "note": "Mesurez au niveau du nombril, debout, à la même heure.",
+    "illu": "homme"
+   }
+  },
+  {
+   "kicker": "Votre semaine",
+   "titre": "Un rythme simple à tenir",
+   "vis": {
+    "type": "semaine",
+    "titre": "",
+    "explication": "",
+    "jours": [
+     [
+      "LUN",
+      "Marche",
+      "marche"
+     ],
+     [
+      "MAR",
+      "Force",
+      "soulever"
+     ],
+     [
+      "JEU",
+      "Force",
+      "soulever"
+     ],
+     [
+      "SAM",
+      "Marche",
+      "marche"
+     ],
+     [
+      "DIM",
+      "Repos",
+      "lit"
+     ]
+    ],
+    "en_avant": "MAR",
+    "texte": "Gardez la même semaine pendant 4 semaines."
+   }
+  }
+ ],
+ "cta_titre": "Besoin d’un plan pour vous ?",
+ "cta_texte": "Je peux vous envoyer une fiche de suivi à imprimer.",
+ "cta_action": "Écrivez « SUIVI » en message privé"
+}

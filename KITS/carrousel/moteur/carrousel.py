@@ -73,7 +73,7 @@ def css(d):
     deco = {"diagonales": "", "grille": "background-image:linear-gradient(rgba(0,0,0,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px);background-size:54px 54px;",
             "bande": f"border-left:28px solid {d['accent']};", "aucun": ""}[d.get("deco", "aucun")]
     return f""":root{{--bg:{d['bg']};--ink:{d['ink']};--muted:{d['muted']};--acc:{d['accent']};--acc2:{d['accent2']};--card:{d['card']}}}
-*{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;position:relative;overflow:hidden;background:{'repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 2px,transparent 2px 28px),' if d.get('deco') == 'diagonales' else ''}linear-gradient(165deg,var(--bg) 0%,{d.get('bg2', d['bg'])} 100%);color:var(--ink);font-family:{d['corps']};{deco}}}
+*{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;position:relative;overflow:hidden;background:{('repeating-linear-gradient(135deg,rgba(20,35,59,.035) 0 2px,transparent 2px 28px),' if d.get('clair') else 'repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 2px,transparent 2px 28px),') if d.get('deco') == 'diagonales' else ''}linear-gradient(165deg,var(--bg) 0%,{d.get('bg2', d['bg'])} 100%);color:var(--ink);font-family:{d['corps']};{deco}}}
 .h{{font-style:{'italic' if d.get('italique') else 'normal'};font-family:{d['titres']};font-weight:{d.get('poids', 700)};text-transform:{d.get('casse', 'none')};letter-spacing:{d.get('espacement', '-1px')};line-height:1.08}}
 .pad{{position:absolute;left:86px;right:86px}}
 .foot{{position:absolute;left:86px;right:86px;bottom:50px;display:flex;justify-content:space-between;font-size:24px;color:var(--muted);font-weight:600}}
@@ -109,6 +109,10 @@ def render_vis(d, v):
     if t == "calendrier": return V.vis_calendrier(d, v["titre"], v["mois"], None, {int(k): x for k, x in v["marques"].items()}, v.get("legende", ""))
     if t == "assiette": return V.vis_assiette(d, v["titre"], [tuple(x) for x in v["parts"]], v.get("centre", ""))
     if t == "jauge": return V.vis_jauge(d, v["titre"], [tuple(x) for x in v["zones"]], v["valeur"], v.get("unite", ""), v.get("note", ""), v.get("illu"))
+    if t == "classement": return V.vis_classement(d, v.get("titre", ""), [tuple(x) for x in v["items"]], v.get("unite", "g"), v.get("note", ""))
+    if t == "tier": return V.vis_tier(d, v.get("titre", ""), [(x[0], x[1], x[2], x[3]) for x in v["tiers"]])
+    if t == "versus": return V.vis_versus(d, v.get("titre", ""), v["a"], v["b"], [tuple(x) for x in v["criteres"]])
+    if t == "schema": return V.vis_schema_corps(d, v.get("titre", ""), v.get("centre", "homme"), v["callouts"])
     if t == "venn": return V.vis_venn(d, v["titre"], v["a"], v["b"], v["centre"], v.get("icone_a", "document"), v.get("icone_b", "bank"), ic)
     return ""
 
@@ -175,6 +179,16 @@ def s_etapes(d, s, M):
         out.append(b)
     return out
 
+def s_infographique(d, s, M):
+    out = []
+    for p in s["slides"]:
+        b = (f'<div class="pad" style="top:104px"><span class="tag">{e(p.get("kicker", ""))}</span>'
+             f'<div class="h" style="font-size:60px;margin-top:22px">{e(p["titre"])}</div>'
+             + (f'<div class="txt mut" style="margin-top:14px;font-size:30px">{e(p["texte"])}</div>' if p.get("texte") else "") + '</div>')
+        b += zone(p.get("y0", 450), 1215, render_vis(d, p["vis"]))
+        out.append(b)
+    return out
+
 def s_comparatif(d, s, M):
     A, B = s["colonnes"]; rows = s["points"]; out = []; ia, ib = (s.get("icones_colonnes") or ["document", "bank"]); vs = s.get("vis_slides", [])
     for si, k in enumerate(range(0, len(rows), 2)):
@@ -192,7 +206,7 @@ def s_comparatif(d, s, M):
         out.append(b)
     return out
 
-STRUCT = {"liste": s_liste, "mythes": s_mythes, "etapes": s_etapes, "comparatif": s_comparatif}
+STRUCT = {"infographique": s_infographique, "liste": s_liste, "mythes": s_mythes, "etapes": s_etapes, "comparatif": s_comparatif}
 
 def charger_marque(spec, args):
     p = None

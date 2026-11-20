@@ -1,0 +1,155 @@
+{
+ "structure": "infographique",
+ "etiquette": "Comparatifs",
+ "titre": "3 duels du quotidien : lequel choisir ?",
+ "accroche": "Petits choix, grands effets sur l’énergie.",
+ "auteur": "Forme 40",
+ "mention": "Contenu éducatif général. Ne remplace pas l’avis d’un médecin.",
+ "hero": {
+  "centre": "homme",
+  "autour": [
+   "pizza",
+   "soda",
+   "saumon",
+   "gourde",
+   "pomme"
+  ],
+  "badge": "40+"
+ },
+ "slides": [
+  {
+   "kicker": "Duel 1",
+   "titre": "Dîner",
+   "vis": {
+    "type": "versus",
+    "titre": "",
+    "a": [
+     "Pizza et frites",
+     [
+      "pizza",
+      "frites"
+     ]
+    ],
+    "b": [
+     "Steak, riz, légumes",
+     [
+      "steak",
+      "riz",
+      "brocoli"
+     ]
+    ],
+    "criteres": [
+     [
+      "Protéines",
+      "mid",
+      "ok"
+     ],
+     [
+      "Fibres",
+      "no",
+      "ok"
+     ],
+     [
+      "Rassasie longtemps",
+      "no",
+      "ok"
+     ],
+     [
+      "Plaisir",
+      "ok",
+      "ok"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Duel 2",
+   "titre": "Snack de l’après-midi",
+   "vis": {
+    "type": "versus",
+    "titre": "",
+    "a": [
+     "Donut",
+     [
+      "donut"
+     ]
+    ],
+    "b": [
+     "Yaourt et noix",
+     [
+      "yaourt",
+      "noix"
+     ]
+    ],
+    "criteres": [
+     [
+      "Protéines",
+      "no",
+      "ok"
+     ],
+     [
+      "Bonnes graisses",
+      "no",
+      "ok"
+     ],
+     [
+      "Sucres rapides",
+      "no",
+      "ok"
+     ],
+     [
+      "Simple à emporter",
+      "ok",
+      "ok"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Duel 3",
+   "titre": "Boisson",
+   "vis": {
+    "type": "versus",
+    "titre": "",
+    "a": [
+     "Soda ou bière",
+     [
+      "soda",
+      "biere"
+     ]
+    ],
+    "b": [
+     "Eau",
+     [
+      "gourde"
+     ]
+    ],
+    "criteres": [
+     [
+      "Sans sucre ajouté",
+      "no",
+      "ok"
+     ],
+     [
+      "Hydrate",
+      "mid",
+      "ok"
+     ],
+     [
+      "Coût",
+      "mid",
+      "ok"
+     ],
+     [
+      "Sans calories vides",
+      "no",
+      "ok"
+     ]
+    ]
+   }
+  }
+ ],
+ "cta_titre": "Quel duel vous parle ?",
+ "cta_texte": "Dites-moi le vôtre en commentaire, j’en ferai un prochain carrousel.",
+ "cta_action": "Commentez « DUEL »"
+}

@@ -1,0 +1,146 @@
+{
+ "structure": "infographique",
+ "etiquette": "Classement",
+ "titre": "Top 5 des aliments protéinés",
+ "accroche": "Pour manger mieux sans compter chaque gramme.",
+ "auteur": "Forme 40",
+ "mention": "Contenu éducatif général. Ne remplace pas l’avis d’un médecin.",
+ "hero": {
+  "centre": "homme",
+  "autour": [
+   "saumon",
+   "brocoli",
+   "oeuf",
+   "poulet",
+   "avocat"
+  ],
+  "badge": "40+"
+ },
+ "slides": [
+  {
+   "kicker": "Le classement",
+   "titre": "Qui contient le plus de protéines ?",
+   "texte": "Repères pour 100 g, ordres de grandeur.",
+   "vis": {
+    "type": "classement",
+    "titre": "",
+    "unite": "g",
+    "note": "Valeurs approximatives, à confirmer sur les étiquettes.",
+    "items": [
+     [
+      "Blanc de poulet cuit",
+      30,
+      "poulet"
+     ],
+     [
+      "Thon en boîte",
+      25,
+      "poisson"
+     ],
+     [
+      "Saumon cuit",
+      22,
+      "saumon"
+     ],
+     [
+      "Œufs",
+      13,
+      "oeuf"
+     ],
+     [
+      "Lentilles cuites",
+      9,
+      "riz"
+     ]
+    ]
+   }
+  },
+  {
+   "kicker": "Pourquoi c’est utile",
+   "titre": "Les protéines nourrissent vos muscles",
+   "texte": "Après 40 ans, le muscle se perd si on ne le sollicite pas.",
+   "vis": {
+    "type": "schema",
+    "titre": "",
+    "centre": "homme_corps",
+    "callouts": [
+     {
+      "titre": "Muscles",
+      "texte": "Ils dépensent de l’énergie, même au repos.",
+      "cote": "g",
+      "y": 40,
+      "point": "bras_g"
+     },
+     {
+      "titre": "Satiété",
+      "texte": "Elles calment la faim plus longtemps.",
+      "cote": "d",
+      "y": 40,
+      "point": "ventre_h"
+     },
+     {
+      "titre": "Cœur",
+      "texte": "À associer à des légumes et à une alimentation variée.",
+      "cote": "g",
+      "y": 330,
+      "point": "coeur"
+     },
+     {
+      "titre": "Tour de taille",
+      "texte": "Avec le mouvement, un meilleur équilibre aide à le réduire.",
+      "cote": "d",
+      "y": 330,
+      "point": "ventre_d"
+     }
+    ]
+   }
+  },
+  {
+   "kicker": "Comparatif",
+   "titre": "Petit-déj : deux façons de commencer",
+   "vis": {
+    "type": "versus",
+    "titre": "",
+    "a": [
+     "Viennoiserie et soda",
+     [
+      "donut",
+      "soda"
+     ]
+    ],
+    "b": [
+     "Œufs et fruit",
+     [
+      "oeuf",
+      "pomme"
+     ]
+    ],
+    "criteres": [
+     [
+      "Protéines",
+      "no",
+      "ok"
+     ],
+     [
+      "Rassasie longtemps",
+      "no",
+      "ok"
+     ],
+     [
+      "Peu de sucres rapides",
+      "no",
+      "ok"
+     ],
+     [
+      "Simple à préparer",
+      "ok",
+      "ok"
+     ]
+    ]
+   }
+  }
+ ],
+ "cta_titre": "Envie d’un menu adapté ?",
+ "cta_texte": "Écrivez-moi : je vous envoie un modèle de semaine type.",
+ "cta_action": "Écrivez « MENU » en message privé"
+}
