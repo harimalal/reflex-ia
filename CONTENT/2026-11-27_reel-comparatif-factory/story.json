@@ -1,0 +1,162 @@
+{
+  "_note": "Reel « Comment j'ai comparé les outils IA en 28 comparatifs » : voice = texte lu, cap = légende. Voix Charon, modèle gemini-3.8-flash-lite-tts.",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Charon",
+  "asr_model": "gemini-3.5-flash",
+  "gap_sentence": 0.22,
+  "gap_scene": 0.5,
+  "lead": 0.1,
+  "tail": 0.38,
+  "nombres_autorises": [
+    "28",
+    "6",
+    "8",
+    "17",
+    "20",
+    "10",
+    "4",
+    "1",
+    "2",
+    "3"
+  ],
+  "cta_contient": "Abonne-toi",
+  "max_mots_visibles": 56,
+  "scenes": [
+    {
+      "id": "titre",
+      "bg": "#FBF1ED",
+      "min": 0,
+      "caption": true,
+      "sentences": [
+        {
+          "id": "t0",
+          "voice": "Chaque outil IA se dit le meilleur.",
+          "cap": "Chaque outil IA se dit le meilleur."
+        },
+        {
+          "id": "t0b",
+          "voice": "Le tableau, lui, les note tous sur les mêmes critères.",
+          "cap": "Le tableau, lui, les note tous sur les mêmes critères."
+        },
+        {
+          "id": "t1",
+          "voice": "Comment choisir un outil IA sans lire dix sites ?",
+          "cap": "Comment choisir un outil IA sans lire dix sites ?"
+        },
+        {
+          "id": "t2",
+          "voice": "J’ai fait vingt-huit comparatifs, avec un tableau noté pour chacun.",
+          "cap": "J’ai fait 28 comparatifs, avec un tableau noté pour chacun."
+        }
+      ]
+    },
+    {
+      "id": "systeme",
+      "bg": "#ECFAF9",
+      "min": 0,
+      "caption": true,
+      "sentences": [
+        {
+          "id": "s1",
+          "voice": "Un moteur fabrique chaque comparatif.",
+          "cap": "Un moteur fabrique chaque comparatif."
+        },
+        {
+          "id": "s2",
+          "voice": "Le moteur part d’une source déjà notée : quatre critères, un score sur vingt, le prix, les avis.",
+          "cap": "Le moteur part d’une source déjà notée : 4 critères, un score sur 20, le prix, les avis."
+        },
+        {
+          "id": "s3",
+          "voice": "Puis le comparatif est reformaté en dix sections, vérifié, et publié seulement si le build passe.",
+          "cap": "Puis le comparatif est reformaté en 10 sections, vérifié, et publié seulement si le build passe."
+        },
+        {
+          "id": "s4",
+          "voice": "Règle du moteur : aucune note, aucun prix et aucun avis ne sont inventés.",
+          "cap": "Règle du moteur : aucune note, aucun prix et aucun avis ne sont inventés."
+        }
+      ]
+    },
+    {
+      "id": "tableau",
+      "bg": "#FDEFF4",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "tb1",
+          "voice": "D’abord, un tableau : les outils, leurs notes sur vingt, le prix et les avis.",
+          "cap": "D’abord, un tableau : les outils, leurs notes sur 20, le prix et les avis."
+        },
+        {
+          "id": "tb2",
+          "voice": "Ici, les voix IA : ElevenLabs en tête, à dix-sept sur vingt.",
+          "cap": "Ici, les voix IA : ElevenLabs en tête, à 17 sur 20."
+        }
+      ]
+    },
+    {
+      "id": "usages",
+      "bg": "#ECF4FC",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "u1",
+          "voice": "Ensuite, ce que les utilisateurs créent avec ces outils : six cas d’usage, chacun avec les outils qui vont avec.",
+          "cap": "Ensuite, ce que les utilisateurs créent avec ces outils : 6 cas d’usage, chacun avec les outils qui vont avec."
+        }
+      ]
+    },
+    {
+      "id": "profils",
+      "bg": "#F1EFFD",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "pf1",
+          "voice": "Et pour chaque profil, l’outil le plus adapté : créateur YouTube, équipe formation, développeur, agence de doublage.",
+          "cap": "Et pour chaque profil, l’outil le plus adapté : créateur YouTube, équipe formation, développeur, agence de doublage."
+        }
+      ]
+    },
+    {
+      "id": "chiffres",
+      "bg": "#FFF6DB",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "n1",
+          "voice": "Vingt-huit comparatifs, d’août à octobre.",
+          "cap": "28 comparatifs, d’août à octobre."
+        },
+        {
+          "id": "n2",
+          "voice": "Dans chacun : six cas d’usage, et entre six et huit profils.",
+          "cap": "Dans chacun : 6 cas d’usage, et entre 6 et 8 profils."
+        },
+        {
+          "id": "n3",
+          "voice": "Les notes viennent de mes sources, pas d’un test indépendant.",
+          "cap": "Les notes viennent de mes sources, pas d’un test indépendant."
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "bg": "#0B1433",
+      "min": 7,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "k1",
+          "voice": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+          "cap": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces."
+        }
+      ]
+    }
+  ]
+}

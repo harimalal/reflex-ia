@@ -1,20 +1,24 @@
-# SCRIPT — Reel « Comment j'ai publié 64 articles de blog en deux mois » (v2, 82,1 s, 1080×1920, 30 fps)
+# SCRIPT — Reel « Comment j'ai publié 64 articles de blog en deux mois » (v2 retouchée, 79,6 s, 1080×1920, 30 fps)
 
-Skill : reel-histoire (4e essai, 2e version). Source : artefact « Blog Factory Playbook » (23/08/2026), croisé avec `SKILL_BLOG_FACTORY.md`, `BLOG_FACTORY_SKILLS/`, `AUTOMATION/production_log.md` et les fichiers d'articles. Voix : Google Gemini TTS, voix Charon, modèle `gemini-3.8-flash-lite-tts`. Rendu 100 % local, aucune image générée : les pages montrées sont les vraies pages du site construit en local (`npm run build`, 164 pages), captées à 540 px de large. Version précédente (81 articles, 63,5 s) gardée en local : `out/reel-blog-factory-v1-81.mp4`, non versionnée.
+Skill : reel-histoire (4e essai, 2e version). Source : artefact « Blog Factory Playbook » (23/08/2026), croisé avec `SKILL_BLOG_FACTORY.md`, `BLOG_FACTORY_SKILLS/`, `AUTOMATION/production_log.md` et les fichiers d'articles. Voix : Google Gemini TTS, voix Charon, modèle `gemini-3.8-flash-lite-tts`. Rendu 100 % local, aucune image générée : les pages montrées sont les vraies pages du site construit en local (`npm run build`, 164 pages), captées à 540 px de large. Versions précédentes gardées en local, non versionnées : `out/reel-blog-factory-v1-81.mp4` (81 articles, 63,5 s) et `out/reel-blog-factory-v2-avant-retouches.mp4` (82,1 s).
 
-## Texte lu (18 phrases)
+## Retouches du 27/11 (demandes de Hari)
+- Étape « publication, seulement si le build passe » retirée (phrase s6 et rangée à l'écran) ; la phrase d'ouverture de la scène devient « Grâce à ses skills, Claude Code suit un système, étape par étape » (plus de nombre d'étapes annoncé).
+- Scène des exemples agrandie : cadre de 1 000 px sur 1 150, pages à l'échelle ×1,8 environ, défilement plus long.
+- Accent : les 2e et 3e phrases (t2, p1) contenaient « SEO », lu avec un accent anglais par la synthèse ; voix réécrite « sé-é-o » (légende inchangée). **Non vérifié à l'oreille.**
+
+## Texte lu (17 phrases)
 t1 Comment j'ai publié soixante-quatre articles de blog en deux mois, avec Claude Code ?
-t2 Des articles longs, pensés pour le SEO.
-p1 Un article de blog, ça se pense d'abord pour le SEO.
+t2 Des articles longs, pensés pour le sé-é-o. *(écrit « SEO » à l'écran)*
+p1 Un article de blog, ça se pense d'abord pour le sé-é-o.
 p1b Ce que cherche vraiment l'utilisateur, la stratégie de mots-clés, un angle original.
 p2 À la main, ça prend des jours.
 p3 Et si tu le demandes à une IA, tu obtiens un texte moyen, que tout le monde a déjà écrit.
-s1 Grâce à ses skills, Claude Code suit un système en cinq étapes.
+s1 Grâce à ses skills, Claude Code suit un système, étape par étape.
 s2 D'abord, les vraies questions des lecteurs, et un angle que les autres n'ont pas pris.
 s3 Ensuite, une recherche web réelle : les tarifs, les notes, les retours de terrain.
 s4 Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet.
 s5 Puis un audit noté sur cent, sur cinq critères. Sous quatre-vingts, on corrige et on recommence.
-s6 Enfin, la publication, seulement si le build passe.
 n0 Le même processus à chaque article : la qualité reste dans la même fourchette.
 n1 Soixante-quatre articles, d'environ cinq mille mots chacun.
 n2 Notés entre quatre-vingt-cinq et cent sur cent, par le processus lui-même.
@@ -50,4 +54,4 @@ Retouches de formulation après validation, pour la synthèse vocale : s1 (« Av
 - Son non écouté par moi ; à vérifier : « Claude Code », « skills », « SEO », « build ».
 
 ## Contrôles
-`qa.cjs` vert · −14,1 LUFS (crête −1,3 dBFS) · 0 image figée > 1,2 s · durée 82,1 s (plafond 90 s) · transcription du mixage final : similarité 1,000 par mots · synthèse vocale : 13 + 2 + 1 appels sur cette version (le reste en cache).
+`qa.cjs` vert · −14,1 LUFS (crête −1,3 dBFS) · 0 image figée > 1,2 s · durée 79,6 s (plafond 90 s) · transcription du mixage final : similarité 1,000 par mots · synthèse vocale : 13 + 2 + 1 appels sur cette version (le reste en cache).

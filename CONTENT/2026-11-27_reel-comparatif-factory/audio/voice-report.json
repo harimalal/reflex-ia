@@ -1,0 +1,146 @@
+[
+ {
+  "id": "t0",
+  "scene": "titre",
+  "attendu": "Chaque outil IA se dit le meilleur.",
+  "entendu": "Chaque outil IA se dit le meilleur.",
+  "similarite": 1.0,
+  "parole_s": 2.04,
+  "ok_texte": true
+ },
+ {
+  "id": "t0b",
+  "scene": "titre",
+  "attendu": "Le tableau, lui, les note tous sur les mêmes critères.",
+  "entendu": "Le tableau lui, les note tous sur les mêmes critères.",
+  "similarite": 1.0,
+  "parole_s": 2.6,
+  "ok_texte": true
+ },
+ {
+  "id": "t1",
+  "scene": "titre",
+  "attendu": "Comment choisir un outil IA sans lire dix sites ?",
+  "entendu": "Comment choisir un outil IA sans lire dix sites ?",
+  "similarite": 1.0,
+  "parole_s": 2.92,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "titre",
+  "attendu": "J’ai fait vingt-huit comparatifs, avec un tableau noté pour chacun.",
+  "entendu": "J'ai fait vingt-huit comparatifs avec un tableau noté pour chacun.",
+  "similarite": 0.98,
+  "parole_s": 4.68,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "systeme",
+  "attendu": "Un moteur fabrique chaque comparatif.",
+  "entendu": "Un moteur fabrique chaque comparatif.",
+  "similarite": 1.0,
+  "parole_s": 2.57,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "systeme",
+  "attendu": "Le moteur part d’une source déjà notée : quatre critères, un score sur vingt, le prix, les avis.",
+  "entendu": "Le moteur part d'une source déjà notée. Quatre critères, un score sur vingt, le prix, les avis.",
+  "similarite": 0.99,
+  "parole_s": 5.42,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "systeme",
+  "attendu": "Puis le comparatif est reformaté en dix sections, vérifié, et publié seulement si le build passe.",
+  "entendu": "Puis le comparatif est reformaté en dix sections, vérifié et publié seulement si le build pass.",
+  "similarite": 0.99,
+  "parole_s": 6.38,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "systeme",
+  "attendu": "Règle du moteur : aucune note, aucun prix et aucun avis ne sont inventés.",
+  "entendu": "Règle du moteur. Aucune note, aucun prix et aucun avis ne sont inventés.",
+  "similarite": 1.0,
+  "parole_s": 4.39,
+  "ok_texte": true
+ },
+ {
+  "id": "tb1",
+  "scene": "tableau",
+  "attendu": "D’abord, un tableau : les outils, leurs notes sur vingt, le prix et les avis.",
+  "entendu": "D'abord, un tableau. Les outils, leur note sur vingt, le prix et les avis.",
+  "similarite": 0.97,
+  "parole_s": 5.51,
+  "ok_texte": true
+ },
+ {
+  "id": "tb2",
+  "scene": "tableau",
+  "attendu": "Ici, les voix IA : ElevenLabs en tête, à dix-sept sur vingt.",
+  "entendu": "Ici, les voix IA. ElevenLabs en tête, à dix-sept sur vingt.",
+  "similarite": 1.0,
+  "parole_s": 4.57,
+  "ok_texte": true
+ },
+ {
+  "id": "u1",
+  "scene": "usages",
+  "attendu": "Ensuite, ce que les utilisateurs créent avec ces outils : six cas d’usage, chacun avec les outils qui vont avec.",
+  "entendu": "Ensuite, ce que les utilisateurs créent avec ces outils. Six cas d'usage, chacun avec les outils qui vont avec.",
+  "similarite": 0.99,
+  "parole_s": 5.16,
+  "ok_texte": true
+ },
+ {
+  "id": "pf1",
+  "scene": "profils",
+  "attendu": "Et pour chaque profil, l’outil le plus adapté : créateur YouTube, équipe formation, développeur, agence de doublage.",
+  "entendu": "Et pour chaque profil, l'outil le plus adapté. Créateur YouTube, équipe formation, développeur, agence de doublage.",
+  "similarite": 0.99,
+  "parole_s": 7.35,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "chiffres",
+  "attendu": "Vingt-huit comparatifs, d’août à octobre.",
+  "entendu": "Vingt-huit comparatifs, d'août à octobre.",
+  "similarite": 0.97,
+  "parole_s": 2.85,
+  "ok_texte": true
+ },
+ {
+  "id": "n2",
+  "scene": "chiffres",
+  "attendu": "Dans chacun : six cas d’usage, et entre six et huit profils.",
+  "entendu": "Dans chacun, six cas d'usage et entre six et huit profils.",
+  "similarite": 0.98,
+  "parole_s": 3.17,
+  "ok_texte": true
+ },
+ {
+  "id": "n3",
+  "scene": "chiffres",
+  "attendu": "Les notes viennent de mes sources, pas d’un test indépendant.",
+  "entendu": "Les notes viennent de mes sources. Pas d'un test indépendant.",
+  "similarite": 0.98,
+  "parole_s": 2.56,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA. Sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.98,
+  "parole_s": 4.76,
+  "ok_texte": true
+ }
+]

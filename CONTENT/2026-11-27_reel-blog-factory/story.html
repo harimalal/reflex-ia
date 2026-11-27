@@ -248,16 +248,16 @@ scene('probleme', ['Penser le SEO', "ce que cherche l'utilisateur", 'stratégie 
 });
 
 /* 3 — les étapes du système, avec l'audit et sa boucle de correction */
-const STEPS = [['0', 'Questions réelles', 'Google · Reddit · angle'], ['1', 'Recherche web réelle', 'tarifs · notes · terrain'], ['2', 'Rédaction', 'titre · mot-clé · structure'], ['3', 'Audit', '5 critères · /100'], ['4', 'Publication', 'si le build passe']];
-scene('etapes', ['Système en 5 étapes', ...STEPS.flat(), '< 80 : on corrige', 'les audits corrigent le skill'], (root, m) => {
-  const [s1, s2, s3, s4, s5, s6] = m.sent;
+const STEPS = [['0', 'Questions réelles', 'Google · Reddit · angle'], ['1', 'Recherche web réelle', 'tarifs · notes · terrain'], ['2', 'Rédaction', 'titre · mot-clé · structure'], ['3', 'Audit', '5 critères · /100']];
+scene('etapes', ['Le système', ...STEPS.flat(), '< 80 : on corrige', 'les audits corrigent le skill'], (root, m) => {
+  const [s1, s2, s3, s4, s5] = m.sent;
   const c = circle(root, 'rgba(25,169,116,.10)');
-  const head = mk(root, 'abs tx', 'Système en 5 étapes'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 520, 80);
+  const head = mk(root, 'abs tx', 'Le système'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 520, 80);
   const rows = STEPS.map(([n, name, sub], i) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:28px;top:0;bottom:0;width:70px;display:flex;align-items:center;font:900 52px/1 var(--font);color:var(--violet);letter-spacing:-.03em">${n}</div><div class="tx" style="position:absolute;left:112px;top:16px;font:900 42px/1 var(--font);letter-spacing:-.025em">${name}</div><div class="tx" style="position:absolute;left:112px;top:68px;right:20px;font:600 27px/1.1 var(--font);color:var(--muted)">${sub}</div>`); place(e, 84, 400 + i * 128, 780, 112); e.style.borderRadius = '28px'; return e; });
   const arc = mk(root, 'abs', '<svg width="120" height="380" viewBox="0 0 120 380"><path id="loopp" d="M6 320 C 80 320, 80 192, 14 192" fill="none" stroke="#E5383B" stroke-width="9" stroke-linecap="round" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:var(--d,1)"/><path d="M30 168 L8 192 L34 212" fill="none" stroke="#E5383B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" style="opacity:var(--h,0)"/></svg>'); place(arc, 860, 520, 120, 380); arc.dataset.deco = '';
   const lab = mk(root, 'abs tx', '< 80 : on corrige'); lab.style.cssText += ';background:#FDE3E4;color:#B3262A;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 28px/1 var(--font)'; place(lab, 560, 1042, 370, 62);
   const note = mk(root, 'abs tx', 'les audits corrigent le skill'); note.style.cssText += ';background:#FFF3CF;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 28px/1 var(--font)'; place(note, 84, 1042, 440, 62);
-  const R = [s2.start + .3, s3.start + .2, s4.start + .3, s5.start + .2, s6.start + .2], LP = s5.start + 2.6, NT = s6.start + 1.9;
+  const R = [s2.start + .3, s3.start + .2, s4.start + .3, s5.start + .2], LP = s5.start + 2.6, NT = s5.start + 4.2;
   ev('whoosh', s1.start, { dur: .4 }); ev('pop', s1.start + .6); R.forEach(a => ev('pop', a)); ev('swipe', LP); ev('ding', LP + .5, { f: 880 }); ev('pop', NT); ev('ding', NT + .2, { f: 1046 });
   return t => {
     drift(c, t);
@@ -295,23 +295,23 @@ const ORDER = [1, 2, 6, 5, 3, 4], KIND = ['Comparatif', 'Duel', 'Tutoriel', 'Ana
 scene('exemples', ['Blog Reflex IA', '1 / 6', ...new Set(KIND)], (root, m) => {
   const [e1, e2] = m.sent;
   const c = circle(root, 'rgba(60,140,220,.12)');
-  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:34px;box-shadow:0 28px 72px rgba(30,40,100,.25);overflow:hidden'; place(frame, 170, 300, 740, 990);
+  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:34px;box-shadow:0 28px 72px rgba(30,40,100,.25);overflow:hidden'; place(frame, 40, 300, 1000, 1150);
   const hd = mk(frame, '', ''); hd.style.cssText += ';position:absolute;left:0;right:0;top:0;height:84px;background:#FFF';
-  const lab = mk(hd, 'tx', 'Blog Reflex IA'); lab.style.cssText += ';position:absolute;left:30px;top:0;bottom:0;display:flex;align-items:center;font:900 36px/1 var(--font);letter-spacing:-.02em';
-  const cnt = mk(hd, 'tx', '1 / 6'); cnt.dataset.count = ''; cnt.style.cssText += ';position:absolute;right:30px;top:0;bottom:0;display:flex;align-items:center;font:600 28px/1 var(--mono);color:var(--muted)';
+  const lab = mk(hd, 'tx', 'Blog Reflex IA'); lab.style.cssText += ';position:absolute;left:44px;top:0;bottom:0;display:flex;align-items:center;font:900 36px/1 var(--font);letter-spacing:-.02em';
+  const cnt = mk(hd, 'tx', '1 / 6'); cnt.dataset.count = ''; cnt.style.cssText += ';position:absolute;right:112px;top:0;bottom:0;display:flex;align-items:center;font:600 28px/1 var(--mono);color:var(--muted)';
   const bar = mk(hd, '', ''); bar.style.cssText += ';position:absolute;left:0;right:0;bottom:0;height:5px;background:#6C5CE7';
-  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:700px;height:875px;overflow:hidden;border-radius:16px;background:#111'; view.dataset.deco = '';
-  const strip = mk(view, '', ''); strip.style.cssText += ';position:absolute;left:0;top:0;height:875px;width:' + (6 * 700) + 'px';
-  const pages = ORDER.map((n, k) => { const w = mk(strip, '', ''); w.style.cssText = `position:absolute;left:${k * 700}px;top:0;width:700px;height:875px;overflow:hidden`; const im = document.createElement('img'); im.src = 'assets/captures/art' + n + '.jpg'; im.style.cssText = 'display:block;width:700px;height:auto;position:absolute;left:0;top:0'; w.appendChild(im); return im; });
-  const kind = mk(root, 'abs tx', KIND[0]); kind.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 46px/1 var(--font);letter-spacing:-.02em'; place(kind, 240, 1330, 600, 96);
-  const T0 = m.start + .4, END = m.end - .5, STEP = (END - T0) / 5.6, SCROLL = 2300;
+  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:960px;height:1038px;overflow:hidden;border-radius:16px;background:#111'; view.dataset.deco = '';
+  const strip = mk(view, '', ''); strip.style.cssText += ';position:absolute;left:0;top:0;height:1038px;width:' + (6 * 960) + 'px';
+  const pages = ORDER.map((n, k) => { const w = mk(strip, '', ''); w.style.cssText = `position:absolute;left:${k * 960}px;top:0;width:960px;height:1038px;overflow:hidden`; const im = document.createElement('img'); im.src = 'assets/captures/art' + n + '.jpg'; im.style.cssText = 'display:block;width:960px;height:auto;position:absolute;left:0;top:0'; w.appendChild(im); return im; });
+  const kind = mk(root, 'abs tx', KIND[0]); kind.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 42px/1 var(--font);letter-spacing:-.02em'; place(kind, 240, 1458, 600, 80);
+  const T0 = m.start + .4, END = m.end - .5, STEP = (END - T0) / 5.6, SCROLL = 3300;
   ev('whoosh', m.start, { dur: .4 }); for (let k = 0; k < 5; k++) ev('swipe', T0 + (k + 1) * STEP - STEP * .12); ev('ding', e2.start + .2, { f: 1046 });
   return t => {
     drift(c, t);
     enter(frame, t, m.start + .05, { dy: 70, d: .6 });
     const u = Math.max(0, (t - T0) / STEP), k = Math.min(5, Math.floor(u)), fr = u - k;
     const sw = k >= 5 ? 0 : io(cl((fr - .78) / .22));
-    strip.style.transform = `translateX(${-(k + sw) * 700}px)`;
+    strip.style.transform = `translateX(${-(k + sw) * 960}px)`;
     const scr = k >= 5 ? 1 : io(cl((fr - .2) / .58));
     pages.forEach((im, q) => { im.style.transform = `translateY(${-(q < k ? 1 : q === k ? scr : 0) * SCROLL}px)`; });
     const shown = Math.min(5, Math.round(k + sw));

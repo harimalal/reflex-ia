@@ -35,3 +35,8 @@ Voix Google (Charon), « tu » au spectateur, « je » pour le travail. **[À CO
 
 ## Pas dans la voix (SCRIPT.md)
 Notes auto-évaluées, comptage de mots approximatif, absence de donnée d'audience, production ≠ indexation (285 pages non indexées sur 132 articles), les 6 pages montrées sont parmi les mieux notées (96 à 100), la boucle d'audit est une règle du skill (aucun nombre de corrections dans le journal).
+
+
+---
+## Retouches du 27/11 (Hari)
+Supprimé : s6 « Enfin, la publication, seulement si le build passe. » et la rangée « Publication » ; s1 devient « Grâce à ses skills, Claude Code suit un système, étape par étape. » ; t2 et p1 lues « sé-é-o » (accent) ; scène des exemples agrandie. Durée 79,6 s.
