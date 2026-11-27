@@ -3,7 +3,8 @@
 # Statut : EN ATTENTE D'ACCORD. Rien n'est produit : ni voix, ni rendu, ni son.
 
 ## 1. Couverture
-`out/couverture.png` : « Mon site tourne à **0 €** » · 3 téléphones = le **vrai site** (accueil) avec 3 chartes : l'actuelle au centre, 2 builds de démonstration de chaque côté · pastille « GitHub + Cloudflare + Astro » · ligne « UNE CHARTE CHANGE, TOUT LE SITE SUIT · HORS DOMAINE ET ABONNEMENT CLAUDE ».
+`out/couverture.png` : **« REFLEX·IA » en haut, centré** · « Mon site tourne à **0 €** » · 3 fenêtres **ordinateur** = le **vrai site** (accueil) avec 3 chartes : l'actuelle au centre, 2 builds de démonstration de chaque côté · pastille « GitHub + Cloudflare + Astro » · ligne « UNE CHARTE CHANGE, TOUT LE SITE SUIT · HORS DOMAINE ET ABONNEMENT CLAUDE ».
+**Retours de Hari intégrés** : interfaces mobiles jugées moches → **pages en version ordinateur, en pleine page** (accueil, article, comparatif, page de vente, formulaire newsletter) ; « REFLEX·IA » **en haut au milieu** (couverture, et repère fixe pendant tout le reel) ; **beaucoup de mouvement** : zoom/dézoom, apparitions, glissements, **effet Prezi**.
 
 ## 2. Angle (dicté par Hari)
 > Mon système est le plus simple : GitHub, Cloudflare, Astro. La mise en ligne me coûte 0 €. Je change la charte graphique une fois, et tout le site suit. Et je n'ai pas tapé une ligne de code : Claude Code l'écrit.
@@ -11,14 +12,16 @@
 **Forme (dernière consigne de Hari) : « juste un défilement des différents types de pages », et à la fin « commente *site* » : il envoie le système IA pour le répliquer « à sa sauce ».** Ouverture = le vrai site avec un fort zoom avant, jamais un titre statique.
 
 ## 3. Schéma (≈ 50–55 s, plafond 90 s)
-| Scène | Ce qu'on voit (aucun écran vide) | Source |
+**Principe de montage : une seule grande toile, une caméra qui la parcourt (effet Prezi).** Les pages (version ordinateur, pleine page) sont posées sur la toile ; la caméra zoome, dézoome, glisse de l'une à l'autre. Rien ne reste fixe plus d'une seconde : chaque scène enchaîne au moins un zoom ou un glissement, plus des apparitions (étiquettes, pastilles, logos) qui se posent sur la page. « REFLEX·IA » reste en haut au centre.
+
+| Scène | Ce qu'on voit et le mouvement (aucun écran vide) | Source |
 |---|---|---|
-| 1. Ouverture (≈ 7 s) | la vraie page d'accueil, **zoom avant fort** puis dézoom en défilement ; la voix dit que la mise en ligne coûte 0 € | dépôt ; 0 € = dit de Hari, étayé pour Cloudflare (§4) |
-| 2. Les 3 pièces (≈ 11 s) | GitHub (garde le site) → Cloudflare (le met en ligne tout seul) → Astro (fabrique les pages) ; flèche animée « je range → en ligne » | `CLAUDE.md` (« push sur main = déploiement automatique »), `package.json` (Astro) |
-| 3. Défilement des pages (≈ 18 s) | accueil → article → comparatif → rubrique → page de vente (**maquette**) → formulaire newsletter, chaque page défile avec son étiquette ; compteur « 132 articles » | dépôt : `src/pages/`, `src/content/blog` (132 fichiers) |
-| 4. La charte change (≈ 10 s) | le défilement **repart sur les mêmes pages, couleurs qui basculent** (3 chartes de suite) : accueil, article, formulaire, page de vente | build de démonstration, §5 |
-| 5. Pas de code (≈ 5 s) | « Claude Code l'écrit » ; ligne « hors nom de domaine et abonnement Claude » | dit de Hari ; exclusions : évidence |
-| 6. Appel (≈ 7 s) | « Commente **site** » en grand, le système à répliquer | dit de Hari |
+| 1. Ouverture (≈ 7 s) | la vraie page d'accueil (ordinateur) : **zoom avant fort** sur le titre, puis **dézoom** qui révèle toute la page ; la voix dit que la mise en ligne coûte 0 € | dépôt ; 0 € = dit de Hari, étayé pour Cloudflare (§4) |
+| 2. Les 3 pièces (≈ 11 s) | la toile glisse vers 3 logos qui **apparaissent** l'un après l'autre : GitHub (garde le site) → Cloudflare (le met en ligne tout seul) → Astro (fabrique les pages) ; flèche animée entre eux | `CLAUDE.md` (« push sur main = déploiement automatique »), `package.json` (Astro) |
+| 3. Défilement des pages (≈ 18 s) | **travelling Prezi** : accueil → article → comparatif → page de vente (**maquette**) → inscription newsletter (fenêtre) ; chaque page est défilée de haut en bas pleine page, avec son étiquette qui se pose ; compteur « 132 articles » | dépôt : `src/pages/`, `src/content/blog` (132 fichiers) |
+| 4. La charte change (≈ 10 s) | **dézoom** sur les 4 pages côte à côte, puis **les couleurs basculent** sur toutes en même temps (3 chartes de suite), avec un zoom sur le formulaire et la page de vente | build de démonstration, §5 |
+| 5. Pas de code (≈ 5 s) | zoom sur « Claude Code l'écrit » ; ligne « hors nom de domaine et abonnement Claude » qui glisse | dit de Hari ; exclusions : évidence |
+| 6. Appel (≈ 7 s) | dézoom final sur toutes les pages, « Commente **site** » en grand | dit de Hari |
 
 ## 4. Ce que le dépôt établit, ce qu'apporte Hari
 | Idée | Source ? | Traitement |
@@ -33,8 +36,8 @@
 | « Tunnel de vente » | la page AI Factory est une **maquette** (paiement non branché) | dit « page de vente en maquette » |
 | « Le système IA que j'envoie » | promesse de Hari ; **je ne sais pas quel fichier c'est** | dit comme sa promesse ; à confirmer |
 
-## 5. La preuve « une charte, tout le site » (faite, captures dans `assets/charte/`)
-- Méthode : copie du site (`git archive`), **une seule table de correspondance de 11 couleurs** appliquée à 15 fichiers, build Astro, captures Playwright (539 px de large). Deux chartes de démonstration (« océan » bleu, « forêt » vert) + la charte actuelle ; **rien n'est publié**.
+## 5. La preuve « une charte, tout le site » (faite, captures dans `assets/charte-pc/`)
+- Méthode : copie du site (`git archive`), **une seule table de correspondance de 11 couleurs** appliquée à 15 fichiers, build Astro, captures Playwright **en version ordinateur** (1 280 px de large, pleine page ; l'article et le comparatif sont coupés à leurs 4 200 et 4 800 premiers pixels de hauteur CSS). Deux chartes de démonstration (« océan » bleu, « forêt » vert) + la charte actuelle ; **rien n'est publié**.
 - **Résultat vu sur les captures** : accueil, article, comparatif, page de vente (maquette) et formulaire newsletter changent tous ; la page contact est quasi neutre (peu de couleur). Sur les **variables globales seules** (`global.css`), peu de choses bougeaient : des couleurs sont aussi écrites en dur dans les pages. **Donc « une charte, tout le site » demande une vraie opération sur le code, que je fais ici par script, pas par Claude Code** : « Claude Code l'écrit » reste le dit de Hari.
 - Pas de promesse sur la qualité du résultat (goût).
 

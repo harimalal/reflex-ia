@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><title>Couverture reel : le site Reflex IA, GitHub + Cloudflare + Astro</title>
 <!-- Couverture 9:16 (1080x1920). Texte dans le carré central 1080x1080 (y 420-1500). ?debug=1 affiche les cadres 3:4 et 1:1.
-     Les 3 téléphones = le vrai site Reflex IA construit avec 3 chartes (actuelle + 2 builds de démonstration, jamais publiés). -->
+     Les 3 fenêtres = le vrai site Reflex IA (version ordinateur) avec 3 chartes (actuelle + 2 builds de démonstration, jamais publiés). -->
 <style>
 :root{--ink:#0F1020;--muted:#6A6B80;--yellow:#FFD93B;--violet:#6C5CE7;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -10,27 +10,29 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F1EFFD}
 .abs{position:absolute}
 .circ{left:470px;top:-230px;width:980px;height:980px;border-radius:50%;background:rgba(108,92,231,.12)}
 .circ2{left:-380px;top:1230px;width:760px;height:760px;border-radius:50%;background:rgba(229,56,100,.07)}
-.brand{left:84px;top:440px;display:flex;align-items:center;gap:9px;height:76px;padding:0 34px;background:#fff;border-radius:999px;font:900 36px/1 var(--font);letter-spacing:.02em;box-shadow:0 8px 26px rgba(20,20,60,.12)}
-.brand .dot{width:15px;height:15px;border-radius:50%;background:var(--red)}
-.ttl{left:84px;top:548px;width:912px;font:900 92px/1.02 var(--font);letter-spacing:-.04em}
+.brand{left:50%;top:440px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;height:76px;padding:0 38px;background:#fff;border-radius:999px;font:900 38px/1 var(--font);letter-spacing:.02em;box-shadow:0 8px 26px rgba(20,20,60,.12);white-space:nowrap}
+.brand .dot{width:16px;height:16px;border-radius:50%;background:var(--red)}
+.ttl{left:84px;top:548px;width:912px;text-align:center;font:900 92px/1.02 var(--font);letter-spacing:-.04em}
 .hl{background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-position:0 84%;background-size:100% .5em;padding:0 .08em;border-radius:.12em}
-.ph{position:absolute;top:790px;width:318px;height:560px;border-radius:38px;border:7px solid var(--ink);background:#fff;overflow:hidden;box-shadow:0 26px 60px rgba(20,20,60,.28)}
-.ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-.ph.a{left:60px;transform:rotate(-6deg)}
-.ph.b{left:381px;top:770px;z-index:2}
-.ph.c{left:702px;transform:rotate(6deg)}
-.pill{left:84px;top:1380px;height:104px;padding:0 40px;border-radius:999px;background:var(--ink);color:#fff;display:flex;align-items:center;gap:18px;font:900 46px/1 var(--font);letter-spacing:-.025em;white-space:nowrap}
+.win{position:absolute;border-radius:16px;background:#fff;overflow:hidden;box-shadow:0 26px 60px rgba(20,20,60,.30);border:3px solid var(--ink)}
+.win .bar{height:34px;background:var(--ink);display:flex;align-items:center;gap:8px;padding:0 14px}
+.win .bar i{width:11px;height:11px;border-radius:50%;background:#555}
+.win img{display:block;width:100%;height:calc(100% - 34px);object-fit:cover;object-position:top}
+.win.a{left:-10px;top:850px;width:520px;height:340px;transform:rotate(-5deg)}
+.win.c{left:570px;top:850px;width:520px;height:340px;transform:rotate(5deg)}
+.win.b{left:150px;top:790px;width:780px;height:520px;z-index:2}
+.pill{left:50%;top:1380px;transform:translateX(-50%);height:104px;padding:0 40px;border-radius:999px;background:var(--ink);color:#fff;display:flex;align-items:center;gap:18px;font:900 46px/1 var(--font);letter-spacing:-.025em;white-space:nowrap}
 .pill b{color:var(--yellow);font-weight:900}
-.sub{left:84px;top:1560px;width:912px;font:600 26px/1.3 var(--mono);color:var(--muted);letter-spacing:.03em}
+.sub{left:84px;top:1560px;width:912px;text-align:center;font:600 26px/1.3 var(--mono);color:var(--muted);letter-spacing:.03em}
 .dbg{position:absolute;border:3px dashed rgba(255,0,120,.8);pointer-events:none;z-index:9}
 </style></head><body>
 <div id="c">
   <div class="abs circ"></div><div class="abs circ2"></div>
   <div class="abs brand">REFLEX<i class="dot"></i>IA</div>
   <div class="abs ttl">Mon site tourne<br>à <span class="hl">0 €</span></div>
-  <div class="ph a"><img src="assets/charte/ocean-accueil-long.jpg" alt=""></div>
-  <div class="ph c"><img src="assets/charte/foret-accueil-long.jpg" alt=""></div>
-  <div class="ph b"><img src="assets/charte/base-accueil-long.jpg" alt=""></div>
+  <div class="win a"><div class="bar"><i></i><i></i><i></i></div><img src="assets/charte-pc/ocean-accueil.jpg" alt=""></div>
+  <div class="win c"><div class="bar"><i></i><i></i><i></i></div><img src="assets/charte-pc/foret-accueil.jpg" alt=""></div>
+  <div class="win b"><div class="bar"><i></i><i></i><i></i></div><img src="assets/charte-pc/base-accueil.jpg" alt=""></div>
   <div class="abs pill">GitHub <b>+</b> Cloudflare <b>+</b> Astro</div>
   <div class="abs sub">UNE CHARTE CHANGE, TOUT LE SITE SUIT<br>HORS DOMAINE ET ABONNEMENT CLAUDE</div>
 </div>
