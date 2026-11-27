@@ -3,10 +3,10 @@
   "model": "gemini-3.8-flash-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
-  "gap_sentence": 0.22,
+  "gap_sentence": 0.14,
   "gap_scene": 0.5,
-  "lead": 0.3,
-  "tail": 0.5,
+  "lead": 0.25,
+  "tail": 0.35,
   "nombres_autorises": [
     "0",
     "132"
@@ -22,20 +22,46 @@
       "sentences": [
         {
           "id": "o0",
-          "voice": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA.",
+          "voice": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA !",
           "cap": "Les meilleurs outils et systèmes IA"
         },
         {
           "id": "o1",
-          "voice": "Les plus simples, fiables et efficaces, avec leurs vraies limites, pour ton besoin.",
+          "voice": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin !",
           "cap": "Simples · fiables · efficaces",
           "hold": 4.2
         },
         {
           "id": "o2",
-          "voice": "Et sa mise en ligne me coûte zéro euro.",
+          "voice": "Et en plus, sa mise en ligne me coûte zéro euro !",
           "cap": "Mise en ligne : 0 €",
           "hold": 2.8
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "bg": "#F3F1FA",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "v1",
+          "voice": "Y a plein de solutions : une page statique à la main, Wix, WordPress, et d'autres, même avec de l'IA.",
+          "cap": "Les solutions classiques",
+          "hold": 4.6
+        },
+        {
+          "id": "v2",
+          "voice": "Moi, j'ai rien à ouvrir, rien à manipuler !",
+          "cap": "Rien à ouvrir, rien à manipuler",
+          "hold": 3.3
+        },
+        {
+          "id": "v3",
+          "voice": "Pas de serveur à gérer, pas d'extensions à mettre à jour, pas d'hébergement à payer. Tranquille !",
+          "cap": "Pas de serveur, pas d'extension",
+          "hold": 4.6
         }
       ]
     },
@@ -47,24 +73,24 @@
       "sentences": [
         {
           "id": "s1",
-          "voice": "Le stack minimum : GitHub, Cloudflare et Astro.",
-          "cap": "Le stack minimum"
+          "voice": "Mon système, c'est le plus simple : le stack minimum. GitHub, Cloudflare et Astro !",
+          "cap": "Le système le plus simple : le stack minimum"
         },
         {
           "id": "s2",
-          "voice": "GitHub héberge le code du site.",
+          "voice": "GitHub, il héberge le code du site.",
           "cap": "GitHub héberge le code",
           "hold": 2.2
         },
         {
           "id": "s3",
-          "voice": "Cloudflare gère les évolutions : chaque changement est mis en ligne, tout seul.",
+          "voice": "Cloudflare gère les évolutions : je change un truc, et c'est en ligne, tout seul !",
           "cap": "Cloudflare gère les évolutions",
           "hold": 2.8
         },
         {
           "id": "s4",
-          "voice": "Astro crée les pages, à partir de mes articles.",
+          "voice": "Et Astro crée les pages, à partir de mes articles !",
           "cap": "Astro crée les pages",
           "hold": 3.0
         }
@@ -78,37 +104,37 @@
       "sentences": [
         {
           "id": "g1",
-          "voice": "Une page d'accueil.",
+          "voice": "Là, la page d'accueil.",
           "cap": "Accueil",
           "hold": 2.4
         },
         {
           "id": "g2",
-          "voice": "Des articles.",
+          "voice": "Les articles.",
           "cap": "Articles",
           "hold": 2.4
         },
         {
           "id": "g3",
-          "voice": "Des comparatifs.",
+          "voice": "Les comparatifs.",
           "cap": "Comparatifs",
           "hold": 2.4
         },
         {
           "id": "g4",
-          "voice": "Des rubriques.",
+          "voice": "Les rubriques.",
           "cap": "Rubriques",
           "hold": 2.4
         },
         {
           "id": "g5",
-          "voice": "Une page de vente, en maquette : le paiement n'est pas branché.",
+          "voice": "La page de vente, en maquette : le paiement n'est pas branché.",
           "cap": "Page de vente (maquette)",
           "hold": 3.2
         },
         {
           "id": "g6",
-          "voice": "Et le formulaire de la newsletter.",
+          "voice": "Et le formulaire de la newsletter !",
           "cap": "Formulaire newsletter",
           "hold": 2.6
         }
@@ -122,12 +148,12 @@
       "sentences": [
         {
           "id": "c1",
-          "voice": "Je change la charte graphique une seule fois.",
+          "voice": "Et là, je change la charte graphique, une seule fois.",
           "cap": "Une charte, une seule fois"
         },
         {
           "id": "c2",
-          "voice": "Toutes les pages suivent : accueil, articles, formulaire, page de vente.",
+          "voice": "Et hop, toutes les pages suivent : accueil, articles, formulaire, page de vente !",
           "cap": "Toutes les pages suivent"
         }
       ]
@@ -140,34 +166,8 @@
       "sentences": [
         {
           "id": "n1",
-          "voice": "Et je n'ai pas tapé une ligne de code : c'est Claude Code qui l'écrit.",
+          "voice": "Et le meilleur : j'ai pas tapé une ligne de code, Claude Code s'en charge !",
           "cap": "Claude Code écrit le code"
-        }
-      ]
-    },
-    {
-      "id": "compare",
-      "bg": "#F3F1FA",
-      "min": 0,
-      "caption": false,
-      "sentences": [
-        {
-          "id": "v1",
-          "voice": "Une page statique à la main, Wix, WordPress, et d'autres, même avec de l'IA.",
-          "cap": "Les solutions classiques",
-          "hold": 4.6
-        },
-        {
-          "id": "v2",
-          "voice": "Moi, je n'ai rien à ouvrir, ni à manipuler.",
-          "cap": "Rien à ouvrir, rien à manipuler",
-          "hold": 3.3
-        },
-        {
-          "id": "v3",
-          "voice": "Pas de serveur à gérer, pas d'extensions à mettre à jour, pas d'hébergement à payer.",
-          "cap": "Pas de serveur, pas d'extension",
-          "hold": 4.6
         }
       ]
     },
@@ -179,10 +179,11 @@
       "sentences": [
         {
           "id": "k1",
-          "voice": "Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce.",
+          "voice": "Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce !",
           "cap": "Commente « site »"
         }
       ]
     }
-  ]
+  ],
+  "tempo": 1.1
 }
