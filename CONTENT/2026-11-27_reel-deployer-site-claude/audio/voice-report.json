@@ -3,7 +3,7 @@
   "id": "o0",
   "scene": "ouverture",
   "attendu": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA !",
-  "entendu": "Voilà mon site, Réflexe IA, pour trouver les meilleurs outils et systèmes IA.",
+  "entendu": "Voilà mon site, réflexe IA, pour trouver les meilleurs outils et systèmes IA.",
   "similarite": 0.98,
   "parole_s": 3.79,
   "ok_texte": true
@@ -30,7 +30,7 @@
   "id": "v1",
   "scene": "compare",
   "attendu": "Y a plein de solutions : une page statique à la main, Wix, WordPress, et d'autres, même avec de l'IA.",
-  "entendu": "Il y a plein de solutions : une page statique à la main, Wix, WordPress et d'autres, même avec de l'IA.",
+  "entendu": "Il y a plein de solutions, une page statique à la main, Wix, WordPress, et d'autres, même avec de l'IA.",
   "similarite": 0.98,
   "parole_s": 5.38,
   "ok_texte": true
@@ -39,7 +39,7 @@
   "id": "v2",
   "scene": "compare",
   "attendu": "Moi, j'ai rien à ouvrir, rien à manipuler !",
-  "entendu": "Moi j'ai rien à ouvrir, rien à manipuler.",
+  "entendu": "Moi j'ai rien à ouvrir. Rien à manipuler.",
   "similarite": 1.0,
   "parole_s": 1.88,
   "ok_texte": true
@@ -75,7 +75,7 @@
   "id": "s3",
   "scene": "pieces",
   "attendu": "Cloudflare gère les évolutions : je change un truc, et c'est en ligne, tout seul !",
-  "entendu": "Cloudflare gère les évolutions. Je change un truc et c'est en ligne, tout seul.",
+  "entendu": "Cloudflare gère les évolutions. Je change un truc et c'est en ligne. Tout seul.",
   "similarite": 1.0,
   "parole_s": 3.64,
   "ok_texte": true
@@ -84,7 +84,7 @@
   "id": "s4",
   "scene": "pieces",
   "attendu": "Et Astro crée les pages, à partir de mes articles !",
-  "entendu": "Et Astro crée les pages à partir de mes articles.",
+  "entendu": "et Astro crée les pages à partir de mes articles.",
   "similarite": 1.0,
   "parole_s": 1.94,
   "ok_texte": true
@@ -137,10 +137,10 @@
  {
   "id": "g5",
   "scene": "pages",
-  "attendu": "La page de vente, en maquette : le paiement n'est pas branché.",
-  "entendu": "La page de vente. En maquette, le paiement n'est pas branché.",
+  "attendu": "La page de vente !",
+  "entendu": "La page de vente",
   "similarite": 1.0,
-  "parole_s": 3.0,
+  "parole_s": 0.9,
   "ok_texte": true
  },
  {
@@ -165,7 +165,7 @@
   "id": "c2",
   "scene": "charte",
   "attendu": "Et toutes les pages suivent, d'un seul coup !",
-  "entendu": "Et toutes les pages suivent d'un seul coup.",
+  "entendu": "et toutes les pages suivent d'un seul coup.",
   "similarite": 1.0,
   "parole_s": 1.75,
   "ok_texte": true
@@ -200,10 +200,10 @@
  {
   "id": "k1",
   "scene": "cta",
-  "attendu": "Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce !",
-  "entendu": "Commente site, et je t'envoie le système IA pour le répliquer à ta sauce.",
+  "attendu": "Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !",
+  "entendu": "Tu veux le même système ? Commente site et je te l'envoie pour le répliquer à ta sauce.",
   "similarite": 1.0,
-  "parole_s": 3.03,
+  "parole_s": 3.81,
   "ok_texte": true
  }
 ]

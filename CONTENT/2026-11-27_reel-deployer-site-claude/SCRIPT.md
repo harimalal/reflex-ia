@@ -1,6 +1,6 @@
 # SCRIPT — Reel « Mon site tourne à 0 € » (v3) — GitHub + Cloudflare + Astro
 Skill : reel-histoire (appmee, branche `claude/skill-reel-histoire`). Source : le dépôt Reflex IA lui-même + ce que Hari dit. Aucune source tierce.
-Fichier : `out/reel-mon-site-0-euro.mp4` (non versionné) · 1080×1920 · 30 i/s · **76,1 s** · −14,1 LUFS (crête −1,3 dBFS) · aucune image figée plus de 1,2 s · aucun texte qui en chevauche un autre (contrôlé sur 761 instants, toutes les 0,1 s) · transcription du mixage final comparée par mots : **0,988**.
+Fichier principal : `out/reel-mon-site-0-euro.mp4` (**sans musique**, voix + petits bruitages synchronisés ; Hari ajoute sa musique sur Instagram) · variante `out/reel-mon-site-0-euro-nappe.mp4` (même mix, nappe musicale à moitié moins forte) · non versionnés · 1080×1920 · 30 i/s · **75,1 s** · −14,1 LUFS (les deux) · aucune image figée plus de 1,2 s · aucun texte qui en chevauche un autre (751 instants, toutes les 0,1 s) · transcription du mixage final comparée par mots : **0,988**.
 Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle « lite » des reels précédents a atteint son plafond de 100 requêtes par jour) ; **elle diffère légèrement de celle des reels précédents.**
 **Débit plus rapide (dernier retour de Hari)** : voix accélérée de **16 %** (`tempo` 1,16, hauteur conservée ; 10 % à la version précédente), silences entre phrases réduits à 0,08 s (0,14 s avant), maintiens des pages raccourcis (1,6 à 2,6 s). Le texte garde le ton « copain » de la version précédente. Une consigne de style dans la requête de voix a été essayée et abandonnée (lue à voix haute ou durée doublée).
 
@@ -26,7 +26,7 @@ Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle �
 
 **Les pages obtenues (défilement lent, swipe d'une fenêtre à l'autre)**
 12. Et voilà ce qu'on obtient : la page d'accueil ! 13. Les articles. 14. Les comparatifs. 15. Les rubriques.
-16. La page de vente, en maquette : le paiement n'est pas branché.
+16. La page de vente !
 17. Et le formulaire de la newsletter !
 
 **Tout en une fois**
@@ -37,9 +37,15 @@ Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle �
 22. Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.
 
 **Appel**
-23. Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce !
+23. Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !
 
 Écran seulement (non lu) : « hors nom de domaine et abonnement Claude » · « 132 articles dans le dépôt » · « démo « océan » / « forêt » : build de démonstration » · « 0 ligne de code tapée » · « illustration : une seule demande » · « Optimise tous les articles » · « 132 articles » · « Liens vérifiés / Champs vérifiés / Build vert ».
+
+## Retouches v6 (dernier retour de Hari)
+- **CTA** : « Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce ! » (écran : « Commente « site » », « Tu veux le même système ? »).
+- **« Maquette » retiré** : la voix dit « La page de vente ! » ; l'étiquette dit « Page de vente » ; la surbrillance jaune du bandeau « Maquette » est supprimée. **Rappel honnête** : la page `/systemes/` reste une **maquette sans paiement branché** (la capture réelle montre encore son bandeau « Maquette. Prix, vidéos et paiement simulés. ») ; la vidéo ne dit nulle part que la page encaisse. Hari a levé la consigne « dire que c'est une maquette ».
+- **Musique** : fichier principal **sans nappe** (Hari la rajoute) ; variante avec nappe réduite de moitié. Pas de « musique tendance » générée : le moteur de bruitage est du JavaScript synthétique, sans droits musicaux vérifiés.
+- Un mouvement léger a été ajouté en fin de scène « tous les articles » (cartes qui flottent, compteur qui bat) pour supprimer une image figée de 1,4 s.
 
 ## Mise en scène (retours de Hari appliqués)
 - Ouverture : **le vrai site** (accueil, version ordinateur), **zoom avant fort** sur le titre, puis sur la table de comparaison et sur l'étiquette « Limites à savoir » de la vraie page d'accueil (liée à « leurs vraies limites »), puis dézoom. « REFLEX·IA » **en haut, au milieu**, sur toute la vidéo.

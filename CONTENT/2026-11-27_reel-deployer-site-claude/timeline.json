@@ -1,5 +1,5 @@
 {
- "total": 76.06,
+ "total": 75.06,
  "scenes": [
   {
    "id": "ouverture",
@@ -426,7 +426,7 @@
    "bg": "#ECFAF9",
    "caption": false,
    "start": 42.99,
-   "end": 55.54,
+   "end": 54.54,
    "sent": [
     {
      "id": "g1",
@@ -486,30 +486,25 @@
     },
     {
      "id": "g5",
-     "voice": "La page de vente, en maquette : le paiement n'est pas branché.",
-     "cap": "Page de vente (maquette)",
+     "voice": "La page de vente !",
+     "cap": "Page de vente",
      "start": 50.01,
-     "end": 53.01,
+     "end": 50.91,
      "words": [
       {
        "w": "Page",
        "t0": 50.06,
-       "t1": 50.618
+       "t1": 50.362
       },
       {
        "w": "de",
-       "t0": 50.618,
-       "t1": 50.897
+       "t0": 50.362,
+       "t1": 50.513
       },
       {
        "w": "vente",
-       "t0": 50.897,
-       "t1": 51.595
-      },
-      {
-       "w": "(maquette)",
-       "t0": 51.595,
-       "t1": 52.99
+       "t0": 50.513,
+       "t1": 50.89
       }
      ]
     },
@@ -517,18 +512,18 @@
      "id": "g6",
      "voice": "Et le formulaire de la newsletter !",
      "cap": "Formulaire newsletter",
-     "start": 53.09,
-     "end": 54.46,
+     "start": 52.09,
+     "end": 53.46,
      "words": [
       {
        "w": "Formulaire",
-       "t0": 53.14,
-       "t1": 53.79
+       "t0": 52.14,
+       "t1": 52.79
       },
       {
        "w": "newsletter",
-       "t0": 53.79,
-       "t1": 54.44
+       "t0": 52.79,
+       "t1": 53.44
       }
      ]
     }
@@ -538,40 +533,40 @@
    "id": "charte",
    "bg": "#FBF1ED",
    "caption": false,
-   "start": 55.54,
-   "end": 59.97,
+   "start": 54.54,
+   "end": 58.97,
    "sent": [
     {
      "id": "c1",
      "voice": "Je change la charte graphique ? Une seule fois !",
      "cap": "Une charte, une seule fois",
-     "start": 55.74,
-     "end": 57.89,
+     "start": 54.74,
+     "end": 56.89,
      "words": [
       {
        "w": "Une",
-       "t0": 55.79,
-       "t1": 56.04
+       "t0": 54.79,
+       "t1": 55.04
       },
       {
        "w": "charte,",
-       "t0": 56.04,
-       "t1": 56.872
+       "t0": 55.04,
+       "t1": 55.872
       },
       {
        "w": "une",
-       "t0": 56.872,
-       "t1": 57.121
+       "t0": 55.872,
+       "t1": 56.121
       },
       {
        "w": "seule",
-       "t0": 57.121,
-       "t1": 57.537
+       "t0": 56.121,
+       "t1": 56.537
       },
       {
        "w": "fois",
-       "t0": 57.537,
-       "t1": 57.87
+       "t0": 56.537,
+       "t1": 56.87
       }
      ]
     },
@@ -579,28 +574,28 @@
      "id": "c2",
      "voice": "Et toutes les pages suivent, d'un seul coup !",
      "cap": "Toutes les pages suivent",
-     "start": 57.97,
-     "end": 59.72,
+     "start": 56.97,
+     "end": 58.72,
      "words": [
       {
        "w": "Toutes",
-       "t0": 58.02,
-       "t1": 58.5
+       "t0": 57.02,
+       "t1": 57.5
       },
       {
        "w": "les",
-       "t0": 58.5,
-       "t1": 58.74
+       "t0": 57.5,
+       "t1": 57.74
       },
       {
        "w": "pages",
-       "t0": 58.74,
-       "t1": 59.14
+       "t0": 57.74,
+       "t1": 58.14
       },
       {
        "w": "suivent",
-       "t0": 59.14,
-       "t1": 59.7
+       "t0": 58.14,
+       "t1": 58.7
       }
      ]
     }
@@ -610,30 +605,30 @@
    "id": "masse",
    "bg": "#EAF7F1",
    "caption": false,
-   "start": 59.97,
-   "end": 69.06,
+   "start": 58.97,
+   "end": 68.06,
    "sent": [
     {
      "id": "m1",
      "voice": "Et si je veux optimiser tous les articles ?",
      "cap": "Tous les articles",
-     "start": 60.17,
-     "end": 62.07,
+     "start": 59.17,
+     "end": 61.07,
      "words": [
       {
        "w": "Tous",
-       "t0": 60.22,
-       "t1": 60.708
+       "t0": 59.22,
+       "t1": 59.708
       },
       {
        "w": "les",
-       "t0": 60.708,
-       "t1": 61.074
+       "t0": 59.708,
+       "t1": 60.074
       },
       {
        "w": "articles",
-       "t0": 61.074,
-       "t1": 62.05
+       "t0": 60.074,
+       "t1": 61.05
       }
      ]
     },
@@ -641,23 +636,23 @@
      "id": "m2",
      "voice": "Une seule demande, et tout se fait en une fois !",
      "cap": "Une seule demande",
-     "start": 62.15,
-     "end": 64.22,
+     "start": 61.15,
+     "end": 63.22,
      "words": [
       {
        "w": "Une",
-       "t0": 62.2,
-       "t1": 62.6
+       "t0": 61.2,
+       "t1": 61.6
       },
       {
        "w": "seule",
-       "t0": 62.6,
-       "t1": 63.267
+       "t0": 61.6,
+       "t1": 62.267
       },
       {
        "w": "demande",
-       "t0": 63.267,
-       "t1": 64.2
+       "t0": 62.267,
+       "t1": 63.2
       }
      ]
     },
@@ -665,33 +660,33 @@
      "id": "m3",
      "voice": "Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.",
      "cap": "Sans que rien ne casse",
-     "start": 65.23,
-     "end": 68.81,
+     "start": 64.23,
+     "end": 67.81,
      "words": [
       {
        "w": "Sans",
-       "t0": 65.28,
-       "t1": 66.06
+       "t0": 64.28,
+       "t1": 65.06
       },
       {
        "w": "que",
-       "t0": 66.06,
-       "t1": 66.645
+       "t0": 65.06,
+       "t1": 65.645
       },
       {
        "w": "rien",
-       "t0": 66.645,
-       "t1": 67.425
+       "t0": 65.645,
+       "t1": 66.425
       },
       {
        "w": "ne",
-       "t0": 67.425,
-       "t1": 67.815
+       "t0": 66.425,
+       "t1": 66.815
       },
       {
        "w": "casse",
-       "t0": 67.815,
-       "t1": 68.79
+       "t0": 66.815,
+       "t1": 67.79
       }
      ]
     }
@@ -701,35 +696,35 @@
    "id": "cta",
    "bg": "#0B1433",
    "caption": false,
-   "start": 69.06,
-   "end": 76.06,
+   "start": 68.06,
+   "end": 75.06,
    "sent": [
     {
      "id": "k1",
-     "voice": "Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce !",
+     "voice": "Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !",
      "cap": "Commente « site »",
-     "start": 69.26,
-     "end": 72.29,
+     "start": 68.26,
+     "end": 72.07,
      "words": [
       {
        "w": "Commente",
-       "t0": 69.31,
-       "t1": 71.001
+       "t0": 68.31,
+       "t1": 70.447
       },
       {
        "w": "«",
-       "t0": 71.001,
-       "t1": 71.213
+       "t0": 70.447,
+       "t1": 70.714
       },
       {
        "w": "site",
-       "t0": 71.213,
-       "t1": 72.059
+       "t0": 70.714,
+       "t1": 71.783
       },
       {
        "w": "»",
-       "t0": 72.059,
-       "t1": 72.27
+       "t0": 71.783,
+       "t1": 72.05
       }
      ]
     }

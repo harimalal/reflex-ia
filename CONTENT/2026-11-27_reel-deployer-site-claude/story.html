@@ -303,14 +303,13 @@ scene('code', ['Claude Code, sur mes instructions', 'Claude Code', '0 ligne de c
 });
 
 /* ===== 3 — une page de chaque type : fenêtres en défilement lent, swipe d'une fenêtre à l'autre ===== */
-scene('pages', ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vente (maquette)', 'Formulaire newsletter', '132 articles dans le dépôt'], (root, m) => {
+scene('pages', ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vente', 'Formulaire newsletter', '132 articles dans le dépôt'], (root, m) => {
   const G = ['g1', 'g2', 'g3', 'g4', 'g5', 'g6'].map(id => S(m, id));
-  const kinds = ['acc', 'art', 'cmp', 'rub', 'sys', 'nl'], names = ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vente (maquette)', 'Formulaire newsletter'];
+  const kinds = ['acc', 'art', 'cmp', 'rub', 'sys', 'nl'], names = ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vente', 'Formulaire newsletter'];
   const c = circle(root, 'rgba(25,169,116,.12)');
   const lab = swap(root, 'lbl', G.map((g, i) => ({ html: names[i], a: g.start })), 84, 304, 846, 150);
   const sub = swap(root, 'sublbl', [{ html: '132 articles dans le dépôt', a: G[0].start + .9, b: G[1].start - .3 }], 84, 466, 846, 36);
   const wins = kinds.map(k => { const w = windowAt(root, 60, 520, 960, 1180); addPage(w.canvas, k, 0, 0); w.win.style.visibility = 'hidden'; return w; });
-  const hb = mk(wins[4].canvas, 'hbox', null); place(hb, -6, 45 - 6, PW + 12, 24 + 12);   // bandeau « Maquette. Prix, vidéos et paiement simulés. »
   const SPEED = 230;   // unités de toile par seconde : défilement lent
   G.forEach((g, i) => { if (i > 0) { ev('swipe', g.start - .2); ev('whoosh', g.start - .2, { dur: .45 }); } });
   ev('pop', G[4].start + 1.4); ev('ding', G[5].start + 1.3, { f: 1046 });
@@ -328,7 +327,6 @@ scene('pages', ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vent
       else cam = { x: 476, y: 567 + SPEED * dt, z: 1 };
       applyCam(w.canvas, cam);
     });
-    const hp = P(t, G[4].start + 1.4, .35); hb.style.opacity = hp > 0 && t < G[5].start ? Math.min(1, hp) * (.6 + .4 * Math.sin((t - G[4].start) * 6)) : 0;
   };
 });
 
@@ -384,16 +382,16 @@ scene('masse', ['Tous les articles', 'Une seule demande', 'Sans que rien ne cass
     const sp = P(t, go, .3); snd.style.transform = `scale(${1 + .25 * Math.sin(sp * Math.PI)})`; snd.style.background = sp >= 1 ? 'var(--green)' : 'var(--violet)';
     cards.forEach(({ e, d, ak }, i) => {
       const p = P(t, m.start + .3 + i * .02, .45), done = P(t, waveAt + d, .3);
-      put(e, { y: (1 - eoBack(p)) * 40, s: (.9 + .1 * eoBack(p)) * (1 + .14 * Math.sin(done * Math.PI)), op: cl(p * 3) });
+      put(e, { y: (1 - eoBack(p)) * 40 + Math.sin(t * 2.2 + i * .6) * 3 * done, s: (.9 + .1 * eoBack(p)) * (1 + .14 * Math.sin(done * Math.PI)), op: cl(p * 3) });
       e.style.background = done >= .5 ? '#DDF5EA' : '#fff'; e.style.borderColor = done >= .5 ? '#19A974' : '#D8D6EA'; ak.style.opacity = done >= .5 ? 1 : 0;
     });
-    const cp = P(t, cntAt, .4); put(cnt, { y: (1 - eoBack(cp)) * 60, s: .9 + .1 * eoBack(cp), op: cl(cp * 3) });
-    checks.forEach((e, i) => { const q = P(t, ckAt[i], .4), k = eoBack(q); put(e, { y: (1 - k) * 70, s: .9 + .1 * k, op: cl(q * 3) }); });
+    const cp = P(t, cntAt, .4); put(cnt, { y: (1 - eoBack(cp)) * 60, s: (.9 + .1 * eoBack(cp)) * (cp >= 1 ? 1 + .02 * Math.sin((t - cntAt) * 4) : 1), op: cl(cp * 3) });
+    checks.forEach((e, i) => { const q = P(t, ckAt[i], .4), k = eoBack(q); put(e, { y: (1 - k) * 70 + Math.sin(t * 2.4 + i * 1.4) * 5 * q, s: .9 + .1 * k, op: cl(q * 3) }); });
   };
 });
 
 /* ===== 6 — appel : commente « site » ===== */
-scene('cta', ['Commente « site »', 'site', 'Je t’envoie le système IA, à répliquer à ta sauce'], (root, m) => {
+scene('cta', ['Commente « site »', 'site', 'Tu veux le même système ?'], (root, m) => {
   const k1 = S(m, 'k1');
   const c = circle(root, 'rgba(108,92,231,.28)', -260, 1100, 900);
   const lab = swap(root, 'lbl w', [{ html: 'Commente « <span class="hl" style="margin:0 .12em">site</span> »', a: k1.start, upd: (e, t) => hlSet(e, P(t, k1.start + .5, .45)) }], 84, 304, 846, 150);
@@ -402,7 +400,7 @@ scene('cta', ['Commente « site »', 'site', 'Je t’envoie le système IA, à r
   const th = kinds.map((k, i) => { const e = mk(root, 'abs thumb', null); e.dataset.bleed = ''; place(e, 76 + i * (TW + 22), 540, TW, TH); const im = img(e, SRC(k)); if (k === 'nl') im.style.objectPosition = '50% 30%'; return e; });
   const cm = mk(root, 'abs cm', '<div class="av"></div><div class="tx ty"></div><div class="snd">' + ICON.send() + '</div>'); place(cm, 84, 1000, 846, 210);
   const ty = cm.querySelector('.ty'), snd = cm.querySelector('.snd');
-  const tag = txt(root, 'lbl w', 'Je t’envoie le système IA, à répliquer à ta sauce', 84, 1280, 846, 220); tag.style.fontSize = '58px';
+  const tag = txt(root, 'lbl w', 'Tu veux le même système ?', 84, 1280, 846, 220); tag.style.fontSize = '58px';
   const typeAt = k1.start + 1.0;
   ev('whoosh', m.start + .3, { dur: .5 }); th.forEach((_, i) => ev('pop', m.start + .5 + i * .12));
   ['s', 'si', 'sit', 'site'].forEach((_, i) => ev('tick', typeAt + i * .16, { f: 2600 + i * 120 })); ev('pop', typeAt + .9); ev('ding', typeAt + 1.0, { f: 1174 }); ev('ding', k1.start + 3.6, { f: 1568 });
