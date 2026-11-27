@@ -10,6 +10,7 @@ Un seul dossier, un seul nom standard : `reel-instagram-reflexia-N.mp4` (N = ord
 | 4 | `reel-instagram-reflexia-4.mp4` | Blog Factory : 64 articles en deux mois | 79,6 s | `CONTENT/2026-11-27_reel-blog-factory/` | voix + bruitages + nappe |
 | 5 | `reel-instagram-reflexia-5.mp4` | 28 comparatifs d'outils IA (v7 : contenu de la v4, ton copain, démo plein cadre façon site : curseur, clics, swipes ; l'élément cliqué ressort, sans jaune) | 75,9 s | `CONTENT/2026-11-27_reel-comparatif-factory/` | voix + bruitages, **sans musique** |
 | 6 | `reel-instagram-reflexia-6.mp4` | Mon site tourne à 0 € (GitHub + Cloudflare + Astro) (v9 : ouverture = filtres de comparatifs + article ; démo plein cadre façon site : curseur, clics, scroll, zoom/dézoom, swipes ; l'élément cliqué ressort, sans cadre) | 71,6 s | `CONTENT/2026-11-27_reel-deployer-site-claude/` | voix + bruitages, **sans musique** |
+| 7 | `reel-instagram-reflexia-7.mp4` | Carousel Factory : un système, plein de carrousels (Reflex IA, confitures, coaching) | 57,3 s | `CONTENT/2026-11-27_reel-carousel-factory/` | voix + bruitages, **sans musique** |
 
 Notes
 - N° 1 dépasse 90 s (95,5 s) : produit avant la règle des 90 s.
