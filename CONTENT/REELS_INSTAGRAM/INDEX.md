@@ -8,10 +8,10 @@ Un seul dossier, un seul nom standard : `reel-instagram-reflexia-N.mp4` (N = ord
 | 2 | `reel-instagram-reflexia-2.mp4` | Tri de la liste « Regarder plus tard » | 89,5 s | `CONTENT/2026-11-26_reel-tri-watch-later/` | voix + bruitages + nappe |
 | 3 | `reel-instagram-reflexia-3.mp4` | Créer des carrousels automatiquement | 56,7 s | `CONTENT/2026-11-27_reel-carrousels-ia/` | voix + bruitages + nappe |
 | 4 | `reel-instagram-reflexia-4.mp4` | Blog Factory : 64 articles en deux mois | 79,6 s | `CONTENT/2026-11-27_reel-blog-factory/` | voix + bruitages + nappe |
-| 5 | `reel-instagram-reflexia-5.mp4` | 28 comparatifs d'outils IA (v5, ton copain, caméra Prezi) | 54,7 s | `CONTENT/2026-11-27_reel-comparatif-factory/` | voix + bruitages, **sans musique** |
+| 5 | `reel-instagram-reflexia-5.mp4` | 28 comparatifs d'outils IA (v6 : contenu de la v4, ton copain, démo plein cadre façon site : curseur, clics, swipes) | 75,9 s | `CONTENT/2026-11-27_reel-comparatif-factory/` | voix + bruitages, **sans musique** |
 | 6 | `reel-instagram-reflexia-6.mp4` | Mon site tourne à 0 € (GitHub + Cloudflare + Astro) (v6) | 75,1 s | `CONTENT/2026-11-27_reel-deployer-site-claude/` | voix + bruitages, **sans musique** |
 
 Notes
 - N° 1 dépasse 90 s (95,5 s) : produit avant la règle des 90 s.
-- N° 1 à 4 : version d'origine (nappe musicale synthétique) ; ton « copain », débit rapide et CTA à mot-clé ne s'appliquent qu'aux n° 5 et 6. À refaire si besoin.
+- N° 1 à 4 : version d'origine (nappe musicale synthétique) ; ton « copain », débit rapide, démo façon site et CTA à mot-clé ne s'appliquent qu'aux n° 5 et 6. À refaire si besoin.
 - Les fichiers `reel-muet.mp4` restent dans les dossiers `out/` des reels (étape intermédiaire du rendu, non versionnée).

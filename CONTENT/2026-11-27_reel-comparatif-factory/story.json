@@ -1,5 +1,5 @@
 {
-  "_note": "Reel « 28 comparatifs » v5 : ton copain, caméra Prezi, critères sur les vrais tableaux, CTA mot-clé. Voix Charon, gemini-3.8-flash-tts (le modèle lite a atteint son plafond du jour).",
+  "_note": "Reel « 28 comparatifs » v6 : contenu de la v4, ton copain péchu, démo plein cadre façon site (curseur, clic, scroll, zoom, swipe), CTA mot-clé. Voix Charon, gemini-3.8-flash-tts.",
   "model": "gemini-3.8-flash-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
@@ -11,7 +11,10 @@
   "nombres_autorises": [
     "28",
     "20",
-    "6"
+    "6",
+    "8",
+    "1",
+    "2"
   ],
   "cta_contient": "Commente",
   "max_mots_visibles": 40,
@@ -24,29 +27,21 @@
       "sentences": [
         {
           "id": "o0",
-          "voice": "Voilà ce qu'on obtient : un comparatif complet, pour chaque type d'outil IA !",
-          "cap": "Un comparatif complet",
-          "hold": 3.4
+          "voice": "Chaque outil IA se dit le meilleur, hein !",
+          "cap": "Chaque outil se dit le meilleur",
+          "hold": 2.4
         },
         {
           "id": "o1",
-          "voice": "Et j'en ai fait vingt-huit !",
-          "cap": "28 comparatifs",
-          "hold": 2.4
-        }
-      ]
-    },
-    {
-      "id": "mur",
-      "bg": "#E8F3FB",
-      "min": 0,
-      "caption": false,
-      "sentences": [
+          "voice": "Alors comment tu t'y retrouves, sans perdre des heures de site en site ?",
+          "cap": "Comment t'y retrouver ?",
+          "hold": 3.4
+        },
         {
-          "id": "m1",
-          "voice": "Chaque outil IA se dit le meilleur. Moi, je trie pour toi.",
-          "cap": "Chaque outil se dit le meilleur",
-          "hold": 4.6
+          "id": "o2",
+          "voice": "J'ai fait vingt-huit comparatifs, un par type d'outil !",
+          "cap": "28 comparatifs",
+          "hold": 3.6
         }
       ]
     },
@@ -57,10 +52,28 @@
       "caption": false,
       "sentences": [
         {
-          "id": "s1",
-          "voice": "Je les ai faits avec un skill et un système, pas avec une simple demande à ChatGPT ou à Claude : ça reste superficiel.",
-          "cap": "Skill + système, pas une simple demande",
-          "hold": 5.2
+          "id": "s0",
+          "voice": "Et je les ai faits avec un skill et un système : c'est complet !",
+          "cap": "Un skill + un système",
+          "hold": 2.6
+        },
+        {
+          "id": "s0b",
+          "voice": "Une simple demande à ChatGPT ou à Claude ? Franchement, ça reste superficiel : ça ne tient pas compte de tous les paramètres de chaque type d'outil.",
+          "cap": "Une simple demande : superficiel",
+          "hold": 4.8
+        },
+        {
+          "id": "s2",
+          "voice": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables.",
+          "cap": "1. Les critères indispensables",
+          "hold": 3.0
+        },
+        {
+          "id": "s3",
+          "voice": "Puis je note chaque outil là-dessus, à partir de recherches, sans rien inventer !",
+          "cap": "2. Une note par outil",
+          "hold": 3.0
         }
       ]
     },
@@ -72,15 +85,27 @@
       "sentences": [
         {
           "id": "c1",
-          "voice": "Et attention au piège : les critères ne sont pas les mêmes selon le type d'outil !",
+          "voice": "Et le piège, c'est de prendre les mêmes critères pour tous les outils !",
           "cap": "Pas les mêmes critères",
-          "hold": 3.6
+          "hold": 3.2
         },
         {
           "id": "c2",
-          "voice": "Pour la voix IA, la qualité, le clonage, les langues. Pour le code, l'autonomie, l'éditeur.",
-          "cap": "Voix IA · Code",
-          "hold": 6.0
+          "voice": "Voix IA : la qualité, le clonage, les langues.",
+          "cap": "Voix IA : qualité · clonage · langues",
+          "hold": 3.4
+        },
+        {
+          "id": "c3",
+          "voice": "Code : les suggestions, l'autonomie, l'éditeur.",
+          "cap": "Code : suggestions · autonomie · éditeur",
+          "hold": 3.4
+        },
+        {
+          "id": "c4",
+          "voice": "CRM : le pipeline, l'automatisation, l'IA native.",
+          "cap": "CRM : pipeline · automatisation · IA native",
+          "hold": 3.4
         }
       ]
     },
@@ -91,10 +116,10 @@
       "caption": false,
       "sentences": [
         {
-          "id": "t1",
-          "voice": "Chaque outil est noté sur vingt, avec le prix et les avis !",
+          "id": "tb1",
+          "voice": "Après, direct, un tableau : les outils, leurs notes sur vingt, le prix et les avis !",
           "cap": "Notes sur 20 · prix · avis",
-          "hold": 5.2
+          "hold": 6.2
         }
       ]
     },
@@ -106,9 +131,9 @@
       "sentences": [
         {
           "id": "u1",
-          "voice": "Ensuite, ce que les gens créent avec : six cas d'usage, avec les bons outils.",
-          "cap": "6 cas d'usage",
-          "hold": 4.6
+          "voice": "Ensuite, ce que les gens créent avec ces outils : des cas d'usage, avec les bons outils pour chacun !",
+          "cap": "Les cas d'usage",
+          "hold": 5.0
         }
       ]
     },
@@ -119,24 +144,30 @@
       "caption": false,
       "sentences": [
         {
-          "id": "p1",
-          "voice": "Et pour chaque profil, l'outil le plus adapté : créateur, équipe, développeur, agence.",
+          "id": "pf1",
+          "voice": "Et pour chaque profil, l'outil le plus adapté : créateur, équipe, développeur, agence !",
           "cap": "Un outil par profil",
           "hold": 4.8
         }
       ]
     },
     {
-      "id": "limite",
+      "id": "chiffres",
       "bg": "#FDF3E7",
       "min": 0,
       "caption": false,
       "sentences": [
         {
-          "id": "l1",
-          "voice": "Attention : les notes viennent de mes sources, pas d'un test indépendant.",
-          "cap": "Notes = mes sources",
+          "id": "n2",
+          "voice": "Dans chacun : six cas d'usage, et entre six et huit profils !",
+          "cap": "6 cas d'usage · 6 à 8 profils",
           "hold": 3.4
+        },
+        {
+          "id": "n3",
+          "voice": "Attention, les notes viennent de mes sources, pas d'un test indépendant.",
+          "cap": "Notes = mes sources",
+          "hold": 3.2
         }
       ]
     },

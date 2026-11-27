@@ -1,101 +1,97 @@
 {
- "total": 54.67,
+ "total": 75.93,
  "scenes": [
   {
    "id": "ouverture",
    "bg": "#F1EFFD",
    "caption": false,
    "start": 0.0,
-   "end": 6.41,
+   "end": 10.01,
    "sent": [
     {
      "id": "o0",
-     "voice": "Voilà ce qu'on obtient : un comparatif complet, pour chaque type d'outil IA !",
-     "cap": "Un comparatif complet",
+     "voice": "Chaque outil IA se dit le meilleur, hein !",
+     "cap": "Chaque outil se dit le meilleur",
      "start": 0.2,
-     "end": 3.68,
+     "end": 1.99,
      "words": [
       {
-       "w": "Un",
+       "w": "Chaque",
        "t0": 0.25,
-       "t1": 0.609
+       "t1": 0.647
       },
       {
-       "w": "comparatif",
-       "t0": 0.609,
-       "t1": 2.404
+       "w": "outil",
+       "t0": 0.647,
+       "t1": 0.978
       },
       {
-       "w": "complet",
-       "t0": 2.404,
-       "t1": 3.66
+       "w": "se",
+       "t0": 0.978,
+       "t1": 1.11
+      },
+      {
+       "w": "dit",
+       "t0": 1.11,
+       "t1": 1.308
+      },
+      {
+       "w": "le",
+       "t0": 1.308,
+       "t1": 1.441
+      },
+      {
+       "w": "meilleur",
+       "t0": 1.441,
+       "t1": 1.97
       }
      ]
     },
     {
      "id": "o1",
-     "voice": "Et j'en ai fait vingt-huit !",
+     "voice": "Alors comment tu t'y retrouves, sans perdre des heures de site en site ?",
+     "cap": "Comment t'y retrouver ?",
+     "start": 2.68,
+     "end": 5.69,
+     "words": [
+      {
+       "w": "Comment",
+       "t0": 2.73,
+       "t1": 3.625
+      },
+      {
+       "w": "t'y",
+       "t0": 3.625,
+       "t1": 4.008
+      },
+      {
+       "w": "retrouver",
+       "t0": 4.008,
+       "t1": 5.159
+      },
+      {
+       "w": "?",
+       "t0": 5.159,
+       "t1": 5.67
+      }
+     ]
+    },
+    {
+     "id": "o2",
+     "voice": "J'ai fait vingt-huit comparatifs, un par type d'outil !",
      "cap": "28 comparatifs",
-     "start": 3.76,
-     "end": 5.07,
+     "start": 6.16,
+     "end": 8.59,
      "words": [
       {
        "w": "28",
-       "t0": 3.81,
-       "t1": 4.001
+       "t0": 6.21,
+       "t1": 6.573
       },
       {
        "w": "comparatifs",
-       "t0": 4.001,
-       "t1": 5.05
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "mur",
-   "bg": "#E8F3FB",
-   "caption": false,
-   "start": 6.41,
-   "end": 11.46,
-   "sent": [
-    {
-     "id": "m1",
-     "voice": "Chaque outil IA se dit le meilleur. Moi, je trie pour toi.",
-     "cap": "Chaque outil se dit le meilleur",
-     "start": 6.61,
-     "end": 9.51,
-     "words": [
-      {
-       "w": "Chaque",
-       "t0": 6.66,
-       "t1": 7.313
-      },
-      {
-       "w": "outil",
-       "t0": 7.313,
-       "t1": 7.857
-      },
-      {
-       "w": "se",
-       "t0": 7.857,
-       "t1": 8.075
-      },
-      {
-       "w": "dit",
-       "t0": 8.075,
-       "t1": 8.402
-      },
-      {
-       "w": "le",
-       "t0": 8.402,
-       "t1": 8.619
-      },
-      {
-       "w": "meilleur",
-       "t0": 8.619,
-       "t1": 9.49
+       "t0": 6.573,
+       "t1": 8.57
       }
      ]
     }
@@ -105,50 +101,137 @@
    "id": "systeme",
    "bg": "#FBF1ED",
    "caption": false,
-   "start": 11.46,
-   "end": 17.21,
+   "start": 10.01,
+   "end": 28.3,
    "sent": [
     {
-     "id": "s1",
-     "voice": "Je les ai faits avec un skill et un système, pas avec une simple demande à ChatGPT ou à Claude : ça reste superficiel.",
-     "cap": "Skill + système, pas une simple demande",
-     "start": 11.66,
-     "end": 16.96,
+     "id": "s0",
+     "voice": "Et je les ai faits avec un skill et un système : c'est complet !",
+     "cap": "Un skill + un système",
+     "start": 10.21,
+     "end": 13.46,
      "words": [
       {
-       "w": "Skill",
-       "t0": 11.71,
-       "t1": 12.436
+       "w": "Un",
+       "t0": 10.26,
+       "t1": 10.634
+      },
+      {
+       "w": "skill",
+       "t0": 10.634,
+       "t1": 11.569
       },
       {
        "w": "+",
-       "t0": 12.436,
-       "t1": 12.582
+       "t0": 11.569,
+       "t1": 11.756
       },
       {
-       "w": "système,",
-       "t0": 12.582,
-       "t1": 14.18
+       "w": "un",
+       "t0": 11.756,
+       "t1": 12.131
       },
       {
-       "w": "pas",
-       "t0": 14.18,
-       "t1": 14.616
-      },
+       "w": "système",
+       "t0": 12.131,
+       "t1": 13.44
+      }
+     ]
+    },
+    {
+     "id": "s0b",
+     "voice": "Une simple demande à ChatGPT ou à Claude ? Franchement, ça reste superficiel : ça ne tient pas compte de tous les paramètres de chaque type d'outil.",
+     "cap": "Une simple demande : superficiel",
+     "start": 13.54,
+     "end": 20.2,
+     "words": [
       {
-       "w": "une",
-       "t0": 14.616,
-       "t1": 15.051
+       "w": "Une",
+       "t0": 13.59,
+       "t1": 14.228
       },
       {
        "w": "simple",
-       "t0": 15.051,
-       "t1": 15.923
+       "t0": 14.228,
+       "t1": 15.503
       },
       {
        "w": "demande",
-       "t0": 15.923,
-       "t1": 16.94
+       "t0": 15.503,
+       "t1": 16.991
+      },
+      {
+       "w": ":",
+       "t0": 16.991,
+       "t1": 17.842
+      },
+      {
+       "w": "superficiel",
+       "t0": 17.842,
+       "t1": 20.18
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "voice": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables.",
+     "cap": "1. Les critères indispensables",
+     "start": 20.28,
+     "end": 24.25,
+     "words": [
+      {
+       "w": "1.",
+       "t0": 20.33,
+       "t1": 20.98
+      },
+      {
+       "w": "Les",
+       "t0": 20.98,
+       "t1": 21.37
+      },
+      {
+       "w": "critères",
+       "t0": 21.37,
+       "t1": 22.41
+      },
+      {
+       "w": "indispensables",
+       "t0": 22.41,
+       "t1": 24.23
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "voice": "Puis je note chaque outil là-dessus, à partir de recherches, sans rien inventer !",
+     "cap": "2. Une note par outil",
+     "start": 24.33,
+     "end": 28.05,
+     "words": [
+      {
+       "w": "2.",
+       "t0": 24.38,
+       "t1": 25.292
+      },
+      {
+       "w": "Une",
+       "t0": 25.292,
+       "t1": 25.84
+      },
+      {
+       "w": "note",
+       "t0": 25.84,
+       "t1": 26.57
+      },
+      {
+       "w": "par",
+       "t0": 26.57,
+       "t1": 27.117
+      },
+      {
+       "w": "outil",
+       "t0": 27.117,
+       "t1": 28.03
       }
      ]
     }
@@ -158,64 +241,177 @@
    "id": "criteres",
    "bg": "#ECFAF9",
    "caption": false,
-   "start": 17.21,
-   "end": 27.34,
+   "start": 28.3,
+   "end": 44.32,
    "sent": [
     {
      "id": "c1",
-     "voice": "Et attention au piège : les critères ne sont pas les mêmes selon le type d'outil !",
+     "voice": "Et le piège, c'est de prendre les mêmes critères pour tous les outils !",
      "cap": "Pas les mêmes critères",
-     "start": 17.41,
-     "end": 20.76,
+     "start": 28.5,
+     "end": 31.32,
      "words": [
       {
        "w": "Pas",
-       "t0": 17.46,
-       "t1": 17.978
+       "t0": 28.55,
+       "t1": 28.984
       },
       {
        "w": "les",
-       "t0": 17.978,
-       "t1": 18.496
+       "t0": 28.984,
+       "t1": 29.418
       },
       {
        "w": "mêmes",
-       "t0": 18.496,
-       "t1": 19.359
+       "t0": 29.418,
+       "t1": 30.142
       },
       {
        "w": "critères",
-       "t0": 19.359,
-       "t1": 20.74
+       "t0": 30.142,
+       "t1": 31.3
       }
      ]
     },
     {
      "id": "c2",
-     "voice": "Pour la voix IA, la qualité, le clonage, les langues. Pour le code, l'autonomie, l'éditeur.",
-     "cap": "Voix IA · Code",
-     "start": 21.09,
-     "end": 27.09,
+     "voice": "Voix IA : la qualité, le clonage, les langues.",
+     "cap": "Voix IA : qualité · clonage · langues",
+     "start": 31.78,
+     "end": 35.05,
      "words": [
       {
        "w": "Voix",
-       "t0": 21.14,
-       "t1": 23.296
+       "t0": 31.83,
+       "t1": 32.218
       },
       {
        "w": "IA",
-       "t0": 23.296,
-       "t1": 24.375
+       "t0": 32.218,
+       "t1": 32.412
+      },
+      {
+       "w": ":",
+       "t0": 32.412,
+       "t1": 32.8
+      },
+      {
+       "w": "qualité",
+       "t0": 32.8,
+       "t1": 33.478
       },
       {
        "w": "·",
-       "t0": 24.375,
-       "t1": 24.914
+       "t0": 33.478,
+       "t1": 33.575
       },
       {
+       "w": "clonage",
+       "t0": 33.575,
+       "t1": 34.254
+      },
+      {
+       "w": "·",
+       "t0": 34.254,
+       "t1": 34.351
+      },
+      {
+       "w": "langues",
+       "t0": 34.351,
+       "t1": 35.03
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "voice": "Code : les suggestions, l'autonomie, l'éditeur.",
+     "cap": "Code : suggestions · autonomie · éditeur",
+     "start": 35.26,
+     "end": 39.06,
+     "words": [
+      {
        "w": "Code",
-       "t0": 24.914,
-       "t1": 27.07
+       "t0": 35.31,
+       "t1": 35.713
+      },
+      {
+       "w": ":",
+       "t0": 35.713,
+       "t1": 36.116
+      },
+      {
+       "w": "suggestions",
+       "t0": 36.116,
+       "t1": 37.225
+      },
+      {
+       "w": "·",
+       "t0": 37.225,
+       "t1": 37.326
+      },
+      {
+       "w": "autonomie",
+       "t0": 37.326,
+       "t1": 38.234
+      },
+      {
+       "w": "·",
+       "t0": 38.234,
+       "t1": 38.334
+      },
+      {
+       "w": "éditeur",
+       "t0": 38.334,
+       "t1": 39.04
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "voice": "CRM : le pipeline, l'automatisation, l'IA native.",
+     "cap": "CRM : pipeline · automatisation · IA native",
+     "start": 39.14,
+     "end": 44.07,
+     "words": [
+      {
+       "w": "CRM",
+       "t0": 39.19,
+       "t1": 39.564
+      },
+      {
+       "w": ":",
+       "t0": 39.564,
+       "t1": 40.062
+      },
+      {
+       "w": "pipeline",
+       "t0": 40.062,
+       "t1": 41.059
+      },
+      {
+       "w": "·",
+       "t0": 41.059,
+       "t1": 41.184
+      },
+      {
+       "w": "automatisation",
+       "t0": 41.184,
+       "t1": 42.928
+      },
+      {
+       "w": "·",
+       "t0": 42.928,
+       "t1": 43.053
+      },
+      {
+       "w": "IA",
+       "t0": 43.053,
+       "t1": 43.302
+      },
+      {
+       "w": "native",
+       "t0": 43.302,
+       "t1": 44.05
       }
      ]
     }
@@ -225,50 +421,50 @@
    "id": "tableau",
    "bg": "#FFF8E1",
    "caption": false,
-   "start": 27.34,
-   "end": 32.99,
+   "start": 44.32,
+   "end": 50.97,
    "sent": [
     {
-     "id": "t1",
-     "voice": "Chaque outil est noté sur vingt, avec le prix et les avis !",
+     "id": "tb1",
+     "voice": "Après, direct, un tableau : les outils, leurs notes sur vingt, le prix et les avis !",
      "cap": "Notes sur 20 · prix · avis",
-     "start": 27.54,
-     "end": 30.46,
+     "start": 44.52,
+     "end": 49.17,
      "words": [
       {
        "w": "Notes",
-       "t0": 27.59,
-       "t1": 28.303
+       "t0": 44.57,
+       "t1": 45.715
       },
       {
        "w": "sur",
-       "t0": 28.303,
-       "t1": 28.73
+       "t0": 45.715,
+       "t1": 46.402
       },
       {
        "w": "20",
-       "t0": 28.73,
-       "t1": 29.015
+       "t0": 46.402,
+       "t1": 46.86
       },
       {
        "w": "·",
-       "t0": 29.015,
-       "t1": 29.157
+       "t0": 46.86,
+       "t1": 47.089
       },
       {
        "w": "prix",
-       "t0": 29.157,
-       "t1": 29.727
+       "t0": 47.089,
+       "t1": 48.005
       },
       {
        "w": "·",
-       "t0": 29.727,
-       "t1": 29.87
+       "t0": 48.005,
+       "t1": 48.234
       },
       {
        "w": "avis",
-       "t0": 29.87,
-       "t1": 30.44
+       "t0": 48.234,
+       "t1": 49.15
       }
      ]
     }
@@ -278,30 +474,30 @@
    "id": "usages",
    "bg": "#EAF7F1",
    "caption": false,
-   "start": 32.99,
-   "end": 38.04,
+   "start": 50.97,
+   "end": 56.42,
    "sent": [
     {
      "id": "u1",
-     "voice": "Ensuite, ce que les gens créent avec : six cas d'usage, avec les bons outils.",
-     "cap": "6 cas d'usage",
-     "start": 33.19,
-     "end": 36.86,
+     "voice": "Ensuite, ce que les gens créent avec ces outils : des cas d'usage, avec les bons outils pour chacun !",
+     "cap": "Les cas d'usage",
+     "start": 51.17,
+     "end": 55.84,
      "words": [
       {
-       "w": "6",
-       "t0": 33.24,
-       "t1": 33.567
+       "w": "Les",
+       "t0": 51.22,
+       "t1": 52.282
       },
       {
        "w": "cas",
-       "t0": 33.567,
-       "t1": 34.549
+       "t0": 52.282,
+       "t1": 53.343
       },
       {
        "w": "d'usage",
-       "t0": 34.549,
-       "t1": 36.84
+       "t0": 53.343,
+       "t1": 55.82
       }
      ]
     }
@@ -311,73 +507,122 @@
    "id": "profils",
    "bg": "#F3F1FA",
    "caption": false,
-   "start": 38.04,
-   "end": 44.3,
+   "start": 56.42,
+   "end": 62.35,
    "sent": [
     {
-     "id": "p1",
-     "voice": "Et pour chaque profil, l'outil le plus adapté : créateur, équipe, développeur, agence.",
+     "id": "pf1",
+     "voice": "Et pour chaque profil, l'outil le plus adapté : créateur, équipe, développeur, agence !",
      "cap": "Un outil par profil",
-     "start": 38.24,
-     "end": 44.05,
+     "start": 56.62,
+     "end": 62.1,
      "words": [
       {
        "w": "Un",
-       "t0": 38.29,
-       "t1": 39.008
+       "t0": 56.67,
+       "t1": 57.346
       },
       {
        "w": "outil",
-       "t0": 39.008,
-       "t1": 40.801
+       "t0": 57.346,
+       "t1": 59.037
       },
       {
        "w": "par",
-       "t0": 40.801,
-       "t1": 41.878
+       "t0": 59.037,
+       "t1": 60.051
       },
       {
        "w": "profil",
-       "t0": 41.878,
-       "t1": 44.03
+       "t0": 60.051,
+       "t1": 62.08
       }
      ]
     }
    ]
   },
   {
-   "id": "limite",
+   "id": "chiffres",
    "bg": "#FDF3E7",
    "caption": false,
-   "start": 44.3,
-   "end": 48.22,
+   "start": 62.35,
+   "end": 69.48,
    "sent": [
     {
-     "id": "l1",
-     "voice": "Attention : les notes viennent de mes sources, pas d'un test indépendant.",
+     "id": "n2",
+     "voice": "Dans chacun : six cas d'usage, et entre six et huit profils !",
+     "cap": "6 cas d'usage · 6 à 8 profils",
+     "start": 62.55,
+     "end": 65.84,
+     "words": [
+      {
+       "w": "6",
+       "t0": 62.6,
+       "t1": 62.746
+      },
+      {
+       "w": "cas",
+       "t0": 62.746,
+       "t1": 63.185
+      },
+      {
+       "w": "d'usage",
+       "t0": 63.185,
+       "t1": 64.21
+      },
+      {
+       "w": "·",
+       "t0": 64.21,
+       "t1": 64.356
+      },
+      {
+       "w": "6",
+       "t0": 64.356,
+       "t1": 64.503
+      },
+      {
+       "w": "à",
+       "t0": 64.503,
+       "t1": 64.649
+      },
+      {
+       "w": "8",
+       "t0": 64.649,
+       "t1": 64.795
+      },
+      {
+       "w": "profils",
+       "t0": 64.795,
+       "t1": 65.82
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "voice": "Attention, les notes viennent de mes sources, pas d'un test indépendant.",
      "cap": "Notes = mes sources",
-     "start": 44.5,
-     "end": 47.97,
+     "start": 66.03,
+     "end": 69.05,
      "words": [
       {
        "w": "Notes",
-       "t0": 44.55,
-       "t1": 45.613
+       "t0": 66.08,
+       "t1": 67.002
       },
       {
        "w": "=",
-       "t0": 45.613,
-       "t1": 45.825
+       "t0": 67.002,
+       "t1": 67.186
       },
       {
        "w": "mes",
-       "t0": 45.825,
-       "t1": 46.463
+       "t0": 67.186,
+       "t1": 67.739
       },
       {
        "w": "sources",
-       "t0": 46.463,
-       "t1": 47.95
+       "t0": 67.739,
+       "t1": 69.03
       }
      ]
     }
@@ -387,35 +632,35 @@
    "id": "cta",
    "bg": "#0B1433",
    "caption": false,
-   "start": 48.22,
-   "end": 54.67,
+   "start": 69.48,
+   "end": 75.93,
    "sent": [
     {
      "id": "k1",
      "voice": "Tu veux le même système pour tes besoins ? Commente « comparatif », et je t'envoie le système IA pour l'adapter à ta sauce !",
      "cap": "Commente « comparatif »",
-     "start": 48.42,
-     "end": 53.53,
+     "start": 69.68,
+     "end": 74.79,
      "words": [
       {
        "w": "Commente",
-       "t0": 48.47,
-       "t1": 50.486
+       "t0": 69.73,
+       "t1": 71.746
       },
       {
        "w": "«",
-       "t0": 50.486,
-       "t1": 50.738
+       "t0": 71.746,
+       "t1": 71.998
       },
       {
        "w": "comparatif",
-       "t0": 50.738,
-       "t1": 53.258
+       "t0": 71.998,
+       "t1": 74.518
       },
       {
        "w": "»",
-       "t0": 53.258,
-       "t1": 53.51
+       "t0": 74.518,
+       "t1": 74.77
       }
      ]
     }
