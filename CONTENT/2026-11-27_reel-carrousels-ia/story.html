@@ -262,42 +262,6 @@ scene('systeme', ['Ta source', 'URL de blog ou vidéo', "L'IA te donne", "l'angl
   };
 });
 
-/* 4 — les coûts */
-scene('couts', ['0 €', "d'images pour du texte seul", '0,051 €', 'la slide avec image · moins de 1 € le carrousel en moyenne', '4,94 €', '6 carrousels · 62 slides'], (root, m) => {
-  const [c1, c2, c3] = m.sent;
-  const c = circle(root, 'rgba(229,56,100,.08)');
-  const cardC = (num, lab, y, col) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:34px;top:34px;font:900 96px/1 var(--font);letter-spacing:-.04em;color:${col}">${num}</div><div class="tx" style="position:absolute;left:34px;top:150px;right:30px;font:700 33px/1.15 var(--font);color:var(--ink)">${lab}</div>`); place(e, 84, y, 846, 250); return e; };
-  const e1 = cardC('0 €', "d'images pour du texte seul", 330, 'var(--green)'), e2 = cardC('0,051 €', 'la slide avec image · moins de 1 € le carrousel en moyenne', 610, 'var(--violet)'), e3 = cardC('4,94 €', '6 carrousels · 62 slides', 890, 'var(--red)');
-  ev('whoosh', m.start, { dur: .4 }); ev('thump', c1.start + .3, { amp: .7 }); ev('ding', c1.start + .5, { f: 880 }); ev('thump', c2.start + .5, { amp: .6 }); ev('ding', c2.start + .8, { f: 988 }); ev('thump', c3.start + .4, { amp: .8 }); ev('ding', c3.start + .6, { f: 1175 });
-  return t => {
-    drift(c, t);
-    enter(e1, t, c1.start + .1, { dy: 60, d: .5 }); enter(e2, t, c2.start + .2, { dy: 60, d: .5 }); enter(e3, t, c3.start + .1, { dy: 60, d: .5 });
-    [e1, e2, e3].forEach((e, i) => { e.style.transform += ` translateY(${Math.sin(t * 1.8 + i) * 7}px) scale(${1 + .012 * Math.sin(t * 2.4 + i)})`; });
-  };
-});
-
-/* 5 — le minimum, puis les outils (2 exemples) */
-scene('process', ['Au minimum', 'Claude Code', "Un générateur d'images ou une banque gratuite", 'Un modèle de carrousel que tu aimes', 'gpt-image', 'générateur', 'Unsplash', 'banque gratuite', 'Contrôle de chaque slide'], (root, m) => {
-  const [m1, m2, m3] = m.sent;
-  const c = circle(root, 'rgba(108,92,231,.12)');
-  const ti = txt(root, 'h1', '<span class="hl">Au minimum</span>', 84, 310, 846, 100); ti.style.fontSize = '84px';
-  const row = (label, y) => { const e = mk(root, 'abs step', `<div class="sc">${ICON.check()}</div><div class="tx sl" style="font-size:38px">${label}</div>`); place(e, 84, y, 846, 96); return { e, sc: e.querySelector('.sc') }; };
-  const rows = [row('Claude Code', 450), row("Un générateur d'images ou une banque gratuite", 570), row('Un modèle de carrousel que tu aimes', 690)];
-  const ex = (name, tag, x, col) => { const e = mk(root, 'abs', `<div class="tx" style="position:absolute;left:0;right:0;top:14px;text-align:center;font:900 42px/1 var(--font)">${name}</div><div class="tx" style="position:absolute;left:0;right:0;top:66px;text-align:center;font:700 24px/1 var(--mono);color:var(--muted)">${tag}</div>`); e.style.cssText += `;background:#fff;border-radius:26px;border:5px solid ${col};box-shadow:0 12px 32px rgba(40,40,100,.14)`; place(e, x, 830, 400, 110); return e; };
-  const x1 = ex('gpt-image', 'générateur', 84, 'var(--violet)'), x2 = ex('Unsplash', 'banque gratuite', 530, 'var(--green)');
-  const last = row('Contrôle de chaque slide', 990);
-  const rt = [m1.start + 1.0, m1.start + 2.5, m1.start + 4.8];
-  ev('whoosh', m1.start, { dur: .4 }); rt.forEach((a, i) => { ev('pop', a + .05); ev('tick', a + .25, { f: 2200 + 200 * i }); }); ev('pop', m2.start + 1.0); ev('pop', m2.start + 2.6); ev('pop', m3.start + .3); ev('ding', m3.start + .9, { f: 1046 });
-  const chk = (o, a, t) => { enter(o.e, t, a, { dy: 40, d: .4 }); const q = P(t, a + .2, .3); put(o.sc, { s: q > 0 ? eoBack(q) : 0, op: q > 0 ? 1 : 0 }); o.sc.querySelector('path').style.setProperty('--d', 1 - eo(P(t, a + .25, .3))); };
-  return t => {
-    drift(c, t);
-    enter(ti, t, m1.start, { dy: 30, d: .5 }); hlSet(ti, P(t, m1.start + .3, .5));
-    rows.forEach((o, i) => { chk(o, rt[i], t); o.e.style.transform += ` translateY(${Math.sin(t * 1.9 + i) * 3}px)`; });
-    enter(x1, t, m2.start + 1.0, { dy: 40, d: .45 }); enter(x2, t, m2.start + 2.6, { dy: 40, d: .45 });
-    chk(last, m3.start + .2, t); last.e.style.transform += ` translateY(${Math.sin(t * 1.9 + 3) * 3}px)`;
-  };
-});
-
 /* 6 — les exemples : vraies slides en défilement (Instagram, puis PDF LinkedIn) */
 scene('exemples', ['Instagram', 'LinkedIn · PDF', '1 / 12'], (root, m) => {
   const [e1, e2] = m.sent;
