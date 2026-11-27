@@ -3,7 +3,7 @@
   "id": "o0",
   "scene": "ouverture",
   "attendu": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA !",
-  "entendu": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA.",
+  "entendu": "Voilà mon site Reflex IA pour trouver les meilleurs outils et systèmes IA.",
   "similarite": 1.0,
   "parole_s": 3.79,
   "ok_texte": true
@@ -12,7 +12,7 @@
   "id": "o1",
   "scene": "ouverture",
   "attendu": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin !",
-  "entendu": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin.",
+  "entendu": "Les plus simples, les plus fiables, les plus efficaces avec leurs vraies limites pour ton besoin.",
   "similarite": 1.0,
   "parole_s": 4.53,
   "ok_texte": true
@@ -29,37 +29,19 @@
  {
   "id": "v1",
   "scene": "compare",
-  "attendu": "Y a plein de solutions : une page statique à la main, Wix, WordPress, et d'autres, même avec de l'IA.",
-  "entendu": "Il y a plein de solutions : une page statique à la main, Wix, WordPress et d'autres, même avec de l'IA.",
-  "similarite": 0.98,
-  "parole_s": 5.38,
-  "ok_texte": true
- },
- {
-  "id": "v2",
-  "scene": "compare",
-  "attendu": "Moi, j'ai rien à ouvrir, rien à manipuler !",
-  "entendu": "Moi j'ai rien à ouvrir, rien à manipuler.",
+  "attendu": "Il existe plein d'autres moyens de faire un site, mais là, on va bien plus vite !",
+  "entendu": "Il existe plein d'autres moyens de faire un site, mais là on va bien plus vite.",
   "similarite": 1.0,
-  "parole_s": 1.88,
-  "ok_texte": true
- },
- {
-  "id": "v3",
-  "scene": "compare",
-  "attendu": "Pas de serveur à gérer, pas d'extensions à mettre à jour, pas d'hébergement à payer. Tranquille !",
-  "entendu": "pas de serveur à gérer, pas d'extension à mettre à jour, pas d'hébergement à payer. Tranquille.",
-  "similarite": 0.99,
-  "parole_s": 4.66,
+  "parole_s": 3.05,
   "ok_texte": true
  },
  {
   "id": "s1",
   "scene": "pieces",
-  "attendu": "Mon système, c'est le plus simple : le stack minimum. GitHub, Cloudflare et Astro !",
-  "entendu": "Mon système, c'est le plus simple. Le stack minimum : GitHub, Cloudflare et Astro.",
+  "attendu": "Mon système, c'est le stack minimum !",
+  "entendu": "Mon système, c'est le stack minimum.",
   "similarite": 1.0,
-  "parole_s": 4.39,
+  "parole_s": 1.62,
   "ok_texte": true
  },
  {
@@ -84,7 +66,7 @@
   "id": "s4",
   "scene": "pieces",
   "attendu": "Et Astro crée les pages, à partir de mes articles !",
-  "entendu": "et Astro crée les pages à partir de mes articles.",
+  "entendu": "Et Astro crée les pages à partir de mes articles.",
   "similarite": 1.0,
   "parole_s": 1.94,
   "ok_texte": true
@@ -92,10 +74,10 @@
  {
   "id": "n1",
   "scene": "code",
-  "attendu": "Là, c'est Claude Code : j'ai pas tapé une ligne de code, il s'en charge sur mes instructions !",
-  "entendu": "Là, c'est Claude Code. J'ai pas tapé une ligne de code. Il s'en charge sur mes instructions.",
+  "attendu": "Et tout ça, c'est Claude Code qui le pilote : je lui parle normalement, j'ai pas tapé une ligne de code !",
+  "entendu": "Et tout ça, c'est Claude Code qui le pilote. Je lui parle normalement, j'ai pas tapé une ligne de code.",
   "similarite": 1.0,
-  "parole_s": 5.24,
+  "parole_s": 4.47,
   "ok_texte": true
  },
  {
@@ -120,7 +102,7 @@
   "id": "g3",
   "scene": "pages",
   "attendu": "Les comparatifs.",
-  "entendu": "Les comparatifs.",
+  "entendu": "Les comparatifs",
   "similarite": 1.0,
   "parole_s": 0.83,
   "ok_texte": true
