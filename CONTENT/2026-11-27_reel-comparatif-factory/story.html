@@ -229,28 +229,34 @@ scene('titre', ["Comment j'ai comparé les outils IA en 28 comparatifs"], (root,
   };
 });
 
-/* 2 — le système, concret : un type d'outil -> les critères qui comptent -> chaque outil noté */
-const SYS = [['1', "Un type d'outil", 'voix IA · code · CRM'], ['2', 'Les critères qui comptent', 'indispensables pour ce type'], ['3', 'Chaque outil noté', "recherches · rien d'inventé"]];
-scene('systeme', ['Un comparatif', ...SYS.flat()], (root, m) => {
-  const [s1, s2, s3] = m.sent;
+/* 2 — le système : un skill + un système (complet), face à une simple demande ChatGPT / Claude (superficielle) */
+scene('systeme', ['Un skill + un système', '✓', '1', '2', 'Un skill et un système', 'complet : tous les paramètres du type', 'Simple demande ChatGPT / Claude', 'superficiel · critères génériques', 'Les critères qui comptent', 'indispensables pour ce type', 'Chaque outil noté', "recherches · rien d'inventé"], (root, m) => {
+  const [s0, s0b, s2, s3] = m.sent;
   const c = circle(root, 'rgba(25,169,116,.10)');
-  const head = mk(root, 'abs tx', 'Un comparatif'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 400, 80);
-  const rows = SYS.map(([n, name, sub], i) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:28px;top:0;bottom:0;width:70px;display:flex;align-items:center;font:900 52px/1 var(--font);color:var(--violet);letter-spacing:-.03em">${n}</div><div class="tx" style="position:absolute;left:112px;top:16px;font:900 42px/1 var(--font);letter-spacing:-.025em">${name}</div><div class="tx" style="position:absolute;left:112px;top:68px;right:20px;font:600 27px/1.1 var(--font);color:var(--muted)">${sub}</div>`); place(e, 84, 400 + i * 128, 846, 112); e.style.borderRadius = '28px'; return e; });
-  const R = [s1.start + .6, s2.start + .3, s3.start + .3];
-  ev('whoosh', s1.start, { dur: .4 }); ev('pop', s1.start + .4); R.forEach(a => ev('pop', a)); ev('ding', s3.start + 2.6, { f: 988 });
+  const head = mk(root, 'abs tx', 'Un skill + un système'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 560, 80);
+  const rowH = (n, name, sub, y, col) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:28px;top:0;bottom:0;width:70px;display:flex;align-items:center;font:900 52px/1 var(--font);color:${col};letter-spacing:-.03em">${n}</div><div class="tx" style="position:absolute;left:112px;top:16px;font:900 40px/1 var(--font);letter-spacing:-.025em">${name}</div><div class="tx" style="position:absolute;left:112px;top:68px;right:20px;font:600 27px/1.1 var(--font);color:var(--muted)">${sub}</div>`); place(e, 84, y, 846, 112); e.style.borderRadius = '28px'; return e; };
+  const A = rowH('✓', 'Un skill et un système', 'complet : tous les paramètres du type', 400, 'var(--green)');
+  const B = mk(root, 'abs cause', `<div class="cl"><span class="tx">Simple demande ChatGPT / Claude</span></div><div class="bd" style="background:var(--red)">${ICON.cross()}</div>`); place(B, 84, 540, 846, 120); B.querySelector('.cl').style.cssText += ';font-size:34px;top:-18px'; const Bs = mk(B, 'tx', 'superficiel · critères génériques'); Bs.style.cssText += ';position:absolute;left:36px;top:70px;font:600 27px/1.1 var(--font);color:var(--muted)'; const Bbd = B.querySelector('.bd');
+  const C = rowH('1', 'Les critères qui comptent', 'indispensables pour ce type', 690, 'var(--violet)');
+  const D = rowH('2', 'Chaque outil noté', "recherches · rien d'inventé", 820, 'var(--violet)');
+  const X = s0b.start + 3.2;
+  ev('whoosh', s0.start, { dur: .4 }); ev('pop', s0.start + .4); ev('swipe', s0.start + 1.2); ev('swipe', s0b.start + .3); ev('thunk', X, { amp: .85 }); ev('pop', s2.start + .3); ev('pop', s3.start + .3); ev('ding', s3.start + 2.6, { f: 988 });
   return t => {
     drift(c, t);
-    enter(head, t, s1.start + .2, { dy: 30, d: .4 });
-    rows.forEach((e, i) => { enter(e, t, R[i], { dx: -60, dy: 0, d: .45 }); e.style.transform += ` translateY(${Math.sin(t * 1.8 + i * 1.2) * 4}px)`; });
+    enter(head, t, s0.start + .2, { dy: 30, d: .4 });
+    enter(A, t, s0.start + 1.0, { dx: -60, dy: 0, d: .45 });
+    enter(B, t, s0b.start + .3, { dx: -60, dy: 0, d: .45 }); const xp = P(t, X, .4); Bbd.style.opacity = xp > 0 ? 1 : 0; Bbd.style.transform = `scale(${xp > 0 ? eoBack(xp) : 0})`;
+    enter(C, t, s2.start + .3, { dx: -60, dy: 0, d: .45 }); enter(D, t, s3.start + .3, { dx: -60, dy: 0, d: .45 });
+    [A, B, C, D].forEach((e, i) => { e.style.transform += ` translateY(${Math.sin(t * 1.8 + i * 1.2) * 4}px)`; });
   };
 });
 
 /* 3 — les critères changent : 3 exemples réels, lus dans l'en-tête des tableaux publiés */
 const CRI = [['Voix IA', ['Qualité', 'Clonage', 'Langues', 'Prix'], '#ECEAFD', '#4B3FC9'], ['Assistants de code', ['Suggestions', 'Agentique', 'IDE', 'Prix'], '#E3EFFD', '#1B5FBF'], ['CRM & marketing', ['CRM & Pipeline', 'Marketing auto.', 'IA native', 'Prix'], '#E3F6EE', '#0B7A55']];
-scene('criteres', ['Les critères changent', ...CRI.flatMap(([n, ch]) => [n, ...ch])], (root, m) => {
+scene('criteres', ['Le piège : les mêmes critères pour tous', ...CRI.flatMap(([n, ch]) => [n, ...ch])], (root, m) => {
   const [c1, c2, c3, c4] = m.sent;
   const c = circle(root, 'rgba(108,92,231,.10)');
-  const head = mk(root, 'abs tx', 'Les critères changent'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 560, 80);
+  const head = mk(root, 'abs tx', 'Le piège : les mêmes critères pour tous'); head.style.cssText += ';background:#E5383B;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 34px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 846, 80);
   const cards = CRI.map(([name, chips, bg, fg], i) => {
     const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:34px;top:20px;font:900 46px/1 var(--font);letter-spacing:-.025em">${name}</div>`); place(e, 84, 400 + i * 290, 846, 262);
     const cs = chips.map((ch, k) => { const q = mk(e, 'tx', ch); q.style.cssText += `;position:absolute;left:${34 + (k % 2) * 404}px;top:${96 + Math.floor(k / 2) * 76}px;width:388px;height:62px;border-radius:999px;background:${bg};color:${fg};display:flex;align-items:center;justify-content:center;font:800 30px/1 var(--font)`; return q; });

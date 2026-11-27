@@ -20,7 +20,7 @@
     "3"
   ],
   "cta_contient": "Abonne-toi",
-  "max_mots_visibles": 56,
+  "max_mots_visibles": 60,
   "scenes": [
     {
       "id": "titre",
@@ -52,9 +52,14 @@
       "caption": true,
       "sentences": [
         {
-          "id": "s1",
-          "voice": "Un comparatif, c’est un type d’outil : les voix IA, l’assistant de code, le CRM.",
-          "cap": "Un comparatif, c’est un type d’outil : les voix IA, l’assistant de code, le CRM."
+          "id": "s0",
+          "voice": "Je les ai faits avec un skill et un système, pour un résultat complet.",
+          "cap": "Je les ai faits avec un skill et un système, pour un résultat complet."
+        },
+        {
+          "id": "s0b",
+          "voice": "Une simple demande à ChatGPT ou à Claude reste superficielle : elle ne tient pas compte de tous les paramètres de chaque type d’outil.",
+          "cap": "Une simple demande à ChatGPT ou à Claude reste superficielle : elle ne tient pas compte de tous les paramètres de chaque type d’outil."
         },
         {
           "id": "s2",
@@ -76,23 +81,23 @@
       "sentences": [
         {
           "id": "c1",
-          "voice": "Et ces critères changent d’un type d’outil à l’autre.",
-          "cap": "Et ces critères changent d’un type d’outil à l’autre."
+          "voice": "Le piège : prendre les mêmes critères pour tous les outils.",
+          "cap": "Le piège : prendre les mêmes critères pour tous les outils."
         },
         {
           "id": "c2",
-          "voice": "Pour les voix IA : la qualité, le clonage, les langues, le prix.",
-          "cap": "Pour les voix IA : la qualité, le clonage, les langues, le prix."
+          "voice": "Voix IA : la qualité, le clonage, les langues.",
+          "cap": "Voix IA : la qualité, le clonage, les langues."
         },
         {
           "id": "c3",
-          "voice": "Pour le code : les suggestions, l’autonomie de l’outil, l’éditeur, le prix.",
-          "cap": "Pour le code : les suggestions, l’autonomie de l’outil, l’éditeur, le prix."
+          "voice": "Code : les suggestions, l’autonomie, l’éditeur.",
+          "cap": "Code : les suggestions, l’autonomie, l’éditeur."
         },
         {
           "id": "c4",
-          "voice": "Pour le CRM : le pipeline, l’automatisation marketing, l’IA native, le prix.",
-          "cap": "Pour le CRM : le pipeline, l’automatisation marketing, l’IA native, le prix."
+          "voice": "CRM : le pipeline, l’automatisation, l’IA native.",
+          "cap": "CRM : le pipeline, l’automatisation, l’IA native."
         }
       ]
     },

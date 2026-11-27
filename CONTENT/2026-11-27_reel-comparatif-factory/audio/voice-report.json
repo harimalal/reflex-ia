@@ -27,19 +27,28 @@
   "ok_texte": true
  },
  {
-  "id": "s1",
+  "id": "s0",
   "scene": "systeme",
-  "attendu": "Un comparatif, c’est un type d’outil : les voix IA, l’assistant de code, le CRM.",
-  "entendu": "En comparatif, c'est un type d'outil. Les voix IA, l'assistant de code, le CRM.",
-  "similarite": 0.95,
-  "parole_s": 5.53,
+  "attendu": "Je les ai faits avec un skill et un système, pour un résultat complet.",
+  "entendu": "Je les ai faits avec un skill et un système pour un résultat complet.",
+  "similarite": 1.0,
+  "parole_s": 3.76,
+  "ok_texte": true
+ },
+ {
+  "id": "s0b",
+  "scene": "systeme",
+  "attendu": "Une simple demande à ChatGPT ou à Claude reste superficielle : elle ne tient pas compte de tous les paramètres de chaque type d’outil.",
+  "entendu": "Une simple demande à ChatGPT ou à Claude reste superficielle. Elle ne tient pas compte de tous les paramètres de chaque type d'outil.",
+  "similarite": 0.99,
+  "parole_s": 7.54,
   "ok_texte": true
  },
  {
   "id": "s2",
   "scene": "systeme",
   "attendu": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables.",
-  "entendu": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables.",
+  "entendu": "Pour chaque type, je commence par ce qui compte vraiment, les critères indispensables.",
   "similarite": 1.0,
   "parole_s": 4.98,
   "ok_texte": true
@@ -48,45 +57,45 @@
   "id": "s3",
   "scene": "systeme",
   "attendu": "Chaque outil est ensuite noté sur ces critères, à partir de recherches, sans rien inventer.",
-  "entendu": "Chaque outil est ensuite noté sur ces critères, à partir de recherches, sans rien inventer.",
-  "similarite": 1.0,
+  "entendu": "Chaque outil est ensuite noté sur sept critères, à partir de recherches, sans rien inventer.",
+  "similarite": 0.97,
   "parole_s": 4.93,
   "ok_texte": true
  },
  {
   "id": "c1",
   "scene": "criteres",
-  "attendu": "Et ces critères changent d’un type d’outil à l’autre.",
-  "entendu": "Et ces critères changent d'un type d'outil à l'autre.",
-  "similarite": 0.94,
-  "parole_s": 2.05,
+  "attendu": "Le piège : prendre les mêmes critères pour tous les outils.",
+  "entendu": "Le piège : prendre les mêmes critères pour tous les outils.",
+  "similarite": 1.0,
+  "parole_s": 3.08,
   "ok_texte": true
  },
  {
   "id": "c2",
   "scene": "criteres",
-  "attendu": "Pour les voix IA : la qualité, le clonage, les langues, le prix.",
-  "entendu": "Pour les voix IA, la qualité, le clonage, les langues, le prix",
+  "attendu": "Voix IA : la qualité, le clonage, les langues.",
+  "entendu": "Voix IA, la qualité, le clonage, les langues.",
   "similarite": 1.0,
-  "parole_s": 5.37,
+  "parole_s": 3.42,
   "ok_texte": true
  },
  {
   "id": "c3",
   "scene": "criteres",
-  "attendu": "Pour le code : les suggestions, l’autonomie de l’outil, l’éditeur, le prix.",
-  "entendu": "Pour le code, les suggestions, l'autonomie de l'outil, l'éditeur, le prix.",
-  "similarite": 0.96,
-  "parole_s": 5.62,
+  "attendu": "Code : les suggestions, l’autonomie, l’éditeur.",
+  "entendu": "code, les suggestions, l'autonomie, l'éditeur.",
+  "similarite": 0.95,
+  "parole_s": 3.78,
   "ok_texte": true
  },
  {
   "id": "c4",
   "scene": "criteres",
-  "attendu": "Pour le CRM : le pipeline, l’automatisation marketing, l’IA native, le prix.",
-  "entendu": "Pour le CRM, le pipeline, l'automatisation marketing, l'IA native, le prix.",
-  "similarite": 0.97,
-  "parole_s": 6.29,
+  "attendu": "CRM : le pipeline, l’automatisation, l’IA native.",
+  "entendu": "CRM, le pipeline, l'automatisation, l'IA native.",
+  "similarite": 0.95,
+  "parole_s": 4.07,
   "ok_texte": true
  },
  {
@@ -111,7 +120,7 @@
   "id": "u1",
   "scene": "usages",
   "attendu": "Ensuite, ce que les utilisateurs créent avec ces outils : six cas d’usage, chacun avec les outils qui vont avec.",
-  "entendu": "Ensuite ce que les utilisateurs créent avec ces outils. Six cas d'usage, chacun avec les outils qui vont avec.",
+  "entendu": "Ensuite, ce que les utilisateurs créent avec ces outils : six cas d'usage, chacun avec les outils qui vont avec.",
   "similarite": 0.99,
   "parole_s": 5.16,
   "ok_texte": true
@@ -120,7 +129,7 @@
   "id": "pf1",
   "scene": "profils",
   "attendu": "Et pour chaque profil, l’outil le plus adapté : créateur YouTube, équipe formation, développeur, agence de doublage.",
-  "entendu": "et pour chaque profil, l'outil le plus adapté. Créateur YouTube, équipe formation, développeur, agence de doublage.",
+  "entendu": "Et pour chaque profil, l'outil le plus adapté : créateur YouTube, équipe formation, développeur, agence de doublage.",
   "similarite": 0.99,
   "parole_s": 7.35,
   "ok_texte": true
@@ -129,7 +138,7 @@
   "id": "n2",
   "scene": "chiffres",
   "attendu": "Dans chacun : six cas d’usage, et entre six et huit profils.",
-  "entendu": "Dans chacun, six cas d'usage et entre six et huit profils.",
+  "entendu": "Dans chacun six cas d'usage et entre six et huit profils.",
   "similarite": 0.98,
   "parole_s": 3.17,
   "ok_texte": true
@@ -138,7 +147,7 @@
   "id": "n3",
   "scene": "chiffres",
   "attendu": "Les notes viennent de mes sources, pas d’un test indépendant.",
-  "entendu": "Les notes viennent de mes sources. Pas d'un test indépendant.",
+  "entendu": "Les notes viennent de mes sources, pas d'un test indépendant.",
   "similarite": 0.98,
   "parole_s": 2.56,
   "ok_texte": true
@@ -147,8 +156,8 @@
   "id": "k1",
   "scene": "cta",
   "attendu": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
-  "entendu": "Abonne-toi pour plus d'astuces IA. Sans compétence technique, rapide et terriblement efficace.",
-  "similarite": 0.97,
+  "entendu": "Abonne-toi pour plus d'astuces IA. Sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.98,
   "parole_s": 4.76,
   "ok_texte": true
  }
