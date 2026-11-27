@@ -1,0 +1,101 @@
+[
+ {
+  "id": "o1",
+  "scene": "ouverture",
+  "attendu": "Un seul article de blog, et tous tes posts sortent d'un coup !",
+  "entendu": "Un seul article de blog et tous tes posts sortent d'un coup.",
+  "similarite": 1.0,
+  "parole_s": 2.78,
+  "ok_texte": true
+ },
+ {
+  "id": "o2",
+  "scene": "ouverture",
+  "attendu": "Moi, je pars d'un article : le coût réel d'OpenClaw.",
+  "entendu": "Moi, je pars d'un article : Le coût réel d'OpenClaude.",
+  "similarite": 0.96,
+  "parole_s": 3.42,
+  "ok_texte": true
+ },
+ {
+  "id": "f1",
+  "scene": "fiche",
+  "attendu": "Le système en sort d'abord une fiche : les faits de l'article, chaque chiffre avec sa source.",
+  "entendu": "Le système en sort d'abord une fiche, les faits de l'article, chaque chiffre avec sa source.",
+  "similarite": 1.0,
+  "parole_s": 4.71,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "position",
+  "attendu": "Ensuite, il me propose une position, et c'est moi qui la valide.",
+  "entendu": "Ensuite, il me propose une position, et c'est moi qui la valide.",
+  "similarite": 1.0,
+  "parole_s": 3.34,
+  "ok_texte": true
+ },
+ {
+  "id": "b1",
+  "scene": "fabriques",
+  "attendu": "Et de là, trois fabriques : un post LinkedIn, un fil X, et un carrousel !",
+  "entendu": "Et de là, trois fabriques : un post LinkedIn, un fil X et un carrousel.",
+  "similarite": 1.0,
+  "parole_s": 4.42,
+  "ok_texte": true
+ },
+ {
+  "id": "b2",
+  "scene": "fabriques",
+  "attendu": "Le post LinkedIn, avec le verdict pour chaque profil.",
+  "entendu": "Le post LinkedIn avec le verdict pour chaque profil.",
+  "similarite": 1.0,
+  "parole_s": 2.81,
+  "ok_texte": true
+ },
+ {
+  "id": "b3",
+  "scene": "fabriques",
+  "attendu": "Le fil X, en six posts.",
+  "entendu": "Le fil X en six posts.",
+  "similarite": 1.0,
+  "parole_s": 1.67,
+  "ok_texte": true
+ },
+ {
+  "id": "b4",
+  "scene": "fabriques",
+  "attendu": "Et le carrousel : sept slides, prêtes pour Instagram, LinkedIn, Pinterest et TikTok.",
+  "entendu": "et le carrousel. Sept slides prêtes pour Instagram, LinkedIn, Pinterest et TikTok.",
+  "similarite": 1.0,
+  "parole_s": 5.3,
+  "ok_texte": true
+ },
+ {
+  "id": "c1",
+  "scene": "controle",
+  "attendu": "Avant de publier, un contrôle : un chiffre qui n'est pas dans la fiche, il est refusé !",
+  "entendu": "Avant de publier, un contrôle. Un chiffre qui n'est pas dans la fiche, il est refusé.",
+  "similarite": 1.0,
+  "parole_s": 4.16,
+  "ok_texte": true
+ },
+ {
+  "id": "c2",
+  "scene": "controle",
+  "attendu": "Résultat : des posts fidèles à l'article, sans chiffre inventé.",
+  "entendu": "Résultat, des posts fidèles à l'article, sans chiffre inventé.",
+  "similarite": 1.0,
+  "parole_s": 3.48,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le même système pour tes articles ? Commente « contenu », et je te l'envoie pour l'adapter à ta sauce !",
+  "entendu": "Tu veux le même système pour tes articles ? Commente contenu et je te l'envoie pour l'adapter à ta sauce.",
+  "similarite": 1.0,
+  "parole_s": 5.05,
+  "ok_texte": true
+ }
+]
