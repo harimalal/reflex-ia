@@ -1,5 +1,5 @@
 {
- "total": 75.06,
+ "total": 80.06,
  "scenes": [
   {
    "id": "ouverture",
@@ -426,7 +426,7 @@
    "bg": "#ECFAF9",
    "caption": false,
    "start": 42.99,
-   "end": 54.54,
+   "end": 58.64,
    "sent": [
     {
      "id": "g1",
@@ -446,13 +446,13 @@
      "id": "g2",
      "voice": "Les articles.",
      "cap": "Articles",
-     "start": 44.97,
-     "end": 45.6,
+     "start": 45.67,
+     "end": 46.3,
      "words": [
       {
        "w": "Articles",
-       "t0": 45.02,
-       "t1": 45.58
+       "t0": 45.72,
+       "t1": 46.28
       }
      ]
     },
@@ -460,13 +460,13 @@
      "id": "g3",
      "voice": "Les comparatifs.",
      "cap": "Comparatifs",
-     "start": 46.65,
-     "end": 47.48,
+     "start": 48.35,
+     "end": 49.18,
      "words": [
       {
        "w": "Comparatifs",
-       "t0": 46.7,
-       "t1": 47.46
+       "t0": 48.4,
+       "t1": 49.16
       }
      ]
     },
@@ -474,13 +474,13 @@
      "id": "g4",
      "voice": "Les rubriques.",
      "cap": "Rubriques",
-     "start": 48.33,
-     "end": 48.96,
+     "start": 50.63,
+     "end": 51.26,
      "words": [
       {
        "w": "Rubriques",
-       "t0": 48.38,
-       "t1": 48.94
+       "t0": 50.68,
+       "t1": 51.24
       }
      ]
     },
@@ -488,23 +488,23 @@
      "id": "g5",
      "voice": "La page de vente !",
      "cap": "Page de vente",
-     "start": 50.01,
-     "end": 50.91,
+     "start": 52.91,
+     "end": 53.81,
      "words": [
       {
        "w": "Page",
-       "t0": 50.06,
-       "t1": 50.362
+       "t0": 52.96,
+       "t1": 53.262
       },
       {
        "w": "de",
-       "t0": 50.362,
-       "t1": 50.513
+       "t0": 53.262,
+       "t1": 53.413
       },
       {
        "w": "vente",
-       "t0": 50.513,
-       "t1": 50.89
+       "t0": 53.413,
+       "t1": 53.79
       }
      ]
     },
@@ -512,18 +512,18 @@
      "id": "g6",
      "voice": "Et le formulaire de la newsletter !",
      "cap": "Formulaire newsletter",
-     "start": 52.09,
-     "end": 53.46,
+     "start": 55.59,
+     "end": 56.96,
      "words": [
       {
        "w": "Formulaire",
-       "t0": 52.14,
-       "t1": 52.79
+       "t0": 55.64,
+       "t1": 56.29
       },
       {
        "w": "newsletter",
-       "t0": 52.79,
-       "t1": 53.44
+       "t0": 56.29,
+       "t1": 56.94
       }
      ]
     }
@@ -533,40 +533,40 @@
    "id": "charte",
    "bg": "#FBF1ED",
    "caption": false,
-   "start": 54.54,
-   "end": 58.97,
+   "start": 58.64,
+   "end": 63.97,
    "sent": [
     {
      "id": "c1",
      "voice": "Je change la charte graphique ? Une seule fois !",
      "cap": "Une charte, une seule fois",
-     "start": 54.74,
-     "end": 56.89,
+     "start": 58.84,
+     "end": 60.99,
      "words": [
       {
        "w": "Une",
-       "t0": 54.79,
-       "t1": 55.04
+       "t0": 58.89,
+       "t1": 59.14
       },
       {
        "w": "charte,",
-       "t0": 55.04,
-       "t1": 55.872
+       "t0": 59.14,
+       "t1": 59.972
       },
       {
        "w": "une",
-       "t0": 55.872,
-       "t1": 56.121
+       "t0": 59.972,
+       "t1": 60.221
       },
       {
        "w": "seule",
-       "t0": 56.121,
-       "t1": 56.537
+       "t0": 60.221,
+       "t1": 60.637
       },
       {
        "w": "fois",
-       "t0": 56.537,
-       "t1": 56.87
+       "t0": 60.637,
+       "t1": 60.97
       }
      ]
     },
@@ -574,28 +574,28 @@
      "id": "c2",
      "voice": "Et toutes les pages suivent, d'un seul coup !",
      "cap": "Toutes les pages suivent",
-     "start": 56.97,
-     "end": 58.72,
+     "start": 61.32,
+     "end": 63.07,
      "words": [
       {
        "w": "Toutes",
-       "t0": 57.02,
-       "t1": 57.5
+       "t0": 61.37,
+       "t1": 61.85
       },
       {
        "w": "les",
-       "t0": 57.5,
-       "t1": 57.74
+       "t0": 61.85,
+       "t1": 62.09
       },
       {
        "w": "pages",
-       "t0": 57.74,
-       "t1": 58.14
+       "t0": 62.09,
+       "t1": 62.49
       },
       {
        "w": "suivent",
-       "t0": 58.14,
-       "t1": 58.7
+       "t0": 62.49,
+       "t1": 63.05
       }
      ]
     }
@@ -605,30 +605,30 @@
    "id": "masse",
    "bg": "#EAF7F1",
    "caption": false,
-   "start": 58.97,
-   "end": 68.06,
+   "start": 63.97,
+   "end": 73.06,
    "sent": [
     {
      "id": "m1",
      "voice": "Et si je veux optimiser tous les articles ?",
      "cap": "Tous les articles",
-     "start": 59.17,
-     "end": 61.07,
+     "start": 64.17,
+     "end": 66.07,
      "words": [
       {
        "w": "Tous",
-       "t0": 59.22,
-       "t1": 59.708
+       "t0": 64.22,
+       "t1": 64.708
       },
       {
        "w": "les",
-       "t0": 59.708,
-       "t1": 60.074
+       "t0": 64.708,
+       "t1": 65.074
       },
       {
        "w": "articles",
-       "t0": 60.074,
-       "t1": 61.05
+       "t0": 65.074,
+       "t1": 66.05
       }
      ]
     },
@@ -636,23 +636,23 @@
      "id": "m2",
      "voice": "Une seule demande, et tout se fait en une fois !",
      "cap": "Une seule demande",
-     "start": 61.15,
-     "end": 63.22,
+     "start": 66.15,
+     "end": 68.22,
      "words": [
       {
        "w": "Une",
-       "t0": 61.2,
-       "t1": 61.6
+       "t0": 66.2,
+       "t1": 66.6
       },
       {
        "w": "seule",
-       "t0": 61.6,
-       "t1": 62.267
+       "t0": 66.6,
+       "t1": 67.267
       },
       {
        "w": "demande",
-       "t0": 62.267,
-       "t1": 63.2
+       "t0": 67.267,
+       "t1": 68.2
       }
      ]
     },
@@ -660,33 +660,33 @@
      "id": "m3",
      "voice": "Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.",
      "cap": "Sans que rien ne casse",
-     "start": 64.23,
-     "end": 67.81,
+     "start": 69.23,
+     "end": 72.81,
      "words": [
       {
        "w": "Sans",
-       "t0": 64.28,
-       "t1": 65.06
+       "t0": 69.28,
+       "t1": 70.06
       },
       {
        "w": "que",
-       "t0": 65.06,
-       "t1": 65.645
+       "t0": 70.06,
+       "t1": 70.645
       },
       {
        "w": "rien",
-       "t0": 65.645,
-       "t1": 66.425
+       "t0": 70.645,
+       "t1": 71.425
       },
       {
        "w": "ne",
-       "t0": 66.425,
-       "t1": 66.815
+       "t0": 71.425,
+       "t1": 71.815
       },
       {
        "w": "casse",
-       "t0": 66.815,
-       "t1": 67.79
+       "t0": 71.815,
+       "t1": 72.79
       }
      ]
     }
@@ -696,35 +696,35 @@
    "id": "cta",
    "bg": "#0B1433",
    "caption": false,
-   "start": 68.06,
-   "end": 75.06,
+   "start": 73.06,
+   "end": 80.06,
    "sent": [
     {
      "id": "k1",
      "voice": "Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !",
      "cap": "Commente « site »",
-     "start": 68.26,
-     "end": 72.07,
+     "start": 73.26,
+     "end": 77.07,
      "words": [
       {
        "w": "Commente",
-       "t0": 68.31,
-       "t1": 70.447
+       "t0": 73.31,
+       "t1": 75.447
       },
       {
        "w": "«",
-       "t0": 70.447,
-       "t1": 70.714
+       "t0": 75.447,
+       "t1": 75.714
       },
       {
        "w": "site",
-       "t0": 70.714,
-       "t1": 71.783
+       "t0": 75.714,
+       "t1": 76.783
       },
       {
        "w": "»",
-       "t0": 71.783,
-       "t1": 72.05
+       "t0": 76.783,
+       "t1": 77.05
       }
      ]
     }
