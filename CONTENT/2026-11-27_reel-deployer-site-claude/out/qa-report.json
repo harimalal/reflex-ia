@@ -1,56 +1,63 @@
 {
-  "total": 79.78,
-  "samples": 110,
+  "total": 76.06,
+  "samples": 124,
   "maxVisibleWords": 39,
   "scenes": [
     {
       "scène": "ouverture",
       "début": 0,
-      "durée": 12.5,
+      "durée": 11.3,
       "phrases": 3,
-      "mots/s max (légende)": 2.37
+      "mots/s max (légende)": 2.5
     },
     {
       "scène": "compare",
-      "début": 12.5,
-      "durée": 14.8,
+      "début": 11.3,
+      "durée": 12.8,
       "phrases": 3,
-      "mots/s max (légende)": 3.02
+      "mots/s max (légende)": 3.19
     },
     {
       "scène": "pieces",
-      "début": 27.2,
-      "durée": 14.7,
+      "début": 24.2,
+      "durée": 13.1,
       "phrases": 4,
-      "mots/s max (légende)": 2.45
-    },
-    {
-      "scène": "pages",
-      "début": 41.9,
-      "durée": 16.7,
-      "phrases": 6,
-      "mots/s max (légende)": 1.52
-    },
-    {
-      "scène": "charte",
-      "début": 58.6,
-      "durée": 7.1,
-      "phrases": 2,
-      "mots/s max (légende)": 2.3
+      "mots/s max (légende)": 2.58
     },
     {
       "scène": "code",
-      "début": 65.8,
-      "durée": 7,
+      "début": 37.3,
+      "durée": 5.7,
       "phrases": 1,
-      "mots/s max (légende)": 1.43
+      "mots/s max (légende)": 0.95
+    },
+    {
+      "scène": "pages",
+      "début": 43,
+      "durée": 12.5,
+      "phrases": 6,
+      "mots/s max (légende)": 1.59
+    },
+    {
+      "scène": "charte",
+      "début": 55.5,
+      "durée": 4.4,
+      "phrases": 2,
+      "mots/s max (légende)": 2.33
+    },
+    {
+      "scène": "masse",
+      "début": 60,
+      "durée": 9.1,
+      "phrases": 3,
+      "mots/s max (légende)": 1.58
     },
     {
       "scène": "cta",
-      "début": 72.8,
+      "début": 69.1,
       "durée": 7,
       "phrases": 1,
-      "mots/s max (légende)": 1.25
+      "mots/s max (légende)": 1.32
     }
   ],
   "failures": []

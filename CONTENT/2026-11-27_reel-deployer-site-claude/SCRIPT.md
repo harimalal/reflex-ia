@@ -1,46 +1,52 @@
 # SCRIPT — Reel « Mon site tourne à 0 € » (v3) — GitHub + Cloudflare + Astro
 Skill : reel-histoire (appmee, branche `claude/skill-reel-histoire`). Source : le dépôt Reflex IA lui-même + ce que Hari dit. Aucune source tierce.
-Fichier : `out/reel-mon-site-0-euro.mp4` (non versionné) · 1080×1920 · 30 i/s · **79,8 s** · −14,2 LUFS (crête −1,3 dBFS) · aucune image figée plus de 1,2 s · aucun texte qui en chevauche un autre (contrôlé sur 798 instants, toutes les 0,1 s) · transcription du mixage final comparée par mots : **0,986**.
-Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle « lite » des reels précédents a atteint son plafond de 100 requêtes par jour) : les 20 phrases ont été régénérées avec ce modèle ; **elle diffère légèrement de celle des reels précédents.**
-**Rythme « plus pêche » (retour de Hari)** : texte réécrit sur un **ton de copain** (tutoiement, « y a plein de solutions », « j'ai rien à ouvrir », « je change un truc », « tranquille », exclamations), phrases courtes, **voix accélérée de 10 %** (`tempo` 1,1, hauteur conservée), silences entre phrases réduits (0,14 s). **Essai de consigne de style dans la requête de voix** (« dis ça avec énergie… », en français puis en anglais) : **abandonné** — la consigne française est lue à voix haute et l'anglaise double la durée de la phrase ; la voix n'a donc pas de réglage de style ici.
+Fichier : `out/reel-mon-site-0-euro.mp4` (non versionné) · 1080×1920 · 30 i/s · **76,1 s** · −14,1 LUFS (crête −1,3 dBFS) · aucune image figée plus de 1,2 s · aucun texte qui en chevauche un autre (contrôlé sur 761 instants, toutes les 0,1 s) · transcription du mixage final comparée par mots : **0,988**.
+Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle « lite » des reels précédents a atteint son plafond de 100 requêtes par jour) ; **elle diffère légèrement de celle des reels précédents.**
+**Débit plus rapide (dernier retour de Hari)** : voix accélérée de **16 %** (`tempo` 1,16, hauteur conservée ; 10 % à la version précédente), silences entre phrases réduits à 0,08 s (0,14 s avant), maintiens des pages raccourcis (1,6 à 2,6 s). Le texte garde le ton « copain » de la version précédente. Une consigne de style dans la requête de voix a été essayée et abandonnée (lue à voix haute ou durée doublée).
 
-## Texte lu (mot pour mot) — ordre : ouverture → solutions classiques → stack minimum → pages → charte → code → appel
+## Texte lu (mot pour mot) — ordre : ouverture → solutions classiques → stack minimum → Claude Code → pages → charte → tous les articles → appel
 **Ouverture**
 1. Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA !
 2. Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin !
 3. Et en plus, sa mise en ligne me coûte zéro euro !
 
-**Face aux solutions classiques (avant le stack, comme demandé)**
+**Face aux solutions classiques**
 4. Y a plein de solutions : une page statique à la main, Wix, WordPress, et d'autres, même avec de l'IA.
 5. Moi, j'ai rien à ouvrir, rien à manipuler !
 6. Pas de serveur à gérer, pas d'extensions à mettre à jour, pas d'hébergement à payer. Tranquille !
 
-**Le stack minimum (introduit comme « le système le plus simple »)**
+**Le stack minimum (« le système le plus simple »)**
 7. Mon système, c'est le plus simple : le stack minimum. GitHub, Cloudflare et Astro !
 8. GitHub, il héberge le code du site.
 9. Cloudflare gère les évolutions : je change un truc, et c'est en ligne, tout seul !
 10. Et Astro crée les pages, à partir de mes articles !
 
-**Une page de chaque type (défilement lent, swipe d'une fenêtre à l'autre)**
-11. Là, la page d'accueil. 12. Les articles. 13. Les comparatifs. 14. Les rubriques.
-15. La page de vente, en maquette : le paiement n'est pas branché.
-16. Et le formulaire de la newsletter !
+**Claude Code, avant la présentation des pages (retour de Hari)**
+11. Là, c'est Claude Code : j'ai pas tapé une ligne de code, il s'en charge sur mes instructions !
 
-**La charte, le code**
-17. Et là, je change la charte graphique, une seule fois.
-18. Et hop, toutes les pages suivent : accueil, articles, formulaire, page de vente !
-19. Et le meilleur : j'ai pas tapé une ligne de code, Claude Code s'en charge !
+**Les pages obtenues (défilement lent, swipe d'une fenêtre à l'autre)**
+12. Et voilà ce qu'on obtient : la page d'accueil ! 13. Les articles. 14. Les comparatifs. 15. Les rubriques.
+16. La page de vente, en maquette : le paiement n'est pas branché.
+17. Et le formulaire de la newsletter !
+
+**Tout en une fois**
+18. Je change la charte graphique ? Une seule fois !
+19. Et toutes les pages suivent, d'un seul coup !
+20. Et si je veux optimiser tous les articles ?
+21. Une seule demande, et tout se fait en une fois !
+22. Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.
 
 **Appel**
-20. Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce !
+23. Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce !
 
-Écran seulement (non lu) : « hors nom de domaine et abonnement Claude » · « 132 articles dans le dépôt » · « démo « océan » / « forêt » : build de démonstration » · « 0 ligne de code tapée ».
+Écran seulement (non lu) : « hors nom de domaine et abonnement Claude » · « 132 articles dans le dépôt » · « démo « océan » / « forêt » : build de démonstration » · « 0 ligne de code tapée » · « illustration : une seule demande » · « Optimise tous les articles » · « 132 articles » · « Liens vérifiés / Champs vérifiés / Build vert ».
 
 ## Mise en scène (retours de Hari appliqués)
 - Ouverture : **le vrai site** (accueil, version ordinateur), **zoom avant fort** sur le titre, puis sur la table de comparaison et sur l'étiquette « Limites à savoir » de la vraie page d'accueil (liée à « leurs vraies limites »), puis dézoom. « REFLEX·IA » **en haut, au milieu**, sur toute la vidéo.
 - **Stack minimum** (représentation en couches) : GitHub, Cloudflare, Astro s'empilent de bas en haut ; au moment où Astro « crée les pages », **six pages réelles** (accueil, article, comparatif, rubrique, page de vente, formulaire) se posent dans le cadre d'un site.
 - **Une page de chaque type** : une fenêtre par type (accueil, articles, comparatifs, rubriques, page de vente en maquette, formulaire newsletter), **défilement lent** (230 unités/s), **swipe** horizontal pour passer à la fenêtre suivante ; pages réelles, version ordinateur, pleine page.
 - **Comparaison** : **à gauche** les solutions classiques apparaissent une à une ; **à droite** ce dont je n'ai pas besoin (cartes vertes) ; la colonne de gauche s'estompe quand la droite prend la parole.
+- **Tous les articles en une seule demande** (nouvelle scène) : une demande « Optimise tous les articles » se tape dans une bulle, puis **une grille de cartes d'articles passe au vert en vague**, un compteur « 132 articles » apparaît, puis trois contrôles (« liens vérifiés », « champs vérifiés », « build vert »). **C'est un schéma, annoncé « illustration » à l'écran : ce n'est pas l'enregistrement d'une vraie opération** (l'historique git de ce dépôt, tronqué au 15/09/2026, ne contient pas de lot d'articles modifié d'un coup à citer). Seuls les trois contrôles reposent sur du réel (voir « Sources »).
 - **Aucun texte au-dessus d'un autre** : étiquette unique dans la bande du haut (l'ancienne sort par le haut avant que la suivante monte du bas) ; scènes enchaînées par **poussée verticale** ; règle vérifiée par `qa.cjs` et par un balayage toutes les 0,1 s.
 
 ## Sources et statuts
@@ -61,28 +67,31 @@ Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle �
 | « Pas d'hébergement à payer » | **dit par Hari** (0 €), voir ligne « zéro euro » ; hors nom de domaine | Hari |
 | « Je n'ai rien à ouvrir, ni à manipuler » ; « je n'ai pas tapé une ligne de code ; c'est Claude Code qui l'écrit » | **dits par Hari**, aucune preuve dans le dépôt | Hari |
 | « Une charte, une seule fois ; toutes les pages suivent » | **rendu réel**, mais obtenu par un script (voir ci-dessous), pas par Claude Code | build de démonstration |
+| « Rien ne casse : le site se vérifie tout seul avant d'être mis en ligne » | **dit par Hari** (« sans que rien ne casse ») ; la **vérification automatique est réelle** : `npm run build` lance `scripts/check-internal-links.mjs` (liens internes morts, routes inventées, champs `format`/`usage`/`outils`, titres trop longs, doublons d'outils à 80 %) et **échoue sans mise en ligne** si un contrôle échoue (règle de `CLAUDE.md`) ; cela **réduit** le risque de casse, **ne le supprime pas** | `.claude/CLAUDE.md`, `scripts/check-internal-links.mjs` |
+| « Tous les articles optimisés en une seule demande » | **parole de Hari**, jamais montrée en vrai ici ; illustration schématique ; aucun résultat, aucune durée, aucun gain annoncé | Hari |
 | Colonne de gauche : page statique à la main, Wix, WordPress, « d'autres, même avec de l'IA » | **simples noms** de solutions ; « Wix » est ma lecture de « Mix » dans la dictée de Hari ; **aucune affirmation sur leurs défauts ni leurs prix** : la colonne de droite décrit seulement ce que Hari n'a pas à faire chez lui | Hari |
 | « Le système IA que j'envoie » | **promesse de Hari** ; je ne sais pas quel fichier c'est (skill, playbook, dossier) ; non nommé dans la vidéo | Hari |
 
 ## La preuve « une charte, tout le site » : ce qu'elle montre et ne montre pas
 - Copie du site (`git archive HEAD`), **une seule table de correspondance de 11 couleurs** appliquée à 15 fichiers (couleurs et ombres teintées), build Astro, captures Playwright en 1 280 px de large. Deux chartes de démonstration (« océan », « forêt ») + la charte actuelle ; **rien n'est publié**.
-- Sur les **seules variables globales** de `global.css`, très peu de chose bougeait : de nombreuses couleurs sont écrites en dur dans les pages (ex. `index.astro`). L'effet « tout le site » vient donc d'un **remplacement dans tout le code**, que j'ai fait par script ; la vidéo ne prétend pas que Claude Code l'ait fait (c'est Hari qui le dit, phrase 19).
+- Sur les **seules variables globales** de `global.css`, très peu de chose bougeait : de nombreuses couleurs sont écrites en dur dans les pages (ex. `index.astro`). L'effet « tout le site » vient donc d'un **remplacement dans tout le code**, que j'ai fait par script ; la vidéo ne prétend pas que Claude Code l'ait fait (c'est Hari qui le dit, phrase 11).
 - Accueil, article, comparatif, page de vente (maquette) et formulaire newsletter changent ; la page contact change à peine (peu de couleur). Aucune promesse de qualité visuelle (goût).
 
 ## Limites (dites à Hari)
 - **0 €** = mise en ligne / hébergement. Nom de domaine et abonnement Claude **ne sont pas gratuits** : affichés à l'écran. Offre GitHub non vérifiée ; l'offre Cloudflare est celle de la doc du 27/11/2026 (peut changer).
 - **Comparaison avec les solutions classiques** : la vidéo ne dit rien de précis sur Wix, WordPress ou les outils avec IA ; elle les nomme à gauche, et dit à droite ce que Hari n'a pas à faire. Aucun test, aucun prix, aucune donnée sur ces outils.
+- **Scène « tous les articles »** : schéma, pas une démonstration. Rien n'est affirmé sur le nombre d'articles réellement modifiés, ni sur la fiabilité d'une modification de masse ; « rien ne casse » est dit par Hari et appuyé seulement par les contrôles du build (qui peuvent échouer).
 - Pas de donnée d'audience, de vitesse ou de gain de temps ; aucun prix autre que « 0 € ».
 - « Sans code », « rien à ouvrir ni à manipuler », « meilleurs, simples, fiables, efficaces » et « le système IA » sont des paroles de Hari, non prouvées ici.
 - « Reflex IA » : la voix prononce « Reflex » à la française (« réflexe »), ce qui est l'usage ; la transcription du mixage l'a écrit « Réflexe IA » (même prononciation).
-- Phrase 19 : deux reformulations successives (« c'est Claude Code qui l'écrit », puis « qui écrit tout ») avaient été comprises à tort au passé (« l'a écrit ») par la transcription ; la version retenue (« Claude Code s'en charge ») est comprise correctement dans le mixage final.
-- Durée : 79,8 s, sous le plafond de 90 s ; durées de maintien (« hold ») dans `story.json` pour laisser défiler chaque page.
+- Phrase 11 (ancienne phrase « Claude Code l'écrit ») : plusieurs reformulations successives (« c'est Claude Code qui l'écrit », puis « qui écrit tout ») avaient été comprises à tort au passé (« l'a écrit ») par la transcription ; la version retenue (« Claude Code, il s'en charge sur mes instructions ») est comprise correctement dans le mixage final. Phrase 19 : « Et hop, toutes les pages suivent » était comprise « tout de suite » ; reformulée (« Et toutes les pages suivent, d'un seul coup »).
+- Durée : 76,1 s, sous le plafond de 90 s ; durées de maintien (« hold ») dans `story.json` pour laisser défiler chaque page.
 - Son non écouté par moi ; rendu non vu sur téléphone (vérifié par planches de contact et images isolées).
 - La fin « Commente site » **remplace** le « Abonne-toi pour plus d'astuces IA… » des reels précédents (hypothèse retenue : décision non tranchée explicitement par Hari).
 - Captures : article et comparatif coupés à leurs 4 200 / 4 800 premiers pixels de hauteur CSS, rubrique à 3 200 (poids).
 
 ## Contrôles passés
-`qa.cjs` vert (plusieurs dizaines d'instants : nombres autorisés `0` et `132`, zones sûres, texte déclaré, CTA « Commente ») · chevauchements : 0 sur 798 instants · ffprobe 1080×1920 / 30 i/s / 79,8 s · −14,2 LUFS · freezedetect (n=0,0008, d=1,2 s) : 0 · transcription du mixage final comparée par mots : **0,986**.
+`qa.cjs` vert (plusieurs dizaines d'instants : nombres autorisés `0` et `132`, zones sûres, texte déclaré, CTA « Commente ») · chevauchements : 0 sur 761 instants · ffprobe 1080×1920 / 30 i/s / 76,1 s · −14,1 LUFS · freezedetect (n=0,0008, d=1,2 s) : 0 · transcription du mixage final comparée par mots : **0,988**.
 
 ## Pipeline (depuis ce dossier, `GOOGLE_API_KEY` en variable d'environnement, jamais affichée)
 `python3 -I tts.py $W` → `python3 -I plan.py` → `node events.cjs` → `node qa.cjs` → `node synth.cjs $W` → `node render.cjs --out out/reel-muet.mp4 --frames $W/frames --workers 4` → `python3 -I mix.py $W out/reel-muet.mp4 out/reel-mon-site-0-euro.mp4`

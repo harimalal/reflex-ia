@@ -3,10 +3,10 @@
   "model": "gemini-3.8-flash-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
-  "gap_sentence": 0.14,
+  "gap_sentence": 0.08,
   "gap_scene": 0.5,
-  "lead": 0.25,
-  "tail": 0.35,
+  "lead": 0.2,
+  "tail": 0.25,
   "nombres_autorises": [
     "0",
     "132"
@@ -29,13 +29,13 @@
           "id": "o1",
           "voice": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin !",
           "cap": "Simples · fiables · efficaces",
-          "hold": 4.2
+          "hold": 3.6
         },
         {
           "id": "o2",
           "voice": "Et en plus, sa mise en ligne me coûte zéro euro !",
           "cap": "Mise en ligne : 0 €",
-          "hold": 2.8
+          "hold": 2.4
         }
       ]
     },
@@ -55,13 +55,13 @@
           "id": "v2",
           "voice": "Moi, j'ai rien à ouvrir, rien à manipuler !",
           "cap": "Rien à ouvrir, rien à manipuler",
-          "hold": 3.3
+          "hold": 2.2
         },
         {
           "id": "v3",
           "voice": "Pas de serveur à gérer, pas d'extensions à mettre à jour, pas d'hébergement à payer. Tranquille !",
           "cap": "Pas de serveur, pas d'extension",
-          "hold": 4.6
+          "hold": 3.4
         }
       ]
     },
@@ -80,19 +80,33 @@
           "id": "s2",
           "voice": "GitHub, il héberge le code du site.",
           "cap": "GitHub héberge le code",
-          "hold": 2.2
+          "hold": 1.6
         },
         {
           "id": "s3",
           "voice": "Cloudflare gère les évolutions : je change un truc, et c'est en ligne, tout seul !",
           "cap": "Cloudflare gère les évolutions",
-          "hold": 2.8
+          "hold": 2.2
         },
         {
           "id": "s4",
           "voice": "Et Astro crée les pages, à partir de mes articles !",
           "cap": "Astro crée les pages",
-          "hold": 3.0
+          "hold": 2.8
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "bg": "#FFF8E1",
+      "min": 5.2,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "n1",
+          "voice": "Là, c'est Claude Code : j'ai pas tapé une ligne de code, il s'en charge sur mes instructions !",
+          "cap": "Claude Code, sur mes instructions",
+          "hold": 0
         }
       ]
     },
@@ -104,39 +118,39 @@
       "sentences": [
         {
           "id": "g1",
-          "voice": "Là, la page d'accueil.",
+          "voice": "Et voilà ce qu'on obtient : la page d'accueil !",
           "cap": "Accueil",
-          "hold": 2.4
+          "hold": 1.7
         },
         {
           "id": "g2",
           "voice": "Les articles.",
           "cap": "Articles",
-          "hold": 2.4
+          "hold": 1.6
         },
         {
           "id": "g3",
           "voice": "Les comparatifs.",
           "cap": "Comparatifs",
-          "hold": 2.4
+          "hold": 1.6
         },
         {
           "id": "g4",
           "voice": "Les rubriques.",
           "cap": "Rubriques",
-          "hold": 2.4
+          "hold": 1.6
         },
         {
           "id": "g5",
           "voice": "La page de vente, en maquette : le paiement n'est pas branché.",
           "cap": "Page de vente (maquette)",
-          "hold": 3.2
+          "hold": 2.6
         },
         {
           "id": "g6",
           "voice": "Et le formulaire de la newsletter !",
           "cap": "Formulaire newsletter",
-          "hold": 2.6
+          "hold": 2.2
         }
       ]
     },
@@ -148,26 +162,39 @@
       "sentences": [
         {
           "id": "c1",
-          "voice": "Et là, je change la charte graphique, une seule fois.",
+          "voice": "Je change la charte graphique ? Une seule fois !",
           "cap": "Une charte, une seule fois"
         },
         {
           "id": "c2",
-          "voice": "Et hop, toutes les pages suivent : accueil, articles, formulaire, page de vente !",
+          "voice": "Et toutes les pages suivent, d'un seul coup !",
           "cap": "Toutes les pages suivent"
         }
       ]
     },
     {
-      "id": "code",
-      "bg": "#FFF8E1",
-      "min": 7.0,
+      "id": "masse",
+      "bg": "#EAF7F1",
+      "min": 0,
       "caption": false,
       "sentences": [
         {
-          "id": "n1",
-          "voice": "Et le meilleur : j'ai pas tapé une ligne de code, Claude Code s'en charge !",
-          "cap": "Claude Code écrit le code"
+          "id": "m1",
+          "voice": "Et si je veux optimiser tous les articles ?",
+          "cap": "Tous les articles",
+          "hold": 1.8
+        },
+        {
+          "id": "m2",
+          "voice": "Une seule demande, et tout se fait en une fois !",
+          "cap": "Une seule demande",
+          "hold": 3.0
+        },
+        {
+          "id": "m3",
+          "voice": "Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.",
+          "cap": "Sans que rien ne casse",
+          "hold": 3.4
         }
       ]
     },
@@ -185,5 +212,5 @@
       ]
     }
   ],
-  "tempo": 1.1
+  "tempo": 1.16
 }

@@ -60,6 +60,14 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .cr{background:#EAF8F1;border:4px solid #19A974;border-radius:28px;box-shadow:0 14px 38px rgba(25,169,116,.18)}
 .cr .cn{position:absolute;left:24px;right:104px;top:0;bottom:0;display:flex;align-items:center;font:800 40px/1.1 var(--font);letter-spacing:-.025em}
 .cr .ck{position:absolute;right:22px;top:50%;margin-top:-34px;width:68px;height:68px;border-radius:50%;background:var(--green);padding:15px;opacity:0}
+.ty2{position:absolute;left:36px;right:150px;top:0;bottom:0;display:flex;align-items:center;font:800 46px/1 var(--font);letter-spacing:-.03em}
+.acard{background:#fff;border:3px solid #D8D6EA;border-radius:16px;box-shadow:0 8px 22px rgba(30,60,90,.10)}
+.acard .al{position:absolute;left:14px;height:10px;border-radius:5px;background:#D9D7EA}
+.acard .al:nth-child(1){top:18px}.acard .al:nth-child(2){top:38px}
+.acard .ak{position:absolute;right:10px;bottom:8px;width:30px;height:30px;border-radius:50%;background:var(--green);padding:6px;opacity:0}
+.chk{background:#fff;border:4px solid var(--green);border-radius:26px;box-shadow:0 12px 30px rgba(25,169,116,.16)}
+.chk .ck2{position:absolute;left:18px;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:var(--green);padding:10px}
+.chk .cn2{position:absolute;left:76px;right:12px;top:0;bottom:0;display:flex;align-items:center;font:800 30px/1.05 var(--font);letter-spacing:-.02em}
 /* S4 : tuiles de charte */
 .tile{border-radius:22px;overflow:hidden;border:4px solid var(--ink);background:#fff;box-shadow:0 22px 56px rgba(40,30,20,.24)}
 .tile .ly{position:absolute;inset:0;overflow:hidden}
@@ -266,6 +274,34 @@ scene('pieces', ['Le système le plus simple : le stack minimum', 'GitHub héber
   };
 });
 
+/* ===== 5 — Claude Code écrit le code (barres abstraites : aucune ligne de code réelle montrée) ===== */
+scene('code', ['Claude Code, sur mes instructions', 'Claude Code', '0 ligne de code tapée'], (root, m) => {
+  const n1 = S(m, 'n1');
+  const c = circle(root, 'rgba(255,193,7,.20)', -300, 1180, 820);
+  const lab = swap(root, 'lbl', [{ html: 'Claude Code, sur mes instructions', a: n1.start }], 84, 304, 846, 150);
+  const term = mk(root, 'abs term', '<div class="tb"><i style="left:30px"></i><i style="left:58px"></i><i style="left:86px"></i></div>'); place(term, 84, 540, 846, 760);
+  const tt = mk(term, 'tx tt', 'Claude Code'); tt.style.left = '130px';
+  const lg = mk(term.querySelector('.tb'), 'lg', null); lg.dataset.deco = ''; img(lg, 'assets/claude.png', '').style.cssText = 'display:block;width:100%;height:100%;object-fit:contain';
+  const COLS = ['#6C5CE7', '#FFD93B', '#19A974', '#E84393', 'rgba(255,255,255,.55)'];
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const rows = [];
+  for (let i = 0; i < 13; i++) {
+    const row = mk(term, 'bars', null); place(row, 44, 124 + i * 48, 758, 30);
+    let x = (i % 3) * 34; const n = 2 + Math.floor(rnd() * 3);
+    for (let j = 0; j < n; j++) { const w = 80 + Math.floor(rnd() * 190); const b = mk(row, '', null); b.style.left = x + 'px'; b.style.width = w + 'px'; b.style.background = COLS[Math.floor(rnd() * COLS.length)]; x += w + 14; }
+    rows.push({ row, a: n1.start + .5 + i * .2 });
+  }
+  const ok = mk(root, 'abs pillok tx', '0 ligne de code tapée'); place(ok, 84, 1370, 846, 116); ok.style.cssText += ';white-space:nowrap';
+  ev('whoosh', m.start + .3, { dur: .5 }); ev('ticks', n1.start + .5, { n: 22, dur: 2.7 }); ev('pop', n1.start + 3.3); ev('ding', n1.start + 3.5, { f: 1046 });
+  const okAt = n1.start + 3.3;
+  return t => {
+    drift(c, t, 1.8); lab(t);
+    const p = P(t, m.start + .2, .5); put(term, { x: -260 * (1 - eoBack(p)), s: (.94 + .06 * eoBack(p)) * (1 + .045 * P(t, m.start, m.end - m.start)), op: cl(p * 3) });
+    rows.forEach(({ row, a }, i) => { const q = P(t, a, .5); row.style.clipPath = `inset(0 ${(1 - eo(q)) * 100}% 0 0)`; row.style.opacity = q >= 1 ? .72 + .28 * Math.sin(t * 3.2 - i * .7) : 1; });
+    const q = P(t, okAt, .45); put(ok, { y: (1 - eoBack(q)) * 120, s: (.9 + .1 * eoBack(q)) * (q >= 1 ? 1 + .025 * Math.sin((t - okAt) * 5) : 1), op: cl(q * 2.4) });
+  };
+});
+
 /* ===== 3 — une page de chaque type : fenêtres en défilement lent, swipe d'une fenêtre à l'autre ===== */
 scene('pages', ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vente (maquette)', 'Formulaire newsletter', '132 articles dans le dépôt'], (root, m) => {
   const G = ['g1', 'g2', 'g3', 'g4', 'g5', 'g6'].map(id => S(m, id));
@@ -323,31 +359,36 @@ scene('charte', ['Une charte, une seule fois', 'Toutes les pages suivent', 'char
   };
 });
 
-/* ===== 5 — Claude Code écrit le code (barres abstraites : aucune ligne de code réelle montrée) ===== */
-scene('code', ['Claude Code écrit le code', 'Claude Code', '0 ligne de code tapée'], (root, m) => {
-  const n1 = S(m, 'n1');
-  const c = circle(root, 'rgba(255,193,7,.20)', -300, 1180, 820);
-  const lab = swap(root, 'lbl', [{ html: 'Claude Code écrit le code', a: n1.start }], 84, 304, 846, 150);
-  const term = mk(root, 'abs term', '<div class="tb"><i style="left:30px"></i><i style="left:58px"></i><i style="left:86px"></i></div>'); place(term, 84, 540, 846, 760);
-  const tt = mk(term, 'tx tt', 'Claude Code'); tt.style.left = '130px';
-  const lg = mk(term.querySelector('.tb'), 'lg', null); lg.dataset.deco = ''; img(lg, 'assets/claude.png', '').style.cssText = 'display:block;width:100%;height:100%;object-fit:contain';
-  const COLS = ['#6C5CE7', '#FFD93B', '#19A974', '#E84393', 'rgba(255,255,255,.55)'];
-  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const rows = [];
-  for (let i = 0; i < 13; i++) {
-    const row = mk(term, 'bars', null); place(row, 44, 124 + i * 48, 758, 30);
-    let x = (i % 3) * 34; const n = 2 + Math.floor(rnd() * 3);
-    for (let j = 0; j < n; j++) { const w = 80 + Math.floor(rnd() * 190); const b = mk(row, '', null); b.style.left = x + 'px'; b.style.width = w + 'px'; b.style.background = COLS[Math.floor(rnd() * COLS.length)]; x += w + 14; }
-    rows.push({ row, a: n1.start + .5 + i * .2 });
+/* ===== 5c — tous les articles en une seule demande, sans que rien ne casse (SCHÉMA : illustration de la parole de Hari ; les contrôles du build, eux, sont réels) ===== */
+scene('masse', ['Tous les articles', 'Une seule demande', 'Sans que rien ne casse', 'illustration : une seule demande', 'Optimise tous les articles', '132 articles', 'Liens vérifiés', 'Champs vérifiés', 'Build vert'], (root, m) => {
+  const m1 = S(m, 'm1'), m2 = S(m, 'm2'), m3 = S(m, 'm3');
+  const c = circle(root, 'rgba(25,169,116,.12)', -260, 1100, 860);
+  const lab = swap(root, 'lbl', [{ html: 'Tous les articles', a: m1.start }, { html: 'Une seule demande', a: m2.start }, { html: 'Sans que rien ne casse', a: m3.start }], 84, 304, 846, 150);
+  const sub = swap(root, 'sublbl', [{ html: 'illustration : une seule demande', a: m1.start + .3 }], 84, 466, 846, 36);
+  const bub = mk(root, 'abs cm', '<div class="tx ty2"></div><div class="snd">' + ICON.send() + '</div>'); place(bub, 84, 520, 846, 124); bub.dataset.bleed = '';
+  const ty = bub.querySelector('.ty2'), snd = bub.querySelector('.snd');
+  const COLS = 6, ROWS = 6, CW = 120, CH = 78, GX = 25, GY = 14, GY0 = 676;
+  const cards = [];
+  for (let r = 0; r < ROWS; r++) for (let q = 0; q < COLS; q++) {
+    const e = mk(root, 'abs acard', '<div class="al" style="width:70%"></div><div class="al" style="width:46%"></div><div class="ak">' + ICON.check() + '</div>'); e.dataset.bleed = '';
+    place(e, 84 + q * (CW + GX), GY0 + r * (CH + GY), CW, CH); cards.push({ e, d: (r + q) * .07, ak: e.querySelector('.ak') });
   }
-  const ok = mk(root, 'abs pillok tx', '0 ligne de code tapée'); place(ok, 84, 1370, 846, 116); ok.style.cssText += ';white-space:nowrap';
-  ev('whoosh', m.start + .3, { dur: .5 }); ev('ticks', n1.start + .5, { n: 22, dur: 2.7 }); ev('pop', n1.start + 3.3); ev('ding', n1.start + 3.5, { f: 1046 });
-  const okAt = n1.start + 3.3;
+  const cnt = txt(root, 'pillok', '132 articles', 84, 1252, 846, 84); cnt.style.fontSize = '46px';
+  const checks = ['Liens vérifiés', 'Champs vérifiés', 'Build vert'].map((n, i) => { const e = mk(root, 'abs chk', `<div class="ck2">${ICON.check()}</div><div class="tx cn2">${n}</div>`); e.dataset.bleed = ''; place(e, 84 + i * 292, 1372, 270, 96); return e; });
+  const full = 'Optimise tous les articles', go = m2.start + .1, waveAt = m2.start + .45, cntAt = waveAt + 1.2, ckAt = [m3.start + .5, m3.start + 1.2, m3.start + 1.9];
+  ev('whoosh', m.start + .3, { dur: .5 }); ev('tick', go, { f: 2400 }); ev('ticks', waveAt, { n: 20, dur: 1.2 }); ev('ding', cntAt, { f: 1046 }); ckAt.forEach(t => ev('pop', t)); ev('ding', ckAt[2] + .3, { f: 1318 });
   return t => {
-    drift(c, t, 1.8); lab(t);
-    const p = P(t, m.start + .2, .5); put(term, { x: -260 * (1 - eoBack(p)), s: (.94 + .06 * eoBack(p)) * (1 + .045 * P(t, m.start, m.end - m.start)), op: cl(p * 3) });
-    rows.forEach(({ row, a }, i) => { const q = P(t, a, .5); row.style.clipPath = `inset(0 ${(1 - eo(q)) * 100}% 0 0)`; row.style.opacity = q >= 1 ? .72 + .28 * Math.sin(t * 3.2 - i * .7) : 1; });
-    const q = P(t, okAt, .45); put(ok, { y: (1 - eoBack(q)) * 120, s: (.9 + .1 * eoBack(q)) * (q >= 1 ? 1 + .025 * Math.sin((t - okAt) * 5) : 1), op: cl(q * 2.4) });
+    drift(c, t, 1.4); lab(t); sub(t);
+    const bp = P(t, m.start + .15, .5); put(bub, { y: (1 - eoBack(bp)) * -90, op: cl(bp * 3) });
+    const n = Math.floor(cl((t - (m1.start + .35)) / (m1.end - m1.start - .55), 0, 1) * full.length); ty.textContent = full.slice(0, n);
+    const sp = P(t, go, .3); snd.style.transform = `scale(${1 + .25 * Math.sin(sp * Math.PI)})`; snd.style.background = sp >= 1 ? 'var(--green)' : 'var(--violet)';
+    cards.forEach(({ e, d, ak }, i) => {
+      const p = P(t, m.start + .3 + i * .02, .45), done = P(t, waveAt + d, .3);
+      put(e, { y: (1 - eoBack(p)) * 40, s: (.9 + .1 * eoBack(p)) * (1 + .14 * Math.sin(done * Math.PI)), op: cl(p * 3) });
+      e.style.background = done >= .5 ? '#DDF5EA' : '#fff'; e.style.borderColor = done >= .5 ? '#19A974' : '#D8D6EA'; ak.style.opacity = done >= .5 ? 1 : 0;
+    });
+    const cp = P(t, cntAt, .4); put(cnt, { y: (1 - eoBack(cp)) * 60, s: .9 + .1 * eoBack(cp), op: cl(cp * 3) });
+    checks.forEach((e, i) => { const q = P(t, ckAt[i], .4), k = eoBack(q); put(e, { y: (1 - k) * 70, s: .9 + .1 * k, op: cl(q * 3) }); });
   };
 });
 
