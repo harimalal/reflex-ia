@@ -1,4 +1,4 @@
-# SCRIPT — Reel « Comment j'ai comparé les outils IA en 28 comparatifs » (74,0 s, 1080×1920, 30 fps)
+# SCRIPT — Reel « Comment j'ai comparé les outils IA en 28 comparatifs » (78,6 s, 1080×1920, 30 fps)
 
 Skill : reel-histoire (5e essai). Source : artefact « Comparatif Factory » (04/10/2026), croisé avec `SKILL_COMPARATIF_FACTORY.md`, `Comparatif Outils/PUBLISH_QUEUE_COMPARATIFS.md` et les 28 fichiers `src/content/blog/compare_*.md`. Décisions de Hari : playbook « Comparatif Factory », hook C → A → B, affiliation seulement dans ce fichier. Voix : Google Gemini TTS, voix Charon, modèle `gemini-3.8-flash-lite-tts`. Rendu 100 % local ; aucune image générée : le tableau, les cas d'usage et les profils sont les vrais éléments d'**un seul comparatif publié, « Voix IA : TTS et clonage vocal »**, captés sur le site construit en local (`npm run build`).
 
@@ -43,7 +43,7 @@ Retouches après validation, pour la synthèse vocale : s2 et s3 (« Il part » 
 - Un seul comparatif est montré (« Voix IA ») : choisi parce que son tableau est bien trié par score ; **2 tableaux sur 28 ne sont pas strictement triés** (« Rédaction & Copywriting IA » : Rytr 12/20 au-dessus de Frase.io et Grammarly à 13/20 ; « LLM & modèles » : deux sections). Défaut non corrigé ici.
 - Aucune donnée d'audience, de clics ou de revenus.
 - Son non écouté par moi ; à vérifier : « ElevenLabs », « build », « Claude Code ».
-- Tableau lisible mais petit à l'écran (il montre les 6 colonnes).
+- Fenêtres des résultats agrandies à la demande de Hari (cadres de 1 000 px sur 1 150 ; tableau à l'échelle 1,5 avec balayage horizontal des colonnes puis retour sur la 1re ligne surlignée ; cas d'usage et profils à l'échelle 0,98 avec défilement ; scènes allongées à 9 s). Version précédente gardée en local : `out/reel-comparatif-factory-v1-petites-fenetres.mp4`.
 
 ## Contrôles
-`qa.cjs` vert · −14,1 LUFS (crête −1,1 dBFS) · 0 image figée > 1,2 s · durée 74,0 s (plafond 90 s) · transcription du mixage final : 0,968 par mots (écarts : pluriels et singuliers) · synthèse vocale : 16 + 3 + 1 appels.
+`qa.cjs` vert · −14,1 LUFS (crête −1,1 dBFS, après agrandissement) · 0 image figée > 1,2 s · durée 78,6 s (plafond 90 s) · transcription du mixage final : 0,968 par mots (écarts : pluriels et singuliers) · synthèse vocale : 16 + 3 + 1 appels.

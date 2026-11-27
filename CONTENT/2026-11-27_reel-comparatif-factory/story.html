@@ -245,24 +245,30 @@ scene('systeme', ['Un moteur', ...SYS.flat()], (root, m) => {
   };
 });
 
-/* 3 — le tableau : vraie capture du comparatif « Voix IA », la 1re ligne surlignée */
+/* 3 — le tableau : vraie capture du comparatif « Voix IA », agrandie, avec balayage horizontal puis la 1re ligne surlignée */
 scene('tableau', ['Comparatif : voix IA', 'score /20'], (root, m) => {
   const [tb1, tb2] = m.sent;
   const c = circle(root, 'rgba(229,56,100,.08)');
-  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:30px;box-shadow:0 28px 72px rgba(60,30,60,.22);overflow:hidden'; place(frame, 84, 380, 846, 830);
+  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:30px;box-shadow:0 28px 72px rgba(60,30,60,.22);overflow:hidden'; place(frame, 40, 300, 1000, 1150);
   const hd = mk(frame, '', ''); hd.style.cssText += ';position:absolute;left:0;right:0;top:0;height:84px;background:#FFF';
-  const lab = mk(hd, 'tx', 'Comparatif : voix IA'); lab.style.cssText += ';position:absolute;left:30px;top:0;bottom:0;display:flex;align-items:center;font:900 36px/1 var(--font);letter-spacing:-.02em';
-  const lb2 = mk(hd, 'tx', 'score /20'); lb2.style.cssText += ';position:absolute;right:30px;top:0;bottom:0;display:flex;align-items:center;font:600 28px/1 var(--mono);color:var(--muted)';
+  const lab = mk(hd, 'tx', 'Comparatif : voix IA'); lab.style.cssText += ';position:absolute;left:44px;top:0;bottom:0;display:flex;align-items:center;font:900 36px/1 var(--font);letter-spacing:-.02em';
+  const lb2 = mk(hd, 'tx', 'score /20'); lb2.style.cssText += ';position:absolute;right:112px;top:0;bottom:0;display:flex;align-items:center;font:600 28px/1 var(--mono);color:var(--muted)';
   const bar = mk(hd, '', ''); bar.style.cssText += ';position:absolute;left:0;right:0;bottom:0;height:5px;background:#E5383B';
-  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:0;top:90px;width:846px;height:740px;overflow:hidden;background:#fff'; view.dataset.deco = '';
-  const im = document.createElement('img'); im.src = 'assets/captures/tableau.jpg'; im.style.cssText = 'display:block;width:846px;height:auto;position:absolute;left:0;top:0;transform-origin:50% 0'; view.appendChild(im);
-  const hl = mk(view, '', ''); hl.style.cssText += ';position:absolute;left:4px;top:49px;width:838px;height:76px;border:6px solid #FFD93B;border-radius:14px;background:rgba(255,217,59,.18)'; hl.dataset.deco = '';
-  ev('whoosh', m.start, { dur: .4 }); ev('swipe', m.start + .3); ev('pop', tb2.start + .6); ev('ding', tb2.start + .9, { f: 1046 });
+  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:960px;height:1040px;overflow:hidden;background:#fff;border-radius:16px'; view.dataset.deco = '';
+  const W = 1500, H = W * 1762 / 2072;
+  const pan = mk(view, '', ''); pan.style.cssText += `;position:absolute;left:0;top:0;width:${W}px;height:${H}px`;
+  const im = document.createElement('img'); im.src = 'assets/captures/tableau.jpg'; im.style.cssText = `display:block;width:${W}px;height:${H}px`; pan.appendChild(im);
+  const hl = mk(pan, '', ''); hl.style.cssText += `;position:absolute;left:6px;top:${H * .0683}px;width:${W - 12}px;height:${H * .1013}px;border:7px solid #FFD93B;border-radius:16px;background:rgba(255,217,59,.18)`; hl.dataset.deco = '';
+  ev('whoosh', m.start, { dur: .4 }); ev('swipe', m.start + .3); ev('swipe', tb1.start + 1.6); ev('pop', tb2.start + .8); ev('ding', tb2.start + 1.1, { f: 1046 });
+  const X1 = -(W - 960), X2 = -170, Y1 = -(H - 1040);
   return t => {
     drift(c, t);
     enter(frame, t, m.start + .05, { dy: 70, d: .6 });
-    im.style.transform = `scale(${1 + .03 * P(t, m.start, m.end - m.start)})`;
-    const hp = P(t, tb2.start + .6, .4); hl.style.opacity = hp; hl.style.transform = `scale(${1 + .02 * Math.sin(t * 5)})`;
+    const a = io(P(t, tb1.start + .3, Math.max(1, tb2.start - tb1.start - .6)));
+    const b = io(P(t, tb2.start + .1, .9));
+    const x = X1 * a + (X2 - X1) * b * a, y = -90 * io(P(t, tb2.start + 2.2, Math.max(1, m.end - tb2.start - 2.6)));
+    pan.style.transform = `translate(${x}px,${y}px)`;
+    const hp = P(t, tb2.start + .8, .4); hl.style.opacity = hp; hl.style.transform = `scale(${1 + .006 * Math.sin(t * 5)})`;
     frame.style.transform += ` translateY(${Math.sin(t * 1.6) * 5}px)`;
   };
 });
@@ -271,14 +277,14 @@ scene('tableau', ['Comparatif : voix IA', 'score /20'], (root, m) => {
 const phoneScene = (id, labelL, labelR, img, ih, accent, bgc) => scene(id, [labelL, labelR], (root, m) => {
   const [s1] = m.sent;
   const c = circle(root, bgc);
-  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:34px;box-shadow:0 28px 72px rgba(30,40,100,.25);overflow:hidden'; place(frame, 170, 300, 740, 990);
+  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:34px;box-shadow:0 28px 72px rgba(30,40,100,.25);overflow:hidden'; place(frame, 40, 300, 1000, 1150);
   const hd = mk(frame, '', ''); hd.style.cssText += ';position:absolute;left:0;right:0;top:0;height:84px;background:#FFF';
-  const lab = mk(hd, 'tx', labelL); lab.style.cssText += ';position:absolute;left:30px;top:0;bottom:0;display:flex;align-items:center;font:900 30px/1 var(--font);letter-spacing:-.02em';
-  const cnt = mk(hd, 'tx', labelR); cnt.style.cssText += ';position:absolute;right:30px;top:0;bottom:0;display:flex;align-items:center;font:600 26px/1 var(--mono);color:var(--muted)';
+  const lab = mk(hd, 'tx', labelL); lab.style.cssText += ';position:absolute;left:44px;top:0;bottom:0;display:flex;align-items:center;font:900 32px/1 var(--font);letter-spacing:-.02em';
+  const cnt = mk(hd, 'tx', labelR); cnt.style.cssText += ';position:absolute;right:112px;top:0;bottom:0;display:flex;align-items:center;font:600 26px/1 var(--mono);color:var(--muted)';
   const bar = mk(hd, '', ''); bar.style.cssText += `;position:absolute;left:0;right:0;bottom:0;height:5px;background:${accent}`;
-  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:700px;height:875px;overflow:hidden;border-radius:16px;background:#eee'; view.dataset.deco = '';
-  const im = document.createElement('img'); im.src = img; im.style.cssText = 'display:block;width:700px;height:auto;position:absolute;left:0;top:0'; view.appendChild(im);
-  const maxScroll = ih * 700 / 982 - 875, T0 = m.start + .5, END = m.end - .5;
+  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:960px;height:1040px;overflow:hidden;border-radius:16px;background:#eee'; view.dataset.deco = '';
+  const im = document.createElement('img'); im.src = img; im.style.cssText = 'display:block;width:960px;height:auto;position:absolute;left:0;top:0'; view.appendChild(im);
+  const maxScroll = ih * 960 / 982 - 1040, T0 = m.start + .5, END = m.end - .5;
   ev('whoosh', m.start, { dur: .4 }); for (let k = 0; k < 4; k++) ev('swipe', T0 + (k + .5) * (END - T0) / 4); ev('ding', m.end - 1.2, { f: 1046 });
   return t => {
     drift(c, t);
