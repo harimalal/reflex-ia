@@ -1,101 +1,101 @@
 [
  {
-  "id": "o1",
-  "scene": "ouverture",
-  "attendu": "Un seul article de blog, et tous tes posts sortent d'un coup !",
-  "entendu": "Un seul article de blog et tous tes posts sortent d'un coup.",
+  "id": "h1",
+  "scene": "hook",
+  "attendu": "Une seule source, et ton contenu se fabrique tout seul, pour tous tes réseaux !",
+  "entendu": "Une seule source et ton contenu se fabrique tout seul pour tous tes réseaux.",
   "similarite": 1.0,
-  "parole_s": 2.78,
+  "parole_s": 3.58,
   "ok_texte": true
  },
  {
-  "id": "o2",
-  "scene": "ouverture",
-  "attendu": "Moi, je pars d'un article : le coût réel d'OpenClaw.",
-  "entendu": "Moi, je pars d'un article : Le coût réel d'OpenClaude.",
-  "similarite": 0.96,
-  "parole_s": 3.42,
-  "ok_texte": true
- },
- {
-  "id": "f1",
-  "scene": "fiche",
-  "attendu": "Le système en sort d'abord une fiche : les faits de l'article, chaque chiffre avec sa source.",
-  "entendu": "Le système en sort d'abord une fiche, les faits de l'article, chaque chiffre avec sa source.",
-  "similarite": 1.0,
-  "parole_s": 4.71,
-  "ok_texte": true
- },
- {
-  "id": "p1",
-  "scene": "position",
-  "attendu": "Ensuite, il me propose une position, et c'est moi qui la valide.",
-  "entendu": "Ensuite, il me propose une position, et c'est moi qui la valide.",
-  "similarite": 1.0,
-  "parole_s": 3.34,
-  "ok_texte": true
- },
- {
-  "id": "b1",
-  "scene": "fabriques",
-  "attendu": "Et de là, trois fabriques : un post LinkedIn, un fil X, et un carrousel !",
-  "entendu": "Et de là, trois fabriques : un post LinkedIn, un fil X et un carrousel.",
-  "similarite": 1.0,
-  "parole_s": 4.42,
-  "ok_texte": true
- },
- {
-  "id": "b2",
-  "scene": "fabriques",
-  "attendu": "Le post LinkedIn, avec le verdict pour chaque profil.",
-  "entendu": "Le post LinkedIn avec le verdict pour chaque profil.",
-  "similarite": 1.0,
-  "parole_s": 2.81,
-  "ok_texte": true
- },
- {
-  "id": "b3",
-  "scene": "fabriques",
-  "attendu": "Le fil X, en six posts.",
-  "entendu": "Le fil X en six posts.",
-  "similarite": 1.0,
-  "parole_s": 1.67,
-  "ok_texte": true
- },
- {
-  "id": "b4",
-  "scene": "fabriques",
-  "attendu": "Et le carrousel : sept slides, prêtes pour Instagram, LinkedIn, Pinterest et TikTok.",
-  "entendu": "et le carrousel. Sept slides prêtes pour Instagram, LinkedIn, Pinterest et TikTok.",
-  "similarite": 1.0,
-  "parole_s": 5.3,
-  "ok_texte": true
- },
- {
-  "id": "c1",
-  "scene": "controle",
-  "attendu": "Avant de publier, un contrôle : un chiffre qui n'est pas dans la fiche, il est refusé !",
-  "entendu": "Avant de publier, un contrôle. Un chiffre qui n'est pas dans la fiche, il est refusé.",
-  "similarite": 1.0,
-  "parole_s": 4.16,
-  "ok_texte": true
- },
- {
-  "id": "c2",
-  "scene": "controle",
-  "attendu": "Résultat : des posts fidèles à l'article, sans chiffre inventé.",
-  "entendu": "Résultat, des posts fidèles à l'article, sans chiffre inventé.",
+  "id": "a1",
+  "scene": "avantages",
+  "attendu": "Un article, un test ou une idée : tu le donnes une seule fois.",
+  "entendu": "Un article, un test ou une idée, tu le donnes une seule fois.",
   "similarite": 1.0,
   "parole_s": 3.48,
   "ok_texte": true
  },
  {
-  "id": "k1",
-  "scene": "cta",
-  "attendu": "Tu veux le même système pour tes articles ? Commente « contenu », et je te l'envoie pour l'adapter à ta sauce !",
-  "entendu": "Tu veux le même système pour tes articles ? Commente contenu et je te l'envoie pour l'adapter à ta sauce.",
+  "id": "a2",
+  "scene": "avantages",
+  "attendu": "Et tu récupères tes posts pour LinkedIn, X, Instagram, Pinterest et TikTok.",
+  "entendu": "Et tu récupères tes posts pour LinkedIn, X, Instagram, Pinterest et TikTok.",
   "similarite": 1.0,
   "parole_s": 5.05,
+  "ok_texte": true
+ },
+ {
+  "id": "a3",
+  "scene": "avantages",
+  "attendu": "Trente jours de contenu, prêts à l'avance !",
+  "entendu": "Trente jours de contenu prêts à l'avance.",
+  "similarite": 1.0,
+  "parole_s": 2.2,
+  "ok_texte": true
+ },
+ {
+  "id": "a4",
+  "scene": "avantages",
+  "attendu": "Et zéro euro d'outil en plus : tout tourne avec Claude.",
+  "entendu": "Et zéro euro d'outil en plus. Tout tourne avec Claude.",
+  "similarite": 1.0,
+  "parole_s": 2.8,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "anatomie",
+  "attendu": "Dedans, un skill en cinq pièces : ta voix, ton style, une fabrique par réseau, une direction artistique, et un contrôle.",
+  "entendu": "Dedans, un skill en cinq pièces. Ta voix, ton style, une fabrique par réseau, une direction artistique et un contrôle.",
+  "similarite": 1.0,
+  "parole_s": 7.38,
+  "ok_texte": true
+ },
+ {
+  "id": "r1",
+  "scene": "apports",
+  "attendu": "Résultat : ça sonne comme toi, pas comme une IA.",
+  "entendu": "Résultat, ça sonne comme toi, pas comme une IA.",
+  "similarite": 1.0,
+  "parole_s": 2.69,
+  "ok_texte": true
+ },
+ {
+  "id": "r2",
+  "scene": "apports",
+  "attendu": "Chaque chiffre vient de ta source : rien d'inventé.",
+  "entendu": "Chaque chiffre provient de ta source. Rien d'inventé.",
+  "similarite": 0.97,
+  "parole_s": 2.36,
+  "ok_texte": true
+ },
+ {
+  "id": "r3",
+  "scene": "apports",
+  "attendu": "Chaque carrousel change de style, pour ne pas lasser.",
+  "entendu": "Chaque carrousel change de style, pour ne pas lasser.",
+  "similarite": 1.0,
+  "parole_s": 2.27,
+  "ok_texte": true
+ },
+ {
+  "id": "r4",
+  "scene": "apports",
+  "attendu": "Toi, tu relis, tu valides, et tu publies.",
+  "entendu": "Soit, tu relis, tu valides et tu publies.",
+  "similarite": 0.96,
+  "parole_s": 2.79,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le même système ? Commente « contenu », et je te l'envoie pour l'adapter à ta sauce !",
+  "entendu": "Tu veux le même système ? Commente contenu et je te l'envoie pour l'adapter à ta sauce.",
+  "similarite": 1.0,
+  "parole_s": 4.41,
   "ok_texte": true
  }
 ]

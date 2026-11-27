@@ -1,49 +1,42 @@
 {
-  "total": 55.87,
-  "samples": 71,
-  "maxVisibleWords": 11,
+  "total": 49.54,
+  "samples": 67,
+  "maxVisibleWords": 25,
   "scenes": [
     {
-      "scène": "ouverture",
+      "scène": "hook",
       "début": 0,
-      "durée": 7.7,
-      "phrases": 2,
-      "mots/s max (légende)": 2.16
-    },
-    {
-      "scène": "fiche",
-      "début": 7.7,
-      "durée": 7,
+      "durée": 4.8,
       "phrases": 1,
-      "mots/s max (légende)": 1.06
+      "mots/s max (légende)": 1.4
     },
     {
-      "scène": "position",
-      "début": 14.8,
-      "durée": 5.5,
-      "phrases": 1,
-      "mots/s max (légende)": 1.2
-    },
-    {
-      "scène": "fabriques",
-      "début": 20.2,
-      "durée": 19.1,
+      "scène": "avantages",
+      "début": 4.8,
+      "durée": 16.2,
       "phrases": 4,
-      "mots/s max (légende)": 1.8
+      "mots/s max (légende)": 2.27
     },
     {
-      "scène": "controle",
-      "début": 39.3,
-      "durée": 9.5,
-      "phrases": 2,
-      "mots/s max (légende)": 0.86
+      "scène": "anatomie",
+      "début": 21,
+      "durée": 7.8,
+      "phrases": 1,
+      "mots/s max (légende)": 0.54
+    },
+    {
+      "scène": "apports",
+      "début": 28.9,
+      "durée": 13.7,
+      "phrases": 4,
+      "mots/s max (légende)": 2.2
     },
     {
       "scène": "cta",
-      "début": 48.9,
+      "début": 42.5,
       "durée": 7,
       "phrases": 1,
-      "mots/s max (légende)": 0.79
+      "mots/s max (légende)": 0.91
     }
   ],
   "failures": []
