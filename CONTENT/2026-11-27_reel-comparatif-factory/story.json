@@ -1,178 +1,156 @@
 {
-  "_note": "Reel « Comment j'ai comparé les outils IA en 28 comparatifs » : voice = texte lu, cap = légende. Voix Charon, modèle gemini-3.8-flash-lite-tts.",
-  "model": "gemini-3.8-flash-lite-tts",
+  "_note": "Reel « 28 comparatifs » v5 : ton copain, caméra Prezi, critères sur les vrais tableaux, CTA mot-clé. Voix Charon, gemini-3.8-flash-tts (le modèle lite a atteint son plafond du jour).",
+  "model": "gemini-3.8-flash-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
-  "gap_sentence": 0.22,
+  "tempo": 1.16,
+  "gap_sentence": 0.08,
   "gap_scene": 0.5,
-  "lead": 0.1,
-  "tail": 0.38,
+  "lead": 0.2,
+  "tail": 0.25,
   "nombres_autorises": [
     "28",
-    "6",
-    "8",
-    "17",
     "20",
-    "10",
-    "4",
-    "1",
-    "2",
-    "3"
+    "6"
   ],
-  "cta_contient": "Abonne-toi",
-  "max_mots_visibles": 60,
+  "cta_contient": "Commente",
+  "max_mots_visibles": 40,
   "scenes": [
     {
-      "id": "titre",
-      "bg": "#FBF1ED",
+      "id": "ouverture",
+      "bg": "#F1EFFD",
       "min": 0,
-      "caption": true,
+      "caption": false,
       "sentences": [
         {
-          "id": "t0",
-          "voice": "Chaque outil IA se dit le meilleur.",
-          "cap": "Chaque outil IA se dit le meilleur."
+          "id": "o0",
+          "voice": "Voilà ce qu'on obtient : un comparatif complet, pour chaque type d'outil IA !",
+          "cap": "Un comparatif complet",
+          "hold": 3.4
         },
         {
-          "id": "t1",
-          "voice": "Comment s’y retrouver, pour ce dont tu as besoin, sans passer des heures sur différents sites ?",
-          "cap": "Comment s’y retrouver, pour ce dont tu as besoin, sans passer des heures sur différents sites ?"
-        },
+          "id": "o1",
+          "voice": "Et j'en ai fait vingt-huit !",
+          "cap": "28 comparatifs",
+          "hold": 2.4
+        }
+      ]
+    },
+    {
+      "id": "mur",
+      "bg": "#E8F3FB",
+      "min": 0,
+      "caption": false,
+      "sentences": [
         {
-          "id": "t2",
-          "voice": "J’ai fait vingt-huit comparatifs, un par type d’outil.",
-          "cap": "J’ai fait 28 comparatifs, un par type d’outil."
+          "id": "m1",
+          "voice": "Chaque outil IA se dit le meilleur. Moi, je trie pour toi.",
+          "cap": "Chaque outil se dit le meilleur",
+          "hold": 4.6
         }
       ]
     },
     {
       "id": "systeme",
-      "bg": "#ECFAF9",
+      "bg": "#FBF1ED",
       "min": 0,
-      "caption": true,
+      "caption": false,
       "sentences": [
         {
-          "id": "s0",
-          "voice": "Je les ai faits avec un skill et un système, pour un résultat complet.",
-          "cap": "Je les ai faits avec un skill et un système, pour un résultat complet."
-        },
-        {
-          "id": "s0b",
-          "voice": "Une simple demande à ChatGPT ou à Claude reste superficielle : elle ne tient pas compte de tous les paramètres de chaque type d’outil.",
-          "cap": "Une simple demande à ChatGPT ou à Claude reste superficielle : elle ne tient pas compte de tous les paramètres de chaque type d’outil."
-        },
-        {
-          "id": "s2",
-          "voice": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables.",
-          "cap": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables."
-        },
-        {
-          "id": "s3",
-          "voice": "Chaque outil est ensuite noté sur ces critères, à partir de recherches, sans rien inventer.",
-          "cap": "Chaque outil est ensuite noté sur ces critères, à partir de recherches, sans rien inventer."
+          "id": "s1",
+          "voice": "Je les ai faits avec un skill et un système, pas avec une simple demande à ChatGPT ou à Claude : ça reste superficiel.",
+          "cap": "Skill + système, pas une simple demande",
+          "hold": 5.2
         }
       ]
     },
     {
       "id": "criteres",
-      "bg": "#F1EFFD",
+      "bg": "#ECFAF9",
       "min": 0,
       "caption": false,
       "sentences": [
         {
           "id": "c1",
-          "voice": "Le piège : prendre les mêmes critères pour tous les outils.",
-          "cap": "Le piège : prendre les mêmes critères pour tous les outils."
+          "voice": "Et attention au piège : les critères ne sont pas les mêmes selon le type d'outil !",
+          "cap": "Pas les mêmes critères",
+          "hold": 3.6
         },
         {
           "id": "c2",
-          "voice": "Voix IA : la qualité, le clonage, les langues.",
-          "cap": "Voix IA : la qualité, le clonage, les langues."
-        },
-        {
-          "id": "c3",
-          "voice": "Code : les suggestions, l’autonomie, l’éditeur.",
-          "cap": "Code : les suggestions, l’autonomie, l’éditeur."
-        },
-        {
-          "id": "c4",
-          "voice": "CRM : le pipeline, l’automatisation, l’IA native.",
-          "cap": "CRM : le pipeline, l’automatisation, l’IA native."
+          "voice": "Pour la voix IA, la qualité, le clonage, les langues. Pour le code, l'autonomie, l'éditeur.",
+          "cap": "Voix IA · Code",
+          "hold": 6.0
         }
       ]
     },
     {
       "id": "tableau",
-      "bg": "#FDEFF4",
-      "min": 8.5,
+      "bg": "#FFF8E1",
+      "min": 0,
       "caption": false,
       "sentences": [
         {
-          "id": "tb1",
-          "voice": "D’abord, un tableau : les outils, leurs notes sur vingt, le prix et les avis.",
-          "cap": "D’abord, un tableau : les outils, leurs notes sur 20, le prix et les avis."
-        },
-        {
-          "id": "d2",
-          "voice": "Voilà trois de ces comparatifs, tels qu’ils sont publiés.",
-          "cap": "Voilà trois de ces comparatifs, tels qu’ils sont publiés."
+          "id": "t1",
+          "voice": "Chaque outil est noté sur vingt, avec le prix et les avis !",
+          "cap": "Notes sur 20 · prix · avis",
+          "hold": 5.2
         }
       ]
     },
     {
       "id": "usages",
-      "bg": "#ECF4FC",
-      "min": 7.5,
+      "bg": "#EAF7F1",
+      "min": 0,
       "caption": false,
       "sentences": [
         {
           "id": "u1",
-          "voice": "Ensuite, ce que les utilisateurs créent avec ces outils : six cas d’usage, chacun avec les outils qui vont avec.",
-          "cap": "Ensuite, ce que les utilisateurs créent avec ces outils : 6 cas d’usage, chacun avec les outils qui vont avec."
+          "voice": "Ensuite, ce que les gens créent avec : six cas d'usage, avec les bons outils.",
+          "cap": "6 cas d'usage",
+          "hold": 4.6
         }
       ]
     },
     {
       "id": "profils",
-      "bg": "#F1EFFD",
-      "min": 8,
-      "caption": false,
-      "sentences": [
-        {
-          "id": "pf1",
-          "voice": "Et pour chaque profil, l’outil le plus adapté : créateur YouTube, équipe formation, développeur, agence de doublage.",
-          "cap": "Et pour chaque profil, l’outil le plus adapté : créateur YouTube, équipe formation, développeur, agence de doublage."
-        }
-      ]
-    },
-    {
-      "id": "chiffres",
-      "bg": "#FFF6DB",
+      "bg": "#F3F1FA",
       "min": 0,
       "caption": false,
       "sentences": [
         {
-          "id": "n2",
-          "voice": "Dans chacun : six cas d’usage, et entre six et huit profils.",
-          "cap": "Dans chacun : 6 cas d’usage, et entre 6 et 8 profils."
-        },
+          "id": "p1",
+          "voice": "Et pour chaque profil, l'outil le plus adapté : créateur, équipe, développeur, agence.",
+          "cap": "Un outil par profil",
+          "hold": 4.8
+        }
+      ]
+    },
+    {
+      "id": "limite",
+      "bg": "#FDF3E7",
+      "min": 0,
+      "caption": false,
+      "sentences": [
         {
-          "id": "n3",
-          "voice": "Les notes viennent de mes sources, pas d’un test indépendant.",
-          "cap": "Les notes viennent de mes sources, pas d’un test indépendant."
+          "id": "l1",
+          "voice": "Attention : les notes viennent de mes sources, pas d'un test indépendant.",
+          "cap": "Notes = mes sources",
+          "hold": 3.4
         }
       ]
     },
     {
       "id": "cta",
       "bg": "#0B1433",
-      "min": 7,
+      "min": 0,
       "caption": false,
       "sentences": [
         {
           "id": "k1",
-          "voice": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
-          "cap": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces."
+          "voice": "Tu veux le même système pour tes besoins ? Commente « comparatif », et je t'envoie le système IA pour l'adapter à ta sauce !",
+          "cap": "Commente « comparatif »",
+          "hold": 6.0
         }
       ]
     }

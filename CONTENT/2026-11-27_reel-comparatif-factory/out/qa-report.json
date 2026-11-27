@@ -1,63 +1,70 @@
 {
-  "total": 86.75,
-  "samples": 92,
-  "maxVisibleWords": 59,
+  "total": 54.67,
+  "samples": 83,
+  "maxVisibleWords": 22,
   "scenes": [
     {
-      "scène": "titre",
+      "scène": "ouverture",
       "début": 0,
-      "durée": 10.8,
-      "phrases": 3,
-      "mots/s max (légende)": 3.56
+      "durée": 6.4,
+      "phrases": 2,
+      "mots/s max (légende)": 1.53
+    },
+    {
+      "scène": "mur",
+      "début": 6.4,
+      "durée": 5.1,
+      "phrases": 1,
+      "mots/s max (légende)": 2.07
     },
     {
       "scène": "systeme",
-      "début": 10.8,
-      "durée": 22.3,
-      "phrases": 4,
-      "mots/s max (légende)": 3.72
+      "début": 11.5,
+      "durée": 5.8,
+      "phrases": 1,
+      "mots/s max (légende)": 1.32
     },
     {
       "scène": "criteres",
-      "début": 33.1,
-      "durée": 15.5,
-      "phrases": 4,
-      "mots/s max (légende)": 3.57
+      "début": 17.2,
+      "durée": 10.1,
+      "phrases": 2,
+      "mots/s max (légende)": 1.19
     },
     {
       "scène": "tableau",
-      "début": 48.6,
-      "durée": 9.2,
-      "phrases": 2,
-      "mots/s max (légende)": 3.03
+      "début": 27.3,
+      "durée": 5.7,
+      "phrases": 1,
+      "mots/s max (légende)": 2.4
     },
     {
       "scène": "usages",
-      "début": 57.8,
-      "durée": 7.5,
+      "début": 33,
+      "durée": 5,
       "phrases": 1,
-      "mots/s max (légende)": 3.88
+      "mots/s max (légende)": 0.82
     },
     {
       "scène": "profils",
-      "début": 65.3,
-      "durée": 8,
+      "début": 38,
+      "durée": 6.3,
       "phrases": 1,
-      "mots/s max (légende)": 2.31
+      "mots/s max (légende)": 0.69
     },
     {
-      "scène": "chiffres",
-      "début": 73.3,
-      "durée": 6.4,
-      "phrases": 2,
-      "mots/s max (légende)": 3.91
+      "scène": "limite",
+      "début": 44.3,
+      "durée": 3.9,
+      "phrases": 1,
+      "mots/s max (légende)": 1.15
     },
     {
       "scène": "cta",
-      "début": 79.8,
-      "durée": 7,
+      "début": 48.2,
+      "durée": 6.5,
       "phrases": 1,
-      "mots/s max (légende)": 2.73
+      "mots/s max (légende)": 0.78
     }
   ],
   "failures": []

@@ -2,14 +2,10 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Reel Comparatif Factory (histoire)</title>
+<title>Reel 28 comparatifs (v5)</title>
 <!--
-  Reel Instagram 9:16 (1080x1920, 30 fps) — version « histoire » : on raconte POURQUOI des pages d'un site ne sont pas indexées par Google,
-  comment on a trouvé les causes, puis ce qui a été corrigé et mesuré.
-  Page PILOTÉE PAR LE TEMPS : window.__setTime(t) redessine l'état exact à l'instant t. Les instants viennent de timeline.js
-  (calculé par plan.py à partir de la durée réelle de la voix). Aucune animation sur l'horloge réelle : rendu déterministe.
-  window.EVENTS = événements sonores (type, instant) pour synth.cjs : une seule source de vérité pour l'image et le son.
-  ?debug=1 affiche les zones sûres.
+  Reel Instagram 9:16 (1080x1920, 30 fps) : « 28 comparatifs » v5. Page PILOTÉE PAR LE TEMPS (window.__setTime), instants de timeline.js (plan.py, durée réelle de la voix).
+  Règles (retours de Hari) : aucun texte au-dessus d'un autre (une étiquette à la fois) ; caméra façon Prezi sur une toile de vraies pages (zoom, dézoom, glissement) ; scènes poussées verticalement ; pages en version ordinateur.
 -->
 <style>
 :root{--ink:#0F1020;--muted:#6A6B80;--yellow:#FFD93B;--violet:#6C5CE7;--red:#E5383B;--green:#19A974;--night:#0B1433;
@@ -19,117 +15,82 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 #stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased}
 .scene{position:absolute;inset:0;overflow:hidden;display:none}
 .abs{position:absolute;left:0;top:0;transform-origin:50% 50%}
-.red{color:var(--red)} .green{color:var(--green)} .violet{color:var(--violet)}
 .hl{background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-position:0 84%;
   background-size:calc(var(--p,0)*100%) .5em;padding:0 .08em;border-radius:.12em;color:var(--ink);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .circle{border-radius:50%}
-.brand{display:flex;align-items:center;gap:9px;height:76px;padding:0 34px;background:#fff;border-radius:999px;font:900 36px/1 var(--font);letter-spacing:.02em;color:var(--ink);box-shadow:0 8px 26px rgba(20,20,60,.12)}
-.brand .dot{width:15px;height:15px;border-radius:50%;background:var(--red);display:inline-block}
-.counter{height:64px;line-height:64px;text-align:center;border-radius:999px;background:rgba(255,255,255,.62);font:600 28px/64px var(--mono);color:var(--muted)}
-.counter.dark{background:rgba(255,255,255,.14);color:rgba(255,255,255,.8)}
-.big{font:900 410px/1 var(--font);letter-spacing:-.045em;text-align:center;font-variant-numeric:tabular-nums}
-.lab{font:900 92px/1.02 var(--font);letter-spacing:-.03em;text-align:center}
-.h1{font:900 84px/1.04 var(--font);letter-spacing:-.035em;text-align:center}
-.mono{font-family:var(--mono)}
-/* légendes : mot dit en jaune, mots passés en encre, mots à venir en gris (instants de mots proportionnels, approximatifs) */
-.cap{position:absolute;left:0;top:0;width:842px;font:900 54px/1.18 var(--font);letter-spacing:-.025em}
-.cap .w{padding:.02em .1em;margin:0 -.05em;border-radius:.22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.cap .w.f{color:rgba(15,16,32,.28)} .cap .w.p{color:var(--ink)} .cap .w.c{background:var(--yellow);color:var(--ink)}
-.card{background:#fff;border-radius:40px;box-shadow:0 24px 64px rgba(40,30,120,.15)}
-/* S2 : mots-clés, catalogue Google, pages */
-.kw{background:#fff;border-radius:999px;padding:14px 28px;font:800 42px/1 var(--font);letter-spacing:-.02em;box-shadow:0 12px 32px rgba(120,40,80,.14);white-space:nowrap}
-.idx{background:#fff;border-radius:40px;border:3px solid #F3C6D4;box-shadow:0 24px 64px rgba(120,40,80,.16)}
-.idxh{position:absolute;left:92px;top:34px;font:700 30px/1 var(--mono);letter-spacing:.08em;color:var(--muted)}
-.idxmag{position:absolute;left:34px;top:26px;width:46px;height:46px}
-.idxline{position:absolute;left:44px;right:44px;height:12px;border-radius:6px;background:#F1E4EA}
-.pg{background:#fff;border:3px solid #E4E1F1;border-radius:20px;box-shadow:0 10px 28px rgba(60,40,120,.14);padding:16px}
-.pg.gray{background:#F0F1F5;border:3px dashed #BFC3CF;box-shadow:none}
-.pgbar{height:18px;border-radius:9px;background:var(--violet);width:55%;margin-bottom:14px}
-.pg.gray .pgbar{background:#B3B7C4}
-.pgl{height:11px;border-radius:6px;background:#DCD9EA;margin-top:12px}
-.badge{position:absolute;right:-16px;top:-16px;width:48px;height:48px;border-radius:50%;padding:11px;opacity:0}
-.nlab{font:700 26px/1 var(--mono);color:var(--red);text-align:center}
-/* S3 : rapport Search Console + terminal */
-.rep{background:#fff;border-radius:36px;box-shadow:0 24px 64px rgba(20,100,90,.16)}
-.rep .rh{position:absolute;left:40px;top:30px;font:600 23px/1 var(--mono);color:var(--muted);letter-spacing:.04em}
-.rep .rt{position:absolute;left:40px;top:68px;font:900 44px/1.1 var(--font);letter-spacing:-.02em}
-.rep .rn{position:absolute;left:36px;top:122px;font:900 190px/1 var(--font);letter-spacing:-.05em;color:var(--red);font-variant-numeric:tabular-nums}
-.rep .rl2{position:absolute;left:40px;top:312px;font:800 42px/1 var(--font);letter-spacing:-.02em}
-.crow{position:absolute;left:40px;right:40px;height:56px;display:flex;align-items:center;gap:16px;font:700 29px/1 var(--font);border-top:2px solid #EEF1F4}
-.crow .cd{width:16px;height:16px;border-radius:50%;background:#C7CBD6;flex:none}
-.crow .q{margin-left:auto;font:900 36px/1 var(--font);color:var(--muted)}
-.crow .n66{margin-left:auto;background:var(--violet);color:#fff;border-radius:999px;padding:6px 16px;font:900 28px/1 var(--font);font-style:normal}
-.term{background:#12132A;border-radius:30px;box-shadow:0 24px 64px rgba(10,10,40,.35);overflow:hidden}
-.term .tb{position:absolute;left:0;right:0;top:0;height:64px;background:#1C1E3D;display:flex;align-items:center;gap:10px;padding-left:24px}
-.term .tb i{width:16px;height:16px;border-radius:50%;background:#4A4D78;display:block}
-.term .tt{position:absolute;left:0;right:0;top:0;height:64px;line-height:64px;text-align:center;font:600 24px/64px var(--mono);color:rgba(255,255,255,.7)}
-.term .ln{position:absolute;left:34px;right:34px;height:60px;display:flex;align-items:center;font:500 28px/1 var(--mono);color:#E8E9FF;white-space:nowrap}
-.term .ln b{color:var(--yellow);font-weight:600;margin-right:14px}
-.scan{position:absolute;left:14px;right:14px;height:60px;border-radius:14px;background:rgba(255,217,59,.18);border:2px solid rgba(255,217,59,.7)}
-/* S4 : deux adresses */
-.brw{background:#fff;border-radius:30px;box-shadow:0 24px 64px rgba(40,70,140,.18);overflow:hidden}
-.brw .bar{position:absolute;left:0;right:0;top:0;height:72px;background:#EEF1F7}
-.brw .bd{position:absolute;top:26px;width:18px;height:18px;border-radius:50%;background:#C7CBD6}
-.brw .url{position:absolute;left:120px;right:26px;top:14px;height:44px;border-radius:999px;background:#fff;font:600 28px/44px var(--mono);padding-left:20px;color:var(--ink)}
-.urlc{background:#fff;border:5px solid var(--violet);border-radius:26px;font:700 46px/90px var(--mono);text-align:center;box-shadow:0 14px 36px rgba(40,70,140,.16)}
-.stamp{border:11px solid var(--red);border-radius:22px;color:var(--red);font:900 92px/1 var(--font);letter-spacing:.02em;text-align:center;padding:10px 24px;background:rgba(255,255,255,.72)}
-/* S5 : filtres */
-.shot{border-radius:36px;overflow:hidden;box-shadow:0 24px 64px rgba(40,60,120,.2);background:#fff}
-.shot img{display:block;width:100%;height:100%;transform-origin:20% 40%}
-.hbox{position:absolute;border:7px solid var(--yellow);background:rgba(255,217,59,.22);border-radius:14px}
-.fchip{background:#fff;border-radius:22px;box-shadow:0 12px 34px rgba(120,70,40,.14);height:74px}
-.fchip .u{position:absolute;left:26px;top:0;bottom:0;display:flex;align-items:center;font:600 26px/1 var(--mono);white-space:nowrap}
-.fchip .tg{position:absolute;right:18px;top:50%;margin-top:-21px;height:42px;line-height:42px;padding:0 18px;border-radius:999px;background:var(--red);color:#fff;font:700 21px/42px var(--mono)}
-/* S6 : fichier qui change de nom */
-.file{background:#fff;border-radius:28px;box-shadow:0 16px 44px rgba(60,40,140,.16);height:110px}
-.file .ic{position:absolute;left:28px;top:27px;width:56px;height:56px}
-.file .fn{position:absolute;left:104px;right:20px;top:0;bottom:0;display:flex;align-items:center;font:700 29px/1 var(--mono);white-space:nowrap}
-.flab{font:700 26px/1 var(--mono);letter-spacing:.08em;color:var(--muted)}
-/* S8 : corrections */
-.step{background:#fff;border-radius:30px;box-shadow:0 14px 40px rgba(120,50,100,.14);height:96px}
-.step .sl{position:absolute;left:130px;right:24px;top:0;bottom:0;display:flex;align-items:center;font:800 46px/1 var(--font);letter-spacing:-.02em}
-.step .sc{position:absolute;left:24px;top:50%;margin-top:-34px;width:68px;height:68px;border-radius:50%;background:var(--green);padding:14px;opacity:0}
-.timer{background:var(--ink);color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:20px;font:900 62px/1 var(--font);letter-spacing:-.02em}
-.timer svg{width:62px;height:62px}
-/* S9 : avant / après */
-.tag{font:900 64px/1 var(--font);letter-spacing:-.03em}
-.mrow{background:#fff;border-radius:36px;box-shadow:0 20px 52px rgba(30,20,80,.14)}
-.ml{position:absolute;left:40px;top:26px;right:130px;font:700 34px/1.12 var(--font);color:var(--muted)}
-.mv{position:absolute;left:0;right:0;top:64px;text-align:center;font:900 150px/1 var(--font);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.mk{position:absolute;right:30px;top:26px;width:66px;height:66px;border-radius:50%;background:var(--green);padding:13px;opacity:0}
-.cursor{background:#fff;box-shadow:0 0 0 2px rgba(20,20,60,.08),0 0 40px rgba(20,20,60,.25)}
-.handle{border-radius:50%;background:#fff;box-shadow:0 10px 36px rgba(20,20,60,.35);display:flex;align-items:center;justify-content:center}
-/* S10 : résultat */
-.res{background:#fff;border-radius:36px;box-shadow:0 20px 56px rgba(20,100,90,.16)}
-.res .ri{position:absolute;left:30px;top:50%;margin-top:-56px;width:112px;height:112px}
-.res .r1{position:absolute;left:170px;right:24px;top:44px;font:700 28px/1 var(--mono);letter-spacing:.08em;color:var(--muted)}
-.res .r2{position:absolute;left:170px;right:24px;top:92px;font:900 52px/1.05 var(--font);letter-spacing:-.025em}
-.cal{background:#fff;border-radius:22px;border:4px solid var(--violet);overflow:hidden}
-.cal .b{position:absolute;left:0;right:0;top:0;height:36px;background:var(--violet);color:#fff;text-align:center;font:800 20px/36px var(--font);letter-spacing:.08em}
-.cal .d{position:absolute;left:0;right:0;top:36px;bottom:0;display:flex;align-items:center;justify-content:center;font:900 62px/1 var(--font)}
-/* S11 : CTA */
-.cta{background:#fff;border-radius:48px;box-shadow:0 30px 90px rgba(0,0,0,.4)}
-.cta .ci{position:absolute;left:50%;margin-left:-60px;top:44px;width:120px;height:120px;border-radius:32px;background:#ECEAFD;padding:28px}
-.cta .c1{position:absolute;left:0;right:0;top:196px;text-align:center;font:900 62px/1 var(--font);letter-spacing:-.03em}
-.cta .c2{position:absolute;left:0;right:0;top:288px;text-align:center;font:900 78px/1.1 var(--font);letter-spacing:-.03em}
-/* S0 titre + S0b problème */
-.cdlogo{display:block;width:100%;height:100%;object-fit:contain}
-.ttl{font:900 88px/1.06 var(--font);letter-spacing:-.035em;text-align:center}
-.term2{background:#12132A;border-radius:30px;box-shadow:0 24px 64px rgba(10,10,40,.35);overflow:hidden}
-.term2 .tb{position:absolute;left:0;right:0;top:0;height:60px;background:#1C1E3D;display:flex;align-items:center;gap:10px;padding-left:24px}
-.term2 .tb i{width:15px;height:15px;border-radius:50%;background:#4A4D78;display:block}
-.term2 .tt{position:absolute;left:0;right:0;top:0;height:60px;text-align:center;font:600 24px/60px var(--mono);color:rgba(255,255,255,.7)}
-.term2 .cmd{position:absolute;left:30px;right:20px;top:96px;height:50px;white-space:nowrap;font:500 27px/50px var(--mono);color:#E8E9FF}
-.term2 .cmd b{color:var(--yellow);font-weight:600;margin-right:14px}
-.term2 .cur{display:inline-block;width:14px;height:30px;background:var(--yellow);vertical-align:-6px;margin-left:3px}
-.okpill{background:var(--green);color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:16px;font:900 52px/1 var(--font);letter-spacing:-.02em}
-.okpill i{display:block;width:52px;height:52px}
-.rpill{background:var(--red);color:#fff;border-radius:999px;padding:0 26px;height:60px;font:800 34px/60px var(--font);display:inline-block;letter-spacing:-.01em}
-.cause{background:#fff;border-radius:30px;box-shadow:0 14px 40px rgba(40,70,140,.16);height:112px}
-.cause.good{border:6px solid var(--violet);box-shadow:0 18px 52px rgba(108,92,231,.30)}
-.cause .cl{position:absolute;left:36px;top:0;bottom:0;display:flex;align-items:center;font:800 46px/1 var(--font);letter-spacing:-.025em}
-.cause .st{background-image:linear-gradient(var(--red),var(--red));background-repeat:no-repeat;background-position:0 56%;background-size:calc(var(--s,0)*100%) 7px}
-.cause .bd{position:absolute;right:26px;top:50%;margin-top:-34px;width:68px;height:68px;border-radius:50%;padding:15px;opacity:0}
+.brand{display:flex;align-items:center;gap:9px;height:76px;padding:0 38px;background:#fff;border-radius:999px;font:900 38px/1 var(--font);letter-spacing:.02em;color:var(--ink);box-shadow:0 8px 26px rgba(20,20,60,.14);white-space:nowrap}
+.brand .dot{width:16px;height:16px;border-radius:50%;background:var(--red);display:inline-block}
+/* étiquettes : une seule à la fois dans la bande du haut */
+.lbl{display:flex;align-items:center;justify-content:center;text-align:center;font:900 64px/1.06 var(--font);letter-spacing:-.03em}
+.lbl.w{color:#fff}
+.sublbl{display:flex;align-items:center;justify-content:center;text-align:center;font:700 31px/1 var(--mono);letter-spacing:.02em;color:#3B3C58}
+.sublbl.w{color:rgba(255,255,255,.72)}
+.lbl .wd{padding:0 .1em;margin:0 -.04em;border-radius:.2em;transition:none}
+/* fenêtre navigateur : cadre de la caméra */
+.win{background:#fff;border-radius:22px;overflow:hidden;border:4px solid var(--ink);box-shadow:0 30px 70px rgba(20,20,60,.34)}
+.win .bar{position:absolute;left:0;right:0;top:0;height:38px;background:var(--ink);display:flex;align-items:center;gap:9px;padding:0 16px;z-index:3}
+.win .bar i{width:12px;height:12px;border-radius:50%;background:#666;display:block}
+.win .view{position:absolute;left:0;right:0;top:38px;bottom:0;overflow:hidden;background:#E9E7F7}
+.canvas{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.pg{position:absolute;display:block;border-radius:18px;box-shadow:0 14px 40px rgba(20,20,60,.22);background:#fff}
+.hbox{position:absolute;border:6px solid var(--yellow);border-radius:12px;background:rgba(255,217,59,.18)}
+/* S2 : trois outils */
+.tool{background:#fff;border-radius:34px;box-shadow:0 18px 50px rgba(30,60,90,.16);border:6px solid transparent}
+.tool .nm{position:absolute;left:44px;top:40px;font:900 100px/1 var(--font);letter-spacing:-.035em}
+.tool .sb{position:absolute;left:46px;top:170px;font:700 46px/1.1 var(--font);color:var(--violet);letter-spacing:-.02em}
+.tool .ic{position:absolute;right:40px;top:50%;margin-top:-62px;width:124px;height:124px}
+.thumb{position:absolute;border-radius:12px;overflow:hidden;border:4px solid var(--ink);box-shadow:0 10px 26px rgba(20,20,60,.25);background:#fff}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.lay{background:#fff;border-radius:30px;box-shadow:0 18px 50px rgba(30,60,90,.16);border:6px solid transparent}
+.lay .nm{position:absolute;left:40px;top:26px;font:900 84px/1 var(--font);letter-spacing:-.035em}
+.lay .sb{position:absolute;left:42px;top:124px;font:700 38px/1.1 var(--font);color:var(--violet);letter-spacing:-.02em;white-space:nowrap}
+.lay .ic{position:absolute;right:38px;top:50%;margin-top:-54px;width:108px;height:108px}
+.sitef{background:#fff;border-radius:22px;overflow:hidden;border:4px solid var(--ink);box-shadow:0 22px 56px rgba(20,20,60,.26)}
+.sitef .bar{position:absolute;left:0;right:0;top:0;height:34px;background:var(--ink);display:flex;align-items:center;gap:8px;padding:0 14px}
+.sitef .bar i{width:11px;height:11px;border-radius:50%;background:#666;display:block}
+.slot{border:3px dashed #C9C6E6;border-radius:12px;background:#F6F5FD}
+.cl{background:#fff;border:4px solid #D8D6EA;border-radius:28px;box-shadow:0 12px 34px rgba(60,40,140,.10)}
+.cl .cn{position:absolute;left:26px;right:22px;top:0;bottom:0;display:flex;align-items:center;font:800 46px/1.1 var(--font);letter-spacing:-.025em;color:#4A4B66}
+.cr{background:#EAF8F1;border:4px solid #19A974;border-radius:28px;box-shadow:0 14px 38px rgba(25,169,116,.18)}
+.cr .cn{position:absolute;left:24px;right:104px;top:0;bottom:0;display:flex;align-items:center;font:800 40px/1.1 var(--font);letter-spacing:-.025em}
+.cr .ck{position:absolute;right:22px;top:50%;margin-top:-34px;width:68px;height:68px;border-radius:50%;background:var(--green);padding:15px;opacity:0}
+.ty2{position:absolute;left:36px;right:150px;top:0;bottom:0;display:flex;align-items:center;font:800 46px/1 var(--font);letter-spacing:-.03em}
+.acard{background:#fff;border:3px solid #D8D6EA;border-radius:16px;box-shadow:0 8px 22px rgba(30,60,90,.10)}
+.acard .al{position:absolute;left:14px;height:10px;border-radius:5px;background:#D9D7EA}
+.acard .al:nth-child(1){top:18px}.acard .al:nth-child(2){top:38px}
+.acard .ak{position:absolute;right:10px;bottom:8px;width:30px;height:30px;border-radius:50%;background:var(--green);padding:6px;opacity:0}
+.chk{background:#fff;border:4px solid var(--green);border-radius:26px;box-shadow:0 12px 30px rgba(25,169,116,.16)}
+.chk .ck2{position:absolute;left:18px;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:var(--green);padding:10px}
+.chk .cn2{position:absolute;left:76px;right:12px;top:0;bottom:0;display:flex;align-items:center;font:800 30px/1.05 var(--font);letter-spacing:-.02em}
+.kk{background:#fff;border-radius:30px;box-shadow:0 16px 44px rgba(30,60,90,.14)}
+.kk .t1{position:absolute;left:30px;right:30px;top:26px;font:900 44px/1.08 var(--font);letter-spacing:-.03em}
+.kk .t2{position:absolute;left:30px;right:110px;bottom:26px;font:700 34px/1.12 var(--font);letter-spacing:-.02em}
+.kk.bad{border:6px solid var(--red)} .kk.bad .t1{color:#6A6B80}
+.kk.good{border:6px solid var(--green);box-shadow:0 20px 56px rgba(25,169,116,.22)}
+.kk .mk{position:absolute;right:26px;bottom:22px;width:76px;height:76px;border-radius:50%;padding:17px;opacity:0}
+.kk .strike{position:absolute;left:30px;top:54px;height:7px;background:var(--red);border-radius:4px;width:0}
+.cim{position:absolute;display:block;border-radius:16px;box-shadow:0 14px 40px rgba(20,20,60,.22);background:#fff}
+.lim{background:#fff;border-radius:34px;box-shadow:0 24px 70px rgba(60,40,10,.25);border:6px solid #F2994A}
+.lim .l1{position:absolute;left:34px;right:34px;top:32px;font:900 70px/1.04 var(--font);letter-spacing:-.035em}
+.lim .l2{position:absolute;left:36px;right:34px;top:176px;font:700 40px/1.14 var(--font);color:var(--muted);letter-spacing:-.02em}
+/* S4 : tuiles de charte */
+.tile{border-radius:22px;overflow:hidden;border:4px solid var(--ink);background:#fff;box-shadow:0 22px 56px rgba(40,30,20,.24)}
+.tile .ly{position:absolute;inset:0;overflow:hidden}
+.tile img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+/* S5 : code (abstrait, aucune ligne de code réelle) */
+.term{background:#12132A;border-radius:34px;box-shadow:0 26px 70px rgba(10,10,40,.38);overflow:hidden}
+.term .tb{position:absolute;left:0;right:0;top:0;height:86px;background:#1C1E3D}
+.term .tb i{position:absolute;top:35px;width:16px;height:16px;border-radius:50%;background:#4A4D78;display:block}
+.term .tb .lg{position:absolute;right:30px;top:12px;width:62px;height:62px}
+.term .tt{position:absolute;left:92px;top:0;height:86px;display:flex;align-items:center;font:700 34px/1 var(--mono);color:rgba(255,255,255,.82)}
+.bars{position:absolute;left:44px;height:30px;overflow:hidden}
+.bars div{position:absolute;top:0;height:30px;border-radius:15px}
+.pillok{background:var(--green);color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 54px/1 var(--font);letter-spacing:-.025em}
+/* S6 : commentaire */
+.cm{background:#fff;border-radius:40px;box-shadow:0 30px 90px rgba(0,0,0,.45)}
+.cm .av{position:absolute;left:36px;top:50%;margin-top:-44px;width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,#6C5CE7,#E84393)}
+.cm .ty{position:absolute;left:158px;top:0;bottom:0;display:flex;align-items:center;font:900 112px/1 var(--font);letter-spacing:-.04em}
+.cm .snd{position:absolute;right:34px;top:50%;margin-top:-52px;width:104px;height:104px;border-radius:50%;background:var(--violet);padding:26px}
 .dbg{position:absolute;border:3px dashed rgba(255,0,120,.8);pointer-events:none;z-index:999}
 </style>
 </head>
@@ -141,56 +102,73 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 'use strict';
 const W = 1080, H = 1920;
 const SAFE = { x0: 84, x1: 930, y0: 200, y1: 1540 };
-const TL = window.TIMELINE, TOTAL = TL.total, NSC = TL.scenes.length;
+const TL = window.TIMELINE, TOTAL = TL.total;
 const stage = document.getElementById('stage');
 const EV = []; const ev = (type, t, o = {}) => EV.push(Object.assign({ type, t: Math.round(t * 1000) / 1000 }, o));
 
 /* ---------- utilitaires ---------- */
 const cl = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const P = (t, a, d) => cl((t - a) / d);
+const lerp = (a, b, p) => a + (b - a) * p;
 const eo = x => 1 - Math.pow(1 - x, 3);
-const eoExp = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
 const eoBack = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
 const io = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
 const mk = (parent, cls, html) => { const e = document.createElement('div'); e.className = cls; if (html != null) e.innerHTML = html; parent.appendChild(e); return e; };
 const place = (e, x, y, w, h) => { e.style.left = x + 'px'; e.style.top = y + 'px'; if (w != null) e.style.width = w + 'px'; if (h != null) e.style.height = h + 'px'; return e; };
 const put = (e, o = {}) => { const { x = 0, y = 0, s = 1, r = 0, op = 1 } = o; e.style.transform = `translate(${x}px,${y}px) rotate(${r}deg) scale(${s})`; e.style.opacity = op; };
-const enter = (e, t, a, o = {}) => { const { dx = 0, dy = 40, s0 = .94, d = .5, back = true } = o; const p = P(t, a, d), k = back ? eoBack(p) : eo(p); put(e, { x: dx * (1 - k), y: dy * (1 - k), s: s0 + (1 - s0) * k, op: cl(p * 2.2) }); return p; };
-const capOp = (e, v) => { e.style.opacity = Math.min(parseFloat(e.style.opacity), v); };
-const hlSet = (root, p) => root.querySelectorAll('.hl').forEach(h => h.style.setProperty('--p', p));
 const txt = (parent, cls, html, x, y, w, h) => { const e = mk(parent, 'abs tx ' + cls, html); place(e, x, y, w, h); return e; };
-const circle = (root, col) => { const c = mk(root, 'abs circle', null); c.dataset.bleed = ''; place(c, 500, -330, 900, 900); c.style.background = col || 'rgba(108,92,231,.10)'; return c; };
-const drift = (c, t) => put(c, { x: Math.sin(t * .7) * 26, y: Math.cos(t * .55) * 22 });
-const svgNS = 'http://www.w3.org/2000/svg';
+const hlSet = (root, p) => root.querySelectorAll('.hl').forEach(h => h.style.setProperty('--p', p));
+const circle = (root, col, x = 500, y = -330, d = 900) => { const c = mk(root, 'abs circle', null); c.dataset.bleed = ''; place(c, x, y, d, d); c.style.background = col; return c; };
+const drift = (c, t, k = 1) => put(c, { x: Math.sin(t * .7) * 26 * k, y: Math.cos(t * .55) * 22 * k });
+const IMG = [];
+const img = (parent, src, cls) => { const i = document.createElement('img'); i.src = src; i.alt = ''; if (cls) i.className = cls; parent.appendChild(i); IMG.push(i); return i; };
 
 const ICON = {
-  check: (c = '#fff') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M11 25l9 9 17-19" fill="none" stroke="${c}" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:var(--d,0)"/></svg>`,
-  cross: (c = '#fff') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M13 13l22 22M35 13L13 35" fill="none" stroke="${c}" stroke-width="6.5" stroke-linecap="round"/></svg>`,
-  doc: (c = '#6C5CE7') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M12 5h17l9 9v29H12z" fill="none" stroke="${c}" stroke-width="3.6" stroke-linejoin="round"/><path d="M29 5v9h9M18 24h14M18 31h14M18 38h8" fill="none" stroke="${c}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  mag: (c = '#19A974') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><circle cx="21" cy="21" r="12" fill="none" stroke="${c}" stroke-width="4"/><path d="M30 30l13 13" stroke="${c}" stroke-width="4.5" stroke-linecap="round"/></svg>`,
-  clock: (c = '#FFD93B') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><circle cx="24" cy="24" r="19" fill="none" stroke="${c}" stroke-width="4"/><path d="M24 12v13l9 5" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  chev: () => `<svg viewBox="0 0 48 48" width="52" height="52"><path d="M18 12l-12 12 12 12M30 12l12 12-12 12" fill="none" stroke="#0F1020" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  target: (c = '#6C5CE7') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><circle cx="24" cy="24" r="19" fill="none" stroke="${c}" stroke-width="4"/><circle cx="24" cy="24" r="11" fill="none" stroke="${c}" stroke-width="4"/><circle cx="24" cy="24" r="3.5" fill="${c}"/></svg>`
+  branch: (c = '#6C5CE7') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><circle cx="14" cy="10" r="5" fill="none" stroke="${c}" stroke-width="4"/><circle cx="14" cy="38" r="5" fill="none" stroke="${c}" stroke-width="4"/><circle cx="34" cy="20" r="5" fill="none" stroke="${c}" stroke-width="4"/><path d="M14 15v18M34 25c0 8-10 8-20 9" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"/></svg>`,
+  cloud: (c = '#F2994A') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M14 36a9 9 0 0 1-1-17.9A12 12 0 0 1 36 17a9.5 9.5 0 0 1-1 19z" fill="none" stroke="${c}" stroke-width="4" stroke-linejoin="round"/></svg>`,
+  star: (c = '#E84393') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M24 4l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="none" stroke="${c}" stroke-width="4" stroke-linejoin="round"/></svg>`,
+  up: () => `<svg viewBox="0 0 36 28" width="100%" height="100%"><path d="M4 22l14-16 14 16" fill="none" stroke="#6C5CE7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  send: () => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M6 24h30M24 10l14 14-14 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  check: (c = '#fff') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M11 25l9 9 17-19" fill="none" stroke="${c}" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`
 };
 
-/* ---------- chrome persistant ---------- */
+/* ---------- chrome persistant : REFLEX·IA en haut, au milieu ---------- */
 const chrome = mk(stage, 'chrome', null); chrome.style.cssText = 'position:absolute;inset:0;z-index:100;pointer-events:none';
-const brand = mk(chrome, 'abs brand', '<span data-deco>REFLEX</span><i class="dot"></i><span data-deco>IA</span>'); place(brand, 84, 206);
-const counter = mk(chrome, 'abs counter', '1/' + NSC); counter.dataset.deco = ''; place(counter, SAFE.x1 - 150, 212, 150, 64);
+const brand = mk(chrome, 'abs brand', '<span data-deco>REFLEX</span><i class="dot"></i><span data-deco>IA</span>');
+brand.style.left = '50%'; brand.style.top = '206px'; brand.style.marginLeft = '-146px'; brand.dataset.deco = '';
 
-/* ---------- légendes synchronisées sur la voix ---------- */
-const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-function caption(root, m) {
-  const wrap = mk(root, 'abs', null); place(wrap, 88, 1170, 842, 380);
-  const items = m.sent.map(s => { const el = mk(wrap, 'tx cap', s.words.map(w => `<span class="w f">${esc(w.w)}</span>`).join(' ')); el.style.display = 'none'; return { s, el, spans: [...el.querySelectorAll('.w')] }; });
-  return t => {
-    let act = -1; items.forEach((it, i) => { if (t >= it.s.start - .08) act = i; });
-    items.forEach((it, i) => {
-      const on = i === act; it.el.style.display = on ? 'block' : 'none'; if (!on) return;
-      const e = P(t, it.s.start - .08, .25); it.el.style.opacity = e; it.el.style.transform = `translateY(${(1 - eo(e)) * 22}px)`;
-      it.spans.forEach((sp, k) => { const w = it.s.words[k]; const c = t >= w.t1 ? 'p' : (t >= w.t0 ? 'c' : 'f'); if (sp.className !== 'w ' + c) sp.className = 'w ' + c; });
-    });
-  };
+/* ---------- étiquettes (jamais deux en même temps : l'ancienne sort par le haut avant que la suivante monte du bas) ---------- */
+function swap(root, cls, items, x, y, w, h) {
+  const els = items.map(it => { const e = txt(root, cls, it.html, x, y, w, h); e.style.opacity = 0; if (it.fs) e.style.fontSize = it.fs + 'px'; return { it, e }; });
+  return t => els.forEach(({ it, e }, i) => {
+    const nextA = items[i + 1] ? items[i + 1].a : null;
+    const pin = P(t, it.a, .35), pout = nextA != null ? P(t, nextA - .3, .22) : (it.b != null ? P(t, it.b, .22) : 0);
+    const on = pin > 0 && pout < 1;
+    e.style.visibility = on ? 'visible' : 'hidden';
+    put(e, { y: (1 - eoBack(pin)) * 36 - eo(pout) * 36, op: on ? cl(pin * 2.4) * (1 - pout) : 0 });
+    if (it.upd) it.upd(e, t);
+  });
+}
+const wordHl = (e, ts, t) => e.querySelectorAll('.wd').forEach((w, k) => { w.style.background = (t >= ts[k] && (k + 1 >= ts.length || t < ts[k + 1])) ? 'var(--yellow)' : 'transparent'; });
+
+/* ---------- caméra façon Prezi : centre (x,y) + zoom z, interpolation douce, « dip » = dézoom au milieu d'un trajet ---------- */
+function camAt(k, t) {
+  if (t <= k[0].t) return k[0];
+  for (let i = 0; i < k.length - 1; i++) {
+    const a = k[i], b = k[i + 1];
+    if (t < b.t) {
+      const p = io(P(t, a.t, b.t - a.t));
+      return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p), z: Math.exp(lerp(Math.log(a.z), Math.log(b.z), p)) * (1 - (b.dip || 0) * Math.sin(Math.PI * p)) };
+    }
+  }
+  return k[k.length - 1];
+}
+const VW = 952, VH = 1134;   // fenêtre : intérieur 952 x (1172 - 38)
+const applyCam = (cv, c) => { cv.style.transform = `scale(${c.z}) translate(${-(c.x - VW / (2 * c.z))}px,${-(c.y - VH / (2 * c.z))}px)`; };
+function windowAt(root, x, y, w, h) {
+  const win = mk(root, 'abs win', '<div class="bar"><i></i><i></i><i></i></div>'); win.dataset.bleed = ''; place(win, x, y, w, h);
+  const view = mk(win, 'view', null), canvas = mk(view, 'canvas', null);
+  return { win, view, canvas };
 }
 
 /* ---------- registre des scènes ---------- */
@@ -198,194 +176,222 @@ const SC = [];
 const scene = (id, copy, fn) => {
   const m = TL.scenes.find(s => s.id === id);
   const root = mk(stage, 'scene', null); root.style.background = m.bg; root.style.zIndex = SC.length + 1;
-  const upd = fn(root, m);
-  const cap = m.caption ? caption(root, m) : null;
-  SC.push({ id, m, root, upd, cap, copy: [...copy, ...(m.caption ? m.sent.map(s => s.cap) : [])] });
+  SC.push({ id, m, root, upd: fn(root, m), copy });
 };
-const pageCard = () => '<div class="pgbar"></div><div class="pgl" style="width:80%"></div><div class="pgl"></div><div class="pgl" style="width:60%"></div>';
-const badge = (bg, icon) => `<div class="badge" style="background:${bg}">${icon}</div>`;
-const popBadge = (e, p) => { const b = e.querySelector('.badge'); b.style.opacity = p > 0 ? 1 : 0; b.style.transform = `scale(${p > 0 ? eoBack(p) : 0})`; };
+const S = (m, id) => m.sent.find(s => s.id === id);
 
-/* ===== SCÈNES du reel « Comment j'ai publié 81 articles de blog longs » ===== */
-const card = (root, name, sub, y, h, hot, ic) => { const e = mk(root, 'abs', `<div class="tx" style="position:absolute;left:34px;top:${hot ? 24 : 22}px;font:900 ${hot ? 50 : 44}px/1 var(--font);letter-spacing:-.025em">${name}</div><div class="tx" style="position:absolute;left:34px;top:${hot ? 92 : 82}px;right:${ic ? 140 : 30}px;font:600 ${hot ? 33 : 30}px/1.18 var(--font);color:${hot ? 'var(--ink)' : 'var(--muted)'}">${sub}</div>`); e.style.cssText += `;background:#fff;border-radius:30px;box-shadow:0 16px 44px rgba(30,60,90,.14)${hot ? ';border:6px solid var(--violet)' : ''}`; place(e, 84, y, 846, h); if (ic) { const l = mk(e, '', ic); l.style.cssText += ';position:absolute;right:28px;top:26px;width:92px;height:92px'; l.dataset.deco = ''; } return e; };
-const LOGO = '<img class="cdlogo" src="assets/claude.png" alt="">';
 
-/* 1 — titre : hook C (problème), A (question), B (28 comparatifs) ; grille de 28 carrés = 28 comparatifs */
-scene('titre', ["Comment j'ai comparé les outils IA en 28 comparatifs"], (root, m) => {
-  const [t0, t1, t2] = m.sent;
-  const c = circle(root, 'rgba(242,153,74,.14)');
-  const lg = mk(root, 'abs', LOGO); place(lg, 450, 330, 180, 180); lg.dataset.deco = '';
-  const ti = txt(root, 'ttl', "Comment j'ai comparé les outils IA en <span class=\"hl\">28 comparatifs</span>", 84, 560, 846, 330); ti.style.fontSize = '80px';
-  const grid = mk(root, 'abs', ''); place(grid, 84, 930, 846, 130); grid.dataset.deco = '';
-  const BAND = [[17, '#CFC9F5'], [5, '#6C5CE7'], [6, '#FFD93B']], sq = [];
-  BAND.forEach(([n, col]) => { for (let k = 0; k < n; k++) { const q = mk(grid, '', ''); const idx = sq.length; q.style.cssText = `position:absolute;left:${(idx % 14) * 60}px;top:${Math.floor(idx / 14) * 60}px;width:48px;height:48px;border-radius:12px;background:${col}`; sq.push(q); } });
-  const G0 = t1.start, GD = Math.max(1.5, (t2.start + 3) - G0);
-  ev('thump', 0, { amp: .9 }); ev('pop', .1); ev('swipe', .8); ev('whoosh', t1.start - .05, { dur: .35 }); for (let k = 0; k < 7; k++) ev('pop', G0 + (k / 7) * GD * .9); ev('ding', t2.start + 2.6, { f: 1046 });
+ICON.cross = (c = '#fff') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M13 13l22 22M35 13L13 35" fill="none" stroke="${c}" stroke-width="6.5" stroke-linecap="round"/></svg>`;
+const dv = x => x.words[x.words.length - 1].t1 - x.start;   // durée réellement parlée d'une phrase
+const A = 'assets/pc/', TJ = {"voix": {"w": 1051, "h": 830.578125, "th": [{"txt": "#", "x": 1, "y": 1, "w": 56.5, "h": 57.5}, {"txt": "Outil", "x": 57.5, "y": 1, "w": 151.125, "h": 57.5}, {"txt": "Qualit\u00e9", "x": 208.625, "y": 1, "w": 83, "h": 57.5}, {"txt": "Clonage", "x": 291.625, "y": 1, "w": 83, "h": 57.5}, {"txt": "Langues", "x": 374.625, "y": 1, "w": 83, "h": 57.5}, {"txt": "Prix", "x": 457.625, "y": 1, "w": 83, "h": 57.5}, {"txt": "Score /20", "x": 540.625, "y": 1, "w": 58.375, "h": 57.5}, {"txt": "Gratuit \u00b7 Prix", "x": 599, "y": 1, "w": 113.921875, "h": 57.5}, {"txt": "Avis", "x": 712.921875, "y": 1, "w": 118.03125, "h": 57.5}, {"txt": "Verdict", "x": 830.953125, "y": 1, "w": 219.046875, "h": 57.5}], "row1": {"y": 58.5, "h": 90}}, "code": {"w": 1051, "h": 837.71875, "th": [{"txt": "#", "x": 1, "y": 1, "w": 56.5, "h": 57.5}, {"txt": "Outil", "x": 57.5, "y": 1, "w": 203.296875, "h": 57.5}, {"txt": "Suggestions", "x": 260.796875, "y": 1, "w": 99.0625, "h": 57.5}, {"txt": "Agentique", "x": 359.859375, "y": 1, "w": 84.03125, "h": 57.5}, {"txt": "IDE", "x": 443.890625, "y": 1, "w": 83, "h": 57.5}, {"txt": "Prix", "x": 526.890625, "y": 1, "w": 83, "h": 57.5}, {"txt": "Score /20", "x": 609.890625, "y": 1, "w": 71.828125, "h": 57.5}, {"txt": "Gratuit \u00b7 Prix", "x": 681.71875, "y": 1, "w": 137.53125, "h": 57.5}, {"txt": "Avis", "x": 819.25, "y": 1, "w": 120.046875, "h": 57.5}, {"txt": "Verdict", "x": 939.296875, "y": 1, "w": 241.53125, "h": 57.5}], "row1": {"y": 58.5, "h": 104.1875}}, "crm": {"w": 1051, "h": 833.34375, "th": [{"txt": "#", "x": 1, "y": 1, "w": 56.5, "h": 57.5}, {"txt": "Outil", "x": 57.5, "y": 1, "w": 178.375, "h": 57.5}, {"txt": "CRM & Pipeline", "x": 235.875, "y": 1, "w": 83, "h": 57.5}, {"txt": "Marketing auto.", "x": 318.875, "y": 1, "w": 86.0625, "h": 57.5}, {"txt": "IA native", "x": 404.9375, "y": 1, "w": 83, "h": 57.5}, {"txt": "Prix", "x": 487.9375, "y": 1, "w": 83, "h": 57.5}, {"txt": "Score /20", "x": 570.9375, "y": 1, "w": 57.640625, "h": 57.5}, {"txt": "Gratuit \u00b7 Prix", "x": 628.578125, "y": 1, "w": 125.28125, "h": 57.5}, {"txt": "Avis", "x": 753.859375, "y": 1, "w": 111.15625, "h": 57.5}, {"txt": "Verdict", "x": 865.015625, "y": 1, "w": 253.90625, "h": 57.5}], "row1": {"y": 58.5, "h": 83.890625}}};
+const TW = 1051;   // largeur d'un tableau / grille sur la toile (unités = pixels CSS de la capture)
+const pic = (cv, f, x, y, w, h) => { const i = img(cv, A + f, 'cim'); i.style.left = x + 'px'; i.style.top = y + 'px'; i.style.width = w + 'px'; i.style.height = h + 'px'; return i; };
+const TH = { voix: 831, code: 838, crm: 833 }, UH = 735, PH = { voix: 560, code: 489, crm: 560 };
+const camTo = (cv, c) => applyCam(cv, c);
+const colBox = (cv, key, name) => { const t = TJ[key].th.find(h => h.txt.toLowerCase().startsWith(name.toLowerCase())); const e = mk(cv, 'hbox', null); place(e, t.x - 4, t.y - 4, t.w + 8, TJ[key].h + 8); return { e, t }; };
+const pulse = (e, p, t, k = 0) => { e.style.opacity = p > 0 ? Math.min(1, p) * (.75 + .25 * Math.sin(t * 7 + k)) : 0; };
+
+/* ===== 1 — ouverture : un vrai comparatif, zoom fort puis dézoom ===== */
+scene('ouverture', ['Un comparatif complet', '28 comparatifs'], (root, m) => {
+  const o0 = S(m, 'o0'), o1 = S(m, 'o1');
+  const c = circle(root, 'rgba(108,92,231,.12)');
+  const lab = swap(root, 'lbl', [{ html: 'Un comparatif complet', a: o0.start + .1 }, { html: '<span class="hl">28</span> comparatifs', a: o1.start, upd: (e, t) => hlSet(e, P(t, o1.start + .5, .5)) }], 84, 304, 846, 150);
+  const { canvas } = windowAt(root, 60, 520, 960, 1180);
+  const PWID = 952, PHT = PWID * 3400 / 1280; const pg = img(canvas, A + 'ouverture-voix.jpg', 'pg'); pg.style.cssText += `;left:0;top:0;width:${PWID}px;height:${PHT}px`;
+  const K = [{ t: m.start, x: 476, y: 567, z: 1 }, { t: m.start + .2, x: 476, y: 567, z: 1 },
+    { t: m.start + 1.2, x: 330, y: 200, z: 2.2 },
+    { t: o0.start + 3.0, x: 420, y: 330, z: 2.0 },
+    { t: o1.start + .2, x: 476, y: 900, z: .95, dip: .1 },
+    { t: m.end + .45, x: 476, y: 1250, z: .8 }];
+  ev('thump', m.start + .3, { amp: .9 }); ev('whoosh', m.start + .35, { dur: .6 }); ev('pop', o0.start + .1); ev('ding', m.start + 1.3, { f: 1046 }); ev('whoosh', o1.start - .1, { dur: .5 }); ev('pop', o1.start + .1); ev('ding', o1.start + .7, { f: 1174 });
+  return t => { drift(c, t); lab(t); camTo(canvas, camAt(K, t)); };
+});
+
+/* ===== 2 — le mur des 28 comparatifs : travelling ===== */
+scene('mur', ['Chaque outil se dit le meilleur'], (root, m) => {
+  const m1 = S(m, 'm1'), D = dv(m1);
+  const c = circle(root, 'rgba(59,139,212,.12)');
+  const lab = swap(root, 'lbl', [{ html: 'Chaque outil se dit le meilleur', a: m1.start }], 84, 304, 846, 150);
+  const { canvas } = windowAt(root, 60, 520, 960, 1180);
+  const CW = 320, CHT = 200, GX = 24, GY = 24, COLS = 4;
+  for (let i = 0; i < 28; i++) { const q = i % COLS, r = Math.floor(i / COLS); const e = img(canvas, A + 'mur/' + String(i + 1).padStart(2, '0') + '.jpg', 'cim'); e.style.cssText += `;left:${q * (CW + GX)}px;top:${r * (CHT + GY)}px;width:${CW}px;height:${CHT}px;border:3px solid #0F1020`; }
+  const K = [{ t: m.start, x: 708, y: 788, z: .66 }, { t: m.start + .3, x: 708, y: 788, z: .66 },
+    { t: m1.start + D * .5, x: 520, y: 330, z: 1.1, dip: .1 },
+    { t: m1.start + D * .85, x: 520, y: 430, z: 1.35 },
+    { t: m.end + .45, x: 520, y: 450, z: 1.45 }];
+  ev('whoosh', m.start + .3, { dur: .6 }); ev('pop', m1.start + .2); ev('whoosh', m1.start + D * .5, { dur: .7 }); ev('ding', m1.start + D * .88, { f: 988 });
+  return t => { drift(c, t, 1.4); lab(t); camTo(canvas, camAt(K, t)); };
+});
+
+/* ===== 3 — skill + système face à une simple demande (constat de Hari, non testé) ===== */
+scene('systeme', ['Skill + système, pas une simple demande', 'Une simple demande à ChatGPT ou à Claude', 'superficiel', 'Un skill + un système', 'complet'], (root, m) => {
+  const s1 = S(m, 's1'), D = dv(s1);
+  const c = circle(root, 'rgba(229,56,100,.08)', -300, 1150, 800);
+  const lab = swap(root, 'lbl', [{ html: 'Skill + système, pas une simple demande', a: s1.start, fs: 54 }], 84, 304, 846, 190);
+  const L = mk(root, 'abs kk bad', '<div class="tx t1">Une simple demande à ChatGPT ou à Claude</div><div class="tx t2">superficiel</div><div class="mk" style="background:var(--red)">' + ICON.cross() + '</div>'); place(L, 84, 560, 846, 300);
+  const Rr = mk(root, 'abs kk good', '<div class="tx t1">Un skill + un système</div><div class="tx t2">complet</div><div class="mk" style="background:var(--green)">' + ICON.check() + '</div>'); place(Rr, 84, 930, 846, 300);
+  const thumbs = [1, 8, 15, 22].map((n, i) => { const e = mk(root, 'abs thumb', null); e.dataset.bleed = ''; place(e, 84 + i * 214, 1290, 196, 122); img(e, A + 'mur/' + String(n).padStart(2, '0') + '.jpg'); return e; });
+  const tL = s1.start + D * .08, tR = s1.start + D * .58;
+  ev('pop', tL); ev('thunk', s1.start + D * .5, { amp: .6 }); ev('pop', tR); ev('ding', tR + .7, { f: 1046 }); thumbs.forEach((_, i) => ev('pop', tR + .9 + i * .2));
   return t => {
-    drift(c, t);
-    const lp = P(t, .02, .6); put(lg, { s: eoBack(lp), r: -90 * (1 - eo(lp)) + t * 14, op: cl(lp * 3) });
-    enter(ti, t, .15, { dy: 40, d: .55 }); hlSet(ti, P(t, .75, .5));
-    sq.forEach((q, k) => { const p = P(t, G0 + (k / 28) * GD, .25); q.style.opacity = p; q.style.transform = `scale(${.4 + .6 * eoBack(p)})`; });
+    drift(c, t, 1.4); lab(t);
+    const pl = P(t, tL, .5), kl = eoBack(pl); put(L, { x: -420 * (1 - kl), y: Math.sin(t * 1.5) * 6 * pl, s: .94 + .06 * kl, op: cl(pl * 2.4) * (1 - .35 * P(t, tR, .5)) });
+    const mkl = L.querySelector('.mk'), q = P(t, s1.start + D * .42, .35); mkl.style.opacity = q > 0 ? 1 : 0; mkl.style.transform = `scale(${eoBack(q)})`;
+    const pr = P(t, tR, .5), kr = eoBack(pr); put(Rr, { x: 420 * (1 - kr), y: Math.sin(t * 1.6 + 1) * 7 * pr, s: .94 + .06 * kr, op: cl(pr * 2.4) });
+    const mkr = Rr.querySelector('.mk'), q2 = P(t, tR + .5, .35); mkr.style.opacity = q2 > 0 ? 1 : 0; mkr.style.transform = `scale(${eoBack(q2)})`;
+    thumbs.forEach((e, i) => { const p = P(t, tR + .9 + i * .2, .45), k = eoBack(p); put(e, { y: (1 - k) * 90 + Math.sin(t * 2 + i) * 4 * p, s: .8 + .2 * k, op: cl(p * 3) }); });
   };
 });
 
-/* 2 — le système : un skill + un système (complet), face à une simple demande ChatGPT / Claude (superficielle) */
-scene('systeme', ['Un skill + un système', '✓', '1', '2', 'Un skill et un système', 'complet : tous les paramètres du type', 'Simple demande ChatGPT / Claude', 'superficiel · critères génériques', 'Les critères qui comptent', 'indispensables pour ce type', 'Chaque outil noté', "recherches · rien d'inventé"], (root, m) => {
-  const [s0, s0b, s2, s3] = m.sent;
-  const c = circle(root, 'rgba(25,169,116,.10)');
-  const head = mk(root, 'abs tx', 'Un skill + un système'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 560, 80);
-  const rowH = (n, name, sub, y, col) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:28px;top:0;bottom:0;width:70px;display:flex;align-items:center;font:900 52px/1 var(--font);color:${col};letter-spacing:-.03em">${n}</div><div class="tx" style="position:absolute;left:112px;top:16px;font:900 40px/1 var(--font);letter-spacing:-.025em">${name}</div><div class="tx" style="position:absolute;left:112px;top:68px;right:20px;font:600 27px/1.1 var(--font);color:var(--muted)">${sub}</div>`); place(e, 84, y, 846, 112); e.style.borderRadius = '28px'; return e; };
-  const A = rowH('✓', 'Un skill et un système', 'complet : tous les paramètres du type', 400, 'var(--green)');
-  const B = mk(root, 'abs cause', `<div class="cl"><span class="tx">Simple demande ChatGPT / Claude</span></div><div class="bd" style="background:var(--red)">${ICON.cross()}</div>`); place(B, 84, 540, 846, 120); B.querySelector('.cl').style.cssText += ';font-size:34px;top:-18px'; const Bs = mk(B, 'tx', 'superficiel · critères génériques'); Bs.style.cssText += ';position:absolute;left:36px;top:70px;font:600 27px/1.1 var(--font);color:var(--muted)'; const Bbd = B.querySelector('.bd');
-  const C = rowH('1', 'Les critères qui comptent', 'indispensables pour ce type', 690, 'var(--violet)');
-  const D = rowH('2', 'Chaque outil noté', "recherches · rien d'inventé", 820, 'var(--violet)');
-  const X = s0b.start + 3.2;
-  ev('whoosh', s0.start, { dur: .4 }); ev('pop', s0.start + .4); ev('swipe', s0.start + 1.2); ev('swipe', s0b.start + .3); ev('thunk', X, { amp: .85 }); ev('pop', s2.start + .3); ev('pop', s3.start + .3); ev('ding', s3.start + 2.6, { f: 988 });
+/* ===== 4 — les critères changent : on les voit sur les vrais tableaux (caméra Prezi, en-têtes surlignés) ===== */
+scene('criteres', ['Pas les mêmes critères', 'Voix IA : qualité · clonage · langues', 'Code : suggestions · autonomie · éditeur'], (root, m) => {
+  const c1 = S(m, 'c1'), c2 = S(m, 'c2'), D1 = dv(c1), D2 = dv(c2);
+  const c = circle(root, 'rgba(25,169,116,.12)');
+  const lab = swap(root, 'lbl', [{ html: 'Pas les mêmes critères', a: c1.start }, { html: 'Voix IA : qualité · clonage · langues', a: c2.start, fs: 50 }, { html: 'Code : suggestions · autonomie · éditeur', a: c2.start + D2 * .5, fs: 50 }], 84, 304, 846, 190);
+  const { canvas } = windowAt(root, 60, 520, 960, 1180);
+  const XS = { voix: 0, code: 1180, crm: 0 }, YS = { voix: 0, code: 0, crm: 900 };
+  for (const k of ['voix', 'code', 'crm']) pic(canvas, k + '-tableau.jpg', XS[k], YS[k], TW, TH[k]);
+  const hv = ['Qualité', 'Clonage', 'Langues'].map(n => { const b = colBox(canvas, 'voix', n); b.e.style.left = (XS.voix + parseFloat(b.e.style.left)) + 'px'; b.e.style.top = (YS.voix + parseFloat(b.e.style.top)) + 'px'; return b; });
+  const hc = ['Suggestions', 'Agentique', 'IDE'].map(n => { const b = colBox(canvas, 'code', n); b.e.style.left = (XS.code + parseFloat(b.e.style.left)) + 'px'; b.e.style.top = (YS.code + parseFloat(b.e.style.top)) + 'px'; return b; });
+  const hr = ['CRM', 'Marketing', 'IA native'].map(n => { const b = colBox(canvas, 'crm', n); b.e.style.left = (XS.crm + parseFloat(b.e.style.left)) + 'px'; b.e.style.top = (YS.crm + parseFloat(b.e.style.top)) + 'px'; return b; });
+  const tc2 = c2.start;
+  const K = [{ t: m.start, x: 1115, y: 865, z: .42 }, { t: m.start + .3, x: 1115, y: 865, z: .42 },
+    { t: c1.start + D1 * .55, x: 1115, y: 865, z: .44 },
+    { t: tc2 + .1, x: 560, y: 345, z: 1.7, dip: .2 },
+    { t: tc2 + D2 * .42, x: 600, y: 345, z: 1.7 },
+    { t: tc2 + D2 * .58, x: 1760, y: 345, z: 1.7, dip: .25 },
+    { t: m.end + .45, x: 1760, y: 345, z: 1.72 }];
+  ev('whoosh', m.start + .3, { dur: .6 }); ev('pop', c1.start + .3); ev('whoosh', tc2 - .1, { dur: .6 }); hv.forEach((_, i) => ev('tick', tc2 + .5 + i * .45, { f: 2400 + i * 200 })); ev('whoosh', tc2 + D2 * .5, { dur: .6 }); hc.forEach((_, i) => ev('tick', tc2 + D2 * .62 + i * .45, { f: 2400 + i * 200 })); ev('ding', tc2 + D2 * .95, { f: 1046 });
   return t => {
-    drift(c, t);
-    enter(head, t, s0.start + .2, { dy: 30, d: .4 });
-    enter(A, t, s0.start + 1.0, { dx: -60, dy: 0, d: .45 });
-    enter(B, t, s0b.start + .3, { dx: -60, dy: 0, d: .45 }); const xp = P(t, X, .4); Bbd.style.opacity = xp > 0 ? 1 : 0; Bbd.style.transform = `scale(${xp > 0 ? eoBack(xp) : 0})`;
-    enter(C, t, s2.start + .3, { dx: -60, dy: 0, d: .45 }); enter(D, t, s3.start + .3, { dx: -60, dy: 0, d: .45 });
-    [A, B, C, D].forEach((e, i) => { e.style.transform += ` translateY(${Math.sin(t * 1.8 + i * 1.2) * 4}px)`; });
+    drift(c, t, 1.4); lab(t); camTo(canvas, camAt(K, t));
+    hv.forEach((b, i) => pulse(b.e, P(t, tc2 + .45 + i * .45, .3) * (t < tc2 + D2 * .55 ? 1 : .4), t, i));
+    hc.forEach((b, i) => pulse(b.e, P(t, tc2 + D2 * .6 + i * .45, .3), t, i));
+    hr.forEach((b, i) => { b.e.style.opacity = P(t, c1.start + .5 + i * .3, .3) * (t < tc2 ? .8 : 0); });
+    hv.forEach((b, i) => { if (t < tc2) b.e.style.opacity = P(t, c1.start + .3 + i * .25, .3) * .8; }); hc.forEach((b, i) => { if (t < tc2 + D2 * .55) b.e.style.opacity = Math.max(parseFloat(b.e.style.opacity || 0), 0) * 1; });
   };
 });
 
-/* 3 — les critères changent : 3 exemples réels, lus dans l'en-tête des tableaux publiés */
-const CRI = [['Voix IA', ['Qualité', 'Clonage', 'Langues', 'Prix'], '#ECEAFD', '#4B3FC9'], ['Assistants de code', ['Suggestions', 'Agentique', 'IDE', 'Prix'], '#E3EFFD', '#1B5FBF'], ['CRM & marketing', ['CRM & Pipeline', 'Marketing auto.', 'IA native', 'Prix'], '#E3F6EE', '#0B7A55']];
-scene('criteres', ['Le piège : les mêmes critères pour tous', ...CRI.flatMap(([n, ch]) => [n, ...ch])], (root, m) => {
-  const [c1, c2, c3, c4] = m.sent;
-  const c = circle(root, 'rgba(108,92,231,.10)');
-  const head = mk(root, 'abs tx', 'Le piège : les mêmes critères pour tous'); head.style.cssText += ';background:#E5383B;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 34px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 846, 80);
-  const cards = CRI.map(([name, chips, bg, fg], i) => {
-    const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:34px;top:20px;font:900 46px/1 var(--font);letter-spacing:-.025em">${name}</div>`); place(e, 84, 400 + i * 290, 846, 262);
-    const cs = chips.map((ch, k) => { const q = mk(e, 'tx', ch); q.style.cssText += `;position:absolute;left:${34 + (k % 2) * 404}px;top:${96 + Math.floor(k / 2) * 76}px;width:388px;height:62px;border-radius:999px;background:${bg};color:${fg};display:flex;align-items:center;justify-content:center;font:800 30px/1 var(--font)`; return q; });
-    return { e, cs };
-  });
-  const S0 = [c2, c3, c4];
-  ev('whoosh', c1.start, { dur: .4 }); ev('pop', c1.start + .5);
-  [0, 1, 2].forEach(i => ev('swipe', c1.start + .4 + i * .55));
-  S0.forEach((s, i) => { for (let k = 0; k < 4; k++) ev('pop', s.start + .5 + k * .55); });
+/* ===== 5 — le tableau : notes sur 20, prix, avis ===== */
+scene('tableau', ['Notes sur 20 · prix · avis', 'Notes sur 20', 'Prix', 'Avis'], (root, m) => {
+  const t1 = S(m, 't1'), D = dv(t1);
+  const c = circle(root, 'rgba(255,193,7,.20)', 500, -330, 900);
+  const lab = swap(root, 'lbl', [{ html: 'Notes sur <span class="hl">20</span>', a: t1.start, upd: (e, t) => hlSet(e, P(t, t1.start + .5, .45)) }, { html: 'Prix', a: t1.start + D * .45 }, { html: 'Avis', a: t1.start + D * .75 }], 84, 304, 846, 150);
+  const { canvas } = windowAt(root, 60, 520, 960, 1180);
+  pic(canvas, 'voix-tableau.jpg', 0, 0, TW, TH.voix);
+  const sc = colBox(canvas, 'voix', 'Score'), pr = colBox(canvas, 'voix', 'Gratuit'), av = colBox(canvas, 'voix', 'Avis');
+  const row = mk(canvas, 'hbox', null); place(row, -4, TJ.voix.row1.y + TJ.voix.th[0].y - 4, TW + 8, TJ.voix.row1.h + 8);
+  const K = [{ t: m.start, x: 525, y: 630, z: .9 }, { t: m.start + .3, x: 525, y: 630, z: .9 },
+    { t: t1.start + .4, x: 700, y: 390, z: 1.5, dip: .15 },
+    { t: t1.start + D * .42, x: 760, y: 400, z: 1.55 },
+    { t: t1.start + D * .5, x: 850, y: 400, z: 1.45, dip: .1 },
+    { t: t1.start + D * .72, x: 880, y: 410, z: 1.5 },
+    { t: t1.start + D * .8, x: 800, y: 560, z: 1.12, dip: .1 },
+    { t: m.end + .45, x: 640, y: 640, z: .9 }];
+  ev('whoosh', m.start + .3, { dur: .5 }); ev('pop', t1.start + .4); ev('ding', t1.start + D * .35, { f: 1046 }); ev('pop', t1.start + D * .45); ev('pop', t1.start + D * .75);
   return t => {
-    drift(c, t);
-    enter(head, t, c1.start + .2, { dy: 30, d: .4 });
-    cards.forEach((o, i) => {
-      enter(o.e, t, c1.start + .4 + i * .55, { dy: 50, d: .5 });
-      o.cs.forEach((q, k) => { const p = P(t, S0[i].start + .5 + k * .55, .3); q.style.opacity = p; q.style.transform = `scale(${.6 + .4 * eoBack(p)})`; });
-      o.e.style.transform += ` translateY(${Math.sin(t * 1.7 + i * 1.3) * 5}px)`;
-    });
+    drift(c, t); lab(t); camTo(canvas, camAt(K, t));
+    pulse(sc.e, P(t, t1.start + .4, .3) * (t < t1.start + D * .45 ? 1 : .3), t, 0); pulse(row, P(t, t1.start + D * .2, .3) * (t < t1.start + D * .5 ? 1 : 0), t, 1);
+    pulse(pr.e, P(t, t1.start + D * .47, .3) * (t < t1.start + D * .75 ? 1 : .3), t, 2); pulse(av.e, P(t, t1.start + D * .75, .3), t, 3);
   };
 });
 
-/* 4 — les comparatifs à l'écran : 3 vrais tableaux (voix IA, assistants de code, CRM), grands, avec balayage horizontal */
-const TAB = [['tableau-voix.jpg', 2072, 1762, 'Comparatif : voix IA'], ['tableau-code.jpg', 2360, 1678, 'Comparatif : assistants de code'], ['tableau-crm.jpg', 2236, 1666, 'Comparatif : CRM & marketing']];
-scene('tableau', ['score /20', ...TAB.map(x => x[3])], (root, m) => {
-  const [tb1, d2] = m.sent;
-  const c = circle(root, 'rgba(229,56,100,.08)');
-  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:30px;box-shadow:0 28px 72px rgba(60,30,60,.22);overflow:hidden'; place(frame, 40, 300, 1000, 1150);
-  const hd = mk(frame, '', ''); hd.style.cssText += ';position:absolute;left:0;right:0;top:0;height:84px;background:#FFF';
-  const lab = mk(hd, 'tx', TAB[0][3]); lab.style.cssText += ';position:absolute;left:44px;top:0;bottom:0;display:flex;align-items:center;font:900 34px/1 var(--font);letter-spacing:-.02em';
-  const lb2 = mk(hd, 'tx', 'score /20'); lb2.style.cssText += ';position:absolute;right:112px;top:0;bottom:0;display:flex;align-items:center;font:600 28px/1 var(--mono);color:var(--muted)';
-  const bar = mk(hd, '', ''); bar.style.cssText += ';position:absolute;left:0;right:0;bottom:0;height:5px;background:#E5383B';
-  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:960px;height:1040px;overflow:hidden;background:#fff;border-radius:16px'; view.dataset.deco = '';
-  const W = 1500;
-  const caps = TAB.map(([f, iw, ih]) => { const H = W * ih / iw; const im = document.createElement('img'); im.src = 'assets/captures/' + f; im.style.cssText = `display:block;position:absolute;left:0;top:0;width:${W}px;height:${H}px`; view.appendChild(im); return { im, H }; });
-  const T0 = m.start + .4, END = m.end - .3, SEG = (END - T0) / 3;
-  ev('whoosh', m.start, { dur: .4 }); ev('swipe', m.start + .3); for (let k = 0; k < 2; k++) ev('swipe', T0 + (k + 1) * SEG - SEG * .1); ev('pop', d2.start + .2);
+/* ===== 6 — cas d'usage ===== */
+scene('usages', ['6 cas d’usage'], (root, m) => {
+  const u1 = S(m, 'u1'), D = dv(u1);
+  const c = circle(root, 'rgba(25,169,116,.12)', -260, 1100, 860);
+  const lab = swap(root, 'lbl', [{ html: '<span class="hl">6</span> cas d’usage', a: u1.start, upd: (e, t) => hlSet(e, P(t, u1.start + .5, .45)) }], 84, 304, 846, 150);
+  const { canvas } = windowAt(root, 60, 520, 960, 1180);
+  pic(canvas, 'voix-usages.jpg', 0, 0, TW, UH); pic(canvas, 'code-usages.jpg', 0, UH + 60, TW, UH);
+  const K = [{ t: m.start, x: 525, y: 630, z: .9 }, { t: m.start + .3, x: 525, y: 630, z: .9 },
+    { t: u1.start + .3, x: 330, y: 340, z: 1.75, dip: .2 },
+    { t: u1.start + D * .42, x: 760, y: 360, z: 1.7, dip: .1 },
+    { t: u1.start + D * .72, x: 560, y: 650, z: 1.4, dip: .15 },
+    { t: m.end + .45, x: 525, y: 900, z: .95 }];
+  ev('whoosh', m.start + .3, { dur: .5 }); ev('pop', u1.start + .2); ev('whoosh', u1.start + D * .4, { dur: .45 }); ev('ding', u1.start + D * .74, { f: 988 });
+  return t => { drift(c, t, 1.4); lab(t); camTo(canvas, camAt(K, t)); };
+});
+
+/* ===== 7 — profils : on glisse d'un comparatif à l'autre ===== */
+scene('profils', ['Un outil par profil'], (root, m) => {
+  const p1 = S(m, 'p1'), D = dv(p1);
+  const c = circle(root, 'rgba(108,92,231,.12)');
+  const lab = swap(root, 'lbl', [{ html: 'Un outil par profil', a: p1.start }], 84, 304, 846, 150);
+  const { canvas } = windowAt(root, 60, 520, 960, 1180);
+  const XS = { voix: 0, code: 1180, crm: 2360 };
+  for (const k of ['voix', 'code', 'crm']) pic(canvas, k + '-profils.jpg', XS[k], 0, TW, PH[k]);
+  const K = [{ t: m.start, x: 525, y: 630, z: .9 }, { t: m.start + .3, x: 525, y: 630, z: .9 },
+    { t: p1.start + .3, x: 330, y: 330, z: 1.8, dip: .15 },
+    { t: p1.start + D * .4, x: 1700, y: 340, z: 1.7, dip: .3 },
+    { t: p1.start + D * .75, x: 2900, y: 360, z: 1.6, dip: .3 },
+    { t: m.end + .45, x: 2900, y: 380, z: 1.5 }];
+  ev('whoosh', m.start + .3, { dur: .5 }); ev('pop', p1.start + .3); ev('swipe', p1.start + D * .32); ev('whoosh', p1.start + D * .32, { dur: .5 }); ev('swipe', p1.start + D * .66); ev('whoosh', p1.start + D * .66, { dur: .5 }); ev('ding', p1.start + D * .92, { f: 1174 });
+  return t => { drift(c, t, 1.4); lab(t); camTo(canvas, camAt(K, t)); };
+});
+
+/* ===== 8 — la limite, dite simplement ===== */
+scene('limite', ['Une limite', 'Notes = mes sources', 'pas un test indépendant'], (root, m) => {
+  const l1 = S(m, 'l1');
+  const c = circle(root, 'rgba(242,153,74,.16)');
+  const lab = swap(root, 'lbl', [{ html: 'Une limite', a: l1.start }], 84, 304, 846, 150);
+  const bg = mk(root, 'abs', null); bg.dataset.bleed = ''; place(bg, 60, 520, 960, 1180); bg.style.cssText += ';overflow:hidden;border-radius:22px;border:4px solid #0F1020';
+  const im = img(bg, A + 'voix-tableau.jpg', ''); im.style.cssText += `;position:absolute;left:0;top:0;width:${TW * 1.1}px;filter:blur(7px) saturate(.8);opacity:.9`;
+  const card = mk(root, 'abs lim', '<div class="tx l1">Notes = mes sources</div><div class="tx l2">pas un test indépendant</div>'); place(card, 100, 840, 880, 290);
+  ev('whoosh', m.start + .3, { dur: .5 }); ev('pop', l1.start + .6); ev('thunk', l1.start + 1.0, { amp: .5 });
   return t => {
-    drift(c, t);
-    enter(frame, t, m.start + .05, { dy: 70, d: .6 });
-    const u = Math.max(0, (t - T0) / SEG), k = Math.min(2, Math.floor(u)), fr = u - k;
-    const sw = k >= 2 ? 0 : io(cl((fr - .86) / .14)), pos = k + sw;
-    caps.forEach((o, q) => { const pp = q < k ? 1 : q === k ? io(cl(fr / .86)) : 0; o.im.style.transform = `translate(${(q - pos) * 960 - 540 * pp}px, ${-Math.max(0, o.H - 1040) * pp * .5}px)`; });
-    lab.textContent = TAB[Math.min(2, Math.round(pos))][3];
-    frame.style.transform += ` translateY(${Math.sin(t * 1.6) * 5}px)`;
+    drift(c, t); lab(t);
+    put(bg, { s: 1 + .06 * P(t, m.start, m.end - m.start + .45), op: 1 });
+    const p = P(t, l1.start + .5, .5), k = eoBack(p); put(card, { x: 420 * (1 - k), y: Math.sin(t * 1.7) * 6 * p, s: .94 + .06 * k, op: cl(p * 2.4) });
   };
 });
 
-/* 4 et 5 — phone frame : vraies captures qui défilent (cas d'usage, profils) */
-const phoneScene = (id, labelL, labelR, img, ih, accent, bgc) => scene(id, [labelL, labelR], (root, m) => {
-  const [s1] = m.sent;
-  const c = circle(root, bgc);
-  const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:34px;box-shadow:0 28px 72px rgba(30,40,100,.25);overflow:hidden'; place(frame, 40, 300, 1000, 1150);
-  const hd = mk(frame, '', ''); hd.style.cssText += ';position:absolute;left:0;right:0;top:0;height:84px;background:#FFF';
-  const lab = mk(hd, 'tx', labelL); lab.style.cssText += ';position:absolute;left:44px;top:0;bottom:0;display:flex;align-items:center;font:900 32px/1 var(--font);letter-spacing:-.02em';
-  const cnt = mk(hd, 'tx', labelR); cnt.style.cssText += ';position:absolute;right:112px;top:0;bottom:0;display:flex;align-items:center;font:600 26px/1 var(--mono);color:var(--muted)';
-  const bar = mk(hd, '', ''); bar.style.cssText += `;position:absolute;left:0;right:0;bottom:0;height:5px;background:${accent}`;
-  const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:960px;height:1040px;overflow:hidden;border-radius:16px;background:#eee'; view.dataset.deco = '';
-  const im = document.createElement('img'); im.src = img; im.style.cssText = 'display:block;width:960px;height:auto;position:absolute;left:0;top:0'; view.appendChild(im);
-  const maxScroll = ih * 960 / 982 - 1040, T0 = m.start + .5, END = m.end - .5;
-  ev('whoosh', m.start, { dur: .4 }); for (let k = 0; k < 4; k++) ev('swipe', T0 + (k + .5) * (END - T0) / 4); ev('ding', m.end - 1.2, { f: 1046 });
+/* ===== 9 — appel : « comparatif » ===== */
+scene('cta', ['Commente « comparatif »', 'comparatif', 'Tu veux le même système ?'], (root, m) => {
+  const k1 = S(m, 'k1'), D = dv(k1);
+  const c = circle(root, 'rgba(108,92,231,.28)', -260, 1100, 900);
+  const lab = swap(root, 'lbl w', [{ html: 'Commente « <span class="hl" style="margin:0 .12em">comparatif</span> »', a: k1.start + D * .3, fs: 54, upd: (e, t) => hlSet(e, P(t, k1.start + D * .3 + .05, .3)) }], 84, 304, 846, 150);
+  const TW2 = 172, TH2 = 400, ids = [1, 7, 12, 19, 25];
+  const th = ids.map((n, i) => { const e = mk(root, 'abs thumb', null); e.dataset.bleed = ''; place(e, 76 + i * (TW2 + 22), 540, TW2, TH2); const im = img(e, A + 'mur/' + String(n).padStart(2, '0') + '.jpg'); im.style.objectPosition = '50% 0%'; return e; });
+  const cm = mk(root, 'abs cm', '<div class="av"></div><div class="tx ty"></div><div class="snd">' + ICON.send() + '</div>'); place(cm, 84, 1000, 846, 210);
+  const ty = cm.querySelector('.ty'), snd = cm.querySelector('.snd'); ty.style.fontSize = '84px';
+  const tag = txt(root, 'lbl w', 'Tu veux le même système ?', 84, 1280, 846, 220); tag.style.fontSize = '58px';
+  const typeAt = k1.start + D * .5, word = 'comparatif', STEP = .1;
+  ev('whoosh', m.start + .3, { dur: .5 }); th.forEach((_, i) => ev('pop', m.start + .5 + i * .12));
+  [...word].forEach((_, i) => ev('tick', typeAt + i * STEP, { f: 2400 + i * 90 })); ev('pop', typeAt + word.length * STEP + .1); ev('ding', typeAt + word.length * STEP + .2, { f: 1174 }); ev('ding', k1.start + D * .96, { f: 1568 });
   return t => {
-    drift(c, t);
-    enter(frame, t, m.start + .05, { dy: 70, d: .6 });
-    im.style.transform = `translateY(${-io(P(t, T0, END - T0)) * maxScroll}px)`;
-    frame.style.transform += ` translateY(${Math.sin(t * 1.6) * 5}px)`;
-  };
-});
-phoneScene('usages', 'Ce que créent les utilisateurs', '6 cas d’usage', 'assets/captures/usages.jpg', 2452, '#2F80ED', 'rgba(60,140,220,.12)');
-phoneScene('profils', 'Recommandations par profil', '6 profils', 'assets/captures/profils.jpg', 2222, '#6C5CE7', 'rgba(108,92,231,.10)');
-
-/* 6 — les chiffres + la limite */
-scene('chiffres', ['28', "comparatifs, d'août à octobre", '6', 'cas d’usage par comparatif', '6 à 8', 'profils par comparatif', 'notes de mes sources · pas un test indépendant'], (root, m) => {
-  const [n2, n3] = m.sent;
-  const c = circle(root, 'rgba(242,180,40,.12)');
-  const cardC = (num, lab, y, col) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:34px;top:34px;font:900 96px/1 var(--font);letter-spacing:-.04em;color:${col}">${num}</div><div class="tx" style="position:absolute;left:34px;top:150px;right:30px;font:700 33px/1.15 var(--font);color:var(--ink)">${lab}</div>`); place(e, 84, y, 846, 250); return e; };
-  const e1 = cardC('28', "comparatifs, d'août à octobre", 310, 'var(--violet)'), e2 = cardC('6', 'cas d’usage par comparatif', 590, 'var(--green)'), e3 = cardC('6 à 8', 'profils par comparatif', 870, 'var(--red)');
-  const note = mk(root, 'abs tx', 'notes de mes sources · pas un test indépendant'); note.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 32px/1 var(--font);letter-spacing:-.01em'; place(note, 84, 1170, 846, 100);
-  const T = [n2.start + .1, n2.start + 1.0, n2.start + 2.0, n3.start + .3];
-  ev('whoosh', m.start, { dur: .4 }); [0, 1, 2].forEach((k, i) => { ev('thump', T[i] + .3, { amp: .7 }); ev('ding', T[i] + .5, { f: [880, 988, 1175][i] }); }); ev('pop', T[3]);
-  return t => {
-    drift(c, t);
-    [e1, e2, e3].forEach((e, i) => { enter(e, t, T[i], { dy: 60, d: .5 }); e.style.transform += ` translateY(${Math.sin(t * 1.8 + i) * 7}px) scale(${1 + .012 * Math.sin(t * 2.4 + i)})`; });
-    enter(note, t, T[3], { dy: 30, d: .45 });
+    drift(c, t); lab(t);
+    th.forEach((e, i) => { const dir = i % 2 ? 1 : -1, p = P(t, m.start + .5 + i * .12, .5), k = eoBack(p); put(e, { y: dir * 420 * (1 - k) + Math.sin(t * 1.3 + i) * 6 * p, s: .9 + .1 * k, op: cl(p * 3) }); });
+    const p = P(t, m.start + .9, .5); put(cm, { y: (1 - eoBack(p)) * 300, s: .94 + .06 * eoBack(p), op: cl(p * 3) });
+    const n = Math.floor(cl((t - typeAt) / STEP, 0, word.length)); ty.textContent = word.slice(0, n);
+    const sp = P(t, typeAt + word.length * STEP + .1, .3); snd.style.transform = `scale(${1 + .25 * Math.sin(sp * Math.PI)})`; snd.style.background = sp >= 1 ? 'var(--green)' : 'var(--violet)';
+    const q = P(t, typeAt + word.length * STEP + .6, .5); put(tag, { y: (1 - eoBack(q)) * 90 + Math.sin(t * 1.9) * 4 * q, op: cl(q * 2.4) });
   };
 });
 
-/* 7 — CTA sur bleu nuit, puis « Et ton outil ? » (la fin reboucle sur le titre) */
-scene('cta', ['Abonne-toi', "pour plus d'astuces IA", 'sans compétences techniques', 'rapides', 'terriblement efficaces', 'Et ton outil ?'], (root, m) => {
-  const [k1] = m.sent;
-  const c = circle(root, 'rgba(255,255,255,.05)');
-  const cta = mk(root, 'abs cta', `<div class="ci" style="padding:18px"><img class="cdlogo" src="assets/claude.png" alt=""></div><div class="tx c1" style="top:196px;font-size:78px"><span class="hl">Abonne-toi</span></div><div class="tx c2" style="top:300px;font-size:46px;line-height:1.1">pour plus d'astuces IA</div>`); place(cta, 84, 380, 846, 800);
-  const chips = ['sans compétences techniques', 'rapides', 'terriblement efficaces'].map((s, i) => { const e = mk(cta, 'tx', s); e.style.cssText += `;position:absolute;left:60px;right:60px;top:${430 + i * 110}px;height:86px;border-radius:999px;background:${['#ECEAFD', '#E3F6EE', '#FFF3CF'][i]};display:flex;align-items:center;justify-content:center;font:800 40px/1 var(--font);letter-spacing:-.02em`; return e; });
-  const big = txt(root, 'big', 'Et ton<br>outil ?', 84, 600, 846, 470); big.style.color = '#fff'; big.style.fontSize = '190px'; big.style.lineHeight = '1.02';
-  const exitAt = m.end - 1.05, ct = [k1.start + .9, k1.start + 3.0, k1.start + 3.9];
-  ev('whoosh', m.start, { dur: .4 }); ev('thump', m.start + .05, { amp: .45 }); ev('swipe', m.start + .6); ct.forEach(a => ev('pop', a)); ev('whoosh', exitAt, { dur: .35, down: true }); ev('thump', exitAt + .3, { amp: 1, big: true });
-  return t => {
-    drift(c, t);
-    enter(cta, t, m.start, { dy: 80, d: .5 }); hlSet(cta, P(t, m.start + .5, .4));
-    chips.forEach((e, i) => enter(e, t, ct[i], { dy: 30, d: .4 }));
-    if (t > m.start + .6 && t <= exitAt) cta.style.transform = `translateY(${Math.sin((t - m.start - .6) * 3.4) * 7}px)`;
-    if (t > exitAt) { const e = io(P(t, exitAt, .35)); cta.style.transform = `translateY(${-220 * e}px) scale(${1 - .1 * e})`; cta.style.opacity = 1 - e; }
-    const q = P(t, exitAt + .2, .45); put(big, { s: .8 + .2 * eoBack(q), op: cl(q * 2) });
-  };
-});
-
-/* ---------- pilotage temporel ---------- */
+/* ---------- pilotage temporel : poussée verticale entre scènes (l'une monte, l'autre descend ; rien ne se superpose) ---------- */
+const TR = .45;
 window.__setTime = t => {
-  let idx = 0;
   SC.forEach((s, i) => {
-    const last = i === SC.length - 1;
-    const vis = t >= s.m.start && t < (last ? TOTAL + 1 : s.m.end + .25);
+    const next = SC[i + 1];
+    const vis = t >= s.m.start && (!next || t < next.m.start + TR);
     s.root.style.display = vis ? 'block' : 'none';
-    if (t >= s.m.start) idx = i;
     if (!vis) return;
-    const e = i === 0 ? 1 : P(t, s.m.start, .2);
-    s.root.style.opacity = e; s.root.style.transform = i === 0 ? 'none' : `translateY(${(1 - eo(e)) * 34}px)`;
-    s.upd(t); if (s.cap) s.cap(t);
+    const inP = i === 0 ? 1 : io(P(t, s.m.start, TR)), outP = next ? io(P(t, next.m.start, TR)) : 0;
+    s.root.style.transform = `translateY(${(1 - inP) * H - outP * H}px)`;
+    s.upd(Math.min(t, next ? next.m.start : TOTAL + 1));
   });
-  counter.textContent = (idx + 1) + '/' + NSC; counter.classList.toggle('dark', SC[idx].id === 'cta');
 };
-window.REEL = { total: TOTAL, safe: SAFE, scenes: SC.map(s => ({ id: s.id, start: s.m.start, end: s.m.end, copy: s.copy, caps: s.m.caption ? s.m.sent.map(x => x.cap) : [] })) };
+SC.forEach((s, i) => { if (i > 0) ev('whoosh', s.m.start, { dur: .45, up: true }); });
+window.__ready = Promise.all(IMG.map(i => i.decode().catch(() => {})));
+window.REEL = { total: TOTAL, safe: SAFE, scenes: SC.map(s => ({ id: s.id, start: s.m.start, end: s.m.end, copy: s.copy, caps: [] })) };
 window.EVENTS = EV;
 
-/* contrôle qualité : texte visible et boîtes réelles (Range) à l'instant t */
+/* contrôle qualité : texte visible et boîtes réelles (Range) à l'instant t ; deux textes visibles ne doivent pas se chevaucher */
 window.__qa = t => {
   window.__setTime(t);
   const out = [];
-  stage.querySelectorAll('.tx, .cap').forEach(e => {
+  stage.querySelectorAll('.tx').forEach(e => {
     let op = 1, n = e;
-    while (n && n !== document.body) { const cs = getComputedStyle(n); op *= parseFloat(cs.opacity); if (cs.display === 'none') { op = 0; break; } n = n.parentElement; }
+    while (n && n !== document.body) { const cs = getComputedStyle(n); op *= parseFloat(cs.opacity); if (cs.display === 'none' || cs.visibility === 'hidden') { op = 0; break; } n = n.parentElement; }
     if (op < .35) return;
     const r = document.createRange(); r.selectNodeContents(e);
     const b = r.getBoundingClientRect();
