@@ -36,4 +36,4 @@ Retour de Hari : améliorer le hook (contenu automatique à partir d'une seule s
 | 9 change de style | établi : registre anti-répétition (s'écarter des 5 derniers carrousels) | — |
 | 10 tu publies | établi (publication manuelle) | — |
 
-Voix : les quotas du jour des deux modèles habituels sont atteints jusqu'à environ 8 h (heure de Paris). Je peux faire la v2 tout de suite avec le même modèle que la v1 du n°8, ou attendre et la faire avec la voix des reels 5 à 7.
+Voix : les quotas du jour des deux modèles habituels sont atteints jusqu'à environ 9 h (heure de Paris). Je peux faire la v2 tout de suite avec le même modèle que la v1 du n°8, ou attendre et la faire avec la voix des reels 5 à 7.
