@@ -1,170 +1,286 @@
 {
- "total": 65.69,
+ "total": 48.76,
  "events": [
   {
    "type": "thump",
-   "t": 0,
+   "t": 0.3,
    "amp": 0.9
   },
   {
-   "type": "pop",
-   "t": 0.1
-  },
-  {
-   "type": "swipe",
-   "t": 0.8
-  },
-  {
    "type": "whoosh",
-   "t": 2.42,
-   "dur": 0.35
+   "t": 0.35,
+   "dur": 0.6
   },
   {
    "type": "pop",
-   "t": 4.67
+   "t": 0.6
   },
   {
    "type": "ding",
-   "t": 5.47,
+   "t": 1.4,
    "f": 1046
   },
   {
-   "type": "whoosh",
-   "t": 6.16,
-   "dur": 0.4
-  },
-  {
-   "type": "swipe",
-   "t": 6.46
-  },
-  {
    "type": "pop",
-   "t": 7.56
-  },
-  {
-   "type": "swipe",
-   "t": 9.16
-  },
-  {
-   "type": "thunk",
-   "t": 11.16,
-   "amp": 0.85
+   "t": 2.3
   },
   {
    "type": "whoosh",
-   "t": 12.36,
-   "dur": 0.4
+   "t": 3,
+   "dur": 0.8,
+   "down": true
+  },
+  {
+   "type": "whoosh",
+   "t": 5.4,
+   "dur": 0.45,
+   "up": true
   },
   {
    "type": "pop",
-   "t": 12.86
+   "t": 5.85
   },
   {
    "type": "pop",
-   "t": 18.64
+   "t": 6.25
   },
   {
    "type": "pop",
-   "t": 24.84
+   "t": 6.65
   },
   {
-   "type": "pop",
-   "t": 28.81
+   "type": "tick",
+   "t": 9.75,
+   "f": 2200
   },
   {
-   "type": "pop",
-   "t": 34.85
+   "type": "whoosh",
+   "t": 11.39,
+   "dur": 0.5,
+   "down": true
   },
   {
    "type": "ding",
-   "t": 36.55,
+   "t": 12.49,
    "f": 988
   },
   {
    "type": "pop",
-   "t": 39.62
-  },
-  {
-   "type": "thunk",
-   "t": 40.32,
-   "amp": 0.7
-  },
-  {
-   "type": "whoosh",
-   "t": 44.44,
-   "dur": 0.4
-  },
-  {
-   "type": "swipe",
-   "t": 44.74
-  },
-  {
-   "type": "swipe",
-   "t": 47.67
+   "t": 14.58
   },
   {
    "type": "pop",
-   "t": 48.17
+   "t": 14.83
+  },
+  {
+   "type": "pop",
+   "t": 15.08
   },
   {
    "type": "ding",
-   "t": 50.57,
+   "t": 15.58,
+   "f": 1174
+  },
+  {
+   "type": "whoosh",
+   "t": 16.96,
+   "dur": 0.45,
+   "up": true
+  },
+  {
+   "type": "whoosh",
+   "t": 17.318,
+   "dur": 0.5
+  },
+  {
+   "type": "whoosh",
+   "t": 18.715,
+   "dur": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 19.763,
+   "dur": 0.45
+  },
+  {
+   "type": "whoosh",
+   "t": 20.49,
+   "dur": 0.8
+  },
+  {
+   "type": "pop",
+   "t": 22.29
+  },
+  {
+   "type": "whoosh",
+   "t": 23.45,
+   "dur": 0.7,
+   "down": true
+  },
+  {
+   "type": "ding",
+   "t": 24.75,
    "f": 1046
   },
   {
    "type": "whoosh",
-   "t": 52.89,
-   "dur": 0.4
-  },
-  {
-   "type": "pop",
-   "t": 53.49
-  },
-  {
-   "type": "pop",
-   "t": 54.49
-  },
-  {
-   "type": "pop",
-   "t": 55.89
+   "t": 25.7,
+   "dur": 0.45,
+   "up": true
   },
   {
    "type": "whoosh",
-   "t": 58.69,
-   "dur": 0.4
+   "t": 26.05,
+   "dur": 0.5
   },
   {
-   "type": "thump",
-   "t": 58.74,
-   "amp": 0.45
+   "type": "pop",
+   "t": 26.2
+  },
+  {
+   "type": "pop",
+   "t": 26.32
+  },
+  {
+   "type": "pop",
+   "t": 26.44
+  },
+  {
+   "type": "pop",
+   "t": 26.56
   },
   {
    "type": "swipe",
-   "t": 59.29
+   "t": 27.45
   },
   {
-   "type": "pop",
-   "t": 59.69
+   "type": "swipe",
+   "t": 27.61
   },
   {
-   "type": "pop",
-   "t": 61.79
+   "type": "swipe",
+   "t": 27.77
   },
   {
-   "type": "pop",
-   "t": 62.69
+   "type": "swipe",
+   "t": 27.93
+  },
+  {
+   "type": "ding",
+   "t": 28.35,
+   "f": 880
+  },
+  {
+   "type": "swipe",
+   "t": 29.4
+  },
+  {
+   "type": "swipe",
+   "t": 29.56
+  },
+  {
+   "type": "swipe",
+   "t": 29.72
+  },
+  {
+   "type": "swipe",
+   "t": 29.88
+  },
+  {
+   "type": "ding",
+   "t": 30.3,
+   "f": 1174
   },
   {
    "type": "whoosh",
-   "t": 64.64,
-   "dur": 0.35,
-   "down": true
+   "t": 34.76,
+   "dur": 0.45,
+   "up": true
   },
   {
-   "type": "thump",
-   "t": 64.94,
-   "amp": 1,
-   "big": true
+   "type": "whoosh",
+   "t": 35.06,
+   "dur": 0.5
+  },
+  {
+   "type": "ticks",
+   "t": 35.56,
+   "n": 22,
+   "dur": 2.7
+  },
+  {
+   "type": "pop",
+   "t": 38.36
+  },
+  {
+   "type": "ding",
+   "t": 38.56,
+   "f": 1046
+  },
+  {
+   "type": "whoosh",
+   "t": 41.76,
+   "dur": 0.45,
+   "up": true
+  },
+  {
+   "type": "whoosh",
+   "t": 42.06,
+   "dur": 0.5
+  },
+  {
+   "type": "pop",
+   "t": 42.26
+  },
+  {
+   "type": "pop",
+   "t": 42.38
+  },
+  {
+   "type": "pop",
+   "t": 42.5
+  },
+  {
+   "type": "pop",
+   "t": 42.62
+  },
+  {
+   "type": "pop",
+   "t": 42.74
+  },
+  {
+   "type": "tick",
+   "t": 43.06,
+   "f": 2600
+  },
+  {
+   "type": "tick",
+   "t": 43.22,
+   "f": 2720
+  },
+  {
+   "type": "tick",
+   "t": 43.38,
+   "f": 2840
+  },
+  {
+   "type": "tick",
+   "t": 43.54,
+   "f": 2960
+  },
+  {
+   "type": "pop",
+   "t": 43.96
+  },
+  {
+   "type": "ding",
+   "t": 44.06,
+   "f": 1174
+  },
+  {
+   "type": "ding",
+   "t": 45.66,
+   "f": 1568
   }
  ]
 }

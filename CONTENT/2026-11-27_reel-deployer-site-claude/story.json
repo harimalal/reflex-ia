@@ -1,133 +1,124 @@
 {
-  "_note": "Reel « Déployer un site avec Claude, sans coder » : voice = texte lu, cap = légende. Voix Charon, modèle gemini-3.8-flash-lite-tts.",
+  "_note": "Reel « Mon site tourne à 0 € » (v2) : voice = texte lu, cap = légende / étiquette à l'écran. Voix Charon, modèle gemini-3.8-flash-lite-tts. Texte validé par Hari le 27/11/2026.",
   "model": "gemini-3.8-flash-lite-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
   "gap_sentence": 0.22,
   "gap_scene": 0.5,
-  "lead": 0.1,
-  "tail": 0.38,
+  "lead": 0.3,
+  "tail": 0.5,
   "nombres_autorises": [
     "0",
-    "1",
-    "2",
-    "3",
-    "4",
-    "2026"
+    "132"
   ],
-  "cta_contient": "Abonne-toi",
-  "max_mots_visibles": 60,
+  "cta_contient": "Commente",
+  "max_mots_visibles": 40,
   "scenes": [
     {
-      "id": "titre",
-      "bg": "#FBF1ED",
+      "id": "ouverture",
+      "bg": "#F1EFFD",
+      "min": 5.4,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "o0",
+          "voice": "Voilà mon site. Sa mise en ligne me coûte zéro euro.",
+          "cap": "Mon site : mise en ligne à 0 €"
+        }
+      ]
+    },
+    {
+      "id": "pieces",
+      "bg": "#E8F3FB",
       "min": 0,
       "caption": false,
       "sentences": [
         {
-          "id": "t0",
-          "voice": "Un site fait par une IA, ça se voit tout de suite.",
-          "cap": "Un site fait par une IA, ça se voit tout de suite."
+          "id": "p1",
+          "voice": "Trois outils suffisent : GitHub, Cloudflare et Astro.",
+          "cap": "Trois outils"
         },
         {
-          "id": "t1",
-          "voice": "Comment le mettre en ligne avec Claude, sans coder, sans que ça fasse IA ?",
-          "cap": "Comment le mettre en ligne avec Claude, sans coder, sans que ça fasse IA ?"
-        }
-      ]
-    },
-    {
-      "id": "probleme",
-      "bg": "#E8F3FB",
-      "min": 0,
-      "caption": true,
-      "sentences": [
+          "id": "p2",
+          "voice": "GitHub garde le site.",
+          "cap": "GitHub garde le site"
+        },
         {
-          "id": "p1",
-          "voice": "Tu veux un site, mais tu ne sais pas coder. Claude peut l’écrire, mais sans méthode, ça reste générique.",
-          "cap": "Tu veux un site, mais tu ne sais pas coder. Claude peut l’écrire, mais sans méthode, ça reste générique."
+          "id": "p3",
+          "voice": "Cloudflare le met en ligne, tout seul.",
+          "cap": "Cloudflare le met en ligne"
+        },
+        {
+          "id": "p4",
+          "voice": "Astro fabrique toutes les pages à partir de mes articles.",
+          "cap": "Astro fabrique les pages"
         }
       ]
     },
     {
-      "id": "gestes",
+      "id": "pages",
       "bg": "#ECFAF9",
       "min": 0,
       "caption": false,
       "sentences": [
         {
-          "id": "g0",
-          "voice": "D’abord, l’application Claude, pas la version web, avec un abonnement payant, et un dossier rien que pour ton site.",
-          "cap": "D’abord, l’application Claude, pas la version web, avec un abonnement payant, et un dossier rien que pour ton site."
-        },
-        {
           "id": "g1",
-          "voice": "Un : un plan avant le code. Demande à Claude de te poser des questions, puis de proposer un plan.",
-          "cap": "1 : un plan avant le code. Demande à Claude de te poser des questions, puis de proposer un plan."
+          "voice": "Une page d'accueil, des articles, des comparatifs.",
+          "cap": "Accueil · articles · comparatifs"
         },
         {
           "id": "g2",
-          "voice": "Deux : un dépôt GitHub privé, pour ranger ton site.",
-          "cap": "2 : un dépôt GitHub privé, pour ranger ton site."
+          "voice": "Une page de vente, en maquette : le paiement n'est pas branché.",
+          "cap": "Page de vente (maquette)"
         },
         {
           "id": "g3",
-          "voice": "Trois : Vercel, relié à ce dépôt. Ton site est en ligne, en https, et se met à jour à chaque changement.",
-          "cap": "3 : Vercel, relié à ce dépôt. Ton site est en ligne, en https, et se met à jour à chaque changement."
-        },
-        {
-          "id": "g4",
-          "voice": "Quatre : un skill de design, comme Impeccable, pour éviter le look générique d’une IA.",
-          "cap": "4 : un skill de design, comme Impeccable, pour éviter le look générique d’une IA."
-        },
-        {
-          "id": "g5",
-          "voice": "Et une règle : ne jamais envoyer le fichier point env sur GitHub, il contient tes clés.",
-          "cap": "Et une règle : ne jamais envoyer le fichier .env sur GitHub, il contient tes clés."
+          "voice": "Et le formulaire de la newsletter.",
+          "cap": "Formulaire newsletter"
         }
       ]
     },
     {
-      "id": "preuve",
-      "bg": "#F1EFFD",
+      "id": "charte",
+      "bg": "#FBF1ED",
       "min": 0,
       "caption": false,
       "sentences": [
         {
-          "id": "r1",
-          "voice": "Voilà ma homepage, avant et après sa refonte.",
-          "cap": "Voilà ma homepage, avant et après sa refonte."
+          "id": "c1",
+          "voice": "Je change la charte graphique une seule fois.",
+          "cap": "Une charte, une seule fois"
         },
         {
-          "id": "r2",
-          "voice": "Ma méthode : je décide, l’IA exécute, je valide à chaque étape.",
-          "cap": "Ma méthode : je décide, l’IA exécute, je valide à chaque étape."
+          "id": "c2",
+          "voice": "Toutes les pages suivent : accueil, articles, formulaire, page de vente.",
+          "cap": "Toutes les pages suivent"
         }
       ]
     },
     {
-      "id": "limite",
-      "bg": "#FFF6DB",
-      "min": 5,
-      "caption": true,
+      "id": "code",
+      "bg": "#FFF8E1",
+      "min": 7.0,
+      "caption": false,
       "sentences": [
         {
-          "id": "l1",
-          "voice": "Attention : l’abonnement et l’interface datent d’août deux mille vingt-six, et rien ici n’est mesuré.",
-          "cap": "Attention : l’abonnement et l’interface datent d’août 2026, et rien ici n’est mesuré."
+          "id": "n1",
+          "voice": "Et je n'ai pas tapé une ligne de code : Claude Code l'écrit.",
+          "cap": "Claude Code écrit le code"
         }
       ]
     },
     {
       "id": "cta",
       "bg": "#0B1433",
-      "min": 7,
+      "min": 7.0,
       "caption": false,
       "sentences": [
         {
           "id": "k1",
-          "voice": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
-          "cap": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces."
+          "voice": "Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce.",
+          "cap": "Commente « site »"
         }
       ]
     }

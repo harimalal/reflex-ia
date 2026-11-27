@@ -1,46 +1,60 @@
-# SCRIPT — Reel « Déployer un site avec Claude, sans coder, sans que ça fasse IA » (65,7 s, 1080×1920, 30 fps)
+# SCRIPT — Reel « Mon site tourne à 0 € » (v2) — GitHub + Cloudflare + Astro
+Skill : reel-histoire (appmee, branche `claude/skill-reel-histoire`). Source : le dépôt Reflex IA lui-même + ce que Hari dit. Aucune source tierce.
+Fichier : `out/reel-mon-site-0-euro.mp4` (non versionné) · 1080×1920 · 30 i/s · **48,8 s** · −14,2 LUFS (crête −1,3 dBFS) · aucune image figée plus de 1,2 s · aucun texte qui en chevauche un autre (contrôlé toutes les 0,1 s).
+Voix : Gemini TTS `gemini-3.8-flash-lite-tts`, voix Charon, **12 phrases facturées** (cache `audio/voice-raw/`). Texte validé par Hari le 27/11/2026 (« Oui c'est bon »).
 
-Skill : reel-histoire (6e essai). Sources : artefact « Claude Code de zéro : premier site, première app, GitHub, déploiement » (24/08/2026 ; **synthèse d'une vidéo de Shubham Sharma, ≈ 63 min**, pas le travail de Hari) ; artefact « Refonte Homepage — Transformation Visuelle » (17/08/2026) ; historique git du dépôt reflex-ia pour la preuve. Décisions de Hari : hook C → A ; preuve = avant/après sobre ; crédit **affiché seulement, pas dit** (réponse « Affiche rien », comprise comme « affiché, pas dit ») ; texte validé. Voix : Google Gemini TTS, voix Charon, modèle `gemini-3.8-flash-lite-tts`. Rendu 100 % local ; aucune image générée : les captures sont des builds réels du site.
+## Texte lu (mot pour mot)
+1. Voilà mon site. Sa mise en ligne me coûte zéro euro.
+2. Trois outils suffisent : GitHub, Cloudflare et Astro.
+3. GitHub garde le site.
+4. Cloudflare le met en ligne, tout seul.
+5. Astro fabrique toutes les pages à partir de mes articles.
+6. Une page d'accueil, des articles, des comparatifs.
+7. Une page de vente, en maquette : le paiement n'est pas branché.
+8. Et le formulaire de la newsletter.
+9. Je change la charte graphique une seule fois.
+10. Toutes les pages suivent : accueil, articles, formulaire, page de vente.
+11. Et je n'ai pas tapé une ligne de code : Claude Code l'écrit.
+12. Commente « site », et je t'envoie le système IA pour le répliquer à ta sauce.
 
-## Texte lu (13 phrases)
-t0 Un site fait par une IA, ça se voit tout de suite.
-t1 Comment le mettre en ligne avec Claude, sans coder, sans que ça fasse IA ?
-p1 Tu veux un site, mais tu ne sais pas coder. Claude peut l'écrire, mais sans méthode, ça reste générique.
-g0 D'abord, l'application Claude, pas la version web, avec un abonnement payant, et un dossier rien que pour ton site.
-g1 Un : un plan avant le code. Demande à Claude de te poser des questions, puis de proposer un plan.
-g2 Deux : un dépôt GitHub privé, pour ranger ton site.
-g3 Trois : Vercel, relié à ce dépôt. Ton site est en ligne, en https, et se met à jour à chaque changement.
-g4 Quatre : un skill de design, comme Impeccable, pour éviter le look générique d'une IA.
-g5 Et une règle : ne jamais envoyer le fichier point env sur GitHub, il contient tes clés.
-r1 Voilà ma homepage, avant et après sa refonte.
-r2 Ma méthode : je décide, l'IA exécute, je valide à chaque étape.
-l1 Attention : l'abonnement et l'interface datent d'août deux mille vingt-six, et rien ici n'est mesuré.
-k1 Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.
-Retouches de formulation : p1 (lu comme deux questions → « mais tu ne sais pas coder »), l1 (date écrite en lettres). À l'écran : « Méthode : vidéo de Shubham Sharma » (non dite).
+Écran seulement (non lu) : « hors nom de domaine et abonnement Claude » · « 132 articles dans le dépôt » · « démo « océan » / « forêt » : build de démonstration » · « 0 ligne de code tapée ».
+
+## Mise en scène (retours de Hari appliqués)
+- Ouverture : **le vrai site** (accueil, version ordinateur) avec **zoom avant fort** sur le titre, puis dézoom ; « REFLEX·IA » **en haut, au milieu**, sur toute la vidéo.
+- Pages réelles en version ordinateur, pleine page, dans une fenêtre quasi pleine hauteur (≈ 960 × 1 180 px) ; **caméra façon Prezi** sur une toile (zoom, dézoom, glissement d'une page à l'autre).
+- **Aucun texte au-dessus d'un autre** : étiquette unique dans la bande du haut (l'ancienne sort par le haut avant que la suivante monte du bas) ; scènes enchaînées par **poussée verticale** (l'une monte, l'autre descend) ; règle vérifiée par `qa.cjs`.
+- Pas de légende karaoké : une étiquette courte par phrase.
 
 ## Sources et statuts
-| Élément | Source | Statut |
+| Élément | Statut | Source |
 |---|---|---|
-| Application Claude (pas la version web), abonnement payant | artefact (vidéo) | **daté août 2026** ; plan « Pro minimum » non cité à la voix |
-| Dossier de travail, plan avant le code avec questions de clarification | artefact (vidéo) | méthode de la vidéo |
-| GitHub privé, puis Vercel relié (https, redéploiement automatique) | artefact (vidéo) | méthode de la vidéo ; « quelques minutes » non repris (démo de la vidéo, non mesurée) |
-| Skill de design Impeccable | artefact (« vérifié » par l'artefact : dépôt open source pbakaus/impeccable) | **non revérifié ici** ; cité comme exemple (« comme Impeccable ») |
-| Ne jamais pousser le `.env` | artefact (vidéo) | règle de sécurité de la vidéo |
-| Avant : homepage du 16/05/2026 ; après : homepage actuelle | `git archive eb56fa0` et build actuel (`npm run build`), captures Playwright à 540 px | réel ; l'« avant » est identique à la version précédant la fusion « homepage-v2 » du 15/08 |
-| « Je décide, l'IA exécute, je valide à chaque étape » | artefact « Refonte Homepage » (phases et checkpoints) | **méthode de Hari, non mesurée** |
+| Site statique Astro ; code sur GitHub ; mise en ligne automatique sur Cloudflare Pages à chaque push sur `main` | **établi** | `package.json` (`astro ^4.16`), `astro.config.mjs` (`output: 'static'`), `.claude/CLAUDE.md` (« push sur main = déploiement automatique ») |
+| Formulaire newsletter = fonction Cloudflare → MailerLite | établi (montré, non détaillé) | `functions/api/subscribe.js`, `NewsletterPopup.astro` |
+| « 132 articles » | **mesuré** 27/11/2026 | 132 fichiers dans `src/content/blog` |
+| Page de vente = **maquette** | établi | `/systemes/` : « Maquette. Prix, vidéos et paiement simulés. », `CartDrawer` : « le paiement n'est pas encore branché » ; page `noindex` |
+| « La mise en ligne me coûte zéro euro » | **dit par Hari** ; **Cloudflare Pages vérifié** dans la documentation Cloudflare (27/11/2026) : offre gratuite, 500 mises en ligne par mois, 20 000 fichiers par site (ce site : 229 fichiers au build local), requêtes de pages statiques gratuites et illimitées, fonctions (le formulaire) sur le quota gratuit des Workers (100 000 requêtes par jour) ; **offre gratuite de GitHub : non vérifiée ici** | doc Cloudflare + Hari |
+| « Je n'ai pas tapé une ligne de code ; Claude Code l'écrit » | **dit par Hari**, aucune preuve dans le dépôt | Hari |
+| « Une charte, une seule fois ; toutes les pages suivent » | **rendu réel**, mais obtenu par un script (voir ci-dessous), pas par Claude Code | build de démonstration |
+| « Le système IA que j'envoie » | **promesse de Hari** ; je ne sais pas quel fichier c'est (skill, playbook, dossier) ; non nommé dans la vidéo | Hari |
 
-**Écartés** : notes de l'artefact (« utilité 88 % », « applicabilité 92/100 ») ; tous les chiffres de l'artefact « Refonte Homepage » (« 3 h vs 3 semaines », « 45 min de temps humain », « 0 % de casse », « engagement augmente ») : modèle de présentation avec captures « à mettre », non sourcé ; prix des abonnements ; nom de domaine à ≈ 5 €/an ; démos de Shubham Sharma (portfolio, application immobilière).
+## La preuve « une charte, tout le site » : ce qu'elle montre et ne montre pas
+- Copie du site (`git archive HEAD`), **une seule table de correspondance de 11 couleurs** appliquée à 15 fichiers (couleurs et ombres teintées), build Astro, captures Playwright en 1 280 px de large. Deux chartes de démonstration (« océan », « forêt ») + la charte actuelle ; **rien n'est publié**.
+- Sur les **seules variables globales** de `global.css`, très peu de chose bougeait : de nombreuses couleurs sont écrites en dur dans les pages (ex. `index.astro`). L'effet « tout le site » vient donc d'un **remplacement dans tout le code**, que j'ai fait par script ; la vidéo ne prétend pas que Claude Code l'ait fait (c'est Hari qui le dit, phrase 11).
+- Accueil, article, comparatif, page de vente (maquette) et formulaire newsletter changent ; la page contact change à peine (peu de couleur). Aucune promesse de qualité visuelle (goût).
 
-## Ce qui vient de Hari
-- L'accroche « un site fait par une IA, ça se voit tout de suite » et « sans que ça fasse IA » ; « ma homepage… ma méthode » (sa refonte, sa méthode) ; CTA : formule des reels précédents.
+## Limites (dites à Hari)
+- **0 €** = mise en ligne / hébergement. Nom de domaine et abonnement Claude **ne sont pas gratuits** : affichés à l'écran. Offre GitHub non vérifiée ; l'offre Cloudflare est celle de la doc du 27/11/2026 (peut changer).
+- Pas de donnée d'audience, de vitesse ou de gain de temps ; aucun prix autre que « 0 € ».
+- « Sans code » et « le système IA » sont des paroles de Hari, non prouvées ici.
+- Phrase 11 : la transcription du mixage final a compris « Claude Code **l'a** écrit » (au lieu de « l'écrit ») : écoute à faire ; la phrase isolée avait été transcrite « l'écrit ».
+- Phrase 12 : « site » est homophone de « cite » (la transcription isolée a donné « cite », le mixage final « SITE ») : c'est la prononciation attendue.
+- Son non écouté par moi ; rendu non vu sur téléphone (vérifié par planches de contact et images isolées).
+- La fin « Commente site » **remplace** le « Abonne-toi pour plus d'astuces IA… » des reels précédents (hypothèse retenue : décision non tranchée explicitement par Hari).
+- Captures : article et comparatif coupés à leurs 4 200 / 4 800 premiers pixels de hauteur CSS (poids).
 
-## Limites
-- **La méthode est celle d'une vidéo de Shubham Sharma** (crédit affiché à l'écran, non dit) ; les démos de la vidéo ne sont jamais présentées comme celles de Hari.
-- **Aucun jugement de qualité** : la vidéo dit « avant et après sa refonte », jamais que l'après est « meilleur » ou « moins IA » ; **rien ne prouve que le skill Impeccable ait servi pour cette refonte**.
-- **La capture « avant » (mai 2026) affiche « 4 200+ abonnés à la newsletter », chiffre corrigé depuis en « 700+ » (commit 96c5e5e)** : c'est la page telle qu'elle était, mais un spectateur pourrait croire que le chiffre est actuel. La capture « après » est la version actuelle (« 700+ »).
-- Abonnement et interface de Claude Code décrits tels qu'en août 2026, susceptibles d'avoir changé ; « sans coder » demande quand même de valider un plan, de faire confiance à GitHub et Vercel, et de surveiller la sécurité (`.env`).
-- Rien de mesuré (ni vitesse, ni qualité, ni audience).
-- Son non écouté par moi ; à vérifier : « Impeccable », « Vercel », « point env » (la transcription de contrôle a entendu « env » sans « point »), « deux mille vingt-six » (une transcription a entendu « vingt-quatre », la transcription de la phrase isolée « vingt-six »).
+## Contrôles passés
+`qa.cjs` vert (76 instants : nombres autorisés `0` et `132`, zones sûres, texte déclaré, CTA « Commente ») · chevauchements : 0 sur 488 instants · ffprobe 1080×1920 / 30 i/s / 48,77 s · −14,2 LUFS · freezedetect (n=0,0008, d=1,2 s) : 0 · transcription du mixage final comparée par mots : **0,982**.
 
-## Contrôles
-`qa.cjs` vert · −14,1 LUFS (crête −1,3 dBFS) · 0 image figée > 1,2 s · durée 65,7 s (sous 90 s) · transcription du mixage final : 0,982 par mots · synthèse vocale : 13 + 2 appels.
+## Pipeline (depuis ce dossier, `GOOGLE_API_KEY` en variable d'environnement, jamais affichée)
+`python3 -I tts.py $W` → `python3 -I plan.py` → `node events.cjs` → `node qa.cjs` → `node synth.cjs $W` → `node render.cjs --out out/reel-muet.mp4 --frames $W/frames --workers 4` → `python3 -I mix.py $W out/reel-muet.mp4 out/reel-mon-site-0-euro.mp4`
+Captures : `assets/charte-pc/` (3 chartes × accueil, article, comparatif, page de vente, newsletter). Couverture : `cover.html` → `node cover.cjs`.
