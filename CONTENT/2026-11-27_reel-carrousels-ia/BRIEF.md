@@ -1,66 +1,57 @@
-# BRIEF — Reel « histoire » : 6 carrousels Instagram pour 4,94 € (Atelier carrousels IA)
-# Skill : reel-histoire (appmee, PR #12). Source : artefact « Atelier carrousels IA » (https://claude.ai/artifact/2QVZ5wNNm4zoRcXkKVGBrK), chiffres recoupés avec les sources primaires du dépôt : `CONTENT_FACTORY/carrousel/LOG_CARROUSELS_IA.md`, `depenses-images.json`, `SKILL_CAROUSEL_FACTORY_V3.md`.
-# Statut : EN ATTENTE D'ACCORD. Rien n'est produit : ni voix, ni rendu, ni son.
+# BRIEF v2 — Reel « histoire » : créer des carrousels automatiquement (ta charte, ton point de vue, ta maquette)
+# Skill : reel-histoire. Sources primaires : `CONTENT_FACTORY/carrousel/LOG_CARROUSELS_IA.md`, `ETUDE_MODELES_IMAGE.md`, `depenses-images.json`, `SKILL_CAROUSEL_FACTORY_V3.md` ; synthèse : artefact « Atelier carrousels IA ».
+# Statut : EN ATTENTE D'ACCORD sur 3 points (voir « Décisions »). Rien n'est produit : ni voix, ni rendu, ni son.
+# Cette version remplace la v1 (« 6 carrousels pour 4,94 € ») : nouvel angle donné par Hari.
 
 ## 1. Couverture
-`out/couverture.png` : « 6 carrousels Instagram pour 4,94 € » (« 6 carrousels » surligné, « 4,94 € » en violet) · pastille noire « 0,051 € la slide » · 62 petits carrés en 6 groupes (8, 11, 10, 11, 11, 11 slides : **un carré = une slide réelle**) · mention « 62 SLIDES · 6 CARROUSELS — Générées par l'IA, contrôlées une par une. »
+`out/couverture.png` : « Créer des carrousels automatiquement » (« automatiquement » surligné) · pastille « 0,051 € la slide avec image » · 62 carrés en 6 groupes (un carré = une slide réelle) · « 62 SLIDES · 6 CARROUSELS RÉELS — Ta charte, ton point de vue, ta maquette. »
 
 ## 2. Angle
-> Un carrousel Instagram complet généré par l'IA coûte quelques dizaines de centimes, à condition de le faire **d'un seul rendu** (la slide entière) et de **contrôler chaque slide** : voici comment 6 carrousels, 62 slides, sont sortis pour 4,94 €, et ce qui a raté avant d'y arriver.
+> Un système qui fabrique des carrousels à la chaîne, un par article, selon **ta charte graphique, ton point de vue et ta maquette** : 0 € d'images si c'est du texte, environ 1 € avec des images. Voici le problème, le système, ce qu'il faut au minimum, puis les carrousels obtenus.
 
-## 3. Hook (les 2 premières phrases, mot pour mot)
-| | Variante | Phrase 1 | Phrase 2 |
+## 3. Histoire (les 7 scènes)
+| # | Scène | Contenu | Sourcé ? |
 |---|---|---|---|
-| A | promesse chiffrée | « Six carrousels Instagram pour moins de cinq euros. » | « Voici comment, et ce qui a raté avant. » |
-| B | chiffre paradoxal | « Soixante-deux slides générées par l'IA. » | « Quatre euros quatre-vingt-quatorze. » |
-| C | renversement | « Tu demandes un carrousel à l'IA : chiffres inventés, texte en anglais, logo déformé. » | « Le problème n'est pas l'IA. C'est la façon de la lui demander. » |
+| 1 | **Titre** | « Comment créer des carrousels automatiquement, avec ta charte, ton point de vue et ta maquette ? » + « 0 € d'images pour du texte, environ 1 € avec des images » | oui (coûts : voir §5) |
+| 2 | **Les problèmes** (3 cartes barrées) | outils de carrousel IA · Canva · Claude Code sans méthode | **1 sur 3 seulement** (voir ci-dessous) |
+| 3 | **Le système** | un skill qui fabrique le carrousel depuis un article ; 3 verrous : charte (bible de style), point de vue (fiche de position), maquette (modèles de référence) ; un carrousel par article | oui (SKILL V3) |
+| 4 | **Les coûts** | texte seul 0 € d'images ; 0,051 € la slide avec image ; ≈ 1 € le carrousel (0,51 à 1,26 €) ; 6 carrousels = 62 slides = 4,94 € | oui |
+| 5 | **Le minimum, puis les outils** | minimum : un article, ton point de vue, ta charte, un modèle d'image, un contrôle slide par slide ; outils : Claude Code, connecteur ElevenLabs (modèle `gpt-image-2.5-sunburst`), Python (Pillow, NumPy, OpenCV) pour coller les vrais logos | oui (SKILL V3, « Prérequis ») |
+| 6 | **Les exemples en défilement** | vraies slides des 6 carrousels qui défilent comme dans Instagram (swipe, 1080×1350) puis comme un PDF LinkedIn | oui (62 PNG réels + PDF) |
+| 7 | **CTA** | « Abonne-toi pour plus d'astuces IA… » | formule de Hari |
 
-**Recommandée : A → C → B** (même enchaînement que les deux reels précédents) : A promet un résultat chiffré, C fait le renversement appuyé sur des **échecs réels du journal** (faux chiffres d'analytics et texte anglais sur une slide, « AdCreative,ai » sur une couverture, un « 39 » dont le 9 était inversé), B apporte la preuve.
+### Les trois « problèmes » : ce que les sources établissent
+- **Claude Code sans méthode** : le premier carrousel (Shorts IA) a perdu **≈ 55 % de ses crédits en essais** (argile refusée, HTML refusé, `gpt-image-2` trop cher à 0,195 € la slide) ; la méthode écrite a ensuite ramené la perte à 0–8 % sur 3 carrousels, mais **50 % et 31 %** sur les deux autres (refontes demandées). → dit tel quel : « 0 à 55 % de pertes selon le carrousel ».
+- **Outils de carrousel IA** : **aucune source dans le dépôt** (aucun de ces outils n'a été testé dans le journal). Ce qui est établi : le texte généré par une IA d'image se trompe (faux chiffres d'analytics et texte anglais sur une slide, « AdCreative,ai » sur une couverture, un « 39 » dont le 9 était inversé) et les logos sont inventés tant qu'on ne colle pas les vrais.
+- **Canva** : **aucune source** (Canva n'apparaît que comme un logo dans le carrousel « pubs IA »). Je ne peux pas écrire un « problème avec Canva » sans votre formulation exacte.
 
-## 4. Situation (le spectateur, à la 2e personne)
-> Tu veux des carrousels Instagram propres, avec du vrai texte, de vrais logos et des chiffres exacts. L'IA te sort des slides jolies, mais avec des erreurs de texte qu'on ne voit qu'en regardant slide par slide.
+## 4. Hook
+A (titre : promesse) → C (les problèmes, renversement) → B (62 slides, 4,94 €, dans la scène coûts). C'est le schéma 1 du premier brief, appliqué à la nouvelle histoire.
 
-(« des erreurs de texte qu'on ne voit qu'en regardant slide par slide » = ce que le journal décrit ; formulation à adoucir si tu préfères.)
-
-## 5. Schéma narratif (≈ 90 s)
-| Étage | En une ligne | Durée |
-|---|---|---|
-| Problème | Promesse 6 carrousels pour 4,94 € ; renversement : l'IA se trompe (exemples réels) | ≈ 15 s |
-| Situation | Ce qu'on a essayé d'abord : images argile refusées, images photoréalistes en HTML refusées, puis slides entières ; 55 % des crédits du 1er carrousel partis dans les essais | ≈ 15 s |
-| Solution | Une slide = un seul rendu (texte, cartes, icônes ensemble), modèle `gpt-image-2.5-sunburst` à 0,051 € la slide | ≈ 15 s |
-| Process | Fiche de faits → position → tirage dans le registre → storyboard → génération → **contrôle visuel slide par slide** → vrais logos collés → journal | ≈ 25 s |
-| Résultat | 62 slides, ≈ 79 générations, 4,94 € ; coût réel par carrousel de 0,51 € à 1,26 € | ≈ 15 s |
-| CTA | Abonnement (à choisir, voir décisions) | ≈ 5 s |
-
-## 6. Chiffres autorisés et sources
+## 5. Chiffres autorisés et sources
 | Nombre | Ce qu'il mesure | Source | Statut |
 |---|---|---|---|
-| 6 | carrousels produits | LOG_CARROUSELS_IA.md (tableau) | mesuré |
-| 62 | slides au total (8 + 11 + 10 + 11 + 11 + 11) | idem | mesuré |
-| ≈ 79 | générations au total (régénérations comprises) | idem | approximatif (« ≈ » dans la source) |
-| 4,94 € | dépense d'octobre (≈ 24 700 crédits) | `depenses-images.json` (4,941) et tableau | mesuré |
-| 0,051 € · 255,84 crédits | coût d'une slide (modèle `gpt-image-2.5-sunburst`, 4:5, 1K, qualité haute) | SKILL V3, journal | mesuré (0,0002 € le crédit) |
-| 55 % | crédits du 1er carrousel partis dans les essais (argile, HTML) | journal, détail du carrousel 1 | mesuré |
-| 0,51 à 1,26 € | coût réel par carrousel (le moins cher : outils GEO ; le plus cher : shorts IA) | tableau | mesuré |
-| 0,195 € | prix d'une slide avec `gpt-image-2` (essais du carrousel 1) | journal | mesuré |
-| 22 | générations du carrousel agents IA (v1 puis v2) | tableau | mesuré |
+| 0 € | images pour un carrousel **texte seul** (gabarit HTML V2, sans image) | SKILL V2/V3 | vrai pour les images ; le texte est écrit par Claude (abonnement), non chiffré |
+| 0,051 € · 255,84 crédits | une slide `gpt-image-2.5-sunburst` 4:5 1K haute | ETUDE_MODELES_IMAGE.md | mesuré (0,0002 €/crédit, prix renvoyés par ElevenLabs) |
+| 0,51 à 1,26 € | coût réel par carrousel de 8 à 11 slides (le moins cher : outils GEO ; le plus cher : shorts IA) | ETUDE §4 | mesuré |
+| ≈ 0,56 € | 11 slides du premier coup (11 × 0,051) | **calcul** | dérivé, signalé comme tel |
+| 6 · 62 · 4,94 € | carrousels · slides · dépense d'octobre | LOG, `depenses-images.json` | mesuré |
+| 55 % · 8 % · 50 % · 31 % | part des crédits perdue en essais (carrousels 1, 2, 4, 5) | ETUDE §4 | mesuré |
+| 0,195 € | slide `gpt-image-2` (essais, trop cher) | ETUDE | mesuré |
 
-Écartés : « 0,56 € par carrousel de 11 slides » (coût **théorique** de la note du cockpit ; le coût réel va de 0,51 à 1,26 €) ; la fourchette « 6 279 à 6 930 crédits » du carrousel 1 (imprécise) ; l'agrandissement 2K (fait pour un seul carrousel, le reste « à faire »).
+**« Moins d'un euro avec des images »** n'est vrai que pour 4 carrousels sur 6 (0,51 ; 0,61 ; 0,61 ; 0,82 €) ; les deux autres coûtent 1,13 et 1,26 €. Formulation proposée : « environ un euro, de 0,50 € à 1,30 € ».
+**« À l'infini »** : non chiffré ; proposé : « un carrousel par article, à la chaîne ».
 
-## 7. Ce que la vidéo n'affirmera pas
-- Ce n'est **pas** « 6 carrousels pour 4,94 € sans effort » : le contrôle visuel de chaque slide est un travail humain (ou d'un agent) et 55 % des crédits du premier carrousel sont partis dans des essais ratés.
-- Les logos des premiers carrousels sont parfois des **imitations génériques** (carrousel Shorts IA) ; les **vrais** logos viennent d'une étape de collage (carrousels suivants). Les pourcentages de certaines maquettes sont **illustratifs**, les scores sont **éditoriaux** (outils non testés par Reflex IA).
+## 6. Ce que la vidéo n'affirmera pas
 - Aucun résultat d'audience (vues, clics, abonnés) : le journal n'en contient pas.
+- Rien sur les capacités de Canva ou des outils de carrousel IA tant que vous n'avez pas fourni la formulation.
+- Les logos des premiers carrousels étaient des imitations ; les vrais logos viennent de l'étape de collage (dit si les slides montrées en contiennent).
+- « Sans compétences techniques » (CTA) : le process montré utilise Claude Code et un peu de Python ; à concilier (voir décision 3).
 
-## 8. Durée, coût, ton
-- Durée cible ≈ 90 s · ≈ 26 phrases de voix facturées (Gemini TTS) · rendu local · autres services payants : 0.
-- Voix Google (Charon) · « tu » au spectateur, « je » pour le travail.
-- Visuels : **aucune** génération. Les slides réelles des carrousels (PNG dans `CONTENT/<date>_<slug>/carrousel-ia/instagram/`) peuvent défiler comme les captures du reel Tri Watch Later, sans titres personnels ; sinon schémas.
-- À écouter après production : « gpt-image », « sunburst », « chroma-key ».
+## 7. Durée, coût, ton
+≈ 85 s · 17 phrases de voix facturées (Gemini TTS) · rendu local · aucune image générée (les slides montrées existent déjà) · « tu » au spectateur, « je » pour le travail · voix Charon.
 
-## Décisions à trancher
-1. Hook : A → C → B (recommandé), B d'abord ou C d'abord ?
-2. Images : vraies slides des carrousels en défilé (recommandé, elles existent déjà), schémas seulement, ou mix ?
-3. CTA : même formule que le reel Tri Watch Later (« Abonne-toi pour plus d'astuces IA… ») ou autre ?
-4. Faut-il parler des échecs (argile refusée, 55 % de crédits perdus) ? Recommandé : oui, c'est le cœur de l'histoire et ça rend le 4,94 € crédible.
-5. Durée : 90 s ou version courte de 45 s en plus (même voix, coût 0) ?
+## Décisions (3 points bloquants)
+1. **Les problèmes** : garder « outils de carrousel IA » et « Canva » avec **vos** formulations (je les écris telles quelles et je signale qu'elles viennent de vous), ou les remplacer par les échecs **sourcés** (faux chiffres et texte anglais, logos inventés, HTML plat refusé) ?
+2. **Le prix** : « environ un euro (de 0,50 à 1,30 €) » (exact) ou « moins d'un euro » (vrai pour 4 carrousels sur 6) ?
+3. **Le CTA** : même formule que Tri Watch Later (« sans compétences techniques, rapides, et terriblement efficaces »), alors que le process cite Claude Code et Python ?
