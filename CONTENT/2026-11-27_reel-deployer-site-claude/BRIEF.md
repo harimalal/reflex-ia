@@ -3,8 +3,8 @@
 # Statut : EN ATTENTE D'ACCORD. Rien n'est produit : ni voix, ni rendu, ni son.
 
 ## 1. Couverture
-`out/couverture.png` : **« REFLEX·IA » en haut, centré** · « Mon site tourne à **0 €** » · 3 fenêtres **ordinateur** = le **vrai site** (accueil) avec 3 chartes : l'actuelle au centre, 2 builds de démonstration de chaque côté · pastille « GitHub + Cloudflare + Astro » · ligne « UNE CHARTE CHANGE, TOUT LE SITE SUIT · HORS DOMAINE ET ABONNEMENT CLAUDE ».
-**Retours de Hari intégrés** : interfaces mobiles jugées moches → **pages en version ordinateur, en pleine page** (accueil, article, comparatif, page de vente, formulaire newsletter) ; « REFLEX·IA » **en haut au milieu** (couverture, et repère fixe pendant tout le reel) ; **beaucoup de mouvement** : zoom/dézoom, apparitions, glissements, **effet Prezi**.
+`out/couverture.png` : **« REFLEX·IA » en haut, centré** · **une seule grande fenêtre ordinateur qui remplit presque tout le cadre en hauteur** (le vrai site, charte actuelle) · « Mon site tourne à **0 €** » en bandeau · pastille « GitHub + Cloudflare + Astro » · ligne « UNE CHARTE CHANGE, TOUT LE SITE SUIT · HORS DOMAINE ET ABONNEMENT CLAUDE ».
+**Retours de Hari intégrés** : interfaces mobiles jugées moches → **pages en version ordinateur, en pleine page** (accueil, article, comparatif, page de vente, formulaire newsletter) ; « REFLEX·IA » **en haut au milieu** (couverture, et repère fixe pendant tout le reel) ; **les pages doivent prendre quasiment toute la hauteur du cadre** (fenêtre ≈ 960 × 1 500 px sur 1 080 × 1 920, cadre minimal) ; **beaucoup de mouvement** : zoom/dézoom, apparitions, glissements, **effet Prezi**.
 
 ## 2. Angle (dicté par Hari)
 > Mon système est le plus simple : GitHub, Cloudflare, Astro. La mise en ligne me coûte 0 €. Je change la charte graphique une fois, et tout le site suit. Et je n'ai pas tapé une ligne de code : Claude Code l'écrit.

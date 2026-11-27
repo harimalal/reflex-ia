@@ -8,6 +8,6 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   await p.screenshot({ path: path.join(__dirname, 'out', 'couverture.png') });
   await p.screenshot({ path: path.join(__dirname, 'out', 'couverture-carre.png'), clip: { x: 0, y: 420, width: 1080, height: 1080 } });
   // mesure : tout élément de texte dans le carré central ?
-  const boxes = await p.evaluate(() => [...document.querySelectorAll('.brand,.ttl,.ph,.pill,.sub')].map(e => { const r = e.getBoundingClientRect(); return { c: e.className, y0: Math.round(r.top), y1: Math.round(r.bottom), x0: Math.round(r.left), x1: Math.round(r.right) }; }));
+  const boxes = await p.evaluate(() => [...document.querySelectorAll('.brand,.win,.ttl,.pill,.sub')].map(e => { const r = e.getBoundingClientRect(); return { c: e.className, y0: Math.round(r.top), y1: Math.round(r.bottom), x0: Math.round(r.left), x1: Math.round(r.right) }; }));
   console.log(errs.length ? 'erreurs : ' + errs.join(' | ') : 'aucune erreur'); console.table(boxes); await b.close();
 })();
