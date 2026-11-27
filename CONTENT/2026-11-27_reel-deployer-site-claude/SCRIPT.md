@@ -1,4 +1,4 @@
-# SCRIPT — Reel « Mon site tourne à 0 € » (v8) — GitHub + Cloudflare + Astro
+# SCRIPT — Reel « Mon site tourne à 0 € » (v9) — GitHub + Cloudflare + Astro
 Skill : reel-histoire (appmee, branche `claude/skill-reel-histoire`). Source : le dépôt Reflex IA lui-même + ce que Hari dit. Aucune source tierce.
 Fichier principal : `out/reel-mon-site-0-euro.mp4`, rangé aussi sous `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-6.mp4` (une seule version) · **sans musique** (voix + petits bruitages synchronisés ; Hari ajoute sa musique sur Instagram) · 1080×1920 · 30 i/s · **71,6 s** · −14,1 LUFS · aucune image figée · aucun texte qui en chevauche un autre.
 Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle « lite » des reels précédents a atteint son plafond de 100 requêtes par jour) ; **elle diffère légèrement de celle des reels précédents.**
@@ -38,6 +38,12 @@ Voix : Gemini TTS, voix Charon, **modèle `gemini-3.8-flash-tts`** (le modèle �
 23. Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !
 
 Écran seulement (non lu) : « hors nom de domaine et abonnement Claude » · « 132 articles dans le dépôt » · « démo « océan » / « forêt » : build de démonstration » · « 0 ligne de code tapée » · « illustration : une seule demande » · « Optimise tous les articles » · « 132 articles » · « Liens vérifiés / Champs vérifiés / Build vert ».
+
+## v9 — ouverture refaite (retours de Hari du 27/11) : on voit les comparatifs par type d'outils, puis un article
+- **Texte, voix, durée inchangés** (71,6 s) ; seule la mise en scène des ~11 premières secondes change. Le clic sur la puce « Limites à savoir » est retiré (la phrase « vraies limites » reste dite et affichée en sous-titre).
+- **Nouvelle séquence** : accueil (zoom sur le titre) → clic sur « Comparatifs » → clic sur le filtre « Image & vidéo » (les comparatifs de ce type d'outils s'affichent) → la carte « HeyGen ou ElevenLabs » ressort vers l'avant, zoom lisible → clic sur le filtre « Automatisation & agents » → clic sur la carte « Combien coûte OpenClaw ? » qui ressort → plongée dans l'article.
+- Ce que fait ressortir l'écran : les **cartes de comparatifs** (pas les petits filtres ni le menu). Captures réelles du site (build local du 27/11/2026) : `assets/pc3/comparatifs-f0|f1|f2.jpg` (aucun filtre / Image & vidéo / Automatisation & agents), positions dans `assets/pc3/pages-f.json`. Le clic sur un filtre est un vrai clic fait à la capture ; le curseur et le montage sont de la mise en scène.
+- Contrôles v9 : `qa.cjs` vert · chevauchements 0 sur 716 instants · 71,6 s · −14,2 LUFS · freezedetect 0.
 
 ## v8 — retours de Hari du 27/11 (ouverture lisible, scène raccourcie, terminal Claude Code)
 - **Ouverture** : les étiquettes étaient passées *sous* le voile blanc de la page (d'où l'aspect flou) ; elles sont maintenant au-dessus, le voile est plus net sous la bande de texte et le sous-titre est plus gros et plus foncé.
