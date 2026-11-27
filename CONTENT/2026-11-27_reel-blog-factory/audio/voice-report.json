@@ -2,28 +2,37 @@
  {
   "id": "t1",
   "scene": "titre",
-  "attendu": "Comment j’ai publié quatre-vingt-un articles de blog longs, avec Claude Code ?",
-  "entendu": "Comment j'ai publié quatre-vingt-un articles de blog longs avec Claude Code.",
+  "attendu": "Comment j’ai publié soixante-quatre articles de blog en deux mois, avec Claude Code ?",
+  "entendu": "Comment j'ai publié soixante-quatre articles de blog en deux mois avec Claude Code",
   "similarite": 0.99,
-  "parole_s": 3.73,
+  "parole_s": 3.48,
   "ok_texte": true
  },
  {
   "id": "t2",
   "scene": "titre",
-  "attendu": "Des analyses en profondeur, avec une structure adaptée à chaque sujet.",
-  "entendu": "Des analyses en profondeur avec une structure adaptée à chaque sujet.",
+  "attendu": "Des articles longs, pensés pour le SEO.",
+  "entendu": "Des articles longs, pensés pour le SEO.",
   "similarite": 1.0,
-  "parole_s": 4.1,
+  "parole_s": 2.57,
   "ok_texte": true
  },
  {
   "id": "p1",
   "scene": "probleme",
-  "attendu": "Un article de blog, c’est un sujet, un angle, du contenu et des références.",
-  "entendu": "Un article de blog, c'est un sujet, un angle, du contenu et des références.",
+  "attendu": "Un article de blog, ça se pense d’abord pour le SEO.",
+  "entendu": "Un article de blog, ça se pense d'abord pour le SEO.",
+  "similarite": 0.98,
+  "parole_s": 3.3,
+  "ok_texte": true
+ },
+ {
+  "id": "p1b",
+  "scene": "probleme",
+  "attendu": "Ce que cherche vraiment l’utilisateur, la stratégie de mots-clés, un angle original.",
+  "entendu": "Ce que cherche vraiment l'utilisateur, la stratégie de mots-clés, un angle original.",
   "similarite": 0.99,
-  "parole_s": 5.44,
+  "parole_s": 4.58,
   "ok_texte": true
  },
  {
@@ -46,47 +55,83 @@
  },
  {
   "id": "s1",
-  "scene": "systeme",
-  "attendu": "Avec des skills et un système complet, Claude Code écrit un article professionnel, complet, avec de la vraie valeur.",
-  "entendu": "Avec des skills et un système complet, Claude Code écrit un article professionnel complet avec de la vraie valeur.",
+  "scene": "etapes",
+  "attendu": "Grâce à ses skills, Claude Code suit un système en cinq étapes.",
+  "entendu": "Grâce à ses skills, Claude Code suit un système en cinq étapes.",
   "similarite": 1.0,
-  "parole_s": 6.4,
+  "parole_s": 3.58,
   "ok_texte": true
  },
  {
   "id": "s2",
-  "scene": "systeme",
-  "attendu": "Et reproductible : la même qualité d’un article à l’autre.",
-  "entendu": "et reproductible. La même qualité d'un article à l'autre.",
-  "similarite": 0.96,
-  "parole_s": 3.59,
+  "scene": "etapes",
+  "attendu": "D’abord, les vraies questions des lecteurs, et un angle que les autres n’ont pas pris.",
+  "entendu": "D'abord, les vraies questions des lecteurs, et un angle que les autres n'ont pas pris.",
+  "similarite": 0.98,
+  "parole_s": 3.39,
   "ok_texte": true
  },
  {
   "id": "s3",
-  "scene": "systeme",
-  "attendu": "La structure s’adapte au sujet et à l’angle de l’article, sans perdre la méthode.",
-  "entendu": "La structure s'adapte au sujet et à l'angle de l'article, sans perdre la méthode.",
-  "similarite": 0.96,
-  "parole_s": 3.73,
+  "scene": "etapes",
+  "attendu": "Ensuite, une recherche web réelle : les tarifs, les notes, les retours de terrain.",
+  "entendu": "Ensuite, une recherche web réelle : les tarifs, les notes, les retours de terrain",
+  "similarite": 1.0,
+  "parole_s": 4.38,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "etapes",
+  "attendu": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet.",
+  "entendu": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet.",
+  "similarite": 1.0,
+  "parole_s": 7.13,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "etapes",
+  "attendu": "Puis un audit noté sur cent, sur cinq critères. Sous quatre-vingts, on corrige et on recommence.",
+  "entendu": "Puis un audit, noté sur cent, sur cinq critères. Sous quatre-vingts, on corrige et on recommence.",
+  "similarite": 1.0,
+  "parole_s": 5.27,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "etapes",
+  "attendu": "Enfin, la publication, seulement si le build passe.",
+  "entendu": "Enfin, la publication seulement si le build passe.",
+  "similarite": 1.0,
+  "parole_s": 2.76,
+  "ok_texte": true
+ },
+ {
+  "id": "n0",
+  "scene": "chiffres",
+  "attendu": "Le même processus à chaque article : la qualité reste dans la même fourchette.",
+  "entendu": "Le même processus à chaque article. La qualité reste dans la même fourchette.",
+  "similarite": 1.0,
+  "parole_s": 4.31,
   "ok_texte": true
  },
  {
   "id": "n1",
   "scene": "chiffres",
-  "attendu": "Quatre-vingt-un articles, d’environ cinq mille mots chacun.",
-  "entendu": "Quatre-vingt-un articles d'environ cinq mille mots chacun.",
+  "attendu": "Soixante-quatre articles, d’environ cinq mille mots chacun.",
+  "entendu": "Soixante-quatre articles, d'environ cinq mille mots chacun.",
   "similarite": 0.98,
-  "parole_s": 3.46,
+  "parole_s": 3.31,
   "ok_texte": true
  },
  {
   "id": "n2",
   "scene": "chiffres",
-  "attendu": "Notés entre quatre-vingt-deux et cent sur cent, par le processus lui-même.",
-  "entendu": "Noté entre quatre-vingt-deux et cent sur cent par le processus lui-même.",
+  "attendu": "Notés entre quatre-vingt-cinq et cent sur cent, par le processus lui-même.",
+  "entendu": "Notée entre quatre-vingt-cinq et cent sur cent par le processus lui-même.",
   "similarite": 0.99,
-  "parole_s": 3.99,
+  "parole_s": 3.93,
   "ok_texte": true
  },
  {
@@ -102,7 +147,7 @@
   "id": "e2",
   "scene": "exemples",
   "attendu": "Un comparatif, un duel, un tutoriel, une analyse de risques : à chaque fois, la structure suit le sujet.",
-  "entendu": "Un comparatif, un duel, un tutoriel, une analyse de risque, à chaque fois la structure suit le sujet.",
+  "entendu": "Un comparatif, un duel, un tutoriel, une analyse de risque. À chaque fois la structure suit le sujet.",
   "similarite": 0.99,
   "parole_s": 7.51,
   "ok_texte": true
@@ -111,8 +156,8 @@
   "id": "k1",
   "scene": "cta",
   "attendu": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
-  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétences techniques, rapides et terriblement efficaces.",
-  "similarite": 0.99,
+  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.98,
   "parole_s": 5.07,
   "ok_texte": true
  }

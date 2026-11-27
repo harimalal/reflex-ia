@@ -1,5 +1,5 @@
 {
-  "_note": "Reel « Comment j'ai publié 81 articles de blog longs » : voice = texte lu, cap = légende. Voix Charon, modèle de repli gemini-3.8-flash-lite-tts (quota quotidien du modèle principal).",
+  "_note": "Reel « Comment j'ai publié 64 articles de blog en deux mois » (v2) : voice = texte lu, cap = légende. Voix Charon, modèle gemini-3.8-flash-lite-tts.",
   "model": "gemini-3.8-flash-lite-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
@@ -8,16 +8,22 @@
   "lead": 0.1,
   "tail": 0.38,
   "nombres_autorises": [
-    "81",
+    "64",
     "5",
     "000",
-    "82",
+    "200",
+    "85",
     "100",
+    "80",
+    "0",
     "1",
+    "2",
+    "3",
+    "4",
     "6"
   ],
   "cta_contient": "Abonne-toi",
-  "max_mots_visibles": 50,
+  "max_mots_visibles": 60,
   "scenes": [
     {
       "id": "titre",
@@ -27,13 +33,13 @@
       "sentences": [
         {
           "id": "t1",
-          "voice": "Comment j’ai publié quatre-vingt-un articles de blog longs, avec Claude Code ?",
-          "cap": "Comment j’ai publié 81 articles de blog longs, avec Claude Code ?"
+          "voice": "Comment j’ai publié soixante-quatre articles de blog en deux mois, avec Claude Code ?",
+          "cap": "Comment j’ai publié 64 articles de blog en deux mois, avec Claude Code ?"
         },
         {
           "id": "t2",
-          "voice": "Des analyses en profondeur, avec une structure adaptée à chaque sujet.",
-          "cap": "Des analyses en profondeur, avec une structure adaptée à chaque sujet."
+          "voice": "Des articles longs, pensés pour le SEO.",
+          "cap": "Des articles longs, pensés pour le SEO."
         }
       ]
     },
@@ -45,8 +51,13 @@
       "sentences": [
         {
           "id": "p1",
-          "voice": "Un article de blog, c’est un sujet, un angle, du contenu et des références.",
-          "cap": "Un article de blog, c’est un sujet, un angle, du contenu et des références."
+          "voice": "Un article de blog, ça se pense d’abord pour le SEO.",
+          "cap": "Un article de blog, ça se pense d’abord pour le SEO."
+        },
+        {
+          "id": "p1b",
+          "voice": "Ce que cherche vraiment l’utilisateur, la stratégie de mots-clés, un angle original.",
+          "cap": "Ce que cherche vraiment l’utilisateur, la stratégie de mots-clés, un angle original."
         },
         {
           "id": "p2",
@@ -61,25 +72,40 @@
       ]
     },
     {
-      "id": "systeme",
+      "id": "etapes",
       "bg": "#ECFAF9",
       "min": 0,
       "caption": true,
       "sentences": [
         {
           "id": "s1",
-          "voice": "Avec des skills et un système complet, Claude Code écrit un article professionnel, complet, avec de la vraie valeur.",
-          "cap": "Avec des skills et un système complet, Claude Code écrit un article professionnel, complet, avec de la vraie valeur."
+          "voice": "Grâce à ses skills, Claude Code suit un système en cinq étapes.",
+          "cap": "Grâce à ses skills, Claude Code suit un système en cinq étapes."
         },
         {
           "id": "s2",
-          "voice": "Et reproductible : la même qualité d’un article à l’autre.",
-          "cap": "Et reproductible : la même qualité d’un article à l’autre."
+          "voice": "D’abord, les vraies questions des lecteurs, et un angle que les autres n’ont pas pris.",
+          "cap": "D’abord, les vraies questions des lecteurs, et un angle que les autres n’ont pas pris."
         },
         {
           "id": "s3",
-          "voice": "La structure s’adapte au sujet et à l’angle de l’article, sans perdre la méthode.",
-          "cap": "La structure s’adapte au sujet et à l’angle de l’article, sans perdre la méthode."
+          "voice": "Ensuite, une recherche web réelle : les tarifs, les notes, les retours de terrain.",
+          "cap": "Ensuite, une recherche web réelle : les tarifs, les notes, les retours de terrain."
+        },
+        {
+          "id": "s4",
+          "voice": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet.",
+          "cap": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet."
+        },
+        {
+          "id": "s5",
+          "voice": "Puis un audit noté sur cent, sur cinq critères. Sous quatre-vingts, on corrige et on recommence.",
+          "cap": "Puis un audit noté sur cent, sur cinq critères. Sous quatre-vingts, on corrige et on recommence."
+        },
+        {
+          "id": "s6",
+          "voice": "Enfin, la publication, seulement si le build passe.",
+          "cap": "Enfin, la publication, seulement si le build passe."
         }
       ]
     },
@@ -90,14 +116,19 @@
       "caption": false,
       "sentences": [
         {
+          "id": "n0",
+          "voice": "Le même processus à chaque article : la qualité reste dans la même fourchette.",
+          "cap": "Le même processus à chaque article : la qualité reste dans la même fourchette."
+        },
+        {
           "id": "n1",
-          "voice": "Quatre-vingt-un articles, d’environ cinq mille mots chacun.",
-          "cap": "81 articles, d’environ 5 000 mots chacun."
+          "voice": "Soixante-quatre articles, d’environ cinq mille mots chacun.",
+          "cap": "64 articles, d’environ 5 000 mots chacun."
         },
         {
           "id": "n2",
-          "voice": "Notés entre quatre-vingt-deux et cent sur cent, par le processus lui-même.",
-          "cap": "Notés entre 82 et 100 sur 100, par le processus lui-même."
+          "voice": "Notés entre quatre-vingt-cinq et cent sur cent, par le processus lui-même.",
+          "cap": "Notés entre 85 et 100 sur 100, par le processus lui-même."
         }
       ]
     },

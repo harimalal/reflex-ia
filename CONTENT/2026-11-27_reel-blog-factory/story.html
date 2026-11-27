@@ -211,66 +211,81 @@ const card = (root, name, sub, y, h, hot, ic) => { const e = mk(root, 'abs', `<d
 const LOGO = '<img class="cdlogo" src="assets/claude.png" alt="">';
 
 /* 1 — titre */
-scene('titre', ["Comment j'ai publié 81 articles de blog longs", 'analyse en profondeur', 'structure adaptée au sujet'], (root, m) => {
+scene('titre', ["Comment j'ai publié 64 articles de blog en deux mois", 'articles longs', 'pensés pour le SEO'], (root, m) => {
   const [t1, t2] = m.sent;
   const c = circle(root, 'rgba(242,153,74,.14)');
   const lg = mk(root, 'abs', LOGO); place(lg, 450, 330, 180, 180); lg.dataset.deco = '';
-  const ti = txt(root, 'ttl', "Comment j'ai publié <span class=\"hl\">81 articles</span> de blog longs", 84, 560, 846, 330); ti.style.fontSize = '86px';
+  const ti = txt(root, 'ttl', "Comment j'ai publié <span class=\"hl\">64 articles</span> de blog en deux mois", 84, 560, 846, 330); ti.style.fontSize = '86px';
   const pill = (s, col, y) => { const e = mk(root, 'abs tx', s); e.style.cssText += `;background:${col};color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 50px/1 var(--font);letter-spacing:-.02em`; place(e, 110, y, 800, 104); return e; };
-  const p1 = pill('analyse en profondeur', '#0F1020', 1000), p2 = pill('structure adaptée au sujet', '#6C5CE7', 1130);
-  ev('thump', 0, { amp: .9 }); ev('pop', .1); ev('swipe', .8); ev('whoosh', t2.start - .05, { dur: .35 }); ev('pop', t2.start + .3); ev('pop', t2.start + 2.0); ev('ding', t2.start + 2.6, { f: 1046 });
+  const p1 = pill('articles longs', '#0F1020', 1000), p2 = pill('pensés pour le SEO', '#6C5CE7', 1130);
+  ev('thump', 0, { amp: .9 }); ev('pop', .1); ev('swipe', .8); ev('whoosh', t2.start - .05, { dur: .35 }); ev('pop', t2.start + .3); ev('pop', t2.start + 1.2); ev('ding', t2.start + 1.8, { f: 1046 });
   return t => {
     drift(c, t);
     const lp = P(t, .02, .6); put(lg, { s: eoBack(lp), r: -90 * (1 - eo(lp)) + t * 14, op: cl(lp * 3) });
     enter(ti, t, .15, { dy: 40, d: .55 }); hlSet(ti, P(t, .75, .5));
-    enter(p1, t, t2.start + .3, { dy: 50, d: .5 }); enter(p2, t, t2.start + 1.9, { dy: 50, d: .5 });
+    enter(p1, t, t2.start + .3, { dy: 50, d: .5 }); enter(p2, t, t2.start + 1.2, { dy: 50, d: .5 });
   };
 });
 
-/* 2 — le problème : trois cartes (la tâche, la main, l'IA seule) */
-scene('probleme', ['Sujet · angle · contenu · références', 'À la main : des jours', 'Une IA : un texte moyen'], (root, m) => {
-  const [p1, p2, p3] = m.sent;
+/* 2 — le problème : penser SEO (intention, mots-clés, angle original), puis la main et l'IA seule */
+scene('probleme', ['Penser le SEO', "ce que cherche l'utilisateur", 'stratégie de mots-clés', 'angle original', 'À la main : des jours', 'Une IA : un texte moyen'], (root, m) => {
+  const [p1, p1b, p2, p3] = m.sent;
   const c = circle(root, 'rgba(229,56,100,.08)');
-  const mkBad = (label, y, red) => { const e = mk(root, 'abs cause', `<div class="cl"><span class="tx">${label}</span></div><div class="bd" style="background:${red ? 'var(--red)' : 'var(--violet)'}">${red ? ICON.cross() : ICON.mag('#fff')}</div>`); place(e, 84, y, 846, 132); e.querySelector('.cl').style.fontSize = '36px'; return { e, bd: e.querySelector('.bd'), red }; };
-  const R = [mkBad('Sujet · angle · contenu · références', 340, false), mkBad('À la main : des jours', 520, true), mkBad('Une IA : un texte moyen', 700, true)];
-  const A = [p1.start + .15, p2.start + .15, p3.start + .15], X = [p1.start + 2.2, p2.start + 1.5, p3.start + 3.4];
-  ev('whoosh', p1.start, { dur: .4 }); A.forEach(a => ev('swipe', a)); ev('pop', X[0]); ev('thunk', X[1] + .1, { amp: .85 }); ev('thunk', X[2] + .1, { amp: .85 });
+  const mkCard = (label, y, red) => { const e = mk(root, 'abs cause', `<div class="cl"><span class="tx">${label}</span></div><div class="bd" style="background:${red ? 'var(--red)' : 'var(--violet)'}">${red ? ICON.cross() : ICON.mag('#fff')}</div>`); place(e, 84, y, 846, 120); e.querySelector('.cl').style.fontSize = '40px'; return { e, bd: e.querySelector('.bd') }; };
+  const A = mkCard('Penser le SEO', 320, false), B = mkCard('À la main : des jours', 740, true), C = mkCard('Une IA : un texte moyen', 890, true);
+  const chip = (txtv, y, col) => { const e = mk(root, 'abs tx', txtv); e.style.cssText += `;background:${col};border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 32px/1 var(--font)`; place(e, 130, y, 640, 72); return e; };
+  const ch = [chip("ce que cherche l'utilisateur", 460, '#ECEAFD'), chip('stratégie de mots-clés', 548, '#E3F6EE'), chip('angle original', 636, '#FFF3CF')];
+  const d = p1b.words[p1b.words.length - 1].t1 - p1b.start, CT = [p1b.start + .05 * d, p1b.start + .42 * d, p1b.start + .72 * d];
+  const T = [p1.start + .15, p2.start + .15, p3.start + .15], X = [p1.start + 1.6, p2.start + 1.5, p3.start + 3.4];
+  ev('whoosh', p1.start, { dur: .4 }); ev('swipe', T[0]); ev('pop', X[0]); CT.forEach(a => ev('pop', a)); ev('swipe', T[1]); ev('swipe', T[2]); ev('thunk', X[1] + .1, { amp: .85 }); ev('thunk', X[2] + .1, { amp: .85 });
   return t => {
     drift(c, t);
-    R.forEach((o, i) => { enter(o.e, t, A[i], { dy: 50, d: .5 }); const xp = P(t, X[i], .4); o.bd.style.opacity = xp > 0 ? 1 : 0; o.bd.style.transform = `scale(${xp > 0 ? eoBack(xp) : 0})`; o.e.style.transform += ` translateY(${Math.sin(t * 1.9 + i * 1.3) * 6}px)`; });
+    enter(A.e, t, T[0], { dy: 50, d: .5 }); const xa = P(t, X[0], .4); A.bd.style.opacity = xa > 0 ? 1 : 0; A.bd.style.transform = `scale(${xa > 0 ? eoBack(xa) : 0})`;
+    ch.forEach((e, i) => enter(e, t, CT[i], { dx: -40, dy: 0, d: .4 }));
+    [[B, T[1], X[1]], [C, T[2], X[2]]].forEach(([o, a, x], i) => { enter(o.e, t, a, { dy: 50, d: .5 }); const xp = P(t, x, .4); o.bd.style.opacity = xp > 0 ? 1 : 0; o.bd.style.transform = `scale(${xp > 0 ? eoBack(xp) : 0})`; o.e.style.transform += ` translateY(${Math.sin(t * 1.9 + i * 1.3) * 6}px)`; });
+    A.e.style.transform += ` translateY(${Math.sin(t * 1.7) * 5}px)`;
   };
 });
 
-/* 3 — le système : skills + système -> article professionnel -> même qualité, structure adaptée */
-scene('systeme', ['Skills + système', 'recherche · structure · écriture · SEO', 'Un article professionnel', 'complet · de vraie valeur', "Même qualité, d'un article à l'autre", 'reproductible', 'structure adaptée au sujet', "et à l'angle"], (root, m) => {
-  const [s1, s2, s3] = m.sent;
+/* 3 — les étapes du système, avec l'audit et sa boucle de correction */
+const STEPS = [['0', 'Questions réelles', 'Google · Reddit · angle'], ['1', 'Recherche web réelle', 'tarifs · notes · terrain'], ['2', 'Rédaction', 'titre · mot-clé · structure'], ['3', 'Audit', '5 critères · /100'], ['4', 'Publication', 'si le build passe']];
+scene('etapes', ['Système en 5 étapes', ...STEPS.flat(), '< 80 : on corrige', 'les audits corrigent le skill'], (root, m) => {
+  const [s1, s2, s3, s4, s5, s6] = m.sent;
   const c = circle(root, 'rgba(25,169,116,.10)');
-  const a = card(root, 'Skills + système', 'recherche · structure · écriture · SEO', 320, 150, false, ICON.target('#6C5CE7'));
-  const arw = mk(root, 'abs', '<svg width="80" height="70" viewBox="0 0 80 70"><path d="M40 4v46M18 32l22 24 22-24" fill="none" stroke="#6C5CE7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>'); place(arw, 500, 480, 80, 70);
-  const b = card(root, 'Un article professionnel', 'complet · de vraie valeur', 560, 190, true, LOGO);
-  const d = card(root, "Même qualité, d'un article à l'autre", 'reproductible', 790, 150, false, null);
-  d.querySelector('.tx').style.fontSize = '38px';
-  const chip = (txtv, x, w, col) => { const e = mk(root, 'abs tx', txtv); e.style.cssText += `;background:${col};border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 32px/1 var(--font)`; place(e, x, 975, w, 76); return e; };
-  const c1 = chip('structure adaptée au sujet', 84, 470, '#ECEAFD'), c2 = chip("et à l'angle", 570, 360, '#FFF3CF');
-  ev('whoosh', s1.start, { dur: .4 }); ev('pop', s1.start + .3); ev('swipe', s1.start + 2.5); ev('thump', s1.start + 2.8, { amp: .6 }); ev('pop', s2.start + .2); ev('pop', s3.start + .5); ev('pop', s3.start + 2.0); ev('ding', s3.start + 2.4, { f: 1046 });
+  const head = mk(root, 'abs tx', 'Système en 5 étapes'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 520, 80);
+  const rows = STEPS.map(([n, name, sub], i) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:28px;top:0;bottom:0;width:70px;display:flex;align-items:center;font:900 52px/1 var(--font);color:var(--violet);letter-spacing:-.03em">${n}</div><div class="tx" style="position:absolute;left:112px;top:16px;font:900 42px/1 var(--font);letter-spacing:-.025em">${name}</div><div class="tx" style="position:absolute;left:112px;top:68px;right:20px;font:600 27px/1.1 var(--font);color:var(--muted)">${sub}</div>`); place(e, 84, 400 + i * 128, 780, 112); e.style.borderRadius = '28px'; return e; });
+  const arc = mk(root, 'abs', '<svg width="120" height="380" viewBox="0 0 120 380"><path id="loopp" d="M6 320 C 80 320, 80 192, 14 192" fill="none" stroke="#E5383B" stroke-width="9" stroke-linecap="round" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:var(--d,1)"/><path d="M30 168 L8 192 L34 212" fill="none" stroke="#E5383B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" style="opacity:var(--h,0)"/></svg>'); place(arc, 860, 520, 120, 380); arc.dataset.deco = '';
+  const lab = mk(root, 'abs tx', '< 80 : on corrige'); lab.style.cssText += ';background:#FDE3E4;color:#B3262A;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 28px/1 var(--font)'; place(lab, 560, 1042, 370, 62);
+  const note = mk(root, 'abs tx', 'les audits corrigent le skill'); note.style.cssText += ';background:#FFF3CF;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 28px/1 var(--font)'; place(note, 84, 1042, 440, 62);
+  const R = [s2.start + .3, s3.start + .2, s4.start + .3, s5.start + .2, s6.start + .2], LP = s5.start + 2.6, NT = s6.start + 1.9;
+  ev('whoosh', s1.start, { dur: .4 }); ev('pop', s1.start + .6); R.forEach(a => ev('pop', a)); ev('swipe', LP); ev('ding', LP + .5, { f: 880 }); ev('pop', NT); ev('ding', NT + .2, { f: 1046 });
   return t => {
     drift(c, t);
-    enter(a, t, s1.start + .1, { dy: 50, d: .5 }); enter(arw, t, s1.start + 2.4, { dy: 20, d: .4 }); enter(b, t, s1.start + 2.6, { dy: 60, d: .55 });
-    if (t > s1.start + 3.8) b.style.transform = `scale(${1 + .015 * Math.sin((t - s1.start) * 3)})`;
-    enter(d, t, s2.start + .1, { dy: 50, d: .5 }); enter(c1, t, s3.start + .4, { dy: 30, d: .4 }); enter(c2, t, s3.start + 1.9, { dy: 30, d: .4 });
+    enter(head, t, s1.start + .3, { dy: 30, d: .4 });
+    rows.forEach((e, i) => { enter(e, t, R[i], { dx: -60, dy: 0, d: .45 }); e.style.transform += ` translateY(${Math.sin(t * 1.8 + i * 1.2) * 4}px)`; });
+    const lp = P(t, LP, .7); arc.style.setProperty('--d', 1 - eo(lp)); arc.style.setProperty('--h', lp > .85 ? 1 : 0); arc.style.opacity = lp > 0 ? 1 : 0;
+    enter(lab, t, LP + .4, { dy: 24, d: .4 }); enter(note, t, NT, { dy: 24, d: .4 });
   };
 });
 
-/* 4 — les chiffres (du journal de production et d'un comptage de mots) */
-scene('chiffres', ['81', 'articles de blog', '≈ 5 000', 'mots chacun (comptage approximatif)', '82 → 100', 'notes sur 100 · auto-évaluées par le processus'], (root, m) => {
-  const [n1, n2] = m.sent;
+/* 4 — les chiffres (journal de production, 1er août au 30 septembre, et comptage de mots) */
+scene('chiffres', ['Même processus à chaque article', '64', 'articles de blog en deux mois', '≈ 5 200', 'mots chacun (comptage approximatif)', '85 → 100', 'notes sur 100 · auto-évaluées par le processus'], (root, m) => {
+  const [n0, n1, n2] = m.sent;
   const c = circle(root, 'rgba(229,56,100,.08)');
+  const same = mk(root, 'abs tx', 'Même processus à chaque article'); same.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(same, 84, 296, 846, 90);
   const cardC = (num, lab, y, col) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:34px;top:34px;font:900 96px/1 var(--font);letter-spacing:-.04em;color:${col}">${num}</div><div class="tx" style="position:absolute;left:34px;top:150px;right:30px;font:700 33px/1.15 var(--font);color:var(--ink)">${lab}</div>`); place(e, 84, y, 846, 250); return e; };
-  const e1 = cardC('81', 'articles de blog', 330, 'var(--violet)'), e2 = cardC('≈ 5 000', 'mots chacun (comptage approximatif)', 610, 'var(--green)'), e3 = cardC('82 → 100', 'notes sur 100 · auto-évaluées par le processus', 890, 'var(--red)');
+  const e1 = cardC('64', 'articles de blog en deux mois', 430, 'var(--violet)'), e2 = cardC('≈ 5 200', 'mots chacun (comptage approximatif)', 710, 'var(--green)'), e3 = cardC('85 → 100', 'notes sur 100 · auto-évaluées par le processus', 990, 'var(--red)');
+  const grid = mk(root, 'abs', ''); place(grid, 84, 440, 846, 300); grid.dataset.deco = '';
+  const BAND = [[8, '#CFC9F5'], [50, '#6C5CE7'], [6, '#FFD93B']], sq = [];
+  BAND.forEach(([n, col]) => { for (let k = 0; k < n; k++) { const q = mk(grid, '', ''); const idx = sq.length; q.style.cssText = `position:absolute;left:${(idx % 16) * 53}px;top:${Math.floor(idx / 16) * 53}px;width:42px;height:42px;border-radius:10px;background:${col}`; sq.push(q); } });
   const T = [n1.start + .1, n1.start + 1.9, n2.start + .9];
-  ev('whoosh', m.start, { dur: .4 }); ev('thump', T[0] + .3, { amp: .7 }); ev('ding', T[0] + .5, { f: 880 }); ev('thump', T[1] + .3, { amp: .6 }); ev('ding', T[1] + .5, { f: 988 }); ev('thump', T[2] + .3, { amp: .8 }); ev('ding', T[2] + .5, { f: 1175 });
+  const G0 = n0.start + .5, GD = Math.max(1, (n1.start - .3) - G0);
+  ev('whoosh', m.start, { dur: .4 }); for (let k = 0; k < 8; k++) ev('pop', G0 + (k / 8) * GD * .9); ev('pop', n0.start + .3); ev('thump', T[0] + .3, { amp: .7 }); ev('ding', T[0] + .5, { f: 880 }); ev('thump', T[1] + .3, { amp: .6 }); ev('ding', T[1] + .5, { f: 988 }); ev('thump', T[2] + .3, { amp: .8 }); ev('ding', T[2] + .5, { f: 1175 });
   return t => {
     drift(c, t);
+    enter(same, t, n0.start + .2, { dy: 30, d: .45 });
+    const gf = 1 - eo(P(t, T[0] - .2, .35)); grid.style.opacity = gf; grid.style.display = gf <= 0 ? 'none' : 'block';
+    sq.forEach((q, k) => { const p = P(t, G0 + (k / 64) * GD, .25); q.style.opacity = p; q.style.transform = `scale(${.4 + .6 * eoBack(p)})`; });
     [e1, e2, e3].forEach((e, i) => { enter(e, t, T[i], { dy: 60, d: .5 }); e.style.transform += ` translateY(${Math.sin(t * 1.8 + i) * 7}px) scale(${1 + .012 * Math.sin(t * 2.4 + i)})`; });
   };
 });

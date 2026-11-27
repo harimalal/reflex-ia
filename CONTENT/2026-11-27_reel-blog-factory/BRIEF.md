@@ -79,3 +79,7 @@ Site construit en local (`npm run build` vert, 164 pages), 6 articles notés 96 
 
 ## v2 — Chiffres autorisés
 81 · ≈ 5 000 mots (comptage approximatif) · 82 et 100 (étendue des notes auto-évaluées) · 5 « cinq mille ». Écartés : 23 / 89 / 4-6 h (artefact du 23/08), 132 (fichiers, comparatifs inclus), « zéro intervention ».
+
+---
+## v3 — Demandes suivantes de Hari
+Titre « Comment j'ai publié **64 articles de blog en deux mois** » (août-septembre, mesuré ; les 81 notés courent sur 5 mois) ; le SEO (ce que cherche l'utilisateur, mots-clés, angle original) entre dans le problème ; la scène « système » devient la liste des cinq étapes avec audit et boucle de correction ; durée < 90 s (82,1 s). Texte validé : `TEXTE_A_VALIDER.md` ; sources et limites : `SCRIPT.md`. Chiffres autorisés : 64, ≈ 5 200, 85 à 100 ; plus de 81.
