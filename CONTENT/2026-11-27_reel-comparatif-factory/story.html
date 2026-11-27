@@ -212,7 +212,7 @@ const LOGO = '<img class="cdlogo" src="assets/claude.png" alt="">';
 
 /* 1 — titre : hook C (problème), A (question), B (28 comparatifs) ; grille de 28 carrés = 28 comparatifs */
 scene('titre', ["Comment j'ai comparé les outils IA en 28 comparatifs"], (root, m) => {
-  const [t0, t0b, t1, t2] = m.sent;
+  const [t0, t1, t2] = m.sent;
   const c = circle(root, 'rgba(242,153,74,.14)');
   const lg = mk(root, 'abs', LOGO); place(lg, 450, 330, 180, 180); lg.dataset.deco = '';
   const ti = txt(root, 'ttl', "Comment j'ai comparé les outils IA en <span class=\"hl\">28 comparatifs</span>", 84, 560, 846, 330); ti.style.fontSize = '80px';
@@ -229,46 +229,70 @@ scene('titre', ["Comment j'ai comparé les outils IA en 28 comparatifs"], (root,
   };
 });
 
-/* 2 — le système : source notée -> 10 sections -> vérification -> règle */
-const SYS = [['1', 'Source déjà notée', '4 critères · score /20 · prix · avis'], ['2', '10 sections', 'reformatage du comparatif'], ['3', 'Vérification', 'mise en page · build vert'], ['4', 'Règle', "rien d'inventé : note, prix, avis"]];
-scene('systeme', ['Un moteur', ...SYS.flat()], (root, m) => {
-  const [s1, s2, s3, s4] = m.sent;
+/* 2 — le système, concret : un type d'outil -> les critères qui comptent -> chaque outil noté */
+const SYS = [['1', "Un type d'outil", 'voix IA · code · CRM'], ['2', 'Les critères qui comptent', 'indispensables pour ce type'], ['3', 'Chaque outil noté', "recherches · rien d'inventé"]];
+scene('systeme', ['Un comparatif', ...SYS.flat()], (root, m) => {
+  const [s1, s2, s3] = m.sent;
   const c = circle(root, 'rgba(25,169,116,.10)');
-  const head = mk(root, 'abs tx', 'Un moteur'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 340, 80);
+  const head = mk(root, 'abs tx', 'Un comparatif'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 400, 80);
   const rows = SYS.map(([n, name, sub], i) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:28px;top:0;bottom:0;width:70px;display:flex;align-items:center;font:900 52px/1 var(--font);color:var(--violet);letter-spacing:-.03em">${n}</div><div class="tx" style="position:absolute;left:112px;top:16px;font:900 42px/1 var(--font);letter-spacing:-.025em">${name}</div><div class="tx" style="position:absolute;left:112px;top:68px;right:20px;font:600 27px/1.1 var(--font);color:var(--muted)">${sub}</div>`); place(e, 84, 400 + i * 128, 846, 112); e.style.borderRadius = '28px'; return e; });
-  const R = [s2.start + .3, s3.start + .3, s3.start + 2.6, s4.start + .3];
-  ev('whoosh', s1.start, { dur: .4 }); ev('pop', s1.start + .5); R.forEach(a => ev('pop', a)); ev('ding', s4.start + .6, { f: 988 });
+  const R = [s1.start + .6, s2.start + .3, s3.start + .3];
+  ev('whoosh', s1.start, { dur: .4 }); ev('pop', s1.start + .4); R.forEach(a => ev('pop', a)); ev('ding', s3.start + 2.6, { f: 988 });
   return t => {
     drift(c, t);
-    enter(head, t, s1.start + .3, { dy: 30, d: .4 });
+    enter(head, t, s1.start + .2, { dy: 30, d: .4 });
     rows.forEach((e, i) => { enter(e, t, R[i], { dx: -60, dy: 0, d: .45 }); e.style.transform += ` translateY(${Math.sin(t * 1.8 + i * 1.2) * 4}px)`; });
   };
 });
 
-/* 3 — le tableau : vraie capture du comparatif « Voix IA », agrandie, avec balayage horizontal puis la 1re ligne surlignée */
-scene('tableau', ['Comparatif : voix IA', 'score /20'], (root, m) => {
-  const [tb1, tb2] = m.sent;
+/* 3 — les critères changent : 3 exemples réels, lus dans l'en-tête des tableaux publiés */
+const CRI = [['Voix IA', ['Qualité', 'Clonage', 'Langues', 'Prix'], '#ECEAFD', '#4B3FC9'], ['Assistants de code', ['Suggestions', 'Agentique', 'IDE', 'Prix'], '#E3EFFD', '#1B5FBF'], ['CRM & marketing', ['CRM & Pipeline', 'Marketing auto.', 'IA native', 'Prix'], '#E3F6EE', '#0B7A55']];
+scene('criteres', ['Les critères changent', ...CRI.flatMap(([n, ch]) => [n, ...ch])], (root, m) => {
+  const [c1, c2, c3, c4] = m.sent;
+  const c = circle(root, 'rgba(108,92,231,.10)');
+  const head = mk(root, 'abs tx', 'Les critères changent'); head.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:900 40px/1 var(--font);letter-spacing:-.02em'; place(head, 84, 296, 560, 80);
+  const cards = CRI.map(([name, chips, bg, fg], i) => {
+    const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:34px;top:20px;font:900 46px/1 var(--font);letter-spacing:-.025em">${name}</div>`); place(e, 84, 400 + i * 290, 846, 262);
+    const cs = chips.map((ch, k) => { const q = mk(e, 'tx', ch); q.style.cssText += `;position:absolute;left:${34 + (k % 2) * 404}px;top:${96 + Math.floor(k / 2) * 76}px;width:388px;height:62px;border-radius:999px;background:${bg};color:${fg};display:flex;align-items:center;justify-content:center;font:800 30px/1 var(--font)`; return q; });
+    return { e, cs };
+  });
+  const S0 = [c2, c3, c4];
+  ev('whoosh', c1.start, { dur: .4 }); ev('pop', c1.start + .5);
+  [0, 1, 2].forEach(i => ev('swipe', c1.start + .4 + i * .55));
+  S0.forEach((s, i) => { for (let k = 0; k < 4; k++) ev('pop', s.start + .5 + k * .55); });
+  return t => {
+    drift(c, t);
+    enter(head, t, c1.start + .2, { dy: 30, d: .4 });
+    cards.forEach((o, i) => {
+      enter(o.e, t, c1.start + .4 + i * .55, { dy: 50, d: .5 });
+      o.cs.forEach((q, k) => { const p = P(t, S0[i].start + .5 + k * .55, .3); q.style.opacity = p; q.style.transform = `scale(${.6 + .4 * eoBack(p)})`; });
+      o.e.style.transform += ` translateY(${Math.sin(t * 1.7 + i * 1.3) * 5}px)`;
+    });
+  };
+});
+
+/* 4 — les comparatifs à l'écran : 3 vrais tableaux (voix IA, assistants de code, CRM), grands, avec balayage horizontal */
+const TAB = [['tableau-voix.jpg', 2072, 1762, 'Comparatif : voix IA'], ['tableau-code.jpg', 2360, 1678, 'Comparatif : assistants de code'], ['tableau-crm.jpg', 2236, 1666, 'Comparatif : CRM & marketing']];
+scene('tableau', ['score /20', ...TAB.map(x => x[3])], (root, m) => {
+  const [tb1, d2] = m.sent;
   const c = circle(root, 'rgba(229,56,100,.08)');
   const frame = mk(root, 'abs', ''); frame.style.cssText += ';background:#fff;border-radius:30px;box-shadow:0 28px 72px rgba(60,30,60,.22);overflow:hidden'; place(frame, 40, 300, 1000, 1150);
   const hd = mk(frame, '', ''); hd.style.cssText += ';position:absolute;left:0;right:0;top:0;height:84px;background:#FFF';
-  const lab = mk(hd, 'tx', 'Comparatif : voix IA'); lab.style.cssText += ';position:absolute;left:44px;top:0;bottom:0;display:flex;align-items:center;font:900 36px/1 var(--font);letter-spacing:-.02em';
+  const lab = mk(hd, 'tx', TAB[0][3]); lab.style.cssText += ';position:absolute;left:44px;top:0;bottom:0;display:flex;align-items:center;font:900 34px/1 var(--font);letter-spacing:-.02em';
   const lb2 = mk(hd, 'tx', 'score /20'); lb2.style.cssText += ';position:absolute;right:112px;top:0;bottom:0;display:flex;align-items:center;font:600 28px/1 var(--mono);color:var(--muted)';
   const bar = mk(hd, '', ''); bar.style.cssText += ';position:absolute;left:0;right:0;bottom:0;height:5px;background:#E5383B';
   const view = mk(frame, '', ''); view.style.cssText += ';position:absolute;left:20px;top:94px;width:960px;height:1040px;overflow:hidden;background:#fff;border-radius:16px'; view.dataset.deco = '';
-  const W = 1500, H = W * 1762 / 2072;
-  const pan = mk(view, '', ''); pan.style.cssText += `;position:absolute;left:0;top:0;width:${W}px;height:${H}px`;
-  const im = document.createElement('img'); im.src = 'assets/captures/tableau.jpg'; im.style.cssText = `display:block;width:${W}px;height:${H}px`; pan.appendChild(im);
-  const hl = mk(pan, '', ''); hl.style.cssText += `;position:absolute;left:6px;top:${H * .0683}px;width:${W - 12}px;height:${H * .1013}px;border:7px solid #FFD93B;border-radius:16px;background:rgba(255,217,59,.18)`; hl.dataset.deco = '';
-  ev('whoosh', m.start, { dur: .4 }); ev('swipe', m.start + .3); ev('swipe', tb1.start + 1.6); ev('pop', tb2.start + .8); ev('ding', tb2.start + 1.1, { f: 1046 });
-  const X1 = -(W - 960), X2 = -170, Y1 = -(H - 1040);
+  const W = 1500;
+  const caps = TAB.map(([f, iw, ih]) => { const H = W * ih / iw; const im = document.createElement('img'); im.src = 'assets/captures/' + f; im.style.cssText = `display:block;position:absolute;left:0;top:0;width:${W}px;height:${H}px`; view.appendChild(im); return { im, H }; });
+  const T0 = m.start + .4, END = m.end - .3, SEG = (END - T0) / 3;
+  ev('whoosh', m.start, { dur: .4 }); ev('swipe', m.start + .3); for (let k = 0; k < 2; k++) ev('swipe', T0 + (k + 1) * SEG - SEG * .1); ev('pop', d2.start + .2);
   return t => {
     drift(c, t);
     enter(frame, t, m.start + .05, { dy: 70, d: .6 });
-    const a = io(P(t, tb1.start + .3, Math.max(1, tb2.start - tb1.start - .6)));
-    const b = io(P(t, tb2.start + .1, .9));
-    const x = X1 * a + (X2 - X1) * b * a, y = -90 * io(P(t, tb2.start + 2.2, Math.max(1, m.end - tb2.start - 2.6)));
-    pan.style.transform = `translate(${x}px,${y}px)`;
-    const hp = P(t, tb2.start + .8, .4); hl.style.opacity = hp; hl.style.transform = `scale(${1 + .006 * Math.sin(t * 5)})`;
+    const u = Math.max(0, (t - T0) / SEG), k = Math.min(2, Math.floor(u)), fr = u - k;
+    const sw = k >= 2 ? 0 : io(cl((fr - .86) / .14)), pos = k + sw;
+    caps.forEach((o, q) => { const pp = q < k ? 1 : q === k ? io(cl(fr / .86)) : 0; o.im.style.transform = `translate(${(q - pos) * 960 - 540 * pp}px, ${-Math.max(0, o.H - 1040) * pp * .5}px)`; });
+    lab.textContent = TAB[Math.min(2, Math.round(pos))][3];
     frame.style.transform += ` translateY(${Math.sin(t * 1.6) * 5}px)`;
   };
 });
@@ -298,12 +322,12 @@ phoneScene('profils', 'Recommandations par profil', '6 profils', 'assets/capture
 
 /* 6 — les chiffres + la limite */
 scene('chiffres', ['28', "comparatifs, d'août à octobre", '6', 'cas d’usage par comparatif', '6 à 8', 'profils par comparatif', 'notes de mes sources · pas un test indépendant'], (root, m) => {
-  const [n1, n2, n3] = m.sent;
+  const [n2, n3] = m.sent;
   const c = circle(root, 'rgba(242,180,40,.12)');
   const cardC = (num, lab, y, col) => { const e = mk(root, 'abs res', `<div class="tx" style="position:absolute;left:34px;top:34px;font:900 96px/1 var(--font);letter-spacing:-.04em;color:${col}">${num}</div><div class="tx" style="position:absolute;left:34px;top:150px;right:30px;font:700 33px/1.15 var(--font);color:var(--ink)">${lab}</div>`); place(e, 84, y, 846, 250); return e; };
   const e1 = cardC('28', "comparatifs, d'août à octobre", 310, 'var(--violet)'), e2 = cardC('6', 'cas d’usage par comparatif', 590, 'var(--green)'), e3 = cardC('6 à 8', 'profils par comparatif', 870, 'var(--red)');
   const note = mk(root, 'abs tx', 'notes de mes sources · pas un test indépendant'); note.style.cssText += ';background:#0F1020;color:#fff;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 32px/1 var(--font);letter-spacing:-.01em'; place(note, 84, 1170, 846, 100);
-  const T = [n1.start + .1, n2.start + .1, n2.start + 1.9, n3.start + .3];
+  const T = [n2.start + .1, n2.start + 1.0, n2.start + 2.0, n3.start + .3];
   ev('whoosh', m.start, { dur: .4 }); [0, 1, 2].forEach((k, i) => { ev('thump', T[i] + .3, { amp: .7 }); ev('ding', T[i] + .5, { f: [880, 988, 1175][i] }); }); ev('pop', T[3]);
   return t => {
     drift(c, t);

@@ -34,19 +34,14 @@
           "cap": "Chaque outil IA se dit le meilleur."
         },
         {
-          "id": "t0b",
-          "voice": "Le tableau, lui, les note tous sur les mêmes critères.",
-          "cap": "Le tableau, lui, les note tous sur les mêmes critères."
-        },
-        {
           "id": "t1",
-          "voice": "Comment choisir un outil IA sans lire dix sites ?",
-          "cap": "Comment choisir un outil IA sans lire dix sites ?"
+          "voice": "Comment s’y retrouver, pour ce dont tu as besoin, sans passer des heures sur différents sites ?",
+          "cap": "Comment s’y retrouver, pour ce dont tu as besoin, sans passer des heures sur différents sites ?"
         },
         {
           "id": "t2",
-          "voice": "J’ai fait vingt-huit comparatifs, avec un tableau noté pour chacun.",
-          "cap": "J’ai fait 28 comparatifs, avec un tableau noté pour chacun."
+          "voice": "J’ai fait vingt-huit comparatifs, un par type d’outil.",
+          "cap": "J’ai fait 28 comparatifs, un par type d’outil."
         }
       ]
     },
@@ -58,30 +53,53 @@
       "sentences": [
         {
           "id": "s1",
-          "voice": "Un moteur fabrique chaque comparatif.",
-          "cap": "Un moteur fabrique chaque comparatif."
+          "voice": "Un comparatif, c’est un type d’outil : les voix IA, l’assistant de code, le CRM.",
+          "cap": "Un comparatif, c’est un type d’outil : les voix IA, l’assistant de code, le CRM."
         },
         {
           "id": "s2",
-          "voice": "Le moteur part d’une source déjà notée : quatre critères, un score sur vingt, le prix, les avis.",
-          "cap": "Le moteur part d’une source déjà notée : 4 critères, un score sur 20, le prix, les avis."
+          "voice": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables.",
+          "cap": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables."
         },
         {
           "id": "s3",
-          "voice": "Puis le comparatif est reformaté en dix sections, vérifié, et publié seulement si le build passe.",
-          "cap": "Puis le comparatif est reformaté en 10 sections, vérifié, et publié seulement si le build passe."
+          "voice": "Chaque outil est ensuite noté sur ces critères, à partir de recherches, sans rien inventer.",
+          "cap": "Chaque outil est ensuite noté sur ces critères, à partir de recherches, sans rien inventer."
+        }
+      ]
+    },
+    {
+      "id": "criteres",
+      "bg": "#F1EFFD",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "c1",
+          "voice": "Et ces critères changent d’un type d’outil à l’autre.",
+          "cap": "Et ces critères changent d’un type d’outil à l’autre."
         },
         {
-          "id": "s4",
-          "voice": "Règle du moteur : aucune note, aucun prix et aucun avis ne sont inventés.",
-          "cap": "Règle du moteur : aucune note, aucun prix et aucun avis ne sont inventés."
+          "id": "c2",
+          "voice": "Pour les voix IA : la qualité, le clonage, les langues, le prix.",
+          "cap": "Pour les voix IA : la qualité, le clonage, les langues, le prix."
+        },
+        {
+          "id": "c3",
+          "voice": "Pour le code : les suggestions, l’autonomie de l’outil, l’éditeur, le prix.",
+          "cap": "Pour le code : les suggestions, l’autonomie de l’outil, l’éditeur, le prix."
+        },
+        {
+          "id": "c4",
+          "voice": "Pour le CRM : le pipeline, l’automatisation marketing, l’IA native, le prix.",
+          "cap": "Pour le CRM : le pipeline, l’automatisation marketing, l’IA native, le prix."
         }
       ]
     },
     {
       "id": "tableau",
       "bg": "#FDEFF4",
-      "min": 0,
+      "min": 8.5,
       "caption": false,
       "sentences": [
         {
@@ -90,16 +108,16 @@
           "cap": "D’abord, un tableau : les outils, leurs notes sur 20, le prix et les avis."
         },
         {
-          "id": "tb2",
-          "voice": "Ici, les voix IA : ElevenLabs en tête, à dix-sept sur vingt.",
-          "cap": "Ici, les voix IA : ElevenLabs en tête, à 17 sur 20."
+          "id": "d2",
+          "voice": "Voilà trois de ces comparatifs, tels qu’ils sont publiés.",
+          "cap": "Voilà trois de ces comparatifs, tels qu’ils sont publiés."
         }
       ]
     },
     {
       "id": "usages",
       "bg": "#ECF4FC",
-      "min": 9,
+      "min": 7.5,
       "caption": false,
       "sentences": [
         {
@@ -112,7 +130,7 @@
     {
       "id": "profils",
       "bg": "#F1EFFD",
-      "min": 9,
+      "min": 8,
       "caption": false,
       "sentences": [
         {
@@ -128,11 +146,6 @@
       "min": 0,
       "caption": false,
       "sentences": [
-        {
-          "id": "n1",
-          "voice": "Vingt-huit comparatifs, d’août à octobre.",
-          "cap": "28 comparatifs, d’août à octobre."
-        },
         {
           "id": "n2",
           "voice": "Dans chacun : six cas d’usage, et entre six et huit profils.",
