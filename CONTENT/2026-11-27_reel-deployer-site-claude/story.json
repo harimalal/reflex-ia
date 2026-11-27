@@ -1,6 +1,6 @@
 {
   "_note": "Reel « Mon site tourne à 0 € » (v2) : voice = texte lu, cap = légende / étiquette à l'écran. Voix Charon, modèle gemini-3.8-flash-lite-tts. Texte validé par Hari le 27/11/2026.",
-  "model": "gemini-3.8-flash-lite-tts",
+  "model": "gemini-3.8-flash-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
   "gap_sentence": 0.22,
@@ -17,13 +17,25 @@
     {
       "id": "ouverture",
       "bg": "#F1EFFD",
-      "min": 5.4,
+      "min": 0,
       "caption": false,
       "sentences": [
         {
           "id": "o0",
-          "voice": "Voilà mon site. Sa mise en ligne me coûte zéro euro.",
-          "cap": "Mon site : mise en ligne à 0 €"
+          "voice": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA.",
+          "cap": "Les meilleurs outils et systèmes IA"
+        },
+        {
+          "id": "o1",
+          "voice": "Les plus simples, fiables et efficaces, avec leurs vraies limites, pour ton besoin.",
+          "cap": "Simples · fiables · efficaces",
+          "hold": 4.2
+        },
+        {
+          "id": "o2",
+          "voice": "Et sa mise en ligne me coûte zéro euro.",
+          "cap": "Mise en ligne : 0 €",
+          "hold": 2.8
         }
       ]
     },
@@ -34,24 +46,27 @@
       "caption": false,
       "sentences": [
         {
-          "id": "p1",
-          "voice": "Trois outils suffisent : GitHub, Cloudflare et Astro.",
-          "cap": "Trois outils"
+          "id": "s1",
+          "voice": "Le stack minimum : GitHub, Cloudflare et Astro.",
+          "cap": "Le stack minimum"
         },
         {
-          "id": "p2",
-          "voice": "GitHub garde le site.",
-          "cap": "GitHub garde le site"
+          "id": "s2",
+          "voice": "GitHub héberge le code du site.",
+          "cap": "GitHub héberge le code",
+          "hold": 2.2
         },
         {
-          "id": "p3",
-          "voice": "Cloudflare le met en ligne, tout seul.",
-          "cap": "Cloudflare le met en ligne"
+          "id": "s3",
+          "voice": "Cloudflare gère les évolutions : chaque changement est mis en ligne, tout seul.",
+          "cap": "Cloudflare gère les évolutions",
+          "hold": 2.8
         },
         {
-          "id": "p4",
-          "voice": "Astro fabrique toutes les pages à partir de mes articles.",
-          "cap": "Astro fabrique les pages"
+          "id": "s4",
+          "voice": "Astro crée les pages, à partir de mes articles.",
+          "cap": "Astro crée les pages",
+          "hold": 3.0
         }
       ]
     },
@@ -63,18 +78,39 @@
       "sentences": [
         {
           "id": "g1",
-          "voice": "Une page d'accueil, des articles, des comparatifs.",
-          "cap": "Accueil · articles · comparatifs"
+          "voice": "Une page d'accueil.",
+          "cap": "Accueil",
+          "hold": 2.4
         },
         {
           "id": "g2",
-          "voice": "Une page de vente, en maquette : le paiement n'est pas branché.",
-          "cap": "Page de vente (maquette)"
+          "voice": "Des articles.",
+          "cap": "Articles",
+          "hold": 2.4
         },
         {
           "id": "g3",
+          "voice": "Des comparatifs.",
+          "cap": "Comparatifs",
+          "hold": 2.4
+        },
+        {
+          "id": "g4",
+          "voice": "Des rubriques.",
+          "cap": "Rubriques",
+          "hold": 2.4
+        },
+        {
+          "id": "g5",
+          "voice": "Une page de vente, en maquette : le paiement n'est pas branché.",
+          "cap": "Page de vente (maquette)",
+          "hold": 3.2
+        },
+        {
+          "id": "g6",
           "voice": "Et le formulaire de la newsletter.",
-          "cap": "Formulaire newsletter"
+          "cap": "Formulaire newsletter",
+          "hold": 2.6
         }
       ]
     },
@@ -104,8 +140,34 @@
       "sentences": [
         {
           "id": "n1",
-          "voice": "Et je n'ai pas tapé une ligne de code : Claude Code l'écrit.",
+          "voice": "Et je n'ai pas tapé une ligne de code : c'est Claude Code qui l'écrit.",
           "cap": "Claude Code écrit le code"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "bg": "#F3F1FA",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "v1",
+          "voice": "Une page statique à la main, Wix, WordPress, et d'autres, même avec de l'IA.",
+          "cap": "Les solutions classiques",
+          "hold": 4.6
+        },
+        {
+          "id": "v2",
+          "voice": "Moi, je n'ai rien à ouvrir, ni à manipuler.",
+          "cap": "Rien à ouvrir, rien à manipuler",
+          "hold": 3.3
+        },
+        {
+          "id": "v3",
+          "voice": "Pas de serveur à gérer, pas d'extensions à mettre à jour, pas d'hébergement à payer.",
+          "cap": "Pas de serveur, pas d'extension",
+          "hold": 4.6
         }
       ]
     },

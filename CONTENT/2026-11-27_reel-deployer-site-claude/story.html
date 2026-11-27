@@ -47,6 +47,19 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 .tool .ic{position:absolute;right:40px;top:50%;margin-top:-62px;width:124px;height:124px}
 .thumb{position:absolute;border-radius:12px;overflow:hidden;border:4px solid var(--ink);box-shadow:0 10px 26px rgba(20,20,60,.25);background:#fff}
 .thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.lay{background:#fff;border-radius:30px;box-shadow:0 18px 50px rgba(30,60,90,.16);border:6px solid transparent}
+.lay .nm{position:absolute;left:40px;top:26px;font:900 84px/1 var(--font);letter-spacing:-.035em}
+.lay .sb{position:absolute;left:42px;top:124px;font:700 38px/1.1 var(--font);color:var(--violet);letter-spacing:-.02em;white-space:nowrap}
+.lay .ic{position:absolute;right:38px;top:50%;margin-top:-54px;width:108px;height:108px}
+.sitef{background:#fff;border-radius:22px;overflow:hidden;border:4px solid var(--ink);box-shadow:0 22px 56px rgba(20,20,60,.26)}
+.sitef .bar{position:absolute;left:0;right:0;top:0;height:34px;background:var(--ink);display:flex;align-items:center;gap:8px;padding:0 14px}
+.sitef .bar i{width:11px;height:11px;border-radius:50%;background:#666;display:block}
+.slot{border:3px dashed #C9C6E6;border-radius:12px;background:#F6F5FD}
+.cl{background:#fff;border:4px solid #D8D6EA;border-radius:28px;box-shadow:0 12px 34px rgba(60,40,140,.10)}
+.cl .cn{position:absolute;left:26px;right:22px;top:0;bottom:0;display:flex;align-items:center;font:800 46px/1.1 var(--font);letter-spacing:-.025em;color:#4A4B66}
+.cr{background:#EAF8F1;border:4px solid #19A974;border-radius:28px;box-shadow:0 14px 38px rgba(25,169,116,.18)}
+.cr .cn{position:absolute;left:24px;right:104px;top:0;bottom:0;display:flex;align-items:center;font:800 40px/1.1 var(--font);letter-spacing:-.025em}
+.cr .ck{position:absolute;right:22px;top:50%;margin-top:-34px;width:68px;height:68px;border-radius:50%;background:var(--green);padding:15px;opacity:0}
 /* S4 : tuiles de charte */
 .tile{border-radius:22px;overflow:hidden;border:4px solid var(--ink);background:#fff;box-shadow:0 22px 56px rgba(40,30,20,.24)}
 .tile .ly{position:absolute;inset:0;overflow:hidden}
@@ -101,6 +114,7 @@ const ICON = {
   branch: (c = '#6C5CE7') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><circle cx="14" cy="10" r="5" fill="none" stroke="${c}" stroke-width="4"/><circle cx="14" cy="38" r="5" fill="none" stroke="${c}" stroke-width="4"/><circle cx="34" cy="20" r="5" fill="none" stroke="${c}" stroke-width="4"/><path d="M14 15v18M34 25c0 8-10 8-20 9" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"/></svg>`,
   cloud: (c = '#F2994A') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M14 36a9 9 0 0 1-1-17.9A12 12 0 0 1 36 17a9.5 9.5 0 0 1-1 19z" fill="none" stroke="${c}" stroke-width="4" stroke-linejoin="round"/></svg>`,
   star: (c = '#E84393') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M24 4l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="none" stroke="${c}" stroke-width="4" stroke-linejoin="round"/></svg>`,
+  up: () => `<svg viewBox="0 0 36 28" width="100%" height="100%"><path d="M4 22l14-16 14 16" fill="none" stroke="#6C5CE7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
   send: () => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M6 24h30M24 10l14 14-14 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
   check: (c = '#fff') => `<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M11 25l9 9 17-19" fill="none" stroke="${c}" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`
 };
@@ -154,100 +168,111 @@ const scene = (id, copy, fn) => {
 const S = (m, id) => m.sent.find(s => s.id === id);
 
 /* pages réelles (version ordinateur, 1 280 px), posées sur la toile : largeur 952 unités */
-const PW = 952, RAT = { acc: 3175 / 1280, art: 4200 / 1280, cmp: 4800 / 1280, sys: 994 / 1280, nl: 800 / 1280 };
+const PW = 952, RAT = { acc: 3175 / 1280, art: 4200 / 1280, cmp: 4800 / 1280, sys: 994 / 1280, nl: 800 / 1280, rub: 3200 / 1280 };
 const PX = { acc: 0, art: 1092, cmp: 2184, sys: 3276 };
-const SRC = (k, ch = 'base') => `assets/charte-pc/${ch}-${{ acc: 'accueil', art: 'article', cmp: 'comparatif', sys: 'systemes', nl: 'newsletter' }[k]}.jpg`;
+const SRC = (k, ch = 'base') => `assets/charte-pc/${ch}-${{ acc: 'accueil', art: 'article', cmp: 'comparatif', sys: 'systemes', nl: 'newsletter', rub: 'rubrique' }[k]}.jpg`;
 const addPage = (cv, k, x, y) => { const i = img(cv, SRC(k), 'pg'); i.style.left = x + 'px'; i.style.top = y + 'px'; i.style.width = PW + 'px'; i.style.height = (PW * RAT[k]) + 'px'; return i; };
 const NLY = PW * RAT.sys + 70;   // la fenêtre newsletter est posée sous la page de vente
 
-/* ===== 1 — ouverture : le vrai site, zoom avant fort puis dézoom ===== */
-scene('ouverture', ['Mon site : mise en ligne à 0 €', 'hors nom de domaine et abonnement Claude'], (root, m) => {
-  const o0 = S(m, 'o0');
+/* ===== 1 — ouverture : le vrai site, zoom avant fort, puis ce qu'on y trouve ===== */
+scene('ouverture', ['Les meilleurs outils et systèmes IA', 'Simples · fiables · efficaces', 'et leurs vraies limites, pour ton besoin', 'Mise en ligne : 0 €', 'hors nom de domaine et abonnement Claude'], (root, m) => {
+  const o0 = S(m, 'o0'), o1 = S(m, 'o1'), o2 = S(m, 'o2');
   const c = circle(root, 'rgba(108,92,231,.12)');
-  const lab = swap(root, 'lbl', [{ html: 'Mon site : mise en ligne à <span class="hl">0 €</span>', a: m.start + .55, upd: (e, t) => hlSet(e, P(t, m.start + 1.3, .5)) }], 84, 304, 846, 150);
-  const sub = swap(root, 'sublbl', [{ html: 'hors nom de domaine et abonnement Claude', a: m.start + 2.3 }], 84, 466, 846, 36);
+  const wsT = [o1.start + .45, o1.start + 1.1, o1.start + 1.8];
+  const lab = swap(root, 'lbl', [
+    { html: 'Les meilleurs outils et systèmes IA', a: o0.start + .1 },
+    { html: '<span class="wd">Simples</span> · <span class="wd">fiables</span> · <span class="wd">efficaces</span>', a: o1.start, fs: 54, upd: (e, t) => wordHl(e, wsT, t) },
+    { html: 'Mise en ligne : <span class="hl">0 €</span>', a: o2.start, upd: (e, t) => hlSet(e, P(t, o2.start + 1.2, .5)) }], 84, 304, 846, 150);
+  const sub = swap(root, 'sublbl', [
+    { html: 'et leurs vraies limites, pour ton besoin', a: o1.start + 2.5 },
+    { html: 'hors nom de domaine et abonnement Claude', a: o2.start + .9 }], 84, 466, 846, 36);
   const { canvas } = windowAt(root, 60, 520, 960, 1180);
   addPage(canvas, 'acc', 0, 0); addPage(canvas, 'art', PX.art, 0);
+  const hb = mk(canvas, 'hbox', null); place(hb, 580 - 8, 446 - 8, 79 + 16, 19 + 16);   // l'étiquette « Limites à savoir » de la vraie page d'accueil
   const K = [
     { t: m.start, x: 476, y: 567, z: 1 },
     { t: m.start + .2, x: 476, y: 567, z: 1 },
-    { t: m.start + 1.35, x: 272, y: 196, z: 2.15 },          // zoom avant fort sur le titre du site
-    { t: m.start + 2.9, x: 330, y: 250, z: 2.0 },
-    { t: m.start + 4.4, x: 640, y: 1040, z: .56, dip: 0 }    // dézoom : toute la page, et le début de la suivante
+    { t: m.start + 1.3, x: 272, y: 196, z: 2.15 },                 // zoom avant fort sur le titre du site
+    { t: o0.start + 3.0, x: 330, y: 250, z: 2.0 },
+    { t: o1.start + .25, x: 708, y: 240, z: 2.2, dip: .15 },        // la table de comparaison de la page d'accueil
+    { t: o1.start + 1.9, x: 708, y: 262, z: 2.15 },
+    { t: o1.start + 2.6, x: 620, y: 456, z: 2.7, dip: .1 },         // « Limites à savoir »
+    { t: o2.start + .1, x: 620, y: 456, z: 2.7 },
+    { t: o2.start + 1.5, x: 640, y: 1040, z: .56 },                 // dézoom : toute la page
+    { t: m.end + .45, x: 720, y: 1250, z: .46 }                      // le dézoom continue doucement jusqu'à la poussée suivante
   ];
-  ev('thump', m.start + .3, { amp: .9 }); ev('whoosh', m.start + .35, { dur: .6 }); ev('pop', m.start + .6); ev('ding', m.start + 1.4, { f: 1046 }); ev('pop', m.start + 2.3); ev('whoosh', m.start + 3.0, { dur: .8, down: true });
-  return t => { drift(c, t); lab(t); sub(t); applyCam(canvas, camAt(K, t)); };
-});
-
-/* ===== 2 — les trois outils ===== */
-scene('pieces', ['Trois outils', 'GitHub garde le site', 'Cloudflare le met en ligne', 'Astro fabrique les pages', 'GitHub', 'Cloudflare', 'Astro', 'garde le site', 'le met en ligne, tout seul', 'fabrique les pages'], (root, m) => {
-  const p1 = S(m, 'p1'), p2 = S(m, 'p2'), p3 = S(m, 'p3'), p4 = S(m, 'p4');
-  const c = circle(root, 'rgba(59,139,212,.12)');
-  const lab = swap(root, 'lbl', [
-    { html: 'Trois outils', a: p1.start }, { html: 'GitHub garde le site', a: p2.start },
-    { html: 'Cloudflare le met en ligne', a: p3.start }, { html: 'Astro fabrique les pages', a: p4.start }], 84, 304, 846, 190);
-  const defs = [['GitHub', 'garde le site', ICON.branch(), 'rgba(108,92,231,1)', p2.start], ['Cloudflare', 'le met en ligne, tout seul', ICON.cloud(), '#F2994A', p3.start], ['Astro', 'fabrique les pages', ICON.star(), '#E84393', p4.start]];
-  const ys = [540, 880, 1220], enterT = [p1.start + .15, p1.start + .55, p1.start + .95];
-  const cards = defs.map(([n, s, ic, col], i) => {
-    const e = mk(root, 'abs tool', `<div class="tx nm">${n}</div><div class="tx sb">${s}</div><div class="ic">${ic}</div>`); place(e, 84, ys[i], 846, 290);
-    e.querySelector('.sb').style.opacity = 0; return e;
-  });
-  // flèches : un point lumineux qui descend de carte en carte (pousser -> mettre en ligne)
-  const dots = [0, 1].map(i => { const d = mk(root, 'abs circle', null); d.dataset.deco = ''; place(d, 540 - 17, ys[i] + 290 + 3, 34, 34); d.style.background = 'var(--violet)'; d.style.opacity = 0; return d; });
-  const thumbs = ['acc', 'art', 'cmp'].map((k, i) => { const t = mk(root, 'abs thumb', null); t.dataset.bleed = ''; place(t, 600 + i * 100, ys[2] + 36, 92, 218); img(t, SRC(k)); return t; });
-  ev('pop', enterT[0]); ev('pop', enterT[1]); ev('pop', enterT[2]);
-  ev('tick', p2.start + .2, { f: 2200 }); ev('whoosh', p3.start + .1, { dur: .5, down: true }); ev('ding', p3.start + 1.2, { f: 988 });
-  thumbs.forEach((_, i) => ev('pop', p4.start + .9 + i * .25)); ev('ding', p4.start + 1.9, { f: 1174 });
-  const hot = [p2, p3, p4];
+  ev('thump', m.start + .3, { amp: .9 }); ev('whoosh', m.start + .35, { dur: .6 }); ev('pop', o0.start + .1); ev('ding', m.start + 1.4, { f: 1046 });
+  ev('pop', o1.start); ev('tick', wsT[0], { f: 2400 }); ev('tick', wsT[1], { f: 2600 }); ev('tick', wsT[2], { f: 2800 });
+  ev('whoosh', o1.start + 2.3, { dur: .5 }); ev('ding', o1.start + 2.9, { f: 988 }); ev('pop', o2.start); ev('pop', o2.start + .9); ev('whoosh', o2.start + .1, { dur: .9, down: true });
   return t => {
-    drift(c, t, 1.8); lab(t);
-    cards.forEach((e, i) => {
-      const dir = i % 2 ? 1 : -1, p = P(t, enterT[i], .5), k = eoBack(p);
-      const act = P(t, hot[i].start, .3), done = t > hot[i].end + .2 && i < 2 ? P(t, hot[i].end + .2, .4) : 0;
-      put(e, { x: dir * 220 * (1 - k), y: dir * -60 * (1 - k) + Math.sin(t * 1.7 + i * 1.3) * 8 * p, s: (.92 + .08 * k) * (1 + .03 * eo(act)) * (1 - .03 * done), op: cl(p * 2.4) });
-      e.querySelector('.ic').style.transform = `rotate(${Math.sin(t * 1.4 + i) * 14}deg) scale(${1 + .06 * Math.sin(t * 2.2 + i)})`;
-      e.style.borderColor = act > 0 && done < 1 ? 'var(--violet)' : 'transparent';
-      const sb = e.querySelector('.sb'); sb.style.opacity = cl(act * 2) ; sb.style.transform = `translateY(${(1 - eo(act)) * 24}px)`;
-    });
-    dots.forEach((d, i) => { const a = hot[i + 1].start + .1, p = P(t, a, .9); d.style.opacity = p > 0 && p < 1 ? 1 : 0; put(d, { y: p * 40, s: 1 + .6 * Math.sin(p * Math.PI), op: p > 0 && p < 1 ? 1 : 0 }); });
-    thumbs.forEach((e, i) => { const p = P(t, p4.start + .9 + i * .25, .45), k = eoBack(p); put(e, { y: (1 - k) * 160, s: .7 + .3 * k, op: cl(p * 3) }); });
+    drift(c, t); lab(t); sub(t); applyCam(canvas, camAt(K, t));
+    const hp = P(t, o1.start + 2.8, .3); hb.style.opacity = hp > 0 && t < o2.start + .2 ? Math.min(1, hp) * (.65 + .35 * Math.sin((t - o1.start) * 7)) : 0;
   };
 });
 
-/* ===== 3 — défilement des types de pages (toile façon Prezi) ===== */
-scene('pages', ['Accueil · articles · comparatifs', '132 articles dans le dépôt', 'Page de vente (maquette)', 'Formulaire newsletter'], (root, m) => {
-  const g1 = S(m, 'g1'), g2 = S(m, 'g2'), g3 = S(m, 'g3'), D1 = g1.end - g1.start;
-  const c = circle(root, 'rgba(25,169,116,.12)');
-  const wsT = [g1.start + D1 * .02, g1.start + D1 * .36, g1.start + D1 * .68];
+/* ===== 2 — le stack minimum : trois couches qui s'empilent, Astro crée les pages sous nos yeux ===== */
+scene('pieces', ['Le stack minimum', 'GitHub héberge le code', 'Cloudflare gère les évolutions', 'Astro crée les pages', 'GitHub', 'Cloudflare', 'Astro', 'héberge le code du site', 'gère les évolutions, met en ligne', 'crée les pages du site'], (root, m) => {
+  const s1 = S(m, 's1'), s2 = S(m, 's2'), s3 = S(m, 's3'), s4 = S(m, 's4');
+  const c = circle(root, 'rgba(59,139,212,.12)');
   const lab = swap(root, 'lbl', [
-    { html: '<span class="wd">Accueil</span> · <span class="wd">articles</span> · <span class="wd">comparatifs</span>', a: g1.start, fs: 56, upd: (e, t) => wordHl(e, wsT, t) },
-    { html: 'Page de vente (maquette)', a: g2.start }, { html: 'Formulaire newsletter', a: g3.start }], 84, 304, 846, 150);
-  const sub = swap(root, 'sublbl', [{ html: '132 articles dans le dépôt', a: g1.start + D1 * .45, b: g2.start - .35 }], 84, 466, 846, 36);
-  const { canvas } = windowAt(root, 60, 520, 960, 1180);
-  addPage(canvas, 'acc', PX.acc, 0); addPage(canvas, 'art', PX.art, 0); addPage(canvas, 'cmp', PX.cmp, 0); addPage(canvas, 'sys', PX.sys, 0);
-  addPage(canvas, 'nl', PX.sys, NLY);
-  const hb = mk(canvas, 'hbox', null); place(hb, PX.sys - 6, 45 - 6, PW + 12, 24 + 12);   // bandeau « Maquette. Prix, vidéos et paiement simulés. »
-  const nlc = PX.sys + 476, nly = NLY + 300;
-  const K = [
-    { t: g1.start - .5, x: 1587, y: 1890, z: .3 },
-    { t: g1.start + D1 * .02, x: 1587, y: 1890, z: .3 },
-    { t: g1.start + D1 * .24, x: 476, y: 600, z: 1 },
-    { t: g1.start + D1 * .38, x: 476, y: 760, z: 1 },
-    { t: g1.start + D1 * .6, x: PX.art + 476, y: 640, z: 1, dip: .28 },
-    { t: g1.start + D1 * .72, x: PX.art + 476, y: 760, z: 1 },
-    { t: g1.start + D1 * .95, x: PX.cmp + 476, y: 700, z: 1, dip: .28 },
-    { t: g2.start - .05, x: PX.cmp + 476, y: 840, z: 1 },
-    { t: g2.start + .95, x: PX.sys + 476, y: 567, z: 1, dip: .4 },
-    { t: g2.start + 2.5, x: PX.sys + 476, y: 520, z: 1.18 },
-    { t: g3.start - .05, x: PX.sys + 476, y: 520, z: 1.18 },
-    { t: g3.start + .9, x: nlc, y: nly, z: 1.55, dip: .25 },
-    { t: m.end, x: nlc, y: nly + 14, z: 1.62 }
-  ];
-  ev('whoosh', g1.start + D1 * .02, { dur: .5 }); ev('whoosh', g1.start + D1 * .5, { dur: .45 }); ev('whoosh', g1.start + D1 * .86, { dur: .45 });
-  ev('whoosh', g2.start + .1, { dur: .8 }); ev('pop', g2.start + 1.9); ev('whoosh', g3.start + .1, { dur: .7, down: true }); ev('ding', g3.start + 1.4, { f: 1046 });
+    { html: 'Le stack minimum', a: s1.start }, { html: 'GitHub héberge le code', a: s2.start },
+    { html: 'Cloudflare gère les évolutions', a: s3.start }, { html: 'Astro crée les pages', a: s4.start }], 84, 304, 846, 190);
+  // aperçu du site : six pages réelles qui se posent dans le cadre
+  const site = mk(root, 'abs sitef', '<div class="bar"><i></i><i></i><i></i></div>'); site.dataset.bleed = ''; place(site, 84, 520, 846, 320);
+  const kinds = ['acc', 'art', 'cmp', 'rub', 'sys', 'nl'], SW = 124, SG = 17;
+  const slots = kinds.map((k, i) => { const e = mk(site, 'abs slot', null); place(e, 20 + i * (SW + SG), 56, SW, 244); return e; });
+  const thumbs = kinds.map((k, i) => { const e = mk(site, 'abs thumb', null); place(e, 20 + i * (SW + SG), 56, SW, 244); const im = img(e, SRC(k)); if (k === 'sys') im.style.objectPosition = '8% 0%'; if (k === 'nl') im.style.objectPosition = '50% 30%'; return e; });
+  // couches du stack, de bas en haut
+  const defs = [['Astro', 'crée les pages du site', ICON.star(), 880, s4], ['Cloudflare', 'gère les évolutions, met en ligne', ICON.cloud(), 1100, s3], ['GitHub', 'héberge le code du site', ICON.branch(), 1320, s2]];
+  const enterT = [s1.start + 1.15, s1.start + .7, s1.start + .25];
+  const lays = defs.map(([n, sb, ic, y]) => { const e = mk(root, 'abs lay', `<div class="tx nm">${n}</div><div class="tx sb">${sb}</div><div class="ic">${ic}</div>`); place(e, 84, y, 846, 190); e.querySelector('.sb').style.opacity = 0; return e; });
+  const arrows = [1290, 1070, 842].map(y => { const e = mk(root, 'abs chev', ICON.up()); e.dataset.deco = ''; place(e, 540 - 18, y + 2, 36, 28); return e; });
+  ev('pop', enterT[2]); ev('pop', enterT[1]); ev('pop', enterT[0]); ev('tick', s2.start + .2, { f: 2200 }); ev('whoosh', s3.start + .1, { dur: .5, down: true }); ev('ding', s3.start + 1.4, { f: 988 });
+  kinds.forEach((_, i) => ev('pop', s4.start + .5 + i * .3)); ev('ding', s4.start + 2.4, { f: 1174 });
+  const hot = [s4, s3, s2];
   return t => {
-    drift(c, t); lab(t); sub(t); applyCam(canvas, camAt(K, t));
-    const hp = P(t, g2.start + 1.9, .35); hb.style.opacity = hp > 0 && t < g3.start ? Math.min(1, hp) * (.6 + .4 * Math.sin((t - g2.start) * 6)) : 0;
+    drift(c, t, 1.8); lab(t);
+    const sp = P(t, s1.start + 1.2, .5); put(site, { y: (1 - eoBack(sp)) * -80, s: .94 + .06 * eoBack(sp), op: cl(sp * 3) });
+    slots.forEach((e, i) => { e.style.opacity = P(t, s1.start + 1.3, .4); });
+    lays.forEach((e, i) => {
+      const p = P(t, enterT[i], .5), k = eoBack(p), act = P(t, hot[i].start, .3), off = i === 0 ? 0 : 0;
+      put(e, { y: (1 - k) * -140 + Math.sin(t * 1.7 + i * 1.3) * 6 * p, s: (.94 + .06 * k) * (1 + .03 * eo(act)), op: cl(p * 2.4) });
+      e.style.borderColor = act > 0 ? 'var(--violet)' : 'transparent';
+      const sb = e.querySelector('.sb'); sb.style.opacity = cl(act * 2); sb.style.transform = `translateY(${(1 - eo(act)) * 22}px)`;
+      e.querySelector('.ic').style.transform = `rotate(${Math.sin(t * 1.4 + i) * 12}deg) scale(${1 + .06 * Math.sin(t * 2.2 + i)})`;
+    });
+    arrows.forEach((e, i) => { const a = [s4.start, s3.start, s2.start][i], p = P(t, a, .4); put(e, { y: -10 * Math.sin(P(t, a, .9) * Math.PI) + Math.sin(t * 4 + i) * 2, s: .8 + .4 * Math.sin(P(t, a, .9) * Math.PI) + .2, op: cl((t - (enterT[Math.min(2, i)] + .3)) * 3) * (p > 0 ? 1 : .55) }); });
+    thumbs.forEach((e, i) => { const p = P(t, s4.start + .5 + i * .3, .5), k = eoBack(p); put(e, { y: (1 - k) * 70, s: .6 + .4 * k, op: cl(p * 3) }); });
+  };
+});
+
+/* ===== 3 — une page de chaque type : fenêtres en défilement lent, swipe d'une fenêtre à l'autre ===== */
+scene('pages', ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vente (maquette)', 'Formulaire newsletter', '132 articles dans le dépôt'], (root, m) => {
+  const G = ['g1', 'g2', 'g3', 'g4', 'g5', 'g6'].map(id => S(m, id));
+  const kinds = ['acc', 'art', 'cmp', 'rub', 'sys', 'nl'], names = ['Accueil', 'Articles', 'Comparatifs', 'Rubriques', 'Page de vente (maquette)', 'Formulaire newsletter'];
+  const c = circle(root, 'rgba(25,169,116,.12)');
+  const lab = swap(root, 'lbl', G.map((g, i) => ({ html: names[i], a: g.start })), 84, 304, 846, 150);
+  const sub = swap(root, 'sublbl', [{ html: '132 articles dans le dépôt', a: G[0].start + .9, b: G[1].start - .3 }], 84, 466, 846, 36);
+  const wins = kinds.map(k => { const w = windowAt(root, 60, 520, 960, 1180); addPage(w.canvas, k, 0, 0); w.win.style.visibility = 'hidden'; return w; });
+  const hb = mk(wins[4].canvas, 'hbox', null); place(hb, -6, 45 - 6, PW + 12, 24 + 12);   // bandeau « Maquette. Prix, vidéos et paiement simulés. »
+  const SPEED = 230;   // unités de toile par seconde : défilement lent
+  G.forEach((g, i) => { if (i > 0) { ev('swipe', g.start - .2); ev('whoosh', g.start - .2, { dur: .45 }); } });
+  ev('pop', G[4].start + 1.4); ev('ding', G[5].start + 1.3, { f: 1046 });
+  return t => {
+    drift(c, t); lab(t); sub(t);
+    wins.forEach((w, i) => {
+      const pin = i > 0 ? io(P(t, G[i].start - .2, .6)) : 1, pout = i < G.length - 1 ? io(P(t, G[i + 1].start - .2, .6)) : 0;
+      const x = 1140 * (1 - pin) - 1140 * pout, vis = Math.abs(x) < 1130 && t >= G[i].start - .9;
+      w.win.style.visibility = vis ? 'visible' : 'hidden'; if (!vis) return;
+      put(w.win, { x, y: 0, r: 2.2 * (1 - pin) - 2.2 * pout });
+      const dt = Math.max(0, t - (G[i].start - .2)), k = kinds[i];
+      let cam;
+      if (k === 'sys') cam = { x: 476, y: 378, z: 1.5 + .09 * Math.min(dt, 3.4) };
+      else if (k === 'nl') cam = { x: 476, y: 300, z: 1.6 + .1 * Math.min(dt, 3) };
+      else cam = { x: 476, y: 567 + SPEED * dt, z: 1 };
+      applyCam(w.canvas, cam);
+    });
+    const hp = P(t, G[4].start + 1.4, .35); hb.style.opacity = hp > 0 && t < G[5].start ? Math.min(1, hp) * (.6 + .4 * Math.sin((t - G[4].start) * 6)) : 0;
   };
 });
 
@@ -303,6 +328,25 @@ scene('code', ['Claude Code écrit le code', 'Claude Code', '0 ligne de code tap
     const p = P(t, m.start + .2, .5); put(term, { x: -260 * (1 - eoBack(p)), s: (.94 + .06 * eoBack(p)) * (1 + .045 * P(t, m.start, m.end - m.start)), op: cl(p * 3) });
     rows.forEach(({ row, a }, i) => { const q = P(t, a, .5); row.style.clipPath = `inset(0 ${(1 - eo(q)) * 100}% 0 0)`; row.style.opacity = q >= 1 ? .72 + .28 * Math.sin(t * 3.2 - i * .7) : 1; });
     const q = P(t, okAt, .45); put(ok, { y: (1 - eoBack(q)) * 120, s: (.9 + .1 * eoBack(q)) * (q >= 1 ? 1 + .025 * Math.sin((t - okAt) * 5) : 1), op: cl(q * 2.4) });
+  };
+});
+
+/* ===== 5b — face aux solutions classiques : à gauche elles apparaissent toutes, à droite ce dont je n'ai pas besoin ===== */
+scene('compare', ['Les solutions classiques', 'Rien à ouvrir, rien à manipuler', 'Pas de serveur, pas d’extension',
+  'Une page statique à la main', 'Wix', 'WordPress', 'D’autres, même avec de l’IA',
+  'Rien à ouvrir', 'Rien à manipuler', 'Pas de serveur à gérer', 'Pas d’extension à mettre à jour', 'Pas d’hébergement à payer'], (root, m) => {
+  const v1 = S(m, 'v1'), v2 = S(m, 'v2'), v3 = S(m, 'v3'), D1 = v1.end - v1.start;
+  const c = circle(root, 'rgba(108,92,231,.10)', -300, 1150, 800);
+  const lab = swap(root, 'lbl', [{ html: 'Les solutions classiques', a: v1.start }, { html: 'Rien à ouvrir, rien à manipuler', a: v2.start }, { html: 'Pas de serveur, pas d’extension', a: v3.start }], 84, 304, 846, 190);
+  const L = ['Une page statique à la main', 'Wix', 'WordPress', 'D’autres, même avec de l’IA'], LT = [v1.start + D1 * .04, v1.start + D1 * .42, v1.start + D1 * .58, v1.start + D1 * .74];
+  const R = ['Rien à ouvrir', 'Rien à manipuler', 'Pas de serveur à gérer', 'Pas d’extension à mettre à jour', 'Pas d’hébergement à payer'], RT = [v2.start + .8, v2.start + 1.9, v3.start + .3, v3.start + 1.6, v3.start + 3.0];
+  const lefts = L.map((n, i) => { const e = mk(root, 'abs cl', `<div class="tx cn">${n}</div>`); e.dataset.bleed = ''; place(e, 84, 540 + i * 252, 406, 228); return e; });
+  const rights = R.map((n, i) => { const e = mk(root, 'abs cr', `<div class="tx cn">${n}</div><div class="ck">${ICON.check()}</div>`); e.dataset.bleed = ''; place(e, 524, 540 + i * 201, 406, 180); return e; });
+  LT.forEach(t => ev('pop', t)); RT.forEach(t => ev('pop', t)); ev('whoosh', m.start + .35, { dur: .5 }); ev('ding', RT[4] + .5, { f: 1046 });
+  return t => {
+    drift(c, t, 1.4); lab(t);
+    lefts.forEach((e, i) => { const p = P(t, LT[i], .5), k = eoBack(p), dim = P(t, v2.start + .5, .6); put(e, { x: -420 * (1 - k), y: Math.sin(t * 1.5 + i * 1.1) * 7 * p, s: .94 + .06 * k, op: cl(p * 2.4) * (1 - .45 * dim) }); });
+    rights.forEach((e, i) => { const p = P(t, RT[i], .5), k = eoBack(p); put(e, { x: 420 * (1 - k), y: Math.sin(t * 1.6 + i) * 7 * p, s: .94 + .06 * k, op: cl(p * 2.4) }); const ck = e.querySelector('.ck'), q = P(t, RT[i] + .25, .35); ck.style.transform = `scale(${eoBack(q)})`; ck.style.opacity = q > 0 ? 1 : 0; });
   };
 });
 

@@ -2,6 +2,8 @@
 # Skill : reel-histoire (appmee, branche claude/skill-reel-histoire). Source : le dépôt Reflex IA lui-même (code, `.claude/CLAUDE.md`, build local du 27/11/2026) + ce que Hari dit. Plus aucune source tierce.
 # Statut : EN ATTENTE D'ACCORD. Rien n'est produit : ni voix, ni rendu, ni son.
 
+> **Mise à jour du 27/11/2026 (v3)** : le reel a évolué après les retours de Hari (intro sur Reflex IA, stack minimum en couches, une page de chaque type en défilement lent avec swipe, comparaison avec les solutions classiques) ; la source de vérité est désormais **SCRIPT.md** (texte lu, mise en scène, statuts, limites). Le schéma ci-dessous est la version initiale.
+
 ## 1. Couverture
 `out/couverture.png` : **« REFLEX·IA » en haut, centré** · **une seule grande fenêtre ordinateur qui remplit presque tout le cadre en hauteur** (le vrai site, charte actuelle) · « Mon site tourne à **0 €** » en bandeau · pastille « GitHub + Cloudflare + Astro » · ligne « UNE CHARTE CHANGE, TOUT LE SITE SUIT · HORS DOMAINE ET ABONNEMENT CLAUDE ».
 **Retours de Hari intégrés** : interfaces mobiles jugées moches → **pages en version ordinateur, en pleine page** (accueil, article, comparatif, page de vente, formulaire newsletter) ; « REFLEX·IA » **en haut au milieu** (couverture, et repère fixe pendant tout le reel) ; **les pages doivent prendre quasiment toute la hauteur du cadre** (fenêtre ≈ 960 × 1 500 px sur 1 080 × 1 920, cadre minimal) ; **beaucoup de mouvement** : zoom/dézoom, apparitions, glissements, **effet Prezi**.
