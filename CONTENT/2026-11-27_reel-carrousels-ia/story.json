@@ -1,6 +1,6 @@
 {
-  "_note": "Reel « Créer des carrousels automatiquement » : voice = texte lu, cap = légende.",
-  "model": "gemini-3.8-flash-tts",
+  "_note": "Reel « Créer des carrousels automatiquement » : voice = texte lu, cap = légende. Modèle de voix : gemini-3.8-flash-lite-tts (quota quotidien du modèle gemini-3.8-flash-tts atteint le 27/11).",
+  "model": "gemini-3.8-flash-lite-tts",
   "voice": "Charon",
   "asr_model": "gemini-3.5-flash",
   "gap_sentence": 0.22,

@@ -1,0 +1,155 @@
+[
+ {
+  "id": "t1",
+  "scene": "titre",
+  "attendu": "Comment créer des carrousels automatiquement, avec ta charte, ton point de vue et ta maquette ?",
+  "entendu": "Comment créer des carrousels automatiquement avec ta charte, ton point de vue et ta maquette.",
+  "similarite": 1.0,
+  "parole_s": 4.89,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "titre",
+  "attendu": "Zéro euro d'images pour du texte, moins d'un euro avec des images.",
+  "entendu": "Zéro euro dix d'images pour du texte, moins d'un euro avec des images.",
+  "similarite": 0.97,
+  "parole_s": 3.61,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "Faire un carrousel à la main, c’est galère : ça prend des heures.",
+  "entendu": "Faire un carrousel à la main, c'est galère. Ça prend des heures.",
+  "similarite": 0.98,
+  "parole_s": 3.08,
+  "ok_texte": true
+ },
+ {
+  "id": "p2",
+  "scene": "probleme",
+  "attendu": "Avec les outils IA, la personnalisation est basique et le rendu moyen, même sur Canva.",
+  "entendu": "Avec les outils IA, la personnalisation est basique et le rendu moyen, même sur Canva.",
+  "similarite": 1.0,
+  "parole_s": 5.71,
+  "ok_texte": true
+ },
+ {
+  "id": "p3",
+  "scene": "probleme",
+  "attendu": "Et Claude Code sans méthode, ce sont des essais à répétition : cinquante-cinq pour cent de mes crédits partis en essais sur le premier carrousel.",
+  "entendu": "Et Claude Code, sans méthode, ce sont des essais à répétition. Cinquante-cinq pour cent de mes crédits partis en essai sur le premier carrousel.",
+  "similarite": 1.0,
+  "parole_s": 7.87,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "systeme",
+  "attendu": "Avec ce système, c’est simple : tu donnes ta source, une URL de blog ou une vidéo.",
+  "entendu": "Avec ce système, c'est simple. Tu donnes ta source, une URL de blog ou une vidéo",
+  "similarite": 0.99,
+  "parole_s": 4.16,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "systeme",
+  "attendu": "L’IA te donne l’angle, le texte et les images.",
+  "entendu": "L'IA te donne l'angle, le texte et les images.",
+  "similarite": 0.95,
+  "parole_s": 2.92,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "systeme",
+  "attendu": "Tu donnes un modèle de carrousel que tu aimes, et ta charte et ton point de vue font le reste.",
+  "entendu": "Tu donnes un modèle de carrousel que tu aimes, et ta charte et ton point de vue font le reste.",
+  "similarite": 1.0,
+  "parole_s": 4.91,
+  "ok_texte": true
+ },
+ {
+  "id": "c1",
+  "scene": "couts",
+  "attendu": "Texte seul : zéro euro d'images.",
+  "entendu": "Texte seul, zéro euro d'image.",
+  "similarite": 0.98,
+  "parole_s": 2.3,
+  "ok_texte": true
+ },
+ {
+  "id": "c2",
+  "scene": "couts",
+  "attendu": "Avec des images : cinq centimes la slide, moins d’un euro le carrousel en moyenne.",
+  "entendu": "Avec des images ? Cinq centimes la slide. Moins d'un euro le carrousel en moyenne.",
+  "similarite": 0.99,
+  "parole_s": 4.51,
+  "ok_texte": true
+ },
+ {
+  "id": "c3",
+  "scene": "couts",
+  "attendu": "Mes six carrousels : soixante-deux slides, quatre euros quatre-vingt-quatorze.",
+  "entendu": "Mes six carrousels, soixante-deux slides, quatre euros quatre-vingt-quatorze.",
+  "similarite": 1.0,
+  "parole_s": 4.09,
+  "ok_texte": true
+ },
+ {
+  "id": "m1",
+  "scene": "process",
+  "attendu": "Au minimum : Claude Code, un générateur d’images ou une banque d’images gratuite, et un modèle de carrousel que tu aimes.",
+  "entendu": "Au minimum, Claude Code, un générateur d'images ou une banque d'images gratuite, et un modèle de carrousel que tu aimes.",
+  "similarite": 0.98,
+  "parole_s": 6.79,
+  "ok_texte": true
+ },
+ {
+  "id": "m2",
+  "scene": "process",
+  "attendu": "Deux exemples : un générateur comme gpt-image, ou une banque gratuite comme Unsplash.",
+  "entendu": "Deux exemples, un générateur comme GPT image ou une banque gratuite comme Unsplash.",
+  "similarite": 1.0,
+  "parole_s": 5.73,
+  "ok_texte": true
+ },
+ {
+  "id": "m3",
+  "scene": "process",
+  "attendu": "Ensuite, tu contrôles chaque slide avant de publier.",
+  "entendu": "Ensuite, tu contrôles chaque slide avant de publier.",
+  "similarite": 1.0,
+  "parole_s": 2.72,
+  "ok_texte": true
+ },
+ {
+  "id": "e1",
+  "scene": "exemples",
+  "attendu": "Voilà ce que ça donne, comme ça défile sur Instagram.",
+  "entendu": "Voilà ce que ça donne quand ça défile sur Instagram.",
+  "similarite": 0.9,
+  "parole_s": 2.39,
+  "ok_texte": true
+ },
+ {
+  "id": "e2",
+  "scene": "exemples",
+  "attendu": "Et sur LinkedIn, en PDF.",
+  "entendu": "Et sur LinkedIn, en PDF.",
+  "similarite": 1.0,
+  "parole_s": 1.35,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA sans compétence technique. Rapide et terriblement efficace.",
+  "similarite": 0.98,
+  "parole_s": 4.93,
+  "ok_texte": true
+ }
+]

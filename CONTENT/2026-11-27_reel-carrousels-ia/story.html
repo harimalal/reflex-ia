@@ -239,7 +239,7 @@ scene('probleme', ['À la main : des heures', 'Outils IA, Canva : rendu moyen', 
   ev('whoosh', p1.start, { dur: .4 }); A.forEach(a => ev('swipe', a)); X.forEach(x => ev('thunk', x + .1, { amp: .85 }));
   return t => {
     drift(c, t);
-    R.forEach((o, i) => { enter(o.e, t, A[i], { dy: 50, d: .5 }); const xp = P(t, X[i], .4); o.bd.style.opacity = xp > 0 ? 1 : 0; o.bd.style.transform = `scale(${xp > 0 ? eoBack(xp) : 0})`; });
+    R.forEach((o, i) => { enter(o.e, t, A[i], { dy: 50, d: .5 }); const xp = P(t, X[i], .4); o.bd.style.opacity = xp > 0 ? 1 : 0; o.bd.style.transform = `scale(${xp > 0 ? eoBack(xp) : 0})`; o.e.style.transform += ` translateY(${Math.sin(t * 1.9 + i * 1.3) * 6}px)`; });
   };
 });
 
@@ -272,7 +272,7 @@ scene('couts', ['0 €', "d'images pour du texte seul", '0,051 €', 'la slide a
   return t => {
     drift(c, t);
     enter(e1, t, c1.start + .1, { dy: 60, d: .5 }); enter(e2, t, c2.start + .2, { dy: 60, d: .5 }); enter(e3, t, c3.start + .1, { dy: 60, d: .5 });
-    [e1, e2, e3].forEach((e, i) => { e.style.transform += ` translateY(${Math.sin(t * 1.8 + i) * 4}px)`; });
+    [e1, e2, e3].forEach((e, i) => { e.style.transform += ` translateY(${Math.sin(t * 1.8 + i) * 7}px) scale(${1 + .012 * Math.sin(t * 2.4 + i)})`; });
   };
 });
 

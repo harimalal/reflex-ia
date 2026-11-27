@@ -1,76 +1,57 @@
 {
-  "total": 82.2,
+  "total": 84.67,
   "samples": 86,
   "maxVisibleWords": 50,
   "scenes": [
     {
       "scène": "titre",
       "début": 0,
-      "durée": 9.6,
+      "durée": 9.2,
       "phrases": 2,
-      "mots/s max (légende)": 3.41
-    },
-    {
-      "scène": "probleme",
-      "début": 9.6,
-      "durée": 16.6,
-      "phrases": 3,
       "mots/s max (légende)": 3.6
     },
     {
-      "scène": "systeme",
-      "début": 26.2,
-      "durée": 12.6,
+      "scène": "probleme",
+      "début": 9.2,
+      "durée": 17.6,
       "phrases": 3,
-      "mots/s max (légende)": 5.09
+      "mots/s max (légende)": 4.22
+    },
+    {
+      "scène": "systeme",
+      "début": 26.8,
+      "durée": 12.9,
+      "phrases": 3,
+      "mots/s max (légende)": 4.09
     },
     {
       "scène": "couts",
-      "début": 38.8,
-      "durée": 11.4,
+      "début": 39.7,
+      "durée": 11.8,
       "phrases": 3,
-      "mots/s max (légende)": 3.65
+      "mots/s max (légende)": 3.55
     },
     {
       "scène": "process",
-      "début": 50.2,
-      "durée": 15,
+      "début": 51.5,
+      "durée": 16.2,
       "phrases": 3,
-      "mots/s max (légende)": 3.23
+      "mots/s max (légende)": 3.09
     },
     {
       "scène": "exemples",
-      "début": 65.2,
+      "début": 67.7,
       "durée": 10,
       "phrases": 2,
-      "mots/s max (légende)": 3.12
+      "mots/s max (légende)": 4.18
     },
     {
       "scène": "cta",
-      "début": 75.2,
+      "début": 77.7,
       "durée": 7,
       "phrases": 1,
-      "mots/s max (légende)": 2.59
+      "mots/s max (légende)": 2.64
     }
   ],
-  "failures": [
-    "voix t1 : transcription différente (sim undefined) : « undefined »",
-    "voix t2 : transcription différente (sim undefined) : « undefined »",
-    "voix p1 : transcription différente (sim undefined) : « undefined »",
-    "voix p2 : transcription différente (sim undefined) : « undefined »",
-    "voix p3 : transcription différente (sim undefined) : « undefined »",
-    "voix s1 : transcription différente (sim undefined) : « undefined »",
-    "voix s2 : transcription différente (sim undefined) : « undefined »",
-    "voix s3 : transcription différente (sim undefined) : « undefined »",
-    "voix c1 : transcription différente (sim undefined) : « undefined »",
-    "voix c2 : transcription différente (sim undefined) : « undefined »",
-    "voix c3 : transcription différente (sim undefined) : « undefined »",
-    "voix m1 : transcription différente (sim undefined) : « undefined »",
-    "voix m2 : transcription différente (sim undefined) : « undefined »",
-    "voix m3 : transcription différente (sim undefined) : « undefined »",
-    "voix e1 : transcription différente (sim undefined) : « undefined »",
-    "voix e2 : transcription différente (sim undefined) : « undefined »",
-    "voix k1 : transcription différente (sim undefined) : « undefined »",
-    "systeme : légende à 5.09 mots/s (> 4.5)"
-  ]
+  "failures": []
 }
