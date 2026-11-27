@@ -1,7 +1,9 @@
 # SCRIPT — Reel n°7 « Carousel Factory : un système, plein de carrousels » (v1)
 Skill : reel-histoire (appmee, branche `claude/skill-reel-histoire`). Source : les vrais carrousels de Hari (Reflex IA ; artefacts claude.ai « Carrousels Les Confits » et « Carrousels EndoReconversion »).
-Fichier principal : `out/reel-carousel-factory.mp4`, rangé aussi sous `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-7.mp4` · **sans musique** · 1080×1920 · 30 i/s · **57,3 s** · −14,2 LUFS · aucune image figée · aucun texte qui en chevauche un autre.
+Fichier principal : `out/reel-carousel-factory.mp4`, rangé aussi sous `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-7.mp4` · **sans musique** · 1080×1920 · 30 i/s · **57,3 s** · −14,1 LUFS · aucune image figée · aucun texte qui en chevauche un autre.
 Voix : Gemini TTS, voix Charon, modèle `gemini-3.8-flash-tts`, tempo 1,16, silences 0,08 s. Texte validé par Hari (« Go »), **une seule retouche** : « un secret de fabrication » → « une fabrication pas à pas » (le mot « secret » est banni par le contrôle qualité du dépôt ; les slides, elles, gardent leur propre titre).
+
+**Son (v1.1, retour de Hari « tous les bruits sont trop forts, transition de glissement »)** : la première version contenait **par erreur la nappe musicale** (le mixage avait été lancé sans `--sans-nappe`) ; retirée. Bruitages baissés : niveau général 0,5 → 0,3 (`mix.py --sfx 0.3`), balayage de transition entre scènes 0,6 → 0,3, swipes 0,3 → 0,2 (`synth.cjs`). Voix, image et durée inchangées.
 
 ## Texte lu (mot pour mot)
 1. Un seul système, et tu fabriques des carrousels pour n'importe quel univers ! *(dit de Hari)*
@@ -40,5 +42,5 @@ Ouverture : mur de slides des trois univers qui défilent · Reflex IA / Confitu
 `qa.cjs` vert · chevauchements 0 sur 573 instants · ffprobe 1080×1920 / 30 i/s / 57,3 s · −14,2 LUFS · freezedetect (n=0,0008, d=1,2 s) : 0 (une première version en avait 5 dans la scène « système » ; corrigé par un léger flottement des cartes) · transcription du mixage : similarité 0,986 par mots (« cinq » transcrit « 5 »).
 
 ## Pipeline (depuis ce dossier, `GOOGLE_API_KEY` en variable d'environnement, jamais affichée)
-`python3 -I tts.py $W` → `python3 -I plan.py` → `node events.cjs` → `node qa.cjs` → `node synth.cjs $W` → `node render.cjs --out out/reel-muet.mp4 --frames $W/frames --workers 4` → `python3 -I mix.py $W out/reel-muet.mp4 out/reel-carousel-factory.mp4`
+`python3 -I tts.py $W` → `python3 -I plan.py` → `node events.cjs` → `node qa.cjs` → `node synth.cjs $W` → `node render.cjs --out out/reel-muet.mp4 --frames $W/frames --workers 4` → `python3 -I mix.py $W out/reel-muet.mp4 out/reel-carousel-factory.mp4 --sans-nappe --sfx 0.3`
 Slides : `assets/slides/` (rendues depuis les artefacts avec Playwright 1080×1350, puis JPEG).
