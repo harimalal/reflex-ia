@@ -1,0 +1,702 @@
+{
+ "total": 45.08,
+ "scenes": [
+  {
+   "id": "titre",
+   "bg": "#FBF1ED",
+   "caption": false,
+   "start": 0.0,
+   "end": 6.76,
+   "sent": [
+    {
+     "id": "t1",
+     "voice": "Comment trier cinq cent onze vidéos YouTube avec Claude in Chrome ?",
+     "cap": "Comment trier 511 vidéos YouTube avec Claude in Chrome ?",
+     "start": 0.1,
+     "end": 3.46,
+     "words": [
+      {
+       "w": "Comment",
+       "t0": 0.15,
+       "t1": 0.611
+      },
+      {
+       "w": "trier",
+       "t0": 0.611,
+       "t1": 0.94
+      },
+      {
+       "w": "511",
+       "t0": 0.94,
+       "t1": 1.137
+      },
+      {
+       "w": "vidéos",
+       "t0": 1.137,
+       "t1": 1.532
+      },
+      {
+       "w": "YouTube",
+       "t0": 1.532,
+       "t1": 1.992
+      },
+      {
+       "w": "avec",
+       "t0": 1.992,
+       "t1": 2.256
+      },
+      {
+       "w": "Claude",
+       "t0": 2.256,
+       "t1": 2.65
+      },
+      {
+       "w": "in",
+       "t0": 2.65,
+       "t1": 2.782
+      },
+      {
+       "w": "Chrome",
+       "t0": 2.782,
+       "t1": 3.177
+      },
+      {
+       "w": "?",
+       "t0": 3.177,
+       "t1": 3.44
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "voice": "En environ quinze minutes, avec mes propres critères.",
+     "cap": "En environ 15 minutes, avec mes propres critères.",
+     "start": 3.68,
+     "end": 6.38,
+     "words": [
+      {
+       "w": "En",
+       "t0": 3.73,
+       "t1": 3.84
+      },
+      {
+       "w": "environ",
+       "t0": 3.84,
+       "t1": 4.223
+      },
+      {
+       "w": "15",
+       "t0": 4.223,
+       "t1": 4.333
+      },
+      {
+       "w": "minutes,",
+       "t0": 4.333,
+       "t1": 4.935
+      },
+      {
+       "w": "avec",
+       "t0": 4.935,
+       "t1": 5.155
+      },
+      {
+       "w": "mes",
+       "t0": 5.155,
+       "t1": 5.319
+      },
+      {
+       "w": "propres",
+       "t0": 5.319,
+       "t1": 5.703
+      },
+      {
+       "w": "critères.",
+       "t0": 5.703,
+       "t1": 6.36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "#E8F3FB",
+   "caption": true,
+   "start": 6.76,
+   "end": 12.73,
+   "sent": [
+    {
+     "id": "p1",
+     "voice": "Ta liste « À regarder plus tard » déborde ?",
+     "cap": "Ta liste « À regarder plus tard » déborde ?",
+     "start": 6.86,
+     "end": 9.11,
+     "words": [
+      {
+       "w": "Ta",
+       "t0": 6.91,
+       "t1": 7.028
+      },
+      {
+       "w": "liste",
+       "t0": 7.028,
+       "t1": 7.322
+      },
+      {
+       "w": "«",
+       "t0": 7.322,
+       "t1": 7.381
+      },
+      {
+       "w": "À",
+       "t0": 7.381,
+       "t1": 7.44
+      },
+      {
+       "w": "regarder",
+       "t0": 7.44,
+       "t1": 7.912
+      },
+      {
+       "w": "plus",
+       "t0": 7.912,
+       "t1": 8.147
+      },
+      {
+       "w": "tard",
+       "t0": 8.147,
+       "t1": 8.383
+      },
+      {
+       "w": "»",
+       "t0": 8.383,
+       "t1": 8.442
+      },
+      {
+       "w": "déborde",
+       "t0": 8.442,
+       "t1": 8.854
+      },
+      {
+       "w": "?",
+       "t0": 8.854,
+       "t1": 9.09
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "voice": "Ce n'est pas un problème de temps.",
+     "cap": "Ce n'est pas un problème de temps.",
+     "start": 9.33,
+     "end": 10.97,
+     "words": [
+      {
+       "w": "Ce",
+       "t0": 9.38,
+       "t1": 9.481
+      },
+      {
+       "w": "n'est",
+       "t0": 9.481,
+       "t1": 9.735
+      },
+      {
+       "w": "pas",
+       "t0": 9.735,
+       "t1": 9.886
+      },
+      {
+       "w": "un",
+       "t0": 9.886,
+       "t1": 9.988
+      },
+      {
+       "w": "problème",
+       "t0": 9.988,
+       "t1": 10.393
+      },
+      {
+       "w": "de",
+       "t0": 10.393,
+       "t1": 10.494
+      },
+      {
+       "w": "temps.",
+       "t0": 10.494,
+       "t1": 10.95
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "voice": "C'est un problème de tri.",
+     "cap": "C'est un problème de tri.",
+     "start": 11.19,
+     "end": 12.35,
+     "words": [
+      {
+       "w": "C'est",
+       "t0": 11.24,
+       "t1": 11.467
+      },
+      {
+       "w": "un",
+       "t0": 11.467,
+       "t1": 11.558
+      },
+      {
+       "w": "problème",
+       "t0": 11.558,
+       "t1": 11.921
+      },
+      {
+       "w": "de",
+       "t0": 11.921,
+       "t1": 12.012
+      },
+      {
+       "w": "tri.",
+       "t0": 12.012,
+       "t1": 12.33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hook",
+   "bg": "#EEECFB",
+   "caption": false,
+   "start": 12.73,
+   "end": 18.73,
+   "sent": [
+    {
+     "id": "h1",
+     "voice": "La mienne : cinq cent quatre-vingt-cinq vidéos annoncées.",
+     "cap": "La mienne : 585 vidéos annoncées.",
+     "start": 12.83,
+     "end": 15.79,
+     "words": [
+      {
+       "w": "La",
+       "t0": 12.88,
+       "t1": 13.05
+      },
+      {
+       "w": "mienne",
+       "t0": 13.05,
+       "t1": 13.56
+      },
+      {
+       "w": ":",
+       "t0": 13.56,
+       "t1": 13.9
+      },
+      {
+       "w": "585",
+       "t0": 13.9,
+       "t1": 14.155
+      },
+      {
+       "w": "vidéos",
+       "t0": 14.155,
+       "t1": 14.665
+      },
+      {
+       "w": "annoncées.",
+       "t0": 14.665,
+       "t1": 15.77
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "voice": "Cinq cent onze chargées dans la page.",
+     "cap": "511 chargées dans la page.",
+     "start": 16.01,
+     "end": 17.73,
+     "words": [
+      {
+       "w": "511",
+       "t0": 16.06,
+       "t1": 16.258
+      },
+      {
+       "w": "chargées",
+       "t0": 16.258,
+       "t1": 16.786
+      },
+      {
+       "w": "dans",
+       "t0": 16.786,
+       "t1": 17.05
+      },
+      {
+       "w": "la",
+       "t0": 17.05,
+       "t1": 17.182
+      },
+      {
+       "w": "page.",
+       "t0": 17.182,
+       "t1": 17.71
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suppression",
+   "bg": "#FBF1ED",
+   "caption": false,
+   "start": 18.73,
+   "end": 28.8,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Ensuite, il supprime en boucle : le menu, puis « Supprimer de À regarder plus tard ».",
+     "cap": "Ensuite, il supprime en boucle : le menu, puis « Supprimer de À regarder plus tard ».",
+     "start": 18.83,
+     "end": 24.11,
+     "words": [
+      {
+       "w": "Ensuite,",
+       "t0": 18.88,
+       "t1": 19.588
+      },
+      {
+       "w": "il",
+       "t0": 19.588,
+       "t1": 19.716
+      },
+      {
+       "w": "supprime",
+       "t0": 19.716,
+       "t1": 20.231
+      },
+      {
+       "w": "en",
+       "t0": 20.231,
+       "t1": 20.359
+      },
+      {
+       "w": "boucle",
+       "t0": 20.359,
+       "t1": 20.745
+      },
+      {
+       "w": ":",
+       "t0": 20.745,
+       "t1": 21.003
+      },
+      {
+       "w": "le",
+       "t0": 21.003,
+       "t1": 21.131
+      },
+      {
+       "w": "menu,",
+       "t0": 21.131,
+       "t1": 21.646
+      },
+      {
+       "w": "puis",
+       "t0": 21.646,
+       "t1": 21.903
+      },
+      {
+       "w": "«",
+       "t0": 21.903,
+       "t1": 21.967
+      },
+      {
+       "w": "Supprimer",
+       "t0": 21.967,
+       "t1": 22.546
+      },
+      {
+       "w": "de",
+       "t0": 22.546,
+       "t1": 22.675
+      },
+      {
+       "w": "À",
+       "t0": 22.675,
+       "t1": 22.739
+      },
+      {
+       "w": "regarder",
+       "t0": 22.739,
+       "t1": 23.254
+      },
+      {
+       "w": "plus",
+       "t0": 23.254,
+       "t1": 23.511
+      },
+      {
+       "w": "tard",
+       "t0": 23.511,
+       "t1": 23.768
+      },
+      {
+       "w": "».",
+       "t0": 23.768,
+       "t1": 24.09
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "voice": "Un geste toutes les quatre cents millisecondes environ. Ici, accéléré.",
+     "cap": "Un geste toutes les 400 millisecondes environ. Ici, accéléré.",
+     "start": 24.33,
+     "end": 28.42,
+     "words": [
+      {
+       "w": "Un",
+       "t0": 24.38,
+       "t1": 24.51
+      },
+      {
+       "w": "geste",
+       "t0": 24.51,
+       "t1": 24.834
+      },
+      {
+       "w": "toutes",
+       "t0": 24.834,
+       "t1": 25.223
+      },
+      {
+       "w": "les",
+       "t0": 25.223,
+       "t1": 25.417
+      },
+      {
+       "w": "400",
+       "t0": 25.417,
+       "t1": 25.612
+      },
+      {
+       "w": "millisecondes",
+       "t0": 25.612,
+       "t1": 26.455
+      },
+      {
+       "w": "environ.",
+       "t0": 26.455,
+       "t1": 27.168
+      },
+      {
+       "w": "Ici,",
+       "t0": 27.168,
+       "t1": 27.622
+      },
+      {
+       "w": "accéléré.",
+       "t0": 27.622,
+       "t1": 28.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "#ECFAF9",
+   "caption": false,
+   "start": 28.8,
+   "end": 38.08,
+   "sent": [
+    {
+     "id": "r1",
+     "voice": "Résultat : de cinq cent onze à quarante-huit vidéos.",
+     "cap": "Résultat : de 511 à 48 vidéos.",
+     "start": 28.9,
+     "end": 32.36,
+     "words": [
+      {
+       "w": "Résultat",
+       "t0": 28.95,
+       "t1": 29.854
+      },
+      {
+       "w": ":",
+       "t0": 29.854,
+       "t1": 30.306
+      },
+      {
+       "w": "de",
+       "t0": 30.306,
+       "t1": 30.532
+      },
+      {
+       "w": "511",
+       "t0": 30.532,
+       "t1": 30.871
+      },
+      {
+       "w": "à",
+       "t0": 30.871,
+       "t1": 30.984
+      },
+      {
+       "w": "48",
+       "t0": 30.984,
+       "t1": 31.21
+      },
+      {
+       "w": "vidéos.",
+       "t0": 31.21,
+       "t1": 32.34
+      }
+     ]
+    },
+    {
+     "id": "r2",
+     "voice": "Environ quatre-vingt-dix pour cent supprimées automatiquement, en une quinzaine de minutes.",
+     "cap": "Environ 90 % supprimées automatiquement, en une quinzaine de minutes.",
+     "start": 32.58,
+     "end": 37.7,
+     "words": [
+      {
+       "w": "Environ",
+       "t0": 32.63,
+       "t1": 33.166
+      },
+      {
+       "w": "90",
+       "t0": 33.166,
+       "t1": 33.319
+      },
+      {
+       "w": "%",
+       "t0": 33.319,
+       "t1": 33.395
+      },
+      {
+       "w": "supprimées",
+       "t0": 33.395,
+       "t1": 34.16
+      },
+      {
+       "w": "automatiquement,",
+       "t0": 34.16,
+       "t1": 35.614
+      },
+      {
+       "w": "en",
+       "t0": 35.614,
+       "t1": 35.767
+      },
+      {
+       "w": "une",
+       "t0": 35.767,
+       "t1": 35.997
+      },
+      {
+       "w": "quinzaine",
+       "t0": 35.997,
+       "t1": 36.685
+      },
+      {
+       "w": "de",
+       "t0": 36.685,
+       "t1": 36.838
+      },
+      {
+       "w": "minutes.",
+       "t0": 36.838,
+       "t1": 37.68
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "caption": false,
+   "start": 38.08,
+   "end": 45.08,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+     "cap": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+     "start": 38.18,
+     "end": 43.2,
+     "words": [
+      {
+       "w": "Abonne-toi",
+       "t0": 38.23,
+       "t1": 38.725
+      },
+      {
+       "w": "pour",
+       "t0": 38.725,
+       "t1": 38.923
+      },
+      {
+       "w": "plus",
+       "t0": 38.923,
+       "t1": 39.121
+      },
+      {
+       "w": "d'astuces",
+       "t0": 39.121,
+       "t1": 39.567
+      },
+      {
+       "w": "IA",
+       "t0": 39.567,
+       "t1": 39.666
+      },
+      {
+       "w": ":",
+       "t0": 39.666,
+       "t1": 39.864
+      },
+      {
+       "w": "sans",
+       "t0": 39.864,
+       "t1": 40.062
+      },
+      {
+       "w": "compétences",
+       "t0": 40.062,
+       "t1": 40.606
+      },
+      {
+       "w": "techniques,",
+       "t0": 40.606,
+       "t1": 41.299
+      },
+      {
+       "w": "rapides,",
+       "t0": 41.299,
+       "t1": 41.843
+      },
+      {
+       "w": "et",
+       "t0": 41.843,
+       "t1": 41.943
+      },
+      {
+       "w": "terriblement",
+       "t0": 41.943,
+       "t1": 42.537
+      },
+      {
+       "w": "efficaces.",
+       "t0": 42.537,
+       "t1": 43.18
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

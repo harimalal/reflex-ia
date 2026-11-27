@@ -1,0 +1,236 @@
+[
+ {
+  "id": "t1",
+  "scene": "titre",
+  "attendu": "Comment trier cinq cent onze vidéos YouTube avec Claude in Chrome ?",
+  "entendu": "Comment trier cinq cent onze vidéos YouTube avec Claude in Chrome",
+  "similarite": 1.0,
+  "parole_s": 3.36,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "titre",
+  "attendu": "En environ quinze minutes, avec mes propres critères.",
+  "entendu": "En environ quinze minutes avec mes propres critères.",
+  "similarite": 1.0,
+  "parole_s": 2.7,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "Ta liste « À regarder plus tard » déborde ?",
+  "entendu": "Ta liste à regarder plus tard déborde ?",
+  "similarite": 1.0,
+  "parole_s": 2.25,
+  "ok_texte": true
+ },
+ {
+  "id": "p2",
+  "scene": "probleme",
+  "attendu": "Ce n'est pas un problème de temps.",
+  "entendu": "Ce n'est pas un problème de temps.",
+  "similarite": 1.0,
+  "parole_s": 1.64,
+  "ok_texte": true
+ },
+ {
+  "id": "p3",
+  "scene": "probleme",
+  "attendu": "C'est un problème de tri.",
+  "entendu": "C'est un problème de tri.",
+  "similarite": 1.0,
+  "parole_s": 1.16,
+  "ok_texte": true
+ },
+ {
+  "id": "h1",
+  "scene": "hook",
+  "attendu": "La mienne : cinq cent quatre-vingt-cinq vidéos annoncées.",
+  "entendu": "La mienne, cinq cent quatre-vingt-cinq vidéos annoncées.",
+  "similarite": 1.0,
+  "parole_s": 2.96,
+  "ok_texte": true
+ },
+ {
+  "id": "h2",
+  "scene": "hook",
+  "attendu": "Cinq cent onze chargées dans la page.",
+  "entendu": "Cinq cent onze chargés dans la page.",
+  "similarite": 0.99,
+  "parole_s": 1.72,
+  "ok_texte": true
+ },
+ {
+  "id": "c1",
+  "scene": "criteres",
+  "attendu": "Je lui donne mes critères.",
+  "entendu": "Je lui donne mes critères.",
+  "similarite": 1.0,
+  "parole_s": 1.25,
+  "ok_texte": true
+ },
+ {
+  "id": "c2",
+  "scene": "criteres",
+  "attendu": "À supprimer : les mangas, les vidéos de moins de dix minutes, tout ce qui sort de l'IA et du business.",
+  "entendu": "À supprimer, les mangas, les vidéos de moins de dix minutes, tout ce qui sort de l'IA et du business.",
+  "similarite": 1.0,
+  "parole_s": 6.54,
+  "ok_texte": true
+ },
+ {
+  "id": "c3",
+  "scene": "criteres",
+  "attendu": "Les titres putaclic, les revues de personnalités, les tutos d'outils.",
+  "entendu": "Les titres pute à clic,\nLes revues de personnalité,\nLes tutos d'outils,",
+  "similarite": 0.96,
+  "parole_s": 4.87,
+  "ok_texte": true
+ },
+ {
+  "id": "c4",
+  "scene": "criteres",
+  "attendu": "À garder : les formations, les startups, les SaaS, et les vidéos de plus de quarante minutes sur Claude Code.",
+  "entendu": "À garder : les formations, les startups, les SaaS et les vidéos de plus de quarante minutes sur Claude Code.",
+  "similarite": 1.0,
+  "parole_s": 6.44,
+  "ok_texte": true
+ },
+ {
+  "id": "x1",
+  "scene": "extension",
+  "attendu": "Pourquoi l'extension Chrome, plutôt que Claude Code ou Claude Cowork ?",
+  "entendu": "Pourquoi l'extension Chrome plutôt que Claude Code ou Claude Co-work ?",
+  "similarite": 0.99,
+  "parole_s": 4.2,
+  "ok_texte": true
+ },
+ {
+  "id": "x2",
+  "scene": "extension",
+  "attendu": "Parce que le tri se fait dans la page YouTube elle-même.",
+  "entendu": "parce que le tri se fait dans la page YouTube elle-même",
+  "similarite": 1.0,
+  "parole_s": 2.5,
+  "ok_texte": true
+ },
+ {
+  "id": "x3",
+  "scene": "extension",
+  "attendu": "L'extension travaille dans mon onglet, déjà connecté : aucun mot de passe à donner.",
+  "entendu": "L'extension travaille dans mon onglet. Déjà connecté, aucun mot de passe à donner.",
+  "similarite": 1.0,
+  "parole_s": 4.7,
+  "ok_texte": true
+ },
+ {
+  "id": "m1",
+  "scene": "methode",
+  "attendu": "La méthode tient en six étapes : ouvrir, charger, extraire, classer, supprimer, documenter.",
+  "entendu": "La méthode tient en six étapes : ouvrir, charger, extraire, classer, supprimer, documenter.",
+  "similarite": 1.0,
+  "parole_s": 7.44,
+  "ok_texte": true
+ },
+ {
+  "id": "m2",
+  "scene": "methode",
+  "attendu": "Il fait défiler toute la liste, puis relève le titre, la chaîne et la durée de chaque vidéo.",
+  "entendu": "Il fait défiler toute la liste, puis relève le titre, la chaîne et la durée de chaque vidéo.",
+  "similarite": 1.0,
+  "parole_s": 5.86,
+  "ok_texte": true
+ },
+ {
+  "id": "m3",
+  "scene": "methode",
+  "attendu": "Il classe avec une règle pour la durée et des mots-clés pour les thèmes, et je relis ce qu’il garde.",
+  "entendu": "Il classe avec une règle pour la durée et des mots clés pour les thèmes, et je relis ce qu'il garde.",
+  "similarite": 0.99,
+  "parole_s": 5.25,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "suppression",
+  "attendu": "Ensuite, il supprime en boucle : le menu, puis « Supprimer de À regarder plus tard ».",
+  "entendu": "Ensuite, il supprime en boucle le menu, puis supprimer de À regarder plus tard.",
+  "similarite": 1.0,
+  "parole_s": 5.28,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "suppression",
+  "attendu": "Un geste toutes les quatre cents millisecondes environ. Ici, accéléré.",
+  "entendu": "Un geste toutes les quatre cents millisecondes environ. Ici accéléré.",
+  "similarite": 1.0,
+  "parole_s": 4.09,
+  "ok_texte": true
+ },
+ {
+  "id": "g1",
+  "scene": "pieges",
+  "attendu": "Deux pièges. Une boucle de quarante suppressions dépasse le délai de l'outil : je la lance en tâche de fond.",
+  "entendu": "Deux pièges. Une boucle de quarante suppressions dépasse le délai de l'outil. Je la lance en tâche de fond.",
+  "similarite": 1.0,
+  "parole_s": 5.6,
+  "ok_texte": true
+ },
+ {
+  "id": "g2",
+  "scene": "pieges",
+  "attendu": "Et les très longues listes sont coupées : je les lis par petits lots.",
+  "entendu": "Et les très longues listes sont coupées, je les lis par petits lots.",
+  "similarite": 1.0,
+  "parole_s": 3.21,
+  "ok_texte": true
+ },
+ {
+  "id": "r1",
+  "scene": "resultat",
+  "attendu": "Résultat : de cinq cent onze à quarante-huit vidéos.",
+  "entendu": "Résultats de cinq cent onze à quarante-huit vidéos.",
+  "similarite": 0.99,
+  "parole_s": 3.46,
+  "ok_texte": true
+ },
+ {
+  "id": "r2",
+  "scene": "resultat",
+  "attendu": "Environ quatre-vingt-dix pour cent supprimées automatiquement, en une quinzaine de minutes.",
+  "entendu": "environ quatre-vingt-dix pour cent supprimés automatiquement en une quinzaine de minutes.",
+  "similarite": 0.99,
+  "parole_s": 5.12,
+  "ok_texte": true
+ },
+ {
+  "id": "l1",
+  "scene": "limites",
+  "attendu": "Les limites : soixante-quatorze vidéos jamais chargées, et un classement qui reste subjectif.",
+  "entendu": "Les limites, soixante-quatorze vidéos jamais chargées et un classement qui reste subjectif.",
+  "similarite": 1.0,
+  "parole_s": 5.85,
+  "ok_texte": true
+ },
+ {
+  "id": "l2",
+  "scene": "limites",
+  "attendu": "Et retirer une vidéo de la liste ne la supprime pas de YouTube.",
+  "entendu": "Et retirer une vidéo de la liste ne la supprime pas de YouTube.",
+  "similarite": 1.0,
+  "parole_s": 3.23,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA. Sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.99,
+  "parole_s": 5.02,
+  "ok_texte": true
+ }
+]

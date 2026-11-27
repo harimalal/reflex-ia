@@ -1,0 +1,210 @@
+[
+ {
+  "id": "h1",
+  "hooks": [
+   "A"
+  ],
+  "attendu": "Deux cent quatre-vingt-cinq pages non indexées.",
+  "entendu": "Deux cent quatre-vingt-cinq pages non indexées.",
+  "similarite": 1.0,
+  "parole_s": 2.12,
+  "fenetre_s": 2.25,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "hb1",
+  "hooks": [
+   "B"
+  ],
+  "attendu": "Cinq correctifs, vingt-trois minutes.",
+  "entendu": "Cinq correctifs, vingt-trois minutes.",
+  "similarite": 1.0,
+  "parole_s": 2.41,
+  "fenetre_s": 2.25,
+  "tempo_requis": 1.07,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "h2",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Le rapport dit quoi. Pas pourquoi.",
+  "entendu": "Le rapport dit quoi, pas pourquoi.",
+  "similarite": 1.0,
+  "parole_s": 2.06,
+  "fenetre_s": 1.85,
+  "tempo_requis": 1.11,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s2a",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Cinq hypothèses au départ.",
+  "entendu": "Cinq hypothèses au départ",
+  "similarite": 1.0,
+  "parole_s": 1.42,
+  "fenetre_s": 3.4,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s2b",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Quatre en partie fausses.",
+  "entendu": "Quatre, en partie fausses.",
+  "similarite": 1.0,
+  "parole_s": 1.52,
+  "fenetre_s": 1.7,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Règle un : lire le code avant de croire le rapport.",
+  "entendu": "Règle un, lire le code avant de croire le rapport.",
+  "similarite": 1.0,
+  "parole_s": 3.19,
+  "fenetre_s": 4.6,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s4a",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Les filtres étaient déjà des boutons.",
+  "entendu": "Les filtres étaient déjà des boutons.",
+  "similarite": 1.0,
+  "parole_s": 1.7,
+  "fenetre_s": 2.55,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s4b",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Vingt-trois liens, zéro.",
+  "entendu": "vingt-trois lien zéro",
+  "similarite": 0.98,
+  "parole_s": 2.73,
+  "fenetre_s": 2.35,
+  "tempo_requis": 1.16,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s5a",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Avant, après.",
+  "entendu": "Avant après.",
+  "similarite": 1.0,
+  "parole_s": 1.57,
+  "fenetre_s": 1.7,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s5c",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Cent quarante, zéro. Vingt-sept liens ciblés.",
+  "entendu": "cent quarante zéro vingt-sept liens ciblés",
+  "similarite": 1.0,
+  "parole_s": 3.16,
+  "fenetre_s": 3.35,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Un compteur à zéro est suspect. Recompter autrement.",
+  "entendu": "Un compteur à zéro est suspect. Recompter autrement.",
+  "similarite": 1.0,
+  "parole_s": 3.35,
+  "fenetre_s": 4.1,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "Cinq étapes, un commit chacun. Environ vingt-trois minutes.",
+  "entendu": "Cinq étapes. Un commis chacun. Environ vingt-trois minutes.",
+  "similarite": 0.98,
+  "parole_s": 3.85,
+  "fenetre_s": 3.7,
+  "tempo_requis": 1.04,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "L'effet sur Google : à mesurer le huit décembre.",
+  "entendu": "Les fêtes sur Google, à mesurer le huit décembre.",
+  "similarite": 0.91,
+  "parole_s": 2.76,
+  "fenetre_s": 3.4,
+  "tempo_requis": 1.0,
+  "ok_tempo": true,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "hooks": [
+   "A",
+   "B"
+  ],
+  "attendu": "La méthode complète. Reflex IA point com.",
+  "entendu": "La méthode complète reflex ia point com",
+  "similarite": 1.0,
+  "parole_s": 2.75,
+  "fenetre_s": 2.45,
+  "tempo_requis": 1.12,
+  "ok_tempo": true,
+  "ok_texte": true
+ }
+]

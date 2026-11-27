@@ -1,0 +1,6 @@
+# Médias lourds non versionnés (vidéos, voix en cache) : à stocker hors du dépôt du site
+*.mp4
+*.wav
+*.mp3
+out/*.mp4
+audio/voice-raw/

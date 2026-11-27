@@ -1,0 +1,147 @@
+{
+  "_note": "Segments de voix off. start = début voulu dans la vidéo (s), deadline = fin maximale (s). Voix Google Gemini TTS, texte seul (une consigne de ton est lue à voix haute par le modèle). Les nombres sont écrits en toutes lettres pour la prononciation.",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "asr_model": "gemini-3.5-flash",
+  "max_tempo": 1.18,
+  "segments": [
+    {
+      "id": "h1",
+      "hooks": [
+        "A"
+      ],
+      "text": "Deux cent quatre-vingt-cinq pages non indexées.",
+      "start": 0.1,
+      "deadline": 2.35
+    },
+    {
+      "id": "hb1",
+      "hooks": [
+        "B"
+      ],
+      "text": "Cinq correctifs, vingt-trois minutes.",
+      "start": 0.1,
+      "deadline": 2.35
+    },
+    {
+      "id": "h2",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Le rapport dit quoi. Pas pourquoi.",
+      "start": 2.45,
+      "deadline": 4.3
+    },
+    {
+      "id": "s2a",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Cinq hypothèses au départ.",
+      "start": 4.4,
+      "deadline": 7.8
+    },
+    {
+      "id": "s2b",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Quatre en partie fausses.",
+      "start": 7.9,
+      "deadline": 9.6
+    },
+    {
+      "id": "s3",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Règle un : lire le code avant de croire le rapport.",
+      "start": 9.7,
+      "deadline": 14.3
+    },
+    {
+      "id": "s4a",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Les filtres étaient déjà des boutons.",
+      "start": 14.75,
+      "deadline": 17.3
+    },
+    {
+      "id": "s4b",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Vingt-trois liens, zéro.",
+      "start": 17.55,
+      "deadline": 19.9
+    },
+    {
+      "id": "s5a",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Avant, après.",
+      "start": 21.8,
+      "deadline": 23.5
+    },
+    {
+      "id": "s5c",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Cent quarante, zéro. Vingt-sept liens ciblés.",
+      "start": 23.85,
+      "deadline": 27.2
+    },
+    {
+      "id": "s6",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Un compteur à zéro est suspect. Recompter autrement.",
+      "start": 27.3,
+      "deadline": 31.4
+    },
+    {
+      "id": "s7",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "Cinq étapes, un commit chacun. Environ vingt-trois minutes.",
+      "start": 31.7,
+      "deadline": 35.4
+    },
+    {
+      "id": "s8",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "L'effet sur Google : à mesurer le huit décembre.",
+      "start": 36.0,
+      "deadline": 39.4
+    },
+    {
+      "id": "s9",
+      "hooks": [
+        "A",
+        "B"
+      ],
+      "text": "La méthode complète. Reflex IA point com.",
+      "start": 39.55,
+      "deadline": 42.0
+    }
+  ]
+}

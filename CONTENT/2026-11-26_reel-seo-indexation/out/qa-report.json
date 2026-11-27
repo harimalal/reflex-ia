@@ -1,0 +1,141 @@
+{
+  "hooks": {
+    "A": {
+      "scenes": [
+        {
+          "id": "hook",
+          "start": 0,
+          "dur": 4,
+          "words": 10,
+          "wps": 2.5
+        },
+        {
+          "id": "hypotheses",
+          "start": 4,
+          "dur": 5.5,
+          "words": 19,
+          "wps": 3.45
+        },
+        {
+          "id": "regle",
+          "start": 9.5,
+          "dur": 5,
+          "words": 16,
+          "wps": 3.2
+        },
+        {
+          "id": "filtres",
+          "start": 14.5,
+          "dur": 5.5,
+          "words": 13,
+          "wps": 2.36
+        },
+        {
+          "id": "avant-apres",
+          "start": 20,
+          "dur": 7,
+          "words": 23,
+          "wps": 3.29
+        },
+        {
+          "id": "zero",
+          "start": 27,
+          "dur": 4.5,
+          "words": 14,
+          "wps": 3.11
+        },
+        {
+          "id": "etapes",
+          "start": 31.5,
+          "dur": 4,
+          "words": 13,
+          "wps": 3.25
+        },
+        {
+          "id": "limite",
+          "start": 35.5,
+          "dur": 4,
+          "words": 14,
+          "wps": 3.5
+        },
+        {
+          "id": "cta",
+          "start": 39.5,
+          "dur": 2.5,
+          "words": 5,
+          "wps": 2
+        }
+      ],
+      "samples": 30
+    },
+    "B": {
+      "scenes": [
+        {
+          "id": "hook",
+          "start": 0,
+          "dur": 4,
+          "words": 13,
+          "wps": 3.25
+        },
+        {
+          "id": "hypotheses",
+          "start": 4,
+          "dur": 5.5,
+          "words": 19,
+          "wps": 3.45
+        },
+        {
+          "id": "regle",
+          "start": 9.5,
+          "dur": 5,
+          "words": 16,
+          "wps": 3.2
+        },
+        {
+          "id": "filtres",
+          "start": 14.5,
+          "dur": 5.5,
+          "words": 13,
+          "wps": 2.36
+        },
+        {
+          "id": "avant-apres",
+          "start": 20,
+          "dur": 7,
+          "words": 23,
+          "wps": 3.29
+        },
+        {
+          "id": "zero",
+          "start": 27,
+          "dur": 4.5,
+          "words": 14,
+          "wps": 3.11
+        },
+        {
+          "id": "etapes",
+          "start": 31.5,
+          "dur": 4,
+          "words": 13,
+          "wps": 3.25
+        },
+        {
+          "id": "limite",
+          "start": 35.5,
+          "dur": 4,
+          "words": 14,
+          "wps": 3.5
+        },
+        {
+          "id": "cta",
+          "start": 39.5,
+          "dur": 2.5,
+          "words": 5,
+          "wps": 2
+        }
+      ],
+      "samples": 30
+    }
+  },
+  "failures": []
+}

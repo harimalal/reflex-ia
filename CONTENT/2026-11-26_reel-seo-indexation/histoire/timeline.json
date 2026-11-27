@@ -1,0 +1,1631 @@
+{
+ "total": 95.44,
+ "scenes": [
+  {
+   "id": "titre",
+   "bg": "#FBF1ED",
+   "caption": false,
+   "start": 0.0,
+   "end": 6.6,
+   "sent": [
+    {
+     "id": "t1",
+     "voice": "Comment optimiser le SEO de ton site avec Claude Code ?",
+     "cap": "Comment optimiser le SEO de ton site avec Claude Code ?",
+     "start": 0.1,
+     "end": 2.83,
+     "words": [
+      {
+       "w": "Comment",
+       "t0": 0.15,
+       "t1": 0.538
+      },
+      {
+       "w": "optimiser",
+       "t0": 0.538,
+       "t1": 1.037
+      },
+      {
+       "w": "le",
+       "t0": 1.037,
+       "t1": 1.147
+      },
+      {
+       "w": "SEO",
+       "t0": 1.147,
+       "t1": 1.314
+      },
+      {
+       "w": "de",
+       "t0": 1.314,
+       "t1": 1.425
+      },
+      {
+       "w": "ton",
+       "t0": 1.425,
+       "t1": 1.591
+      },
+      {
+       "w": "site",
+       "t0": 1.591,
+       "t1": 1.813
+      },
+      {
+       "w": "avec",
+       "t0": 1.813,
+       "t1": 2.034
+      },
+      {
+       "w": "Claude",
+       "t0": 2.034,
+       "t1": 2.367
+      },
+      {
+       "w": "Code",
+       "t0": 2.367,
+       "t1": 2.588
+      },
+      {
+       "w": "?",
+       "t0": 2.588,
+       "t1": 2.81
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "voice": "Tout automatique, en une seule commande.",
+     "cap": "Tout automatique, en une seule commande.",
+     "start": 3.05,
+     "end": 5.19,
+     "words": [
+      {
+       "w": "Tout",
+       "t0": 3.1,
+       "t1": 3.302
+      },
+      {
+       "w": "automatique,",
+       "t0": 3.302,
+       "t1": 4.059
+      },
+      {
+       "w": "en",
+       "t0": 4.059,
+       "t1": 4.16
+      },
+      {
+       "w": "une",
+       "t0": 4.16,
+       "t1": 4.312
+      },
+      {
+       "w": "seule",
+       "t0": 4.312,
+       "t1": 4.564
+      },
+      {
+       "w": "commande.",
+       "t0": 4.564,
+       "t1": 5.17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "#E8F3FB",
+   "caption": true,
+   "start": 6.6,
+   "end": 16.14,
+   "sent": [
+    {
+     "id": "p1",
+     "voice": "Ton site n'est pas référencé sur Google ?",
+     "cap": "Ton site n'est pas référencé sur Google ?",
+     "start": 6.7,
+     "end": 8.52,
+     "words": [
+      {
+       "w": "Ton",
+       "t0": 6.75,
+       "t1": 6.892
+      },
+      {
+       "w": "site",
+       "t0": 6.892,
+       "t1": 7.081
+      },
+      {
+       "w": "n'est",
+       "t0": 7.081,
+       "t1": 7.318
+      },
+      {
+       "w": "pas",
+       "t0": 7.318,
+       "t1": 7.459
+      },
+      {
+       "w": "référencé",
+       "t0": 7.459,
+       "t1": 7.885
+      },
+      {
+       "w": "sur",
+       "t0": 7.885,
+       "t1": 8.027
+      },
+      {
+       "w": "Google",
+       "t0": 8.027,
+       "t1": 8.311
+      },
+      {
+       "w": "?",
+       "t0": 8.311,
+       "t1": 8.5
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "voice": "Ce n'est pas parce que tes articles sont mauvais.",
+     "cap": "Ce n'est pas parce que tes articles sont mauvais.",
+     "start": 8.74,
+     "end": 10.79,
+     "words": [
+      {
+       "w": "Ce",
+       "t0": 8.79,
+       "t1": 8.88
+      },
+      {
+       "w": "n'est",
+       "t0": 8.88,
+       "t1": 9.105
+      },
+      {
+       "w": "pas",
+       "t0": 9.105,
+       "t1": 9.24
+      },
+      {
+       "w": "parce",
+       "t0": 9.24,
+       "t1": 9.465
+      },
+      {
+       "w": "que",
+       "t0": 9.465,
+       "t1": 9.6
+      },
+      {
+       "w": "tes",
+       "t0": 9.6,
+       "t1": 9.735
+      },
+      {
+       "w": "articles",
+       "t0": 9.735,
+       "t1": 10.095
+      },
+      {
+       "w": "sont",
+       "t0": 10.095,
+       "t1": 10.275
+      },
+      {
+       "w": "mauvais.",
+       "t0": 10.275,
+       "t1": 10.77
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "voice": "Ni parce que ta boutique est mal faite.",
+     "cap": "Ni parce que ta boutique est mal faite.",
+     "start": 11.01,
+     "end": 12.8,
+     "words": [
+      {
+       "w": "Ni",
+       "t0": 11.06,
+       "t1": 11.158
+      },
+      {
+       "w": "parce",
+       "t0": 11.158,
+       "t1": 11.404
+      },
+      {
+       "w": "que",
+       "t0": 11.404,
+       "t1": 11.551
+      },
+      {
+       "w": "ta",
+       "t0": 11.551,
+       "t1": 11.65
+      },
+      {
+       "w": "boutique",
+       "t0": 11.65,
+       "t1": 12.043
+      },
+      {
+       "w": "est",
+       "t0": 12.043,
+       "t1": 12.19
+      },
+      {
+       "w": "mal",
+       "t0": 12.19,
+       "t1": 12.338
+      },
+      {
+       "w": "faite.",
+       "t0": 12.338,
+       "t1": 12.78
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "voice": "C'est parce que tes pages sont mal indexées, ou pas du tout.",
+     "cap": "C'est parce que tes pages sont mal indexées, ou pas du tout.",
+     "start": 13.02,
+     "end": 15.76,
+     "words": [
+      {
+       "w": "C'est",
+       "t0": 13.07,
+       "t1": 13.313
+      },
+      {
+       "w": "parce",
+       "t0": 13.313,
+       "t1": 13.555
+      },
+      {
+       "w": "que",
+       "t0": 13.555,
+       "t1": 13.701
+      },
+      {
+       "w": "tes",
+       "t0": 13.701,
+       "t1": 13.847
+      },
+      {
+       "w": "pages",
+       "t0": 13.847,
+       "t1": 14.089
+      },
+      {
+       "w": "sont",
+       "t0": 14.089,
+       "t1": 14.284
+      },
+      {
+       "w": "mal",
+       "t0": 14.284,
+       "t1": 14.429
+      },
+      {
+       "w": "indexées,",
+       "t0": 14.429,
+       "t1": 15.012
+      },
+      {
+       "w": "ou",
+       "t0": 15.012,
+       "t1": 15.109
+      },
+      {
+       "w": "pas",
+       "t0": 15.109,
+       "t1": 15.255
+      },
+      {
+       "w": "du",
+       "t0": 15.255,
+       "t1": 15.352
+      },
+      {
+       "w": "tout.",
+       "t0": 15.352,
+       "t1": 15.74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hook",
+   "bg": "#EEECFB",
+   "caption": false,
+   "start": 16.14,
+   "end": 21.74,
+   "sent": [
+    {
+     "id": "h1",
+     "voice": "Sur mon blog : deux cent quatre-vingt-cinq pages non indexées.",
+     "cap": "Sur mon blog : 285 pages non indexées.",
+     "start": 16.24,
+     "end": 18.96,
+     "words": [
+      {
+       "w": "Sur",
+       "t0": 16.29,
+       "t1": 16.505
+      },
+      {
+       "w": "mon",
+       "t0": 16.505,
+       "t1": 16.72
+      },
+      {
+       "w": "blog",
+       "t0": 16.72,
+       "t1": 17.006
+      },
+      {
+       "w": ":",
+       "t0": 17.006,
+       "t1": 17.293
+      },
+      {
+       "w": "285",
+       "t0": 17.293,
+       "t1": 17.508
+      },
+      {
+       "w": "pages",
+       "t0": 17.508,
+       "t1": 17.866
+      },
+      {
+       "w": "non",
+       "t0": 17.866,
+       "t1": 18.081
+      },
+      {
+       "w": "indexées.",
+       "t0": 18.081,
+       "t1": 18.94
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "voice": "Pour cent trente-deux articles.",
+     "cap": "Pour 132 articles.",
+     "start": 19.18,
+     "end": 20.61,
+     "words": [
+      {
+       "w": "Pour",
+       "t0": 19.23,
+       "t1": 19.516
+      },
+      {
+       "w": "132",
+       "t0": 19.516,
+       "t1": 19.731
+      },
+      {
+       "w": "articles.",
+       "t0": 19.731,
+       "t1": 20.59
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indexation",
+   "bg": "#FDEFF4",
+   "caption": true,
+   "start": 21.74,
+   "end": 30.16,
+   "sent": [
+    {
+     "id": "i1",
+     "voice": "En SEO, on parle de mots-clés.",
+     "cap": "En SEO, on parle de mots-clés.",
+     "start": 21.84,
+     "end": 23.49,
+     "words": [
+      {
+       "w": "En",
+       "t0": 21.89,
+       "t1": 21.992
+      },
+      {
+       "w": "SEO,",
+       "t0": 21.992,
+       "t1": 22.349
+      },
+      {
+       "w": "on",
+       "t0": 22.349,
+       "t1": 22.451
+      },
+      {
+       "w": "parle",
+       "t0": 22.451,
+       "t1": 22.705
+      },
+      {
+       "w": "de",
+       "t0": 22.705,
+       "t1": 22.807
+      },
+      {
+       "w": "mots-clés.",
+       "t0": 22.807,
+       "t1": 23.47
+      }
+     ]
+    },
+    {
+     "id": "i2",
+     "voice": "Mais avant, il faut que Google connaisse la page : c'est l'indexation.",
+     "cap": "Mais avant, il faut que Google connaisse la page : c'est l'indexation.",
+     "start": 23.71,
+     "end": 27.48,
+     "words": [
+      {
+       "w": "Mais",
+       "t0": 23.76,
+       "t1": 23.978
+      },
+      {
+       "w": "avant,",
+       "t0": 23.978,
+       "t1": 24.467
+      },
+      {
+       "w": "il",
+       "t0": 24.467,
+       "t1": 24.576
+      },
+      {
+       "w": "faut",
+       "t0": 24.576,
+       "t1": 24.794
+      },
+      {
+       "w": "que",
+       "t0": 24.794,
+       "t1": 24.957
+      },
+      {
+       "w": "Google",
+       "t0": 24.957,
+       "t1": 25.284
+      },
+      {
+       "w": "connaisse",
+       "t0": 25.284,
+       "t1": 25.773
+      },
+      {
+       "w": "la",
+       "t0": 25.773,
+       "t1": 25.882
+      },
+      {
+       "w": "page",
+       "t0": 25.882,
+       "t1": 26.1
+      },
+      {
+       "w": ":",
+       "t0": 26.1,
+       "t1": 26.317
+      },
+      {
+       "w": "c'est",
+       "t0": 26.317,
+       "t1": 26.589
+      },
+      {
+       "w": "l'indexation.",
+       "t0": 26.589,
+       "t1": 27.46
+      }
+     ]
+    },
+    {
+     "id": "i3",
+     "voice": "Sinon, elle n'apparaît jamais dans les résultats.",
+     "cap": "Sinon, elle n'apparaît jamais dans les résultats.",
+     "start": 27.7,
+     "end": 29.78,
+     "words": [
+      {
+       "w": "Sinon,",
+       "t0": 27.75,
+       "t1": 28.119
+      },
+      {
+       "w": "elle",
+       "t0": 28.119,
+       "t1": 28.283
+      },
+      {
+       "w": "n'apparaît",
+       "t0": 28.283,
+       "t1": 28.693
+      },
+      {
+       "w": "jamais",
+       "t0": 28.693,
+       "t1": 28.94
+      },
+      {
+       "w": "dans",
+       "t0": 28.94,
+       "t1": 29.104
+      },
+      {
+       "w": "les",
+       "t0": 29.104,
+       "t1": 29.227
+      },
+      {
+       "w": "résultats.",
+       "t0": 29.227,
+       "t1": 29.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "console",
+   "bg": "#ECFAF9",
+   "caption": true,
+   "start": 30.16,
+   "end": 40.26,
+   "sent": [
+    {
+     "id": "c1",
+     "voice": "Le chiffre s'affiche dans la Google Search Console.",
+     "cap": "Le chiffre s'affiche dans la Google Search Console.",
+     "start": 30.26,
+     "end": 33.13,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 30.31,
+       "t1": 30.429
+      },
+      {
+       "w": "chiffre",
+       "t0": 30.429,
+       "t1": 30.846
+      },
+      {
+       "w": "s'affiche",
+       "t0": 30.846,
+       "t1": 31.382
+      },
+      {
+       "w": "dans",
+       "t0": 31.382,
+       "t1": 31.621
+      },
+      {
+       "w": "la",
+       "t0": 31.621,
+       "t1": 31.74
+      },
+      {
+       "w": "Google",
+       "t0": 31.74,
+       "t1": 32.097
+      },
+      {
+       "w": "Search",
+       "t0": 32.097,
+       "t1": 32.455
+      },
+      {
+       "w": "Console.",
+       "t0": 32.455,
+       "t1": 33.11
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "voice": "Elle donne le nombre, pas la cause.",
+     "cap": "Elle donne le nombre, pas la cause.",
+     "start": 33.35,
+     "end": 35.53,
+     "words": [
+      {
+       "w": "Elle",
+       "t0": 33.4,
+       "t1": 33.641
+      },
+      {
+       "w": "donne",
+       "t0": 33.641,
+       "t1": 33.943
+      },
+      {
+       "w": "le",
+       "t0": 33.943,
+       "t1": 34.063
+      },
+      {
+       "w": "nombre,",
+       "t0": 34.063,
+       "t1": 34.666
+      },
+      {
+       "w": "pas",
+       "t0": 34.666,
+       "t1": 34.847
+      },
+      {
+       "w": "la",
+       "t0": 34.847,
+       "t1": 34.967
+      },
+      {
+       "w": "cause.",
+       "t0": 34.967,
+       "t1": 35.51
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "voice": "Claude Code a lu le code du site.",
+     "cap": "Claude Code a lu le code du site.",
+     "start": 35.75,
+     "end": 38.2,
+     "words": [
+      {
+       "w": "Claude",
+       "t0": 35.8,
+       "t1": 36.292
+      },
+      {
+       "w": "Code",
+       "t0": 36.292,
+       "t1": 36.621
+      },
+      {
+       "w": "a",
+       "t0": 36.621,
+       "t1": 36.703
+      },
+      {
+       "w": "lu",
+       "t0": 36.703,
+       "t1": 36.867
+      },
+      {
+       "w": "le",
+       "t0": 36.867,
+       "t1": 37.031
+      },
+      {
+       "w": "code",
+       "t0": 37.031,
+       "t1": 37.359
+      },
+      {
+       "w": "du",
+       "t0": 37.359,
+       "t1": 37.523
+      },
+      {
+       "w": "site.",
+       "t0": 37.523,
+       "t1": 38.18
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "voice": "Les causes étaient bêtes.",
+     "cap": "Les causes étaient bêtes.",
+     "start": 38.42,
+     "end": 39.88,
+     "words": [
+      {
+       "w": "Les",
+       "t0": 38.47,
+       "t1": 38.637
+      },
+      {
+       "w": "causes",
+       "t0": 38.637,
+       "t1": 38.97
+      },
+      {
+       "w": "étaient",
+       "t0": 38.97,
+       "t1": 39.36
+      },
+      {
+       "w": "bêtes.",
+       "t0": 39.36,
+       "t1": 39.86
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slash",
+   "bg": "#E8F3FB",
+   "caption": true,
+   "start": 40.26,
+   "end": 47.41,
+   "sent": [
+    {
+     "id": "a1",
+     "voice": "Une même page existait sous deux adresses : avec un slash à la fin, et sans.",
+     "cap": "Une même page existait sous deux adresses : avec un slash à la fin, et sans.",
+     "start": 40.36,
+     "end": 44.54,
+     "words": [
+      {
+       "w": "Une",
+       "t0": 40.41,
+       "t1": 40.586
+      },
+      {
+       "w": "même",
+       "t0": 40.586,
+       "t1": 40.821
+      },
+      {
+       "w": "page",
+       "t0": 40.821,
+       "t1": 41.056
+      },
+      {
+       "w": "existait",
+       "t0": 41.056,
+       "t1": 41.526
+      },
+      {
+       "w": "sous",
+       "t0": 41.526,
+       "t1": 41.76
+      },
+      {
+       "w": "deux",
+       "t0": 41.76,
+       "t1": 41.995
+      },
+      {
+       "w": "adresses",
+       "t0": 41.995,
+       "t1": 42.465
+      },
+      {
+       "w": ":",
+       "t0": 42.465,
+       "t1": 42.7
+      },
+      {
+       "w": "avec",
+       "t0": 42.7,
+       "t1": 42.935
+      },
+      {
+       "w": "un",
+       "t0": 42.935,
+       "t1": 43.052
+      },
+      {
+       "w": "slash",
+       "t0": 43.052,
+       "t1": 43.346
+      },
+      {
+       "w": "à",
+       "t0": 43.346,
+       "t1": 43.404
+      },
+      {
+       "w": "la",
+       "t0": 43.404,
+       "t1": 43.522
+      },
+      {
+       "w": "fin,",
+       "t0": 43.522,
+       "t1": 43.933
+      },
+      {
+       "w": "et",
+       "t0": 43.933,
+       "t1": 44.05
+      },
+      {
+       "w": "sans.",
+       "t0": 44.05,
+       "t1": 44.52
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "voice": "Pour Google, c'est deux pages : un doublon.",
+     "cap": "Pour Google, c'est deux pages : un doublon.",
+     "start": 44.76,
+     "end": 47.03,
+     "words": [
+      {
+       "w": "Pour",
+       "t0": 44.81,
+       "t1": 45.006
+      },
+      {
+       "w": "Google,",
+       "t0": 45.006,
+       "t1": 45.494
+      },
+      {
+       "w": "c'est",
+       "t0": 45.494,
+       "t1": 45.739
+      },
+      {
+       "w": "deux",
+       "t0": 45.739,
+       "t1": 45.934
+      },
+      {
+       "w": "pages",
+       "t0": 45.934,
+       "t1": 46.179
+      },
+      {
+       "w": ":",
+       "t0": 46.179,
+       "t1": 46.374
+      },
+      {
+       "w": "un",
+       "t0": 46.374,
+       "t1": 46.472
+      },
+      {
+       "w": "doublon.",
+       "t0": 46.472,
+       "t1": 47.01
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filtres",
+   "bg": "#FBF1ED",
+   "caption": true,
+   "start": 47.41,
+   "end": 52.77,
+   "sent": [
+    {
+     "id": "f1",
+     "voice": "Les filtres du menu fabriquaient de fausses pages.",
+     "cap": "Les filtres du menu fabriquaient de fausses pages.",
+     "start": 47.51,
+     "end": 50.17,
+     "words": [
+      {
+       "w": "Les",
+       "t0": 47.56,
+       "t1": 47.729
+      },
+      {
+       "w": "filtres",
+       "t0": 47.729,
+       "t1": 48.123
+      },
+      {
+       "w": "du",
+       "t0": 48.123,
+       "t1": 48.236
+      },
+      {
+       "w": "menu",
+       "t0": 48.236,
+       "t1": 48.461
+      },
+      {
+       "w": "fabriquaient",
+       "t0": 48.461,
+       "t1": 49.137
+      },
+      {
+       "w": "de",
+       "t0": 49.137,
+       "t1": 49.249
+      },
+      {
+       "w": "fausses",
+       "t0": 49.249,
+       "t1": 49.643
+      },
+      {
+       "w": "pages.",
+       "t0": 49.643,
+       "t1": 50.15
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "voice": "Soixante-six rangées en doublon par Google.",
+     "cap": "66 rangées en doublon par Google.",
+     "start": 50.39,
+     "end": 52.39,
+     "words": [
+      {
+       "w": "66",
+       "t0": 50.44,
+       "t1": 50.565
+      },
+      {
+       "w": "rangées",
+       "t0": 50.565,
+       "t1": 51.0
+      },
+      {
+       "w": "en",
+       "t0": 51.0,
+       "t1": 51.125
+      },
+      {
+       "w": "doublon",
+       "t0": 51.125,
+       "t1": 51.561
+      },
+      {
+       "w": "par",
+       "t0": 51.561,
+       "t1": 51.747
+      },
+      {
+       "w": "Google.",
+       "t0": 51.747,
+       "t1": 52.37
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fichier",
+   "bg": "#F1EFFD",
+   "caption": true,
+   "start": 52.77,
+   "end": 58.85,
+   "sent": [
+    {
+     "id": "n1",
+     "voice": "Un fichier changeait de nom à chaque mise en ligne.",
+     "cap": "Un fichier changeait de nom à chaque mise en ligne.",
+     "start": 52.87,
+     "end": 55.22,
+     "words": [
+      {
+       "w": "Un",
+       "t0": 52.92,
+       "t1": 53.021
+      },
+      {
+       "w": "fichier",
+       "t0": 53.021,
+       "t1": 53.376
+      },
+      {
+       "w": "changeait",
+       "t0": 53.376,
+       "t1": 53.832
+      },
+      {
+       "w": "de",
+       "t0": 53.832,
+       "t1": 53.933
+      },
+      {
+       "w": "nom",
+       "t0": 53.933,
+       "t1": 54.085
+      },
+      {
+       "w": "à",
+       "t0": 54.085,
+       "t1": 54.136
+      },
+      {
+       "w": "chaque",
+       "t0": 54.136,
+       "t1": 54.44
+      },
+      {
+       "w": "mise",
+       "t0": 54.44,
+       "t1": 54.643
+      },
+      {
+       "w": "en",
+       "t0": 54.643,
+       "t1": 54.744
+      },
+      {
+       "w": "ligne.",
+       "t0": 54.744,
+       "t1": 55.2
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "voice": "Google le cherchait, et tombait sur une erreur quatre cent quatre.",
+     "cap": "Google le cherchait, et tombait sur une erreur 404.",
+     "start": 55.44,
+     "end": 58.47,
+     "words": [
+      {
+       "w": "Google",
+       "t0": 55.49,
+       "t1": 55.852
+      },
+      {
+       "w": "le",
+       "t0": 55.852,
+       "t1": 55.973
+      },
+      {
+       "w": "cherchait,",
+       "t0": 55.973,
+       "t1": 56.759
+      },
+      {
+       "w": "et",
+       "t0": 56.759,
+       "t1": 56.879
+      },
+      {
+       "w": "tombait",
+       "t0": 56.879,
+       "t1": 57.302
+      },
+      {
+       "w": "sur",
+       "t0": 57.302,
+       "t1": 57.483
+      },
+      {
+       "w": "une",
+       "t0": 57.483,
+       "t1": 57.665
+      },
+      {
+       "w": "erreur",
+       "t0": 57.665,
+       "t1": 58.027
+      },
+      {
+       "w": "404.",
+       "t0": 58.027,
+       "t1": 58.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "articles",
+   "bg": "#ECF4FC",
+   "caption": true,
+   "start": 58.85,
+   "end": 64.45,
+   "sent": [
+    {
+     "id": "m1",
+     "voice": "Neuf articles vus mais pas indexés : j'y ai ajouté des liens.",
+     "cap": "9 articles vus mais pas indexés : j'y ai ajouté des liens.",
+     "start": 58.95,
+     "end": 62.56,
+     "words": [
+      {
+       "w": "9",
+       "t0": 59.0,
+       "t1": 59.067
+      },
+      {
+       "w": "articles",
+       "t0": 59.067,
+       "t1": 59.601
+      },
+      {
+       "w": "vus",
+       "t0": 59.601,
+       "t1": 59.802
+      },
+      {
+       "w": "mais",
+       "t0": 59.802,
+       "t1": 60.069
+      },
+      {
+       "w": "pas",
+       "t0": 60.069,
+       "t1": 60.269
+      },
+      {
+       "w": "indexés",
+       "t0": 60.269,
+       "t1": 60.737
+      },
+      {
+       "w": ":",
+       "t0": 60.737,
+       "t1": 61.004
+      },
+      {
+       "w": "j'y",
+       "t0": 61.004,
+       "t1": 61.204
+      },
+      {
+       "w": "ai",
+       "t0": 61.204,
+       "t1": 61.338
+      },
+      {
+       "w": "ajouté",
+       "t0": 61.338,
+       "t1": 61.738
+      },
+      {
+       "w": "des",
+       "t0": 61.738,
+       "t1": 61.939
+      },
+      {
+       "w": "liens.",
+       "t0": 61.939,
+       "t1": 62.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "corrections",
+   "bg": "#FDEFF4",
+   "caption": false,
+   "start": 64.45,
+   "end": 69.65,
+   "sent": [
+    {
+     "id": "r1",
+     "voice": "Cinq corrections. Un commit chacun. Vingt-trois minutes.",
+     "cap": "5 corrections. 1 commit chacun. 23 minutes.",
+     "start": 64.55,
+     "end": 68.09,
+     "words": [
+      {
+       "w": "5",
+       "t0": 64.6,
+       "t1": 64.675
+      },
+      {
+       "w": "corrections.",
+       "t0": 64.675,
+       "t1": 65.807
+      },
+      {
+       "w": "1",
+       "t0": 65.807,
+       "t1": 65.882
+      },
+      {
+       "w": "commit",
+       "t0": 65.882,
+       "t1": 66.335
+      },
+      {
+       "w": "chacun.",
+       "t0": 66.335,
+       "t1": 67.089
+      },
+      {
+       "w": "23",
+       "t0": 67.089,
+       "t1": 67.24
+      },
+      {
+       "w": "minutes.",
+       "t0": 67.24,
+       "t1": 68.07
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avantapres",
+   "bg": "#FDECEC",
+   "caption": false,
+   "start": 69.65,
+   "end": 82.25,
+   "sent": [
+    {
+     "id": "r2",
+     "voice": "Avant, après : cent quarante adresses à corriger, zéro.",
+     "cap": "Avant, après : 140 adresses à corriger, 0.",
+     "start": 69.75,
+     "end": 73.65,
+     "words": [
+      {
+       "w": "Avant,",
+       "t0": 69.8,
+       "t1": 70.533
+      },
+      {
+       "w": "après",
+       "t0": 70.533,
+       "t1": 70.941
+      },
+      {
+       "w": ":",
+       "t0": 70.941,
+       "t1": 71.267
+      },
+      {
+       "w": "140",
+       "t0": 71.267,
+       "t1": 71.511
+      },
+      {
+       "w": "adresses",
+       "t0": 71.511,
+       "t1": 72.163
+      },
+      {
+       "w": "à",
+       "t0": 72.163,
+       "t1": 72.245
+      },
+      {
+       "w": "corriger,",
+       "t0": 72.245,
+       "t1": 73.223
+      },
+      {
+       "w": "0.",
+       "t0": 73.223,
+       "t1": 73.63
+      }
+     ]
+    },
+    {
+     "id": "r3",
+     "voice": "Vingt-trois liens de filtres, zéro.",
+     "cap": "23 liens de filtres, 0.",
+     "start": 73.87,
+     "end": 76.31,
+     "words": [
+      {
+       "w": "23",
+       "t0": 73.92,
+       "t1": 74.11
+      },
+      {
+       "w": "liens",
+       "t0": 74.11,
+       "t1": 74.584
+      },
+      {
+       "w": "de",
+       "t0": 74.584,
+       "t1": 74.773
+      },
+      {
+       "w": "filtres,",
+       "t0": 74.773,
+       "t1": 75.816
+      },
+      {
+       "w": "0.",
+       "t0": 75.816,
+       "t1": 76.29
+      }
+     ]
+    },
+    {
+     "id": "r4",
+     "voice": "Un fichier qui change de nom, zéro.",
+     "cap": "1 fichier qui change de nom, 0.",
+     "start": 76.53,
+     "end": 79.17,
+     "words": [
+      {
+       "w": "1",
+       "t0": 76.58,
+       "t1": 76.663
+      },
+      {
+       "w": "fichier",
+       "t0": 76.663,
+       "t1": 77.243
+      },
+      {
+       "w": "qui",
+       "t0": 77.243,
+       "t1": 77.492
+      },
+      {
+       "w": "change",
+       "t0": 77.492,
+       "t1": 77.989
+      },
+      {
+       "w": "de",
+       "t0": 77.989,
+       "t1": 78.155
+      },
+      {
+       "w": "nom,",
+       "t0": 78.155,
+       "t1": 78.735
+      },
+      {
+       "w": "0.",
+       "t0": 78.735,
+       "t1": 79.15
+      }
+     ]
+    },
+    {
+     "id": "r5",
+     "voice": "Vingt-sept liens vers les articles oubliés.",
+     "cap": "27 liens vers les articles oubliés.",
+     "start": 79.39,
+     "end": 81.87,
+     "words": [
+      {
+       "w": "27",
+       "t0": 79.44,
+       "t1": 79.586
+      },
+      {
+       "w": "liens",
+       "t0": 79.586,
+       "t1": 79.951
+      },
+      {
+       "w": "vers",
+       "t0": 79.951,
+       "t1": 80.243
+      },
+      {
+       "w": "les",
+       "t0": 80.243,
+       "t1": 80.462
+      },
+      {
+       "w": "articles",
+       "t0": 80.462,
+       "t1": 81.047
+      },
+      {
+       "w": "oubliés.",
+       "t0": 81.047,
+       "t1": 81.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "#ECFAF9",
+   "caption": true,
+   "start": 82.25,
+   "end": 91.64,
+   "sent": [
+    {
+     "id": "z1",
+     "voice": "Côté site, tout est corrigé et vérifié.",
+     "cap": "Côté site, tout est corrigé et vérifié.",
+     "start": 82.35,
+     "end": 84.73,
+     "words": [
+      {
+       "w": "Côté",
+       "t0": 82.4,
+       "t1": 82.637
+      },
+      {
+       "w": "site,",
+       "t0": 82.637,
+       "t1": 83.111
+      },
+      {
+       "w": "tout",
+       "t0": 83.111,
+       "t1": 83.348
+      },
+      {
+       "w": "est",
+       "t0": 83.348,
+       "t1": 83.525
+      },
+      {
+       "w": "corrigé",
+       "t0": 83.525,
+       "t1": 83.94
+      },
+      {
+       "w": "et",
+       "t0": 83.94,
+       "t1": 84.058
+      },
+      {
+       "w": "vérifié.",
+       "t0": 84.058,
+       "t1": 84.71
+      }
+     ]
+    },
+    {
+     "id": "z2",
+     "voice": "Côté Google, la réponse arrive le huit décembre.",
+     "cap": "Côté Google, la réponse arrive le 8 décembre.",
+     "start": 84.95,
+     "end": 87.46,
+     "words": [
+      {
+       "w": "Côté",
+       "t0": 85.0,
+       "t1": 85.222
+      },
+      {
+       "w": "Google,",
+       "t0": 85.222,
+       "t1": 85.776
+      },
+      {
+       "w": "la",
+       "t0": 85.776,
+       "t1": 85.887
+      },
+      {
+       "w": "réponse",
+       "t0": 85.887,
+       "t1": 86.275
+      },
+      {
+       "w": "arrive",
+       "t0": 86.275,
+       "t1": 86.608
+      },
+      {
+       "w": "le",
+       "t0": 86.608,
+       "t1": 86.719
+      },
+      {
+       "w": "8",
+       "t0": 86.719,
+       "t1": 86.775
+      },
+      {
+       "w": "décembre.",
+       "t0": 86.775,
+       "t1": 87.44
+      }
+     ]
+    },
+    {
+     "id": "z3",
+     "voice": "L'objectif : cent cinquante-cinq à cent soixante pages indexées.",
+     "cap": "L'objectif : 155 à 160 pages indexées.",
+     "start": 87.68,
+     "end": 91.26,
+     "words": [
+      {
+       "w": "L'objectif",
+       "t0": 87.73,
+       "t1": 88.654
+      },
+      {
+       "w": ":",
+       "t0": 88.654,
+       "t1": 89.023
+      },
+      {
+       "w": "155",
+       "t0": 89.023,
+       "t1": 89.3
+      },
+      {
+       "w": "à",
+       "t0": 89.3,
+       "t1": 89.393
+      },
+      {
+       "w": "160",
+       "t0": 89.393,
+       "t1": 89.67
+      },
+      {
+       "w": "pages",
+       "t0": 89.67,
+       "t1": 90.132
+      },
+      {
+       "w": "indexées.",
+       "t0": 90.132,
+       "t1": 91.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "caption": false,
+   "start": 91.64,
+   "end": 95.44,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "La méthode complète, sur Reflex IA point com.",
+     "cap": "La méthode complète : reflex-ia.com.",
+     "start": 91.74,
+     "end": 94.45,
+     "words": [
+      {
+       "w": "La",
+       "t0": 91.79,
+       "t1": 91.929
+      },
+      {
+       "w": "méthode",
+       "t0": 91.929,
+       "t1": 92.415
+      },
+      {
+       "w": "complète",
+       "t0": 92.415,
+       "t1": 92.971
+      },
+      {
+       "w": ":",
+       "t0": 92.971,
+       "t1": 93.249
+      },
+      {
+       "w": "reflex-ia.com.",
+       "t0": 93.249,
+       "t1": 94.43
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

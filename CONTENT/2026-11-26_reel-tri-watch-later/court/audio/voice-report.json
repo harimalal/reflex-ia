@@ -1,0 +1,110 @@
+[
+ {
+  "id": "t1",
+  "scene": "titre",
+  "attendu": "Comment trier cinq cent onze vidéos YouTube avec Claude in Chrome ?",
+  "entendu": "Comment trier cinq cent onze vidéos YouTube avec Claude in Chrome",
+  "similarite": 1.0,
+  "parole_s": 3.36,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "titre",
+  "attendu": "En environ quinze minutes, avec mes propres critères.",
+  "entendu": "En environ quinze minutes avec mes propres critères.",
+  "similarite": 1.0,
+  "parole_s": 2.7,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "Ta liste « À regarder plus tard » déborde ?",
+  "entendu": "Ta liste à regarder plus tard déborde ?",
+  "similarite": 1.0,
+  "parole_s": 2.25,
+  "ok_texte": true
+ },
+ {
+  "id": "p2",
+  "scene": "probleme",
+  "attendu": "Ce n'est pas un problème de temps.",
+  "entendu": "Ce n'est pas un problème de temps.",
+  "similarite": 1.0,
+  "parole_s": 1.64,
+  "ok_texte": true
+ },
+ {
+  "id": "p3",
+  "scene": "probleme",
+  "attendu": "C'est un problème de tri.",
+  "entendu": "C'est un problème de tri.",
+  "similarite": 1.0,
+  "parole_s": 1.16,
+  "ok_texte": true
+ },
+ {
+  "id": "h1",
+  "scene": "hook",
+  "attendu": "La mienne : cinq cent quatre-vingt-cinq vidéos annoncées.",
+  "entendu": "La mienne, cinq cent quatre-vingt-cinq vidéos annoncées.",
+  "similarite": 1.0,
+  "parole_s": 2.96,
+  "ok_texte": true
+ },
+ {
+  "id": "h2",
+  "scene": "hook",
+  "attendu": "Cinq cent onze chargées dans la page.",
+  "entendu": "Cinq cent onze chargés dans la page.",
+  "similarite": 0.99,
+  "parole_s": 1.72,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "suppression",
+  "attendu": "Ensuite, il supprime en boucle : le menu, puis « Supprimer de À regarder plus tard ».",
+  "entendu": "Ensuite, il supprime en boucle le menu, puis supprimer de À regarder plus tard.",
+  "similarite": 1.0,
+  "parole_s": 5.28,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "suppression",
+  "attendu": "Un geste toutes les quatre cents millisecondes environ. Ici, accéléré.",
+  "entendu": "Un geste toutes les quatre cents millisecondes environ. Ici accéléré.",
+  "similarite": 1.0,
+  "parole_s": 4.09,
+  "ok_texte": true
+ },
+ {
+  "id": "r1",
+  "scene": "resultat",
+  "attendu": "Résultat : de cinq cent onze à quarante-huit vidéos.",
+  "entendu": "Résultats de cinq cent onze à quarante-huit vidéos.",
+  "similarite": 0.99,
+  "parole_s": 3.46,
+  "ok_texte": true
+ },
+ {
+  "id": "r2",
+  "scene": "resultat",
+  "attendu": "Environ quatre-vingt-dix pour cent supprimées automatiquement, en une quinzaine de minutes.",
+  "entendu": "environ quatre-vingt-dix pour cent supprimés automatiquement en une quinzaine de minutes.",
+  "similarite": 0.99,
+  "parole_s": 5.12,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA. Sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.99,
+  "parole_s": 5.02,
+  "ok_texte": true
+ }
+]
