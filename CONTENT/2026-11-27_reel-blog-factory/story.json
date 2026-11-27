@@ -1,0 +1,136 @@
+{
+  "_note": "Reel « Comment j'ai publié 81 articles de blog longs » : voice = texte lu, cap = légende. Voix Charon, modèle de repli gemini-3.8-flash-lite-tts (quota quotidien du modèle principal).",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Charon",
+  "asr_model": "gemini-3.5-flash",
+  "gap_sentence": 0.22,
+  "gap_scene": 0.5,
+  "lead": 0.1,
+  "tail": 0.38,
+  "nombres_autorises": [
+    "81",
+    "5",
+    "000",
+    "82",
+    "100",
+    "1",
+    "6"
+  ],
+  "cta_contient": "Abonne-toi",
+  "max_mots_visibles": 50,
+  "scenes": [
+    {
+      "id": "titre",
+      "bg": "#FBF1ED",
+      "min": 6.6,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "t1",
+          "voice": "Comment j’ai publié quatre-vingt-un articles de blog longs, avec Claude Code ?",
+          "cap": "Comment j’ai publié 81 articles de blog longs, avec Claude Code ?"
+        },
+        {
+          "id": "t2",
+          "voice": "Des analyses en profondeur, avec une structure adaptée à chaque sujet.",
+          "cap": "Des analyses en profondeur, avec une structure adaptée à chaque sujet."
+        }
+      ]
+    },
+    {
+      "id": "probleme",
+      "bg": "#E8F3FB",
+      "min": 0,
+      "caption": true,
+      "sentences": [
+        {
+          "id": "p1",
+          "voice": "Un article de blog, c’est un sujet, un angle, du contenu et des références.",
+          "cap": "Un article de blog, c’est un sujet, un angle, du contenu et des références."
+        },
+        {
+          "id": "p2",
+          "voice": "À la main, ça prend des jours.",
+          "cap": "À la main, ça prend des jours."
+        },
+        {
+          "id": "p3",
+          "voice": "Et si tu le demandes à une IA, tu obtiens un texte moyen, que tout le monde a déjà écrit.",
+          "cap": "Et si tu le demandes à une IA, tu obtiens un texte moyen, que tout le monde a déjà écrit."
+        }
+      ]
+    },
+    {
+      "id": "systeme",
+      "bg": "#ECFAF9",
+      "min": 0,
+      "caption": true,
+      "sentences": [
+        {
+          "id": "s1",
+          "voice": "Avec des skills et un système complet, Claude Code écrit un article professionnel, complet, avec de la vraie valeur.",
+          "cap": "Avec des skills et un système complet, Claude Code écrit un article professionnel, complet, avec de la vraie valeur."
+        },
+        {
+          "id": "s2",
+          "voice": "Et reproductible : la même qualité d’un article à l’autre.",
+          "cap": "Et reproductible : la même qualité d’un article à l’autre."
+        },
+        {
+          "id": "s3",
+          "voice": "La structure s’adapte au sujet et à l’angle de l’article, sans perdre la méthode.",
+          "cap": "La structure s’adapte au sujet et à l’angle de l’article, sans perdre la méthode."
+        }
+      ]
+    },
+    {
+      "id": "chiffres",
+      "bg": "#FDEFF4",
+      "min": 7,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "n1",
+          "voice": "Quatre-vingt-un articles, d’environ cinq mille mots chacun.",
+          "cap": "81 articles, d’environ 5 000 mots chacun."
+        },
+        {
+          "id": "n2",
+          "voice": "Notés entre quatre-vingt-deux et cent sur cent, par le processus lui-même.",
+          "cap": "Notés entre 82 et 100 sur 100, par le processus lui-même."
+        }
+      ]
+    },
+    {
+      "id": "exemples",
+      "bg": "#ECF4FC",
+      "min": 12,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "e1",
+          "voice": "Voilà ce que ça donne : les pages défilent, comme sur le blog.",
+          "cap": "Voilà ce que ça donne : les pages défilent, comme sur le blog."
+        },
+        {
+          "id": "e2",
+          "voice": "Un comparatif, un duel, un tutoriel, une analyse de risques : à chaque fois, la structure suit le sujet.",
+          "cap": "Un comparatif, un duel, un tutoriel, une analyse de risques : à chaque fois, la structure suit le sujet."
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "bg": "#0B1433",
+      "min": 7,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "k1",
+          "voice": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+          "cap": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+[
+ {
+  "id": "t1",
+  "scene": "titre",
+  "attendu": "Comment j’ai publié quatre-vingt-un articles de blog longs, avec Claude Code ?",
+  "entendu": "Comment j'ai publié quatre-vingt-un articles de blog longs avec Claude Code.",
+  "similarite": 0.99,
+  "parole_s": 3.73,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "titre",
+  "attendu": "Des analyses en profondeur, avec une structure adaptée à chaque sujet.",
+  "entendu": "Des analyses en profondeur avec une structure adaptée à chaque sujet.",
+  "similarite": 1.0,
+  "parole_s": 4.1,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "Un article de blog, c’est un sujet, un angle, du contenu et des références.",
+  "entendu": "Un article de blog, c'est un sujet, un angle, du contenu et des références.",
+  "similarite": 0.99,
+  "parole_s": 5.44,
+  "ok_texte": true
+ },
+ {
+  "id": "p2",
+  "scene": "probleme",
+  "attendu": "À la main, ça prend des jours.",
+  "entendu": "À la main, ça prend des jours.",
+  "similarite": 1.0,
+  "parole_s": 1.92,
+  "ok_texte": true
+ },
+ {
+  "id": "p3",
+  "scene": "probleme",
+  "attendu": "Et si tu le demandes à une IA, tu obtiens un texte moyen, que tout le monde a déjà écrit.",
+  "entendu": "Et si tu le demandes à une IA, tu obtiens un texte moyen, que tout le monde a déjà écrit.",
+  "similarite": 1.0,
+  "parole_s": 4.85,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "systeme",
+  "attendu": "Avec des skills et un système complet, Claude Code écrit un article professionnel, complet, avec de la vraie valeur.",
+  "entendu": "Avec des skills et un système complet, Claude Code écrit un article professionnel complet avec de la vraie valeur.",
+  "similarite": 1.0,
+  "parole_s": 6.4,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "systeme",
+  "attendu": "Et reproductible : la même qualité d’un article à l’autre.",
+  "entendu": "et reproductible. La même qualité d'un article à l'autre.",
+  "similarite": 0.96,
+  "parole_s": 3.59,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "systeme",
+  "attendu": "La structure s’adapte au sujet et à l’angle de l’article, sans perdre la méthode.",
+  "entendu": "La structure s'adapte au sujet et à l'angle de l'article, sans perdre la méthode.",
+  "similarite": 0.96,
+  "parole_s": 3.73,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "chiffres",
+  "attendu": "Quatre-vingt-un articles, d’environ cinq mille mots chacun.",
+  "entendu": "Quatre-vingt-un articles d'environ cinq mille mots chacun.",
+  "similarite": 0.98,
+  "parole_s": 3.46,
+  "ok_texte": true
+ },
+ {
+  "id": "n2",
+  "scene": "chiffres",
+  "attendu": "Notés entre quatre-vingt-deux et cent sur cent, par le processus lui-même.",
+  "entendu": "Noté entre quatre-vingt-deux et cent sur cent par le processus lui-même.",
+  "similarite": 0.99,
+  "parole_s": 3.99,
+  "ok_texte": true
+ },
+ {
+  "id": "e1",
+  "scene": "exemples",
+  "attendu": "Voilà ce que ça donne : les pages défilent, comme sur le blog.",
+  "entendu": "Voilà ce que ça donne. Les pages défilent comme sur le blog.",
+  "similarite": 1.0,
+  "parole_s": 3.48,
+  "ok_texte": true
+ },
+ {
+  "id": "e2",
+  "scene": "exemples",
+  "attendu": "Un comparatif, un duel, un tutoriel, une analyse de risques : à chaque fois, la structure suit le sujet.",
+  "entendu": "Un comparatif, un duel, un tutoriel, une analyse de risque, à chaque fois la structure suit le sujet.",
+  "similarite": 0.99,
+  "parole_s": 7.51,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétences techniques, rapides et terriblement efficaces.",
+  "similarite": 0.99,
+  "parole_s": 5.07,
+  "ok_texte": true
+ }
+]
