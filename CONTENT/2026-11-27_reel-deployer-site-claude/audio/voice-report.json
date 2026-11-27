@@ -1,0 +1,119 @@
+[
+ {
+  "id": "t0",
+  "scene": "titre",
+  "attendu": "Un site fait par une IA, ça se voit tout de suite.",
+  "entendu": "Un site fait par une IA, ça se voit tout de suite.",
+  "similarite": 1.0,
+  "parole_s": 2.15,
+  "ok_texte": true
+ },
+ {
+  "id": "t1",
+  "scene": "titre",
+  "attendu": "Comment le mettre en ligne avec Claude, sans coder, sans que ça fasse IA ?",
+  "entendu": "Comment le mettre en ligne avec Claude sans coder, sans que ça fasse IA ?",
+  "similarite": 1.0,
+  "parole_s": 3.21,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "Tu veux un site, mais tu ne sais pas coder. Claude peut l’écrire, mais sans méthode, ça reste générique.",
+  "entendu": "Tu veux un site, mais tu ne sais pas coder ? Claude peut l'écrire, mais sans méthode, ça reste générique.",
+  "similarite": 0.99,
+  "parole_s": 5.72,
+  "ok_texte": true
+ },
+ {
+  "id": "g0",
+  "scene": "gestes",
+  "attendu": "D’abord, l’application Claude, pas la version web, avec un abonnement payant, et un dossier rien que pour ton site.",
+  "entendu": "D'abord l'application Claude, pas la version web avec un abonnement payant, et un dossier rien que pour ton site.",
+  "similarite": 0.98,
+  "parole_s": 5.76,
+  "ok_texte": true
+ },
+ {
+  "id": "g1",
+  "scene": "gestes",
+  "attendu": "Un : un plan avant le code. Demande à Claude de te poser des questions, puis de proposer un plan.",
+  "entendu": "Un. Un plan avant le code. Demande à Claude de te poser des questions, puis de proposer un plan.",
+  "similarite": 1.0,
+  "parole_s": 5.98,
+  "ok_texte": true
+ },
+ {
+  "id": "g2",
+  "scene": "gestes",
+  "attendu": "Deux : un dépôt GitHub privé, pour ranger ton site.",
+  "entendu": "Deux. Un dépôt GitHub privé pour ranger ton site.",
+  "similarite": 1.0,
+  "parole_s": 3.75,
+  "ok_texte": true
+ },
+ {
+  "id": "g3",
+  "scene": "gestes",
+  "attendu": "Trois : Vercel, relié à ce dépôt. Ton site est en ligne, en https, et se met à jour à chaque changement.",
+  "entendu": "Trois, Vercel relié à ce dépôt, ton site est en ligne en HTTPS et se met à jour à chaque changement.",
+  "similarite": 1.0,
+  "parole_s": 5.82,
+  "ok_texte": true
+ },
+ {
+  "id": "g4",
+  "scene": "gestes",
+  "attendu": "Quatre : un skill de design, comme Impeccable, pour éviter le look générique d’une IA.",
+  "entendu": "quatre un skill de design comme Impeccable pour éviter le look générique d'une IA.",
+  "similarite": 0.99,
+  "parole_s": 4.55,
+  "ok_texte": true
+ },
+ {
+  "id": "g5",
+  "scene": "gestes",
+  "attendu": "Et une règle : ne jamais envoyer le fichier point env sur GitHub, il contient tes clés.",
+  "entendu": "Et une règle : ne jamais envoyer le fichier .env sur GitHub. Il contient tes clés.",
+  "similarite": 0.96,
+  "parole_s": 4.74,
+  "ok_texte": true
+ },
+ {
+  "id": "r1",
+  "scene": "preuve",
+  "attendu": "Voilà ma homepage, avant et après sa refonte.",
+  "entendu": "Voilà ma homepage avant et après sa refonte.",
+  "similarite": 1.0,
+  "parole_s": 3.01,
+  "ok_texte": true
+ },
+ {
+  "id": "r2",
+  "scene": "preuve",
+  "attendu": "Ma méthode : je décide, l’IA exécute, je valide à chaque étape.",
+  "entendu": "Ma méthode, je décide, l'IA exécute. Je valide à chaque étape.",
+  "similarite": 0.98,
+  "parole_s": 4.64,
+  "ok_texte": true
+ },
+ {
+  "id": "l1",
+  "scene": "limite",
+  "attendu": "Attention : l’abonnement et l’interface datent d’août deux mille vingt-six, et rien ici n’est mesuré.",
+  "entendu": "Attention. L'abonnement et l'interface datent d'août deux mille vingt-six et rien ici n'est mesuré.",
+  "similarite": 0.96,
+  "parole_s": 5.42,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.98,
+  "parole_s": 5.05,
+  "ok_texte": true
+ }
+]

@@ -1,0 +1,135 @@
+{
+  "_note": "Reel « Déployer un site avec Claude, sans coder » : voice = texte lu, cap = légende. Voix Charon, modèle gemini-3.8-flash-lite-tts.",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Charon",
+  "asr_model": "gemini-3.5-flash",
+  "gap_sentence": 0.22,
+  "gap_scene": 0.5,
+  "lead": 0.1,
+  "tail": 0.38,
+  "nombres_autorises": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "2026"
+  ],
+  "cta_contient": "Abonne-toi",
+  "max_mots_visibles": 60,
+  "scenes": [
+    {
+      "id": "titre",
+      "bg": "#FBF1ED",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "t0",
+          "voice": "Un site fait par une IA, ça se voit tout de suite.",
+          "cap": "Un site fait par une IA, ça se voit tout de suite."
+        },
+        {
+          "id": "t1",
+          "voice": "Comment le mettre en ligne avec Claude, sans coder, sans que ça fasse IA ?",
+          "cap": "Comment le mettre en ligne avec Claude, sans coder, sans que ça fasse IA ?"
+        }
+      ]
+    },
+    {
+      "id": "probleme",
+      "bg": "#E8F3FB",
+      "min": 0,
+      "caption": true,
+      "sentences": [
+        {
+          "id": "p1",
+          "voice": "Tu veux un site, mais tu ne sais pas coder. Claude peut l’écrire, mais sans méthode, ça reste générique.",
+          "cap": "Tu veux un site, mais tu ne sais pas coder. Claude peut l’écrire, mais sans méthode, ça reste générique."
+        }
+      ]
+    },
+    {
+      "id": "gestes",
+      "bg": "#ECFAF9",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "g0",
+          "voice": "D’abord, l’application Claude, pas la version web, avec un abonnement payant, et un dossier rien que pour ton site.",
+          "cap": "D’abord, l’application Claude, pas la version web, avec un abonnement payant, et un dossier rien que pour ton site."
+        },
+        {
+          "id": "g1",
+          "voice": "Un : un plan avant le code. Demande à Claude de te poser des questions, puis de proposer un plan.",
+          "cap": "1 : un plan avant le code. Demande à Claude de te poser des questions, puis de proposer un plan."
+        },
+        {
+          "id": "g2",
+          "voice": "Deux : un dépôt GitHub privé, pour ranger ton site.",
+          "cap": "2 : un dépôt GitHub privé, pour ranger ton site."
+        },
+        {
+          "id": "g3",
+          "voice": "Trois : Vercel, relié à ce dépôt. Ton site est en ligne, en https, et se met à jour à chaque changement.",
+          "cap": "3 : Vercel, relié à ce dépôt. Ton site est en ligne, en https, et se met à jour à chaque changement."
+        },
+        {
+          "id": "g4",
+          "voice": "Quatre : un skill de design, comme Impeccable, pour éviter le look générique d’une IA.",
+          "cap": "4 : un skill de design, comme Impeccable, pour éviter le look générique d’une IA."
+        },
+        {
+          "id": "g5",
+          "voice": "Et une règle : ne jamais envoyer le fichier point env sur GitHub, il contient tes clés.",
+          "cap": "Et une règle : ne jamais envoyer le fichier .env sur GitHub, il contient tes clés."
+        }
+      ]
+    },
+    {
+      "id": "preuve",
+      "bg": "#F1EFFD",
+      "min": 0,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "r1",
+          "voice": "Voilà ma homepage, avant et après sa refonte.",
+          "cap": "Voilà ma homepage, avant et après sa refonte."
+        },
+        {
+          "id": "r2",
+          "voice": "Ma méthode : je décide, l’IA exécute, je valide à chaque étape.",
+          "cap": "Ma méthode : je décide, l’IA exécute, je valide à chaque étape."
+        }
+      ]
+    },
+    {
+      "id": "limite",
+      "bg": "#FFF6DB",
+      "min": 5,
+      "caption": true,
+      "sentences": [
+        {
+          "id": "l1",
+          "voice": "Attention : l’abonnement et l’interface datent d’août deux mille vingt-six, et rien ici n’est mesuré.",
+          "cap": "Attention : l’abonnement et l’interface datent d’août 2026, et rien ici n’est mesuré."
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "bg": "#0B1433",
+      "min": 7,
+      "caption": false,
+      "sentences": [
+        {
+          "id": "k1",
+          "voice": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+          "cap": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces."
+        }
+      ]
+    }
+  ]
+}
