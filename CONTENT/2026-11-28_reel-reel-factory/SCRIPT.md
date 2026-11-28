@@ -1,5 +1,6 @@
 # SCRIPT — Reel n°9 « Reel Factory » (faire des reels avec Claude)
 Skill : reel-histoire (appmee, branche `claude/skill-reel-histoire`). Fichier : `out/reel-reel-factory.mp4`, rangé sous `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-9.mp4` · couverture `couverture-reel-instagram-reflexia-9.png` · **sans musique** (`--sans-nappe`), bruitages bas (`--sfx 0.3`) · 1080×1920 · 30 i/s · **52,9 s** · −14,1 LUFS · aucune image figée · aucun texte qui en chevauche un autre.
+Couverture : titre « Usine à reels » (demande de Hari, 28/11/2026), pastille « Tu demandes → la vidéo sort ».
 Voix : Gemini TTS, voix Charon, modèle `gemini-3.1-flash-tts-preview` (même voix que le n°8), tempo 1,16.
 
 ## Approche (retour de Hari, 28/11/2026)
