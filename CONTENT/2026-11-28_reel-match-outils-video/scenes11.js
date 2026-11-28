@@ -11,7 +11,7 @@ const DARKBG = document.body.classList.contains('fdark');
 /* carré blanc du logo, en relief (touche de clavier) */
 function badge(parent, k, x, y, d = TILE) {
   const [n, c] = TOOLS[k]; const e = mk(parent, 'abs', null); e.dataset.deco = ''; place(e, x, y, d, d);
-  e.style.cssText += `;border-radius:${d * .26}px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 ${d * .07}px 0 #CFCBE0,0 ${d * .16}px ${d * .3}px rgba(20,15,50,.28)`;
+  e.style.cssText += `;border-radius:${d * .26}px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 ${d * .1}px ${d * .26}px rgba(20,15,50,.16)`;
   if (c === 'logo') { const i = img(e, `assets/logos/${k}.png`); i.style.cssText += `;width:${d * .64}px;height:${d * .64}px;object-fit:contain`; }
   else { const s = mk(e, null, n[0]); s.style.cssText = `font:900 ${d * .56}px/1 var(--font);color:${c};letter-spacing:-.04em`; }
   return e;
@@ -19,9 +19,9 @@ function badge(parent, k, x, y, d = TILE) {
 /* colonne des outils : carré en relief + nom dessous */
 function toolCol(root, tIn, used = ORDER) {
   const rows = ORDER.map((k, i) => { const b = badge(root, k, COLX, ROW_Y(i)); const t = txt(root, 'mtool', TOOLS[k][0], 84, ROW_Y(i) + TILE + 5, 150, 26);
-    t.style.cssText += `;display:flex;justify-content:center;align-items:center;font:800 26px/26px var(--font);color:var(--fg);letter-spacing:-.01em;white-space:nowrap`; return { k, b, t, on: used.includes(k) }; });
+    t.style.cssText += `;display:flex;justify-content:center;align-items:center;font:800 26px/26px var(--font);color:var(--fg);letter-spacing:-.01em;white-space:nowrap`; b.style.zIndex = 6; t.style.zIndex = 6; return { k, b, t, on: used.includes(k) }; });
   return (t, hot) => rows.forEach(({ k, b, t: tx, on }, i) => { const p = P(t, tIn + i * .06, .4), h = hot === k ? 1 : 0;
-    put(b, { y: (1 - eoBack(p)) * 90, s: 1 + .04 * h, op: cl(p * 3) * (on ? 1 : .3) }); put(tx, { y: (1 - eoBack(p)) * 90, op: cl(p * 3) * (on ? 1 : .3) });
+    put(b, { y: (1 - eoBack(p)) * 90, s: 1 + .08 * h, op: cl(p * 3) * (on ? 1 : .3) }); put(tx, { y: (1 - eoBack(p)) * 90, op: cl(p * 3) * (on ? 1 : .3) });
     b.style.outline = h ? '5px solid var(--yellow)' : 'none'; b.style.outlineOffset = '-5px'; });
 }
 /* style de case : blanc / verre / rouge, toujours en relief */
@@ -31,10 +31,10 @@ const CS = {
   rouge: { bg: '#E5383B', fg: '#fff', edge: '#A3222A', bd: '#E5383B', slot: 'rgba(255,255,255,.65)', nm: '#fff', ok: '#fff', okEdge: '#7E1A20' } }[CARTE];
 function card(root, x, y, W, H, red) {
   const c = mk(root, 'abs', null); c.dataset.deco = ''; c.dataset.box = ''; place(c, x, y, W, H);
-  c.style.cssText += `;border-radius:30px;background:${CS.bg};border:4px solid ${red && CARTE !== 'rouge' ? 'var(--red)' : CS.bd};box-shadow:0 12px 0 ${red && CARTE !== 'rouge' ? '#B3262B' : CS.edge},0 30px 50px rgba(20,15,50,.30)` + (CS.glass ? ';backdrop-filter:blur(14px)' : '');
+  c.style.cssText += `;border-radius:30px;background:${CS.bg};box-shadow:0 16px 40px rgba(20,15,50,.13)`;   /* v5 : sans contour, sans relief (retour de Hari) */
   return c;
 }
-const tilt = (e, t, i, extra = '') => { e.style.transform += ` perspective(1500px) rotateX(${7 + Math.sin(t * .8 + i) * 2}deg) rotateY(${(i % 2 ? -1 : 1) * (5 + Math.sin(t * .6 + i) * 2)}deg)` + extra; };
+const tilt = () => {};   /* v5 : plus d'effet 3D (retour de Hari) */
 /* grille de cases en relief : intitulé, emplacement du logo, nom de l'outil — tout à l'intérieur de la case */
 function matchGrid(root, items, opt = {}) {
   const red = !!opt.red, W = 328, H = red ? 458 : 300, G = 16, X0 = 258, Y0 = 596, D = 128;
@@ -50,10 +50,10 @@ function matchGrid(root, items, opt = {}) {
     let flag = null; if (red) { flag = mk(c, 'abs', '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M14 14l20 20M34 14L14 34" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>'); flag.dataset.deco = ''; place(flag, sx + D - 26, sy - 26, 56, 56); flag.style.cssText += `;border-radius:50%;background:${CARTE === 'rouge' ? '#0F1020' : 'var(--red)'};padding:9px;box-shadow:0 6px 14px rgba(0,0,0,.25)`; }
     return { it, upd(t, out = 0) { const pin = P(t, it.tq, .4), pf = P(t, it.tt, .5), landed = pf >= 1, bump = landed ? Math.sin(P(t, it.tt + .5, .35) * Math.PI) : 0;
         const shake = red && landed ? Math.sin(t * 60) * 8 * (1 - P(t, it.tt + .5, .5)) : 0;
-        put(c, { x: shake, y: (1 - eoBack(pin)) * 160 - 10 * bump, s: (.85 + .15 * eoBack(pin)) * (1 + .03 * bump), op: cl(pin * 3) * (1 - out) }); tilt(c, t, i);
-        if (!red) { c.style.borderColor = landed ? CS.ok : CS.bd; c.style.boxShadow = `0 12px 0 ${landed ? CS.okEdge : CS.edge},0 30px 50px rgba(20,15,50,.30)`; }
+        put(c, { x: shake, y: (1 - eoBack(pin)) * 160 - 10 * bump + Math.sin(t * 1.5 + i * 1.3) * 5 * pin, s: (.85 + .15 * eoBack(pin)) * (1 + .03 * bump), op: cl(pin * 3) * (1 - out) }); tilt(c, t, i);
+        
         const k = io(pf), fx = lerp(x0, gx, k), fy = lerp(y0, gy, eo(cl(pf * 1.7)));
-        fly.style.transform = `translate(${fx}px,${fy}px) scale(${1 + .1 * Math.sin(Math.PI * pf)})`; fly.style.opacity = pf > 0 && !landed ? 1 - out : 0; fly.style.zIndex = fx > x - 24 ? 30 : 5;
+        fly.style.transform = `translate(${fx}px,${fy}px) scale(${1 + .1 * Math.sin(Math.PI * pf)})`; fly.style.opacity = pf > 0 && !landed && fx > 236 ? 1 - out : 0; fly.style.zIndex = fx > x - 24 ? 30 : 5;
         land.style.opacity = landed ? 1 : 0; slot.style.opacity = landed ? 0 : 1;
         put(nm, { y: (1 - eoBack(P(t, it.tt + .4, .35))) * 24, op: cl(P(t, it.tt + .4, .35) * 3) });
         if (flag) put(flag, { s: .3 + .7 * eoBack(P(t, it.tt + .55, .35)), op: cl(P(t, it.tt + .55, .3) * 3) });
