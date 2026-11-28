@@ -12,6 +12,7 @@ Un seul dossier, un seul nom standard : `reel-instagram-reflexia-N.mp4` (N = ord
 | 6 | `reel-instagram-reflexia-6.mp4` | Mon site tourne à 0 € (GitHub + Cloudflare + Astro) (v9 : ouverture = filtres de comparatifs + article ; démo plein cadre façon site : curseur, clics, scroll, zoom/dézoom, swipes ; l'élément cliqué ressort, sans cadre) | 71,6 s | `CONTENT/2026-11-27_reel-deployer-site-claude/` | voix + bruitages, **sans musique** |
 | 7 | `reel-instagram-reflexia-7.mp4` | Carousel Factory : un système, plein de carrousels (Reflex IA, confitures, coaching) | 57,3 s | `CONTENT/2026-11-27_reel-carousel-factory/` | voix + bruitages, **sans musique** |
 | 8 | `reel-instagram-reflexia-8.mp4` | Content Factory v3 : une source → tout ton contenu (avantages d'abord, skill expliqué pièce par pièce, logo Claude 3D, fond bleu-noir verre) | 65,9 s | `CONTENT/2026-11-27_reel-content-factory/` | voix + bruitages, **sans musique** (voix : autre modèle, quotas) |
+| 9 | `reel-instagram-reflexia-9.mp4` | Reel Factory : faire des reels avec Claude (le besoin d'abord, vrais reels qui tournent, avant/après réels) | 52,9 s | `CONTENT/2026-11-28_reel-reel-factory/` | voix + bruitages, **sans musique** |
 
 Notes
 - N° 1 dépasse 90 s (95,5 s) : produit avant la règle des 90 s.

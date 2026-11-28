@@ -1,0 +1,119 @@
+[
+ {
+  "id": "s1",
+  "scene": "hook",
+  "attendu": "Les reels, c'est ce qui accroche le plus. Mais en faire un, c'est un vrai casse-tête !",
+  "entendu": "Les Reels, c'est ce qui accroche le plus, mais en faire un, c'est un vrai casse-tête.",
+  "similarite": 1.0,
+  "parole_s": 4.43,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "craft",
+  "attendu": "Il faut du fond, sinon on décroche.",
+  "entendu": "Il faut du fond, sinon on décroche.",
+  "similarite": 1.0,
+  "parole_s": 1.95,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "craft",
+  "attendu": "Et de la forme : des effets, une transition toutes les quelques secondes, tout écrit au mot près.",
+  "entendu": "Et de la forme, des effets, une transition toutes les quelques secondes, tout écrit au mot près.",
+  "similarite": 1.0,
+  "parole_s": 5.09,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "claude",
+  "attendu": "Moi, je ne fais plus le montage. C'est Claude qui s'en occupe.",
+  "entendu": "Moi je ne fais plus le montage. C'est Claude qui s'en occupe.",
+  "similarite": 1.0,
+  "parole_s": 2.36,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "claude",
+  "attendu": "Il écrit le script, choisit les images, place les effets et cale la voix.",
+  "entendu": "Il écrit le script, choisit les images, place les effets et cale la voix.",
+  "similarite": 1.0,
+  "parole_s": 4.13,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "valide",
+  "attendu": "Toi, tu valides le texte. C'est tout.",
+  "entendu": "Toi, tu valides le texte. C'est tout.",
+  "similarite": 1.0,
+  "parole_s": 1.79,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "refait",
+  "attendu": "Un truc ne te plaît pas ? Tu le dis, il refait.",
+  "entendu": "Un truc ne te plaît pas ? Tu le dis, il refait.",
+  "similarite": 1.0,
+  "parole_s": 2.49,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "refait",
+  "attendu": "Le fond est trop sombre ? Le titre ne se lit pas ? Une phrase, et c'est corrigé.",
+  "entendu": "Le fond est trop sombre ? Le titre ne se lit pas ? Une phrase et c'est corrigé !",
+  "similarite": 1.0,
+  "parole_s": 4.3,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "systeme",
+  "attendu": "Et le mieux, c'est que c'est un système. Tu le règles une seule fois.",
+  "entendu": "Et le mieux, c'est que c'est un système. Tu le règles une seule fois.",
+  "similarite": 1.0,
+  "parole_s": 3.25,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "systeme",
+  "attendu": "Ta charte, ton ton, tes effets préférés.",
+  "entendu": "Sa charte, ton ton, tes effets préférés.",
+  "similarite": 0.97,
+  "parole_s": 2.36,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "nouvelle",
+  "attendu": "Ensuite, tu demandes juste : fais-moi une nouvelle vidéo. Et elle sort en vingt minutes !",
+  "entendu": "Ensuite, tu demandes juste : « Fais-moi une nouvelle vidéo », et elle sort en vingt minutes !",
+  "similarite": 1.0,
+  "parole_s": 4.39,
+  "ok_texte": true
+ },
+ {
+  "id": "s12",
+  "scene": "montage",
+  "attendu": "Toutes les vidéos que tu vois là sont sorties comme ça.",
+  "entendu": "Toutes les vidéos que tu vois là sont sorties comme ça.",
+  "similarite": 1.0,
+  "parole_s": 2.06,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le même système ? Commente « reel », et je te l'envoie !",
+  "entendu": "Tu veux le même système ? Commente reel et je te l'envoie.",
+  "similarite": 1.0,
+  "parole_s": 2.87,
+  "ok_texte": true
+ }
+]
