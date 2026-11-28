@@ -157,7 +157,7 @@ const SAFE = { x0: 84, x1: 930, y0: 200, y1: 1540 };
 const TL = window.TIMELINE, TOTAL = TL.total;
 const FONDS = { blanc: ['#F6F5F1', 0], noir: ['#121216', 1], lavande: ['#ECE9FB', 0], jaune: ['#FFD93B', 0], violet: ['#6C5CE7', 1], rouge: ['#E5383B', 1] };
 const FOND = new URLSearchParams(location.search).get('fond') || window.REEL_FOND || 'origine';
-const ORIG = { intro: ['#F1EFFD', 'rgba(108,92,231,.18)', 'rgba(229,56,100,.10)'], hook: ['#F1EFFD', 'rgba(108,92,231,.18)', 'rgba(229,56,100,.10)'], usages: ['#E8F3FB', 'rgba(59,139,212,.18)', 'rgba(108,92,231,.12)'], metiers: ['#FBF1ED', 'rgba(232,67,147,.14)', 'rgba(255,193,7,.18)'], pieges: ['#EAF7F1', 'rgba(25,169,116,.20)', 'rgba(229,56,59,.10)'], cta: ['#0B1433', 'rgba(108,92,231,.34)', 'rgba(232,67,147,.16)'] };
+const ORIG = { intro: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], hook: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], usages: ['#E8F3FB', 'rgba(59,139,212,.13)', 'rgba(108,92,231,.08)'], metiers: ['#FBF1ED', 'rgba(232,67,147,.10)', 'rgba(255,193,7,.13)'], pieges: ['#EAF7F1', 'rgba(25,169,116,.14)', 'rgba(229,56,59,.07)'], cta: ['#0B1433', 'rgba(108,92,231,.28)', 'rgba(232,67,147,.12)'] };
 FONDS.origine = ['#F1EFFD', 0];
 const BGM = 'flat'; document.body.classList.add(FOND === 'origine' ? 'origine' : 'flat'); if (FONDS[FOND][1]) document.body.classList.add('fdark'); document.body.style.setProperty('--bgc', FONDS[FOND][0]);
 const THEME = BGM === 'scene' ? 'verre' : 'claude'; document.body.classList.add(BGM === 'scene' ? 'bgscene' : 'claude'); if (BGM === 'pastel') document.body.classList.add('pastel');
@@ -254,7 +254,7 @@ function pastelDeco(root) {
 const SC = [];
 const scene = (id, copy, fn) => {
   const m = TL.scenes.find(s => s.id === id);
-  const root = mk(stage, 'scene', null); if (FOND === 'origine') { const o = ORIG[id] || ORIG.hook; root.style.background = o[0]; if (id !== 'intro') { const c1 = circle(root, o[1], -300, 1180, 820), c2 = circle(root, o[2], 560, 300, 640); [c1, c2].forEach(c => c.style.zIndex = 0); root._circ = [c1, c2]; } if (id === 'cta') root.style.setProperty('--fg', '#fff'); } else root.style.background = 'var(--bgc)'; root.style.zIndex = SC.length + 1;
+  const root = mk(stage, 'scene', null); if (FOND === 'origine') { const o = ORIG[id] || ORIG.hook; root.style.background = o[0]; if (id !== 'intro') { const c1 = circle(root, o[1], -300, 1180, 820), c2 = circle(root, o[2], 560, 300, 640); [c1, c2].forEach(c => { c.style.zIndex = 0; c.style.filter = 'blur(28px)'; }); root._circ = [c1, c2]; } if (id === 'cta') root.style.setProperty('--fg', '#fff'); } else root.style.background = 'var(--bgc)'; root.style.zIndex = SC.length + 1;
   const sh = mk(root, 'sheen', null); sh.dataset.deco = ''; root._sheen = sh;
   SC.push({ id, m, root, upd: fn(root, m), copy });
 };
