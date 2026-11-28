@@ -14,7 +14,7 @@ Un seul dossier, un seul nom standard : `reel-instagram-reflexia-N.mp4` (N = ord
 | 8 | `reel-instagram-reflexia-8.mp4` | Content Factory v3 : une source → tout ton contenu (avantages d'abord, skill expliqué pièce par pièce, logo Claude 3D, fond bleu-noir verre) | 65,9 s | `CONTENT/2026-11-27_reel-content-factory/` | voix + bruitages, **sans musique** (voix : autre modèle, quotas) |
 | 9 | `reel-instagram-reflexia-9.mp4` | Reel Factory : faire des reels avec Claude (le besoin d'abord, vrais reels qui tournent, avant/après réels) | 52,9 s | `CONTENT/2026-11-28_reel-reel-factory/` | voix + bruitages, **sans musique** |
 | 10 | `reel-instagram-reflexia-10.mp4` | Nouvelle charte, tout le site d'un coup (ancienne crème/terracotta → quatre couleurs, depuis une maquette ; vrais avant/après, même contenu) | 42,1 s | `CONTENT/2026-11-28_reel-charte-une-passe/` | voix + bruitages, **sans musique** |
-| 11 | `reel-instagram-reflexia-11.mp4` | Le match v2 : quel outil vidéo IA selon ce que tu veux faire, ton métier, et les pièges (vrais logos, cases blanches, fond scène sombre dorée) | 45,2 s | `CONTENT/2026-11-28_reel-match-outils-video/` | voix + bruitages, **sans musique** |
+| 11 | `reel-instagram-reflexia-11.mp4` | Le match v3 : quel outil vidéo IA selon ce que tu veux faire, ton métier, et les pièges (vrais logos, cases blanches, fond clair, reflet verre lent) | 45,2 s | `CONTENT/2026-11-28_reel-match-outils-video/` | voix + bruitages, **sans musique** |
 
 Notes
 - N° 1 dépasse 90 s (95,5 s) : produit avant la règle des 90 s.
