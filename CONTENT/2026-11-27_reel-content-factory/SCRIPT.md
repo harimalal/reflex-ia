@@ -1,8 +1,35 @@
-# SCRIPT — Reel n°8 « Content Factory » (v2 : les avantages d'abord)
+# SCRIPT — Reel n°8 « Content Factory » (v3 : le skill pièce par pièce, fond verre bleu-noir)
 Skill : reel-histoire (appmee, branche `claude/skill-reel-histoire`). Source : la chaîne réelle du dépôt pour l'article « Combien coûte OpenClaw ? » (`CONTENT/2026-10-23_combien-coute-openclaw-prix-reel-alternatives-2026/`).
-Fichier principal : `out/reel-content-factory.mp4`, rangé aussi sous `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-8.mp4` · couverture `couverture-reel-instagram-reflexia-8.png` · **sans musique** (`--sans-nappe`), bruitages bas (`--sfx 0.3`) · 1080×1920 · 30 i/s · **49,6 s** · −14,0 LUFS · aucune image figée · aucun texte qui en chevauche un autre.
+Fichier principal : `out/reel-content-factory.mp4`, rangé aussi sous `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-8.mp4` · couverture `couverture-reel-instagram-reflexia-8.png` · **sans musique** (`--sans-nappe`), bruitages bas (`--sfx 0.3`) · 1080×1920 · 30 i/s · **65,9 s** · −14,0 LUFS · aucune image figée · aucun texte qui en chevauche un autre.
 Voix : Gemini TTS, voix Charon, **modèle `gemini-3.1-flash-tts-preview`** : le 27/11/2026, les quotas journaliers (100 requêtes) de `gemini-3.8-flash-tts` (voix des reels 5 à 7) et de `gemini-3.8-flash-lite-tts` étaient atteints. **La voix peut donc différer légèrement de celle des reels 5 à 7.** Toutes les phrases viennent du même modèle (voix homogène dans la vidéo). Pour la refaire avec la voix des reels 5 à 7 : remettre `"model": "gemini-3.8-flash-tts"` dans `story.json` et relancer la chaîne (11 requêtes) après la remise à zéro du quota.
 `tts.py` accepte maintenant les modèles qui renvoient du PCM brut (`audio/l16`) : l'en-tête WAV est ajouté.
+
+## v3 — le skill pièce par pièce, logo Claude en 3D, fond bleu-noir (retours de Hari)
+Retours : « supprime la phrase sur le chiffre inventé, mets le logo Claude sur le système, en léger 3D dès que tu parles de Claude, explique le skill pour chaque étape », puis « fond noir brillant ou bleu noir brillant comme reflet de verre, sans les ronds de couleur, que tout prenne le plus d'espace » → choix final : **fond bleu-noir reflet**. Même voix (`gemini-3.1-flash-tts-preview`, Charon, tempo 1,16).
+
+**Texte lu (v3)**
+1. Une seule source, et ton contenu se fabrique tout seul, pour tous tes réseaux ! *(dit de Hari)*
+2. Un article, un test ou une idée : tu le donnes une seule fois.
+3. Et tu récupères tes posts pour LinkedIn, X, Instagram, Pinterest et TikTok.
+4. Trente jours de contenu, prêts à l'avance ! *(dit de Hari, non mesuré)*
+5. Et zéro euro d'outil en plus : tout tourne avec Claude. *(dit de Hari ; écran : « hors abonnement Claude » ; logo Claude en 3D au mot « Claude »)*
+6. Dedans, un skill Claude en cinq pièces.
+7. Ta voix, c'est ta façon de parler et les mots que tu évites. *(SKILL_VOIX_REFLEXIA.md)*
+8. Puis ton style, avec une accroche, une preuve, une limite, pour qu'on lise jusqu'au bout. *(SKILL_STYLE_ECRITURE.md : squelette accroche · preuve · mais · règle · limite)*
+9. Une fabrique par réseau : LinkedIn pour la leçon, X pour la version courte, et le carrousel en quatre formats. *(SKILL_POST_LINKEDIN, SKILL_POST_X, SKILL_POST_CARROUSEL)*
+10. La direction artistique : une accroche et un fond différents à chaque carrousel. *(SKILL_DIRECTION_ARTISTIQUE.md)*
+11. Et le contrôle : mots bannis, longueurs, sources, tout est vérifié avant que tu publies. *(scripts/content-qa.mjs)*
+12. Résultat : ça sonne comme toi, pas comme une IA. *(dit de Hari)*
+13. Chaque carrousel change de style, pour ne pas lasser.
+14. Toi, tu relis, tu valides, et tu publies.
+15. Tu veux le même système ? Commente « contenu », et je te l'envoie pour l'adapter à ta sauce !
+
+Supprimée : « Chaque chiffre vient de ta source : rien d'inventé » (et sa scène terminal + pastille rouge).
+Reformulées à cause de la voix : 7 (« Ta voix : qui parle, et les mots à bannir » bloquée par le filtre du modèle, PROHIBITED_CONTENT) ; 7 et 8 sans « Ta voix : » / « Ton style : » en tête (le modèle 3.1 preview avale un « X : » en début de phrase, lu comme un nom de locuteur).
+
+**Mise en scène v3** : fond bleu-noir façon verre (dégradés bleus + reflet qui glisse), plus aucun rond de couleur, éléments agrandis (grille du hook, captures, calendrier, « 0 € »). Logo Claude en 3D léger (8 copies décalées en profondeur, rotation douce) : au mot « Claude » de la phrase 5, puis en haut de l'anatomie = le « système ». Anatomie : cinq pièces avec leur vrai nom de fichier ; chaque pièce s'allume et ressort pendant sa phrase, titre + une ligne d'explication synchronisés (une seule à la fois). Apports : post LinkedIn, trois styles de carrousels, boutons Relire · Valider · Publier. Couverture refaite sur le même fond.
+**Limites v3** : mêmes que la v2 (dits de Hari ; publication manuelle ; Claude est payant). Le logo Claude est une mise en forme, pas une preuve.
+**Contrôles v3** : `qa.cjs` vert · chevauchements 0 sur 659 instants · 1080×1920 / 30 i/s / 65,9 s · −14,0 LUFS · freezedetect 0 · transcription du mixage 0,943 par mots (chiffres transcrits en nombres, noms de fichiers).
 
 ## v2 — les avantages d'abord (retour de Hari)
 Retour : « améliore le hook, contenu automatique à partir d'une seule source, anatomie du skill, 0 euro, automatique, 30 jours de contenu à l'avance sur tous les réseaux, identifie bien les avantages plus que le process ». Voix : celle de la v1 (`gemini-3.1-flash-tts-preview`), choix de Hari.

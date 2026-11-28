@@ -12,8 +12,8 @@
   "id": "a1",
   "scene": "avantages",
   "attendu": "Un article, un test ou une idée : tu le donnes une seule fois.",
-  "entendu": "Un article, un test ou une idée, tu le donnes une seule fois.",
-  "similarite": 1.0,
+  "entendu": "Un article, un texte ou une idée, tu le donnes une seule fois.",
+  "similarite": 0.97,
   "parole_s": 3.48,
   "ok_texte": true
  },
@@ -30,8 +30,8 @@
   "id": "a3",
   "scene": "avantages",
   "attendu": "Trente jours de contenu, prêts à l'avance !",
-  "entendu": "Trente jours de contenu prêts à l'avance.",
-  "similarite": 1.0,
+  "entendu": "Trente jours de contenu prêt à l'avance.",
+  "similarite": 0.99,
   "parole_s": 2.2,
   "ok_texte": true
  },
@@ -47,10 +47,55 @@
  {
   "id": "n1",
   "scene": "anatomie",
-  "attendu": "Dedans, un skill en cinq pièces : ta voix, ton style, une fabrique par réseau, une direction artistique, et un contrôle.",
-  "entendu": "Dedans, un skill en cinq pièces. Ta voix, ton style, une fabrique par réseau, une direction artistique et un contrôle.",
+  "attendu": "Dedans, un skill Claude en cinq pièces.",
+  "entendu": "Dedans, un skill Claude en cinq pièces.",
   "similarite": 1.0,
-  "parole_s": 7.38,
+  "parole_s": 2.39,
+  "ok_texte": true
+ },
+ {
+  "id": "n2",
+  "scene": "anatomie",
+  "attendu": "Ta voix, c'est ta façon de parler et les mots que tu évites.",
+  "entendu": "Sa voix, c'est ta façon de parler et les mots que tu évites.",
+  "similarite": 0.98,
+  "parole_s": 3.29,
+  "ok_texte": true
+ },
+ {
+  "id": "n3",
+  "scene": "anatomie",
+  "attendu": "Puis ton style, avec une accroche, une preuve, une limite, pour qu'on lise jusqu'au bout.",
+  "entendu": "Puis ton style, avec une accroche, une preuve, une limite, pour qu'on lise jusqu'au bout.",
+  "similarite": 1.0,
+  "parole_s": 4.84,
+  "ok_texte": true
+ },
+ {
+  "id": "n4",
+  "scene": "anatomie",
+  "attendu": "Une fabrique par réseau : LinkedIn pour la leçon, X pour la version courte, et le carrousel en quatre formats.",
+  "entendu": "Une fabrique par réseau. LinkedIn pour la leçon, X pour la version courte, et le carrousel en quatre formats.",
+  "similarite": 1.0,
+  "parole_s": 6.05,
+  "ok_texte": true
+ },
+ {
+  "id": "n5",
+  "scene": "anatomie",
+  "attendu": "La direction artistique : une accroche et un fond différents à chaque carrousel.",
+  "entendu": "La direction artistique, une accroche et un fond différent à chaque carrousel.",
+  "similarite": 0.99,
+  "parole_s": 4.1,
+  "ok_texte": true
+ },
+ {
+  "id": "n6",
+  "scene": "anatomie",
+  "attendu": "Et le contrôle : mots bannis, longueurs, sources, tout est vérifié avant que tu publies.",
+  "entendu": "Et le contrôle : mots bannis, longueur, sources, tout est vérifié avant que tu publies.",
+  "similarite": 0.99,
+  "parole_s": 5.5,
   "ok_texte": true
  },
  {
@@ -63,19 +108,10 @@
   "ok_texte": true
  },
  {
-  "id": "r2",
-  "scene": "apports",
-  "attendu": "Chaque chiffre vient de ta source : rien d'inventé.",
-  "entendu": "Chaque chiffre provient de ta source. Rien d'inventé.",
-  "similarite": 0.97,
-  "parole_s": 2.36,
-  "ok_texte": true
- },
- {
   "id": "r3",
   "scene": "apports",
   "attendu": "Chaque carrousel change de style, pour ne pas lasser.",
-  "entendu": "Chaque carrousel change de style, pour ne pas lasser.",
+  "entendu": "Chaque carrousel change de style pour ne pas lasser.",
   "similarite": 1.0,
   "parole_s": 2.27,
   "ok_texte": true
@@ -84,8 +120,8 @@
   "id": "r4",
   "scene": "apports",
   "attendu": "Toi, tu relis, tu valides, et tu publies.",
-  "entendu": "Soit, tu relis, tu valides et tu publies.",
-  "similarite": 0.96,
+  "entendu": "Toi, tu relis, tu valides et tu publies.",
+  "similarite": 1.0,
   "parole_s": 2.79,
   "ok_texte": true
  },
