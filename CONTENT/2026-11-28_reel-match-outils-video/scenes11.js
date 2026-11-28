@@ -63,22 +63,10 @@ function matchGrid(root, items, opt = {}) {
 const hotAt = (cases, t) => { let h = null; cases.forEach(c => { if (t >= c.it.tt - .1 && t < c.it.tt + .7) h = c.it.tool; }); return h; };
 
 /* ----- 0 — ouverture : la couverture du reel, plein écran, léger zoom, puis on passe au hook ----- */
-scene('intro', [], (root, m) => {
+scene('intro', [], (root, m) => {   /* la voix du hook commence sur la couverture (retour de Hari) */
   const im = img(root, 'assets/intro.png'); im.style.cssText += ';position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 40%';
-  ev('thump', m.start + .15, { amp: .6 }); ev('ding', m.start + .5, { f: 1318 });
+  ev('thump', m.start + .15, { amp: .6 }); { const s1 = S(m, 's1'); ev('ding', s1.start + dv(s1) * .78, { f: 1568 }); }
   return t => { const p = P(t, m.start, m.end - m.start); im.style.transform = `scale(${1.06 - .06 * eo(p)})`; };
-});
-
-/* ----- 1 — hook : quel outil prendre ? ----- */
-scene('hook', ['Quel outil prendre ?', 'Voilà le match', ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
-  const s1 = S(m, 's1'), D = dv(s1), tM = s1.start + D * .76;
-  const lab = swap(root, 'lbl', [{ html: 'Quel outil prendre ?', a: s1.start + .05 }, { html: 'Voilà le <span class="hl" style="margin:0 .1em">match</span>', a: tM, upd: (e, t) => hlSet(e, P(t, tM + .3, .4)) }], 84, 304, 846, 150);
-  const col = toolCol(root, s1.start + .15);
-  const qs = Array.from({ length: 6 }, (_, i) => { const e = card(root, 258 + (i % 2) * 344, 596 + Math.floor(i / 2) * 316, 328, 300, false); const q = mk(e, 'abs', '?'); q.dataset.deco = ''; place(q, 0, 0, 320, 292); q.style.cssText += `;display:flex;align-items:center;justify-content:center;font:900 140px/1 var(--font);color:${CS.slot}`; return e; });
-  scrim(root, 'mid');
-  ev('whoosh', m.start + .15, { dur: .5, up: true }); ORDER.forEach((_, i) => ev('tick', s1.start + .15 + i * .06, { f: 1500 + i * 90 })); qs.forEach((_, i) => ev('pop', s1.start + D * .35 + i * .1)); ev('ding', tM + .2, { f: 1568 });
-  return t => { lab(t); col(t, ORDER[Math.floor(t * 3) % 8]);
-    qs.forEach((e, i) => { const p = P(t, s1.start + D * .35 + i * .1, .4); put(e, { y: (1 - eoBack(p)) * 120 + Math.sin(t * 2 + i) * 4, s: (.8 + .2 * eoBack(p)) * (1 + .03 * Math.sin(t * 5 + i)), op: cl(p * 3) }); tilt(e, t, i); }); };
 });
 
 /* ----- 2 — si tu veux… prends ça (cas d'usage) ----- */
