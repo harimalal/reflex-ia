@@ -123,6 +123,12 @@ body.bgscene .sublbl{color:rgba(240,228,205,.78)!important}
 body.bgscene{--fg:#F4EEE2}
 body.claude .scrim.mid{background:linear-gradient(rgba(242,232,220,.97) 0%,rgba(242,232,220,.92) 80%,rgba(242,232,220,0) 100%)!important}
 .bgdeco{position:absolute;pointer-events:none;z-index:0}
+
+/* fond « pastel » (anciens fonds Reflex IA, très pâles) : taches floues sans bords + reflet verre */
+body.pastel .scrim.mid{background:linear-gradient(rgba(248,247,254,.96) 0%,rgba(248,247,254,.9) 80%,rgba(248,247,254,0) 100%)!important}
+body.pastel .sublbl{color:#6A6B80!important}
+body.pastel .sheen{width:75%;background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.35) 30%,rgba(255,255,255,.6) 46%,rgba(255,255,255,.95) 49%,rgba(255,255,255,.95) 50.3%,rgba(108,92,231,.07) 51.8%,rgba(255,255,255,.35) 58%,rgba(255,255,255,0) 100%)}
+.blob{position:absolute;border-radius:50%;pointer-events:none;z-index:0;filter:blur(70px)}
 </style>
 </head>
 <body>
@@ -134,8 +140,10 @@ body.claude .scrim.mid{background:linear-gradient(rgba(242,232,220,.97) 0%,rgba(
 const W = 1080, H = 1920;
 const SAFE = { x0: 84, x1: 930, y0: 200, y1: 1540 };
 const TL = window.TIMELINE, TOTAL = TL.total;
-const BGM = new URLSearchParams(location.search).get('bg') || window.REEL_BG || 'creme';
-const THEME = BGM === 'creme' ? 'claude' : 'verre'; document.body.classList.add(BGM === 'creme' ? 'claude' : 'bgscene');
+const BGM = new URLSearchParams(location.search).get('bg') || window.REEL_BG || 'pastel';
+const THEME = BGM === 'scene' ? 'verre' : 'claude'; document.body.classList.add(BGM === 'scene' ? 'bgscene' : 'claude'); if (BGM === 'pastel') document.body.classList.add('pastel');
+const PI = { a: .55, b: 1 }[new URLSearchParams(location.search).get('pi') || window.REEL_PI || 'a'];
+const PASTEL_BG = 'linear-gradient(170deg,#FAF9FF 0%,#F5F3FD 55%,#F2F0FB 100%)';
 const CLAUDE_BG = 'radial-gradient(700px 560px at 12% 30%,rgba(255,170,120,.30),rgba(255,170,120,0) 70%),radial-gradient(800px 600px at 95% 85%,rgba(255,196,150,.32),rgba(255,196,150,0) 70%),linear-gradient(170deg,#F3EBDF 0%,#EFE3D3 55%,#EADCC8 100%)';
 const SCENE_BG = 'radial-gradient(900px 520px at 50% 108%,rgba(214,165,72,.30),rgba(214,165,72,0) 70%),radial-gradient(700px 500px at 50% -10%,rgba(255,240,210,.06),rgba(255,240,210,0) 70%),linear-gradient(180deg,#16120E 0%,#0F0C09 55%,#1A140C 100%)';
 const CLAUDE_BG_OLD = 'radial-gradient(900px 600px at 85% -5%,rgba(217,119,87,.10),rgba(217,119,87,0) 60%),linear-gradient(180deg,#FDFCF9 0%,#F8F6EF 60%,#F3F0E6 100%)';
@@ -216,11 +224,18 @@ function sceneDeco(root) {
   for (let j = 1; j <= 9; j++) { const y = 560 * Math.pow(j / 9, 1.8); g += `<line x1="0" y1="${y}" x2="1080" y2="${y}" stroke="rgba(214,165,72,${.08 + .16 * j / 9})" stroke-width="1.6"/>`; }
   const f = mk(root, 'bgdeco', `<svg width="1080" height="560" viewBox="0 0 1080 560">${g}</svg>`); f.style.cssText += ';left:0;top:1360px;width:1080px;height:560px;-webkit-mask-image:linear-gradient(rgba(0,0,0,0),#000 40%)';
 }
+
+/* taches pastel floues (violet, rose, jaune, menthe, bleu de la charte), très pâles, qui dérivent lentement */
+function pastelDeco(root) {
+  const B = [[-160, 120, 620, '108,92,231', .20], [640, -120, 560, '232,67,147', .14], [700, 820, 520, '255,217,59', .22], [-120, 1180, 600, '0,194,184', .14], [520, 1500, 640, '108,92,231', .16],
+             [300, 560, 260, '232,67,147', .12], [880, 1300, 240, '59,139,212', .14], [80, 820, 200, '255,217,59', .18], [420, 240, 180, '0,194,184', .12]];
+  return B.map(([x, y, d, c, a], i) => { const e = mk(root, 'blob', null); e.dataset.deco = ''; place(e, x, y, d, d); e.style.background = `radial-gradient(circle,rgba(${c},${a * PI * 1.6}) 0%,rgba(${c},${a * PI}) 45%,rgba(${c},0) 72%)`; return { e, i }; });
+}
 /* ---------- registre des scènes ---------- */
 const SC = [];
 const scene = (id, copy, fn) => {
   const m = TL.scenes.find(s => s.id === id);
-  const root = mk(stage, 'scene', null); root.style.background = BGM === 'creme' ? CLAUDE_BG : SCENE_BG; if (BGM !== 'creme') sceneDeco(root); root.style.zIndex = SC.length + 1;
+  const root = mk(stage, 'scene', null); root.style.background = BGM === 'creme' ? CLAUDE_BG : BGM === 'pastel' ? PASTEL_BG : SCENE_BG; if (BGM === 'scene') sceneDeco(root); if (BGM === 'pastel') root._blobs = pastelDeco(root); root.style.zIndex = SC.length + 1;
   const sh = mk(root, 'sheen', null); sh.dataset.deco = ''; root._sheen = sh;
   SC.push({ id, m, root, upd: fn(root, m), copy });
 };
@@ -319,6 +334,13 @@ function matchGrid(root, items, opt = {}) {
 }
 const hotAt = (cases, t) => { let h = null; cases.forEach(c => { if (t >= c.it.tt - .1 && t < c.it.tt + .7) h = c.it.tool; }); return h; };
 
+/* ----- 0 — ouverture : la couverture du reel, plein écran, léger zoom, puis on passe au hook ----- */
+scene('intro', [], (root, m) => {
+  const im = img(root, 'assets/intro.png'); im.style.cssText += ';position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 40%';
+  ev('thump', m.start + .15, { amp: .6 }); ev('ding', m.start + .5, { f: 1318 });
+  return t => { const p = P(t, m.start, m.end - m.start); im.style.transform = `scale(${1.06 - .06 * eo(p)})`; };
+});
+
 /* ----- 1 — hook : quel outil prendre ? ----- */
 scene('hook', ['Quel outil prendre ?', 'Voilà le match', ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
   const s1 = S(m, 's1'), D = dv(s1), tM = s1.start + D * .76;
@@ -395,6 +417,7 @@ scene('cta', ['Commente « match »', 'match', 'Tu veux le match pour tes outils
 /* ---------- pilotage temporel : poussée verticale entre scènes (l'une monte, l'autre descend ; rien ne se superpose) ---------- */
 const TR = .45;
 window.__setTime = t => {
+  { const ie = TL.scenes[0].id === 'intro' ? TL.scenes[0].end : -1; chrome.style.opacity = ie < 0 ? 1 : cl((t - ie - .45) / .3); }
   SC.forEach((s, i) => {
     const next = SC[i + 1];
     const vis = t >= s.m.start && (!next || t < next.m.start + TR);
@@ -403,6 +426,7 @@ window.__setTime = t => {
     const inP = i === 0 ? 1 : io(P(t, s.m.start, TR)), outP = next ? io(P(t, next.m.start, TR)) : 0;
     s.root.style.transform = `translateY(${(1 - inP) * H - outP * H}px)`;
     s.upd(Math.min(t, next ? next.m.start : TOTAL + 1));
+    if (s.root._blobs) s.root._blobs.forEach(({ e, i }) => { e.style.transform = `translate(${Math.sin(t * .17 + i * 1.7) * 60}px,${Math.cos(t * .13 + i * 2.3) * 50}px) scale(${1 + .06 * Math.sin(t * .21 + i)})`; });
     if (s.root._sheen) { const tt = t % 12; s.root._sheen.style.transform = `translateX(${tt / 12 * 3000 - 100}px) skewX(-14deg)`;   /* reflet verre lent : un passage toutes les 12 s, sur le temps global (continu d'une scène à l'autre) */ }
   });
 };

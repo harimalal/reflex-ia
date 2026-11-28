@@ -1,39 +1,46 @@
 {
-  "total": 45.19,
-  "samples": 51,
+  "total": 47.19,
+  "samples": 55,
   "maxVisibleWords": 22,
   "scenes": [
     {
-      "scène": "hook",
+      "scène": "intro",
       "début": 0,
+      "durée": 2,
+      "phrases": 0,
+      "mots/s max (légende)": null
+    },
+    {
+      "scène": "hook",
+      "début": 2,
       "durée": 4.3,
       "phrases": 1,
       "mots/s max (légende)": 5.29
     },
     {
       "scène": "usages",
-      "début": 4.3,
+      "début": 6.3,
       "durée": 11.5,
       "phrases": 1,
       "mots/s max (légende)": 2.56
     },
     {
       "scène": "metiers",
-      "début": 15.8,
+      "début": 17.8,
       "durée": 15.5,
       "phrases": 2,
       "mots/s max (légende)": 4.26
     },
     {
       "scène": "pieges",
-      "début": 31.3,
+      "début": 33.3,
       "durée": 8.9,
       "phrases": 2,
       "mots/s max (légende)": 2.76
     },
     {
       "scène": "cta",
-      "début": 40.2,
+      "début": 42.2,
       "durée": 5,
       "phrases": 1,
       "mots/s max (légende)": 4.63

@@ -4,9 +4,10 @@
 <style>
 :root{--ink:#0F1020;--muted:#6A6B80;--yellow:#FFD93B;--violet:#6C5CE7;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#EFE3D3}
-#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font);color:var(--ink);background:radial-gradient(700px 560px at 12% 30%,rgba(255,170,120,.30),rgba(255,170,120,0) 70%),radial-gradient(800px 600px at 95% 85%,rgba(255,196,150,.32),rgba(255,196,150,0) 70%),linear-gradient(170deg,#F3EBDF 0%,#EFE3D3 55%,#EADCC8 100%)}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F5F3FD}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font);color:var(--ink);background:linear-gradient(170deg,#FAF9FF 0%,#F5F3FD 55%,#F2F0FB 100%)}
 .circ,.circ2{display:none}
+.bl{position:absolute;border-radius:50%;filter:blur(70px);z-index:0}
 .abs{position:absolute}
 .circ{left:470px;top:-230px;width:980px;height:980px;border-radius:50%;background:rgba(108,92,231,.16)}
 .circ2{left:-380px;top:1230px;width:760px;height:760px;border-radius:50%;background:rgba(229,56,100,.09)}
@@ -23,15 +24,15 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EFE3D3}
 .pill{left:50%;top:1556px;transform:translateX(-50%);height:104px;padding:0 44px;border-radius:999px;background:#141413;color:#fff;display:flex;align-items:center;gap:16px;font:900 44px/1 var(--font);letter-spacing:-.02em;z-index:7;white-space:nowrap;box-shadow:0 18px 40px rgba(15,16,32,.4)}
 .pill b{color:var(--yellow);font-weight:900}
 .topfade{left:0;top:560px;width:1080px;height:220px;background:linear-gradient(#F0E5D7,rgba(240,229,215,0));z-index:3;pointer-events:none}
-.fade{left:0;top:1380px;width:1080px;height:300px;background:linear-gradient(rgba(236,224,208,0),rgba(236,224,208,.85) 70%);z-index:5;pointer-events:none}
+.fade{left:0;top:1380px;width:1080px;height:300px;background:linear-gradient(rgba(245,243,253,0),rgba(245,243,253,.85) 70%);z-index:5;pointer-events:none}
 .dbg{position:absolute;border:3px dashed rgba(255,0,120,.8);pointer-events:none;z-index:9}
-.gl{left:-200px;top:-300px;width:900px;height:2600px;transform:rotate(18deg);background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.25) 30%,rgba(255,255,255,.85) 48%,rgba(255,255,255,.85) 50%,rgba(150,115,80,.12) 52%,rgba(255,255,255,.22) 62%,rgba(255,255,255,0) 100%);z-index:1;pointer-events:none}
-.sl{box-shadow:0 28px 60px rgba(80,50,20,.28),0 6px 14px rgba(80,50,20,.16)!important}
+.gl{left:-200px;top:-300px;width:900px;height:2600px;transform:rotate(18deg);background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.25) 30%,rgba(255,255,255,.85) 48%,rgba(255,255,255,.85) 50%,rgba(108,92,231,.07) 52%,rgba(255,255,255,.22) 62%,rgba(255,255,255,0) 100%);z-index:1;pointer-events:none}
+.sl{box-shadow:0 28px 60px rgba(40,30,90,.22),0 6px 14px rgba(40,30,90,.12)!important}
 .topfade{display:none}
 </style></head><body>
 <div id="c">
   <div class="abs circ"></div><div class="abs circ2"></div>
-  <div class="abs gl"></div><div class="abs brand">REFLEX<i class="dot"></i>IA</div>
+  <div class="abs gl"></div><div class="bl" style="left:-160px;top:120px;width:620px;height:620px;background:radial-gradient(circle,rgba(108,92,231,0.176) 0%,rgba(108,92,231,0.110) 45%,rgba(108,92,231,0) 72%)"></div><div class="bl" style="left:640px;top:-120px;width:560px;height:560px;background:radial-gradient(circle,rgba(232,67,147,0.123) 0%,rgba(232,67,147,0.077) 45%,rgba(232,67,147,0) 72%)"></div><div class="bl" style="left:700px;top:820px;width:520px;height:520px;background:radial-gradient(circle,rgba(255,217,59,0.194) 0%,rgba(255,217,59,0.121) 45%,rgba(255,217,59,0) 72%)"></div><div class="bl" style="left:-120px;top:1180px;width:600px;height:600px;background:radial-gradient(circle,rgba(0,194,184,0.123) 0%,rgba(0,194,184,0.077) 45%,rgba(0,194,184,0) 72%)"></div><div class="bl" style="left:520px;top:1500px;width:640px;height:640px;background:radial-gradient(circle,rgba(108,92,231,0.141) 0%,rgba(108,92,231,0.088) 45%,rgba(108,92,231,0) 72%)"></div><div class="bl" style="left:300px;top:560px;width:260px;height:260px;background:radial-gradient(circle,rgba(232,67,147,0.106) 0%,rgba(232,67,147,0.066) 45%,rgba(232,67,147,0) 72%)"></div><div class="bl" style="left:880px;top:1300px;width:240px;height:240px;background:radial-gradient(circle,rgba(59,139,212,0.123) 0%,rgba(59,139,212,0.077) 45%,rgba(59,139,212,0) 72%)"></div><div class="abs brand">REFLEX<i class="dot"></i>IA</div>
   <div class="clip3d"><div class="stage3d"><div class="wall" id="wall"></div></div></div>
   <div class="abs topfade"></div>
   <div class="abs fade"></div>
@@ -39,7 +40,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EFE3D3}
   <div class="abs pill">Si tu veux ça <b>→</b> prends ça</div>
 </div>
 <script>
-const SRCS = ['f300','f470','f900','f1180','f1150','f1400','f470','f900','f300','f1400','f1180','f470','f900','f300','f1150','f470','f1400','f900'].map(k=>'cov/'+k+'.jpg');
+const SRCS = ['p7','p13','p28','p15.25','p41.4','p22','p33','p9.5','p38','p40.5','p17.5','p24','p30.5','p13','p41.4','p28','p15.25','p33'].map(k=>'cov/'+k+'.jpg');
 const wall = document.getElementById('wall'); const W = 400, H = 408, GX = 50, GY = 50, COLS = 3;
 SRCS.forEach((k, i) => {
   const c = i % COLS, r = Math.floor(i / COLS);

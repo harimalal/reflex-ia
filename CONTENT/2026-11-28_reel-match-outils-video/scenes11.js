@@ -50,6 +50,13 @@ function matchGrid(root, items, opt = {}) {
 }
 const hotAt = (cases, t) => { let h = null; cases.forEach(c => { if (t >= c.it.tt - .1 && t < c.it.tt + .7) h = c.it.tool; }); return h; };
 
+/* ----- 0 — ouverture : la couverture du reel, plein écran, léger zoom, puis on passe au hook ----- */
+scene('intro', [], (root, m) => {
+  const im = img(root, 'assets/intro.png'); im.style.cssText += ';position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 40%';
+  ev('thump', m.start + .15, { amp: .6 }); ev('ding', m.start + .5, { f: 1318 });
+  return t => { const p = P(t, m.start, m.end - m.start); im.style.transform = `scale(${1.06 - .06 * eo(p)})`; };
+});
+
 /* ----- 1 — hook : quel outil prendre ? ----- */
 scene('hook', ['Quel outil prendre ?', 'Voilà le match', ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
   const s1 = S(m, 's1'), D = dv(s1), tM = s1.start + D * .76;
