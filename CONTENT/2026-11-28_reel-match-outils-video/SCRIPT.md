@@ -1,4 +1,4 @@
-# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre) — v3
+# SCRIPT — Reel n°11 « Le match » (quel outil vidéo IA prendre) — v5
 
 ## v5 (retours de Hari, 28/11/2026) : premiers fonds Reflex IA, sans 3D ni contour, ouverture sur la couverture
 - **Ouverture** : la couverture plein écran 2 s (léger zoom), puis le hook ; le bandeau REFLEX·IA n'apparaît qu'après la transition. Durée totale 47,2 s.
