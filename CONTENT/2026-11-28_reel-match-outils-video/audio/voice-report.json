@@ -1,0 +1,65 @@
+[
+ {
+  "id": "s1",
+  "scene": "hook",
+  "attendu": "Tu veux faire des vidéos avec l'IA, mais tu ne sais pas quel outil prendre ? Voilà le match !",
+  "entendu": "Tu veux faire des vidéos avec l'IA ? Mais tu ne sais pas quel outil prendre ? Voilà le match.",
+  "similarite": 1.0,
+  "parole_s": 3.78,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "usages",
+  "attendu": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+  "entendu": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+  "similarite": 1.0,
+  "parole_s": 10.94,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "metiers",
+  "attendu": "Et selon ton métier.",
+  "entendu": "Et selon ton métier",
+  "similarite": 1.0,
+  "parole_s": 0.94,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "metiers",
+  "attendu": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+  "entendu": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+  "similarite": 1.0,
+  "parole_s": 13.26,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "pieges",
+  "attendu": "Et attention aux pièges.",
+  "entendu": "Et attention aux pièges.",
+  "similarite": 1.0,
+  "parole_s": 1.45,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "pieges",
+  "attendu": "InVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
+  "entendu": "Une vidéo mange tes crédits, Synthesia coûte cher, Lumen5 a vieilli, et Runway rate parfois ses vidéos.",
+  "similarite": 0.94,
+  "parole_s": 6.65,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le match pour tes outils ? Commente « match », et je t'envoie le comparatif !",
+  "entendu": "Tu veux le match pour tes outils ? Commente match et je t'envoie le comparatif.",
+  "similarite": 1.0,
+  "parole_s": 3.89,
+  "ok_texte": true
+ }
+]
