@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s1",
+  "scene": "hook",
+  "attendu": "Changer le look de tout ton site, sans rien casser ? Je l'ai fait d'un coup !",
+  "entendu": "Changer le look de tout ton site sans rien casser ? Je l'ai fait d'un coup.",
+  "similarite": 1.0,
+  "parole_s": 3.88,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "avant",
+  "attendu": "Avant, mon site était crème et orange. Il ressemblait trop à Claude.",
+  "entendu": "Avant, mon site était crème et orange. Il ressemblait trop à Claude.",
+  "similarite": 1.0,
+  "parole_s": 3.43,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "dur",
+  "attendu": "D'habitude, refaire un design, c'est long, et ça casse des pages.",
+  "entendu": "D'habitude, refaire un design, c'est long, et ça casse des pages.",
+  "similarite": 1.0,
+  "parole_s": 3.6,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "maquettes",
+  "attendu": "Moi, j'ai demandé cinq ou six maquettes à GPT Image.",
+  "entendu": "Moi, j'ai demandé cinq ou six maquettes à GPT Image.",
+  "similarite": 1.0,
+  "parole_s": 2.79,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "maquettes",
+  "attendu": "J'en ai gardé une seule, et je l'ai donnée à Claude.",
+  "entendu": "J'en ai gardé une seule, et je l'ai donnée à Claude.",
+  "similarite": 1.0,
+  "parole_s": 2.6,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "pages",
+  "attendu": "Claude a fait tout le reste : la page d'accueil, le blog, les articles, les rubriques.",
+  "entendu": "Claude a fait tout le reste. La page d'accueil, le blog, les articles, les rubriques",
+  "similarite": 1.0,
+  "parole_s": 5.21,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "palette",
+  "attendu": "Quatre couleurs, une nouvelle police, et partout la même charte.",
+  "entendu": "Quatre couleurs, une nouvelle police et partout la même charte.",
+  "similarite": 1.0,
+  "parole_s": 3.58,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "rien",
+  "attendu": "Et rien n'a cassé : mêmes pages, même contenu, juste un nouveau look.",
+  "entendu": "Et rien n'a cassé. Même page, même contenu, juste un nouveau look.",
+  "similarite": 0.98,
+  "parole_s": 4.09,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "ba",
+  "attendu": "Regarde l'avant, et l'après.",
+  "entendu": "Regarde l'avant. Et l'après.",
+  "similarite": 1.0,
+  "parole_s": 1.91,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux faire pareil sur ton site ? Commente « charte », et je t'envoie la méthode !",
+  "entendu": "Tu veux faire pareil sur ton site ? Commente charte et je t'envoie la méthode.",
+  "similarite": 1.0,
+  "parole_s": 3.64,
+  "ok_texte": true
+ }
+]
