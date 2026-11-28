@@ -1,0 +1,58 @@
+[
+ {
+  "nom": "malik-real",
+  "modele": "gemini-3-pro-image",
+  "reference": "malik-3d.png",
+  "usage": {
+   "promptTokenCount": 443,
+   "candidatesTokenCount": 1272,
+   "totalTokenCount": 1894,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 185
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 179,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "naya-real",
+  "modele": "gemini-3-pro-image",
+  "reference": "naya-3d.png",
+  "usage": {
+   "promptTokenCount": 455,
+   "candidatesTokenCount": 1299,
+   "totalTokenCount": 1934,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 197
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 180,
+   "serviceTier": "standard"
+  }
+ }
+]

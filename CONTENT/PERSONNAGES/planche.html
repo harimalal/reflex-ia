@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Casting Reflex IA</title><style>
+*{box-sizing:border-box;margin:0}body{width:1620px;padding:50px 40px;font-family:Inter,Arial,sans-serif;color:#fff;background:linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)}
+h1{font:900 64px/1 Inter,Arial;letter-spacing:-.03em;margin-bottom:10px}h1 span{color:#FFD93B}p.s{font:600 26px/1.3 Inter;color:rgba(225,230,255,.75);margin-bottom:34px}
+.hd,.row{display:grid;grid-template-columns:260px repeat(3,1fr);gap:22px;align-items:end}.hd div{font:800 30px/1 Inter;text-align:center;color:#FFD93B;padding-bottom:14px}
+.row{margin-bottom:26px;padding-bottom:26px;border-bottom:2px solid rgba(255,255,255,.08)}.nm{align-self:center}.nm b{display:block;font:900 44px/1 Inter;letter-spacing:-.02em}.nm i{display:block;font:600 22px/1.35 Inter;font-style:normal;color:rgba(225,230,255,.72);margin-top:10px}
+.cell{height:430px;display:flex;justify-content:center;align-items:flex-end;border-radius:24px;background:rgba(255,255,255,.04);overflow:hidden}.cell img{height:430px}
+</style></head><body><h1>Casting <span>Reflex IA</span></h1><p class="s">5 personnages · 3 styles · détourés sur le fond des reels (portraits fixes : la bouche parlera après la synchronisation labiale)</p>
+<div class="hd"><div></div><div>Animé 2D</div><div>3D film d'animation</div><div>3D réaliste</div></div>
+<div id="g"></div><script>
+const C=[['malik','Malik','~30 ans · narrateur · voix Charon'],['awa','Awa','~28 ans · avant/après · voix Kore'],['ousmane','Papa Ousmane','~55 ans · le sceptique · voix Algenib'],['naya','Naya','~22 ans · la débutante · voix Aoede'],['kofi','Kofi','~40 ans · le témoin · voix Fenrir']];
+document.getElementById('g').innerHTML=C.map(([k,n,d])=>`<div class="row"><div class="nm"><b>${n}</b><i>${d}</i></div>${['2d','3d','real'].map(s=>`<div class="cell"><img src="detoures/${k}-${s}.png"></div>`).join('')}</div>`).join('');
+</script></body></html>

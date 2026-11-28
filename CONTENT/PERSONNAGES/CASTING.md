@@ -23,3 +23,11 @@ Prompts exacts : `prompts.json`.
 - Portraits : Google Gemini `gemini-3-pro-image` (clé Google de Hari), 9:16. Pour chaque personnage, la version 3D d'abord, puis 2D et réaliste générées **avec la 3D en référence** (même visage, même tenue). Script : `gen_portraits.py` ; journal : `portraits/gen-log.json`.
 - Tentative ElevenLabs (`gpt-image-2.5-sunburst`, flow « Personnages Reflex IA ») refusée le 28/11 : crédits épuisés (55 restants, ≈ 2 856 demandés). Rien n'a été facturé.
 - **Synchronisation labiale : en attente des crédits ElevenLabs** (choix de Hari). Modèles prévus : `minimax-h3-max-lipsync` (photo et 3D cartoon, 5–14,8 s, sans prompt), `heygen-avatar6-turbo` (réaliste) ; puis détourage du vert (`ffmpeg colorkey`) et insertion dans les reels avec le lecteur `vid()` (reel n°9).
+
+## État au 28/11/2026
+- **15 portraits faits** (`portraits/`, 768×1376, fond vert) et **détourés** (`detoures/`, PNG transparent), planche : `planche-casting.jpg` (rendu de `planche.html`).
+- Reprises : Malik réaliste avait des lunettes (refait sans) ; Naya réaliste ressemblait encore à de la 3D avec la référence (refaite sans référence, en « vraie photo de studio » ; ses traits sont donc moins proches de ses versions 2D/3D).
+- Détourage : clé « vert dominant » par pixel (`ffmpeg geq` : transparent si G > 102 et G dépasse R et B de plus de 33, fondu sur 30), puis retrait du reflet vert. Garde le polo vert foncé de Kofi (un détourage par couleur simple l'effaçait). Léger liseré vert dans les cheveux de Naya réaliste.
+- Google a signalé pendant la génération que le projet approche de son **plafond de dépenses mensuel** (une requête refusée puis acceptée) : à surveiller.
+- 18 images générées au total sur la clé Google (15 + 3 reprises/essais).
+- Prochaine étape : quand les crédits ElevenLabs sont rechargés, essais de synchronisation labiale (Malik, une phrase réelle, un clip par style), détourage image par image, démo 9:16.

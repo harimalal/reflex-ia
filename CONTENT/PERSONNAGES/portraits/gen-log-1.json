@@ -1,0 +1,397 @@
+[
+ {
+  "nom": "malik-3d",
+  "modele": "gemini-3-pro-image",
+  "reference": null,
+  "usage": {
+   "promptTokenCount": 144,
+   "candidatesTokenCount": 1282,
+   "totalTokenCount": 1764,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 144
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 338,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "malik-2d",
+  "modele": "gemini-3-pro-image",
+  "reference": "malik-3d.png",
+  "usage": {
+   "promptTokenCount": 431,
+   "candidatesTokenCount": 1301,
+   "totalTokenCount": 1941,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 173
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 209,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "malik-real",
+  "modele": "gemini-3-pro-image",
+  "reference": "malik-3d.png",
+  "usage": {
+   "promptTokenCount": 433,
+   "candidatesTokenCount": 1272,
+   "totalTokenCount": 1705,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 175
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "awa-3d",
+  "modele": "gemini-3-pro-image",
+  "reference": null,
+  "usage": {
+   "promptTokenCount": 149,
+   "candidatesTokenCount": 1278,
+   "totalTokenCount": 1641,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 149
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 214,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "awa-2d",
+  "modele": "gemini-3-pro-image",
+  "reference": "awa-3d.png",
+  "usage": {
+   "promptTokenCount": 436,
+   "candidatesTokenCount": 1268,
+   "totalTokenCount": 1704,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 178
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "awa-real",
+  "modele": "gemini-3-pro-image",
+  "reference": "awa-3d.png",
+  "usage": {
+   "promptTokenCount": 438,
+   "candidatesTokenCount": 1276,
+   "totalTokenCount": 1905,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 180
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 191,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "ousmane-3d",
+  "modele": "gemini-3-pro-image",
+  "reference": null,
+  "usage": {
+   "promptTokenCount": 145,
+   "candidatesTokenCount": 1286,
+   "totalTokenCount": 1849,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 145
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 418,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "ousmane-2d",
+  "modele": "gemini-3-pro-image",
+  "reference": "ousmane-3d.png",
+  "usage": {
+   "promptTokenCount": 432,
+   "candidatesTokenCount": 1278,
+   "totalTokenCount": 1710,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 174
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "ousmane-real",
+  "modele": "gemini-3-pro-image",
+  "reference": "ousmane-3d.png",
+  "usage": {
+   "promptTokenCount": 434,
+   "candidatesTokenCount": 1272,
+   "totalTokenCount": 1706,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 176
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "naya-3d",
+  "modele": "gemini-3-pro-image",
+  "reference": null,
+  "usage": {
+   "promptTokenCount": 135,
+   "candidatesTokenCount": 1224,
+   "totalTokenCount": 1589,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 135
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 230,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "naya-2d",
+  "modele": "gemini-3-pro-image",
+  "reference": "naya-3d.png",
+  "usage": {
+   "promptTokenCount": 422,
+   "candidatesTokenCount": 1275,
+   "totalTokenCount": 1910,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 164
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 213,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "naya-real",
+  "modele": "gemini-3-pro-image",
+  "reference": "naya-3d.png",
+  "usage": {
+   "promptTokenCount": 424,
+   "candidatesTokenCount": 1285,
+   "totalTokenCount": 1940,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 166
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 231,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "kofi-3d",
+  "modele": "gemini-3-pro-image",
+  "reference": null,
+  "usage": {
+   "promptTokenCount": 140,
+   "candidatesTokenCount": 1272,
+   "totalTokenCount": 1708,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 140
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 296,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "kofi-2d",
+  "modele": "gemini-3-pro-image",
+  "reference": "kofi-3d.png",
+  "usage": {
+   "promptTokenCount": 427,
+   "candidatesTokenCount": 1280,
+   "totalTokenCount": 1885,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 169
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "thoughtsTokenCount": 178,
+   "serviceTier": "standard"
+  }
+ },
+ {
+  "nom": "kofi-real",
+  "modele": "gemini-3-pro-image",
+  "reference": "kofi-3d.png",
+  "usage": {
+   "promptTokenCount": 429,
+   "candidatesTokenCount": 1274,
+   "totalTokenCount": 1703,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 171
+    },
+    {
+     "modality": "IMAGE",
+     "tokenCount": 258
+    }
+   ],
+   "candidatesTokensDetails": [
+    {
+     "modality": "IMAGE",
+     "tokenCount": 1120
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ }
+]
