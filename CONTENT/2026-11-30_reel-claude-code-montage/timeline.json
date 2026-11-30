@@ -1,0 +1,1512 @@
+{
+ "total": 84.68,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 0.0,
+   "end": 4.48,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
+     "cap": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
+     "start": 0.2,
+     "end": 4.13,
+     "words": [
+      {
+       "w": "Ce",
+       "t0": 0.25,
+       "t1": 0.356
+      },
+      {
+       "w": "reel,",
+       "t0": 0.356,
+       "t1": 0.779
+      },
+      {
+       "w": "c'est",
+       "t0": 0.779,
+       "t1": 1.043
+      },
+      {
+       "w": "Claude",
+       "t0": 1.043,
+       "t1": 1.36
+      },
+      {
+       "w": "Code",
+       "t0": 1.36,
+       "t1": 1.572
+      },
+      {
+       "w": "qui",
+       "t0": 1.572,
+       "t1": 1.731
+      },
+      {
+       "w": "l'a",
+       "t0": 1.731,
+       "t1": 1.889
+      },
+      {
+       "w": "monté.",
+       "t0": 1.889,
+       "t1": 2.365
+      },
+      {
+       "w": "Et",
+       "t0": 2.365,
+       "t1": 2.471
+      },
+      {
+       "w": "je",
+       "t0": 2.471,
+       "t1": 2.577
+      },
+      {
+       "w": "ne",
+       "t0": 2.577,
+       "t1": 2.682
+      },
+      {
+       "w": "lui",
+       "t0": 2.682,
+       "t1": 2.841
+      },
+      {
+       "w": "ai",
+       "t0": 2.841,
+       "t1": 2.947
+      },
+      {
+       "w": "parlé",
+       "t0": 2.947,
+       "t1": 3.211
+      },
+      {
+       "w": "qu'en",
+       "t0": 3.211,
+       "t1": 3.475
+      },
+      {
+       "w": "français.",
+       "t0": 3.475,
+       "t1": 4.11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 4.48,
+   "end": 14.65,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Un reel qui marche, c'est un bon sujet, des faits justes, un script qui accroche, et un montage propre. Seul, ça prend des heures.",
+     "cap": "Un reel qui marche, c'est un bon sujet, des faits justes, un script qui accroche, et un montage propre. Seul, ça prend des heures.",
+     "start": 4.68,
+     "end": 11.43,
+     "words": [
+      {
+       "w": "Un",
+       "t0": 4.73,
+       "t1": 4.834
+      },
+      {
+       "w": "reel",
+       "t0": 4.834,
+       "t1": 5.043
+      },
+      {
+       "w": "qui",
+       "t0": 5.043,
+       "t1": 5.2
+      },
+      {
+       "w": "marche,",
+       "t0": 5.2,
+       "t1": 5.722
+      },
+      {
+       "w": "c'est",
+       "t0": 5.722,
+       "t1": 5.982
+      },
+      {
+       "w": "un",
+       "t0": 5.982,
+       "t1": 6.087
+      },
+      {
+       "w": "bon",
+       "t0": 6.087,
+       "t1": 6.243
+      },
+      {
+       "w": "sujet,",
+       "t0": 6.243,
+       "t1": 6.713
+      },
+      {
+       "w": "des",
+       "t0": 6.713,
+       "t1": 6.87
+      },
+      {
+       "w": "faits",
+       "t0": 6.87,
+       "t1": 7.131
+      },
+      {
+       "w": "justes,",
+       "t0": 7.131,
+       "t1": 7.652
+      },
+      {
+       "w": "un",
+       "t0": 7.652,
+       "t1": 7.757
+      },
+      {
+       "w": "script",
+       "t0": 7.757,
+       "t1": 8.07
+      },
+      {
+       "w": "qui",
+       "t0": 8.07,
+       "t1": 8.227
+      },
+      {
+       "w": "accroche,",
+       "t0": 8.227,
+       "t1": 8.853
+      },
+      {
+       "w": "et",
+       "t0": 8.853,
+       "t1": 8.957
+      },
+      {
+       "w": "un",
+       "t0": 8.957,
+       "t1": 9.062
+      },
+      {
+       "w": "montage",
+       "t0": 9.062,
+       "t1": 9.427
+      },
+      {
+       "w": "propre.",
+       "t0": 9.427,
+       "t1": 9.949
+      },
+      {
+       "w": "Seul,",
+       "t0": 9.949,
+       "t1": 10.366
+      },
+      {
+       "w": "ça",
+       "t0": 10.366,
+       "t1": 10.471
+      },
+      {
+       "w": "prend",
+       "t0": 10.471,
+       "t1": 10.732
+      },
+      {
+       "w": "des",
+       "t0": 10.732,
+       "t1": 10.888
+      },
+      {
+       "w": "heures.",
+       "t0": 10.888,
+       "t1": 11.41
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "voice": "Avec Claude Code, tu demandes chaque étape, avec tes mots.",
+     "cap": "Avec Claude Code, tu demandes chaque étape, avec tes mots.",
+     "start": 11.51,
+     "end": 14.3,
+     "words": [
+      {
+       "w": "Avec",
+       "t0": 11.56,
+       "t1": 11.748
+      },
+      {
+       "w": "Claude",
+       "t0": 11.748,
+       "t1": 12.029
+      },
+      {
+       "w": "Code,",
+       "t0": 12.029,
+       "t1": 12.404
+      },
+      {
+       "w": "tu",
+       "t0": 12.404,
+       "t1": 12.498
+      },
+      {
+       "w": "demandes",
+       "t0": 12.498,
+       "t1": 12.873
+      },
+      {
+       "w": "chaque",
+       "t0": 12.873,
+       "t1": 13.154
+      },
+      {
+       "w": "étape,",
+       "t0": 13.154,
+       "t1": 13.577
+      },
+      {
+       "w": "avec",
+       "t0": 13.577,
+       "t1": 13.764
+      },
+      {
+       "w": "tes",
+       "t0": 13.764,
+       "t1": 13.905
+      },
+      {
+       "w": "mots.",
+       "t0": 13.905,
+       "t1": 14.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sujet",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 14.65,
+   "end": 24.16,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Étape un : le sujet. « Cherche les tendances, ce que font les concurrents, et les vidéos qui surperforment. » Il te ramène celles qui font bien plus de vues que d'habitude.",
+     "cap": "Étape un : le sujet. « Cherche les tendances, ce que font les concurrents, et les vidéos qui surperforment. » Il te ramène celles qui font bien plus de vues que d'habitude.",
+     "start": 14.85,
+     "end": 23.81,
+     "words": [
+      {
+       "w": "Étape",
+       "t0": 14.9,
+       "t1": 15.18
+      },
+      {
+       "w": "un",
+       "t0": 15.18,
+       "t1": 15.291
+      },
+      {
+       "w": ":",
+       "t0": 15.291,
+       "t1": 15.515
+      },
+      {
+       "w": "le",
+       "t0": 15.515,
+       "t1": 15.627
+      },
+      {
+       "w": "sujet.",
+       "t0": 15.627,
+       "t1": 16.13
+      },
+      {
+       "w": "«",
+       "t0": 16.13,
+       "t1": 16.186
+      },
+      {
+       "w": "Cherche",
+       "t0": 16.186,
+       "t1": 16.577
+      },
+      {
+       "w": "les",
+       "t0": 16.577,
+       "t1": 16.745
+      },
+      {
+       "w": "tendances,",
+       "t0": 16.745,
+       "t1": 17.472
+      },
+      {
+       "w": "ce",
+       "t0": 17.472,
+       "t1": 17.584
+      },
+      {
+       "w": "que",
+       "t0": 17.584,
+       "t1": 17.752
+      },
+      {
+       "w": "font",
+       "t0": 17.752,
+       "t1": 17.975
+      },
+      {
+       "w": "les",
+       "t0": 17.975,
+       "t1": 18.143
+      },
+      {
+       "w": "concurrents,",
+       "t0": 18.143,
+       "t1": 18.982
+      },
+      {
+       "w": "et",
+       "t0": 18.982,
+       "t1": 19.093
+      },
+      {
+       "w": "les",
+       "t0": 19.093,
+       "t1": 19.261
+      },
+      {
+       "w": "vidéos",
+       "t0": 19.261,
+       "t1": 19.597
+      },
+      {
+       "w": "qui",
+       "t0": 19.597,
+       "t1": 19.764
+      },
+      {
+       "w": "surperforment.",
+       "t0": 19.764,
+       "t1": 20.715
+      },
+      {
+       "w": "»",
+       "t0": 20.715,
+       "t1": 20.771
+      },
+      {
+       "w": "Il",
+       "t0": 20.771,
+       "t1": 20.883
+      },
+      {
+       "w": "te",
+       "t0": 20.883,
+       "t1": 20.994
+      },
+      {
+       "w": "ramène",
+       "t0": 20.994,
+       "t1": 21.33
+      },
+      {
+       "w": "celles",
+       "t0": 21.33,
+       "t1": 21.665
+      },
+      {
+       "w": "qui",
+       "t0": 21.665,
+       "t1": 21.833
+      },
+      {
+       "w": "font",
+       "t0": 21.833,
+       "t1": 22.057
+      },
+      {
+       "w": "bien",
+       "t0": 22.057,
+       "t1": 22.28
+      },
+      {
+       "w": "plus",
+       "t0": 22.28,
+       "t1": 22.504
+      },
+      {
+       "w": "de",
+       "t0": 22.504,
+       "t1": 22.616
+      },
+      {
+       "w": "vues",
+       "t0": 22.616,
+       "t1": 22.839
+      },
+      {
+       "w": "que",
+       "t0": 22.839,
+       "t1": 23.007
+      },
+      {
+       "w": "d'habitude.",
+       "t0": 23.007,
+       "t1": 23.79
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fond",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 24.16,
+   "end": 32.17,
+   "sent": [
+    {
+     "id": "s5",
+     "voice": "Étape deux : le fond. « Vérifie chaque fait sur les sites officiels. » Il lit les pages, et écarte ce qui n'est pas sûr.",
+     "cap": "Étape deux : le fond. « Vérifie chaque fait sur les sites officiels. » Il lit les pages, et écarte ce qui n'est pas sûr.",
+     "start": 24.36,
+     "end": 31.82,
+     "words": [
+      {
+       "w": "Étape",
+       "t0": 24.41,
+       "t1": 24.743
+      },
+      {
+       "w": "deux",
+       "t0": 24.743,
+       "t1": 25.009
+      },
+      {
+       "w": ":",
+       "t0": 25.009,
+       "t1": 25.275
+      },
+      {
+       "w": "le",
+       "t0": 25.275,
+       "t1": 25.409
+      },
+      {
+       "w": "fond.",
+       "t0": 25.409,
+       "t1": 25.941
+      },
+      {
+       "w": "«",
+       "t0": 25.941,
+       "t1": 26.008
+      },
+      {
+       "w": "Vérifie",
+       "t0": 26.008,
+       "t1": 26.474
+      },
+      {
+       "w": "chaque",
+       "t0": 26.474,
+       "t1": 26.873
+      },
+      {
+       "w": "fait",
+       "t0": 26.873,
+       "t1": 27.14
+      },
+      {
+       "w": "sur",
+       "t0": 27.14,
+       "t1": 27.339
+      },
+      {
+       "w": "les",
+       "t0": 27.339,
+       "t1": 27.539
+      },
+      {
+       "w": "sites",
+       "t0": 27.539,
+       "t1": 27.872
+      },
+      {
+       "w": "officiels.",
+       "t0": 27.872,
+       "t1": 28.737
+      },
+      {
+       "w": "»",
+       "t0": 28.737,
+       "t1": 28.804
+      },
+      {
+       "w": "Il",
+       "t0": 28.804,
+       "t1": 28.937
+      },
+      {
+       "w": "lit",
+       "t0": 28.937,
+       "t1": 29.137
+      },
+      {
+       "w": "les",
+       "t0": 29.137,
+       "t1": 29.337
+      },
+      {
+       "w": "pages,",
+       "t0": 29.337,
+       "t1": 29.936
+      },
+      {
+       "w": "et",
+       "t0": 29.936,
+       "t1": 30.069
+      },
+      {
+       "w": "écarte",
+       "t0": 30.069,
+       "t1": 30.468
+      },
+      {
+       "w": "ce",
+       "t0": 30.468,
+       "t1": 30.602
+      },
+      {
+       "w": "qui",
+       "t0": 30.602,
+       "t1": 30.801
+      },
+      {
+       "w": "n'est",
+       "t0": 30.801,
+       "t1": 31.134
+      },
+      {
+       "w": "pas",
+       "t0": 31.134,
+       "t1": 31.334
+      },
+      {
+       "w": "sûr.",
+       "t0": 31.334,
+       "t1": 31.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "script",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 32.17,
+   "end": 39.88,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Étape trois : le script. « Écris-le en quatre temps : problème, contexte, solution, appel à l'action. »",
+     "cap": "Étape trois : le script. « Écris-le en quatre temps : problème, contexte, solution, appel à l'action. »",
+     "start": 32.37,
+     "end": 39.53,
+     "words": [
+      {
+       "w": "Étape",
+       "t0": 32.42,
+       "t1": 32.751
+      },
+      {
+       "w": "trois",
+       "t0": 32.751,
+       "t1": 33.083
+      },
+      {
+       "w": ":",
+       "t0": 33.083,
+       "t1": 33.348
+      },
+      {
+       "w": "le",
+       "t0": 33.348,
+       "t1": 33.48
+      },
+      {
+       "w": "script.",
+       "t0": 33.48,
+       "t1": 34.143
+      },
+      {
+       "w": "«",
+       "t0": 34.143,
+       "t1": 34.209
+      },
+      {
+       "w": "Écris-le",
+       "t0": 34.209,
+       "t1": 34.739
+      },
+      {
+       "w": "en",
+       "t0": 34.739,
+       "t1": 34.872
+      },
+      {
+       "w": "quatre",
+       "t0": 34.872,
+       "t1": 35.269
+      },
+      {
+       "w": "temps",
+       "t0": 35.269,
+       "t1": 35.601
+      },
+      {
+       "w": ":",
+       "t0": 35.601,
+       "t1": 35.866
+      },
+      {
+       "w": "problème,",
+       "t0": 35.866,
+       "t1": 36.661
+      },
+      {
+       "w": "contexte,",
+       "t0": 36.661,
+       "t1": 37.456
+      },
+      {
+       "w": "solution,",
+       "t0": 37.456,
+       "t1": 38.251
+      },
+      {
+       "w": "appel",
+       "t0": 38.251,
+       "t1": 38.582
+      },
+      {
+       "w": "à",
+       "t0": 38.582,
+       "t1": 38.649
+      },
+      {
+       "w": "l'action.",
+       "t0": 38.649,
+       "t1": 39.444
+      },
+      {
+       "w": "»",
+       "t0": 39.444,
+       "t1": 39.51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "montage",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 39.88,
+   "end": 47.31,
+   "sent": [
+    {
+     "id": "s7",
+     "voice": "Étape quatre : le montage. « Monte la vidéo, avec la voix, les animations et les sons. » Et le reel sort.",
+     "cap": "Étape quatre : le montage. « Monte la vidéo, avec la voix, les animations et les sons. » Et le reel sort.",
+     "start": 40.08,
+     "end": 46.96,
+     "words": [
+      {
+       "w": "Étape",
+       "t0": 40.13,
+       "t1": 40.464
+      },
+      {
+       "w": "quatre",
+       "t0": 40.464,
+       "t1": 40.864
+      },
+      {
+       "w": ":",
+       "t0": 40.864,
+       "t1": 41.131
+      },
+      {
+       "w": "le",
+       "t0": 41.131,
+       "t1": 41.265
+      },
+      {
+       "w": "montage.",
+       "t0": 41.265,
+       "t1": 41.999
+      },
+      {
+       "w": "«",
+       "t0": 41.999,
+       "t1": 42.066
+      },
+      {
+       "w": "Monte",
+       "t0": 42.066,
+       "t1": 42.4
+      },
+      {
+       "w": "la",
+       "t0": 42.4,
+       "t1": 42.534
+      },
+      {
+       "w": "vidéo,",
+       "t0": 42.534,
+       "t1": 43.134
+      },
+      {
+       "w": "avec",
+       "t0": 43.134,
+       "t1": 43.401
+      },
+      {
+       "w": "la",
+       "t0": 43.401,
+       "t1": 43.535
+      },
+      {
+       "w": "voix,",
+       "t0": 43.535,
+       "t1": 44.069
+      },
+      {
+       "w": "les",
+       "t0": 44.069,
+       "t1": 44.269
+      },
+      {
+       "w": "animations",
+       "t0": 44.269,
+       "t1": 44.937
+      },
+      {
+       "w": "et",
+       "t0": 44.937,
+       "t1": 45.071
+      },
+      {
+       "w": "les",
+       "t0": 45.071,
+       "t1": 45.271
+      },
+      {
+       "w": "sons.",
+       "t0": 45.271,
+       "t1": 45.805
+      },
+      {
+       "w": "»",
+       "t0": 45.805,
+       "t1": 45.872
+      },
+      {
+       "w": "Et",
+       "t0": 45.872,
+       "t1": 46.005
+      },
+      {
+       "w": "le",
+       "t0": 46.005,
+       "t1": 46.139
+      },
+      {
+       "w": "reel",
+       "t0": 46.139,
+       "t1": 46.406
+      },
+      {
+       "w": "sort.",
+       "t0": 46.406,
+       "t1": 46.94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retouche",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 47.31,
+   "end": 52.66,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Étape cinq : la retouche. Tu regardes le résultat, et tu corriges en une seule phrase.",
+     "cap": "Étape cinq : la retouche. Tu regardes le résultat, et tu corriges en une seule phrase.",
+     "start": 47.51,
+     "end": 52.31,
+     "words": [
+      {
+       "w": "Étape",
+       "t0": 47.56,
+       "t1": 47.845
+      },
+      {
+       "w": "cinq",
+       "t0": 47.845,
+       "t1": 48.073
+      },
+      {
+       "w": ":",
+       "t0": 48.073,
+       "t1": 48.301
+      },
+      {
+       "w": "la",
+       "t0": 48.301,
+       "t1": 48.415
+      },
+      {
+       "w": "retouche.",
+       "t0": 48.415,
+       "t1": 49.099
+      },
+      {
+       "w": "Tu",
+       "t0": 49.099,
+       "t1": 49.213
+      },
+      {
+       "w": "regardes",
+       "t0": 49.213,
+       "t1": 49.669
+      },
+      {
+       "w": "le",
+       "t0": 49.669,
+       "t1": 49.783
+      },
+      {
+       "w": "résultat,",
+       "t0": 49.783,
+       "t1": 50.466
+      },
+      {
+       "w": "et",
+       "t0": 50.466,
+       "t1": 50.58
+      },
+      {
+       "w": "tu",
+       "t0": 50.58,
+       "t1": 50.694
+      },
+      {
+       "w": "corriges",
+       "t0": 50.694,
+       "t1": 51.15
+      },
+      {
+       "w": "en",
+       "t0": 51.15,
+       "t1": 51.264
+      },
+      {
+       "w": "une",
+       "t0": 51.264,
+       "t1": 51.435
+      },
+      {
+       "w": "seule",
+       "t0": 51.435,
+       "t1": 51.72
+      },
+      {
+       "w": "phrase.",
+       "t0": 51.72,
+       "t1": 52.29
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "outils",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 52.66,
+   "end": 70.15,
+   "sent": [
+    {
+     "id": "s11",
+     "voice": "Côté outils, presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, à vingt dollars par mois. La voix passe par l'API de Google, payée à l'usage. Pour l'animation, le texte et les transitions : une simple page web. Les images : des photos libres et des logos open source. Et FFmpeg assemble le son et la vidéo.",
+     "cap": "Côté outils, presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, à vingt dollars par mois. La voix passe par l'API de Google, payée à l'usage. Pour l'animation, le texte et les transitions : une simple page web. Les images : des photos libres et des logos open source. Et FFmpeg assemble le son et la vidéo.",
+     "start": 52.86,
+     "end": 69.8,
+     "words": [
+      {
+       "w": "Côté",
+       "t0": 52.91,
+       "t1": 53.132
+      },
+      {
+       "w": "outils,",
+       "t0": 53.132,
+       "t1": 53.687
+      },
+      {
+       "w": "presque",
+       "t0": 53.687,
+       "t1": 54.075
+      },
+      {
+       "w": "tout",
+       "t0": 54.075,
+       "t1": 54.297
+      },
+      {
+       "w": "est",
+       "t0": 54.297,
+       "t1": 54.464
+      },
+      {
+       "w": "gratuit.",
+       "t0": 54.464,
+       "t1": 55.074
+      },
+      {
+       "w": "Claude",
+       "t0": 55.074,
+       "t1": 55.407
+      },
+      {
+       "w": "Code",
+       "t0": 55.407,
+       "t1": 55.629
+      },
+      {
+       "w": "est",
+       "t0": 55.629,
+       "t1": 55.796
+      },
+      {
+       "w": "inclus",
+       "t0": 55.796,
+       "t1": 56.129
+      },
+      {
+       "w": "dès",
+       "t0": 56.129,
+       "t1": 56.295
+      },
+      {
+       "w": "l'abonnement",
+       "t0": 56.295,
+       "t1": 56.961
+      },
+      {
+       "w": "Pro,",
+       "t0": 56.961,
+       "t1": 57.349
+      },
+      {
+       "w": "à",
+       "t0": 57.349,
+       "t1": 57.405
+      },
+      {
+       "w": "vingt",
+       "t0": 57.405,
+       "t1": 57.682
+      },
+      {
+       "w": "dollars",
+       "t0": 57.682,
+       "t1": 58.071
+      },
+      {
+       "w": "par",
+       "t0": 58.071,
+       "t1": 58.237
+      },
+      {
+       "w": "mois.",
+       "t0": 58.237,
+       "t1": 58.681
+      },
+      {
+       "w": "La",
+       "t0": 58.681,
+       "t1": 58.792
+      },
+      {
+       "w": "voix",
+       "t0": 58.792,
+       "t1": 59.014
+      },
+      {
+       "w": "passe",
+       "t0": 59.014,
+       "t1": 59.292
+      },
+      {
+       "w": "par",
+       "t0": 59.292,
+       "t1": 59.458
+      },
+      {
+       "w": "l'API",
+       "t0": 59.458,
+       "t1": 59.736
+      },
+      {
+       "w": "de",
+       "t0": 59.736,
+       "t1": 59.847
+      },
+      {
+       "w": "Google,",
+       "t0": 59.847,
+       "t1": 60.402
+      },
+      {
+       "w": "payée",
+       "t0": 60.402,
+       "t1": 60.679
+      },
+      {
+       "w": "à",
+       "t0": 60.679,
+       "t1": 60.735
+      },
+      {
+       "w": "l'usage.",
+       "t0": 60.735,
+       "t1": 61.345
+      },
+      {
+       "w": "Pour",
+       "t0": 61.345,
+       "t1": 61.567
+      },
+      {
+       "w": "l'animation,",
+       "t0": 61.567,
+       "t1": 62.399
+      },
+      {
+       "w": "le",
+       "t0": 62.399,
+       "t1": 62.51
+      },
+      {
+       "w": "texte",
+       "t0": 62.51,
+       "t1": 62.788
+      },
+      {
+       "w": "et",
+       "t0": 62.788,
+       "t1": 62.899
+      },
+      {
+       "w": "les",
+       "t0": 62.899,
+       "t1": 63.065
+      },
+      {
+       "w": "transitions",
+       "t0": 63.065,
+       "t1": 63.676
+      },
+      {
+       "w": ":",
+       "t0": 63.676,
+       "t1": 63.898
+      },
+      {
+       "w": "une",
+       "t0": 63.898,
+       "t1": 64.064
+      },
+      {
+       "w": "simple",
+       "t0": 64.064,
+       "t1": 64.397
+      },
+      {
+       "w": "page",
+       "t0": 64.397,
+       "t1": 64.619
+      },
+      {
+       "w": "web.",
+       "t0": 64.619,
+       "t1": 65.008
+      },
+      {
+       "w": "Les",
+       "t0": 65.008,
+       "t1": 65.174
+      },
+      {
+       "w": "images",
+       "t0": 65.174,
+       "t1": 65.507
+      },
+      {
+       "w": ":",
+       "t0": 65.507,
+       "t1": 65.729
+      },
+      {
+       "w": "des",
+       "t0": 65.729,
+       "t1": 65.895
+      },
+      {
+       "w": "photos",
+       "t0": 65.895,
+       "t1": 66.228
+      },
+      {
+       "w": "libres",
+       "t0": 66.228,
+       "t1": 66.561
+      },
+      {
+       "w": "et",
+       "t0": 66.561,
+       "t1": 66.672
+      },
+      {
+       "w": "des",
+       "t0": 66.672,
+       "t1": 66.839
+      },
+      {
+       "w": "logos",
+       "t0": 66.839,
+       "t1": 67.116
+      },
+      {
+       "w": "open",
+       "t0": 67.116,
+       "t1": 67.338
+      },
+      {
+       "w": "source.",
+       "t0": 67.338,
+       "t1": 67.893
+      },
+      {
+       "w": "Et",
+       "t0": 67.893,
+       "t1": 68.004
+      },
+      {
+       "w": "FFmpeg",
+       "t0": 68.004,
+       "t1": 68.337
+      },
+      {
+       "w": "assemble",
+       "t0": 68.337,
+       "t1": 68.781
+      },
+      {
+       "w": "le",
+       "t0": 68.781,
+       "t1": 68.892
+      },
+      {
+       "w": "son",
+       "t0": 68.892,
+       "t1": 69.059
+      },
+      {
+       "w": "et",
+       "t0": 69.059,
+       "t1": 69.17
+      },
+      {
+       "w": "la",
+       "t0": 69.17,
+       "t1": 69.281
+      },
+      {
+       "w": "vidéo.",
+       "t0": 69.281,
+       "t1": 69.78
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 70.15,
+   "end": 74.15,
+   "sent": [
+    {
+     "id": "s9",
+     "voice": "Résultat : seize reels en cinq jours, tous faits comme ça.",
+     "cap": "Résultat : seize reels en cinq jours, tous faits comme ça.",
+     "start": 70.35,
+     "end": 73.8,
+     "words": [
+      {
+       "w": "Résultat",
+       "t0": 70.4,
+       "t1": 70.874
+      },
+      {
+       "w": ":",
+       "t0": 70.874,
+       "t1": 71.112
+      },
+      {
+       "w": "seize",
+       "t0": 71.112,
+       "t1": 71.408
+      },
+      {
+       "w": "reels",
+       "t0": 71.408,
+       "t1": 71.705
+      },
+      {
+       "w": "en",
+       "t0": 71.705,
+       "t1": 71.823
+      },
+      {
+       "w": "cinq",
+       "t0": 71.823,
+       "t1": 72.06
+      },
+      {
+       "w": "jours,",
+       "t0": 72.06,
+       "t1": 72.594
+      },
+      {
+       "w": "tous",
+       "t0": 72.594,
+       "t1": 72.831
+      },
+      {
+       "w": "faits",
+       "t0": 72.831,
+       "t1": 73.128
+      },
+      {
+       "w": "comme",
+       "t0": 73.128,
+       "t1": 73.424
+      },
+      {
+       "w": "ça.",
+       "t0": 73.424,
+       "t1": 73.78
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ressource",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 74.15,
+   "end": 78.68,
+   "sent": [
+    {
+     "id": "s10",
+     "voice": "Tu l'as vu : ce n'est pas une astuce, c'est un vrai système, réglé une fois.",
+     "cap": "Tu l'as vu : ce n'est pas une astuce, c'est un vrai système, réglé une fois.",
+     "start": 74.35,
+     "end": 78.33,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 74.4,
+       "t1": 74.507
+      },
+      {
+       "w": "l'as",
+       "t0": 74.507,
+       "t1": 74.721
+      },
+      {
+       "w": "vu",
+       "t0": 74.721,
+       "t1": 74.828
+      },
+      {
+       "w": ":",
+       "t0": 74.828,
+       "t1": 75.043
+      },
+      {
+       "w": "ce",
+       "t0": 75.043,
+       "t1": 75.15
+      },
+      {
+       "w": "n'est",
+       "t0": 75.15,
+       "t1": 75.418
+      },
+      {
+       "w": "pas",
+       "t0": 75.418,
+       "t1": 75.578
+      },
+      {
+       "w": "une",
+       "t0": 75.578,
+       "t1": 75.739
+      },
+      {
+       "w": "astuce,",
+       "t0": 75.739,
+       "t1": 76.275
+      },
+      {
+       "w": "c'est",
+       "t0": 76.275,
+       "t1": 76.542
+      },
+      {
+       "w": "un",
+       "t0": 76.542,
+       "t1": 76.65
+      },
+      {
+       "w": "vrai",
+       "t0": 76.65,
+       "t1": 76.864
+      },
+      {
+       "w": "système,",
+       "t0": 76.864,
+       "t1": 77.453
+      },
+      {
+       "w": "réglé",
+       "t0": 77.453,
+       "t1": 77.721
+      },
+      {
+       "w": "une",
+       "t0": 77.721,
+       "t1": 77.882
+      },
+      {
+       "w": "fois.",
+       "t0": 77.882,
+       "t1": 78.31
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 78.68,
+   "end": 84.68,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "Commente « système », et je t'envoie le protocole complet !",
+     "cap": "Commente « système », et je t'envoie le protocole complet !",
+     "start": 78.88,
+     "end": 81.56,
+     "words": [
+      {
+       "w": "Commente",
+       "t0": 78.93,
+       "t1": 79.31
+      },
+      {
+       "w": "«",
+       "t0": 79.31,
+       "t1": 79.357
+      },
+      {
+       "w": "système",
+       "t0": 79.357,
+       "t1": 79.689
+      },
+      {
+       "w": "»,",
+       "t0": 79.689,
+       "t1": 79.927
+      },
+      {
+       "w": "et",
+       "t0": 79.927,
+       "t1": 80.021
+      },
+      {
+       "w": "je",
+       "t0": 80.021,
+       "t1": 80.116
+      },
+      {
+       "w": "t'envoie",
+       "t0": 80.116,
+       "t1": 80.496
+      },
+      {
+       "w": "le",
+       "t0": 80.496,
+       "t1": 80.591
+      },
+      {
+       "w": "protocole",
+       "t0": 80.591,
+       "t1": 81.018
+      },
+      {
+       "w": "complet",
+       "t0": 81.018,
+       "t1": 81.35
+      },
+      {
+       "w": "!",
+       "t0": 81.35,
+       "t1": 81.54
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

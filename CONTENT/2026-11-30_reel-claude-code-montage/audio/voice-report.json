@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
+  "entendu": "Ce reel, c'est Claude Code qui l'a monté, et je ne lui ai parlé qu'en français.",
+  "similarite": 1.0,
+  "parole_s": 3.93,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "probleme",
+  "attendu": "Un reel qui marche, c'est un bon sujet, des faits justes, un script qui accroche, et un montage propre. Seul, ça prend des heures.",
+  "entendu": "Un reel qui marche, c'est un bon sujet, des faits justes, un script qui accroche et un montage propre. Seul, ça prend des heures.",
+  "similarite": 1.0,
+  "parole_s": 6.75,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "probleme",
+  "attendu": "Avec Claude Code, tu demandes chaque étape, avec tes mots.",
+  "entendu": "Avec Claude Code, tu demandes chaque étape avec tes mots.",
+  "similarite": 1.0,
+  "parole_s": 2.79,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "sujet",
+  "attendu": "Étape un : le sujet. « Cherche les tendances, ce que font les concurrents, et les vidéos qui surperforment. » Il te ramène celles qui font bien plus de vues que d'habitude.",
+  "entendu": "Étape une. Le sujet. Cherche les tendances, ce que font les concurrents et les vidéos qui surperforment. Il te ramène celles qui font bien plus de vues que d'habitude.",
+  "similarite": 1.0,
+  "parole_s": 8.96,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "fond",
+  "attendu": "Étape deux : le fond. « Vérifie chaque fait sur les sites officiels. » Il lit les pages, et écarte ce qui n'est pas sûr.",
+  "entendu": "Étape deux : le fond. Vérifie chaque fait sur les sites officiels. Il lit les pages et écarte ce qui n'est pas sûr.",
+  "similarite": 1.0,
+  "parole_s": 7.46,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "script",
+  "attendu": "Étape trois : le script. « Écris-le en quatre temps : problème, contexte, solution, appel à l'action. »",
+  "entendu": "Étape trois. Le script. Écris-le en quatre temps. Problème, contexte, solution, appel à l'action.",
+  "similarite": 1.0,
+  "parole_s": 7.16,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "montage",
+  "attendu": "Étape quatre : le montage. « Monte la vidéo, avec la voix, les animations et les sons. » Et le reel sort.",
+  "entendu": "Étape quatre, le montage. Monte la vidéo avec la voix, les animations et les sons. Et le Reel sort.",
+  "similarite": 1.0,
+  "parole_s": 6.88,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "retouche",
+  "attendu": "Étape cinq : la retouche. Tu regardes le résultat, et tu corriges en une seule phrase.",
+  "entendu": "Étape cinq : la retouche. Tu regardes le résultat et tu corriges en une seule phrase.",
+  "similarite": 1.0,
+  "parole_s": 4.8,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "outils",
+  "attendu": "Côté outils, presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, à vingt dollars par mois. La voix passe par l'API de Google, payée à l'usage. Pour l'animation, le texte et les transitions : une simple page web. Les images : des photos libres et des logos open source. Et FFmpeg assemble le son et la vidéo.",
+  "entendu": "Côté outil, presque tout est gratuit. Claude Code est inclus dès l'abonnement pro à vingt dollars par mois. La voix passe par l'API de Google, payée à l'usage. Pour l'animation, le texte et les transitions, une simple page web. Les images, des photos libres et des logos open source, et FFmpeg rassemble le son et la vidéo.",
+  "similarite": 1.0,
+  "parole_s": 16.94,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "resultat",
+  "attendu": "Résultat : seize reels en cinq jours, tous faits comme ça.",
+  "entendu": "Résultat, seize Reels en cinq jours, tous faits comme ça.",
+  "similarite": 1.0,
+  "parole_s": 3.45,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "ressource",
+  "attendu": "Tu l'as vu : ce n'est pas une astuce, c'est un vrai système, réglé une fois.",
+  "entendu": "Tu l'as vu. Ce n'est pas une astuce, c'est un vrai système, réglé une fois.",
+  "similarite": 1.0,
+  "parole_s": 3.98,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « système », et je t'envoie le protocole complet !",
+  "entendu": "Commente système et je t'envoie le protocole complet.",
+  "similarite": 1.0,
+  "parole_s": 2.68,
+  "ok_texte": true
+ }
+]
