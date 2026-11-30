@@ -58,14 +58,46 @@ function stepper(root, k) {
   return (t, a) => { const p = eo(P(t, a, .6)); fill.style.transform = `scaleX(${((k - 1) + p) / (W - 1) * (k > 1 || p > 0 ? 1 : 0)})`; dots.forEach((e, i) => { const on = i < k - 1 || (i === k - 1 && t >= a); e.style.background = on ? 'var(--violet)' : '#fff'; e.style.color = on ? '#fff' : MUTED; e.style.transform = i === k - 1 ? `scale(${1 + .25 * Math.sin(P(t, a, .4) * Math.PI)})` : 'none'; }); };
 }
 
-/* ----- 0 — ouverture : la couverture, puis tout de suite le résultat : trois vrais reels qui tournent ----- */
+/* ----- 0 — ouverture (retour de Hari : « ne reste pas sur l'image, que ça anime dans les 2 secondes ») :
+   la couverture reconstruite en calques (image 0 = la couverture), puis zoom avant, logos qui jaillissent, reels qui se mettent à jouer,
+   zoom « punch » dans la carte du milieu → les trois vrais reels qui tournent ----- */
+const ORBIT = [['gemini', -310, -200], ['youtube', 310, -200], ['instagram', -380, 60], ['tiktok', 380, 60], ['ffmpeg', 0, -265]];
 scene('intro', [], (root, m) => {
-  const im = img(root, 'assets/intro.png'); im.style.cssText += ';position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 40%';
+  const cov = mk(root, 'abs', null); cov.dataset.deco = ''; cov.dataset.bleed = ''; place(cov, 0, 0, 1080, 1920); cov.style.overflow = 'hidden';
+  const ph = mk(cov, 'abs', null); ph.dataset.deco = ''; place(ph, 0, 0, 1080, 1920); ph.style.cssText += ';background:url(assets/photo-montage.jpg) center/cover no-repeat;filter:saturate(1.1);transform-origin:50% 40%';
+  const vo = mk(cov, 'abs', null); vo.dataset.deco = ''; place(vo, 0, 0, 1080, 1920); vo.style.background = 'linear-gradient(rgba(8,8,14,.88) 0%,rgba(8,8,14,.62) 28%,rgba(8,8,14,.25) 46%,rgba(8,8,14,.35) 62%,rgba(8,8,14,.9) 100%)';
+  const fg = mk(cov, 'abs', null); fg.dataset.deco = ''; place(fg, 0, 0, 1080, 1920); fg.style.transformOrigin = '540px 1000px';
+  const F = "'Inter Display','Inter','Helvetica Neue',Arial,sans-serif";
+  const br = mk(fg, 'abs', 'REFLEX<i style="width:17px;height:17px;border-radius:50%;background:#E5383B;display:inline-block"></i>IA'); br.style.cssText += `;left:50%;top:150px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;height:80px;padding:0 40px;background:#fff;border-radius:999px;font:900 40px/1 ${F};letter-spacing:.02em;color:#0F1020;box-shadow:0 10px 30px rgba(0,0,0,.3)`;
+  const tt = mk(fg, 'abs', 'Mes reels,<br>montés par<br><span style="display:inline-block;color:#0F1020;text-shadow:none;background:#FFD93B;padding:0 .12em;border-radius:.08em">Claude Code</span>');
+  tt.style.cssText += `;left:20px;top:272px;width:1040px;text-align:center;font:900 136px/1.02 ${F};letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.6)`;
+  const hl = tt.querySelector('span');
+  const R = [['r16', 30, 1090, -8, 20], ['r15', 375, 1040, 0, 30], ['r14', 720, 1090, 8, 25]].map(([k, x, y, r, f0]) => { const v = vid(fg, k, x, y, 330, 587, 34);
+    v.el.style.boxShadow = '0 30px 70px rgba(0,0,0,.6)'; v.el.style.outline = '6px solid #fff'; if (!r) v.el.style.zIndex = 2; return { v, r, f0, x }; });
+  const lg = mk(fg, 'abs', null); lg.dataset.deco = ''; place(lg, 430, 900, 220, 220); lg.style.cssText += ';border-radius:58px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 26px 60px rgba(0,0,0,.55);z-index:5';
+  const li = img(lg, 'assets/logos/claude.png'); li.style.cssText += ';width:150px;height:150px';
+  const orb = ORBIT.map(([k, dx, dy]) => { const d = mk(fg, 'abs', null); d.dataset.deco = ''; place(d, 540 - 66, 1010 - 66, 132, 132); d.style.cssText += ';border-radius:36px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 44px rgba(0,0,0,.5);z-index:6';
+    const i = img(d, `assets/logos/${k}.png`); i.style.cssText += ';width:88px;height:88px;object-fit:contain'; return { d, dx, dy }; });
+  const pl = mk(fg, 'abs', '5 étapes <b style="color:#E5A800">+</b> les outils'); pl.style.cssText += `;left:50%;top:1700px;transform:translateX(-50%);height:108px;padding:0 46px;border-radius:999px;background:#fff;color:#0F1020;display:flex;align-items:center;gap:16px;font:900 50px/1 ${F};letter-spacing:-.02em;white-space:nowrap;box-shadow:0 18px 40px rgba(0,0,0,.4);z-index:7`;
+  /* scène suivante : les trois vrais reels qui tournent */
   const bg = mk(root, 'abs', null); bg.dataset.deco = ''; place(bg, 0, 0, 1080, 1920); bg.style.background = '#0B1433';
   const V = [['r16', 20, 560], ['r15', 375, 480], ['r13', 730, 560]].map(([k, x, y]) => ({ v: vid(root, k, x, y, 330, 587, 32), x, y }));
-  const tCut = m.start + 1.3;
-  ev('thump', m.start + .15, { amp: .6 }); ev('whoosh', tCut, { dur: .5 }); V.forEach((_, i) => ev('pop', tCut + .15 + i * .12));
-  return t => { const p = P(t, m.start, 1.6); im.style.transform = `scale(${1.04 - .04 * eo(p)})`; im.style.opacity = 1 - P(t, tCut, .35); bg.style.opacity = P(t, tCut, .35);
+  const t0 = m.start, tZ = t0 + .15, tL = t0 + .2, tO = ORBIT.map((_, i) => t0 + .3 + i * .16), tP = t0 + .4, tH = t0 + .6, tB = t0 + .9, tCut = t0 + 1.9;
+  ev('thump', tZ, { amp: .6 }); ev('pop', tL); tO.forEach((a, i) => { ev('pop', a, { amp: .6 }); ev('ding', a + .08, { f: 1046 + i * 150, amp: .5 }); }); ev('pop', tB, { amp: .5 });
+  ev('whoosh', tCut - .25, { dur: .55 }); V.forEach((_, i) => ev('pop', tCut + .25 + i * .12));
+  return t => {
+    const z = io(P(t, tZ, tCut - tZ)), pu = P(t, tCut - .25, .45), punch = pu * pu;
+    ph.style.transform = `scale(${1 + .18 * z + .5 * punch})`;
+    fg.style.transform = `translate(0px,${-300 * punch}px) scale(${(1 + .08 * z) * (1 + 1.6 * punch)}) rotate(${-1.2 * z}deg)`;
+    cov.style.opacity = 1 - P(t, tCut + .05, .25); cov.style.visibility = t > tCut + .35 ? 'hidden' : 'visible';
+    const pl0 = P(t, tL, .5); lg.style.transform = `scale(${1 + .22 * Math.sin(Math.PI * pl0)}) rotate(${360 * eo(pl0)}deg)`;
+    orb.forEach(({ d, dx, dy }, i) => { const p = P(t, tO[i], .5), e = eoBack(p), w = Math.sin(t * 2 + i) * 10 * p;
+      d.style.opacity = p > 0 ? 1 : 0; d.style.transform = `translate(${dx * e + w}px,${dy * e - w}px) scale(${.3 + .7 * e}) rotate(${(1 - eo(p)) * -90}deg)`; });
+    R.forEach(({ v, r, f0 }, i) => { const ps = P(t, tP, .6), e = eoBack(ps); v.set(Math.max(t, tP), tP - (f0 - 1) / 15 - .01);
+      v.el.style.transform = `translate(${(i - 1) * 40 * e}px,${-30 * e + Math.sin(t * 2.4 + i) * 8 * ps}px) rotate(${r * (1 + .6 * e)}deg) scale(${1 + .04 * e})`; });
+    const ph2 = P(t, tH, .5); hl.style.transform = `scale(${1 + .08 * Math.sin(Math.PI * ph2)}) rotate(${-2 * Math.sin(Math.PI * ph2)}deg)`;
+    const pb = P(t, tB, .5); pl.style.transform = `translateX(-50%) translateY(${-26 * Math.sin(Math.PI * pb)}px) scale(${1 + .06 * Math.sin(Math.PI * pb)})`;
+    bg.style.opacity = P(t, tCut, .3);
     V.forEach(({ v }, i) => { const q = P(t, tCut + .12 * i, .45); put(v.el, { y: (1 - eoBack(q)) * 300 + Math.sin(t * 1.4 + i) * 10 * q, r: (i - 1) * 4 * q, s: .7 + .3 * eoBack(q), op: cl(q * 3) }); v.set(t, tCut); }); };
 });
 

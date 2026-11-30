@@ -60,6 +60,16 @@ On reprend le sujet, pas le contenu : notre preuve, ce sont nos 16 reels.
 12. **Appel à l'action** : Commente « système », et je t'envoie le protocole complet !
 
 ## 5. Couverture
+
+**Ouverture animée (retour de Hari : « ne reste pas sur l'image »)** : l'image 0 reste la couverture. Dès 0,15 s :
+- zoom avant continu ;
+- le logo Claude rebondit et 5 logos en jaillissent (Gemini, YouTube, Instagram, TikTok, FFmpeg) ;
+- les 3 cartes se mettent à jouer et s'écartent ;
+- « Claude Code » et la pastille rebondissent ;
+- à 1,9 s, un zoom « punch » mène aux 3 reels qui tournent.
+
+Logos : lobehub (Gemini), iconify logos (YouTube, TikTok, FFmpeg), simple-icons (Instagram), tous open source.
+
 Photo Unsplash `HsA5AxfJXLg` de TRIANGLEMZ (licence Unsplash) : un poste de montage. Dessus :
 - le titre « Mes reels, montés par Claude Code » ;
 - le logo Claude ;
