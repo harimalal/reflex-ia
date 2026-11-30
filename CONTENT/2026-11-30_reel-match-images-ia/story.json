@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°14 « Le match » images IA, à jour au 30/11/2026. Structure : accroche-problème → contexte → solution → Abonne-toi. Sources officielles dans SCRIPT.md ; usages repris de compare_2026-08-11_generateurs-images-ia-2026.md. Mode direct.",
+ "_note": "Reel n°14 « Le match » images IA, à jour au 30/11/2026. Structure : accroche-problème → contexte → solution → Abonne-toi. Sources officielles dans SCRIPT.md ; usages repris de compare_2026-08-11_generateurs-images-ia-2026.md. Mode direct. v2 (retour de Hari) : on garde « si tu veux » et on ajoute « selon ton métier ».",
  "model": "gemini-3.1-flash-tts-preview",
  "voice": "Charon",
  "asr_model": "gemini-3.5-flash",
@@ -59,6 +59,25 @@
      "id": "s4",
      "voice": "Du texte lisible sur une affiche ? Ideogram. Un visuel pour tes réseaux ? Canva. Une image vraiment artistique ? Midjourney. Un usage pro, sans souci de droits ? Firefly.",
      "cap": "Du texte lisible sur une affiche ? Ideogram. Un visuel pour tes réseaux ? Canva. Une image vraiment artistique ? Midjourney. Un usage pro, sans souci de droits ? Firefly."
+    }
+   ]
+  },
+  {
+   "id": "metiers",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Et selon ton métier.",
+     "cap": "Et selon ton métier.",
+     "hold": 1.4
+    },
+    {
+     "id": "s8",
+     "voice": "Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft.",
+     "cap": "Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft."
     }
    ]
   },

@@ -12,7 +12,7 @@
   "id": "s2",
   "scene": "nouveau",
   "attendu": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre.",
-  "entendu": "Parce que cette année, tout a changé. ChatGPT sort Image deux point six et fait même des gifs. Gemini offre Nano Banana deux gratuit. Midjourney passe en V huit, et Ideogram sort sa version quatre.",
+  "entendu": "Parce que cette année, tout a changé. ChatGPT sort Image deux point six, et fait même des gifs. Gemini offre Nano Banana deux gratuit. Midjourney passe en V huit, et Ideogram sort sa version quatre.",
   "similarite": 0.99,
   "parole_s": 12.23,
   "ok_texte": true
@@ -36,10 +36,28 @@
   "ok_texte": true
  },
  {
+  "id": "s7",
+  "scene": "metiers",
+  "attendu": "Et selon ton métier.",
+  "entendu": "Et selon ton métier,",
+  "similarite": 1.0,
+  "parole_s": 0.93,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "metiers",
+  "attendu": "Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft.",
+  "entendu": "Équipe marketing ? Fireflies.\nArtiste ? Midjourney.\nCréateur de contenu ? Canva.\nDesigner de marque ? Recraft.",
+  "similarite": 0.98,
+  "parole_s": 8.26,
+  "ok_texte": true
+ },
+ {
   "id": "s5",
   "scene": "pieges",
   "attendu": "Et attention au gratuit.",
-  "entendu": "Et attention au gratuit",
+  "entendu": "Et attention au gratuit !",
   "similarite": 1.0,
   "parole_s": 1.16,
   "ok_texte": true
@@ -48,7 +66,7 @@
   "id": "s6",
   "scene": "pieges",
   "attendu": "Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.",
-  "entendu": "Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants, chez Firefly, les crédits gratuits expirent au bout d'un mois, et Canva limite ton IA chaque mois.",
+  "entendu": "Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.",
   "similarite": 1.0,
   "parole_s": 9.8,
   "ok_texte": true

@@ -1,7 +1,7 @@
 {
-  "total": 47.81,
-  "samples": 51,
-  "maxVisibleWords": 11,
+  "total": 58.1,
+  "samples": 63,
+  "maxVisibleWords": 12,
   "scenes": [
     {
       "scène": "intro",
@@ -25,15 +25,22 @@
       "mots/s max (légende)": 3.45
     },
     {
-      "scène": "pieges",
+      "scène": "metiers",
       "début": 30,
+      "durée": 10.3,
+      "phrases": 2,
+      "mots/s max (légende)": 4.3
+    },
+    {
+      "scène": "pieges",
+      "début": 40.3,
       "durée": 11.8,
       "phrases": 2,
       "mots/s max (légende)": 3.45
     },
     {
       "scène": "cta",
-      "début": 41.8,
+      "début": 52.1,
       "durée": 6,
       "phrases": 1,
       "mots/s max (légende)": 3.62

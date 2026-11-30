@@ -1,6 +1,6 @@
 # Reel n°14 — Le match, à jour : quelle IA d'images (novembre 2026)
 
-Structure par défaut : accroche-problème → contexte → solution → « Abonne-toi ». Format « Le match » des n°11 à 13. Mode direct.
+Structure par défaut : accroche-problème → contexte → solution (si tu veux… / selon ton métier / pièges) → « Abonne-toi ». v2 (retour de Hari) : on garde l'usage ET on ajoute les métiers. Format « Le match » des n°11 à 13. Mode direct.
 Livrable : `CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-14.mp4` et `couverture-reel-instagram-reflexia-14.png`.
 
 ## Sources (vérifiées le 30/11/2026)
@@ -23,6 +23,13 @@ Usages repris de `src/content/blog/compare_2026-08-11_generateurs-images-ia-2026
 - Image artistique → Midjourney
 - Usage pro, sans souci de droits → Firefly (entraîné sur du contenu sous licence)
 
+### Selon ton métier
+Profils repris du même comparatif (« Recommandations par profil ») :
+- Équipe marketing → Firefly (« pensé pour un usage commercial sans risque de droits »)
+- Artiste → Midjourney (« la référence en qualité artistique »)
+- Créateur de contenu → Canva (« vitesse de production et templates »)
+- Designer de marque → Recraft (« vecteur SVG natif, brand kit »)
+
 ### Gratuit : attention
 - **Midjourney** : pas d'essai gratuit sur midjourney.com ni sur Discord. Un essai limité existe seulement sur l'appli mobile niji·journey.
   - https://docs.midjourney.com/hc/en-us/articles/27870399340173-Free-Trials
@@ -43,21 +50,23 @@ Usages repris de `src/content/blog/compare_2026-08-11_generateurs-images-ia-2026
 2. **Contexte** : Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre.
 3. **Solution** : Alors, si tu veux…
 4. Du texte lisible sur une affiche ? Ideogram. Un visuel pour tes réseaux ? Canva. Une image vraiment artistique ? Midjourney. Un usage pro, sans souci de droits ? Firefly.
-5. Et attention au gratuit.
-6. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.
-7. **Appel à l'action** : Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !
+5. **Métiers** : Et selon ton métier.
+6. Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft.
+7. Et attention au gratuit.
+8. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.
+9. **Appel à l'action** : Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !
 
 ## Mise en page
-- 6 outils en colonne, avec leurs vrais logos :
-  - `@lobehub/icons-static-svg` pour OpenAI, Gemini, Midjourney, Ideogram et Adobe Firefly ;
+- 7 outils en colonne (Recraft ajouté pour les métiers), avec leurs vrais logos :
+  - `@lobehub/icons-static-svg` pour OpenAI, Gemini, Midjourney, Ideogram, Adobe Firefly et Recraft ;
   - `simple-icons` pour Canva, mis en couleur #00C4CC.
-- Une carte « Cette année, tout a changé », puis 3 grilles de 2 × 2 grandes cases.
+- Une carte « Cette année, tout a changé », puis 4 grilles de 2 × 2 grandes cases.
 - Appel à l'action : carte du compte Reflex IA, le bouton « S'abonner » devient « Abonné », puis 3 bénéfices.
 
 ## Couverture
 Photo Unsplash `JapKk6KbNW4` de Markus Spiske (licence Unsplash, téléchargement enregistré). Titre « IA d'images : / laquelle ? », 6 logos et la pastille « À jour : novembre 2026 ».
 
 ## Contrôles
-`qa.cjs` vert (chiffres autorisés : 2, 6, 8, 4) · 0 chevauchement sur 479 instants · 0 texte qui déborde · 0 logo sur un texte · 47,8 s · −14,0 LUFS · freezedetect 0.
+`qa.cjs` vert (chiffres autorisés : 2, 6, 8, 4) · 0 chevauchement sur 581 instants · 0 texte qui déborde · 0 logo sur un texte · 58,1 s · −14,0 LUFS · freezedetect 0.
 
-Transcription : 0,943. L'écart vient seulement des chiffres, que la transcription écrit en chiffres et le texte en lettres (« 2.6 », « V8 », « 4 ») ; tous les mots sont identiques.
+Transcription : 0,949. L'écart vient seulement des chiffres, que la transcription écrit en chiffres et le texte en lettres (« 2.6 », « V8 », « 4 ») ; tous les mots sont identiques.

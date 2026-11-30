@@ -3,9 +3,9 @@
    Sources officielles vérifiées le 30/11/2026 (SCRIPT.md) + usages de compare_2026-08-11_generateurs-images-ia-2026.md.
    Instants relevés sur les silences de la voix (ffmpeg silencedetect). ===== */
 const PEND = []; window.__wait = () => Promise.all(PEND.splice(0));
-const TOOLS = { chatgpt: ['ChatGPT', 'logo'], gemini: ['Gemini', 'logo'], canva: ['Canva', 'logo'], midjourney: ['Midjourney', 'logo'], ideogram: ['Ideogram', 'logo'], firefly: ['Firefly', 'logo'] };
-const ORDER = ['chatgpt', 'gemini', 'canva', 'midjourney', 'ideogram', 'firefly'];
-const TILE = 108, ROW_Y = i => 452 + i * 182, COLX = 84 + (150 - TILE) / 2, LAB_Y = 292, LAB_H = 120;
+const TOOLS = { chatgpt: ['ChatGPT', 'logo'], gemini: ['Gemini', 'logo'], canva: ['Canva', 'logo'], midjourney: ['Midjourney', 'logo'], ideogram: ['Ideogram', 'logo'], firefly: ['Firefly', 'logo'], recraft: ['Recraft', 'logo'] };
+const ORDER = ['chatgpt', 'gemini', 'canva', 'midjourney', 'ideogram', 'firefly', 'recraft'];
+const TILE = 96, ROW_Y = i => 452 + i * 156, COLX = 84 + (150 - TILE) / 2, LAB_Y = 292, LAB_H = 120;
 const CARTE = new URLSearchParams(location.search).get('carte') || window.REEL_CARTE || 'blanc';
 const DARKBG = document.body.classList.contains('fdark');
 /* carré blanc du logo, en relief (touche de clavier) */
@@ -100,6 +100,19 @@ scene('usages', ['Si tu veux… prends ça', ...US.map(u => u[0]), ...ORDER.map(
   return t => { lab(t); col(t, hotAt(cases, t)); cases.forEach(c => c.upd(t)); };
 });
 
+/* ----- 2 bis — selon ton métier (profils du comparatif ; retour de Hari : garder usages ET métiers) ----- */
+const ME = [['Équipe marketing', 'firefly'], ['Artiste', 'midjourney'], ['Créateur de contenu', 'canva'], ['Designer de marque', 'recraft']];
+const Q8 = [0, 2.38, 4.37, 6.59], T8 = [1.24, 3.26, 5.69, 7.78];
+scene('metiers', ['Selon ton métier', ...ME.map(u => u[0]), ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
+  const s7 = S(m, 's7'), s8 = S(m, 's8');
+  const lab = swap(root, 'lbl', [{ html: 'Selon ton métier', a: s7.start + .05 }], 84, LAB_Y, 846, LAB_H);
+  const col = toolCol(root, m.start - 1);
+  const cases = matchGrid(root, ME.map(([label, tool, fs], i) => ({ label, tool, fs, tq: s8.start + Q8[i] - .1, tt: s8.start + T8[i] - .05 })));
+  scrim(root, 'mid');
+  cases.forEach(c => { ev('pop', c.it.tq + .05); ev('whoosh', c.it.tt, { dur: .35 }); ev('ding', c.it.tt + .48, { f: 1318 }); });
+  return t => { lab(t); col(t, hotAt(cases, t)); cases.forEach(c => c.upd(t)); };
+});
+
 /* ----- 3 — gratuit : les pièges ----- */
 const RF = [['Pas d\'essai gratuit', 'midjourney'], ['Top version payante', 'gemini'], ['Crédits qui expirent', 'firefly'], ['IA limitée chaque mois', 'canva']];
 const T6 = [0, 2.38, 4.97, 8.06];
@@ -117,7 +130,7 @@ scene('pieges', ['Gratuit : attention', ...RF.map(u => u[0]), ...ORDER.map(k => 
 scene('cta', ['Abonne-toi', 'Reflex IA', 'S\'abonner', 'Abonné', 'Mieux utiliser l\'IA', 'Te faciliter la vie', 'Gagner de l\'argent'], (root, m) => {
   const k1 = S(m, 'k1');
   const lab = swap(root, 'lbl w', [{ html: '<span class="hl" style="margin:0 .08em;--p:1">Abonne-toi</span>', a: k1.start - .1 }], 84, LAB_Y, 846, LAB_H);
-  const bs = ORDER.map((k, i) => badge(root, k, 84 + i * 143, 480, 130));
+  const bs = ORDER.map((k, i) => badge(root, k, 84 + i * 122, 486, 112));
   /* carte du compte */
   const card = mk(root, 'abs', null); card.dataset.deco = ''; place(card, 84, 700, 846, 190); card.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
   const av = mk(card, 'abs', null); av.dataset.deco = ''; place(av, 34, 45, 100, 100); av.style.cssText += ';border-radius:50%;background:#0F1020;display:flex;align-items:center;justify-content:center';
