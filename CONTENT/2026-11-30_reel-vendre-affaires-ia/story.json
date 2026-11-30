@@ -37,8 +37,8 @@
    "sentences": [
     {
      "id": "s1",
-     "voice": "Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer.",
-     "cap": "Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer."
+     "voice": "Des centaines d'euros dorment chez toi. Selon un sondage, c'est trois cent vingt euros par foyer, en moyenne.",
+     "cap": "Des centaines d'euros dorment chez toi. Selon un sondage, c'est trois cent vingt euros par foyer, en moyenne."
     }
    ]
   },
@@ -50,8 +50,8 @@
    "sentences": [
     {
      "id": "s2",
-     "voice": "Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo.",
-     "cap": "Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo."
+     "voice": "Et avec l'IA, chaque annonce s'écrit et se remplit toute seule, à partir d'une simple photo.",
+     "cap": "Et avec l'IA, chaque annonce s'écrit et se remplit toute seule, à partir d'une simple photo."
     }
    ]
   },
@@ -89,8 +89,8 @@
    "sentences": [
     {
      "id": "s5",
-     "voice": "Il écrit le titre, la description, l'état, et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais.",
-     "cap": "Il écrit le titre, la description, l'état, et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais."
+     "voice": "Il écrit le titre, la description, l'état, et te propose un prix. Puis il remplit lui-même les champs dans Vinted. Et pour le vendeur, c'est sans frais.",
+     "cap": "Il écrit le titre, la description, l'état, et te propose un prix. Puis il remplit lui-même les champs dans Vinted. Et pour le vendeur, c'est sans frais."
     }
    ]
   },
@@ -115,8 +115,8 @@
    "sentences": [
     {
      "id": "s7",
-     "voice": "Puis il rédige l'annonce complète : modèle, année, kilométrage, entretien. Et pense à la carte grise.",
-     "cap": "Puis il rédige l'annonce complète : modèle, année, kilométrage, entretien. Et pense à la carte grise."
+     "voice": "Puis il remplit l'annonce pour toi, directement sur Leboncoin : modèle, année, kilométrage, entretien. Pense juste à la carte grise.",
+     "cap": "Puis il remplit l'annonce pour toi, directement sur Leboncoin : modèle, année, kilométrage, entretien. Pense juste à la carte grise."
     }
    ]
   },
@@ -128,8 +128,21 @@
    "sentences": [
     {
      "id": "s8",
-     "voice": "Et si tu as beaucoup d'affaires, fais-le à la chaîne, le soir. Tu listes tout dans Notion, et tu fais les photos.",
-     "cap": "Et si tu as beaucoup d'affaires, fais-le à la chaîne, le soir. Tu listes tout dans Notion, et tu fais les photos."
+     "voice": "Et tout ça, tu peux le faire à la chaîne. Toi, tu t'occupes seulement des photos.",
+     "cap": "Et tout ça, tu peux le faire à la chaîne. Toi, tu t'occupes seulement des photos."
+    }
+   ]
+  },
+  {
+   "id": "notion",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Claude construit ta base dans Notion : titre, description et prix de chaque objet.",
+     "cap": "Claude construit ta base dans Notion : titre, description et prix de chaque objet."
     }
    ]
   },
@@ -140,9 +153,9 @@
    "caption": false,
    "sentences": [
     {
-     "id": "s9",
-     "voice": "Claude, dans Chrome, prépare les annonces une par une. Toi, tu valides chaque publication.",
-     "cap": "Claude, dans Chrome, prépare les annonces une par une. Toi, tu valides chaque publication."
+     "id": "s9b",
+     "voice": "Puis il prépare toutes les annonces sur les sites de revente. Toi, tu valides.",
+     "cap": "Puis il prépare toutes les annonces sur les sites de revente. Toi, tu valides."
     }
    ]
   },

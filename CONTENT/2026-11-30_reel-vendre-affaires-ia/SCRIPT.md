@@ -56,18 +56,26 @@ Les 7 idées de la recherche sont gardées dans `CONTENT/IDEES_SUJETS_TENDANCE.m
   - La photo de la 208 n'en montre pas la motorisation.
 - La photo du polo est un polo bleu marine sans logo visible. La marque (Ralph Lauren) est donnée par le vendeur à Claude : c'est le fonctionnement réel, Claude ne devine pas une marque.
 
-## 4. Récit (65 s)
-1. *(couverture animée)* Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer.
-2. **Le résultat** (les deux annonces finies) : Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo.
+## 4. Récit (69,7 s), v2 après le retour de Hari
+Ce que Hari a demandé :
+- une accroche « des centaines d'euros dorment chez toi » ;
+- Claude remplit lui-même les champs, sans copier-coller ;
+- à la chaîne, tu ne fais que les photos.
+
+1. *(couverture animée, compteur « 320 € » qui monte)* Des centaines d'euros dorment chez toi. Selon un sondage, c'est trois cent vingt euros par foyer, en moyenne.
+2. **Le résultat** (les deux annonces finies, « Rempli par Claude ») : Et avec l'IA, chaque annonce s'écrit et se remplit toute seule, à partir d'une simple photo.
 3. **Le problème** (vraie photo, puis 4 tâches, puis 17 %) : Le problème, c'est le temps : les photos, le titre, la description, le prix. Résultat : seuls dix-sept pour cent des Français revendent régulièrement.
 4. **Vinted** (la photo s'envoie dans Claude, la demande se tape) : Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille.
-5. (Réponse de Claude, formulaire Vinted qui se remplit, clic sur « Ajouter », puis la vraie page Vinted surlignée et « 0 € de frais vendeur ») : Il écrit le titre, la description, l'état, et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais.
+5. (Réponse de Claude, puis le formulaire Vinted dans Chrome que le curseur « Claude » remplit champ par champ, avec la pastille « Claude remplit… » qui passe à « Champs remplis ». Ensuite la vraie page Vinted surlignée et « 0 € de frais vendeur ») : Il écrit le titre, la description, l'état, et te propose un prix. Puis il remplit lui-même les champs dans Vinted. Et pour le vendeur, c'est sans frais.
 6. **Leboncoin** (vraie photo de la 208, puis les 6 photos à faire, cochées) : Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire.
-7. (Formulaire Leboncoin qui se remplit, puis « Carte grise obligatoire ») : Puis il rédige l'annonce complète : modèle, année, kilométrage, entretien. Et pense à la carte grise.
-8. **À la chaîne, le soir** (base Notion, lune, les vraies photos qui arrivent) : Et si tu as beaucoup d'affaires, fais-le à la chaîne, le soir. Tu listes tout dans Notion, et tu fais les photos.
-9. (Vraie page Claude dans Chrome, puis le panneau qui prépare les 4 annonces, puis « Publier » et « Validé par toi ») : Claude, dans Chrome, prépare les annonces une par une. Toi, tu valides chaque publication.
-10. **Impôts** (vraie page, phrase surlignée, « Pas imposable ») : Et bonne nouvelle : revendre tes propres affaires n'est pas imposable.
-11. **Appel à l'action** : Commente « vendre », et je t'envoie tous les prompts !
+7. (Le curseur « Claude » remplit le formulaire Leboncoin, puis « Carte grise obligatoire ») : Puis il remplit l'annonce pour toi, directement sur Leboncoin : modèle, année, kilométrage, entretien. Pense juste à la carte grise.
+8. **À la chaîne** (la pellicule se remplit de 4 vraies photos, avec flash) : Et tout ça, tu peux le faire à la chaîne. Toi, tu t'occupes seulement des photos.
+9. **Ta base dans Notion** (Claude crée une ligne par photo : titre, description, prix) : Claude construit ta base dans Notion : titre, description et prix de chaque objet.
+10. **Prêt à publier** (Chrome, onglets Vinted et leboncoin, le panneau Claude passe chaque annonce en « Brouillon prêt », puis « Publier » et « Validé par toi ») : Puis il prépare toutes les annonces sur les sites de revente. Toi, tu valides.
+11. **Impôts** (vraie page, phrase surlignée, « Pas imposable ») : Et bonne nouvelle : revendre tes propres affaires n'est pas imposable.
+12. **Appel à l'action** : Commente « vendre », et je t'envoie tous les prompts !
+
+Les prix de la base Notion (25 €, 20 €, 15 €, « selon la cote ») sont des exemples, marqués « Exemple ».
 
 ## 5. Couverture
 - Photo de fond : l'étagère de vêtements.
@@ -88,4 +96,4 @@ Logos :
   - 11 éléments animés dans la 1re seconde ;
   - sous-titres sur 10 phrases sur 11 ;
   - captures réelles sur 7 scènes sur 9.
-- Voix : 11 phrases. s8 a été réécrite : « Tu as plein d'affaires ? » était lu « Il y a plein d'affaires ! ».
+- Voix : 12 phrases. s8 a été réécrite deux fois à cause de l'intonation (« Il y a plein d'affaires ! », puis des questions).

@@ -159,7 +159,7 @@ const SAFE = { x0: 84, x1: 930, y0: 200, y1: 1540 };
 const TL = window.TIMELINE, TOTAL = TL.total;
 const FONDS = { blanc: ['#F6F5F1', 0], noir: ['#121216', 1], lavande: ['#ECE9FB', 0], jaune: ['#FFD93B', 0], violet: ['#6C5CE7', 1], rouge: ['#E5383B', 1] };
 const FOND = new URLSearchParams(location.search).get('fond') || window.REEL_FOND || 'origine';
-const ORIG = { intro: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], hook: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], resultat: ['#FBF1ED', 'rgba(232,67,147,.10)', 'rgba(255,193,7,.13)'], probleme: ['#FBF1ED', 'rgba(229,56,59,.10)', 'rgba(255,193,7,.12)'], vinted: ['#E6F6F6', 'rgba(9,177,186,.16)', 'rgba(108,92,231,.07)'], vintedform: ['#E6F6F6', 'rgba(9,177,186,.16)', 'rgba(108,92,231,.07)'], lbc: ['#FDF1EA', 'rgba(236,90,19,.14)', 'rgba(255,193,7,.10)'], lbcform: ['#FDF1EA', 'rgba(236,90,19,.14)', 'rgba(255,193,7,.10)'], chaine: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], chrome: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], impots: ['#EAF7F1', 'rgba(25,169,116,.14)', 'rgba(59,139,212,.08)'], cta: ['#0B1433', 'rgba(108,92,231,.28)', 'rgba(232,67,147,.12)'] };
+const ORIG = { intro: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], hook: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], resultat: ['#FBF1ED', 'rgba(232,67,147,.10)', 'rgba(255,193,7,.13)'], probleme: ['#FBF1ED', 'rgba(229,56,59,.10)', 'rgba(255,193,7,.12)'], vinted: ['#E6F6F6', 'rgba(9,177,186,.16)', 'rgba(108,92,231,.07)'], vintedform: ['#E6F6F6', 'rgba(9,177,186,.16)', 'rgba(108,92,231,.07)'], lbc: ['#FDF1EA', 'rgba(236,90,19,.14)', 'rgba(255,193,7,.10)'], lbcform: ['#FDF1EA', 'rgba(236,90,19,.14)', 'rgba(255,193,7,.10)'], notion: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], chaine: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], chrome: ['#F1EFFD', 'rgba(108,92,231,.13)', 'rgba(229,56,100,.07)'], impots: ['#EAF7F1', 'rgba(25,169,116,.14)', 'rgba(59,139,212,.08)'], cta: ['#0B1433', 'rgba(108,92,231,.28)', 'rgba(232,67,147,.12)'] };
 FONDS.origine = ['#F1EFFD', 0];
 const BGM = 'flat'; document.body.classList.add(FOND === 'origine' ? 'origine' : 'flat'); if (FONDS[FOND][1]) document.body.classList.add('fdark'); document.body.style.setProperty('--bgc', FONDS[FOND][0]);
 const THEME = BGM === 'scene' ? 'verre' : 'claude'; document.body.classList.add(BGM === 'scene' ? 'bgscene' : 'claude'); if (BGM === 'pastel') document.body.classList.add('pastel');
@@ -515,8 +515,29 @@ const winZ = (w, t, a, out = 1e9) => { const p = P(t, a, .4), q = P(t, out, .3);
 /* fenêtre « claude.ai » (reconstitution) : en-tête Claude */
 function claudeWin(root, y = 460, h = 1080) { const W = win(root, 84, y, 846, h, ['claude.ai'], 'Reconstitution'); logoAt(W.view, 'claude', 30, 22, 52); ui(W.view, 'Claude', 96, 18, 300, 60, 'font:900 38px/1 var(--font)'); return W; }
 
+/* ----- v2 (retour de Hari) : Claude remplit lui-même les champs (Claude dans Chrome) ; curseur « Claude » ----- */
+function claudeCursor(root, pts) {
+  const cur = makeCursor(root, pts);
+  const tag = mk(root, 'abs', 'Claude'); tag.dataset.deco = ''; tag.style.cssText += ';z-index:51;height:44px;padding:0 18px;border-radius:999px;background:#D97757;color:#fff;font:900 26px/44px var(--font);white-space:nowrap';
+  return { cur, upd(t, vis) { cur.upd(t, vis); const q = cur.pos(t); tag.style.opacity = vis ? (t >= pts[0].t - .05 ? 1 : 0) : 0; tag.style.transform = `translate(${q.x + 34}px,${q.y + 46}px)`; } };
+}
+function fillBadge(view, x, y, w) { const b = mk(view, 'abs', null); b.dataset.deco = ''; place(b, x, y, w, 76); b.style.cssText += ';border-radius:999px;background:#FFF3EC;border:3px solid #D97757';
+  logoAt(b, 'claude', 16, 14, 44); const sp = mk(b, 'abs', SPIN); sp.dataset.deco = ''; place(sp, w - 56, 18, 38, 38); const ok = mk(b, 'abs', ICON.check()); ok.dataset.deco = ''; place(ok, w - 56, 18, 38, 38); ok.style.cssText += ';border-radius:50%;background:var(--green);padding:6px';
+  const tx = ui(b, '', 70, 0, w - 140, 70, 'font:900 27px/1 var(--font);white-space:nowrap');
+  return (t, a, done) => { const fin = t >= done; tx.textContent = fin ? 'Champs remplis' : 'Claude remplit…'; sp.style.opacity = t >= a && !fin ? 1 : 0; sp.style.transform = `rotate(${t * 420}deg)`; ok.style.opacity = fin ? 1 : 0; b.style.opacity = t >= a ? 1 : 0; }; }
+
 /* ----- 0 — ouverture : la couverture en calques ----- */
-scene('intro', [], introCover);
+scene('intro', [], (root, m) => {   /* couverture en calques + compteur « 320 € » sur « trois cent vingt euros » */
+  const f = introCover(root, m), s1 = S(m, 's1');
+  const cnt = mk(root, 'abs', null); cnt.dataset.deco = ''; cnt.dataset.bleed = ''; place(cnt, 215, 880, 650, 250); cnt.style.cssText += ';z-index:20;border-radius:48px;background:#FFD93B;box-shadow:0 30px 70px rgba(0,0,0,.55)';
+  const v = ui(cnt, '0 €', 0, 14, 650, 160, 'justify-content:center;font:900 128px/1 var(--font);letter-spacing:-.05em');
+  ui(cnt, 'par foyer, en moyenne', 0, 192, 650, 46, 'justify-content:center;font:800 36px/1 var(--font)');
+  const tC = wt(s1, 'trois') - .2, tO = m.end - .5;
+  ev('pop', tC, { amp: .7 }); for (let k = 0; k < 9; k++) ev('tick', tC + .12 + k * .09, { f: 1600 + k * 120, amp: .4 }); ev('ding', tC + 1.0, { f: 1760 });
+  return t => { f(t); const p = P(t, tC, .45), q = P(t, tO, .3);
+    put(cnt, { s: (.4 + .6 * eoBack(p)) * (1 + .05 * Math.sin(Math.PI * P(t, tC + 1, .4))), r: 0, op: cl(p * 3) * (1 - q) }); cnt.style.visibility = t < tC || q >= 1 ? 'hidden' : 'visible';
+    v.textContent = Math.round(320 * eo(P(t, tC + .1, .9))) + ' €'; };
+});
 
 /* ----- 1 — le résultat d'abord : les deux annonces finies (vraies photos, annonces d'exemple) ----- */
 function listingCard(root, x, y, photo, pos, head, lines, price) {
@@ -528,14 +549,14 @@ function listingCard(root, x, y, photo, pos, head, lines, price) {
   lines.forEach((l, i) => ui(c, l, 24, (price ? 724 : 640) + i * 66, 365, 60, `font:${i ? 700 : 800} ${i ? 30 : 33}px/1.1 var(--font);color:${i ? MUTED : INK}`));
   return c;
 }
-scene('resultat', ['Le résultat', 'Écrit par Claude'], (root, m) => {
+scene('resultat', ['Le résultat', 'Rempli par Claude'], (root, m) => {
   const s2 = S(m, 's2');
   const lab = swap(root, 'lbl', [{ html: 'Le résultat', a: s2.start - .1 }], 84, LAB_Y, 846, LAB_H);
   const A = listingCard(root, 84, 470, 'assets/photos/polo.jpg', '50% 32%', hd => vtLogo(hd, 24, 16), ['Polo Ralph Lauren', 'M · Très bon état'], '25,00 €');
   const B = listingCard(root, 517, 470, 'assets/photos/p208.jpg', '70% 55%', hd => lbcLogo(hd, 24, 20, 38), ['Peugeot 208 diesel', '2021 · 68 000 km', 'Entretien à jour'], null);
   const by = mk(root, 'abs', null); by.dataset.deco = ''; place(by, 290, 1380, 500, 110); by.style.cssText += ';border-radius:999px;background:#fff;box-shadow:0 18px 40px rgba(20,15,50,.2)';
-  logoAt(by, 'claude', 26, 23, 64); ui(by, 'Écrit par Claude', 104, 0, 380, 110, 'font:900 42px/1 var(--font)');
-  const tA = s2.start + .05, tB = tA + .3, tY = wt(s2, 'seule') - .1, tF = wt(s2, 'photo') - .05;
+  logoAt(by, 'claude', 26, 23, 64); ui(by, 'Rempli par Claude', 104, 0, 380, 110, 'font:900 42px/1 var(--font)');
+  const tA = s2.start + .05, tB = tA + .3, tY = wt(s2, 'remplit') - .1, tF = wt(s2, 'photo') - .05;
   ev('whoosh', tA, { dur: .45 }); ev('pop', tA + .1); ev('pop', tB + .1); ev('ding', tY, { f: 1568 }); ev('thump', tF, { amp: .5 });
   return t => { lab(t);
     [[A, tA, -1], [B, tB, 1]].forEach(([c, a, sg]) => { const p = P(t, a, .5), z = .04 * Math.sin(Math.PI * P(t, tF, .5)); put(c, { y: (1 - eoBack(p)) * 300 + Math.sin(t * 1.5 + sg) * 6 * p, r: sg * 2.5 * eo(p), s: (.8 + .2 * eoBack(p)) * (1 + .03 * io(P(t, tA, 3.4)) + z), op: cl(p * 3) }); });
@@ -603,21 +624,22 @@ scene('vintedform', ['Sur Vinted', '0 € de frais vendeur'], (root, m) => {
   const addp = mk(V.view, 'abs', '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M24 12v24M12 24h24" stroke="#007782" stroke-width="5" stroke-linecap="round"/></svg>'); addp.dataset.deco = ''; place(addp, 230, 100, 180, 220); addp.style.cssText += `;border:4px dashed ${VT2};border-radius:16px;padding:60px`;
   const F = VFORM.map(([k], i) => fieldRow(V.view, 340 + i * 84, k, 786, 84));
   const btn = pill(V.view, 'Ajouter', 30, 940, 786, 50, VT, 32); btn.style.color = '#fff';
-  const tPaste = wt(s5, 'coller') - .35, tF = VFORM.map((_, i) => tPaste + .5 + i * .17), tBtn = tF[6] + .45;
-  const cur = makeCursor(root, [{ t: tPaste, x: 800, y: 1450 }, { t: tF[0], x: 500, y: 880 }, { t: tF[6], x: 500, y: 1360 }, { t: tBtn, x: 500, y: 1425 }]);
-  const clk = makeClicks(root, cur, [tBtn]);
+  logoAt(V.bar, 'chrome', 846 - 26 - 250 - 64, 15, 40); const vb = fillBadge(V.view, 440, 110, 376);
+  const tPaste = wt(s5, 'puis') - .25, tF = VFORM.map((_, i) => tPaste + .55 + i * .2), tBtn = tF[6] + .45;
+  const cc = claudeCursor(root, [{ t: tF[0] - .2, x: 820, y: 900 }, ...VFORM.map((_, i) => ({ t: tF[i], x: 620, y: 912 + i * 84 }))]); const cur = cc.cur;
+  const clk = makeClicks(root, cur, tF);
   /* C — la vraie page Vinted : pas de frais pour le vendeur */
   const tC = wt(s5, 'pour') - .15, tM = wt(s5, 'sans') - .1;
   const C = win(root, 84, 460, 846, 940, ['vinted.fr']); const sh = shot(C.view, 'assets/shots/vinted-frais.jpg', 1280, 2400);
   const MK = mark(sh.inner, 428, 326, 770, 66), TK = tick(sh.inner, 1150, 270, 56);
   const zero = pill(root, '0 € de frais vendeur', 168, 1420, 680, 110, VT, 52); zero.style.color = '#fff';
-  ev('whoosh', s5.start, { dur: .3 }); tR.forEach((a, i) => { ev('pop', a, { amp: .5 }); ticks(a + .05, 5, 2800); }); ev('whoosh', tPaste, { dur: .45 }); tF.forEach(a => ev('tick', a, { f: 2600, amp: .35 })); ev('pop', tBtn); ev('ding', tBtn + .1, { f: 1318 });
+  ev('whoosh', s5.start, { dur: .3 }); tR.forEach((a, i) => { ev('pop', a, { amp: .5 }); ticks(a + .05, 5, 2800); }); ev('whoosh', tPaste, { dur: .45 }); tF.forEach(a => ev('tick', a, { f: 2600, amp: .35 })); ev('ding', tF[6] + .35, { f: 1318 });
   ev('whoosh', tC, { dur: .45 }); ev('ding', tM + .1, { f: 1568 }); ev('pop', tM + .35);
   return t => { lab(t);
     winIn(W.wd, t, s5.start - .05, tPaste); rows.forEach(({ e, v }, i) => { e.textContent = v.slice(0, Math.round(v.length * cl((t - tR[i]) / .5))); });
     winZ(V.wd, t, tPaste + .36, tC); F.forEach((f, i) => fillAt(f, VFORM[i][1], t, tF[i], .3)); put(addp, { op: cl(1 - P(t, tF[0], .3)) });
-    const pb = P(t, tBtn, .3); btn.style.transform = `scale(${1 - .06 * Math.sin(Math.PI * pb)})`; btn.style.background = pb >= 1 ? 'var(--green)' : VT;
-    cur.upd(t, t >= tPaste && t < tC - .1 ? 1 : 0); clk(t);
+    
+    cc.upd(t, t >= tF[0] - .2 && t < tC - .1 ? 1 : 0); clk(t); vb(t, tPaste + .4, tF[6] + .35);
     winIn(C.wd, t, tC + .36); sh.upd(t, tC + .4, [{ t: tC + .1, x: 400, y: 200, z: 1.0 }, { t: tM, x: 420, y: 250, z: 1.08 }]); markUpd(MK, t, tM); { const p = P(t, tM + .2, .3); TK.style.opacity = p > 0 ? 1 : 0; TK.style.transform = `scale(${.3 + .7 * eoBack(p)})`; }
     pop(zero, t, tM + .35, 60); zero.style.visibility = t < tM + .3 ? 'hidden' : 'visible'; };
 });
@@ -639,12 +661,12 @@ scene('lbc', ['Sur Leboncoin', 'Peugeot 208 diesel'], (root, m) => {
   const tV = wt(s6, 'peugeot') - .1, tL = wt(s6, 'leboncoin') - .1, tCl = wt(s6, 'claude') - .1, tS = SHOTS.map((_, i) => tCl + .35 + i * .24);
   ev('whoosh', s6.start, { dur: .4 }); ev('pop', tV); ev('pop', tL); ev('whoosh', tCl, { dur: .4 }); tS.forEach((a, i) => ev('tick', a, { f: 1800 + i * 160, amp: .5 }));
   return t => { lab(t); const pp = P(t, s6.start, .5); put(ph, { y: (1 - eoBack(pp)) * 140, s: (.9 + .1 * eoBack(pp)) * (1 + .06 * io(P(t, s6.start, 5))), op: cl(pp * 3) });
-    pop(tag, t, tV, 40); pop(lg, t, tL, 40); pop(C, t, tCl, 160);
+    pop(tag, t, tV, 40); pop(lg, t, tL, 40); pop(C, t, tCl, 0);
     SL.forEach(({ s, ok }, i) => { const p = P(t, tS[i], .3); s.style.background = p > 0 ? 'rgba(25,169,116,.12)' : SOFT; ok.style.opacity = p > 0 ? 1 : 0; ok.style.transform = `scale(${.3 + .7 * eoBack(p)})`; }); };
 });
 
 /* ----- 6 — l'annonce Leboncoin se remplit (reconstitution), carte grise ----- */
-const LFORM = [['Catégorie', 'Voitures', 'redige'], ['Marque', 'Peugeot', 'annonce'], ['Modèle', '208', 'modele'], ['Carburant', 'Diesel', 'modele'], ['Année', '2021', 'annee'], ['Kilométrage', '68 000 km', 'kilometrage']];
+const LFORM = [['Catégorie', 'Voitures', 'toi'], ['Marque', 'Peugeot', 'directement'], ['Modèle', '208', 'modele'], ['Carburant', 'Diesel', 'modele'], ['Année', '2021', 'annee'], ['Kilométrage', '68 000 km', 'kilometrage']];
 const LDESC = 'Peugeot 208 1.5 BlueHDi 100, 2021, 68 000 km. Entretien à jour, carnet suivi. Vendue avec la carte grise.';
 scene('lbcform', ['Sur Leboncoin', 'Carte grise obligatoire'], (root, m) => {
   const s7 = S(m, 's7');
@@ -656,70 +678,87 @@ scene('lbcform', ['Sur Leboncoin', 'Carte grise obligatoire'], (root, m) => {
   ui(L.view, 'Description', 30, 620, 400, 50, `font:700 30px/1 var(--font);color:${MUTED}`);
   const D = ui(L.view, '', 30, 672, 786, 210, `align-items:flex-start;padding:18px 22px;border-radius:18px;border:2px solid #E2E0EA;font:700 33px/1.3 var(--font)`);
   const cg = pill(root, 'Carte grise obligatoire', 134, 1400, 746, 104, LBC, 48); cg.style.color = '#fff';
+  logoAt(L.bar, 'chrome', 846 - 26 - 250 - 64, 15, 40); const lb = fillBadge(L.view, 440, 600, 376);
   const tF = LFORM.map((r, i) => Math.max(s7.start + .15 + i * .18, wt(s7, r[2]) - .1 + (i === 3 ? .3 : 0))), tD = wt(s7, 'entretien') - .6, tCG = wt(s7, 'carte') - .15;
+  const cc = claudeCursor(root, [{ t: tF[0] - .25, x: 820, y: 700 }, ...LFORM.map((_, i) => ({ t: tF[i], x: 560, y: 672 + i * 84 })), { t: tD, x: 560, y: 1250 }]); const clk = makeClicks(root, cc.cur, [...tF, tD]);
   ev('whoosh', s7.start, { dur: .4 }); tF.forEach(a => ev('tick', a, { f: 2600, amp: .35 })); ticks(tD, 14, 2900); ev('pop', tCG); ev('ding', tCG + .1, { f: 1318 });
   return t => { lab(t); winIn(L.wd, t, s7.start - .05); F.forEach((f, i) => fillAt(f, LFORM[i][1], t, tF[i], .3));
     D.textContent = LDESC.slice(0, Math.round(LDESC.length * cl((t - tD) / 1.4)));
+    cc.upd(t, t >= tF[0] - .25 && t < tCG ? 1 : 0); clk(t); lb(t, tF[0] - .3, tD + 1.4);
     pop(cg, t, tCG, 60); cg.style.visibility = t < tCG ? 'hidden' : 'visible'; };
 });
 
-/* ----- 7 — à la chaîne, le soir : la base Notion (reconstitution) avec les vraies photos ----- */
-const ITEMS = [['Polo Ralph Lauren', 'assets/photos/polo.jpg', '50% 30%', 'Vinted'], ['Peugeot 208', 'assets/photos/p208.jpg', '70% 55%', 'leboncoin'], ['Pulls en laine', 'assets/photos/etagere.jpg', '30% 25%', 'Vinted'], ['Jean et chemises', 'assets/photos/pile.jpg', '50% 50%', 'Vinted']];
-scene('chaine', ['À la chaîne, le soir'], (root, m) => {
+/* ----- 7 — à la chaîne : toi, tu fais seulement les photos (la pellicule se remplit de vraies photos) ----- */
+const ITEMS = [['Polo Ralph Lauren', 'assets/photos/polo.jpg', '50% 30%', 'Taille M, très bon état', '25 €'], ['Peugeot 208 diesel', 'assets/photos/p208.jpg', '70% 55%', '2021, 68 000 km, entretien à jour', 'selon la cote'],
+  ['Pulls en laine', 'assets/photos/etagere.jpg', '30% 25%', 'Lot, bon état', '20 €'], ['Jean et chemises', 'assets/photos/pile.jpg', '50% 50%', 'Lot homme, taille M', '15 €']];
+scene('chaine', ['À la chaîne', 'Pellicule'], (root, m) => {
   const s8 = S(m, 's8');
-  const lab = swap(root, 'lbl', [{ html: 'À la chaîne, le soir', a: s8.start - .1 }], 84, LAB_Y, 846, LAB_H);
-  const N = win(root, 84, 460, 846, 1080, ['notion.so'], 'Reconstitution');
-  logoAt(N.view, 'notion', 30, 26, 64); const ttl = ui(N.view, '', 112, 20, 680, 76, 'font:900 48px/1 var(--font);white-space:nowrap');
-  const hdr = ['Photo', 'Objet', 'Statut'].map((h, i) => ui(N.view, h, [30, 210, 560][i], 120, 300, 50, `font:700 28px/1 var(--font);color:${MUTED}`));
-  const rows = ITEMS.map(([n, src, pos], i) => { const y = 180 + i * 200; const r = mk(N.view, 'abs', null); r.dataset.deco = ''; place(r, 20, y, 806, 186); r.style.cssText += ';border-top:2px solid #ECEBF2';
-    const ph = mk(r, 'abs', camIcon); ph.dataset.deco = ''; place(ph, 10, 18, 150, 150); ph.style.cssText += `;border-radius:16px;background:${SOFT};padding:38px`;
-    const im = picture(r, src, 10, 18, 150, 150, 16); im.querySelector('img').style.objectPosition = pos;
-    ui(r, n, 190, 0, 340, 186, 'font:900 36px/1.1 var(--font)');
-    const st = ui(r, 'À photographier', 540, 62, 256, 60, 'justify-content:center;border-radius:14px;font:800 27px/1 var(--font);white-space:nowrap;background:#ECEBF2;color:#6A6B80');
-    return { r, im, st }; });
-  const moon = mk(root, 'abs', '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M30 6a18 18 0 1 0 12 30A15 15 0 0 1 30 6z" fill="#FFD93B"/></svg>'); moon.dataset.deco = ''; place(moon, 800, 300, 110, 110);
-  const tT = s8.start + .1, tSoir = wt(s8, 'soir') - .15, tL = wt(s8, 'listes') - .1, tP = wt(s8, 'photos') - .25;
-  ev('whoosh', s8.start, { dur: .4 }); ticks(tT, 10); ev('pop', tSoir); rows.forEach((_, i) => ev('pop', tL + i * .14, { amp: .5 })); rows.forEach((_, i) => ev('tick', tP + i * .1, { f: 3000, amp: .5 }));
-  return t => { lab(t); winIn(N.wd, t, s8.start - .05); typeIn(ttl, 'Affaires à vendre', t, tT, tT + .9);
-    const pm = P(t, tSoir, .5); put(moon, { s: .3 + .7 * eoBack(pm), r: -20 * (1 - eo(pm)) + Math.sin(t * 1.5) * 4 * pm, op: cl(pm * 3) });
-    rows.forEach(({ r, im, st }, i) => { const p = P(t, tL + i * .14, .35); put(r, { x: (1 - eoBack(p)) * 120, op: cl(p * 3) });
-      const q = P(t, tP + i * .1, .25); put(im, { s: .5 + .5 * eoBack(q), op: cl(q * 3) }); im.style.visibility = q > 0 ? 'visible' : 'hidden';
-      const done = q >= 1; st.textContent = done ? 'Photo prise' : 'À photographier'; st.style.background = done ? 'rgba(59,139,212,.16)' : '#ECEBF2'; st.style.color = done ? '#1F5FA0' : '#6A6B80'; }); };
+  const lab = swap(root, 'lbl', [{ html: 'À la chaîne', a: s8.start - .1 }], 84, LAB_Y, 846, LAB_H);
+  const c = card(root, 84, 460, 846, 1080);
+  const cam = mk(c, 'abs', camIcon); cam.dataset.deco = ''; place(cam, 30, 26, 64, 64);
+  ui(c, 'Pellicule', 108, 20, 400, 76, 'font:900 46px/1 var(--font)'); const n = ui(c, '', 520, 26, 296, 64, `justify-content:flex-end;font:800 34px/1 var(--font);color:${MUTED}`);
+  const P4 = ITEMS.map(([, src, pos], i) => { const d = picture(c, src, 30 + (i % 2) * 400, 120 + Math.floor(i / 2) * 470, 386, 450, 22); d.querySelector('img').style.objectPosition = pos; return d; });
+  const fl = mk(c, 'abs', null); fl.dataset.deco = ''; place(fl, 0, 0, 846, 1080); fl.style.background = '#fff';
+  const tP = ITEMS.map((_, i) => wt(s8, 'chaine') - .1 + i * .45);
+  ev('whoosh', s8.start, { dur: .4 }); tP.forEach((a, i) => { ev('thump', a, { amp: .45 }); ev('pop', a + .05, { amp: .5 }); });
+  return t => { lab(t); pop(c, t, s8.start, 160);
+    let k = 0; P4.forEach((d, i) => { const p = P(t, tP[i], .35); if (p > 0) k = i + 1; put(d, { s: .5 + .5 * eoBack(p), r: (1 - eo(p)) * (i % 2 ? 6 : -6), op: cl(p * 3) }); d.style.visibility = p > 0 ? 'visible' : 'hidden'; });
+    n.textContent = k ? k + (k > 1 ? ' photos' : ' photo') : '';
+    const fla = Math.max(...tP.map(a => (t >= a && t < a + .18) ? 1 - (t - a) / .18 : 0)); fl.style.opacity = .7 * fla; };
 });
 
-/* ----- 8 — Claude dans Chrome (vraie page claude.com) prépare les annonces une par une ; tu valides ----- */
-scene('chrome', ['À la chaîne, le soir', 'Publier', 'Validé par toi'], (root, m) => {
+/* ----- 8 — Claude construit la base Notion (reconstitution) : titre, description, prix de chaque objet ----- */
+scene('notion', ['Ta base dans Notion'], (root, m) => {
   const s9 = S(m, 's9');
-  const lab = swap(root, 'lbl', [{ html: 'À la chaîne, le soir', a: s9.start - .5 }], 84, LAB_Y, 846, LAB_H);
-  const R = win(root, 84, 460, 846, 760, ['claude.com']); const sh = shot(R.view, 'assets/shots/claude-chrome.jpg', 1280, 2400);
-  const MR = mark(sh.inner, 190, 258, 900, 146);
-  /* la fenêtre Chrome (reconstitution) : la page Vinted à gauche, le panneau Claude à droite */
-  const C = win(root, 84, 460, 846, 1080, ['Vinted · Vends ton article'], 'Reconstitution');
-  logoAt(C.bar, 'chrome', 846 - 26 - 250 - 70, 15, 40);
+  const lab = swap(root, 'lbl', [{ html: 'Ta base dans Notion', a: s9.start - .1 }], 84, LAB_Y, 846, LAB_H);
+  const N = win(root, 84, 460, 846, 1080, ['notion.so'], 'Reconstitution');
+  logoAt(N.view, 'notion', 30, 26, 64); const ttl = ui(N.view, '', 112, 20, 520, 76, 'font:900 48px/1 var(--font);white-space:nowrap'); exTag(N.view, 846 - 30 - 150, 34);
+  ['Photo', 'Objet', 'Prix'].forEach((h, i) => ui(N.view, h, [30, 210, 650][i], 120, 200, 50, `font:700 28px/1 var(--font);color:${MUTED}`));
+  const rows = ITEMS.map(([n, src, pos, desc, prix], i) => { const y = 180 + i * 200; const r = mk(N.view, 'abs', null); r.dataset.deco = ''; place(r, 20, y, 806, 186); r.style.cssText += ';border-top:2px solid #ECEBF2';
+    const im = picture(r, src, 10, 18, 150, 150, 16); im.querySelector('img').style.objectPosition = pos;
+    const ti = ui(r, '', 190, 30, 420, 56, 'font:900 36px/1.05 var(--font);white-space:nowrap');
+    const de = ui(r, '', 190, 96, 420, 50, `font:700 27px/1.1 var(--font);color:${MUTED};white-space:nowrap`);
+    const pr = ui(r, '', 630, 50, 170, 80, 'font:900 34px/1 var(--font);white-space:nowrap');
+    return { r, im, ti, de, pr, n, desc, prix }; });
+  const cc = claudeCursor(root, [{ t: wt(s9, 'titre') - .4, x: 800, y: 760 }, ...ITEMS.map((_, i) => ({ t: wt(s9, 'titre') - .1 + i * .12, x: 520, y: 760 + i * 200 })), { t: wt(s9, 'prix') + .6, x: 880, y: 1350 }]);
+  const tT = wt(s9, 'construit') - .1, tB = wt(s9, 'base') - .1, tTi = wt(s9, 'titre') - .1, tDe = wt(s9, 'description') - .1, tPr = wt(s9, 'prix') - .1;
+  ev('whoosh', s9.start, { dur: .4 }); ticks(tT, 8); ITEMS.forEach((_, i) => ev('pop', tB + i * .12, { amp: .5 })); [tTi, tDe, tPr].forEach((a, k) => ticks(a, 6, 2600 + k * 200));
+  return t => { lab(t); winIn(N.wd, t, s9.start - .05); typeIn(ttl, 'Affaires à vendre', t, tT, tT + .7); cc.upd(t, t >= tTi - .4 && t < tPr + .7 ? 1 : 0);
+    rows.forEach(({ r, im, ti, de, pr, n, desc, prix }, i) => { const p = P(t, tB + i * .12, .35); put(r, { x: (1 - eoBack(p)) * 120, op: cl(p * 3) });
+      const f = (e, v, a) => { e.textContent = v.slice(0, Math.round(v.length * cl((t - a - i * .1) / .35))); };
+      f(ti, n, tTi); f(de, desc, tDe); f(pr, prix, tPr); }); };
+});
+
+/* ----- 9 — Claude dans Chrome prépare toutes les annonces sur les sites de revente (reconstitution) ; toi, tu valides ----- */
+scene('chrome', ['Prêt à publier', 'Publier', 'Validé par toi'], (root, m) => {
+  const s9 = S(m, 's9b');
+  const lab = swap(root, 'lbl', [{ html: 'Prêt à publier', a: s9.start - .1 }], 84, LAB_Y, 846, LAB_H);
+  const C = win(root, 84, 460, 846, 1080, ['Vinted', 'leboncoin'], 'Reconstitution');
   const pg = mk(C.view, 'abs', null); pg.dataset.deco = ''; place(pg, 0, 0, 500, 1010); pg.style.background = '#fff';
-  vtLogo(pg, 24, 14, 38);
-  const pim = picture(pg, 'assets/photos/polo.jpg', 24, 90, 452, 360, 18); pim.querySelector('img').style.objectPosition = '50% 30%';
-  const pf = [['Titre', 'Polo Ralph Lauren'], ['Taille', 'M'], ['Prix', '25,00 €']].map(([k], i) => { const r = mk(pg, 'abs', null); r.dataset.deco = ''; place(r, 24, 470 + i * 96, 452, 84); r.style.cssText += ';border-bottom:2px solid #ECEBF2';
-    ui(r, k, 0, 0, 120, 84, `font:700 28px/1 var(--font);color:${MUTED}`); const v = ui(r, '', 120, 0, 332, 84, 'font:800 30px/1.1 var(--font);white-space:nowrap;overflow:hidden'); return { r, v }; });
-  const pub = pill(pg, 'Publier', 24, 790, 452, 96, VT, 40); pub.style.color = '#fff';
+  const hv = vtLogo(pg, 24, 14, 38), hl = lbcLogo(pg, 24, 18, 34);
+  const pims = ITEMS.map(([, src, pos]) => { const d = picture(pg, src, 24, 90, 452, 360, 18); d.querySelector('img').style.objectPosition = pos; return d; });
+  const pf = ['Titre', 'Prix'].map((k, i) => { const r = mk(pg, 'abs', null); r.dataset.deco = ''; place(r, 24, 470 + i * 96, 452, 84); r.style.cssText += ';border-bottom:2px solid #ECEBF2';
+    ui(r, k, 0, 0, 110, 84, `font:700 28px/1 var(--font);color:${MUTED}`); const v = ui(r, '', 110, 0, 342, 84, 'font:800 29px/1.1 var(--font);white-space:nowrap;overflow:hidden'); return v; });
+  const pub = pill(pg, 'Publier', 24, 700, 452, 96, VT, 40); pub.style.color = '#fff';
   const sp = mk(C.view, 'abs', null); sp.dataset.deco = ''; place(sp, 500, 0, 346, 1010); sp.style.cssText += ';background:#F7F5FB;border-left:2px solid #E4E2EE';
-  logoAt(sp, 'claude', 20, 20, 48); ui(sp, 'Claude', 80, 16, 240, 56, 'font:900 34px/1 var(--font)');
-  const L = ITEMS.map(([n], i) => { const r = mk(sp, 'abs', null); r.dataset.deco = ''; place(r, 16, 100 + i * 150, 314, 134); r.style.cssText += ';border-radius:20px;background:#fff';
-    ui(r, n, 18, 14, 290, 56, 'font:900 28px/1.05 var(--font)'); const s = ui(r, 'En attente', 18, 74, 290, 44, `font:700 25px/1 var(--font);color:${MUTED};white-space:nowrap`);
+  logoAt(sp, 'claude', 20, 20, 48); ui(sp, 'Claude', 80, 16, 180, 56, 'font:900 34px/1 var(--font)'); logoAt(sp, 'chrome', 280, 24, 42);
+  const L = ITEMS.map(([n, , , , , ], i) => { const r = mk(sp, 'abs', null); r.dataset.deco = ''; place(r, 16, 100 + i * 150, 314, 134); r.style.cssText += ';border-radius:20px;background:#fff';
+    ui(r, n, 18, 14, 290, 56, 'font:900 27px/1.05 var(--font)'); const s = ui(r, 'En attente', 18, 74, 230, 44, `font:700 25px/1 var(--font);color:${MUTED};white-space:nowrap`);
     const spn = mk(r, 'abs', SPIN); spn.dataset.deco = ''; place(spn, 262, 80, 36, 36); const ok = mk(r, 'abs', ICON.check()); ok.dataset.deco = ''; place(ok, 262, 80, 36, 36); ok.style.cssText += ';border-radius:50%;background:var(--green);padding:5px';
     return { r, s, spn, ok }; });
   const vd = pill(root, 'Validé par toi', 234, 1432, 546, 100, 'var(--green)', 46); vd.style.color = '#fff';
-  const tR = s9.start + .05, tC = wt(s9, 'prepare') - .15, tI = ITEMS.map((_, i) => tC + .25 + i * .42), tV = wt(s9, 'valides') - .2, tClick = tV + .35;
-  const cur = makeCursor(root, [{ t: tV - .3, x: 700, y: 1460 }, { t: tClick, x: 360, y: 1340 }]); const clk = makeClicks(root, cur, [tClick]);
-  ev('whoosh', tR, { dur: .4 }); ev('ding', tR + .5, { f: 1318 }); ev('whoosh', tC, { dur: .45 }); tI.forEach((a, i) => { ev('tick', a, { f: 2400, amp: .35 }); ev('pop', a + .35, { amp: .5 }); }); ev('pop', tClick); ev('ding', tClick + .1, { f: 1568 });
-  return t => { lab(t);
-    winIn(R.wd, t, tR - .1, tC); sh.upd(t, tR, [{ t: tR, x: 120, y: 160, z: .8 }, { t: tC - .1, x: 160, y: 210, z: .9 }]); markUpd(MR, t, tR + .5);
-    winIn(C.wd, t, tC + .36);
-    L.forEach(({ r, s, spn, ok }, i) => { const a = tI[i], run = t >= a && t < a + .4, done = t >= a + .4; s.textContent = done ? (i === 0 ? 'Prête : à valider' : 'Prête') : (run ? 'Rédaction…' : 'En attente'); s.style.color = done ? '#0E7A50' : MUTED;
-      spn.style.opacity = run ? 1 : 0; spn.style.transform = `rotate(${t * 420}deg)`; ok.style.opacity = done ? 1 : 0; r.style.boxShadow = run ? '0 0 0 4px rgba(108,92,231,.5)' : 'none'; });
-    pf.forEach((f, i) => { const v = [['Polo Ralph Lauren'], ['M'], ['25,00 €']][i][0]; f.v.textContent = v.slice(0, Math.round(v.length * cl((t - tI[0] - i * .1) / .3))); });
+  const tC = wt(s9, 'prepare') - .2, tI = ITEMS.map((_, i) => tC + .1 + i * .45), tV = wt(s9, 'valides') - .3, tClick = tV + .3;
+  const cur = makeCursor(root, [{ t: tV - .35, x: 700, y: 1460 }, { t: tClick, x: 360, y: 1210 }]); const clk = makeClicks(root, cur, [tClick]);
+  ev('whoosh', s9.start, { dur: .4 }); tI.forEach(a => { ev('tick', a, { f: 2400, amp: .35 }); ev('pop', a + .35, { amp: .5 }); }); ev('pop', tClick); ev('ding', tClick + .1, { f: 1568 });
+  return t => { lab(t); winIn(C.wd, t, s9.start - .05);
+    let k = 0; tI.forEach((a, i) => { if (t >= a) k = i; });
+    pims.forEach((d, i) => d.style.visibility = i === k ? 'visible' : 'hidden'); const lbc = k === 1; hv.style.visibility = lbc ? 'hidden' : 'visible'; hl.style.visibility = lbc ? 'visible' : 'hidden';
+    C.tabEls[0].style.background = lbc ? '#DCD9E6' : '#fff'; C.tabEls[1].style.background = lbc ? '#fff' : '#DCD9E6';
+    const it = ITEMS[k]; [it[0], it[4]].forEach((v, j) => { pf[j].textContent = v.slice(0, Math.round(v.length * cl((t - tI[k] - j * .1) / .25))); });
+    L.forEach(({ r, s, spn, ok }, i) => { const a = tI[i], run = t >= a && t < a + .4, done = t >= a + .4; s.textContent = done ? 'Brouillon prêt' : (run ? 'Remplissage…' : 'En attente'); s.style.color = done ? '#0E7A50' : MUTED;
+      spn.style.opacity = run ? 1 : 0; spn.style.transform = `rotate(${t * 420}deg)`; ok.style.opacity = done ? 1 : 0; r.style.boxShadow = run ? '0 0 0 4px rgba(217,119,87,.6)' : 'none'; });
     const pb = P(t, tClick, .3); pub.style.transform = `scale(${1 - .06 * Math.sin(Math.PI * pb)})`; pub.style.background = pb >= 1 ? 'var(--green)' : VT;
-    cur.upd(t, t >= tV - .3 ? 1 : 0); clk(t); pop(vd, t, tClick + .2, 60); vd.style.visibility = t < tClick + .15 ? 'hidden' : 'visible'; };
+    cur.upd(t, t >= tV - .35 ? 1 : 0); clk(t); pop(vd, t, tClick + .2, 60); vd.style.visibility = t < tClick + .15 ? 'hidden' : 'visible'; };
 });
 
 /* ----- 9 — les impôts : la vraie page impots.gouv.fr, la phrase « ces sommes ne sont pas imposables » ----- */
