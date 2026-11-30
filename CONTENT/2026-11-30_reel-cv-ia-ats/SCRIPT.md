@@ -1,3 +1,30 @@
+# Reel n°19 v3 — « Ton CV est trié par un robot ? »
+
+**v3 (30/11/2026), retours de Hari sur la v2 :**
+- fil conducteur : un **vrai CV** (photo, nom, titre, premières expériences lisibles), exemple fictif marqué « Exemple » ;
+- ouverture : les CV qui **s'empilent**, puis « 0 réponse » ;
+- le problème illustré : la pile passe au **scanner du logiciel de tri**, qui cherche les mots-clés de l'annonce ;
+- **match ou pas match** : jauge d'exemple, **rouge sous 75 %**, **vert « Retenu » au-dessus de 80 %** (42 % avant, 86 % après) ; pas de source à l'écran (demande de Hari) ; seuils et pourcentages = illustration, dit dans la ressource ;
+- **l'astuce** : les mots de l'annonce pour ce que tu as vraiment fait, dits autrement (vraie annonce surlignée + phrases du CV de la même couleur) ;
+- **Claude réédite le CV** et le rend en **PDF** (reconstitution) : joindre le CV, coller l'annonce, le prompt ; puis relire et envoyer ;
+- appel à l'action de Hari : « pour l'envoyer à plusieurs annonces d'un coup, c'est un autre système : commente « CV », je te l'envoie » (promesse de Hari : ce système est à fournir).
+- Non repris : « neuf fois sur dix » (phrase coupée, aucune source).
+- Fait vérifié : Claude crée et modifie des fichiers Word et PDF dans la conversation, sur les offres gratuite, Pro et Max, en activant « Create and edit files » dans les paramètres (support.claude.com, article 12111783).
+
+## Récit v3 (9 phrases, ≈ 52 s)
+1. Tu envoies des centaines de CV pour trouver un job, et personne ne te répond.
+2. Le problème, ce n'est pas forcément ton CV. C'est le premier tri : un logiciel scanne chaque CV, et cherche les mots-clés de l'annonce.
+3. Match, ou pas match ? Il compare ton CV à l'annonce, et les CV les mieux classés remontent en tête de liste.
+4. L'astuce : reprendre les mots de l'annonce qui décrivent ce que tu as vraiment fait, mais que tu dis autrement.
+5. Dans Claude, joins ton CV, colle le texte de l'annonce, puis ce prompt.
+6. Claude repère les mots-clés, réécrit seulement les phrases concernées, et te rend ton CV corrigé, en PDF.
+7. Même photo, même mise en page : seuls les mots ont changé. Et cette fois, ça matche.
+8. Il ne te reste qu'à relire, et à l'envoyer. Sans tricher : seulement ce que tu as vraiment fait.
+9. Et pour l'envoyer à plusieurs annonces d'un coup, c'est un autre système. Commente « CV », et je te l'envoie !
+
+---
+*Ci-dessous : notes de la v2 et de la v1.*
+
 # Reel n°19 v2 — « Ton CV est trié par un robot ? » (tutoriel simple dans Claude, sans tricher)
 
 **v2 (30/11/2026), après les retours de Hari sur la v1 :**

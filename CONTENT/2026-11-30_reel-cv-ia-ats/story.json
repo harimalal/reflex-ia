@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°19 v2 « Ton CV est trié par un robot ? » : problème d'abord, tutoriel simple dans Claude (CV + annonce collés, prompt complet, phrases à changer, collées dans ton CV, export PDF texte), sans tricher. Sources dans SCRIPT.md.",
+ "_note": "Reel n°19 v3 : fil conducteur = un vrai CV (photo, titre, expériences) ; pile de CV, scanner, match ou pas match, l'astuce des mots de l'annonce, Claude réédite le CV et le rend en PDF, relire et envoyer. Sources dans SCRIPT.md.",
  "model": "gemini-3.1-flash-tts-preview",
  "voice": "Charon",
  "asr_model": "gemini-3.5-flash",
@@ -8,11 +8,24 @@
  "lead": 0.2,
  "tail": 0.35,
  "nombres_autorises": [
+  "0",
   "1",
   "2",
   "3",
   "4",
-  "5"
+  "5",
+  "2016",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2024",
+  "2025",
+  "2026",
+  "42",
+  "75",
+  "80",
+  "86"
  ],
  "cta_contient": "Commente",
  "max_mots_visibles": 60,
@@ -39,8 +52,60 @@
    "sentences": [
     {
      "id": "s2",
-     "voice": "Ce n'est pas forcément que ton CV est mauvais. Il ne passe peut-être pas les premiers filtres des logiciels de tri de candidatures.",
-     "cap": "Ce n'est pas forcément que ton CV est mauvais. Il ne passe peut-être pas les premiers filtres des logiciels de tri de candidatures."
+     "voice": "Le problème, ce n'est pas forcément ton CV. C'est le premier tri : un logiciel scanne chaque CV, et cherche les mots-clés de l'annonce.",
+     "cap": "Le problème, ce n'est pas forcément ton CV. C'est le premier tri : un logiciel scanne chaque CV, et cherche les mots-clés de l'annonce."
+    }
+   ]
+  },
+  {
+   "id": "match",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Match, ou pas match ? Il compare ton CV à l'annonce, et les CV les mieux classés remontent en tête de liste.",
+     "cap": "Match, ou pas match ? Il compare ton CV à l'annonce, et les CV les mieux classés remontent en tête de liste."
+    }
+   ]
+  },
+  {
+   "id": "astuce",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "L'astuce : reprendre les mots de l'annonce qui décrivent ce que tu as vraiment fait, mais que tu dis autrement.",
+     "cap": "L'astuce : reprendre les mots de l'annonce qui décrivent ce que tu as vraiment fait, mais que tu dis autrement."
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Dans Claude, joins ton CV, colle le texte de l'annonce, puis ce prompt.",
+     "cap": "Dans Claude, joins ton CV, colle le texte de l'annonce, puis ce prompt."
+    }
+   ]
+  },
+  {
+   "id": "edition",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Claude repère les mots-clés, réécrit seulement les phrases concernées, et te rend ton CV corrigé, en PDF.",
+     "cap": "Claude repère les mots-clés, réécrit seulement les phrases concernées, et te rend ton CV corrigé, en PDF."
     }
    ]
   },
@@ -51,87 +116,22 @@
    "caption": false,
    "sentences": [
     {
-     "id": "s3",
-     "voice": "Voici comment mettre toutes les chances de ton côté, sans tricher, avec Claude. Le même CV, avec les mots de l'offre.",
-     "cap": "Voici comment mettre toutes les chances de ton côté, sans tricher, avec Claude. Le même CV, avec les mots de l'offre."
-    }
-   ]
-  },
-  {
-   "id": "besoin",
-   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
-   "min": 0,
-   "caption": false,
-   "sentences": [
-    {
-     "id": "s4",
-     "voice": "Il te faut deux choses : ton CV, et le texte de l'annonce, copié-collé.",
-     "cap": "Il te faut deux choses : ton CV, et le texte de l'annonce, copié-collé."
-    }
-   ]
-  },
-  {
-   "id": "prompt",
-   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
-   "min": 0,
-   "caption": false,
-   "sentences": [
-    {
-     "id": "s5",
-     "voice": "Colle ensuite ce prompt, tel quel. Il est à l'écran, et je te l'envoie aussi.",
-     "cap": "Colle ensuite ce prompt, tel quel. Il est à l'écran, et je te l'envoie aussi."
-    }
-   ]
-  },
-  {
-   "id": "rendu",
-   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
-   "min": 0,
-   "caption": false,
-   "sentences": [
-    {
-     "id": "s6",
-     "voice": "Claude te renvoie seulement les phrases à changer, avec les mots de l'offre. Et il te dit ce qui manque, sans l'inventer.",
-     "cap": "Claude te renvoie seulement les phrases à changer, avec les mots de l'offre. Et il te dit ce qui manque, sans l'inventer."
-    }
-   ]
-  },
-  {
-   "id": "moncv",
-   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
-   "min": 0,
-   "caption": false,
-   "sentences": [
-    {
      "id": "s7",
-     "voice": "Tu les colles dans ton CV. La photo et la mise en page ne bougent pas.",
-     "cap": "Tu les colles dans ton CV. La photo et la mise en page ne bougent pas."
+     "voice": "Même photo, même mise en page : seuls les mots ont changé. Et cette fois, ça matche.",
+     "cap": "Même photo, même mise en page : seuls les mots ont changé. Et cette fois, ça matche."
     }
    ]
   },
   {
-   "id": "pdf",
+   "id": "relire",
    "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
    "min": 0,
    "caption": false,
    "sentences": [
     {
      "id": "s8",
-     "voice": "Exporte en PDF, avec du texte sélectionnable, et pas de tableaux.",
-     "cap": "Exporte en PDF, avec du texte sélectionnable, et pas de tableaux."
-    }
-   ]
-  },
-  {
-   "id": "tricher",
-   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
-   "min": 0,
-   "caption": false,
-   "sentences": [
-    {
-     "id": "s9",
-     "voice": "Reste honnête : tu n'ajoutes que ce que tu as vraiment fait, et tu relis toujours.",
-     "cap": "Reste honnête : tu n'ajoutes que ce que tu as vraiment fait, et tu relis toujours."
+     "voice": "Il ne te reste qu'à relire, et à l'envoyer. Sans tricher : seulement ce que tu as vraiment fait.",
+     "cap": "Il ne te reste qu'à relire, et à l'envoyer. Sans tricher : seulement ce que tu as vraiment fait."
     }
    ]
   },
@@ -143,8 +143,8 @@
    "sentences": [
     {
      "id": "k1",
-     "voice": "Commente « CV », et je t'envoie le prompt !",
-     "cap": "Commente « CV », et je t'envoie le prompt !"
+     "voice": "Et pour l'envoyer à plusieurs annonces d'un coup, c'est un autre système. Commente « CV », et je te l'envoie !",
+     "cap": "Et pour l'envoyer à plusieurs annonces d'un coup, c'est un autre système. Commente « CV », et je te l'envoie !"
     }
    ]
   }
