@@ -1,0 +1,132 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Ton CV est trié par un robot ? Tu envoies des candidatures, et personne ne répond.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 4.88,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s2",
+  "scene": "resultat",
+  "attendu": "Voici le même CV, avant et après : Claude y met les mots exacts de l'offre.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 4.88,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s3",
+  "scene": "mythe",
+  "attendu": "On lit partout que soixante-quinze pour cent des CV sont rejetés par un robot. Je n'ai trouvé aucune source solide derrière.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 6.41,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s4",
+  "scene": "officiel",
+  "attendu": "France Travail dit l'inverse : un logiciel de tri ne décide pas de t'embaucher. Il classe, et c'est un humain qui tranche.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 6.71,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s5",
+  "scene": "archive",
+  "attendu": "Il n'envoie même pas de refus : les candidatures moins bien notées sont archivées, pas supprimées.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 4.88,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s6",
+  "scene": "portee",
+  "attendu": "Et selon l'APEC, seules vingt-sept pour cent des entreprises françaises en utilisent un.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 3.97,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s7",
+  "scene": "methode",
+  "attendu": "Mais ces logiciels comparent surtout des mots-clés. Alors donne à Claude ton vrai CV, et l'offre.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 4.88,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s8",
+  "scene": "mots",
+  "attendu": "Il repère les mots de l'offre, puis reformule tes vraies expériences avec ces mots, sans rien inventer.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 5.19,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s9",
+  "scene": "manque",
+  "attendu": "Et s'il te manque une compétence, il te le dit, au lieu de l'inventer.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 4.27,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s10",
+  "scene": "exact",
+  "attendu": "Reprends la formulation exacte de l'offre : gestion de projet Agile, pas méthodes agiles.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 4.27,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s11",
+  "scene": "format",
+  "attendu": "Côté format : des titres classiques, un PDF dont on peut sélectionner le texte, et pas de tableaux.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 5.49,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "s12",
+  "scene": "limites",
+  "attendu": "Ça t'aide à être repéré. Ça ne remplace ni ton expérience, ni ta relecture.",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 4.27,
+  "ok_texte": null,
+  "estime": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « CV », et je t'envoie les prompts !",
+  "entendu": "(ESTIMÉ : voix pas encore générée)",
+  "similarite": null,
+  "parole_s": 3.05,
+  "ok_texte": null,
+  "estime": true
+ }
+]

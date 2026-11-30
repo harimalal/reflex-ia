@@ -1,0 +1,197 @@
+{
+ "_note": "Reel n°19 « Ton CV est trié par un robot ? » : le mythe du rejet automatique, ce que disent France Travail, Hellowork et l'APEC, puis la méthode avec Claude (mots-clés de l'offre, vraies expériences reformulées, jamais inventées). Sources dans SCRIPT.md.",
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Charon",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.35,
+ "nombres_autorises": [
+  "75",
+  "27",
+  "2025",
+  "1",
+  "2",
+  "3",
+  "10",
+  "0",
+  "2024",
+  "80",
+  "68"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Ton CV est trié par un robot ? Tu envoies des candidatures, et personne ne répond.",
+     "cap": "Ton CV est trié par un robot ? Tu envoies des candidatures, et personne ne répond."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Voici le même CV, avant et après : Claude y met les mots exacts de l'offre.",
+     "cap": "Voici le même CV, avant et après : Claude y met les mots exacts de l'offre."
+    }
+   ]
+  },
+  {
+   "id": "mythe",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "On lit partout que soixante-quinze pour cent des CV sont rejetés par un robot. Je n'ai trouvé aucune source solide derrière.",
+     "cap": "On lit partout que soixante-quinze pour cent des CV sont rejetés par un robot. Je n'ai trouvé aucune source solide derrière."
+    }
+   ]
+  },
+  {
+   "id": "officiel",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "France Travail dit l'inverse : un logiciel de tri ne décide pas de t'embaucher. Il classe, et c'est un humain qui tranche.",
+     "cap": "France Travail dit l'inverse : un logiciel de tri ne décide pas de t'embaucher. Il classe, et c'est un humain qui tranche."
+    }
+   ]
+  },
+  {
+   "id": "archive",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Il n'envoie même pas de refus : les candidatures moins bien notées sont archivées, pas supprimées.",
+     "cap": "Il n'envoie même pas de refus : les candidatures moins bien notées sont archivées, pas supprimées."
+    }
+   ]
+  },
+  {
+   "id": "portee",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Et selon l'APEC, seules vingt-sept pour cent des entreprises françaises en utilisent un.",
+     "cap": "Et selon l'APEC, seules vingt-sept pour cent des entreprises françaises en utilisent un."
+    }
+   ]
+  },
+  {
+   "id": "methode",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Mais ces logiciels comparent surtout des mots-clés. Alors donne à Claude ton vrai CV, et l'offre.",
+     "cap": "Mais ces logiciels comparent surtout des mots-clés. Alors donne à Claude ton vrai CV, et l'offre."
+    }
+   ]
+  },
+  {
+   "id": "mots",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Il repère les mots de l'offre, puis reformule tes vraies expériences avec ces mots, sans rien inventer.",
+     "cap": "Il repère les mots de l'offre, puis reformule tes vraies expériences avec ces mots, sans rien inventer."
+    }
+   ]
+  },
+  {
+   "id": "manque",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Et s'il te manque une compétence, il te le dit, au lieu de l'inventer.",
+     "cap": "Et s'il te manque une compétence, il te le dit, au lieu de l'inventer."
+    }
+   ]
+  },
+  {
+   "id": "exact",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Reprends la formulation exacte de l'offre : gestion de projet Agile, pas méthodes agiles.",
+     "cap": "Reprends la formulation exacte de l'offre : gestion de projet Agile, pas méthodes agiles."
+    }
+   ]
+  },
+  {
+   "id": "format",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Côté format : des titres classiques, un PDF dont on peut sélectionner le texte, et pas de tableaux.",
+     "cap": "Côté format : des titres classiques, un PDF dont on peut sélectionner le texte, et pas de tableaux."
+    }
+   ]
+  },
+  {
+   "id": "limites",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Ça t'aide à être repéré. Ça ne remplace ni ton expérience, ni ta relecture.",
+     "cap": "Ça t'aide à être repéré. Ça ne remplace ni ton expérience, ni ta relecture."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « CV », et je t'envoie les prompts !",
+     "cap": "Commente « CV », et je t'envoie les prompts !"
+    }
+   ]
+  }
+ ]
+}
