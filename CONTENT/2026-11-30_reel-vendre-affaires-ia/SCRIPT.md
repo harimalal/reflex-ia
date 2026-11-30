@@ -91,7 +91,7 @@ Logos :
 - leboncoin : nom de marque écrit dans sa couleur.
 
 ## Contrôles
-- `qa.cjs` vert, 0 chevauchement sur 650 instants, 0 texte qui déborde.
+- `qa.cjs` vert, 0 chevauchement sur 698 instants, 0 texte qui déborde. Son à −14 LUFS, 0 image figée (v2).
 - `standard.cjs` vert :
   - 11 éléments animés dans la 1re seconde ;
   - sous-titres sur 10 phrases sur 11 ;

@@ -5,7 +5,8 @@
 Le principe :
 - toi, tu prends les photos ;
 - Claude écrit le titre, la description, l'état, et te propose un prix ;
-- tu vérifies, tu colles, tu publies.
+- avec Claude dans Chrome, il remplit lui-même les champs sur Vinted ou Leboncoin ;
+- toi, tu vérifies et tu publies.
 
 Ça marche dans Claude, ChatGPT ou Gemini (tu joins la photo au message).
 
@@ -74,8 +75,9 @@ Connecte Notion à Claude avec le connecteur officiel Notion, et installe l'exte
 **Le soir :**
 
 ```
-Ouvre ma base Notion « Affaires à vendre ».
-Pour chaque ligne au statut « À photographier », dis-moi quelles photos faire.
+Voici les photos de mes affaires à vendre.
+Construis ma base Notion « Affaires à vendre » : une ligne par objet, avec titre, description, état et prix conseillé.
+S'il manque une photo, dis-moi laquelle faire.
 Pour chaque ligne qui a ses photos :
 1. rédige l'annonce (titre, description, état, prix conseillé) et note-la dans Notion ;
 2. ouvre le formulaire de dépôt de la bonne plateforme dans Chrome et remplis-le ;
