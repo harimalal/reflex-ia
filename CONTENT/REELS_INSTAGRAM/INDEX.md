@@ -23,6 +23,7 @@ Un seul dossier, un seul nom standard : `reel-instagram-reflexia-N.mp4` (N = ord
 | 17 | `reel-instagram-reflexia-17.mp4` | « Mes reels, montés par Claude Code » (v2 : ouverture animée dès 0,15 s — zoom avant, logos Gemini/YouTube/Instagram/TikTok/FFmpeg qui jaillissent du logo Claude, reels qui se mettent à jouer, zoom « punch » vers les reels) — tendance n°1 de novembre 2026 (Instagram, TikTok, YouTube) : vrais reels au début et à la fin, 5 étapes demandées en français et montrées comme des écrans qui travaillent (vraie recherche YouTube, vraie page claude.com zoomée, script qui s'écrit, timeline de montage reconstituée), outils et coûts vérifiés, « Commente « système » » ; **protocole à copier-coller** : `prompt-reel-instagram-reflexia-17.md` | 84,7 s | `CONTENT/2026-11-30_reel-claude-code-montage/` | voix + bruitages, **sans musique** |
 
 Notes
+- N° 13 à 17 (30/11) : ouverture animée dès 0,15 s (couverture découpée en calques : zoom avant, logos qui rebondissent, la pastille monte au centre, zoom « punch » vers la suite) et **sous-titres** en bas, sur une ligne, par groupes de mots, le mot dit surligné de la couleur de la scène.
 - N° 1 dépasse 90 s (95,5 s) : produit avant la règle des 90 s.
 - N° 1 à 4 : version d'origine (nappe musicale synthétique) ; ton « copain », débit rapide, démo façon site et CTA à mot-clé ne s'appliquent qu'aux n° 5 et 6. À refaire si besoin.
 - Les fichiers `reel-muet.mp4` restent dans les dossiers `out/` des reels (étape intermédiaire du rendu, non versionnée).
