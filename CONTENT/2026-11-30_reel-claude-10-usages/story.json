@@ -1,0 +1,201 @@
+{
+ "_note": "Reel n°20 « 10 façons d'utiliser Claude » : temps, charge mentale, argent. Liste de Hari (30/11). Sources dans SCRIPT.md.",
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Charon",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.35,
+ "nombres_autorises": [
+  "0",
+  "00",
+  "1",
+  "10",
+  "12",
+  "13",
+  "2",
+  "2026",
+  "217",
+  "24",
+  "29",
+  "3",
+  "30",
+  "34",
+  "4",
+  "40",
+  "46",
+  "5",
+  "50",
+  "6",
+  "62",
+  "7",
+  "720",
+  "8",
+  "88",
+  "9",
+  "90",
+  "99"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Tu utilises Claude juste pour écrire des mails ? Voici dix façons de gagner du temps, de la charge mentale, et de l'argent.",
+     "cap": "Tu utilises Claude juste pour écrire des mails ? Voici dix façons de gagner du temps, de la charge mentale, et de l'argent."
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Un : il te crée des PDF professionnels. Contrat, conditions de vente, revue de presse ou livre blanc, prêts à envoyer.",
+     "cap": "Un : il te crée des PDF professionnels. Contrat, conditions de vente, revue de presse ou livre blanc, prêts à envoyer."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Deux. Il gère tes mails et ton agenda. Il trie, prépare tes réponses, et cale tes rendez-vous.",
+     "cap": "Deux. Il gère tes mails et ton agenda. Il trie, prépare tes réponses, et cale tes rendez-vous."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Trois : il repère tes abonnements oubliés dans ton relevé, et t'écrit le mail pour renégocier avec ta banque ou ton assurance.",
+     "cap": "Trois : il repère tes abonnements oubliés dans ton relevé, et t'écrit le mail pour renégocier avec ta banque ou ton assurance."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Quatre : il rédige ta réclamation, avec les articles de loi en ta faveur.",
+     "cap": "Quatre : il rédige ta réclamation, avec les articles de loi en ta faveur."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Cinq : il compare plusieurs offres pour toi. Prix, services, garanties, et même les avis clients.",
+     "cap": "Cinq : il compare plusieurs offres pour toi. Prix, services, garanties, et même les avis clients."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Six. Il crée tes posts et tes carrousels pour les réseaux, sans ouvrir le moindre logiciel de montage.",
+     "cap": "Six. Il crée tes posts et tes carrousels pour les réseaux, sans ouvrir le moindre logiciel de montage."
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Sept : il te fait un site professionnel. Présentation, offres, produits, blog. Ce site, par exemple, est fait avec Claude.",
+     "cap": "Sept : il te fait un site professionnel. Présentation, offres, produits, blog. Ce site, par exemple, est fait avec Claude."
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Huit : il développe ta propre application, pour ton quotidien ou pour ton entreprise.",
+     "cap": "Huit : il développe ta propre application, pour ton quotidien ou pour ton entreprise."
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Neuf : il organise tout ton voyage. Billets, hôtel, transports, visites et budget, dans une appli que tu mets à jour en lui parlant.",
+     "cap": "Neuf : il organise tout ton voyage. Billets, hôtel, transports, visites et budget, dans une appli que tu mets à jour en lui parlant."
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Dix : ton assistant personnel. Donne-lui ton contexte, tes mails, ton Drive, et demande-lui ce que tu veux. Il prépare même tes achats : tu n'as plus qu'à valider.",
+     "cap": "Dix : ton assistant personnel. Donne-lui ton contexte, tes mails, ton Drive, et demande-lui ce que tu veux. Il prépare même tes achats : tu n'as plus qu'à valider."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « dix », et je t'envoie les dix prompts !",
+     "cap": "Commente « dix », et je t'envoie les dix prompts !"
+    }
+   ]
+  }
+ ]
+}

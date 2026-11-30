@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s0",
+  "scene": "intro",
+  "attendu": "Tu utilises Claude juste pour écrire des mails ? Voici dix façons de gagner du temps, de la charge mentale, et de l'argent.",
+  "entendu": "Tu utilises Claude juste pour écrire des mails ? Voici dix façons de gagner du temps, de la charge mentale et de l'argent.",
+  "similarite": 1.0,
+  "parole_s": 6.14,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "u1",
+  "attendu": "Un : il te crée des PDF professionnels. Contrat, conditions de vente, revue de presse ou livre blanc, prêts à envoyer.",
+  "entendu": "Un, il te crée des PDF professionnels : contrats, conditions de vente, revue de presse ou livre blanc prêts à envoyer.",
+  "similarite": 1.0,
+  "parole_s": 6.8,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "u2",
+  "attendu": "Deux. Il gère tes mails et ton agenda. Il trie, prépare tes réponses, et cale tes rendez-vous.",
+  "entendu": "Deux. Il gère tes emails et ton agenda. Il trie, prépare tes réponses et cale tes rendez-vous.",
+  "similarite": 0.99,
+  "parole_s": 5.35,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "u3",
+  "attendu": "Trois : il repère tes abonnements oubliés dans ton relevé, et t'écrit le mail pour renégocier avec ta banque ou ton assurance.",
+  "entendu": "Trois. Il repère tes abonnements oubliés dans ton relevé et t'écrit le mail pour renégocier avec ta banque ou ton assurance.",
+  "similarite": 1.0,
+  "parole_s": 6.41,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "u4",
+  "attendu": "Quatre : il rédige ta réclamation, avec les articles de loi en ta faveur.",
+  "entendu": "Quatre, il rédige ta réclamation avec les articles de loi en ta faveur.",
+  "similarite": 1.0,
+  "parole_s": 4.31,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "u5",
+  "attendu": "Cinq : il compare plusieurs offres pour toi. Prix, services, garanties, et même les avis clients.",
+  "entendu": "Cinq, il compare plusieurs offres pour toi : prix, services, garanties et même les avis clients.",
+  "similarite": 1.0,
+  "parole_s": 6.15,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "u6",
+  "attendu": "Six. Il crée tes posts et tes carrousels pour les réseaux, sans ouvrir le moindre logiciel de montage.",
+  "entendu": "Six, il crée des posts et des carrousels pour les réseaux sans ouvrir le moindre logiciel de montage.",
+  "similarite": 0.98,
+  "parole_s": 5.19,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "u7",
+  "attendu": "Sept : il te fait un site professionnel. Présentation, offres, produits, blog. Ce site, par exemple, est fait avec Claude.",
+  "entendu": "Sept, il te fait un site professionnel. Présentation, offre, produit, blog. Ce site par exemple est fait avec Claude.",
+  "similarite": 0.99,
+  "parole_s": 7.59,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "u8",
+  "attendu": "Huit : il développe ta propre application, pour ton quotidien ou pour ton entreprise.",
+  "entendu": "Huit, il développe ta propre application pour ton quotidien ou pour ton entreprise.",
+  "similarite": 1.0,
+  "parole_s": 4.42,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "u9",
+  "attendu": "Neuf : il organise tout ton voyage. Billets, hôtel, transports, visites et budget, dans une appli que tu mets à jour en lui parlant.",
+  "entendu": "Neuf. Il organise tout ton voyage : billets, hôtels, transports, visites et budget dans une appli que tu mets à jour en lui parlant.",
+  "similarite": 1.0,
+  "parole_s": 8.78,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "u10",
+  "attendu": "Dix : ton assistant personnel. Donne-lui ton contexte, tes mails, ton Drive, et demande-lui ce que tu veux. Il prépare même tes achats : tu n'as plus qu'à valider.",
+  "entendu": "Dix, ton assistant personnel. Donne-lui ton contexte, tes mails, ton Drive et demande-lui ce que tu veux. Il prépare même tes achats. Tu n'as plus qu'à valider.",
+  "similarite": 1.0,
+  "parole_s": 9.13,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « dix », et je t'envoie les dix prompts !",
+  "entendu": "Commente dix et je t'envoie les dix prompts.",
+  "similarite": 1.0,
+  "parole_s": 2.39,
+  "ok_texte": true
+ }
+]

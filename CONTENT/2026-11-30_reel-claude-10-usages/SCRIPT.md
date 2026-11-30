@@ -1,0 +1,32 @@
+# Reel n°20 — « 10 façons d'utiliser Claude » (temps, charge mentale, argent)
+
+Demande de Hari (30/11) : « une autre vidéo tendance, reprends la liste précédente » ; sujet choisi : Claude, 10 cas d'usage pour gagner du temps, de la charge mentale et de l'argent. La liste des 10 est celle de Hari. Ton demandé : positif, « c'est possible », pas d'avertissement à l'écran (les précautions sont dans la ressource).
+
+Preuve de tendance (vidIQ, 30/11) : IG @baptsimard.ia « Claude Code : 10 usages concrets » : 221 K vues, 56× la médiane.
+
+## Récit (12 phrases, 79,3 s, voix Charon)
+0. Tu utilises Claude juste pour écrire des mails ? Voici dix façons de gagner du temps, de la charge mentale, et de l'argent.
+1. Un : il te crée des PDF professionnels. Contrat, conditions de vente, revue de presse ou livre blanc, prêts à envoyer.
+2. Deux. Il gère tes mails et ton agenda. Il trie, prépare tes réponses, et cale tes rendez-vous.
+3. Trois : il repère tes abonnements oubliés dans ton relevé, et t'écrit le mail pour renégocier avec ta banque ou ton assurance.
+4. Quatre : il rédige ta réclamation, avec les articles de loi en ta faveur.
+5. Cinq : il compare plusieurs offres pour toi. Prix, services, garanties, et même les avis clients.
+6. Six. Il crée tes posts et tes carrousels pour les réseaux, sans ouvrir le moindre logiciel de montage.
+7. Sept : il te fait un site professionnel. Présentation, offres, produits, blog. Ce site, par exemple, est fait avec Claude.
+8. Huit : il développe ta propre application, pour ton quotidien ou pour ton entreprise.
+9. Neuf : il organise tout ton voyage. Billets, hôtel, transports, visites et budget, dans une appli que tu mets à jour en lui parlant.
+10. Dix : ton assistant personnel. Donne-lui ton contexte, tes mails, ton Drive, et demande-lui ce que tu veux. Il prépare même tes achats : tu n'as plus qu'à valider.
+11. Commente « dix », et je t'envoie les dix prompts !
+
+## Faits vérifiés (pages officielles, 30/11/2026)
+- Fichiers PDF, Word, Excel créés et modifiés dans la conversation, offres gratuite, Pro et Max (« Create and edit files ») : claude.com/blog/create-files, support.claude.com article 12111783.
+- Connecteurs Gmail (« Rédigez des réponses, résumez des fils de discussion et recherchez dans votre boîte de réception ») et Google Agenda (« Gérez votre agenda et coordonnez vos réunions sans effort ») : claude.com/marketplace/connectors. Les sources divergent sur l'offre gratuite : rien n'est dit à l'écran sur l'offre.
+- Recherche web, toutes offres : claude.com/blog/web-search.
+- Applications (artifacts) avec stockage et partage : claude.com/blog/build-artifacts.
+- Achats : la règle la plus récente de Claude dans Chrome interdit à Claude de payer lui-même. D'où la phrase « Il prépare même tes achats : tu n'as plus qu'à valider » (pas de « donne-lui ta carte bleue »).
+- Site reflex-ia.com : construit avec Claude (Claude Code), capture de la page d'accueil du 28/11/2026. Le domaine réel est reflex-ia.com (astro.config) ; « reflexi-ai.com » dans `.claude/CLAUDE.md` est une coquille.
+- Article L. 217-3 du Code de la consommation (garantie légale de conformité) : exemple de lettre. La ressource conseille de vérifier sur Légifrance.
+
+## Réel, reconstitué, exemple
+- Réel : captures claude.com (fichiers, Gmail, Google Agenda, recherche web, artifacts) du 30/11/2026 ; site reflex-ia.com ; carrousels Reflex IA n°1 à 6 ; photos Unsplash GGdnntBsHMw (couverture) et WXN9I67zIcc (Lisbonne).
+- Reconstitué ou exemple (marqués) : boîte de réception, relevé (montants d'exemple), lettre, tableau comparatif, appli « Ma semaine », appli de voyage, fenêtre claude.ai de l'assistant.
