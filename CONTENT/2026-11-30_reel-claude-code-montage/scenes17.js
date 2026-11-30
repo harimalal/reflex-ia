@@ -1,6 +1,75 @@
 /* ===== reel n°17 — « Je monte mes reels avec Claude Code » : tendance n°1 de novembre 2026 (Instagram, TikTok, YouTube), tutoriel en 5 étapes
    v2 (retour de Hari) : AUCUN code à l'écran ; chaque étape = une demande en français à Claude Code + un vrai résultat (tendances réelles, sources vérifiées, script du n°16, reels réels).
    Retour de Hari : toujours montrer le résultat réel (au début ET à la fin), plusieurs exemples. Outils et coûts vérifiés (claude.com/pricing, ai.google.dev). ===== */
+/* ===== commun (30/11, retours de Hari) : ouverture jamais figée + sous-titres en bas, sur une ligne, mot surligné de la couleur de la scène ===== */
+/* --- sous-titres : groupes de mots (une ligne), qui défilent ; le mot dit est surligné de la couleur de la scène --- */
+const SUB_Y = 1552, SUB_H = 104, SUB_FS = 62, SUB_W = 780;
+const subAccent = id => { const o = ORIG[id] || ORIG.intro; const m = /rgba?\((\d+),\s*(\d+),\s*(\d+)/.exec(o[1]); return m ? `rgb(${m[1]},${m[2]},${m[3]})` : '#6C5CE7'; };
+(function subsInit() {
+  const raw = []; TL.scenes.forEach(sc => sc.sent.forEach(s => (s.words || []).forEach(w => raw.push({ w: w.w, t0: w.t0, t1: w.t1, sc: sc.id, se: s.id }))));
+  const W = []; let pre = '';
+  raw.forEach(x => {
+    if (/^[«“(]+$/.test(x.w)) { pre += x.w + ' '; return; }
+    if (/^[»”):;!?.,…—–-]+$/.test(x.w)) { if (W.length) W[W.length - 1].w += (/^[»:;!?]/.test(x.w) ? ' ' : '') + x.w; return; }
+    W.push(Object.assign({}, x, { w: pre + x.w.replace(/\s*([»:;!?])$/, ' $1') })); pre = '';
+  });
+  const cv = document.createElement('canvas').getContext('2d'); cv.font = `900 ${SUB_FS}px 'Inter Display','Inter','Helvetica Neue',Arial,sans-serif`;
+  const width = ws => cv.measureText(ws.map(x => x.w).join(' ')).width + ws.length * 12;
+  const G = []; let cur = [];
+  W.forEach((x, i) => {
+    const prev = cur[cur.length - 1];
+    if (cur.length && (cur.length >= 4 || prev.se !== x.se || x.t0 - prev.t1 > .45 || width([...cur, x]) > SUB_W)) { G.push(cur); cur = []; }
+    cur.push(x); if (/[.,:;!?»…]$/.test(x.w) && cur.length >= 2) { G.push(cur); cur = []; }
+  });
+  if (cur.length) G.push(cur);
+  const grp = G.map((ws, i) => { const nx = G[i + 1]; const t0 = ws[0].t0 - .06, last = ws[ws.length - 1]; return { ws, t0, end: nx ? Math.min(nx[0].t0 - .06, last.t1 + .6) : last.t1 + .8 }; });
+  const layer = mk(stage, 'abs', null); layer.style.cssText += ';left:0;top:0;width:1080px;height:1920px;z-index:102;pointer-events:none';
+  const box = txt(layer, 'sub', '', (1080 - 900) / 2, SUB_Y, 900, SUB_H); box.dataset.deco = ''; box.dataset.bleed = '';
+  box.style.cssText += `;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:900 ${SUB_FS}px/1 var(--font);letter-spacing:-.02em;color:#fff`;
+  const bar = document.createElement('div'); bar.style.cssText = 'display:flex;align-items:center;gap:0 .14em;padding:14px 20px;border-radius:30px;background:rgba(15,16,32,.86);box-shadow:0 14px 34px rgba(15,16,32,.30)'; box.appendChild(bar);
+  let shown = -1, spans = [];
+  window.__subs = t => {
+    const k = grp.findIndex(g => t >= g.t0 && t < g.end);
+    if (k !== shown) { shown = k; bar.innerHTML = ''; spans = k < 0 ? [] : grp[k].ws.map(x => { const s = document.createElement('span'); s.textContent = x.w; s.style.cssText = 'padding:.1em .16em;border-radius:16px'; bar.appendChild(s); return s; }); }
+    if (k < 0) { box.style.opacity = 0; return; }
+    /* pendant la poussée entre deux scènes, le contenu qui monte traverse la bande : sous-titres masqués le temps de la transition */
+    const tr = TL.scenes.slice(1).some(sc => t >= sc.start - .02 && t < sc.start + .47);
+    const g = grp[k], p = P(t, Math.max(g.t0, ...TL.scenes.slice(1).filter(sc => sc.start <= t).map(sc => sc.start + .47)), .16); box.style.opacity = tr ? 0 : cl(p * 2.5); box.style.transform = `translateY(${(1 - eo(p)) * 26}px)`;
+    g.ws.forEach((x, i) => { const nx = g.ws[i + 1]; const on = t >= x.t0 - .03 && (nx ? t < nx.t0 - .03 : t < g.end); const s = spans[i];
+      s.style.background = on ? subAccent(x.sc) : 'transparent'; });
+  };
+})();
+
+/* --- ouverture : la couverture découpée en calques (image 0 = la couverture), puis tout bouge : zoom avant (fond plus lent),
+       logos ou bulles qui rebondissent l'un après l'autre et flottent, la pastille monte au centre, le bloc du bas se lève pour laisser
+       la place aux sous-titres, et zoom « punch » vers la scène suivante --- */
+function introCover(root, m) {
+  const t0 = m.start, E = m.end - m.start;
+  const lay = (parent, L) => { const d = mk(parent, 'abs', null); d.dataset.deco = ''; d.dataset.bleed = ''; place(d, L.x, L.y, L.w, L.h); const i = img(d, `assets/layers/${L.k}.png`); i.style.cssText += ';display:block;width:100%;height:100%';
+    if (L.cx != null) d.style.transformOrigin = `${L.cx - L.x}px ${L.cy - L.y}px`; return d; };
+  const bg = lay(root, LAYERS.find(l => l.k === 'bg')); bg.style.transformOrigin = '50% 40%';
+  const fg = mk(root, 'abs', null); fg.dataset.deco = ''; fg.dataset.bleed = ''; place(fg, 0, 0, 1080, 1920); fg.style.transformOrigin = '540px 760px';
+  const get = k => LAYERS.filter(l => l.k.startsWith(k));
+  const TT = get('ttl').map(L => lay(fg, L)), IT = get('it').map(L => ({ L, e: lay(fg, L) })), TG = get('tag').map(L => ({ L, e: lay(fg, L) })), PL = get('pill').map(L => ({ L, e: lay(fg, L) }));
+  const BR = get('brand').map(L => lay(root, L));
+  const low = Math.max(...IT.map(o => o.L.y + o.L.h - 80), ...TG.map(o => o.L.y + o.L.h - 80));
+  const LIFT = Math.max(0, low - 1536);
+  const tL = t0 + .15, tIt = IT.map((_, i) => t0 + .3 + i * .14), tPl = t0 + .12, tTg = t0 + .9, tEnd = m.end - .42;
+  ev('thump', tL, { amp: .6 }); tIt.forEach((a, i) => { ev('pop', a, { amp: .55 }); if (i % 2 === 0) ev('ding', a + .06, { f: 1046 + i * 130, amp: .45 }); });
+  ev('whoosh', tPl, { dur: .5 }); ev('pop', tPl + .45); ev('whoosh', tEnd + .05, { dur: .5 });
+  return t => {
+    const z = io(P(t, tL, Math.max(.5, tEnd - tL))), pu = P(t, tEnd, .42), punch = pu * pu;
+    bg.style.transform = `scale(${1 + .2 * z + .35 * punch})`;
+    fg.style.transform = `scale(${(1 + .07 * z) * (1 + 1.3 * punch)})`; fg.style.opacity = 1 - punch;
+    TT.forEach(e => { const p = P(t, t0 + .22, .5); e.style.transform = `scale(${1 + .07 * Math.sin(Math.PI * p)}) translateY(${Math.sin(t * 1.6) * 5 * cl((t - t0) * 2)}px)`; });
+    const lift = -LIFT * eo(P(t, tL, .6)), fl = cl((t - tL) * 2);
+    IT.forEach(({ e }, i) => { const p = P(t, tIt[i], .45);
+      e.style.transform = `translate(${Math.cos(t * 1.7 + i * 1.3) * 6 * fl}px,${lift + Math.sin(t * 2.1 + i * 1.1) * 10 * fl}px) rotate(${10 * Math.sin(Math.PI * p) * (i % 2 ? -1 : 1) + Math.sin(t * 1.4 + i) * 1.5 * fl}deg) scale(${1 + .2 * Math.sin(Math.PI * p)})`; });
+    TG.forEach(({ e }) => { const p = P(t, tTg, .6); e.style.transform = `translateY(${lift}px) rotate(${8 * Math.sin(Math.PI * 2 * p) * (1 - p)}deg) scale(${1 + .1 * Math.sin(Math.PI * p)})`; });
+    PL.forEach(({ L, e }) => { const p = eoBack(P(t, tPl, .55)), dy = (800 - (L.cy || 800)) * p; e.style.transform = `translateY(${dy + Math.sin(t * 1.9) * 6 * cl((t - tPl - .5) * 2)}px) scale(${1 + .08 * Math.sin(Math.PI * P(t, tPl + .4, .4))})`; });
+  };
+}
+
 const PEND = []; window.__wait = () => Promise.all(PEND.splice(0));
 const TOOLS = { claude: ['Claude', 'logo'] };
 const ORDER = ['claude'];
@@ -61,7 +130,7 @@ function stepper(root, k) {
 /* ----- 0 — ouverture (retour de Hari : « ne reste pas sur l'image, que ça anime dans les 2 secondes ») :
    la couverture reconstruite en calques (image 0 = la couverture), puis zoom avant, logos qui jaillissent, reels qui se mettent à jouer,
    zoom « punch » dans la carte du milieu → les trois vrais reels qui tournent ----- */
-const ORBIT = [['gemini', -310, -200], ['youtube', 310, -200], ['instagram', -380, 60], ['tiktok', 380, 60], ['ffmpeg', 0, -265]];
+const ORBIT = [['gemini', -310, -200], ['youtube', 310, -200], ['instagram', -380, 60], ['tiktok', 380, 60], ['ffmpeg', 0, -235]];
 scene('intro', [], (root, m) => {
   const cov = mk(root, 'abs', null); cov.dataset.deco = ''; cov.dataset.bleed = ''; place(cov, 0, 0, 1080, 1920); cov.style.overflow = 'hidden';
   const ph = mk(cov, 'abs', null); ph.dataset.deco = ''; place(ph, 0, 0, 1080, 1920); ph.style.cssText += ';background:url(assets/photo-montage.jpg) center/cover no-repeat;filter:saturate(1.1);transform-origin:50% 40%';
@@ -94,9 +163,9 @@ scene('intro', [], (root, m) => {
     orb.forEach(({ d, dx, dy }, i) => { const p = P(t, tO[i], .5), e = eoBack(p), w = Math.sin(t * 2 + i) * 10 * p;
       d.style.opacity = p > 0 ? 1 : 0; d.style.transform = `translate(${dx * e + w}px,${dy * e - w}px) scale(${.3 + .7 * e}) rotate(${(1 - eo(p)) * -90}deg)`; });
     R.forEach(({ v, r, f0 }, i) => { const ps = P(t, tP, .6), e = eoBack(ps); v.set(Math.max(t, tP), tP - (f0 - 1) / 15 - .01);
-      v.el.style.transform = `translate(${(i - 1) * 40 * e}px,${-30 * e + Math.sin(t * 2.4 + i) * 8 * ps}px) rotate(${r * (1 + .6 * e)}deg) scale(${1 + .04 * e})`; });
+      v.el.style.transform = `translate(${(i - 1) * 40 * e}px,${-30 * e - 120 * eo(P(t, tZ, .6)) + Math.sin(t * 2.4 + i) * 8 * ps}px) rotate(${r * (1 + .6 * e)}deg) scale(${1 + .04 * e})`; });
     const ph2 = P(t, tH, .5); hl.style.transform = `scale(${1 + .08 * Math.sin(Math.PI * ph2)}) rotate(${-2 * Math.sin(Math.PI * ph2)}deg)`;
-    const pb = P(t, tB, .5); pl.style.transform = `translateX(-50%) translateY(${-26 * Math.sin(Math.PI * pb)}px) scale(${1 + .06 * Math.sin(Math.PI * pb)})`;
+    const pb = P(t, tB, .5); const pq = P(t, tZ, .45); pl.style.transform = `translateX(-50%) translateY(${-26 * Math.sin(Math.PI * pb) + 240 * pq * pq}px) scale(${1 + .06 * Math.sin(Math.PI * pb)})`; pl.style.opacity = 1 - pq;   /* la pastille sort : place aux sous-titres */
     bg.style.opacity = P(t, tCut, .3);
     V.forEach(({ v }, i) => { const q = P(t, tCut + .12 * i, .45); put(v.el, { y: (1 - eoBack(q)) * 300 + Math.sin(t * 1.4 + i) * 10 * q, r: (i - 1) * 4 * q, s: .7 + .3 * eoBack(q), op: cl(q * 3) }); v.set(t, tCut); }); };
 });
