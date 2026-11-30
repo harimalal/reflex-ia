@@ -1,0 +1,128 @@
+{
+ "_note": "Reel n°16 « Ton texte sent l'IA ? » : sujet tendance Instagram + TikTok + YouTube Shorts FR (novembre 2026, vidIQ). Tutoriel : tics d'IA listés par Wikipédia (Signs of AI writing), étude StoryScope (université du Maryland, 61 608 histoires), méthode en 5 règles. Exemples marqués « Exemple ». Mode direct.",
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Charon",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.35,
+ "nombres_autorises": [
+  "5",
+  "61",
+  "608",
+  "61 608",
+  "2026"
+ ],
+ "cta_contient": "Abonne-toi",
+ "max_mots_visibles": 70,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Ton texte a l'air écrit par une IA ? Tes lecteurs le voient tout de suite.",
+     "cap": "Ton texte a l'air écrit par une IA ? Tes lecteurs le voient tout de suite."
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Regarde ce post. Il y a « pas seulement… mais aussi », un tiret long, « de plus », « crucial », et « j'espère que cela t'aide ». Cinq tics d'IA.",
+     "cap": "Regarde ce post. Il y a « pas seulement… mais aussi », un tiret long, « de plus », « crucial », et « j'espère que cela t'aide ». Cinq tics d'IA.",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Les contributeurs de Wikipédia en ont même fait la liste. Et une étude de l'université du Maryland, sur plus de soixante mille histoires, montre que l'IA explique trop, et lisse tout.",
+     "cap": "Les contributeurs de Wikipédia en ont même fait la liste. Et une étude de l'université du Maryland, sur plus de soixante mille histoires, montre que l'IA explique trop, et lisse tout."
+    },
+    {
+     "id": "s4",
+     "voice": "Lui dire « fais plus humain » ne suffit pas. Il faut lui dire quoi éviter.",
+     "cap": "Lui dire « fais plus humain » ne suffit pas. Il faut lui dire quoi éviter.",
+     "hold": 0.5
+    }
+   ]
+  },
+  {
+   "id": "methode",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Colle ton texte dans ChatGPT. Ajoute ces règles. Pas de « non seulement, mais aussi ». Pas de tirets longs. Pas de mots creux. Des phrases courtes, comme à l'oral. Et pas de morale à la fin.",
+     "cap": "Colle ton texte dans ChatGPT. Ajoute ces règles. Pas de « non seulement, mais aussi ». Pas de tirets longs. Pas de mots creux. Des phrases courtes, comme à l'oral. Et pas de morale à la fin."
+    },
+    {
+     "id": "s6",
+     "voice": "Et tu envoies.",
+     "cap": "Et tu envoies.",
+     "hold": 0.8
+    }
+   ]
+  },
+  {
+   "id": "apres",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Résultat : un texte direct, qui sonne comme toi.",
+     "cap": "Résultat : un texte direct, qui sonne comme toi.",
+     "hold": 1.2
+    }
+   ]
+  },
+  {
+   "id": "bonus",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et pour ne plus jamais le répéter, colle ces règles dans tes instructions personnalisées.",
+     "cap": "Et pour ne plus jamais le répéter, colle ces règles dans tes instructions personnalisées.",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+     "cap": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !"
+    }
+   ]
+  }
+ ]
+}
