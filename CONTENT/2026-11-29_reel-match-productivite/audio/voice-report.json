@@ -1,0 +1,65 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Tu veux t'organiser avec l'IA, mais tu ne sais pas quel outil prendre ? Voilà le match !",
+  "entendu": "Tu veux t'organiser avec l'IA, mais tu ne sais pas quel outil prendre ? Voilà le match.",
+  "similarite": 1.0,
+  "parole_s": 3.63,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "usages",
+  "attendu": "Tes docs et ton wiki ? Notion. Tes tâches et tes projets ? ClickUp. Un brainstorm ? Miro. Une présentation ? Gamma. Parler à ton équipe ? Slack. Une base de données ? Airtable.",
+  "entendu": "Tes docs et ton wiki ? Notion. Tes tâches et tes projets ? ClickUp. Un brainstorm ? Miro. Une présentation ? Gamma. Parler à ton équipe ? Slack. Une base de données ? Airtable.",
+  "similarite": 1.0,
+  "parole_s": 12.31,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "metiers",
+  "attendu": "Et selon ton métier.",
+  "entendu": "et selon ton métier",
+  "similarite": 1.0,
+  "parole_s": 1.12,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "metiers",
+  "attendu": "Startup ? ClickUp. Équipe éditoriale ? Notion. Designer ? Miro. Direction de projets ? Monday. Fondateur solo ? Gamma. Support client ? Loom.",
+  "entendu": "Startup : ClickUp. Équipe éditoriale : Notion. Designer : Miro. Direction de projet : Monday. Fondateur solo : Gamma. Support client : Loom.",
+  "similarite": 1.0,
+  "parole_s": 11.26,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "pieges",
+  "attendu": "Et attention aux pièges.",
+  "entendu": "Et attention aux pièges !",
+  "similarite": 1.0,
+  "parole_s": 1.26,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "pieges",
+  "attendu": "Loom peut faire exploser ta facture. ClickUp fait payer tes invités. Monday impose trois sièges minimum. Et Airtable ajoute des sièges sans prévenir.",
+  "entendu": "Loom peut faire exploser ta facture. ClickUp fait payer tes invités, Monday impose trois sièges minimum, et Airtable ajoute des sièges sans prévenir.",
+  "similarite": 1.0,
+  "parole_s": 9.3,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le match pour tes outils ? Commente « match », et je t'envoie le comparatif !",
+  "entendu": "Tu veux le match pour tes outils ? Commente match et je t'envoie le comparatif.",
+  "similarite": 1.0,
+  "parole_s": 3.54,
+  "ok_texte": true
+ }
+]
