@@ -1,19 +1,8 @@
 # Reel n°19 — « Ton CV est trié par un robot ? » (l'IA adapte ton CV, sans rien inventer)
 
-**État au 30/11/2026 : tout est prêt SAUF la voix.** Le plafond de dépense mensuel du projet Google (voix Gemini « Charon ») est atteint : `tts.py` renvoie une erreur 429. Hari a choisi « reel muet pour l'instant ». Le minutage actuel (70,3 s) est **estimé** (0,305 s par mot, mesuré sur la voix du n°18) ; il se recale tout seul quand la vraie voix existe. Aucun MP4 final n'est livré.
+**État au 30/11/2026 : terminé.** Voix Gemini « Charon » générée après relèvement du plafond (13 appels, 0,01 $ la phrase environ), rendu, mixage à −14 LUFS (crête −1,4 dBFS), 0 image figée (1,5 s) et 0 sur les 3 premières secondes (0,5 s). Durée **68,9 s**. Livrable : `REELS_INSTAGRAM/reel-instagram-reflexia-19.mp4`.
 
-## Pour finir (quand le plafond Gemini est relevé)
-```
-cd CONTENT/2026-11-30_reel-cv-ia-ats
-python3 -I tts.py /tmp/w23          # vraie voix Charon ; remplace audio/voice-report.json (la ligne « estime » disparaît)
-python3 -I plan.py && node assemble.cjs && node events.cjs && node qa.cjs
-node standard.cjs .                 # doit rester vert
-node synth.cjs /tmp/w23 && node render.cjs --out out/reel-muet.mp4 --frames /tmp/w23/frames --workers 4
-python3 -I mix.py /tmp/w23 out/reel-muet.mp4 out/reel-19.mp4 --sans-nappe --sfx 0.3   # −14 LUFS
-# contrôles : ebur128, freezedetect=n=0.001:d=1.5, puis d=0.5 sur les 3 premières secondes
-```
-Puis copier le MP4 dans `REELS_INSTAGRAM/reel-instagram-reflexia-19.mp4`, mettre à jour `INDEX.md` et `LIENS_INSTAGRAM.md`, envoyer à Hari.
-Après la vraie voix, relire les phrases où la lecture peut changer l'intonation (comme la s8 du n°18) et la durée totale (≤ 90 s).
+La phrase 10 a été reformulée : la 1re version, « Reprends la formulation exacte de l'offre : gestion de projet Agile, pas méthodes agiles », était lue sans sa 1re moitié. Version finale : « Utilise la formulation exacte de l'offre. Si elle dit gestion de projet Agile, n'écris pas méthodes agiles. » La transcription de contrôle entend « méthode agile » au singulier ; la vidéo affiche « méthodes agiles » comme la page France Travail.
 
 ## Pourquoi ce sujet (vidIQ, 30/11/2026)
 - TikTok @julie.jobtips : 273,9 K vues, 289 fois la médiane du compte.
@@ -23,7 +12,7 @@ Idée n°3 de `CONTENT/IDEES_SUJETS_TENDANCE.md`.
 ## L'angle
 Démonter le mythe (« 75 % des CV sont rejetés par un robot ») avec ce que disent les sources officielles, puis donner la vraie méthode : les mots de l'offre, tes vraies expériences, ce qui manque, le format. **Claude n'invente jamais une expérience.**
 
-## Récit (13 phrases, durée estimée 70,3 s)
+## Récit (13 phrases, 68,9 s)
 1. *(couverture animée)* Ton CV est trié par un robot ? Tu envoies des candidatures, et personne ne répond.
 2. **Avant / Après** (exemple) : Voici le même CV, avant et après : Claude y met les mots exacts de l'offre.
 3. **Le mythe** (vraie page France Travail derrière) : On lit partout que soixante-quinze pour cent des CV sont rejetés par un robot. Je n'ai trouvé aucune source solide derrière.
@@ -33,7 +22,7 @@ Démonter le mythe (« 75 % des CV sont rejetés par un robot ») avec ce que di
 7. **La méthode** (vraie page Hellowork, puis reconstitution claude.ai) : Mais ces logiciels comparent surtout des mots-clés. Alors donne à Claude ton vrai CV, et l'offre.
 8. **Les mots de l'offre** (reconstitution) : Il repère les mots de l'offre, puis reformule tes vraies expériences avec ces mots, sans rien inventer.
 9. **Ce qui manque** (reconstitution) : Et s'il te manque une compétence, il te le dit, au lieu de l'inventer.
-10. **La formulation exacte** (vraie page France Travail) : Reprends la formulation exacte de l'offre : gestion de projet Agile, pas méthodes agiles.
+10. **La formulation exacte** (vraie page France Travail) : Utilise la formulation exacte de l'offre. Si elle dit gestion de projet Agile, n'écris pas méthodes agiles.
 11. **Le format** (vraie page France Travail) : Côté format : des titres classiques, un PDF dont on peut sélectionner le texte, et pas de tableaux.
 12. **Les limites** (vraie page Hellowork) : Ça t'aide à être repéré. Ça ne remplace ni ton expérience, ni ta relecture.
 13. **Appel à l'action** : Commente « CV », et je t'envoie les prompts !
@@ -65,6 +54,7 @@ Démonter le mythe (« 75 % des CV sont rejetés par un robot ») avec ce que di
 - **Dans la zone sûre de la grille Instagram** : contenu y 310 → 1582 (zone y 300 → 1620), contrôlé par `cover-safe.cjs --check`.
 
 ## Contrôles faits (30/11)
-- `qa.cjs` vert (la vérification de la voix est suspendue tant que la voix est estimée), 703 instants sans chevauchement de texte, aucun texte qui déborde.
-- `standard.cjs` vert : 8 éléments animés dans la 1re seconde, sous-titres sur 13 phrases sur 13, captures réelles sur 8 scènes sur 11 (73 %).
-- **Pas encore fait** : voix, rendu, mixage, contrôle de gel d'image, planche relue sur le rendu final.
+- `tts.py` : similarité de transcription ≥ 0,95 sur les 13 phrases (s10 : 0,99 après reformulation).
+- `qa.cjs` vert, 689 instants sans chevauchement de texte, aucun texte qui déborde, aucun logo sur un texte.
+- `standard.cjs` vert : 8 éléments animés dans la 1re seconde, sous-titres sur 13 phrases sur 13, captures réelles sur 8 scènes sur 11 (73 %) ; couverture dans la zone sûre de la grille.
+- Son : −14,0 LUFS, crête −1,4 dBFS. Aucune image figée.
