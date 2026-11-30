@@ -89,28 +89,35 @@ scene('intro', ['0 réponse'], (root, m) => {
     const q = P(t, tR, .4); nr.style.visibility = q <= 0 ? 'hidden' : 'visible'; nr.style.transform = `scale(${.5 + .5 * eoBack(q)}) rotate(${(1 - eo(q)) * -8}deg)`; nr.style.opacity = cl(q * 3) * out; };
 });
 
-/* ----- 1 — le problème : la pile passe au scanner du logiciel de tri, qui cherche les mots-clés de l'annonce ----- */
+/* ----- 1 — le problème : le CV en grand, zoom lent, le scan passe dessus en direct, puis la recherche des mots-clés de l'annonce ----- */
 const KEYS = ['Gestion de projet', 'Coordonner les acteurs', 'Déploiement des produits', 'Normes qualité et sécurité'];
-scene('probleme', ['Le premier tri', 'Logiciel de tri', ...KEYS.map(k => k + ' ?')], (root, m) => {
+scene('probleme', ['Le premier tri', 'Recherche :', 'Mot-clé absent', ...KEYS.map(k => k + ' ?')], (root, m) => {
   const s2 = S(m, 's2');
   const lab = swap(root, 'lbl', [{ html: 'Le premier tri', a: s2.start - .1 }], 84, LAB_Y, 846, LAB_H);
-  const pile = [...Array(5)].map((_, i) => { const c = makeCV(root, 120 + i * 14, 470 + i * 10, .3, false); c.box.style.transform = `rotate(${[-6, 4, -2, 5, -1][i]}deg)`; return c; });
-  const cv = makeCV(root, 170, 520, .3, false); cv.box.style.zIndex = 12;
-  const sc = mk(root, 'abs', null); sc.dataset.deco = ''; place(sc, 84, 850, 846, 120); sc.style.cssText += ';z-index:14;border-radius:30px;background:#0F1020;box-shadow:0 20px 50px rgba(15,16,32,.35)';
-  ui(sc, 'Logiciel de tri', 36, 0, 420, 120, 'font:900 40px/1 var(--font);color:#fff'); const led = mk(sc, 'abs', null); led.dataset.deco = ''; place(led, 846 - 70, 46, 28, 28); led.style.cssText += ';border-radius:50%';
-  const slot = mk(sc, 'abs', null); slot.dataset.deco = ''; place(slot, 470, 52, 260, 16); slot.style.cssText += ';border-radius:8px;background:#2A2C40';
-  const laser = mk(root, 'abs', null); laser.dataset.deco = ''; place(laser, 84, 0, 846, 8); laser.style.cssText += ';z-index:13;background:#2BE38B;box-shadow:0 0 30px 10px rgba(43,227,139,.55);border-radius:4px';
-  const big = makeCV(root, 84, 1000, .48, false); big.box.style.zIndex = 11;
-  const kw = KEYS.map((k, i) => { const e = chip(root, 470, 1000 + i * 132, 460, 112, k + ' ?', 'ok', 27); e.style.borderColor = '#E5A800'; return e; });
-  const tS = wt(s2, 'scanne') - .4, tK = wt(s2, 'mots') - .4;
-  ev('whoosh', s2.start, { dur: .4 }); ev('whoosh', tS, { dur: .6 }); for (let k = 0; k < 10; k++) ev('tick', tS + .3 + k * .12, { f: 2000 + k * 90, amp: .25 }); KEYS.forEach((_, i) => ev('pop', tK + i * .22, { amp: .4 }));
+  const S0 = .84, X0 = 221, Y0 = 430;
+  const cam = mk(root, 'abs', null); cam.dataset.deco = ''; place(cam, 0, 0, 1080, 1920); cam.style.transformOrigin = '540px 430px';
+  const cv = makeCV(cam, X0, Y0, S0, false);
+  const lines = [...cv.inner.querySelectorAll('li, div[style*="font:800 21px"], div[style*="font:500 19px"], div[style*="font:700 19px"]')];
+  const H = CVH * S0;
+  const veil = mk(cam, 'abs', null); veil.dataset.deco = ''; place(veil, X0, Y0, CVW * S0, 0); veil.style.cssText += ';background:linear-gradient(rgba(43,227,139,0),rgba(43,227,139,.14));pointer-events:none';
+  const laser = mk(cam, 'abs', null); laser.dataset.deco = ''; place(laser, X0 - 16, Y0, CVW * S0 + 32, 8); laser.style.cssText += ';background:#2BE38B;box-shadow:0 0 34px 12px rgba(43,227,139,.6);border-radius:4px';
+  const bar = mk(root, 'abs', null); bar.dataset.deco = ''; place(bar, 84, 1422, 846, 110); bar.style.cssText += ';z-index:29;border-radius:34px;background:#fff;box-shadow:0 18px 44px rgba(20,15,50,.22)';
+  ui(bar, 'Recherche :', 30, 0, 230, 110, `font:800 30px/1 var(--font);color:${MUTED}`);
+  const kws = KEYS.map(k => ui(bar, k + ' ?', 250, 0, 480, 110, 'font:900 34px/1 var(--font);white-space:nowrap'));
+  const x = tickBadge(bar, 846 - 30 - 64, 23, 64, true); x.style.background = RED;
+  const tS = Math.min(wt(s2, 'scanne') - .6, s2.start + 2.0), dS = 3.3, tK = wt(s2, 'mots') - .35, DK = Math.max(.35, (m.end - .3 - tK) / KEYS.length);
+  ev('whoosh', s2.start, { dur: .4 }); ev('whoosh', tS, { dur: dS, amp: .35 }); for (let k = 0; k < 14; k++) ev('tick', tS + k * dS / 14, { f: 1800 + (k % 5) * 120, amp: .22 });
+  ev('pop', tK, { amp: .5 }); KEYS.forEach((_, i) => { ev('tick', tK + i * DK, { f: 2400, amp: .3 }); ev('thump', tK + i * DK + DK * .55, { amp: .35 }); });
   return t => { lab(t);
-    const pIn = P(t, s2.start, .5); pile.forEach(c => { c.box.style.opacity = cl(pIn * 3); });
-    const pm = io(P(t, tS - .3, .8)); cv.box.style.transform = `translate(${pm * 400}px,${pm * 260}px) rotate(${(1 - pm) * -4}deg)`; cv.box.style.opacity = 1 - P(t, tS + .5, .2);
-    const pb = P(t, tS + .45, .4); big.box.style.visibility = pb <= 0 ? 'hidden' : 'visible'; big.box.style.transform = `translateY(${(1 - eo(pb)) * -140}px)`; big.box.style.opacity = cl(pb * 3);
-    const scan = P(t, tS + .6, 1.6); laser.style.top = (1000 + (CVH * .48) * ((scan * 2) % 1)) + 'px'; laser.style.width = (CVW * .48) + 'px'; laser.style.opacity = scan > 0 && scan < 1 ? 1 : 0;
-    led.style.background = scan > 0 && scan < 1 ? (Math.sin(t * 20) > 0 ? '#2BE38B' : '#145C3A') : '#3A3C52';
-    kw.forEach((e, i) => { pop(e, t, tK + i * .22, 50); show(e, t, tK + i * .22); }); };
+    pop(cv.box, t, s2.start, 100);
+    const z = io(P(t, s2.start, m.end - s2.start)); cam.style.transform = `scale(${1 + .08 * z})`;
+    const p = P(t, tS, dS), on = p > 0 && p < 1, yy = Y0 + H * p;
+    laser.style.top = yy + 'px'; laser.style.opacity = on ? 1 : 0; veil.style.height = (H * p) + 'px'; veil.style.opacity = on ? 1 : (p >= 1 ? .5 : 0);
+    lines.forEach((e, i) => { const fr = (i + .5) / lines.length, d = p - fr; e.style.background = on && d > 0 && d < .08 ? 'rgba(43,227,139,.25)' : 'transparent'; });
+    const q = P(t, tK, .35); bar.style.visibility = q <= 0 ? 'hidden' : 'visible'; put(bar, { y: (1 - eoBack(q)) * 60, op: cl(q * 3) });
+    const k = Math.min(KEYS.length - 1, Math.max(0, Math.floor((t - tK) / DK)));
+    kws.forEach((e, i) => { const a = tK + i * DK, pk = P(t, a, .2); e.style.opacity = i === k ? cl(pk * 3) : 0; e.style.transform = `translateY(${i === k ? (1 - eo(pk)) * 30 : 0}px)`; });
+    const px = P(t, tK + k * DK + DK * .55, .2); x.style.opacity = t >= tK ? cl(px * 3) : 0; x.style.transform = `scale(${.6 + .4 * eoBack(px)})`; };
 });
 
 /* ----- 2 — match ou pas match : les mots de la vraie annonce ; le CV d'origine n'en reprend presque aucun (exemple : 42 %) ----- */
@@ -198,8 +205,8 @@ scene('edition', ['Claude réédite ton CV', 'Mots-clés repérés', 'Phrases r�
 scene('resultat', ['Ton CV corrigé', 'Même photo', 'Même mise en page', 'Match avec l\'annonce', 'Exemple', '75 %', '80 %', '86 %', 'Retenu', 'Pas retenu'], (root, m) => {
   const s7 = S(m, 's7');
   const lab = swap(root, 'lbl', [{ html: 'Ton CV corrigé', a: s7.start - .1 }], 84, LAB_Y, 846, LAB_H);
-  const cv = makeCV(root, 84, 450, .86, true);
-  const t1 = chip(root, 752, 470, 290, 84, 'Même photo', 'ok', 26), t2 = chip(root, 752, 566, 290, 84, 'Même mise en page', 'ok', 20);
+  const cv = makeCV(root, 84, 450, .7, true);
+  const t1 = chip(root, 640, 470, 290, 84, 'Même photo', 'ok', 28), t2 = chip(root, 640, 566, 290, 84, 'Même mise en page', 'ok', 22);
   [t1, t2].forEach(e => { e.style.zIndex = 20; });
   const gg = gauge(root, 84, 1060, 846, 430); gg.g.style.zIndex = 22;
   const tP = wt(s7, 'photo') - .3, tL = wt(s7, 'mise') - .3, tW = wt(s7, 'mots') - .3, tM = wt(s7, 'match') - 1.1;
