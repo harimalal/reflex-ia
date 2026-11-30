@@ -1,0 +1,176 @@
+{
+ "_note": "Reel n°18 « Tes affaires qui dorment = des centaines d'euros » : Claude rédige les annonces Vinted (polo Ralph Lauren) et Leboncoin (Peugeot 208 diesel) à partir d'une photo ; à la chaîne le soir avec Notion + Claude dans Chrome. Sources dans SCRIPT.md.",
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Charon",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.35,
+ "nombres_autorises": [
+  "0",
+  "2",
+  "5",
+  "17",
+  "30",
+  "208",
+  "320",
+  "2000",
+  "1",
+  "3",
+  "4",
+  "6",
+  "100",
+  "68",
+  "000",
+  "2021"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer.",
+     "cap": "Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo.",
+     "cap": "Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo."
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Le problème, c'est le temps : les photos, le titre, la description, le prix. Résultat : seuls dix-sept pour cent des Français revendent régulièrement.",
+     "cap": "Le problème, c'est le temps : les photos, le titre, la description, le prix. Résultat : seuls dix-sept pour cent des Français revendent régulièrement."
+    }
+   ]
+  },
+  {
+   "id": "vinted",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille.",
+     "cap": "Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille."
+    }
+   ]
+  },
+  {
+   "id": "vintedform",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Il écrit le titre, la description, l'état, et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais.",
+     "cap": "Il écrit le titre, la description, l'état, et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais."
+    }
+   ]
+  },
+  {
+   "id": "lbc",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire.",
+     "cap": "Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire."
+    }
+   ]
+  },
+  {
+   "id": "lbcform",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Puis il rédige l'annonce complète : modèle, année, kilométrage, entretien. Et pense à la carte grise.",
+     "cap": "Puis il rédige l'annonce complète : modèle, année, kilométrage, entretien. Et pense à la carte grise."
+    }
+   ]
+  },
+  {
+   "id": "chaine",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et si tu as beaucoup d'affaires, fais-le à la chaîne, le soir. Tu listes tout dans Notion, et tu fais les photos.",
+     "cap": "Et si tu as beaucoup d'affaires, fais-le à la chaîne, le soir. Tu listes tout dans Notion, et tu fais les photos."
+    }
+   ]
+  },
+  {
+   "id": "chrome",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Claude, dans Chrome, prépare les annonces une par une. Toi, tu valides chaque publication.",
+     "cap": "Claude, dans Chrome, prépare les annonces une par une. Toi, tu valides chaque publication."
+    }
+   ]
+  },
+  {
+   "id": "impots",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Et bonne nouvelle : revendre tes propres affaires n'est pas imposable.",
+     "cap": "Et bonne nouvelle : revendre tes propres affaires n'est pas imposable."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « vendre », et je t'envoie tous les prompts !",
+     "cap": "Commente « vendre », et je t'envoie tous les prompts !"
+    }
+   ]
+  }
+ ]
+}

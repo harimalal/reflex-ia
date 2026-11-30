@@ -1,0 +1,91 @@
+# Reel n°18 — « Des centaines d'euros dorment chez toi » (Claude rédige tes annonces Vinted et Leboncoin)
+
+Demande de Hari (30/11) :
+- la vidéo porte sur la revente de ses affaires sur Vinted et Leboncoin ;
+- l'angle : « tu peux te faire des centaines d'euros avec ce qui traîne chez toi » ;
+- Claude rédige l'annonce à partir de ta photo ;
+- deux exemples précis : un polo Ralph Lauren sur Vinted et une Peugeot 208 diesel sur Leboncoin ;
+- à la fin, « à la chaîne, le soir » avec Notion et Claude dans Chrome : toi, tu fais les photos, Claude fait le titre, la description et le prix ;
+- tout est illustré par des captures réelles ou des reconstitutions identiques aux interfaces.
+
+C'est le 1er reel fait entièrement au **standard Reflex IA** : `standard.cjs` vert.
+
+Livrables : `REELS_INSTAGRAM/reel-instagram-reflexia-18.mp4`, `couverture-reel-instagram-reflexia-18.png` et `prompt-reel-instagram-reflexia-18.md`.
+
+## 1. Pourquoi ce sujet (vidIQ, 30/11/2026)
+- IG @vadimvision « ChatGPT peut vendre tes affaires à ta place » : 180 K vues, 15 fois la médiane du compte.
+- IG @coach_rudia « J'ai demandé à ChatGPT de vendre tout ce qui traîne chez moi » : 77 K vues, 43 fois.
+
+Les 7 idées de la recherche sont gardées dans `CONTENT/IDEES_SUJETS_TENDANCE.md`, pour Notion.
+
+## 2. Faits vérifiés
+- **320 € d'objets inutilisés par foyer en moyenne**. C'est l'estimation des sondés eux-mêmes ; la voix dit « selon un sondage ».
+  - 17 % seulement revendent régulièrement.
+  - Source : sondage OpinionWay pour Leboncoin, 24 au 26/09/2025, 1 054 personnes (cbnews.fr, presse-citron.net).
+- **Vinted, aucun frais pour le vendeur.** La page d'aide est capturée et surlignée dans la vidéo : https://www.vinted.fr/help/373
+- **Leboncoin, voiture d'un particulier :** vendue avec la carte grise. Le dépôt est gratuit pour les 2 premiers véhicules sur 12 mois. Sources : https://www.leboncoin.fr/dc/cgv et /dc/rules.
+- **Claude dans Chrome :**
+  - plans payants dès Pro ;
+  - remplit les formulaires des sites où l'on est connecté ;
+  - Chrome uniquement.
+  - Page capturée : https://claude.com/claude-in-chrome
+- **Connecteur Notion officiel :** https://claude.com/marketplace/connectors/notion
+- **Impôts :** « Puisqu'il s'agit de la vente de biens que je n'utilise plus, ces sommes ne sont pas imposables. » La phrase est capturée et surlignée sur la vraie page : https://www.impots.gouv.fr/particulier/questions/comment-declarer-mes-revenus-issus-de-leconomie-collaborative
+  - Attention : cette page cite encore les anciens seuils de transmission (20 ventes ou 3 000 €). La page « Revenus de plateformes collaboratives » donne 30 ventes ou 2 000 €.
+  - La vidéo ne cite donc **aucun seuil**. La ressource donne les deux pages.
+
+## 3. Ce qui est réel, et ce qui est reconstitué
+- **Réel :**
+  - les photos (Unsplash, licence Unsplash, téléchargements enregistrés) :
+    - polo `6GJvXl1fyx0` de Luiz Rogério Nunes ;
+    - Peugeot 208 `0j4l0BrGcwo` de Damian Kamp ;
+    - étagère `lkvD9xlWdU0` d'Annie Spratt ;
+    - pile de vêtements `-IlmDnJg5cg` d'Alejo Reinoso ;
+  - les captures de vinted.fr/help/373, claude.com/claude-in-chrome et impots.gouv.fr, prises le 30/11/2026 ;
+  - le texte de l'annonce du polo, rédigé par Claude à partir de la photo et des infos (marque, taille, porté quelques fois).
+- **Reconstitué, et marqué « Reconstitution » à l'écran :**
+  - la conversation claude.ai ;
+  - les formulaires Vinted et Leboncoin ;
+  - la base Notion ;
+  - la fenêtre Chrome avec le panneau Claude.
+
+  Leboncoin bloque les navigateurs automatiques, et la capture n'a pas été forcée.
+- **Exemples, marqués « Exemple » :**
+  - le prix du polo (25 €) : un conseil à comparer, pas une donnée de marché ;
+  - l'année, le kilométrage et la motorisation de la 208 (2021, 68 000 km, 1.5 BlueHDi 100) : des infos que le vendeur donne à Claude.
+  - La photo de la 208 n'en montre pas la motorisation.
+- La photo du polo est un polo bleu marine sans logo visible. La marque (Ralph Lauren) est donnée par le vendeur à Claude : c'est le fonctionnement réel, Claude ne devine pas une marque.
+
+## 4. Récit (65 s)
+1. *(couverture animée)* Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer.
+2. **Le résultat** (les deux annonces finies) : Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo.
+3. **Le problème** (vraie photo, puis 4 tâches, puis 17 %) : Le problème, c'est le temps : les photos, le titre, la description, le prix. Résultat : seuls dix-sept pour cent des Français revendent régulièrement.
+4. **Vinted** (la photo s'envoie dans Claude, la demande se tape) : Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille.
+5. (Réponse de Claude, formulaire Vinted qui se remplit, clic sur « Ajouter », puis la vraie page Vinted surlignée et « 0 € de frais vendeur ») : Il écrit le titre, la description, l'état, et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais.
+6. **Leboncoin** (vraie photo de la 208, puis les 6 photos à faire, cochées) : Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire.
+7. (Formulaire Leboncoin qui se remplit, puis « Carte grise obligatoire ») : Puis il rédige l'annonce complète : modèle, année, kilométrage, entretien. Et pense à la carte grise.
+8. **À la chaîne, le soir** (base Notion, lune, les vraies photos qui arrivent) : Et si tu as beaucoup d'affaires, fais-le à la chaîne, le soir. Tu listes tout dans Notion, et tu fais les photos.
+9. (Vraie page Claude dans Chrome, puis le panneau qui prépare les 4 annonces, puis « Publier » et « Validé par toi ») : Claude, dans Chrome, prépare les annonces une par une. Toi, tu valides chaque publication.
+10. **Impôts** (vraie page, phrase surlignée, « Pas imposable ») : Et bonne nouvelle : revendre tes propres affaires n'est pas imposable.
+11. **Appel à l'action** : Commente « vendre », et je t'envoie tous les prompts !
+
+## 5. Couverture
+- Photo de fond : l'étagère de vêtements.
+- Titre « Des centaines d'euros dorment chez toi ».
+- Les deux vraies photos d'exemple, avec les pastilles Vinted et leboncoin.
+- Les logos Vinted, leboncoin, Claude et Notion.
+- La pastille « L'IA rédige tes annonces ».
+
+Logos :
+- Vinted : simple-icons ;
+- Notion et Chrome : iconify « logos » ;
+- Claude : lobehub ;
+- leboncoin : nom de marque écrit dans sa couleur.
+
+## Contrôles
+- `qa.cjs` vert, 0 chevauchement sur 650 instants, 0 texte qui déborde.
+- `standard.cjs` vert :
+  - 11 éléments animés dans la 1re seconde ;
+  - sous-titres sur 10 phrases sur 11 ;
+  - captures réelles sur 7 scènes sur 9.
+- Voix : 11 phrases. s8 a été réécrite : « Tu as plein d'affaires ? » était lu « Il y a plein d'affaires ! ».

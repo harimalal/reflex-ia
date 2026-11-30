@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer.",
+  "entendu": "Tu as des affaires que tu n'utilises plus ? Selon un sondage, ça vaut en moyenne trois cent vingt euros par foyer.",
+  "similarite": 1.0,
+  "parole_s": 5.3,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "resultat",
+  "attendu": "Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo.",
+  "entendu": "Et avec l'IA, chaque annonce s'écrit toute seule, à partir d'une simple photo.",
+  "similarite": 1.0,
+  "parole_s": 3.99,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "probleme",
+  "attendu": "Le problème, c'est le temps : les photos, le titre, la description, le prix. Résultat : seuls dix-sept pour cent des Français revendent régulièrement.",
+  "entendu": "Le problème, c'est le temps. Les photos, le titre, la description, le prix. Résultat, seuls dix-sept pour cent des Français revendent régulièrement.",
+  "similarite": 1.0,
+  "parole_s": 8.83,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "vinted",
+  "attendu": "Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille.",
+  "entendu": "Exemple, un polo Ralph Lauren, tu envoies la photo à Claude avec la marque et la taille.",
+  "similarite": 1.0,
+  "parole_s": 5.25,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "vintedform",
+  "attendu": "Il écrit le titre, la description, l'état, et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais.",
+  "entendu": "Il écrit le titre, la description, l'état et te propose un prix. Tu n'as plus qu'à le coller dans Vinted. Et pour le vendeur, c'est sans frais.",
+  "similarite": 1.0,
+  "parole_s": 7.53,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "lbc",
+  "attendu": "Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire.",
+  "entendu": "Pour une voiture, une Peugeot deux cent huit diesel sur Le Bon Coin, Claude te dit d'abord quelles photos faire.",
+  "similarite": 0.99,
+  "parole_s": 5.6,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "lbcform",
+  "attendu": "Puis il rédige l'annonce complète : modèle, année, kilométrage, entretien. Et pense à la carte grise.",
+  "entendu": "Puis, il rédige l'annonce complète : modèle, année, kilométrage, entretien, et pense à la carte grise.",
+  "similarite": 1.0,
+  "parole_s": 6.15,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "chaine",
+  "attendu": "Et si tu as beaucoup d'affaires, fais-le à la chaîne, le soir. Tu listes tout dans Notion, et tu fais les photos.",
+  "entendu": "Et si tu as beaucoup d'affaires, fais-le à la chaîne le soir. Tu listes tout dans Notion et tu fais les photos.",
+  "similarite": 1.0,
+  "parole_s": 5.6,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "chrome",
+  "attendu": "Claude, dans Chrome, prépare les annonces une par une. Toi, tu valides chaque publication.",
+  "entendu": "Claude in Chrome prépare les annonces une par une. Toi, tu valides chaque publication.",
+  "similarite": 0.98,
+  "parole_s": 4.8,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "impots",
+  "attendu": "Et bonne nouvelle : revendre tes propres affaires n'est pas imposable.",
+  "entendu": "Et bonne nouvelle, revendre tes propres affaires n'est pas imposable.",
+  "similarite": 1.0,
+  "parole_s": 3.35,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « vendre », et je t'envoie tous les prompts !",
+  "entendu": "Commente « vendre » et je t'envoie tous les prompts.",
+  "similarite": 1.0,
+  "parole_s": 2.5,
+  "ok_texte": true
+ }
+]
