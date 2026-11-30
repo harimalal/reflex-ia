@@ -1,88 +1,97 @@
-# 10 façons d'utiliser Claude : les 10 prompts à copier-coller
+# 10 choses que Claude fait à ta place : les 10 prompts à copier-coller
 
 *Ressource du reel Reflex IA n°20. À jour au 30 novembre 2026.*
 
 Tout se fait dans Claude (l'application ou claude.ai). Remplace ce qui est entre crochets.
+Pour chaque usage, la ligne **« À connecter »** dit quoi brancher (Paramètres de Claude → Connecteurs), comme dans la vidéo.
 
-Pour que Claude te rende de vrais fichiers (PDF, Word, Excel), active **« Create and edit files »** dans les paramètres de Claude. Pour les mails, l'agenda et Drive, connecte **Gmail, Google Agenda et Google Drive** dans les connecteurs.
+Pour que Claude te rende de vrais fichiers (PDF, Word, Excel), active **« Create and edit files »** dans Paramètres → Capacités.
 
 ---
 
-## 1. Un PDF professionnel (contrat, CGV, revue de presse, livre blanc)
+## 1. Ton brief du matin (mails à ne pas rater, rendez-vous, ce qui peut attendre)
+**À connecter : Gmail, Google Agenda.** Crée une **tâche planifiée** (Cowork, offres payantes) qui tourne chaque matin à 7 h :
 ```
-Crée-moi un [contrat de prestation / conditions générales de vente / revue de presse / livre blanc] en PDF, prêt à envoyer.
-Mon activité : [ce que tu fais]. Mes infos : [nom, adresse, SIRET, tarifs].
-Mise en page sobre et professionnelle, avec titres, sommaire si c'est long, et pied de page.
-Signale-moi les clauses à faire relire par un professionnel.
-```
-
-## 2. Tes mails et ton agenda
-```
-Regarde mes mails non lus de la semaine.
-Classe-les : urgent, à répondre, à lire plus tard.
-Prépare un brouillon de réponse pour chaque mail urgent, dans mon ton.
-Puis propose-moi des créneaux libres dans mon agenda pour les rendez-vous demandés.
+Chaque matin à 7 h, lis mes mails des dernières 24 heures et mon agenda du jour.
+Fais-moi un brief court en 3 parties :
+1. À ne pas rater : les mails importants (factures, devis, clients, école…) avec ce que je dois faire et avant quand.
+2. Mes rendez-vous du jour.
+3. Ce qui peut attendre (newsletters, promos), en une ligne.
+Le lundi, ajoute le programme de la semaine.
 ```
 
-## 3. Les abonnements oubliés, et le mail pour renégocier
-Joins ton relevé de compte (export CSV ou PDF), puis :
+## 2. Tes notes en photo → un PDF pro (contrat, devis, livre blanc)
+**À connecter : rien** (création de fichiers incluse). Joins la photo de tes notes, puis :
 ```
-Liste tous mes prélèvements récurrents : nom, montant, fréquence, total par mois et par an.
-Signale ceux que je semble ne plus utiliser.
-Puis écris un mail poli et ferme à ma [banque / assurance] pour renégocier mon contrat, en citant mon ancienneté.
-```
-
-## 4. Ta réclamation, avec les articles de loi en ta faveur
-```
-Rédige une lettre de réclamation à [entreprise] pour : [ton problème, dates, montant, numéro de commande].
-Cite les articles de loi français qui me donnent raison (Code de la consommation ou autre), avec leur numéro.
-Termine par ce que je demande précisément et un délai de réponse.
-```
-Astuce : vérifie le numéro de chaque article sur Légifrance avant d'envoyer.
-
-## 5. Comparer plusieurs offres
-```
-Compare ces offres de [produit ou service] : [offre A], [offre B], [offre C].
-Cherche sur le web : prix, services inclus, garanties, avis clients récents.
-Fais-moi un tableau, puis dis-moi laquelle choisir pour mon cas : [ton besoin].
+Voici mes notes manuscrites. Fais-en un [contrat de prestation / devis / livre blanc] en PDF, prêt à envoyer.
+Mes infos : [nom, adresse, SIRET, tarifs].
+Mise en page sobre et professionnelle, avec titres et pied de page.
 ```
 
-## 6. Tes posts et carrousels, sans logiciel de montage
+## 3. Tes abonnements oubliés, chiffrés sur un an
+**À connecter : Gmail** (pour le mail). Joins tes relevés de l'année (PDF ou CSV), puis :
 ```
-Je suis [ton métier]. Crée-moi un carrousel Instagram de 7 slides sur [sujet] :
-une accroche forte, une idée par slide, un appel à l'action à la fin.
-Fais les slides en images prêtes à publier, en 1080 × 1350, avec mes couleurs : [couleurs].
-Écris aussi la légende du post.
+Liste tous mes prélèvements récurrents : nom, montant, fréquence.
+Signale ceux que je semble ne plus utiliser, et calcule ce qu'ils me coûtent par an.
+Puis prépare dans Gmail le mail de résiliation pour chacun.
 ```
 
-## 7. Ton site professionnel
+## 4. Colis abîmé : la réclamation avec la loi en ta faveur
+**À connecter : Gmail.** Joins la photo du colis, puis :
 ```
-Crée-moi un site d'une page pour [ton activité] : présentation, mes offres avec les prix, mes produits, une section blog avec un premier article, et un formulaire de contact.
+Mon colis [numéro de commande] est arrivé abîmé le [date]. Voici la photo.
+Rédige la réclamation au vendeur [nom], en citant les articles du Code de la consommation qui me donnent raison
+(responsabilité du vendeur jusqu'à la livraison, article L. 216-4), et demande [remboursement / remplacement] sous 15 jours.
+```
+
+## 5. Il épluche les offres et te dit laquelle prendre
+**À connecter : rien** (recherche web incluse).
+```
+Compare [les 3 offres / les 3 modèles] : [A], [B], [C].
+Cherche sur le web : prix, garanties, avis clients récents.
+Fais-moi un tableau, puis dis-moi laquelle prendre pour mon cas : [ton besoin].
+```
+
+## 6. Un mois de posts et de carrousels en une conversation
+**À connecter : Claude Code** (pour générer les images des carrousels, comme Reflex IA).
+```
+Je suis [ton métier]. Prépare mes posts de [mois] : 3 par semaine, dont 1 carrousel.
+Pour chaque post : l'accroche, le texte, et pour les carrousels une idée par slide.
+Puis crée les slides en images 1080 × 1350 avec mes couleurs : [couleurs].
+```
+
+## 7. Ton site pro complet
+**À connecter : Claude Code, GitHub, Cloudflare** (le site reflex-ia.com est fait comme ça).
+```
+Fais-moi le site de mon activité : [ce que tu fais, pour qui, où].
+Pages : présentation, offres avec prix, produits, blog, contact.
 Style : [moderne / chaleureux / sobre], couleurs : [couleurs].
-Donne-moi le site prêt à mettre en ligne, et explique-moi comment le publier simplement.
+Mets-le en ligne sur Cloudflare Pages depuis mon dépôt GitHub.
 ```
 
-## 8. Ta propre application
+## 8. Ton appli, codée devant toi, partagée en un lien
+**À connecter : rien** (appli dans Claude).
 ```
-Crée-moi une application pour [gérer ma semaine / suivre mes dépenses / gérer mes devis et mes clients].
-Je veux pouvoir : [ajouter, cocher, filtrer, voir un total…].
-Garde mes données d'une fois sur l'autre. Fais simple et joli, utilisable sur téléphone.
+Fais-moi une appli pour suivre [mes devis / mes dépenses / ma semaine].
+Je veux pouvoir : [ajouter, changer un statut, filtrer, voir un total].
+Garde mes données, fais simple, utilisable sur téléphone. Puis publie-la pour que je la partage par un lien.
 ```
 
-## 9. Tout ton voyage
+## 9. Tout ton voyage, dans une appli que tu modifies en lui parlant
+**À connecter : rien** (recherche web incluse).
 ```
 Organise-moi [4 jours à Lisbonne] du [date] au [date], pour [nombre] personnes, budget [montant].
-Compare les billets, les hôtels et les transports sur place, propose les visites jour par jour, et calcule le budget total.
-Mets tout dans une petite application de voyage, que je pourrai modifier en te parlant.
+Billets, hôtel, visites jour par jour, budget total.
+Mets tout dans une petite application de voyage que je modifierai en te parlant.
 ```
 Ensuite : « Ajoute une journée à Sintra », « Remplace l'hôtel par un moins cher »…
 
 ## 10. Ton assistant personnel
+**À connecter : Gmail, Google Drive, Google Agenda, Claude dans Chrome.**
 ```
-Voici mon contexte : [ton métier, ta famille, tes habitudes, tes priorités].
-Tu as accès à mes mails, mon agenda et mon Drive.
-Prépare mon week-end : réserve une table pour samedi soir près de chez moi, trouve un cadeau d'anniversaire pour [personne] à moins de [montant], et prépare le panier.
-Je valide moi-même chaque paiement.
+Voici mon contexte : [ton métier, ta famille, tes priorités].
+Retrouve [la facture de ma chaudière] dans mon Drive.
+Puis commande [les filtres pour l'entretien] : prépare le panier, je valide moi-même.
 ```
 
 ---
@@ -92,8 +101,10 @@ Je valide moi-même chaque paiement.
 - Garde un « Projet » Claude par sujet (entreprise, maison, voyage) : il se souvient des documents et des consignes.
 
 ## Sources (pages officielles, 30/11/2026)
-- Créer et modifier des fichiers : https://claude.com/blog/create-files · https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
-- Connecteurs Gmail et Google Agenda : https://claude.com/marketplace/connectors/gmail · https://claude.com/marketplace/connectors/google-calendar
+- Créer et modifier des fichiers : https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+- Tâches planifiées (brief du matin) : https://support.claude.com/en/articles/13854387 · https://claude.com/resources/use-cases/build-a-daily-briefing-across-your-tools
+- Connecteurs Gmail, Google Agenda, Drive : https://claude.com/marketplace/connectors/gmail · https://claude.com/marketplace/connectors/google-calendar
 - Recherche web : https://claude.com/blog/web-search
-- Applications (artifacts) : https://claude.com/blog/build-artifacts
-- Claude dans Chrome (actions sur le web, autorisations) : https://support.claude.com/en/articles/12902428
+- Applications (artifacts) et partage : https://claude.com/blog/build-artifacts
+- Claude dans Chrome : https://support.claude.com/en/articles/12902428
+- Code de la consommation, article L. 216-4 (transfert des risques à la prise de possession) : https://www.legifrance.gouv.fr

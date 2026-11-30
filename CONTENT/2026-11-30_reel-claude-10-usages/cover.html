@@ -1,41 +1,38 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>10 façons d'utiliser Claude</title>
-<!-- Couverture n°20 : photo Unsplash GGdnntBsHMw (Windows, licence Unsplash), titre, 3 pastilles (temps, charge mentale, argent), vraies images :
-     site reflex-ia.com (capture du 28/11), carrousel Reflex IA, photo de Lisbonne (Unsplash WXN9I67zIcc) ; logos Claude, Gmail, Google Agenda, Drive.
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>10 choses que Claude fait à ta place</title>
+<!-- Couverture n°20 v6 : fond noir, vraie photo d'un téléphone avec l'application Claude (Unsplash _c9iPLn7emA, Aerps.com, licence Unsplash) en carte,
+     gros logo Claude Code posé au-dessus. Les briques de mots-clés n'apparaissent que dans l'animation d'ouverture, sorties de derrière le logo.
      Conçue dans la zone sûre de la grille Instagram (y 300 → 1620, x 40 → 1040). -->
 <style>
-:root{--ink:#0F1020;--yellow:#FFD93B;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif}
+:root{--ink:#0F1020;--yellow:#FFD93B;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif;--serif:'Bitstream Charter','Charter','Caladea',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
 #c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font)}
 .abs{position:absolute}
-.ph{left:0;top:0;width:1080px;height:1920px;background:url(assets/photos/cover.jpg) 50% 40%/cover no-repeat;filter:saturate(1.05)}
-.voile{left:0;top:0;width:1080px;height:1920px;background:linear-gradient(rgba(8,8,16,.9) 0%,rgba(8,8,16,.8) 32%,rgba(8,8,16,.5) 55%,rgba(8,8,16,.6) 70%,rgba(8,8,16,.92) 100%)}
+.ph{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(700px 600px at 50% 62%,#2A1A14 0%,#0B0B0F 70%)}
+.ecran{left:432px;top:690px;width:434px;height:922px;border-radius:52px;background:#FAF9F5;overflow:hidden}
+.ecran .notch{position:absolute;left:126px;top:0;width:172px;height:34px;border-radius:0 0 22px 22px;background:#111}
+.ecran .lg{position:absolute;left:167px;top:250px;width:100px;height:100px}
+.ecran .hi{position:absolute;left:0;top:372px;width:434px;text-align:center;font:400 44px/1.15 var(--serif);color:#141413}
+.ecran .in{position:absolute;left:22px;top:760px;width:390px;height:118px;border-radius:26px;background:#fff;border:2px solid #E5E2D8;box-shadow:0 6px 18px rgba(60,50,30,.08)}
+.ecran .in span{position:absolute;left:22px;top:18px;font:500 24px/1 var(--font);color:#9B998F}
+.ecran .in i{position:absolute;right:14px;bottom:12px;width:46px;height:46px;border-radius:12px;background:#D97757}
+.ecran .in i:after{content:'';position:absolute;left:16px;top:16px;width:12px;height:12px;border-left:4px solid #fff;border-top:4px solid #fff;transform:rotate(45deg)}
+.voile{display:none}
+.tel{position:absolute;left:280px;top:880px;width:520px;height:700px;border-radius:40px;overflow:hidden;transform:rotate(-3deg);box-shadow:0 40px 100px rgba(0,0,0,.8),0 0 0 2px rgba(255,255,255,.12);background:url(assets/photos/cover-phone.jpg) 88% 34%/auto 116% no-repeat}
 .brand{left:50%;top:310px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;height:76px;padding:0 38px;background:#fff;border-radius:999px;font:900 38px/1 var(--font);letter-spacing:.02em;color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
 .brand .dot{width:16px;height:16px;border-radius:50%;background:var(--red)}
-.ttl{left:30px;top:410px;width:1020px;text-align:center;font:900 124px/1.03 var(--font);letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.ttl{left:30px;top:402px;width:1020px;text-align:center;font:900 96px/1.0 var(--font);letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.6)}
 .hl{color:var(--ink);text-shadow:none;background:var(--yellow);padding:0 .1em;border-radius:.08em}
-.tags{left:60px;top:690px;width:960px;display:flex;justify-content:center;gap:16px}
-.tags span{height:70px;padding:0 26px;border-radius:999px;background:rgba(255,255,255,.16);border:3px solid rgba(255,255,255,.55);color:#fff;font:900 32px/64px var(--font);white-space:nowrap}
-.card{position:absolute;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 26px 60px rgba(0,0,0,.55);outline:7px solid #fff;outline-offset:-1px}
-.card img{width:100%;height:100%;object-fit:cover;display:block}
-.card b{position:absolute;left:12px;bottom:12px;height:44px;padding:0 16px;border-radius:999px;background:#fff;color:var(--ink);font:900 24px/44px var(--font)}
-.t{position:absolute;width:120px;height:120px;border-radius:32px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 16px 36px rgba(0,0,0,.45)}
-.t img{width:76px;height:76px;object-fit:contain}
-.pill{left:50%;top:1490px;transform:translateX(-50%);height:100px;padding:0 42px;border-radius:999px;background:#fff;color:var(--ink);display:flex;align-items:center;font:900 44px/1 var(--font);letter-spacing:-.02em;white-space:nowrap;box-shadow:0 18px 40px rgba(0,0,0,.4)}
-.pill b{color:#D97757;margin-left:.25em}
+.t{position:absolute;width:320px;height:320px;border-radius:78px;background:#fff;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.t img{width:150px;height:150px;object-fit:contain}
+.t b{font:900 32px/1 var(--font);letter-spacing:-.03em;color:var(--ink)}
 </style></head><body><div id="c">
-<div class="abs ph"></div><div class="abs voile"></div>
+<div class="abs ph"></div>
+<div class="abs voile"></div>
+<div class="tel" data-lay="bg"></div>
 <div class="abs brand">REFLEX<i class="dot"></i>IA</div>
-<div class="abs ttl"><span class="hl">10</span> façons<br>d'utiliser Claude</div>
-<div class="abs tags"><span>Temps</span><span>Charge mentale</span><span>Argent</span></div>
+<div class="abs ttl"><span class="hl">10</span> choses que<br>Claude fait<br>à ta place</div>
 <div id="logos">
-  <div class="card" style="left:70px;top:830px;width:300px;height:420px;transform:rotate(-6deg)"><img src="assets/shots/site-accueil.jpg" style="object-position:50% 0"><b>Site web</b></div>
-  <div class="card" style="left:390px;top:800px;width:300px;height:375px;transform:rotate(2deg)"><img src="assets/photos/car1.jpg"><b>Carrousels</b></div>
-  <div class="card" style="left:710px;top:840px;width:300px;height:420px;transform:rotate(6deg)"><img src="assets/photos/lisbonne.jpg" style="object-position:40% 50%"><b>Voyage</b></div>
-  <div class="t" style="left:150px;top:1300px;transform:rotate(-8deg)"><img src="assets/logos/gmail.png"></div>
-  <div class="t" style="left:330px;top:1250px;transform:rotate(-3deg)"><img src="assets/logos/gcal.png"></div>
-  <div class="t" style="left:640px;top:1250px;transform:rotate(3deg)"><img src="assets/logos/gdrive.png"></div>
-  <div class="t" style="left:820px;top:1300px;transform:rotate(8deg)"><img src="assets/logos/claude.png"></div>
+  <div class="t" style="left:410px;top:730px;width:260px;height:260px;border-radius:66px;transform:rotate(-4deg)"><img src="assets/logos/claude.png"><b>Claude Code</b></div>
 </div>
-<div class="abs pill">Temps, charge mentale,<b>argent</b></div>
 </div></body></html>

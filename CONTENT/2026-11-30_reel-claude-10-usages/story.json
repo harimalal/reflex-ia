@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°20 « 10 façons d'utiliser Claude » : temps, charge mentale, argent. Liste de Hari (30/11). Sources dans SCRIPT.md.",
+ "_note": "Reel n°20 v2 « 10 choses que Claude fait à ta place » : accroche bénéfice d'abord (brief des mails), interface claude.ai reconstituée. Liste de Hari (30/11). Sources dans SCRIPT.md.",
  "model": "gemini-3.1-flash-tts-preview",
  "voice": "Charon",
  "asr_model": "gemini-3.5-flash",
@@ -9,33 +9,57 @@
  "tail": 0.35,
  "nombres_autorises": [
   "0",
-  "00",
   "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "00",
   "10",
+  "11",
   "12",
   "13",
-  "2",
-  "2026",
-  "217",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
   "24",
+  "25",
+  "26",
+  "27",
+  "28",
   "29",
-  "3",
   "30",
   "34",
-  "4",
   "40",
   "46",
-  "5",
   "50",
-  "6",
+  "56",
   "62",
-  "7",
-  "720",
-  "8",
   "88",
-  "9",
   "90",
-  "99"
+  "99",
+  "150",
+  "216",
+  "217",
+  "320",
+  "480",
+  "5.5",
+  "562",
+  "720",
+  "800",
+  "2025",
+  "2026"
  ],
  "cta_contient": "Commente",
  "max_mots_visibles": 60,
@@ -49,8 +73,8 @@
    "sentences": [
     {
      "id": "s0",
-     "voice": "Tu utilises Claude juste pour écrire des mails ? Voici dix façons de gagner du temps, de la charge mentale, et de l'argent.",
-     "cap": "Tu utilises Claude juste pour écrire des mails ? Voici dix façons de gagner du temps, de la charge mentale, et de l'argent."
+     "voice": "Chaque matin, Claude lit tes mails à ta place et te dit ce que tu ne dois pas rater. Voici dix choses incroyables qu'il fait pour toi.",
+     "cap": "Chaque matin, Claude lit tes mails à ta place et te dit ce que tu ne dois pas rater. Voici dix choses incroyables qu'il fait pour toi."
     }
    ]
   },
@@ -62,8 +86,8 @@
    "sentences": [
     {
      "id": "s1",
-     "voice": "Un : il te crée des PDF professionnels. Contrat, conditions de vente, revue de presse ou livre blanc, prêts à envoyer.",
-     "cap": "Un : il te crée des PDF professionnels. Contrat, conditions de vente, revue de presse ou livre blanc, prêts à envoyer."
+     "voice": "Un : chaque matin, ton brief. Les mails à ne pas rater, tes rendez-vous, et ce qui peut attendre.",
+     "cap": "Un : chaque matin, ton brief. Les mails à ne pas rater, tes rendez-vous, et ce qui peut attendre."
     }
    ]
   },
@@ -75,8 +99,8 @@
    "sentences": [
     {
      "id": "s2",
-     "voice": "Deux. Il gère tes mails et ton agenda. Il trie, prépare tes réponses, et cale tes rendez-vous.",
-     "cap": "Deux. Il gère tes mails et ton agenda. Il trie, prépare tes réponses, et cale tes rendez-vous."
+     "voice": "Deux. Prends en photo tes notes : il en fait un PDF pro, contrat, devis ou livre blanc, prêt à envoyer.",
+     "cap": "Deux. Prends en photo tes notes : il en fait un PDF pro, contrat, devis ou livre blanc, prêt à envoyer."
     }
    ]
   },
@@ -88,8 +112,8 @@
    "sentences": [
     {
      "id": "s3",
-     "voice": "Trois : il repère tes abonnements oubliés dans ton relevé, et t'écrit le mail pour renégocier avec ta banque ou ton assurance.",
-     "cap": "Trois : il repère tes abonnements oubliés dans ton relevé, et t'écrit le mail pour renégocier avec ta banque ou ton assurance."
+     "voice": "Trois : donne-lui tes relevés de l'année. Il trouve tes abonnements oubliés, chiffre ce qu'ils te coûtent, et écrit le mail pour résilier.",
+     "cap": "Trois : donne-lui tes relevés de l'année. Il trouve tes abonnements oubliés, chiffre ce qu'ils te coûtent, et écrit le mail pour résilier."
     }
    ]
   },
@@ -101,8 +125,8 @@
    "sentences": [
     {
      "id": "s4",
-     "voice": "Quatre : il rédige ta réclamation, avec les articles de loi en ta faveur.",
-     "cap": "Quatre : il rédige ta réclamation, avec les articles de loi en ta faveur."
+     "voice": "Quatre : ton colis arrive abîmé ? Envoie-lui la photo. Il rédige ta réclamation, avec les articles de loi en ta faveur.",
+     "cap": "Quatre : ton colis arrive abîmé ? Envoie-lui la photo. Il rédige ta réclamation, avec les articles de loi en ta faveur."
     }
    ]
   },
@@ -114,8 +138,8 @@
    "sentences": [
     {
      "id": "s5",
-     "voice": "Cinq : il compare plusieurs offres pour toi. Prix, services, garanties, et même les avis clients.",
-     "cap": "Cinq : il compare plusieurs offres pour toi. Prix, services, garanties, et même les avis clients."
+     "voice": "Cinq : il épluche les offres pour toi. Prix, garanties, avis clients, et il te dit laquelle prendre.",
+     "cap": "Cinq : il épluche les offres pour toi. Prix, garanties, avis clients, et il te dit laquelle prendre."
     }
    ]
   },
@@ -127,8 +151,8 @@
    "sentences": [
     {
      "id": "s6",
-     "voice": "Six. Il crée tes posts et tes carrousels pour les réseaux, sans ouvrir le moindre logiciel de montage.",
-     "cap": "Six. Il crée tes posts et tes carrousels pour les réseaux, sans ouvrir le moindre logiciel de montage."
+     "voice": "Six. Un mois de posts et de carrousels, en une seule conversation, sans ouvrir aucun logiciel de montage.",
+     "cap": "Six. Un mois de posts et de carrousels, en une seule conversation, sans ouvrir aucun logiciel de montage."
     }
    ]
   },
@@ -140,8 +164,8 @@
    "sentences": [
     {
      "id": "s7",
-     "voice": "Sept : il te fait un site professionnel. Présentation, offres, produits, blog. Ce site, par exemple, est fait avec Claude.",
-     "cap": "Sept : il te fait un site professionnel. Présentation, offres, produits, blog. Ce site, par exemple, est fait avec Claude."
+     "voice": "Sept : décris ton activité, il te construit un site pro complet. Ce site est fait avec Claude.",
+     "cap": "Sept : décris ton activité, il te construit un site pro complet. Ce site est fait avec Claude."
     }
    ]
   },
@@ -153,8 +177,8 @@
    "sentences": [
     {
      "id": "s8",
-     "voice": "Huit : il développe ta propre application, pour ton quotidien ou pour ton entreprise.",
-     "cap": "Huit : il développe ta propre application, pour ton quotidien ou pour ton entreprise."
+     "voice": "Huit : décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
+     "cap": "Huit : décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien."
     }
    ]
   },
@@ -166,8 +190,8 @@
    "sentences": [
     {
      "id": "s9",
-     "voice": "Neuf : il organise tout ton voyage. Billets, hôtel, transports, visites et budget, dans une appli que tu mets à jour en lui parlant.",
-     "cap": "Neuf : il organise tout ton voyage. Billets, hôtel, transports, visites et budget, dans une appli que tu mets à jour en lui parlant."
+     "voice": "Neuf : tout ton voyage, billets, hôtel, visites et budget, dans une appli qui se met à jour quand tu lui parles.",
+     "cap": "Neuf : tout ton voyage, billets, hôtel, visites et budget, dans une appli qui se met à jour quand tu lui parles."
     }
    ]
   },

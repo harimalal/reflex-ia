@@ -30,3 +30,13 @@ Preuve de tendance (vidIQ, 30/11) : IG @baptsimard.ia « Claude Code : 10 usages
 ## Réel, reconstitué, exemple
 - Réel : captures claude.com (fichiers, Gmail, Google Agenda, recherche web, artifacts) du 30/11/2026 ; site reflex-ia.com ; carrousels Reflex IA n°1 à 6 ; photos Unsplash GGdnntBsHMw (couverture) et WXN9I67zIcc (Lisbonne).
 - Reconstitué ou exemple (marqués) : boîte de réception, relevé (montants d'exemple), lettre, tableau comparatif, appli « Ma semaine », appli de voyage, fenêtre claude.ai de l'assistant.
+
+## v2 (30/11/2026, retours de Hari)
+- Accroche « bénéfice d'abord » : « Chaque matin, Claude lit tes mails à ta place et te dit ce que tu ne dois pas rater. » ; titre de couverture « 10 choses que Claude fait à ta place ».
+- Couverture : fond noir, vraie photo d'un téléphone avec l'application Claude (Unsplash _c9iPLn7emA) en carte, gros logo Claude Code au-dessus (la photo du dossier « AI » avec les logos des LLM a été essayée : illisible sous le titre). Ouverture : des briques de mots-clés (mails, rapport, argent, voyage, liste des tâches, gestion de projet, formation…) sortent de derrière le logo puis défilent de gauche à droite ; flou de mouvement sur les textes (module commun du skill, pour tous les reels).
+- Plus de pages claude.com en anglais : interface claude.ai reconstituée au plus près (fond crème, bulle, réponse à empattements, champ « Répondre à Claude… », bouton orange), signalée « Reconstitution ».
+- Chaque usage montre la ligne « À connecter » avec les vrais logos (Gmail, Google Agenda, Drive, Chrome, Claude Code, GitHub, Cloudflare).
+- Usages en version « waouh » : 1 brief du matin (tâche planifiée), 2 notes en photo → PDF, 3 abonnements chiffrés sur un an, 4 colis abîmé + article L. 216-4, 5 il épluche les offres et conseille, 6 un mois de posts, 7 site complet, 8 appli codée devant toi et partagée en un lien, 9 voyage, 10 assistant (document retrouvé + panier à valider).
+- Ordre : le brief des mails passe en n°1 (accroche), les PDF en n°2.
+- Phrase 10 : formulation v1 gardée (« Donne-lui ton contexte, tes mails, ton Drive… ») : le quota de voix Gemini du jour était épuisé.
+- Vraies photos ajoutées (Unsplash) : matin 0lKTASWm_UQ, notes ftQrm7D1Rw0, carton 4SOWP1p8n0I, smartphones H8-mb0OBx6s.
