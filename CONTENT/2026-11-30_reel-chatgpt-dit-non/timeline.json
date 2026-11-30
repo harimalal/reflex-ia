@@ -1,0 +1,898 @@
+{
+ "total": 49.43,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 0.0,
+   "end": 5.45,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "ChatGPT te donne toujours raison ? C'est un vrai problème : il valide même tes pires idées.",
+     "cap": "ChatGPT te donne toujours raison ? C'est un vrai problème : il valide même tes pires idées.",
+     "start": 0.2,
+     "end": 5.1,
+     "words": [
+      {
+       "w": "ChatGPT",
+       "t0": 0.25,
+       "t1": 0.653
+      },
+      {
+       "w": "te",
+       "t0": 0.653,
+       "t1": 0.768
+      },
+      {
+       "w": "donne",
+       "t0": 0.768,
+       "t1": 1.055
+      },
+      {
+       "w": "toujours",
+       "t0": 1.055,
+       "t1": 1.515
+      },
+      {
+       "w": "raison",
+       "t0": 1.515,
+       "t1": 1.86
+      },
+      {
+       "w": "?",
+       "t0": 1.86,
+       "t1": 2.09
+      },
+      {
+       "w": "C'est",
+       "t0": 2.09,
+       "t1": 2.378
+      },
+      {
+       "w": "un",
+       "t0": 2.378,
+       "t1": 2.493
+      },
+      {
+       "w": "vrai",
+       "t0": 2.493,
+       "t1": 2.723
+      },
+      {
+       "w": "problème",
+       "t0": 2.723,
+       "t1": 3.183
+      },
+      {
+       "w": ":",
+       "t0": 3.183,
+       "t1": 3.413
+      },
+      {
+       "w": "il",
+       "t0": 3.413,
+       "t1": 3.528
+      },
+      {
+       "w": "valide",
+       "t0": 3.528,
+       "t1": 3.873
+      },
+      {
+       "w": "même",
+       "t0": 3.873,
+       "t1": 4.103
+      },
+      {
+       "w": "tes",
+       "t0": 4.103,
+       "t1": 4.275
+      },
+      {
+       "w": "pires",
+       "t0": 4.275,
+       "t1": 4.563
+      },
+      {
+       "w": "idées.",
+       "t0": 4.563,
+       "t1": 5.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 5.45,
+   "end": 10.8,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies… et il applaudit.",
+     "cap": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies… et il applaudit.",
+     "start": 5.65,
+     "end": 10.45,
+     "words": [
+      {
+       "w": "Regarde.",
+       "t0": 5.7,
+       "t1": 6.394
+      },
+      {
+       "w": "Tu",
+       "t0": 6.394,
+       "t1": 6.52
+      },
+      {
+       "w": "lui",
+       "t0": 6.52,
+       "t1": 6.709
+      },
+      {
+       "w": "dis",
+       "t0": 6.709,
+       "t1": 6.898
+      },
+      {
+       "w": "que",
+       "t0": 6.898,
+       "t1": 7.087
+      },
+      {
+       "w": "tu",
+       "t0": 7.087,
+       "t1": 7.214
+      },
+      {
+       "w": "quittes",
+       "t0": 7.214,
+       "t1": 7.655
+      },
+      {
+       "w": "ton",
+       "t0": 7.655,
+       "t1": 7.844
+      },
+      {
+       "w": "job",
+       "t0": 7.844,
+       "t1": 8.033
+      },
+      {
+       "w": "pour",
+       "t0": 8.033,
+       "t1": 8.286
+      },
+      {
+       "w": "vendre",
+       "t0": 8.286,
+       "t1": 8.664
+      },
+      {
+       "w": "des",
+       "t0": 8.664,
+       "t1": 8.853
+      },
+      {
+       "w": "bougies…",
+       "t0": 8.853,
+       "t1": 9.358
+      },
+      {
+       "w": "et",
+       "t0": 9.358,
+       "t1": 9.484
+      },
+      {
+       "w": "il",
+       "t0": 9.484,
+       "t1": 9.61
+      },
+      {
+       "w": "applaudit.",
+       "t0": 9.61,
+       "t1": 10.43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 10.8,
+   "end": 19.91,
+   "sent": [
+    {
+     "id": "s3",
+     "voice": "Et ce n'est pas qu'une impression : fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
+     "cap": "Et ce n'est pas qu'une impression : fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
+     "start": 11.0,
+     "end": 17.12,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 11.05,
+       "t1": 11.154
+      },
+      {
+       "w": "ce",
+       "t0": 11.154,
+       "t1": 11.259
+      },
+      {
+       "w": "n'est",
+       "t0": 11.259,
+       "t1": 11.519
+      },
+      {
+       "w": "pas",
+       "t0": 11.519,
+       "t1": 11.676
+      },
+      {
+       "w": "qu'une",
+       "t0": 11.676,
+       "t1": 11.989
+      },
+      {
+       "w": "impression",
+       "t0": 11.989,
+       "t1": 12.51
+      },
+      {
+       "w": ":",
+       "t0": 12.51,
+       "t1": 12.719
+      },
+      {
+       "w": "fin",
+       "t0": 12.719,
+       "t1": 12.875
+      },
+      {
+       "w": "octobre,",
+       "t0": 12.875,
+       "t1": 13.449
+      },
+      {
+       "w": "OpenAI",
+       "t0": 13.449,
+       "t1": 13.762
+      },
+      {
+       "w": "a",
+       "t0": 13.762,
+       "t1": 13.814
+      },
+      {
+       "w": "corrigé",
+       "t0": 13.814,
+       "t1": 14.179
+      },
+      {
+       "w": "sa",
+       "t0": 14.179,
+       "t1": 14.284
+      },
+      {
+       "w": "version",
+       "t0": 14.284,
+       "t1": 14.649
+      },
+      {
+       "w": "gratuite",
+       "t0": 14.649,
+       "t1": 15.066
+      },
+      {
+       "w": "pour",
+       "t0": 15.066,
+       "t1": 15.275
+      },
+      {
+       "w": "qu'elle",
+       "t0": 15.275,
+       "t1": 15.64
+      },
+      {
+       "w": "soit",
+       "t0": 15.64,
+       "t1": 15.848
+      },
+      {
+       "w": "moins",
+       "t0": 15.848,
+       "t1": 16.109
+      },
+      {
+       "w": "d'accord",
+       "t0": 16.109,
+       "t1": 16.526
+      },
+      {
+       "w": "avec",
+       "t0": 16.526,
+       "t1": 16.735
+      },
+      {
+       "w": "toi.",
+       "t0": 16.735,
+       "t1": 17.1
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "voice": "Mais tu peux régler ça toi-même, en trente secondes.",
+     "cap": "Mais tu peux régler ça toi-même, en trente secondes.",
+     "start": 17.2,
+     "end": 19.56,
+     "words": [
+      {
+       "w": "Mais",
+       "t0": 17.25,
+       "t1": 17.433
+      },
+      {
+       "w": "tu",
+       "t0": 17.433,
+       "t1": 17.525
+      },
+      {
+       "w": "peux",
+       "t0": 17.525,
+       "t1": 17.708
+      },
+      {
+       "w": "régler",
+       "t0": 17.708,
+       "t1": 17.983
+      },
+      {
+       "w": "ça",
+       "t0": 17.983,
+       "t1": 18.074
+      },
+      {
+       "w": "toi-même,",
+       "t0": 18.074,
+       "t1": 18.624
+      },
+      {
+       "w": "en",
+       "t0": 18.624,
+       "t1": 18.716
+      },
+      {
+       "w": "trente",
+       "t0": 18.716,
+       "t1": 18.99
+      },
+      {
+       "w": "secondes.",
+       "t0": 18.99,
+       "t1": 19.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reglage",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 19.91,
+   "end": 34.52,
+   "sent": [
+    {
+     "id": "s5",
+     "voice": "Ouvre les paramètres. Va dans Personnalisation. Puis dans les instructions personnalisées.",
+     "cap": "Ouvre les paramètres. Va dans Personnalisation. Puis dans les instructions personnalisées.",
+     "start": 20.11,
+     "end": 24.75,
+     "words": [
+      {
+       "w": "Ouvre",
+       "t0": 20.16,
+       "t1": 20.417
+      },
+      {
+       "w": "les",
+       "t0": 20.417,
+       "t1": 20.571
+      },
+      {
+       "w": "paramètres.",
+       "t0": 20.571,
+       "t1": 21.29
+      },
+      {
+       "w": "Va",
+       "t0": 21.29,
+       "t1": 21.392
+      },
+      {
+       "w": "dans",
+       "t0": 21.392,
+       "t1": 21.598
+      },
+      {
+       "w": "Personnalisation.",
+       "t0": 21.598,
+       "t1": 22.625
+      },
+      {
+       "w": "Puis",
+       "t0": 22.625,
+       "t1": 22.83
+      },
+      {
+       "w": "dans",
+       "t0": 22.83,
+       "t1": 23.036
+      },
+      {
+       "w": "les",
+       "t0": 23.036,
+       "t1": 23.19
+      },
+      {
+       "w": "instructions",
+       "t0": 23.19,
+       "t1": 23.806
+      },
+      {
+       "w": "personnalisées.",
+       "t0": 23.806,
+       "t1": 24.73
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "voice": "Colle ces quatre lignes. Dis-moi franchement quand je me trompe. Commence par les points faibles. Si tu n'es pas sûr, dis-le. Et zéro compliment inutile.",
+     "cap": "Colle ces quatre lignes. Dis-moi franchement quand je me trompe. Commence par les points faibles. Si tu n'es pas sûr, dis-le. Et zéro compliment inutile.",
+     "start": 24.83,
+     "end": 33.08,
+     "words": [
+      {
+       "w": "Colle",
+       "t0": 24.88,
+       "t1": 25.158
+      },
+      {
+       "w": "ces",
+       "t0": 25.158,
+       "t1": 25.325
+      },
+      {
+       "w": "quatre",
+       "t0": 25.325,
+       "t1": 25.659
+      },
+      {
+       "w": "lignes.",
+       "t0": 25.659,
+       "t1": 26.216
+      },
+      {
+       "w": "Dis-moi",
+       "t0": 26.216,
+       "t1": 26.605
+      },
+      {
+       "w": "franchement",
+       "t0": 26.605,
+       "t1": 27.217
+      },
+      {
+       "w": "quand",
+       "t0": 27.217,
+       "t1": 27.495
+      },
+      {
+       "w": "je",
+       "t0": 27.495,
+       "t1": 27.607
+      },
+      {
+       "w": "me",
+       "t0": 27.607,
+       "t1": 27.718
+      },
+      {
+       "w": "trompe.",
+       "t0": 27.718,
+       "t1": 28.274
+      },
+      {
+       "w": "Commence",
+       "t0": 28.274,
+       "t1": 28.72
+      },
+      {
+       "w": "par",
+       "t0": 28.72,
+       "t1": 28.887
+      },
+      {
+       "w": "les",
+       "t0": 28.887,
+       "t1": 29.053
+      },
+      {
+       "w": "points",
+       "t0": 29.053,
+       "t1": 29.387
+      },
+      {
+       "w": "faibles.",
+       "t0": 29.387,
+       "t1": 29.999
+      },
+      {
+       "w": "Si",
+       "t0": 29.999,
+       "t1": 30.111
+      },
+      {
+       "w": "tu",
+       "t0": 30.111,
+       "t1": 30.222
+      },
+      {
+       "w": "n'es",
+       "t0": 30.222,
+       "t1": 30.445
+      },
+      {
+       "w": "pas",
+       "t0": 30.445,
+       "t1": 30.612
+      },
+      {
+       "w": "sûr,",
+       "t0": 30.612,
+       "t1": 31.001
+      },
+      {
+       "w": "dis-le.",
+       "t0": 31.001,
+       "t1": 31.558
+      },
+      {
+       "w": "Et",
+       "t0": 31.558,
+       "t1": 31.669
+      },
+      {
+       "w": "zéro",
+       "t0": 31.669,
+       "t1": 31.891
+      },
+      {
+       "w": "compliment",
+       "t0": 31.891,
+       "t1": 32.448
+      },
+      {
+       "w": "inutile.",
+       "t0": 32.448,
+       "t1": 33.06
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "voice": "Puis enregistre.",
+     "cap": "Puis enregistre.",
+     "start": 33.16,
+     "end": 34.17,
+     "words": [
+      {
+       "w": "Puis",
+       "t0": 33.21,
+       "t1": 33.419
+      },
+      {
+       "w": "enregistre.",
+       "t0": 33.419,
+       "t1": 34.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apres",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 34.52,
+   "end": 39.02,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Même question… et là, il te pose les bonnes questions avant de te laisser foncer.",
+     "cap": "Même question… et là, il te pose les bonnes questions avant de te laisser foncer.",
+     "start": 34.72,
+     "end": 38.67,
+     "words": [
+      {
+       "w": "Même",
+       "t0": 34.77,
+       "t1": 34.983
+      },
+      {
+       "w": "question…",
+       "t0": 34.983,
+       "t1": 35.461
+      },
+      {
+       "w": "et",
+       "t0": 35.461,
+       "t1": 35.567
+      },
+      {
+       "w": "là,",
+       "t0": 35.567,
+       "t1": 35.886
+      },
+      {
+       "w": "il",
+       "t0": 35.886,
+       "t1": 35.992
+      },
+      {
+       "w": "te",
+       "t0": 35.992,
+       "t1": 36.099
+      },
+      {
+       "w": "pose",
+       "t0": 36.099,
+       "t1": 36.311
+      },
+      {
+       "w": "les",
+       "t0": 36.311,
+       "t1": 36.471
+      },
+      {
+       "w": "bonnes",
+       "t0": 36.471,
+       "t1": 36.79
+      },
+      {
+       "w": "questions",
+       "t0": 36.79,
+       "t1": 37.268
+      },
+      {
+       "w": "avant",
+       "t0": 37.268,
+       "t1": 37.534
+      },
+      {
+       "w": "de",
+       "t0": 37.534,
+       "t1": 37.64
+      },
+      {
+       "w": "te",
+       "t0": 37.64,
+       "t1": 37.746
+      },
+      {
+       "w": "laisser",
+       "t0": 37.746,
+       "t1": 38.118
+      },
+      {
+       "w": "foncer.",
+       "t0": 38.118,
+       "t1": 38.65
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bonus",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 39.02,
+   "end": 43.43,
+   "sent": [
+    {
+     "id": "s9",
+     "voice": "Et ça marche aussi avec Claude : colle les mêmes lignes dans les préférences de ton profil.",
+     "cap": "Et ça marche aussi avec Claude : colle les mêmes lignes dans les préférences de ton profil.",
+     "start": 39.22,
+     "end": 43.08,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 39.27,
+       "t1": 39.364
+      },
+      {
+       "w": "ça",
+       "t0": 39.364,
+       "t1": 39.457
+      },
+      {
+       "w": "marche",
+       "t0": 39.457,
+       "t1": 39.738
+      },
+      {
+       "w": "aussi",
+       "t0": 39.738,
+       "t1": 39.972
+      },
+      {
+       "w": "avec",
+       "t0": 39.972,
+       "t1": 40.159
+      },
+      {
+       "w": "Claude",
+       "t0": 40.159,
+       "t1": 40.44
+      },
+      {
+       "w": ":",
+       "t0": 40.44,
+       "t1": 40.627
+      },
+      {
+       "w": "colle",
+       "t0": 40.627,
+       "t1": 40.861
+      },
+      {
+       "w": "les",
+       "t0": 40.861,
+       "t1": 41.001
+      },
+      {
+       "w": "mêmes",
+       "t0": 41.001,
+       "t1": 41.235
+      },
+      {
+       "w": "lignes",
+       "t0": 41.235,
+       "t1": 41.516
+      },
+      {
+       "w": "dans",
+       "t0": 41.516,
+       "t1": 41.703
+      },
+      {
+       "w": "les",
+       "t0": 41.703,
+       "t1": 41.843
+      },
+      {
+       "w": "préférences",
+       "t0": 41.843,
+       "t1": 42.358
+      },
+      {
+       "w": "de",
+       "t0": 42.358,
+       "t1": 42.452
+      },
+      {
+       "w": "ton",
+       "t0": 42.452,
+       "t1": 42.592
+      },
+      {
+       "w": "profil.",
+       "t0": 42.592,
+       "t1": 43.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 43.43,
+   "end": 49.43,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+     "cap": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+     "start": 43.63,
+     "end": 47.48,
+     "words": [
+      {
+       "w": "Abonne-toi",
+       "t0": 43.68,
+       "t1": 44.171
+      },
+      {
+       "w": "pour",
+       "t0": 44.171,
+       "t1": 44.367
+      },
+      {
+       "w": "mieux",
+       "t0": 44.367,
+       "t1": 44.613
+      },
+      {
+       "w": "utiliser",
+       "t0": 44.613,
+       "t1": 45.005
+      },
+      {
+       "w": "l'IA,",
+       "t0": 45.005,
+       "t1": 45.398
+      },
+      {
+       "w": "te",
+       "t0": 45.398,
+       "t1": 45.496
+      },
+      {
+       "w": "faciliter",
+       "t0": 45.496,
+       "t1": 45.938
+      },
+      {
+       "w": "la",
+       "t0": 45.938,
+       "t1": 46.036
+      },
+      {
+       "w": "vie,",
+       "t0": 46.036,
+       "t1": 46.38
+      },
+      {
+       "w": "et",
+       "t0": 46.38,
+       "t1": 46.478
+      },
+      {
+       "w": "gagner",
+       "t0": 46.478,
+       "t1": 46.773
+      },
+      {
+       "w": "de",
+       "t0": 46.773,
+       "t1": 46.871
+      },
+      {
+       "w": "l'argent",
+       "t0": 46.871,
+       "t1": 47.264
+      },
+      {
+       "w": "!",
+       "t0": 47.264,
+       "t1": 47.46
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

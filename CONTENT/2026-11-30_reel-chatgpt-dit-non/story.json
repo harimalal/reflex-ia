@@ -1,0 +1,133 @@
+{
+ "_note": "Reel n°15 « ChatGPT te dit toujours oui » : sujet tendance Instagram/TikTok FR de novembre 2026 (vidIQ : outliers 8,5× et 136×). Tutoriel : interfaces simplifiées, chemin des réglages vérifié sur help.openai.com. Exemples de conversation = illustrations marquées « Exemple ». Mode direct.",
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Charon",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.35,
+ "nombres_autorises": [
+  "4",
+  "29",
+  "2026",
+  "30"
+ ],
+ "cta_contient": "Abonne-toi",
+ "max_mots_visibles": 60,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "ChatGPT te donne toujours raison ? C'est un vrai problème : il valide même tes pires idées.",
+     "cap": "ChatGPT te donne toujours raison ? C'est un vrai problème : il valide même tes pires idées."
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies… et il applaudit.",
+     "cap": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies… et il applaudit.",
+     "hold": 1.0
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Et ce n'est pas qu'une impression : fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
+     "cap": "Et ce n'est pas qu'une impression : fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi."
+    },
+    {
+     "id": "s4",
+     "voice": "Mais tu peux régler ça toi-même, en trente secondes.",
+     "cap": "Mais tu peux régler ça toi-même, en trente secondes.",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "reglage",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Ouvre les paramètres. Va dans Personnalisation. Puis dans les instructions personnalisées.",
+     "cap": "Ouvre les paramètres. Va dans Personnalisation. Puis dans les instructions personnalisées.",
+     "hold": 0.4
+    },
+    {
+     "id": "s6",
+     "voice": "Colle ces quatre lignes. Dis-moi franchement quand je me trompe. Commence par les points faibles. Si tu n'es pas sûr, dis-le. Et zéro compliment inutile.",
+     "cap": "Colle ces quatre lignes. Dis-moi franchement quand je me trompe. Commence par les points faibles. Si tu n'es pas sûr, dis-le. Et zéro compliment inutile."
+    },
+    {
+     "id": "s7",
+     "voice": "Puis enregistre.",
+     "cap": "Puis enregistre.",
+     "hold": 0.8
+    }
+   ]
+  },
+  {
+   "id": "apres",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Même question… et là, il te pose les bonnes questions avant de te laisser foncer.",
+     "cap": "Même question… et là, il te pose les bonnes questions avant de te laisser foncer.",
+     "hold": 1.2
+    }
+   ]
+  },
+  {
+   "id": "bonus",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Et ça marche aussi avec Claude : colle les mêmes lignes dans les préférences de ton profil.",
+     "cap": "Et ça marche aussi avec Claude : colle les mêmes lignes dans les préférences de ton profil.",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+     "cap": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !"
+    }
+   ]
+  }
+ ]
+}
