@@ -71,15 +71,20 @@ scene('intro', [], (root, m) => {   /* la voix du hook commence sur la couvertur
 
 /* ----- 1 — ce qui est sorti depuis l'été (sources officielles, novembre 2026) ----- */
 const NW = [['GPT-6', 'chatgpt'], ['Fable, son plus fort', 'claude'], ['Gemini 4', 'gemini'], ['Le Chat devient Vibe', 'mistral', 38]];
-const Q1 = [0, 2.29, 4.61, 6.46], T1 = [.25, 2.40, 5.30, 7.97];
+const Q1 = [2.41, 4.67, 7.18, 8.32], T1 = [2.45, 4.72, 7.65, 10.35];
 scene('nouveau', ['Ce qui est sorti', ...NW.map(u => u[0]), ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
   const s2 = S(m, 's2');
   const lab = swap(root, 'lbl', [{ html: 'Ce qui est sorti', a: m.start + .1 }], 84, LAB_Y, 846, LAB_H);
   const col = toolCol(root, m.start - 1);
+  const ctx = mk(root, 'abs', null); ctx.dataset.deco = ''; place(ctx, 256, 640, 674, 500); ctx.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 16px 40px rgba(20,15,50,.13)';
+  const ctxT = txt(ctx, 'mlab', '<div>Depuis l\'été,</div><div><span class="hl" style="--p:1">tout a bougé</span></div>', 30, 60, 614, 380); ctxT.style.cssText += ';display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:900 76px/1.12 var(--font);color:#0F1020;letter-spacing:-.03em';
+  const ctxIn = s2.start - .05, ctxOut = s2.start + Q1[0] - .55;
+  ev('pop', ctxIn + .05);
   const cases = matchGrid(root, NW.map(([label, tool, fs], i) => ({ label, tool, fs, tq: s2.start + Q1[i] - .1, tt: s2.start + T1[i] - .05 })), { isNew: true });
   scrim(root, 'mid');
   cases.forEach(c => { ev('pop', c.it.tq + .05); ev('whoosh', c.it.tt, { dur: .35 }); ev('ding', c.it.tt + .48, { f: 1568 }); });
-  return t => { lab(t); col(t, hotAt(cases, t)); cases.forEach(c => c.upd(t)); };
+  return t => { lab(t); col(t, hotAt(cases, t)); cases.forEach(c => c.upd(t));
+    const pi = P(t, ctxIn, .4), po = P(t, ctxOut, .3); put(ctx, { y: (1 - eoBack(pi)) * 120 - po * 80, s: .9 + .1 * eoBack(pi), op: t >= ctxOut + .3 ? 0 : cl(pi * 3) * (1 - po) }); ctx.style.visibility = t >= ctxOut + .3 || t < ctxIn ? 'hidden' : 'visible'; };
 });
 
 /* ----- 2 — si tu veux… prends ça (usages du comparatif, toujours d'actualité) ----- */
@@ -108,23 +113,33 @@ scene('pieges', ['Gratuit : attention', ...RF.map(u => u[0]), ...ORDER.map(k => 
   return t => { lab(t); col(t, hotAt(cases, t)); cases.forEach(c => c.upd(t)); };
 });
 
-/* ----- 5 — appel : commente « match » ----- */
-scene('cta', ['Commente « IA »', 'IA', 'Tu veux le match complet, à jour ?'], (root, m) => {
+/* ----- 4 — appel : abonne-toi (retour de Hari : « abonne-toi pour mieux utiliser l'IA, faciliter la vie, gagner de l'argent ») ----- */
+scene('cta', ['Abonne-toi', 'Reflex IA', 'S\'abonner', 'Abonné', 'Mieux utiliser l\'IA', 'Te faciliter la vie', 'Gagner de l\'argent'], (root, m) => {
   const k1 = S(m, 'k1');
-  const lab = swap(root, 'lbl w', [{ html: 'Commente « <span class="hl" style="margin:0 .12em">IA</span> »', a: k1.start, upd: (e, t) => hlSet(e, P(t, k1.start + .5, .45)) }], 84, LAB_Y, 846, LAB_H);
-  const bs = ORDER.map((k, i) => badge(root, k, 84 + i * 225, 520, 170));
-  const cm = mk(root, 'abs cm', '<div class="av"></div><div class="tx ty" style="font-size:96px"></div><div class="snd">' + ICON.send() + '</div>'); place(cm, 84, 940, 846, 220);
-  const ty = cm.querySelector('.ty'), snd = cm.querySelector('.snd');
-  const tag = txt(root, 'lbl w', 'Tu veux le match<br>complet, à jour ?', 84, 1230, 846, 240); tag.style.fontSize = '64px';
-  const WORD = 'IA', typeAt = k1.start + 1.0, ST = .15;
-  ev('whoosh', m.start + .3, { dur: .5 }); bs.forEach((_, i) => ev('pop', m.start + .4 + i * .07));
-  WORD.split('').forEach((_, i) => ev('tick', typeAt + i * ST, { f: 2600 + i * 70 })); ev('pop', typeAt + WORD.length * ST + .3); ev('ding', typeAt + WORD.length * ST + .4, { f: 1174 }); ev('ding', k1.start + 3.6, { f: 1568 });
+  const lab = swap(root, 'lbl w', [{ html: '<span class="hl" style="margin:0 .08em;--p:1">Abonne-toi</span>', a: k1.start - .1 }], 84, LAB_Y, 846, LAB_H);
+  const bs = ORDER.map((k, i) => badge(root, k, 84 + i * 225, 470, 170));
+  /* carte du compte */
+  const card = mk(root, 'abs', null); card.dataset.deco = ''; place(card, 84, 700, 846, 190); card.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
+  const av = mk(card, 'abs', null); av.dataset.deco = ''; place(av, 34, 45, 100, 100); av.style.cssText += ';border-radius:50%;background:#0F1020;display:flex;align-items:center;justify-content:center';
+  const dot = mk(av, null, null); dot.style.cssText = 'width:30px;height:30px;border-radius:50%;background:var(--red)';
+  const nm = txt(card, 'mname', 'Reflex IA', 158, 60, 300, 70); nm.style.cssText += ';display:flex;align-items:center;font:900 52px/1 var(--font);color:#0F1020;letter-spacing:-.02em';
+  const btn = txt(card, 'mname', 'S\'abonner', 476, 45, 336, 100); btn.style.cssText += ';display:flex;align-items:center;justify-content:center;border-radius:999px;font:900 44px/1 var(--font);color:#fff;letter-spacing:-.02em;background:#6C5CE7';
+  /* les trois bénéfices, au mot près */
+  const B = [['Mieux utiliser l\'IA', .68], ['Te faciliter la vie', 2.15], ['Gagner de l\'argent', 3.28]];
+  const rows = B.map(([s, dt], i) => { const r = mk(root, 'abs', null); r.dataset.deco = ''; place(r, 84, 970 + i * 170, 846, 130); r.style.cssText += ';background:#fff;border-radius:34px;box-shadow:0 18px 44px rgba(0,0,0,.3)';
+    const ic = mk(r, 'abs', ICON.check()); ic.dataset.deco = ''; place(ic, 28, 25, 80, 80); ic.style.cssText += ';border-radius:50%;background:var(--green);padding:14px';
+    const tx = txt(r, 'mname', s, 132, 15, 690, 100); tx.style.cssText += ';display:flex;align-items:center;font:900 54px/1 var(--font);color:#0F1020;letter-spacing:-.02em';
+    return { r, at: k1.start + dt - .08 }; });
+  const clickAt = k1.start + .95;
+  ev('whoosh', m.start + .3, { dur: .5 }); bs.forEach((_, i) => ev('pop', m.start + .4 + i * .07)); ev('pop', m.start + .45);
+  ev('tick', clickAt, { f: 2400 }); ev('ding', clickAt + .1, { f: 1568 });
+  rows.forEach(({ at }) => { ev('whoosh', at, { dur: .3 }); ev('ding', at + .25, { f: 1318 }); });
   return t => {
     lab(t);
     bs.forEach((e, i) => { const p = P(t, m.start + .4 + i * .07, .45); put(e, { y: (1 - eoBack(p)) * 200 + Math.sin(t * 1.6 + i) * 6 * p, r: Math.sin(t + i) * 3 * p, s: .6 + .4 * eoBack(p), op: cl(p * 3) }); });
-    const p = P(t, m.start + .9, .5); put(cm, { y: (1 - eoBack(p)) * 300, s: .94 + .06 * eoBack(p), op: cl(p * 3) });
-    ty.textContent = WORD.slice(0, Math.floor(cl((t - typeAt) / ST, 0, WORD.length)));
-    const sp = P(t, typeAt + WORD.length * ST + .3, .3); snd.style.transform = `scale(${1 + .25 * Math.sin(sp * Math.PI)})`; snd.style.background = sp >= 1 ? 'var(--green)' : 'var(--violet)';
-    const q = P(t, typeAt + WORD.length * ST + .8, .5); put(tag, { y: (1 - eoBack(q)) * 90, op: cl(q * 2.4) });
+    const p = P(t, m.start + .25, .5); put(card, { y: (1 - eoBack(p)) * 260, s: .94 + .06 * eoBack(p), op: cl(p * 3) });
+    const done = t >= clickAt, press = Math.sin(P(t, clickAt - .1, .25) * Math.PI);
+    btn.textContent = done ? 'Abonné' : 'S\'abonner'; btn.style.background = done ? 'var(--green)' : '#6C5CE7'; btn.style.transform = `scale(${1 - .08 * press})`;
+    rows.forEach(({ r, at }) => { const q = P(t, at, .45); put(r, { y: (1 - eoBack(q)) * 140, s: .9 + .1 * eoBack(q), op: cl(q * 3) }); });
   };
 });

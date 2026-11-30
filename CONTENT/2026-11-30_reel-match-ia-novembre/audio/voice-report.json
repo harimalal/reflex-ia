@@ -2,19 +2,19 @@
  {
   "id": "s1",
   "scene": "intro",
-  "attendu": "ChatGPT, Claude, Gemini, Mistral : depuis l'été, tout a changé. Voilà le match, à jour !",
-  "entendu": "ChatGPT, Claude, Gemini, Mistral. Depuis l'été, tout a changé. Voilà le match à jour.",
+  "attendu": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+  "entendu": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
   "similarite": 1.0,
-  "parole_s": 7.14,
+  "parole_s": 3.27,
   "ok_texte": true
  },
  {
   "id": "s2",
   "scene": "nouveau",
-  "attendu": "ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
-  "entendu": "ChatGPT passe à GPT-six. Claude sort Fable, son modèle le plus fort, Google lance Gemini quatre, et Le Chat de Mistral devient Vibe.",
-  "similarite": 1.0,
-  "parole_s": 8.36,
+  "attendu": "Parce que depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
+  "entendu": "Parce que depuis l'été, tout a bougé. ChatGPT passe à GPT-six, Claude sort Fab, son modèle le plus fort, Google lance Gemini quatre et Le Chat de Mistral devient Vibe.",
+  "similarite": 0.99,
+  "parole_s": 10.82,
   "ok_texte": true
  },
  {
@@ -56,10 +56,10 @@
  {
   "id": "k1",
   "scene": "cta",
-  "attendu": "Tu veux le match complet, à jour ? Commente « IA », et je t'envoie le comparatif !",
-  "entendu": "Tu veux le match complet à jour ? Commente IA et je t'envoie le comparatif.",
+  "attendu": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+  "entendu": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie et gagner de l'argent.",
   "similarite": 1.0,
-  "parole_s": 4.39,
+  "parole_s": 3.93,
   "ok_texte": true
  }
 ]

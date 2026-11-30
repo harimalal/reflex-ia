@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°13 « Le match » IA grand public, à jour novembre 2026. Sources officielles vérifiées le 30/11/2026 (voir SCRIPT.md). Chiffres autorisés : 6 (GPT-6), 4 (Gemini 4), 5 (5 h). Mode direct.",
+ "_note": "Reel n°13 « Le match » IA grand public, à jour novembre 2026. Sources officielles vérifiées le 30/11/2026 (voir SCRIPT.md). Chiffres autorisés : 6 (GPT-6), 4 (Gemini 4), 5 (5 h). Mode direct. v2 (retour de Hari) : structure accroche-problème → contexte → solution → CTA abonnement.",
  "model": "gemini-3.1-flash-tts-preview",
  "voice": "Charon",
  "asr_model": "gemini-3.5-flash",
@@ -12,7 +12,7 @@
   "4",
   "5"
  ],
- "cta_contient": "Commente",
+ "cta_contient": "Abonne-toi",
  "max_mots_visibles": 40,
  "tempo": 1.16,
  "scenes": [
@@ -24,8 +24,8 @@
    "sentences": [
     {
      "id": "s1",
-     "voice": "ChatGPT, Claude, Gemini, Mistral : depuis l'été, tout a changé. Voilà le match, à jour !",
-     "cap": "ChatGPT, Claude, Gemini, Mistral : depuis l'été, tout a changé. Voilà le match, à jour !"
+     "voice": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+     "cap": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne."
     }
    ]
   },
@@ -37,8 +37,8 @@
    "sentences": [
     {
      "id": "s2",
-     "voice": "ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
-     "cap": "ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe."
+     "voice": "Parce que depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
+     "cap": "Parce que depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe."
     }
    ]
   },
@@ -83,13 +83,13 @@
   {
    "id": "cta",
    "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
-   "min": 5.0,
+   "min": 6.0,
    "caption": false,
    "sentences": [
     {
      "id": "k1",
-     "voice": "Tu veux le match complet, à jour ? Commente « IA », et je t'envoie le comparatif !",
-     "cap": "Tu veux le match complet, à jour ? Commente « IA », et je t'envoie le comparatif !"
+     "voice": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+     "cap": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !"
     }
    ]
   }

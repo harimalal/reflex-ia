@@ -38,14 +38,17 @@ Usages repris du comparatif du site `src/content/blog/compare_2026-08-15_gemini-
 - Grok 5 : aucune sortie confirmée.
 - DeepSeek et Meta : non vérifiés, donc absents.
 
+## Structure (v2, retour de Hari)
+Accroche = le problème, puis le contexte, la solution, et l'appel à l'action « Abonne-toi ».
+
 ## Texte lu (Gemini TTS, voix Charon, tempo 1,16)
-1. ChatGPT, Claude, Gemini, Mistral : depuis l'été, tout a changé. Voilà le match, à jour ! *(sur la couverture)*
-2. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.
-3. Et maintenant, si tu veux…
+1. **Problème** *(sur la couverture)* : Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.
+2. **Contexte** : Parce que depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.
+3. **Solution** : Et maintenant, si tu veux…
 4. Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.
 5. Et attention au gratuit.
 6. ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.
-7. Tu veux le match complet, à jour ? Commente « IA », et je t'envoie le comparatif !
+7. **Appel à l'action** : Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent ! *(à l'écran : carte du compte Reflex IA, le bouton « S'abonner » devient « Abonné », puis les 3 bénéfices s'affichent au mot près)*
 
 ## Mise en page
 - 4 outils en colonne, avec leurs vrais logos (`@lobehub/icons-static-svg`).
@@ -58,7 +61,7 @@ Usages repris du comparatif du site `src/content/blog/compare_2026-08-15_gemini-
 Photo Unsplash `yWyBU5v3FLI` de Tim Witzdam (licence Unsplash, téléchargement enregistré) : téléphone avec une appli de chat IA ouverte. Titre « Quelle IA / choisir ? », les 4 logos et la pastille « À jour : novembre 2026 ».
 
 ## Contrôles
-`qa.cjs` vert (chiffres autorisés : 6, 4, 5) · 0 chevauchement sur 460 instants · 0 texte qui déborde · 0 logo sur un texte · 45,9 s · −14,1 LUFS · freezedetect 0 · transcription 0,975.
+`qa.cjs` vert (chiffres autorisés : 6, 4, 5) · 0 chevauchement sur 456 instants · 0 texte qui déborde · 0 logo sur un texte · 45,5 s · −14,0 LUFS · freezedetect 0 · transcription 0,977.
 
 ## À faire ensuite (proposé à Hari)
 L'article du site (`compare_2026-08-15_gemini-claude-gpt5-llm-2026.md`) date d'août et n'a pas été modifié. On peut le mettre à jour avec ces mêmes sources.
