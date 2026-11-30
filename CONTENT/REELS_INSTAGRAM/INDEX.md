@@ -16,6 +16,7 @@ Un seul dossier, un seul nom standard : `reel-instagram-reflexia-N.mp4` (N = ord
 | 10 | `reel-instagram-reflexia-10.mp4` | Nouvelle charte, tout le site d'un coup (ancienne crème/terracotta → quatre couleurs, depuis une maquette ; vrais avant/après, même contenu) | 42,1 s | `CONTENT/2026-11-28_reel-charte-une-passe/` | voix + bruitages, **sans musique** |
 | 11 | `reel-instagram-reflexia-11.mp4` | Le match v5 : quel outil vidéo IA selon ce que tu veux faire, ton métier, et les pièges (voix dès la couverture « Outils IA de vidéo », premiers fonds Reflex IA, ronds flous qui dérivent, cases blanches sans contour) | 45,2 s | `CONTENT/2026-11-28_reel-match-outils-video/` | voix + bruitages, **sans musique** |
 | 12 | `reel-instagram-reflexia-12.mp4` | Le match productivité : quel outil IA d'organisation selon ce que tu veux faire, ton métier, et les pièges (Notion, ClickUp, Miro, Gamma, Slack, Airtable, Monday, Loom ; couverture tableau kanban, cases agrandies, fond pastel jusqu'en haut) | 47,1 s | `CONTENT/2026-11-29_reel-match-productivite/` | voix + bruitages, **sans musique** |
+| 13 | `reel-instagram-reflexia-13.mp4` | Le match, à jour novembre 2026 : quelle IA choisir (ChatGPT, Claude, Gemini, Mistral) — ce qui est sorti, quoi prendre, les pièges du gratuit ; sources officielles dans SCRIPT.md | 45,9 s | `CONTENT/2026-11-30_reel-match-ia-novembre/` | voix + bruitages, **sans musique** |
 
 Notes
 - N° 1 dépasse 90 s (95,5 s) : produit avant la règle des 90 s.

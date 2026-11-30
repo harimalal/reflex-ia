@@ -1,0 +1,65 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "ChatGPT, Claude, Gemini, Mistral : depuis l'été, tout a changé. Voilà le match, à jour !",
+  "entendu": "ChatGPT, Claude, Gemini, Mistral. Depuis l'été, tout a changé. Voilà le match à jour.",
+  "similarite": 1.0,
+  "parole_s": 7.14,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "nouveau",
+  "attendu": "ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
+  "entendu": "ChatGPT passe à GPT-six. Claude sort Fable, son modèle le plus fort, Google lance Gemini quatre, et Le Chat de Mistral devient Vibe.",
+  "similarite": 1.0,
+  "parole_s": 8.36,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "usages",
+  "attendu": "Et maintenant, si tu veux…",
+  "entendu": "Et maintenant, si tu veux",
+  "similarite": 1.0,
+  "parole_s": 1.51,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "usages",
+  "attendu": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+  "entendu": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+  "similarite": 1.0,
+  "parole_s": 9.4,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "pieges",
+  "attendu": "Et attention au gratuit.",
+  "entendu": "Et attention au gratuit.",
+  "similarite": 1.0,
+  "parole_s": 1.43,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "pieges",
+  "attendu": "ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
+  "entendu": "ChatGPT gratuit, c'est une version allégée avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
+  "similarite": 1.0,
+  "parole_s": 10.72,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le match complet, à jour ? Commente « IA », et je t'envoie le comparatif !",
+  "entendu": "Tu veux le match complet à jour ? Commente IA et je t'envoie le comparatif.",
+  "similarite": 1.0,
+  "parole_s": 4.39,
+  "ok_texte": true
+ }
+]
