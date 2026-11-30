@@ -1,6 +1,6 @@
 {
  "_note": "Reel n°20 v2 « 10 choses que Claude fait à ta place » : accroche bénéfice d'abord (brief des mails), interface claude.ai reconstituée. Liste de Hari (30/11). Sources dans SCRIPT.md.",
- "model": "gemini-3.1-flash-tts-preview",
+ "model": "gemini-2.5-pro-preview-tts",
  "voice": "Charon",
  "asr_model": "gemini-3.5-flash",
  "gap_sentence": 0.08,
@@ -86,8 +86,8 @@
    "sentences": [
     {
      "id": "s1",
-     "voice": "Un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
-     "cap": "Un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre."
+     "voice": "Numéro un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
+     "cap": "Numéro un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre."
     }
    ]
   },
@@ -164,8 +164,8 @@
    "sentences": [
     {
      "id": "s7",
-     "voice": "Sept : ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
-     "cap": "Sept : ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude."
+     "voice": "Sept. Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+     "cap": "Sept. Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude."
     }
    ]
   },
@@ -177,8 +177,8 @@
    "sentences": [
     {
      "id": "s8",
-     "voice": "Huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
-     "cap": "Huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien."
+     "voice": "Huit. Ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
+     "cap": "Huit. Ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien."
     }
    ]
   },
@@ -203,8 +203,8 @@
    "sentences": [
     {
      "id": "s10",
-     "voice": "Dix : un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document, et prépare même tes achats : tu n'as plus qu'à valider.",
-     "cap": "Dix : un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document, et prépare même tes achats : tu n'as plus qu'à valider."
+     "voice": "Dix. Un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document, et prépare même tes achats : tu n'as plus qu'à valider.",
+     "cap": "Dix. Un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document, et prépare même tes achats : tu n'as plus qu'à valider."
     }
    ]
   },

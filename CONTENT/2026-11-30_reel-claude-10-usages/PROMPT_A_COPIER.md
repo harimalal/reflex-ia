@@ -1,5 +1,7 @@
 # 10 choses que Claude fait à ta place : les 10 prompts à copier-coller
 
+Chaque usage commence par ce que tu y gagnes, puis comment le faire.
+
 *Ressource du reel Reflex IA n°20. À jour au 30 novembre 2026.*
 
 Tout se fait dans Claude (l'application ou claude.ai). Remplace ce qui est entre crochets.
@@ -9,7 +11,7 @@ Pour que Claude te rende de vrais fichiers (PDF, Word, Excel), active **« Creat
 
 ---
 
-## 1. Ton brief du matin (mails à ne pas rater, rendez-vous, ce qui peut attendre)
+## 1. Zéro mail raté : ton brief du matin (mails à ne pas rater, rendez-vous, ce qui peut attendre)
 **À connecter : Gmail, Google Agenda.** Crée une **tâche planifiée** (Cowork, offres payantes) qui tourne chaque matin à 7 h :
 ```
 Chaque matin à 7 h, lis mes mails des dernières 24 heures et mon agenda du jour.
@@ -20,7 +22,7 @@ Fais-moi un brief court en 3 parties :
 Le lundi, ajoute le programme de la semaine.
 ```
 
-## 2. Tes notes en photo → un PDF pro (contrat, devis, livre blanc)
+## 2. Des heures gagnées : tes notes en photo → un PDF pro (contrat, devis, livre blanc)
 **À connecter : rien** (création de fichiers incluse). Joins la photo de tes notes, puis :
 ```
 Voici mes notes manuscrites. Fais-en un [contrat de prestation / devis / livre blanc] en PDF, prêt à envoyer.
@@ -28,7 +30,7 @@ Mes infos : [nom, adresse, SIRET, tarifs].
 Mise en page sobre et professionnelle, avec titres et pied de page.
 ```
 
-## 3. Tes abonnements oubliés, chiffrés sur un an
+## 3. Gagne de l'argent : tes abonnements non résiliés, chiffrés sur un an
 **À connecter : Gmail** (pour le mail). Joins tes relevés de l'année (PDF ou CSV), puis :
 ```
 Liste tous mes prélèvements récurrents : nom, montant, fréquence.
@@ -36,7 +38,7 @@ Signale ceux que je semble ne plus utiliser, et calcule ce qu'ils me coûtent pa
 Puis prépare dans Gmail le mail de résiliation pour chacun.
 ```
 
-## 4. Colis abîmé : la réclamation avec la loi en ta faveur
+## 4. Fais valoir tes droits : colis abîmé : la réclamation avec la loi en ta faveur
 **À connecter : Gmail.** Joins la photo du colis, puis :
 ```
 Mon colis [numéro de commande] est arrivé abîmé le [date]. Voici la photo.
@@ -44,7 +46,7 @@ Rédige la réclamation au vendeur [nom], en citant les articles du Code de la c
 (responsabilité du vendeur jusqu'à la livraison, article L. 216-4), et demande [remboursement / remplacement] sous 15 jours.
 ```
 
-## 5. Il épluche les offres et te dit laquelle prendre
+## 5. Au meilleur prix : il épluche les offres et te dit laquelle prendre
 **À connecter : rien** (recherche web incluse).
 ```
 Compare [les 3 offres / les 3 modèles] : [A], [B], [C].
@@ -52,7 +54,7 @@ Cherche sur le web : prix, garanties, avis clients récents.
 Fais-moi un tableau, puis dis-moi laquelle prendre pour mon cas : [ton besoin].
 ```
 
-## 6. Un mois de posts et de carrousels en une conversation
+## 6. Un mois de contenu en une soirée : posts et de carrousels en une conversation
 **À connecter : Claude Code** (pour générer les images des carrousels, comme Reflex IA).
 ```
 Je suis [ton métier]. Prépare mes posts de [mois] : 3 par semaine, dont 1 carrousel.
@@ -60,7 +62,7 @@ Pour chaque post : l'accroche, le texte, et pour les carrousels une idée par sl
 Puis crée les slides en images 1080 × 1350 avec mes couleurs : [couleurs].
 ```
 
-## 7. Ton site pro complet
+## 7. Ton site pro, sans agence
 **À connecter : Claude Code, GitHub, Cloudflare** (le site reflex-ia.com est fait comme ça).
 ```
 Fais-moi le site de mon activité : [ce que tu fais, pour qui, où].
@@ -69,7 +71,7 @@ Style : [moderne / chaleureux / sobre], couleurs : [couleurs].
 Mets-le en ligne sur Cloudflare Pages depuis mon dépôt GitHub.
 ```
 
-## 8. Ton appli, codée devant toi, partagée en un lien
+## 8. Ton outil sur mesure : ton appli, codée devant toi, partagée en un lien
 **À connecter : rien** (appli dans Claude).
 ```
 Fais-moi une appli pour suivre [mes devis / mes dépenses / ma semaine].
@@ -77,7 +79,7 @@ Je veux pouvoir : [ajouter, changer un statut, filtrer, voir un total].
 Garde mes données, fais simple, utilisable sur téléphone. Puis publie-la pour que je la partage par un lien.
 ```
 
-## 9. Tout ton voyage, dans une appli que tu modifies en lui parlant
+## 9. Un voyage sans prise de tête : tout ton voyage, dans une appli que tu modifies en lui parlant
 **À connecter : rien** (recherche web incluse).
 ```
 Organise-moi [4 jours à Lisbonne] du [date] au [date], pour [nombre] personnes, budget [montant].
@@ -86,7 +88,7 @@ Mets tout dans une petite application de voyage que je modifierai en te parlant.
 ```
 Ensuite : « Ajoute une journée à Sintra », « Remplace l'hôtel par un moins cher »…
 
-## 10. Ton assistant personnel
+## 10. Un vrai assistant
 **À connecter : Gmail, Google Drive, Google Agenda, Claude dans Chrome.**
 ```
 Voici mon contexte : [ton métier, ta famille, tes priorités].

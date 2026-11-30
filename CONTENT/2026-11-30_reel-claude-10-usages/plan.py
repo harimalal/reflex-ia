@@ -27,6 +27,29 @@ def pauses(p, d):
     st = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', err)]; en = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', err)]
     return [(a, b) for a, b in zip(st, en) if a > .15 and b < d - .08]
 
+def speech(p):
+    import wave, array, math
+    w = wave.open(p); sr = w.getframerate(); x = array.array('h', w.readframes(w.getnframes())); w.close()
+    hop = sr // 100; E = []
+    for k in range(0, len(x) - hop, hop):
+        fr = x[k:k + hop]; E.append(10 * math.log10(sum(v * v for v in fr) / hop + 1))
+    E = [sum(E[max(0, k - 2):k + 3]) / len(E[max(0, k - 2):k + 3]) for k in range(len(E))]   # lissage 50 ms
+    top = max(E); thr = top - 30
+    voiced = [e > thr for e in E]
+    segs, k = [], 0
+    while k < len(E):   # tronçons parlés séparés par ≥ 80 ms de silence
+        if voiced[k]:
+            k0 = k
+            while k < len(E) and (voiced[k] or any(voiced[k:k + 8])): k += 1
+            segs.append((k0 / 100, k / 100))
+        else: k += 1
+    peaks = []
+    for k in range(3, len(E) - 3):
+        if E[k] >= max(E[k - 3:k + 4]) and E[k] > top - 22:
+            lo = min(E[max(0, k - 12):k]); lo2 = min(E[k + 1:k + 13])
+            if E[k] - max(lo, lo2) > 2.5 and (not peaks or k / 100 - peaks[-1] > .08): peaks.append(k / 100)
+    return segs, peaks
+
 def syl(w):
     w = re.sub(r"[^a-zàâäéèêëîïôöùûüÿœæ0-9]", '', w.lower())
     if re.fullmatch(r'\d+', w): return 2 * len(w)
@@ -51,28 +74,44 @@ def timed_words(s, t, d):
         for w, wt in zip(words, wts):
             ws.append({'w': w, 't0': round(a + (b - a) * acc / tot, 3), 't1': round(a + (b - a) * (acc + wt) / tot, 3)}); acc += wt
         return ws
-    wav = os.path.join(WORK, 'trim', s['id'] + '.wav'); P = pauses(wav, d)
-    sy = [syl(w) for w in words]; tot = float(sum(sy))
-    # frontières de groupes : après chaque mot ponctué (sauf le dernier)
-    bounds = [i for i, w in enumerate(words[:-1]) if PUN.search(w) or (i + 1 < len(words) and words[i + 1] in ('?', '!', ':', ';', '»'))]
-    anchors = []   # (indice du dernier mot du groupe, fin de ce mot, début du mot suivant)
-    used = -1
-    for i in bounds:
-        exp = d * sum(sy[:i + 1]) / tot
-        best = None
-        for k, (a, b) in enumerate(P):
-            if k <= used: continue
-            if abs((a + b) / 2 - exp) < .8 and (best is None or abs((a + b) / 2 - exp) < abs((P[best][0] + P[best][1]) / 2 - exp)): best = k
-        if best is not None: anchors.append((i, P[best][0], P[best][1])); used = best
-    # segments [début, fin] de chaque groupe, puis répartition par syllabes
-    segs, prev_i, prev_t = [], -1, .02
-    for i, a, b in anchors: segs.append((prev_i + 1, i, prev_t, a)); prev_i, prev_t = i, b
-    segs.append((prev_i + 1, len(words) - 1, prev_t, d - .02))
+    wav = os.path.join(WORK, 'trim', s['id'] + '.wav')
+    segs, peaks = speech(wav)
+    sy = [syl(w) for w in words]
+    chunks, cur = [], []   # groupes de mots entre deux ponctuations
+    for i, w in enumerate(words):
+        cur.append(i)
+        if PUN.search(w) or w in (':', ';', '?', '!', '»'): chunks.append(cur); cur = []
+    if cur: chunks.append(cur)
+    chunks = [c for c in chunks if c]
+    csy = [sum(sy[i] for i in c) for c in chunks]
+    pk = [sum(1 for p in peaks if a <= p < b) for a, b in segs]
+    # alignement global : une suite de groupes ↔ une suite de tronçons parlés ; coût = |syllabes − pics de syllabe|
+    nC, nS, INF = len(chunks), len(segs), 1e9
+    D = [[INF] * (nS + 1) for _ in range(nC + 1)]; BK = [[None] * (nS + 1) for _ in range(nC + 1)]; D[0][0] = 0
+    for i in range(nC):
+        for j in range(nS):
+            if D[i][j] >= INF: continue
+            for i2 in range(i + 1, min(nC, i + 3) + 1):
+                for j2 in range(j + 1, min(nS, j + 4) + 1):
+                    c = D[i][j] + abs(sum(csy[i:i2]) - sum(pk[j:j2])) / max(1, sum(csy[i:i2])) * 3 + .6 * (i2 - i - 1) + .25 * (j2 - j - 1)
+                    if c < D[i2][j2]: D[i2][j2] = c; BK[i2][j2] = (i, j)
+    runs, i, j = [], nC, nS
+    while (i, j) != (0, 0):
+        pi, pj = BK[i][j]; runs.append((pi, i, pj, j)); i, j = pi, pj
+    runs.reverse()
     ws = []
-    for i0, i1, a, b in segs:
-        tt = float(sum(sy[i0:i1 + 1])); acc = 0.0
-        for j in range(i0, i1 + 1):
-            ws.append({'w': words[j], 't0': round(t + a + (b - a) * acc / tt, 3), 't1': round(t + a + (b - a) * (acc + sy[j]) / tt, 3)}); acc += sy[j]
+    for i0, i1, j0, j1 in runs:
+        a, b = segs[j0][0], segs[j1 - 1][1]
+        idx = [k for c in chunks[i0:i1] for k in c]
+        P = [p for p in peaks if a <= p < b] or [a + .05]
+        S = float(sum(sy[k] for k in idx)); acc = 0
+        starts = []
+        for k in idx:
+            q = min(len(P) - 1, int(round(acc * len(P) / S)))
+            starts.append(a if acc == 0 else max(a, P[q] - .07)); acc += sy[k]
+        for n, k in enumerate(idx):
+            t1 = starts[n + 1] if n + 1 < len(idx) else b
+            ws.append({'w': words[k], 't0': round(t + starts[n], 3), 't1': round(t + max(t1, starts[n] + .05), 3)})
     return ws
 
 cursor, scenes = 0.0, []

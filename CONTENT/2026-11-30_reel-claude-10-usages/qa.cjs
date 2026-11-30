@@ -68,7 +68,7 @@ const words = s => s.trim().split(/\s+/).filter(Boolean).length;
     const pool = allCopy[idx] + ' | ' + (idx > 0 ? allCopy[idx - 1] : '');
     let vis = 0; const seen = new Set();
     for (const it of items) {
-      if (!it.bleed && (it.x0 < S.x0 - TOL || it.x1 > S.x1 + TOL || it.y0 < S.y0 - TOL || it.y1 > S.y1 + TOL))
+      if (!it.bleed && (it.x0 < (S.wide ? 40 : S.x0) - TOL || it.x1 > ((S.wide && it.y1 < 1150) ? 1040 : S.x1 + (S.wide ? 14 : 0)) + TOL || it.y0 < S.y0 - TOL || it.y1 > S.y1 + TOL))   /* S.wide (n°20 v3, Hari : fenêtres pleine largeur) : x 40 → 1040 au-dessus de y 1150 ; plus bas, la colonne des boutons Instagram reste interdite (x > 944) */
         fail(`t=${t}s hors zone sûre : « ${it.text.slice(0, 40)} » [${Math.round(it.x0)},${Math.round(it.y0)}→${Math.round(it.x1)},${Math.round(it.y1)}]`);
       if (BANNED.some(b => b.test(it.text))) fail(`t=${t}s mot banni : « ${it.text} »`);
       if (EMOJI.test(it.text)) fail(`t=${t}s emoji : « ${it.text} »`);

@@ -40,3 +40,12 @@ Preuve de tendance (vidIQ, 30/11) : IG @baptsimard.ia « Claude Code : 10 usages
 - Ordre : le brief des mails passe en n°1 (accroche), les PDF en n°2.
 - Phrase 10 : formulation v1 gardée (« Donne-lui ton contexte, tes mails, ton Drive… ») : le quota de voix Gemini du jour était épuisé.
 - Vraies photos ajoutées (Unsplash) : matin 0lKTASWm_UQ, notes ftQrm7D1Rw0, carton 4SOWP1p8n0I, smartphones H8-mb0OBx6s.
+
+## v3 (30/11/2026, soir — retours de Hari sur la v2)
+- **Voix qui se chevauchait / sous-titres décalés** : la synthèse v2 avait été coupée par le quota avant d'écrire `audio/voice-report.json` ; le montage avait gardé les durées de la v1. Corrigé : `plan.py` vérifie maintenant la durée réelle de chaque fichier de voix et s'arrête si le rapport est périmé ; les mots sont calés sur le son (pauses + pics de syllabes), plus sur une simple estimation.
+- **Sous-titres** : découpés par groupes de sens (jamais « ton | brief », « il | fait »), bande plus large (module commun du skill).
+- **Gain d'abord** à chaque usage, dans la voix et dans l'étiquette : « Zéro mail raté », « Des heures gagnées », « Gagne de l'argent », « Fais valoir tes droits », « Au meilleur prix », « Un mois de contenu », « Ton site, sans agence », « Ton outil sur mesure », « Voyage sans prise de tête », « Un vrai assistant ».
+- **Fenêtres pleine largeur** (x 40 → 1040) ; contrôle de zone sûre élargi au-dessus de y 1150 (la colonne des boutons Instagram, en bas à droite, reste interdite).
+- **Carte « Comment »** en bas de chaque usage : gros logos des outils + une phrase pour faire pareil (à l'écran seulement, choix de Hari).
+- **Voix** : Charon (même voix que les autres reels), modèle `gemini-2.5-pro-preview-tts` (le quota du modèle habituel était épuisé). Les numéros sautaient en début de phrase : « Numéro un : », « Sept. », « Huit. », « Dix. ».
+- Durée : 84,6 s.
