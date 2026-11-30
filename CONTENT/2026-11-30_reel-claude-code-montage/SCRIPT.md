@@ -67,4 +67,8 @@ Photo Unsplash `HsA5AxfJXLg` de TRIANGLEMZ (licence Unsplash) : un poste de mont
 - la pastille « 5 étapes + les outils ».
 
 ## Contrôles
-(voir ci-dessous, rempli après le rendu)
+- `qa.cjs` vert, 0 chevauchement sur 847 instants, 0 texte qui déborde, 0 logo sur un texte.
+- Durée : 84,7 s. Son : −14,1 LUFS. `freezedetect` : 0 image figée.
+- Voix : 12 phrases, similarité 1,00 avec le texte. La voix n'a pas changé depuis ce contrôle.
+
+Une phrase a été réécrite pour la voix : « d'une phrase » était entendu « d'une frappe », d'où « en une seule phrase ».
