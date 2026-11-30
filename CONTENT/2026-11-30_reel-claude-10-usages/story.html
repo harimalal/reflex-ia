@@ -304,7 +304,7 @@ const ctr = r => ({ x: (r.x + r.w / 2) * F, y: (r.y + r.h / 2) * F });
 const camTop = (z, x = 540) => ({ x, y: 320 / z, z });   // haut de page à 640 px de l'écran : l'en-tête du site se voit sous l'étiquette
 
 /* ===== reel n°20 — « 10 façons d'utiliser Claude ». Standard Reflex IA. ===== */
-const LAYERS = [{"k":"bg","x":0,"y":0,"w":1080,"h":1920},{"k":"brand","x":308,"y":230,"w":464,"h":236,"cx":540,"cy":348},{"k":"ttl","x":0,"y":322,"w":1080,"h":448,"cx":540,"cy":546},{"k":"it","x":321,"y":641,"w":438,"h":438,"cx":539.9999847412109,"cy":860}];
+const LAYERS = [{"k":"bg","x":0,"y":0,"w":1080,"h":1920},{"k":"brand","x":308,"y":230,"w":464,"h":236,"cx":540,"cy":348},{"k":"ttl","x":0,"y":322,"w":1080,"h":448,"cx":540,"cy":546},{"k":"it","x":289,"y":649,"w":502,"h":502,"cx":540.0000152587891,"cy":899.9999694824219}];
 /* ===== commun (standard Reflex IA, validé par Hari le 30/11/2026) : ouverture jamais figée + sous-titres en bas, sur une ligne, mot surligné de la couleur de la scène =====
    À coller au début de scenesNN.js (après le commentaire d'en-tête), précédé de « const LAYERS = <assets/layers/layers.json>; » (node layers.cjs <dossier>).
    Dans scenesNN.js : scene('intro', [], introCover);  —  dans story.html, __setTime appelle window.__subs(t) (déjà branché dans story.template.html).
@@ -639,11 +639,10 @@ scene('intro', KWS.flat(), (root, m) => {
   rows.forEach(o => { ev('whoosh', o.a, { dur: .35, amp: .3 }); ev('pop', o.a + .1, { amp: .35 }); });
   return t => { upd(t); const pu = P(t, m.end - .42, .42), punch = pu * pu;
     rows.forEach(o => { const p = P(t, o.a, .6), q = eoBack(p); const sp = 120 + 40 * o.r;
-      if (!o.W) o.W = (o.row.scrollWidth + 16) / 2; const off = ((t - m.start) * sp) % o.W; o.row.style.left = (off - o.W) + 'px';
+      if (!o.W) o.W = (o.row.scrollWidth + 16) / 2; const off = ((t - m.start) * sp) % o.W; o.row.style.left = (off - o.W) + 'px';   /* à t = 0 : la 2e copie commence à x = 0, comme sur la couverture */
       o.row.style.transformOrigin = `${ox - (off - o.W)}px ${oy - RY[o.r]}px`;
-      o.row.style.transform = `translateY(${(oy - RY[o.r] - 40) * (1 - q)}px) scale(${.15 + .85 * q})`;
-      o.row.style.opacity = cl((p - .45) * 3) * (1 - punch); o.row.style.visibility = p <= 0 ? 'hidden' : 'visible';
-      const bl = Math.sin(Math.PI * p) * 6 + punch * 10 + 1.2; o.row.style.filter = `blur(${bl.toFixed(2)}px)`; }); };
+      o.row.style.opacity = 1 - punch;   /* présentes dès l'image 0 (comme sur la couverture), elles défilent tout de suite */
+      const bl = punch * 10 + 1.2 + 2.5 * Math.abs(Math.sin(Math.PI * P(t, m.start + .15, .35))); o.row.style.filter = `blur(${bl.toFixed(2)}px)`; }); };
 });
 
 /* ----- 1 — le brief du matin : mails à ne pas rater, rendez-vous, ce qui peut attendre (tâche planifiée, exemple) ----- */

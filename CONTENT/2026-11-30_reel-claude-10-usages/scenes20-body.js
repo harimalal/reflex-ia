@@ -108,11 +108,10 @@ scene('intro', KWS.flat(), (root, m) => {
   rows.forEach(o => { ev('whoosh', o.a, { dur: .35, amp: .3 }); ev('pop', o.a + .1, { amp: .35 }); });
   return t => { upd(t); const pu = P(t, m.end - .42, .42), punch = pu * pu;
     rows.forEach(o => { const p = P(t, o.a, .6), q = eoBack(p); const sp = 120 + 40 * o.r;
-      if (!o.W) o.W = (o.row.scrollWidth + 16) / 2; const off = ((t - m.start) * sp) % o.W; o.row.style.left = (off - o.W) + 'px';
+      if (!o.W) o.W = (o.row.scrollWidth + 16) / 2; const off = ((t - m.start) * sp) % o.W; o.row.style.left = (off - o.W) + 'px';   /* à t = 0 : la 2e copie commence à x = 0, comme sur la couverture */
       o.row.style.transformOrigin = `${ox - (off - o.W)}px ${oy - RY[o.r]}px`;
-      o.row.style.transform = `translateY(${(oy - RY[o.r] - 40) * (1 - q)}px) scale(${.15 + .85 * q})`;
-      o.row.style.opacity = cl((p - .45) * 3) * (1 - punch); o.row.style.visibility = p <= 0 ? 'hidden' : 'visible';
-      const bl = Math.sin(Math.PI * p) * 6 + punch * 10 + 1.2; o.row.style.filter = `blur(${bl.toFixed(2)}px)`; }); };
+      o.row.style.opacity = 1 - punch;   /* présentes dès l'image 0 (comme sur la couverture), elles défilent tout de suite */
+      const bl = punch * 10 + 1.2 + 2.5 * Math.abs(Math.sin(Math.PI * P(t, m.start + .15, .35))); o.row.style.filter = `blur(${bl.toFixed(2)}px)`; }); };
 });
 
 /* ----- 1 — le brief du matin : mails à ne pas rater, rendez-vous, ce qui peut attendre (tâche planifiée, exemple) ----- */
