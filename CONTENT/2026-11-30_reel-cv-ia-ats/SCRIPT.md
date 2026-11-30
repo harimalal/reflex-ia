@@ -1,8 +1,39 @@
-# Reel n°19 — « Ton CV est trié par un robot ? » (l'IA adapte ton CV, sans rien inventer)
+# Reel n°19 v2 — « Ton CV est trié par un robot ? » (tutoriel simple dans Claude, sans tricher)
 
-**État au 30/11/2026 : terminé.** Voix Gemini « Charon » générée après relèvement du plafond (13 appels, 0,01 $ la phrase environ), rendu, mixage à −14 LUFS (crête −1,4 dBFS), 0 image figée (1,5 s) et 0 sur les 3 premières secondes (0,5 s). Durée **68,9 s**. Livrable : `REELS_INSTAGRAM/reel-instagram-reflexia-19.mp4`.
+**v2 (30/11/2026), après les retours de Hari sur la v1 :**
+- on commence par le problème : « tu envoies des centaines de CV, et personne ne te répond » (formule de Hari) ;
+- plus aucune donnée France Travail (75 %, 27 %, « un ATS ne décide pas », « archivées ») ;
+- « voici comment mettre toutes les chances de ton côté, sans tricher, avec Claude » ;
+- un tutoriel simple, faisable par tout le monde dans Claude (pas Claude Code) : ce qu'il te faut, le prompt complet à l'écran, ce que Claude rend ;
+- à la fin, le CV avec les mots changés, la photo et la mise en page intactes, exporté en PDF.
 
-La phrase 10 a été reformulée : la 1re version, « Reprends la formulation exacte de l'offre : gestion de projet Agile, pas méthodes agiles », était lue sans sa 1re moitié. Version finale : « Utilise la formulation exacte de l'offre. Si elle dit gestion de projet Agile, n'écris pas méthodes agiles. » La transcription de contrôle entend « méthode agile » au singulier ; la vidéo affiche « méthodes agiles » comme la page France Travail.
+Décisions prises :
+- « les premiers filtres des robots » est dit avec prudence (« il ne passe **peut-être** pas les premiers filtres des logiciels de tri ») : les sources (Hellowork) disent que l'ATS trie mais ne décide pas.
+- Le PDF : Claude ne modifie pas un PDF à photo en gardant la mise en page. Méthode montrée : Claude rend **seulement les phrases à changer** ; tu les colles dans **ton** fichier, la photo et la mise en page ne bougent pas, puis tu exportes en PDF texte.
+- Les captures France Travail ne servent plus qu'au conseil de format (PDF texte, pas de tableaux), sans chiffre.
+
+Livrable : `REELS_INSTAGRAM/reel-instagram-reflexia-19.mp4` (≈ 49 s), `prompt-reel-instagram-reflexia-19.md`, couverture inchangée.
+
+## Récit v2 (10 phrases, voix Charon)
+1. *(couverture animée)* Tu envoies des centaines de CV pour trouver un job, et personne ne te répond.
+2. **Le problème** (vraie page Hellowork, titre surligné) : Ce n'est pas forcément que ton CV est mauvais. Il ne passe peut-être pas les premiers filtres des logiciels de tri de candidatures.
+3. **Avant / Après** (exemple) : Voici comment mettre toutes les chances de ton côté, sans tricher, avec Claude. Le même CV, avec les mots de l'offre.
+4. **Ce qu'il te faut** (vraie annonce publique Hellowork, texte sélectionné) : Il te faut deux choses : ton CV, et le texte de l'annonce, copié-collé.
+5. **Le prompt** (reconstitution claude.ai, prompt complet tapé à l'écran) : Colle ensuite ce prompt, tel quel. Il est à l'écran, et je te l'envoie aussi.
+6. **Les phrases à changer** (reconstitution) : Claude te renvoie seulement les phrases à changer, avec les mots de l'offre. Et il te dit ce qui manque, sans l'inventer.
+7. **Dans ton CV** (reconstitution, vraie photo Unsplash) : Tu les colles dans ton CV. La photo et la mise en page ne bougent pas.
+8. **Le PDF** (vraie page France Travail, conseils de format) : Exporte en PDF, avec du texte sélectionnable, et pas de tableaux.
+9. **Sans tricher** (vraie page Hellowork, citation en grand) : Reste honnête : tu n'ajoutes que ce que tu as vraiment fait, et tu relis toujours.
+10. **Appel à l'action** : Commente « CV », et je t'envoie le prompt !
+
+## Ce qui est réel, reconstitué, exemple (v2)
+- **Réel** : page Hellowork « Comment optimiser son CV pour répondre aux ATS des recruteurs en 2025 ? » ; **vraie annonce publique** Hellowork « Chef de Projet H/F », Momenti, Dieppe (https://www.hellowork.com/fr-fr/emplois/85893043.html, publiée le 26/11/2026, capturée le 30/11/2026) : ses missions donnent les mots-clés de l'exemple (déploiement des produits, coordination des acteurs internes et externes, normes qualité et sécurité) ; page France Travail (conseils de format) ; photo de CV Unsplash `UZmSn5GaSWY` (Beatriz Cattel) ; photo de couverture Unsplash `O4nTgxWr5Sc` (Jan Baborák).
+- **Reconstitué** (marqué « Reconstitution ») : les fenêtres claude.ai et « Mon CV.docx ».
+- **Exemple** (marqué « Exemple ») : le CV de « Camille Durand » et ses phrases avant / après (mêmes faits, seuls les mots changent).
+- Fait vérifié : Claude accepte les PDF et Word en pièce jointe (support.claude.com, « Upload files to Claude »).
+
+---
+*Ci-dessous : notes de la v1 (récit, sources et chiffres France Travail retirés de la vidéo en v2).*
 
 ## Pourquoi ce sujet (vidIQ, 30/11/2026)
 - TikTok @julie.jobtips : 273,9 K vues, 289 fois la médiane du compte.
