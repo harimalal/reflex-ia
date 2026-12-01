@@ -22,12 +22,13 @@ Fais-moi un brief court en 3 parties :
 Le lundi, ajoute le programme de la semaine.
 ```
 
-## 2. Des heures gagnées : tes notes en photo → un PDF pro (contrat, devis, livre blanc)
-**À connecter : rien** (création de fichiers incluse). Joins la photo de tes notes, puis :
+## 2. Des heures de rédaction : tes éléments bruts → un long document technique en PDF ou Word
+**À connecter : rien** (création de fichiers incluse). Joins tes éléments bruts (notes, mesures, extraits, fichiers), puis :
 ```
-Voici mes notes manuscrites. Fais-en un [contrat de prestation / devis / livre blanc] en PDF, prêt à envoyer.
-Mes infos : [nom, adresse, SIRET, tarifs].
-Mise en page sobre et professionnelle, avec titres et pied de page.
+Voici mes éléments bruts. Rédige-moi un [rapport technique / dossier de présentation / cahier des charges] complet, en [PDF / Word].
+Pour qui : [lecteur]. Objectif : [ce que le document doit permettre].
+Structure-le en bonne et due forme : sommaire, titres numérotés, tableaux, conclusion.
+Style visuel : [sobre et pro / couleurs de ma marque : …], avec page de garde et pied de page.
 ```
 
 ## 3. Gagne de l'argent : tes abonnements non résiliés, chiffrés sur un an

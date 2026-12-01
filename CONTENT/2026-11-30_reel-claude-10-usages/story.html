@@ -619,7 +619,7 @@ function fileCard(parent, x, y, w, title, sub, svg = PDFI, h = 104) {
 /* carte « Comment » (v3, Hari : gros logos des outils + comment faire, à l'écran) : en bas, au-dessus des sous-titres */
 const HOW = {
   u1: [[['gmail', 'Gmail'], ['gcal', 'Agenda']], 'Connecte Gmail et Agenda, puis crée une tâche planifiée « brief » chaque matin.'],
-  u2: [[['claude', 'Claude']], 'Joins la photo de tes notes et demande : « Fais-en un contrat en PDF ».'],
+  u2: [[['claude', 'Claude']], 'Joins tes éléments bruts, dis le document voulu et le style : « Rédige le rapport technique en PDF ».'],
   u3: [[['claude', 'Claude'], ['gmail', 'Gmail']], 'Joins tes relevés de l\'année et demande : « Trouve mes abonnements oubliés ».'],
   u4: [[['claude', 'Claude'], ['gmail', 'Gmail']], 'Envoie la photo du colis et demande la réclamation avec les articles de loi.'],
   u5: [[['claude', 'Web']], 'Envoie les offres ou une photo, et demande : « Lequel prendre ? ».'],
@@ -699,24 +699,36 @@ scene('u1', [L1, ...howCopy('u1'), 'Brief du matin', 'Tâche planifiée · chaqu
     app(s1, t, tR - .1); R1.forEach((r, i) => app(r, t, tR + i * .16)); app(s2, t, tV - .1); app(R2, t, tV); app(s3, t, tA - .1); app(R3, t, tA); sparkUpd(sp, t, tW + .3, tA + .3); };
 });
 
-/* ----- 2 — des heures gagnées : tes notes en photo → PDF pro (photo réelle) ----- */
-const L2 = '2 · Des heures gagnées';
-scene('u2', [L2, ...howCopy('u2'), 'Répondre à Claude…', 'Opus 5.5', 'Notes de rendez-vous', 'Fais-en un contrat en PDF', 'Voici ton contrat, mis en page et prêt à signer.', 'Contrat de prestation', 'PDF · Télécharger', 'Prêt à envoyer', 'Devis', 'Livre blanc'], (root, m) => {
+/* ----- 2 — des heures de rédaction : éléments bruts → long document technique, PDF ou Word mis en forme (retour de Hari, 1/12) ----- */
+const L2 = '2 · Des heures de rédaction';
+const WORDI = '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M10 4h20l10 10v30H10z" fill="#2B579A"/><path d="M30 4v10h10" fill="#7FA3DA"/><text x="25" y="35" text-anchor="middle" font-family="Arial" font-weight="900" font-size="13" fill="#fff">W</text></svg>';
+const TXTI = '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M10 4h20l10 10v30H10z" fill="#8C8FA8"/><path d="M30 4v10h10" fill="#C9CBD8"/><path d="M16 24h16M16 30h16M16 36h10" stroke="#fff" stroke-width="3"/></svg>';
+const XLSI = '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M10 4h20l10 10v30H10z" fill="#1D7A46"/><path d="M30 4v10h10" fill="#7CC49B"/><text x="25" y="35" text-anchor="middle" font-family="Arial" font-weight="900" font-size="13" fill="#fff">X</text></svg>';
+scene('u2', [L2, ...howCopy('u2'), 'Répondre à Claude…', 'Opus 5.5', 'Rapport technique', 'notes-chantier.txt', 'mesures.xlsx', 'TXT', 'XLSX', 'Rédige le rapport technique, style sobre et bleu', 'Voici ton rapport, avec sommaire, schémas et annexes.', 'Rapport technique', 'PDF · Télécharger', 'Word · Télécharger', 'Sommaire', 'Exemple'], (root, m) => {
   const s = S(m, 's2'), hd = head(root, 2, L2, s, C10.u2, 'u2');
-  const C = cai(root, 'Notes de rendez-vous');
-  const MSG = [['Fais-en un contrat en PDF', s.start + .3, Math.max(s.start + 1.2, wt(s, 'photo') + .1)]], tS = MSG[0][2] + .22;
-  const ph = picture(C.v, 'assets/photos/notes.jpg', CW - 24 - 300, 100, 300, 250, 18); ph.style.boxShadow = 'none';
-  const ub = uMsg(C, 'Fais-en un contrat en PDF', 364, 440);
-  const tx = cText(C, 452, 50); const TX = 'Voici ton contrat, mis en page et prêt à signer.';
-  const tP = Math.max(tS + .2, wt(s, 'fait') - .2), tC = Math.max(tP + .7, wt(s, 'pdf') - .1), tD = Math.max(tC + .3, wt(s, 'pro')), tL = tD + .3, tE = wt(s, 'envoyer') - .3;
-  const F = fileCard(C.v, 30, 512, 560, 'Contrat de prestation', 'PDF · Télécharger', PDFI, 100);
-  const ok = tickBadge(F.c, 560 - 18 - 44, 28, 44); const okT = ui(F.c, 'Prêt à envoyer', 102, 54, 400, 36, `font:800 25px/1 var(--font);color:${OK_G};white-space:nowrap`);
-  const d2 = fileCard(C.v, 610, 512, 360, 'Devis', '', PDFI, 46), d3 = fileCard(C.v, 610, 566, 360, 'Livre blanc', '', PDFI, 46);
-  sendEv(MSG); ev('ding', tC + .1, { f: 1318 }); ev('pop', tD, { amp: .4 }); ev('pop', tL, { amp: .4 }); ev('ding', tE + .1, { f: 1760 });
+  const C = cai(root, 'Rapport technique'); exTag(C.v, 30, 100);
+  const tE = s.start + 1.2, tA = Math.max(tE + .6, wt(s, 'type') - .2), tRd = Math.max(tA + 1.6, wt(s, 'redige') - .2);
+  const MSG = [['Rédige le rapport technique, style sobre et bleu', tA, tRd - .3]], tS = MSG[0][2] + .22;
+  const ph = picture(C.v, 'assets/photos/notes.jpg', CW - 24 - 230, 96, 230, 220, 18); ph.style.boxShadow = 'none';
+  const f1 = fileCard(C.v, CW - 24 - 230 - 16 - 330, 96, 330, 'notes-chantier.txt', 'TXT', TXTI, 100), f2 = fileCard(C.v, CW - 24 - 230 - 16 - 330, 214, 330, 'mesures.xlsx', 'XLSX', XLSI, 100);
+  const ub = uMsg(C, 'Rédige le rapport technique, style sobre et bleu', 332, 680);
+  const tx = cText(C, 420, 50); const TX = 'Voici ton rapport, avec sommaire, schémas et annexes.';
+  const tP = Math.max(tS + .5, wt(s, 'pdf') - .2), tW = Math.max(tP + .3, wt(s, 'word') - .2), tY = Math.max(tW + .4, wt(s, 'style') - .3);
+  const F1 = fileCard(C.v, 30, 486, 500, 'Rapport technique', 'PDF · Télécharger', PDFI, 100), F2 = fileCard(C.v, 30, 600, 500, 'Rapport technique', 'Word · Télécharger', WORDI, 100);
+  /* aperçu du document mis en forme (exemple) : bandeau bleu, titre, sommaire, schéma */
+  const pg = mk(C.v, 'abs', null); pg.dataset.deco = ''; place(pg, 560, 470, 410, 236); pg.style.cssText += ';border-radius:14px;background:#fff;box-shadow:0 14px 34px rgba(20,15,50,.18);overflow:hidden';
+  const band = mk(pg, 'abs', null); band.dataset.deco = ''; place(band, 0, 0, 410, 64); band.style.background = '#1F4E9C';
+  ui(band, 'Rapport technique', 20, 0, 370, 64, 'font:900 28px/1 var(--font);color:#fff;white-space:nowrap');
+  ui(pg, 'Sommaire', 20, 76, 200, 32, 'font:800 22px/1 var(--font);color:#1F4E9C');
+  [0, 1, 2].forEach(i => { const l = mk(pg, 'abs', null); l.dataset.deco = ''; place(l, 20, 116 + i * 22, 180 - i * 30, 10); l.style.cssText += ';border-radius:5px;background:#D6DEEE'; });
+  const ch = mk(pg, 'abs', null); ch.dataset.deco = ''; place(ch, 230, 84, 160, 132); ch.style.cssText += ';border-radius:10px;background:#EEF3FB';
+  [44, 76, 58, 100].forEach((h, i) => { const bb = mk(ch, 'abs', null); bb.dataset.deco = ''; place(bb, 16 + i * 36, 120 - h, 24, h); bb.style.cssText += ';border-radius:4px;background:#2E6BD6;transform-origin:50% 100%'; });
+  sendEv(MSG); [ph, f1.c, f2.c].forEach((_, i) => ev('pop', tE + i * .15, { amp: .4 })); ev('ding', tP + .1, { f: 1318 }); ev('pop', tW, { amp: .45 }); ev('whoosh', tY, { dur: .4 }); ev('ding', tY + .2, { f: 1760 });
   return t => { hd(t); winIn(C.W.wd, t, s.start - .05); caType(C, MSG, t);
-    app(ph, t, tS); app(ub, t, tS + .05); typeIn(tx, TX, t, tP, tP + .7); show(tx, t, tP);
-    app(F.c, t, tC); app(d2.c, t, tD); app(d3.c, t, tL);
-    const e = t >= tE; F.s.style.opacity = e ? 0 : 1; okT.style.opacity = e ? 1 : 0; const pk = P(t, tE, .3); ok.style.opacity = cl(pk * 3); ok.style.transform = `scale(${.5 + .5 * eoBack(pk)})`; };
+    app(ph, t, tE); app(f1.c, t, tE + .15); app(f2.c, t, tE + .3); app(ub, t, tS + .05); typeIn(tx, TX, t, tS + .25, tS + .9); show(tx, t, tS + .25);
+    app(F1.c, t, tP); app(F2.c, t, tW);
+    const pp = P(t, tY, .45); pg.style.opacity = cl(pp * 3); pg.style.transform = `translateY(${(1 - eoBack(pp)) * 60}px) rotate(${(1 - eo(pp)) * 4}deg)`; show(pg, t, tY);
+    [...ch.children].forEach((bb, i) => { bb.style.transform = `scaleY(${eoBack(P(t, tY + .3 + i * .1, .4))})`; }); };
 });
 
 /* ----- 3 — gagne de l'argent : les abonnements non résiliés, chiffrés, et les mails pour résilier (exemple) ----- */

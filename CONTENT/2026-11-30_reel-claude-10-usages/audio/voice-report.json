@@ -3,7 +3,7 @@
   "id": "s0",
   "scene": "intro",
   "attendu": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
-  "entendu": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale et gagner de l'argent.",
+  "entendu": "Voici dix choses que Claude peut faire pour toi. Gagner du temps, alléger ta charge mentale et gagner de l'argent.",
   "similarite": 1.0,
   "parole_s": 5.61,
   "ok_texte": true
@@ -12,7 +12,7 @@
   "id": "s1",
   "scene": "u1",
   "attendu": "Numéro un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
-  "entendu": "Numéro un, zéro mail important raté. Chaque matin, Claude te prépare ton brief. Les urgences, tes rendez-vous, et ce qui peut attendre.",
+  "entendu": "Numéro un, zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous et ce qui peut attendre.",
   "similarite": 1.0,
   "parole_s": 7.42,
   "ok_texte": true
@@ -20,17 +20,17 @@
  {
   "id": "s2",
   "scene": "u2",
-  "attendu": "Numéro deux : gagne des heures de mise en page. Prends tes notes en photo, il en fait un PDF pro, prêt à envoyer.",
-  "entendu": "Numéro deux : gagne des heures de mise en page. Prends tes notes en photo, il en fait un PDF pro prêt à envoyer.",
+  "attendu": "Numéro deux : gagne des heures de rédaction. Un long document technique à écrire ? Donne à Claude tes éléments bruts et le type de document voulu : il rédige un PDF ou un Word en bonne et due forme, avec le style qui te plaît.",
+  "entendu": "Numéro deux : gagne des heures de rédaction. Un long document technique à écrire ? Donne à Claude tes éléments bruts et le type de document voulu, il rédige un PDF ou un Word en bonne et due forme avec le style qui te plaît.",
   "similarite": 1.0,
-  "parole_s": 5.67,
+  "parole_s": 12.06,
   "ok_texte": true
  },
  {
   "id": "s3",
   "scene": "u3",
   "attendu": "Trois : gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent, et prépare les mails pour résilier.",
-  "entendu": "Trois, gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent et prépare les mails pour résilier.",
+  "entendu": "Trois. Gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent et prépare les mails pour résilier.",
   "similarite": 1.0,
   "parole_s": 6.29,
   "ok_texte": true
@@ -57,7 +57,7 @@
   "id": "s6",
   "scene": "u6",
   "attendu": "Six : un mois de contenu en une soirée. Tes posts et tes carrousels, sans aucun logiciel de montage.",
-  "entendu": "Six. Un mois de contenu en une soirée : tes posts et tes carrousels sans aucun logiciel de montage.",
+  "entendu": "Six, un mois de contenu en une soirée. Tes posts et tes carrousels sans aucun logiciel de montage.",
   "similarite": 1.0,
   "parole_s": 5.33,
   "ok_texte": true
@@ -66,8 +66,8 @@
   "id": "s7",
   "scene": "u7",
   "attendu": "Sept. Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
-  "entendu": "Zipt. Ton site pro sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
-  "similarite": 0.98,
+  "entendu": "Sept. Ton site pro sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+  "similarite": 1.0,
   "parole_s": 6.05,
   "ok_texte": true
  },
@@ -75,7 +75,7 @@
   "id": "s8",
   "scene": "u8",
   "attendu": "Numéro huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
-  "entendu": "Numéro huit, ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi et tu la partages en un lien.",
+  "entendu": "Numéro huit, ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
   "similarite": 1.0,
   "parole_s": 6.04,
   "ok_texte": true
@@ -84,7 +84,7 @@
   "id": "s9",
   "scene": "u9",
   "attendu": "Neuf : un voyage sans prise de tête. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant.",
-  "entendu": "Neuf. Un voyage sans prise de tête. Billets, hôtel, visites et budget. Dans une appli que tu modifies en lui parlant.",
+  "entendu": "Neuf. Un voyage sans prise de tête. Billets, hôtels, visites et budget, dans une appli que tu modifies en lui parlant.",
   "similarite": 1.0,
   "parole_s": 7.68,
   "ok_texte": true
