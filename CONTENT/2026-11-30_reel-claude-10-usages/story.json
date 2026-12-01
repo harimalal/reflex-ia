@@ -1,6 +1,6 @@
 {
  "_note": "Reel n°20 v2 « 10 choses que Claude fait à ta place » : accroche bénéfice d'abord (brief des mails), interface claude.ai reconstituée. Liste de Hari (30/11). Sources dans SCRIPT.md.",
- "model": "gemini-2.5-pro-preview-tts",
+ "model": "gemini-3.8-flash-tts",
  "voice": "Charon",
  "asr_model": "gemini-3.5-flash",
  "gap_sentence": 0.08,
@@ -73,8 +73,8 @@
    "sentences": [
     {
      "id": "s0",
-     "voice": "Chaque matin, Claude lit tes mails à ta place et te dit ce que tu ne dois pas rater. Voici dix choses qu'il fait pour toi.",
-     "cap": "Chaque matin, Claude lit tes mails à ta place et te dit ce que tu ne dois pas rater. Voici dix choses qu'il fait pour toi."
+     "voice": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
+     "cap": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale, et gagner de l'argent."
     }
    ]
   },
@@ -99,8 +99,8 @@
    "sentences": [
     {
      "id": "s2",
-     "voice": "Deux : gagne des heures de mise en page. Prends tes notes en photo, il en fait un PDF pro, prêt à envoyer.",
-     "cap": "Deux : gagne des heures de mise en page. Prends tes notes en photo, il en fait un PDF pro, prêt à envoyer."
+     "voice": "Numéro deux : gagne des heures de mise en page. Prends tes notes en photo, il en fait un PDF pro, prêt à envoyer.",
+     "cap": "Numéro deux : gagne des heures de mise en page. Prends tes notes en photo, il en fait un PDF pro, prêt à envoyer."
     }
    ]
   },
@@ -177,8 +177,8 @@
    "sentences": [
     {
      "id": "s8",
-     "voice": "Huit. Ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
-     "cap": "Huit. Ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien."
+     "voice": "Numéro huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
+     "cap": "Numéro huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien."
     }
    ]
   },

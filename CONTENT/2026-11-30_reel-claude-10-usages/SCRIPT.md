@@ -47,5 +47,5 @@ Preuve de tendance (vidIQ, 30/11) : IG @baptsimard.ia « Claude Code : 10 usages
 - **Gain d'abord** à chaque usage, dans la voix et dans l'étiquette : « Zéro mail raté », « Des heures gagnées », « Gagne de l'argent », « Fais valoir tes droits », « Au meilleur prix », « Un mois de contenu », « Ton site, sans agence », « Ton outil sur mesure », « Voyage sans prise de tête », « Un vrai assistant ».
 - **Fenêtres pleine largeur** (x 40 → 1040) ; contrôle de zone sûre élargi au-dessus de y 1150 (la colonne des boutons Instagram, en bas à droite, reste interdite).
 - **Carte « Comment »** en bas de chaque usage : gros logos des outils + une phrase pour faire pareil (à l'écran seulement, choix de Hari).
-- **Voix** : Charon (même voix que les autres reels), modèle `gemini-2.5-pro-preview-tts` (le quota du modèle habituel était épuisé). Les numéros sautaient en début de phrase : « Numéro un : », « Sept. », « Huit. », « Dix. ».
-- Durée : 84,6 s.
+- **Voix (v3.1, 1/12)** : Charon avec `gemini-3.8-flash-tts`, le modèle des premiers reels, choisi par Hari (« excellente, garde-la pour toutes les vidéos ») ; la v3 sur `gemini-2.5-pro-preview-tts` était « pas assez qualitative ». Accroche de Hari : « Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale, et gagner de l'argent » (« décharge mentale » compris comme « alléger ta charge mentale »). Numéros qui sautaient : « Numéro un : », « Numéro deux : », « Numéro huit : ».
+- Durée : 81,1 s.
