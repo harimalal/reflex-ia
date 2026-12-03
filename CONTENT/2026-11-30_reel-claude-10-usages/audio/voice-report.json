@@ -3,9 +3,9 @@
   "id": "s0",
   "scene": "intro",
   "attendu": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
-  "entendu": "Voici dix choses que Claude peut faire pour toi. Gagner du temps, alléger ta charge mentale et gagner de l'argent.",
+  "entendu": "Voici dix choses que Claude peut faire pour toi : gagner du temps, alléger ta charge mentale et gagner de l'argent.",
   "similarite": 1.0,
-  "parole_s": 5.61,
+  "parole_s": 5.14,
   "ok_texte": true
  },
  {
@@ -14,52 +14,52 @@
   "attendu": "Numéro un : zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
   "entendu": "Numéro un, zéro mail important raté. Chaque matin, Claude te prépare ton brief : les urgences, tes rendez-vous et ce qui peut attendre.",
   "similarite": 1.0,
-  "parole_s": 7.42,
+  "parole_s": 7.0,
   "ok_texte": true
  },
  {
   "id": "s2",
   "scene": "u2",
   "attendu": "Numéro deux : gagne des heures de rédaction. Un long document technique à écrire ? Donne à Claude tes éléments bruts et le type de document voulu : il rédige un PDF ou un Word en bonne et due forme, avec le style qui te plaît.",
-  "entendu": "Numéro deux : gagne des heures de rédaction. Un long document technique à écrire ? Donne à Claude tes éléments bruts et le type de document voulu, il rédige un PDF ou un Word en bonne et due forme avec le style qui te plaît.",
+  "entendu": "Numéro deux, gagne des heures de rédaction. Un long document technique à écrire ? Donne à Claude tes éléments bruts et le type de document voulu. Il rédige un PDF ou un Word en bonne et due forme avec le style qui te plaît.",
   "similarite": 1.0,
-  "parole_s": 12.06,
+  "parole_s": 9.78,
   "ok_texte": true
  },
  {
   "id": "s3",
   "scene": "u3",
   "attendu": "Trois : gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent, et prépare les mails pour résilier.",
-  "entendu": "Trois. Gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent et prépare les mails pour résilier.",
+  "entendu": "Trois. Gagne de l'argent. Claude repère tous tes abonnements non résiliés, chiffre ce qu'ils te coûtent, et prépare les mails pour résilier.",
   "similarite": 1.0,
-  "parole_s": 6.29,
+  "parole_s": 7.35,
   "ok_texte": true
  },
  {
   "id": "s4",
   "scene": "u4",
   "attendu": "Quatre : fais valoir tes droits. Ton colis arrive abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur.",
-  "entendu": "Quatre. Fais valoir tes droits. Ton colis arrive abîmé ? Envoie la photo. Il rédige la réclamation avec la loi en ta faveur.",
+  "entendu": "Quatre, fais valoir tes droits. Ton colis arrive abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur.",
   "similarite": 1.0,
-  "parole_s": 7.0,
+  "parole_s": 6.51,
   "ok_texte": true
  },
  {
   "id": "s5",
   "scene": "u5",
   "attendu": "Cinq : achète au meilleur prix. Il épluche les offres, les prix, les garanties, les avis, et te dit laquelle prendre.",
-  "entendu": "Cinq, achète au meilleur prix. Il épluche les offres, les prix, les garanties, les avis et te dit laquelle prendre.",
+  "entendu": "Cinq. Achète au meilleur prix. Il épluche les offres, les prix, les garanties, les avis et te dit laquelle prendre.",
   "similarite": 1.0,
-  "parole_s": 5.9,
+  "parole_s": 6.37,
   "ok_texte": true
  },
  {
   "id": "s6",
   "scene": "u6",
   "attendu": "Six : un mois de contenu en une soirée. Tes posts et tes carrousels, sans aucun logiciel de montage.",
-  "entendu": "Six, un mois de contenu en une soirée. Tes posts et tes carrousels sans aucun logiciel de montage.",
-  "similarite": 1.0,
-  "parole_s": 5.33,
+  "entendu": "Six : un mois de contenu en une soirée. Des posts et des carrousels, sans aucun logiciel de montage.",
+  "similarite": 0.98,
+  "parole_s": 5.14,
   "ok_texte": true
  },
  {
@@ -68,25 +68,25 @@
   "attendu": "Sept. Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
   "entendu": "Sept. Ton site pro sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
   "similarite": 1.0,
-  "parole_s": 6.05,
+  "parole_s": 5.6,
   "ok_texte": true
  },
  {
   "id": "s8",
   "scene": "u8",
   "attendu": "Numéro huit : ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
-  "entendu": "Numéro huit, ton outil sur mesure. Décris l'appli dont tu as besoin, il la code devant toi, et tu la partages en un lien.",
+  "entendu": "Numéro huit, ton outil sur-mesure. Décris l'appli dont tu as besoin, il la code devant toi et tu la partages en un lien.",
   "similarite": 1.0,
-  "parole_s": 6.04,
+  "parole_s": 6.2,
   "ok_texte": true
  },
  {
   "id": "s9",
   "scene": "u9",
   "attendu": "Neuf : un voyage sans prise de tête. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant.",
-  "entendu": "Neuf. Un voyage sans prise de tête. Billets, hôtels, visites et budget, dans une appli que tu modifies en lui parlant.",
+  "entendu": "Neuf. Un voyage sans prise de tête. Billets, hôtel, visites et budget. Dans une appli que tu modifies en lui parlant.",
   "similarite": 1.0,
-  "parole_s": 7.68,
+  "parole_s": 7.76,
   "ok_texte": true
  },
  {
@@ -95,7 +95,7 @@
   "attendu": "Dix. Un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document, et prépare même tes achats : tu n'as plus qu'à valider.",
   "entendu": "Dix. Un vrai assistant. Branche tes mails, ton Drive et ton agenda. Il retrouve n'importe quel document et prépare même tes achats. Tu n'as plus qu'à valider.",
   "similarite": 1.0,
-  "parole_s": 9.12,
+  "parole_s": 7.85,
   "ok_texte": true
  },
  {
@@ -104,7 +104,7 @@
   "attendu": "Commente « dix », et je t'envoie les dix prompts !",
   "entendu": "Commente dix et je t'envoie les dix prompts.",
   "similarite": 1.0,
-  "parole_s": 2.4,
+  "parole_s": 2.15,
   "ok_texte": true
  }
 ]
