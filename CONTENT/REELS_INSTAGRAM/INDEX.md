@@ -5,7 +5,7 @@ Un seul dossier, un seul nom standard : `reel-instagram-reflexia-N.mp4` (N = ord
 | N | Fichier | Sujet | Durée | Dossier source | Son |
 |---|---|---|---|---|---|
 | 1 | `reel-instagram-reflexia-1.mp4` | SEO d'indexation avec Claude Code (285 pages non indexées) | 95,5 s | `CONTENT/2026-11-26_reel-seo-indexation/histoire/` | voix + bruitages + nappe |
-| 2 | `reel-instagram-reflexia-2.mp4` | Tri de la liste « Regarder plus tard » | 89,5 s | `CONTENT/2026-11-26_reel-tri-watch-later/` | voix + bruitages + nappe |
+| 2 | `reel-instagram-reflexia-2.mp4` | Tri de la liste « Regarder plus tard » (v4 : enregistrement d'écran accéléré sur la vraie liste YouTube, vraie page claude.com/chrome, carte « Outils » ; voix Charon, même texte) ; couverture `couverture-reel-instagram-reflexia-2.png` | 89,5 s | `CONTENT/2026-12-06_reel-tri-v4/` | voix + bruitages + nappe |
 | 3 | `reel-instagram-reflexia-3.mp4` | Créer des carrousels automatiquement | 56,7 s | `CONTENT/2026-11-27_reel-carrousels-ia/` | voix + bruitages + nappe |
 | 4 | `reel-instagram-reflexia-4.mp4` | Blog Factory : 64 articles en deux mois | 79,6 s | `CONTENT/2026-11-27_reel-blog-factory/` | voix + bruitages + nappe |
 | 5 | `reel-instagram-reflexia-5.mp4` | 28 comparatifs d'outils IA (v7 : contenu de la v4, ton copain, démo plein cadre façon site : curseur, clics, swipes ; l'élément cliqué ressort, sans jaune) | 75,9 s | `CONTENT/2026-11-27_reel-comparatif-factory/` | voix + bruitages, **sans musique** |
