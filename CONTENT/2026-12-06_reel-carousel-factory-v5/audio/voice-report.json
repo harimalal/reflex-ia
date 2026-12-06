@@ -1,0 +1,101 @@
+[
+ {
+  "id": "o1",
+  "scene": "intro",
+  "attendu": "Un seul système, et tu fabriques des carrousels pour n'importe quel univers !",
+  "entendu": "Un seul système et tu fabriques des carrousels pour n'importe quel univers.",
+  "similarite": 1.0,
+  "parole_s": 3.71,
+  "ok_texte": true
+ },
+ {
+  "id": "a1",
+  "scene": "reflexia",
+  "attendu": "Celui-là, c'est pour Reflex IA, les outils IA.",
+  "entendu": "Celui-là, c'est pour Reflex IA, les outils IA.",
+  "similarite": 1.0,
+  "parole_s": 2.5,
+  "ok_texte": true
+ },
+ {
+  "id": "b1",
+  "scene": "confitures",
+  "attendu": "Celui-là, pour une marque de confitures.",
+  "entendu": "Celui-là, pour une marque de confiture,",
+  "similarite": 0.99,
+  "parole_s": 1.7,
+  "ok_texte": true
+ },
+ {
+  "id": "d1",
+  "scene": "coaching",
+  "attendu": "Et celui-là, pour du coaching, avec sa propre charte !",
+  "entendu": "Et celui-là pour du coaching, avec sa propre charte.",
+  "similarite": 1.0,
+  "parole_s": 2.32,
+  "ok_texte": true
+ },
+ {
+  "id": "e1",
+  "scene": "meme",
+  "attendu": "Trois univers, trois styles, mais exactement le même système !",
+  "entendu": "Trois univers, trois styles, mais exactement le même système.",
+  "similarite": 1.0,
+  "parole_s": 3.93,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "systeme",
+  "attendu": "Moi, je lui donne trois choses : mes données, ma charte, et un modèle de carrousel.",
+  "entendu": "Moi, je lui donne trois choses : mes données, ma charte et un modèle de carrousel.",
+  "similarite": 1.0,
+  "parole_s": 4.02,
+  "ok_texte": true
+ },
+ {
+  "id": "n2",
+  "scene": "systeme",
+  "attendu": "Les données, c'est le fond : le texte, les photos, l'angle.",
+  "entendu": "Les données, c'est le fond. Le texte, les photos, l'angle.",
+  "similarite": 1.0,
+  "parole_s": 2.94,
+  "ok_texte": true
+ },
+ {
+  "id": "n3",
+  "scene": "systeme",
+  "attendu": "La charte, ce sont les couleurs, la police, le logo.",
+  "entendu": "La charte, ce sont les couleurs, la police, le logo.",
+  "similarite": 1.0,
+  "parole_s": 3.07,
+  "ok_texte": true
+ },
+ {
+  "id": "n4",
+  "scene": "systeme",
+  "attendu": "Et le modèle, c'est la structure : une liste, une fabrication pas à pas, des coulisses, une pédagogie en cinq slides.",
+  "entendu": "Et le modèle, c'est la structure. Une liste, une fabrication pas à pas, des coulisses, une pédagogie en cinq slides",
+  "similarite": 1.0,
+  "parole_s": 7.35,
+  "ok_texte": true
+ },
+ {
+  "id": "n5",
+  "scene": "systeme",
+  "attendu": "Tu changes les données et la charte, le système fait le reste !",
+  "entendu": "Tu changes les données et la charte, le système fait le reste.",
+  "similarite": 1.0,
+  "parole_s": 2.75,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le même système pour ton univers ? Commente « carrousel », et je te l'envoie pour l'adapter à ta sauce !",
+  "entendu": "Tu veux le même système pour ton univers ? Commente carrousel et je te l'envoie pour l'adapter à ta sauce.",
+  "similarite": 1.0,
+  "parole_s": 4.1,
+  "ok_texte": true
+ }
+]
