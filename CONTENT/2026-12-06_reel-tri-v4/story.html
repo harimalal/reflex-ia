@@ -761,7 +761,7 @@ scene('criteres', ['Mes critères', ...howCopy2()], (root, m) => {
   const cur = makeCursor(A.st, [{ t: m.start + .3, x: 760, y: 300 }, { t: m.start + 1.5, x: 560, y: 200 }, { t: m.end - 1, x: 500, y: 330 }]);
   LN.forEach(({ a }) => ev('tick', a, { f: 2600, amp: .3 })); ev('whoosh', m.start + .2, { dur: .4 });
   return t => { hd(t); od(t); winIn(A.W.wd, t, m.start - .05); winIn(B.W.wd, t, m.start + .1);
-    Y.upd(valAt([{ t: m.start, v: Y.h * 1 }, { t: m.end, v: Y.h * 14 }], t), 1.8);
+    Y.upd(Y.h * (1 + 13 * P(t, m.start, m.end - m.start)), 1.8);
     LN.forEach(({ e, tx, a }, i) => { typeIn(e, tx, t, a, a + Math.min(.9, .09 * tx.length + .1)); e.style.visibility = t < a - .02 ? 'hidden' : 'visible'; }); cur.upd(t, 1); };
 });
 function howCopy2() { return ['Outils :', 'Chrome', 'Claude', OUT2]; }
