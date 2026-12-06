@@ -72,20 +72,20 @@ function fileCard(parent, x, y, w, title, sub, svg = PDFI, h = 104) {
   ui(c, title, tx, h / 2 - 40, w - tx - 16, 44, `font:700 28px/1 var(--font);color:${CA.ink};white-space:nowrap`);
   const s = ui(c, sub, tx, h / 2 + 4, w - tx - 16, 36, `font:500 24px/1 var(--font);color:${CA.mut};white-space:nowrap`); return { c, s };
 }
-/* carte « Comment » (v3, Hari : gros logos des outils + comment faire, à l'écran) : en bas, au-dessus des sous-titres */
+/* carte « Outils » (v3, Hari : gros logos des outils + comment faire, à l'écran) : en bas, au-dessus des sous-titres */
 const HOW = {
-  u1: [[['gmail', 'Gmail'], ['gcal', 'Agenda']], 'Connecte Gmail et Agenda, puis crée une tâche planifiée « brief » chaque matin.'],
-  u2: [[['claude', 'Claude']], 'Joins tes éléments bruts, dis le document voulu et le style : « Rédige le rapport technique en PDF ».'],
-  u3: [[['claude', 'Claude'], ['gmail', 'Gmail']], 'Joins tes relevés de l\'année et demande : « Trouve mes abonnements oubliés ».'],
-  u4: [[['claude', 'Claude'], ['gmail', 'Gmail']], 'Envoie la photo du colis et demande la réclamation avec les articles de loi.'],
-  u5: [[['claude', 'Web']], 'Envoie les offres ou une photo, et demande : « Lequel prendre ? ».'],
-  u6: [[['claude', 'Claude Code']], 'Décris ton activité et demande tes posts du mois, carrousels compris.'],
-  u7: [[['claude', 'Claude Code'], ['github', 'GitHub'], ['cloudflare', 'Cloudflare']], 'Décris ton activité : Claude Code crée le site et le met en ligne.'],
-  u8: [[['claude', 'Claude']], 'Décris l\'appli voulue, teste-la, puis clique sur « Publier » pour la partager.'],
-  u9: [[['claude', 'Web']], 'Donne tes dates et ton budget, et demande une appli de voyage modifiable.'],
-  u10: [[['gmail', 'Gmail'], ['gdrive', 'Drive'], ['gcal', 'Agenda'], ['chrome', 'Chrome']], 'Connecte tes outils, puis demande ce que tu veux. Tu valides chaque achat.'] };
-const howCopy = id => ['Comment :', ...HOW[id][0].map(x => x[1]), HOW[id][1]];
-/* étiquette = le GAIN (v3, Hari : « commence toujours par le gain ») + frise des 10 points + carte « Comment » */
+  u1: [[['gmail', 'Gmail'], ['gcal', 'Agenda']], 'Gmail et Agenda : Claude lit tes mails et tes rendez-vous, pour ne rien rater.'],
+  u2: [[['claude', 'Claude']], 'Claude : il lit tes éléments bruts et crée le PDF ou le Word, pour gagner des heures.'],
+  u3: [[['claude', 'Claude'], ['gmail', 'Gmail']], 'Claude lit tes relevés, Gmail prépare les mails de résiliation, pour économiser.'],
+  u4: [[['claude', 'Claude'], ['gmail', 'Gmail']], 'Claude rédige avec la loi, Gmail envoie la réclamation, pour faire valoir tes droits.'],
+  u5: [[['claude', 'Web']], 'Recherche web : Claude compare prix, garanties et avis, pour choisir le meilleur prix.'],
+  u6: [[['claude', 'Claude Code']], 'Claude Code : il écrit tes posts et crée les carrousels, pour tenir un mois de contenu.'],
+  u7: [[['claude', 'Claude Code'], ['github', 'GitHub'], ['cloudflare', 'Cloudflare']], 'Claude Code crée le site, GitHub le garde, Cloudflare le met en ligne.'],
+  u8: [[['claude', 'Claude']], 'Claude : il code l\'appli devant toi et la publie en un lien, pour un outil sur mesure.'],
+  u9: [[['claude', 'Web']], 'Recherche web : Claude trouve billets, hôtel et visites, pour un voyage prêt à partir.'],
+  u10: [[['gmail', 'Gmail'], ['gdrive', 'Drive'], ['gcal', 'Agenda'], ['chrome', 'Chrome']], 'Claude cherche dans tes outils et prépare : tu valides.'] };
+const howCopy = id => ['Outils :', ...HOW[id][0].map(x => x[1]), HOW[id][1]];
+/* étiquette = le GAIN (v3, Hari : « commence toujours par le gain ») + frise des 10 points + carte « Outils » */
 function head(root, k, text, s, color, id) {
   const lab = swap(root, 'lbl', [{ html: text, a: s.start - .1 }], 40, LAB_Y, 1000, LAB_H);
   const row = mk(root, 'abs', null); row.dataset.deco = ''; place(row, 315, 412, 450, 20);
@@ -95,14 +95,13 @@ function head(root, k, text, s, color, id) {
     const tiles = tools.map(([lg, name], i) => { const tl = mk(card, 'abs', null); tl.dataset.deco = ''; place(tl, 18 + i * 104, 10, 96, 116);
       logoAt(tl, lg, 14, 4, 68); ui(tl, name, -6, 80, 108, 30, 'justify-content:center;font:800 19px/1 var(--font);white-space:nowrap'); return tl; });
     const x0 = 18 + tools.length * 104 + 14;
-    ui(card, `<span><b style="color:${color}">Comment :</b> ${text2}</span>`, x0, 10, 890 - x0, 116, 'display:flex;align-items:center;font:700 27px/1.25 var(--font);white-space:normal');
+    ui(card, `<span><b style="color:${color}">Outils :</b> ${text2}</span>`, x0, 10, 890 - x0, 116, 'display:flex;align-items:center;font:700 27px/1.25 var(--font);white-space:normal');
     return { card, tiles }; })() : null;
   if (hc) { const a = s.start + .35; ev('pop', a, { amp: .35 }); hc.tiles.forEach((_, i) => ev('pop', a + .15 + i * .1, { amp: .3 })); }
   return t => { lab(t); const p = P(t, s.start - .1, .4); dts[k - 1].style.transform = `scaleX(${.45 + .55 * eoBack(p)})`; dts[k - 1].style.transformOrigin = '0 50%';
     if (hc) { const a = s.start + .35, q = P(t, a, .45); hc.card.style.opacity = cl(q * 3); hc.card.style.transform = `translateY(${(1 - eoBack(q)) * 60}px)`; hc.card.style.visibility = q <= 0 ? 'hidden' : 'visible';
       hc.tiles.forEach((tl, i) => { const r = P(t, a + .15 + i * .1, .4); tl.style.transform = `scale(${.4 + .6 * eoBack(r)}) rotate(${(1 - r) * (i % 2 ? 10 : -10)}deg)`; }); } };
 }
-
 /* ----- 0 — ouverture : la couverture en calques ----- */
 /* briques de mots-clés : elles sortent de derrière le logo Claude Code, puis défilent de gauche à droite (retour de Hari : pas sur l'image de couverture) */
 const KWS = [['Mails', 'Brief du matin', 'Agenda', 'Rapport', 'PDF', 'Contrat', 'Devis', 'Factures'],
@@ -126,250 +125,394 @@ scene('intro', KWS.flat(), (root, m) => {
       o.row.style.opacity = 1 - punch;   /* présentes dès l'image 0 (comme sur la couverture), elles défilent tout de suite */
       const bl = punch * 10 + 1.2 + 2.5 * Math.abs(Math.sin(Math.PI * P(t, m.start + .15, .35))); o.row.style.filter = `blur(${bl.toFixed(2)}px)`; }); };
 });
+/* ===== v4 (6/12/2026, retour de Hari : « enregistrement d'écran accéléré », vraies interfaces) =====
+   Chaque usage = une fenêtre qui travaille : curseur et clics, saisie accélérée, blocs d'outils qui lisent puis cochent, document qui défile, caméra qui zoome.
+   Vraies pages : captures de claude.com (connecteurs, fichiers, recherche web, Claude in Chrome) et de reflex-ia.com. Interface claude.ai, Gmail,
+   lecteur de documents, appli : reconstitués au plus près (signalés « Reconstitution »), contenus d'exemple. */
+const camV4 = (k, t) => { if (t <= k[0].t) return k[0]; for (let i = 0; i < k.length - 1; i++) { const a = k[i], b = k[i + 1]; if (t < b.t) { const p = io(P(t, a.t, b.t - a.t)); return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p), z: lerp(a.z, b.z, p) }; } } return k[k.length - 1]; };
+const valAt = (k, t) => { if (t <= k[0].t) return k[0].v; for (let i = 0; i < k.length - 1; i++) { const a = k[i], b = k[i + 1]; if (t < b.t) return lerp(a.v, b.v, io(P(t, a.t, b.t - a.t))); } return k[k.length - 1].v; };
+/* fenêtre d'application : « stage » = contenu qui zoome (caméra), barre de la fenêtre fixe */
+function app4(root, { tab = 'claude.ai', speed = '×8', bg = CA.bg, wy = WY, wh = WH } = {}) {
+  const W = win(root, 40, wy, CW, wh, [tab], 'Reconstitution'); const v = W.view; v.style.background = bg; const VH = wh - 70;
+  if (speed) { const sp = pill(W.bar, 'Accéléré ' + speed, CW - 26 - 250 - 230, 14, 218, 44, '#0F1020', 25); sp.style.color = '#fff'; }
+  const st = mk(v, 'abs', null); st.dataset.deco = ''; st.dataset.bleed = ''; place(st, 0, 0, CW, VH); st.style.transformOrigin = '0 0';
+  return { W, v, st, VH, tab: W.tabEls[0], cam: (t, k) => { const c = camV4(k, t); st.style.transform = `scale(${c.z.toFixed(4)}) translate(${(-c.x).toFixed(1)}px,${(-c.y).toFixed(1)}px)`; return c; } };
+}
+/* fil de discussion claude.ai : en-tête, zone défilante (feed), champ de saisie ; C.inp / C.sb compatibles caType */
+function chat4(A, title) {
+  const { st, VH } = A;
+  icon(st, IC.side, 26, 18, 44); icon(st, IC.neu, CW - 70, 18, 44);
+  ui(st, title, 120, 10, CW - 240, 64, 'justify-content:center;font:600 30px/1 var(--font);color:#3D3D3A;white-space:nowrap');
+  const hr = mk(st, 'abs', null); hr.dataset.deco = ''; place(hr, 0, 82, CW, 2); hr.style.background = CA.line;
+  const FH = VH - 84 - 156, clip = mk(st, 'abs', null); clip.dataset.deco = ''; place(clip, 0, 84, CW, FH); clip.style.overflow = 'hidden';
+  const body = mk(clip, 'abs', null); body.dataset.deco = ''; place(body, 0, 0, CW, 3000); const items = [];
+  const item = (y, h) => { const w = mk(body, 'abs', null); w.dataset.deco = ''; place(w, 0, y, CW, h); items.push({ w, y, h }); return w; };
+  const feedUpd = sy => { body.style.transform = `translateY(${(-sy).toFixed(1)}px)`; items.forEach(({ w, y, h }) => { const top = y - sy; w.style.display = (top + h < 4 || top > FH - 4) ? 'none' : 'block'; }); };
+  const IW = CW - 44, ib = mk(st, 'abs', null); ib.dataset.deco = ''; place(ib, 22, VH - 148, IW, 128); ib.style.cssText += `;border-radius:28px;background:#fff;border:2px solid ${CA.line};box-shadow:0 8px 22px rgba(60,50,30,.07)`;
+  const inp = ui(ib, '', 26, 8, IW - 52, 58, `font:500 31px/1 var(--font);color:${CA.ink};white-space:nowrap;overflow:hidden`);
+  const pb = icon(ib, IC.neu, 20, 70, 44); pb.style.cssText += `;border:2px solid ${CA.line};border-radius:12px;padding:8px`;
+  const tb = icon(ib, IC.tune, 76, 70, 44); tb.style.cssText += `;border:2px solid ${CA.line};border-radius:12px;padding:8px`;
+  ui(ib, 'Opus 5.5', IW - 22 - 56 - 18 - 170, 70, 170, 44, `justify-content:flex-end;font:500 25px/1 var(--font);color:${CA.mut};white-space:nowrap`);
+  const sb = icon(ib, IC.up, IW - 22 - 56, 64, 56); sb.style.cssText += `;border-radius:14px;background:${CA.acc};padding:12px`;
+  return { ib, inp, sb, item, feedUpd, FH, pbPos: { x: 22 + 42, y: VH - 148 + 92 }, sbPos: { x: 22 + IW - 50, y: VH - 148 + 92 } };
+}
+const bub4 = (it, text, w, y = 0) => ui(it, text, CW - 24 - w, y, w, 72, `justify-content:flex-start;padding:0 24px;border-radius:22px;background:${CA.user};font:500 30px/1.2 var(--font);color:${CA.ink};white-space:nowrap`);
+/* bloc d'outil « Claude lit… » : logo, titre, roue puis coche, lignes qui se déroulent */
+function tool4(it, lg, title, rows, y = 0, x = 30, w = CW - 60) {
+  const h = 62 + (rows.length ? rows.length * 38 + 10 : 0), c = mk(it, 'abs', null); c.dataset.deco = ''; place(c, x, y, w, h);
+  c.style.cssText += `;border-radius:18px;background:#fff;border:2px solid ${CA.line};box-shadow:0 6px 16px rgba(60,50,30,.05);overflow:hidden`;
+  logoAt(c, lg, 14, 11, 40); ui(c, title, 68, 0, w - 68 - 90, 62, `font:700 27px/1 var(--font);color:${CA.ink};white-space:nowrap`);
+  const sp = mk(c, 'abs', SPIN); sp.dataset.deco = ''; place(sp, w - 58, 15, 32, 32); const ck = tick(c, w - 60, 12, 38);
+  const rs = rows.map((r, i) => ui(c, r, 68, 66 + i * 38, w - 90, 34, `font:500 25px/1 var(--font);color:${CA.mut};white-space:nowrap`));
+  return { c, sp, ck, rs, h };
+}
+const tool4Upd = (o, t, a, b) => { app(o.c, t, a, 18); const on = t >= a && t < b; o.sp.style.opacity = on ? 1 : 0; o.sp.style.transform = `rotate(${(t * 420) % 360}deg)`; o.ck.style.opacity = t >= b ? 1 : 0; o.ck.style.transform = `scale(${t >= b ? .4 + .6 * eoBack(P(t, b, .3)) : .4})`;
+  o.rs.forEach((r, i) => { const p = P(t, a + .25 + i * Math.max(.12, (b - a - .35) / Math.max(1, o.rs.length)), .22); r.style.opacity = cl(p * 3); r.style.transform = `translateX(${(1 - eo(p)) * 24}px)`; }); };
+/* texte de Claude (police à empattements) dans un conteneur ; l'étincelle tourne pendant la rédaction */
+const say4 = (it, y, h, w = CW - 60, fs = 31) => ui(it, '', 30, y, w, h, `align-items:flex-start;display:block;font:400 ${fs}px/1.42 ${SERIF};color:${CA.ink};letter-spacing:0`);
+const spark4 = (it, x, y) => logoAt(it, 'claude', x, y, 40);
+/* lecteur de document (PDF / relevé) : barre d'outils + pages qui défilent dans un cadre */
+function viewer4(parent, x, y, w, h, name, pages) {
+  const v = mk(parent, 'abs', null); v.dataset.deco = ''; place(v, x, y, w, h); v.style.cssText += `;border-radius:20px;background:#E9E7F0;border:2px solid ${CA.line};overflow:hidden;box-shadow:0 14px 34px rgba(20,15,50,.18)`;
+  const tb = mk(v, 'abs', null); tb.dataset.deco = ''; place(tb, 0, 0, w, 58); tb.style.background = '#3C3B46';
+  ui(tb, name, 20, 0, w - 220, 58, 'font:700 24px/1 var(--font);color:#fff;white-space:nowrap');
+  const pg = ui(tb, '1 / ' + pages.length, w - 190, 0, 90, 58, 'justify-content:center;font:600 22px/1 var(--font);color:#D7D6E0;white-space:nowrap');
+  icon(tb, '<svg viewBox="0 0 24 24" width="100%" height="100%"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>', w - 62, 11, 36);
+  const sc = mk(v, 'abs', null); sc.dataset.deco = ''; place(sc, 0, 58, w, h - 58); sc.style.overflow = 'hidden';
+  const roll = mk(sc, 'abs', null); roll.dataset.deco = ''; place(roll, 0, 0, w, 4000);
+  pages.forEach((p, i) => { const e = p(roll, (w - 440) / 2, 24 + i * 660); });
+  return { v, roll, pg, vh: h - 58, upd: (t, sy) => { roll.style.transform = `translateY(${-sy}px)`; const n = Math.min(pages.length, 1 + Math.floor((sy + 120) / 660)); pg.textContent = n + ' / ' + pages.length; } };
+}
 
-/* ----- 1 — zéro mail raté : le brief du matin (tâche planifiée, exemple) ----- */
+/* ----- 1 — zéro mail raté : connecter Gmail (vraie page), tâche planifiée à 7 h, le brief se prépare ----- */
 const L1 = '1 · Zéro mail raté';
-scene('u1', [L1, ...howCopy('u1'), 'Brief du matin', 'Tâche planifiée · chaque jour à 7 h 00', 'Bonjour ! Voici ton brief du lundi.', 'À ne pas rater', 'Facture EDF · à payer avant demain', 'Devis Martin · attend ta réponse', 'École · réunion jeudi 18 h', 'Tes rendez-vous', '10 h · Comptable', 'Peut attendre', '14 newsletters', 'Exemple', 'Claude', 'Ton brief du matin est prêt', '7 h 00'], (root, m) => {
+scene('u1', [L1, ...howCopy('u1')], (root, m) => {
   const s = S(m, 's1'), hd = head(root, 1, L1, s, C10.u1, 'u1');
-  const ph = picture(root, 'assets/photos/matin.jpg', 40, WY, CW, 230, 30); ph.querySelector('img').style.objectPosition = '50% 35%';
-  const nt = mk(root, 'abs', null); nt.dataset.deco = ''; place(nt, 70, WY + 20, 940, 104); nt.style.cssText += ';z-index:5;border-radius:26px;background:rgba(255,255,255,.95);box-shadow:0 14px 34px rgba(0,0,0,.25)';
-  logoAt(nt, 'claude', 22, 24, 56); ui(nt, 'Claude', 96, 14, 300, 38, 'font:900 29px/1 var(--font)'); ui(nt, 'Ton brief du matin est prêt', 96, 54, 700, 38, `font:600 28px/1 var(--font);color:${MUTED}`);
-  const hh = pill(root, '7 h 00', 64, WY + 154, 160, 56, '#fff', 30); hh.style.zIndex = 5;
-  const C = cai(root, 'Brief du matin', true, 690, 702); const v = C.v; C.W.wd.style.zIndex = 6;
-  const tk = mk(v, 'abs', null); tk.dataset.deco = ''; place(tk, 30, 96, 640, 48); tk.style.cssText += ';border-radius:999px;background:#FFF3EC';
-  icon(tk, IC.clock, 14, 9, 30); ui(tk, 'Tâche planifiée · chaque jour à 7 h 00', 54, 0, 580, 48, `font:600 26px/1 var(--font);color:${ORANGE};white-space:nowrap`);
-  exTag(v, CW - 30 - 150, 97);
-  const hi = cText(C, 150, 50); const HI = 'Bonjour ! Voici ton brief du lundi.';
-  const sec = (y, tx, col) => ui(v, tx, 30, y, 600, 40, `font:800 28px/1 var(--font);color:${col};white-space:nowrap`);
-  const row = (y, lg, tx, bg) => { const r = mk(v, 'abs', null); r.dataset.deco = ''; place(r, 30, y, CW - 60, 50); r.style.cssText += `;border-radius:16px;background:${bg}`; logoAt(r, lg, 14, 8, 34); ui(r, tx, 64, 0, CW - 140, 50, 'font:700 29px/1 var(--font);white-space:nowrap'); return r; };
-  const s1 = sec(206, 'À ne pas rater', RED), R1 = [['gmail', 'Facture EDF · à payer avant demain'], ['gmail', 'Devis Martin · attend ta réponse'], ['gmail', 'École · réunion jeudi 18 h']].map(([l, x], i) => row(248 + i * 56, l, x, 'rgba(229,56,59,.08)'));
-  const s2 = sec(420, 'Tes rendez-vous', C10.u1), R2 = row(458, 'gcal', '10 h · Comptable', 'rgba(59,139,212,.09)');
-  const s3 = sec(518, 'Peut attendre', MUTED), R3 = row(556, 'gmail', '14 newsletters', '#F0EEE6');
-  const sp = spark(C, CW - 74, 560);
-  const tW = s.start + .7, tR = Math.max(tW + .9, wt(s, 'urgences') - .35), tV = wt(s, 'rendez') - .3, tA = wt(s, 'attendre') - .3;
-  ev('ding', s.start + .25, { f: 1568 }); ev('whoosh', tW, { dur: .4 }); R1.forEach((_, i) => { ev('pop', tR + i * .16, { amp: .45 }); }); ev('thump', tR, { amp: .4 }); ev('pop', tV, { amp: .4 }); ev('pop', tA, { amp: .35 });
-  return t => { hd(t); pop(ph, t, s.start - .05, 60); const pn = P(t, s.start + .15, .4); nt.style.opacity = cl(pn * 3); nt.style.transform = `translateY(${(1 - eoBack(pn)) * -60}px)`; show(nt, t, s.start + .15);
-    pop(hh, t, s.start + .1, 30); show(hh, t, s.start + .1);
-    const pw = P(t, tW, .45); put(C.W.wd, { y: 200 * (1 - eo(pw)), op: cl(pw * 3) }); C.W.wd.style.visibility = pw <= 0 ? 'hidden' : 'visible';
-    typeIn(hi, HI, t, tW + .3, tW + .9); app(tk, t, tW + .2);
-    app(s1, t, tR - .1); R1.forEach((r, i) => app(r, t, tR + i * .16)); app(s2, t, tV - .1); app(R2, t, tV); app(s3, t, tA - .1); app(R3, t, tA); sparkUpd(sp, t, tW + .3, tA + .3); };
+  const A = app4(root, { tab: 'claude.com' }), T0 = s.start;
+  const pgBox = mk(A.v, 'abs', null); pgBox.dataset.deco = ''; place(pgBox, 0, 0, CW, A.VH); pgBox.style.overflow = 'hidden';
+  const sh = shot(pgBox, 'assets/shots/gmail.jpg', 1280, 2400);
+  const okc = pill(pgBox, 'Gmail connecté', 300, 410, 330, 64, OK_G, 30); okc.style.color = '#fff';
+  const cur1 = makeCursor(pgBox, [{ t: T0 + .3, x: 760, y: 700 }, { t: T0 + 1.25, x: 262, y: 336 }]); const clk1 = makeClicks(pgBox, cur1, [T0 + 1.35]);
+  const tCh = T0 + 2.9, C = chat4(A, 'Tâche planifiée');
+  const tP0 = tCh + .1, tP1 = tP0 + .8, MSG = [['Chaque matin à 7 h, fais-moi mon brief', tP0, tP1]];
+  const i1 = C.item(14, 76), u = bub4(i1, 'Chaque matin à 7 h, fais-moi mon brief', 640);
+  const i2 = C.item(104, 148), card = mk(i2, 'abs', null); card.dataset.deco = ''; place(card, 30, 0, CW - 60, 140); card.style.cssText += `;border-radius:20px;background:#fff;border:2px solid ${CA.line};box-shadow:0 8px 22px rgba(60,50,30,.07)`;
+  icon(card, IC.clock, 24, 24, 52); ui(card, 'Brief du matin', 96, 18, 520, 40, `font:800 30px/1 var(--font);color:${CA.ink}`); ui(card, 'Tous les jours · 7 h 00', 96, 64, 520, 40, `font:500 26px/1 var(--font);color:${CA.mut}`);
+  const go = pill(card, 'Planifier', CW - 60 - 24 - 220, 40, 220, 62, CA.acc, 29); go.style.color = '#fff';
+  const tCard = tP1 + .35, tGo = tCard + .85;
+  const i3 = C.item(264, 130), tg = tool4(i3, 'gmail', 'Gmail · mails des dernières 24 h', ['Facture EDF', 'Devis Martin', 'École · réunion jeudi'], 0);
+  const i4 = C.item(462, 100), ta = tool4(i4, 'gcal', 'Agenda · programme du jour', ['10 h · Comptable'], 0);
+  const i5 = C.item(592, 480), brief = [['À ne pas rater', RED, 0], ['Facture EDF · à payer avant demain', INK, 1], ['Devis Martin · attend ta réponse', INK, 1], ['École · réunion jeudi 18 h', INK, 1], ['Tes rendez-vous', C10.u1, 0], ['10 h · Comptable', INK, 1], ['Peut attendre', MUTED, 0], ['14 newsletters', INK, 1]];
+  const BL = brief.map(([tx, col, ind], i) => { const e = ui(i5, tx, 30 + ind * 24, i * 52 + (i >= 4 ? 10 : 0) + (i >= 6 ? 10 : 0), CW - 100, 46, `font:${ind ? 600 : 800} ${ind ? 29 : 30}px/1 var(--font);color:${col};white-space:nowrap`); return e; });
+  const sp = spark4(i5, CW - 80, 0);
+  const tB0 = tGo + .35, tBl = tB0 + .8, tU = Math.max(tBl + .35, wt(s, 'urgences') - .5), tV = Math.max(tU + 1.0, wt(s, 'rendez') - .35), tA = Math.max(tV + .7, wt(s, 'attendre') - .35);
+  const cur2 = makeCursor(A.st, [{ t: tCard, x: 880, y: 460 }, { t: tGo, x: 1000 - 24 - 110 - 30 + 30, y: 84 + 104 + 70 }]); const clk2 = makeClicks(A.st, cur2, [tGo]);
+  ev('ding', T0 + .2, { f: 1568 }); ev('pop', T0 + 1.35, { amp: .45 }); ev('whoosh', tCh, { dur: .35 }); sendEv(MSG); ev('pop', tCard, { amp: .4 }); ev('pop', tGo, { amp: .5 }); ev('ding', tGo + .1, { f: 1318 }); ev('pop', tB0, { amp: .35 }); ev('pop', tBl, { amp: .35 });
+  [tU, tU + .2, tU + .4, tV, tA].forEach(a => ev('pop', a, { amp: .4 })); ev('ding', tA + .3, { f: 1760 });
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05);
+    const sw = t >= tCh; pgBox.style.display = sw ? 'none' : 'block'; A.st.style.display = sw ? 'block' : 'none'; A.tab.textContent = sw ? 'claude.ai' : 'claude.com';
+    sh.upd(t, T0 + .05, [{ t: T0, x: 0, y: 0, z: .78 }, { t: T0 + .3, x: 0, y: 0, z: .78 }, { t: T0 + 1.0, x: 300, y: 250, z: 1.35 }, { t: tCh, x: 300, y: 250, z: 1.35 }]);
+    cur1.upd(t, t < tCh ? 1 : 0); clk1(t); pop(okc, t, T0 + 1.45, 20); show(okc, t, T0 + 1.45);
+    if (!sw) return;
+    caType(C, MSG, t); app(u, t, tP1 + .05); app(card, t, tCard); go.textContent = t >= tGo + .1 ? 'Planifiée' : 'Planifier'; go.style.background = t >= tGo + .1 ? OK_G : CA.acc; go.style.transform = `scale(${1 - .1 * Math.sin(Math.PI * P(t, tGo, .3))})`;
+    tool4Upd(tg, t, tB0, tB0 + 1.0); tool4Upd(ta, t, tBl, tBl + .8);
+    [[tU, 0], [tU + .2, 1], [tU + .4, 2], [tU + .6, 3], [tV, 4], [tV + .25, 5], [tA, 6], [tA + .25, 7]].forEach(([a, i]) => { const p = P(t, a, .3); BL[i].style.opacity = cl(p * 3); BL[i].style.transform = `translateX(${(1 - eo(p)) * 40}px)`; });
+    sparkUpd(sp, t, tU, tA + .4);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tB0, v: 0 }, { t: tU + .2, v: 390 }, { t: tA + .4, v: 520 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tGo - .3, x: 0, y: 0, z: 1 }, { t: tGo + .3, x: 100, y: 60, z: 1.15 }, { t: tU, x: 0, y: 0, z: 1 }, { t: m.end, x: 0, y: 0, z: 1 }]);
+    cur2.upd(t, t >= tCard && t < tGo + .8 ? 1 : 0); clk2(t); };
 });
 
-/* ----- 2 — des heures de rédaction : éléments bruts → long document technique, PDF ou Word mis en forme (retour de Hari, 1/12) ----- */
+/* ----- 2 — des heures de rédaction : éléments bruts → rapport technique mis en forme, PDF ou Word ----- */
 const L2 = '2 · Des heures de rédaction';
 const WORDI = '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M10 4h20l10 10v30H10z" fill="#2B579A"/><path d="M30 4v10h10" fill="#7FA3DA"/><text x="25" y="35" text-anchor="middle" font-family="Arial" font-weight="900" font-size="13" fill="#fff">W</text></svg>';
 const TXTI = '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M10 4h20l10 10v30H10z" fill="#8C8FA8"/><path d="M30 4v10h10" fill="#C9CBD8"/><path d="M16 24h16M16 30h16M16 36h10" stroke="#fff" stroke-width="3"/></svg>';
 const XLSI = '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M10 4h20l10 10v30H10z" fill="#1D7A46"/><path d="M30 4v10h10" fill="#7CC49B"/><text x="25" y="35" text-anchor="middle" font-family="Arial" font-weight="900" font-size="13" fill="#fff">X</text></svg>';
-scene('u2', [L2, ...howCopy('u2'), 'Répondre à Claude…', 'Opus 5.5', 'Rapport technique', 'notes-chantier.txt', 'mesures.xlsx', 'TXT', 'XLSX', 'Rédige le rapport technique, style sobre et bleu', 'Voici ton rapport, avec sommaire, schémas et annexes.', 'Rapport technique', 'PDF · Télécharger', 'Word · Télécharger', 'Sommaire', 'Exemple'], (root, m) => {
+/* pages du rapport (exemple) : couverture, sommaire, contenu avec graphique et tableau */
+const pageBox = (roll, x, y) => { const p = mk(roll, 'abs', null); p.dataset.deco = ''; place(p, x, y, 440, 620); p.style.cssText += ';background:#fff;box-shadow:0 8px 22px rgba(20,15,50,.22)'; return p; };
+const REP = [
+  (roll, x, y) => { const p = pageBox(roll, x, y), b = mk(p, 'abs', null); b.dataset.deco = ''; place(b, 0, 0, 440, 250); b.style.background = '#1F4E9C';
+    ui(p, 'Rapport technique', 32, 70, 380, 60, 'font:900 40px/1 var(--font);color:#fff;white-space:nowrap'); ui(p, 'Chantier · état des lieux et mesures', 32, 140, 380, 36, 'font:500 22px/1 var(--font);color:#C9D8F2;white-space:nowrap');
+    [0, 1, 2, 3].forEach(i => { const l = mk(p, 'abs', null); l.dataset.deco = ''; place(l, 32, 300 + i * 34, 300 - (i % 2) * 70, 12); l.style.cssText += ';border-radius:6px;background:#D6DEEE'; }); return p; },
+  (roll, x, y) => { const p = pageBox(roll, x, y); ui(p, 'Sommaire', 32, 28, 300, 44, 'font:900 32px/1 var(--font);color:#1F4E9C');
+    ['Contexte', 'Mesures relevées', 'Analyse', 'Recommandations', 'Annexes'].forEach((n, i) => { ui(p, n, 32, 100 + i * 66, 300, 36, 'font:600 24px/1 var(--font);color:#23233A;white-space:nowrap'); ui(p, String(i * 2 + 3), 360, 100 + i * 66, 50, 36, 'justify-content:flex-end;font:600 24px/1 var(--font);color:#1F4E9C');
+      const l = mk(p, 'abs', null); l.dataset.deco = ''; place(l, 32, 140 + i * 66, 376, 2); l.style.background = '#E4E8F2'; }); return p; },
+  (roll, x, y) => { const p = pageBox(roll, x, y); ui(p, '2. Mesures relevées', 32, 28, 380, 44, 'font:900 28px/1 var(--font);color:#1F4E9C;white-space:nowrap');
+    [0, 1, 2].forEach(i => { const l = mk(p, 'abs', null); l.dataset.deco = ''; place(l, 32, 92 + i * 26, 376 - (i === 2 ? 120 : 0), 10); l.style.cssText += ';border-radius:5px;background:#E1E6F0'; });
+    const ch = mk(p, 'abs', null); ch.dataset.deco = ''; place(ch, 32, 190, 376, 190); ch.style.cssText += ';border-radius:12px;background:#EEF3FB';
+    [70, 120, 92, 150, 110].forEach((h, i) => { const bb = mk(ch, 'abs', null); bb.dataset.deco = ''; place(bb, 28 + i * 66, 170 - h, 42, h); bb.style.cssText += ';border-radius:5px;background:#2E6BD6'; });
+    [0, 1, 2, 3].forEach(r => [0, 1, 2].forEach(c => { const cell = mk(p, 'abs', null); cell.dataset.deco = ''; place(cell, 32 + c * 126, 404 + r * 46, 122, 42); cell.style.cssText += `;background:${r ? '#fff' : '#1F4E9C'};border:1px solid #D6DEEE`; })); return p; }];
+scene('u2', [L2, ...howCopy('u2')], (root, m) => {
   const s = S(m, 's2'), hd = head(root, 2, L2, s, C10.u2, 'u2');
-  const C = cai(root, 'Rapport technique'); exTag(C.v, 30, 100);
-  const tE = s.start + 1.2, tA = Math.max(tE + .6, wt(s, 'type') - .2), tRd = Math.max(tA + 1.6, wt(s, 'redige') - .2);
-  const MSG = [['Rédige le rapport technique, style sobre et bleu', tA, tRd - .3]], tS = MSG[0][2] + .22;
-  const ph = picture(C.v, 'assets/photos/notes.jpg', CW - 24 - 230, 96, 230, 220, 18); ph.style.boxShadow = 'none';
-  const f1 = fileCard(C.v, CW - 24 - 230 - 16 - 330, 96, 330, 'notes-chantier.txt', 'TXT', TXTI, 100), f2 = fileCard(C.v, CW - 24 - 230 - 16 - 330, 214, 330, 'mesures.xlsx', 'XLSX', XLSI, 100);
-  const ub = uMsg(C, 'Rédige le rapport technique, style sobre et bleu', 332, 680);
-  const tx = cText(C, 420, 50); const TX = 'Voici ton rapport, avec sommaire, schémas et annexes.';
-  const tP = Math.max(tS + .5, wt(s, 'pdf') - .2), tW = Math.max(tP + .3, wt(s, 'word') - .2), tY = Math.max(tW + .4, wt(s, 'style') - .3);
-  const F1 = fileCard(C.v, 30, 486, 500, 'Rapport technique', 'PDF · Télécharger', PDFI, 100), F2 = fileCard(C.v, 30, 600, 500, 'Rapport technique', 'Word · Télécharger', WORDI, 100);
-  /* aperçu du document mis en forme (exemple) : bandeau bleu, titre, sommaire, schéma */
-  const pg = mk(C.v, 'abs', null); pg.dataset.deco = ''; place(pg, 560, 470, 410, 236); pg.style.cssText += ';border-radius:14px;background:#fff;box-shadow:0 14px 34px rgba(20,15,50,.18);overflow:hidden';
-  const band = mk(pg, 'abs', null); band.dataset.deco = ''; place(band, 0, 0, 410, 64); band.style.background = '#1F4E9C';
-  ui(band, 'Rapport technique', 20, 0, 370, 64, 'font:900 28px/1 var(--font);color:#fff;white-space:nowrap');
-  ui(pg, 'Sommaire', 20, 76, 200, 32, 'font:800 22px/1 var(--font);color:#1F4E9C');
-  [0, 1, 2].forEach(i => { const l = mk(pg, 'abs', null); l.dataset.deco = ''; place(l, 20, 116 + i * 22, 180 - i * 30, 10); l.style.cssText += ';border-radius:5px;background:#D6DEEE'; });
-  const ch = mk(pg, 'abs', null); ch.dataset.deco = ''; place(ch, 230, 84, 160, 132); ch.style.cssText += ';border-radius:10px;background:#EEF3FB';
-  [44, 76, 58, 100].forEach((h, i) => { const bb = mk(ch, 'abs', null); bb.dataset.deco = ''; place(bb, 16 + i * 36, 120 - h, 24, h); bb.style.cssText += ';border-radius:4px;background:#2E6BD6;transform-origin:50% 100%'; });
-  sendEv(MSG); [ph, f1.c, f2.c].forEach((_, i) => ev('pop', tE + i * .15, { amp: .4 })); ev('ding', tP + .1, { f: 1318 }); ev('pop', tW, { amp: .45 }); ev('whoosh', tY, { dur: .4 }); ev('ding', tY + .2, { f: 1760 });
-  return t => { hd(t); winIn(C.W.wd, t, s.start - .05); caType(C, MSG, t);
-    app(ph, t, tE); app(f1.c, t, tE + .15); app(f2.c, t, tE + .3); app(ub, t, tS + .05); typeIn(tx, TX, t, tS + .25, tS + .9); show(tx, t, tS + .25);
-    app(F1.c, t, tP); app(F2.c, t, tW);
-    const pp = P(t, tY, .45); pg.style.opacity = cl(pp * 3); pg.style.transform = `translateY(${(1 - eoBack(pp)) * 60}px) rotate(${(1 - eo(pp)) * 4}deg)`; show(pg, t, tY);
-    [...ch.children].forEach((bb, i) => { bb.style.transform = `scaleY(${eoBack(P(t, tY + .3 + i * .1, .4))})`; }); };
+  const A = app4(root, { tab: 'claude.com' }), T0 = s.start;
+  const pgBox = mk(A.v, 'abs', null); pgBox.dataset.deco = ''; place(pgBox, 0, 0, CW, A.VH); pgBox.style.overflow = 'hidden';
+  const sh = shot(pgBox, 'assets/shots/files.jpg', 1280, 2400);
+  const tCh = T0 + 3.6, C = chat4(A, 'Rapport technique');
+  const tF = tCh + .2, tA = Math.max(tF + 1.0, wt(s, 'type') - .2), tRd = Math.max(tA + 1.5, wt(s, 'redige') - .2);
+  const MSG = [['Rédige le rapport technique, style sobre et bleu', tA, tRd - .25]], tS = MSG[0][2] + .25;
+  const i0 = C.item(10, 90), f1 = fileCard(i0, CW - 24 - 330, 0, 330, 'notes-chantier.txt', 'TXT', TXTI, 82), f2 = fileCard(i0, CW - 24 - 330 - 346, 0, 330, 'mesures.xlsx', 'XLSX', XLSI, 82);
+  const i1 = C.item(112, 76), u = bub4(i1, 'Rédige le rapport technique, style sobre et bleu', 760);
+  const i2 = C.item(200, 130), tg = tool4(i2, 'claude', 'Claude · lecture des 2 fichiers', ['notes-chantier.txt', 'mesures.xlsx'], 0);
+  const i3 = C.item(346, 100), tw = tool4(i3, 'claude', 'Claude · rédaction et mise en page', ['Sommaire, graphiques, annexes'], 0);
+  const i4 = C.item(466, 700), vw = viewer4(i4, 30, 0, CW - 60, 620, 'Rapport technique.pdf', REP);
+  const tT = tS + .2, tT1 = tT + 1.0, tV = tT1 + .2, tP = Math.max(tV + 1.8, wt(s, 'pdf') - .25), tW = Math.max(tP + .5, wt(s, 'word') - .25), tY = Math.max(tW + .5, wt(s, 'style') - .3);
+  const i5 = C.item(1100, 90), b1 = fileCard(i5, 30, 0, 460, 'Rapport technique', 'PDF · Télécharger', PDFI, 84), b2 = fileCard(i5, 510, 0, 460, 'Rapport technique', 'Word · Télécharger', WORDI, 84);
+  const cur = makeCursor(A.st, [{ t: tF - .3, x: 900, y: 300 }, { t: tF + .3, x: 820, y: 650 }, { t: tA - .4, x: 700, y: 760 }, { t: tP - .2, x: 280, y: 520 }, { t: tP, x: 260, y: 500 }]); const clk = makeClicks(A.st, cur, [tF + .3, tP]);
+  ev('whoosh', T0 + .3, { dur: .4 }); ev('whoosh', tCh, { dur: .3 }); ev('pop', tF, { amp: .4 }); ev('pop', tF + .25, { amp: .4 }); sendEv(MSG); ev('ding', tT1, { f: 1318 }); ev('whoosh', tV, { dur: .4 }); ev('pop', tP, { amp: .5 }); ev('pop', tW, { amp: .45 }); ev('ding', tY + .2, { f: 1760 });
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05);
+    const sw = t >= tCh; pgBox.style.display = sw ? 'none' : 'block'; A.st.style.display = sw ? 'block' : 'none'; A.tab.textContent = sw ? 'claude.ai' : 'claude.com';
+    sh.upd(t, T0 + .05, [{ t: T0, x: 0, y: 0, z: .78 }, { t: T0 + .3, x: 0, y: 0, z: .78 }, { t: T0 + 1.4, x: 250, y: 300, z: 1.25 }, { t: tCh, x: 250, y: 420, z: 1.3 }]);
+    if (!sw) return;
+    caType(C, MSG, t); [f1.c, f2.c].forEach((c, i) => { const p = P(t, tF + i * .25, .45); c.style.opacity = cl(p * 3); c.style.transform = `translateX(${(1 - eoBack(p)) * 420}px)`; c.style.visibility = p <= 0 ? 'hidden' : 'visible'; });
+    app(u, t, tS + .05); tool4Upd(tg, t, tT, tT + .9); tool4Upd(tw, t, tT + .5, tT1); app(vw.v, t, tV);
+    vw.upd(t, valAt([{ t: 0, v: 0 }, { t: tV + .2, v: 0 }, { t: tV + 1.7, v: 1320 }, { t: m.end, v: 1320 }], t));
+    app(b1.c, t, tP); app(b2.c, t, tW);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tT, v: 0 }, { t: tV + .4, v: 300 }, { t: tP, v: 440 }, { t: tW + .3, v: 560 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tV, x: 0, y: 0, z: 1 }, { t: tV + .7, x: 150, y: 150, z: 1.45 }, { t: tP - .3, x: 150, y: 150, z: 1.45 }, { t: tP + .3, x: 0, y: 0, z: 1 }, { t: m.end, x: 0, y: 0, z: 1 }]);
+    cur.upd(t, t >= tF - .3 && t < tP + .9 ? 1 : 0); clk(t); };
 });
 
-/* ----- 3 — gagne de l'argent : les abonnements non résiliés, chiffrés, et les mails pour résilier (exemple) ----- */
+/* ----- 3 — gagne de l'argent : relevés lus, abonnements surlignés, total, brouillons de résiliation ----- */
 const L3 = '3 · Gagne de l\'argent';
-scene('u3', [L3, ...howCopy('u3'), 'Répondre à Claude…', 'Opus 5.5', 'Mes abonnements', 'releves-2026.pdf', 'PDF', 'Trouve mes abonnements oubliés', "J'ai lu tes 12 relevés. 3 abonnements que tu n'utilises plus :", 'Streaming vidéo', 'Salle de sport', 'Appli photo', '13,99 € / mois', '29,90 € / mois', '2,99 € / mois', '562,56 € par an', 'Mails de résiliation prêts', 'Gmail · brouillons', 'Exemple'], (root, m) => {
+const STM = (roll, x, y) => { const p = pageBox(roll, x, y); ui(p, 'Relevé · compte courant', 28, 20, 380, 36, 'font:800 24px/1 var(--font);color:#23233A;white-space:nowrap');
+  const rows = [['02/01', 'Supermarché', '54,20'], ['04/01', 'Streaming vidéo', '13,99'], ['05/01', 'Carburant', '61,40'], ['08/01', 'Salle de sport', '29,90'], ['09/01', 'Boulangerie', '6,80'], ['12/01', 'Appli photo', '2,99'], ['14/01', 'Restaurant', '38,50'], ['16/01', 'Streaming vidéo', '13,99'], ['18/01', 'Pharmacie', '12,30'], ['20/01', 'Salle de sport', '29,90'], ['22/01', 'Appli photo', '2,99']];
+  rows.forEach(([d, n, a], i) => { const yy = 78 + i * 48; const hot = /Streaming|Salle|Appli/.test(n); ui(p, d, 24, yy, 80, 40, 'font:500 21px/1 var(--font);color:#8A8AA0'); ui(p, n, 108, yy, 220, 40, `font:${hot ? 800 : 600} 23px/1 var(--font);color:#23233A;white-space:nowrap`); ui(p, a, 330, yy, 90, 40, 'justify-content:flex-end;font:700 23px/1 var(--font);color:#23233A;white-space:nowrap'); }); return p; };
+scene('u3', [L3, ...howCopy('u3')], (root, m) => {
   const s = S(m, 's3'), hd = head(root, 3, L3, s, C10.u3, 'u3');
-  const C = cai(root, 'Mes abonnements'); exTag(C.v, 30, 100);
-  const MSG = [['Trouve mes abonnements oubliés', s.start + .2, Math.max(s.start + 1.1, wt(s, 'repere'))]], tS = MSG[0][2] + .22;
-  const fc = fileCard(C.v, CW - 24 - 400, 96, 400, 'releves-2026.pdf', 'PDF', PDFI, 96);
-  const ub = uMsg(C, 'Trouve mes abonnements oubliés', 204, 490);
-  const tx = cText(C, 292, 50); const TX = "J'ai lu tes 12 relevés. 3 abonnements que tu n'utilises plus :";
-  const tT = Math.max(tS + .15, wt(s, 'resilies') - .3), tC = Math.max(tT + 1.4, wt(s, 'chiffre') - .2), tM = Math.max(tC + .5, wt(s, 'prepare') - .2);
-  const R = [['Streaming vidéo', '13,99 € / mois'], ['Salle de sport', '29,90 € / mois'], ['Appli photo', '2,99 € / mois']].map(([n, p], i) => { const r = mk(C.v, 'abs', null); r.dataset.deco = ''; place(r, 30, 350 + i * 60, CW - 60, 52); r.style.cssText += ';border-radius:14px;background:rgba(229,56,59,.07)';
-    ui(r, n, 20, 0, 460, 52, 'font:700 29px/1 var(--font)'); ui(r, p, CW - 60 - 20 - 300, 0, 300, 52, `justify-content:flex-end;font:800 29px/1 var(--font);color:${RED}`); return r; });
-  const tot = pill(C.v, '562,56 € par an', 30, 546, 440, 72, RED, 40); tot.style.color = '#fff';
-  const mail = fileCard(C.v, 490, 540, CW - 30 - 490, 'Mails de résiliation prêts', 'Gmail · brouillons', '<img src="assets/logos/gmail.png" style="width:100%;height:100%;object-fit:contain">', 84);
-  sendEv(MSG); R.forEach((_, i) => { ev('pop', tT + .8 + i * .16, { amp: .4 }); }); ev('thump', tC, { amp: .6 }); ev('ding', tC + .05, { f: 1175 }); ev('pop', tM, { amp: .45 }); ev('ding', tM + .1, { f: 1760 });
-  return t => { hd(t); winIn(C.W.wd, t, s.start - .05); caType(C, MSG, t);
-    app(fc.c, t, tS); app(ub, t, tS + .05); typeIn(tx, TX, t, tT, tT + .7); show(tx, t, tT);
-    R.forEach((r, i) => app(r, t, tT + .8 + i * .16));
-    const pc = P(t, tC, .35); tot.style.opacity = cl(pc * 3); tot.style.transform = `scale(${1.25 - .25 * eoBack(pc)})`; show(tot, t, tC);
-    app(mail.c, t, tM); };
+  const A = app4(root), T0 = s.start, C = chat4(A, 'Mes abonnements');
+  const tA = T0 + .2, tB = Math.max(T0 + 1.2, wt(s, 'repere') - .1), MSG = [['Trouve mes abonnements oubliés', tA, tB]], tS = tB + .25;
+  const i0 = C.item(10, 90), fc = fileCard(i0, CW - 24 - 400, 0, 400, 'releves-2026.pdf', 'PDF', PDFI, 82);
+  const i1 = C.item(112, 76), u = bub4(i1, 'Trouve mes abonnements oubliés', 520);
+  const i2 = C.item(200, 100), tg = tool4(i2, 'claude', 'Claude · lecture des 12 relevés', [], 0);
+  const i3 = C.item(300, 700), vw = viewer4(i3, 30, 0, CW - 60, 560, 'releves-2026.pdf', [STM]);
+  const hits = [1, 3, 5].map(k => { const hl = mk(vw.roll, 'abs', null); hl.dataset.deco = ''; place(hl, (CW - 60 - 440) / 2 + 12, 24 + 78 + k * 48 - 2, 416, 44); hl.style.cssText += ';border-radius:8px;background:rgba(255,217,59,.55);transform-origin:0 50%'; return hl; });
+  const tT = Math.max(tS + .2, wt(s, 'resilies') - .35), tR = [tT, tT + .3, tT + .6], tC = Math.max(tT + 1.4, wt(s, 'chiffre') - .25), tM = Math.max(tC + .6, wt(s, 'prepare') - .25);
+  const i4 = C.item(880, 260), RS = [['Streaming vidéo', '13,99 € / mois'], ['Salle de sport', '29,90 € / mois'], ['Appli photo', '2,99 € / mois']].map(([n, pr], i) => { const r = mk(i4, 'abs', null); r.dataset.deco = ''; place(r, 30, i * 62, CW - 60, 54); r.style.cssText += ';border-radius:14px;background:rgba(229,56,59,.08)';
+    ui(r, n, 20, 0, 440, 54, 'font:700 29px/1 var(--font);white-space:nowrap'); ui(r, pr, CW - 60 - 20 - 320, 0, 320, 54, `justify-content:flex-end;font:800 29px/1 var(--font);color:${RED};white-space:nowrap`); return r; });
+  const tot = pill(i4, '562,56 € par an', 30, 196, 450, 64, RED, 36); tot.style.color = '#fff';
+  const i5 = C.item(1160, 160), tm = tool4(i5, 'gmail', 'Gmail · 3 brouillons de résiliation', ['Streaming vidéo', 'Salle de sport'], 0);
+  const cur = makeCursor(A.st, [{ t: tT - .3, x: 840, y: 520 }, { t: tT + .6, x: 280, y: 720 }, { t: tM, x: 820, y: 700 }]);
+  sendEv(MSG); ev('whoosh', tS + .1, { dur: .4 }); tR.forEach(a => ev('pop', a, { amp: .45 })); ev('thump', tC, { amp: .6 }); ev('ding', tC + .05, { f: 1175 }); ev('pop', tM, { amp: .45 }); ev('ding', tM + .9, { f: 1760 });
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05); caType(C, MSG, t);
+    app(fc.c, t, tA - .3); app(u, t, tS + .05); tool4Upd(tg, t, tS + .2, tS + 1.1); app(vw.v, t, tS + .9);
+    vw.upd(t, valAt([{ t: 0, v: 0 }, { t: tS + 1.0, v: 0 }, { t: tT + 1.2, v: 60 }], t));
+    hits.forEach((h, i) => { const p = P(t, tR[i], .35); h.style.opacity = cl(p * 3); h.style.transform = `scaleX(${eo(p)})`; });
+    RS.forEach((r, i) => app(r, t, tR[i] + .25, 22)); const pc = P(t, tC, .35); tot.style.opacity = cl(pc * 3); tot.style.transform = `scale(${1.25 - .25 * eoBack(pc)})`; show(tot, t, tC); tool4Upd(tm, t, tM, tM + .9);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tS + .3, v: 0 }, { t: tR[0], v: 200 }, { t: tC, v: 500 }, { t: tM + .5, v: 640 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tR[0] - .2, x: 0, y: 0, z: 1 }, { t: tR[0] + .5, x: 30, y: 150, z: 1.2 }, { t: tC - .3, x: 30, y: 150, z: 1.2 }, { t: tC + .3, x: 0, y: 0, z: 1 }, { t: m.end, x: 0, y: 0, z: 1 }]);
+    cur.upd(t, t >= tT - .3 && t < tM + .8 ? 1 : 0); };
 });
 
-/* ----- 4 — fais valoir tes droits : colis abîmé, réclamation avec l'article de loi (photo réelle, lettre d'exemple) ----- */
+/* ----- 4 — fais valoir tes droits : photo du colis, brouillon Gmail avec l'article de loi surligné ----- */
 const L4 = '4 · Fais valoir tes droits';
-scene('u4', [L4, ...howCopy('u4'), 'Répondre à Claude…', 'Opus 5.5', 'Colis abîmé', 'Mon colis est arrivé abîmé', "Le vendeur est responsable jusqu'à la livraison. Voici ta réclamation :", 'Objet : colis livré endommagé', 'Article L. 216-4 du Code de la consommation', 'Prête à envoyer'], (root, m) => {
+scene('u4', [L4, ...howCopy('u4')], (root, m) => {
   const s = S(m, 's4'), hd = head(root, 4, L4, s, C10.u4, 'u4');
-  const C = cai(root, 'Colis abîmé');
-  const MSG = [['Mon colis est arrivé abîmé', s.start + .2, Math.max(s.start + 1, wt(s, 'photo') + .1)]], tS = MSG[0][2] + .22;
-  const ph = picture(C.v, 'assets/photos/carton.jpg', CW - 24 - 300, 96, 300, 210, 18); ph.style.boxShadow = 'none';
-  const ub = uMsg(C, 'Mon colis est arrivé abîmé', 318, 460);
-  const tx = cText(C, 404, 50); const TX = "Le vendeur est responsable jusqu'à la livraison. Voici ta réclamation :";
-  const tRd = Math.max(tS + .15, wt(s, 'redige') - .3), tA = Math.max(tRd + .9, wt(s, 'loi') - .3), tF = wt(s, 'faveur') + .1;
-  const L = mk(C.v, 'abs', null); L.dataset.deco = ''; place(L, 30, 494, CW - 60, 214); L.style.cssText += `;border-radius:18px;background:#fff;border:2px solid ${CA.line}`;
-  ui(L, 'Objet : colis livré endommagé', 24, 12, 700, 50, 'font:800 30px/1 var(--font)');
-  const law = mk(L, 'abs', null); law.dataset.deco = ''; place(law, 16, 64, CW - 92, 84); law.style.cssText += `;border-radius:18px;background:#FFF1F1;border:4px solid ${RED}`;
-  const ic = mk(law, 'abs', LAW); ic.dataset.deco = ''; place(ic, 14, 10, 60, 60); ic.style.cssText += `;border-radius:50%;background:${RED};padding:10px`;
-  ui(law, 'Article L. 216-4 du Code de la consommation', 90, 0, CW - 200, 76, 'font:900 30px/1.1 var(--font)');
-  const okp = pill(L, 'Prête à envoyer', 16, 158, 340, 46, OK_G, 26); okp.style.color = '#fff';
-  sendEv(MSG); ev('thump', tA + .1, { amp: .6 }); ev('ding', tA + .2, { f: 1175 }); ev('ding', tF + .1, { f: 1760 });
-  return t => { hd(t); winIn(C.W.wd, t, s.start - .05); caType(C, MSG, t);
-    app(ph, t, tS); app(ub, t, tS + .05); typeIn(tx, TX, t, tRd, tRd + .8); show(tx, t, tRd);
-    app(L, t, tRd + .6); const pl = P(t, tA, .4); law.style.opacity = cl(pl * 3); law.style.transform = `scale(${1.15 - .15 * eoBack(pl)})`;
-    pop(okp, t, tF, 20); show(okp, t, tF); };
+  const A = app4(root), T0 = s.start, C = chat4(A, 'Colis abîmé');
+  const tA = T0 + .2, tB = Math.max(T0 + 1.0, wt(s, 'photo') + .1), MSG = [['Mon colis est arrivé abîmé', tA, tB]], tS = tB + .25;
+  const i0 = C.item(10, 250), ph = picture(i0, 'assets/photos/carton.jpg', CW - 24 - 340, 0, 340, 240, 16); ph.style.boxShadow = 'none';
+  const i1 = C.item(270, 76), u = bub4(i1, 'Mon colis est arrivé abîmé', 460);
+  const tRd = Math.max(tS + .2, wt(s, 'redige') - .3), tLoi = Math.max(tRd + 1.1, wt(s, 'loi') - .3), tF = wt(s, 'faveur') + .1;
+  const i2 = C.item(360, 110), tg = tool4(i2, 'claude', 'Claude · lecture de la photo', ['Carton écrasé, coin ouvert'], 0);
+  const i3 = C.item(488, 560), g = mk(i3, 'abs', null); g.dataset.deco = ''; place(g, 30, 0, CW - 60, 490); g.style.cssText += `;border-radius:18px;background:#fff;border:2px solid ${CA.line};box-shadow:0 12px 30px rgba(60,50,30,.12);overflow:hidden`;
+  const gh = mk(g, 'abs', null); gh.dataset.deco = ''; place(gh, 0, 0, CW - 60, 56); gh.style.background = '#404040'; ui(gh, 'Nouveau message', 22, 0, 400, 56, 'font:600 25px/1 var(--font);color:#fff'); logoAt(gh, 'gmail', CW - 60 - 60, 8, 40);
+  [['À', 'service-client@vendeur.fr'], ['Objet', 'Réclamation : colis livré endommagé']].forEach(([k, v], i) => { ui(g, k, 22, 66 + i * 52, 90, 46, `font:600 24px/1 var(--font);color:${CA.mut}`); ui(g, v, 120, 66 + i * 52, 780, 46, 'font:600 26px/1 var(--font);white-space:nowrap'); const l = mk(g, 'abs', null); l.dataset.deco = ''; place(l, 22, 112 + i * 52, CW - 104, 2); l.style.background = '#ECEAF0'; });
+  const LT = ['Bonjour,', 'Mon colis est arrivé abîmé le jour de la livraison.', 'Le vendeur est responsable jusqu\'à la livraison :', 'article L. 216-4 du Code de la consommation.', 'Je demande un remboursement sous 15 jours.'];
+  const LL = LT.map((l, i) => ui(g, l, 22, 180 + i * 46, CW - 104, 42, `font:500 27px/1 var(--font);white-space:nowrap`));
+  const mk4 = mk(g, 'abs', null); mk4.dataset.deco = ''; place(mk4, 14, 180 + 3 * 46 - 2, 660, 46); mk4.style.cssText += ';border-radius:8px;background:rgba(255,217,59,.6);transform-origin:0 50%';
+  const snd = pill(g, 'Envoyer', 22, 416, 180, 54, '#0B57D0', 26); snd.style.color = '#fff';
+  const ok = pill(i3, 'Brouillon prêt à envoyer', 30 + 220, 500, 420, 58, OK_G, 27); ok.style.color = '#fff';
+  const cur = makeCursor(A.st, [{ t: tLoi - .3, x: 860, y: 380 }, { t: tLoi + .2, x: 330, y: 84 + 488 - 340 + 180 + 3 * 46 + 22 }, { t: tF - .2, x: 260, y: 84 + 488 - 340 + 416 + 27 }]); const clk = makeClicks(A.st, cur, [tF]);
+  sendEv(MSG); ev('whoosh', tS + .1, { dur: .4 }); ev('whoosh', tRd, { dur: .4 }); ticks(tRd + .2, 8, 2700); ev('thump', tLoi + .1, { amp: .6 }); ev('ding', tLoi + .2, { f: 1175 }); ev('pop', tF, { amp: .5 }); ev('ding', tF + .1, { f: 1760 });
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05); caType(C, MSG, t);
+    app(ph, t, tA - .1); app(u, t, tS + .05); tool4Upd(tg, t, tS + .2, tS + .9); app(g, t, tRd - .1);
+    LL.forEach((l, i) => typeIn(l, LT[i], t, tRd + i * .26, tRd + i * .26 + .4)); const pm = P(t, tLoi, .35); mk4.style.opacity = cl(pm * 3); mk4.style.transform = `scaleX(${eo(pm)})`;
+    snd.style.transform = `scale(${1 - .1 * Math.sin(Math.PI * P(t, tF, .3))})`; pop(ok, t, tF + .1, 20); show(ok, t, tF + .1);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tS + .3, v: 0 }, { t: tRd + .3, v: 340 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tRd, x: 0, y: 0, z: 1 }, { t: tRd + .6, x: 0, y: 160, z: 1.3 }, { t: tF - .2, x: 0, y: 260, z: 1.3 }, { t: tF + .5, x: 0, y: 0, z: 1 }, { t: m.end, x: 0, y: 0, z: 1 }]);
+    cur.upd(t, t >= tLoi - .3 && t < tF + .8 ? 1 : 0); clk(t); };
 });
 
-/* ----- 5 — au meilleur prix : il épluche les offres et te dit laquelle prendre (photo réelle, tableau d'exemple) ----- */
+/* ----- 5 — au meilleur prix : vraie annonce « Claude peut chercher sur le web », puis la recherche et le tableau ----- */
 const L5 = '5 · Au meilleur prix';
-scene('u5', [L5, ...howCopy('u5'), 'Répondre à Claude…', 'Opus 5.5', 'Quel smartphone ?', 'Lequel prendre ?', 'Recherche sur le web · 24 sources', 'Offre A', 'Offre B', 'Offre C', 'Prix', 'Garantie', 'Avis clients', 'Mon conseil : offre C', 'Exemple', '€€€', '€€', '1 an', '6 mois', '2 ans', '★★★★', '★★★', '★★★★★'], (root, m) => {
+scene('u5', [L5, ...howCopy('u5')], (root, m) => {
   const s = S(m, 's5'), hd = head(root, 5, L5, s, C10.u5, 'u5');
-  const C = cai(root, 'Quel smartphone ?');
-  const MSG = [['Lequel prendre ?', s.start + .1, s.start + .7]], tS = MSG[0][2] + .22;
-  const ph = picture(C.v, 'assets/photos/phones.jpg', CW - 24 - 340, 96, 340, 200, 18); ph.style.boxShadow = 'none';
-  const ub = uMsg(C, 'Lequel prendre ?', 308, 290);
-  const se = mk(C.v, 'abs', null); se.dataset.deco = ''; place(se, 30, 394, 540, 56); se.style.cssText += `;border-radius:999px;background:#fff;border:2px solid ${CA.line}`;
-  icon(se, IC.globe, 16, 12, 32); const sspin = mk(se, 'abs', SPIN); sspin.dataset.deco = ''; place(sspin, 540 - 50, 12, 32, 32);
-  ui(se, 'Recherche sur le web · 24 sources', 60, 0, 430, 56, `font:600 26px/1 var(--font);color:${CA.mut};white-space:nowrap`);
-  const bc = pill(C.v, 'Mon conseil : offre C', 590, 394, CW - 30 - 590, 56, OK_G, 28); bc.style.color = '#fff';
-  const T = mk(C.v, 'abs', null); T.dataset.deco = ''; place(T, 30, 464, CW - 60, 244); T.style.cssText += `;border-radius:18px;background:#fff;border:2px solid ${CA.line};overflow:hidden`;
-  exTag(T, 16, 10, 130);
-  const X0 = 280, CWD = 196;
-  ['Offre A', 'Offre B', 'Offre C'].forEach((c, j) => ui(T, c, X0 + j * CWD, 8, CWD - 10, 50, 'justify-content:center;font:900 29px/1 var(--font)'));
-  const best = mk(T, 'abs', null); best.dataset.deco = ''; place(best, X0 + 2 * CWD - 4, 4, CWD - 2, 236); best.style.cssText += `;border-radius:16px;border:4px solid ${OK_G};background:rgba(25,169,116,.08)`;
+  const A = app4(root, { tab: 'claude.com' }), T0 = s.start;
+  const pgBox = mk(A.v, 'abs', null); pgBox.dataset.deco = ''; place(pgBox, 0, 0, CW, A.VH); pgBox.style.overflow = 'hidden';
+  const sh = shot(pgBox, 'assets/shots/websearch.jpg', 1280, 2400);
+  const tCh = T0 + 2.5, C = chat4(A, 'Quel smartphone ?');
+  const tA = tCh + .1, MSG = [['Lequel prendre ?', tA, tA + .7]], tS = MSG[0][2] + .25;
+  const i0 = C.item(10, 76), u = bub4(i0, 'Lequel prendre ?', 330);
+  const tE = Math.max(tS + .15, wt(s, 'epluche') - .1), tB = wt(s, 'laquelle') - .2;
+  const i1 = C.item(100, 330), srcs = ['Comparatif des smartphones', 'Fiche technique · offre A', 'Fiche technique · offre B', 'Fiche technique · offre C', 'Avis clients récents', 'Conditions de garantie'];
+  const tg = tool4(i1, 'claude', 'Recherche sur le web · 24 sources', srcs, 0);
+  const i2 = C.item(470, 300), T = mk(i2, 'abs', null); T.dataset.deco = ''; place(T, 30, 0, CW - 60, 270); T.style.cssText += `;border-radius:18px;background:#fff;border:2px solid ${CA.line};overflow:hidden`;
+  const X0 = 270, CWD = 200; ['Offre A', 'Offre B', 'Offre C'].forEach((c, j) => ui(T, c, X0 + j * CWD, 8, CWD - 10, 52, 'justify-content:center;font:900 29px/1 var(--font)'));
+  const best = mk(T, 'abs', null); best.dataset.deco = ''; place(best, X0 + 2 * CWD - 4, 4, CWD - 2, 262); best.style.cssText += `;border-radius:16px;border:4px solid ${OK_G};background:rgba(25,169,116,.08)`;
   const rowsN = [['Prix', 'prix', 1], ['Garantie', 'garanties', 0], ['Avis clients', 'avis', 0]], vals = [['€€€', '€€', '€€'], ['1 an', '6 mois', '2 ans'], ['★★★★', '★★★', '★★★★★']];
-  const R = rowsN.map(([n, w, k], i) => { const y = 64 + i * 58; const lab = ui(T, n, 20, y, 260, 54, `font:800 28px/1 var(--font);color:${MUTED}`);
-    const cs = vals[i].map((v, j) => ui(T, v, X0 + j * CWD, y, CWD - 10, 54, `justify-content:center;font:900 ${v.includes('★') ? 27 : 29}px/1 var(--font);color:${v.includes('★') ? '#E5A800' : '#0F1020'}`)); return { lab, cs, a: wt(s, w, k) - .3 }; });
-  const tE = Math.max(tS + .1, wt(s, 'epluche') - .1), tB = wt(s, 'laquelle') - .2;
-  sendEv(MSG); ev('whoosh', tE, { dur: .4 }); ticks(tE + .1, 8, 2700); R.forEach(r => ev('pop', r.a, { amp: .4 })); ev('ding', tB, { f: 1760 }); ev('pop', tB + .05);
-  return t => { hd(t); winIn(C.W.wd, t, s.start - .05); caType(C, MSG, t);
-    app(ph, t, tS); app(ub, t, tS + .05); app(se, t, tE); sspin.style.opacity = t >= R[0].a ? 0 : 1; sspin.style.transform = `rotate(${t * 420}deg)`;
-    app(T, t, R[0].a - .3);
-    R.forEach(({ lab, cs, a }) => { const p = P(t, a, .3); lab.style.opacity = cl(p * 3); cs.forEach((c, j) => { const q = P(t, a + j * .08, .3); c.style.opacity = cl(q * 3); c.style.transform = `translateY(${(1 - eo(q)) * 14}px)`; }); });
-    const pb = P(t, tB, .4); best.style.opacity = cl(pb * 3); best.style.transform = `scale(${1.06 - .06 * eoBack(pb)})`; pop(bc, t, tB + .1, 20); show(bc, t, tB + .1); };
+  const R = rowsN.map(([n, w, k], i) => { const y = 72 + i * 62; const lab = ui(T, n, 20, y, 240, 56, `font:800 28px/1 var(--font);color:${MUTED}`);
+    const cs = vals[i].map((v, j) => ui(T, v, X0 + j * CWD, y, CWD - 10, 56, `justify-content:center;font:900 ${v.includes('★') ? 27 : 29}px/1 var(--font);color:${v.includes('★') ? '#E5A800' : '#0F1020'}`)); return { lab, cs, a: wt(s, w, k) - .3 }; });
+  const bc = pill(i2, 'Mon conseil : offre C', 30 + 380, 282, 520, 62, OK_G, 29); bc.style.color = '#fff';
+  const cur = makeCursor(pgBox, [{ t: T0 + .3, x: 800, y: 600 }, { t: T0 + 1.2, x: 420, y: 330 }]);
+  sendEv(MSG); ev('whoosh', tE, { dur: .4 }); ticks(tE + .1, 10, 2700); R.forEach(r => ev('pop', r.a, { amp: .4 })); ev('ding', tB, { f: 1760 }); ev('pop', tB + .05);
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05);
+    const sw = t >= tCh; pgBox.style.display = sw ? 'none' : 'block'; A.st.style.display = sw ? 'block' : 'none'; A.tab.textContent = sw ? 'claude.ai' : 'claude.com';
+    sh.upd(t, T0 + .05, [{ t: T0, x: 0, y: 0, z: .78 }, { t: T0 + .3, x: 0, y: 0, z: .78 }, { t: T0 + 1.3, x: 330, y: 280, z: 1.3 }, { t: tCh, x: 330, y: 300, z: 1.32 }]); cur.upd(t, t < tCh ? 1 : 0);
+    if (!sw) return; caType(C, MSG, t); app(u, t, tS + .05); tool4Upd(tg, t, tE, tE + 2.0);
+    app(T, t, R[0].a - .3); R.forEach(({ lab, cs, a }) => { const p = P(t, a, .3); lab.style.opacity = cl(p * 3); cs.forEach((c, j) => { const q = P(t, a + j * .08, .3); c.style.opacity = cl(q * 3); c.style.transform = `translateY(${(1 - eo(q)) * 14}px)`; }); });
+    const pb = P(t, tB, .4); best.style.opacity = cl(pb * 3); best.style.transform = `scale(${1.06 - .06 * eoBack(pb)})`; pop(bc, t, tB + .1, 20); show(bc, t, tB + .1);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tE + 1.0, v: 0 }, { t: R[0].a, v: 240 }, { t: tB + .3, v: 330 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tE, x: 0, y: 0, z: 1 }, { t: tE + .7, x: 0, y: 40, z: 1.25 }, { t: R[0].a, x: 0, y: 40, z: 1.25 }, { t: tB, x: 0, y: 250, z: 1.3 }, { t: m.end, x: 0, y: 0, z: 1.05 }]); };
 });
 
-/* barre de saisie claude.ai seule (scènes 6, 7, 9) */
-function caBar(root, x, y, w, h = 96) { const b = mk(root, 'abs', null); b.dataset.deco = ''; place(b, x, y, w, h); b.style.cssText += `;z-index:20;border-radius:28px;background:#fff;border:2px solid ${CA.line};box-shadow:0 16px 36px rgba(20,15,50,.16)`;
-  logoAt(b, 'claude', 20, (h - 46) / 2, 46); const tx = ui(b, '', 82, 0, w - 82 - 90, h, `font:600 31px/1 var(--font);color:${CA.ink};white-space:nowrap;overflow:hidden`);
-  const sb = icon(b, IC.up, w - 20 - 58, (h - 58) / 2, 58); sb.style.cssText += `;border-radius:14px;background:${CA.acc};padding:12px`; return { b, tx, sb }; }
-
-/* ----- 6 — un mois de contenu en une soirée (vrais carrousels Reflex IA) ----- */
+/* ----- 6 — un mois de contenu : le planning de décembre se remplit de vrais carrousels Reflex IA ----- */
 const L6 = '6 · Un mois de contenu';
-scene('u6', [L6, ...howCopy('u6'), 'Prépare mes posts de décembre', '30 posts prêts', 'reflexia'], (root, m) => {
+scene('u6', [L6, ...howCopy('u6')], (root, m) => {
   const s = S(m, 's6'), hd = head(root, 6, L6, s, C10.u6, 'u6');
-  const ph = mk(root, 'abs', null); ph.dataset.deco = ''; place(ph, 270, WY, 540, 790); ph.style.cssText += ';border-radius:56px;background:#0F1020;box-shadow:0 30px 70px rgba(20,15,50,.35)';
-  const scr = mk(ph, 'abs', null); scr.dataset.deco = ''; place(scr, 18, 18, 504, 754); scr.style.cssText += ';border-radius:40px;overflow:hidden;background:#fff';
-  ui(scr, 'reflexia', 24, 14, 300, 50, 'font:900 26px/1 var(--font)');
-  const strip = mk(scr, 'abs', null); strip.dataset.deco = ''; place(strip, 0, 70, 504 * 6, 630);
-  [1, 2, 3, 4, 5, 6].forEach((k, i) => { const d = picture(strip, `assets/photos/car${k}.jpg`, i * 504, 0, 504, 630, 0); d.style.boxShadow = 'none'; });
-  const cnt = pill(root, '30 posts prêts', 700, WY + 30, 320, 80, C10.u6, 34); cnt.style.color = '#fff'; cnt.style.zIndex = 21;
-  const bar = caBar(root, 40, 1270, CW);
-  const TY = 'Prépare mes posts de décembre', tA = s.start + .15, tB = Math.max(s.start + 1.2, wt(s, 'posts') - .1), swipes = [0, 1, 2, 3].map(i => tB + .4 + i * .5);
-  ticks(tA, 9, 2500); ev('pop', tB + .2, { amp: .5 }); ev('ding', tB + .3, { f: 1568 }); swipes.forEach(a => ev('whoosh', a, { dur: .25, amp: .3 }));
-  return t => { hd(t); pop(ph, t, s.start, 140); pop(bar.b, t, s.start - .05, 30); typeIn(bar.tx, TY, t, tA, tB); bar.sb.style.transform = `scale(${1 - .16 * Math.sin(Math.PI * P(t, tB + .05, .22))})`;
-    let x = 0; swipes.forEach(a => { x += io(P(t, a, .4)); }); strip.style.transform = `translateX(${-x * 504}px)`;
-    pop(cnt, t, tB + .2, 40); show(cnt, t, tB + .2); };
+  const A = app4(root), T0 = s.start, C = chat4(A, 'Posts de décembre');
+  const tA = T0 + .15, tB = Math.max(T0 + 1.2, wt(s, 'posts') - .1), MSG = [['Prépare mes posts de décembre', tA, tB]], tS = tB + .25;
+  const i0 = C.item(12, 76), u = bub4(i0, 'Prépare mes posts de décembre', 520);
+  const i1 = C.item(102, 100), tg = tool4(i1, 'claude', 'Claude Code · textes et carrousels', [], 0);
+  const i2 = C.item(190, 640), g = mk(i2, 'abs', null); g.dataset.deco = ''; place(g, 30, 0, CW - 60, 620); g.style.cssText += `;border-radius:20px;background:#fff;border:2px solid ${CA.line};overflow:hidden`;
+  const gh = mk(g, 'abs', null); gh.dataset.deco = ''; place(gh, 0, 0, CW - 60, 66); gh.style.background = C10.u6; ui(gh, 'Décembre', 24, 0, 300, 66, 'font:900 34px/1 var(--font);color:#fff');
+  const cnt = ui(gh, '0 posts prêts', CW - 60 - 24 - 330, 0, 330, 66, 'justify-content:flex-end;font:800 28px/1 var(--font);color:#fff;white-space:nowrap');
+  const CWc = (CW - 60) / 7, CH = 108, cells = [];
+  for (let d = 0; d < 30; d++) { const cx = (d % 7) * CWc, cy = 78 + Math.floor(d / 7) * (CH + 4); const c = mk(g, 'abs', null); c.dataset.deco = ''; place(c, cx + 4, cy, CWc - 8, CH); c.style.cssText += ';border-radius:12px;background:#F7F5FB;overflow:hidden';
+    const im = picture(c, `assets/photos/car${(d % 6) + 1}.jpg`, 0, 0, CWc - 8, CH, 0); im.style.boxShadow = 'none'; ui(c, String(d + 1), 8, 4, 50, 30, 'font:900 21px/1 var(--font);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.7)'); cells.push({ c, im }); }
+  const tG = tS + .5, step = .07, tAll = tG + 30 * step;
+  const cur = makeCursor(A.st, [{ t: tG, x: 860, y: 500 }, { t: tAll, x: 220, y: 560 }]);
+  sendEv(MSG); ev('whoosh', tG, { dur: .4 }); cells.forEach((_, i) => { if (i % 3 === 0) ev('pop', tG + i * step, { amp: .3 }); }); ev('ding', tAll, { f: 1568 }); ev('pop', tAll + .1);
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05); caType(C, MSG, t);
+    app(u, t, tS + .05); tool4Upd(tg, t, tS + .15, tAll); app(g, t, tG - .1);
+    let n = 0; cells.forEach(({ c, im }, i) => { const p = P(t, tG + i * step, .25); c.style.transform = `scale(${.6 + .4 * eoBack(p)})`; c.style.opacity = p > 0 ? 1 : .35; im.style.opacity = cl(p * 2); if (p >= 1) n++; });
+    cnt.textContent = n + ' posts prêts';
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tS + .3, v: 0 }, { t: tG + .4, v: 120 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tG - .1, x: 0, y: 0, z: 1 }, { t: tG + .5, x: 80, y: 200, z: 1.2 }, { t: tAll, x: 320, y: 420, z: 1.5 }, { t: m.end, x: 0, y: 100, z: 1.05 }]);
+    cur.upd(t, t >= tG && t < tAll + .3 ? 1 : 0); };
 });
 
-/* ----- 7 — ton site pro, sans agence (vrai site reflex-ia.com, fait avec Claude Code, sur GitHub et Cloudflare) ----- */
+/* ----- 7 — ton site pro, sans agence : Claude Code crée, GitHub garde, Cloudflare met en ligne, puis le vrai site ----- */
 const L7 = '7 · Ton site, sans agence';
-scene('u7', [L7, ...howCopy('u7'), 'Fais-moi le site de mon activité', 'Fait avec Claude'], (root, m) => {
+scene('u7', [L7, ...howCopy('u7')], (root, m) => {
   const s = S(m, 's7'), hd = head(root, 7, L7, s, C10.u7, 'u7');
-  const W = win(root, 40, WY, CW, 800, ['reflex-ia.com']); const sh = shot(W.view, 'assets/shots/site-accueil.jpg', 1080, 2246);
-  const bar = caBar(root, 40, 1270, CW);
-  const fc = mk(root, 'abs', null); fc.dataset.deco = ''; place(fc, 380, 1160, 540, 86); fc.style.cssText += ';z-index:21;border-radius:999px;background:#0F1020;box-shadow:0 18px 40px rgba(20,15,50,.3)';
-  logoAt(fc, 'claude', 26, 14, 58); ui(fc, 'Fait avec Claude', 100, 0, 420, 86, 'font:900 40px/1 var(--font);color:#fff');
-  const TY = 'Fais-moi le site de mon activité', tA = s.start + .15, tB = s.start + 1.4, tW = tB + .25, tC = wt(s, 'claude') - .4;
-  ticks(tA, 10, 2500); ev('pop', tB + .15, { amp: .45 }); ev('whoosh', tW, { dur: .4 }); ev('whoosh', tW + 1, { dur: .5, amp: .3 }); ev('ding', tC + .2, { f: 1760 }); ev('pop', tC + .25);
-  return t => { hd(t); pop(bar.b, t, s.start - .05, 30); typeIn(bar.tx, TY, t, tA, tB); bar.sb.style.transform = `scale(${1 - .16 * Math.sin(Math.PI * P(t, tB + .05, .22))})`;
-    winIn(W.wd, t, tW); sh.upd(t, tW + .1, [{ t: tW, x: 0, y: 0, z: .926 }, { t: tW + .9, x: 0, y: 0, z: .926 }, { t: Math.max(tW + 1, tC - .1), x: 0, y: 1450, z: .926 }, { t: Math.max(tW + 1.1, m.end), x: 0, y: 1500, z: .93 }]);
-    pop(fc, t, tC + .2, 40); show(fc, t, tC + .2); };
+  const A = app4(root), T0 = s.start, C = chat4(A, 'Mon site');
+  const tA = T0 + .15, tB = T0 + 1.3, MSG = [['Fais-moi le site de mon activité', tA, tB]], tS = tB + .25;
+  const i0 = C.item(12, 76), u = bub4(i0, 'Fais-moi le site de mon activité', 560);
+  const i1 = C.item(102, 150), t1 = tool4(i1, 'claude', 'Claude Code · création des pages', ['Accueil, offres, contact'], 0);
+  const i2 = C.item(274, 100), t2 = tool4(i2, 'github', 'GitHub · code enregistré', [], 0);
+  const i3 = C.item(380, 100), t3 = tool4(i3, 'cloudflare', 'Cloudflare · mise en ligne', [], 0);
+  const tC1 = tS + .05, tC2 = tC1 + .7, tC3 = tC2 + .6, tW = tC3 + .75, tC = wt(s, 'claude') - .4;
+  const pgBox = mk(A.v, 'abs', null); pgBox.dataset.deco = ''; place(pgBox, 0, 0, CW, A.VH); pgBox.style.cssText += ';overflow:hidden;background:#fff';
+  const bar = mk(pgBox, 'abs', null); bar.dataset.deco = ''; place(bar, 0, 0, CW, 70); bar.style.background = '#F3F2F7';
+  const url = mk(bar, 'abs', null); url.dataset.deco = ''; place(url, 26, 12, CW - 52 - 280, 46); url.style.cssText += ';border-radius:23px;background:#fff;border:2px solid #E4E2EE'; const ut = ui(url, '', 24, 0, 500, 46, 'font:600 25px/1 var(--font);color:#23233A;white-space:nowrap');
+  const fm = pill(bar, 'Fait avec Claude', CW - 26 - 250, 12, 250, 46, '#0F1020', 22); fm.style.color = '#fff';
+  const body = mk(pgBox, 'abs', null); body.dataset.deco = ''; place(body, 0, 70, CW, A.VH - 70); body.style.overflow = 'hidden';
+  const sh = shot(body, 'assets/shots/site-accueil.jpg', 1080, 2246);
+  const cur = makeCursor(pgBox, [{ t: tW + .2, x: 820, y: 460 }, { t: tW + 1.6, x: 540, y: 600 }]);
+  sendEv(MSG); [tC1, tC2, tC3].forEach((a, i) => { ev('ding', a + .85, { f: 1175 + i * 200, amp: .35 }); ev('pop', a, { amp: .4 }); }); ev('whoosh', tW, { dur: .45 }); ev('whoosh', tW + 1, { dur: .5, amp: .3 }); ev('ding', tC + .2, { f: 1760 });
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05);
+    const sw = t >= tW; pgBox.style.display = sw ? 'block' : 'none'; A.st.style.display = sw ? 'none' : 'block'; A.tab.textContent = sw ? 'reflex-ia.com' : 'claude.ai';
+    if (sw) { typeIn(ut, 'reflex-ia.com', t, tW, tW + .5); sh.upd(t, tW + .1, [{ t: tW, x: 0, y: 0, z: .926 }, { t: tW + .9, x: 0, y: 0, z: .926 }, { t: Math.max(tW + 1, tC - .1), x: 0, y: 1450, z: .926 }, { t: Math.max(tW + 1.1, m.end), x: 0, y: 1500, z: .93 }]); cur.upd(t, 1); pop(fm, t, tC + .2, 20); show(fm, t, tC + .2); return; }
+    caType(C, MSG, t); app(u, t, tS + .05); tool4Upd(t1, t, tC1, tC1 + .8); tool4Upd(t2, t, tC2, tC2 + .7); tool4Upd(t3, t, tC3, tC3 + .8);
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tC1, x: 0, y: 0, z: 1 }, { t: tC1 + .6, x: 0, y: 40, z: 1.2 }, { t: tW, x: 0, y: 200, z: 1.25 }]); };
 });
 
-/* ----- 8 — ton outil sur mesure : appli codée devant toi, partagée en un lien (artifact, exemple) ----- */
+/* ----- 8 — ton outil sur mesure : l'appli se code, s'utilise (clics), puis « Publier » donne un lien ----- */
 const CODE8 = ['const devis = [', "  { client: 'Martin', statut: 'Accepté' },", "  { client: 'Léa', statut: 'Envoyé' },", '];', 'function Devis() {'];
 const L8 = '8 · Ton outil sur mesure';
-scene('u8', [L8, ...howCopy('u8'), 'Répondre à Claude…', 'Opus 5.5', 'Mon appli de devis', 'Fais-moi une appli pour suivre mes devis', ...CODE8, 'Mes devis', 'Martin · Cuisine', 'Léa · Salle de bain', 'Hugo · Terrasse', 'Envoyé', 'Accepté', 'Payé', 'Publier', 'Lien copié', 'Exemple'], (root, m) => {
+scene('u8', [L8, ...howCopy('u8')], (root, m) => {
   const s = S(m, 's8'), hd = head(root, 8, L8, s, C10.u8, 'u8');
-  const C = cai(root, 'Mon appli de devis');
-  const MSG = [['Fais-moi une appli pour suivre mes devis', s.start + .2, s.start + 1.5]], tS = MSG[0][2] + .22;
-  const ub = uMsg(C, 'Fais-moi une appli pour suivre mes devis', 100, 660);
-  const cd = mk(C.v, 'abs', null); cd.dataset.deco = ''; place(cd, 30, 192, CW - 60, 230); cd.style.cssText += ';border-radius:18px;background:#1F1E1D;overflow:hidden';
-  const CL = CODE8.map((l, i) => ui(cd, l, 22, 16 + i * 40, CW - 100, 40, 'font:600 26px/1 var(--mono);color:#E6E6F0;white-space:pre'));
-  const A = mk(C.v, 'abs', null); A.dataset.deco = ''; place(A, 30, 192, CW - 60, 516); A.style.cssText += `;border-radius:22px;background:#fff;border:2px solid ${CA.line};overflow:hidden`;
-  const AW = CW - 60, hb = mk(A, 'abs', null); hb.dataset.deco = ''; place(hb, 0, 0, AW, 84); hb.style.background = C10.u8; ui(hb, 'Mes devis', 26, 0, 400, 84, 'font:900 38px/1 var(--font);color:#fff'); exTag(hb, AW - 24 - 150, 19);
-  const ST = ['Envoyé', 'Accepté', 'Payé'], SC = { 'Envoyé': '#DCE9F8', 'Accepté': '#FFE9A8', 'Payé': '#BDEBD7' };
-  const rows = [['Martin · Cuisine', 1], ['Léa · Salle de bain', 0], ['Hugo · Terrasse', 2]].map(([n, k], i) => { const r = mk(A, 'abs', null); r.dataset.deco = ''; place(r, 20, 104 + i * 86, AW - 40, 74); r.style.cssText += ';border-radius:16px;background:#F7F5FB';
-    ui(r, n, 22, 0, 500, 74, 'font:800 30px/1 var(--font);white-space:nowrap'); const tg = pill(r, ST[k], AW - 40 - 20 - 210, 13, 210, 48, SC[ST[k]], 26); return { r, tg, k }; });
-  const pub = pill(A, 'Publier', 20, 380, 240, 72, CA.acc, 31); pub.style.color = '#fff';
-  const lk = pill(A, 'Lien copié', 280, 380, 300, 72, OK_G, 31); lk.style.color = '#fff';
-  const tCd = tS + .15, tApp = Math.max(tCd + 1, wt(s, 'devant') - .2), tP = Math.max(tApp + 1, wt(s, 'partages') - .1), tL = Math.max(tP + .4, wt(s, 'lien') - .1);
-  const tClk = tApp + .55, VY = WY + 70, AX = 40 + 30, AY = VY + 192;
-  const cur = makeCursor(root, [{ t: tApp + .2, x: 980, y: 1300 }, { t: tClk, x: AX + AW - 150, y: AY + 104 + 86 + 37 }, { t: tP, x: AX + 140, y: AY + 380 + 36 }]); const clk = makeClicks(root, cur, [tClk, tP + .1]);
+  const A = app4(root, { tab: 'claude.com' }), T0 = s.start;
+  const pgBox = mk(A.v, 'abs', null); pgBox.dataset.deco = ''; place(pgBox, 0, 0, CW, A.VH); pgBox.style.overflow = 'hidden';
+  const sh = shot(pgBox, 'assets/shots/artifacts.jpg', 1280, 2400);
+  const tCh = T0 + 2.5, C = chat4(A, 'Mon appli de devis');
+  const tA = tCh + .1, tB = tA + 1.1, MSG = [['Fais-moi une appli pour suivre mes devis', tA, tB]], tS = tB + .25;
+  const i0 = C.item(12, 76), u = bub4(i0, 'Fais-moi une appli pour suivre mes devis', 700);
+  const i1 = C.item(102, 220), cd = mk(i1, 'abs', null); cd.dataset.deco = ''; place(cd, 30, 0, CW - 60, 212); cd.style.cssText += ';border-radius:18px;background:#1F1E1D;overflow:hidden';
+  const CL = CODE8.map((l, i) => ui(cd, l, 22, 14 + i * 38, CW - 100, 38, 'font:600 25px/1 var(--mono);color:#E6E6F0;white-space:pre'));
+  const i2 = C.item(102, 500), Ap = mk(i2, 'abs', null); Ap.dataset.deco = ''; place(Ap, 30, 0, CW - 60, 480); Ap.style.cssText += `;border-radius:22px;background:#fff;border:2px solid ${CA.line};overflow:hidden;box-shadow:0 14px 34px rgba(20,15,50,.14)`;
+  const AW = CW - 60, hb = mk(Ap, 'abs', null); hb.dataset.deco = ''; place(hb, 0, 0, AW, 80); hb.style.background = C10.u8; ui(hb, 'Mes devis', 26, 0, 400, 80, 'font:900 38px/1 var(--font);color:#fff');
+  const ST = ['Envoyé', 'Accepté', 'Payé'], SC8 = { 'Envoyé': '#DCE9F8', 'Accepté': '#FFE9A8', 'Payé': '#BDEBD7' };
+  const rows = [['Martin · Cuisine', 1], ['Léa · Salle de bain', 0], ['Hugo · Terrasse', 2]].map(([n, k], i) => { const r = mk(Ap, 'abs', null); r.dataset.deco = ''; place(r, 20, 100 + i * 82, AW - 40, 70); r.style.cssText += ';border-radius:16px;background:#F7F5FB';
+    ui(r, n, 22, 0, 500, 70, 'font:800 30px/1 var(--font);white-space:nowrap'); const tg = pill(r, ST[k], AW - 40 - 20 - 210, 11, 210, 48, SC8[ST[k]], 26); return { r, tg, k }; });
+  const pub = pill(Ap, 'Publier', 20, 372, 240, 70, CA.acc, 31); pub.style.color = '#fff'; const lk = pill(Ap, 'Lien copié', 280, 372, 300, 70, OK_G, 31); lk.style.color = '#fff';
+  const tCd = tS + .1, tApp = Math.max(tCd + 1.0, wt(s, 'devant') - .2), tClk = tApp + .7, tP = Math.max(tClk + .8, wt(s, 'partages') - .1), tL = Math.max(tP + .4, wt(s, 'lien') - .1);
+  const cur = makeCursor(A.st, [{ t: tApp + .2, x: 880, y: 560 }, { t: tClk, x: 30 + AW - 20 - 105 - 10 + 10, y: 84 + 102 + 100 + 82 + 35 }, { t: tP, x: 30 + 20 + 120, y: 84 + 102 + 372 + 35 }]); const clk = makeClicks(A.st, cur, [tClk, tP + .1]);
+  const cur0 = makeCursor(pgBox, [{ t: T0 + .3, x: 800, y: 620 }, { t: T0 + 1.2, x: 400, y: 360 }]);
   sendEv(MSG); ticks(tCd, 12, 2800); ev('whoosh', tApp, { dur: .45 }); ev('pop', tClk, { amp: .45 }); ev('pop', tP + .1, { amp: .5 }); ev('ding', tL + .1, { f: 1760 });
-  return t => { hd(t); winIn(C.W.wd, t, s.start - .05); caType(C, MSG, t); app(ub, t, tS + .05);
-    app(cd, t, tCd); CL.forEach((l, i) => { l.style.opacity = t >= tCd + i * .14 ? 1 : 0; }); if (t >= tApp) cd.style.visibility = 'hidden';
-    const pa = P(t, tApp, .4); A.style.opacity = cl(pa * 3); A.style.transform = `scale(${.92 + .08 * eoBack(pa)})`; show(A, t, tApp);
-    const on = t >= tClk, tg = rows[1].tg; tg.textContent = on ? 'Accepté' : 'Envoyé'; tg.style.background = on ? SC['Accepté'] : SC['Envoyé']; tg.style.transform = `scale(${1 + .15 * Math.sin(Math.PI * P(t, tClk, .3))})`;
-    pub.style.transform = `scale(${1 - .1 * Math.sin(Math.PI * P(t, tP + .1, .3))})`;
-    cur.upd(t, t >= tApp + .2 && t < tL + .4 ? 1 : 0); clk(t); pop(lk, t, tL, 20); show(lk, t, tL); };
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05);
+    const sw = t >= tCh; pgBox.style.display = sw ? 'none' : 'block'; A.st.style.display = sw ? 'block' : 'none'; A.tab.textContent = sw ? 'claude.ai' : 'claude.com';
+    sh.upd(t, T0 + .05, [{ t: T0, x: 0, y: 0, z: .78 }, { t: T0 + .3, x: 0, y: 0, z: .78 }, { t: T0 + 1.2, x: 250, y: 200, z: 1.2 }, { t: tCh, x: 250, y: 220, z: 1.22 }]); cur0.upd(t, t < tCh ? 1 : 0);
+    if (!sw) return; caType(C, MSG, t); app(u, t, tS + .05);
+    app(cd, t, tCd); CL.forEach((l, i) => { l.style.opacity = t >= tCd + i * .16 ? 1 : 0; }); cd.style.display = t >= tApp ? 'none' : 'block';
+    const pa = P(t, tApp, .4); Ap.style.opacity = cl(pa * 3); Ap.style.transform = `scale(${.92 + .08 * eoBack(pa)})`; show(Ap, t, tApp);
+    const on = t >= tClk, tg = rows[1].tg; tg.textContent = on ? 'Accepté' : 'Envoyé'; tg.style.background = on ? SC8['Accepté'] : SC8['Envoyé']; tg.style.transform = `scale(${1 + .15 * Math.sin(Math.PI * P(t, tClk, .3))})`;
+    pub.style.transform = `scale(${1 - .1 * Math.sin(Math.PI * P(t, tP + .1, .3))})`; pop(lk, t, tL, 20); show(lk, t, tL);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tApp, v: 0 }, { t: tApp + .5, v: 90 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tApp - .2, x: 0, y: 0, z: 1 }, { t: tApp + .5, x: 20, y: 100, z: 1.14 }, { t: tL + .3, x: 20, y: 150, z: 1.14 }, { t: m.end, x: 0, y: 60, z: 1 }]);
+    cur.upd(t, t >= tApp + .2 && t < tL + .4 ? 1 : 0); clk(t); };
 });
 
-/* ----- 9 — un voyage sans prise de tête, dans une appli que tu modifies en lui parlant (photo réelle de Lisbonne, appli d'exemple) ----- */
+/* ----- 9 — un voyage sans prise de tête : recherche, appli de voyage qui se coche, puis « Ajoute une journée à Sintra » ----- */
 const L9 = '9 · Voyage sans prise de tête';
-scene('u9', [L9, ...howCopy('u9'), 'Lisbonne · 4 jours', 'Billets', 'Hôtel', 'Visites', 'Budget', 'Ajoute une journée à Sintra', 'Jour 5 · Sintra', 'Exemple'], (root, m) => {
+scene('u9', [L9, ...howCopy('u9')], (root, m) => {
   const s = S(m, 's9'), hd = head(root, 9, L9, s, C10.u9, 'u9');
-  const ap = mk(root, 'abs', null); ap.dataset.deco = ''; place(ap, 40, WY, CW, 800); ap.style.cssText += ';border-radius:40px;background:#fff;box-shadow:0 26px 64px rgba(20,15,50,.26);overflow:hidden';
-  const pic = picture(ap, 'assets/photos/lisbonne.jpg', 0, 0, CW, 300, 0); pic.style.boxShadow = 'none';
-  ui(ap, 'Lisbonne · 4 jours', 30, 222, 600, 64, 'font:900 46px/1 var(--font);color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.6)'); exTag(ap, CW - 30 - 150, 24);
+  const A = app4(root), T0 = s.start, C = chat4(A, 'Lisbonne · 4 jours');
+  const tA = T0 + .1, tB = T0 + 1.2, MSG0 = ['Organise-moi 4 jours à Lisbonne', tA, tB], tS = tB + .25;
+  const i0 = C.item(12, 76), u = bub4(i0, 'Organise-moi 4 jours à Lisbonne', 640);
+  const i1 = C.item(102, 190), tg = tool4(i1, 'claude', 'Recherche sur le web', ['Vols pour Lisbonne', 'Hôtels du centre', 'Visites et horaires'], 0);
+  const i2 = C.item(310, 590), ap = mk(i2, 'abs', null); ap.dataset.deco = ''; place(ap, 30, 0, CW - 60, 570); ap.style.cssText += `;border-radius:24px;background:#fff;border:2px solid ${CA.line};overflow:hidden;box-shadow:0 14px 34px rgba(20,15,50,.14)`;
+  const pic = picture(ap, 'assets/photos/lisbonne.jpg', 0, 0, CW - 60, 220, 0); pic.style.boxShadow = 'none';
+  ui(ap, 'Lisbonne · 4 jours', 24, 150, 600, 56, 'font:900 40px/1 var(--font);color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.6)');
   const parts = [['Billets', 'billets'], ['Hôtel', 'hotel'], ['Visites', 'visites'], ['Budget', 'budget']];
-  const P5 = parts.map(([n, w], i) => { const r = mk(ap, 'abs', null); r.dataset.deco = ''; place(r, 26, 322 + i * 84, CW - 52, 72); r.style.cssText += ';border-radius:18px;background:#F7F5FB';
-    ui(r, n, 24, 0, 500, 72, 'font:900 32px/1 var(--font)'); const ck = tickBadge(r, CW - 52 - 22 - 48, 12, 48); return { r, ck, a: wt(s, w) - .3 }; });
-  const day = mk(ap, 'abs', null); day.dataset.deco = ''; place(day, 26, 322 + 4 * 84, CW - 52, 72); day.style.cssText += `;border-radius:18px;background:#FFF1E6;border:3px solid ${ORANGE}`; ui(day, 'Jour 5 · Sintra', 24, 0, 500, 66, 'font:900 32px/1 var(--font)');
-  const bar = caBar(root, 40, 1270, CW);
+  const P5 = parts.map(([n, w], i) => { const r = mk(ap, 'abs', null); r.dataset.deco = ''; place(r, 20, 234 + i * 64, CW - 100, 56); r.style.cssText += ';border-radius:16px;background:#F7F5FB';
+    ui(r, n, 22, 0, 500, 56, 'font:900 30px/1 var(--font)'); const ck = tickBadge(r, CW - 100 - 18 - 42, 7, 42); return { r, ck, a: wt(s, w) - .3 }; });
+  const day = mk(ap, 'abs', null); day.dataset.deco = ''; place(day, 20, 234 + 4 * 64, CW - 100, 56); day.style.cssText += `;border-radius:16px;background:#FFF1E6;border:3px solid ${ORANGE}`; ui(day, 'Jour 5 · Sintra', 22, 0, 500, 50, 'font:900 30px/1 var(--font)');
   const tPa = wt(s, 'modifies') - .5, TXT = 'Ajoute une journée à Sintra', tSd = tPa + 1;
-  ev('whoosh', s.start, { dur: .4 }); P5.forEach(o => { ev('pop', o.a, { amp: .4 }); ev('tick', o.a + .1, { f: 2500, amp: .3 }); }); ticks(tPa, 10, 2600); ev('pop', tSd + .1, { amp: .45 }); ev('pop', tSd + .3, { amp: .55 }); ev('ding', tSd + .4, { f: 1760 });
-  return t => { hd(t); pop(ap, t, s.start, 140); pic.querySelector('img').style.transform = `scale(${1.05 + .08 * io(P(t, s.start, m.end - s.start))})`;
+  const MSG2 = [[TXT, tPa, tSd]];
+  const cur = makeCursor(A.st, [{ t: T0 + 2.0, x: 880, y: 380 }, { t: tPa - .2, x: 900, y: 790 }, { t: tSd + .05, x: 960, y: 790 }]); const clk = makeClicks(A.st, cur, [tSd + .05]);
+  sendEv([MSG0]); ev('whoosh', tS + .1, { dur: .4 }); P5.forEach(o => { ev('pop', o.a, { amp: .4 }); ev('tick', o.a + .1, { f: 2500, amp: .3 }); }); ticks(tPa, 10, 2600); ev('pop', tSd + .1, { amp: .45 }); ev('pop', tSd + .3, { amp: .55 }); ev('ding', tSd + .4, { f: 1760 });
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05); caType(C, t < tPa - .3 ? [MSG0] : MSG2, t);
+    app(u, t, tS + .05); tool4Upd(tg, t, tS + .1, tS + 1.3); app(ap, t, tS + .9);
+    pic.querySelector('img').style.transform = `scale(${1.05 + .1 * io(P(t, T0, m.end - T0))})`;
     P5.forEach(({ r, ck, a }) => { const p = P(t, a, .3); ck.style.opacity = cl(p * 3); ck.style.transform = `scale(${.5 + .5 * eoBack(p)})`; r.style.background = p > 0 ? 'rgba(25,169,116,.10)' : '#F7F5FB'; });
-    pop(bar.b, t, tPa - .3, 30); show(bar.b, t, tPa - .3); typeIn(bar.tx, t < tSd + .2 ? TXT : '', t, tPa, tSd); bar.sb.style.transform = `scale(${1 - .16 * Math.sin(Math.PI * P(t, tSd + .05, .22))})`;
-    const pd = P(t, tSd + .3, .4); day.style.opacity = cl(pd * 3); day.style.transform = `translateX(${(1 - eoBack(pd)) * 120}px)`; show(day, t, tSd + .3); };
+    const pd = P(t, tSd + .3, .4); day.style.opacity = cl(pd * 3); day.style.transform = `translateX(${(1 - eoBack(pd)) * 120}px)`; show(day, t, tSd + .3);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: tS + .5, v: 0 }, { t: P5[0].a, v: 210 }, { t: tSd + .3, v: 300 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tS + .8, x: 0, y: 0, z: 1 }, { t: P5[0].a, x: 20, y: 120, z: 1.12 }, { t: tPa - .3, x: 20, y: 150, z: 1.12 }, { t: tSd + .5, x: 0, y: 200, z: 1.0 }, { t: m.end, x: 0, y: 200, z: 1 }]);
+    cur.upd(t, t >= T0 + 2.0 && t < tSd + .8 && t >= tPa - .5 ? 1 : 0); clk(t); };
 });
 
-/* ----- 10 — un vrai assistant : mails, Drive, agenda ; il retrouve un document, prépare tes achats (reconstitution) ----- */
+/* ----- 10 — un vrai assistant : connexions (vraie page Claude in Chrome), Drive, achats préparés, « Valider » ----- */
 const L10 = '10 · Un vrai assistant';
-scene('u10', [L10, ...howCopy('u10'), 'Répondre à Claude…', 'Opus 5.5', 'Mon assistant', 'Retrouve la facture de ma chaudière', 'Trouvée dans ton Drive :', 'Facture chaudière · mars 2025', 'PDF · Drive', "Commande les filtres pour l'entretien", 'Panier prêt', 'Valider', 'Validé', 'Exemple'], (root, m) => {
+scene('u10', [L10, ...howCopy('u10')], (root, m) => {
   const s = S(m, 's10'), hd = head(root, 10, L10, s, C10.u10, 'u10');
-  const C = cai(root, 'Mon assistant'); exTag(C.v, 30, 100);
-  const con = [['gmail', 'mails'], ['gdrive', 'drive'], ['gcal', 'agenda']].map(([lg, w], i) => { const c = mk(C.v, 'abs', null); c.dataset.deco = ''; place(c, CW - 30 - 3 * 80 + i * 80, 94, 70, 70); c.style.cssText += `;border-radius:18px;background:#fff;border:3px solid ${CA.line}`;
-    logoAt(c, lg, 12, 12, 40); return { c, a: wt(s, w) - .3 }; });
-  const t1a = Math.max(s.start + 1.2, wt(s, 'retrouve') - .5), t1b = t1a + .9, t2a = t1b + .5, t2b = Math.max(t2a + .7, wt(s, 'achats') - .2);
+  const A = app4(root, { tab: 'claude.com' }), T0 = s.start;
+  const pgBox = mk(A.v, 'abs', null); pgBox.dataset.deco = ''; place(pgBox, 0, 0, CW, A.VH); pgBox.style.overflow = 'hidden';
+  const sh = shot(pgBox, 'assets/shots/chrome.jpg', 1280, 2400);
+  const tCh = T0 + 3.0, C = chat4(A, 'Mon assistant');
+  const t1a = Math.max(tCh + .3, wt(s, 'retrouve') - .5), t1b = t1a + .9, t2a = t1b + 1.2, t2b = Math.max(t2a + .8, wt(s, 'achats') - .2);
   const MSG = [['Retrouve la facture de ma chaudière', t1a, t1b], ["Commande les filtres pour l'entretien", t2a, t2b]];
-  const u1 = uMsg(C, 'Retrouve la facture de ma chaudière', 180, 580), tx = cText(C, 266, 48), TX = 'Trouvée dans ton Drive :';
-  const fd = fileCard(C.v, 30, 318, 600, 'Facture chaudière · mars 2025', 'PDF · Drive', PDFI, 96);
-  const u2 = uMsg(C, "Commande les filtres pour l'entretien", 432, 620);
-  const cart = mk(C.v, 'abs', null); cart.dataset.deco = ''; place(cart, 30, 522, CW - 60, 186); cart.style.cssText += `;border-radius:24px;background:#fff;border:4px solid ${OK_G};box-shadow:0 14px 34px rgba(20,15,50,.10)`;
+  const i0 = C.item(10, 80), con = [['gmail', 'mails'], ['gdrive', 'drive'], ['gcal', 'agenda'], ['chrome', 'chrome']].map(([lg, w], i) => { const c = mk(i0, 'abs', null); c.dataset.deco = ''; place(c, 30 + i * 84, 0, 72, 72); c.style.cssText += `;border-radius:18px;background:#fff;border:3px solid ${CA.line}`; logoAt(c, lg, 12, 12, 44); return { c, a: wt(s, w) - .3 }; });
+  ui(i0, 'Outils connectés', 30 + 4 * 84 + 10, 0, 420, 72, `font:700 26px/1 var(--font);color:${CA.mut};white-space:nowrap`);
+  const i1 = C.item(100, 76), u1 = bub4(i1, 'Retrouve la facture de ma chaudière', 620);
+  const i2 = C.item(190, 150), td = tool4(i2, 'gdrive', 'Google Drive · recherche', ['« facture chaudière »'], 0);
+  const i3 = C.item(310, 100), fd = fileCard(i3, 30, 0, 640, 'Facture chaudière · mars 2025', 'PDF · Drive', PDFI, 92);
+  const i4 = C.item(420, 76), u2 = bub4(i4, "Commande les filtres pour l'entretien", 700);
+  const i5 = C.item(510, 150), tc = tool4(i5, 'chrome', 'Claude dans Chrome · panier', ['Ouvre le site, ajoute les filtres'], 0);
+  const i6 = C.item(670, 200), cart = mk(i6, 'abs', null); cart.dataset.deco = ''; place(cart, 30, 0, CW - 60, 186); cart.style.cssText += `;border-radius:24px;background:#fff;border:4px solid ${OK_G};box-shadow:0 14px 34px rgba(20,15,50,.10)`;
   logoAt(cart, 'chrome', 26, 20, 56); ui(cart, 'Panier prêt', 98, 18, 500, 60, 'font:900 40px/1 var(--font)'); const vb = pill(cart, 'Valider', 26, 96, 300, 72, OK_G, 34); vb.style.color = '#fff';
-  const tF = t1b + .5, tC = t2b + .4, tV = Math.max(tC + .5, wt(s, 'valider') - .05), VY = WY + 70;
-  const cur = makeCursor(root, [{ t: tV - .6, x: 980, y: 1380 }, { t: tV, x: 40 + 30 + 26 + 150, y: VY + 522 + 132 }]); const clk = makeClicks(root, cur, [tV]);
-  con.forEach(o => { ev('pop', o.a, { amp: .4 }); ev('ding', o.a + .05, { f: 1175, amp: .3 }); }); sendEv(MSG); ev('ding', tF + .1, { f: 1318 }); ev('whoosh', tC, { dur: .4 }); ev('pop', tV); ev('ding', tV + .1, { f: 1760 });
-  return t => { hd(t); winIn(C.W.wd, t, s.start - .05); caType(C, MSG, t);
+  const tF = t1b + .4, tC = t2b + .4, tV = Math.max(tC + .9, wt(s, 'valider') - .05);
+  const cur = makeCursor(A.st, [{ t: tV - .8, x: 900, y: 600 }, { t: tV, x: 30 + 26 + 150, y: 84 + 670 + 132 - 300 }]); const clk = makeClicks(A.st, cur, [tV]);
+  const cur0 = makeCursor(pgBox, [{ t: T0 + .3, x: 820, y: 640 }, { t: T0 + 1.3, x: 380, y: 380 }]);
+  con.forEach(o => { ev('pop', o.a, { amp: .4 }); ev('ding', o.a + .05, { f: 1175, amp: .3 }); }); sendEv(MSG); ev('ding', tF + .1, { f: 1318 }); ev('whoosh', tC - .3, { dur: .4 }); ev('pop', tV); ev('ding', tV + .1, { f: 1760 });
+  return t => { hd(t); winIn(A.W.wd, t, s.start - .05);
+    const sw = t >= tCh; pgBox.style.display = sw ? 'none' : 'block'; A.st.style.display = sw ? 'block' : 'none'; A.tab.textContent = sw ? 'claude.ai' : 'claude.com';
+    sh.upd(t, T0 + .05, [{ t: T0, x: 0, y: 0, z: .78 }, { t: T0 + .3, x: 0, y: 0, z: .78 }, { t: T0 + 1.3, x: 250, y: 250, z: 1.25 }, { t: tCh, x: 250, y: 270, z: 1.28 }]); cur0.upd(t, t < tCh ? 1 : 0);
+    if (!sw) return; caType(C, MSG, t);
     con.forEach(({ c, a }) => { const p = P(t, a, .35); c.style.borderColor = p > 0 ? OK_G : CA.line; c.style.transform = `scale(${1 + .2 * Math.sin(Math.PI * p)})`; });
-    app(u1, t, t1b + .22); typeIn(tx, TX, t, t1b + .35, t1b + .7); show(tx, t, t1b + .35); app(fd.c, t, tF);
-    app(u2, t, t2b + .22); pop(cart, t, tC, 40); show(cart, t, tC);
-    cur.upd(t, t >= tV - .6 ? 1 : 0); clk(t); const pv = P(t, tV, .3); vb.style.transform = `scale(${1 - .08 * Math.sin(Math.PI * pv)})`; vb.textContent = pv >= 1 ? 'Validé' : 'Valider'; };
+    app(u1, t, t1b + .22); tool4Upd(td, t, t1b + .3, t1b + 1.1); app(fd.c, t, tF + .7); app(u2, t, t2b + .22); tool4Upd(tc, t, tC - .3, tC + .8); pop(cart, t, tC + .7, 40); show(cart, t, tC + .7);
+    C.feedUpd(valAt([{ t: 0, v: 0 }, { t: t1b, v: 0 }, { t: t2b + .3, v: 300 }, { t: tC + .8, v: 520 }], t));
+    A.cam(t, [{ t: 0, x: 0, y: 0, z: 1 }, { t: tV - .6, x: 0, y: 0, z: 1 }, { t: tV - .1, x: 0, y: 200, z: 1.1 }, { t: m.end, x: 0, y: 200, z: 1.1 }]);
+    cur.upd(t, t >= tV - .8 ? 1 : 0); clk(t); const pv = P(t, tV, .3); vb.style.transform = `scale(${1 - .08 * Math.sin(Math.PI * pv)})`; vb.textContent = pv >= 1 ? 'Validé' : 'Valider'; };
 });
 
 /* ----- 11 — appel : commente « dix » ----- */
