@@ -86,14 +86,14 @@ scene('probleme', ['Pensé pour le SEO', 'À la main', 'Une IA, sans méthode'],
 });
 
 /* ----- 2 — les étapes : A = le vrai skill puis le vrai article ; B = Claude Code qui avance phase par phase ----- */
-const PH = ['PHASE 0 : QUESTIONS MINING', 'PHASE 1 : RECHERCHE WEB RÉELLE', 'PHASE 2 : RÉDACTION COMPLÈTE', 'PHASE 3 : AUDIT QUALITÉ', 'PHASE 4 : PUBLICATION'];
+const PHZ = ['PHASE 0 : QUESTIONS MINING', 'PHASE 1 : RECHERCHE WEB RÉELLE', 'PHASE 2 : RÉDACTION COMPLÈTE', 'PHASE 3 : AUDIT QUALITÉ', 'PHASE 4 : PUBLICATION'];
 const CRI = [['SEO technique', 20], ['Qualité du contenu', 25], ['Facilité de lecture', 20], ['Rétention', 20], ['Détection IA', 15]];
 scene('etapes', ['Le système', 'Outils :', 'Claude Code', OUT4], (root, m) => {
   const s1 = S(m, 's1'), s2 = S(m, 's2'), s3 = S(m, 's3'), s4 = S(m, 's4'), s5 = S(m, 's5'), hd = labs(root, [['Le système', s1.start - .1]]), od = outils4(root, s1, C4.etapes);
-  const D = duo4(root, { tabA: 'SKILL_BLOG_FACTORY.md', tabB: 'Terminal', tagA: 'Fichier réel', bgA: '#fff', bgB: '#16161E' }), A = D.A, B = D.B;
+  const D = duo4(root, { tabA: 'Skill Blog', tabB: 'Terminal', tagA: 'Fichier réel', bgA: '#fff', bgB: '#16161E' }), A = D.A, B = D.B;
   /* A1 : le skill, ses 5 phases */
   const K = box(A.st, 0, 0, CW, D.VHA, 'background:#FBFBFD');
-  const phs = PH.map((h, i) => ui(K, h, 40, 24 + i * 76, 920, 64, `padding:0 20px;border-radius:14px;font:800 30px/1 ${MONO};color:#1E1E2A;white-space:nowrap`));
+  const phs = PHZ.map((h, i) => ui(K, h, 40, 24 + i * 76, 920, 64, `padding:0 20px;border-radius:14px;font:800 30px/1 ${MONO};color:#1E1E2A;white-space:nowrap`));
   /* A2 : l'article réel, défilé vers les sections utiles ; A3 : la grille d'audit du skill */
   const Pg = page(A.st, 'assets/shots/duel.jpg', 17309, D.VHA);
   const mF = hl(Pg.sh, 130, 15545, 730, 1180), mP = hl(Pg.sh, 140, 4610, 700, 520), mT = hl(Pg.sh, 280, 180, 720, 190);
@@ -125,7 +125,7 @@ scene('etapes', ['Le système', 'Outils :', 'Claude Code', OUT4], (root, m) => {
   return t => { hd(t); od(t); winIn(A.W.wd, t, m.start - .05); winIn(B.W.wd, t, m.start + .1);
     /* A : skill (s1), article (s2 → s4), grille d'audit (s5) */
     const sA = t < s2.start - .1 ? 'K' : t < tAu ? 'P' : 'U'; K.style.display = sA === 'K' ? 'block' : 'none'; Pg.pg.style.display = sA === 'P' ? 'block' : 'none'; AU.style.display = sA === 'U' ? 'block' : 'none';
-    A.tab.textContent = sA === 'P' ? 'reflex-ia.com' : 'SKILL_BLOG_FACTORY.md';
+    A.tab.textContent = sA === 'P' ? 'reflex-ia.com' : 'Skill Blog';
     phs.forEach((e, i) => { app(e, t, s1.start + .3 + i * .18, 16); e.style.background = t >= s1.start + 1.4 && i < 4 ? '#E7F8EE' : 'transparent'; });
     Pg.at(t, s2.start - .1, [[s2.start - .1, 15000], [s2.start + .6, 15520], [s3.start - .2, 15560], [s3.start + .4, 4560], [s4.start - .2, 4700], [s4.start + .4, 120], [wt(s4, 'structure') - .2, 120], [tAu, 8500]]);
     markUpd(mF, t, s2.start + .7); mF.style.display = t < s3.start ? 'block' : 'none'; markUpd(mP, t, s3.start + .5); mP.style.display = t >= s3.start && t < s4.start ? 'block' : 'none'; markUpd(mT, t, s4.start + .5); mT.style.display = t >= s4.start ? 'block' : 'none';
@@ -144,19 +144,21 @@ scene('chiffres', ['Les chiffres'], (root, m) => {
   const n0 = S(m, 'n0'), n1 = S(m, 'n1'), n2 = S(m, 'n2'), hd = labs(root, [['Les chiffres', n0.start - .1]]);
   const D = duo4(root, { tabA: 'production_log.md', tabB: 'Compteurs', tagA: 'Fichier réel', tagB: 'Reconstitution', bgA: '#fff', bgB: '#fff' }), A = D.A, B = D.B;
   const LG = window.LOG64 || [], RH = 58, list = box(A.st, 0, 0, CW, D.VHA, 'overflow:hidden;background:#FBFBFD'), body = box(list, 0, 0, CW, RH * LG.length + 40);
-  const rws = LG.map(([d, ti, sc], i) => { const r = box(body, 16, 10 + i * RH, 968, RH - 6, 'border-radius:10px;background:#fff;border:1px solid #ECEAF3'); ui(r, d.slice(5).split('-').reverse().join('/'), 14, 0, 90, RH - 6, `font:600 22px/1 ${MONO};color:#8C8FA8;white-space:nowrap`);
-    ui(r, ti.length > 46 ? ti.slice(0, 45) + '…' : ti, 110, 0, 690, RH - 6, 'font:600 23px/1 var(--font);color:#23233A;white-space:nowrap;overflow:hidden'); const s = ui(r, 'Publié — ' + sc + '/100', 790, 0, 166, RH - 6, `justify-content:flex-end;font:800 21px/1 ${MONO};color:${sc >= 95 ? '#19A974' : '#6C5CE7'};white-space:nowrap`); return { r, s }; });
+  const rws = LG.map(([d, ti, sc], i) => { const r = box(body, 16, 10 + i * RH, 620, RH - 6, 'border-radius:10px;background:#fff;border:1px solid #ECEAF3'); ui(r, d.slice(5).split('-').reverse().join('/'), 12, 0, 80, RH - 6, `font:600 21px/1 ${MONO};color:#8C8FA8;white-space:nowrap`);
+    ui(r, ti.length > 26 ? ti.slice(0, 25) + '…' : ti, 92, 0, 360, RH - 6, 'font:600 22px/1 var(--font);color:#23233A;white-space:nowrap;overflow:hidden'); const s = ui(r, sc + '/100', 460, 0, 150, RH - 6, `justify-content:flex-end;font:800 22px/1 ${MONO};color:${sc >= 95 ? '#19A974' : '#6C5CE7'};white-space:nowrap`); return { r, s }; });
+  /* aperçu : la vraie page de l'article de la ligne surlignée (capture reflex-ia.com) */
+  const pv = box(A.st, 652, 12, 336, 394, 'border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 8px 22px rgba(20,15,50,.18)'), pvi = LG.map((_, i) => { const im = img(pv, `assets/log/a${String(i).padStart(2, '0')}.jpg`); im.style.cssText += ';position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;display:none'; return im; });
   const c1 = box(B.st, 16, 16, 300, 300, 'border-radius:22px;background:#F4F3F8'), c2 = box(B.st, 350, 16, 300, 300, 'border-radius:22px;background:#F4F3F8'), c3 = box(B.st, 684, 16, 300, 300, 'border-radius:22px;background:#F4F3F8');
   const v1 = ui(c1, '0', 0, 40, 300, 120, 'justify-content:center;font:900 100px/1 var(--font);color:#0F1020;white-space:nowrap'); ui(c1, 'articles publiés', 0, 180, 300, 40, 'justify-content:center;font:700 26px/1 var(--font);color:#6A6B80;white-space:nowrap');
   const v2 = ui(c2, '≈ 5 000', 0, 40, 300, 120, 'justify-content:center;font:900 70px/1 var(--font);color:#0F1020;white-space:nowrap'); ui(c2, 'mots chacun', 0, 180, 300, 40, 'justify-content:center;font:700 26px/1 var(--font);color:#6A6B80;white-space:nowrap');
   const v3 = ui(c3, '85 → 100', 0, 40, 300, 120, 'justify-content:center;font:900 64px/1 var(--font);color:#19A974;white-space:nowrap'); ui(c3, 'notes sur 100', 0, 180, 300, 40, 'justify-content:center;font:700 26px/1 var(--font);color:#6A6B80;white-space:nowrap');
   ui(c3, 'données par l\'audit', 0, 226, 300, 34, 'justify-content:center;font:600 21px/1 var(--font);color:#8C8FA8;white-space:nowrap');
   const t1 = wt(n1, 'soixante') - .1, t2 = wt(n1, 'mots') - .3, t3 = wt(n2, 'notés') - .1, total = RH * LG.length - D.VHA + 40;
-  const cur = makeCursor(A.st, [{ t: m.start, x: 700, y: 300 }, { t: m.end, x: 760, y: 320 }]);
+  const cur = makeCursor(A.st, [{ t: m.start, x: 500, y: 300 }, { t: m.end, x: 540, y: 200 }]);
   ev('whoosh', m.start + .2, { dur: .4 }); ticks(t1, 10, 2600); ev('ding', t1 + 1.0, { f: 1318 }); ev('pop', t2, { amp: .45 }); ev('pop', t3, { amp: .45 }); ev('ding', t3 + .4, { f: 1568 });
   return t => { hd(t); winIn(A.W.wd, t, m.start - .05); winIn(B.W.wd, t, m.start + .1);
     const sy = total * P(t, m.start + .3, m.end - m.start - .6); body.style.transform = `translateY(${-sy}px)`;
-    rws.forEach(({ r, s }, i) => { const yy = 10 + i * RH - sy; r.style.display = yy < -RH || yy > D.VHA ? 'none' : 'block'; const hot = yy > 150 && yy < 260; s.style.background = hot ? '#FFE08A' : 'transparent'; });
+    let hotI = 0; rws.forEach(({ r, s }, i) => { const yy = 10 + i * RH - sy; r.style.display = yy < -RH || yy > D.VHA ? 'none' : 'block'; const hot = yy > 160 && yy <= 160 + RH; if (hot) hotI = i; s.style.background = hot ? '#FFE08A' : 'transparent'; r.style.borderColor = hot ? '#E5A800' : '#ECEAF3'; }); pvi.forEach((im, i) => im.style.display = i === hotI ? 'block' : 'none');
     app(c1, t, n0.start + .2, 30); v1.textContent = String(Math.round(64 * io(P(t, t1, 1.0)))); app(c2, t, t2, 30); app(c3, t, t3, 30);
     cur.upd(t, 1); };
 });
@@ -181,4 +183,33 @@ scene('exemples', ['Sur le blog', 'Duel', 'Comparatif', 'Tutoriel', 'Analyse des
     tabs.forEach((e, i) => { e.style.background = i === k ? '#fff' : 'transparent'; e.style.color = i === k ? '#0F1020' : '#6A6B80'; });
     PG.forEach(({ pg, sh }, i) => { pg.style.display = i === k ? 'block' : 'none'; if (i === k) { const H = EX[i][2]; sh.upd(t, since, [{ t: since, x: 0, y: 0, z: PZ }, { t: since + .3, x: 0, y: 0, z: PZ }, { t: Math.max(since + 2.5, m.end), x: 0, y: Math.min(H - 1100, (Math.max(2.5, m.end - since)) * 900), z: PZ }]); } });
     cur.upd(t, 1); clk(t); };
+});
+
+/* ----- 5 — appel : abonne-toi (carte du compte Reflex IA) ----- */
+scene('cta', ['Abonne-toi', 'Reflex IA', 'S\'abonner', 'Abonné', 'Mieux utiliser l\'IA', 'Te faciliter la vie', 'Gagner de l\'argent'], (root, m) => {
+  const k1 = S(m, 'k1');
+  const lab = swap(root, 'lbl w', [{ html: '<span class="hl" style="margin:0 .08em;--p:1">Abonne-toi</span>', a: k1.start - .1 }], 84, LAB_Y, 846, LAB_H);
+  const bs = ORDER.map((k, i) => badge(root, k, 84 + i * 225, 470, 170));
+  const card = mk(root, 'abs', null); card.dataset.deco = ''; place(card, 84, 700, 846, 190); card.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
+  const av = mk(card, 'abs', null); av.dataset.deco = ''; place(av, 34, 45, 100, 100); av.style.cssText += ';border-radius:50%;background:#0F1020;display:flex;align-items:center;justify-content:center';
+  const dot = mk(av, null, null); dot.style.cssText = 'width:30px;height:30px;border-radius:50%;background:var(--red)';
+  const nm = txt(card, 'mname', 'Reflex IA', 158, 60, 300, 70); nm.style.cssText += ';display:flex;align-items:center;font:900 52px/1 var(--font);color:#0F1020;letter-spacing:-.02em';
+  const btn = txt(card, 'mname', 'S\'abonner', 476, 45, 336, 100); btn.style.cssText += ';display:flex;align-items:center;justify-content:center;border-radius:999px;font:900 44px/1 var(--font);color:#fff;letter-spacing:-.02em;background:#6C5CE7';
+  const B = [['Mieux utiliser l\'IA', .68], ['Te faciliter la vie', 2.15], ['Gagner de l\'argent', 3.28]];
+  const rows = B.map(([s, dt], i) => { const r = mk(root, 'abs', null); r.dataset.deco = ''; place(r, 84, 970 + i * 170, 846, 130); r.style.cssText += ';background:#fff;border-radius:34px;box-shadow:0 18px 44px rgba(0,0,0,.3)';
+    const ic = mk(r, 'abs', ICON.check()); ic.dataset.deco = ''; place(ic, 28, 25, 80, 80); ic.style.cssText += ';border-radius:50%;background:var(--green);padding:14px';
+    const tx = txt(r, 'mname', s, 132, 15, 690, 100); tx.style.cssText += ';display:flex;align-items:center;font:900 54px/1 var(--font);color:#0F1020;letter-spacing:-.02em';
+    return { r, at: k1.start + dt - .08 }; });
+  const clickAt = k1.start + .95;
+  ev('whoosh', m.start + .3, { dur: .5 }); bs.forEach((_, i) => ev('pop', m.start + .4 + i * .07)); ev('pop', m.start + .45);
+  ev('tick', clickAt, { f: 2400 }); ev('ding', clickAt + .1, { f: 1568 });
+  rows.forEach(({ at }) => { ev('whoosh', at, { dur: .3 }); ev('ding', at + .25, { f: 1318 }); });
+  return t => {
+    lab(t);
+    bs.forEach((e, i) => { const p = P(t, m.start + .4 + i * .07, .45); put(e, { y: (1 - eoBack(p)) * 200 + Math.sin(t * 1.6 + i) * 6 * p, r: Math.sin(t + i) * 3 * p, s: .6 + .4 * eoBack(p), op: cl(p * 3) }); });
+    const p = P(t, m.start + .25, .5); put(card, { y: (1 - eoBack(p)) * 260, s: .94 + .06 * eoBack(p), op: cl(p * 3) });
+    const done = t >= clickAt, press = Math.sin(P(t, clickAt - .1, .25) * Math.PI);
+    btn.textContent = done ? 'Abonné' : 'S\'abonner'; btn.style.background = done ? 'var(--green)' : '#6C5CE7'; btn.style.transform = `scale(${1 - .08 * press})`;
+    rows.forEach(({ r, at }) => { const q = P(t, at, .45); put(r, { y: (1 - eoBack(q)) * 140, s: .9 + .1 * eoBack(q), op: cl(q * 3) }); });
+  };
 });
