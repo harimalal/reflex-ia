@@ -70,8 +70,8 @@ function fileCard(parent, x, y, w, title, sub, svg = PDFI, h = 104) {
 const camV4 = (k, t) => { if (t <= k[0].t) return k[0]; for (let i = 0; i < k.length - 1; i++) { const a = k[i], b = k[i + 1]; if (t < b.t) { const p = io(P(t, a.t, b.t - a.t)); return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p), z: lerp(a.z, b.z, p) }; } } return k[k.length - 1]; };
 const valAt = (k, t) => { if (t <= k[0].t) return k[0].v; for (let i = 0; i < k.length - 1; i++) { const a = k[i], b = k[i + 1]; if (t < b.t) return lerp(a.v, b.v, io(P(t, a.t, b.t - a.t))); } return k[k.length - 1].v; };
 /* fenêtre d'application : « stage » = contenu qui zoome (caméra), barre de la fenêtre fixe */
-function app4(root, { tab = 'claude.ai', speed = '×8', bg = CA.bg, wy = WY, wh = WH } = {}) {
-  const W = win(root, 40, wy, CW, wh, [tab], 'Reconstitution'); const v = W.view; v.style.background = bg; const VH = wh - 70;
+function app4(root, { tab = 'claude.ai', speed = '×8', bg = CA.bg, wy = WY, wh = WH, tag = 'Reconstitution' } = {}) {
+  const W = win(root, 40, wy, CW, wh, [tab], tag); const v = W.view; v.style.background = bg; const VH = wh - 70;
   if (speed) { const sp = pill(W.bar, 'Accéléré ' + speed, CW - 26 - 250 - 230, 14, 218, 44, '#0F1020', 25); sp.style.color = '#fff'; }
   const st = mk(v, 'abs', null); st.dataset.deco = ''; st.dataset.bleed = ''; place(st, 0, 0, CW, VH); st.style.transformOrigin = '0 0';
   return { W, v, st, VH, tab: W.tabEls[0], cam: (t, k) => { const c = camV4(k, t); st.style.transform = `scale(${c.z.toFixed(4)}) translate(${(-c.x).toFixed(1)}px,${(-c.y).toFixed(1)}px)`; return c; } };
@@ -122,3 +122,12 @@ function viewer4(parent, x, y, w, h, name, pages) {
   return { v, roll, pg, vh: h - 58, upd: (t, sy) => { roll.style.transform = `translateY(${-sy}px)`; const n = Math.min(pages.length, 1 + Math.floor((sy + 120) / 660)); pg.textContent = n + ' / ' + pages.length; } };
 }
 
+
+/* v5 (retour de Hari 6/12 : « garde les illustrations entières, ne mets pas tout dans la même fenêtre, c'est trop compact ») :
+   deux fenêtres l'une sous l'autre, reliées par une flèche : A = la vraie page (captures ENTIÈRES, jamais rognées ni zoomées), B = l'outil (panneau, blocs d'activité, compteurs).
+   Les badges (étiquette en haut, carte « Outils » en bas) restent hors des fenêtres. */
+function duo4(root, { tabA = 'youtube.com', tabB = 'Claude in Chrome', tagA = 'Captures réelles', tagB = 'Reconstitution', bgA = '#fff', bgB = CA.bg, ay = 420, ah = 490, by = 950, bh = 440 } = {}) {
+  const A = app4(root, { tab: tabA, speed: null, bg: bgA, wy: ay, wh: ah, tag: tagA }), B = app4(root, { tab: tabB, speed: null, bg: bgB, wy: by, wh: bh, tag: tagB });
+  const ar = mk(root, 'abs', '<svg viewBox="0 0 60 40" width="100%" height="100%"><path d="M8 8l22 22 22-22" fill="none" stroke="#0F1020" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>'); ar.dataset.deco = ''; place(ar, 500, ay + ah + 1, 80, 46); ar.style.zIndex = 21;
+  return { A, B, ar, VHA: ah - 70, VHB: bh - 70 };
+}
