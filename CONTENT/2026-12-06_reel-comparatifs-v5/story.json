@@ -1,0 +1,171 @@
+{
+ "_note": "Reel n°5 v5 « 28 comparatifs d'outils IA » (6/12/2026) : même texte que la v7, voix Zubenelgenubi ; visuels en enregistrement d'écran : vraies captures de reflex-ia.com (pages comparatifs, tableaux dépliés, cas d'usage, profils, page Guides), terminal Claude Code et discussion reconstitués.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "tempo": 1.16,
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.25,
+ "nombres_autorises": [
+  "28",
+  "20",
+  "6",
+  "8",
+  "1",
+  "2"
+ ],
+ "cta_contient": "Commente",
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F1EFFD",
+   "min": 6.6,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "o0",
+     "voice": "Chaque outil IA se dit le meilleur, hein !",
+     "cap": "Chaque outil IA se dit le meilleur, hein !"
+    },
+    {
+     "id": "o1",
+     "voice": "Alors comment tu t'y retrouves, sans perdre des heures de site en site ?",
+     "cap": "Alors comment tu t'y retrouves, sans perdre des heures de site en site ?"
+    },
+    {
+     "id": "o2",
+     "voice": "J'ai fait vingt-huit comparatifs, un par type d'outil !",
+     "cap": "J'ai fait 28 comparatifs, un par type d'outil !"
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#FBF1ED",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Et je les ai faits avec un skill et un système : c'est complet !",
+     "cap": "Et je les ai faits avec un skill et un système : c'est complet !"
+    },
+    {
+     "id": "s0b",
+     "voice": "Une simple demande à ChatGPT ou à Claude ? Franchement, ça reste superficiel : ça ne tient pas compte de tous les paramètres de chaque type d'outil.",
+     "cap": "Une simple demande à ChatGPT ou à Claude ? Franchement, ça reste superficiel : ça ne tient pas compte de tous les paramètres de chaque type d'outil."
+    },
+    {
+     "id": "s2",
+     "voice": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables.",
+     "cap": "Pour chaque type, je commence par ce qui compte vraiment : les critères indispensables."
+    },
+    {
+     "id": "s3",
+     "voice": "Puis je note chaque outil là-dessus, à partir de recherches, sans rien inventer !",
+     "cap": "Puis je note chaque outil là-dessus, à partir de recherches, sans rien inventer !"
+    }
+   ]
+  },
+  {
+   "id": "criteres",
+   "bg": "#ECFAF9",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "c1",
+     "voice": "Et le piège, c'est de prendre les mêmes critères pour tous les outils !",
+     "cap": "Et le piège, c'est de prendre les mêmes critères pour tous les outils !"
+    },
+    {
+     "id": "c2",
+     "voice": "Voix IA : la qualité, le clonage, les langues.",
+     "cap": "Voix IA : la qualité, le clonage, les langues."
+    },
+    {
+     "id": "c3",
+     "voice": "Code : les suggestions, l'autonomie, l'éditeur.",
+     "cap": "Code : les suggestions, l'autonomie, l'éditeur."
+    },
+    {
+     "id": "c4",
+     "voice": "CRM : le pipeline, l'automatisation, l'IA native.",
+     "cap": "CRM : le pipeline, l'automatisation, l'IA native."
+    }
+   ]
+  },
+  {
+   "id": "tableau",
+   "bg": "#FFF8E1",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "tb1",
+     "voice": "Après, direct, un tableau : les outils, leurs notes sur vingt, le prix et les avis !",
+     "cap": "Après, direct, un tableau : les outils, leurs notes sur 20, le prix et les avis !"
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#EAF7F1",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "u1",
+     "voice": "Ensuite, ce que les gens créent avec ces outils : des cas d'usage, avec les bons outils pour chacun !",
+     "cap": "Ensuite, ce que les gens créent avec ces outils : des cas d'usage, avec les bons outils pour chacun !"
+    }
+   ]
+  },
+  {
+   "id": "profils",
+   "bg": "#F3F1FA",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "pf1",
+     "voice": "Et pour chaque profil, l'outil le plus adapté : créateur, équipe, développeur, agence !",
+     "cap": "Et pour chaque profil, l'outil le plus adapté : créateur, équipe, développeur, agence !"
+    }
+   ]
+  },
+  {
+   "id": "chiffres",
+   "bg": "#FDF3E7",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "n2",
+     "voice": "Dans chacun : six cas d'usage, et entre six et huit profils !",
+     "cap": "Dans chacun : 6 cas d'usage, et entre 6 et 8 profils !"
+    },
+    {
+     "id": "n3",
+     "voice": "Attention, les notes viennent de mes sources, pas d'un test indépendant.",
+     "cap": "Attention, les notes viennent de mes sources, pas d'un test indépendant."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le même système pour tes besoins ? Commente « comparatif », et je t'envoie le système IA pour l'adapter à ta sauce !",
+     "cap": "Tu veux le même système pour tes besoins ? Commente « comparatif », et je t'envoie le système IA pour l'adapter à ta sauce !"
+    }
+   ]
+  }
+ ]
+}

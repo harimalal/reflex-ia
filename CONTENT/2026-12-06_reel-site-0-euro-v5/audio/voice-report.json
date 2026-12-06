@@ -1,0 +1,191 @@
+[
+ {
+  "id": "o0",
+  "scene": "intro",
+  "attendu": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA !",
+  "entendu": "Voilà mon site Reflex IA pour trouver les meilleurs outils et systèmes IA.",
+  "similarite": 1.0,
+  "parole_s": 3.84,
+  "ok_texte": true
+ },
+ {
+  "id": "o1",
+  "scene": "ouverture",
+  "attendu": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin !",
+  "entendu": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites pour ton besoin.",
+  "similarite": 1.0,
+  "parole_s": 4.66,
+  "ok_texte": true
+ },
+ {
+  "id": "o2",
+  "scene": "ouverture",
+  "attendu": "Et en plus, sa mise en ligne me coûte zéro euro !",
+  "entendu": "Et en plus, sa mise en ligne me coûte zéro euro.",
+  "similarite": 1.0,
+  "parole_s": 2.37,
+  "ok_texte": true
+ },
+ {
+  "id": "v1",
+  "scene": "compare",
+  "attendu": "Il existe plein d'autres moyens de faire un site, mais là, on va bien plus vite !",
+  "entendu": "Il existe plein d'autres moyens de faire un site, mais là, on va bien plus vite.",
+  "similarite": 1.0,
+  "parole_s": 3.77,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "pieces",
+  "attendu": "Mon système, c'est le stack minimum !",
+  "entendu": "Mon système, c'est le stack minimum",
+  "similarite": 1.0,
+  "parole_s": 2.01,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "pieces",
+  "attendu": "GitHub, il héberge le code du site.",
+  "entendu": "GitHub, il héberge le code du site.",
+  "similarite": 1.0,
+  "parole_s": 1.59,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "pieces",
+  "attendu": "Cloudflare gère les évolutions : je change un truc, et c'est en ligne, tout seul !",
+  "entendu": "Cloudflare gère les évolutions, je change un truc et c'est en ligne, tout seul.",
+  "similarite": 1.0,
+  "parole_s": 4.16,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "pieces",
+  "attendu": "Et Astro crée les pages, à partir de mes articles !",
+  "entendu": "Et Astro crée les pages à partir de mes articles ?",
+  "similarite": 1.0,
+  "parole_s": 2.28,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "code",
+  "attendu": "Et tout ça, c'est Claude Code qui le pilote : je lui parle normalement, j'ai pas tapé une ligne de code !",
+  "entendu": "Et tout ça, c'est Claude Code qui le pilote. Je lui parle normalement, j'ai pas tapé une ligne de code.",
+  "similarite": 1.0,
+  "parole_s": 4.03,
+  "ok_texte": true
+ },
+ {
+  "id": "g1",
+  "scene": "pages",
+  "attendu": "Et voilà ce qu'on obtient : la page d'accueil !",
+  "entendu": "Et voilà ce qu'on obtient : la page d'accueil.",
+  "similarite": 1.0,
+  "parole_s": 1.85,
+  "ok_texte": true
+ },
+ {
+  "id": "g2",
+  "scene": "pages",
+  "attendu": "Les articles.",
+  "entendu": "Les articles",
+  "similarite": 1.0,
+  "parole_s": 0.83,
+  "ok_texte": true
+ },
+ {
+  "id": "g3",
+  "scene": "pages",
+  "attendu": "Les comparatifs.",
+  "entendu": "Les comparatifs.",
+  "similarite": 1.0,
+  "parole_s": 0.91,
+  "ok_texte": true
+ },
+ {
+  "id": "g4",
+  "scene": "pages",
+  "attendu": "Les rubriques.",
+  "entendu": "Les rubriques",
+  "similarite": 1.0,
+  "parole_s": 0.74,
+  "ok_texte": true
+ },
+ {
+  "id": "g5",
+  "scene": "pages",
+  "attendu": "La page de vente !",
+  "entendu": "La page de vente.",
+  "similarite": 1.0,
+  "parole_s": 0.81,
+  "ok_texte": true
+ },
+ {
+  "id": "g6",
+  "scene": "pages",
+  "attendu": "Et le formulaire de la newsletter !",
+  "entendu": "Et le formulaire de la newsletter ?",
+  "similarite": 1.0,
+  "parole_s": 1.59,
+  "ok_texte": true
+ },
+ {
+  "id": "c1",
+  "scene": "charte",
+  "attendu": "Je change la charte graphique ? Une seule fois !",
+  "entendu": "Je change la carte graphique ? Une seule fois ?",
+  "similarite": 0.99,
+  "parole_s": 1.86,
+  "ok_texte": true
+ },
+ {
+  "id": "c2",
+  "scene": "charte",
+  "attendu": "Et toutes les pages suivent, d'un seul coup !",
+  "entendu": "et toutes les pages suivent d'un seul coup",
+  "similarite": 1.0,
+  "parole_s": 1.26,
+  "ok_texte": true
+ },
+ {
+  "id": "m1",
+  "scene": "masse",
+  "attendu": "Et si je veux optimiser tous les articles ?",
+  "entendu": "Et si je veux optimiser tous les articles",
+  "similarite": 1.0,
+  "parole_s": 1.99,
+  "ok_texte": true
+ },
+ {
+  "id": "m2",
+  "scene": "masse",
+  "attendu": "Une seule demande, et tout se fait en une fois !",
+  "entendu": "Une seule demande et tout se fait en une fois.",
+  "similarite": 1.0,
+  "parole_s": 2.14,
+  "ok_texte": true
+ },
+ {
+  "id": "m3",
+  "scene": "masse",
+  "attendu": "Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.",
+  "entendu": "Et rien ne casse. Le site se vérifie tout seul avant d'être mis en ligne.",
+  "similarite": 1.0,
+  "parole_s": 3.58,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !",
+  "entendu": "Tu veux le même système ? Commente site et je te l'envoie pour le répliquer à ta sauce.",
+  "similarite": 1.0,
+  "parole_s": 3.41,
+  "ok_texte": true
+ }
+]

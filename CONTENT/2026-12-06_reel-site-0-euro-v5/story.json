@@ -1,0 +1,216 @@
+{
+ "_note": "Reel n°6 v5 « Mon site tourne à 0 € » (6/12/2026) : même texte que la v9 (les anciennes légendes courtes deviennent les étiquettes de scène, le sous-titre suit la phrase lue), voix Zubenelgenubi (validée sur le n°20). Visuels en enregistrement d'écran : vraies pages du site (build local du 27/11), interfaces reconstituées (Claude Code, GitHub, Cloudflare Pages, Instagram).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.25,
+ "nombres_autorises": [
+  "0",
+  "132",
+  "6"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "tempo": 1.16,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F1EFFD",
+   "min": 4.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "o0",
+     "voice": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA !",
+     "cap": "Voilà mon site, Reflex IA, pour trouver les meilleurs outils et systèmes IA !"
+    }
+   ]
+  },
+  {
+   "id": "ouverture",
+   "bg": "#F1EFFD",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "o1",
+     "voice": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin !",
+     "cap": "Les plus simples, les plus fiables, les plus efficaces, avec leurs vraies limites, pour ton besoin !",
+     "hold": 3.6
+    },
+    {
+     "id": "o2",
+     "voice": "Et en plus, sa mise en ligne me coûte zéro euro !",
+     "cap": "Et en plus, sa mise en ligne me coûte 0 € !",
+     "hold": 2.4
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "bg": "#F3F1FA",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "v1",
+     "voice": "Il existe plein d'autres moyens de faire un site, mais là, on va bien plus vite !",
+     "cap": "Il existe plein d'autres moyens de faire un site, mais là, on va bien plus vite !",
+     "hold": 5.0
+    }
+   ]
+  },
+  {
+   "id": "pieces",
+   "bg": "#E8F3FB",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Mon système, c'est le stack minimum !",
+     "cap": "Mon système, c'est le stack minimum !",
+     "hold": 3.0
+    },
+    {
+     "id": "s2",
+     "voice": "GitHub, il héberge le code du site.",
+     "cap": "GitHub, il héberge le code du site.",
+     "hold": 1.6
+    },
+    {
+     "id": "s3",
+     "voice": "Cloudflare gère les évolutions : je change un truc, et c'est en ligne, tout seul !",
+     "cap": "Cloudflare gère les évolutions : je change un truc, et c'est en ligne, tout seul !",
+     "hold": 2.2
+    },
+    {
+     "id": "s4",
+     "voice": "Et Astro crée les pages, à partir de mes articles !",
+     "cap": "Et Astro crée les pages, à partir de mes articles !",
+     "hold": 2.8
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "bg": "#FFF8E1",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "n1",
+     "voice": "Et tout ça, c'est Claude Code qui le pilote : je lui parle normalement, j'ai pas tapé une ligne de code !",
+     "cap": "Et tout ça, c'est Claude Code qui le pilote : je lui parle normalement, j'ai pas tapé une ligne de code !",
+     "hold": 0
+    }
+   ]
+  },
+  {
+   "id": "pages",
+   "bg": "#ECFAF9",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "g1",
+     "voice": "Et voilà ce qu'on obtient : la page d'accueil !",
+     "cap": "Et voilà ce qu'on obtient : la page d'accueil !",
+     "hold": 2.4
+    },
+    {
+     "id": "g2",
+     "voice": "Les articles.",
+     "cap": "Les articles.",
+     "hold": 2.6
+    },
+    {
+     "id": "g3",
+     "voice": "Les comparatifs.",
+     "cap": "Les comparatifs.",
+     "hold": 2.2
+    },
+    {
+     "id": "g4",
+     "voice": "Les rubriques.",
+     "cap": "Les rubriques.",
+     "hold": 2.2
+    },
+    {
+     "id": "g5",
+     "voice": "La page de vente !",
+     "cap": "La page de vente !",
+     "hold": 2.6
+    },
+    {
+     "id": "g6",
+     "voice": "Et le formulaire de la newsletter !",
+     "cap": "Et le formulaire de la newsletter !",
+     "hold": 2.8
+    }
+   ]
+  },
+  {
+   "id": "charte",
+   "bg": "#FBF1ED",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "c1",
+     "voice": "Je change la charte graphique ? Une seule fois !",
+     "cap": "Je change la charte graphique ? Une seule fois !",
+     "hold": 2.4
+    },
+    {
+     "id": "c2",
+     "voice": "Et toutes les pages suivent, d'un seul coup !",
+     "cap": "Et toutes les pages suivent, d'un seul coup !",
+     "hold": 2.4
+    }
+   ]
+  },
+  {
+   "id": "masse",
+   "bg": "#EAF7F1",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "m1",
+     "voice": "Et si je veux optimiser tous les articles ?",
+     "cap": "Et si je veux optimiser tous les articles ?",
+     "hold": 1.8
+    },
+    {
+     "id": "m2",
+     "voice": "Une seule demande, et tout se fait en une fois !",
+     "cap": "Une seule demande, et tout se fait en une fois !",
+     "hold": 3.0
+    },
+    {
+     "id": "m3",
+     "voice": "Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.",
+     "cap": "Et rien ne casse : le site se vérifie tout seul avant d'être mis en ligne.",
+     "hold": 3.4
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 7.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !",
+     "cap": "Tu veux le même système ? Commente « site », et je te l'envoie pour le répliquer à ta sauce !"
+    }
+   ]
+  }
+ ]
+}
