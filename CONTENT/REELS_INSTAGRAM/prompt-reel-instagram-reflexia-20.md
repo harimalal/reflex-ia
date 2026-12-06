@@ -9,6 +9,20 @@ Pour chaque usage, la ligne **« À connecter »** dit quoi brancher (Paramètre
 
 Pour que Claude te rende de vrais fichiers (PDF, Word, Excel), active **« Create and edit files »** dans Paramètres → Capacités.
 
+## Les outils dont tu as besoin : ce qu'ils font et pourquoi
+| # | Outil | Ce qu'il fait | Pourquoi |
+|---|---|---|---|
+| 1 | Gmail, Google Agenda (connecteurs Claude) | Claude lit tes mails des dernières 24 h et ton agenda du jour | Il te prépare un brief chaque matin, tu ne rates rien |
+| 2 | Claude (création de fichiers) | Il lit tes éléments bruts et crée le PDF ou le Word mis en forme | Tu gagnes des heures de rédaction |
+| 3 | Claude + Gmail | Claude lit tes relevés ; Gmail prépare les brouillons de résiliation | Tu repères les abonnements oubliés et tu économises |
+| 4 | Claude + Gmail | Claude rédige la réclamation avec les articles de loi ; Gmail la garde en brouillon | Tu fais valoir tes droits sans perdre de temps |
+| 5 | Claude (recherche web) | Il compare prix, garanties et avis sur plusieurs sites | Tu choisis l'offre au meilleur prix |
+| 6 | Claude Code | Il écrit tes posts et crée les carrousels | Tu tiens un mois de contenu en une soirée |
+| 7 | Claude Code + GitHub + Cloudflare Pages | Claude Code crée le site, GitHub garde le code, Cloudflare le met en ligne | Un site pro sans agence |
+| 8 | Claude (applications) | Il code l'appli, tu la testes, « Publier » donne un lien | Un outil sur mesure que tu partages |
+| 9 | Claude (recherche web) | Il trouve billets, hôtel, visites et fait le budget | Un voyage prêt à partir, que tu modifies en lui parlant |
+| 10 | Gmail, Google Drive, Google Agenda, Claude dans Chrome | Il cherche dans tes outils et prépare tes achats dans le navigateur | Tu n'as plus qu'à valider |
+
 ---
 
 ## 1. Zéro mail raté : ton brief du matin (mails à ne pas rater, rendez-vous, ce qui peut attendre)
