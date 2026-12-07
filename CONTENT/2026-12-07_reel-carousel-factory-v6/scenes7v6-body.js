@@ -1,6 +1,6 @@
 /* ===== reel n°7 v6 « Carousel Factory » — style caméra (REELS_COMMUN/STYLE_CAMERA.md, 7/12/2026).
    Vrai : slides Reflex IA (carrousel n°4), « Les Confits » et EndoReconversion (assets du n°7 v1), palettes réelles des trois univers, 4 vrais modèles
-   (Liste, Fabrication, Coulisses, Pédagogie), kicker « Secret de fabrication » et phrase « Dans une confiture, chaque ingrédient travaille. » lus sur les slides.
+   (Liste, Fabrication, Coulisses, Pédagogie), kicker « Bien choisir » et phrase « Dans une confiture, chaque ingrédient travaille. » lus sur les slides.
    Reconstitué : terminal Claude Code (commande mise en scène), publication et commentaire Instagram. ===== */
 OUV.pillY = 1330;
 const BG7 = ['#F6F5FB', 'rgba(108,92,231,.10)', 'rgba(59,139,212,.06)'];
@@ -46,7 +46,7 @@ scene('systeme', ['Trois choses', 'Les données', 'La charte', 'Le modèle', 'Le
   const dT = bx(cards[0], 40, 130, 880, 170, 'border-radius:18px;background:#F4F3F8'); lab7(dT, 'Texte', 24, 14, 300, '#6A6B80', 28); ui(dT, '« Dans une confiture, chaque ingrédient travaille. »', 24, 66, 780, 90, 'font:700 32px/1.25 Georgia,serif;color:#23233A;white-space:normal');
   const dP = bx(cards[0], 40, 320, 880, 430, 'border-radius:18px;background:#F4F3F8'); lab7(dP, 'Photos', 24, 14, 300, '#6A6B80', 28);
   const ph1 = capture(dP, S7('f201'), 40, 66, 270, SW7, SH7), ph2 = capture(dP, S7('f301'), 330, 66, 270, SW7, SH7), ph3 = capture(dP, S7('f401'), 620, 66, 270, SW7, SH7);
-  const dA = bx(cards[0], 40, 770, 880, 170, 'border-radius:18px;background:#F4F3F8'); lab7(dA, 'Angle', 24, 14, 300, '#6A6B80', 28); const ang = ui(dA, 'Secret de fabrication', 24, 70, 520, 70, 'justify-content:center;border-radius:35px;background:#B3204D;font:800 32px/1 var(--font);color:#fff;white-space:nowrap');
+  const dA = bx(cards[0], 40, 770, 880, 170, 'border-radius:18px;background:#F4F3F8'); lab7(dA, 'Angle', 24, 14, 300, '#6A6B80', 28); const ang = ui(dA, 'Bien choisir', 24, 70, 360, 70, 'justify-content:center;border-radius:35px;background:#B3204D;font:800 32px/1 var(--font);color:#fff;white-space:nowrap');
   /* charte : couleurs (3 vraies palettes), police, logo (3 vrais logos rognés des slides) */
   const cC = bx(cards[1], 40, 130, 880, 330, 'border-radius:18px;background:#F4F3F8'); lab7(cC, 'Couleurs', 24, 14, 300, '#6A6B80', 28);
   [['Reflex IA', 'rx'], ['Confitures', 'cf'], ['Coaching', 'co']].forEach(([n, k], i) => { ui(cC, n, 24, 74 + i * 82, 240, 64, 'font:800 30px/1 var(--font);white-space:nowrap'); PAL7[k].forEach((c, j) => bx(cC, 300 + j * 150, 74 + i * 82, 130, 64, `border-radius:14px;background:${c};border:2px solid #E4E2EE`)); });

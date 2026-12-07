@@ -3,7 +3,6 @@
  "model": "gemini-3.8-flash-tts",
  "voice": "Zubenelgenubi",
  "asr_model": "gemini-3.5-flash",
- "tempo": 1.16,
  "gap_sentence": 0.08,
  "gap_scene": 0.5,
  "lead": 0.2,
@@ -88,19 +87,19 @@
      "id": "c2",
      "voice": "Voix IA : qualité, clonage, langues.",
      "cap": "Voix IA : qualité, clonage, langues.",
-     "tempo": 1.3
+     "tempo": 1.15
     },
     {
      "id": "c3",
      "voice": "Code : suggestions, autonomie, éditeur.",
      "cap": "Code : suggestions, autonomie, éditeur.",
-     "tempo": 1.3
+     "tempo": 1.15
     },
     {
      "id": "c4",
      "voice": "CRM : pipeline, automatisation, IA native.",
      "cap": "CRM : pipeline, automatisation, IA native.",
-     "tempo": 1.3
+     "tempo": 1.15
     }
    ]
   },
