@@ -1,0 +1,41 @@
+# Style « l'image illustre la voix » — analyse des 2 reels de référence de Hari (7/12/2026)
+
+Références (importées via vidIQ, analysées image par image, 1 et 4 images/s) :
+- **A** `instagram.com/reel/Df9nIFugUMr` — « Claude vient de tuer le e-commerce » (eCommerce Skills), 44 s, 720×1280.
+- **B** `instagram.com/reel/DgHzja9IjSJ` — « 15 skills » (Grill Me, Content Strategy…), 81,5 s.
+Aucune des deux n'est copiée : on reprend la grammaire, pas les visuels.
+
+## Ce qu'elles font (mesuré)
+| | A | B |
+|---|---|---|
+| Coupes franches | 1 en 44 s (aplat de couleur « Le plus fou : ») | 0 en 81 s |
+| Une idée nouvelle toutes les | ≈ 2,7 s (16 temps) | ≈ 5 s (15 éléments) |
+| Changements à l'intérieur d'une idée | toutes les 0,5–1 s (une ligne, une coche, un compteur) | idem |
+| Fond | blanc + halo menthe très léger, constant | blanc cassé + taches beiges, constant |
+| Taille de l'objet montré | 40–60 % de la largeur, centré, beaucoup de vide | carte ≈ 45 % de la largeur, centrée |
+| Texte à l'écran | titre court en haut (2–5 mots), mot-clé coloré, change à chaque idée | numéro + nom + `/commande` en haut |
+| Sous-titres | karaoké bas, mot surligné | aucun |
+
+## La grammaire commune
+1. **Un seul sujet à l'écran à la fois**, au centre, petit, entouré de vide. Jamais deux fenêtres côte à côte, jamais de cadre fixe autour.
+2. **Le titre dit l'idée en 2–5 mots** (« Pendant que tu dors », « Un skill, un métier », « Toi », « 0 € »). Il change à chaque idée ; le mot-clé est coloré.
+3. **L'objet illustre le mot au moment où il est dit** : « pendant que tu dors » → 3 notifications « Nouvelle commande » qui tombent ; « ça s'appelle » → la vraie page GitHub ; « 125 skills » → compteur 118 → 125 ; « toucher au produit » → ligne barrée ; « tu te réveilles avec des ventes » → réveil + sac.
+4. **On construit, on ne remplace pas** : la carte reste, ses lignes arrivent une à une (coches, barres qui se remplissent, puces qui s'empilent, texte tapé), puis une pastille résume le gain (« Ta demande, enfin claire », « Fini le look IA »).
+5. **Mouvements, pas de pop-up** :
+   - *zoom caméra* sur la zone qui compte d'une vraie capture (GitHub → le nom du dépôt, entouré d'un halo) puis dézoom ;
+   - *le titre glisse* du centre (grand) vers le haut (petit) pendant que la carte grandit dessous ;
+   - *sortie par glissement* latéral de la carte, puis l'élément suivant arrive (pastille numéro qui naît d'un point, titre qui glisse depuis la droite) ;
+   - fondu + léger flou pour quitter une idée ;
+   - un seul aplat plein écran comme ponctuation (A : « Le plus fou : »).
+6. **Accroche** : 1re phrase choc en lettres capitales, effet de casse/éclat (A : « CLAUDE VIENT DE TUER LE E-COMMERCE ») ; B ouvre directement sur l'objet (« Les gros utilisateurs » + grille de « ? »).
+7. **Interfaces** : cartes épurées et réalistes (terminal Claude Code sombre avec commande tapée et lignes cochées ; carte de notification Shopify ; vraie page GitHub). Peu d'interface entière : on montre **la partie qui prouve la phrase**.
+8. **Fin** : champ de commentaire où le mot-clé se tape, bouton « Publier », puis « Abonné ».
+
+## Règles pour nos reels (Reflex IA)
+- On garde : **sous-titres karaoké**, **couverture** et **ouverture animée en calques**.
+- On supprime : la mise en page figée à 2 fenêtres, l'étiquette de scène fixe, la carte « Outils », les fenêtres chrome autour de tout.
+- **Plateau** : fond clair constant (couleur Reflex IA), un sujet centré qui occupe 55–75 % de la largeur (nos captures réelles doivent rester lisibles sur téléphone), titre court en haut, sous-titres en bas.
+- **Une idée ≈ 2,5–5 s** ; à l'intérieur, un changement visible toutes les 0,5–1 s (jamais plus de 2 « gros » mouvements par phrase).
+- **Réalisme** : vraie capture chaque fois qu'elle existe, **entière au repos** ; la caméra zoome sur la partie dite, puis revient. Interfaces reconstituées fidèles (même typo, mêmes couleurs que l'original), étiquette « Reconstitution » discrète dans le coin de l'objet.
+- **Accroche** : 1 phrase, chiffre ou verdict en tête, ≤ 8 mots, écrite en grand avant la couverture.
+- Sons : un « pop » doux à chaque ligne qui arrive, un « whoosh » à chaque glissement.
