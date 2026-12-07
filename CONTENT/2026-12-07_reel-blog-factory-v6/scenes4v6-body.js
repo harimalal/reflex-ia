@@ -57,7 +57,7 @@ scene('probleme', ['Ce que cherche le lecteur', 'Les mots-clés', 'Un angle orig
 
 /* ----- 2 — le système : terminal + skill, puis la caméra va chercher dans le VRAI article ce que chaque phase produit, puis l'audit ----- */
 scene('etapes', ['Un système, étape par étape', 'Phase 0 : les vraies questions', 'Phase 1 : recherche web', 'Phase 2 : il rédige', 'Phase 3 : audit sur 100'], (root, m) => {
-  const s1 = S(m, 's1'), s2 = S(m, 's2'), s3 = S(m, 's3'), s4 = S(m, 's4'), s5 = S(m, 's5'), tSk = wt(s1, 'skills') - .3, tSc = wt(s5, 'cent') - .1, tQ = wt(s5, 'quatre') - .2;
+  const s1 = S(m, 's1'), s2 = S(m, 's2'), s3 = S(m, 's3'), s4 = S(m, 's4'), s5 = S(m, 's5'), tSk = wt(s1, 'skills') - .3, tSc = wt(s5, '100') - .1, tQ = wt(s5, '80') - .2;
   const hd = titres(root, [['Un système, ' + kc('étape par étape'), s1.start - .1], ['Phase 0 : ' + kc('les vraies questions'), s2.start - .1], ['Phase 1 : ' + kc('recherche web'), s3.start - .1], ['Phase 2 : ' + kc('il rédige'), s4.start - .1], ['Phase 3 : ' + kc('audit sur 100'), s5.start - .1]]);
   const PL = plateau(root), W = PL.w;
   const T = carte(W, 90, 0, 900, 330, 'background:#16161E'); logoAt(T, 'claude', 30, 26, 48); ui(T, 'Claude Code', 92, 24, 400, 52, `font:700 32px/1 ${MONO4};color:#F0EEE6;white-space:nowrap`); recon(T, 650, 30);
@@ -107,13 +107,13 @@ scene('chiffres', ['64 articles', 'Notés 85 à 100'], (root, m) => {
 
 /* ----- 4 — exemples : la caméra glisse d'une vraie page à l'autre au moment où le type est dit, puis recule sur les quatre ----- */
 const EX4 = [['comparatif', 'Comparatif', 'comparatif'], ['duel', 'Duel', 'duel'], ['tuto', 'Tutoriel', 'tutoriel'], ['risques', 'Analyse de risques', 'analyse']];
-scene('exemples', ['La structure suit le sujet', 'Comparatif', 'Duel', 'Tutoriel', 'Analyse de risques'], (root, m) => {
+scene('exemples', ['Un format par sujet', 'La structure suit le sujet', 'Comparatif', 'Duel', 'Tutoriel', 'Analyse de risques'], (root, m) => {
   const e1 = S(m, 'e1'), tS = wt(e1, 'structure') - .2;
   const hd = titres(root, [['Un format ' + kc('par sujet'), e1.start - .1], ['La structure ' + kc('suit le sujet'), tS]]);
   const PL = plateau(root), W = PL.w, PG = EX4.map(([k, n, w], i) => { const c = capture(W, `assets/shots/top-${k}.jpg`, i * 1000, 100, 900, 900, 1125); const s = sticker(W, n, i * 1000 + 160, 0, 580, 44); return { c, s, a: wt(e1, w) - .25 }; });
   PG.forEach(({ a }) => ev('whoosh', a, { dur: .5 })); ev('ding', tS + .6, { f: 1568 });
-  const keys = [{ t: m.start, x: 450, y: 660, z: .8 }]; PG.forEach(({ a }, i) => keys.push({ t: a, x: i * 1000 + 450, y: 660, z: .8 }, { t: a + .5, x: i * 1000 + 450, y: 660, z: .8 }));
-  keys.push({ t: tS + .1, x: 3450, y: 660, z: .8 }, { t: tS + .9, x: 1950, y: 660, z: .25 }, { t: m.end, x: 1950, y: 660, z: .26 });
+  const keys = [{ t: m.start, x: 450, y: 600, z: .8 }]; PG.forEach(({ a }, i) => keys.push({ t: a, x: i * 1000 + 450, y: 600, z: .8 }, { t: a + .5, x: i * 1000 + 450, y: 600, z: .8 }));
+  keys.push({ t: tS + .1, x: 3450, y: 600, z: .8 }, { t: tS + .9, x: 1950, y: 660, z: .25 }, { t: m.end, x: 1950, y: 660, z: .26 });
   return t => { hd(t); PG.forEach(({ s, a }) => stickerUpd(s, t, a + .3)); PL.cam(t, keys.sort((x, y) => x.t - y.t)); };
 });
 
