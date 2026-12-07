@@ -31,8 +31,8 @@ scene('liste', ['Ma liste « À regarder plus tard »', '585 annoncées', '511 c
 const SUPP = [['Mangas', 'c2', 'mangas'], ['Moins de 10 minutes', 'c2', 'minutes'], ['Hors IA et business', 'c2', 'business'], ['Putaclic', 'c2', 'putaclic'], ['Revues de personnalités', 'c2', 'personnalit'], ['Tutos d\'outils', 'c2', 'tutos']];
 const GARD = [['Formations', 'c3', 'formations'], ['Startups', 'c3', 'startups'], ['SaaS', 'c3', 'saas'], ['Plus de 40 min sur Claude Code', 'c3', 'claude']];
 scene('criteres', ['Mes critères', 'À supprimer :', 'À garder :'], (root, m) => {
-  const c1 = S(m, 'c1'), c2 = S(m, 'c2'), c4 = S(m, 'c3');
-  const hd = titres(root, [['Mes ' + kc('critères'), c1.start - .1], [kc('À supprimer', RED2) + ' :', c2.start - .1], [kc('À garder', GRN2) + ' :', c4.start - .1]]);
+  const c1 = S(m, 'c1'), c2 = S(m, 'c2'), c4 = S(m, 'c3'), tGa = wt(c2, 'garder') - .1;
+  const hd = titres(root, [['Mes ' + kc('critères'), c1.start - .1], [kc('À supprimer', RED2) + ' :', c2.start - .1], [kc('À garder', GRN2) + ' :', tGa]]);
   const PL = plateau(root), W = PL.w;
   capture(W, CP(3), -880, 40, CAPW, CW2, CH2);   /* la vraie liste, à gauche du panneau */
   const pan = bx(W, 90, 0, 900, 1520, `border-radius:30px;background:${CA.bg};border:2px solid ${CA.line};box-shadow:0 24px 60px rgba(20,15,50,.18);overflow:hidden`);
@@ -50,7 +50,7 @@ scene('criteres', ['Mes critères', 'À supprimer :', 'À garder :'], (root, m) 
   ALL.forEach(({ a, y }) => keys.push({ t: a + .15, x: 540, y: Math.max(420, y - 220), z: 1.05 }));
   keys.push({ t: tEnd, x: 540, y: 1180, z: 1.05 }, { t: Math.min(m.end - .2, tEnd + 1.2), x: 200, y: 760, z: .58 }, { t: m.end, x: 210, y: 760, z: .59 });
   return t => { hd(t); typeIn(ub, 'Trie ma liste « À regarder plus tard » avec mes critères', t, tTy, c1.end + .3); ub.style.visibility = t < tTy - .02 ? 'hidden' : 'visible';
-    glisse(hS, t, c2.start, -80, 0); glisse(hG, t, c4.start, -80, 0); ALL.forEach(({ e, a }) => glisse(e, t, a, 160, 0, .45));
+    glisse(hS, t, c2.start, -80, 0); glisse(hG, t, tGa, -80, 0); ALL.forEach(({ e, a }) => glisse(e, t, a, 160, 0, .45));
     PL.cam(t, keys); };
 });
 

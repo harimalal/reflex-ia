@@ -72,20 +72,22 @@
     },
     {
      "id": "c2",
-     "voice": "À supprimer : mangas, moins de dix minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils.",
-     "cap": "À supprimer : mangas, moins de 10 minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils."
+     "voice": "À supprimer : mangas, moins de dix minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils. À garder :",
+     "cap": "À supprimer : mangas, moins de 10 minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils. À garder :",
+     "tempo": 1.15
     },
     {
      "id": "c3",
-     "voice": "À garder : formations, startups, SaaS, et plus de quarante minutes sur Claude Code.",
-     "cap": "À garder : formations, startups, SaaS, et plus de 40 minutes sur Claude Code."
+     "voice": "Formations, startups, SaaS, et plus de quarante minutes sur Claude Code.",
+     "cap": "Formations, startups, SaaS, et plus de 40 minutes sur Claude Code.",
+     "tempo": 1.15
     }
    ]
   },
   {
    "id": "extension",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 5,
    "caption": true,
    "sentences": [
     {
@@ -98,7 +100,7 @@
   {
    "id": "methode",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 6.2,
    "caption": true,
    "sentences": [
     {
@@ -111,7 +113,7 @@
   {
    "id": "suppression",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 10,
    "caption": true,
    "sentences": [
     {
@@ -129,7 +131,7 @@
   {
    "id": "resultat",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 7,
    "caption": true,
    "sentences": [
     {

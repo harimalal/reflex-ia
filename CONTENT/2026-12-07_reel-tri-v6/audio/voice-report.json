@@ -30,7 +30,7 @@
   "id": "c1",
   "scene": "criteres",
   "attendu": "Je lui donne mes critères.",
-  "entendu": "Je lui donne mes critères",
+  "entendu": "Je lui donne mes critères,",
   "similarite": 1.0,
   "parole_s": 1.19,
   "ok_texte": true
@@ -39,7 +39,7 @@
   "id": "c2",
   "scene": "criteres",
   "attendu": "À supprimer : mangas, moins de dix minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils.",
-  "entendu": "À supprimer : Manga, moins de dix minutes, Hors-IA Business, pute à clic, revue de personnalité, tuto d'outil. À garder :",
+  "entendu": "À supprimer : manga, moins dix minutes, hors IA business, puta clic, revue de personnalité, tuto d'outil. À garder",
   "similarite": 0.9,
   "parole_s": 7.29,
   "ok_texte": true
@@ -48,7 +48,7 @@
   "id": "c3",
   "scene": "criteres",
   "attendu": "À garder : formations, startups, SaaS, et plus de quarante minutes sur Claude Code.",
-  "entendu": "Formation, startup, SaaS et plus de quarante minutes sur Claude Code.",
+  "entendu": "Formation, startup, SaaS, et plus de quarante minutes sur Claude Code.",
   "similarite": 0.92,
   "parole_s": 3.79,
   "ok_texte": true
@@ -57,7 +57,7 @@
   "id": "x1",
   "scene": "extension",
   "attendu": "Il travaille dans mon onglet YouTube, déjà connecté : aucun mot de passe à donner.",
-  "entendu": "Il travaille dans mon onglet YouTube. Déjà connecté. Aucun mot de passe à donner.",
+  "entendu": "Il travaille dans mon onglet YouTube déjà connecté, aucun mot de passe à donner.",
   "similarite": 1.0,
   "parole_s": 3.33,
   "ok_texte": true
@@ -66,53 +66,53 @@
   "id": "m1",
   "scene": "methode",
   "attendu": "Il lit toute la liste : titre, chaîne, durée. Et il classe.",
-  "entendu": "Il lit toute la liste : titre, chaîne, durée.",
-  "similarite": 0.86,
-  "parole_s": 2.68,
+  "entendu": "Il lit toute la liste : titre, chaîne, durée. Et il classe.",
+  "similarite": 1.0,
+  "parole_s": 3.77,
   "ok_texte": true
  },
  {
   "id": "s1",
   "scene": "suppression",
   "attendu": "Puis il supprime tout seul, en boucle : le menu, « Supprimer de À regarder plus tard », vidéo suivante.",
-  "entendu": "et il classe. Puis, il supprime tout seul, en boucle. Le menu",
-  "similarite": 0.59,
-  "parole_s": 4.35,
-  "ok_texte": false
+  "entendu": "Puis, il supprime tout seul, en boucle. Le menu : Supprimer de « À regarder plus tard », vidéo suivante.",
+  "similarite": 1.0,
+  "parole_s": 5.93,
+  "ok_texte": true
  },
  {
   "id": "s2",
   "scene": "suppression",
   "attendu": "Un geste toutes les quatre cents millisecondes. Ici, en accéléré.",
-  "entendu": "Supprimer de À regarder plus tard, vidéo suivante. Un geste toutes les quatre cents millisecondes.",
-  "similarite": 0.59,
-  "parole_s": 4.58,
-  "ok_texte": false
+  "entendu": "Un geste toutes les quatre cents millisecondes. Ici en accéléré.",
+  "similarite": 1.0,
+  "parole_s": 2.77,
+  "ok_texte": true
  },
  {
   "id": "r1",
   "scene": "resultat",
   "attendu": "Résultat : de cinq cent onze à quarante-huit vidéos.",
-  "entendu": "Ici en accéléré. Résultat :",
-  "similarite": 0.22,
-  "parole_s": 2.06,
-  "ok_texte": false
+  "entendu": "Résultats de cinq cent onze à quarante-huit vidéos.",
+  "similarite": 0.99,
+  "parole_s": 2.56,
+  "ok_texte": true
  },
  {
   "id": "r2",
   "scene": "resultat",
   "attendu": "Quatre-vingt-dix pour cent supprimées automatiquement. Je n'ai plus qu'à relire les quarante-huit.",
-  "entendu": "De cinq cent onze à quarante-huit vidéos. Quatre-vingt-dix pour cent supprimés automatiquement. Je n'ai plus qu'à redire les quarante-huit.",
-  "similarite": 0.81,
-  "parole_s": 5.93,
-  "ok_texte": false
+  "entendu": "Quatre-vingt-dix pour cent supprimés automatiquement. Je n'ai plus qu'à relire les quarante-huit.",
+  "similarite": 0.99,
+  "parole_s": 3.38,
+  "ok_texte": true
  },
  {
   "id": "k1",
   "scene": "cta",
   "attendu": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
-  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétence technique, rapide et terriblement efficace.",
-  "similarite": 0.98,
+  "entendu": "Abonne-toi pour plus d'astuces IA. Sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.99,
   "parole_s": 5.08,
   "ok_texte": true
  }
