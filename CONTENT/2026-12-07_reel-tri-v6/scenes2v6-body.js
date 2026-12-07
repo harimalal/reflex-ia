@@ -68,7 +68,7 @@ scene('extension', ['Dans mon onglet YouTube', 'Déjà connecté', 'Aucun mot de
   ev('whoosh', tOn + .1, { dur: .5 }); ev('ding', tAv + .4, { f: 1318 }); ev('whoosh', tPw, { dur: .4 }); ev('thump', tPw + .5, { amp: .4 }); ev('ding', tPw + .9, { f: 1568 });
   return t => { hd(t); glisse(side, t, tOn + .2, 220, 0); typeIn(sb, 'Trie ma liste « À regarder plus tard »', t, tOn + .5, tAv - .1); haloUpd(hAv, t, tAv + .3, tPw);
     glisse(pw, t, tPw, 0, 120); bar.style.transform = `scaleX(${io(P(t, tPw + .45, .4)).toFixed(3)})`; pastilleUpd(pas, t, tPw + .9);
-    PL.cam(t, [{ t: m.start, x: 540, y: 287, z: .95 }, { t: tOn + .3, x: 700, y: 287, z: .78 }, { t: tAv, x: 700, y: 287, z: .8 }, { t: tAv + .5, x: ax + 20, y: ay + 60, z: 1.6 }, { t: tPw - .2, x: ax - 40, y: ay + 80, z: 1.6 }, { t: tPw + .4, x: 540, y: 820, z: .95 }, { t: m.end, x: 540, y: 840, z: .97 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 287, z: .95 }, { t: tOn + .3, x: 700, y: 287, z: .78 }, { t: tAv, x: 700, y: 287, z: .8 }, { t: tAv + .5, x: ax + 20, y: ay + 60, z: 1.6 }, { t: tPw - .2, x: ax - 40, y: ay + 80, z: 1.6 }, { t: tPw + .4, x: 540, y: 830, z: 1.25 }, { t: m.end, x: 540, y: 840, z: 1.28 }]); };
 });
 
 /* ----- 5 — la méthode : il fait défiler, relève titre / chaîne / durée sur une vraie ligne, remplit un tableau, classe, je relis ----- */
@@ -94,11 +94,11 @@ scene('methode', ['Il lit toute la liste', 'Titre, chaîne, durée', 'Il classe'
 
 /* ----- 5 — la suppression, tout seul : les VRAIES images de la liste se succèdent sur place (menu ouvert, « Supprimer de À regarder plus tard »,
    bandeau « Supprimée… », numéros de vidéo qui avancent), le curseur de Claude clique ; puis en accéléré ----- */
-const FR = [[4, 167, 115], [5, 168, 115], [6, 275, 176], [7, 275, 176], [8, 275, 176], [9, 275, 176], [11, 275, 176], [12, 275, 176], [13, 275, 176], [14, 275, 176], [10, 0, 0], [15, 0, 0], [16, 0, 0]];
-scene('suppression', ['Il supprime tout seul', 'Ici, en accéléré'], (root, m) => {
+const FRM = [[4, 167, 115], [5, 168, 115], [6, 275, 176], [7, 275, 176], [8, 275, 176], [9, 275, 176], [11, 275, 176], [12, 275, 176], [13, 275, 176], [14, 275, 176], [10, 0, 0], [15, 0, 0], [16, 0, 0]];
+scene('suppression', ['Il supprime tout seul', 'Un geste toutes les 400 ms', 'Ici, en accéléré'], (root, m) => {
   const s1 = S(m, 's1'), s2 = S(m, 's2'), tMe = wt(s1, 'menu') - .2, tSu = wt(s1, 'supprimer') - .1, tNx = wt(s1, 'suivante') - .2, tAc = wt(s2, 'acceler') - .2;
   const hd = titres(root, [['Il supprime ' + kc('tout seul'), s1.start - .1], ['Un geste toutes les ' + kc('400 ms'), s2.start - .1], ['Ici, en ' + kc('accéléré'), tAc]]);
-  const PL = plateau(root), W = PL.w, fr = FR.map(([n]) => capture(W, CP(n), 90, 0, CAPW, CW2, CH2)), sc = fr[0].s;
+  const PL = plateau(root), W = PL.w, fr = FRM.map(([n]) => capture(W, CP(n), 90, 0, CAPW, CW2, CH2)), sc = fr[0].s;
   const cur = bx(W, 0, 0, 200, 90, 'z-index:20'); cur.innerHTML = '<svg viewBox="0 0 32 40" width="44" height="55"><path d="M4 2l22 20-10 1.5 6 12-5 2.5-6-12L4 34z" fill="#D97757" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></svg>';
   ui(cur, 'Claude', 40, 40, 120, 40, 'justify-content:center;border-radius:20px;background:#D97757;font:800 22px/1 var(--font);color:#fff;white-space:nowrap');
   const cnt = carte(W, 290, 640, 500, 100, 'background:#0F1020'), cv = ui(cnt, '511 vidéos', 0, 0, 500, 100, 'justify-content:center;font:900 46px/1 var(--font);color:#fff;white-space:nowrap');
@@ -106,12 +106,12 @@ scene('suppression', ['Il supprime tout seul', 'Ici, en accéléré'], (root, m)
   const [ix, iy] = fr[0].at(150, 108), hIt = halo(W, ix, iy, 140 * sc, 16 * sc, RED2);
   const t0 = tNx, step0 = .4, nSlow = Math.max(1, Math.floor((tAc - t0) / step0)), tEnd = m.end - .4;
   /* image courante : avant « suivante » = 0 ; puis une image toutes les 0,4 s ; puis en accéléré une image toutes les 0,12 s (en boucle) */
-  const frameAt = t => t < t0 ? 0 : t < tAc ? Math.min(FR.length - 1, 1 + Math.floor((t - t0) / step0)) : 1 + Math.floor((t - tAc) / .12) % (FR.length - 1);
+  const frameAt = t => t < t0 ? 0 : t < tAc ? Math.min(FRM.length - 1, 1 + Math.floor((t - t0) / step0)) : 1 + Math.floor((t - tAc) / .12) % (FRM.length - 1);
   const gone = t => t < tSu + .4 ? 0 : t < t0 ? 1 : t < tAc ? 1 + Math.floor((t - t0) / step0) : 0;
   ev('whoosh', tMe, { dur: .4 }); ev('pop', tSu + .2, { amp: .5 }); ev('thump', tSu + .3, { amp: .35 }); for (let k = 0; k <= nSlow; k++) { ev('pop', t0 + k * step0, { amp: .3 }); }
   ev('whoosh', tAc, { dur: 1.0 }); for (let k = 0; k < 18; k++) ev('tick', tAc + .1 + k * .15, { f: 2800, amp: .25 }); ev('ding', tEnd, { f: 1760 });
   return t => { hd(t); const k = frameAt(t); fr.forEach((f, i) => f.b.style.visibility = i === k ? 'visible' : 'hidden');
-    const [, px, py] = FR[k], has = px > 0; cur.style.visibility = has ? 'visible' : 'hidden';
+    const [, px, py] = FRM[k], has = px > 0; cur.style.visibility = has ? 'visible' : 'hidden';
     if (has) { const [cx, cy] = fr[k].at(px + 40, py + 6), jig = t < t0 ? (1 - io(P(t, tMe, .5))) * 120 : 0; cur.style.transform = `translate(${(cx + jig).toFixed(1)}px,${(cy + jig * .6).toFixed(1)}px)`; }
     haloUpd(hIt, t, tSu + .1, t0);
     let n = 511 - gone(t); if (t >= tAc) n = Math.round(lerp(511 - nSlow - 1, 48, io(P(t, tAc, tEnd - tAc)))); cv.textContent = n + ' vidéos';
@@ -120,9 +120,9 @@ scene('suppression', ['Il supprime tout seul', 'Ici, en accéléré'], (root, m)
 });
 
 /* ----- 6 — le résultat : 511 → 48, 90 % automatiquement, je relis les 48 ----- */
-scene('resultat', ['511 → 48', '90 % supprimées automatiquement', 'Je relis les 48'], (root, m) => {
+scene('resultat', ['511 → 48', '90 % supprimées', 'Je relis les 48'], (root, m) => {
   const r1 = S(m, 'r1'), r2 = S(m, 'r2'), tB = r2.start, tRe = wt(r2, 'relire') - .3;
-  const hd = titres(root, [[kc('511 → 48'), r1.start - .1], [kc('90 %') + ' supprimées automatiquement', tB - .1], ['Je relis les ' + kc('48'), tRe]]);
+  const hd = titres(root, [[kc('511 → 48'), r1.start - .1], [kc('90 %') + ' supprimées', tB - .1], ['Je relis les ' + kc('48'), tRe]]);
   const PL = plateau(root), W = PL.w;
   const big = carte(W, 140, 0, 800, 520), bn = ui(big, '511', 0, 50, 800, 300, 'justify-content:center;font:900 250px/1 var(--font);color:#0F1020;letter-spacing:-.04em;white-space:nowrap'); ui(big, 'vidéos dans la liste', 0, 380, 800, 70, 'justify-content:center;font:800 40px/1 var(--font);color:#6A6B80;white-space:nowrap');
   const bc = carte(W, 140, 700, 800, 360); ui(bc, '90 %', 0, 40, 800, 130, 'justify-content:center;font:900 120px/1 var(--font);color:' + GRN2 + ';white-space:nowrap'); ui(bc, 'supprimées automatiquement', 0, 180, 800, 60, 'justify-content:center;font:800 36px/1 var(--font);color:#3D3D52;white-space:nowrap');

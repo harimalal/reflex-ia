@@ -21,7 +21,7 @@
   "id": "l1",
   "scene": "liste",
   "attendu": "Ma liste « À regarder plus tard » : cinq cent quatre-vingt-cinq vidéos annoncées, cinq cent onze chargées.",
-  "entendu": "Ma liste À regarder plus tard. Cinq cent quatre-vingt-cinq vidéos annoncées. Cinq cent onze chargées.",
+  "entendu": "Ma liste à regarder plus tard. Cinq cent quatre-vingt-cinq vidéos annoncées. Cinq cent onze chargées.",
   "similarite": 1.0,
   "parole_s": 5.04,
   "ok_texte": true
@@ -30,7 +30,7 @@
   "id": "c1",
   "scene": "criteres",
   "attendu": "Je lui donne mes critères.",
-  "entendu": "Je lui donne mes critères,",
+  "entendu": "Je lui donne mes critères",
   "similarite": 1.0,
   "parole_s": 1.19,
   "ok_texte": true
@@ -38,19 +38,19 @@
  {
   "id": "c2",
   "scene": "criteres",
-  "attendu": "À supprimer : mangas, moins de dix minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils.",
-  "entendu": "À supprimer : manga, moins dix minutes, hors IA business, puta clic, revue de personnalité, tuto d'outil. À garder",
-  "similarite": 0.9,
-  "parole_s": 7.29,
+  "attendu": "À supprimer : mangas, moins de dix minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils. À garder :",
+  "entendu": "À supprimer : manga, moins dix minutes, hors AI Business, pute à clic, revue de personnalité, tuto d'outil. À garder :",
+  "similarite": 0.92,
+  "parole_s": 6.34,
   "ok_texte": true
  },
  {
   "id": "c3",
   "scene": "criteres",
-  "attendu": "À garder : formations, startups, SaaS, et plus de quarante minutes sur Claude Code.",
-  "entendu": "Formation, startup, SaaS, et plus de quarante minutes sur Claude Code.",
-  "similarite": 0.92,
-  "parole_s": 3.79,
+  "attendu": "Formations, startups, SaaS, et plus de quarante minutes sur Claude Code.",
+  "entendu": "Formation, startup, SaaS et plus de quarante minutes sur Claude Code.",
+  "similarite": 0.99,
+  "parole_s": 3.3,
   "ok_texte": true
  },
  {
@@ -75,7 +75,7 @@
   "id": "s1",
   "scene": "suppression",
   "attendu": "Puis il supprime tout seul, en boucle : le menu, « Supprimer de À regarder plus tard », vidéo suivante.",
-  "entendu": "Puis, il supprime tout seul, en boucle. Le menu : Supprimer de « À regarder plus tard », vidéo suivante.",
+  "entendu": "Puis il supprime tout seul en boucle. Le menu, supprimer de À regarder plus tard, vidéo suivante.",
   "similarite": 1.0,
   "parole_s": 5.93,
   "ok_texte": true
@@ -93,8 +93,8 @@
   "id": "r1",
   "scene": "resultat",
   "attendu": "Résultat : de cinq cent onze à quarante-huit vidéos.",
-  "entendu": "Résultats de cinq cent onze à quarante-huit vidéos.",
-  "similarite": 0.99,
+  "entendu": "Résultat : de cinq cent onze à quarante-huit vidéos.",
+  "similarite": 1.0,
   "parole_s": 2.56,
   "ok_texte": true
  },
@@ -111,7 +111,7 @@
   "id": "k1",
   "scene": "cta",
   "attendu": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
-  "entendu": "Abonne-toi pour plus d'astuces IA. Sans compétences techniques, rapide et terriblement efficace.",
+  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétences techniques, rapide et terriblement efficace.",
   "similarite": 0.99,
   "parole_s": 5.08,
   "ok_texte": true
