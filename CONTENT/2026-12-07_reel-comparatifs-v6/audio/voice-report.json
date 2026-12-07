@@ -3,7 +3,7 @@
   "id": "o0",
   "scene": "intro",
   "attendu": "Vingt-huit comparatifs d'outils IA. Un par type d'outil.",
-  "entendu": "Vingt-huit comparatifs d'outils IA. Un par type d'outil.",
+  "entendu": "Vingt-huit comparatifs d'outils IA, un par type d'outil.",
   "similarite": 1.0,
   "parole_s": 2.85,
   "ok_texte": true
@@ -48,7 +48,7 @@
   "id": "s3",
   "scene": "notes",
   "attendu": "Puis chaque outil est noté dessus, à partir de recherches, sans rien inventer.",
-  "entendu": "Puis chaque outil est noté dessus, à partir de recherches sans rien inventer.",
+  "entendu": "Puis chaque outil est noté dessus, à partir de recherches, sans rien inventer.",
   "similarite": 1.0,
   "parole_s": 2.72,
   "ok_texte": true
@@ -75,8 +75,8 @@
   "id": "c3",
   "scene": "criteres",
   "attendu": "Code : suggestions, autonomie, éditeur.",
-  "entendu": "code, suggestions, autonomie, éditeur",
-  "similarite": 1.0,
+  "entendu": "code, suggestion, autonomie, éditeur",
+  "similarite": 0.99,
   "parole_s": 2.11,
   "ok_texte": true
  },
@@ -111,8 +111,8 @@
   "id": "pf1",
   "scene": "profils",
   "attendu": "Et l'outil adapté à chaque profil : créateur, équipe, développeur, agence.",
-  "entendu": "L'outil adapté à chaque profil : créateurs, équipes, développeurs, agences.",
-  "similarite": 0.95,
+  "entendu": "L'outil adapté à chaque profil : créateur, équipe, développeur, agence.",
+  "similarite": 0.98,
   "parole_s": 3.77,
   "ok_texte": true
  },
@@ -120,27 +120,27 @@
   "id": "n2",
   "scene": "chiffres",
   "attendu": "Dans chacun : six cas d'usage, six à huit profils.",
-  "entendu": "Dans chacun, six cas d'usage, six hyperprofils.",
-  "similarite": 0.89,
-  "parole_s": 3.21,
-  "ok_texte": true
+  "entendu": "Dans chacun, six cas d'usage, six livres blancs.",
+  "similarite": 0.77,
+  "parole_s": 2.49,
+  "ok_texte": false
  },
  {
   "id": "n3",
   "scene": "chiffres",
-  "attendu": "Les notes viennent de mes sources, pas d'un test indépendant.",
+  "attendu": "Les notes viennent de mes sources, pas d'un test indépendant. Tu veux le même système ?",
   "entendu": "Les notes viennent de mes sources, pas d'un test indépendant. Tu veux le même système ?",
-  "similarite": 0.83,
-  "parole_s": 3.27,
-  "ok_texte": false
+  "similarite": 1.0,
+  "parole_s": 3.56,
+  "ok_texte": true
  },
  {
   "id": "k1",
   "scene": "cta",
-  "attendu": "Tu veux le même système ? Commente « comparatif », je t'envoie le système IA à adapter à ta sauce !",
+  "attendu": "Commente « comparatif », je t'envoie le système IA à adapter à ta sauce !",
   "entendu": "Prompt comparatif. Je t'envoie le système IA à adapter à ta sauce.",
-  "similarite": 0.79,
+  "similarite": 0.94,
   "parole_s": 3.39,
-  "ok_texte": false
+  "ok_texte": true
  }
 ]

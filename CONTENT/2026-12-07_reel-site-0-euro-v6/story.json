@@ -1,0 +1,155 @@
+{
+ "_note": "Reel n°6 v6 « Mon site tourne à 0 € » (7/12/2026) : style caméra validé sur le n°2 v6b ; accroche plus incisive, texte resserré (même sens, aucune affirmation nouvelle) ; voix Zubenelgenubi en UNE prise.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "0",
+  "132",
+  "6"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "une_prise": true,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F1EFFD",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "t1",
+     "voice": "Mon site tourne à zéro euro.",
+     "cap": "Mon site tourne à 0 €."
+    },
+    {
+     "id": "t2",
+     "voice": "Hors nom de domaine et abonnement Claude.",
+     "cap": "Hors nom de domaine et abonnement Claude."
+    }
+   ]
+  },
+  {
+   "id": "site",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "a1",
+     "voice": "Reflex IA : les meilleurs outils et systèmes IA, avec leurs vraies limites.",
+     "cap": "Reflex IA : les meilleurs outils et systèmes IA, avec leurs vraies limites."
+    },
+    {
+     "id": "v1",
+     "voice": "D'autres moyens existent. Celui-ci va bien plus vite.",
+     "cap": "D'autres moyens existent. Celui-ci va bien plus vite."
+    }
+   ]
+  },
+  {
+   "id": "stack",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Le stack minimum.",
+     "cap": "Le stack minimum."
+    },
+    {
+     "id": "s2",
+     "voice": "GitHub héberge le code.",
+     "cap": "GitHub héberge le code."
+    },
+    {
+     "id": "s3",
+     "voice": "Cloudflare : je change un truc, c'est en ligne, tout seul.",
+     "cap": "Cloudflare : je change un truc, c'est en ligne, tout seul."
+    },
+    {
+     "id": "s4",
+     "voice": "Astro crée les pages à partir de mes articles.",
+     "cap": "Astro crée les pages à partir de mes articles."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "bg": "#F6F5FB",
+   "min": 5.5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "n1",
+     "voice": "Et Claude Code pilote tout : je lui parle normalement, zéro ligne de code tapée.",
+     "cap": "Et Claude Code pilote tout : je lui parle normalement, 0 ligne de code tapée."
+    }
+   ]
+  },
+  {
+   "id": "pages",
+   "bg": "#F6F5FB",
+   "min": 6.5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "g1",
+     "voice": "Résultat : l'accueil, les articles, les comparatifs, les rubriques, la page de vente, la newsletter.",
+     "cap": "Résultat : l'accueil, les articles, les comparatifs, les rubriques, la page de vente, la newsletter.",
+     "tempo": 1.15
+    }
+   ]
+  },
+  {
+   "id": "charte",
+   "bg": "#F6F5FB",
+   "min": 6.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "c1",
+     "voice": "Je change la charte une seule fois : toutes les pages suivent.",
+     "cap": "Je change la charte une seule fois : toutes les pages suivent."
+    }
+   ]
+  },
+  {
+   "id": "masse",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "m1",
+     "voice": "Optimiser tous les articles ? Une seule demande.",
+     "cap": "Optimiser tous les articles ? Une seule demande."
+    },
+    {
+     "id": "m3",
+     "voice": "Et rien ne casse : le site se vérifie avant d'être mis en ligne.",
+     "cap": "Et rien ne casse : le site se vérifie avant d'être mis en ligne."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le même système ? Commente « site », je te l'envoie.",
+     "cap": "Tu veux le même système ? Commente « site », je te l'envoie."
+    }
+   ]
+  }
+ ]
+}
