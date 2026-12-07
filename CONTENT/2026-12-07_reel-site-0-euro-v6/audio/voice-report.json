@@ -1,0 +1,128 @@
+[
+ {
+  "id": "t1",
+  "scene": "intro",
+  "attendu": "Mon site tourne à zéro euro.",
+  "entendu": "Mon site tourne à zéro euro.",
+  "similarite": 1.0,
+  "parole_s": 1.64,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "intro",
+  "attendu": "Hors nom de domaine et abonnement Claude.",
+  "entendu": "hors nom de domaine et abonnement Claude",
+  "similarite": 1.0,
+  "parole_s": 1.66,
+  "ok_texte": true
+ },
+ {
+  "id": "a1",
+  "scene": "site",
+  "attendu": "Reflex IA : les meilleurs outils et systèmes IA, avec leurs vraies limites.",
+  "entendu": "Réflex IA, les meilleurs outils et systèmes IA avec leurs vraies limites.",
+  "similarite": 0.99,
+  "parole_s": 3.37,
+  "ok_texte": true
+ },
+ {
+  "id": "v1",
+  "scene": "site",
+  "attendu": "D'autres moyens existent. Celui-ci va bien plus vite.",
+  "entendu": "D'autres moyens existent, celui-ci va bien plus vite.",
+  "similarite": 1.0,
+  "parole_s": 2.57,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "stack",
+  "attendu": "Le stack minimum.",
+  "entendu": "Le stack minimum",
+  "similarite": 1.0,
+  "parole_s": 1.32,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "stack",
+  "attendu": "GitHub héberge le code.",
+  "entendu": "GitHub héberge le code",
+  "similarite": 1.0,
+  "parole_s": 1.28,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "stack",
+  "attendu": "Cloudflare : je change un truc, c'est en ligne, tout seul.",
+  "entendu": "Cloudflare, je change un truc, c'est en ligne, tout seul.",
+  "similarite": 1.0,
+  "parole_s": 3.24,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "stack",
+  "attendu": "Astro crée les pages à partir de mes articles.",
+  "entendu": "Astro, créer les pages à partir de mes articles",
+  "similarite": 0.99,
+  "parole_s": 1.99,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "code",
+  "attendu": "Et Claude Code pilote tout : je lui parle normalement, zéro ligne de code tapée.",
+  "entendu": "Et Claude Code pilote tout, je lui parle normalement, zéro ligne de code tapée.",
+  "similarite": 1.0,
+  "parole_s": 4.83,
+  "ok_texte": true
+ },
+ {
+  "id": "g1",
+  "scene": "pages",
+  "attendu": "Résultat : l'accueil, les articles, les comparatifs, les rubriques, la page de vente, la newsletter.",
+  "entendu": "Résultat, l'accueil, les articles, les comparatifs, les rubriques, la page de vente, la newsletter.",
+  "similarite": 1.0,
+  "parole_s": 4.69,
+  "ok_texte": true
+ },
+ {
+  "id": "c1",
+  "scene": "charte",
+  "attendu": "Je change la charte une seule fois : toutes les pages suivent.",
+  "entendu": "Je change la charte une seule fois, toutes les pages suivent.",
+  "similarite": 1.0,
+  "parole_s": 2.85,
+  "ok_texte": true
+ },
+ {
+  "id": "m1",
+  "scene": "masse",
+  "attendu": "Optimiser tous les articles ? Une seule demande.",
+  "entendu": "Optimiser tous les articles ? Une seule demande.",
+  "similarite": 1.0,
+  "parole_s": 2.05,
+  "ok_texte": true
+ },
+ {
+  "id": "m3",
+  "scene": "masse",
+  "attendu": "Et rien ne casse : le site se vérifie avant d'être mis en ligne.",
+  "entendu": "Et rien ne casse. Le site se vérifie avant d'être mis en ligne.",
+  "similarite": 1.0,
+  "parole_s": 3.03,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux le même système ? Commente « site », je te l'envoie.",
+  "entendu": "Tu veux le même système ? Commente site, je te l'envoie.",
+  "similarite": 1.0,
+  "parole_s": 3.09,
+  "ok_texte": true
+ }
+]
