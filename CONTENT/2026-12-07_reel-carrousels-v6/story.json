@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°3 v5 « Créer des carrousels automatiquement » (6/12/2026) : même texte que la v2, voix Zubenelgenubi (validée sur le n°20), visuels en enregistrement d'écran : vraies slides des 6 carrousels, vrai article reflex-ia.com, interfaces reconstituées (éditeur, Canva, Claude Code, Instagram, LinkedIn).",
+ "_note": "Reel n°3 v6 (7/12/2026) : style caméra du n°2 v6b ; accroche chiffrée, texte resserré ; voix Zubenelgenubi en une prise.",
  "model": "gemini-3.8-flash-tts",
  "voice": "Zubenelgenubi",
  "asr_model": "gemini-3.5-flash",
@@ -10,18 +10,18 @@
  "nombres_autorises": [
   "0",
   "1",
+  "2",
+  "3",
   "4",
   "5",
   "6",
+  "11",
   "12",
+  "051",
   "55",
   "62",
   "82",
-  "94",
-  "051",
-  "2",
-  "3",
-  "11"
+  "94"
  ],
  "cta_contient": "Abonne-toi",
  "scenes": [
@@ -33,13 +33,13 @@
    "sentences": [
     {
      "id": "t1",
-     "voice": "Comment créer des carrousels automatiquement, avec ta charte, ton point de vue et ta maquette ?",
-     "cap": "Comment créer des carrousels automatiquement, avec ta charte, ton point de vue et ta maquette ?"
+     "voice": "Six carrousels, soixante-deux slides, moins d'un euro d'images chacun en moyenne.",
+     "cap": "6 carrousels, 62 slides, moins de 1 € d'images chacun en moyenne."
     },
     {
      "id": "t2",
-     "voice": "Zéro euro d'images pour du texte, moins d'un euro avec des images.",
-     "cap": "0 € d'images pour du texte, moins de 1 € avec des images."
+     "voice": "Avec ta charte, ton point de vue et ta maquette.",
+     "cap": "Avec ta charte, ton point de vue et ta maquette."
     }
    ]
   },
@@ -51,18 +51,18 @@
    "sentences": [
     {
      "id": "p1",
-     "voice": "Faire un carrousel à la main, c’est galère : ça prend des heures.",
-     "cap": "Faire un carrousel à la main, c’est galère : ça prend des heures."
+     "voice": "À la main, un carrousel prend des heures.",
+     "cap": "À la main, un carrousel prend des heures."
     },
     {
      "id": "p2",
-     "voice": "Avec les outils IA, la personnalisation est basique et le rendu moyen, même sur Canva.",
-     "cap": "Avec les outils IA, la personnalisation est basique et le rendu moyen, même sur Canva."
+     "voice": "Les outils IA, même Canva : personnalisation basique, rendu moyen.",
+     "cap": "Les outils IA, même Canva : personnalisation basique, rendu moyen."
     },
     {
      "id": "p3",
-     "voice": "Et Claude Code sans méthode, ce sont des essais à répétition : cinquante-cinq pour cent de mes crédits partis en essais sur le premier carrousel.",
-     "cap": "Et Claude Code sans méthode, ce sont des essais à répétition : 55 % de mes crédits partis en essais sur le premier carrousel."
+     "voice": "Claude Code sans méthode : cinquante-cinq pour cent de mes crédits partis en essais, sur le premier carrousel.",
+     "cap": "Claude Code sans méthode : 55 % de mes crédits partis en essais, sur le premier carrousel."
     }
    ]
   },
@@ -74,19 +74,18 @@
    "sentences": [
     {
      "id": "s1",
-     "voice": "Avec ce système, c’est simple : tu donnes ta source, une URL de blog ou une vidéo.",
-     "cap": "Avec ce système, c’est simple : tu donnes ta source, une URL de blog ou une vidéo."
+     "voice": "Avec ce système, tu donnes ta source : une URL de blog ou une vidéo.",
+     "cap": "Avec ce système, tu donnes ta source : une URL de blog ou une vidéo."
     },
     {
      "id": "s2",
-     "voice": "L’IA te donne l’angle, le texte et les images.",
-     "cap": "L’IA te donne l’angle, le texte et les images."
+     "voice": "L'IA te donne l'angle, le texte et les images.",
+     "cap": "L'IA te donne l'angle, le texte et les images."
     },
     {
      "id": "s3",
-     "voice": "Tu donnes un modèle de carrousel que tu aimes, et ta charte et ton point de vue font le reste.",
-     "cap": "Tu donnes un modèle de carrousel que tu aimes, et ta charte et ton point de vue font le reste.",
-     "tempo": 0.88
+     "voice": "Tu donnes un modèle que tu aimes : ta charte et ton point de vue font le reste.",
+     "cap": "Tu donnes un modèle que tu aimes : ta charte et ton point de vue font le reste."
     }
    ]
   },
@@ -94,12 +93,12 @@
    "id": "exemples",
    "bg": "#ECF4FC",
    "min": 10,
-   "caption": false,
+   "caption": true,
    "sentences": [
     {
      "id": "e1",
-     "voice": "Voilà ce que ça donne, comme ça défile sur Instagram.",
-     "cap": "Voilà ce que ça donne, comme ça défile sur Instagram."
+     "voice": "Résultat, sur Instagram.",
+     "cap": "Résultat, sur Instagram."
     },
     {
      "id": "e2",
@@ -121,5 +120,6 @@
     }
    ]
   }
- ]
+ ],
+ "une_prise": true
 }

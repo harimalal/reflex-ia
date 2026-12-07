@@ -1,0 +1,146 @@
+{
+ "_note": "Reel n°4 v6 (7/12/2026) : style caméra du n°2 v6b ; accroche chiffrée, texte resserré ; voix Zubenelgenubi en une prise. 64 = lignes « Publié — NN/100 » datées 01/08–30/09/2026 dans AUTOMATION/production_log.md (31 + 33).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "000",
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "14",
+  "15",
+  "20",
+  "25",
+  "31",
+  "33",
+  "64",
+  "80",
+  "85",
+  "92",
+  "96",
+  "100",
+  "200",
+  "2026"
+ ],
+ "cta_contient": "Abonne-toi",
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#FBF1ED",
+   "min": 6.6,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "t1",
+     "voice": "Soixante-quatre articles de blog en deux mois, avec Claude Code.",
+     "cap": "64 articles de blog en deux mois, avec Claude Code."
+    },
+    {
+     "id": "t2",
+     "voice": "Environ cinq mille mots chacun, pensés pour le sé-é-o.",
+     "cap": "Environ 5 000 mots chacun, pensés pour le SEO."
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "p1",
+     "voice": "Un bon article, c'est d'abord ce que cherche le lecteur, les mots-clés, et un angle original.",
+     "cap": "Un bon article, c'est d'abord ce que cherche le lecteur, les mots-clés, et un angle original."
+    },
+    {
+     "id": "p2",
+     "voice": "À la main, ça prend des jours. Une IA sans méthode te sort un texte moyen, que tout le monde a déjà écrit.",
+     "cap": "À la main, ça prend des jours. Une IA sans méthode te sort un texte moyen, que tout le monde a déjà écrit."
+    }
+   ]
+  },
+  {
+   "id": "etapes",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Claude Code, lui, suit un système, étape par étape, grâce à ses skills.",
+     "cap": "Claude Code, lui, suit un système, étape par étape, grâce à ses skills."
+    },
+    {
+     "id": "s2",
+     "voice": "D'abord, les vraies questions des lecteurs, et un angle que les autres n'ont pas pris.",
+     "cap": "D'abord, les vraies questions des lecteurs, et un angle que les autres n'ont pas pris."
+    },
+    {
+     "id": "s3",
+     "voice": "Ensuite, une vraie recherche web : tarifs, notes, retours de terrain.",
+     "cap": "Ensuite, une vraie recherche web : tarifs, notes, retours de terrain."
+    },
+    {
+     "id": "s4",
+     "voice": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet.",
+     "cap": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet."
+    },
+    {
+     "id": "s5",
+     "voice": "Puis un audit noté sur cent, sur cinq critères. Sous quatre-vingts, il corrige et recommence.",
+     "cap": "Puis un audit noté sur 100, sur 5 critères. Sous 80, il corrige et recommence."
+    }
+   ]
+  },
+  {
+   "id": "chiffres",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "n1",
+     "voice": "Résultat : soixante-quatre articles, notés entre quatre-vingt-cinq et cent sur cent par le processus lui-même.",
+     "cap": "Résultat : 64 articles, notés entre 85 et 100 sur 100 par le processus lui-même."
+    }
+   ]
+  },
+  {
+   "id": "exemples",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "e1",
+     "voice": "Un comparatif, un duel, un tutoriel, une analyse de risques : la structure suit le sujet.",
+     "cap": "Un comparatif, un duel, un tutoriel, une analyse de risques : la structure suit le sujet."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 7,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+     "cap": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces."
+    }
+   ]
+  }
+ ],
+ "une_prise": true
+}

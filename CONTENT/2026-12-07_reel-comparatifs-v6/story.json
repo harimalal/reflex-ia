@@ -1,0 +1,178 @@
+{
+ "_note": "Reel n°5 v6 « 28 comparatifs d'outils IA » (7/12/2026) : style caméra (REELS_COMMUN/STYLE_CAMERA.md, référence n°2 v6b) ; accroche chiffrée, texte resserré ; voix Zubenelgenubi en une prise ; énumérations des critères accélérées.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "tempo": 1.16,
+ "gap_sentence": 0.08,
+ "gap_scene": 0.5,
+ "lead": 0.2,
+ "tail": 0.25,
+ "nombres_autorises": [
+  "28",
+  "20",
+  "6",
+  "8",
+  "1",
+  "2"
+ ],
+ "cta_contient": "Commente",
+ "une_prise": true,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F1EFFD",
+   "min": 6.6,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "o0",
+     "voice": "Vingt-huit comparatifs d'outils IA. Un par type d'outil.",
+     "cap": "28 comparatifs d'outils IA. Un par type d'outil."
+    },
+    {
+     "id": "o1",
+     "voice": "Parce que chaque outil se dit le meilleur.",
+     "cap": "Parce que chaque outil se dit le meilleur."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#FBF1ED",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Je les ai faits avec un skill et un système.",
+     "cap": "Je les ai faits avec un skill et un système."
+    },
+    {
+     "id": "s0b",
+     "voice": "Une simple question à ChatGPT ou à Claude reste superficielle : elle ignore les paramètres de chaque type d'outil.",
+     "cap": "Une simple question à ChatGPT ou à Claude reste superficielle : elle ignore les paramètres de chaque type d'outil."
+    }
+   ]
+  },
+  {
+   "id": "notes",
+   "bg": "#FFF8E1",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Pour chaque type, d'abord les critères indispensables.",
+     "cap": "Pour chaque type, d'abord les critères indispensables."
+    },
+    {
+     "id": "s3",
+     "voice": "Puis chaque outil est noté dessus, à partir de recherches, sans rien inventer.",
+     "cap": "Puis chaque outil est noté dessus, à partir de recherches, sans rien inventer."
+    }
+   ]
+  },
+  {
+   "id": "criteres",
+   "bg": "#ECFAF9",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "c1",
+     "voice": "Le piège : les mêmes critères pour tous les outils.",
+     "cap": "Le piège : les mêmes critères pour tous les outils."
+    },
+    {
+     "id": "c2",
+     "voice": "Voix IA : qualité, clonage, langues.",
+     "cap": "Voix IA : qualité, clonage, langues.",
+     "tempo": 1.3
+    },
+    {
+     "id": "c3",
+     "voice": "Code : suggestions, autonomie, éditeur.",
+     "cap": "Code : suggestions, autonomie, éditeur.",
+     "tempo": 1.3
+    },
+    {
+     "id": "c4",
+     "voice": "CRM : pipeline, automatisation, IA native.",
+     "cap": "CRM : pipeline, automatisation, IA native.",
+     "tempo": 1.3
+    }
+   ]
+  },
+  {
+   "id": "tableau",
+   "bg": "#FFF8E1",
+   "min": 4.5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "tb1",
+     "voice": "Puis un tableau : notes sur vingt, prix, avis.",
+     "cap": "Puis un tableau : notes sur 20, prix, avis."
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#EAF7F1",
+   "min": 4,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "u1",
+     "voice": "Les cas d'usage, avec le bon outil pour chacun.",
+     "cap": "Les cas d'usage, avec le bon outil pour chacun."
+    }
+   ]
+  },
+  {
+   "id": "profils",
+   "bg": "#F3F1FA",
+   "min": 5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "pf1",
+     "voice": "Et l'outil adapté à chaque profil : créateur, équipe, développeur, agence.",
+     "cap": "Et l'outil adapté à chaque profil : créateur, équipe, développeur, agence."
+    }
+   ]
+  },
+  {
+   "id": "chiffres",
+   "bg": "#FDF3E7",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "n2",
+     "voice": "Dans chacun : six cas d'usage, six à huit profils.",
+     "cap": "Dans chacun : 6 cas d'usage, 6 à 8 profils."
+    },
+    {
+     "id": "n3",
+     "voice": "Les notes viennent de mes sources, pas d'un test indépendant.",
+     "cap": "Les notes viennent de mes sources, pas d'un test indépendant."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le même système ? Commente « comparatif », je t'envoie le système IA à adapter à ta sauce !",
+     "cap": "Tu veux le même système ? Commente « comparatif », je t'envoie le système IA à adapter à ta sauce !"
+    }
+   ]
+  }
+ ]
+}
