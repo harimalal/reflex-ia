@@ -16,7 +16,8 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   else {
     const sents = await p.evaluate(() => window.TIMELINE.scenes.flatMap(sc => sc.sent.map(s => ({ a: s.start, b: s.end }))));
     let ok = 0;
-    for (const s of sents) { await at((s.a + s.b) / 2); if (await p.evaluate(() => { const e = document.querySelector('.tx.sub'); return !!e && +getComputedStyle(e).opacity > .5 && e.textContent.trim().length > 0; })) ok++; }
+    const vis = () => p.evaluate(() => { const e = document.querySelector('.tx.sub'); return !!e && +getComputedStyle(e).opacity > .5 && e.textContent.trim().length > 0; });
+    for (const s of sents) { let seen = false; for (const f of [.5, .4, .6]) { await at(s.a + (s.b - s.a) * f); if (await vis()) { seen = true; break; } } if (seen) ok++; }   /* milieu, puis ±10 % : un changement de groupe de sous-titres (fondu) peut tomber pile au milieu */
     notes.push(`sous-titres visibles au milieu de ${ok}/${sents.length} phrases`);
     if (ok < sents.length * .8) fails.push(`sous-titres visibles sur seulement ${ok}/${sents.length} phrases`);
   }

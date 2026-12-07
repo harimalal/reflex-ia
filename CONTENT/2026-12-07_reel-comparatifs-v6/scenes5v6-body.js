@@ -52,7 +52,7 @@ scene('notes', ['Les critères indispensables', 'Une note par outil', 'Rien d\'i
 });
 
 /* ----- 3 — le piège : les mêmes critères pour tous ; la caméra descend d'un vrai tableau à l'autre (voix, code, CRM) et cadre leurs critères ----- */
-scene('criteres', ['Le piège', 'Voix IA', 'Code', 'CRM'], (root, m) => {
+scene('criteres', ['Le piège : les mêmes critères', 'Voix IA : qualité, clonage, langues', 'Code : suggestions, autonomie, éditeur', 'CRM : pipeline, automatisation, IA native'], (root, m) => {
   const c1 = S(m, 'c1'), c2 = S(m, 'c2'), c3 = S(m, 'c3'), c4 = S(m, 'c4');
   const hd = titres(root, [['Le piège : les ' + barre('mêmes critères'), c1.start - .1], [kc('Voix IA') + ' : qualité, clonage, langues', c2.start - .1], [kc('Code') + ' : suggestions, autonomie, éditeur', c3.start - .1], [kc('CRM') + ' : pipeline, automatisation, IA native', c4.start - .1]]);
   const PL = plateau(root), W = PL.w, tv = tab5(W, 'voix', 40, 0, 1000), tc = tab5(W, 'code', 40, 1000, 1000), tm = tab5(W, 'crm', 40, 1850, 1000);
@@ -102,7 +102,7 @@ scene('profils', ['L\'outil adapté à chaque profil', 'Créateur', 'Équipe', '
 /* ----- 7 — les chiffres : la vraie page Guides (28 articles), 6 cas d'usage, 6 à 8 profils ; puis la limite des notes ----- */
 scene('chiffres', ['28 comparatifs', '6 cas d\'usage', '6 à 8 profils', 'Mes sources, pas un test'], (root, m) => {
   const n2 = S(m, 'n2'), n3 = S(m, 'n3'), tU = wt(n2, 'usage') - .4, tP = wt(n2, 'profil') - .6;
-  const hd = titres(root, [[kc('28') + ' comparatifs', m.start - .1], [kc('6') + ' cas d\'usage', tU], [kc('6 à 8') + ' profils', tP], ['Mes ' + kc('sources') + ', pas un test', n3.start - .1]]);
+  const hd = titres(root, [[kc('28') + ' comparatifs', m.start - .1], [kc('6') + ' cas d\'usage', tU], [kc('6 à 8') + ' profils', tP], ['Mes ' + kc('sources,') + ' pas un test', n3.start - .1]]);
   const PL = plateau(root), W = PL.w, gd = capture(W, 'assets/shots/guides.jpg', 40, 0, 1000, 1280, 3747);
   const h28 = z5(gd, 590, 462, 690, 490);
   const UU = ['voix', 'code', 'crm'].map((k, i) => capture(W, `assets/shots/${k}-usages.jpg`, 1300 + i * 640, 0, 600, 673, [739, 910, 841][i]));

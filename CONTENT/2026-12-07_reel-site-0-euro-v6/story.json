@@ -3,7 +3,7 @@
  "model": "gemini-3.8-flash-tts",
  "voice": "Zubenelgenubi",
  "asr_model": "gemini-3.5-flash",
- "gap_sentence": 0.22,
+ "gap_sentence": 0.26,
  "gap_scene": 0.5,
  "lead": 0.1,
  "tail": 0.38,
@@ -142,7 +142,7 @@
    "id": "cta",
    "bg": "#0B1433",
    "min": 6.0,
-   "caption": false,
+   "caption": true,
    "sentences": [
     {
      "id": "k1",

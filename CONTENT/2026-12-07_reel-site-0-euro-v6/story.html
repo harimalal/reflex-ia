@@ -774,7 +774,7 @@ scene('stack', ['Le stack minimum', 'GitHub héberge le code', 'Cloudflare : en 
   const TL = [['github', 'GitHub'], ['cloudflare', 'Cloudflare'], ['astro', 'Astro']].map(([lg, n], i) => { const c = carte(W, 40 + i * 350, 0, 300, 300); logoAt(c, lg, 70, 36, 160); ui(c, n, 0, 214, 300, 60, 'justify-content:center;font:900 36px/1 var(--font);white-space:nowrap'); return c; });
   /* GitHub (reconstitution, noms de fichiers réels) */
   const G = carte(W, 40, 460, 1000, 540); logoAt(G, 'github', 26, 22, 56); ui(G, 'harimalal / reflex-ia', 100, 18, 560, 64, 'font:800 34px/1 var(--font);white-space:nowrap'); recon(G, 740, 34);
-  const gr = Q6F.map((f, i) => { const r = bx(G, 20, 100 + i * 48, 960, 44, `border-radius:10px;background:${i % 2 ? '#fff' : '#F6F8FA'}`); ui(r, f, 18, 0, 700, 44, `font:600 27px/1 ${Q6M};color:#24292F;white-space:nowrap`); return r; });
+  const gr = Q6F.map((f, i) => { const r = bx(G, 20, 100 + i * 48, 960, 44, `border-radius:10px;background:${i % 2 ? '#fff' : '#F6F8FA'}`); if (i !== 6) ui(r, f, 18, 0, 700, 44, `font:600 27px/1 ${Q6M};color:#24292F;white-space:nowrap`); return r; });
   const blog = bx(G, 14, 100 + 6 * 48 - 4, 972, 52, 'border-radius:12px;background:#DDF4FF;border:3px solid #54AEFF'); ui(blog, 'src / content / blog · 132 articles', 18, 0, 900, 52, `font:800 27px/1 ${Q6M};color:#0969DA;white-space:nowrap`);
   /* Cloudflare Pages (reconstitution, sans chiffre) */
   const CF = carte(W, 40, 1120, 1000, 330); logoAt(CF, 'cloudflare', 26, 20, 64); ui(CF, 'Pages · reflex-ia', 110, 20, 520, 64, 'font:800 34px/1 var(--font);white-space:nowrap'); recon(CF, 740, 34);
@@ -791,7 +791,7 @@ scene('stack', ['Le stack minimum', 'GitHub héberge le code', 'Cloudflare : en 
   const cur = makeCursor(W, [{ t: m.start, x: 700, y: 300 }, { t: tSrc - .3, x: 400, y: 460 + 100 + 6 * 48 + 22 }, { t: tSrc + .1, x: 400, y: 460 + 100 + 6 * 48 + 22 }, { t: tBtn - .3, x: 40 + 830, y: 1120 + 270 }, { t: tBtn + .1, x: 40 + 830, y: 1120 + 270 }, { t: m.end, x: 600, y: 1900 }]);
   const clk = makeClicks(W, cur, [tSrc, tBtn]);
   TL.forEach((_, i) => ev('pop', s1.start + .2 + i * .25, { amp: .35 })); ev('whoosh', s2.start, { dur: .6 }); ev('pop', tSrc, { amp: .4 }); ev('whoosh', s3.start, { dur: .6 }); ev('ding', tOn, { f: 1568 }); ev('pop', tBtn, { amp: .4 }); ev('whoosh', tBtn + .2, { dur: .6 }); ev('whoosh', s4.start, { dur: .7 }); th.forEach((_, i) => ev('pop', s4.start + .5 + i * .25, { amp: .3 }));
-  return t => { hd(t); TL.forEach((c, i) => glisse(c, t, s1.start + .2 + i * .25, 0, 140)); gr.forEach((r, i) => glisse(r, t, s2.start + .1 + i * .05, 40, 0, .3)); blog.style.opacity = cl(P(t, tSrc, .2) * 3);
+  return t => { hd(t); TL.forEach((c, i) => glisse(c, t, s1.start + .2 + i * .25, 0, 140)); gr.forEach((r, i) => glisse(r, t, s2.start + .1 + i * .05, 40, 0, .3)); glisse(blog, t, s2.start + .4, 40, 0, .3); blog.style.boxShadow = t >= tSrc && t < tSrc + .8 ? '0 0 0 8px rgba(84,174,255,.35)' : 'none';
     const ok = t >= tOn; stt.textContent = ok ? 'Succès' : 'En cours…'; stt.style.color = ok ? Q6G : '#E5A800'; btn.style.transform = `scale(${(1 - .06 * Math.sin(Math.PI * P(t, tBtn - .05, .2))).toFixed(3)})`;
     glisse(live.b, t, tBtn + .2, 0, 160); glisse(md, t, s4.start, -200, 0); arr.style.opacity = cl(P(t, s4.start + .3, .3) * 3); th.forEach((c, i) => glisse(c.b, t, s4.start + .5 + i * .25, 160, 0));
     PL.cam(t, [{ t: m.start, x: 540, y: 150, z: 1 }, { t: s2.start - .1, x: 540, y: 150, z: 1 }, { t: s2.start + .5, x: 540, y: 730, z: 1 }, { t: tSrc + .1, x: 540, y: 760, z: 1 }, { t: tSrc + .5, x: 420, y: 860, z: 1.45 }, { t: s3.start, x: 420, y: 860, z: 1.45 },
@@ -801,14 +801,14 @@ scene('stack', ['Le stack minimum', 'GitHub héberge le code', 'Cloudflare : en 
 
 /* ----- 3 — Claude Code pilote : la demande se tape en français, la vraie page change de charte (build de démonstration) ----- */
 scene('code', ['Claude Code pilote tout', 'Je lui parle', '0 ligne de code'], (root, m) => {
-  const n1 = S(m, 'n1'), tPa = wt(n1, 'parle') - .3, tZe = wt(n1, 'zero') - .2;
+  const n1 = S(m, 'n1'), tPa = wt(n1, 'parle') - .3, tZe = wt(n1, 'ligne') - .45;
   const hd = titres(root, [[kc('Claude Code') + ' pilote tout', n1.start - .1], ['Je lui ' + kc('parle'), tPa], [kc('0 ligne') + ' de code', tZe]]);
   const PL = plateau(root), W = PL.w;
   const { T, line } = q6term(W, 40, 0, 1000, 520);
   const inp = bx(T, 26, 100, 948, 150, 'border-radius:20px;border:2px solid #3A3A4C;background:#1F1F2A'), txt = ui(inp, '', 24, 0, 900, 150, `align-items:center;display:flex;font:600 32px/1.3 ${Q6M};color:#F0EEE6;white-space:normal`);
   const MSG = 'Passe la charte du site en bleu océan, et mets-le en ligne';
   const L = [q6ok('✓') + ' Couleurs changées partout', q6ok('✓') + ' Site vérifié', q6ok('✓') + ' En ligne'].map((h, i) => line(280 + i * 70, h));
-  const H0 = capture(W, q6pc('base-home'), 40, 640, 1000, 1000, 1875), H1 = capture(W, q6pc('ocean-home'), 40, 640, 1000, 1000, 1875); q6tag(W, 'Build de démonstration', 360, 590, 360);
+  const H0 = capture(W, q6pc('base-home'), 40, 640, 1000, 1000, 1875), H1 = capture(W, q6pc('ocean-home'), 40, 640, 1000, 1000, 1875); q6tag(W, 'Build de démonstration', 640, 660, 360);
   const tT = n1.start + .3, tTe = Math.min(tPa + 1.2, n1.end - 1.4), tSend = tTe + .15, tL = [0, 1, 2].map(i => tSend + .35 + i * .35), tW = tL[0] + .1;
   const stk = sticker(W, '0 ligne de code', 300, 540, 480, 40);
   const cur = makeCursor(W, [{ t: m.start, x: 700, y: 400 }, { t: tT - .1, x: 500, y: 175 }, { t: tTe, x: 520, y: 175 }, { t: tSend, x: 950, y: 175 }, { t: m.end, x: 850, y: 900 }]); const clk = makeClicks(W, cur, [tT - .05, tSend]);
