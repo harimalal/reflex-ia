@@ -1,0 +1,110 @@
+[
+ {
+  "id": "t1",
+  "scene": "intro",
+  "attendu": "Soixante-quatre articles de blog en deux mois, avec Claude Code.",
+  "entendu": "Soixante-quatre articles de blog en deux mois avec Claude Code.",
+  "similarite": 1.0,
+  "parole_s": 3.91,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "intro",
+  "attendu": "Environ cinq mille mots chacun, pensés pour le sé-é-o.",
+  "entendu": "Environ cinq mille mots chacun, pensés pour le SEO.",
+  "similarite": 0.95,
+  "parole_s": 2.84,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "Un bon article, c'est d'abord ce que cherche le lecteur, les mots-clés, et un angle original.",
+  "entendu": "Un bon article, c'est d'abord ce que cherche le lecteur, les mots-clés, et un angle original.",
+  "similarite": 1.0,
+  "parole_s": 4.5,
+  "ok_texte": true
+ },
+ {
+  "id": "p2",
+  "scene": "probleme",
+  "attendu": "À la main, ça prend des jours. Une IA sans méthode te sort un texte moyen, que tout le monde a déjà écrit.",
+  "entendu": "À la main, ça prend des jours. Une IA sans méthode te sort un texte moyen que tout le monde a déjà écrit.",
+  "similarite": 1.0,
+  "parole_s": 5.21,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "etapes",
+  "attendu": "Claude Code, lui, suit un système, étape par étape, grâce à ses skills.",
+  "entendu": "Claude Code, lui, suit un système étape par étape grâce à ses skills.",
+  "similarite": 1.0,
+  "parole_s": 4.59,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "etapes",
+  "attendu": "D'abord, les vraies questions des lecteurs, et un angle que les autres n'ont pas pris.",
+  "entendu": "D'abord, les vraies questions des lecteurs, et un angle que les autres n'ont pas pris.",
+  "similarite": 1.0,
+  "parole_s": 3.79,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "etapes",
+  "attendu": "Ensuite, une vraie recherche web : tarifs, notes, retours de terrain.",
+  "entendu": "Ensuite, une vraie recherche web : tarifs, notes, retours de terrain.",
+  "similarite": 1.0,
+  "parole_s": 4.08,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "etapes",
+  "attendu": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet.",
+  "entendu": "Il rédige : un titre pensé pour ce que les gens tapent, un mot-clé principal, une structure adaptée au sujet.",
+  "similarite": 1.0,
+  "parole_s": 5.91,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "etapes",
+  "attendu": "Puis un audit noté sur cent, sur cinq critères. Sous quatre-vingts, il corrige et recommence.",
+  "entendu": "Puis, un audit noté sur cent, sur cinq critères. Sous quatre-vingts, il corrige et recommence.",
+  "similarite": 1.0,
+  "parole_s": 5.56,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "chiffres",
+  "attendu": "Résultat : soixante-quatre articles, notés entre quatre-vingt-cinq et cent sur cent par le processus lui-même.",
+  "entendu": "Résultat, soixante-quatre articles notés entre quatre-vingt-cinq et cent pour cent par le processus lui-même.",
+  "similarite": 0.99,
+  "parole_s": 6.18,
+  "ok_texte": true
+ },
+ {
+  "id": "e1",
+  "scene": "exemples",
+  "attendu": "Un comparatif, un duel, un tutoriel, une analyse de risques : la structure suit le sujet.",
+  "entendu": "Un comparatif, un duel, un tutoriel, une analyse de risque, la structure suit le sujet.",
+  "similarite": 0.99,
+  "parole_s": 5.66,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d’astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétences techniques, rapide et terriblement efficace.",
+  "similarite": 0.98,
+  "parole_s": 5.45,
+  "ok_texte": true
+ }
+]

@@ -1,0 +1,55 @@
+{
+  "total": 62.95,
+  "samples": 64,
+  "maxVisibleWords": 6,
+  "scenes": [
+    {
+      "scène": "intro",
+      "début": 0,
+      "durée": 7.5,
+      "phrases": 2,
+      "mots/s max (légende)": 3.17
+    },
+    {
+      "scène": "probleme",
+      "début": 7.5,
+      "durée": 10.4,
+      "phrases": 2,
+      "mots/s max (légende)": 4.41
+    },
+    {
+      "scène": "etapes",
+      "début": 17.9,
+      "durée": 25.3,
+      "phrases": 5,
+      "mots/s max (légende)": 3.96
+    },
+    {
+      "scène": "chiffres",
+      "début": 43.1,
+      "durée": 6.7,
+      "phrases": 1,
+      "mots/s max (légende)": 2.43
+    },
+    {
+      "scène": "exemples",
+      "début": 49.8,
+      "durée": 6.1,
+      "phrases": 1,
+      "mots/s max (légende)": 2.83
+    },
+    {
+      "scène": "cta",
+      "début": 56,
+      "durée": 7,
+      "phrases": 1,
+      "mots/s max (légende)": 2.39
+    }
+  ],
+  "failures": [
+    "t=50.21s texte absent du script déclaré : « Un format par sujet »",
+    "t=50.81s texte absent du script déclaré : « Un format par sujet »",
+    "t=51.51s texte absent du script déclaré : « Un format par sujet »",
+    "t=52.88s texte absent du script déclaré : « Un format par sujet »"
+  ]
+}

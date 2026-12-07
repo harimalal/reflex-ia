@@ -61,13 +61,13 @@ scene('probleme', ['À la main : des heures', 'Même Canva : rendu moyen', '55 %
     tiles.forEach((tl, i) => { glisse(tl, t, tCa + .2 + i * .1, 0, 50, .4); const sel = i === 4 && t >= tMo - .4; tl.style.transform += sel ? ' scale(1.08)' : ''; tl.style.borderColor = sel ? '#7D2AE8' : '#E4E2EE'; });
     stickerUpd(stM, t, tMo);
     typeIn(pr, '> Fais-moi un carrousel', t, tTy, tTe); tries.forEach((e, i) => show3(e, t, tTr[i])); glisse(ga, t, t55, 0, 60); const gp = io(P(t, t55 + .2, .9)); gf.style.transform = `scaleX(${(.55 * gp).toFixed(3)})`; gv.textContent = Math.round(55 * gp) + ' %';
-    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: .98 }, { t: tCa - .3, x: 560, y: 450, z: 1.0 }, { t: tCa + .4, x: 1780, y: 450, z: .98 }, { t: tMo, x: 1780, y: 470, z: 1.0 }, { t: tCC - .2, x: 1780, y: 470, z: 1.02 }, { t: tCC + .6, x: 540, y: 1580, z: 1.0 }, { t: t55 - .1, x: 540, y: 1600, z: 1.0 }, { t: t55 + .5, x: 540, y: 1810, z: 1.25 }, { t: m.end, x: 540, y: 1815, z: 1.27 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: .98 }, { t: tCa - .3, x: 560, y: 450, z: 1.0 }, { t: tCa + .4, x: 1780, y: 450, z: .98 }, { t: tMo, x: 1780, y: 470, z: 1.0 }, { t: tCC - .2, x: 1780, y: 470, z: 1.02 }, { t: tCC + .6, x: 540, y: 1580, z: 1.0 }, { t: t55 - .1, x: 540, y: 1600, z: 1.0 }, { t: t55 + .5, x: 540, y: 1690, z: 1.06 }, { t: m.end, x: 540, y: 1695, z: 1.08 }]); };
 });
 
 /* ----- 2 — le système : la source (vrai article, on copie l'URL) → Claude Code (angle, texte) → les 11 vraies slides sortent → ton modèle, ta charte, ton point de vue ----- */
 scene('systeme', ['Ta source', 'Angle, texte, images', '11 slides générées', 'Ton modèle', 'Ta charte, ton point de vue'], (root, m) => {
   const s1 = S(m, 's1'), s2 = S(m, 's2'), s3 = S(m, 's3'), tUrl = wt(s1, 'url') - .2, tAn = wt(s2, 'angle') - .15, tTx = wt(s2, 'texte') - .15, tIm = wt(s2, 'images') - .2, tMod = wt(s3, 'modele') - .2, tCh = wt(s3, 'charte') - .2, tPv = wt(s3, 'point') - .15, tRe = wt(s3, 'reste') - .2;
-  const hd = titres(root, [['Ta ' + kc('source'), s1.start - .1], [kc('Angle, texte') + ', images', s2.start - .1], [kc('11 slides') + ' générées', tIm], ['Ton ' + kc('modèle'), tMod], ['Ta ' + kc('charte') + ', ton ' + kc('point de vue'), tCh]]);
+  const hd = titres(root, [['Ta ' + kc('source'), s1.start - .1], ['Angle, texte, ' + kc('images'), s2.start - .1], [kc('11 slides') + ' générées', tIm], ['Ton ' + kc('modèle'), tMod], ['Ta charte, ton ' + kc('point de vue'), tCh]]);
   const PL = plateau(root), W = PL.w;
   /* A — le vrai article (reflex-ia.com) avec une barre d'adresse */
   const brw = carte(W, 60, 0, 960, 900, 'overflow:hidden');
@@ -98,7 +98,7 @@ scene('systeme', ['Ta source', 'Angle, texte, images', '11 slides générées', 
     LS.forEach(({ e, a }) => show3(e, t, a)); GS.forEach((g, i) => { const p = P(t, giv(i), .3); g.b.style.opacity = cl(p * 3); g.b.style.transform = `translateY(${((1 - eo(p)) * 60).toFixed(1)}px)`; g.b.style.visibility = t < giv(i) - .02 ? 'hidden' : 'visible'; g.b.style.outline = t >= tRe + .2 ? `4px solid ${GRN3}` : 'none'; });
     haloUpd(hR, t, wt(s3, 'aimes') - .1, tCh); glisse(mo, t, tCh - .3, -60, 0); L3.forEach(({ e, a }) => show3(e, t, a)); pastilleUpd(pv, t, tRe + .3);
     cur.upd(t, t < s2.start ? 1 : 0); clks(t);
-    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: .98 }, { t: tUrl - .3, x: 540, y: 450, z: .98 }, { t: tUrl + .1, x: 420, y: 80, z: 1.6 }, { t: tUrl + .7, x: 420, y: 80, z: 1.6 }, { t: tUrl + 1.3, x: 540, y: 1470, z: 1.0 },
+    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: .98 }, { t: tUrl - .3, x: 540, y: 450, z: .98 }, { t: tUrl + .1, x: 540, y: 120, z: 1.12 }, { t: tUrl + .7, x: 540, y: 120, z: 1.12 }, { t: tUrl + 1.3, x: 540, y: 1470, z: 1.0 },
       { t: tIm - .1, x: 540, y: 1470, z: 1.0 }, { t: tIm + .5, x: GX + 450, y: GY + 400, z: 1.0 }, { t: tMod - .2, x: GX + 450, y: GY + 400, z: 1.0 }, { t: tMod + .4, x: 1670, y: 250, z: 1.0 },
       { t: tCh - .3, x: 1670, y: 250, z: 1.02 }, { t: tCh + .3, x: 540, y: 1600, z: 1.05 }, { t: tRe - .2, x: 540, y: 1620, z: 1.05 }, { t: tRe + .5, x: GX + 450, y: GY + 460, z: .92 }, { t: m.end, x: GX + 450, y: GY + 470, z: .94 }]); };
 });
@@ -106,7 +106,7 @@ scene('systeme', ['Ta source', 'Angle, texte, images', '11 slides générées', 
 /* ----- 3 — le résultat : Instagram (on fait défiler le vrai carrousel), puis LinkedIn en PDF (on tourne les pages) ----- */
 scene('exemples', ['Résultat, sur Instagram', 'Sur LinkedIn, en PDF'], (root, m) => {
   const e1 = S(m, 'e1'), e2 = S(m, 'e2'), tL = e2.start - .15;
-  const hd = titres(root, [['Résultat, sur ' + kc('Instagram'), e1.start - .1], ['Sur ' + kc('LinkedIn') + ', en PDF', tL]]);
+  const hd = titres(root, [['Résultat, sur ' + kc('Instagram'), e1.start - .1], ['Sur LinkedIn, en ' + kc('PDF'), tL]]);
   const PL = plateau(root), W = PL.w;
   /* Instagram (reconstitution) */
   const MW = 600, MH = 750, ig = carte(W, 210, 0, 660, 940); recon(ig, 420, 20);

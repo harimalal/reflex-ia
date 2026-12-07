@@ -1,0 +1,101 @@
+[
+ {
+  "id": "t1",
+  "scene": "intro",
+  "attendu": "Six carrousels, soixante-deux slides, moins d'un euro d'images chacun en moyenne.",
+  "entendu": "Six carrousels, soixante-deux slides, moins d'un euro d'image chacun en moyenne.",
+  "similarite": 0.99,
+  "parole_s": 4.58,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "intro",
+  "attendu": "Avec ta charte, ton point de vue et ta maquette.",
+  "entendu": "Avec ta charte, ton point de vue et ta maquette.",
+  "similarite": 1.0,
+  "parole_s": 2.5,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "À la main, un carrousel prend des heures.",
+  "entendu": "À la main, un carrousel prend des heures.",
+  "similarite": 1.0,
+  "parole_s": 1.93,
+  "ok_texte": true
+ },
+ {
+  "id": "p2",
+  "scene": "probleme",
+  "attendu": "Les outils IA, même Canva : personnalisation basique, rendu moyen.",
+  "entendu": "Les outils IA, même Canva, personnalisation basique, rendu moyen.",
+  "similarite": 1.0,
+  "parole_s": 4.22,
+  "ok_texte": true
+ },
+ {
+  "id": "p3",
+  "scene": "probleme",
+  "attendu": "Claude Code sans méthode : cinquante-cinq pour cent de mes crédits partis en essais, sur le premier carrousel.",
+  "entendu": "Claude Code sans méthode, cinquante-cinq pour cent de mes crédits partis en essai sur le premier carrousel.",
+  "similarite": 1.0,
+  "parole_s": 6.18,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "systeme",
+  "attendu": "Avec ce système, tu donnes ta source : une URL de blog ou une vidéo.",
+  "entendu": "Avec ce système, tu donnes ta source, une URL de blog ou une vidéo.",
+  "similarite": 1.0,
+  "parole_s": 3.44,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "systeme",
+  "attendu": "L'IA te donne l'angle, le texte et les images.",
+  "entendu": "L'IA te donne l'angle, le texte et les images.",
+  "similarite": 1.0,
+  "parole_s": 2.67,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "systeme",
+  "attendu": "Tu donnes un modèle que tu aimes : ta charte et ton point de vue font le reste.",
+  "entendu": "Tu donnes un modèle que tu aimes, ta charte, et ton point de vue font le reste.",
+  "similarite": 1.0,
+  "parole_s": 3.88,
+  "ok_texte": true
+ },
+ {
+  "id": "e1",
+  "scene": "exemples",
+  "attendu": "Résultat, sur Instagram.",
+  "entendu": "Résultat ? Sur Instagram,",
+  "similarite": 1.0,
+  "parole_s": 1.23,
+  "ok_texte": true
+ },
+ {
+  "id": "e2",
+  "scene": "exemples",
+  "attendu": "Et sur LinkedIn, en PDF.",
+  "entendu": "et sur LinkedIn, en PDF.",
+  "similarite": 1.0,
+  "parole_s": 1.67,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
+  "entendu": "Abonne-toi pour plus d'astuces IA, sans compétence technique, rapide et terriblement efficace.",
+  "similarite": 0.98,
+  "parole_s": 5.29,
+  "ok_texte": true
+ }
+]
