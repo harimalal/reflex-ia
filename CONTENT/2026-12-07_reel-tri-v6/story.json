@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°2 v6 « 463 vidéos supprimées » (7/12/2026) : prototype du style « l'image illustre la voix » (REELS_COMMUN/STYLE_CAMERA.md) ; accroche plus incisive choisie par Hari ; reste du texte inchangé ; voix Zubenelgenubi.",
+ "_note": "Reel n°2 v6b (7/12/2026) : style caméra ; texte resserré (plus direct, insiste sur l'automatique) ; voix Zubenelgenubi en UNE prise (même ton d'une phrase à l'autre), critères accélérés au montage.",
  "model": "gemini-3.8-flash-tts",
  "voice": "Zubenelgenubi",
  "asr_model": "gemini-3.5-flash",
@@ -41,56 +41,27 @@
     },
     {
      "id": "t2",
-     "voice": "Avec Claude in Chrome, et mes propres critères.",
-     "cap": "Avec Claude in Chrome, et mes propres critères."
+     "voice": "Je n'ai rien supprimé moi-même : Claude in Chrome l'a fait tout seul.",
+     "cap": "Je n'ai rien supprimé moi-même : Claude in Chrome l'a fait tout seul."
     }
    ]
   },
   {
-   "id": "probleme",
-   "bg": "#E8F3FB",
+   "id": "liste",
+   "bg": "#F6F5FB",
    "min": 0,
    "caption": true,
    "sentences": [
     {
-     "id": "p1",
-     "voice": "Ta liste « À regarder plus tard » déborde ?",
-     "cap": "Ta liste « À regarder plus tard » déborde ?"
-    },
-    {
-     "id": "p2",
-     "voice": "Ce n'est pas un problème de temps.",
-     "cap": "Ce n'est pas un problème de temps.",
-     "tempo": 0.7
-    },
-    {
-     "id": "p3",
-     "voice": "C'est un problème de tri.",
-     "cap": "C'est un problème de tri."
-    }
-   ]
-  },
-  {
-   "id": "hook",
-   "bg": "#EEECFB",
-   "min": 6,
-   "caption": false,
-   "sentences": [
-    {
-     "id": "h1",
-     "voice": "La mienne : cinq cent quatre-vingt-cinq vidéos annoncées.",
-     "cap": "La mienne : 585 vidéos annoncées."
-    },
-    {
-     "id": "h2",
-     "voice": "Cinq cent onze chargées dans la page.",
-     "cap": "511 chargées dans la page."
+     "id": "l1",
+     "voice": "Ma liste « À regarder plus tard » : cinq cent quatre-vingt-cinq vidéos annoncées, cinq cent onze chargées.",
+     "cap": "Ma liste « À regarder plus tard » : 585 vidéos annoncées, 511 chargées."
     }
    ]
   },
   {
    "id": "criteres",
-   "bg": "#FDEFF4",
+   "bg": "#F6F5FB",
    "min": 0,
    "caption": true,
    "sentences": [
@@ -101,86 +72,65 @@
     },
     {
      "id": "c2",
-     "voice": "À supprimer : les mangas, les vidéos de moins de dix minutes, tout ce qui sort de l'IA et du business.",
-     "cap": "À supprimer : les mangas, les vidéos de moins de 10 minutes, tout ce qui sort de l'IA et du business."
+     "voice": "À supprimer : mangas, moins de dix minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils.",
+     "cap": "À supprimer : mangas, moins de 10 minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils."
     },
     {
      "id": "c3",
-     "voice": "Les titres putaclic, les revues de personnalités, les tutos d'outils.",
-     "cap": "Les titres putaclic, les revues de personnalités, les tutos d'outils."
-    },
-    {
-     "id": "c4",
-     "voice": "À garder : les formations, les startups, les SaaS, et les vidéos de plus de quarante minutes sur Claude Code.",
-     "cap": "À garder : les formations, les startups, les SaaS, et les vidéos de plus de 40 minutes sur Claude Code."
+     "voice": "À garder : formations, startups, SaaS, et plus de quarante minutes sur Claude Code.",
+     "cap": "À garder : formations, startups, SaaS, et plus de 40 minutes sur Claude Code."
     }
    ]
   },
   {
    "id": "extension",
-   "bg": "#ECFAF9",
+   "bg": "#F6F5FB",
    "min": 0,
    "caption": true,
    "sentences": [
     {
      "id": "x1",
-     "voice": "Pourquoi l'extension Chrome, plutôt que Claude Code ou Claude Cowork ?",
-     "cap": "Pourquoi l'extension Chrome, plutôt que Claude Code ou Claude Cowork ?"
-    },
-    {
-     "id": "x2",
-     "voice": "Parce que le tri se fait dans la page YouTube elle-même.",
-     "cap": "Parce que le tri se fait dans la page YouTube elle-même.",
-     "tempo": 0.9
-    },
-    {
-     "id": "x3",
-     "voice": "L'extension travaille dans mon onglet, déjà connecté : aucun mot de passe à donner.",
-     "cap": "L'extension travaille dans mon onglet, déjà connecté : aucun mot de passe à donner."
+     "voice": "Il travaille dans mon onglet YouTube, déjà connecté : aucun mot de passe à donner.",
+     "cap": "Il travaille dans mon onglet YouTube, déjà connecté : aucun mot de passe à donner."
     }
    ]
   },
   {
    "id": "methode",
-   "bg": "#F1EFFD",
+   "bg": "#F6F5FB",
    "min": 0,
-   "caption": false,
+   "caption": true,
    "sentences": [
     {
-     "id": "m2",
-     "voice": "Il fait défiler toute la liste, puis relève le titre, la chaîne et la durée de chaque vidéo.",
-     "cap": "Il fait défiler toute la liste, puis relève le titre, la chaîne et la durée de chaque vidéo."
-    },
-    {
-     "id": "m3",
-     "voice": "Il classe avec une règle pour la durée et des mots-clés pour les thèmes, et je relis ce qu’il garde.",
-     "cap": "Il classe avec une règle pour la durée et des mots-clés pour les thèmes, et je relis ce qu’il garde."
+     "id": "m1",
+     "voice": "Il lit toute la liste : titre, chaîne, durée. Et il classe.",
+     "cap": "Il lit toute la liste : titre, chaîne, durée. Et il classe."
     }
    ]
   },
   {
    "id": "suppression",
-   "bg": "#FBF1ED",
-   "min": 9,
-   "caption": false,
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
    "sentences": [
     {
      "id": "s1",
-     "voice": "Ensuite, il supprime en boucle : le menu, puis « Supprimer de À regarder plus tard ».",
-     "cap": "Ensuite, il supprime en boucle : le menu, puis « Supprimer de À regarder plus tard »."
+     "voice": "Puis il supprime tout seul, en boucle : le menu, « Supprimer de À regarder plus tard », vidéo suivante.",
+     "cap": "Puis il supprime tout seul, en boucle : le menu, « Supprimer de À regarder plus tard », vidéo suivante."
     },
     {
      "id": "s2",
-     "voice": "Un geste toutes les quatre cents millisecondes environ. Ici, accéléré.",
-     "cap": "Un geste toutes les 400 millisecondes environ. Ici, accéléré."
+     "voice": "Un geste toutes les quatre cents millisecondes. Ici, en accéléré.",
+     "cap": "Un geste toutes les 400 millisecondes. Ici, en accéléré."
     }
    ]
   },
   {
    "id": "resultat",
-   "bg": "#ECFAF9",
-   "min": 8,
-   "caption": false,
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
    "sentences": [
     {
      "id": "r1",
@@ -189,8 +139,8 @@
     },
     {
      "id": "r2",
-     "voice": "Environ quatre-vingt-dix pour cent supprimées automatiquement, en une quinzaine de minutes.",
-     "cap": "Environ 90 % supprimées automatiquement, en une quinzaine de minutes."
+     "voice": "Quatre-vingt-dix pour cent supprimées automatiquement. Je n'ai plus qu'à relire les quarante-huit.",
+     "cap": "90 % supprimées automatiquement. Je n'ai plus qu'à relire les 48."
     }
    ]
   },
@@ -208,5 +158,6 @@
    ]
   }
  ],
- "max_mots_visibles": 56
+ "max_mots_visibles": 56,
+ "une_prise": true
 }

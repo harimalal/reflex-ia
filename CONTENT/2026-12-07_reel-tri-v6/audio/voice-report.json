@@ -5,179 +5,107 @@
   "attendu": "J'ai supprimé quatre cent soixante-trois vidéos YouTube en quinze minutes.",
   "entendu": "J'ai supprimé quatre cent soixante-trois vidéos YouTube en quinze minutes.",
   "similarite": 1.0,
-  "parole_s": 3.71,
+  "parole_s": 2.91,
   "ok_texte": true
  },
  {
   "id": "t2",
   "scene": "intro",
-  "attendu": "Avec Claude in Chrome, et mes propres critères.",
-  "entendu": "Avec Claude in Chrome et mes propres critères.",
+  "attendu": "Je n'ai rien supprimé moi-même : Claude in Chrome l'a fait tout seul.",
+  "entendu": "Je n'ai rien supprimé moi-même. Claude in Chrome l'a fait tout seul.",
   "similarite": 1.0,
-  "parole_s": 2.35,
+  "parole_s": 3.57,
   "ok_texte": true
  },
  {
-  "id": "p1",
-  "scene": "probleme",
-  "attendu": "Ta liste « À regarder plus tard » déborde ?",
-  "entendu": "Ta liste à regarder plus tard déborde ?",
+  "id": "l1",
+  "scene": "liste",
+  "attendu": "Ma liste « À regarder plus tard » : cinq cent quatre-vingt-cinq vidéos annoncées, cinq cent onze chargées.",
+  "entendu": "Ma liste À regarder plus tard. Cinq cent quatre-vingt-cinq vidéos annoncées. Cinq cent onze chargées.",
   "similarite": 1.0,
-  "parole_s": 2.29,
-  "ok_texte": true
- },
- {
-  "id": "p2",
-  "scene": "probleme",
-  "attendu": "Ce n'est pas un problème de temps.",
-  "entendu": "Ce n'est pas un problème de temps.",
-  "similarite": 1.0,
-  "parole_s": 1.84,
-  "ok_texte": true
- },
- {
-  "id": "p3",
-  "scene": "probleme",
-  "attendu": "C'est un problème de tri.",
-  "entendu": "C'est un problème de tri.",
-  "similarite": 1.0,
-  "parole_s": 1.14,
-  "ok_texte": true
- },
- {
-  "id": "h1",
-  "scene": "hook",
-  "attendu": "La mienne : cinq cent quatre-vingt-cinq vidéos annoncées.",
-  "entendu": "La mienne, cinq cent quatre-vingt-cinq vidéos annoncées.",
-  "similarite": 1.0,
-  "parole_s": 3.14,
-  "ok_texte": true
- },
- {
-  "id": "h2",
-  "scene": "hook",
-  "attendu": "Cinq cent onze chargées dans la page.",
-  "entendu": "Cinq cent onze chargés dans la page.",
-  "similarite": 0.99,
-  "parole_s": 2.34,
+  "parole_s": 5.04,
   "ok_texte": true
  },
  {
   "id": "c1",
   "scene": "criteres",
   "attendu": "Je lui donne mes critères.",
-  "entendu": "Je lui donne mes critères.",
+  "entendu": "Je lui donne mes critères",
   "similarite": 1.0,
-  "parole_s": 1.22,
+  "parole_s": 1.19,
   "ok_texte": true
  },
  {
   "id": "c2",
   "scene": "criteres",
-  "attendu": "À supprimer : les mangas, les vidéos de moins de dix minutes, tout ce qui sort de l'IA et du business.",
-  "entendu": "À supprimer : les mangas, les vidéos de moins de dix minutes, tout ce qui sort de l'IA et du business.",
-  "similarite": 1.0,
-  "parole_s": 6.6,
+  "attendu": "À supprimer : mangas, moins de dix minutes, hors IA et business, putaclic, revues de personnalités, tutos d'outils.",
+  "entendu": "À supprimer : Manga, moins de dix minutes, Hors-IA Business, pute à clic, revue de personnalité, tuto d'outil. À garder :",
+  "similarite": 0.9,
+  "parole_s": 7.29,
   "ok_texte": true
  },
  {
   "id": "c3",
   "scene": "criteres",
-  "attendu": "Les titres putaclic, les revues de personnalités, les tutos d'outils.",
-  "entendu": "Les titres pute à clic,\nLes revues de personnalités,\nLes tutos d'outils.",
-  "similarite": 0.96,
-  "parole_s": 4.97,
-  "ok_texte": true
- },
- {
-  "id": "c4",
-  "scene": "criteres",
-  "attendu": "À garder : les formations, les startups, les SaaS, et les vidéos de plus de quarante minutes sur Claude Code.",
-  "entendu": "À garder : les formations, les start-ups, les SaaS et les vidéos de plus de quarante minutes sur Claude Code.",
-  "similarite": 1.0,
-  "parole_s": 7.08,
+  "attendu": "À garder : formations, startups, SaaS, et plus de quarante minutes sur Claude Code.",
+  "entendu": "Formation, startup, SaaS et plus de quarante minutes sur Claude Code.",
+  "similarite": 0.92,
+  "parole_s": 3.79,
   "ok_texte": true
  },
  {
   "id": "x1",
   "scene": "extension",
-  "attendu": "Pourquoi l'extension Chrome, plutôt que Claude Code ou Claude Cowork ?",
-  "entendu": "Pourquoi l'extension Chrome plutôt que Claude Code ou Claude Coworker ?",
-  "similarite": 0.99,
-  "parole_s": 4.29,
-  "ok_texte": true
- },
- {
-  "id": "x2",
-  "scene": "extension",
-  "attendu": "Parce que le tri se fait dans la page YouTube elle-même.",
-  "entendu": "Parce que le tri se fait dans la page YouTube elle-même.",
+  "attendu": "Il travaille dans mon onglet YouTube, déjà connecté : aucun mot de passe à donner.",
+  "entendu": "Il travaille dans mon onglet YouTube. Déjà connecté. Aucun mot de passe à donner.",
   "similarite": 1.0,
-  "parole_s": 2.41,
+  "parole_s": 3.33,
   "ok_texte": true
  },
  {
-  "id": "x3",
-  "scene": "extension",
-  "attendu": "L'extension travaille dans mon onglet, déjà connecté : aucun mot de passe à donner.",
-  "entendu": "L'extension travaille dans mon onglet. Déjà connecté, aucun mot de passe à donner.",
-  "similarite": 1.0,
-  "parole_s": 4.26,
-  "ok_texte": true
- },
- {
-  "id": "m2",
+  "id": "m1",
   "scene": "methode",
-  "attendu": "Il fait défiler toute la liste, puis relève le titre, la chaîne et la durée de chaque vidéo.",
-  "entendu": "Il fait défiler toute la liste, puis relève le titre, la chaîne et la durée de chaque vidéo.",
-  "similarite": 1.0,
-  "parole_s": 5.45,
-  "ok_texte": true
- },
- {
-  "id": "m3",
-  "scene": "methode",
-  "attendu": "Il classe avec une règle pour la durée et des mots-clés pour les thèmes, et je relis ce qu’il garde.",
-  "entendu": "Il classe avec une règle pour la durée et des mots-clés pour les thèmes, et je relis ce qu'il garde.",
-  "similarite": 0.99,
-  "parole_s": 4.84,
+  "attendu": "Il lit toute la liste : titre, chaîne, durée. Et il classe.",
+  "entendu": "Il lit toute la liste : titre, chaîne, durée.",
+  "similarite": 0.86,
+  "parole_s": 2.68,
   "ok_texte": true
  },
  {
   "id": "s1",
   "scene": "suppression",
-  "attendu": "Ensuite, il supprime en boucle : le menu, puis « Supprimer de À regarder plus tard ».",
-  "entendu": "Ensuite, il supprime en boucle : le menu, puis supprimer de À regarder plus tard.",
-  "similarite": 1.0,
-  "parole_s": 5.09,
-  "ok_texte": true
+  "attendu": "Puis il supprime tout seul, en boucle : le menu, « Supprimer de À regarder plus tard », vidéo suivante.",
+  "entendu": "et il classe. Puis, il supprime tout seul, en boucle. Le menu",
+  "similarite": 0.59,
+  "parole_s": 4.35,
+  "ok_texte": false
  },
  {
   "id": "s2",
   "scene": "suppression",
-  "attendu": "Un geste toutes les quatre cents millisecondes environ. Ici, accéléré.",
-  "entendu": "Un geste toutes les quatre cents millisecondes environ. Ici accéléré.",
-  "similarite": 1.0,
-  "parole_s": 4.13,
-  "ok_texte": true
+  "attendu": "Un geste toutes les quatre cents millisecondes. Ici, en accéléré.",
+  "entendu": "Supprimer de À regarder plus tard, vidéo suivante. Un geste toutes les quatre cents millisecondes.",
+  "similarite": 0.59,
+  "parole_s": 4.58,
+  "ok_texte": false
  },
  {
   "id": "r1",
   "scene": "resultat",
   "attendu": "Résultat : de cinq cent onze à quarante-huit vidéos.",
-  "entendu": "Résultats : de cinq cent onze à quarante-huit vidéos.",
-  "similarite": 0.99,
-  "parole_s": 3.64,
-  "ok_texte": true
+  "entendu": "Ici en accéléré. Résultat :",
+  "similarite": 0.22,
+  "parole_s": 2.06,
+  "ok_texte": false
  },
  {
   "id": "r2",
   "scene": "resultat",
-  "attendu": "Environ quatre-vingt-dix pour cent supprimées automatiquement, en une quinzaine de minutes.",
-  "entendu": "Environ quatre-vingt-dix pour cent supprimés automatiquement. En une quinzaine de minutes.",
-  "similarite": 0.99,
-  "parole_s": 4.67,
-  "ok_texte": true
+  "attendu": "Quatre-vingt-dix pour cent supprimées automatiquement. Je n'ai plus qu'à relire les quarante-huit.",
+  "entendu": "De cinq cent onze à quarante-huit vidéos. Quatre-vingt-dix pour cent supprimés automatiquement. Je n'ai plus qu'à redire les quarante-huit.",
+  "similarite": 0.81,
+  "parole_s": 5.93,
+  "ok_texte": false
  },
  {
   "id": "k1",
@@ -185,7 +113,7 @@
   "attendu": "Abonne-toi pour plus d'astuces IA : sans compétences techniques, rapides, et terriblement efficaces.",
   "entendu": "Abonne-toi pour plus d'astuces IA, sans compétence technique, rapide et terriblement efficace.",
   "similarite": 0.98,
-  "parole_s": 5.85,
+  "parole_s": 5.08,
   "ok_texte": true
  }
 ]

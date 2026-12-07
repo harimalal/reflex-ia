@@ -57,9 +57,50 @@ def digest(text):  # le cache est lié au texte ET à la voix
 
 
 rows, spent = [], 0
+PRISE = {}   # « une_prise » : tout le texte lu en UNE synthèse (même ton, même accent d'une phrase à l'autre), puis découpé aux silences
+if CFG.get('une_prise'):
+    SENTS = [s for sc in CFG['scenes'] for s in sc['sentences']]
+    full = '\n\n'.join(s['voice'] for s in SENTS)
+    rawall = os.path.join(RAW, 'prise-' + digest(full) + '.wav')
+    if not os.path.exists(rawall):
+        body = {'contents': [{'parts': [{'text': full}]}], 'generationConfig': {'responseModalities': ['AUDIO'],
+                'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': CFG['voice']}}}}}
+        d = call(CFG['model'], body, 'tts-prise')
+        part = d['candidates'][0]['content']['parts'][0]['inlineData']; pcm = base64.b64decode(part['data'])
+        rate = int(re.search(r'rate=(\d+)', part.get('mimeType', '')).group(1)) if 'rate=' in part.get('mimeType', '') else 24000
+        with wave.open(rawall, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
+        spent += 1
+    tot = wav_dur(rawall)
+    err = subprocess.run(['ffmpeg', '-i', rawall, '-af', 'silencedetect=n=-38dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    st = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', err)]; en = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', err)]
+    sil = [(a, b) for a, b in zip(st, en) if a > .2 and b < tot - .2]
+    n = len(SENTS); L = [len(s['voice']) for s in SENTS]; rate = tot / float(sum(L))   # secondes par caractère
+    APROMPT = ("Transcris exactement, en français, ce qui est dit dans cet audio. Écris tous les nombres en toutes lettres. "
+               "Les noms propres anglais (Claude in Chrome, YouTube, SaaS) s'écrivent tels quels. Réponds uniquement par la transcription.")
+    def heard(a, b, tag):
+        seg = os.path.join(WORK, 'tmp', 'seg-%s.wav' % tag)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', rawall, '-ss', '%.3f' % a, '-to', '%.3f' % b, '-ar', '24000', '-ac', '1', seg], check=True)
+        body = {'contents': [{'parts': [{'text': APROMPT}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(seg, 'rb').read()).decode()}}]}]}
+        return call(CFG['asr_model'], body, 'asrseg-' + tag)['candidates'][0]['content']['parts'][0]['text'].strip()
+    bounds, start = [0.0], 0.0
+    for k in range(n - 1):   # frontière k : parmi les silences proches de la fin attendue, celui dont le morceau transcrit colle le mieux à la phrase k
+        expE = start + L[k] * rate
+        cand = sorted([c for c in sil if c[0] > start + .3 and abs((c[0] + c[1]) / 2 - expE) < max(1.6, L[k] * rate * .35)], key=lambda c: abs((c[0] + c[1]) / 2 - expE))[:4]
+        if not cand: cand = sorted([c for c in sil if c[0] > start + .3], key=lambda c: abs((c[0] + c[1]) / 2 - expE))[:2]
+        best, bs = None, -1
+        for i, c in enumerate(cand):
+            h = heard(start, c[0], '%s-%d' % (SENTS[k]['id'], i))
+            sim = difflib.SequenceMatcher(None, norm(SENTS[k]['voice']), norm(h)).ratio() - .02 * i
+            if sim > bs: bs, best = sim, c
+        bounds += [best[0], best[1]]; start = best[1]
+        print('frontière %-3s %.2f s (accord %.2f)' % (SENTS[k]['id'], best[0], bs), flush=True)
+    bounds.append(tot)
+    for k, s in enumerate(SENTS):
+        a, b = bounds[2 * k], bounds[2 * k + 1]; out = os.path.join(RAW, f"{s['id']}-prise-{digest(full)}.wav")
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', rawall, '-ss', '%.3f' % a, '-to', '%.3f' % b, out], check=True); PRISE[s['id']] = out
 for sc in CFG['scenes']:
     for s in sc['sentences']:
-        raw = os.path.join(RAW, f"{s['id']}-{digest(s['voice'])}.wav")
+        raw = PRISE.get(s['id']) or os.path.join(RAW, f"{s['id']}-{digest(s['voice'])}.wav")
         if not os.path.exists(raw):
             body = {'contents': [{'parts': [{'text': s['voice']}]}], 'generationConfig': {'responseModalities': ['AUDIO'],
                     'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': CFG['voice']}}}}}
