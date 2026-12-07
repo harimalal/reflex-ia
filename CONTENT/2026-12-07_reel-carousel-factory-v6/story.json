@@ -1,0 +1,101 @@
+{
+ "_note": "Reel n°7 v6 « Carousel Factory » (7/12/2026) : style caméra (REELS_COMMUN/STYLE_CAMERA.md), accroche plus incisive, texte plus direct, voix Zubenelgenubi en une prise.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "5"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "une_prise": true,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F1EFFD",
+   "min": 5.4,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "o1",
+     "voice": "Trois univers, trois chartes : un seul système de carrousels.",
+     "cap": "Trois univers, trois chartes : un seul système de carrousels."
+    }
+   ]
+  },
+  {
+   "id": "univers",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "a1",
+     "voice": "Pour Reflex IA, les outils IA.",
+     "cap": "Pour Reflex IA, les outils IA."
+    },
+    {
+     "id": "b1",
+     "voice": "Pour une marque de confitures.",
+     "cap": "Pour une marque de confitures."
+    },
+    {
+     "id": "d1",
+     "voice": "Pour du coaching, avec sa propre charte.",
+     "cap": "Pour du coaching, avec sa propre charte."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "n1",
+     "voice": "Je lui donne trois choses : mes données, ma charte, un modèle.",
+     "cap": "Je lui donne trois choses : mes données, ma charte, un modèle."
+    },
+    {
+     "id": "n2",
+     "voice": "Les données : le texte, les photos, l'angle.",
+     "cap": "Les données : le texte, les photos, l'angle."
+    },
+    {
+     "id": "n3",
+     "voice": "La charte : les couleurs, la police, le logo.",
+     "cap": "La charte : les couleurs, la police, le logo."
+    },
+    {
+     "id": "n4",
+     "voice": "Le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie en cinq slides.",
+     "cap": "Le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie en 5 slides.",
+     "tempo": 1.15
+    },
+    {
+     "id": "n5",
+     "voice": "Tu changes les données et la charte : le système fait le reste.",
+     "cap": "Tu changes les données et la charte : le système fait le reste."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 7.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le même système pour ton univers ? Commente « carrousel », et je te l'envoie pour l'adapter à ta sauce !",
+     "cap": "Tu veux le même système pour ton univers ? Commente « carrousel », et je te l'envoie pour l'adapter à ta sauce !"
+    }
+   ]
+  }
+ ]
+}
