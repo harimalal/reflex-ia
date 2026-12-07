@@ -1,0 +1,92 @@
+[
+ {
+  "id": "o1",
+  "scene": "intro",
+  "attendu": "Trois univers, trois chartes : un seul système de carrousels.",
+  "entendu": "Trois univers, trois chartes, un seul système de carrousel.",
+  "similarite": 0.99,
+  "parole_s": 3.16,
+  "ok_texte": true
+ },
+ {
+  "id": "a1",
+  "scene": "univers",
+  "attendu": "Pour Reflex IA, les outils IA.",
+  "entendu": "Pour ReflexIA, les outils IA",
+  "similarite": 0.98,
+  "parole_s": 1.5,
+  "ok_texte": true
+ },
+ {
+  "id": "b1",
+  "scene": "univers",
+  "attendu": "Pour une marque de confitures.",
+  "entendu": "Pour une marque de confiture",
+  "similarite": 0.98,
+  "parole_s": 1.14,
+  "ok_texte": true
+ },
+ {
+  "id": "d1",
+  "scene": "univers",
+  "attendu": "Pour du coaching, avec sa propre charte.",
+  "entendu": "du coaching avec sa propre charte",
+  "similarite": 0.93,
+  "parole_s": 1.74,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "systeme",
+  "attendu": "Je lui donne trois choses : mes données, ma charte, un modèle.",
+  "entendu": "Je lui donne trois choses : mes données, ma charte, un modèle.",
+  "similarite": 1.0,
+  "parole_s": 3.4,
+  "ok_texte": true
+ },
+ {
+  "id": "n2",
+  "scene": "systeme",
+  "attendu": "Les données : le texte, les photos, l'angle.",
+  "entendu": "Les données, le texte, les photos, l'angle.",
+  "similarite": 1.0,
+  "parole_s": 2.48,
+  "ok_texte": true
+ },
+ {
+  "id": "n3",
+  "scene": "systeme",
+  "attendu": "La charte : les couleurs, la police, le logo.",
+  "entendu": "La charte, les couleurs, la police, le logo.",
+  "similarite": 1.0,
+  "parole_s": 1.88,
+  "ok_texte": true
+ },
+ {
+  "id": "n4",
+  "scene": "systeme",
+  "attendu": "Le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie en cinq slides.",
+  "entendu": "Le modèle, une liste, une fabrication pas à pas, des coulisses, une pédagogie en cinq slides.",
+  "similarite": 1.0,
+  "parole_s": 4.32,
+  "ok_texte": true
+ },
+ {
+  "id": "n5",
+  "scene": "systeme",
+  "attendu": "Tu changes les données et la charte : le système fait le reste. Tu veux le même système pour ton univers ?",
+  "entendu": "Tu changes les données et la charte, le système fait le reste. Tu veux le même système pour ton univers ?",
+  "similarite": 1.0,
+  "parole_s": 4.37,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « carrousel », et je te l'envoie pour l'adapter à ta sauce !",
+  "entendu": "Commente carrousel et je te l'envoie pour l'adapter à ta sauce.",
+  "similarite": 1.0,
+  "parole_s": 2.73,
+  "ok_texte": true
+ }
+]

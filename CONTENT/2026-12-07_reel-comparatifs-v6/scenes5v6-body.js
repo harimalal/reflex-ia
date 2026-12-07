@@ -22,10 +22,10 @@ scene('systeme', ['Un skill et un système', 'Une simple question', 'Superficiel
   const PL = plateau(root), W = PL.w;
   const ed = carte(W, 40, 0, 1000, 900, 'background:#1E1E2A'); ui(ed, 'SKILL_COMPARATIF_FACTORY.md', 30, 18, 700, 50, "font:700 26px/1 'JetBrains Mono',monospace;color:#9AD1FF;white-space:nowrap"); recon(ed, 760, 22);
   const lines = SKL5.map((h, i) => ui(ed, h, 40, 100 + i * 64, 930, 56, `font:${h.startsWith('###') ? 600 : 800} ${h.startsWith('# ') ? 32 : 28}px/1 'JetBrains Mono',monospace;color:${h.startsWith('###') ? '#C9C6E8' : '#F0EEE6'};white-space:nowrap`));
-  const ch = carte(W, 40, 1100, 1000, 640); recon(ch, 760, 20);
-  const um = ui(ch, '', 330, 80, 640, 80, 'justify-content:flex-start;padding:0 26px;border-radius:24px;background:#EFEEF4;font:500 32px/1 var(--font);white-space:nowrap');
-  const an = ui(ch, '', 40, 210, 920, 260, `align-items:flex-start;display:block;font:400 32px/1.45 ${SERIF};color:#1E1E2A;white-space:normal`);
-  const ex = pill(ch, 'Exemple', 40, 560, 150, 46, '#0F1020', 22); ex.style.color = '#fff';
+  const ch = carte(W, 40, 1100, 1000, 800); recon(ch, 760, 20);
+  const um = ui(ch, '', 300, 70, 670, 100, 'justify-content:flex-start;padding:0 30px;border-radius:28px;background:#EFEEF4;font:500 38px/1 var(--font);white-space:nowrap');
+  const an = ui(ch, '', 40, 220, 920, 420, `align-items:flex-start;display:block;font:400 40px/1.45 ${SERIF};color:#1E1E2A;white-space:normal`);
+  const ex = pill(ch, 'Exemple', 40, 700, 150, 46, '#0F1020', 22); ex.style.color = '#fff';
   const tb = tab5(W, 'voix', 1200, 1100, 1000);
   const tTy = sb.start + .1, tAn = Math.min(tSup - .2, tTy + 1.1);
   const cur = makeCursor(W, [{ t: s0.start, x: 800, y: 700 }, { t: s0.start + .8, x: 520, y: 100 + 6 * 64 + 28 }, { t: s0.end, x: 560, y: 100 + 9 * 64 + 28 }, { t: tTy, x: 900, y: 1220 }, { t: tPar, x: 900, y: 1300 }, { t: m.end, x: 1700, y: 1400 }]);
@@ -34,7 +34,7 @@ scene('systeme', ['Un skill et un système', 'Une simple question', 'Superficiel
     typeIn(um, 'Quel outil de voix IA choisir ?', t, tTy, tTy + .9); um.style.visibility = t < tTy - .02 ? 'hidden' : 'visible';
     typeIn(an, 'ElevenLabs est souvent cité pour sa qualité. Le choix dépend de vos besoins et de votre budget.', t, tAn, tSup + .2);
     ex.style.opacity = t >= tAn ? 1 : 0; cur.upd(t, 1);
-    PL.cam(t, [{ t: m.start, x: 540, y: 380, z: .95 }, { t: s0.end - .2, x: 540, y: 520, z: 1.0 }, { t: sb.start + .2, x: 540, y: 1420, z: 1.05 }, { t: tPar, x: 540, y: 1420, z: 1.05 }, { t: tPar + .7, x: 1120, y: 1520, z: .52 }, { t: m.end, x: 1140, y: 1520, z: .54 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: 1.05 }, { t: s0.end - .2, x: 540, y: 470, z: 1.08 }, { t: sb.start + .2, x: 540, y: 1500, z: 1.05 }, { t: tPar, x: 540, y: 1500, z: 1.05 }, { t: tPar + .7, x: 1700, y: 1520, z: 1.0 }, { t: m.end, x: 1700, y: 1530, z: 1.02 }]); };
 });
 
 /* ----- 2 — d'abord les critères indispensables (zoom sur les colonnes du vrai tableau), puis la note (colonne /20) et les avis ----- */
@@ -43,24 +43,24 @@ scene('notes', ['Les critères indispensables', 'Une note par outil', 'Rien d\'i
   const hd = titres(root, [['Les critères ' + kc('indispensables'), s2.start - .1], ['Une ' + kc('note') + ' par outil', tNo], [kc('Rien') + ' d\'inventé', tIn]]);
   const PL = plateau(root), W = PL.w, tb = tab5(W, 'voix', 40, 0, 1000);
   const hC = z5(tb, 300, 4, 682, 70), hS = z5(tb, 808, 75, 894, 1300), hA = z5(tb, 1062, 75, 1226, 520);
-  const pas = pastille(W, 'Sans rien inventer', 230, 870, 620, V5);
+  const pas = pastille(W, 'Sans rien inventer', 230, 760, 620, V5);
   const tCr = wt(s2, 'criteres') - .2;
   const cur = makeCursor(W, [{ t: m.start, x: 700, y: 500 }, { t: tCr, x: hC.cx, y: 40 }, { t: tNo, x: hS.cx, y: 120 }, { t: tRe, x: hA.cx, y: 120 }, { t: m.end, x: hA.cx + 40, y: 300 }]);
   ev('whoosh', tCr, { dur: .5 }); ev('pop', tCr + .3, { amp: .4 }); ev('whoosh', tNo, { dur: .5 }); ev('pop', tNo + .4, { amp: .4 }); ev('whoosh', tRe, { dur: .5 }); ev('pop', tRe + .4, { amp: .4 }); ev('ding', tIn + .5, { f: 1568 });
   return t => { hd(t); haloUpd(hC.e, t, tCr + .2, tNo); haloUpd(hS.e, t, tNo + .3, tRe); haloUpd(hA.e, t, tRe + .3, tIn); pastilleUpd(pas, t, tIn + .2); cur.upd(t, 1);
-    PL.cam(t, [{ t: m.start, x: 540, y: 420, z: .95 }, { t: tCr - .1, x: 540, y: 420, z: .95 }, { t: tCr + .5, x: hC.cx, y: 150, z: 2.0 }, { t: tNo - .1, x: hC.cx + 30, y: 160, z: 2.0 }, { t: tNo + .5, x: hS.cx - 60, y: 260, z: 1.8 }, { t: tRe - .1, x: hS.cx - 40, y: 280, z: 1.8 }, { t: tRe + .5, x: hA.cx, y: 260, z: 1.8 }, { t: tIn - .1, x: hA.cx, y: 270, z: 1.8 }, { t: tIn + .6, x: 540, y: 560, z: .9 }, { t: m.end, x: 540, y: 570, z: .92 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 430, z: 1.05 }, { t: tCr - .1, x: 540, y: 430, z: 1.07 }, { t: tCr + .5, x: hC.cx, y: 150, z: 2.0 }, { t: tNo - .1, x: hC.cx + 30, y: 160, z: 2.0 }, { t: tNo + .5, x: hS.cx - 60, y: 260, z: 1.8 }, { t: tRe - .1, x: hS.cx - 40, y: 280, z: 1.8 }, { t: tRe + .5, x: hA.cx, y: 260, z: 1.8 }, { t: tIn - .1, x: hA.cx, y: 270, z: 1.8 }, { t: tIn + .6, x: 540, y: 470, z: 1.05 }, { t: m.end, x: 540, y: 480, z: 1.07 }]); };
 });
 
 /* ----- 3 — le piège : les mêmes critères pour tous ; la caméra descend d'un vrai tableau à l'autre (voix, code, CRM) et cadre leurs critères ----- */
-scene('criteres', ['Le piège : les mêmes critères', 'Voix IA : qualité, clonage, langues', 'Code : suggestions, autonomie, éditeur', 'CRM : pipeline, automatisation, IA native'], (root, m) => {
+scene('criteres', ['Le piège : les mêmes critères', 'Critères voix IA', 'Critères code', 'Critères CRM'], (root, m) => {
   const c1 = S(m, 'c1'), c2 = S(m, 'c2'), c3 = S(m, 'c3'), c4 = S(m, 'c4');
-  const hd = titres(root, [['Le piège : les ' + barre('mêmes critères'), c1.start - .1], [kc('Voix IA') + ' : qualité, clonage, langues', c2.start - .1], [kc('Code') + ' : suggestions, autonomie, éditeur', c3.start - .1], [kc('CRM') + ' : pipeline, automatisation, IA native', c4.start - .1]]);
+  const hd = titres(root, [['Le piège : les ' + barre('mêmes critères'), c1.start - .1], ['Critères ' + kc('voix IA'), c2.start - .1], ['Critères ' + kc('code'), c3.start - .1], ['Critères ' + kc('CRM'), c4.start - .1]]);
   const PL = plateau(root), W = PL.w, tv = tab5(W, 'voix', 40, 0, 1000), tc = tab5(W, 'code', 40, 1000, 1000), tm = tab5(W, 'crm', 40, 1850, 1000);
   const hv = z5(tv, 300, 4, 682, 70), hc = z5(tc, 390, 4, 795, 70), hm = z5(tm, 352, 4, 735, 70);
-  const ZZ = 1.85, at = (h, dy) => ({ x: h.cx + 40, y: h.cy + dy });
+  const ZZ = 2.4, at = (h, dy) => ({ x: h.cx + 20, y: h.cy + dy * .7 });
   ev('whoosh', c1.start, { dur: .5 }); [c2, c3, c4].forEach(s => { ev('whoosh', s.start - .1, { dur: .45 }); ev('pop', s.start + .25, { amp: .4 }); });
   return t => { hd(t); haloUpd(hv.e, t, c2.start + .1, c3.start - .1); haloUpd(hc.e, t, c3.start + .1, c4.start - .1); haloUpd(hm.e, t, c4.start + .1);
-    PL.cam(t, [{ t: m.start, x: 540, y: 1400, z: .36 }, { t: c1.end, x: 540, y: 1400, z: .38 }, { t: c2.start + .3, ...at(hv, 220), z: ZZ }, { t: c3.start - .15, ...at(hv, 230), z: ZZ }, { t: c3.start + .3, ...at(hc, 200), z: ZZ }, { t: c4.start - .15, ...at(hc, 210), z: ZZ }, { t: c4.start + .3, ...at(hm, 200), z: ZZ }, { t: m.end, ...at(hm, 210), z: ZZ }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 430, z: 1.05 }, { t: c1.end, x: 540, y: 440, z: 1.08 }, { t: c2.start + .3, ...at(hv, 220), z: ZZ }, { t: c3.start - .15, ...at(hv, 230), z: ZZ }, { t: c3.start + .3, ...at(hc, 200), z: ZZ }, { t: c4.start - .15, ...at(hc, 210), z: ZZ }, { t: c4.start + .3, ...at(hm, 200), z: ZZ }, { t: m.end, ...at(hm, 210), z: ZZ }]); };
 });
 
 /* ----- 4 — un tableau : note /20, prix, avis (vrai tableau des agents de code, zoom colonne par colonne) ----- */
@@ -72,30 +72,30 @@ scene('tableau', ['Un tableau', 'Notes sur 20', 'Prix', 'Avis'], (root, m) => {
   const cur = makeCursor(W, [{ t: m.start, x: 300, y: 600 }, { t: tN, x: hN.cx, y: 40 }, { t: tP, x: hP.cx, y: 40 }, { t: tA, x: hA.cx, y: 40 }, { t: m.end, x: hA.cx + 30, y: 200 }]); const clk = makeClicks(W, cur, [tN + .05, tP + .05, tA + .05]);
   [tN, tP, tA].forEach(a => { ev('whoosh', a, { dur: .35 }); ev('pop', a + .1, { amp: .4 }); });
   return t => { hd(t); haloUpd(hN.e, t, tN + .2, tP); haloUpd(hP.e, t, tP + .2, tA); haloUpd(hA.e, t, tA + .2); cur.upd(t, 1); clk(t);
-    PL.cam(t, [{ t: m.start, x: 540, y: 360, z: .98 }, { t: tN - .1, x: 540, y: 360, z: 1.0 }, { t: tN + .4, x: hN.cx + 40, y: 230, z: 1.9 }, { t: tP + .4, x: hP.cx, y: 230, z: 1.9 }, { t: tA + .4, x: hA.cx - 10, y: 230, z: 1.9 }, { t: m.end, x: hA.cx - 10, y: 250, z: 1.9 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 360, z: 1.08 }, { t: tN - .1, x: 540, y: 360, z: 1.1 }, { t: tN + .4, x: hN.cx + 60, y: 200, z: 2.4 }, { t: tP + .4, x: hP.cx, y: 200, z: 2.4 }, { t: tA + .4, x: hA.cx - 10, y: 200, z: 2.4 }, { t: m.end, x: hA.cx - 10, y: 215, z: 2.4 }]); };
 });
 
 /* ----- 5 — les cas d'usage : la vraie grille défile, le bon outil de chaque carte s'allume ----- */
 scene('usages', ['Les cas d\'usage', 'Le bon outil pour chacun'], (root, m) => {
   const u1 = S(m, 'u1'), tO = wt(u1, 'outil') - .2;
   const hd = titres(root, [['Les ' + kc('cas d\'usage'), u1.start - .1], ['Le bon ' + kc('outil') + ' pour chacun', tO]]);
-  const PL = plateau(root), W = PL.w, us = capture(W, 'assets/shots/voix-usages.jpg', 90, 0, 900, 673, 739);
+  const PL = plateau(root), W = PL.w, us = capture(W, 'assets/shots/voix-usages.jpg', 40, 0, 1000, 673, 739);
   const CH = [[20, 70, 150, 92], [20, 192, 205, 214], [20, 310, 215, 334], [20, 430, 185, 454], [20, 552, 200, 576], [20, 676, 205, 700]].map(([a, b, c, d]) => z5(us, a, b, c, d));
   ev('whoosh', u1.start, { dur: .6 }); CH.forEach((_, i) => ev('pop', tO + i * .3, { amp: .3 }));
   return t => { hd(t); CH.forEach((h, i) => haloUpd(h.e, t, tO + i * .3));
-    PL.cam(t, [{ t: m.start, x: 540, y: 300, z: 1.25 }, { t: tO, x: 540, y: 420, z: 1.25 }, { t: m.end, x: 540, y: 760, z: 1.1 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 500, z: 1.0 }, { t: tO, x: 540, y: 520, z: 1.02 }, { t: m.end, x: 540, y: 620, z: 1.04 }]); };
 });
 
 /* ----- 6 — un outil par profil : la caméra passe d'une vraie carte de profil à l'autre, au mot dit ----- */
 scene('profils', ['L\'outil adapté à chaque profil', 'Créateur', 'Équipe', 'Développeur', 'Agence'], (root, m) => {
   const pf = S(m, 'pf1'), K = ['createur', 'equipe', 'developpeur', 'agence'].map(k => wt(pf, k) - .2);
   const hd = titres(root, [['L\'outil adapté à ' + kc('chaque profil'), pf.start - .1], [kc('Créateur'), K[0]], [kc('Équipe'), K[1]], [kc('Développeur'), K[2]], [kc('Agence'), K[3]]]);
-  const PL = plateau(root), W = PL.w, pr = capture(W, 'assets/shots/voix-profils.jpg', 90, 0, 900, 673, 717);
+  const PL = plateau(root), W = PL.w, pr = capture(W, 'assets/shots/voix-profils.jpg', 40, 0, 1000, 673, 717);
   const CARD = [[2, 2, 330, 222], [343, 2, 671, 222], [2, 236, 330, 478], [343, 236, 671, 478]].map(([a, b, c, d]) => z5(pr, a, b, c, d));
   K.forEach(a => { ev('whoosh', a, { dur: .4 }); ev('pop', a + .3, { amp: .35 }); });
-  const keys = [{ t: m.start, x: 540, y: 480, z: 1.0 }, { t: K[0] - .1, x: 540, y: 480, z: 1.0 }];
-  CARD.forEach((c, i) => keys.push({ t: K[i] + .35, x: c.cx, y: c.cy, z: 1.85 }, { t: (K[i + 1] || m.end - .6) - .1, x: c.cx, y: c.cy + 6, z: 1.85 }));
-  keys.push({ t: m.end, x: 540, y: 480, z: 1.0 });
+  const keys = [{ t: m.start, x: 540, y: 532, z: 1.0 }, { t: K[0] - .1, x: 540, y: 532, z: 1.02 }];
+  CARD.forEach((c, i) => keys.push({ t: K[i] + .35, x: c.cx, y: c.cy, z: 2.05 }, { t: (K[i + 1] || m.end - .6) - .1, x: c.cx, y: c.cy + 6, z: 2.05 }));
+  keys.push({ t: m.end, x: 540, y: 532, z: 1.0 });
   return t => { hd(t); CARD.forEach((c, i) => haloUpd(c.e, t, K[i] + .3, K[i + 1] || 1e9)); PL.cam(t, keys); };
 });
 
@@ -105,13 +105,12 @@ scene('chiffres', ['28 comparatifs', '6 cas d\'usage', '6 à 8 profils', 'Mes so
   const hd = titres(root, [[kc('28') + ' comparatifs', m.start - .1], [kc('6') + ' cas d\'usage', tU], [kc('6 à 8') + ' profils', tP], ['Mes ' + kc('sources,') + ' pas un test', n3.start - .1]]);
   const PL = plateau(root), W = PL.w, gd = capture(W, 'assets/shots/guides.jpg', 40, 0, 1000, 1280, 3747);
   const h28 = z5(gd, 590, 462, 690, 490);
-  const UU = ['voix', 'code', 'crm'].map((k, i) => capture(W, `assets/shots/${k}-usages.jpg`, 1300 + i * 640, 0, 600, 673, [739, 910, 841][i]));
-  const PP = ['voix', 'code', 'crm'].map((k, i) => capture(W, `assets/shots/${k}-profils.jpg`, 1300 + i * 640, 1200, 600, 673, [717, 741, 721][i]));
+  const UU = capture(W, 'assets/shots/code-usages.jpg', 1240, 0, 1000, 673, 910), PP = capture(W, 'assets/shots/crm-profils.jpg', 1240, 1500, 1000, 673, 721);
   const tv = tab5(W, 'voix', 40, 3200, 1000), hS = z5(tv, 808, 75, 894, 1300, R5);
-  const stk = sticker(W, 'Pas un test indépendant', 160, 3060, 760, 40);
+  const stk = sticker(W, 'Pas un test indépendant', 160, 3820, 760, 40);
   ev('pop', m.start + .4, { amp: .4 }); ev('whoosh', tU - .2, { dur: .6 }); ev('whoosh', tP - .2, { dur: .5 }); ev('whoosh', n3.start - .1, { dur: .7 }); ev('thump', n3.start + .6, { amp: .4 });
   return t => { hd(t); haloUpd(h28.e, t, m.start + .3, tU); haloUpd(hS.e, t, n3.start + .4); stickerUpd(stk, t, wt(n3, 'test') - .2);
-    PL.cam(t, [{ t: m.start, x: h28.cx, y: h28.cy + 120, z: 1.5 }, { t: tU - .3, x: h28.cx, y: h28.cy + 140, z: 1.45 }, { t: tU + .4, x: 2240, y: 440, z: .52 }, { t: tP - .2, x: 2240, y: 460, z: .52 }, { t: tP + .4, x: 2240, y: 1560, z: .55 }, { t: n3.start - .1, x: 2240, y: 1570, z: .55 }, { t: n3.start + .6, x: 600, y: 3350, z: .95 }, { t: m.end, x: 620, y: 3380, z: .97 }]); };
+    PL.cam(t, [{ t: m.start, x: h28.cx, y: h28.cy + 120, z: 1.5 }, { t: tU - .3, x: h28.cx, y: h28.cy + 140, z: 1.45 }, { t: tU + .4, x: 1740, y: 560, z: .98 }, { t: tP - .2, x: 1740, y: 640, z: 1.0 }, { t: tP + .4, x: 1740, y: 2035, z: 1.0 }, { t: n3.start - .1, x: 1740, y: 2045, z: 1.02 }, { t: n3.start + .6, x: 540, y: 3600, z: 1.05 }, { t: m.end, x: 540, y: 3610, z: 1.07 }]); };
 });
 
 scene('cta', ['Commente « comparatif »', 'comparatif', 'Je t’envoie le système IA'], (root, m) => {

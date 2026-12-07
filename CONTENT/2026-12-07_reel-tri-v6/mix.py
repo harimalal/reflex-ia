@@ -36,7 +36,9 @@ def mean_volume(path):
 inputs, filters, labels = [], [], []
 for i, s in enumerate(SEGS):
     src, tmp = os.path.join(WORK, 'trim', s['id'] + '.wav'), os.path.join(WORK, 'seg', s['id'] + '.wav')
-    r = run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', 'aresample=48000', '-ac', '1', tmp])
+    dur = float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]).stdout.strip())
+    # fondus courts au début et à la fin de chaque phrase : plus de « clic » de coupure (retour de Hari 7/12)
+    r = run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f'aresample=48000,afade=t=in:d=0.015,afade=t=out:st={max(0, dur - 0.09):.3f}:d=0.09', '-ac', '1', tmp])
     if r.returncode: sys.exit(r.stderr)
     gain = TARGET_MEAN_DB - mean_volume(tmp)
     ms = int(round(s['start'] * 1000))
@@ -64,7 +66,7 @@ js = json.loads(p1.stderr[p1.stderr.rindex('{'):p1.stderr.rindex('}') + 1])
 ln2 = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}"
        f":measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
 final_wav = os.path.join(WORK, 'mix-histoire.wav')
-r = run(['ffmpeg', '-y', '-loglevel', 'error', *common, '-filter_complex', mix + f';[m]{ln2},aresample=48000[o]', '-map', '[o]', '-ac', '2', final_wav])
+r = run(['ffmpeg', '-y', '-loglevel', 'error', *common, '-filter_complex', mix + f';[m]{ln2},aresample=48000,afade=t=out:st={TOTAL - 0.5:.3f}:d=0.5[o]', '-map', '[o]', '-ac', '2', final_wav])
 if r.returncode: sys.exit(r.stderr)
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

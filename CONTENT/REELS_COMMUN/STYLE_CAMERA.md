@@ -34,8 +34,15 @@ Aucune des deux n'est copiée : on reprend la grammaire, pas les visuels.
 ## Règles pour nos reels (Reflex IA)
 - On garde : **sous-titres karaoké**, **couverture** et **ouverture animée en calques**.
 - On supprime : la mise en page figée à 2 fenêtres, l'étiquette de scène fixe, la carte « Outils », les fenêtres chrome autour de tout.
-- **Plateau** : fond clair constant (couleur Reflex IA), un sujet centré qui occupe 55–75 % de la largeur (nos captures réelles doivent rester lisibles sur téléphone), titre court en haut, sous-titres en bas.
+- **Plateau** : fond clair constant (couleur Reflex IA), titre court en haut, sous-titres en bas.
+- **Le sujet remplit l'image (retour de Hari, 7/12)** : au repos, ≥ 90 % de la largeur (≈ 980 px sur 1080) et ≥ 75 % de la hauteur de la zone image (y 450 → 1450) — on zoome la caméra ou on dessine plus grand ; jamais une petite carte au milieu d'un grand vide. Chaque élément glisse ensuite vers le suivant, il peut donc être grand.
+- **Formes variées d'un encart à l'autre** : capture plein cadre, colonne haute, tableau large, gros chiffre, téléphone en hauteur — pas une suite de cartes de même taille.
 - **Une idée ≈ 2,5–5 s** ; à l'intérieur, un changement visible toutes les 0,5–1 s (jamais plus de 2 « gros » mouvements par phrase).
 - **Réalisme** : vraie capture chaque fois qu'elle existe, **entière au repos** ; la caméra zoome sur la partie dite, puis revient. Interfaces reconstituées fidèles (même typo, mêmes couleurs que l'original), étiquette « Reconstitution » discrète dans le coin de l'objet.
 - **Accroche** : 1 phrase, chiffre ou verdict en tête, ≤ 8 mots, écrite en grand avant la couverture.
 - Sons : un « pop » doux à chaque ligne qui arrive, un « whoosh » à chaque glissement.
+- **Méthodes manuelles (retour de Hari, 7/12)** : quand une façon de faire sans IA existe, on la montre aussi (gestes réels à la main, étapes manuelles), avec des faits vrais seulement — ex. n°2 : « À la main : 511 × 2 clics ».
+- **Pas d'accéléré à tout prix** : pas de `tempo` sur la voix sauf une vraie énumération ; accéléré visuel seulement quand le texte le dit.
+- **Sous-titres : ne pas y toucher** (taille, position, style actuels).
+- **Titres en gros** : `titres()` choisit la taille (jusqu'à 84 px, toujours sur une ligne).
+- **Son** : fondu de 15 ms à l'entrée et 90 ms à la sortie de chaque phrase, fondu de sortie de 0,5 s en fin de vidéo (`mix.py` du n°2 v6) — plus de « clic » de coupure.

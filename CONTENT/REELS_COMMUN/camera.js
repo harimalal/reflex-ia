@@ -18,7 +18,9 @@ function plateau(root) {
 /* titre de l'idée (en haut) : liste [[html, t]] ; un mot-clé coloré avec kc('mot') ; rayé avec <s> */
 const kc = (s, col = 'var(--violet,#6C5CE7)') => `<span style="color:${col};margin:0 .22em">${s}</span>`;
 const barre = s => `<span style="margin:0 .22em;text-decoration:line-through;text-decoration-color:#E5383B;text-decoration-thickness:.12em">${s}</span>`;
-const titres = (root, list) => swap(root, 'lbl', list.map(([html, a]) => ({ html, a })), 40, LAB_Y, 1000, LAB_H);
+/* titres en gros (retour de Hari 7/12) : taille selon la longueur, jusqu'à 84 px, toujours sur une ligne */
+const titreFs = html => { const n = html.replace(/<[^>]+>/g, '').length; return Math.max(52, Math.min(84, Math.floor(1820 / Math.max(1, n)))); };
+const titres = (root, list) => swap(root, 'lbl', list.map(([html, a]) => ({ html, a, fs: titreFs(html) })), 40, LAB_Y, 1000, LAB_H);
 /* boîte décorative */
 const bx = (p, x, y, w, h, css = '') => { const e = mk(p, 'abs', null); e.dataset.deco = ''; place(e, x, y, w, h); e.style.cssText += ';' + css; return e; };
 /* vraie capture, ENTIÈRE (largeur w, hauteur au ratio de l'image W × H) */
