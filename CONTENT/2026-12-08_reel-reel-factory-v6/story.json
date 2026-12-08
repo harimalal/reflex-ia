@@ -1,0 +1,149 @@
+{
+ "_note": "Reel n°9 v6 « Reel Factory » (8/12/2026) : style caméra (REELS_COMMUN/STYLE_CAMERA.md), texte resserré, voix Zubenelgenubi en une prise.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "20"
+ ],
+ "cta_contient": "Commente",
+ "une_prise": true,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#FBF1ED",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "h1",
+     "voice": "Je ne monte plus mes reels : c'est Claude qui le fait.",
+     "cap": "Je ne monte plus mes reels : c'est Claude qui le fait."
+    },
+    {
+     "id": "h2",
+     "voice": "Les reels accrochent le plus, mais en faire un, c'est un casse-tête.",
+     "cap": "Les reels accrochent le plus, mais en faire un, c'est un casse-tête."
+    }
+   ]
+  },
+  {
+   "id": "craft",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Il faut du fond, sinon on décroche.",
+     "cap": "Il faut du fond, sinon on décroche."
+    },
+    {
+     "id": "s3",
+     "voice": "Et de la forme : des effets, une transition toutes les quelques secondes, tout écrit au mot près.",
+     "cap": "Et de la forme : des effets, une transition toutes les quelques secondes, tout écrit au mot près."
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Claude écrit le script, choisit les images, place les effets et cale la voix.",
+     "cap": "Claude écrit le script, choisit les images, place les effets et cale la voix."
+    }
+   ]
+  },
+  {
+   "id": "valide",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Toi, tu valides le texte. C'est tout.",
+     "cap": "Toi, tu valides le texte. C'est tout."
+    }
+   ]
+  },
+  {
+   "id": "refait",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Un truc ne te plaît pas ? Tu le dis, il refait.",
+     "cap": "Un truc ne te plaît pas ? Tu le dis, il refait."
+    },
+    {
+     "id": "s8",
+     "voice": "Fond trop sombre, titre illisible : une phrase, et c'est corrigé.",
+     "cap": "Fond trop sombre, titre illisible : une phrase, et c'est corrigé."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "C'est un système : tu le règles une seule fois. Ta charte, ton ton, tes effets préférés.",
+     "cap": "C'est un système : tu le règles une seule fois. Ta charte, ton ton, tes effets préférés."
+    }
+   ]
+  },
+  {
+   "id": "nouvelle",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Ensuite, tu demandes : fais-moi une nouvelle vidéo. Elle sort en vingt minutes.",
+     "cap": "Ensuite, tu demandes : fais-moi une nouvelle vidéo. Elle sort en 20 minutes."
+    }
+   ]
+  },
+  {
+   "id": "montage",
+   "bg": "#F6F5FB",
+   "min": 4.5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Toutes ces vidéos sont sorties comme ça.",
+     "cap": "Toutes ces vidéos sont sorties comme ça."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 6.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le même système ? Commente « reel », je te l'envoie.",
+     "cap": "Tu veux le même système ? Commente « reel », je te l'envoie."
+    }
+   ]
+  }
+ ]
+}
