@@ -12,8 +12,8 @@ const layers = fs.readFileSync(path.join(__dirname, 'assets', 'layers', 'layers.
 const commun = fs.readFileSync(path.join(SK, 'commun-ouverture-soustitres.js'), 'utf8');
 const common = fs.readFileSync(path.join(__dirname, '..', 'REELS_COMMUN', 'enregistrement.js'), 'utf8');
 const cam = fs.readFileSync(path.join(__dirname, '..', 'REELS_COMMUN', 'camera.js'), 'utf8');
-const body = common + '\n' + cam + '\n' + fs.readFileSync(path.join(__dirname, 'scenes2v6-body.js'), 'utf8');
-const head = `/* ===== reel n°2 v6 — « Trier 511 vidéos YouTube avec Claude in Chrome ». Standard Reflex IA. ===== */\nconst LAYERS = ${layers};\n`;
+const body = common + '\n' + cam + '\n' + fs.readFileSync(path.join(__dirname, 'scenes1v6-body.js'), 'utf8');
+const head = `/* ===== reel n°1 v6 — « 285 pages non indexées ». Standard Reflex IA. ===== */\nconst LAYERS = ${layers};\n`;
 let html = tpl.slice(0, iA) + head + commun + '\n' + s18.slice(a, b) + '\n' + body + '\n' + tpl.slice(iB);
-html = html.replace('<title>Reel n°N</title>', '<title>Reel n°2 — Trier 511 vidéos YouTube avec Claude in Chrome</title>');
+html = html.replace('<title>Reel n°N</title>', '<title>Reel n°1 — 285 pages non indexées</title>');
 fs.writeFileSync(path.join(__dirname, 'story.html'), html); console.log('story.html', html.length, 'octets');

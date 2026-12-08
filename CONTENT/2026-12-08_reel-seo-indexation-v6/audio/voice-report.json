@@ -1,0 +1,164 @@
+[
+ {
+  "id": "t1",
+  "scene": "intro",
+  "attendu": "Deux cent quatre-vingt-cinq pages non indexées. Claude Code a trouvé pourquoi.",
+  "entendu": "Deux cent quatre-vingt-cinq pages non indexées. Claude Code a trouvé pourquoi.",
+  "similarite": 1.0,
+  "parole_s": 4.0,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "intro",
+  "attendu": "Tout automatique, en une seule commande.",
+  "entendu": "Tout automatique en une seule commande.",
+  "similarite": 1.0,
+  "parole_s": 2.2,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "probleme",
+  "attendu": "Ton site n'est pas référencé sur Google ? Ce ne sont ni tes articles, ni ta boutique.",
+  "entendu": "Ton site n'est pas référencé sur Google ? Ce ne sont ni tes articles, ni ta boutique ?",
+  "similarite": 1.0,
+  "parole_s": 5.33,
+  "ok_texte": true
+ },
+ {
+  "id": "p2",
+  "scene": "probleme",
+  "attendu": "Ce sont tes pages : mal indexées, ou pas du tout.",
+  "entendu": "Ce sont tes pages mal indexées ou pas du tout.",
+  "similarite": 1.0,
+  "parole_s": 2.75,
+  "ok_texte": true
+ },
+ {
+  "id": "h1",
+  "scene": "hook",
+  "attendu": "Sur mon blog : deux cent quatre-vingt-cinq pages non indexées, pour cent trente-deux articles.",
+  "entendu": "Sur mon blog, deux cent quatre-vingt-cinq pages non indexées pour cent trente-deux articles.",
+  "similarite": 1.0,
+  "parole_s": 3.49,
+  "ok_texte": true
+ },
+ {
+  "id": "i1",
+  "scene": "indexation",
+  "attendu": "Avant les mots-clés, Google doit connaître la page : c'est l'indexation. Sinon, elle n'apparaît jamais.",
+  "entendu": "Avant les mots-clés, Google doit connaître la page. C'est l'indexation. Sinon, elle n'apparaît jamais.",
+  "similarite": 1.0,
+  "parole_s": 4.74,
+  "ok_texte": true
+ },
+ {
+  "id": "c1",
+  "scene": "console",
+  "attendu": "La Search Console donne le nombre, pas la cause.",
+  "entendu": "La Search Console donne le nombre, pas la cause.",
+  "similarite": 1.0,
+  "parole_s": 2.65,
+  "ok_texte": true
+ },
+ {
+  "id": "c2",
+  "scene": "console",
+  "attendu": "Claude Code a lu le code du site. Les causes étaient bêtes.",
+  "entendu": "Claude Code a lu le code du site. Les causes étaient bêtes.",
+  "similarite": 1.0,
+  "parole_s": 2.75,
+  "ok_texte": true
+ },
+ {
+  "id": "a1",
+  "scene": "slash",
+  "attendu": "Une même page sous deux adresses : avec un slash à la fin, et sans. Pour Google : un doublon.",
+  "entendu": "Une même page sous deux adresses avec un slash à la fin et sans. Pour Google, un doublon.",
+  "similarite": 1.0,
+  "parole_s": 5.03,
+  "ok_texte": true
+ },
+ {
+  "id": "f1",
+  "scene": "filtres",
+  "attendu": "Les filtres du menu fabriquaient de fausses pages : soixante-six rangées en doublon.",
+  "entendu": "Les filtres du menu, fabrication de fausses pages, soixante-six rangées en double.",
+  "similarite": 0.94,
+  "parole_s": 3.67,
+  "ok_texte": true
+ },
+ {
+  "id": "n1",
+  "scene": "fichier",
+  "attendu": "Un fichier changeait de nom à chaque mise en ligne : Google tombait sur une erreur quatre cent quatre.",
+  "entendu": "Un fichier changeait de nom à chaque mise en ligne. Google tombait sur une erreur quatre cent quatre.",
+  "similarite": 1.0,
+  "parole_s": 3.66,
+  "ok_texte": true
+ },
+ {
+  "id": "m1",
+  "scene": "articles",
+  "attendu": "Neuf articles vus mais pas indexés : j'y ai ajouté des liens.",
+  "entendu": "Neuf articles vus mais pas indexés. J'y ai ajouté des liens.",
+  "similarite": 1.0,
+  "parole_s": 2.98,
+  "ok_texte": true
+ },
+ {
+  "id": "r1",
+  "scene": "corrections",
+  "attendu": "Cinq corrections. Un commit chacun. Vingt-trois minutes.",
+  "entendu": "Cinq corrections. Un commit chacun. Vingt-trois minutes.",
+  "similarite": 1.0,
+  "parole_s": 3.32,
+  "ok_texte": true
+ },
+ {
+  "id": "r2",
+  "scene": "avantapres",
+  "attendu": "Avant, après : cent quarante adresses à corriger, zéro. Vingt-trois liens de filtres, zéro. Un fichier qui change de nom, zéro.",
+  "entendu": "Avant, après. Cent quarante adresses à corriger : zéro. Vingt-trois liens de filtre : zéro. Un fichier qui change de nom : zéro.",
+  "similarite": 1.0,
+  "parole_s": 7.81,
+  "ok_texte": true
+ },
+ {
+  "id": "r3",
+  "scene": "avantapres",
+  "attendu": "Et vingt-sept liens vers les articles oubliés.",
+  "entendu": "et vingt-sept liens vers les articles oubliés.",
+  "similarite": 1.0,
+  "parole_s": 1.57,
+  "ok_texte": true
+ },
+ {
+  "id": "z1",
+  "scene": "resultat",
+  "attendu": "Côté site, tout est corrigé et vérifié.",
+  "entendu": "Écoute, tes sites, tout est corrigé et vérifié.",
+  "similarite": 0.86,
+  "parole_s": 1.68,
+  "ok_texte": true
+ },
+ {
+  "id": "z2",
+  "scene": "resultat",
+  "attendu": "Côté Google : réponse le huit décembre. Objectif : cent cinquante-cinq à cent soixante pages indexées.",
+  "entendu": "Côté Google, réponse le huit décembre. Objectif cent cinquante-cinq à cent soixante pages indexées.",
+  "similarite": 1.0,
+  "parole_s": 5.36,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "La méthode complète, sur Reflex IA point com.",
+  "entendu": "La méthode complète sur reflexia.com.",
+  "similarite": 0.91,
+  "parole_s": 2.32,
+  "ok_texte": true
+ }
+]

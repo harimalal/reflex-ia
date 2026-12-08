@@ -1,0 +1,130 @@
+{
+ "_note": "Reel n°8 v6 « Content Factory » (8/12/2026) : style caméra (REELS_COMMUN/STYLE_CAMERA.md), texte resserré (accroche « Une source. 30 jours de contenu »), voix Zubenelgenubi en une prise.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "gap_sentence": 0.12,
+ "gap_scene": 0.5,
+ "lead": 0.15,
+ "tail": 0.3,
+ "nombres_autorises": [
+  "0",
+  "30",
+  "5",
+  "4",
+  "2",
+  "6",
+  "7"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 4.8,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "h1",
+     "voice": "Une source. Trente jours de contenu, pour tous tes réseaux.",
+     "cap": "Une source. 30 jours de contenu, pour tous tes réseaux."
+    }
+   ]
+  },
+  {
+   "id": "avantages",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "a1",
+     "voice": "Un article, un test ou une idée : tu le donnes une seule fois.",
+     "cap": "Un article, un test ou une idée : tu le donnes une seule fois."
+    },
+    {
+     "id": "a2",
+     "voice": "Tu récupères tes posts pour LinkedIn, X, Instagram, Pinterest et TikTok.",
+     "cap": "Tu récupères tes posts pour LinkedIn, X, Instagram, Pinterest et TikTok.",
+     "tempo": 1.15
+    },
+    {
+     "id": "a4",
+     "voice": "Zéro euro d'outil en plus : tout tourne avec Claude.",
+     "cap": "0 € d'outil en plus : tout tourne avec Claude."
+    }
+   ]
+  },
+  {
+   "id": "anatomie",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "n1",
+     "voice": "Dedans, un skill Claude en cinq pièces.",
+     "cap": "Dedans, un skill Claude en 5 pièces."
+    },
+    {
+     "id": "n2",
+     "voice": "Ta voix, c'est ta façon de parler et les mots que tu évites. Ton style :",
+     "cap": "Ta voix, c'est ta façon de parler et les mots que tu évites. Ton style :"
+    },
+    {
+     "id": "n3",
+     "voice": "Une accroche, une preuve, une limite, pour qu'on lise jusqu'au bout.",
+     "cap": "Une accroche, une preuve, une limite, pour qu'on lise jusqu'au bout."
+    },
+    {
+     "id": "n4",
+     "voice": "Une fabrique par réseau : LinkedIn pour la leçon, X pour la version courte, et le carrousel en quatre formats.",
+     "cap": "Une fabrique par réseau : LinkedIn pour la leçon, X pour la version courte, et le carrousel en 4 formats."
+    },
+    {
+     "id": "n5",
+     "voice": "La direction artistique : une accroche et un fond différents à chaque carrousel.",
+     "cap": "La direction artistique : une accroche et un fond différents à chaque carrousel."
+    },
+    {
+     "id": "n6",
+     "voice": "Le contrôle : mots bannis, longueurs, sources, tout est vérifié avant que tu publies.",
+     "cap": "Le contrôle : mots bannis, longueurs, sources, tout est vérifié avant que tu publies."
+    }
+   ]
+  },
+  {
+   "id": "apports",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "r1",
+     "voice": "Résultat : ça sonne comme toi, pas comme une IA.",
+     "cap": "Résultat : ça sonne comme toi, pas comme une IA."
+    },
+    {
+     "id": "r4",
+     "voice": "Toi, tu relis, tu valides, et tu publies.",
+     "cap": "Toi, tu relis, tu valides, et tu publies."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 7.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le même système ? Commente « contenu », et je te l'envoie pour l'adapter à ta sauce !",
+     "cap": "Tu veux le même système ? Commente « contenu », et je te l'envoie pour l'adapter à ta sauce !"
+    }
+   ]
+  }
+ ]
+}
