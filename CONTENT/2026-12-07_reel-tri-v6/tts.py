@@ -59,6 +59,28 @@ def digest(text):  # le cache est lié au texte ET à la voix
     return hashlib.sha1((CFG['model'] + '|' + CFG['voice'] + '|' + text).encode('utf-8')).hexdigest()[:10]
 
 
+def clean_tail(p):
+    """Retire, en fin de phrase, un bout de son isolé (< 0,3 s après un silence) : artefact de fin de synthèse = « clic » entendu par Hari (7/12)."""
+    w = wave.open(p); sr = w.getframerate(); n = w.getnframes(); ch = w.getnchannels(); sw = w.getsampwidth(); raw = w.readframes(n); w.close()
+    if sw != 2: return
+    import struct, math
+    smp = struct.unpack('<%dh' % (len(raw) // 2), raw)[::ch]; win = int(.02 * sr)
+    db = [20 * math.log10(math.sqrt(sum(x * x for x in smp[i:i + win]) / win) / 32768 + 1e-9) for i in range(0, len(smp) - win + 1, win)]
+    on = [d > -38 for d in db]; runs, i = [], 0
+    while i < len(on):
+        if on[i]:
+            j = i
+            while j < len(on) and on[j]: j += 1
+            runs.append((i, j)); i = j
+        else: i += 1
+    while len(runs) > 1 and (runs[-1][1] - runs[-1][0]) * .02 < .3 and (runs[-1][0] - runs[-2][1]) * .02 >= .12:
+        runs.pop()
+    if not runs: return
+    end = min(len(smp), (runs[-1][1] + 6) * win)
+    if end < len(smp) - win:
+        out = wave.open(p, 'wb'); out.setnchannels(1); out.setsampwidth(2); out.setframerate(sr); out.writeframes(struct.pack('<%dh' % end, *smp[:end])); out.close()
+
+
 rows, spent = [], 0
 PRISE = {}   # « une_prise » : tout le texte lu en UNE synthèse (même ton, même accent d'une phrase à l'autre), puis découpé aux silences
 if CFG.get('une_prise'):
@@ -119,6 +141,7 @@ for sc in CFG['scenes']:
         af = 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse'
         if s.get('tempo') or CFG.get('tempo'): af += ',atempo=%s' % (s.get('tempo') or CFG.get('tempo'))   # ralentissement ponctuel d'une phrase lue trop vite par la synthèse
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af', af, '-ar', '24000', '-ac', '1', tr], check=True)
+        clean_tail(tr)
         prompt = ("Transcris exactement, en français, ce qui est dit dans cet audio. Écris tous les nombres en toutes lettres "
                   "(par exemple « vingt-trois »). Les noms propres anglais (Claude in Chrome, YouTube, SaaS) s'écrivent tels quels. Réponds uniquement par la transcription.")
         body = {'contents': [{'parts': [{'text': prompt}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(tr, 'rb').read()).decode()}}]}]}

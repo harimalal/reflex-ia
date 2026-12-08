@@ -38,17 +38,22 @@ scene('systeme', ['Un skill et un système', 'Une simple question', 'Superficiel
 });
 
 /* ----- 2 — d'abord les critères indispensables (zoom sur les colonnes du vrai tableau), puis la note (colonne /20) et les avis ----- */
-scene('notes', ['Les critères indispensables', 'Une note par outil', 'Rien d\'inventé'], (root, m) => {
+scene('notes', ['Les critères indispensables', 'Une note par outil', 'À la main : un onglet par outil', 'Rien d\'inventé'], (root, m) => {
   const s2 = S(m, 's2'), s3 = S(m, 's3'), tNo = wt(s3, 'note') - .2, tRe = wt(s3, 'recherche') - .2, tIn = wt(s3, 'inventer') - .3;
-  const hd = titres(root, [['Les critères ' + kc('indispensables'), s2.start - .1], ['Une ' + kc('note') + ' par outil', tNo], [kc('Rien') + ' d\'inventé', tIn]]);
+  const hd = titres(root, [['Les critères ' + kc('indispensables'), s2.start - .1], ['Une ' + kc('note') + ' par outil', tNo], ['À la main : ' + kc('un onglet par outil'), tRe], [kc('Rien') + ' d\'inventé', tIn]]);
   const PL = plateau(root), W = PL.w, tb = tab5(W, 'voix', 40, 0, 1000);
   const hC = z5(tb, 300, 4, 682, 70), hS = z5(tb, 808, 75, 894, 1300), hA = z5(tb, 1062, 75, 1226, 520);
   const pas = pastille(W, 'Sans rien inventer', 230, 760, 620, V5);
+  /* la méthode manuelle : un onglet par outil du vrai tableau (les 8 outils voix), ouverts un à un */
+  const TL5 = ['ElevenLabs', 'Play.ht', 'Murf AI', 'Speechify', 'Resemble AI', 'LOVO AI', 'Descript', 'WellSaid Labs'], br = carte(W, 40, -330, 1000, 290); recon(br, 760, 16);
+  const tabs5 = TL5.map((n, i) => ui(br, n, 20 + (i % 4) * 242, 70 + Math.floor(i / 4) * 100, 230, 82, 'justify-content:center;border-radius:16px;background:#F1F0F6;font:700 27px/1 var(--font);white-space:nowrap'));
   const tCr = wt(s2, 'criteres') - .2;
-  const cur = makeCursor(W, [{ t: m.start, x: 700, y: 500 }, { t: tCr, x: hC.cx, y: 40 }, { t: tNo, x: hS.cx, y: 120 }, { t: tRe, x: hA.cx, y: 120 }, { t: m.end, x: hA.cx + 40, y: 300 }]);
+  const cur = makeCursor(W, [{ t: m.start, x: 700, y: 500 }, { t: tCr, x: hC.cx, y: 40 }, { t: tNo, x: hS.cx, y: 120 }, ...TL5.map((_, i) => ({ t: tRe + .25 + i * Math.max(.12, (tIn - tRe - .4) / 8), x: 40 + 20 + (i % 4) * 242 + 115, y: -330 + 70 + Math.floor(i / 4) * 100 + 50 })), { t: m.end, x: 600, y: 500 }]);
   ev('whoosh', tCr, { dur: .5 }); ev('pop', tCr + .3, { amp: .4 }); ev('whoosh', tNo, { dur: .5 }); ev('pop', tNo + .4, { amp: .4 }); ev('whoosh', tRe, { dur: .5 }); ev('pop', tRe + .4, { amp: .4 }); ev('ding', tIn + .5, { f: 1568 });
-  return t => { hd(t); haloUpd(hC.e, t, tCr + .2, tNo); haloUpd(hS.e, t, tNo + .3, tRe); haloUpd(hA.e, t, tRe + .3, tIn); pastilleUpd(pas, t, tIn + .2); cur.upd(t, 1);
-    PL.cam(t, [{ t: m.start, x: 540, y: 430, z: 1.05 }, { t: tCr - .1, x: 540, y: 430, z: 1.07 }, { t: tCr + .5, x: hC.cx, y: 150, z: 2.0 }, { t: tNo - .1, x: hC.cx + 30, y: 160, z: 2.0 }, { t: tNo + .5, x: hS.cx - 60, y: 260, z: 1.8 }, { t: tRe - .1, x: hS.cx - 40, y: 280, z: 1.8 }, { t: tRe + .5, x: hA.cx, y: 260, z: 1.8 }, { t: tIn - .1, x: hA.cx, y: 270, z: 1.8 }, { t: tIn + .6, x: 540, y: 470, z: 1.05 }, { t: m.end, x: 540, y: 480, z: 1.07 }]); };
+  const stepT = Math.max(.12, (tIn - tRe - .4) / 8);
+  return t => { hd(t); haloUpd(hC.e, t, tCr + .2, tNo); haloUpd(hS.e, t, tNo + .3, tRe); pastilleUpd(pas, t, tIn + .2); cur.upd(t, 1);
+    const on = Math.floor((t - tRe - .25) / stepT); tabs5.forEach((e, i) => { e.style.background = i === on ? V5 : i < on ? '#E4E0FB' : '#F1F0F6'; e.style.color = i === on ? '#fff' : '#1E1E2A'; });
+    PL.cam(t, [{ t: m.start, x: 540, y: 430, z: 1.05 }, { t: tCr - .1, x: 540, y: 430, z: 1.07 }, { t: tCr + .5, x: hC.cx, y: 150, z: 2.0 }, { t: tNo - .1, x: hC.cx + 30, y: 160, z: 2.0 }, { t: tNo + .5, x: hS.cx - 60, y: 260, z: 1.8 }, { t: tRe - .1, x: hS.cx - 40, y: 280, z: 1.8 }, { t: tRe + .4, x: 540, y: 130, z: 1.0 }, { t: tIn - .1, x: 540, y: 140, z: 1.0 }, { t: tIn + .6, x: 540, y: 470, z: 1.05 }, { t: m.end, x: 540, y: 480, z: 1.07 }]); };
 });
 
 /* ----- 3 — le piège : les mêmes critères pour tous ; la caméra descend d'un vrai tableau à l'autre (voix, code, CRM) et cadre leurs critères ----- */
@@ -67,12 +72,12 @@ scene('criteres', ['Le piège : les mêmes critères', 'Critères voix IA', 'Cri
 scene('tableau', ['Un tableau', 'Notes sur 20', 'Prix', 'Avis'], (root, m) => {
   const tb1 = S(m, 'tb1'), tN = wt(tb1, 'notes') - .2, tP = wt(tb1, 'prix') - .2, tA = wt(tb1, 'avis') - .2;
   const hd = titres(root, [['Un ' + kc('tableau'), tb1.start - .1], ['Notes sur ' + kc('20'), tN], [kc('Prix'), tP], [kc('Avis'), tA]]);
-  const PL = plateau(root), W = PL.w, tc = tab5(W, 'code', 40, 0, 1000);
+  const PL = plateau(root), W = PL.w, tc = tab5(W, 'code', 40, 0, 1000), pt = pastille(W, 'Un tableau par comparatif', 220, 740, 640, V5);
   const hN = z5(tc, 918, 75, 1028, 760), hP = z5(tc, 1028, 75, 1233, 760), hA = z5(tc, 1233, 75, 1413, 760);
   const cur = makeCursor(W, [{ t: m.start, x: 300, y: 600 }, { t: tN, x: hN.cx, y: 40 }, { t: tP, x: hP.cx, y: 40 }, { t: tA, x: hA.cx, y: 40 }, { t: m.end, x: hA.cx + 30, y: 200 }]); const clk = makeClicks(W, cur, [tN + .05, tP + .05, tA + .05]);
   [tN, tP, tA].forEach(a => { ev('whoosh', a, { dur: .35 }); ev('pop', a + .1, { amp: .4 }); });
-  return t => { hd(t); haloUpd(hN.e, t, tN + .2, tP); haloUpd(hP.e, t, tP + .2, tA); haloUpd(hA.e, t, tA + .2); cur.upd(t, 1); clk(t);
-    PL.cam(t, [{ t: m.start, x: 540, y: 360, z: 1.08 }, { t: tN - .1, x: 540, y: 360, z: 1.1 }, { t: tN + .4, x: hN.cx + 60, y: 200, z: 2.4 }, { t: tP + .4, x: hP.cx, y: 200, z: 2.4 }, { t: tA + .4, x: hA.cx - 10, y: 200, z: 2.4 }, { t: m.end, x: hA.cx - 10, y: 215, z: 2.4 }]); };
+  return t => { hd(t); pastilleUpd(pt, t, m.start + .3); haloUpd(hN.e, t, tN + .2, tP); haloUpd(hP.e, t, tP + .2, tA); haloUpd(hA.e, t, tA + .2); cur.upd(t, 1); clk(t);
+    PL.cam(t, [{ t: m.start, x: 540, y: 400, z: 1.08 }, { t: tN - .1, x: 540, y: 405, z: 1.1 }, { t: tN + .4, x: hN.cx + 60, y: 200, z: 2.4 }, { t: tP + .4, x: hP.cx, y: 200, z: 2.4 }, { t: tA + .4, x: hA.cx - 10, y: 200, z: 2.4 }, { t: m.end, x: hA.cx - 10, y: 215, z: 2.4 }]); };
 });
 
 /* ----- 5 — les cas d'usage : la vraie grille défile, le bon outil de chaque carte s'allume ----- */

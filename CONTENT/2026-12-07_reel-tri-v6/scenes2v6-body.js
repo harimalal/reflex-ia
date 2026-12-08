@@ -63,13 +63,15 @@ scene('extension', ['Dans mon onglet YouTube', 'Déjà connecté', 'Aucun mot de
   const yt = capture(W, CP(3), 90, 0, CAPW, CW2, CH2), [ax, ay] = yt.at(402, 2), hAv = halo(W, ax, ay, 26 * yt.s, 24 * yt.s, VIO);
   const side = carte(W, 1010, 0, 320, 575, `background:${CA.bg}`); logoAt(side, 'claude', 22, 20, 44); ui(side, 'Claude', 76, 18, 200, 50, `font:800 30px/1 var(--font);color:${CA.ink}`); recon(side, 50, 520); side.style.display = 'none';
   const sb = ui(side, '', 20, 90, 280, 120, `align-items:flex-start;display:block;padding:14px;border-radius:16px;background:${CA.user};font:500 24px/1.25 var(--font);color:${CA.ink};white-space:normal`);
-  const pw = carte(W, 90, 700, 900, 170); ui(pw, 'Mot de passe', 36, 20, 400, 50, 'font:800 36px/1 var(--font);color:#6A6B80;white-space:nowrap'); bx(pw, 36, 80, 628, 64, 'border-radius:14px;background:#F1F0F6'); ui(pw, '••••••••••', 60, 80, 400, 64, 'font:900 40px/1 var(--font);color:#9B99B0;white-space:nowrap');
+  const strip = carte(W, 90, 600, 900, 250, `background:${CA.bg}`); logoAt(strip, 'claude', 28, 26, 56); ui(strip, 'Claude in Chrome', 100, 24, 500, 60, `font:800 36px/1 var(--font);color:${CA.ink};white-space:nowrap`); ui(strip, 'youtube.com · déjà connecté', 520, 24, 350, 60, `justify-content:flex-end;font:700 26px/1 var(--font);color:${GRN2};white-space:nowrap`); recon(strip, 650, 200);
+  const sb2 = ui(strip, '', 28, 100, 844, 86, `justify-content:flex-start;padding:0 24px;border-radius:22px;background:${CA.user};font:600 32px/1 var(--font);color:${CA.ink};white-space:nowrap`);
+  const pw = carte(W, 90, 1000, 900, 170); ui(pw, 'Mot de passe', 36, 20, 400, 50, 'font:800 36px/1 var(--font);color:#6A6B80;white-space:nowrap'); bx(pw, 36, 80, 628, 64, 'border-radius:14px;background:#F1F0F6'); ui(pw, '••••••••••', 60, 80, 400, 64, 'font:900 40px/1 var(--font);color:#9B99B0;white-space:nowrap');
   const bar = bx(pw, 20, 105, 660, 8, `background:${RED2};border-radius:4px;transform-origin:0 50%`);
-  const pas = pastille(W, 'Aucun mot de passe', 290, 910, 500, GRN2);
+  const pas = pastille(W, 'Aucun mot de passe', 240, 1210, 600, GRN2, 34);
   ev('whoosh', tOn + .1, { dur: .5 }); ev('ding', tAv + .4, { f: 1318 }); ev('whoosh', tPw, { dur: .4 }); ev('thump', tPw + .5, { amp: .4 }); ev('ding', tPw + .9, { f: 1568 });
-  return t => { hd(t); glisse(side, t, tOn + .2, 220, 0); typeIn(sb, 'Trie ma liste « À regarder plus tard »', t, tOn + .5, tAv - .1); haloUpd(hAv, t, tAv + .3, tPw);
+  return t => { hd(t); glisse(side, t, tOn + .2, 220, 0); typeIn(sb, 'Trie ma liste « À regarder plus tard »', t, tOn + .5, tAv - .1); glisse(strip, t, tOn + .1, 0, 160); typeIn(sb2, 'Trie ma liste « À regarder plus tard »', t, tOn + .5, tAv - .1); haloUpd(hAv, t, tAv + .3, tPw);
     glisse(pw, t, tPw, 0, 120); bar.style.transform = `scaleX(${io(P(t, tPw + .45, .4)).toFixed(3)})`; pastilleUpd(pas, t, tPw + .9);
-    PL.cam(t, [{ t: m.start, x: 540, y: 287, z: 1.17 }, { t: tOn + .3, x: 540, y: 287, z: 1.17 }, { t: tAv, x: 540, y: 287, z: 1.18 }, { t: tAv + .5, x: ax + 20, y: ay + 60, z: 1.6 }, { t: tPw - .2, x: ax - 40, y: ay + 80, z: 1.6 }, { t: tPw + .4, x: 540, y: 850, z: 1.17 }, { t: m.end, x: 540, y: 860, z: 1.18 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 425, z: 1.12 }, { t: tOn + .3, x: 540, y: 425, z: 1.12 }, { t: tAv, x: 540, y: 425, z: 1.13 }, { t: tAv + .5, x: ax + 20, y: ay + 60, z: 1.6 }, { t: tPw - .2, x: ax - 40, y: ay + 80, z: 1.6 }, { t: tPw + .4, x: 540, y: 960, z: 1.15 }, { t: m.end, x: 540, y: 970, z: 1.16 }]); };
 });
 
 /* ----- 5 — la méthode : il fait défiler, relève titre / chaîne / durée sur une vraie ligne, remplit un tableau, classe, je relis ----- */
@@ -102,7 +104,7 @@ scene('suppression', ['Il supprime tout seul', 'Un geste toutes les 400 ms', 'Ic
   const PL = plateau(root), W = PL.w, fr = FRM.map(([n]) => capture(W, CP(n), 90, 0, CAPW, CW2, CH2)), sc = fr[0].s;
   const cur = bx(W, 0, 0, 200, 90, 'z-index:20'); cur.innerHTML = '<svg viewBox="0 0 32 40" width="44" height="55"><path d="M4 2l22 20-10 1.5 6 12-5 2.5-6-12L4 34z" fill="#D97757" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></svg>';
   ui(cur, 'Claude', 40, 40, 120, 40, 'justify-content:center;border-radius:20px;background:#D97757;font:800 22px/1 var(--font);color:#fff;white-space:nowrap');
-  const cnt = carte(W, 290, 600, 500, 100, 'background:#0F1020'), cv = ui(cnt, '511 vidéos', 0, 0, 500, 100, 'justify-content:center;font:900 46px/1 var(--font);color:#fff;white-space:nowrap');
+  const cnt = carte(W, 190, 600, 700, 150, 'background:#0F1020'), cv = ui(cnt, '511 vidéos', 0, 0, 700, 150, 'justify-content:center;font:900 72px/1 var(--font);color:#fff;white-space:nowrap');
   const st1 = sticker(W, 'Aucun clic de ma part', 330, -100, 520, 36), st2 = sticker(W, 'Accéléré ×8', 560, -100, 340, 38);
   const [ix, iy] = fr[0].at(150, 108), hIt = halo(W, ix, iy, 140 * sc, 16 * sc, RED2);
   const t0 = tNx, step0 = .4, nSlow = Math.max(1, Math.floor((tAc - t0) / step0)), tEnd = m.end - .4;
@@ -117,7 +119,7 @@ scene('suppression', ['Il supprime tout seul', 'Un geste toutes les 400 ms', 'Ic
     haloUpd(hIt, t, tSu + .1, t0);
     let n = 511 - gone(t); if (t >= tAc) n = Math.round(lerp(511 - nSlow - 1, 48, io(P(t, tAc, tEnd - tAc)))); cv.textContent = n + ' vidéos';
     stickerUpd(st1, t, wt(s1, 'seul') - .1); st1.style.opacity = t < tAc ? st1.style.opacity : 0; stickerUpd(st2, t, tAc + .1);
-    PL.cam(t, [{ t: m.start, x: 540, y: 300, z: 1.12 }, { t: tMe, x: 540, y: 300, z: 1.12 }, { t: tMe + .45, x: ix + 120, y: iy + 30, z: 1.75 }, { t: t0 - .1, x: ix + 120, y: iy + 30, z: 1.75 }, { t: t0 + .35, x: 540, y: 320, z: 1.12 }, { t: m.end, x: 540, y: 320, z: 1.13 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 345, z: 1.12 }, { t: tMe, x: 540, y: 345, z: 1.12 }, { t: tMe + .45, x: ix + 120, y: iy + 30, z: 1.75 }, { t: t0 - .1, x: ix + 120, y: iy + 30, z: 1.75 }, { t: t0 + .35, x: 540, y: 345, z: 1.12 }, { t: m.end, x: 540, y: 348, z: 1.13 }]); };
 });
 
 /* ----- 6 — le résultat : 511 → 48, 90 % automatiquement, je relis les 48 ----- */
