@@ -696,7 +696,9 @@ function plateau(root) {
 /* titre de l'idée (en haut) : liste [[html, t]] ; un mot-clé coloré avec kc('mot') ; rayé avec <s> */
 const kc = (s, col = 'var(--violet,#6C5CE7)') => `<span style="color:${col};margin:0 .22em">${s}</span>`;
 const barre = s => `<span style="margin:0 .22em;text-decoration:line-through;text-decoration-color:#E5383B;text-decoration-thickness:.12em">${s}</span>`;
-const titres = (root, list) => swap(root, 'lbl', list.map(([html, a]) => ({ html, a })), 40, LAB_Y, 1000, LAB_H);
+/* titres en gros (retour de Hari 7/12) : taille selon la longueur, jusqu'à 84 px, toujours sur une ligne */
+const titreFs = html => { const n = html.replace(/<[^>]+>/g, '').length; return Math.max(52, Math.min(84, Math.floor(1820 / Math.max(1, n)))); };
+const titres = (root, list) => swap(root, 'lbl', list.map(([html, a]) => ({ html, a, fs: titreFs(html) })), 40, LAB_Y, 1000, LAB_H);
 /* boîte décorative */
 const bx = (p, x, y, w, h, css = '') => { const e = mk(p, 'abs', null); e.dataset.deco = ''; place(e, x, y, w, h); e.style.cssText += ';' + css; return e; };
 /* vraie capture, ENTIÈRE (largeur w, hauteur au ratio de l'image W × H) */
@@ -745,31 +747,32 @@ const show3 = (e, t, a) => { const p = P(t, a, .3); e.style.opacity = cl(p * 3);
 scene('intro', [], introCover);
 
 /* ----- 1 — le problème : à la main (éditeur, des heures) → même Canva (rendu moyen) → Claude Code sans méthode (les vrais essais, 55 %) ----- */
-scene('probleme', ['À la main : des heures', 'Même Canva : rendu moyen', '55 % des crédits en essais'], (root, m) => {
+scene('probleme', ['À la main : 11 slides, une par une', 'Même Canva : rendu moyen', '55 % des crédits en essais'], (root, m) => {
   const p1 = S(m, 'p1'), p2 = S(m, 'p2'), p3 = S(m, 'p3'), tH = wt(p1, 'heures') - .1, tCa = p2.start - .1, tMo = wt(p2, 'moyen') - .1, tCC = p3.start - .1, t55 = wt(p3, 'cinquante') - .2;
-  const hd = titres(root, [['À la main : des ' + kc('heures'), p1.start - .1], ['Même Canva : ' + kc('rendu moyen'), tCa], [kc('55 %') + ' des crédits en essais', tCC]]);
+  const hd = titres(root, [['À la main : 11 slides, ' + kc('une par une'), p1.start - .1], ['Même Canva : ' + kc('rendu moyen'), tCa], [kc('55 %') + ' des crédits en essais', tCC]]);
   const PL = plateau(root), W = PL.w;
   /* A — éditeur de slides, tout à la main */
-  const ed = carte(W, 60, 0, 960, 900, 'background:#F4F3F8'); recon(ed, 720, 20);
+  const ed = carte(W, 60, 0, 960, 940, 'background:#F4F3F8'); recon(ed, 720, 20);
   const tools = ['Texte', 'Image', 'Couleur'].map((n, i) => ui(ed, n, 24, 90 + i * 84, 150, 66, 'justify-content:center;border-radius:16px;background:#fff;border:2px solid #E4E2EE;font:800 26px/1 var(--font);white-space:nowrap'));
-  const cv = bx(ed, 200, 80, 560, 700, 'background:#fff;border:2px solid #D9D6E5;box-shadow:0 10px 30px rgba(20,15,50,.10)');
-  const tt = ui(cv, '', 40, 50, 480, 150, 'align-items:flex-start;display:block;font:900 54px/1.08 var(--font);color:#0F1020;white-space:normal');
-  const ph = bx(cv, 40, 260, 480, 300, 'border-radius:18px;background:repeating-linear-gradient(45deg,#ECEAF3 0 18px,#F6F5FA 18px 36px);border:3px dashed #B9B5CC'); ui(ph, 'Image', 0, 0, 480, 300, 'justify-content:center;font:800 30px/1 var(--font);color:#8C8AA0');
-  const clk = bx(ed, 790, 110, 150, 150, 'border-radius:50%;background:#fff;border:6px solid #0F1020'), hand = bx(clk, 69, 20, 6, 56, 'background:#E5383B;border-radius:3px;transform-origin:3px 55px'), hand2 = bx(clk, 70, 38, 4, 38, 'background:#0F1020;border-radius:2px;transform-origin:2px 37px');
-  const curA = makeCursor(W, [{ t: m.start, x: 700, y: 700 }, { t: p1.start + .3, x: 160, y: 125 }, { t: p1.start + .8, x: 480, y: 200 }, { t: p1.start + 1.8, x: 700, y: 260 }, { t: p1.start + 2.1, x: 160, y: 210 }, { t: p1.start + 2.9, x: 520, y: 560 }, { t: tCa - .2, x: 160, y: 295 }]);
+  const cv = bx(ed, 196, 100, 600, 750, 'background:#fff;border:2px solid #D9D6E5;box-shadow:0 10px 30px rgba(20,15,50,.10)');
+  const sc3 = ui(ed, 'Slide 1 / 11', 196, 868, 600, 56, 'justify-content:center;font:900 34px/1 var(--font);color:#0F1020;white-space:nowrap');
+  const tt = ui(cv, '', 40, 60, 520, 160, 'align-items:flex-start;display:block;font:900 54px/1.08 var(--font);color:#0F1020;white-space:normal');
+  const ph = bx(cv, 40, 300, 520, 380, 'border-radius:18px;background:repeating-linear-gradient(45deg,#ECEAF3 0 18px,#F6F5FA 18px 36px);border:3px dashed #B9B5CC'); ui(ph, 'Image', 0, 0, 520, 380, 'justify-content:center;font:800 30px/1 var(--font);color:#8C8AA0');
+  const clk = bx(ed, 812, 110, 130, 130, 'border-radius:50%;background:#fff;border:6px solid #0F1020'), hand = bx(clk, 56, 14, 6, 48, 'background:#E5383B;border-radius:3px;transform-origin:3px 47px'), hand2 = bx(clk, 57, 30, 4, 32, 'background:#0F1020;border-radius:2px;transform-origin:2px 31px');
+  const curA = makeCursor(W, [{ t: m.start, x: 700, y: 700 }, { t: p1.start + .3, x: 160, y: 125 }, { t: p1.start + .8, x: 480, y: 230 }, { t: p1.start + 1.8, x: 700, y: 300 }, { t: p1.start + 2.1, x: 160, y: 210 }, { t: p1.start + 2.9, x: 560, y: 650 }, { t: tCa - .2, x: 160, y: 295 }]);
   const clkA = makeClicks(W, curA, [p1.start + .3, p1.start + .8, p1.start + 2.1, tCa - .25]);
   /* B — Canva (reconstitution) : galerie de modèles génériques */
-  const ca = carte(W, 1300, 0, 960, 900); logoAt(ca, 'canva', 30, 24, 60); ui(ca, 'Modèles de carrousel', 110, 22, 500, 64, 'font:800 32px/1 var(--font);white-space:nowrap'); recon(ca, 720, 34);
+  const ca = carte(W, 1300, 0, 960, 940); logoAt(ca, 'canva', 30, 24, 60); ui(ca, 'Modèles de carrousel', 110, 22, 500, 64, 'font:800 32px/1 var(--font);white-space:nowrap'); recon(ca, 720, 34);
   const TPL = [['#FDE2E4', '#E5383B'], ['#E2ECFD', '#3B8BD4'], ['#E8F7EE', '#19A974'], ['#FFF4D6', '#E5A800'], ['#EFE8FD', '#6C5CE7'], ['#F2F2F2', '#5A5A6E']];
-  const tiles = TPL.map(([bg, ac], i) => { const tl = bx(ca, 40 + (i % 3) * 300, 120 + Math.floor(i / 3) * 380, 280, 350, `border-radius:16px;background:${bg};border:2px solid #E4E2EE;transform-origin:50% 50%`);
-    bx(tl, 24, 30, 190, 24, `border-radius:12px;background:${ac}`); bx(tl, 24, 70, 230, 16, 'border-radius:8px;background:rgba(0,0,0,.18)'); bx(tl, 24, 96, 170, 16, 'border-radius:8px;background:rgba(0,0,0,.18)'); bx(tl, 24, 140, 230, 170, 'border-radius:12px;background:rgba(255,255,255,.75)'); return tl; });
-  const stM = sticker(W, 'Rendu moyen', 1560, 760, 420, 44);
+  const tiles = TPL.map(([bg, ac], i) => { const tl = bx(ca, 40 + (i % 3) * 300, 110 + Math.floor(i / 3) * 415, 280, 395, `border-radius:16px;background:${bg};border:2px solid #E4E2EE;transform-origin:50% 50%`);
+    bx(tl, 24, 30, 190, 24, `border-radius:12px;background:${ac}`); bx(tl, 24, 70, 230, 16, 'border-radius:8px;background:rgba(0,0,0,.18)'); bx(tl, 24, 96, 170, 16, 'border-radius:8px;background:rgba(0,0,0,.18)'); bx(tl, 24, 140, 230, 220, 'border-radius:12px;background:rgba(255,255,255,.75)'); return tl; });
+  const stM = sticker(W, 'Rendu moyen', 1560, 820, 420, 44);
   /* C — Claude Code sans méthode : les 4 vrais essais du carrousel n°1 et la jauge 55 % */
-  const { T, line } = term3(W, 60, 1200, 960, 900);
-  const pr = line(110, '', '#F0EEE6');
+  const { T, line } = term3(W, 60, 1200, 960, 940);
+  const pr = line(120, '', '#F0EEE6');
   const TRY = [['Essai 1 · images style argile', 'refusées', '#FF6B6B'], ['Essai 2 · images HTML', 'refusées', '#FF6B6B'], ['Essai 3 · gpt-image-2', 'trop chères', '#FFB547'], ['Essai 4 · sunburst', 'retenues', '#5BD68F']];
-  const tries = TRY.map(([a, b, c], i) => line(190 + i * 66, `<span style="color:#9AD1FF">●</span> ${a}  <span style="color:${c}">${b}</span>`));
-  const ga = bx(T, 30, 500, 900, 220, 'border-radius:22px;background:#23232F;border:2px solid #3A3A4C');
+  const tries = TRY.map(([a, b, c], i) => line(210 + i * 76, `<span style="color:#9AD1FF">●</span> ${a}  <span style="color:${c}">${b}</span>`));
+  const ga = bx(T, 30, 560, 900, 240, 'border-radius:22px;background:#23232F;border:2px solid #3A3A4C');
   ui(ga, 'Crédits partis en essais', 30, 22, 560, 56, 'font:800 34px/1 var(--font);color:#F0EEE6;white-space:nowrap'); const gv = ui(ga, '0 %', 620, 18, 250, 64, 'justify-content:flex-end;font:900 58px/1 var(--font);color:#FF6B6B;white-space:nowrap');
   const gb = bx(ga, 30, 110, 840, 50, 'border-radius:25px;background:#3A3A4C;overflow:hidden'), gf = bx(gb, 0, 0, 840, 50, 'background:#FF6B6B;transform-origin:0 50%');
   ui(ga, 'premier carrousel', 30, 172, 600, 34, `font:600 24px/1 ${MONO3};color:#8C8FA8;white-space:nowrap`);
@@ -778,11 +781,11 @@ scene('probleme', ['À la main : des heures', 'Même Canva : rendu moyen', '55 %
   return t => { hd(t);
     typeIn(tt, 'Ton titre, lettre par lettre…', t, p1.start + .9, p1.start + 1.9); const dp = io(P(t, p1.start + 2.2, .6)); ph.style.transform = `translate(${lerp(-380, 0, dp)}px,${lerp(-200, 0, dp)}px)`; ph.style.opacity = t >= p1.start + 2.15 ? 1 : 0;
     tools.forEach((e, i) => { const on = (i === 0 && t >= p1.start + .3 && t < p1.start + 2) || (i === 1 && t >= p1.start + 2.1 && t < tCa); e.style.background = on ? '#EFEBFF' : '#fff'; e.style.borderColor = on ? VIO3 : '#E4E2EE'; });
-    hand.style.transform = `rotate(${(t * 520) % 360}deg)`; hand2.style.transform = `rotate(${(t * 45) % 360}deg)`; curA.upd(t, t < tCa + .3 ? 1 : 0); clkA(t);
+    sc3.textContent = t >= tCa - .5 ? 'Slide 2 / 11' : 'Slide 1 / 11'; hand.style.transform = `rotate(${(t * 520) % 360}deg)`; hand2.style.transform = `rotate(${(t * 45) % 360}deg)`; curA.upd(t, t < tCa + .3 ? 1 : 0); clkA(t);
     tiles.forEach((tl, i) => { glisse(tl, t, tCa + .2 + i * .1, 0, 50, .4); const sel = i === 4 && t >= tMo - .4; tl.style.transform += sel ? ' scale(1.08)' : ''; tl.style.borderColor = sel ? '#7D2AE8' : '#E4E2EE'; });
     stickerUpd(stM, t, tMo);
     typeIn(pr, '> Fais-moi un carrousel', t, tTy, tTe); tries.forEach((e, i) => show3(e, t, tTr[i])); glisse(ga, t, t55, 0, 60); const gp = io(P(t, t55 + .2, .9)); gf.style.transform = `scaleX(${(.55 * gp).toFixed(3)})`; gv.textContent = Math.round(55 * gp) + ' %';
-    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: .98 }, { t: tCa - .3, x: 560, y: 450, z: 1.0 }, { t: tCa + .4, x: 1780, y: 450, z: .98 }, { t: tMo, x: 1780, y: 470, z: 1.0 }, { t: tCC - .2, x: 1780, y: 470, z: 1.02 }, { t: tCC + .6, x: 540, y: 1580, z: 1.0 }, { t: t55 - .1, x: 540, y: 1600, z: 1.0 }, { t: t55 + .5, x: 540, y: 1690, z: 1.06 }, { t: m.end, x: 540, y: 1695, z: 1.08 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 470, z: .97 }, { t: tCa - .3, x: 545, y: 470, z: .98 }, { t: tCa + .4, x: 1780, y: 470, z: .97 }, { t: tCC - .2, x: 1780, y: 470, z: .99 }, { t: tCC + .6, x: 540, y: 1670, z: .97 }, { t: t55 - .1, x: 540, y: 1670, z: .98 }, { t: t55 + .5, x: 540, y: 1680, z: 1.0 }, { t: m.end, x: 540, y: 1680, z: 1.01 }]); };
 });
 
 /* ----- 2 — le système : la source (vrai article, on copie l'URL) → Claude Code (angle, texte) → les 11 vraies slides sortent → ton modèle, ta charte, ton point de vue ----- */
@@ -791,22 +794,22 @@ scene('systeme', ['Ta source', 'Angle, texte, images', '11 slides générées', 
   const hd = titres(root, [['Ta ' + kc('source'), s1.start - .1], ['Angle, texte, ' + kc('images'), s2.start - .1], [kc('11 slides') + ' générées', tIm], ['Ton ' + kc('modèle'), tMod], ['Ta charte, ton ' + kc('point de vue'), tCh]]);
   const PL = plateau(root), W = PL.w;
   /* A — le vrai article (reflex-ia.com) avec une barre d'adresse */
-  const brw = carte(W, 60, 0, 960, 900, 'overflow:hidden');
+  const brw = carte(W, 60, 0, 960, 960, 'overflow:hidden');
   const url = bx(brw, 20, 18, 920, 60, 'border-radius:30px;background:#F1F0F6;border:2px solid #E4E2EE'), urlT = ui(url, 'reflex-ia.com/blog/agents-code-ia-autonomes-claude-code…', 26, 0, 870, 60, 'font:600 26px/1 var(--font);color:#3D3D52;white-space:nowrap');
-  const pgv = bx(brw, 0, 96, 960, 804, 'overflow:hidden'), art = capture(pgv, 'assets/shots/article.jpg', 0, 0, 960, 1280, 6436, 'border-radius:0;box-shadow:none');
+  const pgv = bx(brw, 0, 96, 960, 864, 'overflow:hidden'), art = capture(pgv, 'assets/shots/article.jpg', 0, 0, 960, 1280, 6436, 'border-radius:0;box-shadow:none');
   const cop = pastille(W, 'Lien copié', 640, 110, 300, '#0F1020', 28);
   /* B — Claude Code : la commande, l'angle, le texte */
-  const { T, line } = term3(W, 60, 1150, 960, 640);
-  const pr = line(108, '', '#F0EEE6', 29);
-  const LS = [['<span style="color:#9AD1FF">●</span> Lit l\'article', s2.start - .3], ['<span style="color:#5BD68F">Angle</span>  déléguer le code, garder l\'idée', tAn], ['<span style="color:#5BD68F">Texte</span>  11 slides écrites', tTx], ['<span style="color:#5BD68F">Images</span> en cours…', tIm]].map(([h, a], i) => ({ e: line(186 + i * 64, h), a }));
-  const mo = bx(T, 30, 460, 470, 64, 'border-radius:14px;background:#2C2C3A;border:2px solid #5BD68F'); ui(mo, 'modele-couverture.jpg', 18, 0, 440, 64, `font:600 27px/1 ${MONO3};color:#F0EEE6;white-space:nowrap`);
-  const L3 = [['<span style="color:#5BD68F">Charte</span>  charte.md', tCh], ['<span style="color:#5BD68F">Point de vue</span>  voix.md', tPv]].map(([h, a], i) => ({ e: line(540 + i * 50, h, '#E6E6F0', 27), a }));
+  const { T, line } = term3(W, 60, 1150, 960, 920);
+  const pr = line(120, '', '#F0EEE6', 29);
+  const LS = [['<span style="color:#9AD1FF">●</span> Lit l\'article', s2.start - .3], ['<span style="color:#5BD68F">Angle</span>  déléguer le code, garder l\'idée', tAn], ['<span style="color:#5BD68F">Texte</span>  11 slides écrites', tTx], ['<span style="color:#5BD68F">Images</span> en cours…', tIm]].map(([h, a], i) => ({ e: line(210 + i * 76, h), a }));
+  const mo = bx(T, 30, 540, 470, 64, 'border-radius:14px;background:#2C2C3A;border:2px solid #5BD68F'); ui(mo, 'modele-couverture.jpg', 18, 0, 440, 64, `font:600 27px/1 ${MONO3};color:#F0EEE6;white-space:nowrap`);
+  const L3 = [['<span style="color:#5BD68F">Charte</span>  charte.md', tCh], ['<span style="color:#5BD68F">Point de vue</span>  voix.md', tPv]].map(([h, a], i) => ({ e: line(640 + i * 70, h, '#E6E6F0', 30), a }));
   /* C — les 11 vraies slides du carrousel n°5, qui sortent une à une (images entières) */
-  const GX = 1250, GY = 1150, GS = Array.from({ length: 11 }, (_, i) => slide3(W, 5, i + 1, GX + (i % 4) * 230, GY + Math.floor(i / 4) * 280, 210, 'box-shadow:0 8px 20px rgba(20,15,50,.16)'));
+  const GX = 1250, GY = 1150, GS = Array.from({ length: 11 }, (_, i) => slide3(W, 5, i + 1, GX + (i % 4) * 232, GY + Math.floor(i / 4) * 292, 220, 'box-shadow:0 8px 20px rgba(20,15,50,.16)'));
   /* D — ton modèle : les vrais visuels de référence de Hari */
-  const R1 = capture(W, 'assets/refs/06-reunions-ia-slide-1-couverture.jpg', 1250, 0, 400, 1080, 1350), R2 = capture(W, 'assets/refs/07-reunions-ia-slide-2-trois-outils.jpg', 1690, 0, 400, 1080, 1350);
-  const hR = halo(W, 1250, 0, 400, 500, VIO3);
-  const pv = pastille(W, 'Ton style, sur tes slides', GX + 100, GY + 860, 700, GRN3);
+  const R2 = capture(W, 'assets/refs/07-reunions-ia-slide-2-trois-outils.jpg', 1640, 60, 600, 1080, 1350, 'transform:rotate(4deg)'), R1 = capture(W, 'assets/refs/06-reunions-ia-slide-1-couverture.jpg', 1300, 40, 640, 1080, 1350);
+  const hR = halo(W, 1300, 40, 640, 800, VIO3);
+  const pv = pastille(W, 'Ton style, sur tes slides', GX + 110, GY + 880, 700, GRN3);
   const AX = 60, AY = 0;
   const cur = makeCursor(W, [{ t: s1.start, x: 700, y: 500 }, { t: tUrl - .2, x: 400, y: 48 }, { t: tUrl + .5, x: 400, y: 48 }, { t: tUrl + 1.0, x: 600, y: 1260 }, { t: s2.start - .3, x: 600, y: 1260 }]);
   const clks = makeClicks(W, cur, [tUrl, tUrl + 1.05]);
@@ -819,9 +822,9 @@ scene('systeme', ['Ta source', 'Angle, texte, images', '11 slides générées', 
     LS.forEach(({ e, a }) => show3(e, t, a)); GS.forEach((g, i) => { const p = P(t, giv(i), .3); g.b.style.opacity = cl(p * 3); g.b.style.transform = `translateY(${((1 - eo(p)) * 60).toFixed(1)}px)`; g.b.style.visibility = t < giv(i) - .02 ? 'hidden' : 'visible'; g.b.style.outline = t >= tRe + .2 ? `4px solid ${GRN3}` : 'none'; });
     haloUpd(hR, t, wt(s3, 'aimes') - .1, tCh); glisse(mo, t, tCh - .3, -60, 0); L3.forEach(({ e, a }) => show3(e, t, a)); pastilleUpd(pv, t, tRe + .3);
     cur.upd(t, t < s2.start ? 1 : 0); clks(t);
-    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: .98 }, { t: tUrl - .3, x: 540, y: 450, z: .98 }, { t: tUrl + .1, x: 540, y: 120, z: 1.12 }, { t: tUrl + .7, x: 540, y: 120, z: 1.12 }, { t: tUrl + 1.3, x: 540, y: 1470, z: 1.0 },
-      { t: tIm - .1, x: 540, y: 1470, z: 1.0 }, { t: tIm + .5, x: GX + 450, y: GY + 400, z: 1.0 }, { t: tMod - .2, x: GX + 450, y: GY + 400, z: 1.0 }, { t: tMod + .4, x: 1670, y: 250, z: 1.0 },
-      { t: tCh - .3, x: 1670, y: 250, z: 1.02 }, { t: tCh + .3, x: 540, y: 1600, z: 1.05 }, { t: tRe - .2, x: 540, y: 1620, z: 1.05 }, { t: tRe + .5, x: GX + 450, y: GY + 460, z: .92 }, { t: m.end, x: GX + 450, y: GY + 470, z: .94 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 480, z: .98 }, { t: tUrl - .3, x: 540, y: 480, z: .98 }, { t: tUrl + .1, x: 540, y: 120, z: 1.12 }, { t: tUrl + .7, x: 540, y: 120, z: 1.12 }, { t: tUrl + 1.3, x: 540, y: 1610, z: .98 },
+      { t: tIm - .1, x: 540, y: 1610, z: .98 }, { t: tIm + .5, x: GX + 455, y: GY + 440, z: 1.0 }, { t: tMod - .2, x: GX + 455, y: GY + 440, z: 1.0 }, { t: tMod + .4, x: 1770, y: 460, z: .98 },
+      { t: tCh - .3, x: 1770, y: 460, z: .99 }, { t: tCh + .3, x: 540, y: 1610, z: .98 }, { t: tRe - .2, x: 540, y: 1615, z: .99 }, { t: tRe + .5, x: GX + 455, y: GY + 470, z: .97 }, { t: m.end, x: GX + 455, y: GY + 470, z: .98 }]); };
 });
 
 /* ----- 3 — le résultat : Instagram (on fait défiler le vrai carrousel), puis LinkedIn en PDF (on tourne les pages) ----- */
@@ -850,7 +853,7 @@ scene('exemples', ['Résultat, sur Instagram', 'Sur LinkedIn, en PDF'], (root, m
     const k = pageAt(t, igT); strip.style.transform = `translateX(${(-k * MW).toFixed(1)}px)`; dotsI.forEach((d, i) => d.style.background = i === Math.round(k) ? '#0095F6' : '#C7C7CC');
     const kl = pageAt(t, liT); dstrip.style.transform = `translateX(${(-kl * MW).toFixed(1)}px)`; cnt.textContent = (Math.round(kl) + 1) + ' / 11'; pastilleUpd(pdf, t, wt(e2, 'pdf') - .1);
     cur.upd(t, 1); clk(t);
-    PL.cam(t, [{ t: m.start, x: 540, y: 470, z: 1.02 }, { t: tL - .2, x: 540, y: 470, z: 1.04 }, { t: tL + .5, x: 1640, y: 470, z: 1.02 }, { t: m.end, x: 1640, y: 470, z: 1.04 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 470, z: .99 }, { t: tL - .2, x: 540, y: 470, z: 1.0 }, { t: tL + .5, x: 1640, y: 470, z: .99 }, { t: m.end, x: 1640, y: 470, z: 1.0 }]); };
 });
 
 /* ----- 4 — appel : abonne-toi (carte du compte Reflex IA) ----- */
