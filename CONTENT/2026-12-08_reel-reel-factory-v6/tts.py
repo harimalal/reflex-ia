@@ -106,7 +106,9 @@ if CFG.get('une_prise'):
         seg = os.path.join(WORK, 'tmp', 'seg-%s.wav' % tag)
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', rawall, '-ss', '%.3f' % a, '-to', '%.3f' % b, '-ar', '24000', '-ac', '1', seg], check=True)
         body = {'contents': [{'parts': [{'text': APROMPT}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(seg, 'rb').read()).decode()}}]}]}
-        return call(CFG['asr_model'], body, 'asrseg-' + tag)['candidates'][0]['content']['parts'][0]['text'].strip()
+        d = call(CFG['asr_model'], body, 'asrseg-' + tag)
+        try: return d['candidates'][0]['content']['parts'][0]['text'].strip()
+        except (KeyError, IndexError): return ''   # réponse vide de la transcription : candidat écarté
     bounds, start = [0.0], 0.0
     for k in range(n - 1):   # frontière k : parmi les silences proches de la fin attendue, celui dont le morceau transcrit colle le mieux à la phrase k
         expE = start + L[k] * rate
@@ -145,7 +147,9 @@ for sc in CFG['scenes']:
         prompt = ("Transcris exactement, en français, ce qui est dit dans cet audio. Écris tous les nombres en toutes lettres "
                   "(par exemple « vingt-trois »). Les noms propres anglais (Claude in Chrome, YouTube, SaaS) s'écrivent tels quels. Réponds uniquement par la transcription.")
         body = {'contents': [{'parts': [{'text': prompt}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(tr, 'rb').read()).decode()}}]}]}
-        heard = call(CFG['asr_model'], body, 'asr-' + s['id'])['candidates'][0]['content']['parts'][0]['text'].strip()
+        _d = call(CFG['asr_model'], body, 'asr-' + s['id'])
+        try: heard = _d['candidates'][0]['content']['parts'][0]['text'].strip()
+        except (KeyError, IndexError): heard = ''
         sim = difflib.SequenceMatcher(None, norm(s['voice']), norm(heard)).ratio()
         rows.append({'id': s['id'], 'scene': sc['id'], 'attendu': s['voice'], 'entendu': heard, 'similarite': round(sim, 2), 'parole_s': round(wav_dur(tr), 2), 'ok_texte': sim >= 0.85})
 
