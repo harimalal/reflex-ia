@@ -47,6 +47,11 @@ def clean_tail(p):
             while j < len(on) and on[j]: j += 1
             runs.append((i, j)); i = j
         else: i += 1
+    merged = []
+    for r in runs:   # deux morceaux séparés par moins de 0,06 s = un seul son (une fenêtre de silence exact ne doit pas couper l'artefact en deux)
+        if merged and (r[0] - merged[-1][1]) * .02 < .06: merged[-1] = (merged[-1][0], r[1])
+        else: merged.append(r)
+    runs = merged
     while len(runs) > 1 and (runs[-1][1] - runs[-1][0]) * .02 < .3 and (runs[-1][0] - runs[-2][1]) * .02 >= .12:
         runs.pop()
     if not runs: return
