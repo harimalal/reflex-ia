@@ -1,0 +1,147 @@
+{
+ "_note": "Reel n°10 v6 « Nouvelle charte, tout le site » (8/12/2026) : style caméra (REELS_COMMUN/STYLE_CAMERA.md), texte resserré (même sens, aucune affirmation nouvelle), voix Zubenelgenubi en UNE prise. Avant = commit df3b980, après = cffda46, mêmes 25 pages (SCRIPT.md de la v1).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.26,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "4",
+  "25",
+  "0"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "une_prise": true,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 6.0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "t1",
+     "voice": "Tout mon site a changé de look. Aucune page cassée.",
+     "cap": "Tout mon site a changé de look. Aucune page cassée."
+    },
+    {
+     "id": "t2",
+     "voice": "Une seule maquette, et Claude a fait le reste.",
+     "cap": "Une seule maquette, et Claude a fait le reste."
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "a1",
+     "voice": "Avant : crème et orange. Il ressemblait trop à Claude.",
+     "cap": "Avant : crème et orange. Il ressemblait trop à Claude."
+    }
+   ]
+  },
+  {
+   "id": "dur",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "d1",
+     "voice": "D'habitude, refaire un design à la main, c'est long, et ça casse des pages.",
+     "cap": "D'habitude, refaire un design à la main, c'est long, et ça casse des pages."
+    }
+   ]
+  },
+  {
+   "id": "maquettes",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "m1",
+     "voice": "Cinq ou six maquettes demandées à GPT Image.",
+     "cap": "Cinq ou six maquettes demandées à GPT Image."
+    },
+    {
+     "id": "m2",
+     "voice": "Une seule gardée, et donnée à Claude.",
+     "cap": "Une seule gardée, et donnée à Claude."
+    }
+   ]
+  },
+  {
+   "id": "pages",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "p1",
+     "voice": "Claude a fait le reste : l'accueil, le blog, les articles, les rubriques.",
+     "cap": "Claude a fait le reste : l'accueil, le blog, les articles, les rubriques."
+    }
+   ]
+  },
+  {
+   "id": "palette",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "c1",
+     "voice": "Quatre couleurs, une nouvelle police, et partout la même charte.",
+     "cap": "Quatre couleurs, une nouvelle police, et partout la même charte."
+    }
+   ]
+  },
+  {
+   "id": "rien",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "r1",
+     "voice": "Rien de cassé : mêmes pages, même contenu, juste un nouveau look.",
+     "cap": "Rien de cassé : mêmes pages, même contenu, juste un nouveau look."
+    }
+   ]
+  },
+  {
+   "id": "ba",
+   "bg": "#F6F5FB",
+   "min": 4.5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "b1",
+     "voice": "Regarde : avant, après.",
+     "cap": "Regarde : avant, après."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 6.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux faire pareil ? Commente « charte », et je t'envoie la méthode !",
+     "cap": "Tu veux faire pareil ? Commente « charte », et je t'envoie la méthode !"
+    }
+   ]
+  }
+ ]
+}

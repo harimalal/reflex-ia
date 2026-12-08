@@ -1,0 +1,101 @@
+[
+ {
+  "id": "t1",
+  "scene": "intro",
+  "attendu": "Tout mon site a changé de look. Aucune page cassée.",
+  "entendu": "Tout mon site a changé de look, aucune page cassée.",
+  "similarite": 1.0,
+  "parole_s": 2.74,
+  "ok_texte": true
+ },
+ {
+  "id": "t2",
+  "scene": "intro",
+  "attendu": "Une seule maquette, et Claude a fait le reste.",
+  "entendu": "Une seule maquette, et Claude a fait le reste.",
+  "similarite": 1.0,
+  "parole_s": 2.09,
+  "ok_texte": true
+ },
+ {
+  "id": "a1",
+  "scene": "avant",
+  "attendu": "Avant : crème et orange. Il ressemblait trop à Claude.",
+  "entendu": "Avant, crème et orange, il ressemblait trop à Claude.",
+  "similarite": 1.0,
+  "parole_s": 2.95,
+  "ok_texte": true
+ },
+ {
+  "id": "d1",
+  "scene": "dur",
+  "attendu": "D'habitude, refaire un design à la main, c'est long, et ça casse des pages.",
+  "entendu": "D'habitude, refaire un design à la main c'est long, et ça casse des pages.",
+  "similarite": 1.0,
+  "parole_s": 3.07,
+  "ok_texte": true
+ },
+ {
+  "id": "m1",
+  "scene": "maquettes",
+  "attendu": "Cinq ou six maquettes demandées à GPT Image.",
+  "entendu": "Cinq ou six maquettes demandées à GPT Image",
+  "similarite": 1.0,
+  "parole_s": 2.08,
+  "ok_texte": true
+ },
+ {
+  "id": "m2",
+  "scene": "maquettes",
+  "attendu": "Une seule gardée, et donnée à Claude.",
+  "entendu": "Une seule gardée, et donnée à Claude.",
+  "similarite": 1.0,
+  "parole_s": 1.75,
+  "ok_texte": true
+ },
+ {
+  "id": "p1",
+  "scene": "pages",
+  "attendu": "Claude a fait le reste : l'accueil, le blog, les articles, les rubriques.",
+  "entendu": "Claude a fait le reste. L'accueil, le blog, les articles, les rubriques.",
+  "similarite": 1.0,
+  "parole_s": 3.75,
+  "ok_texte": true
+ },
+ {
+  "id": "c1",
+  "scene": "palette",
+  "attendu": "Quatre couleurs, une nouvelle police, et partout la même charte.",
+  "entendu": "Quatre couleurs, une nouvelle police, et partout la même charte.",
+  "similarite": 1.0,
+  "parole_s": 3.36,
+  "ok_texte": true
+ },
+ {
+  "id": "r1",
+  "scene": "rien",
+  "attendu": "Rien de cassé : mêmes pages, même contenu, juste un nouveau look.",
+  "entendu": "Rien de cassé. Même page, même contenu, juste un nouveau look.",
+  "similarite": 0.98,
+  "parole_s": 3.94,
+  "ok_texte": true
+ },
+ {
+  "id": "b1",
+  "scene": "ba",
+  "attendu": "Regarde : avant, après.",
+  "entendu": "Regarde. Avant, après.",
+  "similarite": 1.0,
+  "parole_s": 2.12,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Tu veux faire pareil ? Commente « charte », et je t'envoie la méthode !",
+  "entendu": "Tu veux faire pareil ? Commente chart et je t'envoie la méthode.",
+  "similarite": 0.99,
+  "parole_s": 2.8,
+  "ok_texte": true
+ }
+]

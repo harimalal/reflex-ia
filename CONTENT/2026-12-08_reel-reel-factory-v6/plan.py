@@ -48,6 +48,7 @@ def speech(p):
         if E[k] >= max(E[k - 3:k + 4]) and E[k] > top - 22:
             lo = min(E[max(0, k - 12):k]); lo2 = min(E[k + 1:k + 13])
             if E[k] - max(lo, lo2) > 2.5 and (not peaks or k / 100 - peaks[-1] > .08): peaks.append(k / 100)
+    segs = [g for g in segs if g[1] - g[0] >= .12] or segs   # n°9 v6 : un clic de 90 ms en tête faussait l'alignement (s11)
     return segs, peaks
 
 def syl(w):
@@ -99,6 +100,10 @@ def timed_words(s, t, d):
     while (i, j) != (0, 0):
         pi, pj = BK[i][j]; runs.append((pi, i, pj, j)); i, j = pi, pj
     runs.reverse()
+    G = {'s11': [2, 1, 1]}.get(s['id'])   # n°9 v6 : groupes de ponctuation par tronçon parlé, réglés à l'écoute (l'alignement auto mélangeait s11)
+    if G and len(G) == nS and sum(G) == nC:
+        runs, i = [], 0
+        for j, g in enumerate(G): runs.append((i, i + g, j, j + 1)); i += g
     ws = []
     for i0, i1, j0, j1 in runs:
         a, b = segs[j0][0], segs[j1 - 1][1]
