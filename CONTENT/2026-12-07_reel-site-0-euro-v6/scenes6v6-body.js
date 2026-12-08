@@ -32,7 +32,7 @@ scene('site', ['Les meilleurs outils IA', 'Avec leurs vraies limites', 'D\'autre
   const hX = 40 + 72 * Q6K, hY = 162 * Q6K, hW = 584 * Q6K, hH = 155 * Q6K, hH1 = halo(W, hX, hY, hW, hH, Q6V);
   const cX = 1240 + 120, cY = 878, hCa = halo(W, cX, cY, 500, 150, Q6V);
   /* autres moyens (noms seulement, contenu gris, aucune affirmation) */
-  const OTH = ['Page à la main', 'Wix', 'WordPress'], oc = OTH.map((n, i) => { const c = carte(W, 2485 + i * 350, 200, 330, 800); ui(c, n, 24, 24, 290, 100, 'font:900 40px/1.1 var(--font);color:#3D3D52;white-space:normal');
+  const OTH = ['Page à la main', 'Wix', 'WordPress'], oc = OTH.map((n, i) => { const c = carte(W, 2485 + i * 350, 160, 330, 880); ui(c, n, 24, 24, 290, 100, 'font:900 40px/1.1 var(--font);color:#3D3D52;white-space:normal');
     [[24, 150, 280, 26], [24, 196, 230, 26], [24, 260, 280, 220], [24, 510, 280, 26], [24, 556, 200, 26], [24, 620, 280, 140]].forEach(([x, y, w, h]) => bx(c, x, y, w, h, 'border-radius:10px;background:#ECEAF3')); return c; });
   const mine = capture(W, q6pc('home'), 2500, 1100, 1000, 1000, 2481);
   const stk = sticker(W, 'Plus vite', 2850, 1960, 360, 46);
@@ -75,7 +75,7 @@ scene('stack', ['Le stack minimum', 'GitHub héberge le code', 'Cloudflare : en 
     const ok = t >= tOn; stt.textContent = ok ? 'Succès' : 'En cours…'; stt.style.color = ok ? Q6G : '#E5A800'; btn.style.transform = `scale(${(1 - .06 * Math.sin(Math.PI * P(t, tBtn - .05, .2))).toFixed(3)})`;
     glisse(live.b, t, tBtn + .2, 0, 160); glisse(md, t, s4.start + .2, 200, 0); arr.style.opacity = cl(P(t, s4.start + 1.2, .3) * 3); th.forEach((c, i) => glisse(c.b, t, s4.start + 1.5 + i * .2, 160, 0));
     PL.cam(t, [{ t: m.start, x: 540, y: 0, z: 1 }, { t: s2.start - .1, x: 540, y: 0, z: 1 }, { t: s2.start + .5, x: 540, y: 870, z: 1 }, { t: tSrc + .1, x: 540, y: 870, z: 1 }, { t: tSrc + .5, x: 540, y: 1060, z: 1.1 }, { t: s3.start, x: 540, y: 1060, z: 1.1 },
-      { t: s3.start + .6, x: 540, y: 1800, z: 1 }, { t: tBtn + .1, x: 540, y: 1800, z: 1 }, { t: tBtn + .9, x: 540, y: 2820, z: 1 }, { t: s4.start, x: 540, y: 2820, z: 1 }, { t: s4.start + .6, x: 1600, y: 2720, z: 1 }, { t: s4.start + 1.4, x: 1600, y: 2720, z: 1 }, { t: s4.start + 2.2, x: 2795, y: 2820, z: .75 }, { t: m.end, x: 2795, y: 2820, z: .76 }]);
+      { t: s3.start + .6, x: 540, y: 1800, z: 1 }, { t: tBtn + .1, x: 540, y: 1800, z: 1 }, { t: tBtn + .9, x: 540, y: 2820, z: 1 }, { t: s4.start, x: 540, y: 2820, z: 1 }, { t: s4.start + .6, x: 1600, y: 2720, z: 1 }, { t: s4.start + 1.4, x: 1600, y: 2720, z: 1 }, { t: s4.start + 2.2, x: 2795, y: 2820, z: .81 }, { t: m.end, x: 2795, y: 2820, z: .82 }]);
     cur.upd(t, t > s2.start - .2 && t < s4.start ? 1 : 0); clk(t); };
 });
 

@@ -5,7 +5,7 @@
   "attendu": "Vingt-huit comparatifs d'outils IA. Un par type d'outil.",
   "entendu": "Vingt-huit comparatifs d'outils IA, un par type d'outil.",
   "similarite": 1.0,
-  "parole_s": 3.22,
+  "parole_s": 3.71,
   "ok_texte": true
  },
  {
@@ -14,7 +14,7 @@
   "attendu": "Parce que chaque outil se dit le meilleur.",
   "entendu": "Parce que chaque outil se dit le meilleur,",
   "similarite": 1.0,
-  "parole_s": 1.64,
+  "parole_s": 1.89,
   "ok_texte": true
  },
  {
@@ -23,7 +23,7 @@
   "attendu": "Je les ai faits avec un skill et un système.",
   "entendu": "Je les ai faits avec un skill et un système.",
   "similarite": 1.0,
-  "parole_s": 2.03,
+  "parole_s": 2.35,
   "ok_texte": true
  },
  {
@@ -32,25 +32,25 @@
   "attendu": "Une simple question à ChatGPT ou à Claude reste superficielle : elle ignore les paramètres de chaque type d'outil.",
   "entendu": "Une simple question à ChatGPT ou à Claude reste superficielle. Elle ignore les paramètres de chaque type d'outil.",
   "similarite": 1.0,
-  "parole_s": 5.14,
+  "parole_s": 5.21,
   "ok_texte": true
  },
  {
   "id": "s2",
   "scene": "notes",
   "attendu": "Pour chaque type, d'abord les critères indispensables.",
-  "entendu": "Pour chaque type, d'abord les critères indispensables.",
+  "entendu": "Pour chaque type, d'abord, les critères indispensables.",
   "similarite": 1.0,
-  "parole_s": 2.15,
+  "parole_s": 2.92,
   "ok_texte": true
  },
  {
   "id": "s3",
   "scene": "notes",
   "attendu": "Puis chaque outil est noté dessus, à partir de recherches, sans rien inventer.",
-  "entendu": "Puis, chaque outil est noté dessus, à partir de recherches, sans rien inventer.",
+  "entendu": "Puis chaque outil est noté dessus à partir de recherches sans rien inventer.",
   "similarite": 1.0,
-  "parole_s": 3.64,
+  "parole_s": 4.22,
   "ok_texte": true
  },
  {
@@ -59,7 +59,7 @@
   "attendu": "Le piège : les mêmes critères pour tous les outils.",
   "entendu": "Le piège, les mêmes critères pour tous les outils.",
   "similarite": 1.0,
-  "parole_s": 2.52,
+  "parole_s": 2.92,
   "ok_texte": true
  },
  {
@@ -68,16 +68,16 @@
   "attendu": "Voix IA : qualité, clonage, langues.",
   "entendu": "Voix IA, qualité, clonage, langue.",
   "similarite": 0.98,
-  "parole_s": 2.18,
+  "parole_s": 2.45,
   "ok_texte": true
  },
  {
   "id": "c3",
   "scene": "criteres",
   "attendu": "Code : suggestions, autonomie, éditeur.",
-  "entendu": "Code, suggestions, autonomie, éditeur.",
+  "entendu": "Code, suggestions, autonomie éditeur.",
   "similarite": 1.0,
-  "parole_s": 2.22,
+  "parole_s": 2.51,
   "ok_texte": true
  },
  {
@@ -86,34 +86,34 @@
   "attendu": "CRM : pipeline, automatisation, IA native.",
   "entendu": "CRM, pipeline, automatisation, IA native.",
   "similarite": 1.0,
-  "parole_s": 2.83,
+  "parole_s": 3.2,
   "ok_texte": true
  },
  {
   "id": "tb1",
   "scene": "tableau",
   "attendu": "Puis un tableau : notes sur vingt, prix, avis.",
-  "entendu": "Puis un tableau. Note sur vingt, prix, avis.",
+  "entendu": "Puis, un tableau. Note sur vingt, prix, avis.",
   "similarite": 0.99,
-  "parole_s": 3.47,
+  "parole_s": 4.01,
   "ok_texte": true
  },
  {
   "id": "u1",
   "scene": "usages",
   "attendu": "Les cas d'usage, avec le bon outil pour chacun.",
-  "entendu": "Les cas d'usage avec le bon outil pour chacun.",
+  "entendu": "Les cas d'usage, avec le bon outil pour chacun,",
   "similarite": 1.0,
-  "parole_s": 2.18,
+  "parole_s": 2.52,
   "ok_texte": true
  },
  {
   "id": "pf1",
   "scene": "profils",
   "attendu": "Et l'outil adapté à chaque profil : créateur, équipe, développeur, agence.",
-  "entendu": "Et l'outil adapté à chaque profil : créateur, équipe, développeur, agence.",
-  "similarite": 1.0,
-  "parole_s": 4.1,
+  "entendu": "Et l'outil est adapté à chaque profil : créateur, équipe, développeur, agence.",
+  "similarite": 0.97,
+  "parole_s": 4.75,
   "ok_texte": true
  },
  {
@@ -122,25 +122,25 @@
   "attendu": "Dans chacun : six cas d'usage, et entre six et huit profils.",
   "entendu": "Dans chacun, six cas d'usage et entre six et huit profils.",
   "similarite": 1.0,
-  "parole_s": 3.07,
+  "parole_s": 3.56,
   "ok_texte": true
  },
  {
   "id": "n3",
   "scene": "chiffres",
   "attendu": "Les notes viennent de mes sources, pas d'un test indépendant. Tu veux le même système ?",
-  "entendu": "Les notes viennent de mes sources, pas d'un système indépendant. Tu veux le même système ?",
-  "similarite": 0.96,
-  "parole_s": 3.95,
+  "entendu": "Les notes viennent de mes sources, pas d'un test indépendant. Tu veux le même système ?",
+  "similarite": 1.0,
+  "parole_s": 4.57,
   "ok_texte": true
  },
  {
   "id": "k1",
   "scene": "cta",
   "attendu": "Commente « comparatif », je t'envoie le système IA à adapter à ta sauce !",
-  "entendu": "C'est un prompt comparatif, je t'envoie le système IA adapté à ta sauce.",
-  "similarite": 0.85,
-  "parole_s": 3.31,
+  "entendu": "Commente comparatif, je t'envoie le système IA adapté à ta sauce.",
+  "similarite": 0.96,
+  "parole_s": 3.84,
   "ok_texte": true
  }
 ]

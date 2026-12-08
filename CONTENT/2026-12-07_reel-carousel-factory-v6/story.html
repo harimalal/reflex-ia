@@ -790,13 +790,13 @@ scene('systeme', ['Trois choses', 'Les données', 'La charte', 'Le modèle', 'Le
   ev('whoosh', tCm - .1, { dur: .5 }); ticks(tCm + .2, 8, 2500); OUT7.forEach((_, i) => ev('pop', tOut + i * .25, { amp: .4 })); ev('ding', tOut + .9, { f: 1568 });
   const hTx = halo(cards[0], 40, 130, 880, 170, '#3B8BD4'), hPh = halo(cards[0], 40, 320, 880, 430, '#3B8BD4'), hAn = halo(cards[0], 40, 770, 880, 170, '#3B8BD4'), hCo = halo(cards[1], 40, 130, 880, 330, VIO), hPo = halo(cards[1], 40, 480, 880, 200, VIO), hLo = halo(cards[1], 40, 700, 880, 250, VIO);
   return t => { hd(t);
-    cards.forEach((c, i) => glisse(c, t, n1.start + [.35, .7, 1.05][i] * Math.min(1, (n1.end - n1.start) / 3), 0, 160, .5));
+    cards.forEach((c, i) => glisse(c, t, i === 0 ? n1.start : wt(n1, i === 1 ? 'charte' : 'mod') - .5, 0, 160, .5));
     haloUpd(hTx, t, tTx, tPh); haloUpd(hPh, t, tPh, tAn); haloUpd(hAn, t, tAn, n3.start - .1); haloUpd(hCo, t, tCo, tPo); haloUpd(hPo, t, tPo, tLo); haloUpd(hLo, t, tLo, n4.start - .1);
     [ph1, ph2, ph3].forEach((p, i) => glisse(p.b, t, tPh + i * .12, 60, 0, .35)); pastilleUpd(ang, t, tAn + .1); [lg1, lg2, lg3].forEach((e, i) => glisse(e, t, tLo + i * .12, 0, 30, .35));
     mods.forEach(({ a }, i) => haloUpd(mh[i], t, a, i < 3 ? mods[i + 1].a : n5.start));
     glisse(T7, t, tCm - .2, 0, 120); typeIn(cmd, '> Fais le carrousel : nouvelles données, charte Confits, modèle Liste', t, tCm + .2, tOut - .2); OUT7.forEach((c, i) => glisse(c.b, t, tOut + i * .25, 140, 0, .4));
     const CC = k => CX[k] + 480;
-    PL.cam(t, [{ t: m.start, x: 1620, y: 480, z: .34 }, { t: n2.start - .3, x: 1620, y: 480, z: .35 }, { t: n2.start + .3, x: CC(0), y: 480, z: 1.02 }, { t: tAn + .4, x: CC(0), y: 500, z: 1.04 },
+    PL.cam(t, [{ t: m.start, x: CC(0), y: 480, z: 1.02 }, { t: wt(n1, 'donn') - .1, x: CC(0), y: 480, z: 1.02 }, { t: wt(n1, 'charte') + .2, x: CC(1), y: 480, z: 1.02 }, { t: wt(n1, 'mod') + .2, x: CC(2), y: 480, z: 1.02 }, { t: n2.start - .3, x: CC(2), y: 490, z: 1.03 }, { t: n2.start + .3, x: CC(0), y: 480, z: 1.02 }, { t: tAn + .4, x: CC(0), y: 500, z: 1.04 },
       { t: n3.start - .1, x: CC(0), y: 500, z: 1.04 }, { t: n3.start + .45, x: CC(1), y: 480, z: 1.02 }, { t: tLo + .4, x: CC(1), y: 500, z: 1.04 },
       { t: n4.start - .1, x: CC(1), y: 500, z: 1.04 }, { t: n4.start + .45, x: CC(2), y: 480, z: 1.02 }, { t: n5.start - .2, x: CC(2), y: 500, z: 1.04 }, { t: tCm + .3, x: CC(1), y: 1420, z: 1.05 }, { t: m.end, x: CC(1), y: 1430, z: 1.07 }]); };
 });
