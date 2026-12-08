@@ -22,37 +22,37 @@ scene('probleme', ['Ce que cherche le lecteur', 'Les mots-clés', 'Un angle orig
   const hd = titres(root, [['Ce que cherche le ' + kc('lecteur'), p1.start - .1], [kc('Les mots-clés'), tK], ['Un ' + kc('angle original'), tA], ['À la main : des ' + kc('jours'), tM], [kc('Une IA') + ' sans méthode', tI], [kc('Un texte moyen'), tT]]);
   const PL = plateau(root), W = PL.w;
   /* Google (reconstitution) avec les vraies questions de l'article */
-  const G = carte(W, 90, 0, 900, 720); recon(G, 660, 16);
+  const G = carte(W, 90, 0, 900, 900); recon(G, 660, 16);
   ui(G, '<span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span>', 36, 30, 220, 70, 'font:700 56px/1 Arial,sans-serif;white-space:nowrap');
-  const sb = bx(G, 36, 110, 828, 72, 'border-radius:36px;border:2px solid #DADCE0'), sq = ui(sb, '', 30, 0, 760, 72, 'font:500 32px/1 Arial,sans-serif;color:#202124;white-space:nowrap');
-  ui(G, 'Autres questions posées', 36, 210, 700, 56, 'font:700 32px/1 Arial,sans-serif;color:#202124;white-space:nowrap');
-  const Q = FAQ4.map((q, i) => { const r = bx(G, 36, 280 + i * 104, 828, 100, 'border-top:2px solid #EBEBEB'); ui(r, q, 10, 0, 720, 100, 'font:500 30px/1.2 Arial,sans-serif;color:#202124;white-space:normal'); return r; });
-  const hQ = halo(W, 120, 274, 840, 420, V4);
+  const sb = bx(G, 36, 120, 828, 84, 'border-radius:36px;border:2px solid #DADCE0'), sq = ui(sb, '', 30, 0, 760, 72, 'font:500 32px/1 Arial,sans-serif;color:#202124;white-space:nowrap');
+  ui(G, 'Autres questions posées', 36, 240, 760, 60, 'font:700 36px/1 Arial,sans-serif;color:#202124;white-space:nowrap');
+  const Q = FAQ4.map((q, i) => { const r = bx(G, 36, 320 + i * 136, 828, 130, 'border-top:2px solid #EBEBEB'); ui(r, q, 10, 0, 780, 130, 'font:500 36px/1.2 Arial,sans-serif;color:#202124;white-space:normal'); return r; });
+  const hQ = halo(W, 120, 314, 840, 560, V4);
   /* mots-clés réels (frontmatter) */
-  const K = carte(W, 1100, 0, 620, 720); ui(K, 'Mots-clés', 40, 30, 500, 60, 'font:900 40px/1 var(--font);white-space:nowrap');
-  const chips = KW4.map((k, i) => ui(K, k, 40, 110 + i * 82, 540, 66, 'padding:0 22px;border-radius:33px;background:#E8F0FE;font:700 32px/1 var(--font);color:#1A56C4;white-space:nowrap;width:auto'));
+  const K = carte(W, 1100, 0, 760, 900); ui(K, 'Mots-clés', 40, 34, 600, 70, 'font:900 52px/1 var(--font);white-space:nowrap');
+  const chips = KW4.map((k, i) => ui(K, k, 40, 140 + i * 104, 680, 84, 'padding:0 28px;border-radius:42px;background:#E8F0FE;font:700 42px/1 var(--font);color:#1A56C4;white-space:nowrap;width:auto'));
   /* l'angle réel de l'article */
-  const A = carte(W, 300, 820, 1200, 260, 'background:#FFF8E1;border:4px solid #E5A800'); ui(A, '<span><b>Angle :</b> « ce qui suit est différent : des chiffres réels, des cas concrets, et un verdict assumé ».</span>', 40, 0, 1120, 260, 'font:700 40px/1.3 var(--font);white-space:normal');
+  const A = carte(W, 1960, 0, 860, 900, 'background:#FFF8E1;border:4px solid #E5A800'); ui(A, '<span><b>Angle de l\'article :</b><br>« ce qui suit est différent : des chiffres réels, des cas concrets, et un verdict assumé selon ton profil exact ».</span>', 60, 0, 740, 900, 'font:800 56px/1.3 var(--font);white-space:normal');
   /* à la main (éditeur, reconstitution) */
-  const E = carte(W, 2000, 0, 900, 1000); recon(E, 660, 16); const day = pill(E, 'Jour 1', 680, 60, 180, 64, '#0F1020', 32); day.style.color = '#fff';
-  const dt = ui(E, '', 60, 150, 780, 800, 'align-items:flex-start;display:block;font:400 36px/1.5 Georgia,serif;color:#202124;white-space:normal');
+  const E = carte(W, 2960, 0, 900, 960); recon(E, 660, 16); const day = pill(E, 'Jour 1', 680, 60, 180, 64, '#0F1020', 32); day.style.color = '#fff';
+  const wc = ui(E, '0 mot', 60, 60, 400, 64, 'font:800 32px/1 var(--font);color:#6A6B80;white-space:nowrap'); const dt = ui(E, '', 60, 150, 780, 780, 'align-items:flex-start;display:block;font:400 36px/1.5 Georgia,serif;color:#202124;white-space:normal');
   /* une IA sans méthode (reconstitution, réponse d'exemple) */
-  const C = carte(W, 3100, 0, 900, 560, 'background:#F7F7F8'); recon(C, 660, 16);
+  const C = carte(W, 4000, 0, 900, 560, 'background:#F7F7F8'); recon(C, 660, 16);
   const um = ui(C, '', 300, 60, 560, 72, 'justify-content:flex-start;padding:0 24px;border-radius:24px;background:#E9E9EB;font:500 30px/1 var(--font);white-space:nowrap');
   const an = ui(C, '', 40, 170, 820, 360, 'align-items:flex-start;display:block;font:400 34px/1.45 var(--font);color:#202124;white-space:normal');
-  const clones = [0, 1, 2].map(i => { const c = carte(W, 3100 + i * 310, 640, 290, 330); bx(c, 20, 24, 210, 22, 'border-radius:11px;background:#D8D8DE'); bx(c, 20, 64, 250, 14, 'border-radius:7px;background:#ECECF0'); bx(c, 20, 90, 230, 14, 'border-radius:7px;background:#ECECF0');
+  const clones = [0, 1, 2].map(i => { const c = carte(W, 4000 + i * 310, 620, 290, 330); bx(c, 20, 24, 210, 22, 'border-radius:11px;background:#D8D8DE'); bx(c, 20, 64, 250, 14, 'border-radius:7px;background:#ECECF0'); bx(c, 20, 90, 230, 14, 'border-radius:7px;background:#ECECF0');
     ui(c, '« ça dépend de vos besoins »', 10, 130, 270, 64, 'justify-content:center;border-radius:10px;background:#FFE08A;font:800 21px/1.1 var(--font);white-space:nowrap'); bx(c, 20, 220, 250, 14, 'border-radius:7px;background:#ECECF0'); bx(c, 20, 246, 190, 14, 'border-radius:7px;background:#ECECF0'); return c; });
-  const cur = makeCursor(W, [{ t: p1.start, x: 700, y: 400 }, { t: p1.start + .3, x: 500, y: 146 }, { t: tL + .2, x: 500, y: 330 }, { t: tK, x: 1300, y: 250 }, { t: tA, x: 900, y: 950 }, { t: tM, x: 2400, y: 300 }, { t: tI, x: 3500, y: 96 }, { t: tT, x: 3400, y: 800 }, { t: m.end, x: 3600, y: 820 }]);
+  const cur = makeCursor(W, [{ t: p1.start, x: 700, y: 400 }, { t: p1.start + .3, x: 500, y: 146 }, { t: tL + .2, x: 500, y: 330 }, { t: tK, x: 1300, y: 250 }, { t: tA, x: 2400, y: 700 }, { t: tM, x: 3300, y: 300 }, { t: tI, x: 4400, y: 96 }, { t: tT, x: 4300, y: 800 }, { t: m.end, x: 4500, y: 820 }]);
   const clk = makeClicks(W, cur, [p1.start + .3, tL + .2, tI + .1]);
   ticks(p1.start + .35, 8, 2500); ev('whoosh', tK, { dur: .5 }); ev('whoosh', tA, { dur: .5 }); ev('whoosh', tM, { dur: .6 }); ticks(tM + .3, 10, 2300); ev('whoosh', tI, { dur: .6 }); ticks(tI + .2, 6, 2500); [0, 1, 2].forEach(i => ev('thump', tT + .2 + i * .25, { amp: .3 }));
   return t => { hd(t); typeIn(sq, 'make ou n8n', t, p1.start + .4, p1.start + 1.2); Q.forEach((r, i) => glisse(r, t, p1.start + 1.0 + i * .15, 60, 0, .4)); haloUpd(hQ, t, tL + .1, tK);
     chips.forEach((c, i) => glisse(c, t, tK + .2 + i * .12, 80, 0, .35)); glisse(A, t, tA, 0, 80);
-    typeIn(dt, 'La plupart des comparatifs Make vs n8n t\'expliquent que « ça dépend de tes besoins » et s\'arrêtent là. Ce n\'est pas utile…', t, tM + .3, tI - .2);
+    const TXT = 'La plupart des comparatifs Make vs n8n t\'expliquent que « ça dépend de tes besoins » et s\'arrêtent là. Ce n\'est pas utile…'; typeIn(dt, TXT, t, tM + .3, tI - .2); wc.textContent = (dt.textContent.trim() ? dt.textContent.trim().split(/\s+/).length : 0) + ' mots sur ≈ 5 000';
     day.textContent = 'Jour ' + (1 + Math.min(2, Math.floor(3 * cl((t - tM) / Math.max(.5, tI - tM)))));
     typeIn(um, 'Écris un article Make vs n8n', t, tI + .2, tI + 1.0); um.style.visibility = t < tI + .15 ? 'hidden' : 'visible';
     typeIn(an, 'Make et n8n sont deux outils d\'automatisation populaires. Le choix dépend de vos besoins, de votre budget et de votre niveau technique…', t, tI + 1.1, tT + .3);
     clones.forEach((c, i) => glisse(c, t, tT + .2 + i * .25, 0, 120)); cur.upd(t, 1); clk(t);
-    PL.cam(t, [{ t: m.start, x: 540, y: 360, z: .95 }, { t: tL, x: 540, y: 360, z: .95 }, { t: tL + .4, x: 540, y: 480, z: 1.12 }, { t: tK - .1, x: 540, y: 480, z: 1.12 }, { t: tK + .4, x: 1410, y: 360, z: 1.0 }, { t: tA - .1, x: 1410, y: 360, z: 1.0 }, { t: tA + .4, x: 900, y: 950, z: .82 }, { t: tM - .1, x: 900, y: 950, z: .82 }, { t: tM + .5, x: 2450, y: 500, z: .95 }, { t: tI - .1, x: 2450, y: 520, z: .95 }, { t: tI + .5, x: 3550, y: 300, z: 1.0 }, { t: tT, x: 3550, y: 320, z: 1.0 }, { t: tT + .5, x: 3555, y: 640, z: .78 }, { t: m.end, x: 3555, y: 650, z: .78 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 450, z: 1.0 }, { t: tK - .1, x: 540, y: 455, z: 1.0 }, { t: tK + .4, x: 1480, y: 450, z: 1.0 }, { t: tA - .1, x: 1480, y: 455, z: 1.0 }, { t: tA + .4, x: 2390, y: 450, z: 1.0 }, { t: tM - .1, x: 2390, y: 455, z: 1.0 }, { t: tM + .5, x: 3410, y: 480, z: .96 }, { t: tI - .1, x: 3410, y: 485, z: .96 }, { t: tI + .5, x: 4450, y: 475, z: 1.02 }, { t: m.end, x: 4450, y: 480, z: 1.02 }]); };
 });
 
 /* ----- 2 — le système : terminal + skill, puis la caméra va chercher dans le VRAI article ce que chaque phase produit, puis l'audit ----- */
@@ -66,11 +66,11 @@ scene('etapes', ['Un système, étape par étape', 'Phase 0 : les vraies questio
   const phs = PH4.map((h, i) => ui(K, h, 30, 90 + i * 74, 840, 64, `padding:0 18px;border-radius:14px;font:800 32px/1 ${MONO4};color:#1E1E2A;white-space:nowrap`));
   const AR = capture(W, ART.src, 1200, 0, 900, ART.W, ART.H), sA = AR.s;
   const hF = halo(W, 1200 + 140 * sA, 15540 * sA, 700 * sA, 1180 * sA, V4), hP = halo(W, 1200 + 150 * sA, 4620 * sA, 680 * sA, 900 * sA, V4), hT = halo(W, 1200 + 286 * sA, 190 * sA, 708 * sA, 230 * sA, V4);
-  const AU = carte(W, 90, 1000, 900, 620); ui(AU, 'Audit', 40, 24, 400, 60, 'font:900 44px/1 var(--font);white-space:nowrap'); recon(AU, 650, 34);
-  const cri = CRI4.map(([n, w], i) => { const r = bx(AU, 30, 100 + i * 66, 840, 58, 'border-radius:14px;background:#F6F5FB'); ui(r, n, 20, 0, 560, 58, 'font:700 32px/1 var(--font);white-space:nowrap'); ui(r, w + ' %', 640, 0, 180, 58, `justify-content:flex-end;font:800 30px/1 ${MONO4};color:${V4};white-space:nowrap`); return r; });
-  const sv = ui(AU, '0 / 100', 470, 440, 400, 70, `justify-content:flex-end;font:900 60px/1 var(--font);color:${G4};white-space:nowrap`); ui(AU, 'Make vs n8n', 30, 450, 420, 60, 'font:800 34px/1 var(--font);color:#3D3D52;white-space:nowrap');
-  const gb = bx(AU, 30, 530, 840, 44, 'border-radius:22px;background:#ECEAF3;overflow:hidden'), gf = bx(gb, 0, 0, 840, 44, `background:${G4};transform-origin:0 50%`), thr = bx(AU, 30 + 840 * .8 - 3, 520, 6, 64, `background:${R4};border-radius:3px`);
-  const stk = sticker(W, 'Sous 80 : il corrige', 300, 1660, 520, 36);
+  const AU = carte(W, 90, 1000, 900, 880); ui(AU, 'Audit', 40, 24, 400, 60, 'font:900 44px/1 var(--font);white-space:nowrap'); recon(AU, 650, 34);
+  const cri = CRI4.map(([n, w], i) => { const r = bx(AU, 30, 110 + i * 92, 840, 82, 'border-radius:16px;background:#F6F5FB'); ui(r, n, 24, 0, 560, 82, 'font:700 40px/1 var(--font);white-space:nowrap'); ui(r, w + ' %', 640, 0, 180, 82, `justify-content:flex-end;font:800 38px/1 ${MONO4};color:${V4};white-space:nowrap`); return r; });
+  const sv = ui(AU, '0 / 100', 430, 600, 440, 90, `justify-content:flex-end;font:900 80px/1 var(--font);color:${G4};white-space:nowrap`); ui(AU, 'Make vs n8n', 30, 615, 420, 64, 'font:800 40px/1 var(--font);color:#3D3D52;white-space:nowrap');
+  const gb = bx(AU, 30, 720, 840, 56, 'border-radius:22px;background:#ECEAF3;overflow:hidden'), gf = bx(gb, 0, 0, 840, 56, `background:${G4};transform-origin:0 50%`), thr = bx(AU, 30 + 840 * .8 - 3, 708, 6, 80, `background:${R4};border-radius:3px`);
+  const stk = sticker(W, 'Sous 80 : il corrige', 280, 1800, 560, 40);
   const ph = [s2.start, s3.start, s4.start, s5.start];
   const cur = makeCursor(W, [{ t: s1.start, x: 700, y: 250 }, { t: s1.start + .3, x: 400, y: 148 }, { t: tSk, x: 500, y: 560 }, { t: s2.start, x: 1700, y: 15700 * sA }, { t: s3.start, x: 1700, y: 4800 * sA }, { t: s4.start, x: 1700, y: 300 * sA }, { t: s5.start, x: 700, y: 1300 }, { t: m.end, x: 760, y: 1560 }]);
   const clk = makeClicks(W, cur, [s1.start + .3]);
@@ -81,28 +81,28 @@ scene('etapes', ['Un système, étape par étape', 'Phase 0 : les vraies questio
     cri.forEach((r, i) => glisse(r, t, s5.start + .3 + i * .15, 80, 0, .35)); const sp = io(P(t, tSc, 1.0)); gf.style.transform = `scaleX(${(.96 * sp).toFixed(3)})`; sv.textContent = Math.round(96 * sp) + ' / 100';
     thr.style.boxShadow = t >= tQ && t < tQ + 1.4 ? `0 0 20px ${R4}` : 'none'; stickerUpd(stk, t, tQ + .1); cur.upd(t, 1); clk(t);
     const ax = 1650;
-    PL.cam(t, [{ t: m.start, x: 540, y: 170, z: 1.1 }, { t: tSk - .2, x: 540, y: 170, z: 1.1 }, { t: tSk + .3, x: 540, y: 520, z: .92 }, { t: s2.start - .1, x: 540, y: 520, z: .92 }, { t: s2.start + .6, x: ax, y: 15900 * sA, z: 1.05 }, { t: s3.start - .1, x: ax, y: 15950 * sA, z: 1.05 },
-      { t: s3.start + .6, x: ax, y: 5050 * sA, z: 1.05 }, { t: s4.start - .1, x: ax, y: 5100 * sA, z: 1.05 }, { t: s4.start + .6, x: ax, y: 330 * sA, z: 1.35 }, { t: s5.start - .1, x: ax, y: 340 * sA, z: 1.35 }, { t: s5.start + .5, x: 540, y: 1310, z: 1.0 }, { t: tQ, x: 540, y: 1330, z: 1.0 }, { t: tQ + .5, x: 540, y: 1430, z: .95 }, { t: m.end, x: 540, y: 1440, z: .95 }]); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 435, z: 1.05 }, { t: s2.start - .1, x: 540, y: 440, z: 1.05 }, { t: s2.start + .6, x: ax, y: 15900 * sA, z: 1.05 }, { t: s3.start - .1, x: ax, y: 15950 * sA, z: 1.05 },
+      { t: s3.start + .6, x: ax, y: 5050 * sA, z: 1.05 }, { t: s4.start - .1, x: ax, y: 5100 * sA, z: 1.05 }, { t: s4.start + .6, x: ax, y: 330 * sA, z: 1.35 }, { t: s5.start - .1, x: ax, y: 340 * sA, z: 1.35 }, { t: s5.start + .5, x: 540, y: 1440, z: 1.0 }, { t: tQ, x: 540, y: 1450, z: 1.0 }, { t: tQ + .5, x: 540, y: 1470, z: .92 }, { t: m.end, x: 540, y: 1475, z: .92 }]); };
 });
 
 /* ----- 3 — le résultat : le vrai journal défile, l'aperçu montre la vraie page de la ligne surlignée, le compteur monte à 64 ----- */
 scene('chiffres', ['64 articles', 'Notés 85 à 100'], (root, m) => {
   const n1 = S(m, 'n1'), tN = wt(n1, 'notes') - .2;
   const hd = titres(root, [[kc('64') + ' articles', n1.start - .1], ['Notés ' + kc('85 à 100'), tN]]);
-  const PL = plateau(root), W = PL.w, LG = window.LOG4, RH = 64, L = carte(W, 40, 0, 640, LG.length * RH + 40); recon(L, 400, 6);
-  const rws = LG.map(([d, ti, sc], i) => { const r = bx(L, 14, 40 + i * RH, 612, RH - 6, 'border-radius:12px;background:#fff;border:2px solid #ECEAF3');
-    ui(r, d.slice(5).split('-').reverse().join('/'), 10, 0, 80, RH - 6, `font:600 21px/1 ${MONO4};color:#8C8FA8;white-space:nowrap`); ui(r, ti.length > 25 ? ti.slice(0, 24) + '…' : ti, 92, 0, 370, RH - 6, 'font:700 23px/1 var(--font);color:#23233A;white-space:nowrap;overflow:hidden');
-    const s = ui(r, sc + '/100', 470, 0, 130, RH - 6, `justify-content:flex-end;font:800 23px/1 ${MONO4};color:${sc >= 95 ? G4 : V4};white-space:nowrap`); return { r, s }; });
-  const pv = bx(root, 710, VP.y + 40, 340, 400, 'z-index:25;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(20,15,50,.22)');
+  const PL = plateau(root), W = PL.w, LG = window.LOG4, RH = 64, L = carte(W, 40, 0, 540, LG.length * RH + 40); recon(L, 300, 6);
+  const rws = LG.map(([d, ti, sc], i) => { const r = bx(L, 14, 40 + i * RH, 512, RH - 6, 'border-radius:12px;background:#fff;border:2px solid #ECEAF3');
+    ui(r, d.slice(5).split('-').reverse().join('/'), 10, 0, 80, RH - 6, `font:600 21px/1 ${MONO4};color:#8C8FA8;white-space:nowrap`); ui(r, ti.length > 19 ? ti.slice(0, 18) + '…' : ti, 92, 0, 290, RH - 6, 'font:700 23px/1 var(--font);color:#23233A;white-space:nowrap;overflow:hidden');
+    const s = ui(r, sc + '/100', 382, 0, 120, RH - 6, `justify-content:flex-end;font:800 23px/1 ${MONO4};color:${sc >= 95 ? G4 : V4};white-space:nowrap`); return { r, s }; });
+  const pv = bx(root, 600, VP.y + 20, 344, 560, 'z-index:25;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(20,15,50,.22)');
   const pvi = LG.map((_, i) => { const im = img(pv, `assets/log/a${String(i).padStart(2, '0')}.jpg`); im.style.cssText += ';position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;display:none'; return im; });
-  const cnt = bx(root, 710, VP.y + 470, 340, 120, 'z-index:25;border-radius:24px;background:#0F1020'), cv = ui(cnt, '0', 0, 0, 340, 120, 'justify-content:center;font:900 70px/1 var(--font);color:#fff;white-space:nowrap');
-  const rg = pastille(root, '85 → 100 / 100', 710, VP.y + 620, 340, G4, 32); rg.style.zIndex = 25;
+  const cnt = bx(root, 600, VP.y + 600, 344, 150, 'z-index:25;border-radius:24px;background:#0F1020'), cv = ui(cnt, '0', 0, 0, 344, 150, 'justify-content:center;font:900 96px/1 var(--font);color:#fff;white-space:nowrap');
+  const rg = pastille(root, '85 → 100 / 100', 600, VP.y + 780, 344, G4, 32); rg.style.zIndex = 25;
   const H = LG.length * RH, t0 = m.start + .3, t1 = m.end - .3;
   ev('whoosh', m.start + .1, { dur: 1.2 }); ticks(n1.start + .3, 14, 2600); ev('ding', tN + .5, { f: 1568 });
   return t => { hd(t); const p = P(t, t0, t1 - t0), cy = 380 + (H - 300) * io(p);
     let hot = 0; LG.forEach((_, i) => { if (Math.abs(40 + i * RH + RH / 2 - cy) < RH / 2) hot = i; }); rws.forEach(({ r, s }, i) => { s.style.background = i === hot ? '#FFE08A' : 'transparent'; r.style.borderColor = i === hot ? '#E5A800' : '#ECEAF3'; });
     pvi.forEach((im, i) => im.style.display = i === hot ? 'block' : 'none'); glisse(pv, t, m.start + .2, 200, 0); glisse(cnt, t, n1.start + .2, 200, 0); cv.textContent = String(Math.min(64, Math.round(64 * io(P(t, n1.start + .3, Math.max(1, tN - n1.start - .3)))))); pastilleUpd(rg, t, tN + .2);
-    PL.cam(t, [{ t: m.start, x: 540, y: 380, z: 1.0 }, { t: t1, x: 540, y: 380 + H - 300, z: 1.0 }, { t: m.end, x: 540, y: 380 + H - 280, z: 1.0 }].map(k => ({ ...k, x: 540 }))); };
+    PL.cam(t, [{ t: m.start, x: 540, y: 380, z: 1.0 }, { t: t1, x: 540, y: 380 + H - 300, z: 1.0 }, { t: m.end, x: 540, y: 380 + H - 280, z: 1.0 }]); };
 });
 
 /* ----- 4 — exemples : la caméra glisse d'une vraie page à l'autre au moment où le type est dit, puis recule sur les quatre ----- */
@@ -110,10 +110,10 @@ const EX4 = [['comparatif', 'Comparatif', 'comparatif'], ['duel', 'Duel', 'duel'
 scene('exemples', ['Un format par sujet', 'La structure suit le sujet', 'Comparatif', 'Duel', 'Tutoriel', 'Analyse de risques'], (root, m) => {
   const e1 = S(m, 'e1'), tS = wt(e1, 'structure') - .2;
   const hd = titres(root, [['Un format ' + kc('par sujet'), e1.start - .1], ['La structure ' + kc('suit le sujet'), tS]]);
-  const PL = plateau(root), W = PL.w, PG = EX4.map(([k, n, w], i) => { const c = capture(W, `assets/shots/top-${k}.jpg`, i * 1000, 100, 900, 900, 1125); const s = sticker(W, n, i * 1000 + 160, 0, 580, 44); return { c, s, a: wt(e1, w) - .25 }; });
+  const PL = plateau(root), W = PL.w, PG = EX4.map(([k, n, w], i) => { const gx = (i % 2) * 1000, gy = Math.floor(i / 2) * 1350; const c = capture(W, `assets/shots/top-${k}.jpg`, gx, gy + 100, 900, 900, 1125); const s = sticker(W, n, gx + 160, gy, 580, 44); return { c, s, a: wt(e1, w) - .25 }; });
   PG.forEach(({ a }) => ev('whoosh', a, { dur: .5 })); ev('ding', tS + .6, { f: 1568 });
-  const keys = [{ t: m.start, x: 450, y: 600, z: .8 }]; PG.forEach(({ a }, i) => keys.push({ t: a, x: i * 1000 + 450, y: 600, z: .8 }, { t: a + .5, x: i * 1000 + 450, y: 600, z: .8 }));
-  keys.push({ t: tS + .1, x: 3450, y: 600, z: .8 }, { t: tS + .9, x: 1950, y: 660, z: .25 }, { t: m.end, x: 1950, y: 660, z: .26 });
+  const keys = [{ t: m.start, x: 450, y: 620, z: .8 }]; PG.forEach(({ a }, i) => { const gx = (i % 2) * 1000 + 450, gy = Math.floor(i / 2) * 1350 + 620; keys.push({ t: a, x: gx, y: gy, z: .8 }, { t: a + .5, x: gx, y: gy, z: .8 }); });
+  keys.push({ t: tS + .1, x: 1450, y: 1970, z: .8 }, { t: tS + .9, x: 950, y: 1290, z: .4 }, { t: m.end, x: 950, y: 1290, z: .405 });
   return t => { hd(t); PG.forEach(({ s, a }) => stickerUpd(s, t, a + .3)); PL.cam(t, keys.sort((x, y) => x.t - y.t)); };
 });
 

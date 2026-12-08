@@ -7,7 +7,7 @@ de chaque phrase de la timeline (aucun changement de vitesse), plus bruitages et
 Usage : python3 -I mix.py <dossier_de_travail> <video_muette.mp4> <sortie.mp4> [--sans-nappe | --nappe 0.5]
 Le dossier de travail contient trim/<id>.wav (voix) et sfx.wav / bed.wav (synth.cjs).
 """
-import json, os, re, subprocess, sys
+import wave, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SFX = 0.5     # niveau des bruitages : --sfx 0.3
@@ -33,10 +33,35 @@ def mean_volume(path):
     return float(re.search(r'mean_volume:\s*(-?[\d.]+) dB', r.stderr).group(1))
 
 
+def clean_tail(p):
+    """Retire, en fin de phrase, un bout de son isolé (< 0,3 s après un silence) : artefact de fin de synthèse = « clic » entendu par Hari (7/12)."""
+    w = wave.open(p); sr = w.getframerate(); n = w.getnframes(); ch = w.getnchannels(); sw = w.getsampwidth(); raw = w.readframes(n); w.close()
+    if sw != 2: return
+    import struct, math
+    smp = struct.unpack('<%dh' % (len(raw) // 2), raw)[::ch]; win = int(.02 * sr)
+    db = [20 * math.log10(math.sqrt(sum(x * x for x in smp[i:i + win]) / win) / 32768 + 1e-9) for i in range(0, len(smp) - win + 1, win)]
+    on = [d > -38 for d in db]; runs, i = [], 0
+    while i < len(on):
+        if on[i]:
+            j = i
+            while j < len(on) and on[j]: j += 1
+            runs.append((i, j)); i = j
+        else: i += 1
+    while len(runs) > 1 and (runs[-1][1] - runs[-1][0]) * .02 < .3 and (runs[-1][0] - runs[-2][1]) * .02 >= .12:
+        runs.pop()
+    if not runs: return
+    end = min(len(smp), (runs[-1][1] + 6) * win)
+    if end < len(smp) - win:
+        out = wave.open(p, 'wb'); out.setnchannels(1); out.setsampwidth(2); out.setframerate(sr); out.writeframes(struct.pack('<%dh' % end, *smp[:end])); out.close()
+
+
 inputs, filters, labels = [], [], []
 for i, s in enumerate(SEGS):
     src, tmp = os.path.join(WORK, 'trim', s['id'] + '.wav'), os.path.join(WORK, 'seg', s['id'] + '.wav')
-    r = run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', 'aresample=48000', '-ac', '1', tmp])
+    clean_tail(src)   # bout de son parasite en fin de phrase (artefact de synthèse) retiré
+    dur = float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]).stdout.strip())
+    # fondus courts au début et à la fin de chaque phrase : plus de « clic » de coupure (retour de Hari 7/12)
+    r = run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f'aresample=48000,afade=t=in:d=0.015,afade=t=out:st={max(0, dur - 0.09):.3f}:d=0.09', '-ac', '1', tmp])
     if r.returncode: sys.exit(r.stderr)
     gain = TARGET_MEAN_DB - mean_volume(tmp)
     ms = int(round(s['start'] * 1000))
@@ -64,7 +89,7 @@ js = json.loads(p1.stderr[p1.stderr.rindex('{'):p1.stderr.rindex('}') + 1])
 ln2 = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}"
        f":measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
 final_wav = os.path.join(WORK, 'mix-histoire.wav')
-r = run(['ffmpeg', '-y', '-loglevel', 'error', *common, '-filter_complex', mix + f';[m]{ln2},aresample=48000[o]', '-map', '[o]', '-ac', '2', final_wav])
+r = run(['ffmpeg', '-y', '-loglevel', 'error', *common, '-filter_complex', mix + f';[m]{ln2},aresample=48000,afade=t=out:st={TOTAL - 0.5:.3f}:d=0.5[o]', '-map', '[o]', '-ac', '2', final_wav])
 if r.returncode: sys.exit(r.stderr)
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
