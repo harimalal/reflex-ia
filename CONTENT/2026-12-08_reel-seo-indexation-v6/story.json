@@ -1,0 +1,226 @@
+{
+ "_note": "Reel n°1 v6 « 285 pages non indexées » (8/12/2026) : style caméra (REELS_COMMUN/STYLE_CAMERA.md), texte resserré, voix Zubenelgenubi en une prise. Sources : PLAYBOOK/2026-11-seo-indexation-gsc/, docs/seo-indexation/RECAP.md, commits 2a245cd 7fc1a81 bde19d5 6aa0dc4 91f392e.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "une_prise": true,
+ "nombres_autorises": [
+  "0",
+  "1",
+  "5",
+  "8",
+  "9",
+  "23",
+  "27",
+  "66",
+  "132",
+  "140",
+  "155",
+  "160",
+  "285",
+  "404",
+  "2026",
+  "3"
+ ],
+ "cta_contient": "reflex-ia.com",
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#FBF1ED",
+   "min": 6.6,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "t1",
+     "voice": "Deux cent quatre-vingt-cinq pages non indexées. Claude Code a trouvé pourquoi.",
+     "cap": "285 pages non indexées. Claude Code a trouvé pourquoi."
+    },
+    {
+     "id": "t2",
+     "voice": "Tout automatique, en une seule commande.",
+     "cap": "Tout automatique, en une seule commande."
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "p1",
+     "voice": "Ton site n'est pas référencé sur Google ? Ce ne sont ni tes articles, ni ta boutique.",
+     "cap": "Ton site n'est pas référencé sur Google ? Ce ne sont ni tes articles, ni ta boutique."
+    },
+    {
+     "id": "p2",
+     "voice": "Ce sont tes pages : mal indexées, ou pas du tout.",
+     "cap": "Ce sont tes pages : mal indexées, ou pas du tout."
+    }
+   ]
+  },
+  {
+   "id": "hook",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "h1",
+     "voice": "Sur mon blog : deux cent quatre-vingt-cinq pages non indexées, pour cent trente-deux articles.",
+     "cap": "Sur mon blog : 285 pages non indexées, pour 132 articles."
+    }
+   ]
+  },
+  {
+   "id": "indexation",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "i1",
+     "voice": "Avant les mots-clés, Google doit connaître la page : c'est l'indexation. Sinon, elle n'apparaît jamais.",
+     "cap": "Avant les mots-clés, Google doit connaître la page : c'est l'indexation. Sinon, elle n'apparaît jamais."
+    }
+   ]
+  },
+  {
+   "id": "console",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "c1",
+     "voice": "La Search Console donne le nombre, pas la cause.",
+     "cap": "La Search Console donne le nombre, pas la cause."
+    },
+    {
+     "id": "c2",
+     "voice": "Claude Code a lu le code du site. Les causes étaient bêtes.",
+     "cap": "Claude Code a lu le code du site. Les causes étaient bêtes."
+    }
+   ]
+  },
+  {
+   "id": "slash",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "a1",
+     "voice": "Une même page sous deux adresses : avec un slash à la fin, et sans. Pour Google : un doublon.",
+     "cap": "Une même page sous deux adresses : avec un slash à la fin, et sans. Pour Google : un doublon."
+    }
+   ]
+  },
+  {
+   "id": "filtres",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "f1",
+     "voice": "Les filtres du menu fabriquaient de fausses pages : soixante-six rangées en doublon.",
+     "cap": "Les filtres du menu fabriquaient de fausses pages : 66 rangées en doublon."
+    }
+   ]
+  },
+  {
+   "id": "fichier",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "n1",
+     "voice": "Un fichier changeait de nom à chaque mise en ligne : Google tombait sur une erreur quatre cent quatre.",
+     "cap": "Un fichier changeait de nom à chaque mise en ligne : Google tombait sur une erreur 404."
+    }
+   ]
+  },
+  {
+   "id": "articles",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "m1",
+     "voice": "Neuf articles vus mais pas indexés : j'y ai ajouté des liens.",
+     "cap": "9 articles vus mais pas indexés : j'y ai ajouté des liens."
+    }
+   ]
+  },
+  {
+   "id": "corrections",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "r1",
+     "voice": "Cinq corrections. Un commit chacun. Vingt-trois minutes.",
+     "cap": "5 corrections. 1 commit chacun. 23 minutes."
+    }
+   ]
+  },
+  {
+   "id": "avantapres",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "r2",
+     "voice": "Avant, après : cent quarante adresses à corriger, zéro. Vingt-trois liens de filtres, zéro. Un fichier qui change de nom, zéro.",
+     "cap": "Avant, après : 140 adresses à corriger, 0. 23 liens de filtres, 0. 1 fichier qui change de nom, 0."
+    },
+    {
+     "id": "r3",
+     "voice": "Et vingt-sept liens vers les articles oubliés.",
+     "cap": "Et 27 liens vers les articles oubliés."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "z1",
+     "voice": "Côté site, tout est corrigé et vérifié.",
+     "cap": "Côté site, tout est corrigé et vérifié."
+    },
+    {
+     "id": "z2",
+     "voice": "Côté Google : réponse le huit décembre. Objectif : cent cinquante-cinq à cent soixante pages indexées.",
+     "cap": "Côté Google : réponse le 8 décembre. Objectif : 155 à 160 pages indexées."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 5,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "La méthode complète, sur Reflex IA point com.",
+     "cap": "La méthode complète : reflex-ia.com."
+    }
+   ]
+  }
+ ]
+}
