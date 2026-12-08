@@ -1,0 +1,65 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Huit outils vidéo IA testés. Voilà lequel prendre.",
+  "entendu": "Huit outils vidéo IA testés. Voilà lequel prendre.",
+  "similarite": 1.0,
+  "parole_s": 2.95,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "usages",
+  "attendu": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+  "entendu": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+  "similarite": 1.0,
+  "parole_s": 8.91,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "metiers",
+  "attendu": "Selon ton métier, maintenant.",
+  "entendu": "Selon ton métier maintenant.",
+  "similarite": 1.0,
+  "parole_s": 0.88,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "metiers",
+  "attendu": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+  "entendu": "Créateur solo : CapCut. Équipe formation : Synthesia. Marque multilingue : HeyGen. Motion designer : Runway. Podcaster : Descript. Marketeur pressé : InVideo.",
+  "similarite": 1.0,
+  "parole_s": 9.09,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "pieges",
+  "attendu": "Et attention aux pièges.",
+  "entendu": "Et attention aux pièges, une vidéo mange tes crédits.",
+  "similarite": 0.62,
+  "parole_s": 2.76,
+  "ok_texte": false
+ },
+ {
+  "id": "s6",
+  "scene": "pieges",
+  "attendu": "InVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
+  "entendu": "Synthesia coûte cher. Lumen Cinq a vieilli. Et Runway rate parfois ses vidéos.",
+  "similarite": 0.85,
+  "parole_s": 3.94,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « match » : je t'envoie le comparatif !",
+  "entendu": "Comment match ? Je t'envoie le comparatif.",
+  "similarite": 0.99,
+  "parole_s": 2.67,
+  "ok_texte": true
+ }
+]
