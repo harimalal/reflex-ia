@@ -1,0 +1,738 @@
+{
+ "total": 42.86,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 4.16,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+     "cap": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+     "start": 0.1,
+     "end": 3.78,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 0.1,
+       "t1": 0.3
+      },
+      {
+       "w": "utilises",
+       "t0": 0.3,
+       "t1": 0.75
+      },
+      {
+       "w": "la",
+       "t0": 0.75,
+       "t1": 0.99
+      },
+      {
+       "w": "même",
+       "t0": 0.99,
+       "t1": 1.15
+      },
+      {
+       "w": "IA",
+       "t0": 1.15,
+       "t1": 1.2
+      },
+      {
+       "w": "pour",
+       "t0": 1.15,
+       "t1": 1.35
+      },
+      {
+       "w": "tout",
+       "t0": 1.35,
+       "t1": 1.4
+      },
+      {
+       "w": "?",
+       "t0": 1.35,
+       "t1": 1.51
+      },
+      {
+       "w": "Tu",
+       "t0": 1.95,
+       "t1": 2.11
+      },
+      {
+       "w": "passes",
+       "t0": 2.11,
+       "t1": 2.64
+      },
+      {
+       "w": "sûrement",
+       "t0": 2.64,
+       "t1": 3.04
+      },
+      {
+       "w": "à",
+       "t0": 3.04,
+       "t1": 3.09
+      },
+      {
+       "w": "côté",
+       "t0": 3.04,
+       "t1": 3.28
+      },
+      {
+       "w": "de",
+       "t0": 3.28,
+       "t1": 3.39
+      },
+      {
+       "w": "la",
+       "t0": 3.39,
+       "t1": 3.49
+      },
+      {
+       "w": "bonne.",
+       "t0": 3.49,
+       "t1": 3.65
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouveau",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 4.16,
+   "end": 16.3,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
+     "cap": "Depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
+     "start": 4.26,
+     "end": 15.92,
+     "words": [
+      {
+       "w": "Depuis",
+       "t0": 4.26,
+       "t1": 4.55
+      },
+      {
+       "w": "l'été,",
+       "t0": 4.55,
+       "t1": 4.88
+      },
+      {
+       "w": "tout",
+       "t0": 5.26,
+       "t1": 5.37
+      },
+      {
+       "w": "a",
+       "t0": 5.37,
+       "t1": 5.5
+      },
+      {
+       "w": "bougé.",
+       "t0": 5.5,
+       "t1": 6.53
+      },
+      {
+       "w": "ChatGPT",
+       "t0": 6.53,
+       "t1": 6.66
+      },
+      {
+       "w": "passe",
+       "t0": 6.66,
+       "t1": 6.79
+      },
+      {
+       "w": "à",
+       "t0": 6.79,
+       "t1": 7.05
+      },
+      {
+       "w": "GPT",
+       "t0": 7.05,
+       "t1": 7.34
+      },
+      {
+       "w": "six.",
+       "t0": 7.34,
+       "t1": 7.46
+      },
+      {
+       "w": "Claude",
+       "t0": 7.46,
+       "t1": 7.64
+      },
+      {
+       "w": "sort",
+       "t0": 7.64,
+       "t1": 7.74
+      },
+      {
+       "w": "Fable,",
+       "t0": 7.74,
+       "t1": 7.98
+      },
+      {
+       "w": "son",
+       "t0": 8.56,
+       "t1": 8.8
+      },
+      {
+       "w": "modèle",
+       "t0": 8.8,
+       "t1": 9.03
+      },
+      {
+       "w": "le",
+       "t0": 9.03,
+       "t1": 9.32
+      },
+      {
+       "w": "plus",
+       "t0": 9.32,
+       "t1": 9.46
+      },
+      {
+       "w": "fort.",
+       "t0": 9.46,
+       "t1": 9.68
+      },
+      {
+       "w": "Google",
+       "t0": 9.89,
+       "t1": 10.2
+      },
+      {
+       "w": "lance",
+       "t0": 10.2,
+       "t1": 10.53
+      },
+      {
+       "w": "Gemini",
+       "t0": 10.53,
+       "t1": 12.18
+      },
+      {
+       "w": "quatre.",
+       "t0": 12.18,
+       "t1": 12.56
+      },
+      {
+       "w": "Et",
+       "t0": 12.56,
+       "t1": 12.9
+      },
+      {
+       "w": "Le",
+       "t0": 12.9,
+       "t1": 14.12
+      },
+      {
+       "w": "Chat",
+       "t0": 14.12,
+       "t1": 14.34
+      },
+      {
+       "w": "de",
+       "t0": 14.34,
+       "t1": 14.65
+      },
+      {
+       "w": "Mistral",
+       "t0": 14.65,
+       "t1": 15.38
+      },
+      {
+       "w": "devient",
+       "t0": 15.38,
+       "t1": 15.61
+      },
+      {
+       "w": "Vibe.",
+       "t0": 15.61,
+       "t1": 15.83
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 16.3,
+   "end": 25.69,
+   "sent": [
+    {
+     "id": "s3",
+     "voice": "Et maintenant, si tu veux…",
+     "cap": "Et maintenant, si tu veux…",
+     "start": 16.4,
+     "end": 17.2,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 16.45,
+       "t1": 16.5
+      },
+      {
+       "w": "maintenant,",
+       "t0": 16.49,
+       "t1": 16.7
+      },
+      {
+       "w": "si",
+       "t0": 16.7,
+       "t1": 16.87
+      },
+      {
+       "w": "tu",
+       "t0": 16.87,
+       "t1": 16.92
+      },
+      {
+       "w": "veux…",
+       "t0": 16.87,
+       "t1": 17.09
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "voice": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+     "cap": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+     "start": 17.42,
+     "end": 25.31,
+     "words": [
+      {
+       "w": "Écrire",
+       "t0": 17.42,
+       "t1": 17.64
+      },
+      {
+       "w": "un",
+       "t0": 17.64,
+       "t1": 17.69
+      },
+      {
+       "w": "long",
+       "t0": 17.64,
+       "t1": 17.69
+      },
+      {
+       "w": "texte",
+       "t0": 17.64,
+       "t1": 17.86
+      },
+      {
+       "w": "?",
+       "t0": 17.86,
+       "t1": 17.91
+      },
+      {
+       "w": "Claude.",
+       "t0": 17.86,
+       "t1": 17.91
+      },
+      {
+       "w": "Des",
+       "t0": 17.86,
+       "t1": 17.91
+      },
+      {
+       "w": "images",
+       "t0": 17.86,
+       "t1": 17.97
+      },
+      {
+       "w": "et",
+       "t0": 17.97,
+       "t1": 18.02
+      },
+      {
+       "w": "de",
+       "t0": 17.97,
+       "t1": 18.47
+      },
+      {
+       "w": "la",
+       "t0": 18.47,
+       "t1": 18.52
+      },
+      {
+       "w": "vidéo",
+       "t0": 18.47,
+       "t1": 18.52
+      },
+      {
+       "w": "?",
+       "t0": 18.47,
+       "t1": 18.68
+      },
+      {
+       "w": "Gemini.",
+       "t0": 19.37,
+       "t1": 20.32
+      },
+      {
+       "w": "Un",
+       "t0": 20.75,
+       "t1": 21.68
+      },
+      {
+       "w": "peu",
+       "t0": 21.68,
+       "t1": 21.8
+      },
+      {
+       "w": "de",
+       "t0": 21.8,
+       "t1": 21.88
+      },
+      {
+       "w": "tout",
+       "t0": 21.88,
+       "t1": 22.02
+      },
+      {
+       "w": "?",
+       "t0": 22.02,
+       "t1": 22.15
+      },
+      {
+       "w": "ChatGPT.",
+       "t0": 22.58,
+       "t1": 22.68
+      },
+      {
+       "w": "Garder",
+       "t0": 22.68,
+       "t1": 22.86
+      },
+      {
+       "w": "tes",
+       "t0": 22.86,
+       "t1": 23.57
+      },
+      {
+       "w": "données",
+       "t0": 23.57,
+       "t1": 23.98
+      },
+      {
+       "w": "en",
+       "t0": 23.98,
+       "t1": 24.09
+      },
+      {
+       "w": "Europe",
+       "t0": 24.09,
+       "t1": 24.44
+      },
+      {
+       "w": "?",
+       "t0": 24.44,
+       "t1": 24.56
+      },
+      {
+       "w": "Mistral.",
+       "t0": 24.98,
+       "t1": 25.31
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gratuit",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 25.69,
+   "end": 37.86,
+   "sent": [
+    {
+     "id": "s5",
+     "voice": "Et attention au gratuit.",
+     "cap": "Et attention au gratuit.",
+     "start": 25.79,
+     "end": 26.61,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 25.8,
+       "t1": 25.93
+      },
+      {
+       "w": "attention",
+       "t0": 25.93,
+       "t1": 26.11
+      },
+      {
+       "w": "au",
+       "t0": 26.11,
+       "t1": 26.26
+      },
+      {
+       "w": "gratuit.",
+       "t0": 26.26,
+       "t1": 26.47
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "voice": "ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
+     "cap": "ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
+     "start": 26.83,
+     "end": 37.48,
+     "words": [
+      {
+       "w": "ChatGPT",
+       "t0": 26.83,
+       "t1": 26.93
+      },
+      {
+       "w": "gratuit,",
+       "t0": 26.93,
+       "t1": 27.28
+      },
+      {
+       "w": "c'est",
+       "t0": 27.28,
+       "t1": 27.38
+      },
+      {
+       "w": "une",
+       "t0": 27.38,
+       "t1": 27.63
+      },
+      {
+       "w": "version",
+       "t0": 27.63,
+       "t1": 28.0
+      },
+      {
+       "w": "allégée,",
+       "t0": 28.0,
+       "t1": 28.81
+      },
+      {
+       "w": "avec",
+       "t0": 29.02,
+       "t1": 29.22
+      },
+      {
+       "w": "de",
+       "t0": 29.22,
+       "t1": 29.39
+      },
+      {
+       "w": "la",
+       "t0": 29.39,
+       "t1": 29.47
+      },
+      {
+       "w": "pub.",
+       "t0": 29.47,
+       "t1": 29.59
+      },
+      {
+       "w": "Claude",
+       "t0": 30.36,
+       "t1": 30.57
+      },
+      {
+       "w": "a",
+       "t0": 30.57,
+       "t1": 30.75
+      },
+      {
+       "w": "un",
+       "t0": 30.75,
+       "t1": 30.95
+      },
+      {
+       "w": "quota",
+       "t0": 30.95,
+       "t1": 31.46
+      },
+      {
+       "w": "qui",
+       "t0": 31.46,
+       "t1": 31.55
+      },
+      {
+       "w": "se",
+       "t0": 31.55,
+       "t1": 31.65
+      },
+      {
+       "w": "recharge",
+       "t0": 31.65,
+       "t1": 31.99
+      },
+      {
+       "w": "toutes",
+       "t0": 31.99,
+       "t1": 32.1
+      },
+      {
+       "w": "les",
+       "t0": 32.1,
+       "t1": 32.23
+      },
+      {
+       "w": "cinq",
+       "t0": 32.23,
+       "t1": 32.36
+      },
+      {
+       "w": "heures.",
+       "t0": 32.36,
+       "t1": 32.5
+      },
+      {
+       "w": "Chez",
+       "t0": 33.3,
+       "t1": 33.45
+      },
+      {
+       "w": "Gemini,",
+       "t0": 33.45,
+       "t1": 33.82
+      },
+      {
+       "w": "les",
+       "t0": 34.15,
+       "t1": 34.42
+      },
+      {
+       "w": "meilleurs",
+       "t0": 34.42,
+       "t1": 34.67
+      },
+      {
+       "w": "modèles",
+       "t0": 34.67,
+       "t1": 34.87
+      },
+      {
+       "w": "sont",
+       "t0": 34.87,
+       "t1": 34.99
+      },
+      {
+       "w": "payants.",
+       "t0": 34.99,
+       "t1": 35.2
+      },
+      {
+       "w": "Et",
+       "t0": 35.98,
+       "t1": 36.15
+      },
+      {
+       "w": "Vibe",
+       "t0": 36.15,
+       "t1": 36.33
+      },
+      {
+       "w": "limite",
+       "t0": 36.33,
+       "t1": 37.17
+      },
+      {
+       "w": "tes",
+       "t0": 37.17,
+       "t1": 37.25
+      },
+      {
+       "w": "messages.",
+       "t0": 37.25,
+       "t1": 37.48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "caption": true,
+   "start": 37.86,
+   "end": 42.86,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant « I A ».",
+     "cap": "Retrouve le détail de tout ça en commentant « IA ».",
+     "start": 37.96,
+     "end": 40.76,
+     "words": [
+      {
+       "w": "Retrouve",
+       "t0": 37.96,
+       "t1": 38.39
+      },
+      {
+       "w": "le",
+       "t0": 38.39,
+       "t1": 38.49
+      },
+      {
+       "w": "détail",
+       "t0": 38.49,
+       "t1": 38.62
+      },
+      {
+       "w": "de",
+       "t0": 38.62,
+       "t1": 38.77
+      },
+      {
+       "w": "tout",
+       "t0": 38.77,
+       "t1": 39.1
+      },
+      {
+       "w": "ça",
+       "t0": 39.1,
+       "t1": 39.31
+      },
+      {
+       "w": "en",
+       "t0": 39.31,
+       "t1": 39.52
+      },
+      {
+       "w": "commentant",
+       "t0": 39.52,
+       "t1": 40.17
+      },
+      {
+       "w": "«",
+       "t0": 40.17,
+       "t1": 40.43
+      },
+      {
+       "w": "IA",
+       "t0": 40.43,
+       "t1": 40.54
+      },
+      {
+       "w": "».",
+       "t0": 40.54,
+       "t1": 40.75
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

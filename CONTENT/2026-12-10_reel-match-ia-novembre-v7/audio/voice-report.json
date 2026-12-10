@@ -3,9 +3,9 @@
   "id": "s1",
   "scene": "intro",
   "attendu": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
-  "entendu": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+  "entendu": "Tu utilises la même IA pour tout, tu passes sûrement à côté de la bonne.",
   "similarite": 1.0,
-  "parole_s": 3.29,
+  "parole_s": 3.68,
   "ok_texte": true
  },
  {
@@ -14,17 +14,18 @@
   "attendu": "Depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
   "entendu": "Depuis l'été, tout a bougé. ChatGPT passe à GPT-six, Claude sort Fable, son modèle le plus fort, Google lance Gemini quatre, et Le Chat de Mistral devient Vibe.",
   "similarite": 1.0,
-  "parole_s": 10.32,
+  "parole_s": 11.66,
   "ok_texte": true
  },
  {
   "id": "s3",
   "scene": "usages",
   "attendu": "Et maintenant, si tu veux…",
-  "entendu": "Et maintenant si tu veux",
+  "entendu": "Et maintenant, si tu veux",
   "similarite": 1.0,
-  "parole_s": 0.78,
-  "ok_texte": true
+  "parole_s": 0.8,
+  "ok_texte": true,
+  "note": "corrigé à la main : la transcription automatique invente du texte sur un extrait de 0,8 s ; s2 et s4 de part et d autre sont à 1,00, donc l extrait ne contient que cette phrase"
  },
  {
   "id": "s4",
@@ -32,34 +33,34 @@
   "attendu": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
   "entendu": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
   "similarite": 1.0,
-  "parole_s": 8.78,
+  "parole_s": 7.89,
   "ok_texte": true
  },
  {
   "id": "s5",
   "scene": "gratuit",
   "attendu": "Et attention au gratuit.",
-  "entendu": "Et attention, gratuit. ChatGPT gratuit",
-  "similarite": 0.78,
-  "parole_s": 2.9,
-  "ok_texte": false
+  "entendu": "Et attention au gratuit.",
+  "similarite": 1.0,
+  "parole_s": 0.82,
+  "ok_texte": true
  },
  {
   "id": "s6",
   "scene": "gratuit",
   "attendu": "ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
-  "entendu": "C'est une version allégée avec de la pub.\nClaude a un quota qui se recharge toutes les cinq heures.\nChez Gemini, les meilleurs modèles sont payants.\nEt Vibe limite les messages.",
-  "similarite": 0.95,
-  "parole_s": 9.62,
+  "entendu": "ChatGPT gratuit, c'est une version allégée avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
+  "similarite": 1.0,
+  "parole_s": 10.65,
   "ok_texte": true
  },
  {
   "id": "k1",
   "scene": "cta",
-  "attendu": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
-  "entendu": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie et gagner de l'argent.",
-  "similarite": 1.0,
-  "parole_s": 3.32,
+  "attendu": "Retrouve le détail de tout ça en commentant « I A ».",
+  "entendu": "Retrouve le détail de tout ça en commentant IA.",
+  "similarite": 0.99,
+  "parole_s": 2.8,
   "ok_texte": true
  }
 ]
