@@ -58,7 +58,7 @@ scene('intro', [], introCover);
 
 /* ----- 1 — « si tu veux… prends ça » : colonne des logos + 6 cases ----- */
 const US = [['Formation', 'synthesia', 'formation'], ['Pub', 'runway', 'pub'], ['Vidéos courtes', 'capcut', 'courtes'], ['Podcast', 'descript', 'podcast'], ['Traduire tes vidéos', 'heygen', 'traduire', 34], ['Article en vidéo', 'pictory', 'article', 34]];
-scene('usages', ['Si tu veux… prends ça', ...US.map(u => u[0]), ...MORD.map(k => MT[k][0])], (root, m) => {
+scene('usages', ['Si tu veux… prends ça', 'Si tu veux ça…', 'Une formation', 'Une pub', 'Vidéos courtes', 'Un podcast', 'Traduire tes vidéos', 'Un article en vidéo', ...US.map(u => u[0]), ...MORD.map(k => MT[k][0])], (root, m) => {
   const s2 = S(m, 's2');
   const Q = US.map(u => wt(s2, u[2]) - .15), T = US.map(u => wt(s2, u[1]) - .08);
   const hd = titres(root, [['Si tu veux ' + kc('ça') + '…', s2.start - .1], ['Une ' + kc('formation'), Q[0]], ['Une ' + kc('pub'), Q[1]], ['Vidéos ' + kc('courtes'), Q[2]], ['Un ' + kc('podcast'), Q[3]], ['Traduire ' + kc('tes vidéos'), Q[4]], ['Un ' + kc('article') + ' en vidéo', Q[5]]]);
@@ -71,19 +71,19 @@ scene('usages', ['Si tu veux… prends ça', ...US.map(u => u[0]), ...MORD.map(k
 /* ----- 2 — « selon ton métier » : AUTRE forme — un paquet de grandes cartes de profils qui défilent, le logo s'ajoute, le récap se remplit en bas ----- */
 const ME = [['Créateur solo', 'capcut', 'createur'], ['Équipe formation', 'synthesia', 'equipe'], ['Marque multilingue', 'heygen', 'multilingue'], ['Motion designer', 'runway', 'motion'], ['Podcaster', 'descript', 'podcast'], ['Marketeur pressé', 'invideo', 'marketeur']];
 scene('metiers', ['Selon ton métier', ...ME.map(u => u[0]), ...ME.map(u => MT[u[1]][0])], (root, m) => {
-  const s3 = S(m, 's3'), s4 = S(m, 's4');
+  const s4 = S(m, 's4'), s3 = s4;
   const Q = ME.map(u => wt(s4, u[2]) - .2), T = ME.map(u => wt(s4, u[1]) - .08);
   const hd = titres(root, [['Selon ton ' + kc('métier'), s3.start - .1], ...ME.map((u, i) => [kc(u[0]), Q[i]])]);
-  const CX = 90, CY = 470, CW = 900, CHH = 770, D = 300;
+  const CX = 90, CY = 470, CW = 900, CHH = 720, D = 300;
   const cards = ME.map(([label, tool], i) => {
     const c = mk(root, 'abs', null); c.dataset.deco = ''; c.dataset.box = ''; place(c, CX, CY, CW, CHH); c.style.cssText += ';border-radius:44px;background:#fff;box-shadow:0 24px 60px rgba(20,15,50,.18)';
     const lb = txt(c, 'mlab', label, 30, 50, CW - 60, 190); lb.style.cssText += ';display:flex;align-items:center;justify-content:center;text-align:center;font:900 104px/1.02 var(--font);color:#0F1020;letter-spacing:-.03em';
-    const sx = (CW - D) / 2, sy = 270;
+    const sx = (CW - D) / 2, sy = 250;
     const slot = mk(c, 'abs', null); slot.dataset.deco = ''; place(slot, sx, sy, D, D); slot.style.cssText += ';border-radius:70px;border:6px dashed #CFCDE0';
     const land = mbadge(c, tool, sx, sy, D);
     const nm = txt(c, 'mname', MT[tool][0], 30, sy + D + 30, CW - 60, 90); nm.style.cssText += `;display:flex;justify-content:center;align-items:center;font:900 74px/90px var(--font);color:${GR11}`;
     return { c, land, slot, nm }; });
-  const RX = i => 120 + i * 168, RY = 1300;
+  const RX = i => 140 + i * 160, RY = 1250;
   const rec = ME.map(([, tool], i) => { const e = mbadge(root, tool, RX(i) - 50, RY, 100); const n = txt(root, 'mtool', MT[tool][0], RX(i) - 80, RY + 106, 160, 28); n.style.cssText += ';display:flex;justify-content:center;align-items:center;font:800 24px/28px var(--font);color:var(--fg);white-space:nowrap';
     const ph = bx(root, RX(i) - 50, RY, 100, 100, 'border-radius:26px;border:5px dashed #C4C1DA'); ph.dataset.deco = ''; return { e, n, ph }; });
   const OUT = ME.map((_, i) => ME[i + 1] ? Q[i + 1] - .25 : m.end + 5);
@@ -99,8 +99,8 @@ scene('metiers', ['Selon ton métier', ...ME.map(u => u[0]), ...ME.map(u => MT[u
 
 /* ----- 3 — « attention aux pièges » : colonne des logos + 4 cases rouges ----- */
 const RF = [['Crédits mangés', 'invideo', 'invideo'], ['Cher', 'synthesia', 'synthesia'], ['Techno datée', 'lumen5', 'lumen'], ['Vidéos ratées', 'runway', 'runway']];
-scene('pieges', ['Attention aux pièges', ...RF.map(u => u[0]), ...MORD.map(k => MT[k][0])], (root, m) => {
-  const s5 = S(m, 's5'), s6 = S(m, 's6');
+scene('pieges', ['Attention aux pièges', 'InVideo : crédits mangés', 'Synthesia : cher', 'Lumen5 : techno datée', 'Runway : vidéos ratées', ...RF.map(u => u[0]), ...MORD.map(k => MT[k][0])], (root, m) => {
+  const s6 = S(m, 's6'), s5 = s6;
   const T = RF.map(u => wt(s6, u[2]) - .08);
   const hd = titres(root, [['Attention aux ' + kc('pièges', R11), s5.start - .1], ...RF.map((u, i) => [MT[u[1]][0] + ' : ' + kc(u[0].toLowerCase(), R11), T[i] - .05])]);
   const col = mcol(root, m.start - 1, ['synthesia', 'runway', 'invideo', 'lumen5']);

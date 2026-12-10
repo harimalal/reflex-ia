@@ -1,0 +1,46 @@
+{
+  "total": 36.59,
+  "samples": 42,
+  "maxVisibleWords": 10,
+  "scenes": [
+    {
+      "scène": "intro",
+      "début": 0,
+      "durée": 3.2,
+      "phrases": 1,
+      "mots/s max (légende)": 3.36
+    },
+    {
+      "scène": "usages",
+      "début": 3.2,
+      "durée": 9.7,
+      "phrases": 1,
+      "mots/s max (légende)": 3.05
+    },
+    {
+      "scène": "metiers",
+      "début": 12.9,
+      "durée": 11.2,
+      "phrases": 2,
+      "mots/s max (légende)": 4.55
+    },
+    {
+      "scène": "pieges",
+      "début": 24,
+      "durée": 6.6,
+      "phrases": 2,
+      "mots/s max (légende)": 5.19
+    },
+    {
+      "scène": "cta",
+      "début": 30.6,
+      "durée": 6,
+      "phrases": 1,
+      "mots/s max (légende)": 5.28
+    }
+  ],
+  "failures": [
+    "t=23.65s hors zone sûre : « InVideo » [917,1355→1003,1384]",
+    "t=23.91s hors zone sûre : « InVideo » [917,1355→1003,1384]"
+  ]
+}

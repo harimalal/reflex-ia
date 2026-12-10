@@ -12,7 +12,7 @@
   "5",
   "8"
  ],
- "cta_contient": "commentant",
+ "cta_contient": "Commente",
  "max_mots_visibles": 40,
  "scenes": [
   {
@@ -49,14 +49,9 @@
    "caption": true,
    "sentences": [
     {
-     "id": "s3",
-     "voice": "Selon ton métier, maintenant.",
-     "cap": "Selon ton métier, maintenant."
-    },
-    {
      "id": "s4",
-     "voice": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
-     "cap": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+     "voice": "Selon ton métier, maintenant.\n\nCréateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+     "cap": "Selon ton métier, maintenant. Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
      "tempo": 1.15
     }
    ]
@@ -68,14 +63,9 @@
    "caption": true,
    "sentences": [
     {
-     "id": "s5",
-     "voice": "Et attention aux pièges.",
-     "cap": "Et attention aux pièges."
-    },
-    {
      "id": "s6",
-     "voice": "InVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
-     "cap": "InVideo mange tes crédits. Synthesia coûte cher. Lumen5 a vieilli. Et Runway rate parfois ses vidéos.",
+     "voice": "Et attention aux pièges.\n\nInVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
+     "cap": "Et attention aux pièges. InVideo mange tes crédits. Synthesia coûte cher. Lumen5 a vieilli. Et Runway rate parfois ses vidéos.",
      "tempo": 1.15
     }
    ]
@@ -95,8 +85,6 @@
   }
  ],
  "force_end": {
-  "s2": 13.81,
-  "s4": 27.19,
-  "s5": 28.77
+  "s2": 13.81
  }
 }
