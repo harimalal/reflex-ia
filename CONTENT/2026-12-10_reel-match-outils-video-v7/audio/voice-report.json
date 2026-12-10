@@ -1,0 +1,66 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Huit outils vidéo IA testés. Voilà lequel prendre.",
+  "entendu": "Huit outils vidéo IA testés. Voilà lequel prendre.",
+  "similarite": 1.0,
+  "parole_s": 2.95,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "usages",
+  "attendu": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+  "entendu": "Une formation ? Synthesia, une pub ? Runway, des vidéos courtes ? CapCut, un podcast ? Descript, traduire tes vidéos ? HeyGen, un article en vidéo ? Pictory.",
+  "similarite": 1.0,
+  "parole_s": 8.91,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "metiers",
+  "attendu": "Selon ton métier, maintenant.",
+  "entendu": "Selon ton métier maintenant.",
+  "similarite": 1.0,
+  "parole_s": 0.88,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "metiers",
+  "attendu": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+  "entendu": "Créateur solo : CapCut. Équipe formation : Synthesia. Marque multilingue : HeyGen. Motion designer : Runway. Podcasteur : Descript. Marketeur pressé : InVideo.",
+  "similarite": 1.0,
+  "parole_s": 9.09,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "pieges",
+  "attendu": "Et attention aux pièges.",
+  "entendu": "Et attention aux pièges.",
+  "similarite": 1.0,
+  "parole_s": 0.81,
+  "ok_texte": true,
+  "note": "re-transcrit avec 0,5 s de silence autour (la transcription d'un extrait de 0,8 s inventait du texte)"
+ },
+ {
+  "id": "s6",
+  "scene": "pieges",
+  "attendu": "InVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
+  "entendu": "InVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
+  "similarite": 1.0,
+  "parole_s": 5.46,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « match » : je t'envoie le comparatif !",
+  "entendu": "Comment match ? Je t'envoie le comparatif.",
+  "similarite": 0.99,
+  "parole_s": 2.67,
+  "ok_texte": true
+ }
+]

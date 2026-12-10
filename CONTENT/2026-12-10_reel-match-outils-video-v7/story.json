@@ -1,0 +1,100 @@
+{
+ "_note": "Reel n°11 v6 (8/12/2026) : style caméra (n°2 v6b) ; source unique compare_2026-08-07_video-ia-generation-montage-2026.md ; voix Zubenelgenubi en UNE prise ; tempo 1.15 sur les 3 énumérations. « 5 » : nom de marque Lumen5 ; « 8 » : 8 outils testés.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "5",
+  "8"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Huit outils vidéo IA testés. Voilà lequel prendre.",
+     "cap": "8 outils vidéo IA testés. Voilà lequel prendre."
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+     "cap": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+     "tempo": 1.15
+    }
+   ]
+  },
+  {
+   "id": "metiers",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Selon ton métier, maintenant.",
+     "cap": "Selon ton métier, maintenant."
+    },
+    {
+     "id": "s4",
+     "voice": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+     "cap": "Créateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+     "tempo": 1.15
+    }
+   ]
+  },
+  {
+   "id": "pieges",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Et attention aux pièges.",
+     "cap": "Et attention aux pièges."
+    },
+    {
+     "id": "s6",
+     "voice": "InVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
+     "cap": "InVideo mange tes crédits. Synthesia coûte cher. Lumen5 a vieilli. Et Runway rate parfois ses vidéos.",
+     "tempo": 1.15
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « match » : je t'envoie le comparatif !",
+     "cap": "Commente « match » : je t'envoie le comparatif !"
+    }
+   ]
+  }
+ ],
+ "force_end": {
+  "s5": 28.05
+ }
+}
