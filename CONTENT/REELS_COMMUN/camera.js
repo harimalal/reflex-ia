@@ -42,3 +42,8 @@ function sticker(p, text, x, y, w, fs = 40) { const e = bx(p, x, y, w, 76, 'back
 const stickerUpd = (e, t, a) => { const p = P(t, a, .35); e.style.opacity = cl(p * 3); e.style.transform = `rotate(-4deg) scale(${(1.6 - .6 * eoBack(p)).toFixed(3)})`; e.style.visibility = t < a - .02 ? 'hidden' : 'visible'; };
 /* étiquette discrète « Reconstitution » posée dans le coin d'une interface recréée */
 const recon = (p, x, y) => ui(p, 'Reconstitution', x, y, 220, 34, 'justify-content:center;border-radius:17px;background:rgba(15,16,32,.08);font:700 19px/1 var(--font);color:#6A6B80;white-space:nowrap');
+
+/* ===== v7 (10/12/2026, retour de Hari sur les réf. n°2/9/19) : plan large, sans « Reflex IA » dans les scènes =====
+   Le « REFLEX·IA » persistant (chrome) disparaît des scènes ; la couverture et l'intro animée (calques .brand) restent.
+   La pastille jaune N°X reste. Fond pleine page : ronds du fond « origine » plus flous (blur 64 px dans le gabarit). */
+if (typeof brand !== 'undefined') brand.style.display = 'none';

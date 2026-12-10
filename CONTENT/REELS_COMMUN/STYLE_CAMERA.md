@@ -46,3 +46,12 @@ Aucune des deux n'est copiée : on reprend la grammaire, pas les visuels.
 - **Sous-titres : ne pas y toucher** (taille, position, style actuels).
 - **Titres en gros** : `titres()` choisit la taille (jusqu'à 84 px, toujours sur une ligne).
 - **Son** : fondu de 15 ms à l'entrée et 90 ms à la sortie de chaque phrase, fondu de sortie de 0,5 s en fin de vidéo (`mix.py` du n°2 v6) — plus de « clic » de coupure.
+
+## v7 — 10/12/2026 (Hari, à partir des reels de référence n°2 v6, n°9 v6, n°19 v4) — PRIME sur ce qui précède
+- **Marque** : plus de « REFLEX·IA » dans les scènes (camera.js masque le chrome). Couverture et intro animée gardent logo et nom. Pastille jaune N°X gardée.
+- **Fond** : pleine page 0 → 1920, fond « origine » avec ronds **plus flous** (blur 64 px), aucun bandeau vide en haut ou en bas.
+- **Caméra calme** : plan large par défaut, on montre l'écran entier ; zoom ou glissé 1 à 2 fois par reel au maximum, jamais toutes les secondes. Mise en avant de ce qui est dit : halo, surbrillance, flèche, souris qui pointe, clique, se déplace, texte qui s'écrit dans les champs.
+- **Hauteur** : tout l'espace en hauteur utilisé (y 450 → 1450 au moins), jamais un petit écran isolé.
+- **Écran réaliste** (capture) gardé ; souris et écriture dans les champs gardées.
+- **Voix** : toujours la même (Zubenelgenubi, une prise).
+- **Reels « système IA »** : expliquer le système : de quels skills il est composé (un encart par skill, nom réel du fichier SKILL) et le workflow (étapes, qui fait quoi, ce que Hari valide).
