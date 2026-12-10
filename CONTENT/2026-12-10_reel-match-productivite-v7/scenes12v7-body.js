@@ -7,12 +7,12 @@ OUV.pillY = 1440;
 const BGU = ['#F6F5FB', 'rgba(108,92,231,.12)', 'rgba(59,139,212,.08)'];
 ['usages', 'metiers', 'cta'].forEach(k => ORIG[k] = BGU);
 ORIG.pieges = ['#FDF1F0', 'rgba(229,56,59,.11)', 'rgba(255,150,120,.08)'];
-const TOOLS = { notion: ['Notion', 'logo'], clickup: ['ClickUp', 'logo'], miro: ['Miro', 'logo'], gamma: ['Gamma', '#6C5CE7'], slack: ['Slack', 'logo'], airtable: ['Airtable', 'logo'], monday: ['Monday', 'logo'], loom: ['Loom', 'logo'] };
-const ORDER = ['notion', 'clickup', 'miro', 'gamma', 'slack', 'airtable', 'monday', 'loom'];
+const TOOL7 = { notion: ['Notion', 'logo'], clickup: ['ClickUp', 'logo'], miro: ['Miro', 'logo'], gamma: ['Gamma', '#6C5CE7'], slack: ['Slack', 'logo'], airtable: ['Airtable', 'logo'], monday: ['Monday', 'logo'], loom: ['Loom', 'logo'] };
+const ORD7 = ['notion', 'clickup', 'miro', 'gamma', 'slack', 'airtable', 'monday', 'loom'];
 const RED7 = '#E5383B', GRN7 = '#19A974';
 /* carré blanc du logo */
-function badge(parent, k, x, y, d) {
-  const [n, c] = TOOLS[k]; const e = bx(parent, x, y, d, d, `border-radius:${d * .26}px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 ${d * .08}px ${d * .22}px rgba(20,15,50,.16)`);
+function badge7(parent, k, x, y, d) {
+  const [n, c] = TOOL7[k]; const e = bx(parent, x, y, d, d, `border-radius:${d * .26}px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 ${d * .08}px ${d * .22}px rgba(20,15,50,.16)`);
   if (c === 'logo') { const i = img(e, `assets/logos/${k}.png`); i.style.cssText += `;width:${d * .64}px;height:${d * .64}px;object-fit:contain`; }
   else { const s = mk(e, null, n[0]); s.dataset.deco = ''; s.style.cssText = `font:900 ${d * .56}px/1 var(--font);color:${c};letter-spacing:-.04em`; }
   return e;
@@ -29,8 +29,8 @@ function grille(root, items, o = {}) {
     const lb = txt(c, 'mlab', it.label, 20, ly, CW7 - 40, lh); lb.style.cssText += `;display:flex;align-items:center;justify-content:center;text-align:center;font:900 ${it.fs || (red ? 46 : 40)}px/1.04 var(--font);color:${red ? RED7 : '#0F1020'};letter-spacing:-.025em`;
     const sy = red ? ly + lh + 14 : ly + lh - 2, sx = (CW7 - D) / 2;
     const slot = bx(c, sx, sy, D, D, `border-radius:${D * .25}px;border:5px dashed #CFCDE0`);
-    const land = badge(c, it.tool, sx, sy, D);
-    const nm = txt(c, 'mname', TOOLS[it.tool][0], 16, sy + D + (red ? 18 : 8), CW7 - 32, red ? 56 : 44); nm.style.cssText += `;display:flex;justify-content:center;align-items:center;font:900 ${red ? 44 : 34}px/1 var(--font);color:${red ? RED7 : '#0E8F5F'}`;
+    const land = badge7(c, it.tool, sx, sy, D);
+    const nm = txt(c, 'mname', TOOL7[it.tool][0], 16, sy + D + (red ? 18 : 8), CW7 - 32, red ? 56 : 44); nm.style.cssText += `;display:flex;justify-content:center;align-items:center;font:900 ${red ? 44 : 34}px/1 var(--font);color:${red ? RED7 : '#0E8F5F'}`;
     let flag = null; if (red) { flag = bx(c, sx + D - 26, sy - 26, 64, 64, `border-radius:50%;background:${RED7};padding:9px;box-shadow:0 8px 20px rgba(0,0,0,.25)`); flag.innerHTML = '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M14 14l20 20M34 14L14 34" stroke="#fff" stroke-width="7" stroke-linecap="round"/></svg>'; }
     const ring = bx(c, -8, -8, CW7 + 16, H + 16, `border:7px solid ${red ? RED7 : '#FFD93B'};border-radius:40px;box-shadow:0 0 28px ${red ? 'rgba(229,56,59,.45)' : 'rgba(255,217,59,.7)'}`);
     return { it, upd(t) {
@@ -52,30 +52,30 @@ function grille(root, items, o = {}) {
 scene('intro', [], introCover);
 
 /* ----- 1 — si tu veux… prends ça ----- */
-const US = [['Docs et wiki', 'notion', 's2a', 'docs'], ['Tâches et projets', 'clickup', 's2b', 'tâches'], ['Brainstorm', 'miro', 's2c', 'brainstorm'], ['Présentation', 'gamma', 's2d', 'présentation'], ['Parler à ton équipe', 'slack', 's2e', 'parler'], ['Base de données', 'airtable', 's2f', 'base']];
-scene('usages', ['Si tu veux… prends ça', ...US.map(u => u[0]), ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
+const US7 = [['Docs et wiki', 'notion', 's2a', 'docs'], ['Tâches et projets', 'clickup', 's2b', 'tâches'], ['Brainstorm', 'miro', 's2c', 'brainstorm'], ['Présentation', 'gamma', 's2d', 'présentation'], ['Parler à ton équipe', 'slack', 's2e', 'parler'], ['Base de données', 'airtable', 's2f', 'base']];
+scene('usages', ['Si tu veux… prends ça', ...US7.map(u => u[0]), ...ORD7.map(k => TOOL7[k][0])], (root, m) => {
   const hd = titres(root, [['Si tu veux… ' + kc('prends ça'), m.start + .1]]);
-  const cases = grille(root, US.map(([label, tool, sid, kw]) => { const s = S(m, sid); return { label, tool, tq: wt(s, kw) - .1, tt: wt(s, TOOLS[tool][0]) - .05 }; }));
+  const cases = grille(root, US7.map(([label, tool, sid, kw]) => { const s = S(m, sid); return { label, tool, tq: wt(s, kw) - .1, tt: wt(s, TOOL7[tool][0]) - .05 }; }));
   cases.forEach(c => { ev('pop', c.it.tq + .05, { amp: .3 }); ev('ding', c.it.tt + .1, { f: 1318 }); });
   return t => { hd(t); cases.forEach(c => c.upd(t)); };
 });
 
 /* ----- 2 — selon ton métier ----- */
-const ME = [['Startup', 'clickup', 's4a', 'startup'], ['Équipe éditoriale', 'notion', 's4b', 'équipe'], ['Designer', 'miro', 's4c', 'designer'], ['Direction de projets', 'monday', 's4d', 'direction'], ['Fondateur solo', 'gamma', 's4e', 'fondateur'], ['Support client', 'loom', 's4f', 'support']];
-scene('metiers', ['Selon ton métier', ...ME.map(u => u[0]), ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
+const ME7 = [['Startup', 'clickup', 's4a', 'startup'], ['Équipe éditoriale', 'notion', 's4b', 'équipe'], ['Designer', 'miro', 's4c', 'designer'], ['Direction de projets', 'monday', 's4d', 'direction'], ['Fondateur solo', 'gamma', 's4e', 'fondateur'], ['Support client', 'loom', 's4f', 'support']];
+scene('metiers', ['Selon ton métier', ...ME7.map(u => u[0]), ...ORD7.map(k => TOOL7[k][0])], (root, m) => {
   const s3 = S(m, 's3');
   const hd = titres(root, [['Selon ton ' + kc('métier'), s3.start + .05]]);
-  const cases = grille(root, ME.map(([label, tool, sid, kw]) => { const s = S(m, sid); return { label, tool, tq: wt(s, kw) - .1, tt: wt(s, TOOLS[tool][0]) - .05 }; }));
+  const cases = grille(root, ME7.map(([label, tool, sid, kw]) => { const s = S(m, sid); return { label, tool, tq: wt(s, kw) - .1, tt: wt(s, TOOL7[tool][0]) - .05 }; }));
   cases.forEach(c => { ev('pop', c.it.tq + .05, { amp: .3 }); ev('ding', c.it.tt + .1, { f: 1318 }); });
   return t => { hd(t); cases.forEach(c => c.upd(t)); };
 });
 
 /* ----- 3 — attention aux pièges (red flags de l'article) ----- */
-const RF = [['Facture qui explose', 'loom', 's6a', 'facture'], ['Invités payants', 'clickup', 's6b', 'invités'], ['3 sièges minimum', 'monday', 's6c', 'sièges'], ['Sièges sans prévenir', 'airtable', 's6d', 'sièges']];
-scene('pieges', ['Attention aux pièges', ...RF.map(u => u[0]), ...ORDER.map(k => TOOLS[k][0])], (root, m) => {
+const RF7 = [['Facture qui explose', 'loom', 's6a', 'facture'], ['Invités payants', 'clickup', 's6b', 'invités'], ['3 sièges minimum', 'monday', 's6c', 'sièges'], ['Sièges sans prévenir', 'airtable', 's6d', 'sièges']];
+scene('pieges', ['Attention aux pièges', ...RF7.map(u => u[0]), ...ORD7.map(k => TOOL7[k][0])], (root, m) => {
   const s5 = S(m, 's5');
   const hd = titres(root, [['Attention aux ' + kc('pièges', RED7), s5.start + .05]]);
-  const cases = grille(root, RF.map(([label, tool, sid, kw]) => { const s = S(m, sid); return { label, tool, tq: wt(s, kw, sid === 's6d' ? 1 : 0) - .1, tt: wt(s, TOOLS[tool][0]) - .05, tEnd: s.end }; }), { red: true });
+  const cases = grille(root, RF7.map(([label, tool, sid, kw]) => { const s = S(m, sid); return { label, tool, tq: wt(s, kw, sid === 's6d' ? 1 : 0) - .1, tt: wt(s, TOOL7[tool][0]) - .05, tEnd: s.end }; }), { red: true });
   cases.forEach(c => { ev('pop', c.it.tt, { amp: .3 }); ev('thump', c.it.tq + .1, { amp: .6 }); ev('tick', c.it.tq + .3, { f: 900 }); });
   return t => { hd(t); cases.forEach(c => c.upd(t)); };
 });
@@ -84,7 +84,7 @@ scene('pieges', ['Attention aux pièges', ...RF.map(u => u[0]), ...ORDER.map(k =
 scene('cta', ['Commente « match »', 'match', 'Tu veux le match pour tes outils ?'], (root, m) => {
   const k1 = S(m, 'k1');
   const hd = titres(root, [['Commente «' + kc('match') + '»', k1.start + .1]]);
-  const bs = ORDER.map((k, i) => badge(root, k, 122 + (i % 4) * 215, 480 + Math.floor(i / 4) * 215, 190));
+  const bs = ORD7.map((k, i) => badge7(root, k, 122 + (i % 4) * 215, 480 + Math.floor(i / 4) * 215, 190));
   const cm = mk(root, 'abs cm', '<div class="av"></div><div class="tx ty" style="font-size:96px"></div><div class="snd">' + ICON.send() + '</div>'); place(cm, 40, 960, 900, 220);
   const ty = cm.querySelector('.ty'), snd = cm.querySelector('.snd');
   const tag = txt(root, 'lbl', 'Tu veux le match pour tes outils ?', 40, 1230, 900, 200); tag.style.fontSize = '70px';

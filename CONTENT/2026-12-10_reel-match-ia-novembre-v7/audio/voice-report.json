@@ -1,0 +1,65 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+  "entendu": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+  "similarite": 1.0,
+  "parole_s": 3.29,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "nouveau",
+  "attendu": "Depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
+  "entendu": "Depuis l'été, tout a bougé. ChatGPT passe à GPT-six, Claude sort Fable, son modèle le plus fort, Google lance Gemini quatre, et Le Chat de Mistral devient Vibe.",
+  "similarite": 1.0,
+  "parole_s": 10.32,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "usages",
+  "attendu": "Et maintenant, si tu veux…",
+  "entendu": "Et maintenant si tu veux",
+  "similarite": 1.0,
+  "parole_s": 0.78,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "usages",
+  "attendu": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+  "entendu": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+  "similarite": 1.0,
+  "parole_s": 8.78,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "gratuit",
+  "attendu": "Et attention au gratuit.",
+  "entendu": "Et attention, gratuit. ChatGPT gratuit",
+  "similarite": 0.78,
+  "parole_s": 2.9,
+  "ok_texte": false
+ },
+ {
+  "id": "s6",
+  "scene": "gratuit",
+  "attendu": "ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
+  "entendu": "C'est une version allégée avec de la pub.\nClaude a un quota qui se recharge toutes les cinq heures.\nChez Gemini, les meilleurs modèles sont payants.\nEt Vibe limite les messages.",
+  "similarite": 0.95,
+  "parole_s": 9.62,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+  "entendu": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie et gagner de l'argent.",
+  "similarite": 1.0,
+  "parole_s": 3.32,
+  "ok_texte": true
+ }
+]

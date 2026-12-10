@@ -1,0 +1,100 @@
+{
+ "_note": "Reel n°13 v7 (10/12/2026) : plan large ; sources officielles vérifiées le 30/11/2026 (voir ../2026-11-30_reel-match-ia-novembre/SCRIPT.md) ; voix Zubenelgenubi en UNE prise. 6 = GPT-6, 4 = Gemini 4, 5 = 5 h.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "6",
+  "4",
+  "5"
+ ],
+ "cta_contient": "Abonne-toi",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne.",
+     "cap": "Tu utilises la même IA pour tout ? Tu passes sûrement à côté de la bonne."
+    }
+   ]
+  },
+  {
+   "id": "nouveau",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe.",
+     "cap": "Depuis l'été, tout a bougé. ChatGPT passe à GPT six. Claude sort Fable, son modèle le plus fort. Google lance Gemini quatre. Et Le Chat de Mistral devient Vibe."
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Et maintenant, si tu veux…",
+     "cap": "Et maintenant, si tu veux…"
+    },
+    {
+     "id": "s4",
+     "voice": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+     "cap": "Écrire un long texte ? Claude. Des images et de la vidéo ? Gemini. Un peu de tout ? ChatGPT. Garder tes données en Europe ? Mistral.",
+     "tempo": 1.1
+    }
+   ]
+  },
+  {
+   "id": "gratuit",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Et attention au gratuit.",
+     "cap": "Et attention au gratuit."
+    },
+    {
+     "id": "s6",
+     "voice": "ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages.",
+     "cap": "ChatGPT gratuit, c'est une version allégée, avec de la pub. Claude a un quota qui se recharge toutes les cinq heures. Chez Gemini, les meilleurs modèles sont payants. Et Vibe limite tes messages."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !",
+     "cap": "Abonne-toi pour mieux utiliser l'IA, te faciliter la vie, et gagner de l'argent !"
+    }
+   ]
+  }
+ ],
+ "force_end": {
+  "s4": 26.78,
+  "s5": 28.57
+ }
+}
