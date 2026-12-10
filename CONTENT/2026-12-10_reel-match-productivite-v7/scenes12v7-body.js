@@ -69,7 +69,7 @@ scene('usages', ['Si tu veux… prends ça', ...US7.map(u => u[0]), ...ORD7.map(
 });
 
 /* ----- 2 — selon ton métier : autre forme, une carte de profil à la fois qui défile avec le logo de l'outil recommandé ----- */
-const ME7 = [['Startup', 'clickup', 's4a', 'startup'], ['Équipe éditoriale', 'notion', 's4b', 'équipe'], ['Designer', 'miro', 's4c', 'designer'], ['Direction de projets', 'monday', 's4d', 'direction'], ['Fondateur solo', 'gamma', 's4e', 'fondateur'], ['Support client', 'loom', 's4f', 'support']];
+const ME7 = [['Startup', 'clickup', 's4a', 'startup'], ['Équipe éditoriale', 'notion', 's4b', 'équipe'], ['Designer', 'miro', 's4c', 'designer'], ['Direction de projets', 'monday', 's4d', 'direction'], ['Fondateur solo', 'gamma', 's4e', 'fondateur'], ['Support client', 'loom', 's4e', 'support']];
 scene('metiers', ['Selon ton métier', ...ME7.map(u => u[0]), ...ORD7.map(k => TOOL7[k][0])], (root, m) => {
   const s3 = S(m, 's3');
   const hd = titres(root, [['Selon ton ' + kc('métier'), s3.start + .05]]);
@@ -89,7 +89,7 @@ scene('metiers', ['Selon ton métier', ...ME7.map(u => u[0]), ...ORD7.map(k => T
     cards.forEach(({ c, lg, sl, nm }, i) => {
       const pin = io(P(t, TQ[i], .5)), exitA = i < N - 1 ? TQ[i + 1] - .45 : 1e9, pout = io(P(t, exitA, .4));
       c.style.visibility = (t < TQ[i] - .02 || pout >= 1) ? 'hidden' : 'visible';
-      c.style.transform = `translateX(${((1 - pin) * 1000 - pout * 1100).toFixed(1)}px) translateY(${(Math.sin(t * 1.3 + i) * 4).toFixed(1)}px)`;
+      c.style.opacity = cl(pin * 2.2) * (1 - cl(pout * 1.6)); c.style.transform = `translateX(${((1 - pin) * 150 - pout * 150).toFixed(1)}px) translateY(${(Math.sin(t * 1.3 + i) * 4).toFixed(1)}px)`;
       const pl = P(t, TT[i], .45); lg.style.opacity = cl(pl * 3); lg.style.transform = `scale(${(1.5 - .5 * eoBack(pl)).toFixed(3)})`; sl.style.opacity = t >= TT[i] ? 0 : .9; nm.style.opacity = cl(P(t, TT[i] + .25, .3) * 3); });
     const cur = TQ.reduce((k, a, i) => (t >= a - .02 ? i : k), 0);
     dots.forEach((d, i) => { d.style.background = i === cur ? '#6C5CE7' : '#B9B6CC'; d.style.transform = `scale(${i === cur ? 1.35 : 1})`; });

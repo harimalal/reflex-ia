@@ -1,0 +1,100 @@
+{
+ "_note": "Reel n°14 v7 (10/12/2026) : format logos + classement, métiers en cartes, plan large ; sources officielles vérifiées le 30/11/2026 (voir ../2026-11-30_reel-match-images-ia/SCRIPT.md) ; voix Zubenelgenubi en UNE prise. 2.6 = Images 2.6, 2 = Nano Banana 2, 8 = Midjourney V8, 4 = Ideogram 4.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "2",
+  "6",
+  "8",
+  "4"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Tu demandes une affiche à l'IA, et le texte est illisible ? Normal : tu n'as pas pris le bon outil.",
+     "cap": "Tu demandes une affiche à l'IA, et le texte est illisible ? Normal : tu n'as pas pris le bon outil."
+    }
+   ]
+  },
+  {
+   "id": "nouveau",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre.",
+     "cap": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre."
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Alors, si tu veux… Du texte lisible sur une affiche ? Ideogram. Un visuel pour tes réseaux ? Canva. Une image vraiment artistique ? Midjourney. Un usage pro, sans souci de droits ? Firefly.",
+     "cap": "Alors, si tu veux… Du texte lisible sur une affiche ? Ideogram. Un visuel pour tes réseaux ? Canva. Une image vraiment artistique ? Midjourney. Un usage pro, sans souci de droits ? Firefly."
+    }
+   ]
+  },
+  {
+   "id": "metiers",
+   "bg": "#E8F3FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et selon ton métier. Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft.",
+     "cap": "Et selon ton métier. Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft."
+    }
+   ]
+  },
+  {
+   "id": "pieges",
+   "bg": "#FBF1ED",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Et attention au gratuit. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.",
+     "cap": "Et attention au gratuit. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant « image ».",
+     "cap": "Retrouve le détail de tout ça en commentant « image »."
+    }
+   ]
+  }
+ ],
+ "force_end": {"s8": 41.57}
+}
