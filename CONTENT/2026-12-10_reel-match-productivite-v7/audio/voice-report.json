@@ -5,43 +5,43 @@
   "attendu": "Quel outil IA choisir pour t'organiser ? Voilà le match !",
   "entendu": "Quel outil IA choisir pour t'organiser ? Voilà le match.",
   "similarite": 1.0,
-  "parole_s": 3.68,
+  "parole_s": 3.52,
   "ok_texte": true
  },
  {
   "id": "s2a",
   "scene": "usages",
   "attendu": "Tes docs et ton wiki ? Notion.",
-  "entendu": "Tes docs et ton wiki ? Notion.",
+  "entendu": "Tes docs et ton wiki, Notion.",
   "similarite": 1.0,
-  "parole_s": 1.74,
+  "parole_s": 1.62,
   "ok_texte": true
  },
  {
   "id": "s2b",
   "scene": "usages",
   "attendu": "Tes tâches et tes projets ? ClickUp.",
-  "entendu": "Tes tâches et tes projets ? ClickUp !",
-  "similarite": 1.0,
-  "parole_s": 1.75,
-  "ok_texte": true
+  "entendu": "Tes tâches et tes projets ? ClickUp. Un brainstorm ?",
+  "similarite": 0.82,
+  "parole_s": 3.0,
+  "ok_texte": false
  },
  {
   "id": "s2c",
   "scene": "usages",
   "attendu": "Un brainstorm ? Miro.",
-  "entendu": "Un brainstorm ? Miro.",
-  "similarite": 1.0,
-  "parole_s": 1.29,
-  "ok_texte": true
+  "entendu": "Miro",
+  "similarite": 0.36,
+  "parole_s": 0.32,
+  "ok_texte": false
  },
  {
   "id": "s2d",
   "scene": "usages",
   "attendu": "Une présentation ? Gamma.",
-  "entendu": "Une présentation ? Gamma",
+  "entendu": "Une présentation Gamma.",
   "similarite": 1.0,
-  "parole_s": 1.22,
+  "parole_s": 1.41,
   "ok_texte": true
  },
  {
@@ -50,7 +50,7 @@
   "attendu": "Parler à ton équipe ? Slack.",
   "entendu": "Parler à ton équipe ? Slack.",
   "similarite": 1.0,
-  "parole_s": 1.63,
+  "parole_s": 1.52,
   "ok_texte": true
  },
  {
@@ -59,16 +59,16 @@
   "attendu": "Une base de données ? Airtable.",
   "entendu": "Une base de données ? Airtable.",
   "similarite": 1.0,
-  "parole_s": 1.58,
+  "parole_s": 1.66,
   "ok_texte": true
  },
  {
   "id": "s3",
   "scene": "metiers",
   "attendu": "Et selon ton métier.",
-  "entendu": "Et selon ton métier",
+  "entendu": "Et selon ton métier,",
   "similarite": 1.0,
-  "parole_s": 0.82,
+  "parole_s": 0.88,
   "ok_texte": true
  },
  {
@@ -77,53 +77,53 @@
   "attendu": "Startup ? ClickUp.",
   "entendu": "Start-up, ClickUp",
   "similarite": 0.97,
-  "parole_s": 1.24,
+  "parole_s": 1.23,
   "ok_texte": true
  },
  {
   "id": "s4b",
   "scene": "metiers",
   "attendu": "Équipe éditoriale ? Notion.",
-  "entendu": "Équipe éditoriale, Notion.",
+  "entendu": "Équipe éditoriale Notion.",
   "similarite": 1.0,
-  "parole_s": 2.18,
+  "parole_s": 1.67,
   "ok_texte": true
  },
  {
   "id": "s4c",
   "scene": "metiers",
   "attendu": "Designer ? Miro.",
-  "entendu": "designer",
-  "similarite": 0.76,
-  "parole_s": 0.64,
-  "ok_texte": false
+  "entendu": "designer Miro",
+  "similarite": 1.0,
+  "parole_s": 1.26,
+  "ok_texte": true
  },
  {
   "id": "s4d",
   "scene": "metiers",
   "attendu": "Direction de projets ? Monday.",
-  "entendu": "Direction de projet, Monday.",
-  "similarite": 0.98,
-  "parole_s": 1.65,
+  "entendu": "Direction du projet ? Monday.",
+  "similarite": 0.94,
+  "parole_s": 1.7,
   "ok_texte": true
  },
  {
   "id": "s4e",
   "scene": "metiers",
-  "attendu": "Fondateur solo ? Gamma !",
-  "entendu": "Fondateur solo, gagne",
-  "similarite": 0.85,
-  "parole_s": 1.5,
+  "attendu": "Fondateur solo ? Gamma.",
+  "entendu": "Fondateur solo, gamin.",
+  "similarite": 0.9,
+  "parole_s": 1.4,
   "ok_texte": true
  },
  {
   "id": "s4f",
   "scene": "metiers",
   "attendu": "Support client ? Loom.",
-  "entendu": "Support client",
-  "similarite": 0.85,
-  "parole_s": 0.76,
-  "ok_texte": false
+  "entendu": "Support client Loom.",
+  "similarite": 1.0,
+  "parole_s": 1.42,
+  "ok_texte": true
  },
  {
   "id": "s5",
@@ -131,7 +131,7 @@
   "attendu": "Mais attention aux pièges !",
   "entendu": "Mais attention aux pièges.",
   "similarite": 1.0,
-  "parole_s": 1.34,
+  "parole_s": 1.23,
   "ok_texte": true
  },
  {
@@ -140,7 +140,7 @@
   "attendu": "Loom peut faire exploser ta facture.",
   "entendu": "Loom peut faire exploser ta facture.",
   "similarite": 1.0,
-  "parole_s": 2.08,
+  "parole_s": 2.21,
   "ok_texte": true
  },
  {
@@ -149,7 +149,7 @@
   "attendu": "ClickUp fait payer tes invités.",
   "entendu": "ClickUp fait payer tes invités.",
   "similarite": 1.0,
-  "parole_s": 1.52,
+  "parole_s": 1.63,
   "ok_texte": true
  },
  {
@@ -158,7 +158,7 @@
   "attendu": "Monday impose trois sièges minimum.",
   "entendu": "Monday impose trois sièges minimum.",
   "similarite": 1.0,
-  "parole_s": 1.96,
+  "parole_s": 2.19,
   "ok_texte": true
  },
  {
@@ -167,7 +167,7 @@
   "attendu": "Et Airtable ajoute des sièges sans prévenir.",
   "entendu": "Et Airtable ajoute des sièges sans prévenir.",
   "similarite": 1.0,
-  "parole_s": 2.18,
+  "parole_s": 2.24,
   "ok_texte": true
  },
  {
@@ -176,7 +176,7 @@
   "attendu": "Retrouve le détail de tout ça en commentant « match ».",
   "entendu": "Retrouve le détail de tout ça en commentant match.",
   "similarite": 1.0,
-  "parole_s": 2.47,
+  "parole_s": 2.7,
   "ok_texte": true
  }
 ]

@@ -59,7 +59,7 @@ const hotAt = (cases, t) => { let h = null; cases.forEach(c => { if (t >= c.it.t
 scene('intro', [], introCover);
 
 /* ----- 1 — si tu veux… prends ça : colonne d'outils à gauche, cases à droite, le logo vole dans sa case ----- */
-const US7 = [['Docs et wiki', 'notion', 's2a', 'docs'], ['Tâches et projets', 'clickup', 's2b', 'tâches'], ['Brainstorm', 'miro', 's2c', 'brainstorm'], ['Présentation', 'gamma', 's2d', 'présentation'], ['Parler à ton équipe', 'slack', 's2e', 'parler'], ['Base de données', 'airtable', 's2f', 'base']];
+const US7 = [['Docs et wiki', 'notion', 's2a', 'docs'], ['Tâches et projets', 'clickup', 's2b', 'tâches'], ['Brainstorm', 'miro', 's2b', 'brainstorm'], ['Présentation', 'gamma', 's2d', 'présentation'], ['Parler à ton équipe', 'slack', 's2e', 'parler'], ['Base de données', 'airtable', 's2f', 'base']];
 scene('usages', ['Si tu veux… prends ça', ...US7.map(u => u[0]), ...ORD7.map(k => TOOL7[k][0])], (root, m) => {
   const hd = titres(root, [['Si tu veux… ' + kc('prends ça'), m.start + .1]]);
   const col = toolCol(root, m.start - .6, US7.map(u => u[1]));

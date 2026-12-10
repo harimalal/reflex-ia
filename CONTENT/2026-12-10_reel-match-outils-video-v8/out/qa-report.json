@@ -1,6 +1,6 @@
 {
-  "total": 36.59,
-  "samples": 42,
+  "total": 37,
+  "samples": 34,
   "maxVisibleWords": 10,
   "scenes": [
     {
@@ -20,27 +20,24 @@
     {
       "scène": "metiers",
       "début": 12.9,
-      "durée": 11.2,
-      "phrases": 2,
-      "mots/s max (légende)": 4.55
+      "durée": 11.4,
+      "phrases": 1,
+      "mots/s max (légende)": 2.47
     },
     {
       "scène": "pieges",
-      "début": 24,
-      "durée": 6.6,
-      "phrases": 2,
-      "mots/s max (légende)": 5.19
+      "début": 24.3,
+      "durée": 6.7,
+      "phrases": 1,
+      "mots/s max (légende)": 3.21
     },
     {
       "scène": "cta",
-      "début": 30.6,
+      "début": 31,
       "durée": 6,
       "phrases": 1,
       "mots/s max (légende)": 5.28
     }
   ],
-  "failures": [
-    "t=23.65s hors zone sûre : « InVideo » [917,1355→1003,1384]",
-    "t=23.91s hors zone sûre : « InVideo » [917,1355→1003,1384]"
-  ]
+  "failures": []
 }

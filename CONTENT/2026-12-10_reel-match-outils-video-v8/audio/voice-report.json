@@ -1,0 +1,47 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Huit outils vidéo IA testés. Voilà lequel prendre.",
+  "entendu": "Huit outils vidéo IA testés. Voilà lequel prendre.",
+  "similarite": 1.0,
+  "parole_s": 2.38,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "usages",
+  "attendu": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+  "entendu": "Une formation ? Synthesia. Une pub ? Runway. Des vidéos courtes ? CapCut. Un podcast ? Descript. Traduire tes vidéos ? HeyGen. Un article en vidéo ? Pictory.",
+  "similarite": 1.0,
+  "parole_s": 9.18,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "metiers",
+  "attendu": "Selon ton métier, maintenant.\n\nCréateur solo ? CapCut. Équipe formation ? Synthesia. Marque multilingue ? HeyGen. Motion designer ? Runway. Podcaster ? Descript. Marketeur pressé ? InVideo.",
+  "entendu": "Selon ton métier maintenant. Créateur solo, CapCut. Équipe formation, Synthesia. Marque multilingue, HeyGen. Motion designer, Runway. Podcaster, Descript. Marketeur pressé, InVideo.",
+  "similarite": 1.0,
+  "parole_s": 10.94,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "pieges",
+  "attendu": "Et attention aux pièges.\n\nInVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli. Et Runway rate parfois ses vidéos.",
+  "entendu": "Et attention aux pièges. InVideo mange tes crédits. Synthesia coûte cher. Lumen cinq a vieilli et Runway rate parfois ses vidéos.",
+  "similarite": 1.0,
+  "parole_s": 6.24,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Retrouve le détail de tout ça en commentant « match », et je t'envoie le comparatif !",
+  "entendu": "Retrouve le détail de tout ça en commentant MATCH et je t'envoie le comparatif.",
+  "similarite": 1.0,
+  "parole_s": 3.22,
+  "ok_texte": true
+ }
+]
