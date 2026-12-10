@@ -1,0 +1,158 @@
+{
+ "_note": "Reel n°12 v7 (10/12/2026) : plan large, sans Reflex IA en scène, voix Zubenelgenubi en une prise. Source : compare_2026-08-06_productivite-collaboration-ia-2026.md. « 3 » autorisé : 3 sièges minimum (Monday.com).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "3"
+ ],
+ "cta_contient": "Commente",
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#FBF1ED",
+   "min": 4.8,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Quel outil IA choisir pour t'organiser ? Voilà le match !",
+     "cap": "Quel outil IA choisir pour t'organiser ? Voilà le match !"
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2a",
+     "voice": "Tes docs et ton wiki ? Notion.",
+     "cap": "Tes docs et ton wiki ? Notion."
+    },
+    {
+     "id": "s2b",
+     "voice": "Tes tâches et tes projets ? ClickUp.",
+     "cap": "Tes tâches et tes projets ? ClickUp."
+    },
+    {
+     "id": "s2c",
+     "voice": "Un brainstorm ? Miro.",
+     "cap": "Un brainstorm ? Miro."
+    },
+    {
+     "id": "s2d",
+     "voice": "Une présentation ? Gamma.",
+     "cap": "Une présentation ? Gamma."
+    },
+    {
+     "id": "s2e",
+     "voice": "Parler à ton équipe ? Slack.",
+     "cap": "Parler à ton équipe ? Slack."
+    },
+    {
+     "id": "s2f",
+     "voice": "Une base de données ? Airtable.",
+     "cap": "Une base de données ? Airtable."
+    }
+   ]
+  },
+  {
+   "id": "metiers",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Et selon ton métier.",
+     "cap": "Et selon ton métier."
+    },
+    {
+     "id": "s4a",
+     "voice": "Startup ? ClickUp.",
+     "cap": "Startup ? ClickUp."
+    },
+    {
+     "id": "s4b",
+     "voice": "Équipe éditoriale ? Notion.",
+     "cap": "Équipe éditoriale ? Notion."
+    },
+    {
+     "id": "s4c",
+     "voice": "Designer ? Miro.",
+     "cap": "Designer ? Miro."
+    },
+    {
+     "id": "s4d",
+     "voice": "Direction de projets ? Monday.",
+     "cap": "Direction de projets ? Monday."
+    },
+    {
+     "id": "s4e",
+     "voice": "Fondateur solo ? Gamma !",
+     "cap": "Fondateur solo ? Gamma."
+    },
+    {
+     "id": "s4f",
+     "voice": "Support client ? Loom.",
+     "cap": "Support client ? Loom."
+    }
+   ]
+  },
+  {
+   "id": "pieges",
+   "bg": "#FDF1F0",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Mais attention aux pièges !",
+     "cap": "Mais attention aux pièges !"
+    },
+    {
+     "id": "s6a",
+     "voice": "Loom peut faire exploser ta facture.",
+     "cap": "Loom peut faire exploser ta facture."
+    },
+    {
+     "id": "s6b",
+     "voice": "ClickUp fait payer tes invités.",
+     "cap": "ClickUp fait payer tes invités."
+    },
+    {
+     "id": "s6c",
+     "voice": "Monday impose trois sièges minimum.",
+     "cap": "Monday impose 3 sièges minimum."
+    },
+    {
+     "id": "s6d",
+     "voice": "Et Airtable ajoute des sièges sans prévenir.",
+     "cap": "Et Airtable ajoute des sièges sans prévenir."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#F6F5FB",
+   "min": 5.5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Tu veux le match pour tes outils ? Commente « match », et je t'envoie le comparatif !",
+     "cap": "Tu veux le match pour tes outils ? Commente « match », et je t'envoie le comparatif !"
+    }
+   ]
+  }
+ ],
+ "max_mots_visibles": 56,
+ "une_prise": true
+}
