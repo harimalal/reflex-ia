@@ -55,7 +55,13 @@ def clean_tail(p):
     while len(runs) > 1 and (runs[-1][1] - runs[-1][0]) * .02 < .3 and (runs[-1][0] - runs[-2][1]) * .02 >= .12:
         runs.pop()
     if not runs: return
-    end = min(len(smp), (runs[-1][1] + 6) * win)
+    # v8 : salve finale collée à la voix (≤ 0,3 s) bien plus forte que ce qui la précède (> 18 dB de saut) = artefact de synthèse : on coupe juste avant
+    cut = None
+    for e in range(max(4, len(db) - 15), len(db)):
+        if db[e] - max(db[e - 4:e]) > 18 and db[e] > -25: cut = e; break
+    if cut is not None: runs = [r for r in runs if r[0] < cut]; runs = [(runs[-1][0], cut)] if runs and runs[-1][1] > cut else runs
+    if not runs: return
+    end = cut * win if cut is not None else min(len(smp), (runs[-1][1] + 6) * win)
     if end < len(smp) - win:
         out = wave.open(p, 'wb'); out.setnchannels(1); out.setsampwidth(2); out.setframerate(sr); out.writeframes(struct.pack('<%dh' % end, *smp[:end])); out.close()
 
