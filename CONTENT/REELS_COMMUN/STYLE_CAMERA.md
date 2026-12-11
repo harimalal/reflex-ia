@@ -55,3 +55,8 @@ Aucune des deux n'est copiée : on reprend la grammaire, pas les visuels.
 - **Écran réaliste** (capture) gardé ; souris et écriture dans les champs gardées.
 - **Voix** : toujours la même (Zubenelgenubi, une prise).
 - **Reels « système IA »** : expliquer le système : de quels skills il est composé (un encart par skill, nom réel du fichier SKILL) et le workflow (étapes, qui fait quoi, ce que Hari valide).
+
+## Voix standard depuis le 11/12/2026 (choix de Hari : « excellent, pour tous les prochains »)
+- **Sadachbia**, `gemini-3.8-flash-tts`, UNE prise, avec le paramètre `style` de story.json : « Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ». La synthèse lit cette consigne à voix haute : `REELS_COMMUN/tts-sadachbia.py` la préfixe puis coupe la prise jusqu'à la fin du premier silence ≥ 0,9 s après 3 s, et vérifie par transcription que le texte commence bien.
+- **Pas de ralentissement ×1,25** (la voix est déjà vive) ; pas de `tempo` accéléré. Les reels n°11 à 18 déjà livrés ne sont pas refaits.
+- Mix : `REELS_COMMUN/mix-v8.py` (anti-clic).
