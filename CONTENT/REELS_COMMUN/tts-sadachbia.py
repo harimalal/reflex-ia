@@ -96,14 +96,22 @@ if CFG.get('une_prise'):
         rate = int(re.search(r'rate=(\d+)', part.get('mimeType', '')).group(1)) if 'rate=' in part.get('mimeType', '') else 24000
         with wave.open(rawall, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
         spent += 1
-        if STYLE:   # on retire la consigne lue : on coupe jusqu'à la fin du premier silence >= 0,6 s situé après 3 s (0,8 s observé sur le n°21)
-            e0 = subprocess.run(['ffmpeg', '-i', rawall, '-af', 'silencedetect=n=-35dB:d=0.6', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        if STYLE:   # on retire la consigne lue à voix haute (n°21 v2 : choix de la coupe vérifié par transcription, prise brute gardée en .orig.wav)
+            orig = rawall + '.orig.wav'; os.replace(rawall, orig)
+            e0 = subprocess.run(['ffmpeg', '-i', orig, '-af', 'silencedetect=n=-35dB:d=0.25', '-f', 'null', '-'], capture_output=True, text=True).stderr
             ss = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', e0)]; se = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', e0)]
-            cut = [b for a, b in zip(ss, se) if a > 3.0]
-            if not cut: sys.exit('consigne de style : aucun silence >= 0,6 s après 3 s trouvé')
-            tmpc = rawall + '.cut.wav'
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % cut[0], '-i', rawall, '-c', 'copy', tmpc], check=True); os.replace(tmpc, rawall)
-            print('consigne de style coupée : %.2f s retirées' % cut[0], flush=True)
+            cands = [(a, b) for a, b in zip(ss, se) if 2.5 < a < 12.0]
+            first = norm(SENTS[0]['voice'])[:12]; cut = None
+            for k, (a, b) in enumerate(cands):
+                seg = os.path.join(WORK, 'tmp', 'style-%d.wav' % k)
+                subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % b, '-t', '3.0', '-i', orig, '-ar', '24000', '-ac', '1', seg], check=True)
+                bodyA = {'contents': [{'parts': [{'text': "Transcris exactement, en français, ce qui est dit dans cet audio. Réponds uniquement par la transcription."}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(seg, 'rb').read()).decode()}}]}]}
+                h = call(CFG['asr_model'], bodyA, 'asr-style-%d' % k)['candidates'][0]['content']['parts'][0]['text'].strip()
+                print('coupe candidate %.2f s : %s' % (b, h[:60]), flush=True)
+                if norm(h)[:8] and difflib.SequenceMatcher(None, norm(h)[:12], first).ratio() >= .7: cut = b; break
+            if cut is None: sys.exit('consigne de style : aucune coupe ne fait commencer la prise par la 1re phrase')
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % max(0, cut - .05), '-i', orig, '-c', 'copy', rawall], check=True)
+            print('consigne de style coupée : %.2f s retirées' % cut, flush=True)
     tot = wav_dur(rawall)
     err = subprocess.run(['ffmpeg', '-i', rawall, '-af', 'silencedetect=n=-38dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr
     st = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', err)]; en = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', err)]

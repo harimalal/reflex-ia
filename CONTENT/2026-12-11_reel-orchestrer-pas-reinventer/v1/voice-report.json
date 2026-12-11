@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Aujourd'hui, tout le monde se croit développeur. Tout le monde crée ses propres outils.",
+  "entendu": "Aujourd'hui, tout le monde se croit développeur. Tout le monde crée ses propres outils.",
+  "similarite": 1.0,
+  "parole_s": 3.28,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "vague",
+  "attendu": "Il suffit d'ouvrir YouTube : des Shorts à des centaines de milliers de vues t'expliquent comment créer ton appli avec Claude.",
+  "entendu": "Il suffit d'ouvrir YouTube. Des Shorts à des centaines de milliers de vues t'expliquent comment créer ton appli avec Claude.",
+  "similarite": 1.0,
+  "parole_s": 5.5,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "vrai",
+  "attendu": "Et c'est vrai : sans être développeur, tu peux créer tes propres outils. Et ça tourne presque gratuitement.",
+  "entendu": "Et c'est vrai. Sans être développeur, tu peux créer tes propres outils. Et ça tourne presque gratuitement.",
+  "similarite": 1.0,
+  "parole_s": 5.07,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "piege",
+  "attendu": "Mais pourquoi passer des semaines à refaire un outil qui existe déjà ? Ces outils ont des années de retours clients derrière eux.",
+  "entendu": "Mais pourquoi passer des semaines à refaire un outil qui existe déjà ? Ces outils ont des années de retour client derrière eux.",
+  "similarite": 0.99,
+  "parole_s": 5.44,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "piege",
+  "attendu": "Le recopier, ce sera moins cher. Mais tu hérites de tout le reste : les bugs, les réglages, la mise en ligne, les comptes.",
+  "entendu": "Le recopier, ce sera moins cher, mais tu hérites de tout le reste : les bugs, les réglages, la mise en ligne, les comptes.",
+  "similarite": 1.0,
+  "parole_s": 7.24,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "piege",
+  "attendu": "Résultat : tu passes ton temps sur l'outil, pas sur ton travail.",
+  "entendu": "Résultat, tu passes ton temps sur l'outil, pas sur ton travail.",
+  "similarite": 1.0,
+  "parole_s": 2.83,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "usages",
+  "attendu": "Six exemples. Programmer tes posts ? Metricool. Ta newsletter ? Brevo. Tes rendez-vous ? Calendly. Le suivi de tes clients ? HubSpot. Tes formulaires ? Google Forms. Tes chiffres ? Google Sheets.",
+  "entendu": "Six exemples.\n\nProgrammer tes posts ? Metricool.\nTa newsletter ? Brevo.\nTes rendez-vous ? Calendly.\nLe suivi de tes clients ? HubSpot.\nTes formulaires ? Google Forms.\nTes chiffres ? Google Sheets.",
+  "similarite": 1.0,
+  "parole_s": 12.75,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "orchestre",
+  "attendu": "Et Claude, dans tout ça ? Il prépare, l'outil exécute : il rédige tes posts, ta newsletter, il remplit ton tableur.",
+  "entendu": "Et Claude dans tout ça ? Il prépare, l'outil exécute. Il rédige tes posts, ta newsletter, il remplit ton tableur.",
+  "similarite": 1.0,
+  "parole_s": 6.36,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "orchestre",
+  "attendu": "Sa vraie force, ce n'est pas de réinventer la roue. C'est de tout orchestrer.",
+  "entendu": "Sa vraie force, ce n'est pas de réinventer la roue, c'est de tout orchestrer.",
+  "similarite": 1.0,
+  "parole_s": 3.4,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "focus",
+  "attendu": "Ton objectif, ce n'est pas de devenir développeur, ni de lancer un SaaS. C'est ton résultat. Alors reste focus.",
+  "entendu": "Son objectif, ce n'est pas de devenir développeur ni de lancer un SaaS. C'est ton résultat. Alors reste focus.",
+  "similarite": 0.99,
+  "parole_s": 6.18,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « outils », et je t'envoie la liste des outils à brancher à Claude.",
+  "entendu": "Commente outil et je t'envoie la liste des outils à brancher à Claude.",
+  "similarite": 0.99,
+  "parole_s": 3.56,
+  "ok_texte": true
+ }
+]

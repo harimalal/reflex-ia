@@ -1,35 +1,39 @@
-# Reel n°21 — « Ne réinvente pas la roue » (validé par Hari le 11/12/2026)
+# Reel n°21 v2 — « Ne réinvente pas la roue » (11/12/2026)
 
-Idée de Hari : avec Claude Code on peut tout créer sans être développeur, presque gratuitement — mais recréer un outil qui existe déjà fait perdre le focus. La force de Claude : orchestrer des outils éprouvés, pas les refaire. Ajouts de Hari (11/12) : outil de posts = Metricool ; 6 usages ; introduction « tout le monde se croit développeur » illustrée par de vrais exemples vus sur les réseaux, avec les vrais logos.
+Retour de Hari sur la v1 : « Tes encarts reprennent mot pour mot ce qui est dit : illustre plutôt la difficulté ; rends plus design ; image de Claude au centre encore plus forte ; que ça reste dynamique, des flèches qui circulent ; fais des captures ou reproductions d'écran ; introduis aussi les skills de sources inconnues, parfois c'est tentant ; approfondis le message ; rendu premium et impactant. »
 
-Sortie : `out/reel-21.mp4` (1080×1920, 30 i/s), couverture `out/couverture.png` (pastille N°21). Voix Sadachbia enjouée, une prise (consigne de style coupée), sans tempo, non ralentie.
+Sortie : `out/reel-21-v2.mp4` (1080×1920, 30 i/s), couverture `out/couverture.png` (N°21, Claude au centre). La v1 reste : `out/reel-21.mp4`, fichiers dans `v1/` (story.json, scenes21-body.js, cover.html, SCRIPT.md, couverture).
+Voix : Sadachbia enjouée, une prise, sans tempo, non ralentie (1 appel facturé + 1 prise ratée : la 1re coupe de consigne avait aussi retiré la 1re phrase).
 
 ## Chaîne
-`python3 -I tts.py /tmp/v21/work` → `python3 -I plan.py /tmp/v21/work` → `node layers.cjs .` → `node assemble.cjs` → `node events.cjs` → `node qa.cjs` → `node standard.cjs` → `node synth.cjs /tmp/v21/work` → `flock /tmp/render.lock env NODE_PATH=$(npm root -g) node render.cjs --out out/reel-muet.mp4 --frames /tmp/v21/frames` → `python3 -I mix.py /tmp/v21/work out/reel-muet.mp4 out/reel-21.mp4 --sans-nappe --sfx 0.3` (mix-v8) → `node cover.cjs` → `../REELS_COMMUN/controle-reel.sh out/reel-21.mp4`.
-Réglages à garder : `force_end.s7 = 46.12` (sans lui « Google Sheets » part dans la phrase suivante). La consigne de style lue à voix haute a été coupée à 5,37 s (silence de 0,8 s) ; `tts.py` et `REELS_COMMUN/tts-sadachbia.py` cherchent maintenant un silence ≥ 0,6 s (au lieu de 0,9 s).
+`python3 -I tts.py /tmp/v21b/work` → `python3 -I plan.py /tmp/v21b/work` → `node cover.cjs` → `node layers.cjs .` → `node assemble.cjs` (corps : `scenes21v2-body.js` ; `BODY=scenes21-body.js` pour la v1 avec `v1/story.json`) → `node events.cjs` → `node qa.cjs` → `node standard.cjs` → `node synth.cjs /tmp/v21b/work` → `flock /tmp/render.lock env NODE_PATH=$(npm root -g) node render.cjs --out out/reel-muet-v2.mp4 --frames /tmp/v21b/frames` → `python3 -I mix.py /tmp/v21b/work out/reel-muet-v2.mp4 out/reel-21-v2.mp4 --sans-nappe --sfx 0.3` → `../REELS_COMMUN/controle-reel.sh out/reel-21-v2.mp4`.
+Correctif de chaîne : `tts.py` (et `REELS_COMMUN/tts-sadachbia.py`) choisit maintenant la coupe de la consigne de style en vérifiant par transcription que la prise commence par la 1re phrase ; la prise brute est gardée en `.orig.wav`.
 
 ## Texte lu
-1. Aujourd'hui, tout le monde se croit développeur. Tout le monde crée ses propres outils.
-2. Il suffit d'ouvrir YouTube : des Shorts à des centaines de milliers de vues t'expliquent comment créer ton appli avec Claude.
-3. Et c'est vrai : sans être développeur, tu peux créer tes propres outils. Et ça tourne presque gratuitement.
-4. Mais pourquoi passer des semaines à refaire un outil qui existe déjà ? Ces outils ont des années de retours clients derrière eux.
-5. Le recopier, ce sera moins cher. Mais tu hérites de tout le reste : les bugs, les réglages, la mise en ligne, les comptes.
-6. Résultat : tu passes ton temps sur l'outil, pas sur ton travail.
-7. Six exemples. Programmer tes posts ? Metricool. Ta newsletter ? Brevo. Tes rendez-vous ? Calendly. Le suivi de tes clients ? HubSpot. Tes formulaires ? Google Forms. Tes chiffres ? Google Sheets.
-8. Et Claude, dans tout ça ? Il prépare, l'outil exécute : il rédige tes posts, ta newsletter, il remplit ton tableur.
-9. Sa vraie force, ce n'est pas de réinventer la roue. C'est de tout orchestrer.
-10. Ton objectif, ce n'est pas de devenir développeur, ni de lancer un SaaS. C'est ton résultat. Alors reste focus.
-11. Commente « outils », et je t'envoie la liste des outils à brancher à Claude.
+1. Aujourd'hui, tout le monde se croit développeur. Tout le monde code ses propres outils.
+2. Ouvre YouTube : des Shorts à des centaines de milliers de vues te montrent comment créer ton appli avec Claude.
+3. Et c'est vrai : sans être développeur, tu peux le faire. Et ça tourne presque gratuitement.
+4. Mais ton outil maison, il faut le faire vivre. Un bug un dimanche soir. Des clés API à régler. Une mise en ligne qui plante.
+5. Les comptes, les mises à jour, la sécurité : tout ça, c'est toi qui le portes.
+6. Tu voulais gagner du temps, et tu passes tes semaines sur l'outil.
+7. Et puis il y a les skills et les plugins tout faits, trouvés on ne sait où. C'est tentant.
+8. Mais tu ne sais pas ce qu'ils font, ce qu'ils lisent, ni qui les maintient.
+9. Pendant ce temps, des outils éprouvés existent déjà. Tes posts ? Metricool. Ta newsletter ? Brevo. Tes rendez-vous ? Calendly. Tes clients ? HubSpot. Tes formulaires ? Google Forms. Tes chiffres ? Google Sheets.
+10. Claude prépare, l'outil exécute : il rédige tes posts, ta newsletter, il remplit ton tableur.
+11. Claude, ce n'est pas un ouvrier qui refait la roue. C'est ton chef d'orchestre.
+12. Ta valeur, ce n'est pas le code. C'est ton résultat, et ton temps. Alors reste focus.
+13. Commente « outils », et je t'envoie la liste des outils à brancher à Claude.
 
-## Mise en scène (plan large, sans « Reflex IA » en scène)
-- Intro : la couverture en calques (5 outils en carrés blancs).
-- Vague de tutos : 5 vraies cartes de Shorts YouTube (miniature, titre, vues, date relative), « Shorts YouTube publics, vues relevées le 11 décembre ».
-- « Et c'est vrai » : carte « Ton outil maison · avec Claude Code » + 3 coches.
-- Le piège : « Outil éprouvé / Des années de retours clients » face à « Ton outil maison / Des semaines à refaire », puis 4 croix rouges (bugs, réglages, mise en ligne, comptes), puis « Sur l'outil / Pas sur ton travail ».
-- 6 exemples : Claude au centre, 6 cases autour ; le logo arrive et un trait le relie à Claude quand la voix le nomme.
-- « Claude prépare, l'outil exécute » : des paquets partent de Claude vers Metricool, Brevo et Google Sheets ; « Orchestrer ».
-- Objectif : « Devenir développeur » et « Lancer un SaaS » barrés, « Ton résultat » coché, « Reste focus ».
-- Fin : « outils » se tape dans un commentaire, puis la carte « La liste des outils à brancher à Claude ».
+## Mise en scène (les encarts montrent, ils ne recopient pas la phrase)
+- Ouverture : couverture en calques — Claude au centre en grand (halo), 6 outils en orbite reliés par des rayons.
+- La vague des tutos : le Short le plus vu en grand (miniature, 774 k vues, titre complet), les 4 autres en liste ; curseur qui parcourt le fil ; « Shorts YouTube publics, vues relevées le 11 décembre ».
+- Le rêve : terminal Claude Code (reconstitution) où la demande s'écrit et les étapes se cochent, puis l'aperçu de l'outil maison (calendrier de posts, bouton Publier).
+- La réalité : notifications « Bug signalé » qui s'empilent (dimanche soir), fenêtre Réglages › Clés API (expirée, à renouveler, invalide), terminal de mise en ligne aux erreurs rouges ; puis « Comptes », « Mises à jour », « Sécurité » qui tombent sur « Toi » ; puis le mois qui se remplit de semaines rouges (Débogage, Réglages, Mise en ligne, Correctifs) pendant que « Ton vrai travail » rétrécit.
+- Skills de sources inconnues : page « Skills et plugins » (exemples fictifs, auteur « ? », boutons Installer qui brillent), clic, puis la fenêtre « Ce skill demande : » (lire tes fichiers, accéder à tes mails, exécuter des commandes, auteur inconnu, mise à jour « ? »).
+- Des outils éprouvés : Claude au centre en grand (halo, anneau qui tourne), 6 outils en orbite qui se branchent quand la voix les nomme ; des flèches circulent en continu sur chaque lien (violet vers l'outil, vert retour).
+- Claude prépare, l'outil exécute : Claude en haut, trois écrans reconstitués (Metricool · Planification, Brevo · Newsletter, Google Sheets) qui se remplissent pendant que des flèches descendent de Claude ; puis le moyeu complet, la roue barrée en rouge sur « roue », les liens passent au vert et les flèches accélèrent sur « chef d'orchestre ».
+- Ta valeur : le code grisé et barré, la courbe « Ton résultat » qui monte, l'horloge « Ton temps », la cible « focus ».
+- Fin : « outils » se tape dans un commentaire, la carte « La liste des outils à brancher à Claude » arrive.
 
 ## Sources
 - Shorts YouTube captés le 11/12/2026 par `../REELS_COMMUN/veille-shorts.cjs` (pages publiques, requêtes « claude code », « build your own app with claude », « claude code app no coding ») ; liste complète : `sources/veille-shorts-2026-12-11.json`. Cartes montrées (titres coupés à 2 lignes par « … ») :
@@ -42,8 +46,9 @@ Réglages à garder : `force_end.s7 = 46.12` (sans lui « Google Sheets » part 
 - Couverture : photo du n°20 (Unsplash _c9iPLn7emA, Aerps.com, licence Unsplash).
 
 ## Limites
-- Prix et offres gratuites NON vérifiés : les pages tarifs (metricool.com, brevo, calendly.com, hubspot.com, Google) sont bloquées par le réseau de la session ; le reel ne cite donc aucun prix. « Ça tourne presque gratuitement » reprend l'affirmation de Hari sur les outils maison.
-- Aucun branchement direct à Claude n'est affirmé : formule « Claude prépare, l'outil exécute » ; le CTA « outils à brancher à Claude » est la promesse de Hari (la liste reste à écrire et à vérifier).
-- Changements par rapport à la v1 : MailerLite → Brevo (pas de logo MailerLite disponible), Tally → Google Forms (pas de logo Tally), ajout de HubSpot.
-- Instagram et TikTok sont bloqués par le réseau : seuls des Shorts YouTube servent de preuve de la « vague ».
-- `standard.cjs` signale 17 % de captures réelles (minimum 60 %) : attendu pour le format logos + cases.
+- Écrans du rêve, de la réalité, des skills et de l'orchestration = reconstitutions (étiquettes « Reconstitution » / « Exemples fictifs ») ; contenus d'exemple (notifications, erreurs, posts, objet de newsletter, lignes du tableur) — aucun chiffre réel n'y est affirmé.
+- Partie skills : formulation générale, aucun projet réel nommé ; les noms de skills affichés sont inventés et signalés comme fictifs.
+- Prix et offres gratuites non vérifiés (pages tarifs bloquées) : aucun prix cité. Aucun branchement direct à Claude affirmé (« Claude prépare, l'outil exécute »). La liste promise par le CTA reste à écrire.
+- Metricool en initiale « M » (logo indisponible) ; MailerLite → Brevo, Tally → Google Forms (logos disponibles).
+- Instagram et TikTok bloqués par le réseau : seuls des Shorts YouTube servent de preuve de la vague.
+- `standard.cjs` signale peu de captures réelles : attendu (écrans reconstitués + logos).

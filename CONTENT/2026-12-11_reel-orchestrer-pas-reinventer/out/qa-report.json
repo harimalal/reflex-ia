@@ -1,63 +1,70 @@
 {
-  "total": 67.07,
-  "samples": 64,
-  "maxVisibleWords": 13,
+  "total": 65.77,
+  "samples": 74,
+  "maxVisibleWords": 12,
   "scenes": [
     {
       "scène": "intro",
       "début": 0,
-      "durée": 3.8,
+      "durée": 4,
       "phrases": 1,
-      "mots/s max (légende)": 4.27
+      "mots/s max (légende)": 4
     },
     {
       "scène": "vague",
-      "début": 3.8,
-      "durée": 6,
+      "début": 4,
+      "durée": 5,
       "phrases": 1,
-      "mots/s max (légende)": 3.82
+      "mots/s max (légende)": 4.42
     },
     {
-      "scène": "vrai",
-      "début": 9.7,
-      "durée": 5.5,
+      "scène": "reve",
+      "début": 9,
+      "durée": 4.6,
       "phrases": 1,
-      "mots/s max (légende)": 3.55
+      "mots/s max (légende)": 3.9
     },
     {
-      "scène": "piege",
-      "début": 15.3,
-      "durée": 16.4,
+      "scène": "realite",
+      "début": 13.6,
+      "durée": 13,
       "phrases": 3,
-      "mots/s max (légende)": 4.24
+      "mots/s max (légende)": 4.92
+    },
+    {
+      "scène": "skills",
+      "début": 26.5,
+      "durée": 8.2,
+      "phrases": 2,
+      "mots/s max (légende)": 5
     },
     {
       "scène": "usages",
-      "début": 31.7,
-      "durée": 13.2,
+      "début": 34.7,
+      "durée": 11.1,
       "phrases": 1,
-      "mots/s max (légende)": 2.51
+      "mots/s max (légende)": 3.2
     },
     {
       "scène": "orchestre",
-      "début": 45,
-      "durée": 10.5,
+      "début": 45.8,
+      "durée": 10.1,
       "phrases": 2,
-      "mots/s max (légende)": 4.12
+      "mots/s max (légende)": 3.54
     },
     {
       "scène": "focus",
-      "début": 55.4,
-      "durée": 6.7,
+      "début": 55.9,
+      "durée": 4.9,
       "phrases": 1,
-      "mots/s max (légende)": 3.07
+      "mots/s max (légende)": 3.63
     },
     {
       "scène": "cta",
-      "début": 62.1,
+      "début": 60.8,
       "durée": 5,
       "phrases": 1,
-      "mots/s max (légende)": 4.21
+      "mots/s max (légende)": 4.78
     }
   ],
   "failures": []

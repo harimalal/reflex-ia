@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°21 (11/12/2026) « Ne réinvente pas la roue » : idée et validation de Hari ; vague de Shorts YouTube captés le 11/12/2026 (sources/veille-shorts-2026-12-11.json) ; voix Sadachbia enjouée UNE prise, sans tempo, non ralenti.",
+ "_note": "Reel n°21 v2 (11/12/2026, retour de Hari : encarts qui illustrent la difficulté, Claude au centre, flèches qui circulent, écrans reconstitués, skills de sources inconnues, message approfondi). Vague de Shorts YouTube captés le 11/12/2026 (sources/veille-shorts-2026-12-11.json). Voix Sadachbia enjouée UNE prise, sans tempo, non ralentie. v1 gardée dans v1/.",
  "model": "gemini-3.8-flash-tts",
  "voice": "Sadachbia",
  "asr_model": "gemini-3.5-flash",
@@ -22,7 +22,7 @@
   "21"
  ],
  "cta_contient": "Commente",
- "max_mots_visibles": 60,
+ "max_mots_visibles": 110,
  "scenes": [
   {
    "id": "intro",
@@ -32,8 +32,8 @@
    "sentences": [
     {
      "id": "s1",
-     "voice": "Aujourd'hui, tout le monde se croit développeur. Tout le monde crée ses propres outils.",
-     "cap": "Aujourd'hui, tout le monde se croit développeur. Tout le monde crée ses propres outils."
+     "voice": "Aujourd'hui, tout le monde se croit développeur. Tout le monde code ses propres outils.",
+     "cap": "Aujourd'hui, tout le monde se croit développeur. Tout le monde code ses propres outils."
     }
    ]
   },
@@ -45,44 +45,62 @@
    "sentences": [
     {
      "id": "s2",
-     "voice": "Il suffit d'ouvrir YouTube : des Shorts à des centaines de milliers de vues t'expliquent comment créer ton appli avec Claude.",
-     "cap": "Il suffit d'ouvrir YouTube : des Shorts à des centaines de milliers de vues t'expliquent comment créer ton appli avec Claude."
+     "voice": "Ouvre YouTube : des Shorts à des centaines de milliers de vues te montrent comment créer ton appli avec Claude.",
+     "cap": "Ouvre YouTube : des Shorts à des centaines de milliers de vues te montrent comment créer ton appli avec Claude."
     }
    ]
   },
   {
-   "id": "vrai",
+   "id": "reve",
    "bg": "#F6F5FB",
    "min": 0,
    "caption": true,
    "sentences": [
     {
      "id": "s3",
-     "voice": "Et c'est vrai : sans être développeur, tu peux créer tes propres outils. Et ça tourne presque gratuitement.",
-     "cap": "Et c'est vrai : sans être développeur, tu peux créer tes propres outils. Et ça tourne presque gratuitement."
+     "voice": "Et c'est vrai : sans être développeur, tu peux le faire. Et ça tourne presque gratuitement.",
+     "cap": "Et c'est vrai : sans être développeur, tu peux le faire. Et ça tourne presque gratuitement."
     }
    ]
   },
   {
-   "id": "piege",
+   "id": "realite",
    "bg": "#FBF1ED",
    "min": 0,
    "caption": true,
    "sentences": [
     {
      "id": "s4",
-     "voice": "Mais pourquoi passer des semaines à refaire un outil qui existe déjà ? Ces outils ont des années de retours clients derrière eux.",
-     "cap": "Mais pourquoi passer des semaines à refaire un outil qui existe déjà ? Ces outils ont des années de retours clients derrière eux."
+     "voice": "Mais ton outil maison, il faut le faire vivre. Un bug un dimanche soir. Des clés API à régler. Une mise en ligne qui plante.",
+     "cap": "Mais ton outil maison, il faut le faire vivre. Un bug un dimanche soir. Des clés API à régler. Une mise en ligne qui plante."
     },
     {
      "id": "s5",
-     "voice": "Le recopier, ce sera moins cher. Mais tu hérites de tout le reste : les bugs, les réglages, la mise en ligne, les comptes.",
-     "cap": "Le recopier, ce sera moins cher. Mais tu hérites de tout le reste : les bugs, les réglages, la mise en ligne, les comptes."
+     "voice": "Les comptes, les mises à jour, la sécurité : tout ça, c'est toi qui le portes.",
+     "cap": "Les comptes, les mises à jour, la sécurité : tout ça, c'est toi qui le portes."
     },
     {
      "id": "s6",
-     "voice": "Résultat : tu passes ton temps sur l'outil, pas sur ton travail.",
-     "cap": "Résultat : tu passes ton temps sur l'outil, pas sur ton travail."
+     "voice": "Tu voulais gagner du temps, et tu passes tes semaines sur l'outil.",
+     "cap": "Tu voulais gagner du temps, et tu passes tes semaines sur l'outil."
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "bg": "#F3F1FA",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Et puis il y a les skills et les plugins tout faits, trouvés on ne sait où. C'est tentant.",
+     "cap": "Et puis il y a les skills et les plugins tout faits, trouvés on ne sait où. C'est tentant."
+    },
+    {
+     "id": "s8",
+     "voice": "Mais tu ne sais pas ce qu'ils font, ce qu'ils lisent, ni qui les maintient.",
+     "cap": "Mais tu ne sais pas ce qu'ils font, ce qu'ils lisent, ni qui les maintient."
     }
    ]
   },
@@ -93,9 +111,9 @@
    "caption": true,
    "sentences": [
     {
-     "id": "s7",
-     "voice": "Six exemples. Programmer tes posts ? Metricool. Ta newsletter ? Brevo. Tes rendez-vous ? Calendly. Le suivi de tes clients ? HubSpot. Tes formulaires ? Google Forms. Tes chiffres ? Google Sheets.",
-     "cap": "Six exemples. Programmer tes posts ? Metricool. Ta newsletter ? Brevo. Tes rendez-vous ? Calendly. Le suivi de tes clients ? HubSpot. Tes formulaires ? Google Forms. Tes chiffres ? Google Sheets."
+     "id": "s9",
+     "voice": "Pendant ce temps, des outils éprouvés existent déjà. Tes posts ? Metricool. Ta newsletter ? Brevo. Tes rendez-vous ? Calendly. Tes clients ? HubSpot. Tes formulaires ? Google Forms. Tes chiffres ? Google Sheets.",
+     "cap": "Pendant ce temps, des outils éprouvés existent déjà. Tes posts ? Metricool. Ta newsletter ? Brevo. Tes rendez-vous ? Calendly. Tes clients ? HubSpot. Tes formulaires ? Google Forms. Tes chiffres ? Google Sheets."
     }
    ]
   },
@@ -106,14 +124,14 @@
    "caption": true,
    "sentences": [
     {
-     "id": "s8",
-     "voice": "Et Claude, dans tout ça ? Il prépare, l'outil exécute : il rédige tes posts, ta newsletter, il remplit ton tableur.",
-     "cap": "Et Claude, dans tout ça ? Il prépare, l'outil exécute : il rédige tes posts, ta newsletter, il remplit ton tableur."
+     "id": "s10",
+     "voice": "Claude prépare, l'outil exécute : il rédige tes posts, ta newsletter, il remplit ton tableur.",
+     "cap": "Claude prépare, l'outil exécute : il rédige tes posts, ta newsletter, il remplit ton tableur."
     },
     {
-     "id": "s9",
-     "voice": "Sa vraie force, ce n'est pas de réinventer la roue. C'est de tout orchestrer.",
-     "cap": "Sa vraie force, ce n'est pas de réinventer la roue. C'est de tout orchestrer."
+     "id": "s11",
+     "voice": "Claude, ce n'est pas un ouvrier qui refait la roue. C'est ton chef d'orchestre.",
+     "cap": "Claude, ce n'est pas un ouvrier qui refait la roue. C'est ton chef d'orchestre."
     }
    ]
   },
@@ -124,9 +142,9 @@
    "caption": true,
    "sentences": [
     {
-     "id": "s10",
-     "voice": "Ton objectif, ce n'est pas de devenir développeur, ni de lancer un SaaS. C'est ton résultat. Alors reste focus.",
-     "cap": "Ton objectif, ce n'est pas de devenir développeur, ni de lancer un SaaS. C'est ton résultat. Alors reste focus."
+     "id": "s12",
+     "voice": "Ta valeur, ce n'est pas le code. C'est ton résultat, et ton temps. Alors reste focus.",
+     "cap": "Ta valeur, ce n'est pas le code. C'est ton résultat, et ton temps. Alors reste focus."
     }
    ]
   },
@@ -144,9 +162,6 @@
    ]
   }
  ],
- "force_end": {
-  "s7": 46.12
- },
  "une_prise": true,
  "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
 }
