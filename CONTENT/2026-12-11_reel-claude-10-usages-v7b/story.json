@@ -1,0 +1,226 @@
+{
+ "_note": "Reel n°20 v7b (11/12/2026) : 10 usages, plan large, sans « Reflex IA » en scène, voix Sadachbia enjouée UNE prise (consigne de style coupée) sans tempo, texte resserré (282 → 247 mots). Faits : ../2026-11-30_reel-claude-10-usages/SCRIPT.md.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "00",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "34",
+  "40",
+  "46",
+  "50",
+  "56",
+  "62",
+  "88",
+  "90",
+  "99",
+  "150",
+  "216",
+  "217",
+  "320",
+  "480",
+  "5.5",
+  "562",
+  "720",
+  "800",
+  "2025",
+  "2026"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Dix choses que Claude fait à ta place. Gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
+     "cap": "Dix choses que Claude fait à ta place. Gagner du temps, alléger ta charge mentale, et gagner de l'argent."
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Numéro un : zéro mail raté. Chaque matin, Claude prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
+     "cap": "Numéro un : zéro mail raté. Chaque matin, Claude prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre."
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Des heures de rédaction gagnées. Donne-lui tes éléments bruts et le type de document : il rédige un PDF ou un Word.",
+     "cap": "Des heures de rédaction gagnées. Donne-lui tes éléments bruts et le type de document : il rédige un PDF ou un Word."
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "De l'argent gagné. Claude repère tes abonnements non résiliés, chiffre leur coût, et prépare les mails pour résilier.",
+     "cap": "De l'argent gagné. Claude repère tes abonnements non résiliés, chiffre leur coût, et prépare les mails pour résilier."
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Tes droits. Colis abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur.",
+     "cap": "Tes droits. Colis abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur."
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Le meilleur prix. Il épluche les offres, les garanties et les avis, et te dit laquelle prendre.",
+     "cap": "Le meilleur prix. Il épluche les offres, les garanties et les avis, et te dit laquelle prendre."
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Un mois de contenu en une soirée. Posts et carrousels, sans logiciel de montage.",
+     "cap": "Un mois de contenu en une soirée. Posts et carrousels, sans logiciel de montage."
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+     "cap": "Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude."
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Ton outil sur mesure. Décris l'appli, il la code devant toi, et tu la partages en un lien.",
+     "cap": "Ton outil sur mesure. Décris l'appli, il la code devant toi, et tu la partages en un lien."
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Ton voyage organisé. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant.",
+     "cap": "Ton voyage organisé. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant."
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 7.8,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Un vrai assistant. Branche tes mails, ton Drive et ton agenda : il retrouve tes documents et prépare tes achats. Tu valides.",
+     "cap": "Un vrai assistant. Branche tes mails, ton Drive et ton agenda : il retrouve tes documents et prépare tes achats. Tu valides."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "min": 0,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant dix !",
+     "cap": "Retrouve le détail de tout ça en commentant dix !"
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
+}
