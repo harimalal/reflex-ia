@@ -52,13 +52,17 @@ if (typeof brand !== 'undefined') brand.style.display = 'none';
    Règles : 1) pas d'étiquette « Reconstitution » / « Exemple » / source sous les écrans ; 2) fenêtres aussi grandes que possible
    (x 40 → 1040, y ≈ 440 → 1510) avec une barre d'onglets : chaque interface est un onglet, la main clique sur l'onglet pour changer ;
    3) curseur = main qui pointe, index jaune (#FFD93B), enfoncement + onde jaune au clic. Fonctions nouvelles, rien de l'existant n'est modifié. */
-const MAIN_SVG = '<svg viewBox="0 0 60 72" width="84" height="101" xmlns="http://www.w3.org/2000/svg"><g stroke="#14152A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">'
-  + '<path d="M15 42 C 7 37, 1 44, 5 51 L 17 66" fill="#fff"/><rect x="13" y="30" width="43" height="39" rx="13" fill="#fff"/>'
-  + '<rect x="30" y="24" width="12" height="21" rx="6" fill="#fff"/><rect x="42" y="27" width="12" height="19" rx="6" fill="#fff"/>'
-  + '<rect x="16" y="2" width="14" height="45" rx="7" fill="#FFD93B"/></g></svg>';
+/* main-curseur : peau (par défaut brun foncé, main d'homme noir — Hari 11/12/2026), ongle de l'index jaune ; MAIN_SVG = version par défaut */
+const HAND_SKIN = { fonce: ['#5B3A24', '#2A170B'], clair: ['#fff', '#14152A'] };
+const mainSvg = (skin = 'fonce') => { const [f, s] = HAND_SKIN[skin] || HAND_SKIN.fonce;
+  return '<svg viewBox="0 0 60 72" width="84" height="101" xmlns="http://www.w3.org/2000/svg"><g stroke="' + s + '" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">'
+  + '<path d="M15 42 C 7 37, 1 44, 5 51 L 17 66" fill="' + f + '"/><rect x="13" y="30" width="43" height="39" rx="13" fill="' + f + '"/>'
+  + '<rect x="30" y="24" width="12" height="21" rx="6" fill="' + f + '"/><rect x="42" y="27" width="12" height="19" rx="6" fill="' + f + '"/>'
+  + '<rect x="16" y="2" width="14" height="45" rx="7" fill="' + f + '"/></g><rect x="18.6" y="4.4" width="8.8" height="10" rx="4.2" fill="#FFD93B"/></svg>'; };
+const MAIN_SVG = mainSvg();
 /* main qui suit pts [{t, x, y}] (x, y = bout de l'index) et clique aux instants clicks */
-function makeHand(root, pts, clicks = []) {
-  const el = mk(root, 'abs cur', MAIN_SVG); el.dataset.deco = ''; el.style.zIndex = 60; el.style.transformOrigin = '32px 4px';
+function makeHand(root, pts, clicks = [], opts = {}) {
+  const el = mk(root, 'abs cur', opts.skin ? mainSvg(opts.skin) : MAIN_SVG); el.dataset.deco = ''; el.style.zIndex = 60; el.style.transformOrigin = '32px 4px';
   const rips = clicks.map(() => { const e = mk(root, 'abs', null); e.dataset.deco = ''; e.style.cssText += ';width:120px;height:120px;border-radius:50%;border:8px solid #FFD93B;box-shadow:0 0 22px rgba(255,217,59,.85);z-index:59;opacity:0'; return e; });
   const pos = t => { if (t <= pts[0].t) return pts[0]; for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1]; if (t < b.t) { const p = io(P(t, a.t, b.t - a.t)); return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p) }; } } return pts[pts.length - 1]; };
   return { pos, el, upd(t, vis = 1) {

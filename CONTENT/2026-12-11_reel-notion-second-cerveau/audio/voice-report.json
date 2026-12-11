@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "L'outil le plus sous-coté avec Claude ? Notion.",
+  "entendu": "L'outil le plus sous-coté avec Claude, Notion.",
+  "similarite": 1.0,
+  "parole_s": 3.04,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "tout",
+  "attendu": "Tu peux y gérer toute ton activité, au même endroit. Et c'est Claude qui le remplit pour toi.",
+  "entendu": "Tu peux y gérer toute ton activité au même endroit. Et c'est Claude qui le remplit pour toi !",
+  "similarite": 1.0,
+  "parole_s": 4.87,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "notion",
+  "attendu": "Ton fichier Excel de clients ? Claude en fait ta base clients dans Notion, avec le statut de chaque contact.",
+  "entendu": "Ton fichier Excel de clients ? Claude, en fait, a la base clients dans Notion, avec le statut de chaque contact.",
+  "similarite": 0.98,
+  "parole_s": 5.36,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "notion",
+  "attendu": "Ton calendrier éditorial : tes idées de posts, rangées par date et par réseau.",
+  "entendu": "Ton calendrier éditorial, tes idées de post rangées par date et par réseau.",
+  "similarite": 0.99,
+  "parole_s": 4.24,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "notion",
+  "attendu": "Tes projets et tes tâches, en tableau : à faire, en cours, terminé.",
+  "entendu": "Ses projets et tâches en tableau : à faire, en cours, terminé.",
+  "similarite": 0.95,
+  "parole_s": 4.27,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "notion",
+  "attendu": "Le suivi de ton activité : tes ventes, tes devis, tes chiffres du mois.",
+  "entendu": "Le suivi de ton activité : tes ventes, tes devis, tes chiffres du mois.",
+  "similarite": 1.0,
+  "parole_s": 3.75,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "notion",
+  "attendu": "Tes notes de réunion, résumées, avec les actions à faire et qui s'en occupe.",
+  "entendu": "Ces notes de réunion ? Résumées. Avec les actions à faire et qui s'en occupe.",
+  "similarite": 0.99,
+  "parole_s": 4.25,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "notion",
+  "attendu": "Et ta banque d'idées : tout ce qui te passe par la tête, rangé au même endroit.",
+  "entendu": "C'est ta banque d'idées. Tout ce qui te passe par la tête, rangé au même endroit.",
+  "similarite": 0.98,
+  "parole_s": 4.33,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "connexion",
+  "attendu": "Pour relier Notion à Claude, tu ajoutes le connecteur Notion, et tu autorises l'accès. Quelques clics, c'est tout.",
+  "entendu": "Pour relier Notion à Claude, tu ajoutes le connecteur Notion et tu autorises l'accès. Quelques clics, c'est tout.",
+  "similarite": 1.0,
+  "parole_s": 5.17,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "matin",
+  "attendu": "Et encore mieux : plus besoin d'ouvrir Notion le matin. Tu demandes à Claude ce que tu as à faire, et il te fait le résumé depuis ton Notion.",
+  "entendu": "Et encore mieux ! Plus besoin d'ouvrir Notion le matin. Tu demandes à Claude ce que tu as à faire et il te fait le résumé depuis ton Notion.",
+  "similarite": 1.0,
+  "parole_s": 6.61,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "cerveau",
+  "attendu": "C'est ton second cerveau. Simple, visuel, et gratuit pour démarrer.",
+  "entendu": "C'est ton second cerveau. Simple, visuel et gratuit pour démarrer.",
+  "similarite": 1.0,
+  "parole_s": 4.18,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « Notion », et je t'envoie le modèle et la marche à suivre.",
+  "entendu": "Commente Notion et je t'envoie le modèle et la marche à suivre.",
+  "similarite": 1.0,
+  "parole_s": 2.95,
+  "ok_texte": true
+ }
+]
