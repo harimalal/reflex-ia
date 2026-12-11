@@ -1,0 +1,123 @@
+{
+ "claw": {
+  "faq": [
+   "OpenClaw est-il vraiment gratuit ?",
+   "Combien coûte OpenClaw par mois ?",
+   "Faut-il un Mac mini pour faire tourner OpenClaw ?",
+   "Qu'est-ce que le heartbeat d'OpenClaw et pourquoi coûte-t-il ?",
+   "OpenClaw est-il sûr ?",
+   "OpenClaw ou Hermes Agent : lequel est le moins cher ?"
+  ],
+  "reddit": [
+   {
+    "meta": "Issue #159329 · GitHub, openclaw/openclaw · clôturée le 27 septembre 2026",
+    "body": "« Heartbeat runaway: agent loops exec(\"NO_REPLY\") ~900 times across repeated heartbeat runs… »"
+   },
+   {
+    "meta": "Issue #161208 · GitHub, openclaw/openclaw · ouverte le 29 septembre 2026, 5 commentaires",
+    "body": "« Main-session heartbeats never reuse the Anthropic prompt cache… »"
+   },
+   {
+    "meta": "Dépôt officiel openclaw/openclaw · section sécurité du README (paraphrase)",
+    "body": "Les messages entrants sont à traiter comme une entrée non fiable, et les outils s'exécutent sur la machine hôte pour la session principale tant que le bac à sable n'est pas configuré."
+   },
+   {
+    "meta": "Issue #140758 · GitHub, NousResearch/hermes-agent · ouverte le 17 octobre 2026, 2 commentaires",
+    "body": "« Same-model background review and next foreground turn lose ~400k warm cache tokens on Nous (98% → 4% → 4%) »"
+   }
+  ],
+  "intro": [
+   "OpenClaw est gratuit."
+  ]
+ },
+ "heygen": {
+  "intro": "Tu as une vidéo qui marche.",
+  "liens": [
+   {
+    "n": 1,
+    "t": "les avatars IA en français",
+    "href": "/blog/heygen-synthesia-colossyan-avatar-ia-francais-formations/",
+    "h": 213,
+    "bbox": [
+     24,
+     50,
+     372,
+     50
+    ]
+   },
+   {
+    "n": 2,
+    "t": "le clonage vocal",
+    "href": "/blog/elevenlabs-vs-resemble-ai-clonage-vocal-2026/",
+    "h": 213,
+    "bbox": [
+     24,
+     49,
+     415,
+     50
+    ]
+   },
+   {
+    "n": 3,
+    "t": "ElevenLabs et le clonage vocal",
+    "href": "/blog/elevenlabs-vs-resemble-ai-clonage-vocal-2026/",
+    "h": 307,
+    "bbox": [
+     24,
+     238,
+     415,
+     50
+    ]
+   }
+  ],
+  "todos": [
+   {
+    "t": "les avatars IA en français",
+    "href": "/blog/heygen-synthesia-colossyan-avatar-ia-francais-formations/"
+   },
+   {
+    "t": "le clonage vocal",
+    "href": "/blog/elevenlabs-vs-resemble-ai-clonage-vocal-2026/"
+   },
+   {
+    "t": "ElevenLabs et le clonage vocal",
+    "href": "/blog/elevenlabs-vs-resemble-ai-clonage-vocal-2026/"
+   },
+   {
+    "t": "DeepL, Google Translate ou Claude",
+    "href": "/blog/deepl-google-translate-claude-traduction-ia-2026/"
+   },
+   {
+    "t": "notre comparatif Descript et CapCut",
+    "href": "/blog/descript-vs-capcut-montage-video-ia/"
+   },
+   {
+    "t": "comparatif vidéo IA",
+    "href": "/blog/video-ia-generation-montage-2026/"
+   },
+   {
+    "t": "HeyGen, Synthesia ou Colossyan : quel avatar IA français ?",
+    "href": "/blog/heygen-synthesia-colossyan-avatar-ia-francais-formations/"
+   },
+   {
+    "t": "ElevenLabs vs Resemble AI : quel clonage vocal (2026) ?",
+    "href": "/blog/elevenlabs-vs-resemble-ai-clonage-vocal-2026/"
+   },
+   {
+    "t": "DeepL, Google Translate ou Claude : quel traducteur IA (2026)",
+    "href": "/blog/deepl-google-translate-claude-traduction-ia-2026/"
+   },
+   {
+    "t": "Descript vs CapCut : quel outil de montage vidéo IA ?",
+    "href": "/blog/descript-vs-capcut-montage-video-ia/"
+   },
+   {
+    "t": "HeyGen, CapCut ou Descript : quel outil vidéo IA choisir ?",
+    "href": "/blog/video-ia-generation-montage-2026/"
+   }
+  ]
+ },
+ "notion": {
+  "intro": "Le devis part un mardi après-midi, soigné, relu deux fois."
+ }
+}

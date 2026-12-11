@@ -1,0 +1,164 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Un article de blog écrit avec une simple commande, ça donne souvent un texte plat.",
+  "entendu": "Un article de blog écrit avec une simple commande, ça donne souvent un texte plat.",
+  "similarite": 1.0,
+  "parole_s": 4.19,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "simple",
+  "attendu": "Tu tapes : « écris-moi un article SEO ». Résultat : un texte court, générique, sans sources.",
+  "entendu": "Tu tapes « écris-moi un article SEO ». Résultat ? Un texte court, générique, sans source.",
+  "similarite": 0.99,
+  "parole_s": 6.6,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "factory",
+  "attendu": "Le Blog Factory, c'est l'inverse : un skill qui travaille comme un rédacteur SEO.",
+  "entendu": "Le blog factory, c'est l'inverse. Un skill qui travaille comme un rédacteur SEO.",
+  "similarite": 1.0,
+  "parole_s": 4.26,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "skills",
+  "attendu": "Un skill principal, et cinq skills spécialisés.",
+  "entendu": "Un skill principal et cinq skills spécialisés.",
+  "similarite": 1.0,
+  "parole_s": 2.74,
+  "ok_texte": true
+ },
+ {
+  "id": "s4b",
+  "scene": "skills",
+  "attendu": "La recherche, pour les données vérifiées. La mise en page, pour la structure. L'écriture humaine, pour le style. Le SEO, pour le référencement. Et l'audit, pour la note finale.",
+  "entendu": "La recherche, pour les données vérifiées, la mise en page, pour la structure, l'écriture humaine, pour le style, le SEO, pour le référencement, et l'audit pour la note finale.",
+  "similarite": 1.0,
+  "parole_s": 10.59,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "e1",
+  "attendu": "Première étape : les vraies questions des gens. Celles de Google, et celles de Reddit.",
+  "entendu": "Première étape, les vraies questions des gens. Celles de Google et celles de Reddit.",
+  "similarite": 1.0,
+  "parole_s": 3.83,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "e2",
+  "attendu": "Deuxième étape : la recherche web. Prix officiels, avis G deux et Capterra, citations de vrais utilisateurs.",
+  "entendu": "Deuxième étape, la recherche web. Prise officielle, avis G deux et Capterra, citations de vrais utilisateurs.",
+  "similarite": 0.94,
+  "parole_s": 6.25,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "e3",
+  "attendu": "Troisième étape : la rédaction. Plus de cinq mille mots, avec une introduction qui part de ta situation.",
+  "entendu": "Troisième étape, la rédaction. Plus de cinq mille mots, avec une introduction qui part de ta situation.",
+  "similarite": 1.0,
+  "parole_s": 5.08,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "e3",
+  "attendu": "Et la voix change de registre d'un passage à l'autre, pour que ça sonne humain, pas comme une IA.",
+  "entendu": "Et la voix change de registre d'un passage à l'autre pour que ça sonne humain, pas comme une IA.",
+  "similarite": 1.0,
+  "parole_s": 3.66,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "e4",
+  "attendu": "Quatrième étape : l'audit. L'article doit dépasser quatre-vingts sur cent, sinon on le corrige.",
+  "entendu": "Quatrième étape : l'audit. L'article doit dépasser quatre-vingts pour cent. Sinon, on le corrige.",
+  "similarite": 0.98,
+  "parole_s": 4.96,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "e5",
+  "attendu": "Dernière étape : le build vérifie chaque lien interne, puis l'article est publié.",
+  "entendu": "Dernière étape, le build vérifie chaque lien interne, puis l'article est publié.",
+  "similarite": 1.0,
+  "parole_s": 4.64,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "cta1",
+  "attendu": "Ce skill, je te l'envoie. Commente « blog ».",
+  "entendu": "Ce skill, je te l'envoie. Commente blog.",
+  "similarite": 1.0,
+  "parole_s": 2.92,
+  "ok_texte": true
+ },
+ {
+  "id": "s12",
+  "scene": "a1",
+  "attendu": "Voilà ce qu'il produit : de vrais articles, de plus de cinq mille mots.",
+  "entendu": "Voilà ce qu'il produit. De vrais articles, de plus de cinq mille mots.",
+  "similarite": 1.0,
+  "parole_s": 3.09,
+  "ok_texte": true
+ },
+ {
+  "id": "s13",
+  "scene": "a2",
+  "attendu": "Un titre pensé pour la recherche. Une introduction qui parle de ton problème.",
+  "entendu": "Un titre pensé pour la recherche,\nune introduction qui parle de ton problème",
+  "similarite": 1.0,
+  "parole_s": 3.67,
+  "ok_texte": true
+ },
+ {
+  "id": "s14",
+  "scene": "a3",
+  "attendu": "Un sommaire, des tableaux, des citations de vrais utilisateurs.",
+  "entendu": "Un sommaire, des tableaux, des citations de vrais utilisateurs.",
+  "similarite": 1.0,
+  "parole_s": 3.78,
+  "ok_texte": true
+ },
+ {
+  "id": "s15",
+  "scene": "a4",
+  "attendu": "Des illustrations en SVG, directement dans l'article.",
+  "entendu": "Des illustrations en SVG directement dans l'article",
+  "similarite": 1.0,
+  "parole_s": 2.77,
+  "ok_texte": true
+ },
+ {
+  "id": "s16",
+  "scene": "a5",
+  "attendu": "Et des liens vers tes autres articles : le maillage interne se construit tout seul.",
+  "entendu": "Et des liens vers tes autres articles, le maillage interne se construit tout seul.",
+  "similarite": 1.0,
+  "parole_s": 3.46,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « blog », et je t'envoie le skill.",
+  "entendu": "Commente blog et je t'envoie le skill.",
+  "similarite": 1.0,
+  "parole_s": 2.4,
+  "ok_texte": true
+ }
+]

@@ -1,0 +1,40 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Blog Factory</title>
+<!-- Couverture n°23 : Blog Factory — un vrai article (capture du build local), 5 skills autour, le fichier du skill en bas. -->
+<style>
+:root{--ink:#0F1020;--yellow:#FFD93B;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1433}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font)}
+.abs{position:absolute}
+.ph{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(760px 760px at 540px 1215px,rgba(217,119,87,.55),rgba(217,119,87,0) 62%),radial-gradient(900px 700px at 0 300px,rgba(108,92,231,.40),rgba(108,92,231,0) 70%),radial-gradient(900px 700px at 1080px 1700px,rgba(59,139,212,.35),rgba(59,139,212,0) 70%),linear-gradient(180deg,#0B1433 0%,#121A44 50%,#0B1433 100%)}
+.voile{left:0;top:0;width:1080px;height:1920px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'><g fill='none' stroke='rgba(255,255,255,.16)' stroke-width='3' stroke-dasharray='10 16'><circle cx='540' cy='1215' r='230'/><circle cx='540' cy='1215' r='330'/></g><g stroke='rgba(255,217,59,.75)' stroke-width='6' stroke-linecap='round'><line x1='540' y1='1215' x2='375' y2='929'/><line x1='540' y1='1215' x2='705' y2='929'/><line x1='540' y1='1215' x2='870' y2='1215'/><line x1='540' y1='1215' x2='705' y2='1501'/><line x1='540' y1='1215' x2='375' y2='1501'/><line x1='540' y1='1215' x2='210' y2='1215'/></g></svg>") 0 0/1080px 1920px no-repeat}
+.brand{left:50%;top:300px;margin-left:-233px;display:flex;align-items:center;gap:9px;height:76px;padding:0 38px;background:#fff;border-radius:999px;font:900 38px/1 var(--font);letter-spacing:.02em;color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.num{left:50%;top:300px;margin-left:93px;height:76px;padding:0 34px;display:flex;align-items:center;background:var(--yellow);border-radius:999px;font:900 40px/1 var(--font);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.brand .dot{width:17px;height:17px;border-radius:50%;background:var(--red)}
+.ttl{left:30px;top:420px;width:1020px;text-align:center;font:900 120px/1.02 var(--font);letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.hl{color:var(--ink);text-shadow:none;background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-size:100% .9em;background-position:0 70%;padding:0 .06em}
+.pill{left:50%;top:1640px;transform:translateX(-50%);height:104px;padding:0 44px;border-radius:999px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:16px;font:900 46px/1 var(--font);letter-spacing:-.02em;white-space:nowrap;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.pill b{color:#D97757}.pill{gap:12px!important}
+.art{position:absolute;width:430px;height:560px;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 0 0 14px rgba(255,255,255,.14),0 34px 90px rgba(217,119,87,.55),0 0 120px rgba(108,92,231,.5);transform:rotate(-3deg)}
+.art img{position:absolute;left:0;top:0;width:430px}
+.chip{position:absolute;height:96px;padding:0 30px;border-radius:48px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:14px;font:900 34px/1 var(--font);letter-spacing:-.02em;white-space:nowrap;box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.chip i{width:18px;height:18px;border-radius:50%;display:block}
+.file{position:absolute;width:640px;height:150px;border-radius:36px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:26px;padding:0 34px;box-shadow:0 0 0 12px rgba(217,119,87,.25),0 26px 70px rgba(0,0,0,.5)}
+.file .dc{width:78px;height:96px;border-radius:12px;background:#D97757;display:flex;align-items:center;justify-content:center;font:900 26px/1 var(--font);color:#fff;letter-spacing:.02em}
+.file b{display:block;font:900 40px/1.05 var(--font);letter-spacing:-.02em}.file span{display:block;margin-top:8px;font:700 26px/1 var(--font);color:#6A6B80}
+</style></head><body><div id="c">
+<div class="abs ph"></div><div class="abs voile"></div>
+<div class="abs brand">REFLEX<i class="dot"></i>IA</div>
+<div class="abs brand num">N°23</div>
+<div class="abs ttl" style="top:410px;font-size:140px">Blog<br><span class="hl">Factory</span></div>
+<div id="logos">
+ <div class="art" style="left:325px;top:820px;background:#fff url(assets/articles/claw-top.png) 0 0/430px auto no-repeat"></div>
+ <div class="chip" style="left:40px;top:860px"><i style="background:#6C5CE7"></i>Recherche</div>
+ <div class="chip" style="left:40px;top:990px"><i style="background:#0E8F5F"></i>Mise en page</div>
+ <div class="chip" style="left:40px;top:1120px"><i style="background:#E5383B"></i>Écriture humaine</div>
+ <div class="chip" style="left:700px;top:925px"><i style="background:#D97757"></i>SEO &amp; GEO</div>
+ <div class="chip" style="left:745px;top:1055px"><i style="background:#FFD93B"></i>Audit</div>
+ <div class="file" style="left:220px;top:1300px"><div class="dc">.md</div><div><b>SKILL_BLOG_FACTORY</b><span>écrit comme un rédacteur SEO</span></div></div>
+</div>
+<div class="abs pill" style="top:1490px"><b>Articles longs,</b> de qualité, SEO</div>
+</div></body></html>

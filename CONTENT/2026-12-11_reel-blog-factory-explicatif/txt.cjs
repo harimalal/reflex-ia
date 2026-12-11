@@ -1,0 +1,5 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 480, height: 1400 } });
+for (const p of ['combien-coute-openclaw-prix-reel-alternatives-2026', 'heygen-elevenlabs-doublage-video-ia-prix-2026', 'notion-ai-suivi-relance-devis-automatise-2026']) { const page = await ctx.newPage(); await page.goto('http://localhost:8765/blog/' + p + '/', { waitUntil: 'load' }); await page.waitForTimeout(800);
+const r = await page.evaluate(() => ({ h1: document.querySelector('h1').innerText, ps: [...document.querySelectorAll('.article-body p')].slice(0, 5).map(e => e.innerText.slice(0, 230)), hb: (document.querySelector('.highlight-box') || {}).innerText, links: [...document.querySelectorAll('.article-body a[href^="/blog/"]')].map(a => a.innerText.slice(0, 60)), meta: document.querySelector('.article-header')?.innerText.slice(0, 40) }));
+console.log(JSON.stringify(r, null, 1)); await page.close(); } await b.close(); })();

@@ -1,0 +1,249 @@
+{
+ "_note": "Reel n°23 « Blog Factory » (11/12/2026) : explicatif du skill SKILL_BLOG_FACTORY (5 skills de BLOG_FACTORY_SKILLS, 5 phases), articles réels du dépôt.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.42,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "80",
+  "100",
+  "5 000",
+  "23",
+  "259",
+  "903",
+  "308",
+  "2026"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 120,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Un article de blog écrit avec une simple commande, ça donne souvent un texte plat.",
+     "cap": "Un article de blog écrit avec une simple commande, ça donne souvent un texte plat."
+    }
+   ]
+  },
+  {
+   "id": "simple",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Tu tapes : « écris-moi un article SEO ». Résultat : un texte court, générique, sans sources.",
+     "cap": "Tu tapes : « écris-moi un article SEO ». Résultat : un texte court, générique, sans sources."
+    }
+   ]
+  },
+  {
+   "id": "factory",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Le Blog Factory, c'est l'inverse : un skill qui travaille comme un rédacteur SEO.",
+     "cap": "Le Blog Factory, c'est l'inverse : un skill qui travaille comme un rédacteur SEO."
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Un skill principal, et cinq skills spécialisés.",
+     "cap": "Un skill principal, et cinq skills spécialisés."
+    },
+    {
+     "id": "s4b",
+     "voice": "La recherche, pour les données vérifiées. La mise en page, pour la structure. L'écriture humaine, pour le style. Le SEO, pour le référencement. Et l'audit, pour la note finale.",
+     "cap": "La recherche, pour les données vérifiées. La mise en page, pour la structure. L'écriture humaine, pour le style. Le SEO, pour le référencement. Et l'audit, pour la note finale."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Première étape : les vraies questions des gens. Celles de Google, et celles de Reddit.",
+     "cap": "Première étape : les vraies questions des gens. Celles de Google, et celles de Reddit."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Deuxième étape : la recherche web. Prix officiels, avis G deux et Capterra, citations de vrais utilisateurs.",
+     "cap": "Deuxième étape : la recherche web. Prix officiels, avis G2 et Capterra, citations de vrais utilisateurs."
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Troisième étape : la rédaction. Plus de cinq mille mots, avec une introduction qui part de ta situation.",
+     "cap": "Troisième étape : la rédaction. Plus de 5 000 mots, avec une introduction qui part de ta situation."
+    },
+    {
+     "id": "s8",
+     "voice": "Et la voix change de registre d'un passage à l'autre, pour que ça sonne humain, pas comme une IA.",
+     "cap": "Et la voix change de registre d'un passage à l'autre, pour que ça sonne humain, pas comme une IA."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Quatrième étape : l'audit. L'article doit dépasser quatre-vingts sur cent, sinon on le corrige.",
+     "cap": "Quatrième étape : l'audit. L'article doit dépasser 80 sur 100, sinon on le corrige."
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Dernière étape : le build vérifie chaque lien interne, puis l'article est publié.",
+     "cap": "Dernière étape : le build vérifie chaque lien interne, puis l'article est publié."
+    }
+   ]
+  },
+  {
+   "id": "cta1",
+   "bg": "#0B1433",
+   "min": 3.2,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Ce skill, je te l'envoie. Commente « blog ».",
+     "cap": "Ce skill, je te l'envoie. Commente « blog »."
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Voilà ce qu'il produit : de vrais articles, de plus de cinq mille mots.",
+     "cap": "Voilà ce qu'il produit : de vrais articles, de plus de 5 000 mots."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s13",
+     "voice": "Un titre pensé pour la recherche. Une introduction qui parle de ton problème.",
+     "cap": "Un titre pensé pour la recherche. Une introduction qui parle de ton problème."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s14",
+     "voice": "Un sommaire, des tableaux, des citations de vrais utilisateurs.",
+     "cap": "Un sommaire, des tableaux, des citations de vrais utilisateurs."
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s15",
+     "voice": "Des illustrations en SVG, directement dans l'article.",
+     "cap": "Des illustrations en SVG, directement dans l'article."
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s16",
+     "voice": "Et des liens vers tes autres articles : le maillage interne se construit tout seul.",
+     "cap": "Et des liens vers tes autres articles : le maillage interne se construit tout seul."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 3.6,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « blog », et je t'envoie le skill.",
+     "cap": "Commente « blog », et je t'envoie le skill."
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
+}
