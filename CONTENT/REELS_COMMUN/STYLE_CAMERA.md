@@ -63,3 +63,8 @@ Aucune des deux n'est copiée : on reprend la grammaire, pas les visuels.
 
 ## Règle de travail : demander le format (Hari, 11/12/2026)
 Avant chaque nouvelle demande de veille ou de lot de reels, poser la question du format à Hari (plateformes, durée, niche, nombre d'idées, sortie attendue). Voir `VEILLE_SHORTS.md`.
+
+## Règles d'interface (Hari, 11/12/2026) — PRIMENT sur les règles « Reconstitution » plus haut
+- **Aucune mention « Reconstitution », « Exemple », « Exemples fictifs » ni disclaimer à l'écran.**
+- **Fenêtres en grand** (toute la largeur utile et la hauteur y 450 → 1450 au moins), avec une **barre d'onglets** : les différentes interfaces montrées sont des onglets de la même fenêtre, et on passe de l'une à l'autre par un clic sur l'onglet.
+- **Souris en forme de main, index jaune** pour le pointage et le clic (léger enfoncement + onde au clic).
