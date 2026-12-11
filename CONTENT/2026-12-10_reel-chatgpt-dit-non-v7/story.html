@@ -730,16 +730,16 @@ OUV.pillY = 1330;
 ORIG.reglage = ['#F1EFFD', 'rgba(108,92,231,.16)', 'rgba(59,139,212,.12)'];
 const V11 = '#6C5CE7', R11 = '#E5383B', GR11 = '#0E8F5F';
 /* v7 : cartes pleine hauteur (x 75 → 1005, y 450 → 1450), plan large, titres par idée (titres()) */
-const CX0 = 75, CW = 930, CY0 = 450, CH = 1000;
-const bigCard = (root, h = CH, y = CY0) => card(root, CX0, y, CW, h);
+const KX0 = 75, KW = 930, KY0 = 450, KH = 1000;
+const bigCard = (root, h = KH, y = KY0) => card(root, KX0, y, KW, h);
 const tile = (parent, k, x, y, d) => { const e = mk(parent, 'abs', null); e.dataset.deco = ''; place(e, x, y, d, d); e.style.cssText += `;border-radius:${d * .26}px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 ${d * .1}px ${d * .26}px rgba(20,15,50,.16)`; const i = img(e, `assets/logos/${k}.png`); i.style.cssText += `;width:${d * .64}px;height:${d * .64}px;object-fit:contain`; return e; };
 /* carte de conversation ChatGPT (exemple) : en-tête, bulle de l'utilisateur à droite, point d'écriture, zone de réponse dessous */
 function chat(root, q) {
   const c = bigCard(root);
   logoAt(c, 'chatgpt', 40, 34, 72);
   ui(c, 'ChatGPT', 132, 34, 400, 72, 'font:900 50px/1 var(--font)');
-  pill(c, 'Exemple', CW - 40 - 210, 40, 210, 60, 'var(--yellow)', 32);
-  const sep = mk(c, 'abs', null); sep.dataset.deco = ''; place(sep, 0, 140, CW, 3); sep.style.background = LINE;
+  pill(c, 'Exemple', KW - 40 - 210, 40, 210, 60, 'var(--yellow)', 32);
+  const sep = mk(c, 'abs', null); sep.dataset.deco = ''; place(sep, 0, 140, KW, 3); sep.style.background = LINE;
   const qb = ui(c, q, 200, 176, 700, 300, `padding:30px 38px;border-radius:44px 44px 10px 44px;background:${SOFT};font:800 56px/1.2 var(--font)`);
   const av = mk(c, 'abs', null); av.dataset.deco = ''; place(av, 40, 512, 72, 72); av.style.cssText += ';border-radius:50%;background:#fff;box-shadow:0 0 0 3px ' + LINE;
   logoAt(av, 'chatgpt', 9, 9, 54);
@@ -768,14 +768,14 @@ scene('contexte', ['OpenAI corrige', 'Règle-le toi-même', 'OpenAI', '29 octobr
   const c = bigCard(root);
   logoAt(c, 'chatgpt', 44, 44, 84);
   ui(c, 'OpenAI', 150, 44, 300, 84, 'font:900 56px/1 var(--font)');
-  pill(c, '29 octobre 2026', CW - 44 - 370, 52, 370, 68, SOFT, 36);
+  pill(c, '29 octobre 2026', KW - 44 - 370, 52, 370, 68, SOFT, 36);
   ui(c, 'Mise à jour de ChatGPT gratuit', 44, 170, 842, 150, 'font:900 64px/1.08 var(--font)');
   const R = ['Réponses plus courtes', 'Moins d\'accord avec toi', 'Free, Go, sans compte'];
   const rows = R.map((s, i) => { const r = mk(c, 'abs', null); r.dataset.deco = ''; place(r, 44, 360 + i * 170, 842, 142); r.style.cssText += `;border-radius:32px;background:${SOFT}`;
     const ic = mk(r, 'abs', ICON.check()); ic.dataset.deco = ''; place(ic, 28, 28, 86, 86); ic.style.cssText += ';border-radius:50%;background:var(--green);padding:15px';
     ui(r, s, 140, 14, 690, 114, 'font:900 54px/1.05 var(--font)'); return r; });
   ui(c, 'Source : notes de version OpenAI', 44, 900, 842, 64, `font:700 32px/1 var(--font);color:${MUTED}`);
-  const big = ui(root, '<span><span style="white-space:nowrap">Règle-le toi-même</span><br><span class="hl" style="--p:1">en 30 secondes</span></span>', CX0, 600, CW, 520, 'justify-content:center;text-align:center;font:900 104px/1.14 var(--font)');
+  const big = ui(root, '<span><span style="white-space:nowrap">Règle-le toi-même</span><br><span class="hl" style="--p:1">en 30 secondes</span></span>', KX0, 600, KW, 520, 'justify-content:center;text-align:center;font:900 104px/1.14 var(--font)');
   const tR = [wt(s3, 'corrige') - .1, wt(s3, 'moins') - .1, wt(s3, 'gratuite') - .1], tOut = s4.start - .2;
   ev('whoosh', s3.start + .2, { dur: .4 }); tR.forEach(a => { ev('pop', a); ev('ding', a + .1, { f: 1318 }); }); ev('whoosh', tOut, { dur: .4 }); ev('pop', s4.start + .2); ev('ding', s4.start + .5, { f: 1568 });
   return t => { hd(t);
@@ -796,20 +796,20 @@ scene('reglage', ['Ouvre les paramètres', 'Personnalisation', 'Instructions per
   const hd = titres(root, [['Ouvre les ' + kc('paramètres'), s5.start], [kc('Personnalisation'), tP - .1], ['Instructions ' + kc('personnalisées'), tI - .1], ['Colle ces ' + kc('4 lignes'), s6.start], [kc('Enregistre'), tS - .2]]);
   const c = bigCard(root);
   const h1 = ui(c, 'Paramètres', 40, 34, 520, 76, 'font:900 56px/1 var(--font)'), h2 = ui(c, 'Personnalisation', 40, 34, 560, 76, 'font:900 56px/1 var(--font)');
-  pill(c, 'Interface simplifiée', CW - 40 - 330, 44, 330, 58, SOFT, 28);
-  const sep = mk(c, 'abs', null); sep.dataset.deco = ''; place(sep, 0, 140, CW, 3); sep.style.background = LINE;
-  const list = mk(c, 'abs', null); list.dataset.deco = ''; place(list, 0, 150, CW, 840);
+  pill(c, 'Interface simplifiée', KW - 40 - 330, 44, 330, 58, SOFT, 28);
+  const sep = mk(c, 'abs', null); sep.dataset.deco = ''; place(sep, 0, 140, KW, 3); sep.style.background = LINE;
+  const list = mk(c, 'abs', null); list.dataset.deco = ''; place(list, 0, 150, KW, 840);
   const ITEMS = ['Général', 'Notifications', 'Personnalisation', 'Applis', 'Données', 'Compte'];
-  const rows = ITEMS.map((s, i) => ui(list, s, 26, 6 + i * 138, CW - 52, 122, 'padding-left:34px;border-radius:30px;font:800 54px/1 var(--font)'));
-  const pan = mk(c, 'abs', null); pan.dataset.deco = ''; place(pan, 0, 150, CW, 850);
+  const rows = ITEMS.map((s, i) => ui(list, s, 26, 6 + i * 138, KW - 52, 122, 'padding-left:34px;border-radius:30px;font:800 54px/1 var(--font)'));
+  const pan = mk(c, 'abs', null); pan.dataset.deco = ''; place(pan, 0, 150, KW, 850);
   ui(pan, 'Activer la personnalisation', 40, 8, 650, 96, 'font:800 46px/1.1 var(--font)');
-  const tog = mk(pan, 'abs', '<i></i>'); tog.dataset.deco = ''; place(tog, CW - 40 - 130, 20, 130, 72); tog.style.cssText += ';border-radius:999px;background:var(--green)';
+  const tog = mk(pan, 'abs', '<i></i>'); tog.dataset.deco = ''; place(tog, KW - 40 - 130, 20, 130, 72); tog.style.cssText += ';border-radius:999px;background:var(--green)';
   tog.firstChild.style.cssText = 'position:absolute;right:8px;top:8px;width:56px;height:56px;border-radius:50%;background:#fff;display:block';
   ui(pan, 'Instructions personnalisées', 40, 118, 850, 70, 'font:900 50px/1 var(--font)');
   const area = mk(pan, 'abs', null); area.dataset.deco = ''; place(area, 40, 204, 850, 508); area.style.cssText += `;border-radius:30px;border:4px solid ${LINE};background:#FCFCFE`;
   const tl = ui(pan, '', 72, 230, 790, 460, 'align-items:flex-start;white-space:pre-line;font:800 52px/1.26 var(--font)');
   const btn = ui(pan, 'Enregistrer', 40, 736, 850, 100, `justify-content:center;border-radius:30px;background:${INK};color:#fff;font:900 50px/1 var(--font)`);
-  const CX = CX0, CY = CY0 + 150;
+  const CX = KX0, CY = KY0 + 150;
   const cur = makeCursor(root, [{ t: s5.start + .2, x: 860, y: 1400 }, { t: tP - .15, x: CX + 360, y: CY + 6 + 2 * 138 + 60 }, { t: tP + .5, x: CX + 360, y: CY + 6 + 2 * 138 + 60 },
     { t: tI - .1, x: CX + 420, y: CY + 150 }, { t: tL[0] - .3, x: CX + 420, y: CY + 150 }, { t: tL[0] + .1, x: 900, y: 1400 }, { t: tS - .5, x: 900, y: 1400 }, { t: tS - .05, x: CX + 440, y: CY + 786 }, { t: tS + 2, x: CX + 440, y: CY + 786 }]);
   const clicks = makeClicks(root, cur, [tP, tI, tS]);
@@ -829,7 +829,7 @@ scene('reglage', ['Ouvre les paramètres', 'Personnalisation', 'Instructions per
 
 /* ----- 4 — le résultat, même question (exemple) ----- */
 const QS = ['Tu as déjà des clients ?', 'Tu peux tenir plusieurs mois ?', 'Tu as testé le week-end ?'];
-scene('apres', ['Le résultat', 'ChatGPT', 'Exemple', Q0, 'Attends. Avant de te lancer :', ...QS], (root, m) => {
+scene('apres', ['Après : il te questionne', 'ChatGPT', 'Exemple', Q0, 'Attends. Avant de te lancer :', ...QS], (root, m) => {
   const s8 = S(m, 's8');
   const hd = titres(root, [['Après : il te ' + kc('questionne'), m.start + .05]]);
   const { c, qb, av, dt } = chat(root, Q0);
@@ -849,14 +849,14 @@ scene('bonus', ['Ça marche avec Claude', 'Préférences de ton profil', 'Interf
   const c = bigCard(root);
   logoAt(c, 'claude', 40, 34, 72);
   ui(c, 'Claude', 132, 34, 400, 72, 'font:900 50px/1 var(--font)');
-  pill(c, 'Interface simplifiée', CW - 40 - 330, 44, 330, 58, SOFT, 28);
-  const sep = mk(c, 'abs', null); sep.dataset.deco = ''; place(sep, 0, 140, CW, 3); sep.style.background = LINE;
+  pill(c, 'Interface simplifiée', KW - 40 - 330, 44, 330, 58, SOFT, 28);
+  const sep = mk(c, 'abs', null); sep.dataset.deco = ''; place(sep, 0, 140, KW, 3); sep.style.background = LINE;
   ui(c, 'Préférences de ton profil', 40, 168, 850, 80, 'font:900 56px/1 var(--font)');
   ui(c, 'Valables pour toutes les conversations', 40, 252, 850, 56, `font:700 34px/1 var(--font);color:${MUTED}`);
   const area = mk(c, 'abs', null); area.dataset.deco = ''; place(area, 40, 340, 850, 480); area.style.cssText += `;border-radius:30px;border:4px solid ${LINE};background:#FCFCFE`;
   const tl = ui(c, '', 72, 366, 790, 430, 'align-items:flex-start;white-space:pre-line;font:800 52px/1.26 var(--font)');
   const btn = ui(c, 'Enregistrer', 40, 860, 850, 100, `justify-content:center;border-radius:30px;background:${INK};color:#fff;font:900 50px/1 var(--font)`);
-  const cur = makeCursor(root, [{ t: tC, x: 880, y: 1400 }, { t: tT - .2, x: CX0 + 420, y: CY0 + 560 }, { t: tT + .3, x: CX0 + 420, y: CY0 + 560 }, { t: tE, x: 900, y: 1400 }, { t: tS - .05, x: CX0 + 440, y: CY0 + 910 }, { t: tS + 2, x: CX0 + 440, y: CY0 + 910 }]);
+  const cur = makeCursor(root, [{ t: tC, x: 880, y: 1400 }, { t: tT - .2, x: KX0 + 420, y: KY0 + 560 }, { t: tT + .3, x: KX0 + 420, y: KY0 + 560 }, { t: tE, x: 900, y: 1400 }, { t: tS - .05, x: KX0 + 440, y: KY0 + 910 }, { t: tS + 2, x: KX0 + 440, y: KY0 + 910 }]);
   const clicks = makeClicks(root, cur, [tT, tS]);
   ev('whoosh', tC, { dur: .4 }); ev('tick', tT, { f: 2400 }); ev('tick', tS, { f: 2400 }); ev('ding', tS + .1, { f: 1568 });
   const span = Math.max(1.6, tE - tT - .2), per = span / LINES.length;

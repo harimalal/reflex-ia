@@ -21,7 +21,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
 .pill b{color:#E5A800}
 .b{position:absolute;left:120px;width:840px;display:flex;align-items:center;gap:26px;background:#fff;border-radius:44px;padding:30px 40px;box-shadow:0 20px 50px rgba(0,0,0,.45);font:900 46px/1.05 var(--font);color:var(--ink);letter-spacing:-.02em;white-space:nowrap}
 .b i{width:78px;height:78px;flex:none;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;color:#fff;font:900 50px/1 var(--font);font-style:normal}
-.tag{left:120px;top:890px;padding:10px 26px;border-radius:999px;background:var(--yellow);font:900 34px/1 var(--font);color:var(--ink)}
+.tag{left:120px;top:820px;padding:10px 26px;border-radius:999px;background:var(--yellow);font:900 34px/1 var(--font);color:var(--ink)}
 </style></head><body><div id="c">
 <div class="abs ph"></div><div class="abs voile"></div>
 <div class="abs brand">REFLEX<i class="dot"></i>IA</div>
@@ -32,7 +32,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
 <div class="abs pill">La méthode en <b>5 règles</b></div>
 </div>
 <script>
-const B = [['« Non seulement… mais aussi »', 1000, -2], ['« De plus, c\'est crucial »', 1160, 2], ['« J\'espère que cela t\'aide ! »', 1320, -2]];
+const B = [['« Non seulement… mais aussi »', 910, -2], ['« De plus, c\'est crucial »', 1050, 2], ['« J\'espère que cela t\'aide ! »', 1190, -2]];
 const box = document.getElementById('bub');
 B.forEach(([t, y, r]) => { const d = document.createElement('div'); d.className = 'b'; d.style.top = y + 'px'; d.style.transform = `rotate(${r}deg)`; d.innerHTML = `<i>✕</i><span>${t}</span>`; box.appendChild(d); });
 </script></body></html>
