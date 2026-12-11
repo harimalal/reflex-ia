@@ -873,14 +873,14 @@ scene('bonus', ['Ça marche avec Claude', 'Préférences de ton profil', 'Interf
 scene('cta', ['Commente « règle »', 'règle', 'Les 4 lignes à copier', 'ChatGPT', 'Claude'], (root, m) => {
   const k1 = S(m, 'k1');
   const lab = swap(root, 'lbl w', [{ html: 'Commente « <span class="hl" style="margin:0 .08em;--p:1">règle</span> »', a: k1.start - .1 }], 84, LAB_Y, 846, LAB_H);
-  const bs = ['chatgpt', 'claude'].map((k, i) => tile(root, k, 540 - 150 - 14 + i * 178, 470, 150));
-  const cm = mk(root, 'abs', null); cm.dataset.deco = ''; place(cm, 84, 740, 912, 200); cm.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
-  const av = mk(cm, 'abs', null); av.dataset.deco = ''; place(av, 34, 50, 100, 100); av.style.cssText += ';border-radius:50%;background:#C9C4F2';
-  const ty = txt(cm, 'mname', '', 160, 40, 560, 120); ty.style.cssText += ';display:flex;align-items:center;font:900 70px/1 var(--font);color:#0F1020;letter-spacing:-.03em';
-  const snd = mk(cm, 'abs', ICON.send()); snd.dataset.deco = ''; place(snd, 912 - 34 - 110, 45, 110, 110); snd.style.cssText += ';border-radius:50%;background:#6C5CE7;padding:28px';
-  const doc = mk(root, 'abs', null); doc.dataset.deco = ''; place(doc, 84, 1010, 912, 300); doc.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
-  const di = mk(doc, 'abs', PDFI); di.dataset.deco = ''; place(di, 40, 70, 150, 160);
-  const dt = txt(doc, 'mname', 'Les 4 lignes à copier', 224, 40, 650, 220); dt.style.cssText += ';display:flex;align-items:center;font:900 64px/1.1 var(--font);color:#0F1020;letter-spacing:-.02em';
+  const bs = ['chatgpt', 'claude'].map((k, i) => tile(root, k, 540 - 214 + i * 228, 470, 200));
+  const cm = mk(root, 'abs', null); cm.dataset.deco = ''; place(cm, 84, 740, 912, 250); cm.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
+  const av = mk(cm, 'abs', null); av.dataset.deco = ''; place(av, 36, 65, 120, 120); av.style.cssText += ';border-radius:50%;background:#C9C4F2';
+  const ty = txt(cm, 'mname', '', 200, 50, 560, 150); ty.style.cssText += ';display:flex;align-items:center;font:900 90px/1 var(--font);color:#0F1020;letter-spacing:-.03em';
+  const snd = mk(cm, 'abs', ICON.send()); snd.dataset.deco = ''; place(snd, 912 - 36 - 140, 55, 140, 140); snd.style.cssText += ';border-radius:50%;background:#6C5CE7;padding:36px';
+  const doc = mk(root, 'abs', null); doc.dataset.deco = ''; place(doc, 84, 1060, 912, 380); doc.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
+  const di = mk(doc, 'abs', PDFI); di.dataset.deco = ''; place(di, 44, 90, 190, 200);
+  const dt = txt(doc, 'mname', 'Les 4 lignes à copier', 270, 50, 600, 280); dt.style.cssText += ';display:flex;align-items:center;font:900 76px/1.1 var(--font);color:#0F1020;letter-spacing:-.02em';
   const WORD = 'règle', typeAt = wt(k1, 'commentant') + .25, ST = .16, tSend = typeAt + WORD.length * ST + .15, tDoc = Math.max(wt(k1, 'envoie') - .1, tSend + .3);
   ev('whoosh', m.start + .2, { dur: .5 }); bs.forEach((_, i) => ev('pop', m.start + .35 + i * .08)); WORD.split('').forEach((_, i) => ev('tick', typeAt + i * ST, { f: 2600 + i * 40 })); ev('pop', tSend); ev('ding', tSend + .1, { f: 1174 }); ev('ding', tDoc + .3, { f: 1568 });
   return t => { lab(t);
