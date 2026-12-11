@@ -96,11 +96,11 @@ if CFG.get('une_prise'):
         rate = int(re.search(r'rate=(\d+)', part.get('mimeType', '')).group(1)) if 'rate=' in part.get('mimeType', '') else 24000
         with wave.open(rawall, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes(pcm)
         spent += 1
-        if STYLE:   # on retire la consigne lue : on coupe jusqu'à la fin du premier silence >= 0,9 s situé après 3 s
-            e0 = subprocess.run(['ffmpeg', '-i', rawall, '-af', 'silencedetect=n=-35dB:d=0.9', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        if STYLE:   # on retire la consigne lue : on coupe jusqu'à la fin du premier silence >= 0,6 s situé après 3 s (0,8 s observé sur le n°21)
+            e0 = subprocess.run(['ffmpeg', '-i', rawall, '-af', 'silencedetect=n=-35dB:d=0.6', '-f', 'null', '-'], capture_output=True, text=True).stderr
             ss = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', e0)]; se = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', e0)]
             cut = [b for a, b in zip(ss, se) if a > 3.0]
-            if not cut: sys.exit('consigne de style : aucun silence >= 0,9 s après 3 s trouvé')
+            if not cut: sys.exit('consigne de style : aucun silence >= 0,6 s après 3 s trouvé')
             tmpc = rawall + '.cut.wav'
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % cut[0], '-i', rawall, '-c', 'copy', tmpc], check=True); os.replace(tmpc, rawall)
             print('consigne de style coupée : %.2f s retirées' % cut[0], flush=True)
