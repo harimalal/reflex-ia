@@ -68,3 +68,5 @@ Avant chaque nouvelle demande de veille ou de lot de reels, poser la question du
 - **Aucune mention « Reconstitution », « Exemple », « Exemples fictifs » ni disclaimer à l'écran.**
 - **Fenêtres en grand** (toute la largeur utile et la hauteur y 450 → 1450 au moins), avec une **barre d'onglets** : les différentes interfaces montrées sont des onglets de la même fenêtre, et on passe de l'une à l'autre par un clic sur l'onglet.
 - **Souris en forme de main, index jaune** pour le pointage et le clic (léger enfoncement + onde au clic).
+- **Main du curseur (Hari, 11/12/2026)** : main d'homme noir (peau brun foncé), index qui pointe et clique ; onde jaune au clic gardée.
+- **Toujours montrer la commande tapée à Claude** : zoom sur le champ de texte de Claude où la demande s'écrit, puis on voit le résultat se construire en direct (lignes, colonnes, pages qui apparaissent).
