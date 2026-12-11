@@ -3,25 +3,25 @@
   "id": "s1",
   "scene": "intro",
   "attendu": "Quel outil IA choisir pour t'organiser ? Voilà le match.",
-  "entendu": "Quel outil IA choisir pour t'organiser ? Voilà le match.\n\nTes docs et ton wiki,",
-  "similarite": 0.83,
-  "parole_s": 4.78,
-  "ok_texte": false
+  "entendu": "Quel outil IA choisir pour t'organiser ? Voilà le match.",
+  "similarite": 1.0,
+  "parole_s": 2.87,
+  "ok_texte": true
  },
  {
   "id": "s2",
   "scene": "usages",
   "attendu": "Tes docs et ton wiki ? Notion.\n\nTes tâches et tes projets ? ClickUp. Un brainstorm ? Miro.\n\nUne présentation ? Gamma.\n\nParler à ton équipe ? Slack.\n\nUne base de données ? Airtable.",
-  "entendu": "Notion. Des tâches et des projets ? ClickUp. Un brainstorm ? Miro. Une présentation ? Gamma. Parler à ton équipe ? Slack. Une base de données ? Airtable.",
-  "similarite": 0.92,
-  "parole_s": 12.76,
+  "entendu": "Tes docs et ton wiki ? Notion.\nTes tâches et tes projets ? ClickUp.\nUn brainstorm ? Miro.\nUne présentation ? Gamma.\nParler à ton équipe ? Slack.\nUne base de données ? Airtable.",
+  "similarite": 1.0,
+  "parole_s": 13.8,
   "ok_texte": true
  },
  {
   "id": "s3",
   "scene": "metiers",
   "attendu": "Et selon ton métier.",
-  "entendu": "Et selon ton métier,",
+  "entendu": "Et selon ton métier",
   "similarite": 1.0,
   "parole_s": 0.68,
   "ok_texte": true
@@ -30,8 +30,8 @@
   "id": "s4",
   "scene": "metiers",
   "attendu": "Startup ? ClickUp.\n\nÉquipe éditoriale ? Notion.\n\nDesigner ? Miro.\n\nDirection de projets ? Monday.\n\nFondateur solo ? Gamma.\n\nSupport client ? Loom.",
-  "entendu": "Startup ? ClickUp. Équipe éditoriale ? Notion. Designer ? Miro. Direction de projet ? Monday. Fondateur solo ? Gamma. Support client ? Loom.",
-  "similarite": 1.0,
+  "entendu": "Start-up ? ClickUp. Équipe éditoriale ? Notion. Designer ? Miro. Direction de projet ? Monday. Fondateur solo ? Gamma. Support client ? Loom.",
+  "similarite": 0.99,
   "parole_s": 12.54,
   "ok_texte": true
  },
@@ -39,7 +39,7 @@
   "id": "s5",
   "scene": "pieges",
   "attendu": "Mais attention aux pièges !",
-  "entendu": "Mais attention aux pièges !",
+  "entendu": "Mais attention aux pièges",
   "similarite": 1.0,
   "parole_s": 0.93,
   "ok_texte": true
@@ -48,7 +48,7 @@
   "id": "s6a",
   "scene": "pieges",
   "attendu": "Loom peut faire exploser ta facture.",
-  "entendu": "Loom peut faire exploser ta facture",
+  "entendu": "Loom peut faire exploser ta facture.",
   "similarite": 1.0,
   "parole_s": 1.55,
   "ok_texte": true

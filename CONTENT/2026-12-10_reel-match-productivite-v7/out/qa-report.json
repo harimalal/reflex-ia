@@ -1,46 +1,43 @@
 {
-  "total": 44.08,
-  "samples": 86,
+  "total": 46.82,
+  "samples": 54,
   "maxVisibleWords": 11,
   "scenes": [
     {
       "scène": "intro",
       "début": 0,
-      "durée": 4.8,
+      "durée": 4,
       "phrases": 1,
-      "mots/s max (légende)": 2.9
+      "mots/s max (légende)": 3.48
     },
     {
       "scène": "usages",
-      "début": 4.8,
-      "durée": 10.7,
-      "phrases": 5,
-      "mots/s max (légende)": 4.73
+      "début": 4,
+      "durée": 14.3,
+      "phrases": 1,
+      "mots/s max (légende)": 2.46
     },
     {
       "scène": "metiers",
-      "début": 15.5,
-      "durée": 12.5,
-      "phrases": 6,
-      "mots/s max (légende)": 3.05
+      "début": 18.3,
+      "durée": 13.9,
+      "phrases": 2,
+      "mots/s max (légende)": 5.88
     },
     {
       "scène": "pieges",
-      "début": 28,
-      "durée": 10.6,
+      "début": 32.2,
+      "durée": 9.1,
       "phrases": 5,
-      "mots/s max (légende)": 4.14
+      "mots/s max (légende)": 5.38
     },
     {
       "scène": "cta",
-      "début": 38.6,
+      "début": 41.3,
       "durée": 5.5,
       "phrases": 1,
-      "mots/s max (légende)": 3.55
+      "mots/s max (légende)": 4.89
     }
   ],
-  "failures": [
-    "voix s4c : transcription différente (sim 0.8) : « Designer ? Non. »",
-    "t=23.65s hors zone sûre : « Direction de projets » [0,523→479,612]"
-  ]
+  "failures": []
 }
