@@ -6,12 +6,12 @@
 html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1433}
 #c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font)}
 .abs{position:absolute}
-.ph{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(620px 620px at 540px 1180px,rgba(217,119,87,.50),rgba(217,119,87,0) 62%),radial-gradient(900px 700px at 0 300px,rgba(108,92,231,.40),rgba(108,92,231,0) 70%),radial-gradient(900px 700px at 1080px 1700px,rgba(59,139,212,.35),rgba(59,139,212,0) 70%),linear-gradient(180deg,#0B1433 0%,#121A44 50%,#0B1433 100%)}
-.voile{left:0;top:0;width:1080px;height:1920px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'><g fill='none' stroke='rgba(255,255,255,.16)' stroke-width='3' stroke-dasharray='10 16'><circle cx='540' cy='1180' r='270'/><circle cx='540' cy='1180' r='380'/></g><g stroke='rgba(255,217,59,.85)' stroke-width='10' stroke-linecap='round' stroke-dasharray='4 22'><line x1='400' y1='1180' x2='680' y2='1180'/></g></svg>") 0 0/1080px 1920px no-repeat}
+.ph{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(620px 620px at 540px 1080px,rgba(217,119,87,.50),rgba(217,119,87,0) 62%),radial-gradient(900px 700px at 0 300px,rgba(108,92,231,.40),rgba(108,92,231,0) 70%),radial-gradient(900px 700px at 1080px 1700px,rgba(59,139,212,.35),rgba(59,139,212,0) 70%),linear-gradient(180deg,#0B1433 0%,#121A44 50%,#0B1433 100%)}
+.voile{left:0;top:0;width:1080px;height:1920px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'><g fill='none' stroke='rgba(255,255,255,.16)' stroke-width='3' stroke-dasharray='10 16'><circle cx='540' cy='1080' r='270'/><circle cx='540' cy='1080' r='380'/></g><g stroke='rgba(255,217,59,.85)' stroke-width='10' stroke-linecap='round' stroke-dasharray='4 22'><line x1='400' y1='1080' x2='680' y2='1080'/></g></svg>") 0 0/1080px 1920px no-repeat}
 .brand{left:50%;top:300px;margin-left:-233px;display:flex;align-items:center;gap:9px;height:76px;padding:0 38px;background:#fff;border-radius:999px;font:900 38px/1 var(--font);letter-spacing:.02em;color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
 .num{left:50%;top:300px;margin-left:93px;height:76px;padding:0 34px;display:flex;align-items:center;background:var(--yellow);border-radius:999px;font:900 40px/1 var(--font);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
 .brand .dot{width:17px;height:17px;border-radius:50%;background:var(--red)}
-.ttl{left:30px;top:420px;width:1020px;text-align:center;font:900 116px/1.02 var(--font);letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.ttl{left:30px;top:410px;width:1020px;text-align:center;font:900 96px/1.04 var(--font);letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.6)}
 .hl{color:var(--ink);text-shadow:none;background-image:linear-gradient(var(--yellow),var(--yellow));background-repeat:no-repeat;background-size:100% .9em;background-position:0 70%;padding:0 .06em}
 .t{position:absolute;border-radius:50px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 .t img{object-fit:contain}
@@ -32,8 +32,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0B1433}
 <script>
 const box = document.getElementById('logos');
 const add = (cls, html, x, y) => { const d = document.createElement('div'); d.className = 't ' + cls; d.innerHTML = html; box.appendChild(d); const r = d.getBoundingClientRect(); d.style.left = (x - r.width / 2) + 'px'; d.style.top = (y - r.height / 2) + 'px'; };
-add('big', '<img src="assets/logos/notion.png">', 370, 1180);
-add('cl', '<img src="assets/logos/claude.png">', 710, 1180);
-[['👥', 'CRM clients', 270, 870], ['🗓️', 'Calendrier', 800, 870], ['✅', 'Projets', 170, 1420], ['📈', 'Suivi', 920, 1420], ['📝', 'Réunions', 390, 1540], ['💡', 'Idées', 720, 1540]]
+add('big', '<img src="assets/logos/notion.png">', 370, 1080);
+add('cl', '<img src="assets/logos/claude.png">', 710, 1080);
+[['👥', 'CRM clients', 230, 800], ['🗓️', 'Calendrier', 850, 800], ['✅', 'Projets', 160, 1280], ['📈', 'Suivi', 920, 1280], ['📝', 'Réunions', 400, 1370], ['💡', 'Idées', 700, 1370]]
   .forEach(([e, n, x, y]) => add('pg', `<span>${e}</span>${n}`, x, y));
 </script></body></html>
