@@ -39,7 +39,18 @@
     {
      "id": "s2",
      "voice": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre.",
-     "cap": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre."
+     "cap": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre.",
+     "anchors": {
+      "tout": 1.16,
+      "ChatGPT": 2.33,
+      "et": 4.17,
+      "Gemini": 5.63,
+      "Nano": 6.44,
+      "gratuit.": 7.61,
+      "Midjourney": 8.09,
+      "passe": 9.02,
+      "Et": 10.46
+     }
     }
    ]
   },
@@ -78,7 +89,13 @@
     {
      "id": "s6",
      "voice": "Et attention au gratuit. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.",
-     "cap": "Et attention au gratuit. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois."
+     "cap": "Et attention au gratuit. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.",
+     "anchors": {
+      "Chez": 6.19,
+      "Firefly,": 6.38,
+      "Canva": 9.2,
+      "limite": 9.45
+     }
     }
    ]
   },
@@ -96,5 +113,7 @@
    ]
   }
  ],
- "force_end": {"s8": 41.57}
+ "force_end": {
+  "s8": 41.57
+ }
 }

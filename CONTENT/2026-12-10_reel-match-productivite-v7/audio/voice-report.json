@@ -3,115 +3,43 @@
   "id": "s1",
   "scene": "intro",
   "attendu": "Quel outil IA choisir pour t'organiser ? Voilà le match.",
-  "entendu": "Quel outil IA choisir pour t'organiser ? Voilà le match. Tes docs et ton wiki",
+  "entendu": "Quel outil IA choisir pour t'organiser ? Voilà le match.\n\nTes docs et ton wiki,",
   "similarite": 0.83,
   "parole_s": 4.78,
   "ok_texte": false
  },
  {
-  "id": "s2a",
+  "id": "s2",
   "scene": "usages",
-  "attendu": "Tes docs et ton wiki ? Notion.",
-  "entendu": "Notion. Des tâches et des projets ?",
-  "similarite": 0.2,
-  "parole_s": 2.74,
-  "ok_texte": false
- },
- {
-  "id": "s2b",
-  "scene": "usages",
-  "attendu": "Tes tâches et tes projets ? ClickUp. Un brainstorm ? Miro.",
-  "entendu": "Un brainstorm ? Miro. Une présentation ?",
-  "similarite": 0.41,
-  "parole_s": 3.77,
-  "ok_texte": false
- },
- {
-  "id": "s2d",
-  "scene": "usages",
-  "attendu": "Une présentation ? Gamma.",
-  "entendu": "Gamma. Parler à ton équipe,",
-  "similarite": 0.21,
-  "parole_s": 1.92,
-  "ok_texte": false
- },
- {
-  "id": "s2e",
-  "scene": "usages",
-  "attendu": "Parler à ton équipe ? Slack.",
-  "entendu": "Slack",
-  "similarite": 0.33,
-  "parole_s": 0.34,
-  "ok_texte": false
- },
- {
-  "id": "s2f",
-  "scene": "usages",
-  "attendu": "Une base de données ? Airtable.",
-  "entendu": "Une base de données ? Airtable.",
-  "similarite": 1.0,
-  "parole_s": 1.61,
+  "attendu": "Tes docs et ton wiki ? Notion.\n\nTes tâches et tes projets ? ClickUp. Un brainstorm ? Miro.\n\nUne présentation ? Gamma.\n\nParler à ton équipe ? Slack.\n\nUne base de données ? Airtable.",
+  "entendu": "Notion. Des tâches et des projets ? ClickUp. Un brainstorm ? Miro. Une présentation ? Gamma. Parler à ton équipe ? Slack. Une base de données ? Airtable.",
+  "similarite": 0.92,
+  "parole_s": 12.76,
   "ok_texte": true
  },
  {
   "id": "s3",
   "scene": "metiers",
   "attendu": "Et selon ton métier.",
-  "entendu": "Et selon ton métier",
+  "entendu": "Et selon ton métier,",
   "similarite": 1.0,
   "parole_s": 0.68,
   "ok_texte": true
  },
  {
-  "id": "s4a",
+  "id": "s4",
   "scene": "metiers",
-  "attendu": "Startup ? ClickUp.",
-  "entendu": "Start-up ?",
-  "similarite": 0.61,
-  "parole_s": 0.46,
-  "ok_texte": false
- },
- {
-  "id": "s4b",
-  "scene": "metiers",
-  "attendu": "Équipe éditoriale ? Notion.",
-  "entendu": "Équipe éditoriale Notion",
+  "attendu": "Startup ? ClickUp.\n\nÉquipe éditoriale ? Notion.\n\nDesigner ? Miro.\n\nDirection de projets ? Monday.\n\nFondateur solo ? Gamma.\n\nSupport client ? Loom.",
+  "entendu": "Startup ? ClickUp. Équipe éditoriale ? Notion. Designer ? Miro. Direction de projet ? Monday. Fondateur solo ? Gamma. Support client ? Loom.",
   "similarite": 1.0,
-  "parole_s": 1.7,
-  "ok_texte": true
- },
- {
-  "id": "s4c",
-  "scene": "metiers",
-  "attendu": "Designer ? Miro.",
-  "entendu": "Designer Miro",
-  "similarite": 1.0,
-  "parole_s": 1.39,
-  "ok_texte": true
- },
- {
-  "id": "s4d",
-  "scene": "metiers",
-  "attendu": "Direction de projets ? Monday.",
-  "entendu": "Direction de projet\nMonday",
-  "similarite": 0.98,
-  "parole_s": 1.74,
-  "ok_texte": true
- },
- {
-  "id": "s4e",
-  "scene": "metiers",
-  "attendu": "Fondateur solo ? Gamma.\n\nSupport client ? Loom.",
-  "entendu": "Fondateur solo ? Gamma. Support client ? Loom.",
-  "similarite": 1.0,
-  "parole_s": 3.71,
+  "parole_s": 12.54,
   "ok_texte": true
  },
  {
   "id": "s5",
   "scene": "pieges",
   "attendu": "Mais attention aux pièges !",
-  "entendu": "Mais attention aux pièges",
+  "entendu": "Mais attention aux pièges !",
   "similarite": 1.0,
   "parole_s": 0.93,
   "ok_texte": true
@@ -120,7 +48,7 @@
   "id": "s6a",
   "scene": "pieges",
   "attendu": "Loom peut faire exploser ta facture.",
-  "entendu": "Loom peut faire exploser ta facture.",
+  "entendu": "Loom peut faire exploser ta facture",
   "similarite": 1.0,
   "parole_s": 1.55,
   "ok_texte": true
@@ -129,7 +57,7 @@
   "id": "s6b",
   "scene": "pieges",
   "attendu": "ClickUp fait payer tes invités.",
-  "entendu": "ClickUp fait payer tes invités",
+  "entendu": "ClickUp fait payer tes invités.",
   "similarite": 1.0,
   "parole_s": 1.37,
   "ok_texte": true

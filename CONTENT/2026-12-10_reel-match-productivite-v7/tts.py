@@ -112,10 +112,12 @@ if CFG.get('une_prise'):
         expE = start + L[k] * rate
         cand = sorted([c for c in sil if c[0] > start + .3 and abs((c[0] + c[1]) / 2 - expE) < max(1.6, L[k] * rate * .35)], key=lambda c: abs((c[0] + c[1]) / 2 - expE))[:4]
         if not cand: cand = sorted([c for c in sil if c[0] > start + .3], key=lambda c: abs((c[0] + c[1]) / 2 - expE))[:2]
+        if SENTS[k].get('fin'): cand = sorted([c for c in sil if c[0] > start + .3 and abs((c[0] + c[1]) / 2 - expE) < 3.2], key=lambda c: abs((c[0] + c[1]) / 2 - expE))[:8]
         best, bs = None, -1
         for i, c in enumerate(cand):
             h = heard(start, c[0], '%s-%d' % (SENTS[k]['id'], i))
             sim = difflib.SequenceMatcher(None, norm(SENTS[k]['voice']), norm(h)).ratio() - .02 * i
+            if SENTS[k].get('fin') and norm(h).split()[-1:] == [norm(SENTS[k]['fin'])]: sim += .5   # mot final attendu (v7)
             if sim > bs: bs, best = sim, c
         bounds += [best[0], best[1]]; start = best[1]
         print('frontière %-3s %.2f s (accord %.2f)' % (SENTS[k]['id'], best[0], bs), flush=True)

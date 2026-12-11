@@ -21,7 +21,8 @@
     {
      "id": "s1",
      "voice": "Quel outil IA choisir pour t'organiser ? Voilà le match.",
-     "cap": "Quel outil IA choisir pour t'organiser ? Voilà le match."
+     "cap": "Quel outil IA choisir pour t'organiser ? Voilà le match.",
+     "fin": "match"
     }
    ]
   },
@@ -34,7 +35,8 @@
     {
      "id": "s2",
      "voice": "Tes docs et ton wiki ? Notion.\n\nTes tâches et tes projets ? ClickUp. Un brainstorm ? Miro.\n\nUne présentation ? Gamma.\n\nParler à ton équipe ? Slack.\n\nUne base de données ? Airtable.",
-     "cap": "Tes docs et ton wiki ? Notion. Tes tâches et tes projets ? ClickUp. Un brainstorm ? Miro. Une présentation ? Gamma. Parler à ton équipe ? Slack. Une base de données ? Airtable."
+     "cap": "Tes docs et ton wiki ? Notion. Tes tâches et tes projets ? ClickUp. Un brainstorm ? Miro. Une présentation ? Gamma. Parler à ton équipe ? Slack. Une base de données ? Airtable.",
+     "fin": "Airtable"
     }
    ]
   },
@@ -50,29 +52,10 @@
      "cap": "Et selon ton métier."
     },
     {
-     "id": "s4a",
-     "voice": "Startup ? ClickUp.",
-     "cap": "Startup ? ClickUp."
-    },
-    {
-     "id": "s4b",
-     "voice": "Équipe éditoriale ? Notion.",
-     "cap": "Équipe éditoriale ? Notion."
-    },
-    {
-     "id": "s4c",
-     "voice": "Designer ? Miro.",
-     "cap": "Designer ? Miro."
-    },
-    {
-     "id": "s4d",
-     "voice": "Direction de projets ? Monday.",
-     "cap": "Direction de projets ? Monday."
-    },
-    {
-     "id": "s4e",
-     "voice": "Fondateur solo ? Gamma.\n\nSupport client ? Loom.",
-     "cap": "Fondateur solo ? Gamma. Support client ? Loom."
+     "id": "s4",
+     "voice": "Startup ? ClickUp.\n\nÉquipe éditoriale ? Notion.\n\nDesigner ? Miro.\n\nDirection de projets ? Monday.\n\nFondateur solo ? Gamma.\n\nSupport client ? Loom.",
+     "cap": "Startup ? ClickUp. Équipe éditoriale ? Notion. Designer ? Miro. Direction de projets ? Monday. Fondateur solo ? Gamma. Support client ? Loom.",
+     "fin": "Loom"
     }
    ]
   },
@@ -85,7 +68,8 @@
     {
      "id": "s5",
      "voice": "Mais attention aux pièges !",
-     "cap": "Mais attention aux pièges !"
+     "cap": "Mais attention aux pièges !",
+     "fin": "pièges"
     },
     {
      "id": "s6a",

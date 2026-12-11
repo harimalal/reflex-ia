@@ -40,7 +40,7 @@ def speech(p):
     while k < len(E):   # tronçons parlés séparés par ≥ 80 ms de silence
         if voiced[k]:
             k0 = k
-            while k < len(E) and (voiced[k] or any(voiced[k:k + 8])): k += 1
+            while k < len(E) and (voiced[k] or any(voiced[k:k + 12])): k += 1
             segs.append((k0 / 100, k / 100))
         else: k += 1
     peaks = []
@@ -96,6 +96,7 @@ def timed_words(s, t, d):
                     c = D[i][j] + abs(sum(csy[i:i2]) - sum(pk[j:j2])) / max(1, sum(csy[i:i2])) * 3 + .6 * (i2 - i - 1) + .25 * (j2 - j - 1)
                     if c < D[i2][j2]: D[i2][j2] = c; BK[i2][j2] = (i, j)
     runs, i, j = [], nC, nS
+    if nC == nS: runs = [(k, k + 1, k, k + 1) for k in range(nC)][::-1]; i = j = 0   # autant de groupes que de tronçons parlés : appariement 1 pour 1 (v7, 10/12/2026)
     while (i, j) != (0, 0):
         pi, pj = BK[i][j]; runs.append((pi, i, pj, j)); i, j = pi, pj
     runs.reverse()
@@ -112,6 +113,17 @@ def timed_words(s, t, d):
         for n, k in enumerate(idx):
             t1 = starts[n + 1] if n + 1 < len(idx) else b
             ws.append({'w': words[k], 't0': round(t + starts[n], 3), 't1': round(t + max(t1, starts[n] + .05), 3)})
+    AN = s.get('anchors')   # v7 : instants mesurés sur les pauses (relatifs au début de la phrase) quand l'appariement automatique se trompe ; interpolation entre ancres
+    if AN:
+        pts = [(0, ws[0]['t0'], ws[0]['t0'])]
+        for w, rel in AN.items():
+            i = next(k for k, x in enumerate(ws) if x['w'] == w); pts.append((i, ws[i]['t0'], round(t + rel, 3)))
+        pts.sort(); pts.append((len(ws), ws[-1]['t1'], ws[-1]['t1']))
+        for (i0, o0, n0), (i1, o1, n1) in zip(pts, pts[1:]):
+            for k in range(i0, i1):
+                a = ws[k]['t0']; ws[k]['t0'] = round(n0 + (a - o0) * (n1 - n0) / max(o1 - o0, .01), 3) if k > i0 or i0 else ws[k]['t0']
+                if k == i0 and i0 > 0: ws[k]['t0'] = n0
+        for k in range(len(ws) - 1): ws[k]['t1'] = max(ws[k]['t0'] + .05, min(ws[k]['t1'], ws[k + 1]['t0']))
     return ws
 
 cursor, scenes = 0.0, []

@@ -54,7 +54,7 @@ const mhot = (cases, t) => { let h = null; cases.forEach(c => { if (t >= c.it.tt
 scene('intro', [], introCover);
 
 /* ----- 1 — ce qui est sorti : une case par outil, son logo vole dedans quand la voix le nomme ----- */
-const NW = [['Images 2.6', 'chatgpt', 'chatgpt'], ['Nano Banana 2', 'gemini', 'gemini'], ['V8', 'midjourney', 'midjourney', 76], ['Version 4', 'ideogram', 'ideogram']];
+const NW = [['Images 2.6', 'chatgpt', 'chatgpt'], ['Nano Banana 2', 'gemini', 'gemini', 44], ['V8', 'midjourney', 'midjourney', 76], ['Version 4', 'ideogram', 'ideogram']];
 scene('nouveau', ['Cette année : tout a changé', 'Ce qui est sorti', ...NW.map(u => u[0]), ...MORD.map(k => MT[k][0])], (root, m) => {
   const s2 = S(m, 's2');
   const Wd = NW.map(u => wt(s2, u[2]));
@@ -84,7 +84,7 @@ scene('metiers', ['Selon ton métier', ...ME.map(u => u[0]), ...ME.map(u => MT[u
   const hd = titres(root, [['Selon ton ' + kc('métier'), s8.start - .1], ...ME.map((u, i) => [kc(u[0]), Q[i]])]);
   const CX = 90, CY = 470, CW = 900, CHH = 720, D = 300;
   const cards = ME.map(([label, tool], i) => {
-    const c = mk(root, 'abs', null); c.dataset.deco = ''; c.dataset.box = ''; place(c, CX, CY, CW, CHH); c.style.cssText += ';border-radius:44px;background:#fff;box-shadow:0 24px 60px rgba(20,15,50,.18)';
+    const c = mk(root, 'abs', null); c.dataset.deco = ''; c.dataset.box = ''; c.dataset.bleed = ''; place(c, CX, CY, CW, CHH);   /* carte qui glisse : traverse les bords en entrant et en sortant */ c.style.cssText += ';border-radius:44px;background:#fff;box-shadow:0 24px 60px rgba(20,15,50,.18)';
     const lb = txt(c, 'mlab', label, 30, 50, CW - 60, 190); lb.style.cssText += `;display:flex;align-items:center;justify-content:center;text-align:center;font:900 ${label.length > 14 ? 88 : 104}px/1.02 var(--font);color:#0F1020;letter-spacing:-.03em`;
     const sx = (CW - D) / 2, sy = 250;
     const slot = mk(c, 'abs', null); slot.dataset.deco = ''; place(slot, sx, sy, D, D); slot.style.cssText += ';border-radius:70px;border:6px dashed #CFCDE0';

@@ -69,7 +69,7 @@ scene('usages', ['Si tu veux… prends ça', ...US7.map(u => u[0]), ...ORD7.map(
 });
 
 /* ----- 2 — selon ton métier : autre forme, une carte de profil à la fois qui défile avec le logo de l'outil recommandé ----- */
-const ME7 = [['Startup', 'clickup', 's4a', 'startup'], ['Équipe éditoriale', 'notion', 's4b', 'équipe'], ['Designer', 'miro', 's4c', 'designer'], ['Direction de projets', 'monday', 's4d', 'direction'], ['Fondateur solo', 'gamma', 's4e', 'fondateur'], ['Support client', 'loom', 's4e', 'support']];
+const ME7 = [['Startup', 'clickup', 's4', 'startup'], ['Équipe éditoriale', 'notion', 's4', 'équipe'], ['Designer', 'miro', 's4', 'designer'], ['Direction de projets', 'monday', 's4', 'direction'], ['Fondateur solo', 'gamma', 's4', 'fondateur'], ['Support client', 'loom', 's4', 'support']];
 scene('metiers', ['Selon ton métier', ...ME7.map(u => u[0]), ...ORD7.map(k => TOOL7[k][0])], (root, m) => {
   const s3 = S(m, 's3');
   const hd = titres(root, [['Selon ton ' + kc('métier'), s3.start + .05]]);
