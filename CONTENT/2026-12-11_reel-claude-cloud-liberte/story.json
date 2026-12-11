@@ -1,0 +1,169 @@
+{
+ "_note": "Reel n°24 « Ne reste pas esclave de l'IA : Claude Code sur le cloud » (11/12/2026). Faits : doc officielle code.claude.com (sessions cloud), CLAUDE.md du dépôt (stack).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.22,
+ "gap_scene": 0.42,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "24"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 120,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Claude Code, Claude in Chrome, l'application de bureau : tout ça peut vite te perdre.",
+     "cap": "Claude Code, Claude in Chrome, l'application de bureau : tout ça peut vite te perdre."
+    }
+   ]
+  },
+  {
+   "id": "confus",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Alors voici comment, moi, je l'utilise.",
+     "cap": "Alors voici comment, moi, je l'utilise."
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Au début, je restais collé à mon ordinateur, parce que tout tournait dessus.",
+     "cap": "Au début, je restais collé à mon ordinateur, parce que tout tournait dessus."
+    },
+    {
+     "id": "s3",
+     "voice": "Résultat : j'étais devenu l'esclave de l'IA, toujours en train de faire des choses.",
+     "cap": "Résultat : j'étais devenu l'esclave de l'IA, toujours en train de faire des choses."
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Aujourd'hui, j'utilise Claude Code sur le cloud.",
+     "cap": "Aujourd'hui, j'utilise Claude Code sur le cloud."
+    },
+    {
+     "id": "s5",
+     "voice": "Un ordinateur dans le cloud travaille pour moi, même quand je ferme le mien.",
+     "cap": "Un ordinateur dans le cloud travaille pour moi, même quand je ferme le mien."
+    }
+   ]
+  },
+  {
+   "id": "lancer",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Je le lance depuis mon navigateur, ou depuis l'application sur mon téléphone.",
+     "cap": "Je le lance depuis mon navigateur, ou depuis l'application sur mon téléphone."
+    }
+   ]
+  },
+  {
+   "id": "stack",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Mon stack : mon compte Claude, GitHub pour le code et les contenus, Cloudflare pour la mise en ligne.",
+     "cap": "Mon stack : mon compte Claude, GitHub pour le code et les contenus, Cloudflare pour la mise en ligne."
+    },
+    {
+     "id": "s8",
+     "voice": "Claude pousse le travail sur GitHub, et quand je valide, Cloudflare met le site en ligne.",
+     "cap": "Claude pousse le travail sur GitHub, et quand je valide, Cloudflare met le site en ligne."
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Je dicte ce que je veux, et mes skills font le travail : articles, carrousels, reels.",
+     "cap": "Je dicte ce que je veux, et mes skills font le travail : articles, carrousels, reels."
+    }
+   ]
+  },
+  {
+   "id": "valider",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Moi, je valide les livrables et la qualité. Le reste est presque tout automatique.",
+     "cap": "Moi, je valide les livrables et la qualité. Le reste est presque tout automatique."
+    }
+   ]
+  },
+  {
+   "id": "libre",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Alors ne reste plus esclave de l'IA.",
+     "cap": "Alors ne reste plus esclave de l'IA."
+    },
+    {
+     "id": "s12",
+     "voice": "Tu peux le faire pendant ton sport, une promenade, ou dehors devant un café.",
+     "cap": "Tu peux le faire pendant ton sport, une promenade, ou dehors devant un café."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 3.6,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « cloud », et je t'envoie mon stack.",
+     "cap": "Commente « cloud », et je t'envoie mon stack."
+    }
+   ]
+  }
+ ],
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
+}
