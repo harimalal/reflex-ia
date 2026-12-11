@@ -1,0 +1,1291 @@
+{
+ "total": 69.2,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 0.0,
+   "end": 5.94,
+   "sent": [
+    {
+     "id": "s0",
+     "voice": "Dix choses que Claude fait à ta place. Gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
+     "cap": "Dix choses que Claude fait à ta place. Gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
+     "start": 0.1,
+     "end": 5.56,
+     "words": [
+      {
+       "w": "Dix",
+       "t0": 0.1,
+       "t1": 0.45
+      },
+      {
+       "w": "choses",
+       "t0": 0.45,
+       "t1": 0.75
+      },
+      {
+       "w": "que",
+       "t0": 0.75,
+       "t1": 0.96
+      },
+      {
+       "w": "Claude",
+       "t0": 0.96,
+       "t1": 1.3
+      },
+      {
+       "w": "fait",
+       "t0": 1.3,
+       "t1": 1.47
+      },
+      {
+       "w": "à",
+       "t0": 1.47,
+       "t1": 1.6
+      },
+      {
+       "w": "ta",
+       "t0": 1.6,
+       "t1": 1.82
+      },
+      {
+       "w": "place.",
+       "t0": 1.82,
+       "t1": 1.98
+      },
+      {
+       "w": "Gagner",
+       "t0": 2.42,
+       "t1": 2.94
+      },
+      {
+       "w": "du",
+       "t0": 2.94,
+       "t1": 2.99
+      },
+      {
+       "w": "temps,",
+       "t0": 2.94,
+       "t1": 3.11
+      },
+      {
+       "w": "alléger",
+       "t0": 3.43,
+       "t1": 3.97
+      },
+      {
+       "w": "ta",
+       "t0": 3.97,
+       "t1": 4.02
+      },
+      {
+       "w": "charge",
+       "t0": 3.97,
+       "t1": 4.16
+      },
+      {
+       "w": "mentale,",
+       "t0": 4.16,
+       "t1": 4.57
+      },
+      {
+       "w": "et",
+       "t0": 4.75,
+       "t1": 4.94
+      },
+      {
+       "w": "gagner",
+       "t0": 4.94,
+       "t1": 5.24
+      },
+      {
+       "w": "de",
+       "t0": 5.24,
+       "t1": 5.29
+      },
+      {
+       "w": "l'argent.",
+       "t0": 5.24,
+       "t1": 5.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 5.94,
+   "end": 12.95,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Numéro un : zéro mail raté. Chaque matin, Claude prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
+     "cap": "Numéro un : zéro mail raté. Chaque matin, Claude prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
+     "start": 6.04,
+     "end": 12.57,
+     "words": [
+      {
+       "w": "Numéro",
+       "t0": 6.15,
+       "t1": 6.36
+      },
+      {
+       "w": "un",
+       "t0": 6.36,
+       "t1": 6.53
+      },
+      {
+       "w": ":",
+       "t0": 6.53,
+       "t1": 7.1
+      },
+      {
+       "w": "zéro",
+       "t0": 7.1,
+       "t1": 7.55
+      },
+      {
+       "w": "mail",
+       "t0": 7.55,
+       "t1": 7.71
+      },
+      {
+       "w": "raté.",
+       "t0": 7.71,
+       "t1": 7.83
+      },
+      {
+       "w": "Chaque",
+       "t0": 8.27,
+       "t1": 8.47
+      },
+      {
+       "w": "matin,",
+       "t0": 8.47,
+       "t1": 8.85
+      },
+      {
+       "w": "Claude",
+       "t0": 8.85,
+       "t1": 9.09
+      },
+      {
+       "w": "prépare",
+       "t0": 9.09,
+       "t1": 9.38
+      },
+      {
+       "w": "ton",
+       "t0": 9.38,
+       "t1": 9.53
+      },
+      {
+       "w": "brief",
+       "t0": 9.53,
+       "t1": 10.24
+      },
+      {
+       "w": ":",
+       "t0": 10.24,
+       "t1": 10.37
+      },
+      {
+       "w": "les",
+       "t0": 10.37,
+       "t1": 10.45
+      },
+      {
+       "w": "urgences,",
+       "t0": 10.45,
+       "t1": 10.88
+      },
+      {
+       "w": "tes",
+       "t0": 11.13,
+       "t1": 11.2
+      },
+      {
+       "w": "rendez-vous,",
+       "t0": 11.2,
+       "t1": 11.62
+      },
+      {
+       "w": "et",
+       "t0": 11.95,
+       "t1": 12.07
+      },
+      {
+       "w": "ce",
+       "t0": 12.07,
+       "t1": 12.12
+      },
+      {
+       "w": "qui",
+       "t0": 12.07,
+       "t1": 12.18
+      },
+      {
+       "w": "peut",
+       "t0": 12.18,
+       "t1": 12.34
+      },
+      {
+       "w": "attendre.",
+       "t0": 12.34,
+       "t1": 12.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 12.95,
+   "end": 19.08,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Des heures de rédaction gagnées. Donne-lui tes éléments bruts et le type de document : il rédige un PDF ou un Word.",
+     "cap": "Des heures de rédaction gagnées. Donne-lui tes éléments bruts et le type de document : il rédige un PDF ou un Word.",
+     "start": 13.05,
+     "end": 18.7,
+     "words": [
+      {
+       "w": "Des",
+       "t0": 13.27,
+       "t1": 13.49
+      },
+      {
+       "w": "heures",
+       "t0": 13.49,
+       "t1": 13.69
+      },
+      {
+       "w": "de",
+       "t0": 13.69,
+       "t1": 13.8
+      },
+      {
+       "w": "rédaction",
+       "t0": 13.8,
+       "t1": 14.08
+      },
+      {
+       "w": "gagnées.",
+       "t0": 14.08,
+       "t1": 14.48
+      },
+      {
+       "w": "Donne-lui",
+       "t0": 15.05,
+       "t1": 15.47
+      },
+      {
+       "w": "tes",
+       "t0": 15.47,
+       "t1": 15.52
+      },
+      {
+       "w": "éléments",
+       "t0": 15.47,
+       "t1": 15.98
+      },
+      {
+       "w": "bruts",
+       "t0": 15.98,
+       "t1": 16.08
+      },
+      {
+       "w": "et",
+       "t0": 16.08,
+       "t1": 16.16
+      },
+      {
+       "w": "le",
+       "t0": 16.16,
+       "t1": 16.31
+      },
+      {
+       "w": "type",
+       "t0": 16.31,
+       "t1": 16.4
+      },
+      {
+       "w": "de",
+       "t0": 16.4,
+       "t1": 16.45
+      },
+      {
+       "w": "document",
+       "t0": 16.4,
+       "t1": 16.72
+      },
+      {
+       "w": ":",
+       "t0": 16.72,
+       "t1": 16.87
+      },
+      {
+       "w": "il",
+       "t0": 17.25,
+       "t1": 17.41
+      },
+      {
+       "w": "rédige",
+       "t0": 17.41,
+       "t1": 17.8
+      },
+      {
+       "w": "un",
+       "t0": 17.8,
+       "t1": 17.9
+      },
+      {
+       "w": "PDF",
+       "t0": 17.9,
+       "t1": 17.95
+      },
+      {
+       "w": "ou",
+       "t0": 17.9,
+       "t1": 17.98
+      },
+      {
+       "w": "un",
+       "t0": 17.98,
+       "t1": 18.29
+      },
+      {
+       "w": "Word.",
+       "t0": 18.29,
+       "t1": 18.67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 19.08,
+   "end": 24.73,
+   "sent": [
+    {
+     "id": "s3",
+     "voice": "De l'argent gagné. Claude repère tes abonnements non résiliés, chiffre leur coût, et prépare les mails pour résilier.",
+     "cap": "De l'argent gagné. Claude repère tes abonnements non résiliés, chiffre leur coût, et prépare les mails pour résilier.",
+     "start": 19.18,
+     "end": 24.35,
+     "words": [
+      {
+       "w": "De",
+       "t0": 19.18,
+       "t1": 19.5
+      },
+      {
+       "w": "l'argent",
+       "t0": 19.5,
+       "t1": 19.63
+      },
+      {
+       "w": "gagné.",
+       "t0": 19.63,
+       "t1": 19.92
+      },
+      {
+       "w": "Claude",
+       "t0": 20.43,
+       "t1": 20.53
+      },
+      {
+       "w": "repère",
+       "t0": 20.53,
+       "t1": 20.63
+      },
+      {
+       "w": "tes",
+       "t0": 20.63,
+       "t1": 20.76
+      },
+      {
+       "w": "abonnements",
+       "t0": 20.76,
+       "t1": 21.53
+      },
+      {
+       "w": "non",
+       "t0": 21.53,
+       "t1": 21.65
+      },
+      {
+       "w": "résiliés,",
+       "t0": 21.65,
+       "t1": 21.95
+      },
+      {
+       "w": "chiffre",
+       "t0": 22.16,
+       "t1": 22.43
+      },
+      {
+       "w": "leur",
+       "t0": 22.43,
+       "t1": 22.72
+      },
+      {
+       "w": "coût,",
+       "t0": 22.72,
+       "t1": 22.85
+      },
+      {
+       "w": "et",
+       "t0": 23.08,
+       "t1": 23.23
+      },
+      {
+       "w": "prépare",
+       "t0": 23.23,
+       "t1": 23.36
+      },
+      {
+       "w": "les",
+       "t0": 23.36,
+       "t1": 23.82
+      },
+      {
+       "w": "mails",
+       "t0": 23.82,
+       "t1": 23.92
+      },
+      {
+       "w": "pour",
+       "t0": 23.92,
+       "t1": 24.04
+      },
+      {
+       "w": "résilier.",
+       "t0": 24.04,
+       "t1": 24.27
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 24.73,
+   "end": 30.18,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Tes droits. Colis abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur.",
+     "cap": "Tes droits. Colis abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur.",
+     "start": 24.83,
+     "end": 29.8,
+     "words": [
+      {
+       "w": "Tes",
+       "t0": 25.09,
+       "t1": 25.25
+      },
+      {
+       "w": "droits.",
+       "t0": 25.25,
+       "t1": 25.41
+      },
+      {
+       "w": "Colis",
+       "t0": 25.89,
+       "t1": 26.03
+      },
+      {
+       "w": "abîmé",
+       "t0": 26.03,
+       "t1": 26.29
+      },
+      {
+       "w": "?",
+       "t0": 26.29,
+       "t1": 26.48
+      },
+      {
+       "w": "Envoie",
+       "t0": 26.72,
+       "t1": 26.85
+      },
+      {
+       "w": "la",
+       "t0": 26.85,
+       "t1": 27.09
+      },
+      {
+       "w": "photo,",
+       "t0": 27.09,
+       "t1": 27.36
+      },
+      {
+       "w": "il",
+       "t0": 27.65,
+       "t1": 27.79
+      },
+      {
+       "w": "rédige",
+       "t0": 27.79,
+       "t1": 28.02
+      },
+      {
+       "w": "la",
+       "t0": 28.02,
+       "t1": 28.26
+      },
+      {
+       "w": "réclamation",
+       "t0": 28.26,
+       "t1": 28.75
+      },
+      {
+       "w": "avec",
+       "t0": 28.75,
+       "t1": 28.83
+      },
+      {
+       "w": "la",
+       "t0": 28.83,
+       "t1": 28.97
+      },
+      {
+       "w": "loi",
+       "t0": 28.97,
+       "t1": 29.17
+      },
+      {
+       "w": "en",
+       "t0": 29.17,
+       "t1": 29.34
+      },
+      {
+       "w": "ta",
+       "t0": 29.34,
+       "t1": 29.47
+      },
+      {
+       "w": "faveur.",
+       "t0": 29.47,
+       "t1": 29.76
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 30.18,
+   "end": 35.52,
+   "sent": [
+    {
+     "id": "s5",
+     "voice": "Le meilleur prix. Il épluche les offres, les garanties et les avis, et te dit laquelle prendre.",
+     "cap": "Le meilleur prix. Il épluche les offres, les garanties et les avis, et te dit laquelle prendre.",
+     "start": 30.28,
+     "end": 35.14,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 30.5,
+       "t1": 30.68
+      },
+      {
+       "w": "meilleur",
+       "t0": 30.68,
+       "t1": 31.07
+      },
+      {
+       "w": "prix.",
+       "t0": 31.07,
+       "t1": 31.27
+      },
+      {
+       "w": "Il",
+       "t0": 31.66,
+       "t1": 31.99
+      },
+      {
+       "w": "épluche",
+       "t0": 31.99,
+       "t1": 32.68
+      },
+      {
+       "w": "les",
+       "t0": 32.68,
+       "t1": 32.95
+      },
+      {
+       "w": "offres,",
+       "t0": 32.95,
+       "t1": 33.31
+      },
+      {
+       "w": "les",
+       "t0": 33.5,
+       "t1": 33.55
+      },
+      {
+       "w": "garanties",
+       "t0": 33.55,
+       "t1": 33.7
+      },
+      {
+       "w": "et",
+       "t0": 33.7,
+       "t1": 33.75
+      },
+      {
+       "w": "les",
+       "t0": 33.7,
+       "t1": 33.86
+      },
+      {
+       "w": "avis,",
+       "t0": 33.86,
+       "t1": 33.99
+      },
+      {
+       "w": "et",
+       "t0": 34.25,
+       "t1": 34.33
+      },
+      {
+       "w": "te",
+       "t0": 34.33,
+       "t1": 34.51
+      },
+      {
+       "w": "dit",
+       "t0": 34.51,
+       "t1": 34.56
+      },
+      {
+       "w": "laquelle",
+       "t0": 34.51,
+       "t1": 34.92
+      },
+      {
+       "w": "prendre.",
+       "t0": 34.92,
+       "t1": 35.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 35.52,
+   "end": 40.33,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Un mois de contenu en une soirée. Posts et carrousels, sans logiciel de montage.",
+     "cap": "Un mois de contenu en une soirée. Posts et carrousels, sans logiciel de montage.",
+     "start": 35.62,
+     "end": 39.95,
+     "words": [
+      {
+       "w": "Un",
+       "t0": 35.86,
+       "t1": 36.57
+      },
+      {
+       "w": "mois",
+       "t0": 36.57,
+       "t1": 36.62
+      },
+      {
+       "w": "de",
+       "t0": 36.57,
+       "t1": 37.07
+      },
+      {
+       "w": "contenu",
+       "t0": 37.07,
+       "t1": 37.19
+      },
+      {
+       "w": "en",
+       "t0": 37.19,
+       "t1": 37.76
+      },
+      {
+       "w": "une",
+       "t0": 37.76,
+       "t1": 37.81
+      },
+      {
+       "w": "soirée.",
+       "t0": 37.76,
+       "t1": 37.91
+      },
+      {
+       "w": "Posts",
+       "t0": 37.91,
+       "t1": 38.13
+      },
+      {
+       "w": "et",
+       "t0": 38.13,
+       "t1": 38.25
+      },
+      {
+       "w": "carrousels,",
+       "t0": 38.25,
+       "t1": 38.54
+      },
+      {
+       "w": "sans",
+       "t0": 38.54,
+       "t1": 39.16
+      },
+      {
+       "w": "logiciel",
+       "t0": 39.16,
+       "t1": 39.4
+      },
+      {
+       "w": "de",
+       "t0": 39.4,
+       "t1": 39.72
+      },
+      {
+       "w": "montage.",
+       "t0": 39.72,
+       "t1": 39.94
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 40.33,
+   "end": 46.18,
+   "sent": [
+    {
+     "id": "s7",
+     "voice": "Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+     "cap": "Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+     "start": 40.43,
+     "end": 45.8,
+     "words": [
+      {
+       "w": "Ton",
+       "t0": 40.71,
+       "t1": 40.89
+      },
+      {
+       "w": "site",
+       "t0": 40.89,
+       "t1": 41.18
+      },
+      {
+       "w": "pro,",
+       "t0": 41.18,
+       "t1": 41.33
+      },
+      {
+       "w": "sans",
+       "t0": 41.46,
+       "t1": 41.64
+      },
+      {
+       "w": "agence.",
+       "t0": 41.64,
+       "t1": 42.06
+      },
+      {
+       "w": "Décris",
+       "t0": 42.53,
+       "t1": 42.9
+      },
+      {
+       "w": "ton",
+       "t0": 42.9,
+       "t1": 43.15
+      },
+      {
+       "w": "activité,",
+       "t0": 43.15,
+       "t1": 43.54
+      },
+      {
+       "w": "il",
+       "t0": 43.78,
+       "t1": 44.06
+      },
+      {
+       "w": "le",
+       "t0": 44.06,
+       "t1": 44.3
+      },
+      {
+       "w": "construit.",
+       "t0": 44.3,
+       "t1": 44.42
+      },
+      {
+       "w": "Ce",
+       "t0": 44.97,
+       "t1": 45.07
+      },
+      {
+       "w": "site",
+       "t0": 45.07,
+       "t1": 45.24
+      },
+      {
+       "w": "est",
+       "t0": 45.24,
+       "t1": 45.37
+      },
+      {
+       "w": "fait",
+       "t0": 45.37,
+       "t1": 45.42
+      },
+      {
+       "w": "avec",
+       "t0": 45.37,
+       "t1": 45.61
+      },
+      {
+       "w": "Claude.",
+       "t0": 45.61,
+       "t1": 45.79
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 46.18,
+   "end": 51.71,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Ton outil sur mesure. Décris l'appli, il la code devant toi, et tu la partages en un lien.",
+     "cap": "Ton outil sur mesure. Décris l'appli, il la code devant toi, et tu la partages en un lien.",
+     "start": 46.28,
+     "end": 51.33,
+     "words": [
+      {
+       "w": "Ton",
+       "t0": 46.54,
+       "t1": 46.81
+      },
+      {
+       "w": "outil",
+       "t0": 46.81,
+       "t1": 46.9
+      },
+      {
+       "w": "sur",
+       "t0": 46.9,
+       "t1": 46.98
+      },
+      {
+       "w": "mesure.",
+       "t0": 46.98,
+       "t1": 47.42
+      },
+      {
+       "w": "Décris",
+       "t0": 47.92,
+       "t1": 48.27
+      },
+      {
+       "w": "l'appli,",
+       "t0": 48.27,
+       "t1": 48.6
+      },
+      {
+       "w": "il",
+       "t0": 48.94,
+       "t1": 49.17
+      },
+      {
+       "w": "la",
+       "t0": 49.17,
+       "t1": 49.38
+      },
+      {
+       "w": "code",
+       "t0": 49.38,
+       "t1": 49.43
+      },
+      {
+       "w": "devant",
+       "t0": 49.38,
+       "t1": 49.73
+      },
+      {
+       "w": "toi,",
+       "t0": 49.73,
+       "t1": 49.88
+      },
+      {
+       "w": "et",
+       "t0": 50.19,
+       "t1": 50.32
+      },
+      {
+       "w": "tu",
+       "t0": 50.32,
+       "t1": 50.37
+      },
+      {
+       "w": "la",
+       "t0": 50.32,
+       "t1": 50.43
+      },
+      {
+       "w": "partages",
+       "t0": 50.43,
+       "t1": 50.64
+      },
+      {
+       "w": "en",
+       "t0": 50.64,
+       "t1": 50.89
+      },
+      {
+       "w": "un",
+       "t0": 50.89,
+       "t1": 50.94
+      },
+      {
+       "w": "lien.",
+       "t0": 50.89,
+       "t1": 51.32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 51.71,
+   "end": 58.49,
+   "sent": [
+    {
+     "id": "s9",
+     "voice": "Ton voyage organisé. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant.",
+     "cap": "Ton voyage organisé. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant.",
+     "start": 51.81,
+     "end": 58.11,
+     "words": [
+      {
+       "w": "Ton",
+       "t0": 52.44,
+       "t1": 52.59
+      },
+      {
+       "w": "voyage",
+       "t0": 52.59,
+       "t1": 52.69
+      },
+      {
+       "w": "organisé.",
+       "t0": 52.69,
+       "t1": 53.38
+      },
+      {
+       "w": "Billets,",
+       "t0": 53.38,
+       "t1": 54.33
+      },
+      {
+       "w": "hôtel,",
+       "t0": 54.53,
+       "t1": 54.93
+      },
+      {
+       "w": "visites",
+       "t0": 55.05,
+       "t1": 55.47
+      },
+      {
+       "w": "et",
+       "t0": 55.47,
+       "t1": 55.6
+      },
+      {
+       "w": "budget,",
+       "t0": 55.6,
+       "t1": 55.93
+      },
+      {
+       "w": "dans",
+       "t0": 56.27,
+       "t1": 56.42
+      },
+      {
+       "w": "une",
+       "t0": 56.42,
+       "t1": 56.5
+      },
+      {
+       "w": "appli",
+       "t0": 56.5,
+       "t1": 56.67
+      },
+      {
+       "w": "que",
+       "t0": 56.67,
+       "t1": 56.82
+      },
+      {
+       "w": "tu",
+       "t0": 56.82,
+       "t1": 57.07
+      },
+      {
+       "w": "modifies",
+       "t0": 57.07,
+       "t1": 57.38
+      },
+      {
+       "w": "en",
+       "t0": 57.38,
+       "t1": 57.64
+      },
+      {
+       "w": "lui",
+       "t0": 57.64,
+       "t1": 57.69
+      },
+      {
+       "w": "parlant.",
+       "t0": 57.64,
+       "t1": 58.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 58.49,
+   "end": 66.29,
+   "sent": [
+    {
+     "id": "s10",
+     "voice": "Un vrai assistant. Branche tes mails, ton Drive et ton agenda : il retrouve tes documents et prépare tes achats. Tu valides.",
+     "cap": "Un vrai assistant. Branche tes mails, ton Drive et ton agenda : il retrouve tes documents et prépare tes achats. Tu valides.",
+     "start": 58.59,
+     "end": 65.1,
+     "words": [
+      {
+       "w": "Un",
+       "t0": 58.62,
+       "t1": 58.92
+      },
+      {
+       "w": "vrai",
+       "t0": 58.92,
+       "t1": 59.26
+      },
+      {
+       "w": "assistant.",
+       "t0": 59.26,
+       "t1": 59.53
+      },
+      {
+       "w": "Branche",
+       "t0": 59.99,
+       "t1": 61.16
+      },
+      {
+       "w": "tes",
+       "t0": 61.16,
+       "t1": 61.69
+      },
+      {
+       "w": "mails,",
+       "t0": 61.69,
+       "t1": 61.96
+      },
+      {
+       "w": "ton",
+       "t0": 62.49,
+       "t1": 62.63
+      },
+      {
+       "w": "Drive",
+       "t0": 62.63,
+       "t1": 62.78
+      },
+      {
+       "w": "et",
+       "t0": 62.78,
+       "t1": 62.83
+      },
+      {
+       "w": "ton",
+       "t0": 62.78,
+       "t1": 62.92
+      },
+      {
+       "w": "agenda",
+       "t0": 62.92,
+       "t1": 63.17
+      },
+      {
+       "w": ":",
+       "t0": 63.17,
+       "t1": 63.39
+      },
+      {
+       "w": "il",
+       "t0": 63.63,
+       "t1": 63.68
+      },
+      {
+       "w": "retrouve",
+       "t0": 63.63,
+       "t1": 63.79
+      },
+      {
+       "w": "tes",
+       "t0": 63.79,
+       "t1": 63.93
+      },
+      {
+       "w": "documents",
+       "t0": 63.93,
+       "t1": 64.09
+      },
+      {
+       "w": "et",
+       "t0": 64.09,
+       "t1": 64.2
+      },
+      {
+       "w": "prépare",
+       "t0": 64.2,
+       "t1": 64.36
+      },
+      {
+       "w": "tes",
+       "t0": 64.36,
+       "t1": 64.41
+      },
+      {
+       "w": "achats.",
+       "t0": 64.36,
+       "t1": 64.49
+      },
+      {
+       "w": "Tu",
+       "t0": 64.78,
+       "t1": 64.92
+      },
+      {
+       "w": "valides.",
+       "t0": 64.92,
+       "t1": 65.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.07) 36%,rgba(255,255,255,0) 44%),radial-gradient(900px 620px at 85% -6%,rgba(92,120,255,.38),rgba(92,120,255,0) 65%),radial-gradient(800px 600px at 0% 105%,rgba(40,70,200,.30),rgba(40,70,200,0) 60%),linear-gradient(165deg,#0B1230 0%,#04060E 55%,#0A1028 100%)",
+   "caption": false,
+   "start": 66.29,
+   "end": 69.2,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant dix !",
+     "cap": "Retrouve le détail de tout ça en commentant dix !",
+     "start": 66.39,
+     "end": 68.82,
+     "words": [
+      {
+       "w": "Retrouve",
+       "t0": 66.59,
+       "t1": 66.87
+      },
+      {
+       "w": "le",
+       "t0": 66.87,
+       "t1": 66.97
+      },
+      {
+       "w": "détail",
+       "t0": 66.97,
+       "t1": 67.1
+      },
+      {
+       "w": "de",
+       "t0": 67.1,
+       "t1": 67.23
+      },
+      {
+       "w": "tout",
+       "t0": 67.23,
+       "t1": 67.5
+      },
+      {
+       "w": "ça",
+       "t0": 67.5,
+       "t1": 67.78
+      },
+      {
+       "w": "en",
+       "t0": 67.78,
+       "t1": 67.94
+      },
+      {
+       "w": "commentant",
+       "t0": 67.94,
+       "t1": 68.45
+      },
+      {
+       "w": "dix",
+       "t0": 68.45,
+       "t1": 68.6
+      },
+      {
+       "w": "!",
+       "t0": 68.6,
+       "t1": 68.81
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

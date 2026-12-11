@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s0",
+  "scene": "intro",
+  "attendu": "Dix choses que Claude fait à ta place. Gagner du temps, alléger ta charge mentale, et gagner de l'argent.",
+  "entendu": "Dix choses que Claude fait à ta place. Gagner du temps, alléger ta charge mentale et gagner de l'argent.",
+  "similarite": 1.0,
+  "parole_s": 5.46,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "u1",
+  "attendu": "Numéro un : zéro mail raté. Chaque matin, Claude prépare ton brief : les urgences, tes rendez-vous, et ce qui peut attendre.",
+  "entendu": "Numéro un, zéro mail raté. Chaque matin, Claude prépare ton brief. Les urgences, tes rendez-vous, et ce qui peut attendre.",
+  "similarite": 1.0,
+  "parole_s": 6.53,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "u2",
+  "attendu": "Des heures de rédaction gagnées. Donne-lui tes éléments bruts et le type de document : il rédige un PDF ou un Word.",
+  "entendu": "Des heures de rédaction gagnées. Donne-lui tes éléments bruts et le type de document, il rédige un PDF ou un Word.",
+  "similarite": 1.0,
+  "parole_s": 5.65,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "u3",
+  "attendu": "De l'argent gagné. Claude repère tes abonnements non résiliés, chiffre leur coût, et prépare les mails pour résilier.",
+  "entendu": "De l'argent gagné. Claude repère tes abonnements non résiliés, chiffre leur coût et prépare les mails pour résilier.",
+  "similarite": 1.0,
+  "parole_s": 5.17,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "u4",
+  "attendu": "Tes droits. Colis abîmé ? Envoie la photo, il rédige la réclamation avec la loi en ta faveur.",
+  "entendu": "Tes droits. Colis abîmé ? Envoie la photo. Il rédige la réclamation avec la loi en ta faveur.",
+  "similarite": 1.0,
+  "parole_s": 4.97,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "u5",
+  "attendu": "Le meilleur prix. Il épluche les offres, les garanties et les avis, et te dit laquelle prendre.",
+  "entendu": "Le meilleur prix, il épluche les offres, les garanties et les avis et te dit laquelle prendre.",
+  "similarite": 1.0,
+  "parole_s": 4.86,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "u6",
+  "attendu": "Un mois de contenu en une soirée. Posts et carrousels, sans logiciel de montage.",
+  "entendu": "Un mois de contenu en une soirée : posts et carrousels sans logiciel de montage.",
+  "similarite": 1.0,
+  "parole_s": 4.33,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "u7",
+  "attendu": "Ton site pro, sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+  "entendu": "Ton site pro sans agence. Décris ton activité, il le construit. Ce site est fait avec Claude.",
+  "similarite": 1.0,
+  "parole_s": 5.37,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "u8",
+  "attendu": "Ton outil sur mesure. Décris l'appli, il la code devant toi, et tu la partages en un lien.",
+  "entendu": "Ton outil sur mesure. Décris l'appli, il la code devant toi, et tu la partages en un lien.",
+  "similarite": 1.0,
+  "parole_s": 5.05,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "u9",
+  "attendu": "Ton voyage organisé. Billets, hôtel, visites et budget, dans une appli que tu modifies en lui parlant.",
+  "entendu": "Ton voyage organisé : billet, hôtel, visites et budget dans une appli que tu modifies en lui parlant.",
+  "similarite": 0.99,
+  "parole_s": 6.3,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "u10",
+  "attendu": "Un vrai assistant. Branche tes mails, ton Drive et ton agenda : il retrouve tes documents et prépare tes achats. Tu valides.",
+  "entendu": "Un vrai assistant. Branche tes mails, ton Drive et ton agenda, il retrouve tes documents et prépare tes achats. Tu valides.",
+  "similarite": 1.0,
+  "parole_s": 6.51,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Retrouve le détail de tout ça en commentant dix !",
+  "entendu": "Retrouve le détail de tout ça en commentant dix.",
+  "similarite": 1.0,
+  "parole_s": 2.43,
+  "ok_texte": true
+ }
+]

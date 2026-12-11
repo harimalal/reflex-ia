@@ -3,7 +3,7 @@
   "id": "s1",
   "scene": "intro",
   "attendu": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
-  "entendu": "Ce reel, c'est Claude Code qui l'a monté, et je ne lui ai parlé qu'en français.",
+  "entendu": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
   "similarite": 1.0,
   "parole_s": 3.21,
   "ok_texte": true
@@ -39,7 +39,7 @@
   "id": "s5",
   "scene": "script",
   "attendu": "Étape trois, le script. Deux skills, style et voix, l'écrivent en quatre temps.",
-  "entendu": "Étape trois, le script. Deux skills : style et voix, l'écrire en quatre temps.",
+  "entendu": "Étape trois, le script. Deux skills, style et voix, l'écrire en quatre temps.",
   "similarite": 0.97,
   "parole_s": 3.99,
   "ok_texte": true
@@ -48,34 +48,34 @@
   "id": "s6",
   "scene": "montage",
   "attendu": "Étape quatre, le montage. Le skill de montage monte la vidéo, avec la voix, les animations et les sons.",
-  "entendu": "Étape quatre : le montage. Le skill de montage monte la vidéo avec la voix, les animations,",
-  "similarite": 0.93,
-  "parole_s": 4.54,
+  "entendu": "Étape quatre : le montage. Le skill de montage monte la vidéo avec la voix, les animations et les sons. Étape cinq : la retouche.",
+  "similarite": 0.89,
+  "parole_s": 6.52,
   "ok_texte": true
  },
  {
   "id": "s7",
   "scene": "retouche",
   "attendu": "Étape cinq, la retouche. Je corrige en une phrase.",
-  "entendu": "Étape cinq, la retouche. Je corrige en une phrase.",
-  "similarite": 1.0,
-  "parole_s": 2.56,
-  "ok_texte": true
+  "entendu": "Je corrige en une phrase.",
+  "similarite": 0.68,
+  "parole_s": 1.1,
+  "ok_texte": false
  },
  {
   "id": "s8",
   "scene": "roles",
   "attendu": "Moi, je choisis le sujet et je valide. Claude fait le reste.",
-  "entendu": "Moi, je choisis le sujet et je valide. Claude fait le reste.",
-  "similarite": 1.0,
-  "parole_s": 2.73,
+  "entendu": "Je choisis le sujet et je valide. Claude fait le reste.",
+  "similarite": 0.96,
+  "parole_s": 2.35,
   "ok_texte": true
  },
  {
   "id": "s9",
   "scene": "outils",
   "attendu": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, vingt dollars par mois. La voix passe par l'API de Google, et FFmpeg assemble le tout.",
-  "entendu": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, vingt dollars par mois. La voix passe par l'API de Google, et FFmpeg assemble tout.",
+  "entendu": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement pro, vingt dollars par mois. La voix passe par l'API de Google et FFmpeg rassemble tout.",
   "similarite": 0.99,
   "parole_s": 6.67,
   "ok_texte": true
@@ -93,8 +93,8 @@
   "id": "k1",
   "scene": "cta",
   "attendu": "Retrouve le détail de tout ça en commentant « système », et je t'envoie le protocole complet !",
-  "entendu": "Retrouve le détail de tout ça en commentaire système et je t'envoie le protocole complet.",
-  "similarite": 0.97,
+  "entendu": "Retrouve le détail de tout ça en commentant système et je t'envoie le protocole complet.",
+  "similarite": 1.0,
   "parole_s": 3.76,
   "ok_texte": true
  }
