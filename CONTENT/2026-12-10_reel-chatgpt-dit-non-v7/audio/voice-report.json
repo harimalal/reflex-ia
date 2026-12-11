@@ -12,7 +12,7 @@
   "id": "s2",
   "scene": "avant",
   "attendu": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies… et il applaudit.",
-  "entendu": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies, et il applaudit.",
+  "entendu": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies et il applaudit.",
   "similarite": 1.0,
   "parole_s": 4.21,
   "ok_texte": true
@@ -21,7 +21,7 @@
   "id": "s3",
   "scene": "contexte",
   "attendu": "Fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
-  "entendu": "Fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
+  "entendu": "Fin octobre OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
   "similarite": 1.0,
   "parole_s": 3.77,
   "ok_texte": true
@@ -39,7 +39,7 @@
   "id": "s5",
   "scene": "reglage",
   "attendu": "Ouvre les paramètres. Va dans Personnalisation. Puis dans les instructions personnalisées.",
-  "entendu": "Ouvre les paramètres, va dans personnalisation, puis dans les instructions personnalisées.",
+  "entendu": "Ouvre les paramètres, va dans Personnalisation, puis dans les instructions personnalisées.",
   "similarite": 1.0,
   "parole_s": 4.46,
   "ok_texte": true
@@ -48,18 +48,18 @@
   "id": "s6",
   "scene": "reglage",
   "attendu": "Colle ces quatre lignes. Dis-moi franchement quand je me trompe. Commence par les points faibles. Si tu n'es pas sûr, dis-le. Et zéro compliment inutile. Puis enregistre.",
-  "entendu": "Colle ces quatre lignes, dis-moi franchement quand je me trompe, commence par les points faibles, si tu n'es pas sûr dis-le, et zéro compliment inutile. Puis enregistre. Même question.",
-  "similarite": 0.96,
-  "parole_s": 9.1,
+  "entendu": "Garde ces quatre lignes, dis-moi franchement quand je me trompe, commence par les points faibles, si tu n'es pas sûr dis-le, et zéro compliment inutile. Puis enregistre.",
+  "similarite": 0.98,
+  "parole_s": 7.83,
   "ok_texte": true
  },
  {
   "id": "s8",
   "scene": "apres",
   "attendu": "Même question… et là, il te pose les bonnes questions, avant de te laisser foncer.",
-  "entendu": "Et là, il te pose les bonnes questions avant de te laisser foncer.",
-  "similarite": 0.9,
-  "parole_s": 2.66,
+  "entendu": "Même question. Et là, il te pose les bonnes questions avant de te laisser foncer.",
+  "similarite": 1.0,
+  "parole_s": 3.66,
   "ok_texte": true
  },
  {
