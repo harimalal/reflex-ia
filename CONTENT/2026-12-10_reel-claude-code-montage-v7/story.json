@@ -1,0 +1,169 @@
+{
+ "_note": "Reel n°17 v7 (10/12/2026) : reel « système IA » : 4 skills (noms réels des fichiers du dépôt) + workflow en 5 étapes ; plan large ; écrans qui travaillent (vraie recherche YouTube, vraie page claude.com, script, timeline reconstituée) ; voix Zubenelgenubi en UNE prise, sans tempo.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "16",
+  "17",
+  "20"
+ ],
+ "cta_contient": "Retrouve",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
+     "cap": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Un reel, ça prend des heures. Ici, c'est un système : quatre skills, cinq étapes.",
+     "cap": "Un reel, ça prend des heures. Ici, c'est un système : quatre skills, cinq étapes."
+    }
+   ]
+  },
+  {
+   "id": "sujet",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Étape un, le sujet. Je demande les tendances, les concurrents, et les vidéos qui surperforment.",
+     "cap": "Étape un, le sujet. Je demande les tendances, les concurrents, et les vidéos qui surperforment."
+    }
+   ]
+  },
+  {
+   "id": "fond",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Étape deux, le fond. Le skill de recherche vérifie chaque fait sur les sites officiels.",
+     "cap": "Étape deux, le fond. Le skill de recherche vérifie chaque fait sur les sites officiels."
+    }
+   ]
+  },
+  {
+   "id": "script",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Étape trois, le script. Deux skills, style et voix, l'écrivent en quatre temps.",
+     "cap": "Étape trois, le script. Deux skills, style et voix, l'écrivent en quatre temps."
+    }
+   ]
+  },
+  {
+   "id": "montage",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Étape quatre, le montage. Le skill reel-histoire monte la vidéo, la voix, les animations et les sons.",
+     "cap": "Étape quatre, le montage. Le skill reel-histoire monte la vidéo, la voix, les animations et les sons."
+    }
+   ]
+  },
+  {
+   "id": "retouche",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Étape cinq, la retouche. Je corrige en une phrase.",
+     "cap": "Étape cinq, la retouche. Je corrige en une phrase."
+    }
+   ]
+  },
+  {
+   "id": "roles",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Moi, je choisis le sujet et je valide. Claude fait le reste.",
+     "cap": "Moi, je choisis le sujet et je valide. Claude fait le reste."
+    }
+   ]
+  },
+  {
+   "id": "outils",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, vingt dollars par mois. La voix passe par l'API de Google, et FFmpeg assemble le tout.",
+     "cap": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, vingt dollars par mois. La voix passe par l'API de Google, et FFmpeg assemble le tout."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Résultat : seize reels en cinq jours, tous faits comme ça.",
+     "cap": "Résultat : seize reels en cinq jours, tous faits comme ça."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant « système », et je t'envoie le protocole complet !",
+     "cap": "Retrouve le détail de tout ça en commentant « système », et je t'envoie le protocole complet !"
+    }
+   ]
+  }
+ ],
+ "force_end": {}
+}

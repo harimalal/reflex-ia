@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Des centaines d'euros dorment chez toi. Selon un sondage, c'est trois cent vingt euros par foyer, en moyenne.",
+  "entendu": "Des centaines d'euros dorment chez toi. Selon un sondage, c'est trois cent vingt euros par foyer en moyenne.",
+  "similarite": 1.0,
+  "parole_s": 5.5,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "resultat",
+  "attendu": "Avec l'IA, chaque annonce s'écrit et se remplit toute seule, à partir d'une simple photo.",
+  "entendu": "Avec l'IA, chaque annonce s'écrit et se remplit toute seule. À partir d'une simple photo.",
+  "similarite": 1.0,
+  "parole_s": 4.02,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "probleme",
+  "attendu": "Le problème, c'est le temps : les photos, le titre, la description, le prix. Seuls dix-sept pour cent des Français revendent régulièrement.",
+  "entendu": "Le problème, c'est le temps : les photos, le titre, la description, le prix. Seuls dix-sept pour cent des Français revendent régulièrement.",
+  "similarite": 1.0,
+  "parole_s": 7.32,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "vinted",
+  "attendu": "Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille.",
+  "entendu": "Un polo Ralph Lauren. Tu envoies la photo à Claude avec la marque et la taille.",
+  "similarite": 0.95,
+  "parole_s": 4.35,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "vintedform",
+  "attendu": "Il écrit le titre, la description, l'état, et te propose un prix. Puis il remplit lui-même les champs dans Vinted. Et pour le vendeur, c'est sans frais.",
+  "entendu": "Il écrit le titre, la description, l'état et te propose un prix. Puis il remplit lui-même les champs dans Vinted. Et pour le vendeur, c'est sans frais.",
+  "similarite": 1.0,
+  "parole_s": 7.21,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "lbc",
+  "attendu": "Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire.",
+  "entendu": "Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire.",
+  "similarite": 1.0,
+  "parole_s": 4.97,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "lbcform",
+  "attendu": "Puis il remplit l'annonce pour toi, directement sur Leboncoin : modèle, année, kilométrage, entretien. Pense juste à la carte grise.",
+  "entendu": "Puis il remplit l'annonce pour toi directement sur Le Bon Coin : modèle, année, kilométrage, entretien. Pense juste à la carte grise.",
+  "similarite": 0.99,
+  "parole_s": 6.41,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "chaine",
+  "attendu": "Et tout ça, tu peux le faire à la chaîne. Toi, tu t'occupes seulement des photos.",
+  "entendu": "Et tout ça, tu peux le faire à la chaîne. Toi, tu t'occupes seulement des photos.",
+  "similarite": 1.0,
+  "parole_s": 2.88,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "notion",
+  "attendu": "Avec le connecteur Notion, Claude construit ta base : titre, description et prix de chaque objet.",
+  "entendu": "Avec le connecteur Notion, Claude construit ta base. Titre, description et prix de chaque objet.",
+  "similarite": 1.0,
+  "parole_s": 4.7,
+  "ok_texte": true
+ },
+ {
+  "id": "s9b",
+  "scene": "chrome",
+  "attendu": "Puis, avec Claude dans Chrome, il prépare toutes les annonces sur les sites de revente.",
+  "entendu": "Puis avec Claude dans Chrome, il prépare toutes les annonces sur les sites de revente.",
+  "similarite": 1.0,
+  "parole_s": 3.66,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "systeme",
+  "attendu": "En résumé : toi, les photos. Claude écrit et remplit. Toi, tu valides.",
+  "entendu": "En résumé, toi, les photos. Claude, écrit et remplit. Toi, tu valides.",
+  "similarite": 1.0,
+  "parole_s": 4.64,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Retrouve le détail de tout ça en commentant « vendre », et je t'envoie tous les prompts !",
+  "entendu": "Retrouve le détail de tout ça en commentant vendre et je t'envoie tous les prompts.",
+  "similarite": 1.0,
+  "parole_s": 3.79,
+  "ok_texte": true
+ }
+]

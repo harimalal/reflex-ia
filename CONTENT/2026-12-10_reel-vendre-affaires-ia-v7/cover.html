@@ -1,0 +1,43 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Vendre ses affaires avec l'IA</title>
+<!-- Couverture n°18 : étagère de vêtements (Unsplash lkvD9xlWdU0, Annie Spratt, licence Unsplash), gros titre, deux vraies photos d'exemple
+     (polo : Unsplash 6GJvXl1fyx0, Luiz Rogério Nunes ; Peugeot 208 : Unsplash 0j4l0BrGcwo, Damian Kamp) et les logos Vinted, leboncoin, Claude, Notion. -->
+<style>
+:root{--ink:#0F1020;--yellow:#FFD93B;--red:#E5383B;--font:'Inter Display','Inter','Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#111}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--font)}
+.abs{position:absolute}
+.ph{left:0;top:0;width:1080px;height:1920px;background:url(assets/photos/etagere.jpg) center/cover no-repeat;filter:saturate(1.08)}
+.voile{left:0;top:0;width:1080px;height:1920px;background:linear-gradient(rgba(8,8,14,.86) 0%,rgba(8,8,14,.6) 28%,rgba(8,8,14,.22) 46%,rgba(8,8,14,.3) 62%,rgba(8,8,14,.88) 100%)}
+.brand{left:50%;top:300px;margin-left:-233px;display:flex;align-items:center;gap:9px;height:76px;padding:0 38px;background:#fff;border-radius:999px;font:900 38px/1 var(--font);letter-spacing:.02em;color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.num{left:50%;top:300px;margin-left:93px;height:76px;padding:0 34px;display:flex;align-items:center;background:var(--yellow);border-radius:999px;font:900 40px/1 var(--font);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.brand .dot{width:17px;height:17px;border-radius:50%;background:var(--red)}
+.ttl{left:20px;top:440px;width:1040px;text-align:center;font:900 132px/1.02 var(--font);letter-spacing:-.045em;color:#fff;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.hl{color:var(--ink);text-shadow:none;background:var(--yellow);padding:0 .1em;border-radius:.08em}
+.t{position:absolute;width:176px;height:176px;border-radius:46px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.t img{width:112px;height:112px;object-fit:contain}
+.t span{font:900 36px/1 var(--font);letter-spacing:-.03em;color:#EC5A13}
+.ph2{position:absolute;width:300px;height:380px;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 26px 60px rgba(0,0,0,.55);outline:8px solid #fff;outline-offset:-1px}
+.ph2 img{width:100%;height:100%;object-fit:cover;display:block}
+.ph2 b{position:absolute;left:16px;bottom:16px;height:54px;padding:0 20px;border-radius:999px;background:#fff;color:var(--ink);font:900 30px/54px var(--font);letter-spacing:-.02em}
+.pill{left:50%;top:1470px;transform:translateX(-50%);height:104px;padding:0 44px;border-radius:999px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:16px;font:900 46px/1 var(--font);letter-spacing:-.02em;white-space:nowrap;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.pill b{color:#E5A800}
+</style></head><body><div id="c">
+<div class="abs ph"></div><div class="abs voile"></div>
+<div class="abs brand">REFLEX<i class="dot"></i>IA</div>
+<div class="abs brand num">N°18</div>
+<div class="abs ttl"><span class="hl">Des centaines</span><br><span class="hl">d'euros</span><br>dorment chez toi</div>
+<div id="logos">
+  <div class="ph2" style="left:190px;top:880px;transform:rotate(-6deg)"><img src="assets/photos/polo.jpg" style="object-position:50% 30%"><b>Vinted</b></div>
+  <div class="ph2" style="left:590px;top:900px;transform:rotate(5deg)"><img src="assets/photos/p208.jpg" style="object-position:68% 50%"><b>leboncoin</b></div>
+</div>
+<div id="tiles"></div>
+<div class="abs pill">L'IA rédige <b>tes annonces</b></div>
+</div>
+<script>
+const L = [['vinted'], ['leboncoin', 'leboncoin'], ['claude'], ['notion']];
+const POS = [[190, 1350, -7], [420, 1390, -2], [660, 1390, 2], [890, 1350, 7]];
+const box = document.getElementById('logos');
+L.forEach(([k, ch], i) => { const d = document.createElement('div'); d.className = 't'; const [x, y, r] = POS[i]; d.style.left = (x - 88) + 'px'; d.style.top = (y - 88) + 'px'; d.style.transform = `rotate(${r}deg)`;
+  d.innerHTML = ch ? `<span>${ch}</span>` : `<img src="assets/logos/${k}.png">`; box.appendChild(d); });
+</script></body></html>

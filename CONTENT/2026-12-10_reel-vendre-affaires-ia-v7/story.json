@@ -1,0 +1,192 @@
+{
+ "_note": "Reel n°18 v7 (10/12/2026) : vendre ses affaires avec Claude (Vinted polo Ralph Lauren, Leboncoin Peugeot 208), à la chaîne avec le connecteur Notion et Claude dans Chrome ; plan large, sans « Reflex IA » en scène, voix Zubenelgenubi UNE prise sans tempo. Faits dans ../2026-11-30_reel-vendre-affaires-ia/SCRIPT.md.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "15",
+  "17",
+  "20",
+  "25",
+  "100",
+  "208",
+  "320",
+  "2000",
+  "2021",
+  "68",
+  "000",
+  "18"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Des centaines d'euros dorment chez toi. Selon un sondage, c'est trois cent vingt euros par foyer, en moyenne.",
+     "cap": "Des centaines d'euros dorment chez toi. Selon un sondage, c'est trois cent vingt euros par foyer, en moyenne."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Avec l'IA, chaque annonce s'écrit et se remplit toute seule, à partir d'une simple photo.",
+     "cap": "Avec l'IA, chaque annonce s'écrit et se remplit toute seule, à partir d'une simple photo."
+    }
+   ]
+  },
+  {
+   "id": "probleme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Le problème, c'est le temps : les photos, le titre, la description, le prix. Seuls dix-sept pour cent des Français revendent régulièrement.",
+     "cap": "Le problème, c'est le temps : les photos, le titre, la description, le prix. Seuls dix-sept pour cent des Français revendent régulièrement."
+    }
+   ]
+  },
+  {
+   "id": "vinted",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille.",
+     "cap": "Exemple : un polo Ralph Lauren. Tu envoies la photo à Claude, avec la marque et la taille."
+    }
+   ]
+  },
+  {
+   "id": "vintedform",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Il écrit le titre, la description, l'état, et te propose un prix. Puis il remplit lui-même les champs dans Vinted. Et pour le vendeur, c'est sans frais.",
+     "cap": "Il écrit le titre, la description, l'état, et te propose un prix. Puis il remplit lui-même les champs dans Vinted. Et pour le vendeur, c'est sans frais."
+    }
+   ]
+  },
+  {
+   "id": "lbc",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire.",
+     "cap": "Pour une voiture, une Peugeot deux cent huit diesel sur Leboncoin, Claude te dit d'abord quelles photos faire."
+    }
+   ]
+  },
+  {
+   "id": "lbcform",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Puis il remplit l'annonce pour toi, directement sur Leboncoin : modèle, année, kilométrage, entretien. Pense juste à la carte grise.",
+     "cap": "Puis il remplit l'annonce pour toi, directement sur Leboncoin : modèle, année, kilométrage, entretien. Pense juste à la carte grise."
+    }
+   ]
+  },
+  {
+   "id": "chaine",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et tout ça, tu peux le faire à la chaîne. Toi, tu t'occupes seulement des photos.",
+     "cap": "Et tout ça, tu peux le faire à la chaîne. Toi, tu t'occupes seulement des photos."
+    }
+   ]
+  },
+  {
+   "id": "notion",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Avec le connecteur Notion, Claude construit ta base : titre, description et prix de chaque objet.",
+     "cap": "Avec le connecteur Notion, Claude construit ta base : titre, description et prix de chaque objet."
+    }
+   ]
+  },
+  {
+   "id": "chrome",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9b",
+     "voice": "Puis, avec Claude dans Chrome, il prépare toutes les annonces sur les sites de revente.",
+     "cap": "Puis, avec Claude dans Chrome, il prépare toutes les annonces sur les sites de revente."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "En résumé : toi, les photos. Claude écrit et remplit. Toi, tu valides.",
+     "cap": "En résumé : toi, les photos. Claude écrit et remplit. Toi, tu valides."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant « vendre », et je t'envoie tous les prompts !",
+     "cap": "Retrouve le détail de tout ça en commentant « vendre », et je t'envoie tous les prompts !"
+    }
+   ]
+  }
+ ]
+}
