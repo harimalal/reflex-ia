@@ -60,15 +60,22 @@ const mainSvg = (skin = 'fonce') => { const [f, s] = HAND_SKIN[skin] || HAND_SKI
   + '<rect x="30" y="24" width="12" height="21" rx="6" fill="' + f + '"/><rect x="42" y="27" width="12" height="19" rx="6" fill="' + f + '"/>'
   + '<rect x="16" y="2" width="14" height="45" rx="7" fill="' + f + '"/></g><rect x="18.6" y="4.4" width="8.8" height="10" rx="4.2" fill="#FFD93B"/></svg>'; };
 const MAIN_SVG = mainSvg();
-/* main qui suit pts [{t, x, y}] (x, y = bout de l'index) et clique aux instants clicks */
+
+/* curseur souris pixel-art vert fluo (Hari 11/12/2026) : flèche classique 12×19 cases de 6 px, contour sombre, pointe en haut à gauche (ancre 3,3) */
+const PIX_ROWS = ['X...........','XX..........','XGX.........','XGGX........','XGGGX.......','XGGGGX......','XGGGGGX.....','XGGGGGGX....','XGGGGGGGX...','XGGGGGGGGX..','XGGGGGGGGGX.','XGGGGGGXXXXX','XGGXGGX.....','XGX.XGGX....','XX..XGGX....','X....XGGX...','.....XGGX...','......XX....','............'];
+const pixelSvg = (cell = 6) => { let r = ''; PIX_ROWS.forEach((row, y) => [...row].forEach((c, x) => { if (c === '.') return; r += '<rect x="' + x * cell + '" y="' + y * cell + '" width="' + cell + '" height="' + cell + '" fill="' + (c === 'X' ? '#0B1020' : '#39FF14') + '"/>'; }));
+  return '<svg viewBox="0 0 ' + 12 * cell + ' ' + 19 * cell + '" width="' + 12 * cell + '" height="' + 19 * cell + '" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" style="image-rendering:pixelated;filter:drop-shadow(0 0 5px rgba(57,255,20,.75))">' + r + '</svg>'; };
+const PIX_SVG = pixelSvg(), PIX_AX = 3, PIX_AY = 3;
+/* curseur qui suit pts [{t, x, y}] (x, y = bout de l'index) et clique aux instants clicks */
 function makeHand(root, pts, clicks = [], opts = {}) {
-  const el = mk(root, 'abs cur', opts.skin ? mainSvg(opts.skin) : MAIN_SVG); el.dataset.deco = ''; el.style.zIndex = 60; el.style.transformOrigin = '32px 4px';
-  const rips = clicks.map(() => { const e = mk(root, 'abs', null); e.dataset.deco = ''; e.style.cssText += ';width:120px;height:120px;border-radius:50%;border:8px solid #FFD93B;box-shadow:0 0 22px rgba(255,217,59,.85);z-index:59;opacity:0'; return e; });
+  const hand = !!opts.skin, AX = hand ? 32 : PIX_AX, AY = hand ? 4 : PIX_AY;   // par défaut : curseur pixel vert fluo ; { skin } = ancienne main
+  const el = mk(root, 'abs cur', hand ? mainSvg(opts.skin) : PIX_SVG); el.dataset.deco = ''; el.style.zIndex = 60; el.style.transformOrigin = AX + 'px ' + AY + 'px'; el.style.imageRendering = hand ? 'auto' : 'pixelated';
+  const rips = clicks.map(() => { const e = mk(root, 'abs', null); e.dataset.deco = ''; e.style.cssText += ';width:120px;height:120px;border-radius:50%;border:8px solid ' + (hand ? '#FFD93B' : '#39FF14') + ';box-shadow:0 0 22px ' + (hand ? 'rgba(255,217,59,.85)' : 'rgba(57,255,20,.85)') + ';z-index:59;opacity:0'; return e; });
   const pos = t => { if (t <= pts[0].t) return pts[0]; for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1]; if (t < b.t) { const p = io(P(t, a.t, b.t - a.t)); return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p) }; } } return pts[pts.length - 1]; };
   return { pos, el, upd(t, vis = 1) {
     const q = pos(t); let pr = 0; clicks.forEach(tc => { const p = P(t, tc - .12, .3); if (p > 0 && p < 1) pr = Math.max(pr, Math.sin(p * Math.PI)); });
     el.style.opacity = t >= pts[0].t - .05 ? vis : 0;
-    el.style.transform = `translate(${(q.x - 32).toFixed(1)}px,${(q.y - 4).toFixed(1)}px) scale(${(1 - .14 * pr).toFixed(3)})`;
+    el.style.transform = `translate(${(q.x - AX).toFixed(1)}px,${(q.y - AY).toFixed(1)}px) scale(${(1 - .14 * pr).toFixed(3)})`;
     rips.forEach((e, i) => { const tc = clicks[i], p = P(t, tc, .55); if (p <= 0 || p >= 1 || !vis) { e.style.opacity = 0; return; } const c = pos(tc); e.style.transform = `translate(${(c.x - 60).toFixed(1)}px,${(c.y - 60).toFixed(1)}px) scale(${(.2 + 1.1 * eo(p)).toFixed(3)})`; e.style.opacity = (1 - p).toFixed(3); }); } };
 }
 /* trajet de la main : départ, puis pour chaque clic {t, x, y} arrivée 0,4 s avant et repos 0,2 s après */
@@ -94,3 +101,6 @@ function tabWin(root, x, y, w, h, tabs) {
         else { p.style.visibility = 'hidden'; p.style.opacity = 0; } });   /* opacité 0 aussi : un enfant en « visibility: visible » ne réapparaît pas */
       return k; } };
 }
+
+/* alias : makePixelCursor = curseur pixel vert fluo (makeHand le délègue par défaut) */
+const makePixelCursor = (root, pts, clicks = [], opts = {}) => makeHand(root, pts, clicks, { ...opts, skin: undefined });
