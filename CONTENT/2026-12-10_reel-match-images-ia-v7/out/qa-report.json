@@ -1,0 +1,52 @@
+{
+  "total": 57.53,
+  "samples": 40,
+  "maxVisibleWords": 10,
+  "scenes": [
+    {
+      "scène": "intro",
+      "début": 0,
+      "durée": 5.4,
+      "phrases": 1,
+      "mots/s max (légende)": 4.23
+    },
+    {
+      "scène": "nouveau",
+      "début": 5.4,
+      "durée": 12.8,
+      "phrases": 1,
+      "mots/s max (légende)": 2.83
+    },
+    {
+      "scène": "usages",
+      "début": 18.3,
+      "durée": 13,
+      "phrases": 1,
+      "mots/s max (légende)": 2.72
+    },
+    {
+      "scène": "metiers",
+      "début": 31.3,
+      "durée": 10,
+      "phrases": 1,
+      "mots/s max (légende)": 2.2
+    },
+    {
+      "scène": "pieges",
+      "début": 41.3,
+      "durée": 11.2,
+      "phrases": 1,
+      "mots/s max (légende)": 3.44
+    },
+    {
+      "scène": "cta",
+      "début": 52.5,
+      "durée": 5,
+      "phrases": 1,
+      "mots/s max (légende)": 4.2
+    }
+  ],
+  "failures": [
+    "t=32.95s hors zone sûre : « Équipe marketing » [0,542→143,698]"
+  ]
+}

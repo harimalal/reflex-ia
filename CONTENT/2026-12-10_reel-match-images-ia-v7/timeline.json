@@ -1,0 +1,908 @@
+{
+ "total": 57.53,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 5.44,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Tu demandes une affiche à l'IA, et le texte est illisible ? Normal : tu n'as pas pris le bon outil.",
+     "cap": "Tu demandes une affiche à l'IA, et le texte est illisible ? Normal : tu n'as pas pris le bon outil.",
+     "start": 0.1,
+     "end": 5.06,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 0.1,
+       "t1": 0.5
+      },
+      {
+       "w": "demandes",
+       "t0": 0.5,
+       "t1": 0.85
+      },
+      {
+       "w": "une",
+       "t0": 0.85,
+       "t1": 0.9
+      },
+      {
+       "w": "affiche",
+       "t0": 0.85,
+       "t1": 0.94
+      },
+      {
+       "w": "à",
+       "t0": 0.94,
+       "t1": 1.19
+      },
+      {
+       "w": "l'IA,",
+       "t0": 1.19,
+       "t1": 1.24
+      },
+      {
+       "w": "et",
+       "t0": 1.19,
+       "t1": 1.55
+      },
+      {
+       "w": "le",
+       "t0": 1.55,
+       "t1": 1.77
+      },
+      {
+       "w": "texte",
+       "t0": 1.77,
+       "t1": 1.82
+      },
+      {
+       "w": "est",
+       "t0": 1.77,
+       "t1": 1.86
+      },
+      {
+       "w": "illisible",
+       "t0": 1.86,
+       "t1": 1.97
+      },
+      {
+       "w": "?",
+       "t0": 1.97,
+       "t1": 2.11
+      },
+      {
+       "w": "Normal",
+       "t0": 2.21,
+       "t1": 2.54
+      },
+      {
+       "w": ":",
+       "t0": 2.54,
+       "t1": 2.68
+      },
+      {
+       "w": "tu",
+       "t0": 3.3,
+       "t1": 4.13
+      },
+      {
+       "w": "n'as",
+       "t0": 4.13,
+       "t1": 4.34
+      },
+      {
+       "w": "pas",
+       "t0": 4.34,
+       "t1": 4.39
+      },
+      {
+       "w": "pris",
+       "t0": 4.34,
+       "t1": 4.45
+      },
+      {
+       "w": "le",
+       "t0": 4.45,
+       "t1": 4.61
+      },
+      {
+       "w": "bon",
+       "t0": 4.61,
+       "t1": 4.66
+      },
+      {
+       "w": "outil.",
+       "t0": 4.61,
+       "t1": 5.05
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nouveau",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 5.44,
+   "end": 18.29,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre.",
+     "cap": "Parce que cette année, tout a changé. ChatGPT sort Images deux point six, et fait même des GIF. Gemini offre Nano Banana deux, gratuit. Midjourney passe en V huit. Et Ideogram sort sa version quatre.",
+     "start": 5.54,
+     "end": 17.91,
+     "words": [
+      {
+       "w": "Parce",
+       "t0": 5.8,
+       "t1": 5.91
+      },
+      {
+       "w": "que",
+       "t0": 5.91,
+       "t1": 6.03
+      },
+      {
+       "w": "cette",
+       "t0": 6.03,
+       "t1": 6.14
+      },
+      {
+       "w": "année,",
+       "t0": 6.14,
+       "t1": 6.41
+      },
+      {
+       "w": "tout",
+       "t0": 6.7,
+       "t1": 6.85
+      },
+      {
+       "w": "a",
+       "t0": 6.85,
+       "t1": 7.03
+      },
+      {
+       "w": "changé.",
+       "t0": 7.03,
+       "t1": 7.28
+      },
+      {
+       "w": "ChatGPT",
+       "t0": 7.87,
+       "t1": 8.04
+      },
+      {
+       "w": "sort",
+       "t0": 8.04,
+       "t1": 8.15
+      },
+      {
+       "w": "Images",
+       "t0": 8.15,
+       "t1": 8.37
+      },
+      {
+       "w": "deux",
+       "t0": 8.37,
+       "t1": 8.48
+      },
+      {
+       "w": "point",
+       "t0": 8.48,
+       "t1": 8.66
+      },
+      {
+       "w": "six,",
+       "t0": 8.66,
+       "t1": 8.78
+      },
+      {
+       "w": "et",
+       "t0": 8.78,
+       "t1": 8.92
+      },
+      {
+       "w": "fait",
+       "t0": 8.92,
+       "t1": 9.08
+      },
+      {
+       "w": "même",
+       "t0": 9.08,
+       "t1": 9.17
+      },
+      {
+       "w": "des",
+       "t0": 9.17,
+       "t1": 9.34
+      },
+      {
+       "w": "GIF.",
+       "t0": 9.34,
+       "t1": 9.56
+      },
+      {
+       "w": "Gemini",
+       "t0": 9.71,
+       "t1": 10.28
+      },
+      {
+       "w": "offre",
+       "t0": 10.28,
+       "t1": 11.31
+      },
+      {
+       "w": "Nano",
+       "t0": 11.31,
+       "t1": 12.18
+      },
+      {
+       "w": "Banana",
+       "t0": 12.18,
+       "t1": 13.27
+      },
+      {
+       "w": "deux,",
+       "t0": 13.27,
+       "t1": 13.42
+      },
+      {
+       "w": "gratuit.",
+       "t0": 13.63,
+       "t1": 13.86
+      },
+      {
+       "w": "Midjourney",
+       "t0": 13.86,
+       "t1": 14.94
+      },
+      {
+       "w": "passe",
+       "t0": 14.94,
+       "t1": 15.08
+      },
+      {
+       "w": "en",
+       "t0": 15.08,
+       "t1": 15.23
+      },
+      {
+       "w": "V",
+       "t0": 15.23,
+       "t1": 15.96
+      },
+      {
+       "w": "huit.",
+       "t0": 15.96,
+       "t1": 16.07
+      },
+      {
+       "w": "Et",
+       "t0": 16.2,
+       "t1": 16.32
+      },
+      {
+       "w": "Ideogram",
+       "t0": 16.32,
+       "t1": 17.11
+      },
+      {
+       "w": "sort",
+       "t0": 17.11,
+       "t1": 17.2
+      },
+      {
+       "w": "sa",
+       "t0": 17.2,
+       "t1": 17.3
+      },
+      {
+       "w": "version",
+       "t0": 17.3,
+       "t1": 17.62
+      },
+      {
+       "w": "quatre.",
+       "t0": 17.62,
+       "t1": 17.86
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "usages",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 18.29,
+   "end": 31.25,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Alors, si tu veux… Du texte lisible sur une affiche ? Ideogram. Un visuel pour tes réseaux ? Canva. Une image vraiment artistique ? Midjourney. Un usage pro, sans souci de droits ? Firefly.",
+     "cap": "Alors, si tu veux… Du texte lisible sur une affiche ? Ideogram. Un visuel pour tes réseaux ? Canva. Une image vraiment artistique ? Midjourney. Un usage pro, sans souci de droits ? Firefly.",
+     "start": 18.39,
+     "end": 30.87,
+     "words": [
+      {
+       "w": "Alors,",
+       "t0": 18.39,
+       "t1": 18.95
+      },
+      {
+       "w": "si",
+       "t0": 19.64,
+       "t1": 19.76
+      },
+      {
+       "w": "tu",
+       "t0": 19.76,
+       "t1": 19.88
+      },
+      {
+       "w": "veux…",
+       "t0": 19.88,
+       "t1": 19.93
+      },
+      {
+       "w": "Du",
+       "t0": 19.88,
+       "t1": 19.99
+      },
+      {
+       "w": "texte",
+       "t0": 19.99,
+       "t1": 20.13
+      },
+      {
+       "w": "lisible",
+       "t0": 20.13,
+       "t1": 20.5
+      },
+      {
+       "w": "sur",
+       "t0": 20.5,
+       "t1": 20.59
+      },
+      {
+       "w": "une",
+       "t0": 20.59,
+       "t1": 20.67
+      },
+      {
+       "w": "affiche",
+       "t0": 20.67,
+       "t1": 20.84
+      },
+      {
+       "w": "?",
+       "t0": 20.84,
+       "t1": 21.09
+      },
+      {
+       "w": "Ideogram.",
+       "t0": 21.54,
+       "t1": 22.03
+      },
+      {
+       "w": "Un",
+       "t0": 22.72,
+       "t1": 22.87
+      },
+      {
+       "w": "visuel",
+       "t0": 22.87,
+       "t1": 23.17
+      },
+      {
+       "w": "pour",
+       "t0": 23.17,
+       "t1": 23.29
+      },
+      {
+       "w": "tes",
+       "t0": 23.29,
+       "t1": 23.34
+      },
+      {
+       "w": "réseaux",
+       "t0": 23.29,
+       "t1": 23.47
+      },
+      {
+       "w": "?",
+       "t0": 23.47,
+       "t1": 23.61
+      },
+      {
+       "w": "Canva.",
+       "t0": 24.19,
+       "t1": 24.45
+      },
+      {
+       "w": "Une",
+       "t0": 25.27,
+       "t1": 25.42
+      },
+      {
+       "w": "image",
+       "t0": 25.42,
+       "t1": 26.24
+      },
+      {
+       "w": "vraiment",
+       "t0": 26.24,
+       "t1": 26.38
+      },
+      {
+       "w": "artistique",
+       "t0": 26.38,
+       "t1": 27.2
+      },
+      {
+       "w": "?",
+       "t0": 27.2,
+       "t1": 27.44
+      },
+      {
+       "w": "Midjourney.",
+       "t0": 28.21,
+       "t1": 28.91
+      },
+      {
+       "w": "Un",
+       "t0": 29.08,
+       "t1": 29.26
+      },
+      {
+       "w": "usage",
+       "t0": 29.26,
+       "t1": 29.4
+      },
+      {
+       "w": "pro,",
+       "t0": 29.4,
+       "t1": 29.45
+      },
+      {
+       "w": "sans",
+       "t0": 29.4,
+       "t1": 29.48
+      },
+      {
+       "w": "souci",
+       "t0": 29.48,
+       "t1": 29.57
+      },
+      {
+       "w": "de",
+       "t0": 29.57,
+       "t1": 29.67
+      },
+      {
+       "w": "droits",
+       "t0": 29.67,
+       "t1": 30.46
+      },
+      {
+       "w": "?",
+       "t0": 30.46,
+       "t1": 30.51
+      },
+      {
+       "w": "Firefly.",
+       "t0": 30.46,
+       "t1": 30.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "metiers",
+   "bg": "#E8F3FB",
+   "caption": true,
+   "start": 31.25,
+   "end": 41.29,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Et selon ton métier. Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft.",
+     "cap": "Et selon ton métier. Équipe marketing ? Firefly. Artiste ? Midjourney. Créateur de contenu ? Canva. Designer de marque ? Recraft.",
+     "start": 31.35,
+     "end": 40.91,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 31.35,
+       "t1": 31.4
+      },
+      {
+       "w": "selon",
+       "t0": 31.37,
+       "t1": 31.48
+      },
+      {
+       "w": "ton",
+       "t0": 31.48,
+       "t1": 31.57
+      },
+      {
+       "w": "métier.",
+       "t0": 31.57,
+       "t1": 31.62
+      },
+      {
+       "w": "Équipe",
+       "t0": 31.57,
+       "t1": 31.81
+      },
+      {
+       "w": "marketing",
+       "t0": 31.81,
+       "t1": 32.02
+      },
+      {
+       "w": "?",
+       "t0": 32.02,
+       "t1": 32.16
+      },
+      {
+       "w": "Firefly.",
+       "t0": 32.67,
+       "t1": 33.16
+      },
+      {
+       "w": "Artiste",
+       "t0": 33.16,
+       "t1": 34.03
+      },
+      {
+       "w": "?",
+       "t0": 34.03,
+       "t1": 34.21
+      },
+      {
+       "w": "Midjourney.",
+       "t0": 34.81,
+       "t1": 35.24
+      },
+      {
+       "w": "Créateur",
+       "t0": 35.74,
+       "t1": 36.92
+      },
+      {
+       "w": "de",
+       "t0": 36.92,
+       "t1": 37.06
+      },
+      {
+       "w": "contenu",
+       "t0": 37.06,
+       "t1": 37.44
+      },
+      {
+       "w": "?",
+       "t0": 37.44,
+       "t1": 37.6
+      },
+      {
+       "w": "Canva.",
+       "t0": 38.24,
+       "t1": 38.53
+      },
+      {
+       "w": "Designer",
+       "t0": 39.2,
+       "t1": 40.45
+      },
+      {
+       "w": "de",
+       "t0": 40.45,
+       "t1": 40.5
+      },
+      {
+       "w": "marque",
+       "t0": 40.45,
+       "t1": 40.5
+      },
+      {
+       "w": "?",
+       "t0": 40.45,
+       "t1": 40.6
+      },
+      {
+       "w": "Recraft.",
+       "t0": 40.6,
+       "t1": 40.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pieges",
+   "bg": "#FBF1ED",
+   "caption": true,
+   "start": 41.29,
+   "end": 52.53,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Et attention au gratuit. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.",
+     "cap": "Et attention au gratuit. Midjourney n'a pas d'essai gratuit sur son site. Gemini garde sa meilleure version pour les payants. Chez Firefly, les crédits gratuits expirent au bout d'un mois. Et Canva limite ton IA chaque mois.",
+     "start": 41.39,
+     "end": 52.15,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 41.39,
+       "t1": 41.57
+      },
+      {
+       "w": "attention",
+       "t0": 41.57,
+       "t1": 41.96
+      },
+      {
+       "w": "au",
+       "t0": 41.96,
+       "t1": 42.05
+      },
+      {
+       "w": "gratuit.",
+       "t0": 42.05,
+       "t1": 42.26
+      },
+      {
+       "w": "Midjourney",
+       "t0": 42.84,
+       "t1": 43.36
+      },
+      {
+       "w": "n'a",
+       "t0": 43.36,
+       "t1": 43.41
+      },
+      {
+       "w": "pas",
+       "t0": 43.36,
+       "t1": 43.45
+      },
+      {
+       "w": "d'essai",
+       "t0": 43.45,
+       "t1": 43.62
+      },
+      {
+       "w": "gratuit",
+       "t0": 43.62,
+       "t1": 43.77
+      },
+      {
+       "w": "sur",
+       "t0": 43.77,
+       "t1": 43.91
+      },
+      {
+       "w": "son",
+       "t0": 43.91,
+       "t1": 44.1
+      },
+      {
+       "w": "site.",
+       "t0": 44.1,
+       "t1": 44.15
+      },
+      {
+       "w": "Gemini",
+       "t0": 44.1,
+       "t1": 45.51
+      },
+      {
+       "w": "garde",
+       "t0": 45.51,
+       "t1": 45.68
+      },
+      {
+       "w": "sa",
+       "t0": 45.68,
+       "t1": 45.73
+      },
+      {
+       "w": "meilleure",
+       "t0": 45.68,
+       "t1": 46.08
+      },
+      {
+       "w": "version",
+       "t0": 46.08,
+       "t1": 46.17
+      },
+      {
+       "w": "pour",
+       "t0": 46.17,
+       "t1": 46.22
+      },
+      {
+       "w": "les",
+       "t0": 46.17,
+       "t1": 46.28
+      },
+      {
+       "w": "payants.",
+       "t0": 46.28,
+       "t1": 46.52
+      },
+      {
+       "w": "Chez",
+       "t0": 46.52,
+       "t1": 46.57
+      },
+      {
+       "w": "Firefly,",
+       "t0": 46.52,
+       "t1": 46.97
+      },
+      {
+       "w": "les",
+       "t0": 47.58,
+       "t1": 47.84
+      },
+      {
+       "w": "crédits",
+       "t0": 47.84,
+       "t1": 48.52
+      },
+      {
+       "w": "gratuits",
+       "t0": 48.52,
+       "t1": 48.76
+      },
+      {
+       "w": "expirent",
+       "t0": 48.76,
+       "t1": 49.09
+      },
+      {
+       "w": "au",
+       "t0": 49.09,
+       "t1": 49.19
+      },
+      {
+       "w": "bout",
+       "t0": 49.19,
+       "t1": 49.38
+      },
+      {
+       "w": "d'un",
+       "t0": 49.38,
+       "t1": 49.76
+      },
+      {
+       "w": "mois.",
+       "t0": 49.76,
+       "t1": 49.9
+      },
+      {
+       "w": "Et",
+       "t0": 50.44,
+       "t1": 50.6
+      },
+      {
+       "w": "Canva",
+       "t0": 50.6,
+       "t1": 50.81
+      },
+      {
+       "w": "limite",
+       "t0": 50.81,
+       "t1": 51.42
+      },
+      {
+       "w": "ton",
+       "t0": 51.42,
+       "t1": 51.63
+      },
+      {
+       "w": "IA",
+       "t0": 51.63,
+       "t1": 51.85
+      },
+      {
+       "w": "chaque",
+       "t0": 51.85,
+       "t1": 51.98
+      },
+      {
+       "w": "mois.",
+       "t0": 51.98,
+       "t1": 52.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "caption": true,
+   "start": 52.53,
+   "end": 57.53,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant « image ».",
+     "cap": "Retrouve le détail de tout ça en commentant « image ».",
+     "start": 52.63,
+     "end": 55.25,
+     "words": [
+      {
+       "w": "Retrouve",
+       "t0": 52.67,
+       "t1": 52.93
+      },
+      {
+       "w": "le",
+       "t0": 52.93,
+       "t1": 52.98
+      },
+      {
+       "w": "détail",
+       "t0": 52.93,
+       "t1": 53.15
+      },
+      {
+       "w": "de",
+       "t0": 53.15,
+       "t1": 53.2
+      },
+      {
+       "w": "tout",
+       "t0": 53.15,
+       "t1": 53.56
+      },
+      {
+       "w": "ça",
+       "t0": 53.56,
+       "t1": 53.86
+      },
+      {
+       "w": "en",
+       "t0": 53.86,
+       "t1": 54.08
+      },
+      {
+       "w": "commentant",
+       "t0": 54.08,
+       "t1": 54.71
+      },
+      {
+       "w": "«",
+       "t0": 54.71,
+       "t1": 54.79
+      },
+      {
+       "w": "image",
+       "t0": 54.79,
+       "t1": 55.03
+      },
+      {
+       "w": "».",
+       "t0": 55.03,
+       "t1": 55.24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
