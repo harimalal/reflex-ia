@@ -3,18 +3,18 @@
   "id": "s1",
   "scene": "intro",
   "attendu": "Ce reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
-  "entendu": "Ce Reel, c'est Claude Code qui l'a monté. Et je ne lui ai parlé qu'en français.",
+  "entendu": "Ce reel, c'est Claude Code qui l'a monté, et je ne lui ai parlé qu'en français.",
   "similarite": 1.0,
-  "parole_s": 3.79,
+  "parole_s": 3.21,
   "ok_texte": true
  },
  {
   "id": "s2",
   "scene": "systeme",
   "attendu": "Un reel, ça prend des heures. Ici, c'est un système : quatre skills, cinq étapes.",
-  "entendu": "Un Reel, ça prend des heures. Ici, c'est un système. Quatre skills, cinq étapes.",
+  "entendu": "Un Reel ça prend des heures. Ici, c'est un système. Quatre skills, cinq étapes.",
   "similarite": 1.0,
-  "parole_s": 4.56,
+  "parole_s": 4.17,
   "ok_texte": true
  },
  {
@@ -23,7 +23,7 @@
   "attendu": "Étape un, le sujet. Je demande les tendances, les concurrents, et les vidéos qui surperforment.",
   "entendu": "Étape un, le sujet. Je demande les tendances, les concurrents et les vidéos qui surperforment.",
   "similarite": 1.0,
-  "parole_s": 4.67,
+  "parole_s": 4.45,
   "ok_texte": true
  },
  {
@@ -32,25 +32,25 @@
   "attendu": "Étape deux, le fond. Le skill de recherche vérifie chaque fait sur les sites officiels.",
   "entendu": "Étape deux, le fond. Le skill de recherche vérifie chaque fait sur les sites officiels.",
   "similarite": 1.0,
-  "parole_s": 4.2,
+  "parole_s": 3.9,
   "ok_texte": true
  },
  {
   "id": "s5",
   "scene": "script",
   "attendu": "Étape trois, le script. Deux skills, style et voix, l'écrivent en quatre temps.",
-  "entendu": "Étape trois, le script. Deux skills, style et voix, l'écrivent en quatre temps.",
-  "similarite": 1.0,
-  "parole_s": 4.23,
+  "entendu": "Étape trois, le script. Deux skills : style et voix, l'écrire en quatre temps.",
+  "similarite": 0.97,
+  "parole_s": 3.99,
   "ok_texte": true
  },
  {
   "id": "s6",
   "scene": "montage",
-  "attendu": "Étape quatre, le montage. Le skill reel-histoire monte la vidéo, la voix, les animations et les sons.",
-  "entendu": "Étape quatre : le montage. Le skill relie l'histoire, monte la vidéo, la voix, les animations et les sons.",
-  "similarite": 0.97,
-  "parole_s": 5.88,
+  "attendu": "Étape quatre, le montage. Le skill de montage monte la vidéo, avec la voix, les animations et les sons.",
+  "entendu": "Étape quatre : le montage. Le skill de montage monte la vidéo avec la voix, les animations,",
+  "similarite": 0.93,
+  "parole_s": 4.54,
   "ok_texte": true
  },
  {
@@ -59,7 +59,7 @@
   "attendu": "Étape cinq, la retouche. Je corrige en une phrase.",
   "entendu": "Étape cinq, la retouche. Je corrige en une phrase.",
   "similarite": 1.0,
-  "parole_s": 2.69,
+  "parole_s": 2.56,
   "ok_texte": true
  },
  {
@@ -68,34 +68,34 @@
   "attendu": "Moi, je choisis le sujet et je valide. Claude fait le reste.",
   "entendu": "Moi, je choisis le sujet et je valide. Claude fait le reste.",
   "similarite": 1.0,
-  "parole_s": 3.06,
+  "parole_s": 2.73,
   "ok_texte": true
  },
  {
   "id": "s9",
   "scene": "outils",
   "attendu": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, vingt dollars par mois. La voix passe par l'API de Google, et FFmpeg assemble le tout.",
-  "entendu": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, vingt dollars par mois. La voix passe par l'API de Google, et FFmpeg assemble le tout. Résultat ?",
-  "similarite": 0.97,
-  "parole_s": 7.97,
+  "entendu": "Presque tout est gratuit. Claude Code est inclus dès l'abonnement Pro, vingt dollars par mois. La voix passe par l'API de Google, et FFmpeg assemble tout.",
+  "similarite": 0.99,
+  "parole_s": 6.67,
   "ok_texte": true
  },
  {
   "id": "s10",
   "scene": "resultat",
-  "attendu": "Résultat : seize reels en cinq jours, tous faits comme ça.",
-  "entendu": "Seize reels en cinq jours tous faits comme ça.",
-  "similarite": 0.91,
-  "parole_s": 2.02,
+  "attendu": "Seize reels en cinq jours, tous faits comme ça.",
+  "entendu": "Seize reels en cinq jours, tout se fait comme ça.",
+  "similarite": 0.96,
+  "parole_s": 2.09,
   "ok_texte": true
  },
  {
   "id": "k1",
   "scene": "cta",
   "attendu": "Retrouve le détail de tout ça en commentant « système », et je t'envoie le protocole complet !",
-  "entendu": "Retrouve le détail de tout ça en commentant système et je t'envoie le protocole complet.",
-  "similarite": 1.0,
-  "parole_s": 3.67,
+  "entendu": "Retrouve le détail de tout ça en commentaire système et je t'envoie le protocole complet.",
+  "similarite": 0.97,
+  "parole_s": 3.76,
   "ok_texte": true
  }
 ]
