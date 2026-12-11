@@ -1,0 +1,143 @@
+{
+ "_note": "Reel n°16 v7 (10/12/2026) : « Ton texte sent l'IA ? » ; format tutoriel adapté (post avec tics surlignés, cartes Wikipédia/StoryScope, ChatGPT qui se remplit, avant/après empilés, bonus) ; plan large ; voix Zubenelgenubi en UNE prise, sans tempo. Sources : voir ../2026-11-30_reel-texte-sent-ia/SCRIPT.md.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zubenelgenubi",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "gap_sentence": 0.22,
+ "gap_scene": 0.5,
+ "lead": 0.1,
+ "tail": 0.38,
+ "nombres_autorises": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "61",
+  "608",
+  "61 608",
+  "2026",
+  "8"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 40,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "min": 3.2,
+   "caption": false,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Ton texte a l'air écrit par une IA ? Tes lecteurs le voient tout de suite.",
+     "cap": "Ton texte a l'air écrit par une IA ? Tes lecteurs le voient tout de suite."
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Regarde ce post. Il y a « pas seulement… mais aussi », un tiret long, « de plus », « crucial », et « j'espère que cela t'aide ». Cinq tics d'IA.",
+     "cap": "Regarde ce post. Il y a « pas seulement… mais aussi », un tiret long, « de plus », « crucial », et « j'espère que cela t'aide ». Cinq tics d'IA.",
+     "anchors": {
+      "Regarde": 0.15,
+      "Il": 0.65,
+      "pas": 0.89,
+      "seulement…": 1.09,
+      "mais": 1.34,
+      "aussi": 1.49,
+      "un": 2.04,
+      "tiret": 2.19,
+      "de": 2.9,
+      "plus": 3.09,
+      "crucial": 3.82,
+      "et": 4.49,
+      "j'espère": 4.93,
+      "que": 5.24,
+      "cela": 5.39,
+      "t'aide": 5.59,
+      "Cinq": 6.19,
+      "tics": 6.39
+     }
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "bg": "#E8F3FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Les contributeurs de Wikipédia en ont même fait la liste. Et une étude de l'université du Maryland, sur plus de soixante mille histoires, montre que l'IA explique trop, et lisse tout.",
+     "cap": "Les contributeurs de Wikipédia en ont même fait la liste. Et une étude de l'université du Maryland, sur plus de soixante mille histoires, montre que l'IA explique trop, et lisse tout."
+    },
+    {
+     "id": "s4",
+     "voice": "Lui dire « fais plus humain » ne suffit pas. Il faut lui dire quoi éviter.",
+     "cap": "Lui dire « fais plus humain » ne suffit pas. Il faut lui dire quoi éviter."
+    }
+   ]
+  },
+  {
+   "id": "methode",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Colle ton texte dans ChatGPT. Ajoute ces règles. Pas de « non seulement, mais aussi ». Pas de tirets longs. Pas de mots creux. Des phrases courtes, comme à l'oral. Et pas de morale à la fin. Et tu envoies.",
+     "cap": "Colle ton texte dans ChatGPT. Ajoute ces règles. Pas de « non seulement, mais aussi ». Pas de tirets longs. Pas de mots creux. Des phrases courtes, comme à l'oral. Et pas de morale à la fin. Et tu envoies."
+    }
+   ]
+  },
+  {
+   "id": "apres",
+   "bg": "#EAF7F1",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Résultat : un texte direct, qui sonne comme toi.",
+     "cap": "Résultat : un texte direct, qui sonne comme toi."
+    }
+   ]
+  },
+  {
+   "id": "bonus",
+   "bg": "#F6F5FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et pour ne plus jamais le répéter, colle ces règles dans tes instructions personnalisées.",
+     "cap": "Et pour ne plus jamais le répéter, colle ces règles dans tes instructions personnalisées."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "min": 5,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Retrouve le détail de tout ça en commentant « texte ».",
+     "cap": "Retrouve le détail de tout ça en commentant « texte »."
+    }
+   ]
+  }
+ ]
+}

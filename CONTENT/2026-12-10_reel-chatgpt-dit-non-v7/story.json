@@ -87,8 +87,8 @@
    "sentences": [
     {
      "id": "s8",
-     "voice": "Même question… et là, il te pose les bonnes questions avant de te laisser foncer.",
-     "cap": "Même question… et là, il te pose les bonnes questions avant de te laisser foncer."
+     "voice": "Même question… et là, il te pose les bonnes questions, avant de te laisser foncer.",
+     "cap": "Même question… et là, il te pose les bonnes questions, avant de te laisser foncer."
     }
    ]
   },
@@ -113,10 +113,13 @@
    "sentences": [
     {
      "id": "k1",
-     "voice": "Retrouve le détail de tout ça en commentant « non », et je t'envoie les quatre lignes.",
-     "cap": "Retrouve le détail de tout ça en commentant « non », et je t'envoie les quatre lignes."
+     "voice": "Retrouve le détail de tout ça en commentant « règle », et je te l'envoie !",
+     "cap": "Retrouve le détail de tout ça en commentant « règle », et je te l'envoie !"
     }
    ]
   }
- ]
+ ],
+ "force_end": {
+  "s6": 29.97
+ }
 }

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "Ton texte a l'air écrit par une IA ? Tes lecteurs le voient tout de suite.",
+  "entendu": "Ton texte a l'air écrit par une IA ? Tes lecteurs le voient tout de suite. Regarde le post.",
+  "similarite": 0.9,
+  "parole_s": 3.98,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "avant",
+  "attendu": "Regarde ce post. Il y a « pas seulement… mais aussi », un tiret long, « de plus », « crucial », et « j'espère que cela t'aide ». Cinq tics d'IA.",
+  "entendu": "Il y a pas seulement mais aussi un tiret long de plus crucial et j'espère que cela t'aide. Cinq tic d'IA",
+  "similarite": 0.92,
+  "parole_s": 7.19,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "contexte",
+  "attendu": "Les contributeurs de Wikipédia en ont même fait la liste. Et une étude de l'université du Maryland, sur plus de soixante mille histoires, montre que l'IA explique trop, et lisse tout.",
+  "entendu": "Les contributeurs de Wikipédia en ont même fait la liste. Une étude de l'université du Maryland sur plus de soixante mille histoires montre que l'IA explique trop et lisse",
+  "similarite": 0.98,
+  "parole_s": 8.26,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "contexte",
+  "attendu": "Lui dire « fais plus humain » ne suffit pas. Il faut lui dire quoi éviter.",
+  "entendu": "Lui dire « fais plus humain » ne suffit pas. Il faut lui dire quoi éviter.",
+  "similarite": 1.0,
+  "parole_s": 3.82,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "methode",
+  "attendu": "Colle ton texte dans ChatGPT. Ajoute ces règles. Pas de « non seulement, mais aussi ». Pas de tirets longs. Pas de mots creux. Des phrases courtes, comme à l'oral. Et pas de morale à la fin. Et tu envoies.",
+  "entendu": "Colle ton texte dans ChatGPT, ajoute ces règles : pas de « non seulement mais aussi », pas de tiret long, pas de mots creux, des phrases courtes comme à l'oral, et pas de morale à la fin. Et tu envoies.",
+  "similarite": 0.99,
+  "parole_s": 10.29,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "apres",
+  "attendu": "Résultat : un texte direct, qui sonne comme toi.",
+  "entendu": "Résultat, un texte direct qui sonne comme toi.",
+  "similarite": 1.0,
+  "parole_s": 2.31,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "bonus",
+  "attendu": "Et pour ne plus jamais le répéter, colle ces règles dans tes instructions personnalisées.",
+  "entendu": "Et pour ne plus jamais le répéter, colle ces règles dans tes instructions personnalisées.",
+  "similarite": 1.0,
+  "parole_s": 3.44,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Retrouve le détail de tout ça en commentant « texte ».",
+  "entendu": "Retrouve le détail de tout ça en commentant texte.",
+  "similarite": 1.0,
+  "parole_s": 2.36,
+  "ok_texte": true
+ }
+]

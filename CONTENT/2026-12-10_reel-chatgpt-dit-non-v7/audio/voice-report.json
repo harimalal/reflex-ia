@@ -1,0 +1,83 @@
+[
+ {
+  "id": "s1",
+  "scene": "intro",
+  "attendu": "ChatGPT te donne toujours raison ? Il valide même tes pires idées.",
+  "entendu": "ChatGPT te donne toujours raison ? Il valide même tes pires idées.",
+  "similarite": 1.0,
+  "parole_s": 3.64,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "avant",
+  "attendu": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies… et il applaudit.",
+  "entendu": "Regarde. Tu lui dis que tu quittes ton job pour vendre des bougies, et il applaudit.",
+  "similarite": 1.0,
+  "parole_s": 4.21,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "contexte",
+  "attendu": "Fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
+  "entendu": "Fin octobre, OpenAI a corrigé sa version gratuite pour qu'elle soit moins d'accord avec toi.",
+  "similarite": 1.0,
+  "parole_s": 3.77,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "contexte",
+  "attendu": "Mais tu peux le régler toi-même, en trente secondes.",
+  "entendu": "Mais tu peux le régler toi-même en trente secondes.",
+  "similarite": 1.0,
+  "parole_s": 2.16,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "reglage",
+  "attendu": "Ouvre les paramètres. Va dans Personnalisation. Puis dans les instructions personnalisées.",
+  "entendu": "Ouvre les paramètres, va dans personnalisation, puis dans les instructions personnalisées.",
+  "similarite": 1.0,
+  "parole_s": 4.46,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "reglage",
+  "attendu": "Colle ces quatre lignes. Dis-moi franchement quand je me trompe. Commence par les points faibles. Si tu n'es pas sûr, dis-le. Et zéro compliment inutile. Puis enregistre.",
+  "entendu": "Colle ces quatre lignes, dis-moi franchement quand je me trompe, commence par les points faibles, si tu n'es pas sûr dis-le, et zéro compliment inutile. Puis enregistre. Même question.",
+  "similarite": 0.96,
+  "parole_s": 9.1,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "apres",
+  "attendu": "Même question… et là, il te pose les bonnes questions, avant de te laisser foncer.",
+  "entendu": "Et là, il te pose les bonnes questions avant de te laisser foncer.",
+  "similarite": 0.9,
+  "parole_s": 2.66,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "bonus",
+  "attendu": "Ça marche aussi avec Claude : colle les mêmes lignes dans les préférences de ton profil.",
+  "entendu": "Ça marche aussi avec Claude, colle les mêmes lignes dans les préférences de ton profil.",
+  "similarite": 1.0,
+  "parole_s": 3.23,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Retrouve le détail de tout ça en commentant « règle », et je te l'envoie !",
+  "entendu": "Retrouve le détail de tout ça en commentant règle et je te l'envoie.",
+  "similarite": 1.0,
+  "parole_s": 3.26,
+  "ok_texte": true
+ }
+]

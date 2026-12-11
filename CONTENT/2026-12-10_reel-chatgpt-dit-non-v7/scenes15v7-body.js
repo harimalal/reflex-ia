@@ -142,9 +142,9 @@ scene('bonus', ['Ça marche avec Claude', 'Préférences de ton profil', 'Interf
 });
 
 /* ----- 6 — appel : « Retrouve le détail de tout ça en commentant « non » » → « non » tapé, les 4 lignes arrivent ----- */
-scene('cta', ['Commente « non »', 'non', 'Les 4 lignes à copier', 'ChatGPT', 'Claude'], (root, m) => {
+scene('cta', ['Commente « règle »', 'règle', 'Les 4 lignes à copier', 'ChatGPT', 'Claude'], (root, m) => {
   const k1 = S(m, 'k1');
-  const lab = swap(root, 'lbl w', [{ html: 'Commente « <span class="hl" style="margin:0 .08em;--p:1">non</span> »', a: k1.start - .1 }], 84, LAB_Y, 846, LAB_H);
+  const lab = swap(root, 'lbl w', [{ html: 'Commente « <span class="hl" style="margin:0 .08em;--p:1">règle</span> »', a: k1.start - .1 }], 84, LAB_Y, 846, LAB_H);
   const bs = ['chatgpt', 'claude'].map((k, i) => tile(root, k, 540 - 150 - 14 + i * 178, 470, 150));
   const cm = mk(root, 'abs', null); cm.dataset.deco = ''; place(cm, 84, 740, 912, 200); cm.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
   const av = mk(cm, 'abs', null); av.dataset.deco = ''; place(av, 34, 50, 100, 100); av.style.cssText += ';border-radius:50%;background:#C9C4F2';
@@ -153,7 +153,7 @@ scene('cta', ['Commente « non »', 'non', 'Les 4 lignes à copier', 'ChatGPT', 
   const doc = mk(root, 'abs', null); doc.dataset.deco = ''; place(doc, 84, 1010, 912, 300); doc.style.cssText += ';background:#fff;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.35)';
   const di = mk(doc, 'abs', PDFI); di.dataset.deco = ''; place(di, 40, 70, 150, 160);
   const dt = txt(doc, 'mname', 'Les 4 lignes à copier', 224, 40, 650, 220); dt.style.cssText += ';display:flex;align-items:center;font:900 64px/1.1 var(--font);color:#0F1020;letter-spacing:-.02em';
-  const WORD = 'non', typeAt = wt(k1, 'commentant') + .25, ST = .16, tSend = typeAt + WORD.length * ST + .15, tDoc = Math.max(wt(k1, 'envoie') - .1, tSend + .3);
+  const WORD = 'règle', typeAt = wt(k1, 'commentant') + .25, ST = .16, tSend = typeAt + WORD.length * ST + .15, tDoc = Math.max(wt(k1, 'envoie') - .1, tSend + .3);
   ev('whoosh', m.start + .2, { dur: .5 }); bs.forEach((_, i) => ev('pop', m.start + .35 + i * .08)); WORD.split('').forEach((_, i) => ev('tick', typeAt + i * ST, { f: 2600 + i * 40 })); ev('pop', tSend); ev('ding', tSend + .1, { f: 1174 }); ev('ding', tDoc + .3, { f: 1568 });
   return t => { lab(t);
     bs.forEach((e, i) => { const p = P(t, m.start + .35 + i * .08, .45); put(e, { y: (1 - eoBack(p)) * 200 + Math.sin(t * 1.6 + i) * 5 * p, r: Math.sin(t + i) * 3 * p, s: .6 + .4 * eoBack(p), op: cl(p * 3) }); });
