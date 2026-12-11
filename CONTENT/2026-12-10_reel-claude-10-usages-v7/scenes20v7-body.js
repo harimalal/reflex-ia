@@ -129,14 +129,16 @@ scene('intro', KWS.flat(), (root, m) => {
    Chaque usage = une fenêtre qui travaille : curseur et clics, saisie accélérée, blocs d'outils qui lisent puis cochent, document qui défile, caméra qui zoome.
    Vraies pages : captures de claude.com (connecteurs, fichiers, recherche web, Claude in Chrome) et de reflex-ia.com. Interface claude.ai, Gmail,
    lecteur de documents, appli : reconstitués au plus près (signalés « Reconstitution »), contenus d'exemple. */
+/* v7 : plan large, pas de mouvement de caméra dans les fenêtres (0 = fixe) */
+const CAMK = 0;
 const camV4 = (k, t) => { if (t <= k[0].t) return k[0]; for (let i = 0; i < k.length - 1; i++) { const a = k[i], b = k[i + 1]; if (t < b.t) { const p = io(P(t, a.t, b.t - a.t)); return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p), z: lerp(a.z, b.z, p) }; } } return k[k.length - 1]; };
 const valAt = (k, t) => { if (t <= k[0].t) return k[0].v; for (let i = 0; i < k.length - 1; i++) { const a = k[i], b = k[i + 1]; if (t < b.t) return lerp(a.v, b.v, io(P(t, a.t, b.t - a.t))); } return k[k.length - 1].v; };
 /* fenêtre d'application : « stage » = contenu qui zoome (caméra), barre de la fenêtre fixe */
-function app4(root, { tab = 'claude.ai', speed = '×8', bg = CA.bg, wy = WY, wh = WH } = {}) {
+function app4(root, { tab = 'claude.ai', speed = '', bg = CA.bg, wy = WY, wh = WH } = {}) {
   const W = win(root, 40, wy, CW, wh, [tab], 'Reconstitution'); const v = W.view; v.style.background = bg; const VH = wh - 70;
   if (speed) { const sp = pill(W.bar, 'Accéléré ' + speed, CW - 26 - 250 - 230, 14, 218, 44, '#0F1020', 25); sp.style.color = '#fff'; }
   const st = mk(v, 'abs', null); st.dataset.deco = ''; st.dataset.bleed = ''; place(st, 0, 0, CW, VH); st.style.transformOrigin = '0 0';
-  return { W, v, st, VH, tab: W.tabEls[0], cam: (t, k) => { const c = camV4(k, t); st.style.transform = `scale(${c.z.toFixed(4)}) translate(${(-c.x).toFixed(1)}px,${(-c.y).toFixed(1)}px)`; return c; } };
+  return { W, v, st, VH, tab: W.tabEls[0], cam: (t, k) => { const c0 = camV4(k, t), c = { x: c0.x * CAMK, y: c0.y * CAMK, z: 1 + (c0.z - 1) * CAMK }; st.style.transform = `scale(${c.z.toFixed(4)}) translate(${(-c.x).toFixed(1)}px,${(-c.y).toFixed(1)}px)`; return c; } };
 }
 /* fil de discussion claude.ai : en-tête, zone défilante (feed), champ de saisie ; C.inp / C.sb compatibles caType */
 function chat4(A, title) {
@@ -536,3 +538,6 @@ scene('cta', ['Commente « 10 »', '10', 'Je t\'envoie les 10 prompts'], (root, 
     const sp = P(t, tSend, .3); snd.style.transform = `scale(${1 + .25 * Math.sin(sp * Math.PI)})`; snd.style.background = sp >= 1 ? 'var(--green)' : '#6C5CE7';
     const pd = P(t, Math.max(tDoc, tSend + .2), .5); put(doc, { y: (1 - eoBack(pd)) * 220 + Math.sin(t * 1.4) * 6 * pd, s: .9 + .1 * eoBack(pd), op: cl(pd * 3) }); doc.style.visibility = pd <= 0 ? 'hidden' : 'visible'; };
 });
+
+/* v7 : plus de « REFLEX·IA » persistant dans les scènes (couverture et intro animée gardent la marque) */
+if (typeof brand !== 'undefined') brand.style.display = 'none';
