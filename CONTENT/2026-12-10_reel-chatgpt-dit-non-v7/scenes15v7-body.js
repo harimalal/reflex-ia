@@ -1,4 +1,4 @@
-OUV.pillY = 1330;
+OUV.pillY = 1492;
 ORIG.reglage = ['#F1EFFD', 'rgba(108,92,231,.16)', 'rgba(59,139,212,.12)'];
 const V11 = '#6C5CE7', R11 = '#E5383B', GR11 = '#0E8F5F';
 /* v7 : cartes pleine hauteur (x 75 → 1005, y 450 → 1450), plan large, titres par idée (titres()) */

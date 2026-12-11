@@ -304,7 +304,7 @@ const ctr = r => ({ x: (r.x + r.w / 2) * F, y: (r.y + r.h / 2) * F });
 const camTop = (z, x = 540) => ({ x, y: 320 / z, z });   // haut de page à 640 px de l'écran : l'en-tête du site se voit sous l'étiquette
 
 /* ===== reel n°16 v7 — « Ton texte sent l'IA ? ». Standard Reflex IA. ===== */
-const LAYERS = [{"k":"bg","x":0,"y":0,"w":1080,"h":1920},{"k":"brand0","x":227,"y":220,"w":474,"h":236,"cx":463.625,"cy":338},{"k":"brand1","x":553,"y":220,"w":321,"h":236,"cx":713.484375,"cy":338},{"k":"ttl","x":0,"y":370,"w":1080,"h":430,"cx":540,"cy":584.625},{"k":"tag","x":40,"y":870,"w":356,"h":214,"cx":217.6953125,"cy":977},{"k":"pill","x":166,"y":1520,"w":748,"h":264,"cx":540,"cy":1652},{"k":"it0","x":37,"y":965,"w":1006,"h":328,"cx":540.0000076293945,"cy":1129},{"k":"it1","x":37,"y":1135,"w":1006,"h":328,"cx":540.0000076293945,"cy":1299},{"k":"it2","x":37,"y":1305,"w":1006,"h":328,"cx":540.0000076293945,"cy":1469}];
+const LAYERS = [{"k":"bg","x":0,"y":0,"w":1080,"h":1920},{"k":"brand0","x":227,"y":220,"w":474,"h":236,"cx":463.625,"cy":338},{"k":"brand1","x":553,"y":220,"w":321,"h":236,"cx":713.484375,"cy":338},{"k":"ttl","x":0,"y":370,"w":1080,"h":430,"cx":540,"cy":584.625},{"k":"tag","x":40,"y":740,"w":356,"h":214,"cx":217.6953125,"cy":847},{"k":"pill","x":166,"y":1520,"w":748,"h":264,"cx":540,"cy":1652},{"k":"it0","x":37,"y":815,"w":1006,"h":328,"cx":540.0000076293945,"cy":978.9999694824219},{"k":"it1","x":37,"y":955,"w":1006,"h":328,"cx":540.0000076293945,"cy":1119},{"k":"it2","x":37,"y":1095,"w":1006,"h":328,"cx":540.0000076293945,"cy":1259}];
 /* ===== commun (standard Reflex IA, validé par Hari le 30/11/2026) : ouverture jamais figée + sous-titres en bas, sur une ligne, mot surligné de la couleur de la scène =====
    À coller au début de scenesNN.js (après le commentaire d'en-tête), précédé de « const LAYERS = <assets/layers/layers.json>; » (node layers.cjs <dossier>).
    Dans scenesNN.js : scene('intro', [], introCover);  —  dans story.html, __setTime appelle window.__subs(t) (déjà branché dans story.template.html).
@@ -728,7 +728,7 @@ if (typeof brand !== 'undefined') brand.style.display = 'none';
 
 /* ===== reel n°16 v7 — « Ton texte sent l'IA ? » : tutoriel adapté au contenu (texte réel avec tics surlignés un à un, cartes Wikipédia / StoryScope,
    ChatGPT qui se remplit en liste qui se coche, avant / après empilés, bonus). Plan large : cartes pleine hauteur (y 450 → 1450), pas de zoom de caméra. ===== */
-OUV.pillY = 1330;
+OUV.pillY = 1500;
 ORIG.avant = ['#F6F5FB', 'rgba(229,56,59,.12)', 'rgba(108,92,231,.12)'];
 ORIG.contexte = ['#E8F3FB', 'rgba(59,139,212,.16)', 'rgba(108,92,231,.10)'];
 ORIG.methode = ['#F1EFFD', 'rgba(108,92,231,.16)', 'rgba(59,139,212,.12)'];
