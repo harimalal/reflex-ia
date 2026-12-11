@@ -1,7 +1,7 @@
 {
- "_note": "Reel n°17 v7 (10/12/2026) : reel « système IA » : 4 skills (noms réels des fichiers du dépôt) + workflow en 5 étapes ; plan large ; écrans qui travaillent (vraie recherche YouTube, vraie page claude.com, script, timeline reconstituée) ; voix Zubenelgenubi en UNE prise, sans tempo.",
+ "_note": "Reel n°17 v7 (10/12/2026) : reel « système IA » : 4 skills (noms réels des fichiers du dépôt) + workflow en 5 étapes ; plan large ; écrans qui travaillent (vraie recherche YouTube, vraie page claude.com, script, timeline reconstituée) ; voix Sadachbia enjouée en UNE prise (consigne de style coupée), sans tempo, sans ralentissement.",
  "model": "gemini-3.8-flash-tts",
- "voice": "Zubenelgenubi",
+ "voice": "Sadachbia",
  "asr_model": "gemini-3.5-flash",
  "une_prise": true,
  "gap_sentence": 0.22,
@@ -165,7 +165,6 @@
    ]
   }
  ],
- "force_end": {
-  "s6": 28.7
- }
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
 }
