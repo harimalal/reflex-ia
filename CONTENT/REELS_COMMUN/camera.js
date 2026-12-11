@@ -47,3 +47,46 @@ const recon = (p, x, y) => ui(p, 'Reconstitution', x, y, 220, 34, 'justify-conte
    Le « REFLEX·IA » persistant (chrome) disparaît des scènes ; la couverture et l'intro animée (calques .brand) restent.
    La pastille jaune N°X reste. Fond pleine page : ronds du fond « origine » plus flous (blur 64 px dans le gabarit). */
 if (typeof brand !== 'undefined') brand.style.display = 'none';
+
+/* ===== v8 (11/12/2026, Hari sur le n°21) : main-curseur, fenêtres à onglets, aucun disclaimer à l'écran =====
+   Règles : 1) pas d'étiquette « Reconstitution » / « Exemple » / source sous les écrans ; 2) fenêtres aussi grandes que possible
+   (x 40 → 1040, y ≈ 440 → 1510) avec une barre d'onglets : chaque interface est un onglet, la main clique sur l'onglet pour changer ;
+   3) curseur = main qui pointe, index jaune (#FFD93B), enfoncement + onde jaune au clic. Fonctions nouvelles, rien de l'existant n'est modifié. */
+const MAIN_SVG = '<svg viewBox="0 0 60 72" width="84" height="101" xmlns="http://www.w3.org/2000/svg"><g stroke="#14152A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">'
+  + '<path d="M15 42 C 7 37, 1 44, 5 51 L 17 66" fill="#fff"/><rect x="13" y="30" width="43" height="39" rx="13" fill="#fff"/>'
+  + '<rect x="30" y="24" width="12" height="21" rx="6" fill="#fff"/><rect x="42" y="27" width="12" height="19" rx="6" fill="#fff"/>'
+  + '<rect x="16" y="2" width="14" height="45" rx="7" fill="#FFD93B"/></g></svg>';
+/* main qui suit pts [{t, x, y}] (x, y = bout de l'index) et clique aux instants clicks */
+function makeHand(root, pts, clicks = []) {
+  const el = mk(root, 'abs cur', MAIN_SVG); el.dataset.deco = ''; el.style.zIndex = 60; el.style.transformOrigin = '32px 4px';
+  const rips = clicks.map(() => { const e = mk(root, 'abs', null); e.dataset.deco = ''; e.style.cssText += ';width:120px;height:120px;border-radius:50%;border:8px solid #FFD93B;box-shadow:0 0 22px rgba(255,217,59,.85);z-index:59;opacity:0'; return e; });
+  const pos = t => { if (t <= pts[0].t) return pts[0]; for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1]; if (t < b.t) { const p = io(P(t, a.t, b.t - a.t)); return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p) }; } } return pts[pts.length - 1]; };
+  return { pos, el, upd(t, vis = 1) {
+    const q = pos(t); let pr = 0; clicks.forEach(tc => { const p = P(t, tc - .12, .3); if (p > 0 && p < 1) pr = Math.max(pr, Math.sin(p * Math.PI)); });
+    el.style.opacity = t >= pts[0].t - .05 ? vis : 0;
+    el.style.transform = `translate(${(q.x - 32).toFixed(1)}px,${(q.y - 4).toFixed(1)}px) scale(${(1 - .14 * pr).toFixed(3)})`;
+    rips.forEach((e, i) => { const tc = clicks[i], p = P(t, tc, .55); if (p <= 0 || p >= 1 || !vis) { e.style.opacity = 0; return; } const c = pos(tc); e.style.transform = `translate(${(c.x - 60).toFixed(1)}px,${(c.y - 60).toFixed(1)}px) scale(${(.2 + 1.1 * eo(p)).toFixed(3)})`; e.style.opacity = (1 - p).toFixed(3); }); } };
+}
+/* trajet de la main : départ, puis pour chaque clic {t, x, y} arrivée 0,4 s avant et repos 0,2 s après */
+const handPath = (start, clicks, end) => { const pts = [start]; clicks.forEach(c => { pts.push({ t: c.t - .4, x: c.x, y: c.y }); pts.push({ t: c.t + .2, x: c.x, y: c.y }); }); if (end) pts.push(end); return pts; };
+/* grande fenêtre à onglets : tabs [{n, k (logo, facultatif), dark}] ; panes[i] = zone d'affichage de l'onglet i (w × h − 86) ;
+   upd(t, times) : l'onglet i devient actif à times[i] (le contenu glisse depuis la droite, l'ancien s'efface vite : jamais deux textes superposés) */
+function tabWin(root, x, y, w, h, tabs) {
+  const BH = 86, wd = bx(root, x, y, w, h, 'background:#fff;border-radius:32px;box-shadow:0 28px 72px rgba(20,15,50,.24);overflow:hidden'); wd.dataset.bleed = '';
+  const bar = bx(wd, 0, 0, w, BH, 'background:#ECEAF3');
+  const dd = bx(bar, 26, 34, 90, 22, 'display:flex;gap:12px'); ['#FF5F57', '#FEBC2E', '#28C840'].forEach(c => { const i = mk(dd, 'i', null); i.style.cssText = `width:20px;height:20px;border-radius:50%;background:${c};display:block`; });
+  const n = tabs.length, x0 = 120, tw = Math.min(300, Math.floor((w - x0 - 16) / n) - 6), fs = tw < 190 ? 22 : 26;
+  const tabEls = tabs.map((tb, i) => { const e = bx(bar, x0 + i * (tw + 6), 14, tw, BH - 14, 'border-radius:18px 18px 0 0;background:#DCD9E6;transition:none');
+    let lx = 16; if (tb.k) { logoAt(e, tb.k, 14, (BH - 14 - 34) / 2, 34); lx = 58; }
+    const lb = ui(e, tb.n, lx, 0, tw - lx - 8, BH - 14, `font:800 ${fs}px/1 var(--font);white-space:nowrap;overflow:hidden;color:${MUTED}`);
+    return { e, lb, cx: x + x0 + i * (tw + 6) + tw / 2, cy: y + 14 + (BH - 14) / 2 }; });
+  const panes = tabs.map(tb => { const p = bx(wd, 0, BH, w, h - BH, `overflow:hidden;background:${tb.dark ? '#0F1020' : '#fff'}`); p.style.visibility = 'hidden'; return p; });
+  return { wd, bar, panes, tabEls, W: w, H: h - BH, X: x, Y: y + BH, tabXY: i => [tabEls[i].cx, tabEls[i].cy],
+    upd(t, times) { let k = 0; times.forEach((a, i) => { if (t >= a) k = i; });
+      tabEls.forEach((tb, i) => { const on = i === k; tb.e.style.background = on ? (tabs[i].dark ? '#0F1020' : '#fff') : '#DCD9E6'; tb.lb.style.color = on ? (tabs[i].dark ? '#fff' : INK) : MUTED; tb.e.style.transform = `translateY(${on ? 0 : 5}px)`; });
+      panes.forEach((p, i) => {
+        if (i === k) { const q = k === 0 ? 1 : P(t, times[k], .45); p.style.visibility = 'visible'; p.style.opacity = k === 0 ? 1 : cl((q - .2) * 3).toFixed(3); p.style.transform = `translateX(${((1 - eo(q)) * 180).toFixed(1)}px)`; }
+        else if (i === k - 1) { const q = P(t, times[k], .45), o = cl(1 - q * 4); p.style.opacity = o.toFixed(3); p.style.transform = `translateX(${(-eo(q) * 180).toFixed(1)}px)`; p.style.visibility = o > 0 ? 'visible' : 'hidden'; }
+        else { p.style.visibility = 'hidden'; p.style.opacity = 0; } });   /* opacité 0 aussi : un enfant en « visibility: visible » ne réapparaît pas */
+      return k; } };
+}

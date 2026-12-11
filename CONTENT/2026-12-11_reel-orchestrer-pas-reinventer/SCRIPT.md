@@ -1,3 +1,20 @@
+# Reel n°21 v3 — « Ne réinvente pas la roue » (11/12/2026)
+
+Retour de Hari sur la v2 : « Supprime toute mention disclaimer et reconstitution, fais les fenêtres en grand possible et avec des onglets pour les différentes interfaces à montrer, et une souris en forme de main avec un index jaune pour le clic. »
+
+Sortie : `out/reel-21-v3.mp4` (même voix, même texte, même minutage que la v2 ; corps `scenes21v3-body.js`). v1 et v2 gardées (`out/reel-21.mp4`, `out/reel-21-v2.mp4`, `scenes21v2-body.js`).
+- **Aucune étiquette à l'écran** : plus de « Reconstitution », « Exemple(s) fictifs » ni de mention de source sous les écrans (les sources restent listées ci-dessous dans ce fichier).
+- **Grandes fenêtres à onglets** (x 40 → 1040, y 440 → 1510) : chaque interface est un onglet de la même fenêtre et la main clique l'onglet pour changer (le contenu glisse) :
+  - La vague : onglet YouTube Shorts (le Short le plus vu en grand, 4 autres en liste).
+  - Le rêve : Claude Code (la demande s'écrit, les étapes se cochent) → clic sur « mon-outil » (calendrier de posts) → clic sur Publier.
+  - La réalité : Bugs (5 signalements) → Clés API (4 clés en erreur, « Publication en pause ») → Mise en ligne (terminal aux erreurs rouges, barre de progression rouge) → Compte (Comptes, Mises à jour, Sécurité qui tombent sur « Toi ») → Agenda (4 semaines rouges, « Ton vrai travail » qui rétrécit).
+  - Skills : onglet « Skills et plugins » (les plus tentants), clic sur Installer, fenêtre « Ce skill demande : ».
+  - Claude prépare, l'outil exécute : Claude en haut, flux de flèches vers l'onglet actif ; Metricool (planning de la semaine) → clic Brevo (nouvelle campagne, l'objet s'écrit) → clic Google Sheets (les lignes se remplissent). Puis le moyeu « Claude au centre » inchangé.
+- **Main-curseur** : main qui pointe, index jaune #FFD93B, enfoncement + onde jaune au clic (remplace toutes les flèches).
+- Code commun ajouté dans `../REELS_COMMUN/camera.js` (sans toucher à l'existant) : `makeHand`, `handPath`, `tabWin`.
+
+---
+
 # Reel n°21 v2 — « Ne réinvente pas la roue » (11/12/2026)
 
 Retour de Hari sur la v1 : « Tes encarts reprennent mot pour mot ce qui est dit : illustre plutôt la difficulté ; rends plus design ; image de Claude au centre encore plus forte ; que ça reste dynamique, des flèches qui circulent ; fais des captures ou reproductions d'écran ; introduis aussi les skills de sources inconnues, parfois c'est tentant ; approfondis le message ; rendu premium et impactant. »

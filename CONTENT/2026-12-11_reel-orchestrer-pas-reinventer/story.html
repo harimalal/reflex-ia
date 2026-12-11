@@ -726,11 +726,54 @@ const recon = (p, x, y) => ui(p, 'Reconstitution', x, y, 220, 34, 'justify-conte
    La pastille jaune N°X reste. Fond pleine page : ronds du fond « origine » plus flous (blur 64 px dans le gabarit). */
 if (typeof brand !== 'undefined') brand.style.display = 'none';
 
-/* ===== reel n°21 v2 « Ne réinvente pas la roue » (11/12/2026, retour de Hari sur la v1).
-   Les encarts MONTRENT la difficulté au lieu de recopier la phrase ; Claude au centre en grand (halo) ; flèches qui circulent en continu
-   le long des liens ; écrans reconstitués (étiquette « Reconstitution ») ; partie « skills de sources inconnues » (exemples fictifs).
-   Intro : vrais Shorts YouTube publics captés le 11/12/2026 (sources/veille-shorts-2026-12-11.json).
-   Règles v7 : pas de « Reflex IA » en scène (camera.js), fond pleine page à ronds flous, plan large, titres en gros. Metricool : initiale. ===== */
+/* ===== v8 (11/12/2026, Hari sur le n°21) : main-curseur, fenêtres à onglets, aucun disclaimer à l'écran =====
+   Règles : 1) pas d'étiquette « Reconstitution » / « Exemple » / source sous les écrans ; 2) fenêtres aussi grandes que possible
+   (x 40 → 1040, y ≈ 440 → 1510) avec une barre d'onglets : chaque interface est un onglet, la main clique sur l'onglet pour changer ;
+   3) curseur = main qui pointe, index jaune (#FFD93B), enfoncement + onde jaune au clic. Fonctions nouvelles, rien de l'existant n'est modifié. */
+const MAIN_SVG = '<svg viewBox="0 0 60 72" width="84" height="101" xmlns="http://www.w3.org/2000/svg"><g stroke="#14152A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">'
+  + '<path d="M15 42 C 7 37, 1 44, 5 51 L 17 66" fill="#fff"/><rect x="13" y="30" width="43" height="39" rx="13" fill="#fff"/>'
+  + '<rect x="30" y="24" width="12" height="21" rx="6" fill="#fff"/><rect x="42" y="27" width="12" height="19" rx="6" fill="#fff"/>'
+  + '<rect x="16" y="2" width="14" height="45" rx="7" fill="#FFD93B"/></g></svg>';
+/* main qui suit pts [{t, x, y}] (x, y = bout de l'index) et clique aux instants clicks */
+function makeHand(root, pts, clicks = []) {
+  const el = mk(root, 'abs cur', MAIN_SVG); el.dataset.deco = ''; el.style.zIndex = 60; el.style.transformOrigin = '32px 4px';
+  const rips = clicks.map(() => { const e = mk(root, 'abs', null); e.dataset.deco = ''; e.style.cssText += ';width:120px;height:120px;border-radius:50%;border:8px solid #FFD93B;box-shadow:0 0 22px rgba(255,217,59,.85);z-index:59;opacity:0'; return e; });
+  const pos = t => { if (t <= pts[0].t) return pts[0]; for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1]; if (t < b.t) { const p = io(P(t, a.t, b.t - a.t)); return { x: lerp(a.x, b.x, p), y: lerp(a.y, b.y, p) }; } } return pts[pts.length - 1]; };
+  return { pos, el, upd(t, vis = 1) {
+    const q = pos(t); let pr = 0; clicks.forEach(tc => { const p = P(t, tc - .12, .3); if (p > 0 && p < 1) pr = Math.max(pr, Math.sin(p * Math.PI)); });
+    el.style.opacity = t >= pts[0].t - .05 ? vis : 0;
+    el.style.transform = `translate(${(q.x - 32).toFixed(1)}px,${(q.y - 4).toFixed(1)}px) scale(${(1 - .14 * pr).toFixed(3)})`;
+    rips.forEach((e, i) => { const tc = clicks[i], p = P(t, tc, .55); if (p <= 0 || p >= 1 || !vis) { e.style.opacity = 0; return; } const c = pos(tc); e.style.transform = `translate(${(c.x - 60).toFixed(1)}px,${(c.y - 60).toFixed(1)}px) scale(${(.2 + 1.1 * eo(p)).toFixed(3)})`; e.style.opacity = (1 - p).toFixed(3); }); } };
+}
+/* trajet de la main : départ, puis pour chaque clic {t, x, y} arrivée 0,4 s avant et repos 0,2 s après */
+const handPath = (start, clicks, end) => { const pts = [start]; clicks.forEach(c => { pts.push({ t: c.t - .4, x: c.x, y: c.y }); pts.push({ t: c.t + .2, x: c.x, y: c.y }); }); if (end) pts.push(end); return pts; };
+/* grande fenêtre à onglets : tabs [{n, k (logo, facultatif), dark}] ; panes[i] = zone d'affichage de l'onglet i (w × h − 86) ;
+   upd(t, times) : l'onglet i devient actif à times[i] (le contenu glisse depuis la droite, l'ancien s'efface vite : jamais deux textes superposés) */
+function tabWin(root, x, y, w, h, tabs) {
+  const BH = 86, wd = bx(root, x, y, w, h, 'background:#fff;border-radius:32px;box-shadow:0 28px 72px rgba(20,15,50,.24);overflow:hidden'); wd.dataset.bleed = '';
+  const bar = bx(wd, 0, 0, w, BH, 'background:#ECEAF3');
+  const dd = bx(bar, 26, 34, 90, 22, 'display:flex;gap:12px'); ['#FF5F57', '#FEBC2E', '#28C840'].forEach(c => { const i = mk(dd, 'i', null); i.style.cssText = `width:20px;height:20px;border-radius:50%;background:${c};display:block`; });
+  const n = tabs.length, x0 = 120, tw = Math.min(300, Math.floor((w - x0 - 16) / n) - 6), fs = tw < 190 ? 22 : 26;
+  const tabEls = tabs.map((tb, i) => { const e = bx(bar, x0 + i * (tw + 6), 14, tw, BH - 14, 'border-radius:18px 18px 0 0;background:#DCD9E6;transition:none');
+    let lx = 16; if (tb.k) { logoAt(e, tb.k, 14, (BH - 14 - 34) / 2, 34); lx = 58; }
+    const lb = ui(e, tb.n, lx, 0, tw - lx - 8, BH - 14, `font:800 ${fs}px/1 var(--font);white-space:nowrap;overflow:hidden;color:${MUTED}`);
+    return { e, lb, cx: x + x0 + i * (tw + 6) + tw / 2, cy: y + 14 + (BH - 14) / 2 }; });
+  const panes = tabs.map(tb => { const p = bx(wd, 0, BH, w, h - BH, `overflow:hidden;background:${tb.dark ? '#0F1020' : '#fff'}`); p.style.visibility = 'hidden'; return p; });
+  return { wd, bar, panes, tabEls, W: w, H: h - BH, X: x, Y: y + BH, tabXY: i => [tabEls[i].cx, tabEls[i].cy],
+    upd(t, times) { let k = 0; times.forEach((a, i) => { if (t >= a) k = i; });
+      tabEls.forEach((tb, i) => { const on = i === k; tb.e.style.background = on ? (tabs[i].dark ? '#0F1020' : '#fff') : '#DCD9E6'; tb.lb.style.color = on ? (tabs[i].dark ? '#fff' : INK) : MUTED; tb.e.style.transform = `translateY(${on ? 0 : 5}px)`; });
+      panes.forEach((p, i) => {
+        if (i === k) { const q = k === 0 ? 1 : P(t, times[k], .45); p.style.visibility = 'visible'; p.style.opacity = k === 0 ? 1 : cl((q - .2) * 3).toFixed(3); p.style.transform = `translateX(${((1 - eo(q)) * 180).toFixed(1)}px)`; }
+        else if (i === k - 1) { const q = P(t, times[k], .45), o = cl(1 - q * 4); p.style.opacity = o.toFixed(3); p.style.transform = `translateX(${(-eo(q) * 180).toFixed(1)}px)`; p.style.visibility = o > 0 ? 'visible' : 'hidden'; }
+        else { p.style.visibility = 'hidden'; p.style.opacity = 0; } });   /* opacité 0 aussi : un enfant en « visibility: visible » ne réapparaît pas */
+      return k; } };
+}
+
+/* ===== reel n°21 v3 « Ne réinvente pas la roue » (11/12/2026, retour de Hari sur la v2).
+   « Supprime toute mention disclaimer et reconstitution, fais les fenêtres en grand possible et avec des onglets pour les différentes
+   interfaces à montrer, et une souris en forme de main avec un index jaune pour le clic. »
+   → aucune étiquette à l'écran ; grandes fenêtres à onglets (tabWin, REELS_COMMUN/camera.js) : la main clique l'onglet pour changer
+   d'interface ; curseur = main à l'index jaune (makeHand). Moyeu « Claude au centre + flux » gardé. Même voix, même texte que la v2. ===== */
 OUV.pillY = 1692;
 Object.assign(TOOLS, { claude: ['Claude', 'logo'], youtube: ['YouTube', 'logo'], metricool: ['Metricool', 'logo'], brevo: ['Brevo', 'logo'], calendly: ['Calendly', 'logo'],
   hubspot: ['HubSpot', 'logo'], googleforms: ['Google Forms', 'logo'], googlesheets: ['Google Sheets', 'logo'] });
@@ -771,143 +814,161 @@ function flux(root, x1, y1, x2, y2, n = 3, z = 5) {
     back.forEach((e, i) => { const f = ((t - a) * speed * .8 + i / back.length + .5) % 1; const x = lerp(x2, x1, f), y = lerp(y2, y1, f); e.style.opacity = vis * .85 * Math.sin(Math.PI * f); e.style.transform = `translate(${x - 17}px,${y - 17}px) rotate(${ang + 180}deg) scale(.8)`; }); };
 }
 
+
+const WX = 40, WY3 = 440, WW = 1000, WH3 = 1070, PY = WY3 + 86;   /* grande fenêtre : x 40 → 1040, y 440 → 1510 ; contenu à partir de PY */
+const tabsIn = (TW, t, a, out = 1e9) => winIn(TW.wd, t, a, out);
+
 /* ----- 0 — ouverture : la couverture en calques ----- */
 scene('intro', [], introCover);
 
-/* ----- 1 — la vague : 5 vrais Shorts YouTube (titres, vues, dates relevés le 11/12/2026) ----- */
+/* ----- 1 — la vague : 5 vrais Shorts YouTube (titres, vues, dates relevés le 11/12/2026) dans l'onglet YouTube Shorts ----- */
 const SH21 = [
   ['nIsSK5iqr9M', 'He Spent 11 Weeks Making a Game With Claude — It Feels Complete', '774 k vues', 'il y a 1 mois'],
   ['gVxN-F22N6o', 'Claude Fable 5 in Antigravity Build insane Portfolio Website', '430 k vues', 'il y a 5 mois'],
   ['fwhcOK_OsRU', 'Build apps with Claude Code plus Google Stitch', '203 k vues', 'il y a 5 mois'],
   ['x3TiPhHP5-g', 'I Built These 3 Apps With Claude Code. Here Is How', '174 k vues', 'il y a 2 mois'],
   ['JscSoSLiAes', 'Here is how you can build and lunch a Full Mobile App using Claude Code', '109 k vues', 'il y a 5 mois']];
-scene('vague', ['La vague des tutos', 'Shorts YouTube publics, vues relevées le 11 décembre'], (root, m) => {
+scene('vague', ['La vague des tutos'], (root, m) => {
   const s2 = S(m, 's2');
   const hd = titres(root, [['La ' + kc('vague') + ' des tutos', s2.start - .1]]);
-  /* la plus vue en grand à gauche, les 4 autres en liste à droite */
+  const TW = tabWin(root, WX, WY3, WW, WH3, [{ n: 'YouTube Shorts', k: 'youtube' }, { n: 'Claude Code tutorial' }, { n: 'build an app' }]); const V = TW.panes[0];
   const [id0, ti0, vu0, qd0] = SH21[0];
-  const H = bx(root, 84, 440, 420, 1040, 'border-radius:30px;background:#fff;box-shadow:0 22px 56px rgba(20,15,50,.20);overflow:hidden');
-  const th = img(H, `assets/shorts/${id0}.jpg`); th.style.cssText += ';position:absolute;left:0;top:0;width:420px;height:747px;object-fit:cover';
-  const yt = bx(H, 16, 16, 86, 60, 'border-radius:14px;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.25)'); logoAt(yt, 'youtube', 15, 2, 56);
-  const vb = bx(H, 16, 670, 230, 62, `border-radius:31px;background:${R21};box-shadow:0 8px 20px rgba(229,56,59,.45)`); T(vb, vu0, 0, 0, 230, 62, 'justify-content:center;font:900 34px/1 var(--font);color:#fff;white-space:nowrap');
-  T(H, ti0, 22, 762, 376, 186, 'align-items:flex-start;font:900 33px/1.12 var(--font);color:#0F1020;letter-spacing:-.02em');
-  T(H, 'YouTube Shorts · ' + qd0, 22, 960, 376, 50, `font:700 26px/1 var(--font);color:${MU21};white-space:nowrap`);
-  const L = SH21.slice(1).map(([id, ti, vu, qd], i) => { const y = 440 + i * 266;
-    const c = bx(root, 524, y, 406, 246, 'border-radius:26px;background:#fff;box-shadow:0 16px 40px rgba(20,15,50,.16);overflow:hidden');
-    const im = img(c, `assets/shorts/${id}.jpg`); im.style.cssText += ';position:absolute;left:0;top:0;width:138px;height:246px;object-fit:cover';
-    T(c, ti, 154, 12, 238, 134, 'align-items:flex-start;font:800 22px/1.2 var(--font);color:#0F1020;letter-spacing:-.01em;overflow:hidden');
-    const v = bx(c, 154, 150, 150, 44, `border-radius:22px;background:${R21}`); T(v, vu, 0, 0, 150, 44, 'justify-content:center;font:900 24px/1 var(--font);color:#fff;white-space:nowrap');
-    T(c, qd, 154, 200, 238, 34, `font:700 22px/1 var(--font);color:${MU21};white-space:nowrap`);
+  const H = bx(V, 24, 22, 440, 940, 'border-radius:26px;background:#fff;box-shadow:0 14px 36px rgba(20,15,50,.16);overflow:hidden');
+  const th = img(H, `assets/shorts/${id0}.jpg`); th.style.cssText += ';position:absolute;left:0;top:0;width:440px;height:660px;object-fit:cover';
+  const vb = bx(H, 18, 584, 240, 60, `border-radius:30px;background:${R21};box-shadow:0 8px 20px rgba(229,56,59,.45)`); T(vb, vu0, 0, 0, 240, 60, 'justify-content:center;font:900 34px/1 var(--font);color:#fff;white-space:nowrap');
+  T(H, ti0, 22, 678, 396, 200, 'align-items:flex-start;font:900 36px/1.12 var(--font);color:#0F1020;letter-spacing:-.02em');
+  T(H, qd0, 22, 884, 396, 40, `font:700 26px/1 var(--font);color:${MU21};white-space:nowrap`);
+  const L = SH21.slice(1).map(([id, ti, vu, qd], i) => { const y = 22 + i * 236;
+    const c = bx(V, 488, y, 488, 222, 'border-radius:24px;background:#fff;box-shadow:0 12px 30px rgba(20,15,50,.14);overflow:hidden');
+    const im = img(c, `assets/shorts/${id}.jpg`); im.style.cssText += ';position:absolute;left:0;top:0;width:125px;height:222px;object-fit:cover';
+    T(c, ti, 142, 14, 330, 122, 'align-items:flex-start;font:800 25px/1.2 var(--font);color:#0F1020;letter-spacing:-.01em;overflow:hidden');
+    const v = bx(c, 142, 150, 160, 46, `border-radius:23px;background:${R21}`); T(v, vu, 0, 0, 160, 46, 'justify-content:center;font:900 24px/1 var(--font);color:#fff;white-space:nowrap');
+    T(c, qd, 316, 150, 160, 46, `font:700 22px/1 var(--font);color:${MU21};white-space:nowrap`);
     return { c, a: s2.start + .9 + i * Math.min(.6, (s2.end - s2.start - 1.6) / 4) }; });
-  const src = txt(root, 'mlab', 'Shorts YouTube publics, vues relevées le 11 décembre', 84, 1494, 846, 40); src.style.cssText += `;text-align:center;font:700 25px/40px var(--font);color:${MU21}`;
-  const cur = makeCursor(root, [{ t: s2.start + .2, x: 820, y: 1300 }, { t: s2.start + 1.1, x: 330, y: 820 }, { t: L[3].a + .6, x: 760, y: 1290 }]);
-  const aH = s2.start + .1; ev('whoosh', aH, { dur: .4 }); ev('pop', aH + .1); L.forEach(k => ev('pop', k.a + .05));
-  return t => { hd(t); const p = P(t, aH, .5); put(H, { y: (1 - eoBack(p)) * 200 + Math.sin(t * 1.3) * 5 * p, r: -1.5 * (1 - eo(p)), s: .86 + .14 * eoBack(p), op: cl(p * 3) });
+  const tW = s2.start - .25, aH = s2.start + .1, c1 = aH + 1.0;
+  const hand = makeHand(root, handPath({ t: s2.start, x: 900, y: 1420 }, [{ t: c1, x: 280, y: PY + 330 }], { t: L[3].a + .7, x: 800, y: PY + 22 + 3 * 236 + 110 }), [c1]);
+  ev('whoosh', tW, { dur: .4 }); ev('pop', aH + .1); ev('tick', c1, { f: 2400 }); L.forEach(k => ev('pop', k.a + .05));
+  return t => { hd(t); tabsIn(TW, t, tW); TW.upd(t, [tW, 1e9, 1e9]);
+    const p = P(t, aH, .5); put(H, { y: (1 - eoBack(p)) * 160 + Math.sin(t * 1.3) * 4 * p, s: .9 + .1 * eoBack(p), op: cl(p * 3) });
     put(vb, { s: 1 + .08 * Math.max(0, Math.sin((t - aH) * 4)) * cl(t - aH - .6) });
-    L.forEach((k, i) => { const q = P(t, k.a, .45); put(k.c, { x: (1 - eoBack(q)) * 420, op: cl(q * 3), y: Math.sin(t * 1.5 + i) * 4 * q }); k.c.style.visibility = q <= 0 ? 'hidden' : 'visible'; });
-    put(src, { op: cl(P(t, L[3].a + .3, .4) * 3) }); cur.upd(t, t < s2.end ? 1 : 0); };
+    L.forEach((k, i) => { const q = P(t, k.a, .45); put(k.c, { x: (1 - eoBack(q)) * 420, op: cl(q * 3), y: Math.sin(t * 1.5 + i) * 3 * q }); k.c.style.visibility = q <= 0 ? 'hidden' : 'visible'; });
+    hand.upd(t, t < s2.end ? 1 : 0); };
 });
 
-/* ----- 2 — le rêve : Claude Code construit l'outil (reconstitution), l'aperçu de l'appli apparaît ----- */
-scene('reve', ['Le rêve', 'Reconstitution'], (root, m) => {
+/* ----- 2 — le rêve : onglet Claude Code (la demande s'écrit, les étapes se cochent), clic sur l'onglet « mon-outil » ----- */
+scene('reve', ['Le rêve'], (root, m) => {
   const s3 = S(m, 's3');
   const hd = titres(root, [['Le ' + kc('rêve', G21), s3.start - .1]]);
-  const W = darkCard(root, 84, 440, 846, 520, 'claude — ~/mon-outil');
-  const pr = T(W, '', 40, 96, 770, 54, `font:700 30px/1.2 ${MONO};color:#FFE08A;white-space:nowrap;overflow:hidden`);
+  const TW = tabWin(root, WX, WY3, WW, WH3, [{ n: 'Claude Code', k: 'claude', dark: true }, { n: 'mon-outil' }]); const [P0, P1] = TW.panes;
+  T(P0, '~/mon-outil', 40, 26, 600, 44, `font:700 28px/1 ${MONO};color:#8C8FA8`);
+  const pr = T(P0, '', 40, 100, 920, 140, `align-items:flex-start;font:700 40px/1.3 ${MONO};color:#FFE08A;white-space:normal;overflow:hidden`);
   const LN = [G('✓') + ' Projet créé', G('✓') + ' Écran « Programmer un post »', G('✓') + ' Base de données branchée', G('✓') + ' Outil lancé en local'];
-  const lines = codeLines(W, LN, 40, 180, 770, 64, 31);
-  recon(W, 590, 456);
-  const A = win(root, 84, 990, 846, 500, ['mon-outil'], 'Reconstitution');
-  T(A.view, 'Programmer un post', 36, 26, 500, 50, 'font:900 36px/1 var(--font)');
-  const days = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven'].map((d, i) => { const c = bx(A.view, 36 + i * 156, 96, 140, 230, 'border-radius:20px;background:#F3F1FA');
-    T(c, d, 0, 10, 140, 40, `justify-content:center;font:800 24px/1 var(--font);color:${MU21}`); const post = bx(c, 14, 62, 112, 150, `border-radius:14px;background:${i % 2 ? '#E6F4EE' : '#ECE9FB'};border:3px solid ${i % 2 ? G21 : VI21}`); return post; });
-  const go = bx(A.view, 560, 22, 250, 58, `border-radius:29px;background:${G21}`); T(go, 'Publier', 0, 0, 250, 58, 'justify-content:center;font:900 30px/1 var(--font);color:#fff');
+  const lines = codeLines(P0, LN, 40, 300, 920, 96, 38);
+  T(P1, 'Programmer un post', 32, 30, 640, 64, 'font:900 48px/1 var(--font);letter-spacing:-.02em');
+  const go = bx(P1, 724, 26, 244, 72, `border-radius:36px;background:${G21};box-shadow:0 10px 24px rgba(14,143,95,.35)`); T(go, 'Publier', 0, 0, 244, 72, 'justify-content:center;font:900 32px/1 var(--font);color:#fff');
+  const days = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven'].map((d, i) => { const c = bx(P1, 32 + i * 188, 130, 176, 640, 'border-radius:22px;background:#F3F1FA');
+    T(c, d, 0, 16, 176, 44, `justify-content:center;font:800 28px/1 var(--font);color:${MU21}`);
+    const a = bx(c, 14, 80, 148, 230, `border-radius:16px;background:${i % 2 ? '#E6F4EE' : '#ECE9FB'};border:4px solid ${i % 2 ? G21 : VI21}`);
+    const b = bx(c, 14, 330, 148, 170, `border-radius:16px;background:${i % 2 ? '#ECE9FB' : '#E6F4EE'};border:4px dashed ${i % 2 ? VI21 : G21}`); return [a, b]; });
+  const bars = [0, 1, 2].map(i => bx(P1, 32, 800 + i * 50, [920, 700, 520][i], 26, 'border-radius:13px;background:#E6E3F2;transform-origin:0 50%'));
   const PROMPT = '> crée-moi un outil pour programmer mes posts';
-  const tP = s3.start, tP2 = s3.start + 1.4, tL = LN.map((_, i) => tP2 + .2 + i * .45), tA = wt(s3, 'gratuitement') - 1.2;
-  ev('pop', tP); ticks(tP + .1, 10); tL.forEach(x => ev('tick', x, { f: 1900 })); ev('whoosh', tA, { dur: .4 }); ev('ding', tA + .5, { f: 1568 });
-  return t => { hd(t); winIn(W, t, s3.start - .25); typeIn(pr, PROMPT, t, tP, tP2); revealLines(lines, t, tL);
-    winIn(A.wd, t, tA); days.forEach((d, i) => { const q = P(t, tA + .4 + i * .12, .35); put(d, { s: .5 + .5 * eoBack(q), op: cl(q * 3) }); }); put(go, { s: 1 + .06 * Math.sin(t * 3) }); };
+  const tW = s3.start - .25, tP = s3.start, tP2 = s3.start + 1.4, tL = LN.map((_, i) => tP2 + .2 + i * .45), tA = wt(s3, 'gratuitement') - 1.2, tPub = Math.min(tA + 1.3, s3.end - .25);
+  const [ax, ay] = TW.tabXY(1);
+  const hand = makeHand(root, handPath({ t: s3.start, x: 900, y: 1430 }, [{ t: tA, x: ax, y: ay }, { t: tPub, x: WX + 724 + 140, y: PY + 26 + 40 }]), [tA, tPub]);
+  ev('pop', tP); ticks(tP + .1, 10); tL.forEach(x => ev('tick', x, { f: 1900 })); ev('tick', tA, { f: 2400 }); ev('whoosh', tA + .05, { dur: .4 }); ev('tick', tPub, { f: 2400 }); ev('ding', tPub + .1, { f: 1568 });
+  return t => { hd(t); tabsIn(TW, t, tW); TW.upd(t, [tW, tA]);
+    typeIn(pr, PROMPT, t, tP, tP2); revealLines(lines, t, tL);
+    days.forEach((d, i) => d.forEach((e, j) => { const q = P(t, tA + .3 + i * .1 + j * .15, .35); put(e, { s: .5 + .5 * eoBack(q), op: cl(q * 3) }); }));
+    bars.forEach((b, i) => { b.style.transform = `scaleX(${eo(P(t, tA + .6 + i * .15, .4)).toFixed(3)})`; });
+    put(go, { s: (1 + .05 * Math.sin(t * 3)) * (t >= tPub ? 1 - .1 * Math.sin(Math.PI * P(t, tPub, .3)) : 1) });
+    hand.upd(t, t > s3.start ? 1 : 0); };
 });
 
-/* ----- 3 — la réalité : bugs, clés API, mise en ligne ; tout repose sur toi ; tes semaines partent dans l'outil ----- */
-scene('realite', ['La réalité', 'Tout repose sur toi', 'Où part ton temps', 'Toi', 'Reconstitution'], (root, m) => {
+/* ----- 3 — la réalité : un onglet par souci (Bugs, Clés API, Mise en ligne, Compte, Agenda), la main clique chaque onglet ----- */
+scene('realite', ['La réalité', 'Tout repose sur toi', 'Où part ton temps'], (root, m) => {
   const s4 = S(m, 's4'), s5 = S(m, 's5'), s6 = S(m, 's6');
   const hd = titres(root, [['La ' + kc('réalité', R21), s4.start - .1], ['Tout repose sur ' + kc('toi', R21), s5.start - .1], ['Où part ton ' + kc('temps', R21), s6.start - .1]]);
-  /* a) notifications de bugs qui s'empilent */
-  const tB = wt(s4, 'bug') - .1;
-  const NT = [['Bug signalé', 'Le bouton Publier ne répond plus', 'dimanche, 22 h 47'], ['Bug signalé', 'Les posts partent en double', 'dimanche, 23 h 05'], ['Bug signalé', 'Page blanche après connexion', 'lundi, 7 h 12']];
-  const notes = NT.map(([a, b, c], i) => { const e = bx(root, 84, 440 + i * 104, 846, 92, 'border-radius:24px;background:rgba(255,255,255,.96);box-shadow:0 12px 30px rgba(20,15,50,.14)');
-    rond(e, warnIc, 18, 14, 64, R21); T(e, a, 100, 10, 260, 36, `font:900 26px/1 var(--font);color:${R21}`); T(e, b, 100, 46, 520, 36, 'font:700 25px/1 var(--font);color:#0F1020;white-space:nowrap');
-    T(e, c, 620, 10, 210, 36, `justify-content:flex-end;font:700 21px/1 var(--font);color:${MU21};white-space:nowrap`); return { e, a: Math.min(tB + i * .28, s4.start + .35 + i * .45) }; });
-  /* b) réglages : clés API expirées */
-  const tK = wt(s4, 'cles') - .15;
-  const K = win(root, 84, 770, 846, 330, ['Réglages', 'Clés API'], 'Reconstitution');
-  const KR = [['Clé API réseau social', 'expirée'], ['Jeton de connexion', 'à renouveler'], ['Webhook de publication', 'invalide']];
-  const krow = KR.map(([l, s], i) => { const r = bx(K.view, 30, 20 + i * 78, 786, 66, 'border-radius:16px;background:#F7F6FB');
-    T(r, l, 20, 0, 360, 66, 'font:800 26px/1 var(--font);white-space:nowrap'); T(r, '••••••••••••', 380, 0, 220, 66, `font:700 24px/1 ${MONO};color:${MU21}`);
-    const b = bx(r, 600, 12, 170, 42, 'border-radius:21px;background:#FDEDED'); T(b, s, 0, 0, 170, 42, `justify-content:center;font:900 22px/1 var(--font);color:${R21};white-space:nowrap`); return { r, a: tK + .1 + i * .2 }; });
-  /* c) mise en ligne qui plante : erreurs rouges qui défilent */
-  const tD = wt(s4, 'ligne') - .3;
-  const D = darkCard(root, 84, 1120, 846, 380, 'terminal — mise en ligne');
-  const ER = [Mu('$ deploy --prod'), '<span style="color:#FF7B7B">✗ Build failed</span>', '<span style="color:#FF7B7B">✗ Error: invalid API key</span>', '<span style="color:#FF7B7B">✗ 502 Bad Gateway</span>', '<span style="color:#FFB86B">! Deployment cancelled</span>'];
-  const el = codeLines(D, ER, 36, 86, 780, 56, 29); recon(D, 600, 330);
-  const tE = ER.map((_, i) => tD + i * .32);
-  ev('thump', tB, { amp: .5 }); notes.forEach(n => ev('pop', n.a)); ev('whoosh', tK - .1, { dur: .35 }); krow.forEach(k => ev('tick', k.a, { f: 1700 })); ev('whoosh', tD - .1, { dur: .35 }); tE.slice(1).forEach(x => ev('thump', x, { amp: .35 }));
-  /* d) tout repose sur toi : comptes, mises à jour, sécurité tombent sur « Toi » */
-  const ME = bx(root, 395, 1260, 220, 220, `border-radius:50%;background:#fff;border:8px solid ${R21};box-shadow:0 18px 40px rgba(229,56,59,.25)`);
-  const me = T(ME, 'Toi', 0, 0, 204, 204, 'justify-content:center;font:900 64px/1 var(--font)');
+  const TW = tabWin(root, WX, WY3, WW, WH3, [{ n: 'Bugs' }, { n: 'Clés API' }, { n: 'Mise en ligne', dark: true }, { n: 'Compte' }, { n: 'Agenda' }]);
+  const [PB, PK, PD, PC, PA] = TW.panes;
+  const tW = s4.start - .25, tB = wt(s4, 'bug') - .1, tK = wt(s4, 'cles') - .15, tD = wt(s4, 'ligne') - .3, tCo = s5.start - .1, tC = s6.start;
+  /* a) bugs */
+  T(PB, 'Signalements', 32, 24, 600, 56, 'font:900 44px/1 var(--font);letter-spacing:-.02em');
+  const NT = [['Bug signalé', 'Le bouton Publier ne répond plus', 'dimanche, 22 h 47'], ['Bug signalé', 'Les posts partent en double', 'dimanche, 23 h 05'], ['Bug signalé', 'Page blanche après connexion', 'lundi, 7 h 12'],
+    ['Bug signalé', 'Les images ne se chargent plus', 'ce matin'], ['Bug signalé', 'Connexion refusée', 'hier soir']];
+  const notes = NT.map(([a, b, c], i) => { const e = bx(PB, 24, 100 + i * 172, 952, 156, 'border-radius:26px;background:#fff;box-shadow:0 10px 26px rgba(20,15,50,.12);border:3px solid #F6D6D6');
+    rond(e, warnIc, 22, 34, 88, R21); T(e, a, 134, 26, 340, 44, `font:900 30px/1 var(--font);color:${R21}`); T(e, b, 134, 80, 600, 50, 'font:800 33px/1 var(--font);color:#0F1020;white-space:nowrap');
+    T(e, c, 640, 26, 290, 44, `justify-content:flex-end;font:700 24px/1 var(--font);color:${MU21};white-space:nowrap`); return { e, a: Math.min(tB + i * .22, s4.start + .35 + i * .3, tK - .5) }; });
+  /* b) réglages : clés API */
+  T(PK, 'Réglages  ›  Clés API', 32, 24, 800, 56, 'font:900 44px/1 var(--font);letter-spacing:-.02em');
+  const KR = [['Clé API réseau social', 'expirée'], ['Jeton de connexion', 'à renouveler'], ['Webhook de publication', 'invalide'], ['Clé de stockage', 'expirée']];
+  const krow = KR.map(([l, s], i) => { const r = bx(PK, 24, 104 + i * 160, 952, 140, 'border-radius:22px;background:#F7F6FB');
+    T(r, l, 28, 18, 520, 50, 'font:900 32px/1 var(--font);white-space:nowrap'); T(r, '••••••••••••••••', 28, 76, 420, 44, `font:700 28px/1 ${MONO};color:${MU21}`);
+    const b = bx(r, 700, 40, 222, 60, 'border-radius:30px;background:#FDEDED;border:3px solid #F3C6C6'); T(b, s, 0, 0, 216, 54, `justify-content:center;font:900 26px/1 var(--font);color:${R21};white-space:nowrap`); return { r, a: tK + .25 + i * .18 }; });
+  const ban = bx(PK, 24, 760, 952, 110, `border-radius:24px;background:${R21};box-shadow:0 12px 28px rgba(229,56,59,.35)`); rond(ban, warnIc, 24, 18, 74, '#B71C1C'); T(ban, 'Publication en pause', 120, 0, 780, 110, 'font:900 40px/1 var(--font);color:#fff;white-space:nowrap');
+  /* c) mise en ligne : erreurs rouges qui défilent */
+  T(PD, 'terminal  —  mise en ligne', 40, 26, 800, 44, `font:700 28px/1 ${MONO};color:#8C8FA8`);
+  const ER = [Mu('$ deploy --prod'), '<span style="color:#FF7B7B">✗ Build failed</span>', '<span style="color:#FF7B7B">✗ Error: invalid API key</span>', '<span style="color:#FF7B7B">✗ 502 Bad Gateway</span>', '<span style="color:#FFB86B">! Deployment cancelled</span>', Mu('$ deploy --prod --force'), '<span style="color:#FF7B7B">✗ Build failed</span>'];
+  const el = codeLines(PD, ER, 40, 100, 920, 88, 38);
+  const tE = ER.map((_, i) => tD + .2 + i * .3);
+  const pbx = bx(PD, 40, 760, 920, 40, 'border-radius:20px;background:#24263A'); const pbf = bx(pbx, 0, 0, 920, 40, `border-radius:20px;background:${R21};transform-origin:0 50%`);
+  /* d) compte : comptes, mises à jour, sécurité tombent sur « Toi » */
   const LD = [['Comptes', 'Mot de passe oublié · 4 demandes', 'comptes'], ['Mises à jour', 'Mise à jour requise', 'jour'], ['Sécurité', 'Connexion suspecte détectée', 'securite']];
-  const loads = LD.map(([h, b, w], i) => { const e = bx(root, 134, 440 + i * 260, 746, 220, 'border-radius:30px;background:#fff;box-shadow:0 20px 50px rgba(20,15,50,.18)');
-    rond(e, i === 2 ? warnIc : crossIc, 30, 60, 100, R21); T(e, h, 160, 40, 560, 70, 'font:900 52px/1 var(--font);letter-spacing:-.02em'); T(e, b, 160, 118, 560, 56, `font:700 28px/1 var(--font);color:${MU21};white-space:nowrap`);
+  const loads = LD.map(([h, b, w], i) => { const e = bx(PC, 24, 24 + i * 236, 952, 214, 'border-radius:30px;background:#fff;box-shadow:0 16px 40px rgba(20,15,50,.16);border:3px solid #F6D6D6');
+    rond(e, i === 2 ? warnIc : crossIc, 30, 52, 110, R21); T(e, h, 170, 42, 740, 70, 'font:900 56px/1 var(--font);letter-spacing:-.02em'); T(e, b, 170, 126, 740, 50, `font:700 31px/1 var(--font);color:${MU21};white-space:nowrap`);
     return { e, a: wt(s5, w) - .1 }; });
-  loads[0].e.style.top = '440px'; loads[1].e.style.top = '650px'; loads[2].e.style.top = '860px';
-  /* e) le calendrier se remplit de « semaines perdues » */
-  const tC = s6.start;
-  const C = win(root, 84, 440, 846, 1060, ['Ton mois'], '');
+  const ME = bx(PC, 380, 740, 240, 240, `border-radius:50%;background:#fff;border:9px solid ${R21};box-shadow:0 18px 40px rgba(229,56,59,.25)`);
+  T(ME, 'Toi', 0, 0, 222, 222, 'justify-content:center;font:900 72px/1 var(--font)');
+  /* e) agenda : les semaines partent dans l'outil */
+  T(PA, 'Ton mois', 32, 24, 600, 56, 'font:900 44px/1 var(--font);letter-spacing:-.02em');
   const WK = ['Débogage', 'Réglages', 'Mise en ligne', 'Correctifs'];
-  const weeks = WK.map((lab, i) => { const r = bx(C.view, 30, 30 + i * 230, 786, 200, 'border-radius:22px;background:#F7F6FB');
-    T(r, 'Semaine ' + (i + 1), 24, 18, 300, 40, `font:800 26px/1 var(--font);color:${MU21}`);
-    const f = bx(r, 24, 70, 738, 108, `border-radius:18px;background:${R21};transform-origin:0 50%`); T(f, lab, 28, 0, 680, 108, 'font:900 44px/1 var(--font);color:#fff;white-space:nowrap');
+  const weeks = WK.map((lab, i) => { const r = bx(PA, 24, 100 + i * 196, 952, 180, 'border-radius:24px;background:#F7F6FB');
+    T(r, 'Semaine ' + (i + 1), 26, 14, 400, 40, `font:800 28px/1 var(--font);color:${MU21}`);
+    const f = bx(r, 26, 62, 900, 100, `border-radius:20px;background:${R21};transform-origin:0 50%`); T(f, lab, 30, 0, 820, 100, 'font:900 48px/1 var(--font);color:#fff;white-space:nowrap');
     return { f, a: tC + .3 + i * Math.min(.55, (s6.end - s6.start - .6) / 4) }; });
-  const job = bx(C.view, 600, 30 + 3 * 230 + 140, 200, 40, `border-radius:20px;background:#E6F4EE;border:3px solid ${G21}`); T(job, 'Ton vrai travail', 0, 0, 194, 34, `justify-content:center;font:800 20px/1 var(--font);color:${G21};white-space:nowrap`);
-  ev('whoosh', s5.start, { dur: .4 }); loads.forEach(l => ev('thump', l.a + .2, { amp: .55 })); ev('whoosh', tC - .05, { dur: .4 }); weeks.forEach(w => ev('thump', w.a + .1, { amp: .4 }));
-  return t => { hd(t);
-    notes.forEach(n => { rise(n.e, t, n.a, 60); outL(n.e, t, s5.start - .2); }); winIn(K.wd, t, tK, s5.start - .2); krow.forEach(k => { const q = P(t, k.a, .3); put(k.r, { op: cl(q * 3), x: (1 - eo(q)) * 40 }); });
-    winIn(D, t, tD - .1, s5.start - .2); revealLines(el, t, tE);
-    put(ME, { s: (.5 + .5 * eoBack(P(t, s5.start, .5))) * (1 - .04 * Math.max(0, Math.sin((t - s5.start) * 5))), op: cl(P(t, s5.start, .4) * 3) * (1 - P(t, tC - .2, .3)), y: 18 * eo(P(t, loads[2].a + .2, .3)) });
-    loads.forEach(l => { const q = P(t, l.a, .4); put(l.e, { y: 50 * (1 - eo(q)), s: .8 + .2 * eoBack(q), op: cl(q * 3) * (1 - P(t, tC - .2, .3)), r: (l.a % 2 ? 1.5 : -1.5) * eo(q) }); l.e.style.visibility = q <= 0 || t > tC + .2 ? 'hidden' : 'visible'; });
-    ME.style.visibility = t < s5.start - .05 || t > tC + .2 ? 'hidden' : 'visible';
-    winIn(C.wd, t, tC); weeks.forEach(w => { w.f.style.transform = `scaleX(${eo(P(t, w.a, .45)).toFixed(3)})`; }); put(job, { s: 1 - .35 * eo(P(t, weeks[3].a + .4, .6)), op: cl(P(t, tC + .2, .3) * 3) }); };
+  const job = bx(PA, 326, 896, 348, 66, `border-radius:33px;background:#E6F4EE;border:4px solid ${G21}`); T(job, 'Ton vrai travail', 0, 0, 340, 58, `justify-content:center;font:900 30px/1 var(--font);color:${G21};white-space:nowrap`);
+  const CL = [tK, tD, tCo, tC].map((tt, i) => { const [x, y] = TW.tabXY(i + 1); return { t: tt, x, y }; });
+  const hand = makeHand(root, handPath({ t: s4.start, x: 900, y: 1430 }, CL), CL.map(c => c.t));
+  ev('whoosh', tW, { dur: .4 }); ev('thump', tB, { amp: .5 }); notes.forEach(n => ev('pop', n.a)); CL.forEach(c => { ev('tick', c.t, { f: 2400 }); ev('whoosh', c.t + .05, { dur: .3 }); });
+  krow.forEach(k => ev('tick', k.a, { f: 1700 })); ev('thump', tK + 1.1, { amp: .4 }); tE.slice(1).forEach((x, i) => { if (i % 2 === 0) ev('thump', x, { amp: .35 }); });
+  loads.forEach(l => ev('thump', l.a + .2, { amp: .55 })); weeks.forEach(w => ev('thump', w.a + .1, { amp: .4 }));
+  return t => { hd(t); tabsIn(TW, t, tW); TW.upd(t, [tW, tK, tD, tCo, tC]);
+    notes.forEach(n => rise(n.e, t, n.a, 60));
+    krow.forEach(k => { const q = P(t, k.a, .3); put(k.r, { op: cl(q * 3), x: (1 - eo(q)) * 40 }); }); rise(ban, t, tK + 1.1, 60);
+    revealLines(el, t, tE); pbf.style.transform = `scaleX(${(.72 * eo(P(t, tD + .1, 1.4))).toFixed(3)})`;
+    loads.forEach((l, i) => { const q = P(t, l.a, .4); put(l.e, { y: -60 * (1 - eo(q)), s: .85 + .15 * eoBack(q), op: cl(q * 3), r: (i % 2 ? 1.2 : -1.2) * eo(q) }); l.e.style.visibility = q <= 0 ? 'hidden' : 'visible'; });
+    const hit = loads.reduce((s, l) => s + Math.max(0, Math.sin(Math.PI * P(t, l.a + .25, .3))), 0);
+    put(ME, { s: (.5 + .5 * eoBack(P(t, tCo + .1, .5))) * (1 - .08 * hit), op: cl(P(t, tCo + .1, .4) * 3), y: 10 * hit });
+    weeks.forEach(w => { w.f.style.transform = `scaleX(${eo(P(t, w.a, .45)).toFixed(3)})`; }); put(job, { s: 1 - .4 * eo(P(t, weeks[3].a + .4, .6)) });
+    hand.upd(t, t > s4.start ? 1 : 0); };
 });
 
-/* ----- 4 — skills et plugins de sources inconnues : tentant, puis la fenêtre des permissions ----- */
-scene('skills', ['Tentant…', 'Tentant …', 'Qui est derrière ?', 'Exemples fictifs'], (root, m) => {
+/* ----- 4 — skills et plugins de sources inconnues : la boutique, le clic sur Installer, la fenêtre des permissions ----- */
+scene('skills', ['Tentant…', 'Tentant …', 'Qui est derrière ?'], (root, m) => {
   const s7 = S(m, 's7'), s8 = S(m, 's8');
   const hd = titres(root, [[kc('Tentant') + '…', s7.start - .1], ['Qui est ' + kc('derrière', R21) + ' ?', s8.start - .1]]);
-  const M = win(root, 84, 440, 846, 1060, ['Skills et plugins'], 'Exemples fictifs');
+  const TW = tabWin(root, WX, WY3, WW, WH3, [{ n: 'Skills et plugins' }, { n: 'Installés' }]); const PS = TW.panes[0];
+  T(PS, 'Les plus tentants', 32, 24, 700, 56, 'font:900 44px/1 var(--font);letter-spacing:-.02em');
   const SK = [['skill-tout-en-un', 'Automatise tout, sans effort', 'auteur : ?'], ['auto-poster-pro', 'Publie partout, en un clic', 'auteur : ?'], ['super-agent', 'Fait le travail à ta place', 'auteur : ?']];
-  const cards = SK.map(([n, d, a], i) => { const c = bx(M.view, 30, 30 + i * 230, 786, 200, 'border-radius:24px;background:#F7F6FB;border:3px solid #E6E3F2');
-    const av = bx(c, 24, 46, 108, 108, 'border-radius:28px;background:#DCD9E6'); T(av, '?', 0, 0, 108, 108, `justify-content:center;font:900 70px/1 var(--font);color:${MU21}`);
-    T(c, n, 156, 30, 420, 50, `font:900 36px/1 ${MONO};white-space:nowrap`); T(c, d, 156, 86, 420, 44, `font:700 27px/1 var(--font);color:#0F1020;white-space:nowrap`); T(c, a, 156, 138, 300, 36, `font:700 23px/1 var(--font);color:${MU21}`);
-    const b = bx(c, 580, 62, 180, 76, `border-radius:38px;background:${VI21};box-shadow:0 10px 26px rgba(108,92,231,.45)`); T(b, 'Installer', 0, 0, 180, 76, 'justify-content:center;font:900 30px/1 var(--font);color:#fff');
+  const cards = SK.map(([n, d, a], i) => { const c = bx(PS, 24, 100 + i * 290, 952, 266, 'border-radius:28px;background:#F7F6FB;border:3px solid #E6E3F2');
+    const av = bx(c, 26, 60, 140, 140, 'border-radius:34px;background:#DCD9E6'); T(av, '?', 0, 0, 140, 140, `justify-content:center;font:900 90px/1 var(--font);color:${MU21}`);
+    T(c, n, 194, 40, 480, 56, `font:900 40px/1 ${MONO};white-space:nowrap`); T(c, d, 194, 106, 480, 50, 'font:800 32px/1 var(--font);color:#0F1020;white-space:nowrap'); T(c, a, 194, 170, 400, 44, `font:700 28px/1 var(--font);color:${MU21}`);
+    const b = bx(c, 702, 90, 220, 86, `border-radius:43px;background:${VI21};box-shadow:0 10px 26px rgba(108,92,231,.45)`); T(b, 'Installer', 0, 0, 220, 86, 'justify-content:center;font:900 34px/1 var(--font);color:#fff');
     return { c, b, a: s7.start + .2 + i * .35 }; });
-  /* fenêtre de permissions (s8) */
-  const PM = bx(root, 124, 700, 766, 760, 'border-radius:34px;background:#fff;box-shadow:0 30px 80px rgba(20,15,50,.35);border:4px solid #F3C6C6'); PM.style.zIndex = 20;
-  rond(PM, warnIc, 34, 34, 96, R21); T(PM, 'Ce skill demande :', 150, 40, 580, 80, 'font:900 44px/1 var(--font)');
+  const PM = bx(root, 84, 620, 846, 860, 'border-radius:36px;background:#fff;box-shadow:0 30px 80px rgba(20,15,50,.38);border:5px solid #F3C6C6'); PM.style.zIndex = 20;
+  rond(PM, warnIc, 36, 36, 104, R21); T(PM, 'Ce skill demande :', 164, 44, 640, 96, 'font:900 50px/1 var(--font)');
   const PR = [['Lire tous tes fichiers', 'font', 0], ['Accéder à tes mails', 'lisent', 0], ['Exécuter des commandes', 'lisent', .35], ['Auteur : inconnu', 'maintient', -.45], ['Dernière mise à jour : ?', 'maintient', .1]];
-  const rows = PR.map(([l, w, dt], i) => { const r = bx(PM, 34, 160 + i * 108, 698, 92, `border-radius:20px;background:${i < 3 ? '#FDEDED' : '#F7F6FB'}`);
-    rond(r, i < 3 ? crossIc : '<svg viewBox="0 0 48 48" width="100%" height="100%"><text x="24" y="34" text-anchor="middle" font-size="30" font-weight="900" fill="#fff" font-family="Arial">?</text></svg>', 18, 14, 64, i < 3 ? R21 : MU21);
-    T(r, l, 104, 0, 580, 92, 'font:800 32px/1 var(--font);white-space:nowrap'); return { r, a: wt(s8, w) - .1 + dt }; });
-  const tI = s7.end - 1.0, tOpen = s8.start - .05;
-  const cur = makeCursor(root, [{ t: s7.start + .3, x: 840, y: 1480 }, { t: tI - .4, x: 790, y: 875 }, { t: tI, x: 790, y: 875 }, { t: s8.end, x: 820, y: 1440 }]);
-  const clicks = makeClicks(root, cur, [tI]);
+  const rows = PR.map(([l, w, dt], i) => { const r = bx(PM, 34, 176 + i * 128, 768, 110, `border-radius:22px;background:${i < 3 ? '#FDEDED' : '#F7F6FB'}`);
+    rond(r, i < 3 ? crossIc : '<svg viewBox="0 0 48 48" width="100%" height="100%"><text x="24" y="34" text-anchor="middle" font-size="30" font-weight="900" fill="#fff" font-family="Arial">?</text></svg>', 20, 18, 74, i < 3 ? R21 : MU21);
+    T(r, l, 118, 0, 640, 110, 'font:800 36px/1 var(--font);white-space:nowrap'); return { r, a: wt(s8, w) - .1 + dt }; });
+  const tW = s7.start - .3, tI = s7.end - 1.0, tOpen = s8.start - .05;
+  const hand = makeHand(root, handPath({ t: s7.start + .2, x: 900, y: 1440 }, [{ t: tI, x: WX + 24 + 702 + 110, y: PY + 100 + 90 + 43 }], { t: s8.end, x: 880, y: 1450 }), [tI]);
   cards.forEach(c => ev('pop', c.a)); ev('tick', tI, { f: 2400 }); ev('whoosh', tOpen, { dur: .4 }); rows.forEach(r => ev('thump', r.a + .1, { amp: .35 }));
-  return t => { hd(t); winIn(M.wd, t, s7.start - .3);
-    cards.forEach((c, i) => { rise(c.c, t, c.a, 70); const glow = .5 + .5 * Math.sin(t * 5 + i); c.b.style.boxShadow = `0 10px 26px rgba(108,92,231,${(.3 + .4 * glow).toFixed(2)}),0 0 ${Math.round(10 + 20 * glow)}px rgba(108,92,231,.6)`; put(c.b, { s: 1 + .05 * glow }); });
-    put(M.wd, { op: 1 - .8 * P(t, tOpen, .4) });
+  return t => { hd(t); tabsIn(TW, t, tW); TW.upd(t, [tW, 1e9]);
+    cards.forEach((c, i) => { rise(c.c, t, c.a, 70); const glow = .5 + .5 * Math.sin(t * 5 + i); c.b.style.boxShadow = `0 10px 26px rgba(108,92,231,${(.3 + .4 * glow).toFixed(2)}),0 0 ${Math.round(10 + 20 * glow)}px rgba(108,92,231,.6)`; put(c.b, { s: (1 + .05 * glow) * (i === 0 && t >= tI ? 1 - .1 * Math.sin(Math.PI * P(t, tI, .3)) : 1) }); });
+    put(TW.wd, { op: 1 - .8 * P(t, tOpen, .4) });
     const p = P(t, tOpen, .5); put(PM, { y: (1 - eoBack(p)) * 300, s: .9 + .1 * eoBack(p), op: cl(p * 3) }); PM.style.visibility = p <= 0 ? 'hidden' : 'visible';
     rows.forEach(r => { const q = P(t, r.a, .35); put(r.r, { op: cl(q * 3), x: (1 - eo(q)) * 50 }); });
-    cur.upd(t); clicks(t); };
+    hand.upd(t); };
 });
 
 /* ----- moyeu : Claude au centre en grand, 6 outils en orbite, flèches qui circulent sur chaque lien ----- */
@@ -946,44 +1007,61 @@ scene('usages', ['Des outils éprouvés', ...HUB21.map(h => h[0]), ...HUB21.map(
   return t => { hd(t); H.upd(t, s9.start - .15, Q, A); };
 });
 
-/* ----- 6 — Claude prépare, l'outil exécute (écrans reconstitués), puis le chef d'orchestre ----- */
-scene('orchestre', ['Claude prépare, l’outil exécute', 'Claude prépare , l’outil exécute', 'Le chef d’orchestre', 'Le chef d’ orchestre', 'Reconstitution', ...HUB21.map(h => h[0]), ...HUB21.map(h => TOOLS[h[1]][0])], (root, m) => {
+/* ----- 6 — Claude prépare, l'outil exécute : Claude en haut, une grande fenêtre à onglets (Metricool, Brevo, Google Sheets) ; puis le chef d'orchestre ----- */
+scene('orchestre', ['Claude prépare, l’outil exécute', 'Claude prépare , l’outil exécute', 'Le chef d’orchestre', 'Le chef d’ orchestre', ...HUB21.map(h => h[0]), ...HUB21.map(h => TOOLS[h[1]][0])], (root, m) => {
   const s10 = S(m, 's10'), s11 = S(m, 's11');
   const hd = titres(root, [['Claude ' + kc('prépare') + '<span style="margin-left:-.22em;margin-right:.25em">,</span>l’outil ' + kc('exécute', G21), s10.start - .1], ['Le chef d’' + kc('orchestre'), s11.start - .1]]);
-  /* a) Claude en haut, trois écrans dessous, flèches qui descendent vers chacun */
-  const O = orbe(root, 507, 555, 190);
-  const SC3 = [['metricool', 'Metricool · Planification', 'posts'], ['brevo', 'Brevo · Newsletter', 'newsletter'], ['googlesheets', 'Google Sheets · Tes chiffres', 'tableur']];
-  const scr = SC3.map(([k, tab, w], i) => { const y = 735 + i * 262; const Wn = win(root, 84, y, 846, 245, [tab], 'Reconstitution'); Wn.tabEls[0].style.width = '420px';
-    logoAt(Wn.view, k, 26, 30, 110); return { Wn, k, a: wt(s10, w) - .1, y }; });
-  /* contenus : posts planifiés / mail rédigé / lignes du tableur */
-  const PO = ['Lun · Post carrousel', 'Mer · Post vidéo', 'Ven · Post citation'].map((s, i) => { const b = bx(scr[0].Wn.view, 160 + i * 222, 32, 208, 110, `border-radius:18px;background:#ECE9FB;border:3px solid ${VI21}`); T(b, s, 10, 0, 188, 110, 'justify-content:center;text-align:center;font:800 23px/1.15 var(--font)'); return b; });
-  const sub = T(scr[1].Wn.view, '', 160, 26, 650, 50, 'font:900 30px/1 var(--font);white-space:nowrap;overflow:hidden');
-  const bl = [0, 1].map(i => bx(scr[1].Wn.view, 160, 92 + i * 34, i ? 420 : 640, 20, 'border-radius:10px;background:#E6E3F2;transform-origin:0 50%'));
-  const RW = [['Ventes', 'Mois en cours'], ['Leads', 'Formulaires'], ['Rendez-vous', 'Calendly']].map(([a, b], i) => { const r = bx(scr[2].Wn.view, 160, 22 + i * 44, 650, 40, `background:${i % 2 ? '#F7F6FB' : '#fff'};border-bottom:2px solid #E6E3F2`);
-    T(r, a, 12, 0, 280, 40, 'font:800 24px/1 var(--font)'); T(r, b, 330, 0, 300, 40, `font:700 22px/1 var(--font);color:${MU21}`); return r; });
-  const FL = scr.map(s => flux(root, 507, 650, 507 + (s.k === 'metricool' ? -250 : s.k === 'brevo' ? 0 : 250), s.y + 30, 3, 12));
+  const O = orbe(root, 540, 528, 150);
+  const TW = tabWin(root, WX, 640, WW, 870, [{ n: 'Metricool', k: 'metricool' }, { n: 'Brevo', k: 'brevo' }, { n: 'Google Sheets', k: 'googlesheets' }]); TW.wd.style.zIndex = 6;
+  const [PMc, PBr, PSh] = TW.panes;
+  const SC3 = [['metricool', 'posts'], ['brevo', 'newsletter'], ['googlesheets', 'tableur']].map(([k, w]) => ({ k, a: wt(s10, w) - .1 }));
+  /* Metricool : planning de la semaine, les posts se posent */
+  T(PMc, 'Planification', 32, 24, 600, 56, 'font:900 44px/1 var(--font);letter-spacing:-.02em');
+  const DJ = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
+  DJ.forEach((d, i) => { const c = bx(PMc, 24 + i * 136, 96, 128, 660, `border-radius:20px;background:${i % 2 ? '#F7F6FB' : '#F3F1FA'}`); T(c, d, 0, 14, 128, 40, `justify-content:center;font:800 26px/1 var(--font);color:${MU21}`); });
+  const PO = [['Post carrousel', 0], ['Post vidéo', 2], ['Post citation', 4]].map(([s, col], i) => { const b = bx(PMc, 24 + col * 136 + 8, 170 + i * 150, 248, 190, `border-radius:20px;background:#ECE9FB;border:4px solid ${VI21};box-shadow:0 10px 24px rgba(108,92,231,.25)`);
+    T(b, s, 14, 0, 220, 190, 'justify-content:center;text-align:center;font:900 30px/1.15 var(--font)'); return b; });
+  /* Brevo : nouvelle campagne, l'objet s'écrit, le corps se remplit */
+  T(PBr, 'Nouvelle campagne', 32, 24, 700, 56, 'font:900 44px/1 var(--font);letter-spacing:-.02em');
+  T(PBr, 'Objet', 32, 110, 150, 70, `font:800 30px/1 var(--font);color:${MU21}`);
+  const fld = bx(PBr, 180, 104, 796, 82, 'border-radius:18px;background:#F7F6FB;border:3px solid #E6E3F2');
+  const sub = T(fld, '', 24, 0, 750, 76, 'font:900 34px/1 var(--font);white-space:nowrap;overflow:hidden');
+  const imgB = bx(PBr, 32, 220, 944, 250, 'border-radius:22px;background:linear-gradient(135deg,#ECE9FB,#E6F4EE);transform-origin:50% 0');
+  const bl = [0, 1, 2].map(i => bx(PBr, 32, 510 + i * 52, [900, 760, 560][i], 28, 'border-radius:14px;background:#E6E3F2;transform-origin:0 50%'));
+  const snd = bx(PBr, 732, 690, 244, 72, `border-radius:36px;background:${G21}`); T(snd, 'Envoyer', 0, 0, 244, 72, 'justify-content:center;font:900 32px/1 var(--font);color:#fff');
+  /* Google Sheets : les lignes se remplissent */
+  T(PSh, 'Tes chiffres', 32, 24, 600, 56, 'font:900 44px/1 var(--font);letter-spacing:-.02em');
+  const GX = [24, 104, 504], GW = [80, 400, 472];
+  ['', 'A', 'B'].forEach((h, i) => { const c = bx(PSh, GX[i], 100, GW[i], 56, 'background:#F1F3F4;border:2px solid #DADCE0'); T(c, h, 0, 0, GW[i] - 4, 52, `justify-content:center;font:800 26px/1 var(--font);color:${MU21}`); });
+  const RWS = [['Ventes', 'Mois en cours'], ['Leads', 'Formulaires'], ['Rendez-vous', 'Calendly'], ['Abonnés', 'Metricool'], ['Newsletter', 'Brevo']];
+  const RW = RWS.map(([a, b], i) => { const y = 156 + i * 104; const n = bx(PSh, GX[0], y, GW[0], 104, 'background:#F1F3F4;border:2px solid #DADCE0'); T(n, String(i + 1), 0, 0, GW[0] - 4, 100, `justify-content:center;font:800 26px/1 var(--font);color:${MU21}`);
+    const ca = bx(PSh, GX[1], y, GW[1], 104, 'background:#fff;border:2px solid #DADCE0'), cb = bx(PSh, GX[2], y, GW[2], 104, 'background:#fff;border:2px solid #DADCE0');
+    const ta = T(ca, a, 20, 0, GW[1] - 30, 100, 'font:900 32px/1 var(--font);white-space:nowrap'), tb = T(cb, b, 20, 0, GW[2] - 30, 100, `font:700 30px/1 var(--font);color:${MU21};white-space:nowrap`); return { ta, tb, y }; });
+  const sel = bx(PSh, GX[1], 156, GW[1] + GW[2], 104, `border:5px solid ${G21};border-radius:6px;box-shadow:0 0 0 4px rgba(14,143,95,.15)`);
+  const TAB = SC3.map((s, i) => TW.tabXY(i));
+  const FL = TAB.map(([x, y]) => flux(root, 540, 600, x, y - 30, 3, 12));
+  const tW = s10.start - .1, TT = [tW, SC3[1].a, SC3[2].a];
+  const hand = makeHand(root, handPath({ t: s10.start + .3, x: 900, y: 1450 }, [{ t: SC3[1].a, x: TAB[1][0], y: TAB[1][1] }, { t: SC3[2].a, x: TAB[2][0], y: TAB[2][1] }]), [SC3[1].a, SC3[2].a]);
   const SUBJ = 'Les 3 nouveautés du mois';
-  /* b) chef d'orchestre : le moyeu complet, la roue barrée */
+  /* chef d'orchestre : le moyeu complet, la roue barrée */
   const H = hub21(root); const z = s11.start - .05, Z = H.nodes.map(() => z);
-  /* la roue (icône), barrée en rouge quand la voix dit « roue » */
-  const wh = mk(root, 'abs', `<svg viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="50" r="40" fill="#fff" stroke="#0F1020" stroke-width="7"/><circle cx="50" cy="50" r="8" fill="#0F1020"/>${[0, 45, 90, 135].map(a => `<line x1="50" y1="50" x2="${50 + 40 * Math.cos(a * Math.PI / 180)}" y2="${50 + 40 * Math.sin(a * Math.PI / 180)}" stroke="#0F1020" stroke-width="5" transform="rotate(0)"/><line x1="50" y1="50" x2="${50 - 40 * Math.cos(a * Math.PI / 180)}" y2="${50 - 40 * Math.sin(a * Math.PI / 180)}" stroke="#0F1020" stroke-width="5"/>`).join('')}<line class="x" x1="10" y1="90" x2="90" y2="10" stroke="${R21}" stroke-width="10" stroke-linecap="round"/></svg>`); wh.dataset.deco = ''; place(wh, 432, 860, 150, 150); wh.style.zIndex = 15;
+  const wh = mk(root, 'abs', `<svg viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="50" r="40" fill="#fff" stroke="#0F1020" stroke-width="7"/><circle cx="50" cy="50" r="8" fill="#0F1020"/>${[0, 45, 90, 135].map(a => `<line x1="50" y1="50" x2="${50 + 40 * Math.cos(a * Math.PI / 180)}" y2="${50 + 40 * Math.sin(a * Math.PI / 180)}" stroke="#0F1020" stroke-width="5"/><line x1="50" y1="50" x2="${50 - 40 * Math.cos(a * Math.PI / 180)}" y2="${50 - 40 * Math.sin(a * Math.PI / 180)}" stroke="#0F1020" stroke-width="5"/>`).join('')}<line class="x" x1="10" y1="90" x2="90" y2="10" stroke="${R21}" stroke-width="10" stroke-linecap="round"/></svg>`); wh.dataset.deco = ''; place(wh, 432, 860, 150, 150); wh.style.zIndex = 15;
   const whx = wh.querySelector('.x'); whx.setAttribute('stroke-dasharray', 114); whx.setAttribute('stroke-dashoffset', 114);
-  const tW = wt(s11, 'roue') - .1, tO = wt(s11, 'orchestre') - .15;
-  scr.forEach(s => { ev('whoosh', s.a, { dur: .35 }); ev('ding', s.a + .6, { f: 1318 }); }); ev('whoosh', s11.start - .3, { dur: .5 }); ev('thump', tW + .2, { amp: .5 }); ev('ding', tO + .1, { f: 1760 }); ev('ding', tO + .35, { f: 2093 });
-  const aGrp = [O.g, O.r, O.c, ...scr.map(s => s.Wn.wd)];
+  const tWh = wt(s11, 'roue') - .1, tO = wt(s11, 'orchestre') - .15;
+  SC3.forEach((s, i) => { if (i) { ev('tick', s.a, { f: 2400 }); ev('whoosh', s.a + .05, { dur: .35 }); } ev('ding', s.a + .6, { f: 1318 }); }); ev('whoosh', s11.start - .3, { dur: .5 }); ev('thump', tWh + .2, { amp: .5 }); ev('ding', tO + .1, { f: 1760 }); ev('ding', tO + .35, { f: 2093 });
+  const aGrp = [O.g, O.r, O.c, TW.wd];
   return t => { hd(t); const outA = P(t, s11.start - .5, .3);
-    O.upd(t, s10.start - .2, 0); scr.forEach((s, i) => winIn(s.Wn.wd, t, s10.start + .1 + i * .15));
-    FL.forEach((f, i) => f(t, scr[i].a - .3, .9, t < scr[i].a + 1.4 ? 1 : .35));
-    PO.forEach((b, i) => { const q = P(t, scr[0].a + .3 + i * .2, .35); put(b, { s: .4 + .6 * eoBack(q), op: cl(q * 3) }); });
-    typeIn(sub, SUBJ, t, scr[1].a + .3, scr[1].a + 1.1); bl.forEach((b, i) => { b.style.transform = `scaleX(${eo(P(t, scr[1].a + 1 + i * .2, .4)).toFixed(3)})`; });
-    RW.forEach((r, i) => { const q = P(t, scr[2].a + .3 + i * .18, .3); put(r, { op: cl(q * 3), x: (1 - eo(q)) * 40 }); });
+    O.upd(t, s10.start - .2, 0); tabsIn(TW, t, tW); const k = TW.upd(t, TT);
+    FL.forEach((f, i) => f(t, TT[i] - .2, .9, i === k ? 1 - outA : 0));
+    PO.forEach((b, i) => { const q = P(t, Math.min(tW + .6 + i * .35, SC3[0].a + .3 + i * .25), .35); put(b, { s: .4 + .6 * eoBack(q), op: cl(q * 3), y: (1 - eo(q)) * -40 }); });
+    typeIn(sub, SUBJ, t, SC3[1].a + .4, SC3[1].a + 1.2); imgB.style.transform = `scaleY(${eo(P(t, SC3[1].a + .5, .4)).toFixed(3)})`; bl.forEach((b, i) => { b.style.transform = `scaleX(${eo(P(t, SC3[1].a + .9 + i * .18, .4)).toFixed(3)})`; });
+    let rk = 0; RW.forEach((r, i) => { const q = P(t, SC3[2].a + .35 + i * .22, .25); r.ta.style.opacity = r.tb.style.opacity = cl(q * 3); if (q > 0) rk = i; }); put(sel, { y: rk * 104 });
+    hand.upd(t, 1 - outA);
     aGrp.forEach(e => { if (t >= s11.start - .5) { e.style.opacity = String((parseFloat(e.style.opacity || 1)) * (1 - outA)); if (outA >= 1) e.style.visibility = 'hidden'; } });
-    FL.forEach(f => { if (outA > 0) f(t, -1, .9, 1 - outA); });
     const pulse = t >= tO ? .5 + .5 * Math.sin((t - tO) * 6) : 0;
     if (t >= z) H.upd(t, z, Z, Z, pulse, t >= tO ? 1.1 : .7); else { H.nodes.forEach(n => { n.c.style.visibility = 'hidden'; n.fl(t, 1e9); }); H.O.c.style.opacity = 0; H.O.g.style.opacity = 0; H.O.r.style.opacity = 0; }
     if (t >= z) H.nodes.forEach(n => { n.c.style.visibility = 'visible'; n.ln.setAttribute('stroke', t >= tO ? 'rgba(14,143,95,.55)' : 'rgba(108,92,231,.35)'); });
-    /* roue : apparaît sur Claude, se barre, puis s'efface pour laisser Claude au centre */
-    const pw = P(t, tW - .5, .35), xw = P(t, tW + .1, .35), gw = P(t, tW + .9, .35); put(wh, { s: .5 + .5 * eoBack(pw), op: cl(pw * 3) * (1 - gw), r: (t - tW) * 40 * (1 - xw) }); wh.style.visibility = pw <= 0 || gw >= 1 ? 'hidden' : 'visible'; whx.setAttribute('stroke-dashoffset', (114 * (1 - eo(xw))).toFixed(1)); };
+    const pw = P(t, tWh - .5, .35), xw = P(t, tWh + .1, .35), gw = P(t, tWh + .9, .35); put(wh, { s: .5 + .5 * eoBack(pw), op: cl(pw * 3) * (1 - gw), r: (t - tWh) * 40 * (1 - xw) }); wh.style.visibility = pw <= 0 || gw >= 1 ? 'hidden' : 'visible'; whx.setAttribute('stroke-dashoffset', (114 * (1 - eo(xw))).toFixed(1)); };
 });
 
 /* ----- 7 — ta valeur : pas le code, ton résultat et ton temps ; reste focus ----- */
