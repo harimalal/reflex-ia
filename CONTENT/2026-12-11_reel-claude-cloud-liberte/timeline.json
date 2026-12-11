@@ -1,0 +1,1193 @@
+{
+ "total": 80.53,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 4.72,
+   "sent": [
+    {
+     "id": "s0",
+     "voice": "Claude Code, Claude in Chrome, l'application de bureau : tout ça peut vite te perdre.",
+     "cap": "Claude Code, Claude in Chrome, l'application de bureau : tout ça peut vite te perdre.",
+     "start": 0.1,
+     "end": 4.34,
+     "words": [
+      {
+       "w": "Claude",
+       "t0": 0.1,
+       "t1": 0.56
+      },
+      {
+       "w": "Code,",
+       "t0": 0.56,
+       "t1": 0.69
+      },
+      {
+       "w": "Claude",
+       "t0": 0.9,
+       "t1": 1.11
+      },
+      {
+       "w": "in",
+       "t0": 1.11,
+       "t1": 1.38
+      },
+      {
+       "w": "Chrome,",
+       "t0": 1.38,
+       "t1": 1.7
+      },
+      {
+       "w": "l'application",
+       "t0": 1.82,
+       "t1": 2.09
+      },
+      {
+       "w": "de",
+       "t0": 2.09,
+       "t1": 2.28
+      },
+      {
+       "w": "bureau",
+       "t0": 2.28,
+       "t1": 2.4
+      },
+      {
+       "w": ":",
+       "t0": 2.4,
+       "t1": 2.62
+      },
+      {
+       "w": "tout",
+       "t0": 3.11,
+       "t1": 3.32
+      },
+      {
+       "w": "ça",
+       "t0": 3.32,
+       "t1": 3.5
+      },
+      {
+       "w": "peut",
+       "t0": 3.5,
+       "t1": 3.7
+      },
+      {
+       "w": "vite",
+       "t0": 3.7,
+       "t1": 3.87
+      },
+      {
+       "w": "te",
+       "t0": 3.87,
+       "t1": 4.01
+      },
+      {
+       "w": "perdre.",
+       "t0": 4.01,
+       "t1": 4.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "confus",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 4.72,
+   "end": 8.92,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Alors voici comment, moi, je l'utilise.",
+     "cap": "Alors voici comment, moi, je l'utilise.",
+     "start": 4.82,
+     "end": 6.18,
+     "words": [
+      {
+       "w": "Alors",
+       "t0": 4.91,
+       "t1": 5.03
+      },
+      {
+       "w": "voici",
+       "t0": 5.03,
+       "t1": 5.56
+      },
+      {
+       "w": "comment,",
+       "t0": 5.56,
+       "t1": 5.77
+      },
+      {
+       "w": "moi,",
+       "t0": 5.77,
+       "t1": 5.82
+      },
+      {
+       "w": "je",
+       "t0": 5.77,
+       "t1": 5.9
+      },
+      {
+       "w": "l'utilise.",
+       "t0": 5.9,
+       "t1": 6.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 8.92,
+   "end": 16.43,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Au début, je restais collé à mon ordinateur, parce que tout tournait dessus.",
+     "cap": "Au début, je restais collé à mon ordinateur, parce que tout tournait dessus.",
+     "start": 9.02,
+     "end": 12.61,
+     "words": [
+      {
+       "w": "Au",
+       "t0": 9.02,
+       "t1": 9.11
+      },
+      {
+       "w": "début,",
+       "t0": 9.11,
+       "t1": 9.29
+      },
+      {
+       "w": "je",
+       "t0": 9.29,
+       "t1": 9.56
+      },
+      {
+       "w": "restais",
+       "t0": 9.56,
+       "t1": 9.74
+      },
+      {
+       "w": "collé",
+       "t0": 9.74,
+       "t1": 10.05
+      },
+      {
+       "w": "à",
+       "t0": 10.05,
+       "t1": 10.19
+      },
+      {
+       "w": "mon",
+       "t0": 10.19,
+       "t1": 10.65
+      },
+      {
+       "w": "ordinateur,",
+       "t0": 10.65,
+       "t1": 11.48
+      },
+      {
+       "w": "parce",
+       "t0": 11.48,
+       "t1": 11.65
+      },
+      {
+       "w": "que",
+       "t0": 11.65,
+       "t1": 12.03
+      },
+      {
+       "w": "tout",
+       "t0": 12.03,
+       "t1": 12.08
+      },
+      {
+       "w": "tournait",
+       "t0": 12.03,
+       "t1": 12.41
+      },
+      {
+       "w": "dessus.",
+       "t0": 12.41,
+       "t1": 12.6
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "voice": "Résultat : j'étais devenu l'esclave de l'IA, toujours en train de faire des choses.",
+     "cap": "Résultat : j'étais devenu l'esclave de l'IA, toujours en train de faire des choses.",
+     "start": 12.83,
+     "end": 16.05,
+     "words": [
+      {
+       "w": "Résultat",
+       "t0": 12.83,
+       "t1": 13.23
+      },
+      {
+       "w": ":",
+       "t0": 13.23,
+       "t1": 13.44
+      },
+      {
+       "w": "j'étais",
+       "t0": 13.44,
+       "t1": 13.57
+      },
+      {
+       "w": "devenu",
+       "t0": 13.57,
+       "t1": 14.13
+      },
+      {
+       "w": "l'esclave",
+       "t0": 14.13,
+       "t1": 14.41
+      },
+      {
+       "w": "de",
+       "t0": 14.41,
+       "t1": 14.46
+      },
+      {
+       "w": "l'IA,",
+       "t0": 14.41,
+       "t1": 14.67
+      },
+      {
+       "w": "toujours",
+       "t0": 15.03,
+       "t1": 15.29
+      },
+      {
+       "w": "en",
+       "t0": 15.29,
+       "t1": 15.34
+      },
+      {
+       "w": "train",
+       "t0": 15.29,
+       "t1": 15.45
+      },
+      {
+       "w": "de",
+       "t0": 15.45,
+       "t1": 15.62
+      },
+      {
+       "w": "faire",
+       "t0": 15.62,
+       "t1": 15.67
+      },
+      {
+       "w": "des",
+       "t0": 15.62,
+       "t1": 15.71
+      },
+      {
+       "w": "choses.",
+       "t0": 15.71,
+       "t1": 16.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 16.43,
+   "end": 24.43,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Aujourd'hui, j'utilise Claude Code sur le cloud.",
+     "cap": "Aujourd'hui, j'utilise Claude Code sur le cloud.",
+     "start": 16.53,
+     "end": 18.74,
+     "words": [
+      {
+       "w": "Aujourd'hui,",
+       "t0": 16.53,
+       "t1": 17.23
+      },
+      {
+       "w": "j'utilise",
+       "t0": 17.23,
+       "t1": 17.61
+      },
+      {
+       "w": "Claude",
+       "t0": 17.61,
+       "t1": 17.85
+      },
+      {
+       "w": "Code",
+       "t0": 17.85,
+       "t1": 18.02
+      },
+      {
+       "w": "sur",
+       "t0": 18.02,
+       "t1": 18.33
+      },
+      {
+       "w": "le",
+       "t0": 18.33,
+       "t1": 18.5
+      },
+      {
+       "w": "cloud.",
+       "t0": 18.5,
+       "t1": 18.74
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "voice": "Un ordinateur dans le cloud travaille pour moi, même quand je ferme le mien.",
+     "cap": "Un ordinateur dans le cloud travaille pour moi, même quand je ferme le mien.",
+     "start": 18.96,
+     "end": 21.86,
+     "words": [
+      {
+       "w": "Un",
+       "t0": 18.96,
+       "t1": 19.24
+      },
+      {
+       "w": "ordinateur",
+       "t0": 19.24,
+       "t1": 19.59
+      },
+      {
+       "w": "dans",
+       "t0": 19.59,
+       "t1": 19.64
+      },
+      {
+       "w": "le",
+       "t0": 19.59,
+       "t1": 19.82
+      },
+      {
+       "w": "cloud",
+       "t0": 19.82,
+       "t1": 20.15
+      },
+      {
+       "w": "travaille",
+       "t0": 20.15,
+       "t1": 20.5
+      },
+      {
+       "w": "pour",
+       "t0": 20.5,
+       "t1": 20.55
+      },
+      {
+       "w": "moi,",
+       "t0": 20.5,
+       "t1": 20.69
+      },
+      {
+       "w": "même",
+       "t0": 20.99,
+       "t1": 21.23
+      },
+      {
+       "w": "quand",
+       "t0": 21.23,
+       "t1": 21.34
+      },
+      {
+       "w": "je",
+       "t0": 21.34,
+       "t1": 21.39
+      },
+      {
+       "w": "ferme",
+       "t0": 21.34,
+       "t1": 21.47
+      },
+      {
+       "w": "le",
+       "t0": 21.47,
+       "t1": 21.57
+      },
+      {
+       "w": "mien.",
+       "t0": 21.57,
+       "t1": 21.86
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lancer",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 24.43,
+   "end": 31.93,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Je le lance depuis mon navigateur, ou depuis l'application sur mon téléphone.",
+     "cap": "Je le lance depuis mon navigateur, ou depuis l'application sur mon téléphone.",
+     "start": 24.53,
+     "end": 28.92,
+     "words": [
+      {
+       "w": "Je",
+       "t0": 24.53,
+       "t1": 24.94
+      },
+      {
+       "w": "le",
+       "t0": 24.94,
+       "t1": 25.08
+      },
+      {
+       "w": "lance",
+       "t0": 25.08,
+       "t1": 25.2
+      },
+      {
+       "w": "depuis",
+       "t0": 25.2,
+       "t1": 25.63
+      },
+      {
+       "w": "mon",
+       "t0": 25.63,
+       "t1": 26.13
+      },
+      {
+       "w": "navigateur,",
+       "t0": 26.13,
+       "t1": 26.58
+      },
+      {
+       "w": "ou",
+       "t0": 26.58,
+       "t1": 26.63
+      },
+      {
+       "w": "depuis",
+       "t0": 26.58,
+       "t1": 26.86
+      },
+      {
+       "w": "l'application",
+       "t0": 26.86,
+       "t1": 27.41
+      },
+      {
+       "w": "sur",
+       "t0": 27.41,
+       "t1": 28.4
+      },
+      {
+       "w": "mon",
+       "t0": 28.4,
+       "t1": 28.49
+      },
+      {
+       "w": "téléphone.",
+       "t0": 28.49,
+       "t1": 28.91
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stack",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 31.93,
+   "end": 49.99,
+   "sent": [
+    {
+     "id": "s7",
+     "voice": "Mon stack : Claude pilote tout. Notion organise mon activité, mes clients, mon calendrier éditorial.",
+     "cap": "Mon stack : Claude pilote tout. Notion organise mon activité, mes clients, mon calendrier éditorial.",
+     "start": 32.03,
+     "end": 36.94,
+     "words": [
+      {
+       "w": "Mon",
+       "t0": 32.13,
+       "t1": 32.52
+      },
+      {
+       "w": "stack",
+       "t0": 32.52,
+       "t1": 32.77
+      },
+      {
+       "w": ":",
+       "t0": 32.77,
+       "t1": 32.96
+      },
+      {
+       "w": "Claude",
+       "t0": 33.51,
+       "t1": 33.76
+      },
+      {
+       "w": "pilote",
+       "t0": 33.76,
+       "t1": 34.01
+      },
+      {
+       "w": "tout.",
+       "t0": 34.01,
+       "t1": 34.06
+      },
+      {
+       "w": "Notion",
+       "t0": 34.01,
+       "t1": 34.13
+      },
+      {
+       "w": "organise",
+       "t0": 34.13,
+       "t1": 34.38
+      },
+      {
+       "w": "mon",
+       "t0": 34.38,
+       "t1": 34.61
+      },
+      {
+       "w": "activité,",
+       "t0": 34.61,
+       "t1": 34.83
+      },
+      {
+       "w": "mes",
+       "t0": 34.83,
+       "t1": 34.88
+      },
+      {
+       "w": "clients,",
+       "t0": 34.83,
+       "t1": 35.0
+      },
+      {
+       "w": "mon",
+       "t0": 35.25,
+       "t1": 35.97
+      },
+      {
+       "w": "calendrier",
+       "t0": 35.97,
+       "t1": 36.31
+      },
+      {
+       "w": "éditorial.",
+       "t0": 36.31,
+       "t1": 36.94
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "voice": "GitHub stocke le code et les contenus. Cloudflare publie, avec des prévisualisations avant la mise en ligne.",
+     "cap": "GitHub stocke le code et les contenus. Cloudflare publie, avec des prévisualisations avant la mise en ligne.",
+     "start": 37.16,
+     "end": 42.7,
+     "words": [
+      {
+       "w": "GitHub",
+       "t0": 37.24,
+       "t1": 37.39
+      },
+      {
+       "w": "stocke",
+       "t0": 37.39,
+       "t1": 37.54
+      },
+      {
+       "w": "le",
+       "t0": 37.54,
+       "t1": 37.81
+      },
+      {
+       "w": "code",
+       "t0": 37.81,
+       "t1": 38.09
+      },
+      {
+       "w": "et",
+       "t0": 38.09,
+       "t1": 38.24
+      },
+      {
+       "w": "les",
+       "t0": 38.24,
+       "t1": 38.36
+      },
+      {
+       "w": "contenus.",
+       "t0": 38.36,
+       "t1": 38.92
+      },
+      {
+       "w": "Cloudflare",
+       "t0": 39.51,
+       "t1": 40.24
+      },
+      {
+       "w": "publie,",
+       "t0": 40.24,
+       "t1": 40.4
+      },
+      {
+       "w": "avec",
+       "t0": 40.71,
+       "t1": 40.9
+      },
+      {
+       "w": "des",
+       "t0": 40.9,
+       "t1": 41.14
+      },
+      {
+       "w": "prévisualisations",
+       "t0": 41.14,
+       "t1": 41.82
+      },
+      {
+       "w": "avant",
+       "t0": 41.82,
+       "t1": 42.01
+      },
+      {
+       "w": "la",
+       "t0": 42.01,
+       "t1": 42.37
+      },
+      {
+       "w": "mise",
+       "t0": 42.37,
+       "t1": 42.5
+      },
+      {
+       "w": "en",
+       "t0": 42.5,
+       "t1": 42.55
+      },
+      {
+       "w": "ligne.",
+       "t0": 42.5,
+       "t1": 42.7
+      }
+     ]
+    },
+    {
+     "id": "s8b",
+     "voice": "Le site tourne sous Astro, et j'ajoute à Claude mes propres skills : Blog Factory, Carousel Factory, Content Factory.",
+     "cap": "Le site tourne sous Astro, et j'ajoute à Claude mes propres skills : Blog Factory, Carousel Factory, Content Factory.",
+     "start": 42.92,
+     "end": 49.61,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 43.03,
+       "t1": 43.14
+      },
+      {
+       "w": "site",
+       "t0": 43.14,
+       "t1": 43.56
+      },
+      {
+       "w": "tourne",
+       "t0": 43.56,
+       "t1": 43.65
+      },
+      {
+       "w": "sous",
+       "t0": 43.65,
+       "t1": 43.75
+      },
+      {
+       "w": "Astro,",
+       "t0": 43.75,
+       "t1": 44.35
+      },
+      {
+       "w": "et",
+       "t0": 44.71,
+       "t1": 45.04
+      },
+      {
+       "w": "j'ajoute",
+       "t0": 45.04,
+       "t1": 45.45
+      },
+      {
+       "w": "à",
+       "t0": 45.45,
+       "t1": 45.69
+      },
+      {
+       "w": "Claude",
+       "t0": 45.69,
+       "t1": 45.87
+      },
+      {
+       "w": "mes",
+       "t0": 45.87,
+       "t1": 46.08
+      },
+      {
+       "w": "propres",
+       "t0": 46.08,
+       "t1": 46.22
+      },
+      {
+       "w": "skills",
+       "t0": 46.22,
+       "t1": 46.36
+      },
+      {
+       "w": ":",
+       "t0": 46.36,
+       "t1": 46.49
+      },
+      {
+       "w": "Blog",
+       "t0": 46.95,
+       "t1": 47.2
+      },
+      {
+       "w": "Factory,",
+       "t0": 47.2,
+       "t1": 47.66
+      },
+      {
+       "w": "Carousel",
+       "t0": 47.94,
+       "t1": 48.3
+      },
+      {
+       "w": "Factory,",
+       "t0": 48.3,
+       "t1": 48.75
+      },
+      {
+       "w": "Content",
+       "t0": 49.03,
+       "t1": 49.12
+      },
+      {
+       "w": "Factory.",
+       "t0": 49.12,
+       "t1": 49.61
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 49.99,
+   "end": 57.49,
+   "sent": [
+    {
+     "id": "s9",
+     "voice": "Je dicte ce que je veux, et mes skills font le travail.",
+     "cap": "Je dicte ce que je veux, et mes skills font le travail.",
+     "start": 50.09,
+     "end": 52.29,
+     "words": [
+      {
+       "w": "Je",
+       "t0": 50.09,
+       "t1": 50.28
+      },
+      {
+       "w": "dicte",
+       "t0": 50.28,
+       "t1": 50.48
+      },
+      {
+       "w": "ce",
+       "t0": 50.48,
+       "t1": 50.53
+      },
+      {
+       "w": "que",
+       "t0": 50.48,
+       "t1": 50.59
+      },
+      {
+       "w": "je",
+       "t0": 50.59,
+       "t1": 50.8
+      },
+      {
+       "w": "veux,",
+       "t0": 50.8,
+       "t1": 51.0
+      },
+      {
+       "w": "et",
+       "t0": 51.25,
+       "t1": 51.43
+      },
+      {
+       "w": "mes",
+       "t0": 51.43,
+       "t1": 51.56
+      },
+      {
+       "w": "skills",
+       "t0": 51.56,
+       "t1": 51.67
+      },
+      {
+       "w": "font",
+       "t0": 51.67,
+       "t1": 51.82
+      },
+      {
+       "w": "le",
+       "t0": 51.82,
+       "t1": 51.98
+      },
+      {
+       "w": "travail.",
+       "t0": 51.98,
+       "t1": 52.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valider",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 57.49,
+   "end": 65.99,
+   "sent": [
+    {
+     "id": "s10",
+     "voice": "Moi, je valide les livrables et la qualité. Le reste est presque tout automatique.",
+     "cap": "Moi, je valide les livrables et la qualité. Le reste est presque tout automatique.",
+     "start": 57.59,
+     "end": 61.39,
+     "words": [
+      {
+       "w": "Moi,",
+       "t0": 57.59,
+       "t1": 57.92
+      },
+      {
+       "w": "je",
+       "t0": 57.92,
+       "t1": 58.1
+      },
+      {
+       "w": "valide",
+       "t0": 58.1,
+       "t1": 58.35
+      },
+      {
+       "w": "les",
+       "t0": 58.35,
+       "t1": 58.43
+      },
+      {
+       "w": "livrables",
+       "t0": 58.43,
+       "t1": 58.69
+      },
+      {
+       "w": "et",
+       "t0": 58.69,
+       "t1": 58.81
+      },
+      {
+       "w": "la",
+       "t0": 58.81,
+       "t1": 59.05
+      },
+      {
+       "w": "qualité.",
+       "t0": 59.05,
+       "t1": 59.52
+      },
+      {
+       "w": "Le",
+       "t0": 60.1,
+       "t1": 60.23
+      },
+      {
+       "w": "reste",
+       "t0": 60.23,
+       "t1": 60.31
+      },
+      {
+       "w": "est",
+       "t0": 60.31,
+       "t1": 60.41
+      },
+      {
+       "w": "presque",
+       "t0": 60.41,
+       "t1": 60.61
+      },
+      {
+       "w": "tout",
+       "t0": 60.61,
+       "t1": 60.66
+      },
+      {
+       "w": "automatique.",
+       "t0": 60.61,
+       "t1": 61.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "libre",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 65.99,
+   "end": 76.93,
+   "sent": [
+    {
+     "id": "s11",
+     "voice": "Alors ne reste plus esclave de l'IA.",
+     "cap": "Alors ne reste plus esclave de l'IA.",
+     "start": 66.09,
+     "end": 67.33,
+     "words": [
+      {
+       "w": "Alors",
+       "t0": 66.12,
+       "t1": 66.59
+      },
+      {
+       "w": "ne",
+       "t0": 66.59,
+       "t1": 66.71
+      },
+      {
+       "w": "reste",
+       "t0": 66.71,
+       "t1": 66.86
+      },
+      {
+       "w": "plus",
+       "t0": 66.86,
+       "t1": 66.91
+      },
+      {
+       "w": "esclave",
+       "t0": 66.86,
+       "t1": 67.17
+      },
+      {
+       "w": "de",
+       "t0": 67.17,
+       "t1": 67.22
+      },
+      {
+       "w": "l'IA.",
+       "t0": 67.17,
+       "t1": 67.32
+      }
+     ]
+    },
+    {
+     "id": "s12a",
+     "voice": "Tu peux le faire pendant ton sport.",
+     "cap": "Tu peux le faire pendant ton sport.",
+     "start": 68.71,
+     "end": 69.94,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 68.78,
+       "t1": 68.87
+      },
+      {
+       "w": "peux",
+       "t0": 68.87,
+       "t1": 69.06
+      },
+      {
+       "w": "le",
+       "t0": 69.06,
+       "t1": 69.11
+      },
+      {
+       "w": "faire",
+       "t0": 69.06,
+       "t1": 69.3
+      },
+      {
+       "w": "pendant",
+       "t0": 69.3,
+       "t1": 69.52
+      },
+      {
+       "w": "ton",
+       "t0": 69.52,
+       "t1": 69.72
+      },
+      {
+       "w": "sport.",
+       "t0": 69.72,
+       "t1": 69.93
+      }
+     ]
+    },
+    {
+     "id": "s12b",
+     "voice": "Pendant une promenade.",
+     "cap": "Pendant une promenade.",
+     "start": 71.13,
+     "end": 71.81,
+     "words": [
+      {
+       "w": "Pendant",
+       "t0": 71.13,
+       "t1": 71.18
+      },
+      {
+       "w": "une",
+       "t0": 71.18,
+       "t1": 71.43
+      },
+      {
+       "w": "promenade.",
+       "t0": 71.43,
+       "t1": 71.81
+      }
+     ]
+    },
+    {
+     "id": "s12c",
+     "voice": "Ou dehors, devant un café.",
+     "cap": "Ou dehors, devant un café.",
+     "start": 73.55,
+     "end": 74.68,
+     "words": [
+      {
+       "w": "Ou",
+       "t0": 73.55,
+       "t1": 73.64
+      },
+      {
+       "w": "dehors,",
+       "t0": 73.64,
+       "t1": 73.9
+      },
+      {
+       "w": "devant",
+       "t0": 74.24,
+       "t1": 74.33
+      },
+      {
+       "w": "un",
+       "t0": 74.33,
+       "t1": 74.46
+      },
+      {
+       "w": "café.",
+       "t0": 74.46,
+       "t1": 74.67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "caption": true,
+   "start": 76.93,
+   "end": 80.53,
+   "sent": [
+    {
+     "id": "k1",
+     "voice": "Commente « cloud », et je t'envoie mon stack.",
+     "cap": "Commente « cloud », et je t'envoie mon stack.",
+     "start": 77.03,
+     "end": 78.91,
+     "words": [
+      {
+       "w": "Commente",
+       "t0": 77.03,
+       "t1": 77.54
+      },
+      {
+       "w": "«",
+       "t0": 77.54,
+       "t1": 77.73
+      },
+      {
+       "w": "cloud",
+       "t0": 77.73,
+       "t1": 78.02
+      },
+      {
+       "w": "»,",
+       "t0": 78.02,
+       "t1": 78.16
+      },
+      {
+       "w": "et",
+       "t0": 78.16,
+       "t1": 78.26
+      },
+      {
+       "w": "je",
+       "t0": 78.26,
+       "t1": 78.44
+      },
+      {
+       "w": "t'envoie",
+       "t0": 78.44,
+       "t1": 78.52
+      },
+      {
+       "w": "mon",
+       "t0": 78.52,
+       "t1": 78.69
+      },
+      {
+       "w": "stack.",
+       "t0": 78.69,
+       "t1": 78.9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

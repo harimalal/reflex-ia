@@ -1,5 +1,5 @@
 {
- "_note": "Reel n°24 « Ne reste pas esclave de l'IA : Claude Code sur le cloud » (11/12/2026). Faits : doc officielle code.claude.com (sessions cloud), CLAUDE.md du dépôt (stack).",
+ "_note": "Reel n°24 « Ne reste pas esclave de l'IA : Claude Code sur le cloud » (11/12/2026). Faits : doc officielle code.claude.com (sessions cloud), CLAUDE.md du dépôt (stack). Stack de Hari : Claude (pilote), Notion, GitHub, Cloudflare Pages + prévisualisations (PLAYBOOK.md l.41 et l.98 du dépôt), Astro, skills personnalisés.",
  "model": "gemini-3.8-flash-tts",
  "voice": "Sadachbia",
  "asr_model": "gemini-3.5-flash",
@@ -8,7 +8,8 @@
  "lead": 0.1,
  "tail": 0.38,
  "nombres_autorises": [
-  "24"
+  "24",
+  "3"
  ],
  "cta_contient": "Commente",
  "max_mots_visibles": 120,
@@ -16,7 +17,7 @@
   {
    "id": "intro",
    "bg": "#F6F5FB",
-   "min": 3.2,
+   "min": 4.2,
    "caption": false,
    "sentences": [
     {
@@ -29,7 +30,7 @@
   {
    "id": "confus",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 4.2,
    "caption": true,
    "sentences": [
     {
@@ -60,7 +61,7 @@
   {
    "id": "cloud",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 8.0,
    "caption": true,
    "sentences": [
     {
@@ -78,7 +79,7 @@
   {
    "id": "lancer",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 7.5,
    "caption": true,
    "sentences": [
     {
@@ -96,33 +97,38 @@
    "sentences": [
     {
      "id": "s7",
-     "voice": "Mon stack : mon compte Claude, GitHub pour le code et les contenus, Cloudflare pour la mise en ligne.",
-     "cap": "Mon stack : mon compte Claude, GitHub pour le code et les contenus, Cloudflare pour la mise en ligne."
+     "voice": "Mon stack : Claude pilote tout. Notion organise mon activité, mes clients, mon calendrier éditorial.",
+     "cap": "Mon stack : Claude pilote tout. Notion organise mon activité, mes clients, mon calendrier éditorial."
     },
     {
      "id": "s8",
-     "voice": "Claude pousse le travail sur GitHub, et quand je valide, Cloudflare met le site en ligne.",
-     "cap": "Claude pousse le travail sur GitHub, et quand je valide, Cloudflare met le site en ligne."
+     "voice": "GitHub stocke le code et les contenus. Cloudflare publie, avec des prévisualisations avant la mise en ligne.",
+     "cap": "GitHub stocke le code et les contenus. Cloudflare publie, avec des prévisualisations avant la mise en ligne."
+    },
+    {
+     "id": "s8b",
+     "voice": "Le site tourne sous Astro, et j'ajoute à Claude mes propres skills : Blog Factory, Carousel Factory, Content Factory.",
+     "cap": "Le site tourne sous Astro, et j'ajoute à Claude mes propres skills : Blog Factory, Carousel Factory, Content Factory."
     }
    ]
   },
   {
    "id": "skills",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 7.5,
    "caption": true,
    "sentences": [
     {
      "id": "s9",
-     "voice": "Je dicte ce que je veux, et mes skills font le travail : articles, carrousels, reels.",
-     "cap": "Je dicte ce que je veux, et mes skills font le travail : articles, carrousels, reels."
+     "voice": "Je dicte ce que je veux, et mes skills font le travail.",
+     "cap": "Je dicte ce que je veux, et mes skills font le travail."
     }
    ]
   },
   {
    "id": "valider",
    "bg": "#F6F5FB",
-   "min": 0,
+   "min": 8.5,
    "caption": true,
    "sentences": [
     {
@@ -141,12 +147,26 @@
     {
      "id": "s11",
      "voice": "Alors ne reste plus esclave de l'IA.",
-     "cap": "Alors ne reste plus esclave de l'IA."
+     "cap": "Alors ne reste plus esclave de l'IA.",
+     "hold": 2.4
     },
     {
-     "id": "s12",
-     "voice": "Tu peux le faire pendant ton sport, une promenade, ou dehors devant un café.",
-     "cap": "Tu peux le faire pendant ton sport, une promenade, ou dehors devant un café."
+     "id": "s12a",
+     "voice": "Tu peux le faire pendant ton sport.",
+     "cap": "Tu peux le faire pendant ton sport.",
+     "hold": 2.2
+    },
+    {
+     "id": "s12b",
+     "voice": "Pendant une promenade.",
+     "cap": "Pendant une promenade.",
+     "hold": 2.2
+    },
+    {
+     "id": "s12c",
+     "voice": "Ou dehors, devant un café.",
+     "cap": "Ou dehors, devant un café.",
+     "hold": 3.0
     }
    ]
   },
