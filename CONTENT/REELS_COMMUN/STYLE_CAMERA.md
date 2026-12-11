@@ -70,4 +70,4 @@ Avant chaque nouvelle demande de veille ou de lot de reels, poser la question du
 - **Souris en forme de main, index jaune** pour le pointage et le clic (léger enfoncement + onde au clic).
 - **Main du curseur (Hari, 11/12/2026)** : main d'homme noir (peau brun foncé), index qui pointe et clique ; onde jaune au clic gardée.
 - **Toujours montrer la commande tapée à Claude** : zoom sur le champ de texte de Claude où la demande s'écrit, puis on voit le résultat se construire en direct (lignes, colonnes, pages qui apparaissent).
-- **Curseur (Hari, 11/12/2026) — REMPLACE la main** : flèche de souris en **pixel-art, vert fluo** (#39FF14, fin contour sombre), pixels nets ; mêmes gestes (pointe, se déplace, s'enfonce au clic, onde verte).
+- **Curseur (Hari, 11/12/2026) — REMPLACE la main** : flèche de souris en **pixel-art, jaune** (#FFE600, fin contour sombre), pixels nets ; mêmes gestes (pointe, se déplace, s'enfonce au clic, onde jaune).
