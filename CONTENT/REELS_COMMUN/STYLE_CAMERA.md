@@ -60,3 +60,6 @@ Aucune des deux n'est copiée : on reprend la grammaire, pas les visuels.
 - **Sadachbia**, `gemini-3.8-flash-tts`, UNE prise, avec le paramètre `style` de story.json : « Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ». La synthèse lit cette consigne à voix haute : `REELS_COMMUN/tts-sadachbia.py` la préfixe puis coupe la prise jusqu'à la fin du premier silence ≥ 0,9 s après 3 s, et vérifie par transcription que le texte commence bien.
 - **Pas de ralentissement ×1,25** (la voix est déjà vive) ; pas de `tempo` accéléré. Les reels n°11 à 18 déjà livrés ne sont pas refaits.
 - Mix : `REELS_COMMUN/mix-v8.py` (anti-clic).
+
+## Règle de travail : demander le format (Hari, 11/12/2026)
+Avant chaque nouvelle demande de veille ou de lot de reels, poser la question du format à Hari (plateformes, durée, niche, nombre d'idées, sortie attendue). Voir `VEILLE_SHORTS.md`.
