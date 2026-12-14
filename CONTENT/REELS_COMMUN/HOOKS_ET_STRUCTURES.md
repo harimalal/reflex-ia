@@ -46,6 +46,7 @@ Choix : H2/H7/H6 pour démo et système ; H1/H3/H10 pour opinion ; H4/H12 pour c
 - **S6 Démo « regarde Claude »** : la commande tapée (zoom) → Claude travaille → résultat → à quoi ça sert.
 - **S7 Système IA** : promesse → de quels skills il est fait → le workflow (qui fait quoi) → le résultat.
 - **S8 Hook → problème → solution → surprise → CTA** (reel analysé le 14/12, 41 s) : hook captivant dès la 1re seconde ; problème connu de l'audience ; solution = un conseil concret et applicable ; surprise (option) = information inattendue ou idée reçue cassée ; CTA = donner une raison de commenter, partager ou s'abonner (ex. commente un mot pour recevoir la structure en message). Exemple de hook du reel : pas « 3 conseils pour… », plutôt « Tu fais [erreur] sur [sujet] ».
+- **S9 Formule à boucles ouvertes** (reel analysé le 14/12, 24 s, en anglais) : hook qui arrête le scroll → promesse (dire exactement ce que le spectateur va obtenir) → première valeur → **boucle ouverte avant qu'il parte** (« mais il y a une chose de plus… ») → valeur supplémentaire → deuxième boucle ouverte (« mais c'est là que la plupart des gens se trompent ») → dernière valeur → CTA. Visuel : un seul schéma en étoile (« Formula for viral content ») avec un mot par branche, mots qui apparaissent un à un sur la voix, grand zoom sur la branche dite, fond clair puis écran noir pour les phrases de boucle, dézoom final « Screenshot this ».
 - **Fin en boucle** : la dernière phrase renvoie à la première (rejeu). Option pour toute structure.
 
 ## 5. Gabarit minutage (adapter la durée au contenu)
