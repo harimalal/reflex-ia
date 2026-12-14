@@ -13,3 +13,6 @@ Même méthode que le skill (Claude in Chrome connectée AU DÉMARRAGE de la ses
 
 ## Sortie
 Par vidéo : lien, vues, abonnés, durée, crochet (3 premières secondes), structure, son tendance. Puis : ce qui revient chez les meilleures, 5 à 10 idées de reels Reflex IA (accroche + format adapté + faits à sourcer chez nous), sans copier images, texte ni voix. Idées retenues dans `CONTENT/REELS_FILE/file.json`.
+
+## Analyse d'un lien ou d'un fichier (14/12/2026)
+`CONTENT/REELS_COMMUN/analyse-video.sh <lien|fichier.mp4> [dossier]` : télécharge avec yt-dlp (si lien), extrait des images toutes les 3 s, aux changements de plan et sur les 3 premières secondes (0,5 s), l'audio, et un transcript horodaté (Gemini, clé lue dans l'environnement). Testé sur un fichier local (OK). Instagram et TikTok autorisés dans l'environnement le 14/12 (`www.instagram.com`, `instagram.com`, `i.instagram.com`, `www.tiktok.com`, `vm.tiktok.com`, accueil joignable). Pas encore testé sur un vrai lien : Instagram peut exiger une connexion ou bloquer ; ne jamais demander cookies ni identifiants sans l'accord de Hari. Repli : fichier envoyé par Hari.
