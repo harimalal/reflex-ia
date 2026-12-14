@@ -1,0 +1,65 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné.",
+  "entendu": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné.",
+  "similarite": 1.0,
+  "parole_s": 3.03,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "avant",
+  "attendu": "Mon premier carrousel ? Plus de la moitié de mes crédits partis en essais.",
+  "entendu": "Mon premier carrousel, plus de la moitié de mes crédits partis en essai.",
+  "similarite": 0.99,
+  "parole_s": 2.86,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "systeme",
+  "attendu": "Maintenant, je donne juste un article.",
+  "entendu": "Maintenant, je donne juste un article.",
+  "similarite": 1.0,
+  "parole_s": 1.46,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "systeme",
+  "attendu": "Claude trouve l'angle, écrit les onze slides et génère les images.",
+  "entendu": "Claude trouve l'angle, écrit les onze slides et génère les images.",
+  "similarite": 1.0,
+  "parole_s": 3.29,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "systeme",
+  "attendu": "Avec ma charte et mon modèle.",
+  "entendu": "Avec ma charte et mon modèle",
+  "similarite": 1.0,
+  "parole_s": 1.5,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "payoff",
+  "attendu": "Résultat : prêt à publier. Comme celui-ci.",
+  "entendu": "Résultat, prêt à publier. Comme celui-ci.",
+  "similarite": 1.0,
+  "parole_s": 2.46,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "cta",
+  "attendu": "Commente « carrousel », et je t'envoie le système.",
+  "entendu": "Commente carrousel et je t'envoie le système.",
+  "similarite": 1.0,
+  "parole_s": 1.8,
+  "ok_texte": true
+ }
+]
