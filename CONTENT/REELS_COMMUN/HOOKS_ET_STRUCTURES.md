@@ -13,7 +13,7 @@ Raison : les premiers reels postés font 500–1000 vues mais la rétention est 
 ## 2. Règles dures (Hari, 14/12)
 1. **Ouverture** : couverture + animation d'**1 seconde au plus**, puis le hook tout de suite. Rien ne se passe 3 s sans contenu.
 2. **Hook visuel** : animation derrière, **grand zoom ou déplacement collé à la phrase** dite.
-3. **Bandeau en haut** : une phrase (la promesse) qui reste affichée **toute la vidéo**. Pas rouge (couleur à confirmer avec Hari ; défaut : jaune ou blanc).
+3. ~~Bandeau permanent~~ : abandonné (Hari, 14/12).
 4. Première phrase parlée ≤ 2,5 s, qui pose une question ou une promesse précise. Pas de salutation, pas de « aujourd'hui je vais… ».
 5. Le payoff arrive avant 60 % de la durée ; la fin est le meilleur moment, puis le CTA court.
 6. Chaque SCRIPT.md contient : 3 variantes de hook (prises dans les tiroirs), la structure choisie, un minutage. Hari valide le hook.

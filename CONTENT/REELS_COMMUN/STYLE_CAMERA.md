@@ -73,5 +73,5 @@ Avant chaque nouvelle demande de veille ou de lot de reels, poser la question du
 - **Curseur (Hari, 11/12/2026) — REMPLACE la main** : flèche de souris en **pixel-art, jaune** (#FFE600, fin contour sombre), pixels nets ; mêmes gestes (pointe, se déplace, s'enfonce au clic, onde jaune).
 
 ## Hook et rétention (Hari, 14/12/2026) — voir `HOOKS_ET_STRUCTURES.md`
-- Couverture + animation d'1 s max, puis le hook tout de suite ; hook visuel (grand zoom/déplacement collé à la phrase) ; bandeau-promesse en haut pendant toute la vidéo ; durée selon le contenu ; nouveaux reels seulement.
+- Couverture + animation d'1 s max, puis le hook tout de suite ; hook visuel (grand zoom/déplacement collé à la phrase) ; pas de bandeau permanent (abandonné) ; durée selon le contenu ; nouveaux reels seulement.
 - Avant d'écrire un script : lire `HOOKS_ET_STRUCTURES.md`, proposer 3 hooks + la structure choisie.
