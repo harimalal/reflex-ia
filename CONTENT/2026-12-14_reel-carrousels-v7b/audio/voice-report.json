@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné.",
+  "entendu": "Ce carrousel m'a coûté moins d'un euro. Et je ne l'ai pas dessiné !",
+  "similarite": 1.0,
+  "parole_s": 3.87,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "avant",
+  "attendu": "L'erreur : demander juste à Claude « fais-moi un carrousel ».",
+  "entendu": "L'erreur ? Demander juste à Claude : « Fais-moi un carrousel. »",
+  "similarite": 1.0,
+  "parole_s": 2.82,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "avant",
+  "attendu": "Mon premier ? Quatre essais, et plus de la moitié de mes crédits partis en essais.",
+  "entendu": "Mon premier, quatre essais. Et plus de la moitié de mes crédits partis en essai.",
+  "similarite": 0.99,
+  "parole_s": 3.64,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "principe",
+  "attendu": "Le principe : une chaîne, étape par étape.",
+  "entendu": "Le principe, une chaîne, étape par étape.",
+  "similarite": 1.0,
+  "parole_s": 2.43,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "principe",
+  "attendu": "Un : un vrai article de mon blog. Chaque chiffre vient de là.",
+  "entendu": "Un, un vrai article de mon blog. Chaque chiffre vient de là.",
+  "similarite": 1.0,
+  "parole_s": 2.95,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "principe",
+  "attendu": "Deux : Claude choisit un angle, et écrit les onze slides.",
+  "entendu": "Deux, Claude choisit un angle et écrit les onze slides.",
+  "similarite": 1.0,
+  "parole_s": 2.73,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "principe",
+  "attendu": "Trois : mes modèles donnent le style.",
+  "entendu": "Trois mes modèles donnent le style.",
+  "similarite": 1.0,
+  "parole_s": 1.57,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "principe",
+  "attendu": "Quatre : chaque slide sort en une seule image, environ cinq centimes.",
+  "entendu": "Quatre. Chaque slide sort en une seule image, environ cinq centimes.",
+  "similarite": 1.0,
+  "parole_s": 3.67,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "principe",
+  "attendu": "Cinq : chaque slide est relue. Une faute, et on la refait.",
+  "entendu": "Cinq. Chaque slide est relue. Une faute et on la refait.",
+  "similarite": 1.0,
+  "parole_s": 3.35,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "principe",
+  "attendu": "Six : les vrais logos sont collés à la fin.",
+  "entendu": "Six, les vrais logos sont collés à la fin.",
+  "similarite": 1.0,
+  "parole_s": 1.98,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "payoff",
+  "attendu": "Résultat : prêt à publier. Comme celui-ci.",
+  "entendu": "Résultat ? Prêt à publier, comme celui-ci.",
+  "similarite": 1.0,
+  "parole_s": 2.23,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "cta",
+  "attendu": "Commente « carrousel », et abonne-toi pour la suite.",
+  "entendu": "Commente carrousel et abonne-toi pour la suite.",
+  "similarite": 1.0,
+  "parole_s": 2.34,
+  "ok_texte": true
+ }
+]

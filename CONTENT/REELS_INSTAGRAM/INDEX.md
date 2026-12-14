@@ -35,3 +35,4 @@ Notes
 - N° 1 à 4 : version d'origine (nappe musicale synthétique) ; ton « copain », débit rapide, démo façon site et CTA à mot-clé ne s'appliquent qu'aux n° 5 et 6. À refaire si besoin.
 - Les fichiers `reel-muet.mp4` restent dans les dossiers `out/` des reels (étape intermédiaire du rendu, non versionnée).
 | 25 | `reel-instagram-reflexia-25.mp4` | N°25 · « Pourquoi tes reels sont swipés en 3 s » (nouvelle ouverture 1 s + hook immédiat, courbes de rétention, boucle) | 25,6 s | `2026-12-14_reel-swipe-3s/` | voix Sadachbia |
+| 3b | `reel-instagram-reflexia-3b.mp4` | N°3b · « Moins d'1 € et pas dessiné » : le principe expliqué (erreur à éviter, 6 étapes article → angle → modèles → une slide = une image → relue → logos) ; couverture `couverture-reel-instagram-reflexia-3b.png` | 38,1 s | `CONTENT/2026-12-14_reel-carrousels-v7b/` | voix Sadachbia |
