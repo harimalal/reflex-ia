@@ -1,0 +1,945 @@
+{
+ "total": 41.31,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F6F5FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 0.72,
+   "sent": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 0.72,
+   "end": 4.03,
+   "sent": [
+    {
+     "id": "s0",
+     "voice": "Trois marques, un seul système.",
+     "cap": "Trois marques, un seul système.",
+     "start": 0.82,
+     "end": 2.45,
+     "words": [
+      {
+       "w": "Trois",
+       "t0": 0.82,
+       "t1": 1.04
+      },
+      {
+       "w": "marques,",
+       "t0": 1.04,
+       "t1": 1.38
+      },
+      {
+       "w": "un",
+       "t0": 1.62,
+       "t1": 1.8
+      },
+      {
+       "w": "seul",
+       "t0": 1.8,
+       "t1": 1.93
+      },
+      {
+       "w": "système.",
+       "t0": 1.93,
+       "t1": 2.45
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "voice": "Je n'ai rien redessiné.",
+     "cap": "Je n'ai rien redessiné.",
+     "start": 2.65,
+     "end": 3.69,
+     "words": [
+      {
+       "w": "Je",
+       "t0": 2.65,
+       "t1": 3.02
+      },
+      {
+       "w": "n'ai",
+       "t0": 3.02,
+       "t1": 3.07
+      },
+      {
+       "w": "rien",
+       "t0": 3.02,
+       "t1": 3.16
+      },
+      {
+       "w": "redessiné.",
+       "t0": 3.16,
+       "t1": 3.63
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "principe",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 4.03,
+   "end": 8.87,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Le principe : séparer le fond et la forme.",
+     "cap": "Le principe, c'est séparer le fond et la forme.",
+     "start": 4.13,
+     "end": 6.37,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 4.26,
+       "t1": 4.45
+      },
+      {
+       "w": "principe,",
+       "t0": 4.45,
+       "t1": 4.91
+      },
+      {
+       "w": "c'est",
+       "t0": 4.91,
+       "t1": 5.09
+      },
+      {
+       "w": "séparer",
+       "t0": 5.09,
+       "t1": 5.32
+      },
+      {
+       "w": "le",
+       "t0": 5.32,
+       "t1": 5.53
+      },
+      {
+       "w": "fond",
+       "t0": 5.53,
+       "t1": 5.9
+      },
+      {
+       "w": "et",
+       "t0": 5.9,
+       "t1": 6.14
+      },
+      {
+       "w": "la",
+       "t0": 6.14,
+       "t1": 6.19
+      },
+      {
+       "w": "forme.",
+       "t0": 6.14,
+       "t1": 6.36
+      }
+     ]
+    },
+    {
+     "id": "s2b",
+     "voice": "Le contenu d'un côté, le look de l'autre.",
+     "cap": "Le contenu d'un côté, le look de l'autre.",
+     "start": 6.57,
+     "end": 8.53,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 6.57,
+       "t1": 6.7
+      },
+      {
+       "w": "contenu",
+       "t0": 6.7,
+       "t1": 7.03
+      },
+      {
+       "w": "d'un",
+       "t0": 7.03,
+       "t1": 7.15
+      },
+      {
+       "w": "côté,",
+       "t0": 7.15,
+       "t1": 7.31
+      },
+      {
+       "w": "le",
+       "t0": 7.72,
+       "t1": 7.88
+      },
+      {
+       "w": "look",
+       "t0": 7.88,
+       "t1": 8.05
+      },
+      {
+       "w": "de",
+       "t0": 8.05,
+       "t1": 8.3
+      },
+      {
+       "w": "l'autre.",
+       "t0": 8.3,
+       "t1": 8.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 8.87,
+   "end": 19.62,
+   "sent": [
+    {
+     "id": "s3",
+     "voice": "Le fond, ce sont mes données : le texte, les photos, l'angle.",
+     "cap": "Le fond, ce sont mes données : le texte, les photos, l'angle.",
+     "start": 8.97,
+     "end": 11.79,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 8.97,
+       "t1": 9.2
+      },
+      {
+       "w": "fond,",
+       "t0": 9.2,
+       "t1": 9.44
+      },
+      {
+       "w": "ce",
+       "t0": 9.44,
+       "t1": 9.49
+      },
+      {
+       "w": "sont",
+       "t0": 9.44,
+       "t1": 9.62
+      },
+      {
+       "w": "mes",
+       "t0": 9.62,
+       "t1": 9.72
+      },
+      {
+       "w": "données",
+       "t0": 9.72,
+       "t1": 9.8
+      },
+      {
+       "w": ":",
+       "t0": 9.8,
+       "t1": 9.96
+      },
+      {
+       "w": "le",
+       "t0": 10.38,
+       "t1": 10.58
+      },
+      {
+       "w": "texte,",
+       "t0": 10.58,
+       "t1": 10.72
+      },
+      {
+       "w": "les",
+       "t0": 10.72,
+       "t1": 10.94
+      },
+      {
+       "w": "photos,",
+       "t0": 10.94,
+       "t1": 11.53
+      },
+      {
+       "w": "l'angle.",
+       "t0": 11.53,
+       "t1": 11.74
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "voice": "La forme, c'est d'abord la charte : les couleurs, la police, le logo.",
+     "cap": "La forme, c'est d'abord la charte : les couleurs, la police, le logo.",
+     "start": 11.99,
+     "end": 15.37,
+     "words": [
+      {
+       "w": "La",
+       "t0": 11.99,
+       "t1": 12.33
+      },
+      {
+       "w": "forme,",
+       "t0": 12.33,
+       "t1": 12.38
+      },
+      {
+       "w": "c'est",
+       "t0": 12.33,
+       "t1": 12.62
+      },
+      {
+       "w": "d'abord",
+       "t0": 12.62,
+       "t1": 12.73
+      },
+      {
+       "w": "la",
+       "t0": 12.73,
+       "t1": 12.78
+      },
+      {
+       "w": "charte",
+       "t0": 12.73,
+       "t1": 12.86
+      },
+      {
+       "w": ":",
+       "t0": 12.86,
+       "t1": 12.91
+      },
+      {
+       "w": "les",
+       "t0": 12.86,
+       "t1": 13.16
+      },
+      {
+       "w": "couleurs,",
+       "t0": 13.16,
+       "t1": 13.44
+      },
+      {
+       "w": "la",
+       "t0": 13.7,
+       "t1": 14.51
+      },
+      {
+       "w": "police,",
+       "t0": 14.51,
+       "t1": 14.82
+      },
+      {
+       "w": "le",
+       "t0": 14.98,
+       "t1": 15.23
+      },
+      {
+       "w": "logo.",
+       "t0": 15.23,
+       "t1": 15.36
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "voice": "Puis le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie.",
+     "cap": "Puis le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie.",
+     "start": 15.57,
+     "end": 19.28,
+     "words": [
+      {
+       "w": "Puis",
+       "t0": 15.57,
+       "t1": 15.72
+      },
+      {
+       "w": "le",
+       "t0": 15.72,
+       "t1": 15.77
+      },
+      {
+       "w": "modèle",
+       "t0": 15.72,
+       "t1": 15.83
+      },
+      {
+       "w": ":",
+       "t0": 15.83,
+       "t1": 16.07
+      },
+      {
+       "w": "une",
+       "t0": 16.42,
+       "t1": 16.64
+      },
+      {
+       "w": "liste,",
+       "t0": 16.64,
+       "t1": 16.87
+      },
+      {
+       "w": "une",
+       "t0": 16.87,
+       "t1": 16.92
+      },
+      {
+       "w": "fabrication",
+       "t0": 16.87,
+       "t1": 17.36
+      },
+      {
+       "w": "pas",
+       "t0": 17.36,
+       "t1": 17.59
+      },
+      {
+       "w": "à",
+       "t0": 17.59,
+       "t1": 17.87
+      },
+      {
+       "w": "pas,",
+       "t0": 17.87,
+       "t1": 18.06
+      },
+      {
+       "w": "des",
+       "t0": 18.06,
+       "t1": 18.11
+      },
+      {
+       "w": "coulisses,",
+       "t0": 18.06,
+       "t1": 18.59
+      },
+      {
+       "w": "une",
+       "t0": 18.71,
+       "t1": 18.85
+      },
+      {
+       "w": "pédagogie.",
+       "t0": 18.85,
+       "t1": 19.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "commande",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 19.62,
+   "end": 24.71,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Claude assemble les trois en une seule commande.",
+     "cap": "Claude assemble les trois en une seule commande.",
+     "start": 19.72,
+     "end": 21.88,
+     "words": [
+      {
+       "w": "Claude",
+       "t0": 19.72,
+       "t1": 19.94
+      },
+      {
+       "w": "assemble",
+       "t0": 19.94,
+       "t1": 20.58
+      },
+      {
+       "w": "les",
+       "t0": 20.58,
+       "t1": 20.72
+      },
+      {
+       "w": "trois",
+       "t0": 20.72,
+       "t1": 20.95
+      },
+      {
+       "w": "en",
+       "t0": 20.95,
+       "t1": 21.18
+      },
+      {
+       "w": "une",
+       "t0": 21.18,
+       "t1": 21.38
+      },
+      {
+       "w": "seule",
+       "t0": 21.38,
+       "t1": 21.53
+      },
+      {
+       "w": "commande.",
+       "t0": 21.53,
+       "t1": 21.88
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "voice": "Et les slides sortent, à la bonne charte.",
+     "cap": "Et les slides sortent, à la bonne charte.",
+     "start": 22.08,
+     "end": 24.37,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 22.08,
+       "t1": 22.36
+      },
+      {
+       "w": "les",
+       "t0": 22.36,
+       "t1": 22.77
+      },
+      {
+       "w": "slides",
+       "t0": 22.77,
+       "t1": 22.82
+      },
+      {
+       "w": "sortent,",
+       "t0": 22.77,
+       "t1": 23.14
+      },
+      {
+       "w": "à",
+       "t0": 23.75,
+       "t1": 23.81
+      },
+      {
+       "w": "la",
+       "t0": 23.81,
+       "t1": 23.92
+      },
+      {
+       "w": "bonne",
+       "t0": 23.92,
+       "t1": 24.06
+      },
+      {
+       "w": "charte.",
+       "t0": 24.06,
+       "t1": 24.37
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bascule",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 24.71,
+   "end": 28.97,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Pour changer de marque, je ne touche qu'à la charte.",
+     "cap": "Pour changer de marque, je ne touche qu'à la charte.",
+     "start": 24.81,
+     "end": 26.33,
+     "words": [
+      {
+       "w": "Pour",
+       "t0": 24.81,
+       "t1": 24.92
+      },
+      {
+       "w": "changer",
+       "t0": 24.92,
+       "t1": 25.18
+      },
+      {
+       "w": "de",
+       "t0": 25.18,
+       "t1": 25.32
+      },
+      {
+       "w": "marque,",
+       "t0": 25.32,
+       "t1": 25.5
+      },
+      {
+       "w": "je",
+       "t0": 25.5,
+       "t1": 25.55
+      },
+      {
+       "w": "ne",
+       "t0": 25.5,
+       "t1": 25.66
+      },
+      {
+       "w": "touche",
+       "t0": 25.66,
+       "t1": 25.86
+      },
+      {
+       "w": "qu'à",
+       "t0": 25.86,
+       "t1": 26.02
+      },
+      {
+       "w": "la",
+       "t0": 26.02,
+       "t1": 26.07
+      },
+      {
+       "w": "charte.",
+       "t0": 26.02,
+       "t1": 26.33
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "voice": "Le modèle reste le même : seule la forme change.",
+     "cap": "Le modèle reste le même : seule la forme change.",
+     "start": 26.53,
+     "end": 28.63,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 26.53,
+       "t1": 26.9
+      },
+      {
+       "w": "modèle",
+       "t0": 26.9,
+       "t1": 27.05
+      },
+      {
+       "w": "reste",
+       "t0": 27.05,
+       "t1": 27.2
+      },
+      {
+       "w": "le",
+       "t0": 27.2,
+       "t1": 27.36
+      },
+      {
+       "w": "même",
+       "t0": 27.36,
+       "t1": 27.41
+      },
+      {
+       "w": ":",
+       "t0": 27.36,
+       "t1": 27.58
+      },
+      {
+       "w": "seule",
+       "t0": 27.79,
+       "t1": 27.96
+      },
+      {
+       "w": "la",
+       "t0": 27.96,
+       "t1": 28.09
+      },
+      {
+       "w": "forme",
+       "t0": 28.09,
+       "t1": 28.28
+      },
+      {
+       "w": "change.",
+       "t0": 28.28,
+       "t1": 28.51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "controle",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 28.97,
+   "end": 35.55,
+   "sent": [
+    {
+     "id": "s10",
+     "voice": "Avant de publier, je relis chaque slide, une par une.",
+     "cap": "Avant de publier, je relis chaque slide, une par une.",
+     "start": 29.07,
+     "end": 31.67,
+     "words": [
+      {
+       "w": "Avant",
+       "t0": 29.07,
+       "t1": 29.57
+      },
+      {
+       "w": "de",
+       "t0": 29.57,
+       "t1": 29.87
+      },
+      {
+       "w": "publier,",
+       "t0": 29.87,
+       "t1": 30.16
+      },
+      {
+       "w": "je",
+       "t0": 30.29,
+       "t1": 30.42
+      },
+      {
+       "w": "relis",
+       "t0": 30.42,
+       "t1": 30.56
+      },
+      {
+       "w": "chaque",
+       "t0": 30.56,
+       "t1": 30.68
+      },
+      {
+       "w": "slide,",
+       "t0": 30.68,
+       "t1": 30.95
+      },
+      {
+       "w": "une",
+       "t0": 31.1,
+       "t1": 31.29
+      },
+      {
+       "w": "par",
+       "t0": 31.29,
+       "t1": 31.42
+      },
+      {
+       "w": "une.",
+       "t0": 31.42,
+       "t1": 31.66
+      }
+     ]
+    },
+    {
+     "id": "s10b",
+     "voice": "Le titre, les chiffres, le logo : rien ne part sans être vérifié.",
+     "cap": "Le titre, les chiffres, le logo : rien ne part sans être vérifié.",
+     "start": 31.87,
+     "end": 35.21,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 31.94,
+       "t1": 32.08
+      },
+      {
+       "w": "titre,",
+       "t0": 32.08,
+       "t1": 32.19
+      },
+      {
+       "w": "les",
+       "t0": 32.19,
+       "t1": 32.24
+      },
+      {
+       "w": "chiffres,",
+       "t0": 32.19,
+       "t1": 32.33
+      },
+      {
+       "w": "le",
+       "t0": 32.59,
+       "t1": 33.02
+      },
+      {
+       "w": "logo",
+       "t0": 33.02,
+       "t1": 33.23
+      },
+      {
+       "w": ":",
+       "t0": 33.23,
+       "t1": 33.43
+      },
+      {
+       "w": "rien",
+       "t0": 33.55,
+       "t1": 34.2
+      },
+      {
+       "w": "ne",
+       "t0": 34.2,
+       "t1": 34.38
+      },
+      {
+       "w": "part",
+       "t0": 34.38,
+       "t1": 34.57
+      },
+      {
+       "w": "sans",
+       "t0": 34.57,
+       "t1": 34.71
+      },
+      {
+       "w": "être",
+       "t0": 34.71,
+       "t1": 34.76
+      },
+      {
+       "w": "vérifié.",
+       "t0": 34.71,
+       "t1": 35.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "bg": "#F6F5FB",
+   "caption": true,
+   "start": 35.55,
+   "end": 38.31,
+   "sent": [
+    {
+     "id": "s11",
+     "voice": "Tu changes la charte : le système fait le reste.",
+     "cap": "Tu changes la charte : le système fait le reste.",
+     "start": 35.65,
+     "end": 37.97,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 35.78,
+       "t1": 36.03
+      },
+      {
+       "w": "changes",
+       "t0": 36.03,
+       "t1": 36.12
+      },
+      {
+       "w": "la",
+       "t0": 36.12,
+       "t1": 36.17
+      },
+      {
+       "w": "charte",
+       "t0": 36.12,
+       "t1": 36.32
+      },
+      {
+       "w": ":",
+       "t0": 36.32,
+       "t1": 36.43
+      },
+      {
+       "w": "le",
+       "t0": 36.75,
+       "t1": 37.02
+      },
+      {
+       "w": "système",
+       "t0": 37.02,
+       "t1": 37.43
+      },
+      {
+       "w": "fait",
+       "t0": 37.43,
+       "t1": 37.56
+      },
+      {
+       "w": "le",
+       "t0": 37.56,
+       "t1": 37.68
+      },
+      {
+       "w": "reste.",
+       "t0": 37.68,
+       "t1": 37.87
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#0B1433",
+   "caption": true,
+   "start": 38.31,
+   "end": 41.31,
+   "sent": [
+    {
+     "id": "s12",
+     "voice": "Commente « carrousel » si tu veux le même système.",
+     "cap": "Commente « carrousel » si tu veux le même système.",
+     "start": 38.41,
+     "end": 40.49,
+     "words": [
+      {
+       "w": "Commente",
+       "t0": 38.41,
+       "t1": 38.73
+      },
+      {
+       "w": "«",
+       "t0": 38.73,
+       "t1": 38.91
+      },
+      {
+       "w": "carrousel",
+       "t0": 38.91,
+       "t1": 39.43
+      },
+      {
+       "w": "»",
+       "t0": 39.43,
+       "t1": 39.48
+      },
+      {
+       "w": "si",
+       "t0": 39.43,
+       "t1": 39.54
+      },
+      {
+       "w": "tu",
+       "t0": 39.54,
+       "t1": 39.74
+      },
+      {
+       "w": "veux",
+       "t0": 39.74,
+       "t1": 39.87
+      },
+      {
+       "w": "le",
+       "t0": 39.87,
+       "t1": 39.99
+      },
+      {
+       "w": "même",
+       "t0": 39.99,
+       "t1": 40.09
+      },
+      {
+       "w": "système.",
+       "t0": 40.09,
+       "t1": 40.48
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

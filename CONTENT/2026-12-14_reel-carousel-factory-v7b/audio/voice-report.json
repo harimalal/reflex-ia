@@ -1,0 +1,137 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Trois marques, un seul système.",
+  "entendu": "Trois marques, un seul système.",
+  "similarite": 1.0,
+  "parole_s": 1.63,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "hook",
+  "attendu": "Je n'ai rien redessiné.",
+  "entendu": "Je n'ai rien redessiné.",
+  "similarite": 1.0,
+  "parole_s": 1.04,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "principe",
+  "attendu": "Le principe : séparer le fond et la forme.",
+  "entendu": "Le principe, c'est séparer le fond et la forme.",
+  "similarite": 0.93,
+  "parole_s": 2.24,
+  "ok_texte": true
+ },
+ {
+  "id": "s2b",
+  "scene": "principe",
+  "attendu": "Le contenu d'un côté, le look de l'autre.",
+  "entendu": "Le contenu d'un côté, le look de l'autre.",
+  "similarite": 1.0,
+  "parole_s": 1.96,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "systeme",
+  "attendu": "Le fond, ce sont mes données : le texte, les photos, l'angle.",
+  "entendu": "Le fond, ce sont mes données pour le texte, les photos, l'angle.",
+  "similarite": 0.96,
+  "parole_s": 2.82,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "systeme",
+  "attendu": "La forme, c'est d'abord la charte : les couleurs, la police, le logo.",
+  "entendu": "La forme, c'est d'abord la charte : les couleurs, la police, le logo.",
+  "similarite": 1.0,
+  "parole_s": 3.38,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "systeme",
+  "attendu": "Puis le modèle : une liste, une fabrication pas à pas, des coulisses, une pédagogie.",
+  "entendu": "Puis le modèle, une liste, une fabrication pas à pas, des coulisses, une pédagogie.",
+  "similarite": 1.0,
+  "parole_s": 3.71,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "commande",
+  "attendu": "Claude assemble les trois en une seule commande.",
+  "entendu": "Claude rassemble les trois en une seule commande.",
+  "similarite": 0.99,
+  "parole_s": 2.16,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "commande",
+  "attendu": "Et les slides sortent, à la bonne charte.",
+  "entendu": "Et les slides sortent à la bonne charte.",
+  "similarite": 1.0,
+  "parole_s": 2.29,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "bascule",
+  "attendu": "Pour changer de marque, je ne touche qu'à la charte.",
+  "entendu": "Pour changer de marque, je ne touche qu'à la charte.",
+  "similarite": 1.0,
+  "parole_s": 1.52,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "bascule",
+  "attendu": "Le modèle reste le même : seule la forme change.",
+  "entendu": "Le modèle reste le même, seule la forme change.",
+  "similarite": 1.0,
+  "parole_s": 2.1,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "controle",
+  "attendu": "Avant de publier, je relis chaque slide, une par une.",
+  "entendu": "Avant de publier, je relis chaque slide une par une.",
+  "similarite": 1.0,
+  "parole_s": 2.6,
+  "ok_texte": true
+ },
+ {
+  "id": "s10b",
+  "scene": "controle",
+  "attendu": "Le titre, les chiffres, le logo : rien ne part sans être vérifié.",
+  "entendu": "Le titre, les chiffres, le logo, rien ne part sans être vérifié.",
+  "similarite": 1.0,
+  "parole_s": 3.34,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "payoff",
+  "attendu": "Tu changes la charte : le système fait le reste.",
+  "entendu": "Tu changes la charte, le système fait le reste.",
+  "similarite": 1.0,
+  "parole_s": 2.32,
+  "ok_texte": true
+ },
+ {
+  "id": "s12",
+  "scene": "cta",
+  "attendu": "Commente « carrousel » si tu veux le même système.",
+  "entendu": "Commente carrousel si tu veux le même système.",
+  "similarite": 1.0,
+  "parole_s": 2.08,
+  "ok_texte": true
+ }
+]
