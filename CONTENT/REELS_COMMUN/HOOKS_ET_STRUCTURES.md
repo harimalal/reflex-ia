@@ -34,6 +34,8 @@ Raison : les premiers reels postés font 500–1000 vues mais la rétention est 
 | H10 | Mythe | « Non, tu n'as pas besoin d'être développeur. » | Étiquette MYTHE qui se brise |
 | H11 | Défi / preuve | « Je laisse Claude gérer mon [activité] : voilà le résultat. » | Capture du résultat |
 | H12 | Problème vécu | « Tu perds 1 h chaque matin à [tâche]. » | Scène de la galère en 1 s |
+| H13 | Diagnostic + preuve | « Ton [résultat] ne décolle pas parce que [cause précise]. » | Capture réelle du problème (stats, écran) puis coupe sur la cause (SC-01, 14/12) |
+| H14 | Réponse compressée | La réponse entière en une liste de 4–8 mots, puis « voilà pourquoi » | Les éléments apparaissent un par mot dit, compteur 01/0N (SC-02, 14/12) |
 
 Choix : H2/H7/H6 pour démo et système ; H1/H3/H10 pour opinion ; H4/H12 pour cibler un public ; H8 pour listes.
 
@@ -46,7 +48,8 @@ Choix : H2/H7/H6 pour démo et système ; H1/H3/H10 pour opinion ; H4/H12 pour c
 - **S6 Démo « regarde Claude »** : la commande tapée (zoom) → Claude travaille → résultat → à quoi ça sert.
 - **S7 Système IA** : promesse → de quels skills il est fait → le workflow (qui fait quoi) → le résultat.
 - **S8 Hook → problème → solution → surprise → CTA** (reel analysé le 14/12, 41 s) : hook captivant dès la 1re seconde ; problème connu de l'audience ; solution = un conseil concret et applicable ; surprise (option) = information inattendue ou idée reçue cassée ; CTA = donner une raison de commenter, partager ou s'abonner (ex. commente un mot pour recevoir la structure en message). Exemple de hook du reel : pas « 3 conseils pour… », plutôt « Tu fais [erreur] sur [sujet] ».
-- **S9 Formule à boucles ouvertes** (reel analysé le 14/12, 24 s, en anglais) : hook qui arrête le scroll → promesse (dire exactement ce que le spectateur va obtenir) → première valeur → **boucle ouverte avant qu'il parte** (« mais il y a une chose de plus… ») → valeur supplémentaire → deuxième boucle ouverte (« mais c'est là que la plupart des gens se trompent ») → dernière valeur → CTA. Visuel : un seul schéma en étoile (« Formula for viral content ») avec un mot par branche, mots qui apparaissent un à un sur la voix, grand zoom sur la branche dite, fond clair puis écran noir pour les phrases de boucle, dézoom final « Screenshot this ».
+- **S9 Formule à boucles ouvertes** (reel analysé le 14/12, 24 s, en anglais) : hook qui arrête le scroll → promesse (dire exactement ce que le spectateur va obtenir) → première valeur → **boucle ouverte avant qu'il parte** (« mais il y a une chose de plus… ») → valeur supplémentaire → deuxième boucle ouverte (« mais c'est là que la plupart des gens se trompent ») → dernière valeur → CTA. Variante SC-02 (14/12) : après le hook, un « lead » qui ancre le spectateur jusqu'à 10 s (promesse + preuve), compteur 0X/08 et barre de progression segmentée, CTA « enregistre ». Visuel : un seul schéma en étoile (« Formula for viral content ») avec un mot par branche, mots qui apparaissent un à un sur la voix, grand zoom sur la branche dite, fond clair puis écran noir pour les phrases de boucle, dézoom final « Screenshot this ».
+- **S10 Arc moderne à pics** (SC-01, 14/12) : démarrer haut (contexte en < 5 s, pas de mise en place) → 1er pic dans les 5–10 s (contraste, avis contraire, chiffre choc) → relâche courte → nouveau pic, et ainsi de suite jusqu'à la fin ; pas de climax au milieu, on empile des mini-pics (re-hook). Visuel : opposer l'ancien modèle et le nouveau sur le MÊME schéma qui se transforme.
 - **Fin en boucle** : la dernière phrase renvoie à la première (rejeu). Option pour toute structure.
 
 ## 5. Gabarit minutage (adapter la durée au contenu)
