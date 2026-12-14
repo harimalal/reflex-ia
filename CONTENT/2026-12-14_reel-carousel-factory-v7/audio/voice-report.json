@@ -1,0 +1,83 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Trois marques, un seul système.",
+  "entendu": "Trois marques, un seul système.",
+  "similarite": 1.0,
+  "parole_s": 1.59,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "hook",
+  "attendu": "Je n'ai rien redessiné.",
+  "entendu": "Je n'ai rien redessiné.",
+  "similarite": 1.0,
+  "parole_s": 1.46,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "systeme",
+  "attendu": "Je donne trois choses à Claude.",
+  "entendu": "Je donne trois choses à Claude.",
+  "similarite": 1.0,
+  "parole_s": 1.21,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "systeme",
+  "attendu": "Mes données : le texte, les photos, l'angle.",
+  "entendu": "Mes données, le texte, les photos, l'angle,",
+  "similarite": 1.0,
+  "parole_s": 2.65,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "systeme",
+  "attendu": "Ma charte : les couleurs, la police, le logo.",
+  "entendu": "Ma charte, les couleurs, la police, le logo",
+  "similarite": 1.0,
+  "parole_s": 2.75,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "systeme",
+  "attendu": "Et un modèle : une liste, des coulisses, une pédagogie.",
+  "entendu": "Et un modèle. Une liste, des coulisses, une pédagogie.",
+  "similarite": 1.0,
+  "parole_s": 3.62,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "commande",
+  "attendu": "Une seule commande, et les slides sortent, à la bonne charte.",
+  "entendu": "Une seule commande, et les slides sortent à la bonne charte.",
+  "similarite": 1.0,
+  "parole_s": 3.64,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "payoff",
+  "attendu": "Tu changes la charte : le système fait le reste.",
+  "entendu": "Tu changes la charte, le système fait le reste.",
+  "similarite": 1.0,
+  "parole_s": 1.87,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "cta",
+  "attendu": "Commente « carrousel », je te l'envoie.",
+  "entendu": "Commente carrousel, je te l'envoie.",
+  "similarite": 1.0,
+  "parole_s": 1.88,
+  "ok_texte": true
+ }
+]
