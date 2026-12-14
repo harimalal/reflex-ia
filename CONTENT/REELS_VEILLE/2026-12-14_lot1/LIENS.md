@@ -13,3 +13,12 @@
 | SC-04 | Script performant | share/BAf5fGU5Yk | reel/Deb3WTstrvD (en attente) |
 | SC-05 | Script performant | share/BAc6BTVK_v | reel/DgtVgVcRLY_ (en attente) |
 | SC-06 | Script performant | share/EHdqqqI_9 | reel/DgwBNw0RkcV (en attente) |
+
+## Lot 2 « charte graphique » (14/12 au soir, import le 15/12 après remise à zéro du quota vidIQ)
+| Code | Note de Hari | Lien share | Adresse |
+|---|---|---|---|
+| CG-01 | Interface Claude +++ avec outil réel, format clair, tout en grand | share/BBenmi3BKT | reel/DfvUlTaIftc |
+| CG-02 | Illustration Claude réelle + format « tape le prompt » et résultat | share/BAdqBPPM9e | reel/DfA8q5DKlNn |
+| CG-03 | (même groupe) | share/Kkl_jdZvt | reel/DesH3mKRmC4 |
+| CG-04 | Workflow avec mouvement, galère puis explication | share/BAXs4ZxhI_ | reel/Df4pP2EzklJ |
+| CG-05 | Format reel mockup (donné 2 fois) | share/BAPesUlWsY | p/Dg2eMgKgfps (post photo/carrousel) |
