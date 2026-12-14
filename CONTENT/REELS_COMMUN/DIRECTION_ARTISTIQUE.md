@@ -47,3 +47,11 @@ Dézoom sur tout le monde (résultat d'ensemble) → maquette du commentaire ave
 
 ## 8. Ce qui change par rapport aux reels actuels (à valider)
 Fond sombre uni au lieu du pastel à ronds flous ; un seul accent (jaune) au lieu de 4 couleurs ; glow/halos/fils lumineux ; serif italique pour un mot ; titre fixe ou mot à mot (pas de titre qui change à chaque scène) ; progression n/N ; dézoom final. Inchangé : voix, curseur pixel jaune, vraies captures, commande tapée, durée selon le contenu, ouverture 0,7–1 s + hook.
+
+## Retours de Hari sur les 10 planches (14/12/2026) — PRIORITAIRES sur la proposition ci-dessus
+- **Fond clair par défaut** (il préfère le clair aux fonds foncés) ; les planches sombres 1, 2, 4, 7 sont gardées pour leur structure, à passer en clair.
+- Préférées : **1, 2, 4** ; la meilleure : **7** (titre-promesse fixe en capitales + chiffre géant + compteur).
+- Défaut général : « encore un peu plat ». Objectif : **une complexité visuelle au départ, une simplicité dans le mouvement** ; amener le workflow comme **un chemin, une histoire**, par une progression visuelle fluide ; **petit effet 3D** (couches, blocs, ombres) avec des éléments qui **ressortent de l'écran**.
+- **Montrer le résultat** (contrairement aux autres options).
+- Ne plus se contenter de nos références (blog, carrousels…) : **créer des images réalistes avec Picsart** (MCP).
+- Prochaine étape : Hari envoie d'autres vidéos ; on recompile la DA ; on commence avec les skills actuels.
