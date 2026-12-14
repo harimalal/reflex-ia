@@ -1,0 +1,93 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Mes reels font mille vues… et presque personne ne passe la cinquième seconde.",
+  "entendu": "Mes reels font mille vues, et presque personne ne passe la cinquième seconde.",
+  "similarite": 1.0,
+  "parole_s": 3.65,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "e1",
+  "attendu": "Erreur numéro un : mon logo passait avant le hook.",
+  "entendu": "Erreur numéro un, mon logo passait avant le hook.",
+  "similarite": 1.0,
+  "parole_s": 2.51,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "e1",
+  "attendu": "Trois secondes où il ne se passe rien.",
+  "entendu": "Trois secondes où il ne se passe rien.",
+  "similarite": 1.0,
+  "parole_s": 1.94,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "e2",
+  "attendu": "Erreur numéro deux : ma première phrase ne posait aucune question.",
+  "entendu": "Erreur numéro deux, ma première phrase ne posait aucune question.",
+  "similarite": 1.0,
+  "parole_s": 3.21,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "e2",
+  "attendu": "Rien à attendre.",
+  "entendu": "Rien à attendre.",
+  "similarite": 1.0,
+  "parole_s": 0.83,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "e3",
+  "attendu": "Erreur numéro trois : je donnais la réponse au milieu.",
+  "entendu": "Erreur numéro trois, je donnais la réponse au milieu.",
+  "similarite": 1.0,
+  "parole_s": 2.74,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "e3",
+  "attendu": "Après, plus aucune raison de rester.",
+  "entendu": "Après, plus aucune raison de rester.",
+  "similarite": 1.0,
+  "parole_s": 1.2,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "payoff",
+  "attendu": "Maintenant, le hook tombe dès la première seconde.",
+  "entendu": "Maintenant, le hook tombe dès la première seconde",
+  "similarite": 1.0,
+  "parole_s": 2.06,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "payoff",
+  "attendu": "Comme celui-ci.",
+  "entendu": "Comme celui-ci.",
+  "similarite": 1.0,
+  "parole_s": 0.49,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "cta",
+  "attendu": "Abonne-toi, je te montre la courbe du prochain.",
+  "entendu": "Abonne-toi, je te montre la coupe du prochain.",
+  "similarite": 0.97,
+  "parole_s": 2.0,
+  "ok_texte": true,
+  "note": "bruit de fin de synthèse (−5 dB après 2,00 s) coupé à la main, fondu 40 ms"
+ }
+]
