@@ -1,0 +1,106 @@
+{
+ "_note": "Reel n°21 v8 « Ne réinvente pas la roue » (15/12/2026), charte A. Aucun chiffre de performance ; interfaces Metricool/Brevo/Google Sheets = reproductions avec données de démo.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.34,
+ "nombres_autorises": [
+  "21",
+  "1",
+  "2",
+  "3"
+ ],
+ "cta_contient": "Commente",
+ "max_mots_visibles": 60,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F2F7FE",
+   "min": 0.72,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F2F7FE",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Pourquoi coder un outil qui existe déjà ?",
+     "cap": "Pourquoi coder un outil qui existe déjà ?"
+    }
+   ]
+  },
+  {
+   "id": "vie",
+   "bg": "#F2F7FE",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Avec Claude, tout le monde peut coder sa propre appli.",
+     "cap": "Avec Claude, tout le monde peut coder sa propre appli."
+    },
+    {
+     "id": "s2",
+     "voice": "Mais il faut ensuite la faire vivre : les bugs, les clés API, les mises à jour, la sécurité.",
+     "cap": "Mais il faut ensuite la faire vivre : les bugs, les clés API, les mises à jour, la sécurité."
+    }
+   ]
+  },
+  {
+   "id": "monde",
+   "bg": "#F2F7FE",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Et il existe une option que presque personne n'utilise.",
+     "cap": "Et il existe une option que presque personne n'utilise."
+    },
+    {
+     "id": "s4",
+     "voice": "Des outils éprouvés, qui marchent déjà. Tes posts ? Metricool. Ta newsletter ? Brevo. Tes chiffres ? Google Sheets.",
+     "cap": "Des outils éprouvés, qui marchent déjà. Tes posts ? Metricool. Ta newsletter ? Brevo. Tes chiffres ? Google Sheets."
+    },
+    {
+     "id": "s5",
+     "voice": "Claude prépare, l'outil exécute.",
+     "cap": "Claude prépare, l'outil exécute."
+    },
+    {
+     "id": "s6",
+     "voice": "Claude n'est pas un ouvrier qui refait la roue. C'est ton chef d'orchestre.",
+     "cap": "Claude n'est pas un ouvrier qui refait la roue. C'est ton chef d'orchestre."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "bg": "#F2F7FE",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Ta valeur, ce n'est pas le code. C'est ton résultat, et ton temps.",
+     "cap": "Ta valeur, ce n'est pas le code. C'est ton résultat, et ton temps."
+    },
+    {
+     "id": "s8",
+     "voice": "Commente « outils », et abonne-toi pour la suite.",
+     "cap": "Commente « outils », et abonne-toi pour la suite."
+    }
+   ]
+  }
+ ]
+}

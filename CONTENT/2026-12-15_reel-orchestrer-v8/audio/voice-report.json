@@ -1,0 +1,83 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Pourquoi coder un outil qui existe déjà ?",
+  "entendu": "Pourquoi coder un outil qui existe déjà ?",
+  "similarite": 1.0,
+  "parole_s": 1.78,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "vie",
+  "attendu": "Avec Claude, tout le monde peut coder sa propre appli.",
+  "entendu": "Avec Claude, tout le monde peut coder sa propre appli.",
+  "similarite": 1.0,
+  "parole_s": 2.15,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "vie",
+  "attendu": "Mais il faut ensuite la faire vivre : les bugs, les clés API, les mises à jour, la sécurité.",
+  "entendu": "Mais il faut ensuite la faire vivre, les bugs, les clés API, les mises à jour, la sécurité.",
+  "similarite": 1.0,
+  "parole_s": 5.34,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "monde",
+  "attendu": "Et il existe une option que presque personne n'utilise.",
+  "entendu": "Et il existe une option que presque personne n'utilise.",
+  "similarite": 1.0,
+  "parole_s": 2.82,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "monde",
+  "attendu": "Des outils éprouvés, qui marchent déjà. Tes posts ? Metricool. Ta newsletter ? Brevo. Tes chiffres ? Google Sheets.",
+  "entendu": "Des outils éprouvés qui marchent déjà. Tes posts ? Metricool. Ta newsletter ? Brevo. Tes chiffres ? Google Sheets.",
+  "similarite": 1.0,
+  "parole_s": 8.18,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "monde",
+  "attendu": "Claude prépare, l'outil exécute.",
+  "entendu": "Claude prépare, l'outil exécute.",
+  "similarite": 1.0,
+  "parole_s": 2.36,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "monde",
+  "attendu": "Claude n'est pas un ouvrier qui refait la roue. C'est ton chef d'orchestre.",
+  "entendu": "Claude n'est pas un ouvrier qui refait la route. C'est ton chef d'orchestre.",
+  "similarite": 0.99,
+  "parole_s": 3.05,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "fin",
+  "attendu": "Ta valeur, ce n'est pas le code. C'est ton résultat, et ton temps.",
+  "entendu": "Ta valeur, ce n'est pas le code. C'est ton résultat et ton temps.",
+  "similarite": 1.0,
+  "parole_s": 3.65,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "fin",
+  "attendu": "Commente « outils », et abonne-toi pour la suite.",
+  "entendu": "Commente outil et abonne-toi pour la suite.",
+  "similarite": 0.99,
+  "parole_s": 2.06,
+  "ok_texte": true
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Et si tu n'ouvrais plus jamais Notion le matin ?",
+  "entendu": "Et si tu n'ouvrais plus jamais Notion le matin ?",
+  "similarite": 1.0,
+  "parole_s": 2.38,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "matin",
+  "attendu": "Tu demandes à Claude. Il lit ton Notion et te résume ta journée.",
+  "entendu": "Tu demandes à Claude, il lit ton Notion et te résume ta journée.",
+  "similarite": 1.0,
+  "parole_s": 2.79,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "tout",
+  "attendu": "Mais pour ça, il faut que Notion soit rempli. Et là aussi, c'est Claude qui s'en charge.",
+  "entendu": "Mais pour ça, il faut que Notion soit rempli. Et là aussi, c'est Claude qui s'en charge.",
+  "similarite": 1.0,
+  "parole_s": 4.15,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "notion",
+  "attendu": "Ton fichier Excel devient ta base clients.",
+  "entendu": "Ton fichier Excel devient ta base client.",
+  "similarite": 0.99,
+  "parole_s": 2.15,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "notion",
+  "attendu": "Ton calendrier éditorial, rangé par réseau.",
+  "entendu": "Ton calendrier éditorial rangé par réseau",
+  "similarite": 1.0,
+  "parole_s": 2.47,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "notion",
+  "attendu": "Tes projets, en tableau.",
+  "entendu": "tes projets en tableau",
+  "similarite": 1.0,
+  "parole_s": 1.57,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "notion",
+  "attendu": "Ton suivi d'activité, en chiffres.",
+  "entendu": "Ton suivi d'activité en chiffres",
+  "similarite": 1.0,
+  "parole_s": 1.8,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "notion",
+  "attendu": "Tes réunions, résumées avec les actions.",
+  "entendu": "Des réunions, résumés avec les actions.",
+  "similarite": 0.96,
+  "parole_s": 1.97,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "notion",
+  "attendu": "Et ta banque d'idées.",
+  "entendu": "et ta banque d'idées",
+  "similarite": 1.0,
+  "parole_s": 0.84,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "connexion",
+  "attendu": "Pour relier les deux : tu ajoutes le connecteur Notion, et tu autorises l'accès.",
+  "entendu": "Pour relier les deux, tu ajoutes le connecteur Notion, et tu autorises l'accès.",
+  "similarite": 1.0,
+  "parole_s": 3.74,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "cerveau",
+  "attendu": "Résultat : ton second cerveau. Simple, visuel, et gratuit pour démarrer.",
+  "entendu": "Résultat, ton second cerveau. Simple, visuel et gratuit pour démarrer.",
+  "similarite": 1.0,
+  "parole_s": 4.43,
+  "ok_texte": true
+ },
+ {
+  "id": "k1",
+  "scene": "cta",
+  "attendu": "Commente « Notion » si tu veux que je te montre.",
+  "entendu": "Commente Notion si tu veux que je te montre.",
+  "similarite": 1.0,
+  "parole_s": 2.11,
+  "ok_texte": true
+ }
+]
