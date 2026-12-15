@@ -1,4 +1,12 @@
 # Direction artistique Reflex IA — proposition v1 (14/12/2026) — **À VALIDER PAR HARI**
+
+## Retours de Hari du 15/12 — PRIORITAIRES sur tout ce qui suit
+- **Chartes retenues : planches 21 (bleu clair épuré), 28 (corail relief), 30 (verre bleu/lavande), 31 (corail sur pêche).** Les autres chartes sont rejetées. Tokens CSS exacts dans `CHARTE_REELS_V8.md`.
+- **Les 6 formats sont gardés** : canevas de workflow (n°21), interface Claude (n°23), chemin 1→6 (n°24), système puis zoom (n°7), Notion en verre (n°22), carrousels (n°3). Charte conseillée par format dans `CHARTE_REELS_V8.md`.
+- **Plus de jaune** (fond, surlignage, contour, pastille), sauf le curseur pixel ; **surlignages pastel proches du fond**.
+- **« Pas de texte ombres couleur » (interprétation à confirmer)** : interdit d'avoir une ombre, une extrusion ou un contour de texte en couleur ; texte sans ombre ou ombre neutre très discrète. Les ombres de cartes restent en gris neutre.
+- **Interfaces d'outils le plus réalistes possible** : toute interface montrée (Claude, Notion, Gmail, Vinted, GitHub, terminal, Instagram…) est une vraie capture ou une reproduction fidèle au maximum (typographie, icônes, barres latérales, onglets, états réels, données de démo plausibles), en très grand, jamais un schéma générique. Par format : quelles interfaces, où sont les captures dans nos dossiers reel, et ce qu'il reste à capturer ou reproduire → tableau « Interfaces réelles à montrer par format » de `CHARTE_REELS_V8.md` (liste à faire : chat Claude, terminal Claude Code, écrans Metricool/Brevo/Calendly/HubSpot/Sheets, GitHub, Cloudflare Pages, espace Notion de démo, Instagram, annonce Vinted).
+
 Source : analyse de 6 reels « direction artistique » fournis par Hari (`CONTENT/REELS_VEILLE/2026-12-14_lot1/SYNTHESE-DA.md`). Rien n'est appliqué à `camera.js` tant que Hari n'a pas validé. On reprend des principes, jamais d'images, textes ou éléments des créateurs.
 
 ## 1. Palette (tokens)
