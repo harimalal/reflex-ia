@@ -55,3 +55,39 @@ Fond sombre uni au lieu du pastel à ronds flous ; un seul accent (jaune) au lie
 - **Montrer le résultat** (contrairement aux autres options).
 - Ne plus se contenter de nos références (blog, carrousels…) : **créer des images réalistes avec Picsart** (MCP).
 - Prochaine étape : Hari envoie d'autres vidéos ; on recompile la DA ; on commence avec les skills actuels.
+
+## Lot 2 : interface Claude en clair (15/12/2026, d'après CG-01 à CG-04) — à valider par Hari
+Source : `CONTENT/REELS_VEILLE/2026-12-14_lot1/SYNTHESE-CG.md`. Principes seulement, jamais d'images ni de textes des créateurs.
+
+### Tokens clairs
+| Token | Valeur | Rôle |
+|---|---|---|
+| `--fond-clair` | #FAF7F2 (blanc cassé chaud) | fond par défaut, pleine page |
+| `--forme` | #EFE8DE à 40 % | grandes formes organiques très pâles derrière (remplacent les ronds flous multicolores) |
+| `--carte` | #FFFFFF | fenêtres, cartes, pastilles |
+| `--encre` | #1B1A18 | titres, texte principal |
+| `--encre-2` | #8A857D | texte secondaire, étapes à venir |
+| `--accent` | #FFE600 (jaune Reflex IA) ; à tester : terracotta #C8553D comme second choix | un seul accent par reel (mot dit, étape active, chiffre clé) |
+| `--ok` / `--stop` | #2E9E5B / #D64545 | coches, tampons « bloqué » (rares) |
+| `--ombre` | 0 24px 60px rgba(40,30,20,.14) + 0 4px 12px rgba(40,30,20,.10) | relief des cartes (deux couches) |
+
+### Typo
+Titres en sans-serif arrondie très grasse (noir) ; texte « de Claude » et chiffres géants en serif ; étiquettes d'étape en petites capitales espacées. Chiffre géant 280–320 px, titre 96 px, étiquette 24 px (échelle 1080 × 1920).
+
+### Relief (réponse à « encore un peu plat »)
+Cartes empilées en 3 plans (arrière flou léger, milieu, avant net) avec ombre portée à deux couches ; éléments qui **dépassent** du cadre de la fenêtre (carte qui sort de l'écran, logo qui flotte) ; léger parallaxe (avant 1,0 / milieu 0,9 / arrière 0,8) pendant les poussées de caméra ; tampons inclinés (−6° à −10°) qui claquent (échelle 1,3 → 1 en 0,25 s) ; halo coloré de l'accent derrière l'élément actif.
+
+### Interface en grand
+Fenêtre d'app à 90–96 % de la largeur, barre d'onglets (Chat / Cowork / Code ou équivalents), points de fenêtre rouge-orange-vert, hauteur y 300 → 1500 ; on remplit le même cadre étape après étape ; curseur pixel jaune, clics visibles.
+
+### Séquence « prompt → résultat »
+1) L'étape s'annonce (étiquette « NIVEAU 3 SUR 8 » + titre court + barre segmentée en haut). 2) Le champ de texte s'agrandit, le prompt se tape caractère par caractère (curseur de saisie). 3) Le résultat se construit en direct dans la fenêtre. 4) Un gros plan sur le livrable, le mot clé en accent. 5) Retour au plan large, l'étape se coche, on passe à la suivante.
+
+### Complexité → simplicité (chemin)
+Plan 1 : le système entier visible (carte du workflow ou grille de cadenas), numéroté ; puis la caméra suit un chemin lumineux de 1 à N, un secteur à la fois (le reste s'estompe) ; dézoom final sur le tout, résultats allumés. Une couleur de zone par étape reste possible si le fond reste clair et l'accent unique.
+
+### Mouvement
+Easing `cubic-bezier(0.22,1,0.36,1)`, poussées 0,6–1,2 s, apparitions échelle 0,92 → 1 + fondu, cascade 60–90 ms, un changement visuel toutes les 3–5 s, 0 à 10 coupes.
+
+### Fin
+Récap en cartes cochées → maquette « Follow + Comment » avec le mot-clé tapé → bouton « Abonné ✓ » ; pas d'écran logo.
