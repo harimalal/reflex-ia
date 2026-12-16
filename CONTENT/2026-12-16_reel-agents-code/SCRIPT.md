@@ -1,3 +1,14 @@
+# Reel n°26 v7 — angle autonomie, ouverture B (16/12/2026)
+
+Hari a validé l'ouverture B de `HOOKS-AUTONOMIE.md` (planche `planche-26-autonomie.png`, rangée B).
+- **Hook (s0)** : « Tu lances. Tu pars. Il livre. » — 3 prises (2,63 / 3,11 / 2,50 s), la plus courte gardée ; salve parasite de fin de synthèse retirée (0,18 s, transcription refaite : phrase complète) → **2,32 s** (0,85 → 3,17 s).
+- **Écran** : couverture = même titre (« Il livre. » surligné), 6 logos en vrac, REFLEX·IA ici seulement ; chaque ligne s'allume quand elle est dite ; une barre sous chaque logo démarre sur « lances » (6 tics), avance seule à des vitesses différentes, pastille « PR » sur chaque logo autour de « Il livre » (un ding par PR).
+- **Relance (s1)** : « À une condition : une tâche bien cadrée. » (remplace « Et le premier cache un piège. ») — titre réduit en haut, logos qui filent au rail, 2 tickets (reconstitutions) : « Bug décrit, étapes claires ✓ bien cadré » / « « Améliore l'appli » ? flou » ; sur « cadrée » le bon ticket s'éclaire (ding), le flou pâlit et tremble (bip grave). Source : article, la fiabilité dépend d'une tâche bien cadrée ou ambiguë.
+- **Raccord** : le tableau tombe après les tickets, « ? » dans la case 1, puis « Sixième : Devin » (≈ 6,6 s) ; **corps du classement inchangé** (prises v4, mises en scène v6). « Le piège : une limite toutes les cinq heures » gardée : elle se comprend seule.
+- **CTA (s14)** : « Enregistre le classement avant de déléguer. » (1,80 s après retrait de la salve finale). **Boucle finale** : le tableau s'efface, le titre du début revient, les 6 logos regagnent leurs places en vrac avec barres pleines et pastilles PR, bouton doré « Enregistre-le » ; même son que l'ouverture (whoosh, impact, pops) + ding.
+- **Durées** : total **44,5 s** ; `controle-reel.sh` : PASSE (−14,1 LUFS, 0 gel, aucune chute brutale).
+- Fichiers : `video/v7-autonomie/` (copie de v6 ; `tts-new.py` régénère une phrase), sortie `video/v7-autonomie/out/reel-26-autonomie.mp4`, `couverture-26-autonomie.png`, planche `planche-26-autonomie-video.png`. Travail : `/tmp/w26au`.
+
 # Reel n°26 v6 — accroche raccourcie (16/12/2026)
 
 La v5 avait une accroche de 4,6 s, au-delà de la règle (≤ 2,5–3 s) → texte raccourci.
