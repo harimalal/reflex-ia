@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°27 « Claude Code partout », ouverture A choisie par Hari (17/12). Planche complète, images fixes.
+  window.__render(i) avec i = 0..N-1 (voir FRAMES en bas). Design : niveau carrousels Reflex IA (DESIGN.md).
+  Reconstitutions (non signalées à l'écran) : terminal Claude Code, app Claude onglet Code, claude.ai/code, dépôt GitHub.
+  Vraies images : capture d'article du site (hero.png), slide 1 du carrousel n°5, couverture du reel n°26.
+  Arborescence .claude = la vraie de reflex-ia ; skills = les 11 vrais dossiers du dépôt appmee.
+-->
+<style>
+:root{--ink:#0E1220;--mut:#5A6275;--hl:#D6E4FC;--hl2:#E4DBFB;--hl3:#F9D9D2;--acc:#6E9FF0;--lav:#8C7CF0;--ok:#3DB37A;--okbg:#DDF4E6;--coral:#E9877A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--ink);position:relative;
+ background:linear-gradient(170deg,#EEF2FD 0%,#F6F3FD 45%,#F1F6FC 100%)}
+.abs{position:absolute}
+.halo{position:absolute;border-radius:50%;filter:blur(80px)}
+.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(214,224,252,.55) 45%,rgba(190,200,245,.25) 75%);
+ border:2px solid rgba(255,255,255,.7);box-shadow:inset -14px -18px 40px rgba(150,160,230,.25)}
+/* titres façon carrousel */
+.t{position:absolute;left:64px;width:952px;font-weight:900;letter-spacing:-.045em;line-height:1.0;font-size:104px}
+.t.s{font-size:70px;line-height:1.04}
+.mk{position:relative;z-index:0;white-space:nowrap}
+.mk:before{content:'';position:absolute;z-index:-1;left:-14px;right:-14px;top:.14em;bottom:.02em;background:var(--hl);border-radius:18px 26px 20px 30px;transform:rotate(-1.4deg)}
+.mk.v:before{background:var(--hl2)}.mk.c:before{background:var(--hl3)}.mk.g:before{background:var(--okbg)}
+.dim{color:#C3CADB}
+.sub{position:absolute;left:66px;width:940px;font:500 40px/1.25 Inter;color:#2A3042;letter-spacing:-.01em}
+.brand{position:absolute;left:60px;top:120px;font:900 32px Inter;letter-spacing:.02em;background:#fff;border-radius:40px;padding:14px 30px;box-shadow:0 16px 30px -14px rgba(40,40,70,.3)}
+.brand i{font-style:normal;color:#E5484D}
+/* pastille de bloc */
+.blk{position:absolute;left:60px;top:120px;display:flex;align-items:center;gap:18px;background:#fff;border-radius:44px;padding:12px 32px 12px 12px;font:900 40px Inter;letter-spacing:-.02em;box-shadow:0 18px 32px -14px rgba(40,40,70,.3)}
+.blk b{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:36px;background:linear-gradient(150deg,#8FB6F7,#6E8FF0)}
+/* cartes et tuiles */
+.card{position:absolute;background:rgba(255,255,255,.96);border:3px solid #fff;border-radius:44px;
+ box-shadow:0 60px 80px -40px rgba(40,40,70,.35),0 16px 26px -10px rgba(40,40,70,.14)}
+.tile{position:absolute;width:190px;height:190px;border-radius:46px;background:linear-gradient(160deg,#fff,#F4F6FC);border:3px solid #fff;
+ box-shadow:0 40px 50px -26px rgba(40,40,70,.38),0 10px 16px -6px rgba(40,40,70,.12),inset 0 -6px 12px rgba(160,170,210,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:800 26px Inter;text-align:center}
+.ico{width:96px;height:96px;border-radius:30px;display:flex;align-items:center;justify-content:center;font:900 46px Inter;color:#fff;
+ box-shadow:inset 0 6px 10px rgba(255,255,255,.45),inset 0 -8px 12px rgba(0,0,0,.12),0 14px 20px -10px rgba(40,40,90,.45)}
+.i-mem{background:linear-gradient(150deg,#9CC0FA,#5E8BEB)}.i-sk{background:linear-gradient(150deg,#B5A6FA,#7D66EC)}
+.i-ag{background:linear-gradient(150deg,#8EE0B6,#36B37A)}.i-set{background:linear-gradient(150deg,#C9CFDB,#8E97AA)}
+.chip{display:inline-flex;align-items:center;gap:12px;font:800 28px Inter;border-radius:22px;padding:10px 20px;background:#fff;box-shadow:0 12px 20px -10px rgba(40,40,70,.3)}
+.ok{color:#1F8A55;background:var(--okbg)}
+.k{display:inline-block;font:800 22px Inter;border-radius:16px;padding:4px 14px;margin-left:14px;vertical-align:5px}
+.k.m{background:#DCE8FD;color:#3D67C9}.k.s{background:#E7E1FD;color:#6A54D8}.k.a{background:#DDF4E6;color:#1F8A55}.k.r{background:#ECEEF3;color:#6B7385}
+/* MacBook */
+.mac{position:absolute;perspective:2200px}
+.lid{position:absolute;left:0;top:0;transform-origin:50% 100%;background:#1A1B20;border-radius:40px 40px 10px 10px;padding:22px 22px 30px;
+ box-shadow:0 50px 70px -30px rgba(20,20,40,.45);border:3px solid #3A3C44}
+.lid .scr{width:100%;height:100%;border-radius:20px;overflow:hidden;background:#141318;position:relative}
+.lidback{position:absolute;left:0;top:0;border-radius:40px 40px 10px 10px;background:linear-gradient(180deg,#D7DCE5,#AEB6C4);transform-origin:50% 100%}
+.base{position:absolute;height:44px;border-radius:8px 8px 40px 40px;background:linear-gradient(180deg,#E3E7EF 0%,#C2C9D5 60%,#9EA6B5 100%);
+ box-shadow:0 40px 46px -20px rgba(20,20,40,.45)}
+.base:after{content:'';position:absolute;left:42%;width:16%;top:0;height:12px;border-radius:0 0 14px 14px;background:#A9B1BF}
+.term{font:500 27px/1.55 'DejaVu Sans Mono',monospace;color:#E8E6E3;padding:26px 30px}
+.term .o{color:#E9877A}.term .g{color:#7FD39B}.term .m{color:#8E8A99}.term .v{color:#B8A9FF}
+.tbox{border:2px solid #E9877A;border-radius:14px;padding:10px 18px;margin-bottom:16px;font-size:24px}
+/* iPhone */
+.ph{position:absolute;background:linear-gradient(160deg,#2B2C33,#0E0F13);border-radius:86px;padding:20px;
+ box-shadow:0 70px 90px -40px rgba(20,20,40,.55),0 18px 28px -10px rgba(20,20,40,.3),inset 0 0 0 3px #4A4C55}
+.ph .scr{width:100%;height:100%;background:#FAF9F6;border-radius:68px;overflow:hidden;position:relative}
+.ph .isl{position:absolute;left:50%;top:22px;width:150px;height:44px;margin-left:-75px;background:#0E0F13;border-radius:24px;z-index:5}
+.app{position:absolute;left:0;right:0;top:0;bottom:0;padding:90px 34px 0;font-size:28px}
+.apphd{display:flex;align-items:center;justify-content:space-between;font:800 34px Inter;margin-bottom:22px}
+.tabs{display:flex;gap:10px;margin-bottom:26px}
+.tabs span{font:700 24px Inter;padding:10px 22px;border-radius:20px;background:#EEEDE8;color:#6B6A66}.tabs span.on{background:#1B1A18;color:#fff}
+.sess{background:#fff;border:2px solid #ECEAE4;border-radius:30px;padding:22px 24px;margin-bottom:18px;box-shadow:0 10px 20px -12px rgba(40,38,34,.2)}
+.sess .h{font:800 28px Inter;display:flex;align-items:center;gap:12px}
+.sess .s{font:600 22px Inter;color:#8A877F;margin-top:6px}
+.live{width:18px;height:18px;border-radius:50%;background:#3DB37A;box-shadow:0 0 0 8px rgba(61,179,122,.2)}
+.step{display:flex;align-items:center;gap:14px;font:600 24px Inter;color:#3A3833;padding:9px 0}
+.step .c{width:34px;height:34px;border-radius:50%;background:var(--okbg);color:#1F8A55;font:900 20px Inter;display:flex;align-items:center;justify-content:center}
+.step .w{width:34px;height:34px;border-radius:50%;border:4px solid #D6D3CB;border-top-color:#C46A4E}
+/* dossier 3D */
+.fold{position:absolute}
+.fold .tab{position:absolute;left:0;top:0;width:42%;height:90px;border-radius:40px 40px 0 0;background:linear-gradient(180deg,#A6C4F7,#8DB2F3)}
+.fold .bk{position:absolute;left:0;top:50px;right:0;bottom:0;border-radius:0 44px 44px 44px;background:linear-gradient(180deg,#9DBDF6,#86A9EF)}
+.fold .fr{position:absolute;left:0;right:0;bottom:0;border-radius:44px;background:linear-gradient(165deg,#D9E7FE 0%,#B5CEFA 55%,#9CBBF4 100%);
+ box-shadow:0 60px 70px -34px rgba(40,70,140,.5),inset 0 6px 12px rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;font:800 64px 'DejaVu Sans Mono',monospace;color:#20325E}
+.tree{position:absolute;font:600 34px/1.78 'DejaVu Sans Mono',monospace;color:var(--ink)}
+.tree .d{color:#8D95A8}
+/* navigateur */
+.br{position:absolute;background:#fff;border-radius:34px;overflow:hidden;border:3px solid #fff;box-shadow:0 60px 80px -40px rgba(40,40,70,.4),0 16px 26px -10px rgba(40,40,70,.15)}
+.br .bar{height:70px;background:#EEF1F7;display:flex;align-items:center;gap:12px;padding:0 26px}
+.dot{width:18px;height:18px;border-radius:50%}
+.url{flex:1;margin-left:18px;background:#fff;border-radius:20px;height:44px;display:flex;align-items:center;padding:0 20px;font:700 24px Inter;color:#5A6275}
+/* sous-titres (inchangés) */
+#sub{position:absolute;left:30px;top:1560px;width:1020px;height:104px;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:900 54px/1 Inter;letter-spacing:-.02em;color:#fff;z-index:60}
+#sub .in{display:flex;align-items:center;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:16px;margin:0 .07em}#sub span.on{background:#D6E4FC;color:#0E1220}
+.gold{position:absolute;left:130px;width:820px;height:176px;border-radius:88px;display:flex;align-items:center;justify-content:center;gap:28px;overflow:hidden;
+ background:linear-gradient(160deg,#FFF1B8 0%,#F2CF63 28%,#D9A92F 55%,#F6DC7E 72%,#B8862B 100%);border:4px solid #FFF6D6;
+ box-shadow:0 44px 60px -24px rgba(120,84,10,.55),0 10px 18px -6px rgba(90,60,5,.35),inset 0 4px 10px rgba(255,255,255,.7),inset 0 -8px 14px rgba(120,80,10,.35);color:#3A2705;font:900 62px Inter;letter-spacing:-.02em}
+.gold:after{content:'';position:absolute;top:-20px;bottom:-20px;width:120px;left:62%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg)}
+.flow{position:absolute;height:10px;border-radius:5px;background:repeating-linear-gradient(90deg,#8DB0F2 0 26px,transparent 26px 42px)}
+.stamp{position:absolute;font:900 44px Inter;letter-spacing:.04em;padding:14px 30px;border:7px solid;border-radius:22px;transform:rotate(-8deg);background:rgba(255,255,255,.7)}
+.bubble{position:absolute;background:#fff;border-radius:40px 40px 40px 10px;padding:30px 36px;font:700 36px/1.3 Inter;box-shadow:0 30px 50px -26px rgba(40,40,70,.35)}
+</style></head><body>
+<div id="stage"></div><div id="sub"><div class="in"></div></div>
+<script>
+const $=document.getElementById('stage'),sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+const BG=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;background:#DCE3FB;opacity:.9"></div>
+<div class="halo" style="left:560px;top:900px;width:900px;height:900px;background:#D6ECF7;opacity:.8"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;background:#EEDFF2;opacity:.85"></div>
+<div class="bub" style="left:820px;top:40px;width:300px;height:300px"></div>
+<div class="bub" style="left:-90px;top:1120px;width:220px;height:220px;opacity:.8"></div>
+<div class="bub" style="left:930px;top:1360px;width:160px;height:160px;opacity:.7"></div>`;
+const PIX=['X...........','XX..........','XOX.........','XOOX........','XOOOX.......','XOOOOX......','XOOOOOX.....','XOOOOOOX....','XOOOOOOOX...','XOOOOOOOOX..','XOOOOOXXXXX.','XOOXOOX.....','XOX.XOOX....','XX..XOOX....','X....XOOX...','.....XOOX...','......XX....'];
+const cursor=(x,y)=>{let r='';PIX.forEach((row,j)=>[...row].forEach((c,i)=>{if(c!=='.')r+=`<rect x="${i*6}" y="${j*6}" width="6.4" height="6.4" fill="${c==='X'?'#1B1A18':'#FFD84D'}"/>`}));
+ return `<svg class="abs" style="left:${x}px;top:${y}px;z-index:50;filter:drop-shadow(0 8px 8px rgba(0,0,0,.25))" width="72" height="104" viewBox="0 0 72 104" shape-rendering="crispEdges">${r}</svg>`};
+const setSub=(w,on)=>{if(!w){sub.style.display='none';return}sub.style.display='flex';const a=w.split(' ');const s=Math.max(0,Math.min(on-1,a.length-4));
+ subIn.innerHTML=a.slice(s,s+4).map((x,i)=>`<span class="${i+s===on?'on':''}">${x}</span>`).join('')};
+const IMG={hero:'../../2026-12-10_reel-match-outils-video-v7/assets/captures/hero.png',slide:'../../CARROUSELS_INSTAGRAM/carrousel-instagram-reflexia-5/slide-01.png',
+ slide4:'../../CARROUSELS_INSTAGRAM/carrousel-instagram-reflexia-5/slide-04.png',reel:'../../REELS_INSTAGRAM/couverture-reel-instagram-reflexia-26.png',
+ claude:'../../2026-12-07_reel-blog-factory-v6/assets/logos/claude.png',gh:'../../2026-12-07_reel-tri-v6/assets/logos/github.png'};
+
+/* ---------- éléments ---------- */
+const TERM=(n=6)=>`<div class="term"><div class="tbox"><span class="o">✻</span> Welcome to <b>Claude Code</b>!<br><span class="m">cwd: ~/reflex-ia</span></div>`+
+ [`<span class="m">&gt;</span> Fabrique le reel n°27`,`<span class="v">●</span> CLAUDE.md lu <span class="m">(70 lignes)</span>`,`<span class="v">●</span> Skill <b>hook-patterns</b> chargé`,`<span class="g">●</span> Agent <b>expert-hook</b> : 10 hooks`,`<span class="g">●</span> Agent <b>expert-script</b>…`,`<span class="o">✻ Working…</span> <span class="m">(esc to interrupt)</span>`].slice(0,n).join('<br>')+`</div>`;
+// MacBook : w = largeur de l'écran ; a = angle du capot (0 ouvert, -90 fermé)
+const MAC=(x,y,w,a=0,n=6)=>{const h=Math.round(w*.64);const closed=a<=-89;
+ return `<div class="mac" style="left:${x}px;top:${y}px;width:${w+80}px;height:${h+60}px">
+ ${closed?`<div class="lidback" style="left:40px;top:${h-26}px;width:${w}px;height:30px;transform:none;border-radius:16px 16px 4px 4px"></div>`:
+ `<div class="lid" style="left:40px;width:${w}px;height:${h}px;transform:rotateX(${a}deg)"><div class="scr">${TERM(n)}</div></div>`}
+ <div class="base" style="left:0;top:${h}px;width:${w+80}px"></div></div>`};
+const PHONE=(x,y,w,inner,rot=0)=>`<div class="ph" style="left:${x}px;top:${y}px;width:${w}px;height:${Math.round(w*2.05)}px;transform:rotate(${rot}deg)"><div class="scr"><div class="isl"></div>${inner}</div></div>`;
+const APP=(k=4)=>`<div class="app"><div class="apphd"><span>Claude</span><span style="font:700 24px Inter;color:#8A877F">●●●</span></div>
+ <div class="tabs"><span>Chat</span><span class="on">Code</span></div>
+ <div class="sess"><div class="h"><span class="live"></span>reflex-ia</div><div class="s">Session cloud · En cours</div></div>
+ <div class="sess" style="padding:16px 24px">${[
+  ['c','CLAUDE.md relu'],['c','Skill hook-patterns chargé'],['c','expert-hook : 10 hooks'],['w','expert-script en cours…']].slice(0,k).map(([c,t])=>`<div class="step"><span class="${c}">${c==='c'?'✓':''}</span>${t}</div>`).join('')}</div>
+ <div style="position:absolute;left:30px;right:30px;bottom:44px;height:84px;border-radius:42px;background:#fff;border:2px solid #E6E3DC;display:flex;align-items:center;padding:0 30px;font:600 24px Inter;color:#A3A099">Répondre à Claude…</div></div>`;
+const FOLDER=(x,y,w,label='.claude')=>`<div class="fold" style="left:${x}px;top:${y}px;width:${w}px;height:${Math.round(w*.72)}px"><div class="tab"></div><div class="bk"></div>
+ <div class="fr" style="height:${Math.round(w*.62)}px">${label}</div></div>`;
+const TREE=(x,y,n=10)=>`<div class="tree" style="left:${x}px;top:${y}px">`+[
+ `<b>.claude/</b>`,`<span class="d">├─</span> CLAUDE.md<span class="k m">mémoire</span>`,`<span class="d">├─</span> skills/`,`<span class="d">│  ├─</span> hook-patterns<span class="k s">skill</span>`,`<span class="d">│  └─</span> playbook<span class="k s">skill</span>`,
+ `<span class="d">├─</span> agents/`,`<span class="d">│  ├─</span> expert-hook<span class="k a">agent</span>`,`<span class="d">│  ├─</span> expert-script<span class="k a">agent</span>`,`<span class="d">│  └─</span> expert-structure<span class="k a">agent</span>`,`<span class="d">└─</span> settings.json<span class="k r">réglages</span>`].slice(0,n).join('<br>')+`</div>`;
+const T=(html,top,cls='')=>`<div class="t ${cls}" style="top:${top}px">${html}</div>`;
+const BRANCH=`<div class="brand">REFLEX<i>•</i>IA</div>`;
+const BLK=(n,t)=>`<div class="blk"><b>${n}</b>${t}</div>`;
+const SKILLS=['reel-factory-reflexia','studio-lancement-app','video-playbook','cadrage-projet','maestro','cockpit','turf-backtest','turf-bilan-reunion','turf-collecte-donnees','turf-protocole-course'];
+const SKCARD=(x,y,name,rot=0,on=false,w=330)=>`<div class="card" style="left:${x}px;top:${y}px;width:${w}px;padding:22px 24px;border-radius:32px;transform:rotate(${rot}deg);${on?'outline:6px solid #B5A6FA;':''}display:flex;align-items:center;gap:16px">
+ <div class="ico i-sk" style="width:64px;height:64px;border-radius:20px;font-size:30px">✦</div><div style="font:800 ${w>380?30:25}px/1.15 Inter;word-break:break-word">${name}<div style="font:700 19px Inter;color:#8E86C9;margin-top:4px">${on?'chargé ✓':'SKILL.md'}</div></div></div>`;
+const AGENT=(x,y,name,role,st)=>`<div class="tile" style="left:${x}px;top:${y}px;width:282px;height:340px;border-radius:50px">
+ <div class="ico i-ag" style="width:110px;height:110px;border-radius:34px;font-size:52px">◉‿◉</div><div style="font:900 28px Inter">${name}</div><div style="font:600 22px Inter;color:var(--mut)">${role}</div>
+ ${st?`<div class="chip ok" style="font-size:22px;padding:6px 14px">${st}</div>`:''}</div>`;
+
+/* ---------- images clés ---------- */
+const F=[
+// 0 couverture
+{t:0,v:null,h:()=>BRANCH+T(`Ordi fermé.<br>Tes skills tournent <span class="mk">encore.</span>`,230)+
+ `<div class="sub" style="top:560px">Claude Code : mémoire, skills, agents… sans ton ordi.</div>`+MAC(40,820,700,-48,6)+PHONE(650,760,380,APP(3),4)},
+// 1 hook 1
+{t:0.95,v:['Ordi fermé.',0],h:()=>T(`Ordi fermé.<br><span class="dim">Tes skills tournent encore.</span>`,150)+MAC(60,520,880,0,6)+cursor(800,1230)},
+// 2 capot qui se ferme
+{t:1.7,v:['Ordi fermé.',1],h:()=>T(`<span class="mk c">Ordi fermé.</span><br><span class="dim">Tes skills tournent encore.</span>`,150)+MAC(60,520,880,-62,6)+`<div class="chip abs" style="left:420px;top:1250px;font-size:44px;color:#5A6275">clac</div>`},
+// 3 fermé + téléphone arrive
+{t:2.3,v:['Tes skills tournent encore.',1],h:()=>T(`<span class="mk c">Ordi fermé.</span><br>Tes skills <span class="dim">tournent encore.</span>`,150)+MAC(60,840,880,-90)+PHONE(330,500,420,APP(2),-6)},
+// 4 téléphone : session en cours
+{t:3.0,v:['Tes skills tournent encore.',3],h:()=>T(`<span class="mk c">Ordi fermé.</span><br>Tes skills tournent <span class="mk">encore.</span>`,150)+MAC(20,1060,560,-90)+PHONE(420,500,470,APP(4),0)+
+ `<div class="chip ok abs" style="left:70px;top:820px;font-size:30px">● Session cloud</div><div class="chip abs" style="left:110px;top:930px;font-size:26px">ordi : fermé</div>`},
+// 5 relance : un dossier
+{t:3.9,v:['Parce que tout tient dans un dossier : .claude',6],h:()=>T(`Tout tient dans<br>un <span class="mk v">dossier.</span>`,150)+FOLDER(160,560,760)+PHONE(840,1000,220,APP(2),8)},
+// 6 arborescence réelle
+{t:5.6,v:['Parce que tout tient dans un dossier : .claude',8],h:()=>T(`<span class="mk v">.claude</span>, ouvert.`,150,'s')+FOLDER(60,330,300)+
+ `<div class="card" style="left:60px;top:560px;width:960px;height:790px"></div>`+TREE(110,610,10)+`<div class="chip abs" style="left:640px;top:350px">le vrai, celui de ce site</div>`},
+// 7 bloc 1 mémoire
+{t:7.4,v:['Un : la mémoire.',3],h:()=>BLK(1,'La mémoire')+T(`Ton <span class="mk">CLAUDE.md</span>`,270)+
+ `<div class="card" style="left:60px;top:470px;width:960px;height:800px;padding:50px 54px">
+ <div style="display:flex;align-items:center;gap:18px;font:800 28px 'DejaVu Sans Mono';color:var(--mut);margin-bottom:30px"><div class="ico i-mem" style="width:70px;height:70px;font-size:34px;border-radius:22px">M</div>.claude/CLAUDE.md</div>
+ <div style="font:900 46px/1.4 Inter;margin-bottom:16px"># REFLEX IA : contexte de session</div>
+ <div style="font:600 42px/1.85 Inter;color:#2A3042">Stack : Astro · Cloudflare Pages<br><span class="mk c" style="font-weight:800">Jamais de données inventées</span><br>Build vert avant tout push<br>Commits en français, courts<span style="display:inline-block;width:5px;height:40px;background:#0E1220;vertical-align:-6px;margin-left:6px"></span></div></div>`},
+// 8 relu à chaque session
+{t:9.8,v:['Ton CLAUDE.md, relu au début de chaque session.',7],h:()=>BLK(1,'La mémoire')+T(`Relu à <span class="mk">chaque</span> session.`,270,'s')+
+ `<div class="card" style="left:60px;top:450px;width:960px;padding:36px 44px;transform:rotate(-1.5deg)"><div style="font:800 30px 'DejaVu Sans Mono';color:var(--mut)">CLAUDE.md</div><div style="font:600 36px/1.6 Inter;margin-top:12px">Jamais de données inventées · Build vert avant tout push · …</div></div>`+
+ [['Lundi',830],['Mardi',1020],['Mercredi',1210]].map(([d,y],i)=>`<div class="card" style="left:${120+i*60}px;top:${y}px;width:780px;padding:26px 34px;display:flex;justify-content:space-between;align-items:center;font:800 34px Inter">Session · ${d}<span class="chip ok">✓ relu</span></div>`).join('')},
+// 9 tu ne répètes plus
+{t:12.0,v:['Tu ne répètes plus tes règles.',2],h:()=>BLK(1,'La mémoire')+T(`Tu ne répètes<br><span class="mk c">plus rien.</span>`,270)+
+ `<div class="bubble" style="left:90px;top:660px;width:820px;opacity:.55">« Rappel : jamais de chiffres inventés… »</div>
+ <div class="bubble" style="left:150px;top:860px;width:820px;opacity:.75">« Et n'oublie pas le build avant de pousser… »</div>
+ <div class="bubble" style="left:110px;top:1060px;width:820px">« Commits en français, je l'ai déjà dit ! »</div>
+ <div class="abs" style="left:60px;top:900px;width:960px;height:14px;background:#E5484D;border-radius:7px;transform:rotate(-14deg);opacity:.9"></div>
+ <div class="stamp" style="left:560px;top:1290px;color:#1F8A55;border-color:#3DB37A">C'EST ÉCRIT</div>`},
+// 10 bloc 2 skills qui tombent
+{t:14.4,v:['Deux : les skills.',3],h:()=>BLK(2,'Les skills')+T(`Tes <span class="mk v">méthodes</span>,<br>rangées en dossiers.`,270,'s')+
+ FOLDER(180,900,720,'skills/')+SKCARD(60,520,'reel-factory-reflexia',-9,false,420)+SKCARD(560,480,'studio-lancement-app',7,false,420)+SKCARD(300,700,'video-playbook',-3,false,420)},
+// 11 skill chargé quand besoin
+{t:17.2,v:['que Claude charge quand il en a besoin.',2],h:()=>BLK(2,'Les skills')+T(`Chargé <span class="mk v">quand il faut.</span>`,270,'s')+
+ `<div class="card" style="left:60px;top:460px;width:960px;padding:30px 36px;font:700 36px Inter;display:flex;align-items:center;gap:20px"><span style="color:var(--mut)">Toi</span>« Fais-moi un reel sur Notion. »</div>
+ <div class="flow" style="left:530px;top:640px;width:10px;height:120px;background:repeating-linear-gradient(180deg,#B5A6FA 0 22px,transparent 22px 36px)"></div>`+
+ SKCARD(60,800,'video-playbook',-2,false,300)+SKCARD(380,770,'reel-factory-reflexia',0,true,400)+SKCARD(800,800,'cadrage-projet',2,false,240)+
+ `<div class="card" style="left:200px;top:1100px;width:680px;padding:28px 34px;font:800 32px Inter;text-align:center;background:#F4F1FE">Les autres restent rangés.</div>`},
+// 12 onze skills
+{t:20.8,v:['Ici : onze skills, un seul dépôt.',2],h:()=>BLK(2,'Les skills')+`<div class="abs" style="left:60px;top:250px;font:900 300px/1 Inter;letter-spacing:-.06em;color:#7D66EC">11</div>`+
+ `<div class="t s" style="top:330px;left:420px;width:600px">skills,<br><span class="mk v">un seul dépôt.</span></div>`+
+ [...SKILLS,'turf-…'].slice(0,11).map((n,i)=>SKCARD(60+(i%3)*325,620+Math.floor(i/3)*190,n.replace('turf-…','+ 1 autre'),[-2,1,-1,2][i%4],false,300)).join('')},
+// 13 bloc 3 agents en chaîne
+{t:23.8,v:['Trois : les agents.',3],h:()=>BLK(3,'Les agents')+T(`Des <span class="mk g">experts</span><br>que tu crées.`,270,'s')+
+ AGENT(40,620,'expert-hook','10 accroches','✓ fait')+`<div class="flow" style="left:322px;top:790px;width:78px"></div>`+AGENT(400,700,'expert-script','le texte','✓ fait')+
+ `<div class="flow" style="left:682px;top:870px;width:78px"></div>`+AGENT(760,780,'expert-structure','les plans','…')+
+ `<div class="card" style="left:160px;top:1200px;width:760px;padding:26px 34px;font:700 30px Inter;text-align:center">.claude/agents/ · ils s'enchaînent</div>`},
+// 14 sortie : planche
+{t:26.4,v:['Des experts que tu crées, qui s\'enchaînent.',5],h:()=>BLK(3,'Les agents')+T(`Ils <span class="mk g">s'enchaînent.</span>`,270,'s')+
+ [['hook',70],['script',400],['structure',730]].map(([n,x])=>`<div class="chip ok abs" style="left:${x}px;top:420px;font-size:26px">✓ ${n}</div>`).join('')+
+ `<div class="card" style="left:110px;top:540px;width:860px;height:860px;padding:34px"><div style="font:900 34px Inter;margin-bottom:24px;display:flex;justify-content:space-between">Planche prête <span class="chip ok">✓</span></div>
+ <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">${Array.from({length:8},(_,i)=>`<div style="height:300px;border-radius:20px;background:linear-gradient(170deg,${['#E4ECFD','#EEE8FD','#E2F3EA','#FCE9E4'][i%4]},#fff);border:2px solid #EEF0F5;display:flex;align-items:flex-end;padding:10px;font:800 18px Inter;color:#6B7385">27A.${i+1}</div>`).join('')}</div></div>`},
+// 15 ce site
+{t:28.6,v:["C'est avec ça que j'ai construit ce site,",7],h:()=>T(`Pas que du <span class="mk">code.</span>`,150,'s')+`<div class="chip abs" style="left:64px;top:260px;font-size:30px">Construit avec Claude Code</div>`+
+ `<div class="br" style="left:50px;top:380px;width:980px;height:1060px"><div class="bar"><span class="dot" style="background:#FF6058"></span><span class="dot" style="background:#FFBD2E"></span><span class="dot" style="background:#28C840"></span><div class="url">reflexi-ai.com</div></div>
+ <img src="${IMG.hero}" style="width:100%;display:block"></div><div class="stamp" style="left:640px;top:1300px;color:#3D67C9;border-color:#6E9FF0">LE SITE</div>`},
+// 16 mes carrousels
+{t:30.6,v:["mes carrousels… et cette vidéo.",1],h:()=>T(`Pas que du <span class="mk">code.</span>`,150,'s')+`<div class="chip abs" style="left:64px;top:260px;font-size:30px">Construit avec Claude Code</div>`+
+ `<img class="abs" src="${IMG.slide4}" style="left:300px;top:430px;width:680px;border-radius:30px;transform:rotate(6deg);box-shadow:0 50px 70px -30px rgba(40,40,70,.4)">
+ <img class="abs" src="${IMG.slide}" style="left:90px;top:470px;width:720px;border-radius:30px;transform:rotate(-4deg);box-shadow:0 60px 80px -30px rgba(40,40,70,.45);border:6px solid #fff">
+ <div class="stamp" style="left:560px;top:1330px;color:#6A54D8;border-color:#8C7CF0">LES CARROUSELS</div>`},
+// 17 et cette vidéo
+{t:32.8,v:["mes carrousels… et cette vidéo.",4],h:()=>T(`… et <span class="mk c">cette vidéo.</span>`,150,'s')+
+ `<div class="br" style="left:40px;top:430px;width:420px;height:520px;transform:rotate(-5deg)"><div class="bar" style="height:44px"><span class="dot" style="background:#FF6058;width:12px;height:12px"></span><span class="dot" style="background:#FFBD2E;width:12px;height:12px"></span></div><img src="${IMG.hero}" style="width:100%"></div>
+ <img class="abs" src="${IMG.slide}" style="left:80px;top:930px;width:400px;border-radius:24px;transform:rotate(4deg);box-shadow:0 40px 60px -26px rgba(40,40,70,.4);border:5px solid #fff">`+
+ PHONE(500,380,500,`<img src="${IMG.reel}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`,3)+`<div class="chip abs" style="left:560px;top:1440px;font-size:28px">c'est celle-ci</div>`},
+// 18 la condition : dépôt GitHub
+{t:34.6,v:['La condition : tout vit dans ton dépôt GitHub.',6],h:()=>T(`À une <span class="mk c">condition.</span>`,150,'s')+
+ `<div class="card" style="left:250px;top:300px;width:580px;height:520px;padding:34px;text-align:center"><img src="${IMG.gh}" style="width:96px;height:96px;object-fit:contain"><div style="font:900 40px Inter;margin:10px 0 18px">Ton dépôt GitHub</div></div>`+
+ FOLDER(360,520,360)+`<div class="flow" style="left:200px;top:900px;width:10px;height:120px;transform:rotate(30deg);background:repeating-linear-gradient(180deg,#8DB0F2 0 22px,transparent 22px 36px)"></div>
+ <div class="flow" style="left:535px;top:860px;width:10px;height:140px;background:repeating-linear-gradient(180deg,#8DB0F2 0 22px,transparent 22px 36px)"></div>
+ <div class="flow" style="left:860px;top:900px;width:10px;height:120px;transform:rotate(-30deg);background:repeating-linear-gradient(180deg,#8DB0F2 0 22px,transparent 22px 36px)"></div>`+
+ `<div class="br" style="left:30px;top:1080px;width:380px;height:330px"><div class="bar" style="height:50px"><div class="url" style="height:32px;font-size:18px">claude.ai/code</div></div><div style="padding:24px;font:800 26px Inter"><span class="live" style="display:inline-block;margin-right:12px"></span>reflex-ia</div></div>`+
+ PHONE(440,1010,200,'<div class="app" style="padding:60px 12px;font-size:14px;background:#FAF9F6"><div style="font:800 18px Inter;margin-bottom:10px">Code</div><div class="sess" style="padding:10px"><div class="h" style="font-size:16px"><span class="live" style="width:10px;height:10px"></span>reflex-ia</div></div></div>')+
+ `<div class="card" style="left:690px;top:1110px;width:360px;padding:26px;font:800 28px Inter;text-align:center">Ton ordi<br><span class="chip ok" style="font-size:22px;margin-top:10px">✓ aussi</span></div>`},
+// 19 ce qui reste sur ton ordi
+{t:38.2,v:['Ce qui reste sur ton ordi… reste sur ton ordi.',5],h:()=>T(`Le reste ne sort<br><span class="mk c">pas de ton ordi.</span>`,150,'s')+MAC(80,900,840,-90)+
+ `<div class="card" style="left:90px;top:440px;width:900px;padding:46px 54px;background:#F1F2F5;border-color:#E3E5EA"><div style="display:flex;align-items:center;gap:24px"><div class="ico i-set" style="width:100px;height:100px">~</div><div style="font:800 60px 'DejaVu Sans Mono';color:#7D8598">~/.claude</div></div>
+ <div style="font:700 40px/1.5 Inter;color:#7D8598;margin-top:22px">ta mémoire perso<br>tes skills perso</div></div>
+ <div class="stamp" style="left:560px;top:690px;color:#C2453E;border-color:#E9877A;font-size:56px">RESTE ICI</div>
+ <div class="card" style="left:120px;top:1110px;width:840px;padding:26px 34px;font:700 30px/1.35 Inter;text-align:center">Pour qu'il te suive : mets-le dans ton dépôt.</div>`},
+// 20 CTA doré
+{t:41.5,v:['Enregistre… et ton ordi peut rester fermé.',0],h:()=>T(`Garde-le pour<br>monter <span class="mk">ton .claude.</span>`,200)+FOLDER(300,620,480)+
+ `<div class="gold" style="top:1180px"><svg width="54" height="70" viewBox="0 0 54 70"><path d="M4 4h46v62L27 50 4 66z" fill="#3A2705"/></svg>Enregistre-le</div>`},
+// 21 boucle finale = miroir de la couverture
+{t:43.6,v:['Enregistre… et ton ordi peut rester fermé.',6],h:()=>T(`…et ton ordi peut<br>rester <span class="mk c">fermé.</span>`,200)+MAC(30,980,560,-90)+PHONE(560,480,400,APP(4),4)+
+ `<div class="gold" style="top:1370px;height:150px;font-size:54px;left:180px;width:720px"><svg width="44" height="58" viewBox="0 0 54 70"><path d="M4 4h46v62L27 50 4 66z" fill="#3A2705"/></svg>Enregistre-le</div>`},
+];
+window.FRAMES=F.map(f=>f.t);
+window.__render=i=>{const f=F[i];$.innerHTML=BG+f.h();if(f.v)setSub(f.v[0],f.v[1]);else setSub(null)};
+</script></body></html>
