@@ -1,3 +1,54 @@
+# Reel n°26 v3 — version tier list (vidéo)
+
+Retour de Hari sur la planche B : rail de logos à droite avec le nom sous chaque logo, visible sur tous les écrans ; pour chaque outil, le logo sort du rail, s'agrandit au centre, l'explication « Pourquoi #N ? » s'écrit dans une bulle (1 plus puis 1 moins, tapés au moment où la voix les dit), la bulle disparaît, tension (vibration), puis le logo est **jeté** dans sa case (arc, chute, écrasement, onde) et la note /20 tourne au compteur. Suspense : case 1 qui pulse vide et Claude Code qui pulse, seul, en bas du rail.
+
+- **Vidéo** : `video/out/reel-26.mp4` (1080×1920, 58.0 s) · couverture `video/out/couverture-26.png` · planche d'images clés `planche-26-video.png`
+- **Chaîne** : `video/story.json` → `tts.py` (voix Sadachbia, gemini-3.8-flash-tts, une prise, frontières de phrases forcées sur les silences mesurés, `force_end`) → `plan.py` (+ `after` par scène pour laisser le temps au jet) → `story.html` (page pilotée par le temps) → `events.cjs` → `synth.cjs` → `render.cjs` (sous `flock /tmp/render.lock`) → `mix.py` (= mix-v8).
+- **Charte** : C (verre bleu/lavande), surlignage pastel `#CFE3FB` / lavande `#DCD3FB`, ombres neutres, aucun jaune, REFLEX·IA sur la couverture seulement.
+- **Structure** : H1 chiffre + tension (« Un seul vaut vraiment son prix ») → boucle ouverte « du 6e au 1er » → compte à rebours 6 → 2 → « Et le premier… » → payoff Claude Code → profils → CTA ≤ 3 s.
+- **Sources** : `src/content/blog/compare_2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026.md` (tableau des notes /20, red flags, encadré « Quel agent pour quel profil », prix consultés en octobre 2026). Retirés car source unique : « ≈ 5 % du coût de Devin », « 3–4× plus de jetons ».
+- Égalité 15/20 : Codex 2e, OpenHands 3e (ordre du tableau de l'article).
+
+## Bulles « Pourquoi #N ? »
+
+| Rang | Outil | Note | + | − |
+|---|---|---|---|---|
+| 6 | Devin | 12 | Jusqu'à 10 sessions en parallèle (Core) | Facturé à l'ACU : 2,25 $ l'unité |
+| 5 | GitHub Copilot | 13 | Le moins cher : Pro à 10 $ | Facturé au jeton depuis le 1er juin 2026 |
+| 4 | Google Jules | 14 | Gratuit : 15 tâches par jour | Gratuit : 3 tâches à la fois maximum |
+| 3 | OpenHands | 15 | Open source (MIT), chez toi | Petit modèle libre : 46,8 % au SWE-bench (contre 68–72 %) |
+| 2 | OpenAI Codex | 15 | Inclus dans ChatGPT Plus (20 $) | Au jeton depuis avril 2026 : coût dur à prévoir |
+| 1 | Claude Code | 16 | Le plus abouti, sous-agents en parallèle | Fenêtre de 5 h + plafond hebdo |
+
+## Texte de la voix et minutage
+
+| Scène | Temps (s) | Voix |
+|---|---|---|
+| hook | 0.8–4.0 | Six agents de code IA. Un seul vaut vraiment son prix. |
+| plan | 4.4–6.5 | Je les classe, du sixième au premier. |
+| devin | 6.9–7.5 | Sixième : Devin. |
+| devin | 7.7–11.5 | Jusqu'à dix sessions en parallèle… mais facturé à l'unité de calcul. |
+| copilot | 12.7–14.7 | Cinquième : GitHub Copilot. |
+| copilot | 14.8–18.6 | Le moins cher, à dix dollars… mais facturé au jeton depuis juin. |
+| jules | 19.8–21.4 | Quatrième : Google Jules. |
+| jules | 21.6–24.7 | Quinze tâches gratuites par jour… mais trois à la fois, maximum. |
+| openhands | 25.8–27.3 | Troisième : OpenHands. |
+| openhands | 27.5–30.9 | Open source, chez toi… mais avec un petit modèle, il réussit moins. |
+| codex | 32.0–34.1 | Deuxième : OpenAI Codex. |
+| codex | 34.3–37.8 | Inclus dans ChatGPT Plus… mais un coût difficile à prévoir. |
+| suspense | 39.0–39.5 | Et le premier… |
+| claude | 40.4–41.0 | Claude Code. |
+| claude | 41.2–43.7 | Le plus abouti, avec des sous-agents en parallèle. |
+| claude | 43.9–47.4 | Seul bémol : une limite sur cinq heures, plus un plafond par semaine. |
+| profils | 49.1–54.7 | Budget serré ? Jules. Garder le contrôle ? OpenHands. Dev solo ? Claude Code. |
+| cta | 55.1–57.3 | Enregistre le classement avant de payer un abonnement. |
+
+Couverture 0,0–0,8 s (sans voix), accroche dès 0,85 s.
+
+---
+
+# Historique : étape 1 (planche)
+
 # Reel n°26 — « Agents de code IA : le classement »
 
 Étape 1 seulement : script + planche. Pas de voix, pas de rendu vidéo, aucun crédit dépensé.

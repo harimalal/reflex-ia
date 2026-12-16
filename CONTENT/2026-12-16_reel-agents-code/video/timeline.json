@@ -1,0 +1,974 @@
+{
+ "total": 57.99,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F3F6FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 0.75,
+   "sent": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 0.75,
+   "end": 4.26,
+   "sent": [
+    {
+     "id": "s0",
+     "voice": "Six agents de code IA. Un seul vaut vraiment son prix.",
+     "cap": "6 agents de code IA. Un seul vaut vraiment son prix.",
+     "start": 0.85,
+     "end": 3.96,
+     "words": [
+      {
+       "w": "6",
+       "t0": 0.85,
+       "t1": 1.32
+      },
+      {
+       "w": "agents",
+       "t0": 1.32,
+       "t1": 1.59
+      },
+      {
+       "w": "de",
+       "t0": 1.59,
+       "t1": 1.84
+      },
+      {
+       "w": "code",
+       "t0": 1.84,
+       "t1": 1.94
+      },
+      {
+       "w": "IA.",
+       "t0": 1.94,
+       "t1": 2.12
+      },
+      {
+       "w": "Un",
+       "t0": 2.79,
+       "t1": 3.01
+      },
+      {
+       "w": "seul",
+       "t0": 3.01,
+       "t1": 3.27
+      },
+      {
+       "w": "vaut",
+       "t0": 3.27,
+       "t1": 3.32
+      },
+      {
+       "w": "vraiment",
+       "t0": 3.27,
+       "t1": 3.43
+      },
+      {
+       "w": "son",
+       "t0": 3.43,
+       "t1": 3.61
+      },
+      {
+       "w": "prix.",
+       "t0": 3.61,
+       "t1": 3.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 4.26,
+   "end": 6.77,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Je les classe, du sixième au premier.",
+     "cap": "Je les classe, du 6e au 1er.",
+     "start": 4.36,
+     "end": 6.47,
+     "words": [
+      {
+       "w": "Je",
+       "t0": 4.36,
+       "t1": 4.43
+      },
+      {
+       "w": "les",
+       "t0": 4.43,
+       "t1": 4.7
+      },
+      {
+       "w": "classe,",
+       "t0": 4.7,
+       "t1": 4.86
+      },
+      {
+       "w": "du",
+       "t0": 5.22,
+       "t1": 5.56
+      },
+      {
+       "w": "6e",
+       "t0": 5.56,
+       "t1": 6.06
+      },
+      {
+       "w": "au",
+       "t0": 6.06,
+       "t1": 6.23
+      },
+      {
+       "w": "1er.",
+       "t0": 6.23,
+       "t1": 6.47
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "devin",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 6.77,
+   "end": 12.58,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Sixième : Devin.",
+     "cap": "6e : Devin.",
+     "start": 6.87,
+     "end": 7.49,
+     "words": [
+      {
+       "w": "6e",
+       "t0": 6.87,
+       "t1": 6.97
+      },
+      {
+       "w": ":",
+       "t0": 6.97,
+       "t1": 7.09
+      },
+      {
+       "w": "Devin.",
+       "t0": 7.09,
+       "t1": 7.37
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "voice": "Jusqu'à dix sessions en parallèle… mais facturé à l'unité de calcul.",
+     "cap": "Jusqu'à 10 sessions en parallèle… mais facturé à l'unité de calcul.",
+     "start": 7.69,
+     "end": 11.53,
+     "words": [
+      {
+       "w": "Jusqu'à",
+       "t0": 7.7,
+       "t1": 8.12
+      },
+      {
+       "w": "10",
+       "t0": 8.12,
+       "t1": 8.69
+      },
+      {
+       "w": "sessions",
+       "t0": 8.69,
+       "t1": 8.85
+      },
+      {
+       "w": "en",
+       "t0": 8.85,
+       "t1": 9.04
+      },
+      {
+       "w": "parallèle…",
+       "t0": 9.04,
+       "t1": 9.93
+      },
+      {
+       "w": "mais",
+       "t0": 9.93,
+       "t1": 10.19
+      },
+      {
+       "w": "facturé",
+       "t0": 10.19,
+       "t1": 10.8
+      },
+      {
+       "w": "à",
+       "t0": 10.8,
+       "t1": 10.85
+      },
+      {
+       "w": "l'unité",
+       "t0": 10.8,
+       "t1": 11.17
+      },
+      {
+       "w": "de",
+       "t0": 11.17,
+       "t1": 11.22
+      },
+      {
+       "w": "calcul.",
+       "t0": 11.17,
+       "t1": 11.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "copilot",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 12.58,
+   "end": 19.66,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Cinquième : GitHub Copilot.",
+     "cap": "5e : GitHub Copilot.",
+     "start": 12.68,
+     "end": 14.65,
+     "words": [
+      {
+       "w": "5e",
+       "t0": 12.68,
+       "t1": 12.96
+      },
+      {
+       "w": ":",
+       "t0": 12.96,
+       "t1": 13.24
+      },
+      {
+       "w": "GitHub",
+       "t0": 13.56,
+       "t1": 13.89
+      },
+      {
+       "w": "Copilot.",
+       "t0": 13.89,
+       "t1": 14.64
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "voice": "Le moins cher, à dix dollars… mais facturé au jeton depuis juin.",
+     "cap": "Le moins cher, à 10 dollars… mais facturé au jeton depuis juin.",
+     "start": 14.85,
+     "end": 18.61,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 14.85,
+       "t1": 14.96
+      },
+      {
+       "w": "moins",
+       "t0": 14.96,
+       "t1": 15.15
+      },
+      {
+       "w": "cher,",
+       "t0": 15.15,
+       "t1": 15.42
+      },
+      {
+       "w": "à",
+       "t0": 15.62,
+       "t1": 15.75
+      },
+      {
+       "w": "10",
+       "t0": 15.75,
+       "t1": 16.49
+      },
+      {
+       "w": "dollars…",
+       "t0": 16.49,
+       "t1": 16.94
+      },
+      {
+       "w": "mais",
+       "t0": 16.94,
+       "t1": 17.19
+      },
+      {
+       "w": "facturé",
+       "t0": 17.19,
+       "t1": 17.66
+      },
+      {
+       "w": "au",
+       "t0": 17.66,
+       "t1": 17.84
+      },
+      {
+       "w": "jeton",
+       "t0": 17.84,
+       "t1": 18.13
+      },
+      {
+       "w": "depuis",
+       "t0": 18.13,
+       "t1": 18.46
+      },
+      {
+       "w": "juin.",
+       "t0": 18.46,
+       "t1": 18.61
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jules",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 19.66,
+   "end": 25.71,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Quatrième : Google Jules.",
+     "cap": "4e : Google Jules.",
+     "start": 19.76,
+     "end": 21.41,
+     "words": [
+      {
+       "w": "4e",
+       "t0": 19.76,
+       "t1": 20.13
+      },
+      {
+       "w": ":",
+       "t0": 20.13,
+       "t1": 20.42
+      },
+      {
+       "w": "Google",
+       "t0": 20.55,
+       "t1": 20.97
+      },
+      {
+       "w": "Jules.",
+       "t0": 20.97,
+       "t1": 21.32
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "voice": "Quinze tâches gratuites par jour… mais trois à la fois, maximum.",
+     "cap": "15 tâches gratuites par jour… mais 3 à la fois, maximum.",
+     "start": 21.61,
+     "end": 24.66,
+     "words": [
+      {
+       "w": "15",
+       "t0": 21.61,
+       "t1": 22.12
+      },
+      {
+       "w": "tâches",
+       "t0": 22.12,
+       "t1": 22.17
+      },
+      {
+       "w": "gratuites",
+       "t0": 22.12,
+       "t1": 22.26
+      },
+      {
+       "w": "par",
+       "t0": 22.26,
+       "t1": 22.39
+      },
+      {
+       "w": "jour…",
+       "t0": 22.39,
+       "t1": 22.44
+      },
+      {
+       "w": "mais",
+       "t0": 22.39,
+       "t1": 22.6
+      },
+      {
+       "w": "3",
+       "t0": 22.6,
+       "t1": 22.97
+      },
+      {
+       "w": "à",
+       "t0": 22.97,
+       "t1": 23.02
+      },
+      {
+       "w": "la",
+       "t0": 22.97,
+       "t1": 23.02
+      },
+      {
+       "w": "fois,",
+       "t0": 22.97,
+       "t1": 23.15
+      },
+      {
+       "w": "maximum.",
+       "t0": 23.33,
+       "t1": 24.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "openhands",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 25.71,
+   "end": 31.91,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Troisième : OpenHands.",
+     "cap": "3e : OpenHands.",
+     "start": 25.81,
+     "end": 27.31,
+     "words": [
+      {
+       "w": "3e",
+       "t0": 25.81,
+       "t1": 26.07
+      },
+      {
+       "w": ":",
+       "t0": 26.07,
+       "t1": 26.3
+      },
+      {
+       "w": "OpenHands.",
+       "t0": 26.63,
+       "t1": 27.27
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "voice": "Open source, chez toi… mais avec un petit modèle, il réussit moins.",
+     "cap": "Open source, chez toi… mais avec un petit modèle, il réussit moins.",
+     "start": 27.51,
+     "end": 30.86,
+     "words": [
+      {
+       "w": "Open",
+       "t0": 27.51,
+       "t1": 27.96
+      },
+      {
+       "w": "source,",
+       "t0": 27.96,
+       "t1": 28.1
+      },
+      {
+       "w": "chez",
+       "t0": 28.34,
+       "t1": 28.54
+      },
+      {
+       "w": "toi…",
+       "t0": 28.54,
+       "t1": 29.01
+      },
+      {
+       "w": "mais",
+       "t0": 29.01,
+       "t1": 29.14
+      },
+      {
+       "w": "avec",
+       "t0": 29.14,
+       "t1": 29.45
+      },
+      {
+       "w": "un",
+       "t0": 29.45,
+       "t1": 29.59
+      },
+      {
+       "w": "petit",
+       "t0": 29.59,
+       "t1": 29.82
+      },
+      {
+       "w": "modèle,",
+       "t0": 29.82,
+       "t1": 30.21
+      },
+      {
+       "w": "il",
+       "t0": 30.21,
+       "t1": 30.31
+      },
+      {
+       "w": "réussit",
+       "t0": 30.31,
+       "t1": 30.56
+      },
+      {
+       "w": "moins.",
+       "t0": 30.56,
+       "t1": 30.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "codex",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 31.91,
+   "end": 38.87,
+   "sent": [
+    {
+     "id": "s10",
+     "voice": "Deuxième : OpenAI Codex.",
+     "cap": "2e : OpenAI Codex.",
+     "start": 32.01,
+     "end": 34.09,
+     "words": [
+      {
+       "w": "2e",
+       "t0": 32.05,
+       "t1": 32.31
+      },
+      {
+       "w": ":",
+       "t0": 32.31,
+       "t1": 32.59
+      },
+      {
+       "w": "OpenAI",
+       "t0": 32.89,
+       "t1": 33.71
+      },
+      {
+       "w": "Codex.",
+       "t0": 33.71,
+       "t1": 34.08
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "voice": "Inclus dans ChatGPT Plus… mais un coût difficile à prévoir.",
+     "cap": "Inclus dans ChatGPT Plus… mais un coût difficile à prévoir.",
+     "start": 34.29,
+     "end": 37.82,
+     "words": [
+      {
+       "w": "Inclus",
+       "t0": 34.41,
+       "t1": 34.8
+      },
+      {
+       "w": "dans",
+       "t0": 34.8,
+       "t1": 35.01
+      },
+      {
+       "w": "ChatGPT",
+       "t0": 35.01,
+       "t1": 35.25
+      },
+      {
+       "w": "Plus…",
+       "t0": 35.25,
+       "t1": 35.36
+      },
+      {
+       "w": "mais",
+       "t0": 35.36,
+       "t1": 35.53
+      },
+      {
+       "w": "un",
+       "t0": 35.53,
+       "t1": 36.13
+      },
+      {
+       "w": "coût",
+       "t0": 36.13,
+       "t1": 36.32
+      },
+      {
+       "w": "difficile",
+       "t0": 36.32,
+       "t1": 37.18
+      },
+      {
+       "w": "à",
+       "t0": 37.18,
+       "t1": 37.38
+      },
+      {
+       "w": "prévoir.",
+       "t0": 37.38,
+       "t1": 37.82
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suspense",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 38.87,
+   "end": 40.27,
+   "sent": [
+    {
+     "id": "s12",
+     "voice": "Et le premier…",
+     "cap": "Et le premier…",
+     "start": 38.97,
+     "end": 39.47,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 38.97,
+       "t1": 39.15
+      },
+      {
+       "w": "le",
+       "t0": 39.15,
+       "t1": 39.3
+      },
+      {
+       "w": "premier…",
+       "t0": 39.3,
+       "t1": 39.47
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 40.27,
+   "end": 48.99,
+   "sent": [
+    {
+     "id": "s13",
+     "voice": "Claude Code.",
+     "cap": "Claude Code.",
+     "start": 40.37,
+     "end": 41.04,
+     "words": [
+      {
+       "w": "Claude",
+       "t0": 40.37,
+       "t1": 40.72
+      },
+      {
+       "w": "Code.",
+       "t0": 40.72,
+       "t1": 41.02
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "voice": "Le plus abouti, avec des sous-agents en parallèle.",
+     "cap": "Le plus abouti, avec des sous-agents en parallèle.",
+     "start": 41.24,
+     "end": 43.71,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 41.24,
+       "t1": 41.57
+      },
+      {
+       "w": "plus",
+       "t0": 41.57,
+       "t1": 41.71
+      },
+      {
+       "w": "abouti,",
+       "t0": 41.71,
+       "t1": 42.12
+      },
+      {
+       "w": "avec",
+       "t0": 42.24,
+       "t1": 42.6
+      },
+      {
+       "w": "des",
+       "t0": 42.6,
+       "t1": 42.71
+      },
+      {
+       "w": "sous-agents",
+       "t0": 42.71,
+       "t1": 43.1
+      },
+      {
+       "w": "en",
+       "t0": 43.1,
+       "t1": 43.28
+      },
+      {
+       "w": "parallèle.",
+       "t0": 43.28,
+       "t1": 43.7
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "voice": "Seul bémol : une limite sur cinq heures, plus un plafond par semaine.",
+     "cap": "Seul bémol : une limite sur 5 heures, plus un plafond par semaine.",
+     "start": 43.91,
+     "end": 47.39,
+     "words": [
+      {
+       "w": "Seul",
+       "t0": 43.91,
+       "t1": 44.12
+      },
+      {
+       "w": "bémol",
+       "t0": 44.12,
+       "t1": 44.22
+      },
+      {
+       "w": ":",
+       "t0": 44.22,
+       "t1": 44.56
+      },
+      {
+       "w": "une",
+       "t0": 44.73,
+       "t1": 45.24
+      },
+      {
+       "w": "limite",
+       "t0": 45.24,
+       "t1": 45.5
+      },
+      {
+       "w": "sur",
+       "t0": 45.5,
+       "t1": 45.58
+      },
+      {
+       "w": "5",
+       "t0": 45.58,
+       "t1": 45.87
+      },
+      {
+       "w": "heures,",
+       "t0": 45.87,
+       "t1": 46.02
+      },
+      {
+       "w": "plus",
+       "t0": 46.14,
+       "t1": 46.22
+      },
+      {
+       "w": "un",
+       "t0": 46.22,
+       "t1": 46.48
+      },
+      {
+       "w": "plafond",
+       "t0": 46.48,
+       "t1": 46.97
+      },
+      {
+       "w": "par",
+       "t0": 46.97,
+       "t1": 47.06
+      },
+      {
+       "w": "semaine.",
+       "t0": 47.06,
+       "t1": 47.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "profils",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 48.99,
+   "end": 55.02,
+   "sent": [
+    {
+     "id": "s16",
+     "voice": "Budget serré ? Jules. Garder le contrôle ? OpenHands. Dev solo ? Claude Code.",
+     "cap": "Budget serré ? Jules. Garder le contrôle ? OpenHands. Dev solo ? Claude Code.",
+     "start": 49.09,
+     "end": 54.72,
+     "words": [
+      {
+       "w": "Budget",
+       "t0": 49.14,
+       "t1": 49.39
+      },
+      {
+       "w": "serré",
+       "t0": 49.39,
+       "t1": 49.49
+      },
+      {
+       "w": "?",
+       "t0": 49.49,
+       "t1": 49.66
+      },
+      {
+       "w": "Jules.",
+       "t0": 50.19,
+       "t1": 50.41
+      },
+      {
+       "w": "Garder",
+       "t0": 50.89,
+       "t1": 51.04
+      },
+      {
+       "w": "le",
+       "t0": 51.04,
+       "t1": 51.2
+      },
+      {
+       "w": "contrôle",
+       "t0": 51.2,
+       "t1": 51.41
+      },
+      {
+       "w": "?",
+       "t0": 51.41,
+       "t1": 51.62
+      },
+      {
+       "w": "OpenHands.",
+       "t0": 52.01,
+       "t1": 52.64
+      },
+      {
+       "w": "Dev",
+       "t0": 53.14,
+       "t1": 53.39
+      },
+      {
+       "w": "solo",
+       "t0": 53.39,
+       "t1": 53.49
+      },
+      {
+       "w": "?",
+       "t0": 53.49,
+       "t1": 53.65
+      },
+      {
+       "w": "Claude",
+       "t0": 54.15,
+       "t1": 54.43
+      },
+      {
+       "w": "Code.",
+       "t0": 54.43,
+       "t1": 54.71
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 55.02,
+   "end": 57.99,
+   "sent": [
+    {
+     "id": "s17",
+     "voice": "Enregistre le classement avant de payer un abonnement.",
+     "cap": "Enregistre le classement avant de payer un abonnement.",
+     "start": 55.12,
+     "end": 57.29,
+     "words": [
+      {
+       "w": "Enregistre",
+       "t0": 55.12,
+       "t1": 55.47
+      },
+      {
+       "w": "le",
+       "t0": 55.47,
+       "t1": 55.52
+      },
+      {
+       "w": "classement",
+       "t0": 55.47,
+       "t1": 55.72
+      },
+      {
+       "w": "avant",
+       "t0": 55.72,
+       "t1": 56.22
+      },
+      {
+       "w": "de",
+       "t0": 56.22,
+       "t1": 56.34
+      },
+      {
+       "w": "payer",
+       "t0": 56.34,
+       "t1": 56.5
+      },
+      {
+       "w": "un",
+       "t0": 56.5,
+       "t1": 56.55
+      },
+      {
+       "w": "abonnement.",
+       "t0": 56.5,
+       "t1": 57.29
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

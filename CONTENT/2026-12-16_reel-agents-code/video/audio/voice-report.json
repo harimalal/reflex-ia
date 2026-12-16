@@ -1,0 +1,164 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Six agents de code IA. Un seul vaut vraiment son prix.",
+  "entendu": "Six agents de code IA. Un seul vaut vraiment son prix.",
+  "similarite": 1.0,
+  "parole_s": 3.11,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "plan",
+  "attendu": "Je les classe, du sixième au premier.",
+  "entendu": "Je les classe du sixième au premier.",
+  "similarite": 1.0,
+  "parole_s": 2.11,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "devin",
+  "attendu": "Sixième : Devin.",
+  "entendu": "Sixième",
+  "similarite": 0.7,
+  "parole_s": 0.62,
+  "ok_texte": false
+ },
+ {
+  "id": "s3",
+  "scene": "devin",
+  "attendu": "Jusqu'à dix sessions en parallèle… mais facturé à l'unité de calcul.",
+  "entendu": "jusqu'à dix sessions en parallèle, mais facturées à l'unité de calcul.",
+  "similarite": 0.99,
+  "parole_s": 3.84,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "copilot",
+  "attendu": "Cinquième : GitHub Copilot.",
+  "entendu": "Cinquième : GitHub Copilot.",
+  "similarite": 1.0,
+  "parole_s": 1.97,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "copilot",
+  "attendu": "Le moins cher, à dix dollars… mais facturé au jeton depuis juin.",
+  "entendu": "Le moins cher, à dix dollars, mais facturé aux jetons depuis juin.",
+  "similarite": 0.98,
+  "parole_s": 3.76,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "jules",
+  "attendu": "Quatrième : Google Jules.",
+  "entendu": "Quatrième, Google Jules.",
+  "similarite": 1.0,
+  "parole_s": 1.65,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "jules",
+  "attendu": "Quinze tâches gratuites par jour… mais trois à la fois, maximum.",
+  "entendu": "Quinze images gratuites par jour, mais trois à la fois maximum.",
+  "similarite": 0.93,
+  "parole_s": 3.05,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "openhands",
+  "attendu": "Troisième : OpenHands.",
+  "entendu": "Troisième : OpenHands.",
+  "similarite": 1.0,
+  "parole_s": 1.5,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "openhands",
+  "attendu": "Open source, chez toi… mais avec un petit modèle, il réussit moins.",
+  "entendu": "Open source, chez toi, mais avec un petit modèle, il réussit moins.",
+  "similarite": 1.0,
+  "parole_s": 3.35,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "codex",
+  "attendu": "Deuxième : OpenAI Codex.",
+  "entendu": "Deuxième OpenAI Codec.",
+  "similarite": 0.95,
+  "parole_s": 2.08,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "codex",
+  "attendu": "Inclus dans ChatGPT Plus… mais un coût difficile à prévoir.",
+  "entendu": "Inclus dans ChatGPT Plus, mais un coût difficile à prévoir.",
+  "similarite": 1.0,
+  "parole_s": 3.53,
+  "ok_texte": true
+ },
+ {
+  "id": "s12",
+  "scene": "suspense",
+  "attendu": "Et le premier…",
+  "entendu": "Et le premier",
+  "similarite": 1.0,
+  "parole_s": 0.5,
+  "ok_texte": true
+ },
+ {
+  "id": "s13",
+  "scene": "claude",
+  "attendu": "Claude Code.",
+  "entendu": "Créer des vidéos captivantes n'a jamais été aussi simple grâce aux outils d'IA comme InVideo, Synthesia, Runway, CapCut, Descript, HeyGen, Pictory et Lumen cinq.",
+  "similarite": 0.11,
+  "parole_s": 0.67,
+  "ok_texte": false
+ },
+ {
+  "id": "s14",
+  "scene": "claude",
+  "attendu": "Le plus abouti, avec des sous-agents en parallèle.",
+  "entendu": "Le plus abouti, avec des sous-agents en parallèle.",
+  "similarite": 1.0,
+  "parole_s": 2.47,
+  "ok_texte": true
+ },
+ {
+  "id": "s15",
+  "scene": "claude",
+  "attendu": "Seul bémol : une limite sur cinq heures, plus un plafond par semaine.",
+  "entendu": "Seul bémol, une limite sur cinq heures plus un plafond par semaine.",
+  "similarite": 1.0,
+  "parole_s": 3.48,
+  "ok_texte": true
+ },
+ {
+  "id": "s16",
+  "scene": "profils",
+  "attendu": "Budget serré ? Jules. Garder le contrôle ? OpenHands. Dev solo ? Claude Code.",
+  "entendu": "Budget serré ? Joule. Garder le contrôle ? OpenHands. Dev solo ? Claude Code.",
+  "similarite": 0.99,
+  "parole_s": 5.63,
+  "ok_texte": true
+ },
+ {
+  "id": "s17",
+  "scene": "cta",
+  "attendu": "Enregistre le classement avant de payer un abonnement.",
+  "entendu": "Enregistre le classement avant de payer un abonnement.",
+  "similarite": 1.0,
+  "parole_s": 2.17,
+  "ok_texte": true
+ }
+]

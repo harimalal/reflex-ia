@@ -1,0 +1,226 @@
+{
+ "_note": "Reel n°26 « 6 agents de code IA » version tier list (16/12/2026), charte C. Faits : article compare_2026-10-02_agents-code-ia-autonomes-claude-code-codex-devin-2026.md (notes /20, redflags, profils).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.3,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif et du suspense quand il y a des points de suspension : ",
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F3F6FB",
+   "min": 0.75,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Six agents de code IA. Un seul vaut vraiment son prix.",
+     "cap": "6 agents de code IA. Un seul vaut vraiment son prix."
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Je les classe, du sixième au premier.",
+     "cap": "Je les classe, du 6e au 1er."
+    }
+   ]
+  },
+  {
+   "id": "devin",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Sixième : Devin.",
+     "cap": "6e : Devin."
+    },
+    {
+     "id": "s3",
+     "voice": "Jusqu'à dix sessions en parallèle… mais facturé à l'unité de calcul.",
+     "cap": "Jusqu'à 10 sessions en parallèle… mais facturé à l'unité de calcul."
+    }
+   ],
+   "after": 0.75
+  },
+  {
+   "id": "copilot",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Cinquième : GitHub Copilot.",
+     "cap": "5e : GitHub Copilot."
+    },
+    {
+     "id": "s5",
+     "voice": "Le moins cher, à dix dollars… mais facturé au jeton depuis juin.",
+     "cap": "Le moins cher, à 10 dollars… mais facturé au jeton depuis juin."
+    }
+   ],
+   "after": 0.75
+  },
+  {
+   "id": "jules",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Quatrième : Google Jules.",
+     "cap": "4e : Google Jules."
+    },
+    {
+     "id": "s7",
+     "voice": "Quinze tâches gratuites par jour… mais trois à la fois, maximum.",
+     "cap": "15 tâches gratuites par jour… mais 3 à la fois, maximum."
+    }
+   ],
+   "after": 0.75
+  },
+  {
+   "id": "openhands",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Troisième : OpenHands.",
+     "cap": "3e : OpenHands."
+    },
+    {
+     "id": "s9",
+     "voice": "Open source, chez toi… mais avec un petit modèle, il réussit moins.",
+     "cap": "Open source, chez toi… mais avec un petit modèle, il réussit moins."
+    }
+   ],
+   "after": 0.75
+  },
+  {
+   "id": "codex",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Deuxième : OpenAI Codex.",
+     "cap": "2e : OpenAI Codex."
+    },
+    {
+     "id": "s11",
+     "voice": "Inclus dans ChatGPT Plus… mais un coût difficile à prévoir.",
+     "cap": "Inclus dans ChatGPT Plus… mais un coût difficile à prévoir."
+    }
+   ],
+   "after": 0.75
+  },
+  {
+   "id": "suspense",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Et le premier…",
+     "cap": "Et le premier…"
+    }
+   ],
+   "after": 0.5
+  },
+  {
+   "id": "claude",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s13",
+     "voice": "Claude Code.",
+     "cap": "Claude Code."
+    },
+    {
+     "id": "s14",
+     "voice": "Le plus abouti, avec des sous-agents en parallèle.",
+     "cap": "Le plus abouti, avec des sous-agents en parallèle."
+    },
+    {
+     "id": "s15",
+     "voice": "Seul bémol : une limite sur cinq heures, plus un plafond par semaine.",
+     "cap": "Seul bémol : une limite sur 5 heures, plus un plafond par semaine."
+    }
+   ],
+   "after": 1.3
+  },
+  {
+   "id": "profils",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s16",
+     "voice": "Budget serré ? Jules. Garder le contrôle ? OpenHands. Dev solo ? Claude Code.",
+     "cap": "Budget serré ? Jules. Garder le contrôle ? OpenHands. Dev solo ? Claude Code."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s17",
+     "voice": "Enregistre le classement avant de payer un abonnement.",
+     "cap": "Enregistre le classement avant de payer un abonnement."
+    }
+   ],
+   "after": 0.4
+  }
+ ],
+ "force_end": {
+  "s0": 3.17,
+  "s1": 5.9,
+  "s2": 7.67,
+  "s3": 11.75,
+  "s4": 14.24,
+  "s5": 18.41,
+  "s6": 20.65,
+  "s7": 24.1,
+  "s8": 26.23,
+  "s9": 29.97,
+  "s10": 32.64,
+  "s11": 36.51,
+  "s12": 37.72,
+  "s13": 39.08,
+  "s14": 41.98,
+  "s15": 45.83,
+  "s16": 52.13
+ }
+}
