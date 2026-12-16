@@ -1,0 +1,139 @@
+[
+ {
+  "id": "s0",
+  "scene": "hook",
+  "attendu": "Classement : l'agent de code à cinq cents dollars finit dernier.",
+  "entendu": "Classement, l'agent de code à cinq cents dollars finit dernier.",
+  "similarite": 1.0,
+  "parole_s": 3.25,
+  "ok_texte": true,
+  "prise": "s0-v5-8.wav"
+ },
+ {
+  "id": "s1",
+  "scene": "plan",
+  "attendu": "Et le premier cache un piège.",
+  "entendu": "Et le premier cache un piège.",
+  "similarite": 1.0,
+  "parole_s": 1.32,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "devin",
+  "attendu": "Sixième : Devin.",
+  "entendu": "Sixième : vingt.",
+  "similarite": 0.85,
+  "parole_s": 1.42,
+  "ok_texte": false
+ },
+ {
+  "id": "s3",
+  "scene": "devin",
+  "attendu": "À peine quinze pour cent de tâches complexes réussies.",
+  "entendu": "À peine quinze pour cent de tâches complexes réussies.",
+  "similarite": 1.0,
+  "parole_s": 2.01,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "copilot",
+  "attendu": "Cinquième : Copilot. Dix dollars… mais au jeton.",
+  "entendu": "Cinquième, Copilot. Dix dollars, mais au jeton.",
+  "similarite": 1.0,
+  "parole_s": 3.52,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "jules",
+  "attendu": "Quatrième : Jules. Gratuit… mais trois tâches à la fois.",
+  "entendu": "Quatrième, Jules. Gratuit, mais trois tâches à la fois.",
+  "similarite": 1.0,
+  "parole_s": 3.57,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "duel",
+  "attendu": "Égalité : OpenHands contre Codex.",
+  "entendu": "Égalité, Open Hands contre Codex.",
+  "similarite": 0.98,
+  "parole_s": 2.16,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "duel",
+  "attendu": "La fiabilité tranche : Codex deuxième.",
+  "entendu": "La fiabilité tranche Codex deuxième",
+  "similarite": 1.0,
+  "parole_s": 2.22,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "suspense",
+  "attendu": "Et le premier…",
+  "entendu": "Aucun fichier audio n'a été fourni pour réaliser la transcription.",
+  "similarite": 0.1,
+  "parole_s": 0.56,
+  "ok_texte": false
+ },
+ {
+  "id": "s9",
+  "scene": "claude",
+  "attendu": "Claude Code. Le plus abouti.",
+  "entendu": "Claude Code, le plus abouti.",
+  "similarite": 1.0,
+  "parole_s": 1.92,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "claude",
+  "attendu": "Le piège : une limite toutes les cinq heures.",
+  "entendu": "Le piège, une limite toutes les cinq heures.",
+  "similarite": 1.0,
+  "parole_s": 2.13,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "profils",
+  "attendu": "Tu débutes sans budget ? Jules.",
+  "entendu": "Tu débutes sans budget ?",
+  "similarite": 0.88,
+  "parole_s": 1.67,
+  "ok_texte": true
+ },
+ {
+  "id": "s12",
+  "scene": "profils",
+  "attendu": "Ton code doit rester chez toi ? OpenHands.",
+  "entendu": "Ton code doit rester chez toi. OpenHands.",
+  "similarite": 1.0,
+  "parole_s": 2.16,
+  "ok_texte": true
+ },
+ {
+  "id": "s13",
+  "scene": "profils",
+  "attendu": "Tu codes seul et tu veux le meilleur ? Claude Code.",
+  "entendu": "Tu codes seul et tu veux le meilleur ? Claude Code.",
+  "similarite": 1.0,
+  "parole_s": 2.55,
+  "ok_texte": true
+ },
+ {
+  "id": "s14",
+  "scene": "cta",
+  "attendu": "Enregistre le classement avant de payer.",
+  "entendu": "Enregistre le classement avant de payer.",
+  "similarite": 1.0,
+  "parole_s": 1.68,
+  "ok_texte": true,
+  "note": "fin parasite retirée par mix.py (clean_tail), phrase complète vérifiée par transcription"
+ }
+]

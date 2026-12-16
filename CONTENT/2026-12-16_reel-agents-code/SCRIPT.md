@@ -1,3 +1,13 @@
+# Reel n°26 v6 — accroche raccourcie (16/12/2026)
+
+La v5 avait une accroche de 4,6 s, au-delà de la règle (≤ 2,5–3 s) → texte raccourci.
+- **Voix (s0)** : « Classement : l'agent de code à cinq cents dollars finit dernier. » ; sous-titres identiques (« Classement : l'agent de code à 500 $ finit dernier. »). Source : Devin, offre Team 500 $/mois, 6e (12/20). Limite : Devin démarre à 20 $ (Core).
+- 3 prises (3,32 / 3,86 / 3,25 s), la plus courte gardée (3,25 s), sans accélération ; s1–s14 = prise v4. Mots calés par ancres sur les pauses mesurées.
+- **Écran** : « Classement des agents de code IA » en petit au-dessus, puis en géant « Celui à 500 $ finit dernier. » (« 500 $ » bleu pastel quand il est dit, « dernier » corail pastel à « finit dernier »). Couverture : même texte, REFLEX·IA seulement ici.
+- **Devin qui tombe** : chute le long du bord droit, les autres logos s'écartent et remontent (aucun passage sur un autre logo). **Tableau** : ses lignes n'apparaissent qu'une fois les 6 logos rangés dans le rail (Devin ne passe plus au-dessus des lignes 5–6).
+- **Durées** : accroche 3,25 s (0,85 → 4,10 s) ; total 44,2 s. `controle-reel.sh` : PASSE (−14,1 LUFS, 0 gel, aucune chute brutale).
+- Fichiers : `video/v6/` (copie de v5), sortie `video/v6/out/reel-26-v6.mp4`, `couverture-26-v6.png`, planche `planche-26-v6-hook.png`.
+
 # Reel n°26 v5 — nouvelle accroche (16/12/2026)
 
 Retour de Hari : le hook « Meilleur agent de code IA ? Le classement. » est encore moyen → hook 1 retenu, seule l'ouverture est refaite.
