@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+:root{--bg:#F3F6FB;--blue:#CFE3FB;--lav:#DCD3FB;--acc:#7FB2F5;--ink:#0E1220;--mut:#5A6275;--hl:linear-gradient(transparent 12%,#CBBDF8 12%,#B7D3F8 92%,transparent 92%)}
+body.yellow{--hl:linear-gradient(transparent 12%,#FFE14D 12%,#FFE14D 92%,transparent 92%)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,"Inter Display",sans-serif;color:var(--ink);background:var(--bg);position:relative}
+.halo{position:absolute;border-radius:50%;filter:blur(70px);opacity:.85}
+.h1{width:760px;height:760px;background:#D9CCFB;left:-260px;top:-180px}
+.h2{width:820px;height:820px;background:#C9E0FC;right:-320px;top:520px}
+.h3{width:700px;height:700px;background:#E6DDFD;left:-200px;bottom:-240px}
+.fg{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9,#cfe3fb55 60%,transparent 70%);filter:blur(10px)}
+.top{position:absolute;top:90px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.badge{font-weight:900;font-size:30px;letter-spacing:.06em;background:#fffc;border:1.5px solid #fff;border-radius:40px;padding:14px 28px;box-shadow:0 10px 30px #1b23401a}
+.badge b{color:var(--acc)}
+.pill{font-weight:800;font-size:28px;background:#0E1220;color:#fff;border-radius:40px;padding:14px 26px}
+h1{font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-.035em}
+.hl{background:var(--hl);padding:0 .12em;border-radius:14px;-webkit-box-decoration-break:clone}
+em.c{font-family:Caladea,Georgia,serif;font-style:italic;font-weight:700;letter-spacing:-.01em}
+.glass{background:rgba(255,255,255,.74);border:2px solid #fff;border-radius:48px;box-shadow:0 30px 70px #1b234022,0 4px 12px #1b234014;backdrop-filter:blur(18px)}
+.logo{background:#fff;border-radius:36px;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px #1b23401f}
+.logo img{width:72%;height:72%;object-fit:contain}
+.abs{position:absolute}
+.sub{font-size:38px;font-weight:600;color:var(--mut);line-height:1.3}
+.chip{display:inline-flex;align-items:center;gap:16px;font-size:50px;font-weight:800;background:#fff;border-radius:32px;padding:26px 36px;box-shadow:0 10px 26px #1b234018;margin:10px 0}
+.chip i{font-style:normal;font-size:40px}
+.foot{position:absolute;bottom:120px;left:70px;right:70px;text-align:center;font-size:30px;font-weight:600;color:var(--mut)}
+.grey{filter:grayscale(1);opacity:.35}
+.ladder{position:absolute;right:70px;top:400px;display:flex;flex-direction:column-reverse;gap:16px}
+.rung{width:110px;height:84px;border-radius:24px;background:#ffffffb0;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:36px;color:#9aa3b8}
+.rung.on{background:#0E1220;color:#fff}
+.rung.done{background:var(--blue);color:#0E1220}
+.score{font-weight:900;font-size:220px;letter-spacing:-.05em;line-height:.9}
+.score small{font-size:90px;color:var(--mut)}
+.rank{font-weight:900;font-size:64px;color:var(--acc)}
+</style></head>
+<body>
+<div class="halo h1"></div><div class="halo h2"></div><div class="halo h3"></div>
+<div id="root"></div>
+<script>
+const P=new URLSearchParams(location.search);const S=+P.get('s');if(P.get('y'))document.body.classList.add('yellow');
+const L={claude:'img/claude.png',codex:'img/openai.png',openhands:'img/openhands.png',jules:'img/jules.png',copilot:'img/github.png',devin:'img/devin.png'};
+const tp=(n)=>`<div class="top"><div class="badge">REFLEX<b>·</b>IA</div><div class="pill">${n}</div></div>`;
+const logo=(k,s,x,y,extra='')=>`<div class="logo abs ${extra}" style="width:${s}px;height:${s}px;left:${x}px;top:${y}px"><img src="${L[k]}"></div>`;
+const ladder=(r)=>`<div class="ladder">${[6,5,4,3,2,1].map(n=>`<div class="rung ${n==r?'on':n>r?'done':''}">${n}</div>`).reverse().join('')}</div>`;
+const R={
+6:{k:'devin',n:'Devin',s:12,c:[['💶','Core dès 20 $/mois'],['⚙️','+ 2,25 $ par ACU'],['🎯','≈ 14–15 % de tâches complexes réussies']],say:'Le cinquième, tu l\'as peut-être déjà.'},
+5:{k:'copilot',n:'GitHub Copilot',s:13,c:[['💶','Pro 10 $ · Pro+ 39 $'],['🔢','Au jeton depuis le 1er juin 2026']],say:'Le quatrième est gratuit.'},
+4:{k:'jules',n:'Jules',s:14,c:[['🎁','Gratuit : 15 tâches/jour'],['📈','Pro 19,99 $ · Ultra 124,99 $']],tag:'GRATUIT',say:'Puis deux ex æquo à 15.'},
+3:{k:'openhands',n:'OpenHands',s:15,c:[['🔓','Open source · licence MIT'],['📈','86 000+ étoiles GitHub'],['📉','≈ 5 % du coût de Devin*']],note:'* une seule source',tag:'ex æquo'},
+2:{k:'codex',n:'OpenAI Codex',s:15,c:[['📦','Inclus ChatGPT Plus 20 $'],['🚀','Pro 100 $ ou 200 $'],['🔢','Au jeton depuis le 2 avril 2026']],tag:'ex æquo',say:'Et le premier ?'},
+};
+let h='';
+if(S==1){h=tp('6 → 1')+`<div class="abs" style="left:70px;top:300px;right:70px"><h1>Agents de code IA&nbsp;:<br>le <span class="hl">classement</span><br><em class="c">sur 20</em></h1></div>`;
+ const ks=['devin','copilot','jules','openhands','codex','claude'];ks.forEach((k,i)=>{const a=(i-2.5)*11;h+=`<div class="logo abs" style="width:230px;height:230px;left:${425+(i-2.5)*120}px;top:${1050+Math.abs(i-2.5)*40}px;transform:rotate(${a}deg)">${`<img src="${L[k]}">`}</div>`});
+ h+=`<div class="glass abs" style="left:170px;right:170px;top:1480px;padding:34px;text-align:center;font-size:44px;font-weight:800">Notes /20 · prix oct. 2026</div>`;}
+if(S==2||S==3){h=tp('6 agents')+`<div class="abs" style="left:70px;top:280px;right:70px"><h1>6 agents.<br><span class="hl">1 seul</span> vaut<br>son prix.</h1></div>`;
+ const ks=['devin','copilot','jules','openhands','codex','claude'];ks.forEach((k,i)=>{const x=110+(i%3)*300,y=950+Math.floor(i/3)*330;
+  if(S==3&&i==5)h+=`<div class="logo abs" style="width:250px;height:250px;left:${x}px;top:${y}px;font-size:170px;font-weight:900;color:var(--acc);box-shadow:0 0 0 10px #cfe3fb,0 0 90px #7fb2f5aa">?</div>`;
+  else h+=logo(k,250,x,y,S==3?'grey':'')});
+ if(S==3)h+=`<div class="foot">Lequel&nbsp;? Réponse à la fin.</div>`;}
+if(S==4){h=tp('le classement')+`<div class="abs" style="left:70px;top:300px;right:260px"><h1>Du <span class="hl">6<sup style="font-size:.5em">e</sup></span><br>au 1<sup style="font-size:.5em">er</sup></h1>
+ <div style="margin-top:70px"><div class="chip"><i>📊</i>Notes sur 20</div><br><div class="chip"><i>💶</i>Prix d'octobre 2026</div><br><div class="chip"><i>🧭</i>Lequel pour toi</div></div></div>`+ladder(7)+`<div class="foot">Scores éditoriaux Reflex IA, pas un test</div>`;}
+if(S>=5&&S<=9){const r=11-S,d=R[r];h=tp('#'+r+' / 6')+ladder(r)+`<div class="glass abs" style="left:60px;top:300px;width:790px;padding:56px">
+ <div class="rank">#${r}</div>
+ <div style="display:flex;align-items:center;gap:40px;margin:26px 0 10px">${`<div class="logo" style="width:210px;height:210px;flex:none"><img src="${L[d.k]}"></div>`}<h1 style="font-size:84px">${d.n}</h1></div>
+ <div class="score"><span class="hl">${d.s}</span><small>/20</small></div>
+ ${d.tag?`<div class="chip" style="background:var(--blue);margin-top:24px">${d.tag}</div>`:''}
+ </div><div class="abs" style="left:60px;top:${d.tag?1110:1030}px;right:60px">${d.c.map(c=>`<div class="chip"><i>${c[0]}</i>${c[1]}</div>`).join('<br>')}</div>
+ ${d.say?`<div class="foot" style="font-size:40px;color:#0E1220;font-weight:800">${d.say}</div>`:''}${d.note?`<div class="foot">${d.note}</div>`:''}`;}
+if(S==10){h=tp('#1 / 6')+`<div class="abs" style="left:70px;top:270px;right:70px"><h1 style="font-size:96px">#1 Claude Code<br><span class="hl">16/20</span></h1></div>
+ <img class="abs" src="img/podium.png" style="left:40px;top:640px;width:1000px;border-radius:40px">
+ <div class="abs" style="left:70px;top:1330px;right:70px"><div class="chip"><i>💶</i>Pro 20 $ · Max 100 ou 200 $</div><br><div class="chip"><i>⏱️</i>Fenêtre 5 h + plafond hebdo</div></div>
+ <div class="foot" style="font-size:40px;color:#0E1220;font-weight:800">Mais surveille le plafond.</div>`;}
+if(S==11){h=tp('lequel ?')+`<div class="abs" style="left:70px;top:280px;right:70px"><h1>Lequel <span class="hl">pour toi</span>&nbsp;?</h1></div>
+ <div class="glass abs" style="left:50px;right:50px;top:560px;padding:44px">${[['💸','Budget serré','Jules'],['🔒','Garder le contrôle','OpenHands'],['🧠','Profondeur','Claude Code']].map(r=>`<div style="display:flex;align-items:center;gap:26px;background:#fff;border-radius:30px;padding:34px;margin:16px 0;box-shadow:0 10px 26px #1b234014"><span style="font-size:60px">${r[0]}</span><span style="font-size:46px;font-weight:700;flex:1">${r[1]}</span><span class="hl" style="font-size:50px;font-weight:900">${r[2]}</span></div>`).join('')}</div>
+ <img class="abs" src="img/tableau.png" style="left:110px;top:1310px;width:860px;border-radius:30px;opacity:.55;transform:perspective(900px) rotateX(18deg);filter:blur(1.2px)">`;}
+if(S==12){h=tp('à garder')+`<div class="abs" style="left:70px;top:360px;right:70px;text-align:center"><div style="font-size:230px">🔖</div><h1 style="margin-top:30px"><span class="hl">Enregistre</span><br>le classement</h1><p class="sub" style="margin-top:40px">avant de payer un abonnement</p></div>
+ <div class="glass abs" style="left:110px;right:110px;top:1300px;padding:36px;text-align:center"><div style="display:flex;justify-content:center;gap:22px">${['claude','codex','openhands','jules','copilot','devin'].map(k=>`<div class="logo" style="width:110px;height:110px;border-radius:26px"><img src="${L[k]}"></div>`).join('')}</div>
+ <div style="font-size:30px;font-weight:600;color:var(--mut);margin-top:24px">Scores éditoriaux, pas un test · prix oct. 2026</div></div>
+ <div class="foot" style="font-weight:800;color:#0E1220;font-size:36px">reflex-ia.com</div>`;}
+document.getElementById('root').innerHTML=h+`<div class="fg" style="width:300px;height:300px;right:-90px;top:880px"></div><div class="fg" style="width:220px;height:220px;left:-50px;bottom:520px"></div>`;
+</script></body></html>
