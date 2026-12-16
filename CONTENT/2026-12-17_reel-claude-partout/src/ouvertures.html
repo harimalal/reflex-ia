@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°27 « Claude Code partout » : 3 ouvertures rivales (A, B, C), images fixes pour la planche. Charte C.
+  window.__render(variante, i) avec i = 0..7 (0 s, 0,5 s, 1 s, 2 s, 3 s, 5 s, raccord, boucle).
+  Reconstitutions (non signalées à l'écran) : terminal Claude Code, navigateur claude.ai/code, app Claude (onglet Code).
+  Arborescence .claude = la vraie de /home/user/reflex-ia (CLAUDE.md, skills/hook-patterns, skills/playbook, agents/expert-*).
+-->
+<style>
+:root{--hl:#CFE3FB;--hl2:#F8D3D0;--acc:#7FB2F5;--ink:#0E1220;--mut:#5A6275;--plus:#CDEFD9;--coral:#E9877A;--lav:#E6E0FA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--ink);position:relative;background:#F3F6FB}
+.abs{position:absolute}
+.halo{position:absolute;border-radius:50%;filter:blur(90px)}
+h1{font-weight:900;letter-spacing:-.035em;line-height:1.04;position:absolute}
+.hl{background:var(--hl);padding:0 14px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl2{background:var(--hl2);padding:0 12px;border-radius:12px}
+.dim{color:#B9C1D2}
+.badge{position:absolute;left:60px;top:150px;font-weight:900;font-size:30px;letter-spacing:.06em;background:#fffc;border:1.5px solid #fff;border-radius:40px;padding:14px 28px}
+.badge b{color:var(--acc)}
+.card{position:absolute;background:rgba(255,255,255,.95);border:3px solid #fff;border-radius:40px;box-shadow:0 50px 70px -30px rgba(40,40,60,.32),0 14px 24px -8px rgba(40,40,60,.16)}
+.term{position:absolute;background:#16151A;border-radius:26px;color:#E8E6E3;font:500 26px/1.5 'DejaVu Sans Mono',monospace;padding:28px 30px;overflow:hidden;box-shadow:0 40px 60px -26px rgba(20,20,40,.45)}
+.term .o{color:#E9877A}.term .g{color:#7FD39B}.term .m{color:#8E8A99}
+.laptop{position:absolute}
+.lscreen{position:absolute;background:#2A2A31;border-radius:30px 30px 8px 8px;padding:18px;box-shadow:0 40px 60px -26px rgba(20,20,40,.4)}
+.lbase{position:absolute;height:34px;background:linear-gradient(#DCE1EA,#B9C0CD);border-radius:6px 6px 30px 30px;box-shadow:0 24px 30px -14px rgba(20,20,40,.35)}
+.phone{position:absolute;width:360px;height:740px;background:#121216;border-radius:56px;padding:14px;box-shadow:0 50px 70px -30px rgba(20,20,40,.5)}
+.phone .scr{width:100%;height:100%;background:#FAF9F6;border-radius:44px;overflow:hidden;position:relative;font-size:22px}.phone .scr div{word-break:keep-all}
+.browser{position:absolute;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 40px 60px -26px rgba(20,20,40,.35);border:2px solid #E3E8F2}
+.browser .bar{height:58px;background:#EEF1F7;display:flex;align-items:center;padding:0 20px;gap:10px}
+.dot{width:16px;height:16px;border-radius:50%;display:inline-block}
+.url{flex:1;margin-left:14px;background:#fff;border-radius:16px;height:36px;display:flex;align-items:center;padding:0 16px;font:600 20px Inter;color:#5A6275}
+.folder{position:absolute}
+.ftab{position:absolute;left:0;top:0;width:220px;height:60px;background:#A9C8F5;border-radius:24px 24px 0 0}
+.fbody{position:absolute;left:0;top:40px;background:linear-gradient(160deg,#CFE3FB,#A9C8F5);border-radius:0 30px 30px 30px;box-shadow:0 40px 60px -26px rgba(40,60,110,.4);display:flex;align-items:center;justify-content:center;font:900 64px/1 'DejaVu Sans Mono',monospace;color:#0E1220;letter-spacing:-.02em}
+.tree{position:absolute;font:600 30px/1.75 'DejaVu Sans Mono',monospace;color:var(--ink)}
+.tree .k{display:inline-block;font:800 20px Inter;border-radius:20px;padding:4px 14px;margin-left:12px;vertical-align:4px}
+.pill{position:absolute;font-weight:900;border-radius:30px;padding:16px 26px;font-size:34px;background:#fff;border:3px solid #fff;box-shadow:0 20px 30px -14px rgba(40,40,60,.35);white-space:nowrap}
+.pill small{display:block;font:700 20px Inter;color:var(--mut);margin-top:2px}
+#sub{position:absolute;left:30px;top:1552px;width:1020px;height:104px;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:900 56px/1 Inter,sans-serif;letter-spacing:-.02em;color:#fff;z-index:50}
+#sub .in{display:flex;align-items:center;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:16px;margin:0 .07em}
+#sub span.on{background:#CFE3FB;color:#0E1220}
+.gold{position:absolute;left:150px;width:780px;height:170px;border-radius:85px;display:flex;align-items:center;justify-content:center;gap:26px;overflow:hidden;
+ background:linear-gradient(160deg,#FFF1B8 0%,#F2CF63 28%,#D9A92F 55%,#F6DC7E 72%,#B8862B 100%);border:4px solid #FFF6D6;
+ box-shadow:0 40px 60px -24px rgba(120,84,10,.55),0 10px 18px -6px rgba(90,60,5,.35),inset 0 4px 10px rgba(255,255,255,.7),inset 0 -8px 14px rgba(120,80,10,.35);color:#3A2705;font-weight:900;font-size:58px;letter-spacing:-.02em}
+.arrow{position:absolute;height:8px;border-radius:4px;background:repeating-linear-gradient(90deg,#7FB2F5 0 22px,transparent 22px 36px)}
+.live{display:inline-block;width:16px;height:16px;border-radius:50%;background:#59C58A;box-shadow:0 0 0 8px rgba(89,197,138,.22);margin-right:12px;vertical-align:2px}
+</style></head><body>
+<div id="stage"></div><div id="sub"><div class="in"></div></div>
+<script>
+const stage=document.getElementById('stage'),sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+const HALOS=[[180,160,900,'#DCE4FA'],[1150,900,1000,'#D3EAF5'],[300,1900,950,'#EEDFF0'],[900,200,600,'#E4E0FA']];
+const bgHTML=HALOS.map(([x,y,s,c])=>`<div class="halo" style="left:${x-s/2}px;top:${y-s/2}px;width:${s}px;height:${s}px;background:${c};opacity:.85"></div>`).join('');
+const PIX=['X...........','XX..........','XOX.........','XOOX........','XOOOX.......','XOOOOX......','XOOOOOX.....','XOOOOOOX....','XOOOOOOOX...','XOOOOOOOOX..','XOOOOOXXXXX.','XOOXOOX.....','XOX.XOOX....','XX..XOOX....','X....XOOX...','.....XOOX...','......XX....'];
+const cursor=(x,y)=>{let r='';PIX.forEach((row,j)=>[...row].forEach((c,i)=>{if(c!=='.')r+=`<rect x="${i*5}" y="${j*5}" width="5.4" height="5.4" fill="${c==='X'?'#1B1A18':'#FFD84D'}"/>`}));
+  return `<svg class="abs" style="left:${x}px;top:${y}px;z-index:40;filter:drop-shadow(0 8px 8px rgba(0,0,0,.25))" width="60" height="86" viewBox="0 0 60 86" shape-rendering="crispEdges">${r}</svg>`};
+const setSub=(words,on)=>{if(!words){sub.style.display='none';return}sub.style.display='flex';subIn.innerHTML=words.map((w,i)=>`<span class="${i===on?'on':''}">${w}</span>`).join('')};
+
+/* --- éléments --- */
+const termCC=(x,y,w,h,lines,s=1)=>`<div class="term" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;font-size:${26*s}px">
+ <div style="border:2px solid #E9877A;border-radius:12px;padding:10px 16px;margin-bottom:16px"><span class="o">✻</span> Welcome to <b>Claude Code</b>!<br><span class="m">cwd: ~/reflex-ia</span></div>${lines}</div>`;
+const laptop=(x,y,w,open,inner)=>{const h=Math.round(w*.62);
+ if(!open) return `<div class="laptop" style="left:${x}px;top:${y+h-24}px"><div class="lbase" style="left:-30px;top:0;width:${w+60}px;height:40px;border-radius:10px 10px 30px 30px"></div><div class="abs" style="left:-10px;top:-18px;width:${w+20}px;height:22px;border-radius:12px 12px 4px 4px;background:linear-gradient(#3A3A43,#25252B)"></div></div>`;
+ return `<div class="laptop" style="left:${x}px;top:${y}px"><div class="lscreen" style="left:0;top:0;width:${w}px;height:${h}px">${inner||''}</div><div class="lbase" style="left:-30px;top:${h}px;width:${w+60}px"></div></div>`};
+const phone=(x,y,inner,rot=0)=>`<div class="phone" style="left:${x}px;top:${y}px;transform:rotate(${rot}deg)"><div class="scr">
+ <div style="height:54px"></div>
+ <div style="display:flex;align-items:center;justify-content:space-between;padding:0 26px 14px"><b style="font-size:30px;font-family:Caladea,serif">Claude</b><span style="font:800 18px Inter;background:#EDE7DD;border-radius:16px;padding:6px 14px">Code</span></div>
+ ${inner}</div></div>`;
+const phoneSession=(n)=>`<div style="margin:6px 18px;background:#fff;border-radius:22px;padding:18px;box-shadow:0 8px 16px -10px rgba(0,0,0,.25)">
+ <div style="font:800 20px Inter;color:#5A6275">reflex-ia · cloud</div>
+ <div style="font:900 24px/1.25 Inter;margin:8px 0 12px"><span class="live"></span>Session en cours</div>
+ ${['CLAUDE.md lu','Skill : hook-patterns','Agent : expert-hook','Agent : expert-script'].slice(0,n).map(t=>`<div style="font:600 17px/1.9 'DejaVu Sans Mono',monospace;color:#2C3550;white-space:nowrap">✓ ${t}</div>`).join('')}</div>`;
+const browser=(x,y,w,h,inner)=>`<div class="browser" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><div class="bar"><span class="dot" style="background:#F08C82"></span><span class="dot" style="background:#F5C86B"></span><span class="dot" style="background:#7FD39B"></span><div class="url">claude.ai/code</div></div>${inner||''}</div>`;
+const folder=(x,y,w,h,label='.claude',s=1)=>`<div class="folder" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;transform:scale(${s});transform-origin:50% 50%"><div class="ftab" style="width:${w*.42}px"></div><div class="fbody" style="width:${w}px;height:${h-40}px;font-size:${Math.round(w*.13)}px">${label}</div></div>`;
+const TREE=[['.claude/',''],['├─ CLAUDE.md','mémoire','#CFE3FB'],['├─ skills/','',''],['│  ├─ hook-patterns','skill','#CDEFD9'],['│  └─ playbook','skill','#CDEFD9'],['├─ agents/',''],['│  ├─ expert-hook','agent','#E6E0FA'],['│  ├─ expert-script','agent','#E6E0FA'],['│  └─ expert-structure','agent','#E6E0FA'],['└─ settings.json','réglages','#F8D3D0']];
+const tree=(x,y,n=TREE.length,w=760)=>`<div class="card" style="left:${x}px;top:${y}px;width:${w}px;padding:34px 40px"><div class="tree" style="position:relative">${TREE.slice(0,n).map(([t,k,c])=>`<div>${t}${k?`<span class="k" style="background:${c}">${k}</span>`:''}</div>`).join('')}</div></div>`;
+const pieces=(pos)=>pos.map(([x,y,t,s,c,r=0])=>`<div class="pill" style="left:${x}px;top:${y}px;background:${c||'#fff'};transform:rotate(${r}deg)">${t}<small>${s}</small></div>`).join('');
+const devicesRow=(hi,y=760)=>{
+ const lap=`<div class="abs" style="left:40px;top:${y+330}px;width:360px"><div class="abs" style="left:0;top:0;width:360px;height:30px;border-radius:14px 14px 4px 4px;background:linear-gradient(#3A3A43,#25252B)"></div><div class="lbase" style="left:-24px;top:26px;width:408px;height:40px"></div><div class="abs" style="left:0;top:90px;width:360px;text-align:center;font:800 30px Inter;color:#7A8396">ordinateur fermé</div></div>`;
+ const br=browser(300,y+520,500,240,`<div style="padding:26px;font:700 28px/1.7 Inter;color:#2C3550"><span class="live"></span>reflex-ia<br><span style="color:#7A8396;font-size:24px">session cloud · navigateur</span></div>`);
+ const ph=`<div class="abs" style="left:640px;top:${y-60}px;transform:scale(.95) rotate(-3deg);transform-origin:0 0">${phone(0,0,phoneSession(4))}</div>`;
+ return lap+br+ph};
+const title=(html,top=300,size=118,left=60)=>`<h1 style="left:${left}px;top:${top}px;width:960px;font-size:${size}px">${html}</h1>`;
+
+/* --- textes par variante --- */
+const T={
+ A:{l1:'Ordi fermé.',l2:'Tes skills tournent encore.',sub1:['Ordi','fermé.'],sub2:['Tes','skills','tournent','encore.']},
+ B:{l1:'Ordi fermé.',l2:'Tes skills tournent encore.',sub1:['Ordi','fermé.'],sub2:['Tes','skills','tournent','encore.']},
+ C:{l1:'Claude Code,',l2:'pas que pour coder.',sub1:['Claude','Code,'],sub2:['pas','que','pour','coder.']}};
+const RELANCE=['Tout','tient','dans','un','dossier :','.claude.'];
+
+function H(v,state){ // titre : state 0 = tout, 1 = l1 allumée, 2 = tout allumé, 'small' = réduit
+ const t=T[v];
+ if(state==='small') return `<h1 style="left:60px;top:120px;width:960px;font-size:56px">${t.l1} <span class="hl">${t.l2}</span></h1>`;
+ const l1=state===1||state===2||state===0?t.l1:`<span class="dim">${t.l1}</span>`;
+ const l2=state===2||state===0?`<span class="hl">${t.l2}</span>`:`<span class="dim">${t.l2}</span>`;
+ return title(`${l1}<br>${l2}`,state===0?260:200,state===0?112:108)};
+
+function render(v,i){
+ let h=bgHTML, s=null, on=-1;
+ const cover=i<=1;
+ if(cover) h+=`<div class="badge">REFLEX<b>·</b>IA</div>`;
+ /* ===== A : ordi qui se ferme -> téléphone ===== */
+ if(v==='A'){
+  if(i<=2){ h+=H(v,i<=1?0:1);
+    h+=laptop(170,820,740,true,termCC(0,0,704,420,`<div>&gt; Crée la planche du reel n°27</div><div class="m">● Skill hook-patterns chargé</div><div class="g">● expert-hook : 10 hooks…</div>`,.9).replace('position:absolute','position:relative'));
+    if(i===2){h+=cursor(700,1120);s=T.A.sub1;on=1}
+  }
+  if(i===3){ h+=H(v,1); h+=laptop(170,820,740,false); h+=`<div class="abs" style="left:440px;top:1060px;font:900 40px Inter;color:#7A8396">clac</div>`;
+    h+=`<div class="abs" style="left:640px;top:780px;transform:rotate(8deg) scale(.62);transform-origin:0 0;opacity:.0">${phone(0,0,'')}</div>`; s=T.A.sub1;on=1}
+  if(i===4){ h+=H(v,2); h+=`<div class="abs" style="left:70px;top:1180px;transform:scale(.6);transform-origin:0 0">${laptop(0,0,560,false)}</div>`;
+    h+=phone(560,660,phoneSession(4),-4); s=T.A.sub2;on=1}
+ }
+ /* ===== B et C : dossier .claude qui se déplie puis saute d'appareil en appareil ===== */
+ if(v==='B'||v==='C'){
+  if(i<=1){ h+=H(v,0); h+=folder(300,880,480,380,'.claude');
+    if(v==='C') h+=`<div class="abs" style="left:140px;top:1340px;font:600 28px/1.6 'DejaVu Sans Mono',monospace;color:#8E96A8">const app = build();<br>export default app;</div>`; }
+  if(i===2){ h+=H(v,1);
+    { h+=folder(300,700,480,380,'.claude'); h+=pieces([[90,1180,'CLAUDE.md','mémoire','#CFE3FB',-6],[640,1150,'hook-patterns','skill','#CDEFD9',5],[150,1330,'expert-hook','agent','#E6E0FA',4],[600,1320,'expert-script','agent','#E6E0FA',-5]]); s=T[v].sub1;on=1 }
+  }
+  if(i===3){ h+=H(v,v==='C'?1:1);
+    { h+=folder(300,640,480,380,'.claude'); h+=`<div class="abs" style="left:210px;top:1080px;width:660px;height:120px;border-radius:30px;border:4px dashed #A9C8F5"></div>`;
+      h+=pieces([[250,1110,'4 pièces rangées','mémoire · skills · agents','#fff',0]]); if(v==='C'){s=T.C.sub2;on=1}else{s=T.B.sub1;on=1} }
+  }
+  if(i===4){ h+=H(v,2); h+=devicesRow(1,760);
+    h+=folder(90,820,230,190,'.claude',1); h+=`<div class="arrow" style="left:330px;top:900px;width:290px;transform:rotate(-8deg)"></div>`;
+    s=v==='C'?T.C.sub2:T[v].sub2;on=3 }
+ }
+ /* ===== commun : relance 5 s, raccord, boucle ===== */
+ if(i===5){ h+=H(v,'small'); h+=folder(80,330,300,240,'.claude'); h+=tree(300,560,10,700); s=RELANCE;on=5 }
+ if(i===6){ // raccord bloc 1 : mémoire
+   h+=`<div class="abs" style="left:60px;top:110px;font:900 34px Inter"><span style="background:#0E1220;color:#fff;border-radius:12px;padding:4px 14px;margin-right:14px">1</span>La mémoire</div>`;
+   h+=`<div class="card" style="left:80px;top:220px;width:920px;padding:38px 44px"><div style="font:800 26px 'DejaVu Sans Mono',monospace;color:#5A6275;margin-bottom:18px">.claude/CLAUDE.md</div>
+   <div style="font:700 44px/1.55 Inter"># REFLEX IA — Contexte de session<br><span style="color:#5A6275">Stack : Astro · Cloudflare Pages</span><br><span class="hl2">Jamais de données inventées</span><br><span style="color:#5A6275">npm run build avant tout push</span><span style="display:inline-block;width:4px;height:38px;background:#0E1220;vertical-align:-6px;margin-left:6px"></span></div></div>`;
+   h+=[0,1,2].map(k=>`<div class="pill" style="left:${70+k*330}px;top:${1020+(k%2)*40}px;font-size:30px">Session ${k+1}<small>✓ CLAUDE.md relu</small></div>`).join('');
+   s=['Il','relit','tes','règles','à','chaque','session.'];on=4 }
+ if(i===7){ // boucle finale : miroir de l'ouverture
+   if(v==='A'){ h+=H(v,2); h+=`<div class="abs" style="left:70px;top:1050px;transform:scale(.6);transform-origin:0 0">${laptop(0,0,560,false)}</div>`; h+=phone(600,600,phoneSession(4),-4); }
+   else { h+=H(v,2); h+=devicesRow(2,560); h+=folder(380,600,180,150,'.claude'); }
+   h+=`<div class="gold" style="top:1360px"><svg width="44" height="56" viewBox="0 0 44 56"><path d="M4 2h36v52L22 40 4 54z" fill="#3A2705"/></svg>Enregistre-le</div>`;
+   s=v==='C'?['…et','il','construit','tes','outils.']:['…et','ton','ordi','peut','rester','fermé.'];on=s.length-1 }
+ if(cover) s=null;
+ stage.innerHTML=h; setSub(s,on);
+}
+window.__render=render;
+</script></body></html>
