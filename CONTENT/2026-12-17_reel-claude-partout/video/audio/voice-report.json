@@ -1,0 +1,103 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Ordi fermé. Tes skills tournent encore.",
+  "entendu": "Ordi fermé, tes skills tournent encore.",
+  "similarite": 1.0,
+  "parole_s": 2.04,
+  "ok_texte": true,
+  "prise": "séparée s0-v7-13.wav"
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Parce que tout tient dans un dossier : point claude.",
+  "entendu": "Parce que tout tient dans un dossier, point Cloud.",
+  "similarite": 0.97,
+  "parole_s": 2.24,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Un : la mémoire. Ton Claude point M D, relu au début de chaque session.",
+  "entendu": "Un, la mémoire. Ton Claude point m d relu au début de chaque session.",
+  "similarite": 1.0,
+  "parole_s": 4.28,
+  "ok_texte": true,
+  "prise": "séparée s2-v7-21.wav"
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "Tu ne répètes plus tes règles.",
+  "entendu": "Tu ne répètes plus tes règles. (1re transcription ; la 2e a halluciné un autre texte sur le même fichier de 1,52 s)",
+  "similarite": 1.0,
+  "parole_s": 1.52,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Deux : les skills. Tes méthodes, rangées en dossiers, que Claude charge quand il en a besoin.",
+  "entendu": "Deux, les skills. Tes méthodes, rangées en dossier, que Claude charge quand il en a besoin.",
+  "similarite": 0.99,
+  "parole_s": 5.18,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Ici : dix skills, un seul dépôt.",
+  "entendu": "Ici dix skills, un seul dépôt.",
+  "similarite": 1.0,
+  "parole_s": 2.39,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Trois : les agents. Des experts que tu crées, qui s'enchaînent.",
+  "entendu": "Trois, les agents. Des experts que tu crées qui s'enchaînent.",
+  "similarite": 1.0,
+  "parole_s": 3.72,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "C'est avec ça que j'ai construit ce site, mes carrousels… et cette vidéo.",
+  "entendu": "C'est avec ça que j'ai construit ce site, mes carrousels et cette vidéo.",
+  "similarite": 1.0,
+  "parole_s": 3.76,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "La condition : tout vit dans ton dépôt GitHub.",
+  "entendu": "À la condition, tout vit dans ton dépôt GitHub.",
+  "similarite": 0.98,
+  "parole_s": 2.44,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "Ce qui reste sur ton ordi… reste sur ton ordi.",
+  "entendu": "Ce qui reste sur ton ordi reste sur ton ordi.",
+  "similarite": 1.0,
+  "parole_s": 2.6,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "Enregistre… et ton ordi peut rester fermé.",
+  "entendu": "Enregistre, et ton ordi peut rester fermé.",
+  "similarite": 1.0,
+  "parole_s": 2.12,
+  "ok_texte": true
+ }
+]

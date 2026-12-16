@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°27 v2 « Claude Code partout », ouverture A (hook mot pour mot). Planche complète, images fixes.
+  window.__render(i) ; FRAMES en bas. Monde 1080×1920 filmé par une caméra (#world : translate/scale/rotate, flou).
+  Interfaces reproduites (reconstitutions haute fidélité, non signalées à l'écran) : Claude Code CLI, claude.ai/code,
+  app Claude iOS onglet Code, GitHub (dépôt harimalal/reflex-ia, liste de commits), fenêtres macOS.
+  Contenus affichés = vrais contenus du dépôt (CLAUDE.md, .claude/, skills appmee, agents, messages de commit, sortie réelle de check-internal-links).
+  Style : carrousels Reflex IA (titre Inter 900 + marqueur pastel incliné, relief, halos/bulles, cartes, tampons). Aucune slide de carrousel insérée.
+-->
+<style>
+:root{--ink:#0E1220;--mut:#5A6275;--hl:#D6E4FC;--hl2:#E4DBFB;--hl3:#F9D9D2;--okbg:#DDF4E6;
+ --cc-bg:#1C1B1F;--cc-fg:#E6E4E0;--cc-dim:#8C8A93;--cc-or:#D97757;--cc-gr:#5FB97A;--cc-bl:#8AB4F8;--cc-vi:#B9A6FF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--ink);position:relative;
+ background:linear-gradient(170deg,#EEF2FD 0%,#F6F3FD 45%,#F1F6FC 100%)}
+.abs{position:absolute}
+#bg,#cam,#hud{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#cam{perspective:2400px;perspective-origin:540px 900px;overflow:hidden}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px;transform-style:preserve-3d}
+.halo{position:absolute;border-radius:50%;filter:blur(80px)}
+.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95),rgba(214,224,252,.55) 45%,rgba(190,200,245,.25) 75%);
+ border:2px solid rgba(255,255,255,.7);box-shadow:inset -14px -18px 40px rgba(150,160,230,.25)}
+#streak{position:absolute;inset:0;pointer-events:none;display:none;z-index:40;
+ background:repeating-linear-gradient(0deg,rgba(255,255,255,0) 0 22px,rgba(255,255,255,.55) 22px 26px,rgba(255,255,255,0) 26px 61px)}
+/* ---- HUD façon carrousel ---- */
+.t{position:absolute;left:64px;width:952px;font-weight:900;letter-spacing:-.045em;line-height:1.0;font-size:100px;z-index:30}
+.t.s{font-size:74px;line-height:1.03}
+.mk{position:relative;z-index:0;white-space:nowrap}
+.mk:before{content:'';position:absolute;z-index:-1;left:-14px;right:-14px;top:.14em;bottom:.02em;background:var(--hl);border-radius:18px 26px 20px 30px;transform:rotate(-1.4deg)}
+.mk.v:before{background:var(--hl2)}.mk.c:before{background:var(--hl3)}.mk.g:before{background:var(--okbg)}
+.dim{color:#C3CADB}
+.brand{position:absolute;left:60px;top:110px;font:900 32px Inter;letter-spacing:.02em;background:#fff;border-radius:40px;padding:14px 30px;box-shadow:0 16px 30px -14px rgba(40,40,70,.3);z-index:30}
+.brand i{font-style:normal;color:#E5484D}
+.blk{position:absolute;left:60px;top:110px;display:flex;align-items:center;gap:18px;background:#fff;border-radius:44px;padding:12px 32px 12px 12px;font:900 40px Inter;letter-spacing:-.02em;box-shadow:0 18px 32px -14px rgba(40,40,70,.3);z-index:30}
+.blk b{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:36px;background:linear-gradient(150deg,#8FB6F7,#6E8FF0)}
+.stamp{position:absolute;font:900 46px Inter;letter-spacing:.04em;padding:14px 30px;border:7px solid;border-radius:22px;transform:rotate(-8deg);background:rgba(255,255,255,.82);z-index:35}
+.st-g{color:#1F8A55;border-color:#3DB37A}.st-c{color:#D2604F;border-color:#E9877A}.st-b{color:#3D67C9;border-color:#7FA6EE}
+.card{position:absolute;background:rgba(255,255,255,.97);border:3px solid #fff;border-radius:44px;
+ box-shadow:0 60px 80px -40px rgba(40,40,70,.35),0 16px 26px -10px rgba(40,40,70,.14)}
+.gold{position:absolute;left:130px;width:820px;height:170px;border-radius:85px;display:flex;align-items:center;justify-content:center;gap:28px;overflow:hidden;z-index:36;
+ background:linear-gradient(160deg,#FFF1B8 0%,#F2CF63 28%,#D9A92F 55%,#F6DC7E 72%,#B8862B 100%);border:4px solid #FFF6D6;
+ box-shadow:0 44px 60px -24px rgba(120,84,10,.55),0 10px 18px -6px rgba(90,60,5,.35),inset 0 4px 10px rgba(255,255,255,.7),inset 0 -8px 14px rgba(120,80,10,.35);color:#3A2705;font:900 60px Inter;letter-spacing:-.02em}
+.gold:after{content:'';position:absolute;top:-20px;bottom:-20px;width:120px;left:var(--sh,62%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);transform:skewX(-20deg)}
+/* sous-titres (inchangés) */
+#sub{position:absolute;left:30px;top:1580px;width:1020px;height:104px;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:900 54px/1 Inter;letter-spacing:-.02em;color:#fff;z-index:60}
+#sub .in{display:flex;align-items:center;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:16px;margin:0 .07em}#sub span.on{background:#D6E4FC;color:#0E1220}
+/* ---- macOS ---- */
+.win{position:absolute;border-radius:22px;overflow:hidden;background:#fff;border:1px solid rgba(0,0,0,.12);
+ box-shadow:0 70px 100px -40px rgba(20,20,50,.45),0 20px 30px -12px rgba(20,20,50,.22)}
+.win.dark{background:var(--cc-bg);border-color:#3A3940}
+.tb{height:56px;display:flex;align-items:center;padding:0 22px;gap:12px;background:#ECECEF;border-bottom:1px solid #D4D4D8;font:600 22px Inter;color:#55545C;position:relative}
+.dark .tb{background:#2A292E;border-color:#3A3940;color:#A9A7B0}
+.tl{width:18px;height:18px;border-radius:50%}.tl.r{background:#FF5F57}.tl.y{background:#FEBC2E}.tl.g{background:#28C840}
+.tb .ti{position:absolute;left:0;right:0;text-align:center;pointer-events:none}
+/* ---- Claude Code CLI ---- */
+.cc{font:500 25px/1.5 'JetBrains Mono','DejaVu Sans Mono',monospace;color:var(--cc-fg);padding:22px 26px;white-space:pre}
+.cc .or{color:var(--cc-or)}.cc .gr{color:var(--cc-gr)}.cc .dm{color:var(--cc-dim)}.cc .bl{color:var(--cc-bl)}.cc .vi{color:var(--cc-vi)}.cc b{font-weight:800;color:#fff}
+.ccw{border:2px solid var(--cc-or);border-radius:10px;padding:12px 18px;margin-bottom:18px;white-space:pre}
+.ccin{border:2px solid #4A4950;border-radius:10px;padding:10px 18px;margin-top:14px}
+.hl-row{background:rgba(217,119,87,.16);border-radius:6px}
+/* ---- MacBook ---- */
+.mac{position:absolute;perspective:2200px}
+.lid{position:absolute;left:0;top:0;transform-origin:50% 100%;background:#111114;border-radius:38px 38px 8px 8px;padding:20px 20px 30px;
+ box-shadow:0 50px 70px -30px rgba(20,20,40,.45);border:3px solid #3A3C44}
+.lid .scr{width:100%;height:100%;border-radius:18px;overflow:hidden;position:relative;
+ background:linear-gradient(150deg,#C9D6F5,#E6D9F3 60%,#F3DCD4)}
+.lid .cam{position:absolute;left:50%;top:7px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#2A2C33}
+.lidback{position:absolute;border-radius:16px 16px 4px 4px;background:linear-gradient(180deg,#DCE1EA,#AEB6C4)}
+.base{position:absolute;height:44px;border-radius:8px 8px 40px 40px;background:linear-gradient(180deg,#E3E7EF 0%,#C2C9D5 60%,#9EA6B5 100%);
+ box-shadow:0 40px 46px -20px rgba(20,20,40,.45)}
+.base:after{content:'';position:absolute;left:42%;width:16%;top:0;height:12px;border-radius:0 0 14px 14px;background:#A9B1BF}
+.menubar{height:30px;background:rgba(255,255,255,.55);display:flex;align-items:center;gap:22px;padding:0 18px;font:600 16px Inter;color:#22242c}
+/* ---- iPhone ---- */
+.ph{position:absolute;background:linear-gradient(160deg,#2B2C33,#0E0F13);border-radius:88px;padding:20px;
+ box-shadow:0 70px 90px -40px rgba(20,20,40,.55),0 18px 28px -10px rgba(20,20,40,.3),inset 0 0 0 3px #4A4C55}
+.ph .scr{width:100%;height:100%;background:#F7F5F0;border-radius:70px;overflow:hidden;position:relative}
+.ph .isl{position:absolute;left:50%;top:22px;width:160px;height:46px;margin-left:-80px;background:#0E0F13;border-radius:24px;z-index:5}
+.ph .sb{position:absolute;left:52px;right:52px;top:30px;display:flex;justify-content:space-between;font:700 26px Inter;color:#1B1A18}
+.app{position:absolute;inset:0;padding:110px 30px 0;font-family:Inter}
+.ahd{display:flex;align-items:center;gap:16px;font:800 38px Inter;color:#1B1A18;margin-bottom:8px}
+.ahd img{width:44px;height:44px}
+.abr{font:600 22px 'JetBrains Mono',monospace;color:#8A877F;margin-bottom:22px}
+.seg{display:flex;background:#ECE9E2;border-radius:22px;padding:6px;margin-bottom:24px}
+.seg span{flex:1;text-align:center;font:700 24px Inter;padding:10px 0;border-radius:18px;color:#6B6A66}.seg span.on{background:#fff;color:#1B1A18;box-shadow:0 4px 10px -4px rgba(0,0,0,.2)}
+.ubub{margin-left:auto;max-width:80%;background:#EAE6DC;border-radius:28px 28px 8px 28px;padding:16px 22px;font:600 25px/1.3 Inter;color:#1B1A18;margin-bottom:18px;width:fit-content}
+.tool{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid #ECE9E2;border-radius:20px;padding:13px 18px;margin-bottom:12px;font:600 23px 'JetBrains Mono',monospace;color:#3A3833}
+.tool .c{width:34px;height:34px;border-radius:50%;background:var(--okbg);color:#1F8A55;font:900 20px Inter;display:flex;align-items:center;justify-content:center;flex:none}
+.tool .w{width:34px;height:34px;border-radius:50%;border:4px solid #E6DFD3;border-top-color:#D97757;flex:none}
+.live{display:inline-flex;align-items:center;gap:10px;font:700 22px Inter;color:#1F8A55;background:var(--okbg);border-radius:20px;padding:6px 16px}
+.live i{width:14px;height:14px;border-radius:50%;background:#3DB37A;box-shadow:0 0 0 6px rgba(61,179,122,.22)}
+.comp{position:absolute;left:24px;right:24px;bottom:46px;height:92px;border-radius:46px;background:#fff;border:2px solid #E6E3DC;display:flex;align-items:center;padding:0 30px;font:600 25px Inter;color:#A3A099}
+/* ---- claude.ai/code (navigateur) ---- */
+.bar{height:60px;background:#EDEFF3;display:flex;align-items:center;gap:12px;padding:0 22px;border-bottom:1px solid #DADDE3}
+.url{flex:1;margin-left:16px;background:#fff;border-radius:16px;height:38px;display:flex;align-items:center;padding:0 18px;font:600 21px Inter;color:#4A5060;gap:10px}
+.cw{display:flex;height:calc(100% - 60px);background:#FAF9F5}
+.side{width:300px;border-right:1px solid #E8E5DD;padding:22px 16px;font:600 20px Inter;color:#3A3833}
+.side .it{padding:12px 14px;border-radius:14px;margin-bottom:6px;line-height:1.25}
+.side .it.on{background:#EFEBE1}
+.side .it small{display:block;font:600 16px 'JetBrains Mono',monospace;color:#9A968C;margin-top:3px}
+.main{flex:1;padding:26px 30px;font:500 21px/1.45 Inter;color:#2A2925;position:relative}
+/* ---- GitHub ---- */
+.gh{background:#fff;font-family:Inter;color:#1F2328}
+.ghh{height:84px;background:#F6F8FA;border-bottom:1px solid #D1D9E0;display:flex;align-items:center;gap:18px;padding:0 28px;font:600 26px Inter}
+.ghh img{width:44px;height:44px}
+.ghh .rp b{font-weight:800}
+.ghtabs{display:flex;gap:30px;padding:0 28px;border-bottom:1px solid #D1D9E0;font:600 22px Inter;color:#59636E;background:#F6F8FA}
+.ghtabs span{padding:16px 0}.ghtabs span.on{color:#1F2328;border-bottom:4px solid #FD8C73}
+.ghbox{margin:22px 26px;border:1px solid #D1D9E0;border-radius:14px;overflow:hidden}
+.ghrow{display:flex;align-items:center;gap:16px;padding:13px 20px;border-top:1px solid #D1D9E0;font:500 21px Inter;color:#1F2328}
+.ghrow:first-child{border-top:none}
+.ghrow .n{width:270px;font-weight:600;display:flex;align-items:center;gap:12px}
+.ghrow .m{flex:1;color:#59636E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ghrow .d{color:#59636E;font-size:19px}
+.fic{width:26px;height:22px;border-radius:4px;background:#54AEFF;position:relative;flex:none}
+.fic:before{content:'';position:absolute;left:0;top:-5px;width:12px;height:6px;border-radius:3px 3px 0 0;background:#54AEFF}
+.fil{width:20px;height:26px;border:2px solid #59636E;border-radius:3px;flex:none}
+.ghhead{background:#F6F8FA;font-weight:600}
+.cm{display:flex;align-items:center;gap:16px;padding:18px 22px;border-top:1px solid #D1D9E0}
+.cm:first-child{border-top:none}
+.cm .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(140deg,#F2B8A2,#D97757);flex:none}
+.cm .tx{flex:1}.cm .tx b{display:block;font:700 23px Inter;color:#1F2328;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cm .tx small{font:500 19px Inter;color:#59636E}
+.sha{font:600 20px 'JetBrains Mono',monospace;color:#59636E;border:1px solid #D1D9E0;border-radius:8px;padding:4px 10px}
+.ci{width:28px;height:28px;border-radius:50%;background:#1F883D;color:#fff;font:900 17px Inter;display:flex;align-items:center;justify-content:center}
+/* ---- dossier 3D / pièces ---- */
+.fold{position:absolute;transform-style:preserve-3d}
+.fold .tab{position:absolute;left:0;top:0;width:42%;height:80px;border-radius:36px 36px 0 0;background:linear-gradient(180deg,#A6C4F7,#8DB2F3)}
+.fold .bk{position:absolute;left:0;top:46px;right:0;bottom:0;border-radius:0 40px 40px 40px;background:linear-gradient(180deg,#9DBDF6,#86A9EF)}
+.fold .fr{position:absolute;left:0;right:0;bottom:0;border-radius:40px;background:linear-gradient(165deg,#DCE9FE 0%,#B5CEFA 55%,#9CBBF4 100%);
+ box-shadow:0 60px 70px -34px rgba(40,70,140,.5),inset 0 6px 12px rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;font:800 56px 'JetBrains Mono',monospace;color:#20325E;transform-origin:50% 100%}
+.fold.v .tab,.fold.v .bk{background:linear-gradient(180deg,#C3B5FA,#A795F2)}.fold.v .fr{background:linear-gradient(165deg,#EEE9FF,#CFC3FB 55%,#B6A6F6)}
+.fold.g .tab,.fold.g .bk{background:linear-gradient(180deg,#A3E2C1,#78CFA2)}.fold.g .fr{background:linear-gradient(165deg,#E6F8EE,#BDEBD2 55%,#93DBB4)}
+.room{position:absolute;border-radius:40px;background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(244,246,252,.92));border:3px solid #fff;
+ box-shadow:0 60px 80px -40px rgba(40,40,70,.38),0 14px 24px -10px rgba(40,40,70,.14);padding:28px 30px}
+.room h4{font:900 40px Inter;letter-spacing:-.02em;display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.room p{font:600 24px 'JetBrains Mono',monospace;color:#5A6275;line-height:1.5}
+.ico{width:74px;height:74px;border-radius:24px;display:flex;align-items:center;justify-content:center;font:900 36px Inter;color:#fff;flex:none;
+ box-shadow:inset 0 6px 10px rgba(255,255,255,.45),inset 0 -8px 12px rgba(0,0,0,.12),0 14px 20px -10px rgba(40,40,90,.45)}
+.i-mem{background:linear-gradient(150deg,#9CC0FA,#5E8BEB)}.i-sk{background:linear-gradient(150deg,#B5A6FA,#7D66EC)}.i-ag{background:linear-gradient(150deg,#8EE0B6,#36B37A)}
+.skf{position:absolute;width:310px;height:240px}
+.skf .fr{font:800 29px 'JetBrains Mono',monospace;text-align:center;padding:0 16px;line-height:1.2}
+.lit .fr{box-shadow:0 0 0 8px rgba(185,166,255,.55),0 60px 70px -34px rgba(90,60,200,.55),inset 0 6px 12px rgba(255,255,255,.7)}
+.agc{position:absolute;width:660px;border-radius:40px;background:#fff;border:3px solid #fff;padding:26px 30px;
+ box-shadow:0 60px 80px -40px rgba(40,40,70,.38),0 14px 24px -10px rgba(40,40,70,.14)}
+.agc h5{font:900 44px 'JetBrains Mono',monospace;letter-spacing:-.02em;display:flex;align-items:center;gap:16px}
+.agc p{font:500 29px/1.4 Inter;color:#4A5165;margin-top:12px}
+.agc .st{margin-top:16px;display:inline-flex;align-items:center;gap:10px;font:800 24px Inter;border-radius:18px;padding:8px 18px}
+.st.ok{background:var(--okbg);color:#1F8A55}.st.run{background:#FBE8E1;color:#C4573D}
+.flow{position:absolute;height:12px;border-radius:6px;background:repeating-linear-gradient(90deg,#8DB0F2 0 26px,transparent 26px 42px)}
+.flowv{position:absolute;width:12px;border-radius:6px;background:repeating-linear-gradient(180deg,#8DB0F2 0 26px,transparent 26px 42px)}
+.ed{font:500 29px/1.62 'JetBrains Mono',monospace;color:#2A2E3A;padding:18px 0;white-space:pre}
+.ed .ln{display:inline-block;width:64px;text-align:right;padding-right:22px;color:#A7AEBE}
+.ed .h{color:#3D67C9;font-weight:800}.ed .k{color:#8A3FBE}.ed .q{color:#B0492E}
+.ed .row{display:block}.ed .row.sel{background:#E6EEFD}
+.bubR{position:absolute;background:#fff;border-radius:40px 40px 10px 40px;padding:24px 32px;font:700 32px/1.3 Inter;box-shadow:0 30px 50px -26px rgba(40,40,70,.35)}
+.strike{position:absolute;height:8px;border-radius:4px;background:#E9877A;transform:rotate(-6deg)}
+.counter{position:absolute;font:900 360px/1 Inter;letter-spacing:-.06em;background:linear-gradient(160deg,#9C8BF4,#6E8FF0);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 30px 30px rgba(80,70,180,.25))}
+.orb{position:absolute;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#F7C6B6 30%,#D97757 70%);box-shadow:0 0 60px 20px rgba(217,119,87,.45);z-index:20}
+.trail{position:absolute;height:26px;border-radius:13px;background:linear-gradient(90deg,rgba(217,119,87,0),rgba(217,119,87,.55));z-index:19}
+.lock{position:absolute;font:900 30px Inter}
+</style></head><body>
+<div id="bg"></div>
+<div id="cam"><div id="world"></div><div id="streak"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const W=document.getElementById('world'),HUD=document.getElementById('hud'),BGd=document.getElementById('bg'),STR=document.getElementById('streak');
+const sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+BGd.innerHTML=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;background:#DCE3FB;opacity:.9"></div>
+<div class="halo" style="left:560px;top:900px;width:900px;height:900px;background:#D6ECF7;opacity:.8"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;background:#EEDFF2;opacity:.85"></div>
+<div class="bub" style="left:840px;top:30px;width:280px;height:280px"></div>
+<div class="bub" style="left:-90px;top:1180px;width:220px;height:220px;opacity:.8"></div>
+<div class="bub" style="left:940px;top:1400px;width:150px;height:150px;opacity:.7"></div>`;
+const L={claude:'../../2026-12-07_reel-blog-factory-v6/assets/logos/claude.png',gh:'../../2026-12-07_reel-tri-v6/assets/logos/github.png'};
+const PIX=['X...........','XX..........','XOX.........','XOOX........','XOOOX.......','XOOOOX......','XOOOOOX.....','XOOOOOOX....','XOOOOOOOX...','XOOOOOOOOX..','XOOOOOXXXXX.','XOOXOOX.....','XOX.XOOX....','XX..XOOX....','X....XOOX...','.....XOOX...','......XX....'];
+const cursor=(x,y)=>{let r='';PIX.forEach((row,j)=>[...row].forEach((c,i)=>{if(c!=='.')r+=`<rect x="${i*6}" y="${j*6}" width="6.4" height="6.4" fill="${c==='X'?'#1B1A18':'#FFD84D'}"/>`}));
+ return `<svg class="abs" style="left:${x}px;top:${y}px;z-index:50;filter:drop-shadow(0 8px 8px rgba(0,0,0,.25))" width="72" height="104" viewBox="0 0 72 104" shape-rendering="crispEdges">${r}</svg>`};
+const setSub=(w,on)=>{if(!w){sub.style.display='none';return}sub.style.display='flex';const a=w.split(' ');const s=Math.max(0,Math.min(on-1,a.length-4));
+ subIn.innerHTML=a.slice(s,s+4).map((x,i)=>`<span class="${i+s===on?'on':''}">${x}</span>`).join('')};
+const T=(h,top,c='')=>`<div class="t ${c}" style="top:${top}px">${h}</div>`;
+const BLK=(n,t)=>`<div class="blk"><b>${n}</b>${t}</div>`;
+const ST=(txt,x,y,c='st-g',r=-8)=>`<div class="stamp ${c}" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)">${txt}</div>`;
+
+/* ===== Claude Code CLI (contenus réels) ===== */
+const CCW=`<div class="ccw"><span class="or">✻</span> Welcome to <b>Claude Code</b>!
+
+  <span class="dm">/help for help, /status for your current setup</span>
+
+  <span class="dm">cwd: /home/user/reflex-ia</span></div>`;
+const CC={
+ hook:[`<span class="dm">&gt;</span> Fabrique le reel n°27 : hooks d'abord`,
+  ``,`<span class="gr">⏺</span> <b>Read</b>(.claude/CLAUDE.md)`,`  <span class="dm">⎿  Read 70 lines</span>`,
+  `<span class="gr">⏺</span> <b>Skill</b>(hook-patterns)`,`  <span class="dm">⎿  Loaded</span>`,
+  `<span class="gr">⏺</span> <b>Task</b>(expert-hook)`,`  <span class="dm">⎿  10 hooks · 3 ouvertures rivales</span>`,
+  ``,`<span class="or">✻ Forging…</span> <span class="dm">(esc to interrupt)</span>`],
+ build:[`<span class="dm">&gt;</span> Vérifie le site puis pousse`,``,
+  `<span class="gr">⏺</span> <b>Bash</b>(npm run build)`,
+  `  <span class="dm">⎿</span>  <span class="gr">✅ Liens internes + frontmatter OK</span>`,`     <span class="gr">(132 fichiers, 132 permalinks vérifiés)</span>`,
+  `<span class="gr">⏺</span> <b>Bash</b>(git push origin main)`,`  <span class="dm">⎿  main -&gt; main</span>`],
+ caro:[`<span class="dm">&gt;</span> 5 carrousels prêts à poster`,``,
+  `<span class="gr">⏺</span> <b>Read</b>(CONTENT_FACTORY/SKILL_CAROUSEL_FACTORY_V3.md)`,
+  `<span class="gr">⏺</span> <b>Bash</b>(python scripts/carousel-compose.py …)`,
+  `<span class="gr">⏺</span> <b>Write</b>(carrousel-instagram-reflexia-5/slide-01.png)`,
+  `<span class="gr">⏺</span> <b>Write</b>(…/slide-02.png)`,`<span class="gr">⏺</span> <b>Write</b>(…/slide-11.png)`,
+  `<span class="gr">⏺</span> <b>Write</b>(CARROUSELS_INSTAGRAM/PUBLICATION_5.md)`,
+  `<span class="gr">⏺</span> <b>Bash</b>(git commit -m "Carrousels : 5 prêts à poster…")`],
+ reel:[`<span class="dm">&gt;</span> Planche du reel n°27, ouverture A`,``,
+  `<span class="gr">⏺</span> <b>Task</b>(expert-script)`,`  <span class="dm">⎿  SCRIPT.md · texte minuté</span>`,
+  `<span class="gr">⏺</span> <b>Task</b>(expert-structure)`,`  <span class="dm">⎿  plans + caméra</span>`,
+  `<span class="gr">⏺</span> <b>Write</b>(2026-12-17_reel-claude-partout/planche-27-A-v2.png)`,``,`<span class="or">✻ Rendering…</span> <span class="dm">(esc to interrupt)</span>`],
+};
+const CCTERM=(k,n=99,input=true,welcome=true)=>`<div class="cc">${welcome?CCW:''}${CC[k].slice(0,n).join('\n')}${input?`\n<div class="ccin"><span class="dm">&gt;</span> <span style="background:#E6E4E0;color:#1C1B1F"> </span></div><span class="dm">  ? for shortcuts</span>`:''}</div>`;
+const WIN=(x,y,w,h,title,inner,dark=true,extra='')=>`<div class="win ${dark?'dark':''}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${extra}"><div class="tb"><i class="tl r"></i><i class="tl y"></i><i class="tl g"></i><div class="ti">${title}</div></div>${inner}</div>`;
+
+/* ===== MacBook ===== */
+const MAC=(x,y,w,a=0,screen='')=>{const h=Math.round(w*.64);const closed=a<=-89;
+ return `<div class="mac" style="left:${x}px;top:${y}px;width:${w+90}px;height:${h+60}px">
+ ${closed?`<div class="lidback" style="left:45px;top:${h-22}px;width:${w}px;height:26px"></div>`:
+ `<div class="lid" style="left:45px;width:${w}px;height:${h}px;transform:rotateX(${a}deg)"><i class="cam"></i><div class="scr">${screen}</div></div>`}
+ <div class="base" style="left:0;top:${h}px;width:${w+90}px"></div></div>`};
+const MSCR=(inner)=>`<div class="menubar"><b></b><b>Terminal</b><span>Fichier</span><span>Édition</span><span>Fenêtre</span><span style="margin-left:auto">mer. 17 déc.</span></div>${inner}`;
+
+/* ===== iPhone app Claude onglet Code ===== */
+const PHONE=(x,y,w,inner,rot=0,extra='')=>`<div class="ph" style="left:${x}px;top:${y}px;width:${w}px;height:${Math.round(w*2.06)}px;transform:rotate(${rot}deg);${extra}"><div class="scr"><div class="isl"></div><div class="sb"><span>9:41</span><span>●●●</span></div>${inner}</div></div>`;
+const APP=(k=4)=>`<div class="app"><div class="ahd"><img src="${L.claude}">reflex-ia</div>
+ <div class="abr">claude/article-titles-purchase…</div>
+ <div class="seg"><span>Chat</span><span class="on">Code</span></div>
+ <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px"><span class="live"><i></i>Session cloud · en cours</span></div>
+ <div class="ubub">Fabrique le reel n°27</div>
+ ${[['c','Read CLAUDE.md'],['c','Skill hook-patterns'],['c','Task expert-hook'],['w','Task expert-script…']].slice(0,k).map(([c,t])=>`<div class="tool"><span class="${c}">${c==='c'?'✓':''}</span>${t}</div>`).join('')}
+ <div class="comp">Répondre à Claude…</div></div>`;
+
+/* ===== claude.ai/code ===== */
+const BROWSER=(x,y,w,h,url,inner,extra='')=>`<div class="win" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${extra}"><div class="bar"><i class="tl r"></i><i class="tl y"></i><i class="tl g"></i><div class="url">🔒 ${url}</div></div>${inner}</div>`;
+const WEBCODE=(n=3)=>`<div class="cw"><div class="side"><div style="font:800 24px Inter;margin:0 0 16px 8px;display:flex;gap:10px;align-items:center"><img src="${L.claude}" style="width:30px">Code</div>
+ <div class="it on">Reel n°27 : planche<small>reflex-ia</small></div><div class="it">Hooks H30–H59<small>reflex-ia</small></div><div class="it">Skill reel-factory<small>appmee.</small></div><div class="it">Carrousels : 5 prêts<small>reflex-ia</small></div></div>
+ <div class="main"><div style="display:flex;gap:12px;align-items:center;margin-bottom:18px"><span class="live"><i></i>en cours</span><span style="font:600 18px 'JetBrains Mono';color:#8A877F">harimalal/reflex-ia</span></div>
+ <div class="ubub" style="font-size:22px">Fabrique le reel n°27</div>
+ ${['Read .claude/CLAUDE.md','Skill hook-patterns','Task expert-hook'].slice(0,n).map(t=>`<div class="tool" style="font-size:20px;padding:10px 14px"><span class="c">✓</span>${t}</div>`).join('')}</div></div>`;
+
+/* ===== GitHub ===== */
+const GHH=`<div class="ghh"><img src="${L.gh}"><span class="rp">harimalal / <b>reflex-ia</b></span></div>`;
+const GHREPO=(hlClaude=false)=>`<div class="gh" style="height:100%">${GHH}
+ <div class="ghtabs"><span class="on">Code</span><span>Issues</span><span>Pull requests</span><span>Actions</span></div>
+ <div class="ghbox">${[
+ ['.claude','Skill hook-patterns, hooks H30-H59, experts…','2 hours ago',1],['AUTOMATION','Publication réseaux : téléversement Notion…','7 weeks ago',1],
+ ['CONTENT','Reel n°27 A : design carrousels, script minuté…','8 minutes ago',1],['CONTENT_FACTORY','Version 2K du carrousel pubs IA…','7 weeks ago',1],
+ ['PLAYBOOK','Playbook : indexation Search Console…','5 weeks ago',1],['scripts','SEO : index de recherche à nom stable…','5 weeks ago',1],
+ ['src','SEO : le filtre abandonne aussi un ?f= hérité…','5 weeks ago',1],['package.json','comparatif: file épuisée le 2026-09-23 (#27)','3 months ago',0]]
+ .map(([n,m,d,f],i)=>`<div class="ghrow" style="${hlClaude&&i===0?'background:#EEF3FE;box-shadow:inset 6px 0 0 #6E8FF0':''}"><span class="n">${f?'<i class="fic"></i>':'<i class="fil"></i>'}${n}</span><span class="m">${m}</span><span class="d">${d}</span></div>`).join('')}</div></div>`;
+const COMMITS=[['Reel n°27 Claude Code partout : faits, 10 hooks, 3 ouvertures et planche','142df8f'],
+ ['Veille : analyse du reel d\'inspiration « Claude Code partout »','045eceb'],['Reel n°26 variante autonomie (ouverture B, 44,5 s, PASSE)','b4a47a9'],
+ ['Skill hook-patterns, hooks H30-H59, experts et protocole mis à jour','31c54aa']];
+const GHCOMMITS=(list,hl=-1)=>`<div class="gh" style="height:100%">${GHH}
+ <div style="padding:22px 28px 0;font:800 30px Inter">Commits</div>
+ <div class="ghbox">${list.map(([m,s],i)=>`<div class="cm" style="${i===hl?'background:#EEF3FE;box-shadow:inset 6px 0 0 #6E8FF0':''}"><i class="av"></i><div class="tx"><b>${m}</b><small>harimalal · committed</small></div><span class="ci">✓</span><span class="sha">${s}</span></div>`).join('')}</div></div>`;
+
+/* ===== dossier ===== */
+const FOLDER=(x,y,w,label='.claude',cls='',open=0,extra='')=>`<div class="fold ${cls}" style="left:${x}px;top:${y}px;width:${w}px;height:${Math.round(w*.72)}px;${extra}"><div class="tab"></div><div class="bk"></div>
+ <div class="fr" style="height:${Math.round(w*.62)}px;transform:rotateX(${-open}deg)">${label}</div></div>`;
+const SK=['reel-factory-reflexia','studio-lancement-app','video-playbook','cadrage-projet','maestro','cockpit','turf-backtest','turf-bilan-reunion','turf-collecte-donnees','turf-protocole-course'];
+const SKF=(x,y,name,lit=false,extra='')=>`<div class="skf fold v ${lit?'lit':''}" style="left:${x}px;top:${y}px;${extra}"><div class="tab"></div><div class="bk"></div><div class="fr" style="height:170px">${name}</div></div>`;
+
+/* ===== éditeur CLAUDE.md (vrai texte) ===== */
+const MD=[[1,'<span class="h"># REFLEX IA — Contexte de session</span>'],[2,''],[3,'Tu travailles sur Reflex IA, un site de contenu'],[4,'SEO sur les outils IA pour entrepreneurs'],[5,'URL : https://reflexi-ai.com'],[6,''],[7,'<span class="h">## Stack</span>'],[8,''],[9,'- Framework : Astro (src/content/blog/…)'],[10,'- Déploiement : Cloudflare Pages, push sur main'],
+ [55,'<span class="h">## Règles absolues</span>'],[56,''],[57,'- <span class="k">Jamais de données inventées</span> dans les articles'],[58,'- <span class="q">`npm run build`</span> DOIT être vert AVANT tout push'],[59,'- Toujours grep les classes CSS avant un composant']];
+const EDITOR=(sel=-1,from=0,to=15)=>`<div class="ed">${MD.slice(from,to).map(([n,t],i)=>`<span class="row ${i+from===sel?'sel':''}"><span class="ln">${n}</span>${t}</span>`).join('')}</div>`;
+
+</script>
+<script src="timeline.js"></script>
+<script src="engine.js"></script>
+</body></html>

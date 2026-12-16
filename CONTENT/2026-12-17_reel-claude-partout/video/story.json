@@ -1,0 +1,179 @@
+{
+ "_note": "Reel n°27 v2 « Claude Code partout », ouverture A validée par Hari (17/12). Texte = SCRIPT.md section v2.",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.15,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "scenes": [
+  {
+   "id": "intro",
+   "min": 0.8,
+   "sentences": [],
+   "bg": "#F3F6FB",
+   "caption": false,
+   "after": 0
+  },
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Ordi fermé. Tes skills tournent encore.",
+     "cap": "Ordi fermé. Tes skills tournent encore."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.05
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Parce que tout tient dans un dossier : point claude.",
+     "cap": "Parce que tout tient dans un dossier: .claude."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.35
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Un : la mémoire. Ton Claude point M D, relu au début de chaque session.",
+     "cap": "Un: la mémoire. Ton CLAUDE.md, relu au début de chaque session."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.05
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Tu ne répètes plus tes règles.",
+     "cap": "Tu ne répètes plus tes règles."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Deux : les skills. Tes méthodes, rangées en dossiers, que Claude charge quand il en a besoin.",
+     "cap": "Deux: les skills. Tes méthodes, rangées en dossiers, que Claude charge quand il en a besoin."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.05
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Ici : dix skills, un seul dépôt.",
+     "cap": "Ici: dix skills, un seul dépôt."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.2
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Trois : les agents. Des experts que tu crées, qui s'enchaînent.",
+     "cap": "Trois: les agents. Des experts que tu crées, qui s'enchaînent."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.1
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "C'est avec ça que j'ai construit ce site, mes carrousels… et cette vidéo.",
+     "cap": "C'est avec ça que j'ai construit ce site, mes carrousels… et cette vidéo."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "La condition : tout vit dans ton dépôt GitHub.",
+     "cap": "La condition: tout vit dans ton dépôt GitHub."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.0
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Ce qui reste sur ton ordi… reste sur ton ordi.",
+     "cap": "Ce qui reste sur ton ordi… reste sur ton ordi."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Enregistre… et ton ordi peut rester fermé.",
+     "cap": "Enregistre… et ton ordi peut rester fermé."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.6
+  }
+ ],
+ "force_end": {
+  "s4": 20.28
+ }
+}

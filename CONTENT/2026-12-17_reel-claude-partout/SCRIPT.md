@@ -1,3 +1,25 @@
+# Reel n°27 — VIDÉO (17/12/2026, planche v2 validée par Hari)
+
+Sortie : `out/reel-27.mp4` (1080×1920, 38,2 s) + `out/couverture-27.png` (image 0). Planche de la vraie vidéo : `planche-27-video.png`.
+Chaîne : `video/` (story.json, tts.py une prise + tts-new.py + pick.py, plan.py, story.html + engine.js, events.cjs, synth.cjs, render.cjs, mix.py).
+Contrôle : `controle-reel.sh` = PASSE (−14,1 LUFS, aucun gel, aucune chute brutale).
+
+## Voix (Sadachbia, gemini-3.8-flash-tts)
+- Texte v2 mot pour mot (« dix skills »). Une prise pour tout le texte (même ton), découpée aux silences et vérifiée par transcription.
+- Reprises séparées (même consigne de style) : **s0 hook** (3 essais, gardé le plus court bien entendu : « Ordi fermé, tes skills tournent encore. », 2,04 s) et **s2** (la prise d'ensemble avalait « Ton »). Salve parasite de fin de synthèse (≈ 0,17 s) coupée sur s0, s2 et s10.
+- À l'écrit, « point claude » / « Claude point M D » sont affichés `.claude` / `CLAUDE.md` dans les sous-titres. La transcription automatique entend « point Cloud » : prononciation anglaise de « Claude », à écouter.
+- Hook dit à 0,90 s, visible dès 0 s (couverture = titre-hook).
+
+## Caméra (continue, easing doux, flou de bougé calculé sur la vitesse)
+dolly-in dans l'écran → capot qui se rabat (clac) → whip-pan qui suit la session (orbe) vers l'iPhone + rack focus → dolly vers la ligne `.claude/` + zoom-through → plongée dans le dossier, pièces qui jaillissent, fly-through vers « la mémoire » → tilt bas sur le vrai CLAUDE.md (marqueur ⋯ entre les lignes 10 et 55) → rack focus avant-plan/arrière-plan → orbite 3D sur l'étagère de skills → zoom arrière sur le compteur 10 → travelling latéral continu sur les 3 agents → 3 whip-pans (site / carrousels / cette vidéo) → grue vers le haut sur GitHub → tilt bas + rack focus sur ~/.claude → zoom arrière final, miroir de la couverture.
+
+## Écarts avec la planche v2
+- Durée 38,2 s (planche estimée ≈ 44 s) : la voix réelle est plus rapide.
+- Plan 24 : le téléphone affiche l'app Claude en réduction (session en cours) au lieu du seul logo.
+- Travelling des agents : démarre dès le début du bloc (carte expert-hook entière dès l'arrivée).
+
+---
+
 # Reel n°27 v2 — « Ordi fermé. Tes skills tournent encore. » (ouverture A, scénario caméra)
 
 Retour de Hari (17/12) sur la planche v1 : scénario et illustrations trop basiques ; interfaces réelles ; mouvements de caméra ; ne pas insérer les slides carrousel, reprendre leur style. Planche : `planche-27-A-v2.png` (27 images, mini-séquences A–F pour voir les mouvements). Sources du rendu : `src/v2/` (`scene-v2.html`, `shot-v2.cjs`, `planche-v2.py` ; `frames-v2/` ignoré par git). Aucune voix, aucune vidéo.
