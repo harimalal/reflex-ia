@@ -1,3 +1,13 @@
+# Reel n°26 v5 — nouvelle accroche (16/12/2026)
+
+Retour de Hari : le hook « Meilleur agent de code IA ? Le classement. » est encore moyen → hook 1 retenu, seule l'ouverture est refaite.
+
+- **Accroche (s0)** : « Classement des agents de code IA : celui à cinq cents dollars par mois finit dernier. » (à l'écran : « Classement des agents de code IA : celui à 500 $/mois finit dernier. »). Source : article `compare_2026-10-02_…` — Devin, offre Team 500 $/mois, classé 6e (12/20). Limite : Devin démarre à 20 $ (Core) ; c'est son offre Team qui coûte 500 $/mois.
+- **Voix** : seule s0 régénérée (Sadachbia, même consigne de style, une prise, coupe vérifiée par transcription, similarité 1,00) avec `video/v5/tts-hook.py` ; 2 prises essayées (4,93 s puis 4,61 s), la 2e gardée. s1 à s14 = prise v4 inchangée. Mots de s0 calés par ancres (`anchors`) sur les pauses mesurées.
+- **Image** : couverture « Agents de code IA : celui à 500 $/mois finit dernier » (500 $/mois surligné bleu pastel, « dernier » corail pastel) ; accroche à l'écran dès 0,9 s ; « 500 $/mois » se surligne quand il est dit ; à « finit dernier », le surlignage corail tape, le logo Devin tombe en bas en tournant (grisé), les autres remontent ; puis tous filent dans le rail comme en v4. Bruitages ajoutés : tampon sur « 500 », whoosh + impact de la chute de Devin.
+- **Durées** : accroche 4,6 s (0,85 → 5,46 s), au-delà de la cible ≤ 3 s ; total 45,6 s (v4 : 43,2 s). Reste du reel décalé de +2,4 s, scènes inchangées.
+- Fichiers : `video/v5/` (copie de v4 + `tts-hook.py`), sortie `video/v4/out/reel-26-v5.mp4`, `couverture-26-v5.png`, planche `planche-26-v5-hook.png`. `controle-reel.sh` : PASSE (−14,1 LUFS, 0 gel, aucune chute brutale).
+
 # Reel n°26 v4 — tier list, script réécrit (16/12, avant voix)
 
 Retour de Hari sur la v3 (58 s) : hook trop mou ; logos d'abord en grand et en vrac, puis rangés à droite ; relance toutes les 6–10 s avec du visuel qui ne se répète pas ; CTA en **doré** ; profils développés pour qu'on s'y reconnaisse.

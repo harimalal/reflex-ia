@@ -1,0 +1,733 @@
+{
+ "total": 45.55,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F3F6FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 0.75,
+   "sent": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 0.75,
+   "end": 5.86,
+   "sent": [
+    {
+     "id": "s0",
+     "voice": "Classement des agents de code IA : celui à cinq cents dollars par mois finit dernier.",
+     "cap": "Classement des agents de code IA: celui à 500 $ par mois finit dernier.",
+     "start": 0.85,
+     "end": 5.46,
+     "words": [
+      {
+       "w": "Classement",
+       "t0": 1.03,
+       "t1": 1.26
+      },
+      {
+       "w": "des",
+       "t0": 1.312,
+       "t1": 1.37
+      },
+      {
+       "w": "agents",
+       "t0": 1.447,
+       "t1": 1.62
+      },
+      {
+       "w": "de",
+       "t0": 1.753,
+       "t1": 1.803
+      },
+      {
+       "w": "code",
+       "t0": 1.9,
+       "t1": 1.95
+      },
+      {
+       "w": "IA:",
+       "t0": 2.2,
+       "t1": 2.25
+      },
+      {
+       "w": "celui",
+       "t0": 2.78,
+       "t1": 2.8299999999999996
+      },
+      {
+       "w": "à",
+       "t0": 3.012,
+       "t1": 3.062
+      },
+      {
+       "w": "500",
+       "t0": 3.4,
+       "t1": 3.81
+      },
+      {
+       "w": "$",
+       "t0": 3.81,
+       "t1": 4.03
+      },
+      {
+       "w": "par",
+       "t0": 4.22,
+       "t1": 4.27
+      },
+      {
+       "w": "mois",
+       "t0": 4.349,
+       "t1": 4.6
+      },
+      {
+       "w": "finit",
+       "t0": 4.64,
+       "t1": 5.05
+      },
+      {
+       "w": "dernier.",
+       "t0": 5.05,
+       "t1": 5.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 5.86,
+   "end": 7.68,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Et le premier cache un piège.",
+     "cap": "Et le 1er cache un piège.",
+     "start": 5.96,
+     "end": 7.28,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 5.96,
+       "t1": 6.3
+      },
+      {
+       "w": "le",
+       "t0": 6.3,
+       "t1": 6.39
+      },
+      {
+       "w": "1er",
+       "t0": 6.39,
+       "t1": 6.65
+      },
+      {
+       "w": "cache",
+       "t0": 6.65,
+       "t1": 6.79
+      },
+      {
+       "w": "un",
+       "t0": 6.79,
+       "t1": 6.99
+      },
+      {
+       "w": "piège.",
+       "t0": 6.99,
+       "t1": 7.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "devin",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 7.68,
+   "end": 12.61,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Sixième : Devin.",
+     "cap": "6e: Devin.",
+     "start": 7.78,
+     "end": 9.2,
+     "words": [
+      {
+       "w": "6e:",
+       "t0": 7.81,
+       "t1": 8.77
+      },
+      {
+       "w": "Devin.",
+       "t0": 8.77,
+       "t1": 9.19
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "voice": "À peine quinze pour cent de tâches complexes réussies.",
+     "cap": "À peine 15 % de tâches complexes réussies.",
+     "start": 9.4,
+     "end": 11.41,
+     "words": [
+      {
+       "w": "À",
+       "t0": 9.4,
+       "t1": 9.61
+      },
+      {
+       "w": "peine",
+       "t0": 9.61,
+       "t1": 9.8
+      },
+      {
+       "w": "15",
+       "t0": 9.8,
+       "t1": 10.46
+      },
+      {
+       "w": "%",
+       "t0": 10.46,
+       "t1": 10.68
+      },
+      {
+       "w": "de",
+       "t0": 10.68,
+       "t1": 10.86
+      },
+      {
+       "w": "tâches",
+       "t0": 10.86,
+       "t1": 10.97
+      },
+      {
+       "w": "complexes",
+       "t0": 10.97,
+       "t1": 11.21
+      },
+      {
+       "w": "réussies.",
+       "t0": 11.21,
+       "t1": 11.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "copilot",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 12.61,
+   "end": 17.13,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Cinquième : Copilot. Dix dollars… mais au jeton.",
+     "cap": "5e: Copilot. 10 $… mais au jeton.",
+     "start": 12.71,
+     "end": 16.23,
+     "words": [
+      {
+       "w": "5e:",
+       "t0": 12.73,
+       "t1": 12.97
+      },
+      {
+       "w": "Copilot.",
+       "t0": 13.197,
+       "t1": 13.84
+      },
+      {
+       "w": "10",
+       "t0": 14.89,
+       "t1": 15.13
+      },
+      {
+       "w": "$…",
+       "t0": 15.478,
+       "t1": 15.75
+      },
+      {
+       "w": "mais",
+       "t0": 15.76,
+       "t1": 15.98
+      },
+      {
+       "w": "au",
+       "t0": 15.985,
+       "t1": 16.035
+      },
+      {
+       "w": "jeton.",
+       "t0": 15.985,
+       "t1": 16.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jules",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 17.13,
+   "end": 22.0,
+   "sent": [
+    {
+     "id": "s5",
+     "voice": "Quatrième : Jules. Gratuit… mais trois tâches à la fois.",
+     "cap": "4e: Jules. Gratuit… mais 3 tâches à la fois.",
+     "start": 17.23,
+     "end": 20.8,
+     "words": [
+      {
+       "w": "4e:",
+       "t0": 17.23,
+       "t1": 17.37
+      },
+      {
+       "w": "Jules.",
+       "t0": 17.37,
+       "t1": 17.68
+      },
+      {
+       "w": "Gratuit…",
+       "t0": 18.11,
+       "t1": 19.11
+      },
+      {
+       "w": "mais",
+       "t0": 19.11,
+       "t1": 19.32
+      },
+      {
+       "w": "3",
+       "t0": 19.32,
+       "t1": 19.98
+      },
+      {
+       "w": "tâches",
+       "t0": 19.98,
+       "t1": 20.11
+      },
+      {
+       "w": "à",
+       "t0": 20.11,
+       "t1": 20.41
+      },
+      {
+       "w": "la",
+       "t0": 20.41,
+       "t1": 20.65
+      },
+      {
+       "w": "fois.",
+       "t0": 20.65,
+       "t1": 20.79
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "duel",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 22.0,
+   "end": 28.08,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Égalité : OpenHands contre Codex.",
+     "cap": "Égalité: OpenHands contre Codex.",
+     "start": 22.1,
+     "end": 24.26,
+     "words": [
+      {
+       "w": "Égalité:",
+       "t0": 22.1,
+       "t1": 22.52
+      },
+      {
+       "w": "OpenHands",
+       "t0": 22.89,
+       "t1": 23.72
+      },
+      {
+       "w": "contre",
+       "t0": 23.72,
+       "t1": 23.85
+      },
+      {
+       "w": "Codex.",
+       "t0": 23.85,
+       "t1": 24.26
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "voice": "La fiabilité tranche : Codex deuxième.",
+     "cap": "La fiabilité tranche: Codex 2e.",
+     "start": 24.46,
+     "end": 26.68,
+     "words": [
+      {
+       "w": "La",
+       "t0": 24.46,
+       "t1": 24.66
+      },
+      {
+       "w": "fiabilité",
+       "t0": 24.66,
+       "t1": 25.13
+      },
+      {
+       "w": "tranche:",
+       "t0": 25.13,
+       "t1": 25.41
+      },
+      {
+       "w": "Codex",
+       "t0": 25.93,
+       "t1": 26.29
+      },
+      {
+       "w": "2e.",
+       "t0": 26.29,
+       "t1": 26.68
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suspense",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 28.08,
+   "end": 29.74,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Et le premier…",
+     "cap": "Et le premier…",
+     "start": 28.18,
+     "end": 28.74,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 28.18,
+       "t1": 28.46
+      },
+      {
+       "w": "le",
+       "t0": 28.46,
+       "t1": 28.56
+      },
+      {
+       "w": "premier…",
+       "t0": 28.56,
+       "t1": 28.74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 29.74,
+   "end": 35.49,
+   "sent": [
+    {
+     "id": "s9",
+     "voice": "Claude Code. Le plus abouti.",
+     "cap": "Claude Code. Le plus abouti.",
+     "start": 29.84,
+     "end": 31.76,
+     "words": [
+      {
+       "w": "Claude",
+       "t0": 29.84,
+       "t1": 30.21
+      },
+      {
+       "w": "Code.",
+       "t0": 30.21,
+       "t1": 30.49
+      },
+      {
+       "w": "Le",
+       "t0": 31.0,
+       "t1": 31.3
+      },
+      {
+       "w": "plus",
+       "t0": 31.3,
+       "t1": 31.35
+      },
+      {
+       "w": "abouti.",
+       "t0": 31.3,
+       "t1": 31.76
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "voice": "Le piège : une limite toutes les cinq heures.",
+     "cap": "Le piège: une limite toutes les 5 heures.",
+     "start": 31.96,
+     "end": 34.09,
+     "words": [
+      {
+       "w": "Le",
+       "t0": 31.96,
+       "t1": 32.16
+      },
+      {
+       "w": "piège:",
+       "t0": 32.16,
+       "t1": 32.64
+      },
+      {
+       "w": "une",
+       "t0": 32.64,
+       "t1": 32.829
+      },
+      {
+       "w": "limite",
+       "t0": 32.829,
+       "t1": 33.46
+      },
+      {
+       "w": "toutes",
+       "t0": 33.49,
+       "t1": 33.54
+      },
+      {
+       "w": "les",
+       "t0": 33.49,
+       "t1": 33.59
+      },
+      {
+       "w": "5",
+       "t0": 33.613,
+       "t1": 33.87
+      },
+      {
+       "w": "heures.",
+       "t0": 33.879,
+       "t1": 34.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "profils",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 35.49,
+   "end": 42.77,
+   "sent": [
+    {
+     "id": "s11",
+     "voice": "Tu débutes sans budget ? Jules.",
+     "cap": "Tu débutes sans budget? Jules.",
+     "start": 35.59,
+     "end": 37.26,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 35.59,
+       "t1": 35.66
+      },
+      {
+       "w": "débutes",
+       "t0": 35.66,
+       "t1": 35.92
+      },
+      {
+       "w": "sans",
+       "t0": 35.92,
+       "t1": 36.03
+      },
+      {
+       "w": "budget?",
+       "t0": 36.03,
+       "t1": 36.35
+      },
+      {
+       "w": "Jules.",
+       "t0": 36.95,
+       "t1": 37.26
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "voice": "Ton code doit rester chez toi ? OpenHands.",
+     "cap": "Ton code doit rester chez toi? OpenHands.",
+     "start": 37.46,
+     "end": 39.62,
+     "words": [
+      {
+       "w": "Ton",
+       "t0": 37.53,
+       "t1": 37.66
+      },
+      {
+       "w": "code",
+       "t0": 37.66,
+       "t1": 37.85
+      },
+      {
+       "w": "doit",
+       "t0": 37.85,
+       "t1": 38.08
+      },
+      {
+       "w": "rester",
+       "t0": 38.08,
+       "t1": 38.18
+      },
+      {
+       "w": "chez",
+       "t0": 38.18,
+       "t1": 38.33
+      },
+      {
+       "w": "toi?",
+       "t0": 38.33,
+       "t1": 38.48
+      },
+      {
+       "w": "OpenHands.",
+       "t0": 39.04,
+       "t1": 39.61
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "voice": "Tu codes seul et tu veux le meilleur ? Claude Code.",
+     "cap": "Tu codes seul et tu veux le meilleur? Claude Code.",
+     "start": 39.82,
+     "end": 42.37,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 39.82,
+       "t1": 39.96
+      },
+      {
+       "w": "codes",
+       "t0": 39.96,
+       "t1": 40.01
+      },
+      {
+       "w": "seul",
+       "t0": 39.96,
+       "t1": 40.28
+      },
+      {
+       "w": "et",
+       "t0": 40.28,
+       "t1": 40.33
+      },
+      {
+       "w": "tu",
+       "t0": 40.28,
+       "t1": 40.8
+      },
+      {
+       "w": "veux",
+       "t0": 40.8,
+       "t1": 40.85
+      },
+      {
+       "w": "le",
+       "t0": 40.8,
+       "t1": 40.95
+      },
+      {
+       "w": "meilleur?",
+       "t0": 40.95,
+       "t1": 41.2
+      },
+      {
+       "w": "Claude",
+       "t0": 41.79,
+       "t1": 42.1
+      },
+      {
+       "w": "Code.",
+       "t0": 42.1,
+       "t1": 42.33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 42.77,
+   "end": 45.55,
+   "sent": [
+    {
+     "id": "s14",
+     "voice": "Enregistre le classement avant de payer.",
+     "cap": "Enregistre le classement avant de payer.",
+     "start": 42.87,
+     "end": 44.55,
+     "words": [
+      {
+       "w": "Enregistre",
+       "t0": 42.87,
+       "t1": 43.34
+      },
+      {
+       "w": "le",
+       "t0": 43.34,
+       "t1": 43.49
+      },
+      {
+       "w": "classement",
+       "t0": 43.49,
+       "t1": 43.69
+      },
+      {
+       "w": "avant",
+       "t0": 43.69,
+       "t1": 44.14
+      },
+      {
+       "w": "de",
+       "t0": 44.14,
+       "t1": 44.31
+      },
+      {
+       "w": "payer.",
+       "t0": 44.31,
+       "t1": 44.51
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
