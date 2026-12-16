@@ -1,3 +1,47 @@
+# Reel n°27 v2 — « Ordi fermé. Tes skills tournent encore. » (ouverture A, scénario caméra)
+
+Retour de Hari (17/12) sur la planche v1 : scénario et illustrations trop basiques ; interfaces réelles ; mouvements de caméra ; ne pas insérer les slides carrousel, reprendre leur style. Planche : `planche-27-A-v2.png` (27 images, mini-séquences A–F pour voir les mouvements). Sources du rendu : `src/v2/` (`scene-v2.html`, `shot-v2.cjs`, `planche-v2.py` ; `frames-v2/` ignoré par git). Aucune voix, aucune vidéo.
+
+## Texte minuté (≈ 2,6 mots/s, ≈ 44 s)
+| # | Instant | Voix | Rôle | Caméra |
+|---|---|---|---|---|
+| 0 | 0,85 s | Ordi fermé. Tes skills tournent encore. | hook (mot pour mot) | dolly-in dans l'écran du MacBook → capot qui se ferme → whip-pan qui suit la session vers l'iPhone → rack focus |
+| 1 | 3,4 s | Parce que tout tient dans un dossier : point claude. | relance < 5 s | dolly-in vers la ligne `.claude/` → plongée dans le dossier → fly-through vers « la mémoire » |
+| 2 | 7,2 s | Un : la mémoire. Ton CLAUDE.md, relu au début de chaque session. | bloc 1 | tilt vers le bas sur le vrai CLAUDE.md |
+| 3 | 11,7 s | Tu ne répètes plus tes règles. | relance choc | rack focus (rappels flous → règle nette) |
+| 4 | 14,2 s | Deux : les skills. Tes méthodes, rangées en dossiers, que Claude charge quand il en a besoin. | bloc 2 | orbite 3D sur l'étagère de skills |
+| 5 | 20,6 s | Ici : dix skills, un seul dépôt. | relance chiffre | zoom arrière |
+| 6 | 23,4 s | Trois : les agents. Des experts que tu crées, qui s'enchaînent. | bloc 3 | travelling latéral sur la chaîne d'agents |
+| 7 | 28,0 s | C'est avec ça que j'ai construit ce site, mes carrousels… et cette vidéo. | relance surprise | 3 whip-pans (site / carrousels / cette vidéo) |
+| 8 | 33,6 s | La condition : tout vit dans ton dépôt GitHub. | payoff du piège | grue vers le haut (page GitHub) |
+| 9 | 37,0 s | Ce qui reste sur ton ordi… reste sur ton ordi. | nuance | tilt vers le bas + rack focus (~/.claude) |
+| 10 | 41,0 s | Enregistre… et ton ordi peut rester fermé. | CTA doré + boucle | zoom arrière final, miroir de la couverture |
+
+Écart maximal entre deux relances ≈ 6,4 s. **Correction v2** : « onze skills » → « **dix** skills » : le dépôt appmee compte 10 dossiers dans `.claude/skills/` (vérifié par `ls` le 17/12 ; la v1 comptait 11 à tort).
+
+## Mouvements de caméra (un type par bloc)
+dolly-in · whip-pan · rack focus · plongée/fly-through · tilt · rack focus · orbite 3D · zoom arrière · travelling latéral · whip-pans · grue · tilt + rack focus · zoom arrière. Easing doux, pas de tremblement.
+
+## Contenus réels affichés (tirés du dépôt, pas inventés)
+- Arborescence : `.claude/CLAUDE.md` (70 lignes), `.claude/skills/hook-patterns`, `playbook`, `.claude/agents/expert-hook|script|structure`.
+- CLAUDE.md : lignes 1–10 et 55–59 réelles (« Jamais de données inventées dans les articles », « npm run build DOIT être vert AVANT tout push »…).
+- Skills : les 10 vrais dossiers de `/home/user/appmee./.claude/skills/`.
+- Agents : vraies descriptions de `.claude/agents/*.md`, vrais fichiers produits (HOOKS.md, SCRIPT.md, planche).
+- Site : sortie réelle de `node scripts/check-internal-links.mjs` (« ✅ Liens internes + frontmatter OK (132 fichiers, 132 permalinks vérifiés) »), commit réel `cdab3f8` « blog: combien coûte OpenClaw, prix réel et alternatives (2026) ».
+- Carrousels : `CONTENT_FACTORY/SKILL_CAROUSEL_FACTORY_V3.md`, `scripts/carousel-compose.py`, fichiers `carrousel-instagram-reflexia-5/slide-01…11.png`, `carrousel-linkedin.pdf`, commit « Carrousels : 5 prêts à poster… » (noms réels ; **aucune slide affichée**).
+- Cette vidéo : commits réels `142df8f`, `045eceb`, `b4a47a9`.
+- GitHub : vrais dossiers racine de harimalal/reflex-ia et derniers messages de commit par dossier (`git log -1 -- <dossier>`).
+
+## Reconstitutions (fidèles, non signalées à l'écran)
+Claude Code CLI (bannière, ⏺ Read/Skill/Task/Bash/Write, ⎿, « esc to interrupt », « ? for shortcuts »), claude.ai/code (barre de sessions + chat), app Claude iOS onglet Code, GitHub (page dépôt, commits), fenêtres macOS. La sortie `git push` (« main -> main ») et l'enchaînement exact des appels d'outils sont illustratifs.
+
+## Sources des faits (inchangées, docs officielles lues le 17/12)
+- https://code.claude.com/docs/en/claude-code-on-the-web : sessions cloud qui continuent ordi fermé, suivies depuis l'app Claude ; `.claude/` du dépôt chargé.
+- https://code.claude.com/docs/en/memory : CLAUDE.md du projet partagé, `~/.claude/CLAUDE.md` local.
+- https://code.claude.com/docs/en/skills : `~/.claude/skills/` non disponible en cloud.
+
+---
+
 # SCRIPT — Reel n°27 « Ordi fermé. Tes skills tournent encore. » (ouverture A, 17/12/2026)
 
 Statut : **planche complète à valider par Hari** (`planche-27-A.png`). Aucune voix, aucune vidéo.
