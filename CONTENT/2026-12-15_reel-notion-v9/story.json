@@ -1,0 +1,153 @@
+{
+ "_note": "Reel n°22 v8 « Notion + Claude, ton second cerveau » (15/12/2026), charte C. Faits : offre gratuite de Notion (notion.com/pricing) ; connexion de Claude à Notion par connecteur (notion.com/help/notion-mcp). Espace Notion, conversations et données de démo = reconstitués (noms fictifs).",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.34,
+ "nombres_autorises": [
+  "22",
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "6",
+  "12",
+  "15",
+  "18",
+  "31"
+ ],
+ "cta_contient": "Notion",
+ "max_mots_visibles": 40,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "style_cut": 5.7,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F3F6FB",
+   "min": 0.72,
+   "caption": false,
+   "sentences": []
+  },
+  {
+   "id": "hook",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Et si tu n'ouvrais plus jamais Notion le matin ?",
+     "cap": "Et si tu n'ouvrais plus jamais Notion le matin ?"
+    }
+   ]
+  },
+  {
+   "id": "matin",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Tu demandes à Claude. Il lit ton Notion et te résume ta journée.",
+     "cap": "Tu demandes à Claude. Il lit ton Notion et te résume ta journée."
+    }
+   ]
+  },
+  {
+   "id": "tout",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Mais pour ça, il faut que Notion soit rempli. Et là aussi, c'est Claude qui s'en charge.",
+     "cap": "Mais pour ça, il faut que Notion soit rempli. Et là aussi, c'est Claude qui s'en charge."
+    }
+   ]
+  },
+  {
+   "id": "notion",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Ton fichier Excel devient ta base clients.",
+     "cap": "Ton fichier Excel devient ta base clients."
+    },
+    {
+     "id": "s4",
+     "voice": "Ton calendrier éditorial, rangé par réseau.",
+     "cap": "Ton calendrier éditorial, rangé par réseau."
+    },
+    {
+     "id": "s5",
+     "voice": "Tes projets, en tableau.",
+     "cap": "Tes projets, en tableau."
+    },
+    {
+     "id": "s6",
+     "voice": "Ton suivi d'activité, en chiffres.",
+     "cap": "Ton suivi d'activité, en chiffres."
+    },
+    {
+     "id": "s7",
+     "voice": "Tes réunions, résumées avec les actions.",
+     "cap": "Tes réunions, résumées avec les actions."
+    },
+    {
+     "id": "s8",
+     "voice": "Et ta banque d'idées.",
+     "cap": "Et ta banque d'idées."
+    }
+   ]
+  },
+  {
+   "id": "connexion",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Pour relier les deux : tu ajoutes le connecteur Notion, et tu autorises l'accès.",
+     "cap": "Pour relier les deux : tu ajoutes le connecteur Notion, et tu autorises l'accès."
+    }
+   ]
+  },
+  {
+   "id": "cerveau",
+   "bg": "#F3F6FB",
+   "min": 0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Résultat : ton second cerveau. Simple, visuel, et gratuit pour démarrer.",
+     "cap": "Résultat : ton second cerveau. Simple, visuel, et gratuit pour démarrer."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "bg": "#F3F6FB",
+   "min": 3.0,
+   "caption": true,
+   "sentences": [
+    {
+     "id": "k1",
+     "voice": "Commente « Notion » si tu veux que je te montre.",
+     "cap": "Commente « Notion » si tu veux que je te montre."
+    }
+   ]
+  }
+ ]
+}
