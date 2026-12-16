@@ -1,5 +1,7 @@
 # Hooks et structures de reel (v1, 14/12/2026)
 
+> **Niveau d'exigence de référence : `NIVEAU_EXIGENCE_N26.md`** (reel n°26, validé « exceptionnel » par Hari le 16/12/2026) : à relire avant chaque script.
+
 Raison : les premiers reels postés font 500–1000 vues mais la rétention est très mauvaise (swipe à 3–5 s). Le hook et les 3 premières secondes sont à refaire. Ce fichier est lu AVANT d'écrire tout SCRIPT.md. Nouveaux reels uniquement (décision de Hari, 14/12).
 
 ## 1. Ce que Hari a relevé chez des créateurs (captures du 14/12)
