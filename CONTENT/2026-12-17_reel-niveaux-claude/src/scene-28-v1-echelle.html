@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°28 « Tu utilises Claude… au niveau 1 ? » — planche (images fixes), ouverture A.
+  Signature : une tour de 8 étages que la caméra monte (ascenseur) + jauge d'étage à droite (comme le rail du n°26).
+  Interfaces reproduites (reconstitutions haute fidélité) : claude.ai (chat, projet, artefact, connecteurs, skills),
+  Claude sur ordinateur (dossier délégué), tâche planifiée, app iOS, Claude Code CLI, site reflexi-ai.com.
+  Contenus maison réels : fichiers du dépôt (SKILL_VOIX_REFLEXIA.md, SKILL_BLOG_FACTORY.md…), règles de CLAUDE.md,
+  sortie réelle de npm run build, commit réel cdab3f8, titre réel d'article.
+  Style carrousels Reflex IA (DESIGN.md du n°27), charte C, pas de jaune (curseur pixel et CTA doré exceptés).
+-->
+<link rel="stylesheet" href="base.css">
+<style>
+/* ---- tour à 8 étages ---- */
+.tower{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.slab{position:absolute;left:150px;width:780px;height:132px;border-radius:40px;display:flex;align-items:center;gap:26px;padding:0 30px;
+ background:linear-gradient(165deg,#FFFFFF,#F1F3FA);border:3px solid #fff;
+ box-shadow:0 34px 0 -6px #D9DEEC,0 60px 70px -30px rgba(40,40,80,.38),0 12px 20px -8px rgba(40,40,80,.16);
+ font:900 50px Inter;letter-spacing:-.03em;color:#0E1220}
+.slab .nb{width:92px;height:92px;border-radius:28px;display:flex;align-items:center;justify-content:center;font:900 54px Inter;color:#fff;flex:none;
+ box-shadow:inset 0 6px 10px rgba(255,255,255,.45),inset 0 -8px 12px rgba(0,0,0,.12),0 14px 20px -10px rgba(40,40,90,.45);background:linear-gradient(150deg,#C9CEDC,#A9B0C2)}
+.slab small{display:block;font:700 26px Inter;color:#7A8194;letter-spacing:0;margin-top:2px}
+.slab .end{margin-left:auto;display:flex;align-items:center}
+.slab.off{background:linear-gradient(165deg,#F3F4F8,#E7E9F0);color:#9AA1B2;box-shadow:0 34px 0 -6px #D6DAE5,0 40px 50px -30px rgba(40,40,80,.25)}
+.slab.on .nb{background:linear-gradient(150deg,#9CC0FA,#5E8BEB)}
+.slab.on{box-shadow:0 0 0 8px rgba(156,192,250,.55),0 34px 0 -6px #C9D7F4,0 60px 70px -30px rgba(40,70,160,.45)}
+.slab.free .nb{background:linear-gradient(150deg,#8EE0B6,#36B37A)}
+.slab.pro .nb{background:linear-gradient(160deg,#FFF1B8 0%,#F2CF63 30%,#D9A92F 60%,#B8862B 100%);color:#3A2705}
+.tag{font:900 26px Inter;letter-spacing:.04em;border-radius:18px;padding:8px 16px}
+.tag.g{background:#DDF4E6;color:#1F8A55}.tag.p{background:linear-gradient(160deg,#FFF1B8,#F2CF63);color:#5A3E05}
+/* ---- jauge d'étage (signature) ---- */
+.gauge{position:absolute;right:18px;top:430px;width:90px;padding:14px 10px;border-radius:40px;background:rgba(255,255,255,.88);border:3px solid #fff;
+ box-shadow:0 40px 60px -30px rgba(40,40,80,.35);display:flex;flex-direction:column-reverse;gap:10px;z-index:32}
+.gauge i{height:66px;border-radius:22px;display:flex;align-items:center;justify-content:center;font:900 36px/1 Inter;font-style:normal;color:#A3AABB;background:#EEF0F6}
+.gauge i.d{background:#DDF4E6;color:#1F8A55}.gauge i.c{background:linear-gradient(150deg,#9CC0FA,#5E8BEB);color:#fff;box-shadow:0 0 0 6px rgba(156,192,250,.5)}
+.gauge i.p{background:linear-gradient(160deg,#FFF1B8,#E9C14E);color:#5A3E05}
+.lvl{position:absolute;left:60px;top:110px;display:flex;align-items:center;gap:16px;background:#fff;border-radius:44px;padding:12px 30px 12px 12px;font:900 38px Inter;letter-spacing:-.02em;box-shadow:0 18px 32px -14px rgba(40,40,70,.3);z-index:30}
+.lvl b{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:36px;background:linear-gradient(150deg,#8FB6F7,#6E8FF0)}
+.lvl.pro b{background:linear-gradient(160deg,#F6DC7E,#C9962F);color:#3A2705}.lvl em{font-style:normal;font-weight:700;color:#7A8194;font-size:30px}
+/* ---- claude.ai ---- */
+.cl{display:flex;height:calc(100% - 60px);background:#FAF9F5;font-family:Inter}
+.cl .sd{width:250px;background:#F3F1EA;border-right:1px solid #E6E2D8;padding:22px 16px;font:600 21px Inter;color:#3D3B36}
+.cl .sd .lg{display:flex;align-items:center;gap:10px;font:800 26px Inter;margin-bottom:22px}.cl .sd .lg img{width:34px}
+.cl .sd .it{padding:10px 12px;border-radius:12px;margin-bottom:4px}.cl .sd .it.on{background:#E7E3D8}
+.cl .mn{flex:1;position:relative;padding:34px 34px 0}
+.uq{margin-left:auto;width:fit-content;max-width:82%;background:#EFEBE1;border-radius:26px;padding:18px 24px;font:600 29px/1.35 Inter;color:#1B1A18;margin-bottom:24px}
+.ans{display:flex;gap:16px;font:500 28px/1.5 Inter;color:#2A2925;margin-bottom:20px}.ans img{width:42px;height:42px;flex:none;margin-top:4px}
+.cmp{position:absolute;left:26px;right:26px;bottom:26px;min-height:120px;border-radius:30px;background:#fff;border:2px solid #E4E0D6;box-shadow:0 10px 24px -14px rgba(0,0,0,.2);padding:20px 24px;font:500 27px Inter;color:#A29E95}
+.cmp .rw{position:absolute;left:24px;right:24px;bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.cmp .pl{width:44px;height:44px;border-radius:12px;border:2px solid #E4E0D6;display:flex;align-items:center;justify-content:center;font:600 30px Inter;color:#6B6A66}
+.cmp .go{width:52px;height:52px;border-radius:14px;background:#D97757;color:#fff;display:flex;align-items:center;justify-content:center;font:900 28px Inter}
+.hello{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:110px;font:400 52px Georgia,'Times New Roman',serif;color:#2A2925}.hello img{width:70px}
+.pj h3{font:800 40px Inter;color:#1B1A18;display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.pbox{background:#fff;border:2px solid #E8E4DA;border-radius:24px;padding:20px 24px;margin-bottom:20px}
+.pbox h6{font:800 24px Inter;color:#6B6A66;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+.pbox p{font:500 27px/1.45 Inter;color:#2A2925}
+.file{display:flex;align-items:center;gap:14px;background:#F7F5F0;border:2px solid #ECE8DE;border-radius:16px;padding:12px 16px;margin-bottom:10px;font:600 24px 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#3A3833}
+.file .fi{width:30px;height:38px;border-radius:5px;background:linear-gradient(160deg,#fff,#E9E4D8);border:2px solid #CFC8B8;flex:none}
+.ok{width:34px;height:34px;border-radius:50%;background:#DDF4E6;color:#1F8A55;font:900 20px Inter;display:flex;align-items:center;justify-content:center;flex:none;margin-left:auto}
+.art{position:absolute;background:#fff;border:2px solid #E8E4DA;border-radius:26px;box-shadow:0 40px 60px -30px rgba(40,40,70,.35);padding:26px 28px}
+.art .ah{display:flex;align-items:center;justify-content:space-between;font:800 24px Inter;color:#6B6A66;margin-bottom:20px}
+.sl{margin:16px 0 26px}.sl .lb{display:flex;justify-content:space-between;font:700 28px Inter;color:#2A2925;margin-bottom:14px}
+.sl .tr{height:14px;border-radius:7px;background:#ECE8DE;position:relative}.sl .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:7px;background:#D97757}
+.sl .tr b{position:absolute;top:-13px;width:40px;height:40px;border-radius:50%;background:#fff;border:4px solid #D97757;margin-left:-20px}
+.tot{border-radius:22px;background:linear-gradient(150deg,#FBE8E1,#F7D4C7);padding:20px 24px;font:900 54px Inter;color:#8E3A22;display:flex;justify-content:space-between;align-items:center}
+.tot small{font:700 26px Inter;color:#A4553D}
+.conn{display:flex;align-items:center;gap:20px;background:#fff;border:2px solid #ECE8DE;border-radius:22px;padding:18px 22px;margin-bottom:14px;font:700 32px Inter;color:#1B1A18}
+.conn img{width:54px;height:54px;object-fit:contain}
+.tg{margin-left:auto;width:84px;height:48px;border-radius:24px;background:#34C759;position:relative}.tg:after{content:'';position:absolute;right:4px;top:4px;width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2)}
+.tg.no{background:#D9D6CE}.tg.no:after{right:auto;left:4px}
+.chip{display:inline-flex;align-items:center;gap:10px;background:#F3F1EA;border:2px solid #E4E0D6;border-radius:16px;padding:6px 14px;font:700 22px Inter;color:#5A5852;margin:0 8px 8px 0}.chip img{width:28px;height:28px}
+.skl{position:absolute;border-radius:30px;background:#fff;border:3px solid #fff;box-shadow:0 60px 80px -40px rgba(40,40,70,.38),0 14px 24px -10px rgba(40,40,70,.14);overflow:hidden}
+.skl .hd{display:flex;align-items:center;gap:14px;padding:18px 24px;background:#F4F1FE;border-bottom:2px solid #E7E1FB;font:800 28px 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#4B3BA8}
+.skl pre{font:500 27px/1.6 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#2A2E3A;padding:20px 26px;white-space:pre-wrap}
+.skl pre .k{color:#8A3FBE;font-weight:800}.skl pre .c{color:#7A8194}
+.req{position:absolute;display:flex;align-items:center;gap:18px;background:#fff;border-radius:28px;padding:20px 26px;font:700 31px Inter;box-shadow:0 34px 50px -26px rgba(40,40,70,.35);border:3px solid #fff}
+.req small{display:block;font:700 23px Inter;color:#4B3BA8;margin-top:6px}
+.step{display:flex;align-items:center;gap:16px;font:700 30px Inter;color:#1B1A18;padding:14px 0}
+.step .w{width:38px;height:38px;border-radius:50%;border:5px solid #E6DFD3;border-top-color:#D97757;flex:none}
+.step .o{width:38px;height:38px;border-radius:50%;border:4px solid #D9D6CE;flex:none}
+.step.dim{color:#A29E95}
+.fgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:16px}
+.fgrid i{height:74px;border-radius:8px;background:linear-gradient(160deg,#fff,#EEE9DE);border:2px solid #D8D1C1;position:relative}
+.fgrid i:after{content:'';position:absolute;left:10px;right:10px;top:16px;height:6px;border-radius:3px;background:#D9A27F;box-shadow:0 14px 0 #E3DDD0,0 26px 0 #E3DDD0}
+.modal{position:absolute;background:#fff;border-radius:34px;border:3px solid #fff;box-shadow:0 70px 100px -40px rgba(20,20,50,.45),0 20px 30px -12px rgba(20,20,50,.22);padding:34px 36px}
+.modal h4{font:800 40px Inter;color:#1B1A18;margin-bottom:24px;display:flex;align-items:center;gap:14px}
+.fld{margin-bottom:22px}.fld label{display:block;font:700 23px Inter;color:#6B6A66;margin-bottom:10px}
+.fld .in{border:2px solid #E4E0D6;border-radius:18px;padding:16px 20px;font:600 30px Inter;color:#1B1A18;background:#FAF9F5}
+.days{display:flex;gap:12px}.days span{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 26px Inter;background:#F3F1EA;color:#8A877F}.days span.on{background:#D97757;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:84px;padding:0 44px;border-radius:24px;background:#1B1A18;color:#fff;font:800 32px Inter}
+.lock{position:absolute;inset:0;background:linear-gradient(180deg,#2B3A67 0%,#6A5A9E 55%,#D99A8B 100%)}
+.lock .tm{position:absolute;left:0;right:0;top:170px;text-align:center;font:300 210px/1 Inter;color:#fff;letter-spacing:-.04em}
+.lock .dt{position:absolute;left:0;right:0;top:140px;text-align:center;font:600 34px Inter;color:rgba(255,255,255,.85)}
+.ntf{position:absolute;left:24px;right:24px;border-radius:34px;background:rgba(255,255,255,.78);backdrop-filter:blur(20px);padding:22px 24px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.ntf img{width:62px;height:62px;border-radius:16px;background:#fff;padding:8px}
+.ntf b{display:block;font:800 26px Inter;color:#1B1A18}.ntf p{font:500 26px/1.3 Inter;color:#2A2925;margin-top:4px}
+.site{background:#fff;height:calc(100% - 60px);font-family:Inter}
+.site .nv{display:flex;align-items:center;gap:26px;padding:22px 30px;border-bottom:1px solid #EEE;font:700 22px Inter;color:#3A3D48}
+.site .nv b{font:900 30px Inter;color:#0E1220;margin-right:auto}.site .nv b i{font-style:normal;color:#E5484D}
+.site .hdr{padding:30px 34px}
+.site .crumb{font:600 20px Inter;color:#8A90A0;margin-bottom:14px}
+.site h1{font:900 50px/1.08 Inter;letter-spacing:-.03em;color:#0E1220}
+.site .pill{display:inline-block;margin-top:18px;font:800 20px Inter;color:#3D67C9;background:#E6EEFD;border-radius:14px;padding:8px 14px}
+.site .ln{height:16px;border-radius:8px;background:#EEF0F5;margin:16px 34px}
+.fpt{position:absolute;font:600 22px Inter;color:#8A90A0}
+</style></head><body>
+<div id="bg"></div>
+<div id="cam"><div id="world"></div><div id="streak"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const W=document.getElementById('world'),HUD=document.getElementById('hud'),BGd=document.getElementById('bg'),STR=document.getElementById('streak');
+const sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+const L={claude:'assets/claude.png',gh:'assets/github.png',gmail:'assets/gmail.png',gcal:'assets/gcal.png',gdrive:'assets/gdrive.png',notion:'assets/notion.png'};
+BGd.innerHTML=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;background:#DCE3FB;opacity:.9"></div>
+<div class="halo" style="left:560px;top:900px;width:900px;height:900px;background:#D6ECF7;opacity:.8"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;background:#EEDFF2;opacity:.85"></div>
+<div class="bub" style="left:840px;top:30px;width:280px;height:280px"></div>
+<div class="bub" style="left:-90px;top:1180px;width:220px;height:220px;opacity:.8"></div>
+<div class="bub" style="left:950px;top:1700px;width:150px;height:150px;opacity:.7"></div>`;
+</script>
+<script src="base.js"></script>
+<script>
+/* ===== texte de la voix (SCRIPT.md, mot pour mot) ===== */
+const S=["Tu utilises Claude… au niveau 1 ?","Il y en a huit. On monte.","Un : tu poses une question, il répond.",
+"Deux : les projets. Tu y ranges tes documents et tes consignes.","Trois : les artefacts. Tu demandes un outil, il apparaît à côté.",
+"Quatre : il se branche à ta messagerie, ton agenda, ton Drive.","Cinq : les skills. Ta méthode, expliquée une fois, réutilisée à chaque fois.",
+"Et jusqu'ici… c'est gratuit.","Six : tu lui confies un dossier. Ordi fermé, il continue.","Sept : tu choisis l'heure, la tâche tourne toute seule.",
+"Huit : Claude Code. Il construit ton logiciel.","Ce site, je l'ai construit comme ça.","Six, sept, huit : avec l'abonnement Pro.","Enregistre… et dis-moi ton niveau."];
+const NAMES=['Discuter','Projets','Artefacts','Connecteurs','Skills','Déléguer','Planifier','Claude Code'];
+const SUBT=['tu poses, il répond','tes documents rangés','un outil à côté','branché à tes outils','ta méthode, une fois','ordi fermé, il continue','à l\'heure dite','il construit ton logiciel'];
+const LOCK=`<svg width="40" height="50" viewBox="0 0 16 20"><rect x="1" y="8" width="14" height="11" rx="3" fill="#B7BDCB"/><path d="M4 8V6a4 4 0 0 1 8 0v2" stroke="#B7BDCB" stroke-width="2.4" fill="none"/></svg>`;
+const CHK=`<span class="ok" style="width:48px;height:48px;font-size:28px">✓</span>`;
+/* état d'un étage : off / on / free / pro ; mode étiquettes */
+function TOWER(states,opt={}){const top=opt.top??450,gap=opt.gap??132;
+ return `<div class="tower">`+[7,6,5,4,3,2,1,0].map(k=>{const st=states[k]||'off',y=top+(7-k)*gap;
+  const end=st==='off'?LOCK:st==='free'?`<span class="tag g">GRATUIT</span>`:st==='pro'?`<span class="tag p">PRO</span>`:st==='on'?CHK:'';
+  return `<div class="slab ${st}" style="top:${y}px;${opt.skew?'transform:rotate(-2deg)':''}"><span class="nb">${k+1}</span><div>${st==='off'&&!opt.names?'&nbsp;':NAMES[k]}${opt.sub&&st!=='off'?`<small>${SUBT[k]}</small>`:''}</div><span class="end">${end}</span></div>`}).join('')+`</div>`}
+const GAUGE=(cur,pro=false)=>`<div class="gauge">${[1,2,3,4,5,6,7,8].map(n=>`<i class="${n===cur?'c':n<cur?(n>5&&pro?'p':'d'):''}">${n}</i>`).join('')}</div>`;
+const LV=(n,t)=>`<div class="lvl ${n>5?'pro':''}"><b>${n}</b>${t}<em>/8</em></div>`;
+const CLAUDE=(x,y,w,h,side,main,url='claude.ai/new')=>BROWSER(x,y,w,h,url,`<div class="cl">${side===false?'':`<div class="sd"><div class="lg"><img src="${L.claude}">Claude</div>${(side||['Nouvelle conversation','Projets','Artefacts']).map((t,i)=>`<div class="it ${i===0?'on':''}">${t}</div>`).join('')}</div>`}<div class="mn">${main}</div></div>`);
+const COMPOSER=(txt='Écris ton message…',typed=false)=>`<div class="cmp" style="${typed?'color:#1B1A18':''}">${txt}<div class="rw"><span class="pl">+</span><span class="go">↑</span></div></div>`;
+const TERM=(lines)=>`<div class="cc" style="font-size:29px">${lines.join('\n')}</div>`;
+const T2=(h,top,c='s')=>T(h,top,c);
+
+/* ===== FRAMES (instants estimés à 2,6 mots/s ; voix réelle ≈ 25 % plus rapide) ===== */
+const FR=[
+/* 1 couverture */ {t:0.0,cam:{s:1,x:0,y:0},scene:()=>TOWER({0:'on'}),
+  hud:()=>`<div class="brand">REFLEX<i>·</i>IA</div>`+T(`Tu es au<br><span class="mk">niveau 1 ?</span>`,210)},
+/* 2 hook */ {t:0.9,sub:[S[0],1],cam:{s:1.02,x:0,y:-10},scene:()=>TOWER({0:'on'}),
+  hud:()=>T(`Tu es au<br><span class="mk">niveau 1 ?</span>`,170)},
+/* 3 hook fin : push-in sur l'étage 1 */ {t:2.2,sub:[S[0],4],cam:{s:1.14,x:0,y:-250},scene:()=>TOWER({0:'on'}),
+  hud:()=>T(`Tu es au<br><span class="mk">niveau 1 ?</span>`,170)},
+/* 4 relance : grue vers le haut (début) */ {t:3.9,sub:[S[1],3],cam:{s:1.0,x:0,y:-120},mini:'A',scene:()=>TOWER({0:'on'},{names:true}),
+  hud:()=>T(`Il y en a <span class="mk v">huit.</span>`,170)},
+/* 5 grue milieu : on monte, filé vertical */ {t:5.0,sub:[S[1],5],cam:{s:1.0,x:0,y:460,blur:4},mini:'A',scene:()=>TOWER({0:'on'},{names:true}),
+  hud:()=>T(`On <span class="mk v">monte.</span>`,170)},
+/* 6 niveau 1 : dolly-in dans le chat */ {t:6.9,sub:[S[2],3],cam:{s:1.0,x:0,y:0},mini:'B',scene:()=>CLAUDE(40,430,900,1080,null,
+   `<div class="hello"><img src="${L.claude}">Comment puis-je t'aider ?</div>`+COMPOSER(`Écris une relance polie pour un client qui n'a pas payé sa facture.`,true)),
+  hud:()=>LV(1,'Discuter')+GAUGE(1)+T(`Tu poses,<br><span class="mk">il répond.</span>`,230,'s')},
+/* 7 niveau 1 : réponse */ {t:8.6,sub:[S[2],7],cam:{s:1.12,x:-20,y:-60},mini:'B',scene:()=>CLAUDE(40,430,900,1080,null,
+   `<div class="uq">Écris une relance polie pour un client qui n'a pas payé sa facture.</div>
+    <div class="ans"><img src="${L.claude}"><div><b>Objet : Facture n°2026-114 — petit rappel</b><br>Bonjour Sophie,<br>sauf erreur de ma part, la facture du 2 décembre reste en attente. Pourriez-vous me confirmer la date de règlement&nbsp;?<br>Belle journée,</div></div>`+COMPOSER()),
+  hud:()=>LV(1,'Discuter')+GAUGE(1)+T(`Tu poses,<br><span class="mk">il répond.</span>`,230,'s')},
+/* 8 niveau 2 : projet (pan latéral) */ {t:10.4,sub:[S[3],3],cam:{s:1,x:60,y:0},scene:()=>CLAUDE(40,430,900,1080,['Reflex IA · Articles','Projets','Artefacts'],
+   `<div class="pj"><h3>📁 Reflex IA · Articles</h3>
+    <div class="pbox"><h6>Instructions du projet</h6><p>Ton direct, phrases courtes, en français. Jamais de données inventées.</p></div>
+    <div class="pbox"><h6>Fichiers</h6>${['SKILL_VOIX_REFLEXIA.md','SKILL_BLOG_FACTORY.md'].map(f=>`<div class="file"><i class="fi"></i>${f}<span class="ok">✓</span></div>`).join('')}
+    <div class="file" style="opacity:.55;transform:translate(160px,-40px) rotate(6deg)"><i class="fi"></i>PUBLISH_QUEUE_COMPARATIFS.md</div></div></div>`,'claude.ai/project'),
+  hud:()=>LV(2,'Projets')+GAUGE(2)+T(`Tes documents,<br><span class="mk">rangés une fois.</span>`,230,'s')},
+/* 9 niveau 2 : fichier posé, nouvelle conversation dans le projet */ {t:12.6,sub:[S[3],10],cam:{s:1.06,x:0,y:-40},scene:()=>CLAUDE(40,430,900,1080,['Reflex IA · Articles','Projets','Artefacts'],
+   `<div class="pj"><h3>📁 Reflex IA · Articles</h3>
+    <div class="pbox"><h6>Instructions du projet</h6><p>Ton direct, phrases courtes, en français. Jamais de données inventées.</p></div>
+    <div class="pbox"><h6>Fichiers · 3</h6>${['SKILL_VOIX_REFLEXIA.md','SKILL_BLOG_FACTORY.md','PUBLISH_QUEUE_COMPARATIFS.md'].map(f=>`<div class="file"><i class="fi"></i>${f}<span class="ok">✓</span></div>`).join('')}</div></div>`+
+   COMPOSER(`Écris l'intro de l'article sur OpenClaw`,true),'claude.ai/project'),
+  hud:()=>LV(2,'Projets')+GAUGE(2)+T(`Tes documents,<br><span class="mk">rangés une fois.</span>`,230,'s')+ST('PLUS RIEN À RECOLLER',500,1290,'st-b',-6)},
+/* 10 niveau 3 : artefact (rack focus chat → outil) */ {t:15.3,sub:[S[4],4],cam:{s:1,x:0,y:0},mini:'C',scene:()=>`<div style="filter:blur(0px)">${CLAUDE(40,430,620,1080,false,
+   `<div class="uq" style="font-size:26px">Fais-moi un calculateur de devis : taux jour × nombre de jours.</div><div class="ans" style="font-size:25px"><img src="${L.claude}"><div>Voilà, il s'ouvre à côté →</div></div>`)}</div>`+
+   `<div class="art" style="left:470px;top:560px;width:580px;filter:blur(5px);opacity:.8"><div class="ah"><span>Artefact</span><span>✕</span></div></div>`,
+  hud:()=>LV(3,'Artefacts')+GAUGE(3)+T(`Un outil,<br><span class="mk c">à côté.</span>`,230,'s')},
+/* 11 niveau 3 : l'outil net, curseur qui règle */ {t:17.6,sub:[S[4],10],cam:{s:1.04,x:-40,y:-20},mini:'C',scene:()=>`<div style="filter:blur(5px);opacity:.7">${CLAUDE(40,430,620,1080,false,
+   `<div class="uq" style="font-size:26px">Fais-moi un calculateur de devis : taux jour × nombre de jours.</div>`)}</div>`+
+   `<div class="art" style="left:380px;top:520px;width:660px"><div class="ah"><span>⧉ Calculateur de devis</span><span>✕</span></div>
+    <div class="sl"><div class="lb"><span>Taux jour</span><span>450 €</span></div><div class="tr"><i style="width:45%"></i><b style="left:45%"></b></div></div>
+    <div class="sl"><div class="lb"><span>Nombre de jours</span><span>6</span></div><div class="tr"><i style="width:60%"></i><b style="left:60%"></b></div></div>
+    <div class="sl"><div class="lb"><span>Remise</span><span>0 %</span></div><div class="tr"><i style="width:2%"></i><b style="left:2%"></b></div></div>
+    <div class="tot"><small>Total HT</small>2 700 €</div></div>`+cursor(660,780),
+  hud:()=>LV(3,'Artefacts')+GAUGE(3)+T(`Un outil,<br><span class="mk c">à côté.</span>`,230,'s')+ST('UTILISABLE TOUT DE SUITE',160,1400,'st-c',-5)},
+/* 12 niveau 4 : connecteurs (orbite) */ {t:20.3,sub:[S[5],4],cam:{s:.98,x:0,y:0,ry:16},mini:'D',scene:()=>BROWSER(40,430,900,860,'claude.ai/settings/connectors',
+   `<div style="padding:30px 34px;background:#FAF9F5;height:calc(100% - 60px)"><div style="font:800 40px Inter;margin-bottom:24px">Connecteurs</div>
+   ${[['gmail','Gmail',1],['gcal','Google Agenda',1],['gdrive','Google Drive',1],['notion','Notion',0]].map(([k,n,on])=>`<div class="conn"><img src="${L[k]}">${n}<span class="tg ${on?'':'no'}"></span></div>`).join('')}</div>`),
+  hud:()=>LV(4,'Connecteurs')+GAUGE(4)+T(`Branché à<br><span class="mk g">tes outils.</span>`,230,'s')},
+/* 13 niveau 4 : il va chercher la réponse */ {t:22.6,sub:[S[5],9],cam:{s:1.03,x:0,y:-30,ry:-10},mini:'D',scene:()=>CLAUDE(40,430,900,1080,null,
+   `<div class="uq">Qu'est-ce que j'ai demain, et un client attend-il une réponse ?</div>
+    <div class="ans"><img src="${L.claude}"><div><span class="chip"><img src="${L.gcal}">Agenda</span><span class="chip"><img src="${L.gmail}">Gmail</span><br>
+    Demain : <b>10:00</b> appel avec Studio Marais, <b>15:30</b> point devis.<br>Oui : Sophie attend ton devis depuis lundi.</div></div>`+COMPOSER()),
+  hud:()=>LV(4,'Connecteurs')+GAUGE(4)+T(`Branché à<br><span class="mk g">tes outils.</span>`,230,'s')},
+/* 14 niveau 5 : skills (dolly-in sur la fiche) */ {t:25.3,sub:[S[6],3],cam:{s:1,x:0,y:0},scene:()=>`<div class="skl" style="left:40px;top:480px;width:900px">
+   <div class="hd"><span class="ico i-sk" style="width:56px;height:56px;font-size:28px">S</span>voix-reflexia / SKILL.md</div>
+   <pre><span class="k">name:</span> voix-reflexia
+<span class="k">description:</span> La voix de Reflex IA :
+  le bâtisseur qui prouve.
+<span class="c"># Règles</span>
+- On part d'une démo, pas d'un chiffre.
+- Testé, compilé ou supposé : toujours dit.
+- Phrases courtes, « c'est pas top » plutôt
+  que « présente des limitations ».</pre></div>`,
+  hud:()=>LV(5,'Skills')+GAUGE(5)+T(`Ta méthode,<br><span class="mk v">une seule fois.</span>`,230,'s')},
+/* 15 niveau 5 : réutilisée à chaque fois */ {t:28.0,sub:[S[6],11],cam:{s:1.08,x:0,y:-50},scene:()=>`<div class="skl" style="left:220px;top:470px;width:640px;transform:scale(.86);transform-origin:top left;opacity:.95"><div class="hd"><span class="ico i-sk" style="width:56px;height:56px;font-size:28px">S</span>voix-reflexia</div></div>`+
+   [['Écris le post LinkedIn',720],['Légende Instagram du reel',930],['Intro de l\'article',1140]].map(([t,y],i)=>`<div class="req" style="left:${90+i*30}px;top:${y}px;width:820px"><span class="ok" style="margin:0;width:52px;height:52px;font-size:28px">✓</span><div>${t}<small>skill voix-reflexia appliquée</small></div></div>`).join('')+
+   `<div class="flowv" style="left:520px;top:640px;height:80px"></div>`,
+  hud:()=>LV(5,'Skills')+GAUGE(5)+T(`Réutilisée<br><span class="mk v">à chaque fois.</span>`,230,'s')},
+/* 16 gratuit : zoom arrière sur la tour, 1–5 verts */ {t:30.6,sub:[S[7],4],cam:{s:.9,x:0,y:-10},scene:()=>TOWER({0:'free',1:'free',2:'free',3:'free',4:'free'},{names:true}),
+  hud:()=>T(`Jusqu'ici :<br><span class="mk g">gratuit.</span>`,170)+ST('5 NIVEAUX',640,380,'st-g',-7)},
+/* 17 niveau 6 : déléguer un dossier (whip-pan vers l'ordi) */ {t:32.5,sub:[S[8],5],cam:{s:1,x:0,y:0},mini:'E',scene:()=>MAC(40,520,910,0,`<div class="menubar"><b></b><b>Claude</b><span>Fichier</span><span>Édition</span><span style="margin-left:auto">mer. 17 déc.</span></div>
+   <div style="display:flex;height:calc(100% - 30px);background:#FAF9F5"><div style="width:44%;padding:18px;border-right:1px solid #E6E2D8">
+   <div class="uq" style="font-size:22px;padding:12px 16px">Classe mes devis 2026 par client et fais le point des montants.</div>
+   <div class="step" style="font-size:22px"><span class="ok" style="margin:0;width:30px;height:30px">✓</span>18 fichiers lus</div>
+   <div class="step" style="font-size:22px"><span class="w" style="width:30px;height:30px"></span>Classement par client…</div>
+   <div class="step dim" style="font-size:22px"><span class="o" style="width:30px;height:30px"></span>Tableau des montants</div></div>
+   <div style="flex:1;padding:18px"><div style="font:800 24px Inter;color:#6B6A66">📁 Devis 2026 · 18 fichiers</div><div class="fgrid">${'<i></i>'.repeat(12)}</div></div></div>`),
+  hud:()=>LV(6,'Déléguer')+GAUGE(6,true)+T(`Tu lui confies<br><span class="mk c">un dossier.</span>`,230,'s')},
+/* 18 niveau 6 : capot fermé, le téléphone continue (rack focus) */ {t:35.0,sub:[S[8],9],cam:{s:1.02,x:0,y:0},mini:'E',scene:()=>`<div style="filter:blur(6px);opacity:.75">${MAC(40,1020,620,-90)}</div><div class="abs" style="left:150px;top:1470px;font:800 30px Inter;color:#8C93A6">ordi fermé</div>`+
+   PHONE(560,430,440,`<div class="app"><div class="ahd"><img src="${L.claude}">Claude</div><div class="abr" style="font-family:Inter">Devis 2026</div>
+   <div class="ubub" style="font-size:22px">Classe mes devis 2026 par client…</div>
+   <div class="tool" style="font-family:Inter"><span class="c">✓</span>18 fichiers lus</div><div class="tool" style="font-family:Inter"><span class="c">✓</span>Classés par client</div><div class="tool" style="font-family:Inter"><span class="w"></span>Tableau des montants…</div>
+   <div style="margin-top:16px"><span class="live"><i></i>En cours</span></div><div class="comp">Répondre à Claude…</div></div>`,0),
+  hud:()=>LV(6,'Déléguer')+GAUGE(6,true)+T(`Ordi fermé,<br><span class="mk c">il continue.</span>`,230,'s')},
+/* 19 niveau 7 : planifier (tilt vers le bas) */ {t:37.1,sub:[S[9],4],cam:{s:1,x:0,y:40},scene:()=>`<div class="modal" style="left:40px;top:470px;width:900px"><h4><span class="ico i-mem" style="width:58px;height:58px;font-size:28px">⏱</span>Tâche planifiée</h4>
+   <div class="fld"><label>Tâche</label><div class="in">Fais-moi le bilan de la semaine : devis envoyés, relances à faire.</div></div>
+   <div class="fld"><label>Jours</label><div class="days">${['L','M','M','J','V','S','D'].map((d,i)=>`<span class="${i===0?'on':''}">${d}</span>`).join('')}</div></div>
+   <div class="fld"><label>Heure</label><div class="in" style="width:220px;font:800 40px Inter">08:00</div></div>
+   <div style="display:flex;justify-content:flex-end"><span class="btn">Planifier</span></div></div>`+cursor(800,1080),
+  hud:()=>LV(7,'Planifier')+GAUGE(7,true)+T(`Tu choisis<br><span class="mk">l'heure.</span>`,230,'s')},
+/* 20 niveau 7 : lundi 08:00, le bilan arrive */ {t:39.3,sub:[S[9],8],cam:{s:1.05,x:0,y:-30},scene:()=>PHONE(170,430,600,`<div class="lock"><div class="dt">lundi 22 décembre</div><div class="tm">08:00</div>
+   <div class="ntf" style="top:470px"><img src="${L.claude}"><div><b>Claude · maintenant</b><p>Ton bilan de la semaine est prêt : 4 devis envoyés, 2 relances à faire.</p></div></div></div>`,0),
+  hud:()=>LV(7,'Planifier')+GAUGE(7,true)+T(`La tâche tourne<br><span class="mk">toute seule.</span>`,230,'s')},
+/* 21 niveau 8 : Claude Code (grue jusqu'au sommet, premier terminal) */ {t:41.3,sub:[S[10],5],cam:{s:1,x:0,y:0},mini:'F',scene:()=>WIN(40,450,900,880,'reflex-ia — claude',TERM([
+   `<span class="or">✻</span> Welcome to <b>Claude Code</b>!`,``,`<span class="dm">&gt;</span> Vérifie le site puis publie`,``,
+   `<span class="gr">⏺</span> <b>Bash</b>(npm run build)`,`  <span class="dm">⎿</span>  <span class="gr">✅ Liens internes + frontmatter OK</span>`,`     <span class="dm">(132 fichiers, 132 permalinks vérifiés)</span>`,
+   `<span class="gr">⏺</span> <b>Bash</b>(git push)`,`  <span class="dm">⎿</span>  cdab3f8 blog: combien coûte OpenClaw,`,`     prix réel et alternatives (2026)`])),
+  hud:()=>LV(8,'Claude Code')+GAUGE(8,true)+T(`Il construit<br><span class="mk v">ton logiciel.</span>`,230,'s')},
+/* 22 preuve : ce site (whip) */ {t:44.7,sub:[S[11],2],cam:{s:1,x:0,y:0},mini:'F',scene:()=>BROWSER(40,450,900,900,'reflexi-ai.com/blog',`<div class="site">
+   <div class="nv"><b>Reflex<i>·</i>IA</b><span>Outils IA</span><span>Comparatifs</span><span>Guides</span></div>
+   <div class="hdr"><div class="crumb">Accueil › Agents IA</div><h1>Combien coûte OpenClaw ? Prix réel et alternatives (2026)</h1><span class="pill">Agents IA auto-hébergés</span></div>
+   ${[90,82,88,60].map(w=>`<div class="ln" style="width:${w}%"></div>`).join('')}</div>`)+
+   `<div class="win dark" style="left:360px;top:1130px;width:560px;height:260px;transform:rotate(-2deg)"><div class="tb"><i class="tl r"></i><i class="tl y"></i><i class="tl g"></i><div class="ti">claude</div></div>${TERM([`<span class="gr">⏺</span> <b>Bash</b>(git push)`,`  <span class="dm">⎿</span>  main → déployé`])}</div>`,
+  hud:()=>LV(8,'Claude Code')+GAUGE(8,true)+T(`<span class="mk c">Ce site,</span><br>construit comme ça.`,230,'s')+ST('TESTÉ ICI',90,1250,'st-b',-8)},
+/* 23 Pro : zoom arrière, 6–8 dorés */ {t:47.7,sub:[S[12],6],cam:{s:.9,x:0,y:-10},mini:'G',scene:()=>TOWER({0:'free',1:'free',2:'free',3:'free',4:'free',5:'pro',6:'pro',7:'pro'},{names:true})+
+   `<div class="fpt" style="left:150px;top:1700px">Pro · 20 $/mois (prix affiché sur claude.com, hors taxes)</div>`,
+  hud:()=>T(`6 · 7 · 8 :<br><span class="mk">avec Pro.</span>`,170)},
+/* 24 CTA + boucle : miroir de la couverture */ {t:50.8,sub:[S[13],4],cam:{s:.8,x:0,y:-40},mini:'G',scene:()=>TOWER({0:'free',1:'free',2:'free',3:'free',4:'free',5:'pro',6:'pro',7:'pro'},{names:true}),
+  hud:()=>T(`Tu es à<br><span class="mk">quel niveau ?</span>`,170)+`<div class="gold" style="top:1395px;--sh:58%">🔖 Enregistre-le</div>`},
+];
+window.FRAMES=FR.map(f=>f.t);window.MINI=FR.map(f=>f.mini||'');
+window.__render=i=>{const f=FR[i];W.innerHTML=f.scene();HUD.innerHTML=f.hud?f.hud():'';
+ const c=Object.assign({s:1,x:0,y:0,rx:0,ry:0,blur:0,streak:0,streakV:0},f.cam);
+ W.style.transform=`translate(${c.x}px,${c.y}px) scale(${c.s}) rotateX(${c.rx}deg) rotateY(${c.ry}deg)`;
+ W.style.transformStyle=(c.rx||c.ry)?'preserve-3d':'flat';W.style.filter=c.blur?`blur(${c.blur}px)`:'none';
+ STR.style.display=(c.streak||c.streakV)?'block':'none';STR.style.transform=c.streakV?'rotate(90deg) scale(2)':'none';
+ if(f.sub)setSub(f.sub[0],f.sub[1]);else setSub(null)};
+</script></body></html>

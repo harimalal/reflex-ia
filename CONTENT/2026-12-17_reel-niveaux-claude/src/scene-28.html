@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°28 « Tu utilises Claude… au niveau 1 ? » — planche v2 (DA « interface Claude + zoom », CONTENT/REELS_COMMUN/DA_INTERFACE_ZOOM.md).
+  Fil conducteur : la fenêtre Claude avec 8 ONGLETS (un par niveau) ; chaque niveau = l'onglet s'ouvre (clic),
+  la commande s'écrit lettre par lettre dans le champ de Claude (zoom caméra), un workflow s'anime (≤ 1,5 s),
+  puis un RÉSULTAT ABOUTI (mail rédigé, devis chiffré, simulateur rempli, tableau, rapport qui défile, site fini).
+  Données d'exemple FICTIVES (freelance fictif « Atelier Nova », clients fictifs Café des Arts, Studio Lumen, Maison Céleste) :
+  démonstration, jamais présentée comme un résultat réel. Seule preuve réelle : le site reflexi-ai.com (niveau 8).
+  Interfaces reproduites (reconstitutions) : claude.ai, Gmail, Google Agenda, Claude sur ordinateur (Cowork), app iOS, claude.ai/code.
+-->
+<link rel="stylesheet" href="base.css">
+<style>
+body{background:linear-gradient(170deg,#F3F6FB 0%,#F5F2FC 45%,#F0F6FC 100%)}
+.lvl{position:absolute;left:40px;top:70px;display:flex;align-items:center;gap:14px;background:#fff;border-radius:40px;padding:10px 26px 10px 10px;font:900 34px Inter;letter-spacing:-.02em;box-shadow:0 18px 32px -14px rgba(40,40,70,.3);z-index:30}
+.lvl b{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:32px;background:linear-gradient(150deg,#8FB6F7,#6E8FF0)}
+.lvl.pro b{background:linear-gradient(160deg,#F6DC7E,#C9962F);color:#3A2705}.lvl em{font-style:normal;font-weight:700;color:#7A8194;font-size:28px}
+.prog{position:absolute;right:40px;top:92px;display:flex;gap:8px;z-index:30}.prog i{width:44px;height:14px;border-radius:7px;background:#DDE2EE}.prog i.d{background:#7FB2F5}.prog i.p{background:#E1B94A}
+.ttl{position:absolute;left:30px;right:30px;text-align:center;font:900 76px/1.02 Inter;letter-spacing:-.045em;color:#0E1220;z-index:30}
+.ttl.s{font-size:64px}
+/* champ de Claude en grand */
+.pbar{position:absolute;border-radius:36px;background:#fff;border:3px solid #EDE7E1;box-shadow:0 0 0 8px rgba(127,178,245,.55),0 30px 60px -20px rgba(40,38,34,.28);display:flex;align-items:flex-start;gap:20px;padding:24px 26px;z-index:25}
+.pbar img.lg{width:56px;height:56px;flex:none;margin-top:2px}
+.pbar .tx{flex:1;font:700 38px/1.25 Inter;color:#1F1E1D}.pbar .tx.plh{color:#A8A39A;font-weight:500}
+.pbar .caret{display:inline-block;width:4px;height:42px;background:#D97757;vertical-align:-8px;margin-left:3px}
+.pbar .sd{width:90px;height:90px;border-radius:26px;background:#D97757;flex:none;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(40,38,34,.28);align-self:center}
+.att{display:inline-flex;align-items:center;gap:10px;background:#F4F2EE;border:2px solid #E4DFD8;border-radius:12px;padding:6px 14px;font:700 24px Inter;color:#3A3833;margin:12px 10px 0 0}
+/* navigateur à onglets */
+.bw{position:absolute;border-radius:28px;overflow:hidden;background:#fff;border:1px solid rgba(0,0,0,.1);box-shadow:0 70px 100px -40px rgba(20,20,50,.42),0 20px 30px -12px rgba(20,20,50,.2)}
+.tabs{height:70px;background:#E6E9F0;display:flex;align-items:flex-end;gap:4px;padding:0 14px}
+.tabs .dots{display:flex;gap:10px;align-self:center;margin-right:10px}.tabs .dots i{width:16px;height:16px;border-radius:50%}
+.tab{height:54px;display:flex;align-items:center;gap:9px;padding:0 14px;border-radius:16px 16px 0 0;font:700 20px Inter;color:#6B7180;white-space:nowrap;min-width:0;flex:1;overflow:hidden}
+.tab img{width:24px;height:24px;flex:none}.tab.on{background:#fff;color:#1B1A18}.tab.lk{color:#A9AFBD}.tab .n{width:28px;height:28px;border-radius:9px;background:#D5DAE6;color:#fff;display:flex;align-items:center;justify-content:center;font:900 16px Inter;flex:none}
+.tab.f .n{background:#3DB37A}.tab.p .n{background:#D9A92F}.tab.on .n{background:#6E8FF0}
+.tab.big{font-size:26px;height:62px}.tab.big .n{width:36px;height:36px;font-size:20px}
+.urlb{height:58px;display:flex;align-items:center;gap:14px;padding:0 22px;border-bottom:1px solid #E3E5EA;background:#fff}
+.urlb .u{flex:1;height:40px;border-radius:20px;background:#F1F3F6;display:flex;align-items:center;padding:0 18px;font:600 21px Inter;color:#4A5060}
+.pg{position:absolute;left:0;right:0;top:128px;bottom:0;overflow:hidden}
+/* claude.ai */
+.cl{display:flex;height:100%;background:#FAF9F5;font-family:Inter}
+.cl .sd{width:230px;background:#F3F1EA;border-right:1px solid #E6E2D8;padding:20px 14px;font:600 20px Inter;color:#3D3B36}
+.cl .sd .lg{display:flex;align-items:center;gap:10px;font:800 25px Inter;margin-bottom:20px}.cl .sd .lg img{width:32px}
+.cl .sd .it{padding:10px 12px;border-radius:12px;margin-bottom:4px;line-height:1.25}.cl .sd .it.on{background:#E7E3D8}
+.cl .sd small{display:block;font:600 17px Inter;color:#9A968C;margin:16px 12px 6px;text-transform:uppercase;letter-spacing:.05em}
+.cl .mn{flex:1;position:relative;padding:28px 30px 0;overflow:hidden}
+.uq{margin-left:auto;width:fit-content;max-width:86%;background:#EFEBE1;border-radius:26px;padding:16px 22px;font:600 27px/1.35 Inter;color:#1B1A18;margin-bottom:20px}
+.ans{display:flex;gap:14px;font:500 26px/1.5 Inter;color:#2A2925}.ans>img{width:40px;height:40px;flex:none;margin-top:4px}
+.doc{background:#fff;border:2px solid #ECE8DE;border-radius:20px;padding:22px 26px;font:500 25px/1.5 Inter;color:#2A2925;box-shadow:0 20px 40px -26px rgba(40,40,70,.3)}
+.doc b{color:#0E1220}.doc .h{font:800 30px Inter;color:#0E1220;margin-bottom:8px}
+.btns{display:flex;gap:12px;margin-top:16px}.btns span{font:700 21px Inter;border:2px solid #E4E0D6;border-radius:14px;padding:8px 16px;color:#4A4842;background:#fff}
+/* devis */
+.dv{background:#fff;border-radius:22px;box-shadow:0 40px 70px -30px rgba(40,40,70,.4);border:2px solid #ECE8DE;padding:30px 32px;font-family:Inter}
+.dv .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px}
+.dv .brandn{font:900 34px Inter;letter-spacing:-.02em;color:#2F3A8F}.dv .brandn i{font-style:normal;color:#D97757}
+.dv .meta{font:600 20px/1.45 Inter;color:#6B7180;text-align:right}
+.dv h5{font:900 38px Inter;color:#0E1220;margin-bottom:6px}.dv .cli{font:600 22px Inter;color:#6B7180;margin-bottom:18px}
+.dv table{width:100%;border-collapse:collapse;font:600 23px Inter;color:#2A2925}
+.dv th{text-align:left;font:800 18px Inter;color:#8A90A0;text-transform:uppercase;letter-spacing:.05em;padding:8px 0;border-bottom:2px solid #EEF0F5}
+.dv td{padding:11px 0;border-bottom:1px solid #F0F1F5}.dv td.r,.dv th.r{text-align:right}
+.dv .totl{display:flex;justify-content:flex-end;gap:30px;margin-top:16px;font:900 36px Inter;color:#0E1220}.dv .totl span{font:700 22px Inter;color:#6B7180;align-self:center}
+/* workflow */
+.wf{position:absolute;display:flex;align-items:center;gap:0;z-index:28;background:rgba(255,255,255,.92);border:3px solid #fff;border-radius:34px;padding:18px 22px;box-shadow:0 40px 60px -30px rgba(40,40,80,.4)}
+.wf .c{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid #E6E9F2;border-radius:22px;padding:12px 18px;font:800 25px Inter;color:#1B1A18;white-space:nowrap}
+.wf .c img{width:38px;height:38px}.wf .c.ok{border-color:#9BDDB8;background:#F0FBF5}.wf .c.run{border-color:#BFD3FA;background:#F3F7FF}
+.wf .a{width:70px;height:10px;border-radius:5px;margin:0 10px;background:#E1E6F0;position:relative;overflow:hidden}.wf .a i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:linear-gradient(90deg,#7FB2F5,#6E8FF0)}
+.wf .a:after{content:'';position:absolute;right:-2px;top:-7px;border:12px solid transparent;border-left-color:#C9D3E6}
+.chk{width:34px;height:34px;border-radius:50%;background:#DDF4E6;color:#1F8A55;font:900 20px Inter;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.spin{width:34px;height:34px;border-radius:50%;border:5px solid #E1E6F0;border-top-color:#6E8FF0;flex:none}
+/* artefact */
+.af{background:#fff;border:2px solid #E8E4DA;border-radius:24px;box-shadow:0 40px 60px -30px rgba(40,40,70,.35);padding:24px 26px;font-family:Inter}
+.af .ah{display:flex;align-items:center;justify-content:space-between;font:800 22px Inter;color:#6B6A66;margin-bottom:14px}
+.kpis{display:flex;gap:14px;margin-bottom:16px}.kpi{flex:1;background:#F6F8FC;border-radius:18px;padding:14px 16px}.kpi small{display:block;font:700 18px Inter;color:#7A8194}.kpi b{font:900 38px Inter;color:#0E1220;letter-spacing:-.02em}.kpi b.g{color:#1F8A55}.kpi b.r{color:#C4573D}
+.chart{height:250px;display:flex;align-items:flex-end;gap:16px;padding:10px 6px 0;border-bottom:2px solid #EEF0F5;position:relative}
+.chart .b{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font:700 17px Inter;color:#7A8194}
+.chart .b i{width:100%;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,#9CC0FA,#6E8FF0)}.chart .b i.o{background:linear-gradient(180deg,#F5B7A3,#D97757)}
+.sl{margin:16px 0 4px}.sl .lb{display:flex;justify-content:space-between;font:700 23px Inter;color:#2A2925;margin-bottom:12px}
+.sl .tr{height:12px;border-radius:6px;background:#ECE8DE;position:relative}.sl .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:#6E8FF0}
+.sl .tr b{position:absolute;top:-12px;width:36px;height:36px;border-radius:50%;background:#fff;border:4px solid #6E8FF0;margin-left:-18px}
+/* gmail / agenda */
+.gm{display:flex;height:100%;background:#F6F8FC;font-family:Inter}
+.gm .sd{width:200px;padding:18px 14px;font:600 20px Inter;color:#3C4043}.gm .sd .cp{display:inline-flex;align-items:center;gap:10px;background:#C2E7FF;border-radius:18px;padding:14px 20px;font:700 21px Inter;margin-bottom:16px}
+.gm .sd .it{padding:9px 14px;border-radius:0 18px 18px 0}.gm .sd .it.on{background:#D3E3FD;font-weight:800}
+.gm .ml{flex:1;background:#fff;border-radius:18px 0 0 0;padding:22px 26px;font:500 24px/1.5 Inter;color:#202124}
+.mrow{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #EEF0F3;font:600 22px Inter;color:#202124}.mrow b{width:180px;flex:none}.mrow span{color:#5F6368;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmpz{position:absolute;right:24px;bottom:0;width:640px;background:#fff;border-radius:16px 16px 0 0;box-shadow:0 10px 40px rgba(0,0,0,.22);font:500 23px/1.5 Inter;color:#202124;overflow:hidden}
+.cmpz .hd{background:#404040;color:#fff;font:700 21px Inter;padding:12px 18px}.cmpz .bd{padding:14px 20px}.cmpz .bd .f{border-bottom:1px solid #EEF0F3;padding:6px 0;color:#5F6368;font-size:21px}
+.cmpz .send{display:inline-block;margin:6px 20px 18px;background:#0B57D0;color:#fff;border-radius:20px;padding:10px 26px;font:700 21px Inter}
+.agd{position:absolute;background:#fff;border-radius:22px;box-shadow:0 40px 60px -30px rgba(40,40,80,.45);padding:20px 22px;font-family:Inter}
+.agd h6{font:800 24px Inter;color:#3C4043;margin-bottom:12px;display:flex;align-items:center;gap:10px}.agd h6 img{width:32px}
+.ev{border-left:7px solid #1A73E8;background:#E8F0FE;border-radius:10px;padding:10px 14px;margin-bottom:10px;font:700 22px Inter;color:#174EA6}.ev small{display:block;font:600 18px Inter;color:#5F6368}
+.ev.o{border-color:#E37400;background:#FEEFE3;color:#8A4A00}
+/* skills : 2 dossiers */
+.fd{position:absolute;width:420px;height:300px}
+.fd .tb2{position:absolute;left:0;top:0;width:45%;height:64px;border-radius:30px 30px 0 0;background:linear-gradient(180deg,#C3B5FA,#A795F2)}
+.fd .fr{position:absolute;left:0;right:0;top:40px;bottom:0;border-radius:30px;background:linear-gradient(165deg,#EEE9FF,#CFC3FB 55%,#B6A6F6);box-shadow:0 50px 60px -30px rgba(80,60,180,.45),inset 0 6px 12px rgba(255,255,255,.7);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.fd .fr b{font:800 34px 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#2E2470}.fd .fr small{font:700 22px Inter;color:#5B4BB0}
+.fd.b .tb2{background:linear-gradient(180deg,#A3E2C1,#78CFA2)}.fd.b .fr{background:linear-gradient(165deg,#E6F8EE,#BDEBD2 55%,#93DBB4);box-shadow:0 50px 60px -30px rgba(30,120,80,.4),inset 0 6px 12px rgba(255,255,255,.7)}.fd.b .fr b{color:#14503A}.fd.b .fr small{color:#1F8A55}
+.md{position:absolute;background:#fff;border-radius:26px;border:3px solid #fff;box-shadow:0 60px 80px -40px rgba(40,40,70,.4);overflow:hidden}
+.md .hd{display:flex;align-items:center;gap:12px;padding:16px 22px;background:#F4F1FE;border-bottom:2px solid #E7E1FB;font:800 26px 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#4B3BA8}
+.md pre{font:500 25px/1.55 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#2A2E3A;padding:18px 24px;white-space:pre-wrap}.md pre .k{color:#8A3FBE;font-weight:800}.md pre .c{color:#7A8194}
+.badge{position:absolute;display:inline-flex;align-items:center;gap:12px;background:#fff;border:3px solid #C9BDF8;border-radius:24px;padding:12px 20px;font:800 26px Inter;color:#4B3BA8;box-shadow:0 30px 40px -24px rgba(80,60,180,.5);z-index:29}
+/* cowork / finder / tableur */
+.fnd{display:flex;height:100%;background:#fff;font-family:Inter}
+.fnd .sd{width:200px;background:#F1F1F4;padding:16px 12px;font:600 19px Inter;color:#4A4A52}.fnd .sd .it{padding:7px 10px;border-radius:8px}.fnd .sd .it.on{background:#DCDCE3}
+.fnd .mn{flex:1;padding:18px 20px}
+.dir{display:flex;align-items:center;gap:14px;padding:11px 12px;border-radius:10px;font:600 23px Inter;color:#1B1A18}.dir.on{background:#E3ECFD}
+.dir i{width:40px;height:30px;border-radius:5px 5px 7px 7px;background:#5AA7F5;position:relative;flex:none}.dir i:before{content:'';position:absolute;left:0;top:-6px;width:16px;height:8px;border-radius:4px 4px 0 0;background:#5AA7F5}
+.dir.f i{width:28px;height:36px;border-radius:4px;background:#fff;border:2px solid #D2D2DA}.dir.f i:before{display:none}
+.dir em{margin-left:auto;font-style:normal;font:600 19px Inter;color:#8A8A94}
+.sh{font-family:Inter;background:#fff}.sh .bar2{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#F3F7F4;border-bottom:1px solid #DDE5DF;font:800 21px Inter;color:#1E7145}
+.sh table{width:100%;border-collapse:collapse;font:600 21px Inter;color:#202124}.sh th{background:#F1F3F4;font:800 18px Inter;color:#5F6368;padding:9px 12px;border:1px solid #E1E3E6;text-align:left}
+.sh td{padding:9px 12px;border:1px solid #E8EAED}.sh td.r{text-align:right}.sh tr.sumr td{font-weight:900;background:#F3F7FF}
+.stt{display:inline-block;border-radius:8px;padding:2px 10px;font:800 17px Inter}.stt.g{background:#DDF4E6;color:#1F8A55}.stt.o{background:#FDEBD9;color:#A4551A}.stt.r{background:#FDE2E0;color:#B42318}
+/* rapport */
+.rp{font-family:Inter;background:#fff;padding:26px 30px}
+.rp h3{font:900 40px Inter;letter-spacing:-.02em;color:#0E1220}.rp .sub2{font:600 21px Inter;color:#7A8194;margin:4px 0 18px}
+.rp h4{font:800 25px Inter;color:#0E1220;margin:18px 0 10px}
+.rp ul{font:500 23px/1.55 Inter;color:#2A2925;padding-left:28px}
+/* téléphone écran verrouillé */
+.lock{position:absolute;inset:0;background:linear-gradient(180deg,#2B3A67 0%,#6A5A9E 55%,#D99A8B 100%)}
+.lock .tm{position:absolute;left:0;right:0;top:150px;text-align:center;font:300 190px/1 Inter;color:#fff;letter-spacing:-.04em}
+.lock .dt{position:absolute;left:0;right:0;top:118px;text-align:center;font:600 30px Inter;color:rgba(255,255,255,.85)}
+.ntf{position:absolute;left:22px;right:22px;border-radius:32px;background:rgba(255,255,255,.82);padding:20px 22px;display:flex;gap:16px;align-items:flex-start;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.ntf img{width:58px;height:58px;border-radius:15px;background:#fff;padding:8px}.ntf b{display:block;font:800 24px Inter;color:#1B1A18}.ntf p{font:500 24px/1.3 Inter;color:#2A2925;margin-top:4px}
+/* agents */
+.agt{position:absolute;width:300px;border-radius:34px;background:#fff;border:3px solid #fff;padding:22px 22px 20px;box-shadow:0 60px 80px -40px rgba(40,40,70,.4),0 14px 24px -10px rgba(40,40,70,.14);font-family:Inter;z-index:27}
+.agt .av{width:88px;height:88px;border-radius:28px;display:flex;align-items:center;justify-content:center;font:900 44px Inter;color:#fff;margin-bottom:12px;box-shadow:inset 0 6px 10px rgba(255,255,255,.45),0 14px 20px -10px rgba(40,40,90,.45)}
+.agt h5{font:900 40px Inter;letter-spacing:-.03em;color:#0E1220}.agt p{font:600 22px/1.35 Inter;color:#5A6275;margin-top:6px}
+.agt .out{margin-top:14px;border-radius:16px;background:#F6F8FC;padding:10px 12px;font:700 20px Inter;color:#2A2925;display:flex;align-items:center;gap:10px}
+/* site fini */
+.site{height:100%;background:#fff;font-family:Inter}
+.nova .nv{display:flex;align-items:center;gap:26px;padding:22px 34px;font:700 22px Inter;color:#3A3D48}.nova .nv b{font:900 32px Inter;color:#2F3A8F;margin-right:auto}.nova .nv b i{font-style:normal;color:#D97757}
+.nova .hero{margin:6px 24px;border-radius:28px;padding:40px 36px;background:linear-gradient(140deg,#E9EEFF,#F7E9F3 60%,#FFF1EA);position:relative;overflow:hidden}
+.nova .hero h1{font:900 60px/1.02 Inter;letter-spacing:-.04em;color:#151A3D}.nova .hero p{font:600 25px/1.4 Inter;color:#4B5270;margin:16px 0 24px;max-width:560px}
+.nova .cta{display:inline-block;background:#2F3A8F;color:#fff;border-radius:18px;padding:16px 28px;font:800 25px Inter}
+.nova .srv{display:flex;gap:14px;margin:20px 24px}.nova .srv div{flex:1;border-radius:20px;background:#F6F8FC;padding:18px;font:800 23px Inter;color:#151A3D}.nova .srv small{display:block;font:600 18px Inter;color:#6B7180;margin-top:6px}
+.blogp .nv{display:flex;align-items:center;gap:24px;padding:20px 30px;border-bottom:1px solid #EEE;font:700 21px Inter;color:#3A3D48}.blogp .nv b{font:900 30px Inter;color:#0E1220;margin-right:auto}.blogp .nv b i{font-style:normal;color:#E5484D}
+.blogp .hdr{padding:28px 32px}.blogp .crumb{font:600 20px Inter;color:#8A90A0;margin-bottom:12px}.blogp h1{font:900 48px/1.08 Inter;letter-spacing:-.03em;color:#0E1220}
+.blogp .pill{display:inline-block;margin-top:16px;font:800 20px Inter;color:#3D67C9;background:#E6EEFD;border-radius:14px;padding:8px 14px}
+.blogp p{font:500 24px/1.55 Inter;color:#3A3F4E;padding:0 32px}
+.fpt{position:absolute;font:600 22px Inter;color:#8A90A0}
+.tabzoom{position:absolute;display:flex;flex-direction:column;gap:14px;z-index:26}
+.tz{display:flex;align-items:center;gap:20px;background:#fff;border-radius:28px;padding:14px 26px 14px 14px;font:900 44px Inter;letter-spacing:-.02em;color:#0E1220;box-shadow:0 30px 50px -28px rgba(40,40,80,.4);border:3px solid #fff}
+.tz .n{width:72px;height:72px;border-radius:22px;display:flex;align-items:center;justify-content:center;font:900 40px Inter;color:#fff;background:#C9CEDC}
+.tz.f .n{background:linear-gradient(150deg,#8EE0B6,#36B37A)}.tz.p .n{background:linear-gradient(160deg,#FFF1B8,#E9C14E 40%,#C9962F);color:#3A2705}.tz.on .n{background:linear-gradient(150deg,#9CC0FA,#5E8BEB)}
+.tz.lk{color:#A3AABB;background:#F2F3F7}.tz .e{margin-left:auto}
+.tg2{font:900 24px Inter;letter-spacing:.04em;border-radius:16px;padding:8px 14px}.tg2.g{background:#DDF4E6;color:#1F8A55}.tg2.p{background:linear-gradient(160deg,#FFF1B8,#F2CF63);color:#5A3E05}
+</style></head><body>
+<div id="bg"></div>
+<div id="cam"><div id="world"></div><div id="streak"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const W=document.getElementById('world'),HUD=document.getElementById('hud'),BGd=document.getElementById('bg'),STR=document.getElementById('streak');
+const sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+const L={claude:'assets/claude.png',gh:'assets/github.png',gmail:'assets/gmail.png',gcal:'assets/gcal.png',gdrive:'assets/gdrive.png',notion:'assets/notion.png'};
+BGd.innerHTML=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;background:#DCE4FA;opacity:.9"></div>
+<div class="halo" style="left:560px;top:900px;width:900px;height:900px;background:#D3EAF5;opacity:.8"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;background:#EEDFF0;opacity:.85"></div>`;
+</script>
+<script src="base.js"></script>
+<script>
+const EM=k=>`<img src="assets/emoji/${k}.png" style="width:1em;height:1em;vertical-align:-.14em">`;
+const S=["Tu utilises Claude… au niveau 1 ?","Il y en a huit. On monte.","Un : tu poses une question, il répond.",
+"Deux : les projets. Tu y ranges tes documents et tes consignes.","Trois : les artefacts. Tu demandes un outil, il apparaît à côté.",
+"Quatre : il se branche à ta messagerie, ton agenda, ton Drive.","Cinq : les skills. Ta méthode, expliquée une fois, réutilisée à chaque fois.",
+"Et jusqu'ici… c'est gratuit.","Six : tu lui confies un dossier. Ordi fermé, il continue.","Sept : tu choisis l'heure, la tâche tourne toute seule.",
+"Huit : Claude Code. Il construit ton logiciel.","Ce site, je l'ai construit comme ça.","Six, sept, huit : avec l'abonnement Pro.","Enregistre… et dis-moi ton niveau."];
+const NAMES=['Discuter','Projets','Artefacts','Connecteurs','Skills','Déléguer','Planifier','Claude Code'];
+const SEND='<svg viewBox="0 0 48 48" width="52" height="52"><path d="M24 36V13M13 23l11-11 11 11" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const LK='<svg width="18" height="22" viewBox="0 0 16 20"><rect x="1" y="8" width="14" height="11" rx="3" fill="#B7BDCB"/><path d="M4 8V6a4 4 0 0 1 8 0v2" stroke="#B7BDCB" stroke-width="2.4" fill="none"/></svg>';
+/* onglets : st = tableau d'états par niveau ('on','f','p','lk','') ; extra = onglets d'outils */
+function TABS(cur,st,extra=[],big=false){const dots=`<div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>`;
+ const lv=NAMES.map((n,k)=>{const s=k===cur?'on':(st[k]||'lk');return `<div class="tab ${s} ${big?'big':''}"><span class="n">${k+1}</span>${s==='lk'?LK:''}${k===cur||!extra.length?n:''}</div>`}).join('');
+ const ex=extra.map(([ic,n,on])=>`<div class="tab ${on?'on':''}" style="flex:none;max-width:260px"><img src="${L[ic]}">${n}</div>`).join('');
+ return `<div class="tabs">${dots}${extra.length?`<div class="tab ${extra.some(e=>e[2])?'':'on'}" style="flex:none"><img src="${L.claude}">Claude · ${NAMES[cur]}</div>`+ex:lv}</div>`}
+const BW=(x,y,w,h,tabs,url,inner,extra='')=>`<div class="bw" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${extra}">${tabs}<div class="urlb"><span style="font:700 24px Inter;color:#8A90A0">‹ ›</span><div class="u">${url}</div></div><div class="pg">${inner}</div></div>`;
+const PBAR=(x,y,w,txt,typed=true,att='',caret=true)=>`<div class="pbar" style="left:${x}px;top:${y}px;width:${w}px"><img class="lg" src="${L.claude}"><div class="tx ${typed?'':'plh'}">${txt}${caret&&typed?'<span class="caret"></span>':''}${att}</div><div class="sd">${SEND}</div></div>`;
+const ATT=(ic,n)=>`<br><span class="att">${ic}${n}</span>`;
+const LV=(n)=>`<div class="lvl ${n>5?'pro':''}"><b>${n}</b>${NAMES[n-1]}<em>/8</em></div><div class="prog">${[1,2,3,4,5,6,7,8].map(k=>`<i class="${k<=n?(k>5?'p':'d'):''}"></i>`).join('')}</div>`;
+const TT=(h,top=170,c='')=>`<div class="ttl ${c}" style="top:${top}px">${h}</div>`;
+const CL=(side,main)=>`<div class="cl"><div class="sd"><div class="lg"><img src="${L.claude}">Claude</div>${side}</div><div class="mn">${main}</div></div>`;
+const SIDE=(on=0,proj=false)=>`<div class="it ${on===0?'on':''}">+ Nouvelle conversation</div><div class="it ${on===1?'on':''}">Projets</div><div class="it ${on===2?'on':''}">Artefacts</div><small>Récents</small><div class="it">Relance Café des Arts</div><div class="it">Devis Studio Lumen</div>${proj?'<small>Projet</small><div class="it on">Atelier Nova</div>':''}`;
+const WF=(x,y,steps,fill)=>`<div class="wf" style="left:${x}px;top:${y}px">${steps.map((s,i)=>(i?`<div class="a"><i style="width:${Math.max(0,Math.min(1,fill-i+1))*100}%"></i></div>`:'')+`<div class="c ${i<fill?'ok':i===Math.floor(fill)?'run':''}">${s}${i<fill?' <span class="chk">✓</span>':i===Math.floor(fill)?' <span class="spin"></span>':''}</div>`).join('')}</div>`;
+const HELLO=`<div style="display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:220px;font:400 50px Georgia,serif;color:#2A2925"><img src="assets/claude.png" style="width:70px">Comment puis-je t'aider ?</div>`;
+const NOW=[0,'f','f','f','f'];
+const st=(n,pro=false)=>NAMES.map((_,k)=>k<n?(k>=5?'p':'f'):'lk');
+const DEVIS=(cli,lines,tot,brand=true)=>`<div class="dv"><div class="top"><div class="brandn">Atelier<i>·</i>Nova</div><div class="meta">Devis n° 2026-041<br>17 décembre 2026</div></div>
+ <h5>Devis</h5><div class="cli">Client : ${cli}</div><table><tr><th>Prestation</th><th class="r">Jours</th><th class="r">Montant HT</th></tr>
+ ${lines.map(([a,j,m])=>`<tr><td>${a}</td><td class="r">${j}</td><td class="r">${m}</td></tr>`).join('')}</table>
+ <div class="totl"><span>Total HT</span>${tot}</div></div>`;
+
+const FR=[
+/* 1 couverture : la fenêtre Claude à 8 onglets, seul le 1 ouvert */ {t:0.0,cam:{s:1,x:0,y:0},
+ scene:()=>BW(30,560,1020,940,TABS(0,st(0)),'claude.ai/new',CL(SIDE(0),`<div style="display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:150px;font:400 54px Georgia,serif;color:#2A2925"><img src="${L.claude}" style="width:76px">Comment puis-je t'aider ?</div>`))+PBAR(70,1250,940,'Écris ton message…',false),
+ hud:()=>`<div class="brand" style="left:50%;transform:translateX(-50%);top:110px">REFLEX<i>·</i>IA</div>`+TT(`Tu es au<br><span class="mk">niveau 1 ?</span>`,220)},
+/* 2 hook : zoom sur la barre d'onglets, 7 cadenas */ {t:0.9,sub:[S[0],2],cam:{s:1.22,x:0,y:190},mini:'A',
+ scene:()=>BW(30,560,1020,940,TABS(0,st(0),[],true),'claude.ai/new',CL(SIDE(0),HELLO)),hud:()=>TT(`Tu es au<br><span class="mk">niveau 1 ?</span>`,190)},
+/* 3 relance : il y en a huit, on monte */ {t:3.9,sub:[S[1],4],cam:{s:1,x:0,y:0},mini:'A',
+ scene:()=>`<div class="tabzoom" style="left:90px;top:400px;width:900px">${[7,6,5,4,3,2,1,0].map(k=>`<div class="tz ${k===0?'on':'lk'}" style="${k===0?'':'opacity:'+(1-k*.06)}"><span class="n">${k+1}</span>${NAMES[k]}<span class="e">${k===0?'<span class="chk" style="width:46px;height:46px;font-size:26px">✓</span>':LK.replace('width="18" height="22"','width="34" height="42"')}</span></div>`).join('')}</div>`,
+ hud:()=>TT(`Il y en a <span class="mk v">huit.</span>`,200)},
+/* 4 N1 : zoom sur la commande tapée */ {t:6.9,sub:[S[2],3],cam:{s:1.1,x:0,y:110},mini:'B',
+ scene:()=>BW(30,560,1020,960,TABS(0,st(0)),'claude.ai/new',CL(SIDE(0),HELLO))+PBAR(70,380,940,'Écris une relance polie pour Sophie : la facture du 2 décembre n\'est toujours pas réglée'),
+ hud:()=>LV(1)+TT(`Tu poses,<br><span class="mk">il répond.</span>`,170,'s')},
+/* 5 N1 : le mail rédigé, fini */ {t:8.6,sub:[S[2],7],cam:{s:1,x:0,y:0},mini:'B',
+ scene:()=>BW(30,400,1020,1130,TABS(0,st(0)),'claude.ai/chat/relance-sophie',CL(SIDE(0),`<div class="uq">Écris une relance polie pour Sophie : la facture du 2 décembre n'est toujours pas réglée</div>
+  <div class="ans"><img src="${L.claude}"><div class="doc"><div class="h">Objet : Facture n° 2026-118 — petit rappel</div>Bonjour Sophie,<br><br>J'espère que vous allez bien. Sauf erreur de ma part, la facture n° 2026-118 du 2 décembre (1 450 € HT) reste en attente de règlement.<br><br>Pourriez-vous me confirmer la date de paiement prévue ? Je vous renvoie la facture en pièce jointe si besoin.<br><br>Belle journée,<br><b>Léa — Atelier Nova</b><div class="btns"><span>Copier</span><span>Plus court</span><span>Plus ferme</span></div></div></div>`)),
+ hud:()=>LV(1)+TT(`Tu poses,<br><span class="mk">il répond.</span>`,170,'s')},
+/* 6 N2 : le projet, ses fichiers, la commande */ {t:10.4,sub:[S[3],5],cam:{s:1.05,x:0,y:50},
+ scene:()=>BW(30,560,1020,960,TABS(1,st(1)),'claude.ai/project/atelier-nova',CL(SIDE(1,true),`<div style="font:800 36px Inter;margin-bottom:16px">${EM('home')} Atelier Nova</div>
+  <div class="doc" style="margin-bottom:16px"><div style="font:800 20px Inter;color:#8A8578;letter-spacing:.06em;margin-bottom:6px">INSTRUCTIONS DU PROJET</div>Vouvoie les clients. Devis en jours, taux 450 € HT. Toujours la charte Nova.</div>
+  <div class="doc"><div style="font:800 20px Inter;color:#8A8578;letter-spacing:.06em;margin-bottom:8px">FICHIERS · 3</div>${['tarifs-2026.pdf','charte-nova.pdf','clients.xlsx'].map(f=>`<div style="display:flex;align-items:center;gap:12px;padding:8px 0;font:700 24px Inter">${EM('memo')}${f}<span class="chk" style="margin-left:auto">✓</span></div>`).join('')}</div>`))+
+  PBAR(70,380,940,'Prépare le devis du site vitrine de Café des Arts, 5 pages'),
+ hud:()=>LV(2)+TT(`Tes documents,<br><span class="mk">rangés une fois.</span>`,170,'s')},
+/* 7 N2 : workflow rapide + devis chiffré */ {t:12.9,sub:[S[3],10],cam:{s:1,x:0,y:0},
+ scene:()=>`<div style="position:absolute;left:40px;top:560px;width:1000px">${DEVIS('Café des Arts — site vitrine 5 pages',[['Ateliers et arborescence','1,5','675 €'],['Design des 5 pages (charte Nova)','3','1 350 €'],['Intégration et mise en ligne','2,5','1 125 €'],['Rédaction SEO des textes','1','450 €']],'3 600 €')}</div>`+
+  WF(60,390,[`${EM('memo')} tarifs-2026.pdf`,`${EM('pen')} charte Nova`,`${EM('check')} Devis`],3),
+ hud:()=>LV(2)+TT(`Tes documents,<br><span class="mk">rangés une fois.</span>`,170,'s')+ST('PLUS RIEN À RECOLLER',520,1400,'st-b',-6)},
+/* 8 N3 : la commande d'artefact */ {t:15.3,sub:[S[4],5],cam:{s:1.1,x:0,y:110},mini:'C',
+ scene:()=>BW(30,560,1020,960,TABS(2,st(2)),'claude.ai/new',CL(SIDE(2),HELLO))+PBAR(70,380,940,'Fais-moi un simulateur de trésorerie sur 6 mois, avec mes ventes et mes charges'),
+ hud:()=>LV(3)+TT(`Un outil,<br><span class="mk c">à côté.</span>`,170,'s')},
+/* 9 N3 : le simulateur rempli, on règle un curseur */ {t:17.6,sub:[S[4],10],cam:{s:1,x:0,y:0},mini:'C',
+ scene:()=>BW(30,380,1020,1170,TABS(2,st(2)),'claude.ai/chat/tresorerie',`<div class="cl"><div class="mn" style="flex:0 0 250px;padding:20px 16px;border-right:1px solid #E6E2D8"><div class="uq" style="font-size:20px;max-width:100%">Simulateur de trésorerie sur 6 mois</div><div class="ans" style="font-size:20px"><img src="${L.claude}" style="width:30px;height:30px">Il est prêt, à droite →</div></div>
+  <div class="mn" style="padding:20px"><div class="af"><div class="ah"><span>⧉ Trésorerie · janvier → juin</span><span>Publier</span></div>
+  <div class="kpis"><div class="kpi"><small>Solde fin juin</small><b class="g">18 400 €</b></div><div class="kpi"><small>Mois le plus bas</small><b class="r">Mars</b></div><div class="kpi"><small>Marge / mois</small><b>2 600 €</b></div></div>
+  <div class="chart">${[[52,'Janv'],[61,'Févr'],[44,'Mars'],[70,'Avr'],[83,'Mai'],[96,'Juin']].map(([h,m],i)=>`<div class="b"><i class="${i===2?'o':''}" style="height:${h*2.1}px"></i>${m}</div>`).join('')}</div>
+  <div class="sl"><div class="lb"><span>Ventes / mois</span><span>7 500 €</span></div><div class="tr"><i style="width:62%"></i><b style="left:62%"></b></div></div>
+  <div class="sl"><div class="lb"><span>Charges / mois</span><span>4 900 €</span></div><div class="tr"><i style="width:41%"></i><b style="left:41%"></b></div></div></div></div></div>`)+cursor(690,1310),
+ hud:()=>LV(3)+TT(`Un outil,<br><span class="mk c">à côté.</span>`,170,'s')+ST('UTILISABLE TOUT DE SUITE',300,1460,'st-c',-5)},
+/* 10 N4 : onglets Gmail + Agenda, la commande */ {t:20.3,sub:[S[5],4],cam:{s:1.1,x:0,y:110},mini:'D',
+ scene:()=>BW(30,560,1020,960,TABS(3,st(3),[['gmail','Gmail',0],['gcal','Agenda',0],['gdrive','Drive',0]]),'claude.ai/new',CL(SIDE(0),HELLO))+PBAR(70,380,940,'Qu\'est-ce que j\'ai demain ? Et réponds au mail de Sophie'),
+ hud:()=>LV(4)+TT(`Branché à<br><span class="mk g">tes outils.</span>`,170,'s')},
+/* 11 N4 : workflow Gmail → Agenda → réponse */ {t:21.9,sub:[S[5],8],cam:{s:1,x:0,y:0},mini:'D',
+ scene:()=>BW(30,560,1020,960,TABS(3,st(3),[['gmail','Gmail',0],['gcal','Agenda',0],['gdrive','Drive',0]]),'claude.ai/new',CL(SIDE(0),`<div class="uq">Qu'est-ce que j'ai demain ? Et réponds au mail de Sophie</div><div class="ans"><img src="${L.claude}"><div style="color:#8A8578">Je regarde ton agenda et ta boîte mail…</div></div>`))+
+  WF(55,410,[`<img src="${L.gcal}">Agenda`,`<img src="${L.gmail}">Mail de Sophie`,`${EM('mail')} Réponse`],1.6),
+ hud:()=>LV(4)+TT(`Branché à<br><span class="mk g">tes outils.</span>`,170,'s')},
+/* 12 N4 : résultat : Gmail ouvert, réponse rédigée + demain */ {t:23.0,sub:[S[5],11],cam:{s:1,x:0,y:0},mini:'D',
+ scene:()=>BW(30,400,1020,1130,TABS(3,st(3),[['gmail','Gmail',1],['gcal','Agenda',0],['gdrive','Drive',0]]),'mail.google.com',`<div class="gm"><div class="sd"><div class="cp">✎ Nouveau</div><div class="it on">Boîte de réception</div><div class="it">Suivis</div><div class="it">Brouillons</div></div>
+  <div class="ml">${[['Sophie Martin','Re : facture n° 2026-118 — on regarde ça…'],['Studio Lumen','Visio demain 10 h, ok pour vous ?'],['Café des Arts','Merci pour le devis, quelques questions'],['Maison Céleste','Nouvelles photos du projet']].map(([a,b])=>`<div class="mrow"><b>${a}</b><span>${b}</span></div>`).join('')}</div></div>
+  <div class="cmpz"><div class="hd">Re : facture n° 2026-118</div><div class="bd"><div class="f">À : Sophie Martin</div>Bonjour Sophie,<br>merci pour votre retour. Je vous renvoie la facture en pièce jointe ; un virement d'ici vendredi serait parfait.<br>Belle journée, Léa</div><span class="send">Envoyer</span></div>`)+
+  `<div class="agd" style="left:60px;top:640px;width:430px"><h6><img src="${L.gcal}">Demain</h6><div class="ev">10:00 · Visio Studio Lumen<small>Google Meet</small></div><div class="ev o">15:30 · Point devis Café des Arts<small>Atelier</small></div></div>`,
+ hud:()=>LV(4)+TT(`Branché à<br><span class="mk g">tes outils.</span>`,170,'s')+ST('BROUILLON PRÊT',80,1130,'st-g',-6)},
+/* 13 N5 : 2 dossiers de skills, l'un s'ouvre */ {t:25.3,sub:[S[6],4],cam:{s:1,x:0,y:0},
+ scene:()=>`<div class="fd" style="left:60px;top:420px"><div class="tb2"></div><div class="fr"><b>devis-nova/</b><small>SKILL.md · modèle.pdf</small></div></div>
+  <div class="fd b" style="left:600px;top:470px;transform:scale(.82);transform-origin:top left;opacity:.9"><div class="tb2"></div><div class="fr"><b>relance-client/</b><small>SKILL.md</small></div></div>
+  <div class="md" style="left:60px;top:790px;width:960px"><div class="hd">${EM('memo')} devis-nova / SKILL.md</div><pre><span class="k">name:</span> devis-nova
+<span class="k">description:</span> Rédige les devis d'Atelier Nova.
+<span class="c"># Méthode</span>
+1. Découper en lots, en jours (taux 450 € HT).
+2. Ajouter toujours « Rédaction SEO ».
+3. Mettre la charte Nova, numéroter 2026-0XX.
+4. Finir par l'acompte de 30 %.</pre></div>`,
+ hud:()=>LV(5)+TT(`Ta méthode,<br><span class="mk v">une seule fois.</span>`,170,'s')},
+/* 14 N5 : réutilisée : nouveau devis, même format */ {t:27.6,sub:[S[6],11],cam:{s:1,x:0,y:0},
+ scene:()=>PBAR(70,380,940,'Fais le devis de Maison Céleste : refonte du site',true,'',false)+
+  `<div class="badge" style="left:60px;top:590px">${EM('puzzle')} Skill utilisée : devis-nova</div>`+
+  `<div style="position:absolute;left:40px;top:690px;width:1000px">${DEVIS('Maison Céleste — refonte du site',[['Audit et arborescence','1','450 €'],['Design (charte Nova)','4','1 800 €'],['Intégration et mise en ligne','3','1 350 €'],['Rédaction SEO des textes','1','450 €']],'4 050 €')}<div style="font:700 22px Inter;color:#6B7180;margin-top:10px;text-align:right">Acompte 30 % à la signature : 1 215 €</div></div>`,
+ hud:()=>LV(5)+TT(`Réutilisée<br><span class="mk v">à chaque fois.</span>`,170,'s')},
+/* 15 gratuit */ {t:30.6,sub:[S[7],4],cam:{s:1,x:0,y:0},
+ scene:()=>`<div class="tabzoom" style="left:90px;top:420px;width:900px">${[7,6,5,4,3,2,1,0].map(k=>`<div class="tz ${k<5?'f':'lk'}"><span class="n">${k+1}</span>${NAMES[k]}<span class="e">${k<5?'<span class="tg2 g">GRATUIT</span>':LK.replace('width="18" height="22"','width="34" height="42"')}</span></div>`).join('')}</div>`,
+ hud:()=>TT(`Jusqu'ici :<br><span class="mk g">gratuit.</span>`,170)},
+/* 16 N6 : Claude sur ordinateur, un dossier confié */ {t:32.5,sub:[S[8],5],cam:{s:1.06,x:0,y:70},mini:'E',
+ scene:()=>MAC(40,620,910,0,`<div class="menubar"><b></b><b>Claude</b><span>Fichier</span><span>Édition</span><span style="margin-left:auto">mer. 17 déc.</span></div>
+  <div class="fnd" style="height:calc(100% - 30px)"><div class="sd"><div class="it">Récents</div><div class="it on">Factures 2026</div><div class="it">Devis</div></div>
+  <div class="mn">${['F-2026-101.pdf','F-2026-102.pdf','F-2026-103.pdf','F-2026-104.pdf','F-2026-105.pdf','F-2026-106.pdf','F-2026-107.pdf'].map(f=>`<div class="dir f"><i></i>${f}</div>`).join('')}<div class="dir f" style="color:#8A8A94"><i></i>… 18 fichiers</div></div></div>`)+
+  PBAR(70,380,940,'Range « Factures 2026 » par client et fais-moi le tableau des montants'),
+ hud:()=>LV(6)+TT(`Tu lui confies<br><span class="mk c">un dossier.</span>`,170,'s')},
+/* 17 N6 : rangé + tableau rempli */ {t:34.4,sub:[S[8],8],cam:{s:1,x:0,y:0},mini:'E',
+ scene:()=>WF(55,390,[`${EM('search')} 18 lues`,`${EM('inbox')} 3 dossiers`,`${EM('chart')} Tableau`],3)+
+  `<div class="win" style="left:40px;top:540px;width:440px;height:500px"><div class="tb"><i class="tl r"></i><i class="tl y"></i><i class="tl g"></i><div class="ti">Factures 2026</div></div><div class="fnd" style="height:calc(100% - 56px)"><div class="mn">${[['Café des Arts','6'],['Maison Céleste','7'],['Studio Lumen','5']].map(([n,c],i)=>`<div class="dir ${i===0?'on':''}"><i></i>${n}<em>${c}</em></div>`).join('')}<div class="dir f"><i></i>montants-2026.xlsx</div></div></div></div>`+
+  `<div class="win sh" style="left:420px;top:700px;width:620px;height:760px;transform:rotate(1.5deg)"><div class="tb"><i class="tl r"></i><i class="tl y"></i><i class="tl g"></i><div class="ti">montants-2026.xlsx</div></div><div class="bar2">${EM('chart')} Factures par client</div>
+  <table><tr><th>Client</th><th>N°</th><th class="r">HT</th><th>Statut</th></tr>${[['Café des Arts','101','1 200 €','g','Payée'],['Café des Arts','107','3 600 €','o','Attente'],['M. Céleste','102','850 €','g','Payée'],['M. Céleste','110','4 050 €','o','Attente'],['S. Lumen','104','2 400 €','g','Payée'],['S. Lumen','118','1 450 €','r','Retard'],['Café des Arts','112','600 €','g','Payée']].map(([a,b,c,s,t])=>`<tr><td>${a}</td><td>${b}</td><td class="r">${c}</td><td><span class="stt ${s}">${t}</span></td></tr>`).join('')}
+  <tr class="sumr"><td>Total</td><td></td><td class="r">14 150 €</td><td></td></tr></table></div>`,
+ hud:()=>LV(6)+TT(`Tu lui confies<br><span class="mk c">un dossier.</span>`,170,'s')},
+/* 18 N6 : ordi fermé, il continue (rack focus) */ {t:35.8,sub:[S[8],10],cam:{s:1.02,x:0,y:0},mini:'E',
+ scene:()=>`<div style="filter:blur(6px);opacity:.75">${MAC(40,1060,600,-90)}</div><div class="abs" style="left:150px;top:1500px;font:800 30px Inter;color:#8C93A6">ordi fermé</div>`+
+  PHONE(520,400,470,`<div class="app"><div class="ahd"><img src="${L.claude}">Claude</div><div class="abr" style="font-family:Inter">Factures 2026</div>
+  <div class="ubub" style="font-size:22px">Range « Factures 2026 » par client…</div>
+  <div class="tool" style="font-family:Inter"><span class="c">✓</span>18 factures lues</div><div class="tool" style="font-family:Inter"><span class="c">✓</span>3 dossiers clients</div><div class="tool" style="font-family:Inter"><span class="c">✓</span>Tableau : 14 150 € HT</div>
+  <div style="margin-top:16px"><span class="live"><i></i>Terminé</span></div><div class="comp">Répondre à Claude…</div></div>`,0),
+ hud:()=>LV(6)+TT(`Ordi fermé,<br><span class="mk c">il continue.</span>`,170,'s')},
+/* 19 N7 : planifier la tâche */ {t:37.1,sub:[S[9],4],cam:{s:1.08,x:0,y:90},
+ scene:()=>BW(30,600,1020,900,TABS(6,st(6)),'claude.ai/scheduled',CL(SIDE(0),`<div class="doc" style="font-size:26px"><div class="h">${EM('date')} Tâche planifiée</div><div style="display:flex;gap:14px;margin:14px 0">${['L','M','M','J','V','S','D'].map((d,i)=>`<span style="width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 24px Inter;${i===0?'background:#D97757;color:#fff':'background:#F3F1EA;color:#8A877F'}">${d}</span>`).join('')}</div>
+  Tous les <b>lundis</b> à <b>08:00</b><br><span style="color:#8A8578">Sources : Gmail, Agenda, montants-2026.xlsx</span><div class="btns"><span style="background:#1B1A18;color:#fff;border-color:#1B1A18">✓ Planifiée</span></div></div>`))+
+  PBAR(70,380,940,'Chaque lundi à 8 h : le bilan de ma semaine (ventes, devis, relances)'),
+ hud:()=>LV(7)+TT(`Tu choisis<br><span class="mk">l'heure.</span>`,170,'s')},
+/* 20 N7 : lundi 08:00, notification */ {t:39.2,sub:[S[9],8],cam:{s:1,x:0,y:0},mini:'F',
+ scene:()=>PHONE(210,400,560,`<div class="lock"><div class="dt">lundi 22 décembre</div><div class="tm">08:00</div>
+  <div class="ntf" style="top:440px"><img src="${L.claude}"><div><b>Claude · maintenant</b><p>Ton bilan de la semaine est prêt.</p></div></div></div>`,0),
+ hud:()=>LV(7)+TT(`La tâche tourne<br><span class="mk">toute seule.</span>`,170,'s')},
+/* 21 N7 : le rapport qui défile, rempli */ {t:40.2,sub:[S[9],10],cam:{s:1,x:0,y:-40},mini:'F',
+ scene:()=>BW(30,380,1020,1200,TABS(6,st(6)),'claude.ai/chat/bilan-semaine-51',`<div class="rp"><h3>Bilan de la semaine 51</h3><div class="sub2">Atelier Nova · 15 → 21 décembre · généré lundi 08:00</div>
+  <div class="kpis"><div class="kpi"><small>Encaissé</small><b class="g">6 850 €</b></div><div class="kpi"><small>Devis envoyés</small><b>4</b></div><div class="kpi"><small>À relancer</small><b class="r">2</b></div></div>
+  <div class="chart" style="height:200px">${[[40,'Lun'],[58,'Mar'],[35,'Mer'],[72,'Jeu'],[90,'Ven']].map(([h,m])=>`<div class="b"><i style="height:${h*1.8}px"></i>${m}</div>`).join('')}</div>
+  <h4>${EM('check')} À faire cette semaine</h4><ul><li>Relancer Studio Lumen (facture 118, 1 450 €)</li><li>Envoyer le devis signé à Café des Arts</li><li>Point devis Maison Céleste jeudi 15:30</li></ul></div>`),
+ hud:()=>LV(7)+TT(`La tâche tourne<br><span class="mk">toute seule.</span>`,170,'s')},
+/* 22 N8 : Claude Code, la commande */ {t:41.3,sub:[S[10],3],cam:{s:1.1,x:0,y:110},mini:'G',
+ scene:()=>BW(30,580,1020,940,TABS(7,st(7)),'claude.ai/code',CL(`<div class="it on">Atelier Nova · site</div><div class="it">Nouvelle session</div>`,`<div style="font:700 24px 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#8A8578">atelier-nova / site</div><div style="display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:170px;font:400 48px Georgia,serif;color:#2A2925"><img src="${L.claude}" style="width:70px">Que veux-tu construire ?</div>`))+
+  PBAR(70,380,940,'Crée le site d\'Atelier Nova, avec une page « Demander un devis »'),
+ hud:()=>LV(8)+TT(`Il construit<br><span class="mk v">ton logiciel.</span>`,170,'s')},
+/* 23 N8 : 3 agents nommés en GRAND, chacun avec ce qu'il produit */ {t:42.6,sub:[S[10],6],cam:{s:1,x:0,y:0},mini:'G',
+ scene:()=>[['Designer','i-sk','D','dessine les 6 pages',`${EM('pen')} maquette.fig`,'ok'],['Développeur','i-mem','&lt;/&gt;','écrit le site, page par page',`${EM('memo')} 6 pages écrites`,'ok'],['Testeur','i-ag','✓','vérifie liens et formulaire',`${EM('check')} 12 tests verts`,'run']].map(([n,c,ic,d,o,s2],i)=>
+  `<div class="agt" style="left:40px;top:${390+i*330}px;width:1000px;display:flex;align-items:center;gap:26px;padding:26px 30px"><div class="av ico ${c}" style="width:130px;height:130px;font-size:56px;margin:0;flex:none">${ic}</div>
+  <div style="flex:1"><div style="font:800 24px Inter;color:#7A8194;letter-spacing:.06em">AGENT ${i+1}</div><h5 style="font-size:66px;line-height:1">${n}</h5><p style="font-size:27px">${d}</p></div>
+  <div class="out" style="font-size:24px;margin:0;flex:none">${o} ${s2==='ok'?'<span class="chk">✓</span>':'<span class="spin"></span>'}</div></div>`).join('')+
+  [0,1].map(i=>`<div class="flowv" style="left:200px;top:${640+i*330}px;height:80px"></div>`).join(''),
+ hud:()=>LV(8)+TT(`Des agents<br><span class="mk v">qui s'enchaînent.</span>`,170,'s')},
+/* 24 N8 : le site fini */ {t:43.6,sub:[S[10],8],cam:{s:1,x:0,y:0},mini:'G',
+ scene:()=>BW(30,400,1020,1130,TABS(7,st(7)),'atelier-nova.fr',`<div class="site nova"><div class="nv"><b>Atelier<i>·</i>Nova</b><span>Projets</span><span>Services</span><span>Contact</span></div>
+  <div class="hero"><h1>Des sites qui vous ressemblent.</h1><p>Design, intégration et textes : votre site vitrine prêt en 3 semaines.</p><span class="cta">Demander un devis →</span>
+  <div style="position:absolute;right:30px;bottom:30px;width:230px;height:230px;border-radius:40px;background:linear-gradient(150deg,#9CC0FA,#B5A6FA 60%,#F5B7A3);transform:rotate(12deg);box-shadow:0 30px 40px -20px rgba(60,60,140,.5)"></div></div>
+  <div class="srv"><div>${EM('pen')} Design<small>charte et maquettes</small></div><div>${EM('home')} Site vitrine<small>5 à 10 pages</small></div><div>${EM('chart')} SEO<small>textes optimisés</small></div></div>
+  <div style="margin:10px 24px;border-radius:20px;border:2px solid #E6E9F2;padding:20px;font:800 26px Inter;color:#151A3D">${EM('mail')} Demander un devis<div style="display:flex;gap:12px;margin-top:12px">${['Nom','E-mail','Projet'].map(p=>`<div style="flex:1;height:52px;border-radius:12px;background:#F6F8FC;font:600 20px Inter;color:#8A90A0;display:flex;align-items:center;padding:0 14px">${p}</div>`).join('')}</div></div></div>`),
+ hud:()=>LV(8)+TT(`Il construit<br><span class="mk v">ton logiciel.</span>`,170,'s')+ST('EN LIGNE',720,1380,'st-g',-7)},
+/* 25 preuve réelle : ce site */ {t:44.7,sub:[S[11],2],cam:{s:1,x:0,y:0},
+ scene:()=>BW(30,400,1020,1000,TABS(7,st(7),[['gh','GitHub',0]]),'reflexi-ai.com/blog',`<div class="site blogp"><div class="nv"><b>Reflex<i>·</i>IA</b><span>Outils IA</span><span>Comparatifs</span><span>Guides</span></div>
+  <div class="hdr"><div class="crumb">Accueil › Agents IA</div><h1>Combien coûte OpenClaw ? Prix réel et alternatives (2026)</h1><span class="pill">Agents IA auto-hébergés</span></div>
+  <p>Article publié sur reflexi-ai.com, site construit et mis en ligne avec Claude Code.</p></div>`)+
+  `<div class="win dark" style="left:300px;top:1130px;width:740px;height:330px;transform:rotate(-2deg)"><div class="tb"><i class="tl r"></i><i class="tl y"></i><i class="tl g"></i><div class="ti">reflex-ia — claude</div></div><div class="cc" style="font-size:26px"><span class="gr">⏺</span> <b>Bash</b>(npm run build)\n  <span class="dm">⎿</span>  <span class="gr">✅ Liens internes + frontmatter OK</span>\n     <span class="dm">(132 fichiers vérifiés)</span>\n<span class="gr">⏺</span> <b>Bash</b>(git push)  <span class="dm">⎿ cdab3f8</span></div></div>`,
+ hud:()=>LV(8)+TT(`<span class="mk c">Ce site,</span><br>construit comme ça.`,170,'s')+ST('VRAI SITE',60,1290,'st-b',-8)},
+/* 26 Pro */ {t:47.7,sub:[S[12],6],cam:{s:1,x:0,y:0},
+ scene:()=>`<div class="tabzoom" style="left:90px;top:420px;width:900px">${[7,6,5,4,3,2,1,0].map(k=>`<div class="tz ${k<5?'f':'p'}"><span class="n">${k+1}</span>${NAMES[k]}<span class="e"><span class="tg2 ${k<5?'g':'p'}">${k<5?'GRATUIT':'PRO'}</span></span></div>`).join('')}</div><div class="fpt" style="left:0;right:0;text-align:center;top:1470px">Pro : 20 $/mois (prix affiché sur claude.com, hors taxes)</div>`,
+ hud:()=>TT(`6 · 7 · 8 :<br><span class="mk">avec Pro.</span>`,170)},
+/* 27 CTA + boucle */ {t:50.8,sub:[S[13],4],cam:{s:1,x:0,y:0},
+ scene:()=>BW(30,520,1020,760,TABS(0,NAMES.map((_,k)=>k<5?'f':'p')),'claude.ai/new',CL(SIDE(0),`<div style="display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:110px;font:400 50px Georgia,serif;color:#2A2925"><img src="${L.claude}" style="width:70px">Comment puis-je t'aider ?</div>`)),
+ hud:()=>TT(`Tu es à<br><span class="mk">quel niveau ?</span>`,220)+`<div class="gold" style="top:1340px;--sh:58%">🔖 Enregistre-le</div>`},
+];
+window.FRAMES=FR.map(f=>f.t);window.MINI=FR.map(f=>f.mini||'');
+window.__render=i=>{const f=FR[i];W.innerHTML=f.scene();HUD.innerHTML=f.hud?f.hud():'';
+ const c=Object.assign({s:1,x:0,y:0,rx:0,ry:0,blur:0},f.cam);
+ W.style.transform=`translate(${c.x}px,${c.y}px) scale(${c.s}) rotateX(${c.rx}deg) rotateY(${c.ry}deg)`;
+ W.style.filter=c.blur?`blur(${c.blur}px)`:'none';STR.style.display='none';
+ if(f.sub)setSub(f.sub[0],f.sub[1]);else setSub(null)};
+</script></body></html>
