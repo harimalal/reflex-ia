@@ -1,0 +1,28 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=cov.css>
+<style>
+.rail{position:absolute;top:790px;width:10px;height:830px;border-radius:5px;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.55) 55%,rgba(255,255,255,.95) 100%);box-shadow:0 0 30px rgba(255,255,255,.7)}
+.rung{position:absolute;left:210px;width:660px;height:84px;border-radius:26px;display:flex;align-items:center;gap:22px;padding:0 26px;font-weight:900;font-size:40px;letter-spacing:-.02em;
+ background:rgba(255,255,255,var(--bg));border:3px solid rgba(255,255,255,var(--bd));box-shadow:0 22px 34px -20px rgba(30,30,90,.45);filter:blur(var(--bl)) ;opacity:var(--op)}
+.rung b{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:32px;flex:none;background:linear-gradient(150deg,#9BBBF8,#6E8FF0)}
+.rung .lk{margin-left:auto;font-size:36px;color:#5A6BB5}
+.rung.on{background:#fff;box-shadow:0 0 0 8px rgba(255,255,255,.55),0 0 90px 24px rgba(255,255,255,.9),0 26px 40px -18px rgba(30,30,90,.5);font-size:46px}
+.rung.on b{background:linear-gradient(150deg,#7CA6F6,#4F78E8);width:62px;height:62px}
+.q{position:absolute;font:900 64px Inter;color:rgba(255,255,255,.7);filter:blur(2px)}
+</style>
+<div class="halo" style="left:180px;top:1180px;width:720px;height:520px;background:#fff;opacity:.9"></div>
+<div class="halo" style="left:-120px;top:760px;width:500px;height:500px;background:#7C86E0;opacity:.55"></div>
+<div class="halo" style="left:700px;top:700px;width:500px;height:500px;background:#8FB5F0;opacity:.5"></div>
+<div class="grain"></div>
+<div class="brand">REFLEX<i>·</i>IA</div>
+<div class="hook">Tu es au<br><span class="mk">niveau 1 ?</span></div>
+<div class="sub">Il y en a huit.</div>
+<div class="rail" style="left:170px"></div><div class="rail" style="left:900px"></div>
+<div id="r"></div>
+<script>
+const N=[['1','Discuter'],['2','Projets'],['3','Artefacts'],['4','Connecteurs'],['5','Skills'],['6','Déléguer'],['7','Planifier'],['8','Claude Code']];
+const LOCK='<svg class="pad" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+let h='';N.forEach((n,i)=>{const y=1536-i*100; // 1 en bas
+ const bl=i==0?0:[0,0.8,1.6,2.6,3.6,4.8,6,7.4][i]; const op=i==0?1:[1,.92,.85,.76,.66,.55,.44,.34][i]; const bg=i==0?1:.55-i*.04; const bd=i==0?1:.7-i*.06;
+ h+='<div class="rung'+(i==0?' on':'')+'" style="top:'+y+'px;--bl:'+bl+'px;--op:'+op+';--bg:'+bg+';--bd:'+bd+'"><b>'+n[0]+'</b>'+n[1]+(i?'<span class="lk lock">'+LOCK+'</span>':'')+'</div>';});
+document.getElementById('r').innerHTML=h;
+</script>

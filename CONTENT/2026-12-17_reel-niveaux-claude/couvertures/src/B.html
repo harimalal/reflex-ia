@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=cov.css>
+<style>
+.door{position:absolute;left:390px;top:790px;width:300px;height:290px}
+.arch{position:absolute;inset:0;border-radius:150px 150px 6px 6px;background:linear-gradient(180deg,#fff,#F4EEFF 60%,#DCE4FF);box-shadow:0 0 70px 30px rgba(255,255,255,.95),0 0 200px 90px rgba(255,255,255,.65)}
+.dk{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font-size:96px;color:#4A5BB0}
+.beam{position:absolute;left:220px;top:800px;width:640px;height:800px;background:linear-gradient(180deg,rgba(255,255,255,.6),rgba(255,255,255,0));clip-path:polygon(34% 0,66% 0,100% 100%,0 100%);filter:blur(14px)}
+.tread{position:absolute;left:50%;border-radius:8px;background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(225,229,255,.9))}
+.riser{position:absolute;left:50%;display:flex;align-items:center;justify-content:center;gap:16px;font-weight:900;letter-spacing:-.02em;color:#1B2250;background:linear-gradient(180deg,rgba(236,239,255,var(--a)),rgba(168,180,238,var(--a)));border-radius:0 0 12px 12px;box-shadow:0 14px 22px -14px rgba(30,30,90,.5)}
+.riser b{border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(150deg,#9BBBF8,#6E8FF0)}
+</style>
+<div class="halo" style="left:240px;top:720px;width:600px;height:560px;background:#fff;opacity:.85"></div>
+<div class="halo" style="left:-160px;top:1100px;width:520px;height:520px;background:#7C86E0;opacity:.5"></div>
+<div class="grain"></div>
+<div class="brand">REFLEX<i>·</i>IA</div>
+<div class="hook">Tu es au<br><span class="mk">niveau 1 ?</span></div>
+<div class="sub">Les 8 niveaux de Claude</div>
+<div class="beam"></div>
+<div class="door"><div class="arch"></div><div class="dk lock"><svg class="pad" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div></div>
+<div id="st"></div>
+<script>
+const N=[['1','Discuter'],['2','Projets'],['3','Artefacts'],['4','Connecteurs'],['5','Skills'],['6','Déléguer'],['7','Planifier'],['8','Claude Code']];
+const LOCK=`<svg class="pad" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>`;
+let y=1600,h='';
+N.forEach((n,i)=>{const w=880-i*62, rh=64-i*4.2, gap=22-i*1.7, fs=42-i*3, bs=fs+14;
+ const a=[1,.95,.88,.78,.68,.58,.48,.4][i], bl=i==0?0:i*0.45;
+ y-=rh; const ry=y; y-=gap; const ty=y;
+ h+='<div class="tread" style="width:'+(w-24)+'px;margin-left:'+(-(w-24)/2)+'px;top:'+ty+'px;height:'+gap+'px;filter:blur('+bl+'px);'+(i==0?'box-shadow:0 0 70px 20px rgba(255,255,255,.95)':'')+'"></div>'
+  +'<div class="riser" style="width:'+w+'px;margin-left:'+(-w/2)+'px;top:'+ry+'px;height:'+rh+'px;font-size:'+fs+'px;filter:blur('+bl+'px);--a:'+a+'"><b style="width:'+bs+'px;height:'+bs+'px;font-size:'+(fs*.62)+'px">'+n[0]+'</b>'+n[1]+(i?'<span class="lock" style="font-size:'+(fs*.8)+'px;color:#5A6BB5">'+LOCK+'</span>':'')+'</div>';});
+document.getElementById('st').innerHTML=h;
+</script>
