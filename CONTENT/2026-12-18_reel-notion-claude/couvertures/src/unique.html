@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;
+ background:radial-gradient(900px 700px at 20% 15%,#FFD9C7 0%,transparent 70%),
+ radial-gradient(900px 800px at 85% 60%,#BFE3FF 0%,transparent 70%),
+ radial-gradient(800px 700px at 30% 95%,#FFC9DA 0%,transparent 70%),
+ linear-gradient(160deg,#FFE7DB 0%,#F6E9FF 50%,#D9EEFF 100%);position:relative}
+.pill{position:absolute;top:320px;left:50%;transform:translateX(-50%);background:#fff;border-radius:40px;padding:14px 30px;font-weight:900;font-size:30px;letter-spacing:1px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.08)}
+.pill b{color:#EE7B63}
+h1{position:absolute;top:400px;left:0;right:0;text-align:center;font-weight:900;font-size:98px;line-height:1.08;letter-spacing:-3.5px;color:#16151A}
+h1 .hl{background:linear-gradient(transparent 12%,#FFB9A3 12%,#FFB9A3 92%,transparent 92%);padding:0 16px;border-radius:18px;display:inline-block;white-space:nowrap;transform:rotate(-1deg)}
+.sub{position:absolute;top:1545px;left:0;right:0;text-align:center;font-weight:800;font-size:40px;color:#3A3846}
+.sub b{background:#CFE3FB;padding:2px 12px;border-radius:12px}
+.stage{position:absolute;top:760px;left:0;width:1080px;height:820px}
+svg.lines{position:absolute;inset:0}
+.q{position:absolute;left:390px;top:260px;width:300px;height:300px;border-radius:72px;background:linear-gradient(150deg,rgba(255,255,255,.95),rgba(255,255,255,.7));
+ box-shadow:0 4px 10px rgba(40,40,80,.08),0 30px 80px rgba(60,60,140,.22),inset 0 0 0 3px rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center}
+.q span{font-weight:900;font-size:210px;background:linear-gradient(160deg,#6FA8EE,#9B7BF0);-webkit-background-clip:text;color:transparent;line-height:1}
+.halo{position:absolute;left:290px;top:160px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.85),rgba(255,255,255,0) 65%)}
+.card{position:absolute;background:#fff;border-radius:28px;padding:20px 24px;width:300px;
+ box-shadow:0 2px 6px rgba(0,0,0,.05),0 18px 40px rgba(40,40,80,.14)}
+.card .t{display:flex;align-items:center;gap:12px;font-weight:800;font-size:32px;color:#16151A;margin-bottom:12px}
+.ic{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:26px}
+.row{display:flex;justify-content:space-between;font-size:22px;color:#5A5866;padding:5px 0;border-top:1px solid #F0EEF4}
+.tag{font-size:18px;font-weight:700;padding:3px 10px;border-radius:10px}
+.bars{display:flex;align-items:flex-end;gap:10px;height:80px;margin-top:6px}
+.bars i{flex:1;border-radius:6px 6px 2px 2px;background:#8DB8F2}
+.bars i:last-child{background:#EE8E7B}
+</style></head><body>
+<div class="pill">REFLEX<b>·</b>IA</div>
+<h1>Un seul outil pour<br><span class="hl">toute ton entreprise&nbsp;?</span></h1>
+<div class="stage">
+<svg class="lines" width="1080" height="820"><g stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" fill="none" opacity=".95">
+<path d="M540 410 L220 120"/><path d="M540 410 L860 120"/><path d="M540 410 L190 560"/><path d="M540 410 L890 560"/><path d="M540 410 L540 740"/></g></svg>
+<div class="halo"></div>
+<div class="card" style="left:50px;top:20px;transform:rotate(-4deg)"><div class="t"><div class="ic" style="background:#FFE2DA">👥</div>Clients</div>
+ <div class="row">Boulangerie D. <span class="tag" style="background:#E7F0FF;color:#3D6FC7">Nouveau</span></div>
+ <div class="row">Café des Arts <span class="tag" style="background:#E3F6EA;color:#2F8A57">Client</span></div></div>
+<div class="card" style="left:730px;top:20px;transform:rotate(4deg)"><div class="t"><div class="ic" style="background:#FFE7E2">🧾</div>Factures</div>
+ <div class="row">F-115 · 1 450 € <span class="tag" style="background:#FFE1DC;color:#C9483A">En retard</span></div>
+ <div class="row">F-112 · 2 400 € <span class="tag" style="background:#E3F6EA;color:#2F8A57">Payée</span></div></div>
+<div class="card" style="left:20px;top:470px;transform:rotate(3deg)"><div class="t"><div class="ic" style="background:#EFE6FF">📅</div>Contenus</div>
+ <div class="row">Lun · Reel <span class="tag" style="background:#EFE6FF;color:#7350C9">Prêt</span></div>
+ <div class="row">Jeu · Newsletter <span class="tag" style="background:#FFF0E0;color:#B5651D">À faire</span></div></div>
+<div class="card" style="left:760px;top:470px;transform:rotate(-3deg)"><div class="t"><div class="ic" style="background:#E2F1FF">📈</div>Chiffres</div>
+ <div class="bars"><i style="height:45%"></i><i style="height:35%"></i><i style="height:60%"></i><i style="height:70%"></i><i style="height:85%"></i><i style="height:100%"></i></div></div>
+<div class="card" style="left:390px;top:620px;width:300px"><div class="t"><div class="ic" style="background:#E3F6EA">📝</div>Rapports</div>
+ <div class="row">Semaine 51 <span class="tag" style="background:#E3F6EA;color:#2F8A57">Prêt</span></div></div>
+<div class="q"><span>?</span></div>
+</div>
+<div class="sub">Et tu le remplis <b>depuis Claude.</b></div>
+</body></html>
