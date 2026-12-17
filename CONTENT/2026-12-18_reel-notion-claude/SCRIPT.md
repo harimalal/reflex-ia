@@ -1,3 +1,30 @@
+# v3 — vidéo finie (18/12/2026) : « Tu peux tout brancher à Claude… s'il n'y en avait qu'un : Notion »
+
+Texte de Hari, dit par Sadachbia (une prise, vérifiée par transcription) — durée 37,3 s :
+| Instant | Voix | Image |
+|---|---|---|
+| 0,9 s | Tu peux tout brancher à Claude. | Claude seul au centre, les connecteurs affluent et se branchent (traînées lumineuses) |
+| 2,9 s | Gmail, ton agenda, Drive, Slack, Canva, Figma… plus de mille trois cents connecteurs. | chaque nom s'allume ; recul de caméra sur ~200 tuiles ; compteur 0 → 1 311 |
+| 8,5 s | Mais s'il n'y en avait qu'un seul à retenir… | tout s'éteint et tombe, silence, lumière ; une seule tuile monte |
+| 11,0 s | …ce serait Notion. | Notion s'allume, anneaux, câble vers Claude |
+| 12,6 s | Voilà pourquoi. | plongée dans la tuile |
+| 13,7 s | Un : ta mémoire, rangée en pages. Tu ne réexpliques plus rien. | commande tapée → workflow → base « Mémoire Claude » ; nouvelle conversation qui relit la page |
+| 18,3 s | Deux : tes méthodes, rangées dans Notion. Et Claude les suit. | orbite sur 2 vrais skills ; la carte hook-patterns vole dans la conversation |
+| 22,6 s | Trois : tout devient visuel. Tableau, kanban, calendrier. | travelling latéral sur 3 vues d'une base |
+| 26,9 s | Et c'est Claude qui range. Mes publications de la semaine ? C'est lui qui les a rangées. | conversation (4 pages créées, 1 mise à jour) puis la VRAIE base « Publications réseaux Reflex IA » |
+| 30,9 s | Notion : gratuit. Le connecteur : gratuit. | 2 étiquettes de prix |
+| 34,1 s | Enregistre… et dis-moi : tu branches quoi en premier ? | retour à la galaxie, Notion allumé, bouton doré |
+
+Faits utilisés (vérifiés) :
+- « 1 311 connecteurs » : marketplace Claude « Connectors and plugins », section « All connectors · 1311 connectors », relevée le 17/12/2026 (claude.com/connectors redirige vers claude.com/marketplace/connectors-plugins). La voix dit « plus de mille trois cents ».
+- Connecteurs montrés : uniquement des connecteurs listés sur cette page (Gmail, Google Calendar, Google Drive, Slack, Canva, Figma, Asana, HubSpot, Linear, Atlassian, Salesforce, Notion, Zoom, Box, Shopify, Supabase, Intuit/QuickBooks, Microsoft 365, monday.com, ElevenLabs, PubMed) ; les autres tuiles sont neutres (sans marque).
+- Notion : claude.com/connectors/notion (rechercher, créer et mettre à jour des pages et des bases ; « Store memories and skills in Notion ») — vérifié v1/v2.
+- Gratuit : claude.com/pricing (connecteurs inclus dans Claude Free) ; notion.com/pricing (Notion Free, usage individuel, limites de stockage).
+- Claude a une mémoire native : on dit « ta mémoire rangée en pages », jamais « Claude n'a pas de mémoire ».
+- Preuve réelle : base « Publications réseaux Reflex IA », 5 carrousels « À valider » ; Claude y a créé 4 pages et mis à jour 1 le 15/12/2026.
+- Exemples FICTIFS : Café des Arts, Studio Lumen, Maison Céleste, Atelier Nova, règles et projets d'exemple.
+- Logos : simple-icons 13.21 (couleurs de marque) et logos déjà présents dans le dépôt.
+
 # Reel n°29 — « Si tu ne connectes qu'une chose à Claude… connecte Notion » (phase 1 : planche, pas de voix)
 
 Rappel : vidéo sur ce que Notion apporte à Claude, et surtout ce qu'il **comble** : le bazar des conversations et artefacts, une mémoire rangée, les méthodes rangées, du visuel ; Notion gratuit ; « s'il n'y avait qu'une chose à connecter, ce serait celle-ci ».

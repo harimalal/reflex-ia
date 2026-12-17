@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Tu peux tout brancher à Claude.",
+  "entendu": "Tu peux tout brancher à Claude",
+  "similarite": 1.0,
+  "parole_s": 1.64,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Gmail, ton agenda, Drive, Slack, Canva, Figma… plus de mille trois cents connecteurs.",
+  "entendu": "Gmail, ton agenda, Drive, Slack, Canva, Figma, plus de mille trois cents connecteurs.",
+  "similarite": 1.0,
+  "parole_s": 5.0,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Mais s'il n'y en avait qu'un seul à retenir…",
+  "entendu": "Mais s'il n'y en avait qu'un seul à retenir,",
+  "similarite": 1.0,
+  "parole_s": 1.92,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "…ce serait Notion.",
+  "entendu": "Ce serait Notion.",
+  "similarite": 1.0,
+  "parole_s": 0.82,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Voilà pourquoi.",
+  "entendu": "Voilà pourquoi.",
+  "similarite": 1.0,
+  "parole_s": 0.64,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Un : ta mémoire, rangée en pages. Tu ne réexpliques plus rien.",
+  "entendu": "Un, ta mémoire. Rangée en page, tu n'expliques plus rien.",
+  "similarite": 0.95,
+  "parole_s": 3.75,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Deux : tes méthodes, rangées dans Notion. Et Claude les suit.",
+  "entendu": "Deux tes méthodes rangées dans Notion et Claude les suit",
+  "similarite": 1.0,
+  "parole_s": 3.54,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "Trois : tout devient visuel. Tableau, kanban, calendrier.",
+  "entendu": "Trois, tout devient visuel : tableau, kanban, calendrier.",
+  "similarite": 1.0,
+  "parole_s": 3.39,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "Et c'est Claude qui range. Mes publications de la semaine ? C'est lui qui les a rangées.",
+  "entendu": "Et c'est Claude qui range. Mes publications de la semaine ? C'est lui qui les a rangées.",
+  "similarite": 1.0,
+  "parole_s": 3.27,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "Notion : gratuit. Le connecteur : gratuit.",
+  "entendu": "Notion gratuit. Le connecteur gratuit.",
+  "similarite": 1.0,
+  "parole_s": 2.56,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "Enregistre… et dis-moi : tu branches quoi en premier ?",
+  "entendu": "Et dis-moi, tu branches quoi en premier ?",
+  "similarite": 0.87,
+  "parole_s": 2.1,
+  "ok_texte": true
+ }
+]
