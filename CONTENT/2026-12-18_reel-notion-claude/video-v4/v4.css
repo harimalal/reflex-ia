@@ -1,0 +1,81 @@
+/* Reel n°29 v4 : une PME fictive (Atelier Nova) entièrement dans Notion — surcharges premium */
+.bw{box-shadow:0 90px 120px -50px rgba(30,25,60,.38),0 24px 40px -18px rgba(30,25,60,.22),0 0 0 1px rgba(255,255,255,.7) inset}
+/* reflet de lumière qui balaie un élément : style="--sw:40%" */
+.sweep{position:relative;overflow:hidden}
+.sweep:after{content:'';position:absolute;top:-30%;bottom:-30%;width:180px;left:var(--sw,-40%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-18deg);pointer-events:none}
+/* verre */
+.glass{position:absolute;border-radius:34px;background:rgba(255,255,255,.62);backdrop-filter:blur(18px);border:2px solid rgba(255,255,255,.9);
+ box-shadow:0 50px 80px -36px rgba(40,30,70,.35),0 10px 18px -8px rgba(40,30,70,.16);font-family:Inter}
+.ghost{position:absolute;filter:blur(10px);opacity:.55;pointer-events:none}
+/* accueil Notion : cartes de pages */
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.pcard{background:#fff;border-radius:22px;box-shadow:0 0 0 1px rgba(15,15,15,.07),0 18px 30px -18px rgba(30,25,60,.35);padding:30px 30px;font:800 44px Inter;color:#37352F;display:flex;flex-direction:column;gap:10px}
+.pcard .e{font-size:70px;line-height:1}
+.pcard small{font:600 30px Inter;color:#787774}
+.pcard .upd{font:700 26px Inter;color:#D2604F;display:flex;align-items:center;gap:8px}
+.pcard .upd img{width:28px;height:28px}
+/* mail reçu */
+.mailc{position:absolute;background:#fff;border-radius:30px;padding:30px 34px;font-family:Inter;color:#202124;
+ box-shadow:0 60px 90px -40px rgba(30,25,60,.45),0 0 0 1px rgba(15,15,15,.05);z-index:22}
+.mailc .hd{display:flex;align-items:center;gap:18px;font:700 30px Inter}
+.mailc .hd .av{width:70px;height:70px;border-radius:50%;background:linear-gradient(150deg,#F9C9B8,#E98E73);color:#fff;font:900 32px Inter;display:flex;align-items:center;justify-content:center}
+.mailc .hd small{display:block;font:500 24px Inter;color:#5F6368}
+.mailc h4{font:800 36px/1.25 Inter;margin:20px 0 10px;letter-spacing:-.01em}
+.mailc p{font:500 29px/1.45 Inter;color:#3C4043}
+.mailc .gm{position:absolute;right:30px;top:30px;width:56px}
+/* fiche client Notion */
+.fiche{position:absolute;background:#fff;border-radius:28px;padding:32px 36px;font-family:Inter;color:#37352F;z-index:24;
+ box-shadow:0 70px 100px -40px rgba(30,25,60,.5),0 0 0 1px rgba(15,15,15,.06)}
+.fiche h3{font:800 48px Inter;letter-spacing:-.02em;display:flex;align-items:center;gap:14px}
+.fiche .pr{display:grid;grid-template-columns:230px 1fr;gap:14px 16px;margin-top:22px;font:500 31px Inter}
+.fiche .pr span:nth-child(odd){color:#91918E;display:flex;gap:10px;align-items:center}
+.fiche .pr b{font-weight:700}
+/* relance */
+.relc{position:absolute;background:#fff;border-radius:28px;padding:30px 34px;font-family:Inter;z-index:24;
+ box-shadow:0 70px 100px -40px rgba(30,25,60,.5),0 0 0 1px rgba(15,15,15,.06)}
+.relc .k{font:800 26px Inter;color:#D2604F;letter-spacing:.06em;text-transform:uppercase}
+.relc h4{font:800 38px Inter;margin:10px 0 14px;color:#202124}
+.relc p{font:500 30px/1.45 Inter;color:#3C4043}
+.relc .ft{display:flex;gap:14px;margin-top:18px}
+.relc .bt{background:#0B57D0;color:#fff;border-radius:40px;padding:12px 30px;font:700 28px Inter}
+.db tr.hot td{background:#FFF1EE}
+.db .amt{font-variant-numeric:tabular-nums;font-weight:700}
+/* commande (HUD) */
+.cmdchip{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px;background:#fff;border-radius:40px;padding:22px 34px;
+ font:700 40px/1.2 Inter;color:#1F1E1D;box-shadow:0 0 0 8px rgba(127,178,245,.5),0 30px 50px -20px rgba(40,38,34,.35);z-index:40;white-space:nowrap;max-width:1000px}
+.cmdchip img{width:56px;height:56px}
+.cmdchip .caret{display:inline-block;width:4px;height:44px;background:#D97757;vertical-align:-8px;margin-left:3px}
+/* calendrier éditorial */
+.calx{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid #EDEDEB;border-left:1px solid #EDEDEB;margin-top:16px}
+.calx div{height:330px;border-right:1px solid #EDEDEB;border-bottom:1px solid #EDEDEB;padding:12px;font:600 28px Inter;color:#91918E;overflow:visible;position:relative}
+.calx div.h{height:auto;padding:12px;color:#787774;font-weight:500}
+.calx .ev{display:block;margin-top:10px;border-radius:12px;padding:12px 12px;font:800 27px/1.2 Inter;color:#37352F;white-space:normal;box-shadow:0 0 0 1px rgba(15,15,15,.08),0 10px 18px -10px rgba(30,25,60,.35)}
+/* rapport */
+.rp{font-family:Inter;color:#37352F}
+.rp .props{display:grid;grid-template-columns:200px 1fr;gap:10px 14px;font:500 28px Inter;margin:18px 0 22px}.rp .props span:nth-child(odd){color:#91918E}
+.rp .kp{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin:10px 0 26px}
+.rp .kp div{border-radius:18px;padding:22px 22px;background:#F7F6F3;font:600 26px Inter;color:#787774}
+.rp .kp b{display:block;white-space:nowrap;font:900 48px Inter;letter-spacing:-.03em;color:#37352F;margin-top:6px;font-variant-numeric:tabular-nums}
+.rp h2{font:800 42px Inter;margin:22px 0 12px}
+.rp li{list-style:none;font:500 31px/1.4 Inter;margin:10px 0;display:flex;gap:14px;align-items:flex-start}
+.rp li i{flex:none;width:34px;height:34px;border:3px solid #C9C7C2;border-radius:7px;margin-top:4px}
+.rp li i.d{background:#2383E2;border-color:#2383E2}
+.rp li .dot{flex:none;width:12px;height:12px;border-radius:50%;background:#37352F;margin-top:16px}
+/* tableau de bord */
+.kpi{background:#fff;border-radius:24px;box-shadow:0 0 0 1px rgba(15,15,15,.07),0 22px 36px -22px rgba(30,25,60,.4);padding:26px 26px 22px;font-family:Inter}
+.kpi small{display:block;font:600 26px Inter;color:#787774}
+.kpi b{display:block;white-space:nowrap;font:900 54px Inter;letter-spacing:-.04em;color:#37352F;margin-top:8px;font-variant-numeric:tabular-nums}
+.kpi em{font:700 24px Inter;font-style:normal}
+.chart{background:#fff;border-radius:24px;box-shadow:0 0 0 1px rgba(15,15,15,.07),0 22px 36px -22px rgba(30,25,60,.4);padding:26px 30px;font-family:Inter;margin-top:22px}
+.chart h5{font:700 30px Inter;color:#37352F;display:flex;justify-content:space-between}
+.chart h5 span{font:600 22px Inter;color:#91918E}
+.bars{display:flex;align-items:flex-end;gap:26px;height:380px;margin-top:20px;border-bottom:2px solid #EDEDEB;padding:0 8px}
+.bars div{flex:1;border-radius:12px 12px 4px 4px;background:linear-gradient(180deg,#7FB2F5,#4E86E8);position:relative}
+.bars div.cur{background:linear-gradient(180deg,#F4A98F,#D97757)}
+.bars div span{position:absolute;top:-44px;left:50%;transform:translateX(-50%);font:800 26px Inter;color:#37352F;white-space:nowrap}
+.bl2{display:flex;gap:26px;padding:10px 8px 0;font:600 24px Inter;color:#91918E}.bl2 span{flex:1;text-align:center}
+/* bento final */
+.mini{position:absolute;transform-origin:0 0}
+.lab{position:absolute;transform:translate(-50%,0);background:#1B1A18;color:#fff;border-radius:20px;padding:8px 20px;font:900 34px Inter;white-space:nowrap;z-index:30;box-shadow:0 14px 24px -12px rgba(0,0,0,.45)}
+
+.calx .ev{font-size:30px}

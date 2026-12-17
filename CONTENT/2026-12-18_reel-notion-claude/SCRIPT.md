@@ -1,3 +1,23 @@
+# n°29 v4 et v5 (18/12/2026) — entreprise type + version narrative
+
+Retour de Hari sur v3 : « ce n'est que sur MES cas d'usage, fais-le sur une entreprise moyenne (clients, factures, contenus, rapports, tableaux de bord, financier) ». Puis : une 2e version narrative où l'outil n'est révélé qu'à la fin ; graphisme premium.
+
+## Données de démonstration (FICTIVES, à signaler dans la légende)
+Entreprise « Atelier Nova » (agence web, ~10 personnes) ; clients Boulangerie Dufour (contact Julie Martin), Café des Arts, Studio Lumen, Maison Céleste, Cabinet Marin ; factures F-2026-112 à 120 ; montants, CA (18 400 €), impayés (3 750 €), marge (38 %), rapport semaine 51 : tous inventés pour la démo, jamais présentés comme résultats réels.
+
+## Faits vérifiés utilisés
+- 1 311 connecteurs (catalogue claude.com, relevé 17/12/2026) — v4 uniquement.
+- Connecteur Notion de Claude : rechercher, créer et mettre à jour pages et bases (claude.com/connectors/notion) → « Claude la remplit / tu remplis tout depuis Claude » (à la demande ; aucune automatisation en tâche de fond n'est affirmée).
+- Graphiques Notion : vues graphiques (barres, lignes, anneau, nombre) ; offre gratuite : 1 graphique (notion.com/help/charts, lu le 18/12/2026) — mention à l'écran.
+- Notion Free (usage perso, stockage de blocs limité, fichiers ≤ 5 Mo) ; connecteurs inclus dans Claude Free (notion.com/pricing, claude.com/pricing).
+
+## v4 — texte (40,6 s ; voix Sadachbia, nouvelles phrases générées une par une)
+0,9 s Tu peux tout brancher à Claude. · 2,9 s Gmail, ton agenda, Drive, Slack, Canva, Figma… plus de mille trois cents connecteurs. · 8,5 s Mais s'il n'y en avait qu'un seul à retenir… · 11,0 s …ce serait Notion. · 12,6 s Parce que toute ton entreprise tient dedans… et c'est Claude qui la remplit. · 16,3 s Tes clients ? Tu lui donnes un mail, il crée la fiche. · 19,0 s Tes factures ? Il repère les impayées et prépare la relance. · 22,9 s Tes contenus ? Le calendrier du mois, rempli. · 25,9 s Ton rapport de la semaine ? Écrit et chiffré, dans une page. · 29,7 s Et ton tableau de bord : chiffre d'affaires, impayés, marge. · 33,7 s Un seul endroit. Toute ton entreprise. Gratuit pour démarrer. · 37,5 s Enregistre… et dis-moi : tu branches quoi en premier ?
+
+## v5 — texte narratif (31,4 s ; outil masqué « ? » jusqu'à 24,7 s)
+0,9 s Un seul outil pour toute ton entreprise ? · 3,4 s Tes clients : un mail, et la fiche est créée. · 6,4 s Tes factures : les impayées repérées, la relance prête. · 10,5 s Tes contenus : le calendrier du mois, rempli. · 13,4 s Ton rapport de la semaine, écrit et chiffré. · 16,1 s Et tes chiffres, en vrai tableau de bord. · 18,5 s Et le mieux ? Tu n'as même pas besoin d'y aller : tu remplis tout… depuis Claude. · 23,3 s Cet outil, c'est Notion. · 25,7 s Et il est gratuit pour démarrer. · 27,8 s Enregistre… et dis-moi : tu l'utilises déjà ?
+Hook « Un seul outil pour toute ton entreprise ? » (1,98 s ; la 1re formulation « Et si un seul outil gérait toute ton entreprise ? » faisait 3,1 s, trop longue). Boucle finale : retour à la question du début, le « ? » remplacé par Notion.
+
 # v3 — vidéo finie (18/12/2026) : « Tu peux tout brancher à Claude… s'il n'y en avait qu'un : Notion »
 
 Texte de Hari, dit par Sadachbia (une prise, vérifiée par transcription) — durée 37,3 s :

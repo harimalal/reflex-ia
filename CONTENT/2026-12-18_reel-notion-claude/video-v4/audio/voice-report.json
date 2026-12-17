@@ -1,0 +1,117 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Tu peux tout brancher à Claude.",
+  "entendu": "Tu peux tout brancher à Claude",
+  "similarite": 1.0,
+  "parole_s": 1.64,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Gmail, ton agenda, Drive, Slack, Canva, Figma… plus de mille trois cents connecteurs.",
+  "entendu": "Gmail, ton agenda, Drive, Slack, Canva, Figma, plus de mille trois cents connecteurs.",
+  "similarite": 1.0,
+  "parole_s": 5.0,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Mais s'il n'y en avait qu'un seul à retenir…",
+  "entendu": "Mais s'il n'y en avait qu'un seul à retenir,",
+  "similarite": 1.0,
+  "parole_s": 1.92,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "…ce serait Notion.",
+  "entendu": "Ce serait Notion.",
+  "similarite": 1.0,
+  "parole_s": 0.82,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "Enregistre… et dis-moi : tu branches quoi en premier ?",
+  "entendu": "Et dis-moi, tu branches quoi en premier ?",
+  "similarite": 0.87,
+  "parole_s": 1.94,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Parce que toute ton entreprise tient dedans… et c'est Claude qui la remplit.",
+  "entendu": "Parce que toute ton entreprise tient dedans, et c'est Claude qui la remplit.",
+  "similarite": 1.0,
+  "parole_s": 3.12,
+  "ok_texte": false,
+  "prise": "séparée s4-v7-0.wav"
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Tes clients ? Tu lui donnes un mail, il crée la fiche.",
+  "entendu": "Ce client, tu lui donnes un mail, il crée la fiche.",
+  "similarite": 0.96,
+  "parole_s": 2.24,
+  "ok_texte": false,
+  "prise": "séparée s5-v7-1.wav"
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Tes factures ? Il repère les impayées et prépare la relance.",
+  "entendu": "tes factures, il repère les impayés et prépare la relance.",
+  "similarite": 0.99,
+  "parole_s": 3.26,
+  "ok_texte": false,
+  "prise": "séparée s6-v7-3.wav"
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "Tes contenus ? Le calendrier du mois, rempli.",
+  "entendu": "Des contenus ? Le calendrier du mois, rempli.",
+  "similarite": 0.98,
+  "parole_s": 2.54,
+  "ok_texte": false,
+  "prise": "séparée s7-v7-6.wav"
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "Ton rapport de la semaine ? Écrit et chiffré, dans une page.",
+  "entendu": "Ton rapport de la semaine, écrit et chiffré, dans une page.",
+  "similarite": 1.0,
+  "parole_s": 3.21,
+  "ok_texte": false,
+  "prise": "séparée s8-v7-7.wav"
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "Et ton tableau de bord : chiffre d'affaires, impayés, marge.",
+  "entendu": "Et ton tableau de bord, chiffre d'affaires, impayés, marge ?",
+  "similarite": 1.0,
+  "parole_s": 3.44,
+  "ok_texte": false,
+  "prise": "séparée s9-v7-10.wav"
+ },
+ {
+  "id": "s11",
+  "scene": "s11",
+  "attendu": "Un seul endroit. Toute ton entreprise. Gratuit pour démarrer.",
+  "entendu": "Un seul endroit, toute ton entreprise. Gratuit pour démarrer.",
+  "similarite": 1.0,
+  "parole_s": 3.28,
+  "ok_texte": false,
+  "prise": "séparée s11-v7-12.wav"
+ }
+]

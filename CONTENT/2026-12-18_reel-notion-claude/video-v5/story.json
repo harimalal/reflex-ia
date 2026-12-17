@@ -1,0 +1,165 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.15,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "_note": "Reel n°29 v5 narratif : l'outil reste mystère jusqu'à la fin (Notion révélé à la fin).",
+ "scenes": [
+  {
+   "id": "intro",
+   "min": 0.8,
+   "sentences": [],
+   "bg": "#EEF8F3",
+   "caption": false,
+   "after": 0
+  },
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Un seul outil pour toute ton entreprise ?",
+     "cap": "Un seul outil pour toute ton entreprise?"
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Tes clients : un mail, et la fiche est créée.",
+     "cap": "Tes clients: un mail, et la fiche est créée."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Tes factures : les impayées repérées, la relance prête.",
+     "cap": "Tes factures: les impayées repérées, la relance prête."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Tes contenus : le calendrier du mois, rempli.",
+     "cap": "Tes contenus: le calendrier du mois, rempli."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Ton rapport de la semaine, écrit et chiffré.",
+     "cap": "Ton rapport de la semaine, écrit et chiffré."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Et tes chiffres, en vrai tableau de bord.",
+     "cap": "Et tes chiffres, en vrai tableau de bord."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Et le mieux ? Tu n'as même pas besoin d'y aller : tu remplis tout… depuis Claude.",
+     "cap": "Et le mieux? Tu n'as même pas besoin d'y aller: tu remplis tout… depuis Claude."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.5
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Cet outil, c'est Notion.",
+     "cap": "Cet outil, c'est Notion."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.45
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et il est gratuit pour démarrer.",
+     "cap": "Et il est gratuit pour démarrer."
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Enregistre… et dis-moi : tu l'utilises déjà ?",
+     "cap": "Enregistre… et dis-moi: tu l'utilises déjà?"
+    }
+   ],
+   "bg": "#EEF8F3",
+   "caption": true,
+   "min": 0,
+   "after": 1.0
+  }
+ ],
+ "force_end": {
+  "s8": 29.84
+ }
+}

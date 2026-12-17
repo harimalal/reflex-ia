@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°29 v3 « Tu peux tout brancher à Claude… s'il n'y en avait qu'un : Notion » — vidéo (18/12/2026).
+  Faits : claude.com marketplace « Connectors and plugins » (1311 connecteurs affichés, relevé le 17/12/2026) ; claude.com/connectors/notion ;
+  claude.com/pricing (connecteurs dans Claude Free) ; notion.com/pricing (Notion Free, limites).
+  Exemples FICTIFS : Café des Arts, Studio Lumen, Maison Céleste, règles et projets d'exemple. RÉEL : skills reel-factory-reflexia / hook-patterns ;
+  base Notion « Publications réseaux Reflex IA » (5 carrousels « À valider », pages créées / mises à jour par Claude le 15/12).
+  Logos : simple-icons 13.21 (couleurs de marque) + logos déjà présents dans le dépôt. Reconstitutions d'interfaces, pas des captures.
+-->
+<base href="../src/"><link rel="stylesheet" href="base.css">
+<style>
+body{background:linear-gradient(170deg,#F4F5FB 0%,#F7F4FB 45%,#F1F6FB 100%)}
+.ttl{position:absolute;left:30px;right:30px;text-align:center;font:900 82px/1.02 Inter;letter-spacing:-.045em;color:#0E1220;z-index:30}
+.ttl.s{font-size:66px}.ttl.xs{font-size:56px}
+.sst{position:absolute;left:60px;right:60px;text-align:center;font:700 34px/1.25 Inter;color:#4A5165;z-index:30}
+.blk2{position:absolute;left:40px;top:70px;display:flex;align-items:center;gap:14px;background:#fff;border-radius:40px;padding:10px 28px 10px 10px;font:900 34px Inter;letter-spacing:-.02em;box-shadow:0 18px 32px -14px rgba(40,40,70,.3);z-index:30}
+.blk2 b{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:30px;background:linear-gradient(150deg,#8FB6F7,#6E8FF0)}
+.blk2.v b{background:linear-gradient(150deg,#C3B5FA,#8B75F0)}.blk2.g b{background:linear-gradient(150deg,#8EE0B6,#36B37A)}.blk2.c b{background:linear-gradient(150deg,#F5B7A3,#D97757)}
+/* navigateur à onglets Claude / Notion */
+.bw{position:absolute;border-radius:28px;overflow:hidden;background:#fff;border:1px solid rgba(0,0,0,.1);box-shadow:0 70px 100px -40px rgba(20,20,50,.42),0 20px 30px -12px rgba(20,20,50,.2)}
+.tabs{height:72px;background:#E6E9F0;display:flex;align-items:flex-end;gap:6px;padding:0 16px}
+.tabs .dots{display:flex;gap:10px;align-self:center;margin-right:10px}.tabs .dots i{width:16px;height:16px;border-radius:50%}
+.tab{height:56px;display:flex;align-items:center;gap:12px;padding:0 22px;border-radius:16px 16px 0 0;font:700 24px Inter;color:#6B7180;white-space:nowrap}
+.tab img{width:30px;height:30px}.tab.on{background:#fff;color:#1B1A18}
+.urlb{height:58px;display:flex;align-items:center;gap:14px;padding:0 22px;border-bottom:1px solid #E3E5EA;background:#fff}
+.urlb .u{flex:1;height:40px;border-radius:20px;background:#F1F3F6;display:flex;align-items:center;padding:0 18px;font:600 22px Inter;color:#4A5060}
+.pg{position:absolute;left:0;right:0;top:130px;bottom:0;overflow:hidden}
+/* claude.ai */
+.cl{display:flex;height:100%;background:#FAF9F5;font-family:Inter}
+.cl .sd{width:300px;background:#F3F1EA;border-right:1px solid #E6E2D8;padding:20px 14px;font:600 21px Inter;color:#3D3B36;overflow:hidden}
+.cl .sd .lg{display:flex;align-items:center;gap:10px;font:800 27px Inter;margin-bottom:18px}.cl .sd .lg img{width:34px}
+.cl .sd .it{padding:9px 12px;border-radius:12px;margin-bottom:3px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cl .sd .it.on{background:#E7E3D8}
+.cl .sd small{display:block;font:700 17px Inter;color:#9A968C;margin:14px 12px 6px;text-transform:uppercase;letter-spacing:.05em}
+.cl .mn{flex:1;position:relative;padding:28px 30px 0;overflow:hidden}
+.uq{margin-left:auto;width:fit-content;max-width:88%;background:#EFEBE1;border-radius:26px;padding:16px 22px;font:600 29px/1.35 Inter;color:#1B1A18;margin-bottom:20px}
+.ans{display:flex;gap:14px;font:500 27px/1.5 Inter;color:#2A2925}.ans>img{width:40px;height:40px;flex:none;margin-top:4px}
+.tool{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid #ECE9E2;border-radius:18px;padding:12px 18px;margin:0 0 12px 54px;font:600 24px 'JetBrains Mono','DejaVu Sans Mono',monospace;color:#3A3833}
+.tool img{width:30px;height:30px}
+.pbar{position:absolute;border-radius:36px;background:#fff;border:3px solid #EDE7E1;box-shadow:0 0 0 8px rgba(127,178,245,.55),0 30px 60px -20px rgba(40,38,34,.28);display:flex;align-items:flex-start;gap:20px;padding:26px 28px;z-index:25}
+.pbar img.lg{width:58px;height:58px;flex:none;margin-top:2px}
+.pbar .tx{flex:1;font:700 42px/1.25 Inter;color:#1F1E1D}
+.pbar .caret{display:inline-block;width:4px;height:46px;background:#D97757;vertical-align:-8px;margin-left:3px}
+.pbar .sdb{width:92px;height:92px;border-radius:26px;background:#D97757;flex:none;display:flex;align-items:center;justify-content:center;align-self:center}
+/* page connecteurs de Claude */
+.cx{padding:30px 34px;font-family:Inter;background:#FAF9F5;height:100%}
+.cx h3{font:800 38px Inter;color:#1B1A18}.cx p{font:500 23px Inter;color:#6B6A66;margin:6px 0 22px}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ct{background:#fff;border:2px solid #ECE8DE;border-radius:24px;padding:20px;display:flex;flex-direction:column;align-items:center;gap:12px;font:800 25px Inter;color:#2A2925;box-shadow:0 18px 30px -22px rgba(40,40,70,.35);transition:none}
+.ct .lo{width:96px;height:96px;border-radius:26px;display:flex;align-items:center;justify-content:center;font:900 48px Inter;color:#fff}
+.ct .lo img{width:70px;height:70px}
+.ct .bt{font:700 19px Inter;color:#3D3B36;border:2px solid #E4E0D6;border-radius:12px;padding:5px 14px}
+.ct.fade{opacity:.12;filter:grayscale(1)}.ct.q{border:4px solid #8DB0F2;box-shadow:0 0 0 12px rgba(141,176,242,.28),0 30px 50px -20px rgba(60,80,160,.45)}
+/* Notion */
+.nt{display:flex;height:100%;background:#fff;font-family:Inter;color:#37352F}
+.nt .sd{width:230px;background:#F7F7F5;border-right:1px solid #EDEDEB;padding:18px 10px;font:500 21px Inter;color:#5F5E5B;flex:none;overflow:hidden}
+.nt .ws{display:flex;align-items:center;gap:10px;font:700 22px Inter;color:#37352F;padding:6px 10px;margin-bottom:14px}
+.nt .ws i{width:30px;height:30px;border-radius:7px;background:#E3E2E0;font:800 18px Inter;font-style:normal;display:flex;align-items:center;justify-content:center;color:#5F5E5B}
+.nt .sd .it{padding:7px 10px;border-radius:7px;display:flex;gap:10px;align-items:center;white-space:nowrap;overflow:hidden}
+.nt .sd .it.on{background:#EBEBEA;color:#37352F;font-weight:700}
+.nt .sd small{display:block;font:700 16px Inter;color:#91918E;margin:14px 10px 4px}
+.nt .mn{flex:1;padding:34px 38px 0;overflow:hidden;position:relative}
+.nt h1{font:800 54px Inter;letter-spacing:-.01em;color:#37352F;display:flex;gap:16px;align-items:center}
+.nt .dsc{font:500 27px Inter;color:#787774;margin:8px 0 0}
+.vw{display:flex;gap:26px;border-bottom:1px solid #EDEDEB;font:500 27px Inter;color:#787774;margin:18px 0 0}.vw span{padding:10px 2px}.vw span.on{color:#37352F;border-bottom:3px solid #37352F;font-weight:700}
+.db{width:100%;border-collapse:collapse;font:500 30px Inter;color:#37352F;margin-top:6px}
+.db th{text-align:left;font:500 24px Inter;color:#787774;padding:12px 10px;border-bottom:1px solid #EDEDEB;border-right:1px solid #EDEDEB;white-space:nowrap}
+.db td{padding:16px 12px;border-bottom:1px solid #EDEDEB;border-right:1px solid #EDEDEB;white-space:nowrap;overflow:hidden;max-width:300px;text-overflow:ellipsis}
+.db th:last-child,.db td:last-child{border-right:none}
+.db td.tt{font-weight:600}
+.tg{display:inline-block;border-radius:7px;padding:4px 12px;font:600 26px Inter;margin-right:6px}
+.tg.gr{background:#E3E2E0;color:#32302C}.tg.br{background:#EEE0DA;color:#44291F}.tg.or{background:#FADEC9;color:#49290E}.tg.gn{background:#DBEDDB;color:#1C3829}
+.tg.bl{background:#D3E5EF;color:#183347}.tg.pu{background:#E8DEEE;color:#412454}.tg.pk{background:#F5E0E9;color:#4C2337}.tg.rd{background:#FFE2DD;color:#5D1715}
+.board{display:flex;gap:16px;margin-top:18px}
+.col{flex:1;min-width:0}.col .ch{display:flex;align-items:center;gap:10px;margin-bottom:12px;font:600 24px Inter;color:#787774}
+.crd{background:#fff;border-radius:12px;box-shadow:0 0 0 1px rgba(15,15,15,.08),0 4px 10px -2px rgba(15,15,15,.12);padding:16px 14px 12px;margin-bottom:12px;font:700 27px/1.25 Inter;color:#37352F}
+.crd small{display:block;margin-top:8px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid #EDEDEB;border-left:1px solid #EDEDEB;margin-top:16px}
+.cal div{height:170px;border-right:1px solid #EDEDEB;border-bottom:1px solid #EDEDEB;padding:8px;font:600 24px Inter;color:#91918E;overflow:hidden}
+.cal div.h{height:auto;padding:8px;color:#787774;font-weight:500}
+.cal .ev2{display:block;margin-top:6px;border-radius:6px;background:#EAF1FD;box-shadow:0 0 0 1px rgba(15,15,15,.1);padding:6px 8px;font:700 21px/1.2 Inter;color:#37352F;white-space:normal}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.gc{border-radius:12px;box-shadow:0 0 0 1px rgba(15,15,15,.08),0 4px 10px -2px rgba(15,15,15,.12);overflow:hidden;background:#fff}
+.gc .cv{height:120px}.gc .nm{padding:12px 14px;font:700 26px/1.3 Inter;color:#37352F}
+.cnt{display:inline-flex;align-items:center;gap:10px;font:800 26px Inter;color:#37352F;background:#F1F1EF;border-radius:10px;padding:6px 14px;margin-left:12px}
+.pageX{position:absolute;background:#fff;border-radius:24px;box-shadow:0 60px 90px -40px rgba(20,20,50,.45),0 0 0 1px rgba(15,15,15,.06);padding:34px 40px;font-family:Inter;color:#37352F;z-index:27}
+.pageX h2{font:800 46px Inter;display:flex;gap:16px;align-items:center}
+.pageX .pr{display:flex;gap:20px;font:500 22px Inter;color:#787774;margin:16px 0 6px}.pageX .pr b{color:#37352F;font-weight:500}
+.pageX h4{font:700 30px Inter;margin:18px 0 8px}.pageX li{font:500 32px/1.5 Inter;margin-left:30px}
+/* le bazar */
+.msg{position:absolute;background:#fff;border:2px solid #ECE8DE;border-radius:20px;padding:16px 22px;font:700 30px Inter;color:#3D3B36;box-shadow:0 20px 34px -20px rgba(40,40,70,.4);white-space:nowrap;z-index:22}
+.msg i{font-style:normal;color:#9A968C;font-weight:500;font-size:20px;margin-left:10px}
+.afx{position:absolute;width:250px;height:180px;background:#fff;border:2px solid #ECE8DE;border-radius:18px;box-shadow:0 24px 40px -22px rgba(40,40,70,.45);padding:14px;font:700 20px Inter;color:#3D3B36;z-index:21}
+.afx .mini{height:96px;border-radius:10px;margin-top:10px}
+.srch{position:absolute;background:#fff;border-radius:26px;border:3px solid #E6E2D8;box-shadow:0 40px 60px -30px rgba(40,40,70,.45);padding:20px 26px;font:600 28px Inter;color:#1B1A18;z-index:26}
+.srch .r{font:600 24px Inter;color:#6B6A66;padding:10px 0;border-top:1px solid #F0EDE6}
+/* workflow */
+.wf{position:absolute;display:flex;align-items:center;z-index:28;background:rgba(255,255,255,.95);border:3px solid #fff;border-radius:34px;padding:18px 22px;box-shadow:0 40px 60px -30px rgba(40,40,80,.4)}
+.wf .c{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid #E6E9F2;border-radius:22px;padding:12px 18px;font:800 26px Inter;color:#1B1A18;white-space:nowrap}
+.wf .c img{width:40px;height:40px}.wf .c.ok{border-color:#9BDDB8;background:#F0FBF5}.wf .c.run{border-color:#BFD3FA;background:#F3F7FF}
+.wf .a{width:60px;height:10px;border-radius:5px;margin:0 10px;background:#E1E6F0;position:relative;overflow:hidden}.wf .a i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:linear-gradient(90deg,#7FB2F5,#6E8FF0)}
+.chk{width:34px;height:34px;border-radius:50%;background:#DDF4E6;color:#1F8A55;font:900 20px Inter;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.spin{width:34px;height:34px;border-radius:50%;border:5px solid #E1E6F0;border-top-color:#6E8FF0;flex:none}
+.bigq{position:absolute;width:300px;height:300px;border-radius:80px;background:#fff;border:5px solid #8DB0F2;box-shadow:0 0 0 24px rgba(141,176,242,.25),0 60px 90px -30px rgba(60,80,160,.5);display:flex;align-items:center;justify-content:center;font:900 190px Inter;color:#6E8FF0;z-index:28}
+.bigq img{width:210px;height:210px}
+.plug{position:absolute;height:14px;border-radius:7px;background:repeating-linear-gradient(90deg,#8DB0F2 0 26px,transparent 26px 40px);z-index:20}
+.free{position:absolute;font:900 48px Inter;letter-spacing:.04em;padding:14px 30px;border:7px solid #3DB37A;color:#1F8A55;border-radius:22px;background:rgba(255,255,255,.9);transform:rotate(-8deg);z-index:35}
+</style>
+<link rel="stylesheet" href="../video-v4/v3.css">
+<link rel="stylesheet" href="../video-v4/v4.css">
+</head><body>
+<div id="bg"></div>
+<div id="cam"><div id="world"></div><div id="streak"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const W=document.getElementById('world'),HUD=document.getElementById('hud'),BGd=document.getElementById('bg'),STR=document.getElementById('streak');
+const sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+const L={claude:'assets/claude.png',gh:'assets/github.png',gmail:'assets/gmail.png',gcal:'assets/gcal.png',gdrive:'assets/gdrive.png',notion:'assets/notion.png',slack:'assets/slack.png',canva:'assets/canva.png'};
+BGd.innerHTML=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;background:#FFD9C7;opacity:.85"></div>
+<div class="halo" style="left:560px;top:860px;width:900px;height:900px;background:#D6E8FB;opacity:.85"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;background:#FCE1EA;opacity:.85"></div>`;
+</script>
+<script src="base.js"></script>
+<script>
+const EM=k=>`<img src="assets/emoji/${k}.png" style="width:1em;height:1em;vertical-align:-.14em">`;
+const S=["Si tu ne connectes qu'une chose à Claude…","…connecte Notion.","Parce que plus tu utilises Claude, plus c'est le bazar.",
+"Des dizaines de conversations, des artefacts partout. Tu ne retrouves plus rien.","Avec Notion branché, tu lui demandes de ranger…",
+"…et c'est Claude qui crée la base, les pages, les étiquettes.","Mais le vrai bonus, c'est ce qu'il comble.",
+"Un : ta mémoire, rangée en pages. Clients, règles, décisions.","Deux : tes méthodes, rangées dans Notion. Et Claude les suit.",
+"Trois : du visuel. Tableau, kanban, calendrier.","La preuve : mes carrousels sont rangés comme ça.",
+"Notion gratuit, connecteur gratuit.","Enregistre… et dis-moi : toi, tu ranges où ?"];
+const SC="Tes conversations Claude, c'est le bazar ?";
+const SEND='<svg viewBox="0 0 48 48" width="54" height="54"><path d="M24 36V13M13 23l11-11 11 11" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const DOTS=`<div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>`;
+/* onglets : on = 'c' (Claude) ou 'n' (Notion) ; one = un seul onglet */
+const TABS=(on,one=false)=>`<div class="tabs">${DOTS}<div class="tab ${on==='c'?'on':''}"><img src="${L.claude}">Claude</div>${one?'':`<div class="tab ${on==='n'?'on':''}"><img src="${L.notion}">Notion</div>`}</div>`;
+const BW=(x,y,w,h,on,url,inner,one=false,extra='')=>`<div class="bw" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${extra}">${TABS(on,one)}<div class="urlb"><span style="font:700 24px Inter;color:#8A90A0">‹ ›</span><div class="u">${url}</div></div><div class="pg">${inner}</div></div>`;
+const PBAR=(x,y,w,txt)=>`<div class="pbar" style="left:${x}px;top:${y}px;width:${w}px"><img class="lg" src="${L.claude}"><div class="tx">${txt}<span class="caret"></span></div><div class="sdb">${SEND}</div></div>`;
+const TT=(h,top=170,c='')=>`<div class="ttl ${c}" style="top:${top}px">${h}</div>`;
+const SST=(h,top)=>`<div class="sst" style="top:${top}px">${h}</div>`;
+const BK=(n,t,c='')=>`<div class="blk2 ${c}"><b>${n}</b>${t}</div>`;
+/* claude.ai avec barre latérale pleine (le bazar) */
+const CONV=['Idées de posts LinkedIn','Devis Café des Arts','Relance facture Studio Lumen','Brief logo Maison Céleste','Plan de la semaine','Réponse avis Google','Simulateur de trésorerie','Script vidéo produit','Tarifs 2027','Mail fournisseur','Résumé réunion lundi','Checklist lancement','Questions client','Article blog SEO','Planning janvier','Tableau de bord ventes','Idées newsletter','Compte rendu atelier'];
+const CL=(main,n=12,on=-1)=>`<div class="cl"><div class="sd"><div class="lg"><img src="${L.claude}">Claude</div><div class="it">+ Nouvelle conversation</div><div class="it">Projets</div><div class="it">Artefacts</div><small>Récents</small>${CONV.slice(0,n).map((c,i)=>`<div class="it ${i===on?'on':''}">${c}</div>`).join('')}</div><div class="mn">${main}</div></div>`;
+/* page connecteurs */
+const TILES=[['gmail','Gmail'],['gcal','Agenda'],['gdrive','Drive'],['gh','GitHub'],['notion','Notion'],['S','Slack','#4A154B'],['C','Canva','#00B5C9'],['F','Figma','#8C5CF6'],['A','Asana','#F06A6A']];
+const CX=(mode)=>`<div class="cx"><h3>Connecteurs</h3><p>Branche tes applis et tes outils à Claude.</p><div class="cgrid">${TILES.map(([k,n,c])=>{const isN=k==='notion';
+ const lo=L[k]?`<div class="lo" style="background:#F6F6F4"><img src="${L[k]}"></div>`:`<div class="lo" style="background:${c}">${k}</div>`;
+ let cls='',nm=n,logo=lo;
+ if(isN&&mode!=='open'){cls='q';nm='?';logo=`<div class="lo" style="background:#EEF3FE;color:#6E8FF0">?</div>`}
+ if(mode==='fade'&&!isN)cls='fade';
+ return `<div class="ct ${cls}">${logo}${nm}<span class="bt">${isN&&mode==='open'?'Connecté ✓':'Connecter'}</span></div>`}).join('')}</div></div>`;
+/* Notion */
+const NSIDE=(on)=>`<div class="sd"><div class="ws"><i>H</i>Espace de Hari</div><div class="it">${EM('search')} Rechercher</div><div class="it">${EM('home')} Accueil</div><small>Privé</small>${[['bulb','Mémoire Claude'],['puzzle','Mes méthodes (skills)'],['date','Publications réseaux'],['chart','Systèmes IA — carrousels'],['people','Clients']].map(([e,n],i)=>`<div class="it ${i===on?'on':''}">${EM(e)} ${n}</div>`).join('')}</div>`;
+const NT=(on,main)=>`<div class="nt">${NSIDE(on)}<div class="mn">${main}</div></div>`;
+const MEM_ROWS=[['Café des Arts','Client','or','Devis site vitrine accepté, acompte 30 %'],['Studio Lumen','Client','or','Préfère les mails courts, le matin'],['Jamais de chiffres inventés','Règle','rd','Toujours citer la source'],['Tutoiement sur Instagram','Règle','rd','Vouvoiement pour les devis'],['Tarif jour 450 € HT','Décision','bl','Décidé le 3 décembre'],['Charte : bleu + corail','Décision','bl','Pas de jaune']];
+const MEMDB=(n=6,hl=-1)=>`<h1>${EM('bulb')} Mémoire Claude</h1><div class="dsc">Ce que Claude doit savoir, rangé par lui.</div><div class="vw"><span class="on">Tableau</span><span>Par type</span></div>
+ <table class="db"><tr><th>Aa Nom</th><th>Type</th><th>Détail</th></tr>${MEM_ROWS.slice(0,n).map(([a,b,c,d],i)=>`<tr style="${i===hl?'background:#EEF4FD':''}"><td class="tt">${a}</td><td><span class="tg ${c}">${b}</span></td><td>${d}</td></tr>`).join('')}</table>`;
+const WF=(x,y,steps,fill)=>`<div class="wf" style="left:${x}px;top:${y}px">${steps.map((s,i)=>(i?`<div class="a"><i style="width:${Math.max(0,Math.min(1,fill-i+1))*100}%"></i></div>`:'')+`<div class="c ${i<fill?'ok':i===Math.floor(fill)?'run':''}">${s}${i<fill?' <span class="chk">✓</span>':i===Math.floor(fill)?' <span class="spin"></span>':''}</div>`).join('')}</div>`;
+/* bazar : bulles de conversations + artefacts éparpillés */
+const MESS=(k=1)=>CONV.slice(0,14).map((c,i)=>{const x=[40,520,120,600,60,480,260,640,20,420,180,560,80,500][i],y=[420,470,600,660,780,840,960,1010,1120,1180,1290,1340,1440,1500][i],r=[-6,5,-3,7,-8,4,-2,6,-5,3,-7,5,-4,6][i];
+ return `<div class="msg" style="left:${x}px;top:${y}px;transform:rotate(${r*k}deg)">${EM('memo')} ${c}<i>${['hier','lun.','3 déc.','mar.','28 nov.','ven.','2 déc.','jeu.','25 nov.','mer.','1 déc.','sam.','27 nov.','dim.'][i]}</i></div>`}).join('')+
+ [[700,560,-9,'#D6E4FC'],[30,900,8,'#F9D9D2'],[740,1180,-6,'#DBEDDB'],[300,1220,10,'#E8DEEE']].map(([x,y,r,c],i)=>`<div class="afx" style="left:${x}px;top:${y}px;transform:rotate(${r*k}deg)">Artefact ${['tableau','simulateur','checklist','planning'][i]}<div class="mini" style="background:${c}"></div></div>`).join('');
+const PUB=[['Brouillon','gr',[]],['À valider','or',['5 agents de code IA','4 agents autonomes','6 pubs IA','3 GEO','2 avatars IA']],['Validé','gn',[]],['Publié','bl',[]]];
+const BOARD=()=>`<h1>${EM('date')} Publications réseaux Reflex IA</h1><div class="vw"><span>Tableau</span><span class="on">Kanban</span><span>Calendrier</span></div>
+ <div class="board">${PUB.map(([s,c,cards])=>`<div class="col" style="flex:${cards.length?2.6:.8}"><div class="ch"><span class="tg ${c}">${s}</span>${cards.length}</div>${cards.map(t=>`<div class="crd">Carrousel : ${t}<small><span class="tg pk">Instagram</span></small></div>`).join('')}</div>`).join('')}</div>`;
+const CALV=()=>`<h1>${EM('date')} Publications réseaux Reflex IA</h1><div class="vw"><span>Tableau</span><span>Kanban</span><span class="on">Calendrier</span></div>
+ <div class="cal">${['lun.','mar.','mer.','jeu.','ven.','sam.','dim.'].map(d=>`<div class="h">${d}</div>`).join('')}${Array.from({length:14},(_,i)=>`<div>${i+15}${{0:'Agents de code',2:'Reel n°28',3:'Agents autonomes',5:'Pubs IA',7:'GEO',9:'Avatars'}[i]?`<span class="ev2">${{0:'Agents de code',2:'Reel n°28',3:'Agents autonomes',5:'Pubs IA',7:'GEO',9:'Avatars'}[i]}</span>`:''}</div>`).join('')}</div>`;
+const GAL=()=>`<h1>${EM('chart')} Systèmes IA — 50 carrousels Reflex IA <span class="cnt">67 pages</span></h1><div class="vw"><span class="on">Galerie</span><span>Tableau</span></div>
+ <div class="gal">${Array.from({length:9},(_,i)=>`<div class="gc"><div class="cv" style="background:linear-gradient(140deg,${['#D6E4FC','#F9D9D2','#DBEDDB','#E8DEEE','#FADEC9','#D3E5EF','#F5E0E9','#E3E2E0','#DCE4FA'][i]},#fff)"></div><div class="nm">Carrousel n°${String(i+1).padStart(2,'0')}<br><span class="tg gr">Prêt</span></div></div>`).join('')}</div>`;
+const SKILLS=()=>`<h1>${EM('puzzle')} Mes méthodes (skills)</h1><div class="dsc">Les façons de faire que Claude doit suivre.</div><div class="vw"><span class="on">Tableau</span></div>
+ <table class="db"><tr><th>Aa Méthode</th><th>Sert à</th><th>Statut</th></tr><tr style="background:#EEF4FD"><td class="tt">reel-factory-reflexia</td><td>Fabriquer un reel de A à Z</td><td><span class="tg gn">Active</span></td></tr><tr><td class="tt">hook-patterns</td><td>Trouver l'accroche avant tout</td><td><span class="tg gn">Active</span></td></tr></table>`;
+
+</script>
+<script src="../video-v4/timeline.js"></script>
+<script src="../video-v4/engine-29.js"></script>
+</body></html>

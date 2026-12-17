@@ -1,0 +1,193 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.15,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "_note": "Reel n°29 v4 « Tu peux tout brancher à Claude… un seul : Notion » — corps : une PME fictive (Atelier Nova) : clients, factures, contenus, rapport, tableau de bord.",
+ "scenes": [
+  {
+   "id": "intro",
+   "min": 0.8,
+   "sentences": [],
+   "bg": "#FFF3EC",
+   "caption": false,
+   "after": 0
+  },
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Tu peux tout brancher à Claude.",
+     "cap": "Tu peux tout brancher à Claude."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.15
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Gmail, ton agenda, Drive, Slack, Canva, Figma… plus de mille trois cents connecteurs.",
+     "cap": "Gmail, ton agenda, Drive, Slack, Canva, Figma… plus de 1 300 connecteurs."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.35
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Mais s'il n'y en avait qu'un seul à retenir…",
+     "cap": "Mais s'il n'y en avait qu'un seul à retenir…"
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "…ce serait Notion.",
+     "cap": "…ce serait Notion."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.5
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Parce que toute ton entreprise tient dedans… et c'est Claude qui la remplit.",
+     "cap": "Parce que toute ton entreprise tient dedans… et c'est Claude qui la remplit."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Tes clients ? Tu lui donnes un mail, il crée la fiche.",
+     "cap": "Tes clients? Tu lui donnes un mail, il crée la fiche."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Tes factures ? Il repère les impayées et prépare la relance.",
+     "cap": "Tes factures? Il repère les impayées et prépare la relance."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Tes contenus ? Le calendrier du mois, rempli.",
+     "cap": "Tes contenus? Le calendrier du mois, rempli."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Ton rapport de la semaine ? Écrit et chiffré, dans une page.",
+     "cap": "Ton rapport de la semaine? Écrit et chiffré, dans une page."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Et ton tableau de bord : chiffre d'affaires, impayés, marge.",
+     "cap": "Et ton tableau de bord: chiffre d'affaires, impayés, marge."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Un seul endroit. Toute ton entreprise. Gratuit pour démarrer.",
+     "cap": "Un seul endroit. Toute ton entreprise. Gratuit pour démarrer."
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Enregistre… et dis-moi : tu branches quoi en premier ?",
+     "cap": "Enregistre… et dis-moi: tu branches quoi en premier?"
+    }
+   ],
+   "bg": "#FFF3EC",
+   "caption": true,
+   "min": 0,
+   "after": 1.0
+  }
+ ],
+ "force_end": {
+  "s8": 29.84
+ }
+}

@@ -1,0 +1,11 @@
+/* v5 narratif : fond menthe/bleu clair, outil mystère */
+body{background:linear-gradient(170deg,#EEF9F3 0%,#EAF4FD 55%,#F3EEFC 100%)}
+.myst{position:absolute;border-radius:30%;display:flex;align-items:center;justify-content:center;font:900 1px Inter;color:#5B7FE0;z-index:10;
+ background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(235,242,255,.85));border:3px solid rgba(255,255,255,.95);
+ box-shadow:0 0 0 16px rgba(255,255,255,.6),0 0 140px 40px rgba(150,190,255,.65),0 50px 70px -24px rgba(30,40,90,.45),inset 0 4px 10px rgba(255,255,255,.9)}
+.myst span{font-weight:900;line-height:1;background:linear-gradient(160deg,#7FB2F5,#8B75F0);-webkit-background-clip:text;color:transparent}
+.oc{position:absolute;border-radius:28%;display:flex;align-items:center;justify-content:center;border:3px solid rgba(255,255,255,.95);
+ box-shadow:0 30px 44px -18px rgba(30,40,90,.38),inset 0 3px 8px rgba(255,255,255,.8)}
+.qm{display:inline-flex;width:34px;height:34px;border-radius:9px;background:#E3ECFD;color:#5B7FE0;font:900 26px Inter;align-items:center;justify-content:center}
+.msk{filter:blur(5px);color:#8A90A0}
+#bg .halo:nth-child(1){background:#CFF0DE!important}#bg .halo:nth-child(2){background:#D6E8FB!important}#bg .halo:nth-child(3){background:#E7DEFB!important}
