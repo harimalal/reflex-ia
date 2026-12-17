@@ -3,6 +3,11 @@
 Choix délégués par Hari (« fais tout, choisis tout ») : ouverture **A** (voir `HOOKS.md`). Direction artistique **imposée** : `CONTENT/REELS_COMMUN/DA_INTERFACE_ZOOM.md` (interface Claude au centre, zoom sur la commande tapée, onglets, workflow rapide → résultat abouti). La première planche « tour / échelle 3D » est abandonnée (`src/scene-28-v1-echelle.html`, gardée pour mémoire).
 Inspiration : `CONTENT/REELS_VEILLE/2026-12-17_inspi-28/analyse/FICHE.md`. Planche : `planche-28.png`. Plans : `PLANS.md`. Hypothèses : `HYPOTHESES.md`.
 
+## Vidéo (phase 2, 17/12/2026)
+- Fichier : `out/reel-28.mp4` (48,9 s, PASSE) ; rapport : `RAPPORT-28.md` ; planche de la vraie vidéo : `planche-28-video.png`.
+- Texte dit = texte ci-dessous mot pour mot ; ajout ÉCRAN seulement (pas dans la voix) sous l'accroche : « Les 8 niveaux de Claude : du simple chat… à ton propre logiciel. » (correction après simulation, cf. rapport).
+- Minutage réel : s0 0,9 s · s1 2,9 · s2 5,2 · s3 8,0 · s4 11,8 · s5 16,3 · s6 20,8 · s7 26,6 · s8 28,8 · s9 33,4 · s10 37,2 · s11 41,0 · s12 43,0 · s13 46,6 s.
+
 ## Texte de la voix (Sadachbia, une prise, mot pour mot)
 Minutage estimé à 2,6 mots/s + 0,35 s de respiration (≈ 53 s) ; à la vitesse réelle de Sadachbia (≈ 3,4–3,8 mots/s) ≈ 40 s. À recaler avec la vraie voix (plan.py).
 

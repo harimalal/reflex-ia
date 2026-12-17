@@ -12,7 +12,8 @@ P = {p["id"]: p for p in json.load(open(pp))}
 files = json.load(open(os.path.join(out, "files.json")))
 NOMS = {"n27": "n°27 « Ordi fermé »", "n26": "n°26 « 500 $ finit dernier »", "n26auto": "n°26 autonomie « Tu lances »",
         "n1": "n°1 (contrôle, avant règles hook)", "inspi": "Réf. externe (reel GitHub)"}
-ORDER = ["n27", "n26", "n26auto", "n1", "inspi"]
+NOMS.update({"n28": "n°28 « Tu utilises Claude… au niveau 1 ? »", "n27nc": "n°27 non-codeurs « Tu réexpliques tout »", "inspi28": "Réf. externe (« 8 niveaux »)"})
+ORDER = [v for v in ["n28", "n27nc", "n27", "n26", "n26auto", "n1", "inspi", "inspi28"] if v in files]
 
 
 def load(tag):
@@ -91,7 +92,7 @@ def paired(a, b, key):
     return ci(diff)
 
 
-for a, b in [("n27", "n26"), ("n27", "n26auto"), ("n26auto", "n26"), ("n27", "n1"), ("n26", "n1"), ("n26auto", "n1")]:
+for a, b in [x for x in [("n28", "n27nc"), ("n28", "n27"), ("n28", "n26auto"), ("n28", "n26"), ("n28", "n1"), ("n28", "inspi28"), ("n27nc", "n27"), ("n27nc", "n1"), ("n27", "n26"), ("n27", "n26auto"), ("n26auto", "n26"), ("n27", "n1"), ("n26", "n1"), ("n26auto", "n1")] if x[0] in files and x[1] in files]:
     res["paired"][f"{a} - {b}"] = {k: paired(a, b, k) for k in ["ret3", "watch_pct", "completion", "save", "like", "follow"]}
 
 # test-retest
@@ -133,7 +134,7 @@ res["fuite"] = leak
 json.dump(res, open(os.path.join(out, "resultats.json"), "w"), ensure_ascii=False, indent=1)
 
 # graphiques
-COL = {"n27": "#2F6FDE", "n26": "#E07A5F", "n26auto": "#7B61C9", "n1": "#8A8A8A", "inspi": "#3BA37A"}
+COL = {"n27": "#2F6FDE", "n26": "#E07A5F", "n26auto": "#7B61C9", "n1": "#8A8A8A", "inspi": "#3BA37A", "n28": "#D9480F", "n27nc": "#1098AD", "inspi28": "#94A93B"}
 plt.rcParams.update({"font.size": 11, "axes.spines.top": False, "axes.spines.right": False})
 fig, ax = plt.subplots(figsize=(11, 6), dpi=150)
 for v in ORDER:

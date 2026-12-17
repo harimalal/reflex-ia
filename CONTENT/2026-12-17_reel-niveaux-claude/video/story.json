@@ -1,0 +1,218 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.15,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "_note": "Reel n°28 « Tu utilises Claude… au niveau 1 ? » — texte = SCRIPT.md mot pour mot (17/12).",
+ "scenes": [
+  {
+   "id": "intro",
+   "min": 0.8,
+   "sentences": [],
+   "bg": "#F3F6FB",
+   "caption": false,
+   "after": 0
+  },
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Tu utilises Claude… au niveau 1 ?",
+     "cap": "Tu utilises Claude… au niveau 1 ?"
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.1
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Il y en a huit. On monte.",
+     "cap": "Il y en a huit. On monte."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.15
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Un : tu poses une question, il répond.",
+     "cap": "Un : tu poses une question, il répond."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.45
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Deux : les projets. Tu y ranges tes documents et tes consignes.",
+     "cap": "Deux : les projets. Tu y ranges tes documents et tes consignes."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.5
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Trois : les artefacts. Tu demandes un outil, il apparaît à côté.",
+     "cap": "Trois : les artefacts. Tu demandes un outil, il apparaît à côté."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.5
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Quatre : il se branche à ta messagerie, ton agenda, ton Drive.",
+     "cap": "Quatre : il se branche à ta messagerie, ton agenda, ton Drive."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.8
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Cinq : les skills. Ta méthode, expliquée une fois, réutilisée à chaque fois.",
+     "cap": "Cinq : les skills. Ta méthode, expliquée une fois, réutilisée à chaque fois."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.4
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Et jusqu'ici… c'est gratuit.",
+     "cap": "Et jusqu'ici… c'est gratuit."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.15
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Six : tu lui confies un dossier. Ordi fermé, il continue.",
+     "cap": "Six : tu lui confies un dossier. Ordi fermé, il continue."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 1.0
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Sept : tu choisis l'heure, la tâche tourne toute seule.",
+     "cap": "Sept : tu choisis l'heure, la tâche tourne toute seule."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.7
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Huit : Claude Code. Il construit ton logiciel.",
+     "cap": "Huit : Claude Code. Il construit ton logiciel."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.6
+  },
+  {
+   "id": "s11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Ce site, je l'ai construit comme ça.",
+     "cap": "Ce site, je l'ai construit comme ça."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s12",
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Six, sept, huit : avec l'abonnement Pro.",
+     "cap": "Six, sept, huit : avec l'abonnement Pro."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.25
+  },
+  {
+   "id": "s13",
+   "sentences": [
+    {
+     "id": "s13",
+     "voice": "Enregistre… et dis-moi ton niveau.",
+     "cap": "Enregistre… et dis-moi ton niveau."
+    }
+   ],
+   "bg": "#F3F6FB",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Tu utilises Claude… au niveau 1 ?",
+  "entendu": "Tu utilises Claude ? Au niveau un ?",
+  "similarite": 0.95,
+  "parole_s": 1.72,
+  "ok_texte": true,
+  "prise": "séparée s0-v7-18.wav"
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Il y en a huit. On monte.",
+  "entendu": "Il y en a huit. On monte ?",
+  "similarite": 1.0,
+  "parole_s": 1.87,
+  "ok_texte": true,
+  "note": "début (« un » de la phrase précédente) coupé à 0,85 s"
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Un : tu poses une question, il répond.",
+  "entendu": "Un, tu poses une question, il répond.",
+  "similarite": 1.0,
+  "parole_s": 2.12,
+  "ok_texte": true,
+  "prise": "séparée s2-v7-24.wav"
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "Deux : les projets. Tu y ranges tes documents et tes consignes.",
+  "entendu": "Deux. Les projets. Tu y ranges tes documents et tes consignes.",
+  "similarite": 1.0,
+  "parole_s": 3.11,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Trois : les artefacts. Tu demandes un outil, il apparaît à côté.",
+  "entendu": "Trois. Les artefacts. Tu demandes un outil, il apparaît à côté.",
+  "similarite": 1.0,
+  "parole_s": 3.72,
+  "ok_texte": true,
+  "prise": "séparée s4-v7-28.wav"
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Quatre : il se branche à ta messagerie, ton agenda, ton Drive.",
+  "entendu": "Quatre. Il se branche à ta messagerie, ton agenda, ton drive.",
+  "similarite": 1.0,
+  "parole_s": 3.44,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Cinq : les skills. Ta méthode, expliquée une fois, réutilisée à chaque fois.",
+  "entendu": "Cinq, les skills. Ta méthode expliquée une fois, réutilisée à chaque fois.",
+  "similarite": 1.0,
+  "parole_s": 5.19,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "Et jusqu'ici… c'est gratuit.",
+  "entendu": "Et jusqu'ici, c'est gratuit.",
+  "similarite": 1.0,
+  "parole_s": 1.82,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "Six : tu lui confies un dossier. Ordi fermé, il continue.",
+  "entendu": "Six. Tu lui confies un dossier. Ordi fermé, il continue.",
+  "similarite": 1.0,
+  "parole_s": 3.34,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "Sept : tu choisis l'heure, la tâche tourne toute seule.",
+  "entendu": "Sept. Tu choisis l'heure, la tâche tourne toute seule.",
+  "similarite": 1.0,
+  "parole_s": 2.77,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "Huit : Claude Code. Il construit ton logiciel.",
+  "entendu": "Claude Code, il construit ton logiciel.",
+  "similarite": 0.94,
+  "parole_s": 3.01,
+  "ok_texte": true,
+  "note": "« Huit » présent (vérifié sur les 0,9 premières s : « 8. Claude »), la transcription complète l'omet"
+ },
+ {
+  "id": "s11",
+  "scene": "s11",
+  "attendu": "Ce site, je l'ai construit comme ça.",
+  "entendu": "Ce site, je l'ai construit comme ça.",
+  "similarite": 1.0,
+  "parole_s": 1.48,
+  "ok_texte": true
+ },
+ {
+  "id": "s12",
+  "scene": "s12",
+  "attendu": "Six, sept, huit : avec l'abonnement Pro.",
+  "entendu": "Six, sept, huit avec l'abonnement pro.",
+  "similarite": 1.0,
+  "parole_s": 3.07,
+  "ok_texte": true
+ },
+ {
+  "id": "s13",
+  "scene": "s13",
+  "attendu": "Enregistre… et dis-moi ton niveau.",
+  "entendu": "Enregistre et dis-moi ton niveau.",
+  "similarite": 1.0,
+  "parole_s": 2.0,
+  "ok_texte": false,
+  "prise": "séparée s13-v7-20.wav"
+ }
+]
