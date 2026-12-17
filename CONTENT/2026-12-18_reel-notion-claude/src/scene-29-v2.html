@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°29 v2 — « Si tu ne branches qu'un seul outil à Claude… » : CLASSEMENT de 6 connecteurs (tier list façon n°26)
+  + DA interface + zoom (n°28) : chaque rang = la commande tapée à Claude + l'outil du connecteur + un mini-résultat abouti.
+  Classement = MON classement (jugement éditorial assumé) sur 3 critères : sert tous les jours · garde ton contexte (Claude y range et y relit ta mémoire) · range et rend visuel.
+  Capacités des connecteurs : pages officielles claude.com/connectors/<nom> (18/12/2026). Interfaces = reconstitutions. Données d'exemple fictives.
+-->
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v1-style.css">
+<style>
+/* rail de logos (n°26) */
+.rail{position:absolute;left:926px;top:330px;width:130px;display:flex;flex-direction:column;gap:18px;z-index:31}
+.rl{width:130px;height:150px;border-radius:30px;background:#fff;box-shadow:0 20px 30px -16px rgba(40,40,80,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font:700 17px Inter;color:#4A5165}
+.rl img{width:70px;height:70px}.rl.gone{background:transparent;box-shadow:none;border:3px dashed #C9D0DE}.rl.gone *{opacity:0}
+.rl.q{border:4px solid #8DB0F2;box-shadow:0 0 0 10px rgba(141,176,242,.25),0 20px 30px -16px rgba(40,40,80,.4);font:900 70px Inter;color:#6E8FF0}
+/* tableau du classement */
+.rk{position:absolute;left:30px;width:880px;display:flex;flex-direction:column;gap:10px;z-index:24}
+.rr{height:74px;border-radius:22px;background:rgba(255,255,255,.75);border:2px dashed #CFD6E4;display:flex;align-items:center;gap:16px;padding:0 18px;font:900 30px Inter;color:#9AA3B5}
+.rr .n{width:50px;font:900 38px Inter;color:#6E7891}
+.rr.f{background:#fff;border:2px solid #fff;box-shadow:0 14px 24px -16px rgba(40,40,80,.4);color:#0E1220}
+.rr.f img{width:50px;height:50px}.rr .cr{margin-left:auto;display:flex;gap:8px;font:800 20px Inter}
+.cr i{font-style:normal;border-radius:10px;padding:4px 10px;background:#EEF0F5;color:#9AA3B5}.cr i.y{background:#DDF4E6;color:#1F8A55}.cr i.h{background:#FDEBD9;color:#A4551A}
+.rr.one{border:3px solid #8DB0F2;box-shadow:0 0 0 10px rgba(141,176,242,.25)}
+.verd{position:absolute;left:40px;width:860px;background:#fff;border-radius:34px;padding:22px 28px;box-shadow:0 40px 60px -30px rgba(40,40,80,.45);z-index:29;font-family:Inter}
+.verd h6{font:900 34px Inter;display:flex;align-items:center;gap:14px;margin-bottom:10px}.verd h6 img{width:54px}
+.verd p{font:700 29px/1.35 Inter;color:#2A2925;margin:6px 0;display:flex;gap:12px}.verd p b{flex:none;width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:900 26px Inter}
+.verd p b.p{background:#DDF4E6;color:#1F8A55}.verd p b.m{background:#FDE2E0;color:#B42318}
+.verd small{display:block;font:600 19px Inter;color:#8A90A0;margin-top:6px}
+.flylogo{position:absolute;width:190px;height:190px;border-radius:54px;background:#fff;box-shadow:0 50px 70px -30px rgba(40,40,80,.5);display:flex;align-items:center;justify-content:center;z-index:33}
+.flylogo img{width:130px;height:130px}
+.rkn{position:absolute;font:900 44px Inter;color:#0E1220;z-index:33;background:#fff;border-radius:22px;padding:6px 16px;box-shadow:0 14px 24px -14px rgba(40,40,80,.4)}
+/* mini-résultats */
+.dsg{position:absolute;border-radius:26px;overflow:hidden;box-shadow:0 50px 70px -30px rgba(40,40,80,.5);z-index:27}
+.slk{position:absolute;background:#fff;border-radius:26px;box-shadow:0 50px 70px -30px rgba(40,40,80,.45);font-family:Inter;overflow:hidden;z-index:27}
+.slk .hd{background:#4A154B;color:#fff;font:800 26px Inter;padding:14px 22px;display:flex;align-items:center;gap:12px}
+.slk .m{display:flex;gap:16px;padding:18px 22px;font:500 27px/1.4 Inter;color:#1D1C1D}.slk .m .av{width:58px;height:58px;border-radius:12px;flex:none}
+.slk .m b{display:block;font:900 26px Inter}
+.vs{position:absolute;left:375px;top:560px;width:150px;height:150px;border-radius:50%;background:#0E1220;color:#fff;font:900 60px Inter;display:flex;align-items:center;justify-content:center;z-index:34}
+.cmpz{position:absolute;right:24px;bottom:0;width:640px;background:#fff;border-radius:16px 16px 0 0;box-shadow:0 10px 40px rgba(0,0,0,.22);font:500 23px/1.5 Inter;color:#202124;overflow:hidden}
+.cmpz .hd{background:#404040;color:#fff;font:700 21px Inter;padding:12px 18px}.cmpz .bd{padding:14px 20px}.cmpz .bd .f{border-bottom:1px solid #EEF0F3;padding:6px 0;color:#5F6368;font-size:21px}
+.cmpz .send{display:inline-block;margin:6px 20px 18px;background:#0B57D0;color:#fff;border-radius:20px;padding:10px 26px;font:700 21px Inter}
+.agd{position:absolute;background:#fff;border-radius:22px;box-shadow:0 40px 60px -30px rgba(40,40,80,.45);padding:20px 22px;font-family:Inter}
+.agd h6{font:800 24px Inter;color:#3C4043;margin-bottom:12px;display:flex;align-items:center;gap:10px}.agd h6 img{width:32px}
+.ev{border-left:7px solid #1A73E8;background:#E8F0FE;border-radius:10px;padding:10px 14px;margin-bottom:10px;font:700 22px Inter;color:#174EA6}.ev small{display:block;font:600 18px Inter;color:#5F6368}
+.ev.o{border-color:#E37400;background:#FEEFE3;color:#8A4A00}
+.rr{font-size:34px}.rk.big{gap:18px}.rk.big .rr{height:118px;font-size:44px;border-radius:30px}.rk.big .rr .n{font-size:54px;width:70px}
+.cr i{font-size:22px}
+</style></head><body>
+<div id="bg"></div>
+<div id="cam"><div id="world"></div><div id="streak"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const W=document.getElementById('world'),HUD=document.getElementById('hud'),BGd=document.getElementById('bg'),STR=document.getElementById('streak');
+const sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+const L={claude:'assets/claude.png',gh:'assets/github.png',gmail:'assets/gmail.png',gcal:'assets/gcal.png',gdrive:'assets/gdrive.png',notion:'assets/notion.png',slack:'assets/slack.png',canva:'assets/canva.png'};
+BGd.innerHTML=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;background:#DCE4FA;opacity:.9"></div>
+<div class="halo" style="left:560px;top:900px;width:900px;height:900px;background:#D3EAF5;opacity:.8"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;background:#EEDFF0;opacity:.85"></div>`;
+</script>
+<script src="base.js"></script>
+<script>
+const EM=k=>`<img src="assets/emoji/${k}.png" style="width:1em;height:1em;vertical-align:-.14em">`;
+const S=["Si tu ne branches qu'un seul outil à Claude…","…lequel ? Je les ai classés, du sixième au premier.",
+"Sixième : Canva. Il crée et exporte tes visuels… mais il ne garde rien de toi.",
+"Cinquième : Slack. Il lit tes canaux et poste pour toi… surtout utile en équipe.",
+"Quatrième : Google Drive. Il retrouve tes fichiers… mais des fichiers, pas une mémoire.",
+"Égalité : Gmail contre Agenda.","Agenda cale tes rendez-vous. Gmail prépare tes réponses : il passe deuxième.",
+"Et le premier…","Notion.","Là, Claude range ta mémoire et tes méthodes, et te montre tout en tableau.",
+"Et il est gratuit pour démarrer.","Enregistre… et dis-moi : toi, tu branches quoi en premier ?"];
+const SC="J'ai classé les connecteurs de Claude. Le premier est gratuit.";
+const SEND='<svg viewBox="0 0 48 48" width="54" height="54"><path d="M24 36V13M13 23l11-11 11 11" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const DOTS=`<div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>`;
+const BW=(x,y,w,h,url,inner,tabs=`<div class="tabs">${DOTS}<div class="tab on"><img src="${L.claude}">Claude</div></div>`)=>`<div class="bw" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${tabs}<div class="urlb"><span style="font:700 24px Inter;color:#8A90A0">‹ ›</span><div class="u">${url}</div></div><div class="pg">${inner}</div></div>`;
+const PBAR=(x,y,w,txt)=>`<div class="pbar" style="left:${x}px;top:${y}px;width:${w}px"><img class="lg" src="${L.claude}"><div class="tx">${txt}<span class="caret"></span></div><div class="sdb">${SEND}</div></div>`;
+const TT=(h,top=170,c='')=>`<div class="ttl ${c}" style="top:${top}px">${h}</div>`;
+const SST=(h,top)=>`<div class="sst" style="top:${top}px">${h}</div>`;
+// ordre du rail : 6 → 1 ; Notion caché sous « ? » jusqu'à la révélation
+const ORDER=[['canva','Canva'],['slack','Slack'],['gdrive','Drive'],['gcal','Agenda'],['gmail','Gmail'],['notion','Notion']];
+const RAIL=(gone,reveal=false,hl=-1)=>`<div class="rail">${ORDER.map(([k,n],i)=>{if(gone.includes(k))return `<div class="rl gone"><img src="${L[k]}">${n}</div>`;
+ if(k==='notion'&&!reveal)return `<div class="rl q">?</div>`;return `<div class="rl" style="${i===hl?'outline:5px solid #8DB0F2':''}"><img src="${L[k]}">${n}</div>`}).join('')}</div>`;
+// critères : quotidien / contexte / visuel ; y=oui, h=à moitié, ''=non (jugement éditorial)
+const CRIT={canva:['','','y'],slack:['h','','h'],gdrive:['h','h',''],gcal:['y','',''],gmail:['y','',''],notion:['y','y','y']};
+const RANK={6:'canva',5:'slack',4:'gdrive',3:'gcal',2:'gmail',1:'notion'};
+const NM={canva:'Canva',slack:'Slack',gdrive:'Google Drive',gcal:'Google Agenda',gmail:'Gmail',notion:'Notion'};
+const TABLE=(top,filled,one=false,big=false)=>`<div class="rk ${big?'big':''}" style="top:${top}px">${[1,2,3,4,5,6].map(r=>{const k=RANK[r];const f=filled.includes(k);
+ return f?`<div class="rr f"><span class="n">${r}</span><img src="${L[k]}">${NM[k]}<span class="cr">${['Tous les jours','Contexte','Visuel'].map((c,j)=>`<i class="${CRIT[k][j]}">${CRIT[k][j]==='y'?'✓ ':CRIT[k][j]==='h'?'½ ':''}${c}</i>`).join('')}</span></div>`
+ :`<div class="rr ${r===1&&one?'one':''}"><span class="n">${r}</span>${r===1&&one?'<span style="font-size:44px;color:#6E8FF0">?</span>':''}</div>`}).join('')}</div>`;
+const VERD=(k,top,plus,moins,src)=>`<div class="verd" style="top:${top}px"><h6><img src="${L[k]}">${NM[k]}</h6><p><b class="p">+</b>${plus}</p><p><b class="m">−</b>${moins}</p><small>${src}</small></div>`;
+const CHAT=(q,tool,ans)=>`<div class="cl"><div class="mn" style="padding:26px 28px"><div class="uq">${q}</div><div class="tool" style="margin-left:0"><img src="${L[tool[0]]}">${tool[1]}</div>${ans?`<div class="ans"><img src="${L.claude}"><div>${ans}</div></div>`:''}</div></div>`;
+const MEM_ROWS=[['Café des Arts','Client','or','Devis accepté, acompte 30 %'],['Jamais de chiffres inventés','Règle','rd','Toujours citer la source'],['Tarif jour 450 € HT','Décision','bl','Décidé le 3 décembre'],['reel-factory-reflexia','Méthode','pu','Fabriquer un reel de A à Z']];
+const MEMDB=()=>`<h1>${EM('bulb')} Mémoire Claude</h1><div class="vw"><span class="on">Tableau</span><span>Kanban</span><span>Calendrier</span></div>
+ <table class="db"><tr><th>Aa Nom</th><th>Type</th><th>Détail</th></tr>${MEM_ROWS.map(([a,b,c,d])=>`<tr><td class="tt">${a}</td><td><span class="tg ${c}">${b}</span></td><td>${d}</td></tr>`).join('')}</table>`;
+const NTW=(x,y,w,h,inner)=>`<div class="bw" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><div class="tabs">${DOTS}<div class="tab"><img src="${L.claude}">Claude</div><div class="tab on"><img src="${L.notion}">Notion</div></div><div class="urlb"><span style="font:700 24px Inter;color:#8A90A0">‹ ›</span><div class="u">notion.so/memoire-claude</div></div><div class="pg"><div class="nt"><div class="mn" style="padding:26px 30px">${inner}</div></div></div></div>`;
+const TILES=[['gmail','Gmail'],['gcal','Agenda'],['gdrive','Drive'],['slack','Slack'],['notion','Notion'],['canva','Canva']];
+const CXP=()=>`<div class="cx"><h3>Connecteurs</h3><p>Branche tes applis et tes outils à Claude.</p><div class="cgrid">${TILES.map(([k,n])=>`<div class="ct ${k==='notion'?'q':''}">${k==='notion'?`<div class="lo" style="background:#EEF3FE;color:#6E8FF0">?</div>?`:`<div class="lo" style="background:#F6F6F4"><img src="${L[k]}"></div>${n}`}<span class="bt">Connecter</span></div>`).join('')}</div></div>`;
+const COVER_A=(t)=>`<div class="brand" style="left:50%;transform:translateX(-50%);top:110px">REFLEX<i>·</i>IA</div>`+t;
+
+const FR=[
+/* ===== OUVERTURE A : le rail de 6, Notion caché ===== */
+{t:0.0,mini:'A',scene:()=>RAIL([])+TABLE(560,[],false,true),hud:()=>COVER_A(TT(`<span class="mk">1 seul outil</span><br>à brancher ?`,200))},
+{t:0.9,mini:'A',sub:[S[0],3],cam:{s:1.06,x:20},scene:()=>RAIL([],false,5)+TABLE(560,[],false,true),hud:()=>TT(`<span class="mk">1 seul outil</span><br>à brancher ?`,170)},
+{t:2.2,mini:'A',sub:[S[0],7],cam:{s:1.12,x:40,y:90},scene:()=>RAIL([])+TABLE(560,[],true,true),hud:()=>TT(`<span class="mk">1 seul outil</span><br>à brancher ?`,170)},
+{t:3.3,mini:'A',sub:[S[1],5],scene:()=>RAIL([])+TABLE(560,[],true,true),hud:()=>TT(`Mon classement :<br><span class="mk">du 6e au 1er.</span>`,170,'s')},
+/* ===== OUVERTURE B : la page Connecteurs d'abord ===== */
+{t:0.0,mini:'B',scene:()=>BW(40,560,1000,980,'claude.ai/settings/connectors',CXP()),hud:()=>COVER_A(TT(`<span class="mk">1 seul outil</span><br>à brancher ?`,200))},
+{t:0.9,mini:'B',sub:[S[0],3],cam:{s:1.08,y:40},scene:()=>BW(40,560,1000,980,'claude.ai/settings/connectors',CXP()),hud:()=>TT(`<span class="mk">1 seul outil</span><br>à brancher ?`,170)},
+{t:3.3,mini:'B',sub:[S[1],5],scene:()=>RAIL([])+TABLE(560,[],true,true),hud:()=>TT(`Mon classement :<br><span class="mk">du 6e au 1er.</span>`,170,'s')},
+/* ===== OUVERTURE C : autre phrase, cadre de A ===== */
+{t:0.0,mini:'C',scene:()=>RAIL([])+TABLE(560,[],false,true),hud:()=>COVER_A(TT(`Le n°1 des connecteurs<br><span class="mk">est gratuit.</span>`,200,'s'))},
+{t:1.2,mini:'C',sub:[SC,5],cam:{s:1.06,x:20},scene:()=>RAIL([],false,5)+TABLE(560,[],false,true),hud:()=>TT(`Le n°1 des connecteurs<br><span class="mk">est gratuit.</span>`,170,'s')},
+{t:3.6,mini:'C',sub:["Du sixième au premier.",3],scene:()=>RAIL([])+TABLE(560,[],true,true),hud:()=>TT(`Mon classement :<br><span class="mk">du 6e au 1er.</span>`,170,'s')},
+/* ===== CORPS ===== */
+/* 6 Canva : commande → design généré */
+{t:6.3,mini:'K',sub:[S[2],4],cam:{s:1.12,x:-60,y:90},scene:()=>RAIL(['canva'])+BW(40,520,860,700,'claude.ai/chat',CHAT('Crée un visuel pour ma promo de Noël.',['canva','canva · generate-design'],''))+PBAR(60,1000,840,'Crée un visuel pour ma promo de Noël.'),
+ hud:()=>`<div class="rkn" style="left:40px;top:330px">#6</div>`+TT(`<span class="mk c">Canva</span>`,190)},
+{t:8.2,mini:'K',sub:[S[2],9],scene:()=>RAIL(['canva'])+`<div class="dsg" style="left:120px;top:400px;width:520px;height:650px;background:linear-gradient(160deg,#C9362F,#8E1E1A);transform:rotate(-3deg)"><div style="padding:46px 40px;color:#fff;font:900 76px/1 Inter;letter-spacing:-.03em">-20 %<br><span style="font-size:44px">sur tout le<br>site vitrine</span></div><div style="position:absolute;left:40px;bottom:46px;font:800 30px Inter;color:#FFE1DB">Atelier Nova · jusqu'au 24/12</div></div>`
+ +VERD('canva',1090,'Il crée et exporte tes visuels.','Il ne garde rien de toi.','canva : rechercher, créer, remplir, exporter (claude.com/connectors/canva) · « − » = mon avis'),
+ hud:()=>`<div class="rkn" style="left:40px;top:330px">#6</div>`+TT(`Utile…<br><span class="mk c">mais oublieux.</span>`,140,'s')},
+{t:10.4,mini:'K',sub:[S[2],14],scene:()=>RAIL(['canva'])+TABLE(560,['canva'],true)+`<div class="flylogo" style="left:520px;top:880px;transform:rotate(-12deg)"><img src="${L.canva}"></div>`,hud:()=>TT(`#6 : <span class="mk c">Canva</span>`,190,'s')},
+/* 5 Slack */
+{t:10.9,mini:'K',sub:[S[3],5],cam:{s:1.1,x:-50,y:60},scene:()=>RAIL(['canva','slack'])+BW(40,460,860,560,'claude.ai/chat',CHAT('Préviens l\'équipe que le devis est parti.',['slack','slack · slack_send_message'],'C\'est posté dans #clients.'))
+ +`<div class="slk" style="left:120px;top:1060px;width:760px"><div class="hd"><img src="${L.slack}" style="width:40px;background:#fff;border-radius:8px;padding:4px"># clients</div><div class="m"><div class="av" style="background:linear-gradient(140deg,#F2B8A2,#D97757)"></div><div><b>Claude</b>Le devis Café des Arts est parti ce matin ✅</div></div></div>`,
+ hud:()=>`<div class="rkn" style="left:40px;top:330px">#5</div>`+TT(`<span class="mk v">Slack</span>`,190)},
+{t:13.6,mini:'K',sub:[S[3],12],scene:()=>RAIL(['canva','slack'])+TABLE(560,['canva','slack'],true)+VERD('slack',1060,'Il lit tes canaux et poste pour toi.','Surtout utile en équipe.','slack : lire, chercher, envoyer, canvas (claude.com/connectors/slack) · « − » = mon avis'),
+ hud:()=>TT(`#5 : <span class="mk v">Slack</span>`,190,'s')},
+/* 4 Drive */
+{t:15.2,mini:'K',sub:[S[4],5],cam:{s:1.12,x:-60,y:80},scene:()=>RAIL(['canva','slack','gdrive'])+BW(40,460,860,780,'claude.ai/chat',CHAT('Retrouve le devis Café des Arts.',['gdrive','drive · search_files'],'J\'ai trouvé 3 fichiers.')+`<div style="position:absolute;left:28px;right:28px;top:380px">${['Devis Café des Arts.pdf','Devis Café des Arts v2.pdf','Devis CdA final (1).pdf'].map(f=>`<div class="tool" style="margin:0 0 10px;font-family:Inter;font-size:28px"><img src="${L.gdrive}">${f}</div>`).join('')}</div>`),
+ hud:()=>`<div class="rkn" style="left:40px;top:330px">#4</div>`+TT(`<span class="mk g">Google Drive</span>`,190,'s')},
+{t:17.6,mini:'K',sub:[S[4],12],scene:()=>RAIL(['canva','slack','gdrive'])+TABLE(560,['canva','slack','gdrive'],true)+VERD('gdrive',1060,'Il cherche, lit et crée tes fichiers.','Des fichiers, pas une mémoire rangée.','drive : chercher, lire, créer, partager (claude.com/connectors/google-drive) · « − » = mon avis'),
+ hud:()=>TT(`#4 : <span class="mk g">Drive</span>`,190,'s')},
+/* 3-2 duel Agenda vs Gmail */
+{t:19.2,mini:'K',sub:[S[5],4],scene:()=>RAIL(['canva','slack','gdrive','gcal','gmail'])+`<div class="flylogo" style="left:110px;top:520px;width:260px;height:260px"><img src="${L.gcal}" style="width:170px;height:170px"></div><div class="flylogo" style="left:530px;top:520px;width:260px;height:260px"><img src="${L.gmail}" style="width:170px;height:170px"></div><div class="vs" style="left:375px;top:575px">VS</div>`+TABLE(900,['canva','slack','gdrive'],true),
+ hud:()=>TT(`<span class="mk">Égalité.</span>`,190)},
+{t:21.0,mini:'K',sub:[S[6],5],cam:{s:1.05},scene:()=>RAIL(['canva','slack','gdrive','gcal','gmail'])+`<div class="agd" style="left:40px;top:430px;width:420px"><h6><img src="${L.gcal}">Agenda</h6><div class="ev">Jeudi 10:00<small>Point devis · Café des Arts</small></div><div class="ev o">Vendredi 15:30<small>Appel Studio Lumen</small></div></div>
+ <div class="cmpz" style="left:480px;right:auto;top:430px;bottom:auto;width:420px;border-radius:16px"><div class="hd">Brouillon · Re : devis</div><div class="bd"><div class="f">À : Café des Arts</div>Bonjour, voici le devis mis à jour. Je reste dispo jeudi 10 h.</div><span class="send">Envoyer</span></div>`+TABLE(900,['canva','slack','gdrive'],true),
+ hud:()=>TT(`Agenda · <span class="mk">Gmail</span>`,190,'s')},
+{t:23.4,mini:'K',sub:[S[6],11],scene:()=>RAIL(['canva','slack','gdrive','gcal','gmail'])+TABLE(560,['canva','slack','gdrive','gcal','gmail'],true)+VERD('gmail',1060,'Il résume tes fils et prépare tes réponses.','Ta boîte reste une boîte : rien n\'y est rangé.','gmail : chercher, résumer, brouillons (claude.com/connectors/gmail) · agenda : créer, proposer un créneau · « − » = mon avis'),
+ hud:()=>TT(`#3 Agenda · <span class="mk">#2 Gmail</span>`,190,'s')},
+/* 1 : suspense puis Notion */
+{t:24.5,mini:'K',sub:[S[7],3],cam:{s:1.08,x:-40},scene:()=>`<div style="position:absolute;inset:0;background:rgba(30,34,60,.18);z-index:20"></div>`+RAIL(['canva','slack','gdrive','gcal','gmail'])+TABLE(560,['canva','slack','gdrive','gcal','gmail'],true),
+ hud:()=>TT(`Et le<br><span class="mk">premier…</span>`,190)},
+{t:26.3,mini:'K',sub:[S[8],1],scene:()=>RAIL(['canva','slack','gdrive','gcal','gmail','notion'],true)+`<div class="bigq" style="left:300px;top:620px;width:420px;height:420px;border-radius:110px"><img src="${L.notion}" style="width:300px;height:300px"></div>`,
+ hud:()=>TT(`<span class="mk">Notion.</span>`,240)},
+{t:27.4,mini:'K',sub:[S[9],5],cam:{s:1.12,x:-60,y:60},scene:()=>RAIL(['canva','slack','gdrive','gcal','gmail','notion'],true)+NTW(40,440,860,860,MEMDB()),
+ hud:()=>`<div class="rkn" style="left:40px;top:330px">#1</div>`+TT(`Ta mémoire,<br><span class="mk">rangée.</span>`,150,'s')},
+{t:29.6,mini:'K',sub:[S[9],11],scene:()=>RAIL(['canva','slack','gdrive','gcal','gmail','notion'],true)+NTW(40,440,860,860,`<h1>${EM('date')} Publications réseaux</h1><div class="vw"><span>Tableau</span><span class="on">Kanban</span></div><div class="board">${[['À valider','or',['Agents de code IA','Agents autonomes','Pubs IA','GEO','Avatars IA']],['Validé','gn',[]],['Publié','bl',[]]].map(([s,c,cs])=>`<div class="col"><div class="ch"><span class="tg ${c}">${s}</span>${cs.length}</div>${cs.map(t=>`<div class="crd">${t}</div>`).join('')}</div>`).join('')}</div>`),
+ hud:()=>`<div class="rkn" style="left:40px;top:330px">#1</div>`+TT(`Tout <span class="mk">en tableau.</span>`,170,'s')},
+{t:31.2,mini:'K',sub:[S[9],15],scene:()=>RAIL(['canva','slack','gdrive','gcal','gmail','notion'],true)+TABLE(560,['canva','slack','gdrive','gcal','gmail','notion'])+`<div class="flylogo" style="left:660px;top:420px;transform:rotate(8deg)"><img src="${L.notion}"></div>`,
+ hud:()=>TT(`3 critères sur 3.`,190,'s')},
+{t:32.0,mini:'K',sub:[S[10],5],scene:()=>TABLE(560,['canva','slack','gdrive','gcal','gmail','notion'])+`<div class="free" style="left:330px;top:1120px">GRATUIT</div>`,
+ hud:()=>TT(`<span class="mk g">Gratuit</span> pour démarrer.`,190,'s')+SST('Notion Free (blocs et fichiers limités) · connecteurs inclus dans Claude Free · claude.com/pricing, notion.com/pricing',1370)},
+{t:34.0,mini:'K',sub:[S[11],6],scene:()=>RAIL([],true)+TABLE(560,['canva','slack','gdrive','gcal','gmail','notion'])+`<div class="gold" style="top:1180px;--sh:58%">🔖 Enregistre-le</div>`,
+ hud:()=>TT(`Toi, tu branches<br><span class="mk">quoi en premier ?</span>`,150,'s')},
+];
+window.FRAMES=FR.map(f=>f.t);window.MINI=FR.map(f=>f.mini||'');
+window.__render=i=>{const f=FR[i];W.innerHTML=f.scene();HUD.innerHTML=f.hud?f.hud():'';
+ const c=Object.assign({s:1,x:0,y:0},f.cam);W.style.transform=`translate(${c.x}px,${c.y}px) scale(${c.s})`;
+ STR.style.display='none';if(f.sub)setSub(f.sub[0],f.sub[1]);else setSub(null)};
+</script></body></html>
