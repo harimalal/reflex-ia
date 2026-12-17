@@ -1,0 +1,102 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Tu réexpliques tout à ton IA ?",
+  "entendu": "Tu réexpliques tout à ton IA ?",
+  "similarite": 1.0,
+  "parole_s": 1.21,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Avec Claude Code, tu l'écris une seule fois.",
+  "entendu": "avec Claude Code, tu l'écris une seule fois",
+  "similarite": 1.0,
+  "parole_s": 2.1,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Un : tes règles, dans un fichier. Il le relit à chaque conversation.",
+  "entendu": "Un, tes règles dans un fichier. Il le relit à chaque conversation.",
+  "similarite": 1.0,
+  "parole_s": 3.98,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "Tu ne répètes plus rien.",
+  "entendu": "Tu ne répètes plus rien. (2e transcription, fichier complété de 0,4 s de silence ; la 1re a répondu « aucun fichier audio »)",
+  "similarite": 1.0,
+  "parole_s": 0.87,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Deux : tes méthodes, rangées en dossiers. Il prend la bonne quand il en a besoin.",
+  "entendu": "Deux, tes méthodes : ranger en dossiers. Il prend la bonne quand il en a besoin.",
+  "similarite": 0.98,
+  "parole_s": 4.28,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Ici : dix méthodes, prêtes à servir.",
+  "entendu": "Ici dix méthodes prêtes à servir.",
+  "similarite": 1.0,
+  "parole_s": 2.25,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Trois : des experts que tu crées, qui travaillent à la chaîne.",
+  "entendu": "Trois des experts que tu crées, qui travaillent à la chaîne.",
+  "similarite": 1.0,
+  "parole_s": 2.88,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "C'est comme ça que j'ai fait ce site, mes carrousels… et cette vidéo.",
+  "entendu": "C'est comme ça que j'ai fait ce site, mes carrousels et cette vidéo.",
+  "similarite": 1.0,
+  "parole_s": 3.19,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "Et ça continue même ordi fermé.",
+  "entendu": "Et ça continue même ordi fermé (2e transcription ; la 1re a entendu « hors différé »)",
+  "similarite": 1.0,
+  "parole_s": 1.69,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "À une condition : tout vit dans ton dossier en ligne, sur GitHub.",
+  "entendu": "À une condition, tout vit dans ton dossier en ligne sur GitHub.",
+  "similarite": 1.0,
+  "parole_s": 3.02,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "Enregistre… et tu n'expliques plus rien deux fois.",
+  "entendu": "Enregistre et tu n'expliques plus rien deux fois.",
+  "similarite": 1.0,
+  "parole_s": 2.5,
+  "ok_texte": true,
+  "prise": "séparée s10-v7-23.wav"
+ }
+]

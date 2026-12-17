@@ -1,0 +1,751 @@
+{
+ "total": 34.02,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F3F6FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 0.8,
+   "sent": []
+  },
+  {
+   "id": "s0",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 0.8,
+   "end": 2.31,
+   "sent": [
+    {
+     "id": "s0",
+     "voice": "Tu réexpliques tout à ton IA ?",
+     "cap": "Tu réexpliques tout à ton IA ?",
+     "start": 0.9,
+     "end": 2.11,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 0.9,
+       "t1": 1.02
+      },
+      {
+       "w": "réexpliques",
+       "t0": 1.02,
+       "t1": 1.3
+      },
+      {
+       "w": "tout",
+       "t0": 1.3,
+       "t1": 1.51
+      },
+      {
+       "w": "à",
+       "t0": 1.51,
+       "t1": 1.56
+      },
+      {
+       "w": "ton",
+       "t0": 1.51,
+       "t1": 1.75
+      },
+      {
+       "w": "IA",
+       "t0": 1.75,
+       "t1": 1.91
+      },
+      {
+       "w": "?",
+       "t0": 1.91,
+       "t1": 2.11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 2.31,
+   "end": 5.01,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Avec Claude Code, tu l'écris une seule fois.",
+     "cap": "Avec Claude Code, tu l'écris une seule fois.",
+     "start": 2.41,
+     "end": 4.51,
+     "words": [
+      {
+       "w": "Avec",
+       "t0": 2.41,
+       "t1": 2.92
+      },
+      {
+       "w": "Claude",
+       "t0": 2.92,
+       "t1": 3.08
+      },
+      {
+       "w": "Code,",
+       "t0": 3.08,
+       "t1": 3.18
+      },
+      {
+       "w": "tu",
+       "t0": 3.34,
+       "t1": 3.42
+      },
+      {
+       "w": "l'écris",
+       "t0": 3.42,
+       "t1": 4.11
+      },
+      {
+       "w": "une",
+       "t0": 4.11,
+       "t1": 4.25
+      },
+      {
+       "w": "seule",
+       "t0": 4.25,
+       "t1": 4.34
+      },
+      {
+       "w": "fois.",
+       "t0": 4.34,
+       "t1": 4.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 5.01,
+   "end": 9.29,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Un : tes règles, dans un fichier. Il le relit à chaque conversation.",
+     "cap": "Un : tes règles, dans un fichier. Il le relit à chaque conversation.",
+     "start": 5.11,
+     "end": 9.09,
+     "words": [
+      {
+       "w": "Un",
+       "t0": 5.11,
+       "t1": 5.16
+      },
+      {
+       "w": ":",
+       "t0": 5.11,
+       "t1": 5.27
+      },
+      {
+       "w": "tes",
+       "t0": 5.64,
+       "t1": 5.93
+      },
+      {
+       "w": "règles,",
+       "t0": 5.93,
+       "t1": 6.07
+      },
+      {
+       "w": "dans",
+       "t0": 6.22,
+       "t1": 6.43
+      },
+      {
+       "w": "un",
+       "t0": 6.43,
+       "t1": 6.69
+      },
+      {
+       "w": "fichier.",
+       "t0": 6.69,
+       "t1": 6.93
+      },
+      {
+       "w": "Il",
+       "t0": 7.51,
+       "t1": 7.62
+      },
+      {
+       "w": "le",
+       "t0": 7.62,
+       "t1": 7.73
+      },
+      {
+       "w": "relit",
+       "t0": 7.73,
+       "t1": 8.03
+      },
+      {
+       "w": "à",
+       "t0": 8.03,
+       "t1": 8.31
+      },
+      {
+       "w": "chaque",
+       "t0": 8.31,
+       "t1": 8.51
+      },
+      {
+       "w": "conversation.",
+       "t0": 8.51,
+       "t1": 9.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 9.29,
+   "end": 10.71,
+   "sent": [
+    {
+     "id": "s3",
+     "voice": "Tu ne répètes plus rien.",
+     "cap": "Tu ne répètes plus rien.",
+     "start": 9.39,
+     "end": 10.26,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 9.39,
+       "t1": 9.77
+      },
+      {
+       "w": "ne",
+       "t0": 9.77,
+       "t1": 9.82
+      },
+      {
+       "w": "répètes",
+       "t0": 9.77,
+       "t1": 10.08
+      },
+      {
+       "w": "plus",
+       "t0": 10.08,
+       "t1": 10.13
+      },
+      {
+       "w": "rien.",
+       "t0": 10.08,
+       "t1": 10.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 10.71,
+   "end": 15.29,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Deux : tes méthodes, rangées en dossiers. Il prend la bonne quand il en a besoin.",
+     "cap": "Deux : tes méthodes, rangées en dossiers. Il prend la bonne quand il en a besoin.",
+     "start": 10.81,
+     "end": 15.09,
+     "words": [
+      {
+       "w": "Deux",
+       "t0": 10.85,
+       "t1": 11.57
+      },
+      {
+       "w": ":",
+       "t0": 11.57,
+       "t1": 11.68
+      },
+      {
+       "w": "tes",
+       "t0": 11.68,
+       "t1": 11.83
+      },
+      {
+       "w": "méthodes,",
+       "t0": 11.83,
+       "t1": 12.1
+      },
+      {
+       "w": "rangées",
+       "t0": 12.33,
+       "t1": 12.81
+      },
+      {
+       "w": "en",
+       "t0": 12.81,
+       "t1": 12.86
+      },
+      {
+       "w": "dossiers.",
+       "t0": 12.81,
+       "t1": 13.05
+      },
+      {
+       "w": "Il",
+       "t0": 13.54,
+       "t1": 13.77
+      },
+      {
+       "w": "prend",
+       "t0": 13.77,
+       "t1": 13.82
+      },
+      {
+       "w": "la",
+       "t0": 13.77,
+       "t1": 13.85
+      },
+      {
+       "w": "bonne",
+       "t0": 13.85,
+       "t1": 14.0
+      },
+      {
+       "w": "quand",
+       "t0": 14.0,
+       "t1": 14.38
+      },
+      {
+       "w": "il",
+       "t0": 14.38,
+       "t1": 14.43
+      },
+      {
+       "w": "en",
+       "t0": 14.38,
+       "t1": 14.57
+      },
+      {
+       "w": "a",
+       "t0": 14.57,
+       "t1": 14.8
+      },
+      {
+       "w": "besoin.",
+       "t0": 14.8,
+       "t1": 15.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 15.29,
+   "end": 17.99,
+   "sent": [
+    {
+     "id": "s5",
+     "voice": "Ici : dix méthodes, prêtes à servir.",
+     "cap": "Ici : dix méthodes, prêtes à servir.",
+     "start": 15.39,
+     "end": 17.64,
+     "words": [
+      {
+       "w": "Ici",
+       "t0": 15.39,
+       "t1": 15.59
+      },
+      {
+       "w": ":",
+       "t0": 15.59,
+       "t1": 15.73
+      },
+      {
+       "w": "dix",
+       "t0": 15.96,
+       "t1": 16.53
+      },
+      {
+       "w": "méthodes,",
+       "t0": 16.53,
+       "t1": 16.82
+      },
+      {
+       "w": "prêtes",
+       "t0": 16.96,
+       "t1": 17.1
+      },
+      {
+       "w": "à",
+       "t0": 17.1,
+       "t1": 17.18
+      },
+      {
+       "w": "servir.",
+       "t0": 17.18,
+       "t1": 17.61
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 17.99,
+   "end": 21.22,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Trois : des experts que tu crées, qui travaillent à la chaîne.",
+     "cap": "Trois : des experts que tu crées, qui travaillent à la chaîne.",
+     "start": 18.09,
+     "end": 20.97,
+     "words": [
+      {
+       "w": "Trois",
+       "t0": 18.09,
+       "t1": 18.17
+      },
+      {
+       "w": ":",
+       "t0": 18.17,
+       "t1": 18.34
+      },
+      {
+       "w": "des",
+       "t0": 18.66,
+       "t1": 18.82
+      },
+      {
+       "w": "experts",
+       "t0": 18.82,
+       "t1": 19.23
+      },
+      {
+       "w": "que",
+       "t0": 19.23,
+       "t1": 19.33
+      },
+      {
+       "w": "tu",
+       "t0": 19.33,
+       "t1": 19.42
+      },
+      {
+       "w": "crées,",
+       "t0": 19.42,
+       "t1": 19.62
+      },
+      {
+       "w": "qui",
+       "t0": 20.09,
+       "t1": 20.31
+      },
+      {
+       "w": "travaillent",
+       "t0": 20.31,
+       "t1": 20.51
+      },
+      {
+       "w": "à",
+       "t0": 20.51,
+       "t1": 20.63
+      },
+      {
+       "w": "la",
+       "t0": 20.63,
+       "t1": 20.71
+      },
+      {
+       "w": "chaîne.",
+       "t0": 20.71,
+       "t1": 20.97
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 21.22,
+   "end": 24.96,
+   "sent": [
+    {
+     "id": "s7",
+     "voice": "C'est comme ça que j'ai fait ce site, mes carrousels… et cette vidéo.",
+     "cap": "C'est comme ça que j'ai fait ce site, mes carrousels… et cette vidéo.",
+     "start": 21.32,
+     "end": 24.51,
+     "words": [
+      {
+       "w": "C'est",
+       "t0": 21.32,
+       "t1": 21.61
+      },
+      {
+       "w": "comme",
+       "t0": 21.61,
+       "t1": 22.01
+      },
+      {
+       "w": "ça",
+       "t0": 22.01,
+       "t1": 22.11
+      },
+      {
+       "w": "que",
+       "t0": 22.11,
+       "t1": 22.23
+      },
+      {
+       "w": "j'ai",
+       "t0": 22.23,
+       "t1": 22.28
+      },
+      {
+       "w": "fait",
+       "t0": 22.23,
+       "t1": 22.46
+      },
+      {
+       "w": "ce",
+       "t0": 22.46,
+       "t1": 22.68
+      },
+      {
+       "w": "site,",
+       "t0": 22.68,
+       "t1": 22.78
+      },
+      {
+       "w": "mes",
+       "t0": 23.02,
+       "t1": 23.13
+      },
+      {
+       "w": "carrousels…",
+       "t0": 23.13,
+       "t1": 23.93
+      },
+      {
+       "w": "et",
+       "t0": 23.93,
+       "t1": 24.07
+      },
+      {
+       "w": "cette",
+       "t0": 24.07,
+       "t1": 24.21
+      },
+      {
+       "w": "vidéo.",
+       "t0": 24.21,
+       "t1": 24.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 24.96,
+   "end": 27.1,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Et ça continue même ordi fermé.",
+     "cap": "Et ça continue même ordi fermé.",
+     "start": 25.06,
+     "end": 26.75,
+     "words": [
+      {
+       "w": "Et",
+       "t0": 25.06,
+       "t1": 25.26
+      },
+      {
+       "w": "ça",
+       "t0": 25.26,
+       "t1": 25.47
+      },
+      {
+       "w": "continue",
+       "t0": 25.47,
+       "t1": 26.16
+      },
+      {
+       "w": "même",
+       "t0": 26.16,
+       "t1": 26.21
+      },
+      {
+       "w": "ordi",
+       "t0": 26.16,
+       "t1": 26.47
+      },
+      {
+       "w": "fermé.",
+       "t0": 26.47,
+       "t1": 26.74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 27.1,
+   "end": 30.67,
+   "sent": [
+    {
+     "id": "s9",
+     "voice": "À une condition : tout vit dans ton dossier en ligne, sur GitHub.",
+     "cap": "À une condition : tout vit dans ton dossier en ligne, sur GitHub.",
+     "start": 27.2,
+     "end": 30.22,
+     "words": [
+      {
+       "w": "À",
+       "t0": 27.2,
+       "t1": 27.71
+      },
+      {
+       "w": "une",
+       "t0": 27.71,
+       "t1": 28.21
+      },
+      {
+       "w": "condition",
+       "t0": 28.21,
+       "t1": 28.58
+      },
+      {
+       "w": ":",
+       "t0": 28.58,
+       "t1": 28.75
+      },
+      {
+       "w": "tout",
+       "t0": 28.75,
+       "t1": 28.89
+      },
+      {
+       "w": "vit",
+       "t0": 28.89,
+       "t1": 29.11
+      },
+      {
+       "w": "dans",
+       "t0": 29.11,
+       "t1": 29.16
+      },
+      {
+       "w": "ton",
+       "t0": 29.11,
+       "t1": 29.19
+      },
+      {
+       "w": "dossier",
+       "t0": 29.19,
+       "t1": 29.62
+      },
+      {
+       "w": "en",
+       "t0": 29.62,
+       "t1": 29.71
+      },
+      {
+       "w": "ligne,",
+       "t0": 29.71,
+       "t1": 29.86
+      },
+      {
+       "w": "sur",
+       "t0": 29.86,
+       "t1": 29.91
+      },
+      {
+       "w": "GitHub.",
+       "t0": 29.86,
+       "t1": 30.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "bg": "#F3F6FB",
+   "caption": true,
+   "start": 30.67,
+   "end": 34.02,
+   "sent": [
+    {
+     "id": "s10",
+     "voice": "Enregistre… et tu n'expliques plus rien deux fois.",
+     "cap": "Enregistre… et tu n'expliques plus rien deux fois.",
+     "start": 30.77,
+     "end": 33.27,
+     "words": [
+      {
+       "w": "Enregistre…",
+       "t0": 30.77,
+       "t1": 31.5
+      },
+      {
+       "w": "et",
+       "t0": 31.5,
+       "t1": 31.98
+      },
+      {
+       "w": "tu",
+       "t0": 31.98,
+       "t1": 32.13
+      },
+      {
+       "w": "n'expliques",
+       "t0": 32.13,
+       "t1": 32.34
+      },
+      {
+       "w": "plus",
+       "t0": 32.34,
+       "t1": 32.49
+      },
+      {
+       "w": "rien",
+       "t0": 32.49,
+       "t1": 32.94
+      },
+      {
+       "w": "deux",
+       "t0": 32.94,
+       "t1": 33.12
+      },
+      {
+       "w": "fois.",
+       "t0": 33.12,
+       "t1": 33.25
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,3 +1,38 @@
+# Reel n°27 non-codeurs — VIDÉO (17/12/2026, ouverture A choisie par Hari)
+
+Sortie : `out/reel-27-noncodeurs.mp4` (1080×1920, 34,0 s) + `out/couverture-27-noncodeurs.png` (image 0). Planche de la vraie vidéo : `planche-27-noncodeurs-video.png`.
+Chaîne : `video-nc/` (story.json, tts.py une prise + tts-new.py + pick.py, plan.py, story.html + nc-tpl.js + engine.js, events.cjs, synth.cjs, render.cjs, mix.py, shot.cjs). Texte : `HOOKS-NONCODEURS.md`, ouverture A, mot pour mot.
+Contrôle : `controle-reel.sh` = PASSE (−14,1 LUFS, aucun gel, aucune chute brutale).
+
+**Voix** (Sadachbia, `gemini-3.8-flash-tts`, une prise pour tout le texte, coupée aux silences, vérifiée par transcription)
+- Hook « Tu réexpliques tout à ton IA ? » : 1,21 s, dit de 0,90 à 2,11 s, visible dès 0 s (titre de la couverture). 2 prises séparées faites (1,49 s et 1,83 s) : la prise d'ensemble, la plus courte, est gardée.
+- s10 (CTA) : 6 prises séparées ; la 23 est la seule où « deux fois » est net (vérifiée 2 fois) ; salve parasite de fin (0,18 s) coupée.
+- Frontières forcées : s3 / s4 (« Deux ») et s4 / s5 (« Ici »), relues par transcription.
+- Débit réel ≈ 3,8 mots/s (texte estimé à 2,6 mots/s) : 34 s au lieu de ≈ 43 s.
+
+| Instant | Voix | Image / caméra |
+|---|---|---|
+| 0–0,8 | (couverture) | Titre-question + conversation où la même consigne est recopiée lundi, mardi, mercredi ; REFLEX·IA ici seulement ; push-in lent |
+| 0,9 | Tu réexpliques tout à ton IA ? | Dolly-in : les bulles retombent une à une ; tampon « ×3 » |
+| 2,4 | Avec Claude Code, tu l'écris une seule fois. | Whip-pan : les bulles filent à gauche, le dossier `.claude` (grand) entre ; plongée : il s'ouvre, 3 pièces en français (Tes règles / Tes méthodes / Tes experts) |
+| 5,1 | Un : tes règles, dans un fichier. Il le relit à chaque conversation. | La fiche « Tes règles (CLAUDE.md) » s'écrit ; tilt vers claude.ai/code : 3 conversations « ✓ a relu tes règles » |
+| 9,4 | Tu ne répètes plus rien. | Rack focus : la consigne répétée (devant, barrée) → la fiche (derrière) ; « C'EST ÉCRIT » |
+| 10,8 | Deux : tes méthodes, rangées en dossiers. Il prend la bonne quand il en a besoin. | Orbite 3D sur l'étagère de méthodes (skills) ; demande en français dans claude.ai/code, une seule méthode allumée |
+| 15,4 | Ici : dix méthodes, prêtes à servir. | Compteur 0 → 10, zoom arrière sur les 10 vrais noms (dépôt appmee) |
+| 18,1 | Trois : des experts que tu crées, qui travaillent à la chaîne. | Travelling : Trouve l'accroche → Écrit le texte → Découpe les plans (noms d'agents entre parenthèses) |
+| 21,3 | C'est comme ça que j'ai fait ce site, mes carrousels… et cette vidéo. | 3 whip-pans de preuves, légende française au-dessus de chaque terminal (« le site vérifié, puis publié », « 11 slides générées », « cette vidéo, enregistrée ») |
+| 25,1 | Et ça continue même ordi fermé. | Le capot se ferme ; rack focus ordi → iPhone (app Claude, étapes en français) |
+| 27,2 | À une condition : tout vit dans ton dossier en ligne, sur GitHub. | Page GitHub du dépôt, recul (grue) sur « Ton dossier en ligne (dépôt GitHub) » ; `~/.claude` grisé, « RESTE ICI » |
+| 30,8 | Enregistre… et tu n'expliques plus rien deux fois. | Bouton doré ; zoom arrière final, miroir de l'ouverture : bulles barrées au fond, une seule demande « ✓ A relu tes règles » |
+
+**Corrections par rapport à la planche** : conversations et fiches en largeur utile (texte 40 px) ; whip-pan à 3 s jamais vide (le dossier, grand, est déjà dans le champ) ; première carte du travelling entière au départ ; pièces du dossier qui « poppent » sur place (aucun chevauchement) ; transitions zoom sans fondu au blanc (opacité ≥ 45 %) ; whips raccourcis (900 px) et flou de bougé plafonné ; fenêtre claude.ai/code ajustée à son contenu.
+
+**Écarts avec la planche** : durée 34 s (voix plus rapide) ; le dossier passe de grand à petit pendant la plongée ; plan « condition » en recul (grue) plutôt qu'en montée ; « RESTE ICI » sur « GitHub ».
+
+**Limites** : « il le relit à chaque conversation » simplifie « au début de chaque session » ; « dix méthodes » = dépôt appmee ; interfaces reconstituées (conversation générique sans marque, claude.ai/code, app Claude, GitHub) avec contenus réels du dépôt ; quelques images de whip (≈ 0,1 s) restent très floues, c'est le mouvement.
+
+---
+
 # Reel n°27 — VIDÉO (17/12/2026, planche v2 validée par Hari)
 
 Sortie : `out/reel-27.mp4` (1080×1920, 38,2 s) + `out/couverture-27.png` (image 0). Planche de la vraie vidéo : `planche-27-video.png`.
