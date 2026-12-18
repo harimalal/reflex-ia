@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°30 « Tu demandes tout pareil à Claude ? » — Prompt / Skill / Agent (18/12/2026).
+  Faits : code.claude.com/docs/en/skills (un skill = un dossier avec un fichier SKILL.md ; Claude l'utilise quand c'est pertinent ou on le lance avec /nom ; à créer quand on recolle toujours les mêmes consignes ou la même procédure) ;
+  code.claude.com/docs/en/sub-agents (un sous-agent = assistant spécialisé, dans son propre contexte, qui rend seulement le résumé).
+  Définitions de décision = conseil éditorial Reflex IA ; AUCUN chiffre de l'article source. Tous les exemples à l'écran (Studio Lumen, plan de contenu, post) sont FICTIFS. Reconstitutions d'interfaces.
+-->
+<base href="../src/"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="../video/v30base.css"><link rel="stylesheet" href="../video/v30.css">
+</head><body>
+<div id="bg"></div>
+<div id="cam"><div id="world"></div><div id="streak"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const W=document.getElementById('world'),HUD=document.getElementById('hud'),BGd=document.getElementById('bg'),STR=document.getElementById('streak');
+const sub=document.getElementById('sub'),subIn=sub.querySelector('.in');
+const L={claude:'assets/claude.png'};
+BGd.innerHTML=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;opacity:.85"></div>
+<div class="halo" style="left:560px;top:860px;width:900px;height:900px;opacity:.85"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;opacity:.85"></div>`;
+</script>
+<script src="base.js"></script>
+<script>
+const EM=k=>`<img src="assets/emoji/${k}.png" style="width:1em;height:1em;vertical-align:-.14em">`;
+const SEND='<svg viewBox="0 0 48 48" width="54" height="54"><path d="M24 36V13M13 23l11-11 11 11" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const DOTS=`<div class="dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>`;
+const TT=(h,top=150,c='')=>`<div class="ttl ${c}" style="top:${top}px">${h}</div>`;
+const SST=(h,top)=>`<div class="sst" style="top:${top}px">${h}</div>`;
+const BK=(n,t,c='')=>`<div class="blk2 ${c}"><b>${n}</b>${t}</div>`;
+</script>
+<script src="../video/timeline.js"></script>
+<script src="../video/engine-30.js"></script>
+</body></html>

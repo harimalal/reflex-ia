@@ -1,0 +1,160 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.15,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "_note": "Reel n°30 : Prompt vs Skill vs Agent. Texte écrit pour des entrepreneurs non-codeurs ; aucun chiffre du document source utilisé.",
+ "scenes": [
+  {
+   "id": "intro",
+   "min": 0.8,
+   "sentences": [],
+   "bg": "#EAF6F1",
+   "caption": false,
+   "after": 0
+  },
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Tu demandes tout pareil à Claude ?",
+     "cap": "Tu demandes tout pareil à Claude?",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Il y a trois niveaux. Choisir le bon change tout.",
+     "cap": "Il y a trois niveaux. Choisir le bon change tout.",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Un : le prompt. Une question, une réponse. Pour aller vite.",
+     "cap": "Un: le prompt. Une question, une réponse. Pour aller vite.",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Deux : le skill. Une tâche que tu refais toujours ? Mets ta méthode en paquet, et relance-la d'un mot.",
+     "cap": "Deux: le skill. Une tâche que tu refais toujours? Mets ta méthode en paquet, et relance-la d'un mot.",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Trois : l'agent. Tu donnes l'objectif. Il décide des étapes, et te rend le résultat.",
+     "cap": "Trois: l'agent. Tu donnes l'objectif. Il décide des étapes, et te rend le résultat.",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Alors, quelle tâche va avec quoi ?",
+     "cap": "Alors, quelle tâche va avec quoi?",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Une question rapide : prompt. Ta routine du lundi : skill. Un projet entier : agent.",
+     "cap": "Une question rapide: prompt. Ta routine du lundi: skill. Un projet entier: agent.",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Et le mieux ? Ne les oppose pas : mélange-les.",
+     "cap": "Et le mieux? Ne les oppose pas: mélange-les.",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Enregistre… et dis-moi : ta tâche du lundi, c'est quel niveau ?",
+     "cap": "Enregistre… et dis-moi: ta tâche du lundi, c'est quel niveau?",
+     "keep_tail": true
+    }
+   ],
+   "bg": "#EAF6F1",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  }
+ ],
+ "force_end": {
+  "s3": 15.26
+ }
+}

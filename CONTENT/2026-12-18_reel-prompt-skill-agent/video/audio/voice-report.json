@@ -1,0 +1,83 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Tu demandes tout pareil à Claude ?",
+  "entendu": "Tu demandes tout pareil à Claude ?",
+  "similarite": 1.0,
+  "parole_s": 1.48,
+  "ok_texte": true
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Il y a trois niveaux. Choisir le bon change tout.",
+  "entendu": "Il y a trois niveaux. Choisir le bon change tout.",
+  "similarite": 1.0,
+  "parole_s": 2.55,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Un : le prompt. Une question, une réponse. Pour aller vite.",
+  "entendu": "Un, le prompt. Une question, une réponse. Pour aller vite.",
+  "similarite": 1.0,
+  "parole_s": 3.14,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "Deux : le skill. Une tâche que tu refais toujours ? Mets ta méthode en paquet, et relance-la d'un mot.",
+  "entendu": "Deux : le skill. Une tâche que tu refais toujours ? Mets ta méthode en paquet et relance-la d'un mot.",
+  "similarite": 1.0,
+  "parole_s": 5.97,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Trois : l'agent. Tu donnes l'objectif. Il décide des étapes, et te rend le résultat.",
+  "entendu": "Trois, l'agent. Tu donnes l'objectif, il décide des étapes et te rend le résultat.",
+  "similarite": 1.0,
+  "parole_s": 5.14,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Alors, quelle tâche va avec quoi ?",
+  "entendu": "Alors quelle tâche va avec quoi ?",
+  "similarite": 1.0,
+  "parole_s": 1.22,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Une question rapide : prompt. Ta routine du lundi : skill. Un projet entier : agent.",
+  "entendu": "Une question rapide ? Prompt. Ta routine du lundi ? Skill. Un projet entier ? Agent.",
+  "similarite": 1.0,
+  "parole_s": 5.58,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "Et le mieux ? Ne les oppose pas : mélange-les.",
+  "entendu": "Et le mieux, ne les oppose pas, mélange-les.",
+  "similarite": 1.0,
+  "parole_s": 2.5,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "Enregistre… et dis-moi : ta tâche du lundi, c'est quel niveau ?",
+  "entendu": "Enregistre. Et dis-moi, ta tâche du lundi, c'est quel niveau ?",
+  "similarite": 1.0,
+  "parole_s": 3.6,
+  "ok_texte": true
+ }
+]
