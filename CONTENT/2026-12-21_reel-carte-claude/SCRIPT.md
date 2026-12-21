@@ -20,3 +20,47 @@ Voix prévue (story.json) : 92 mots, voix Sadachbia. **NON GÉNÉRÉE : crédits
 **Durée 28,5 s** : grille 120 bpm (temps = 0,5 s), 2,5 s d'ouverture, 5 branches × 4 s (4 items sur les temps), relance 2 s après la 4e branche, retour à la carte, CTA 3 s. Le modèle fait 21,6 s pour 4 branches sans légende ; la phrase par branche (lisible sans le son) demande ~1 s de plus par branche.
 
 **Voix** : non générée (clé Google à 402) — texte prêt dans `video-v2/story.json`. La vidéo est muette côté voix : bruitages calés sur les gestes + nappe.
+
+## v3 (21/12/2026) — format TREEMAP (retour de Hari : « je n'aime pas du tout le logigramme ; un bloc entier comme un treemap, tu zoomes dedans pour montrer la puissance de Claude en entier ») — PLANCHE SEULEMENT
+
+**Planche :** `planche-31-v3-treemap.png` (héros + 21 images clés). Sources de rendu : `src-v3/treemap.html` (scène), `src-v3/shot.cjs` (états), `src-v3/planche.py` ; images dans `src-v3/frames/` (exclues de git).
+
+**Concept.** Un seul grand bloc (960 × 1100 px, relief, séparations fines) découpé en 6 tuiles imbriquées. Ouverture : tout verrouillé et grisé, seule la petite tuile « Discuter » est allumée. Chaque « Ajoute… » allume une tuile (lueur qui glisse vers les voisines), la caméra plonge dedans (la tuile remplit l'écran, résultat abouti lisible), puis ressort sur le bloc. Compteur « n/6 blocs ». Fin : bloc entier allumé, « Claude à son maximum », bouton doré, retour à la tuile de départ (boucle).
+
+**Fond :** recette exacte du n°29 (dégradé #FFF4EE → #FDF0F4 → #EEF5FD + 3 halos #FFD9C7 / #D6E8FB / #FCE1EA, flou 80 px). Pas de bulles, pas de menthe/turquoise.
+
+**Tuiles (capacités vérifiées le 21/12/2026, sources plus haut : claude.com/pricing ; support.claude.com 11817273 mémoire ; code.claude.com/docs skills / sous-agents / tâches planifiées)** — tailles décoratives, aucun pourcentage :
+| Tuile | Offre | Contenu affiché en zoom (EXEMPLES FICTIFS) |
+|---|---|---|
+| Discuter (petit bloc de départ) | gratuit | une demande « Écris une relance pour Studio Lumen » → réponse prête |
+| Mémoire | gratuit (mémoire entre conversations, préférences) | « Ce que Claude retient de toi » : tutoiement, phrases courtes, client Studio Lumen, tarif 450 €/jour |
+| Connecteurs | gratuit (connecter ses apps) | logos Gmail, Agenda, Drive, Notion ; « Demain 10:00 · Visio Studio Lumen » ; « Re : devis site vitrine · Brouillon prêt » |
+| Skills | gratuit | dossier `relance-client/` + SKILL.md ; 4 étapes cochées |
+| Créer | gratuit (artefacts, documents, tableurs, présentations) | tableau « Suivi des devis » rempli (4 lignes, statuts) + document + présentation |
+| Déléguer ★ PRO · NOUVEAU | Pro (« Hand off and schedule tasks », étiqueté New) | « Lundi 8:00 · Bilan de la semaine · Planifié » → « Rapport prêt » ; sous-tuiles Claude Code et Dans Chrome (Pro) |
+Noms d'entreprises, montants et contenus = démo fictive.
+
+**Hooks (skill hook-patterns, 3 couches, notés) :**
+1. **« Toi, tu utilises ça. » → « Mais Claude, c'est ça. »** (texte écran identique ; visuel : bloc verrouillé, seule la tuile Discuter allumée, flèche « toi → ») — **9/10, retenu** : « tu », diagnostic immédiat sans affirmation chiffrée, contraste petit/grand lisible sans le son, et il porte toute la mécanique du treemap.
+2. « Tu n'utilises qu'un bloc de Claude ? » — 7/10 : question qui suppose ce que fait le viewer, moins visuelle.
+3. « Claude à son maximum, ça ressemble à ça. » (résultat d'abord : bloc allumé puis tout s'éteint) — 8/10 : fort visuellement mais révèle le payoff dès la 1re seconde ; gardé comme phrase de fin.
+
+**Texte écran par étape (titre / sous-titre) et voix prévue (≈ 3,5 mots/s, à générer quand les crédits Google reviennent) :**
+| ≈ t | Titre écran | Voix / sous-titre |
+|---|---|---|
+| 0,0 | Toi, tu utilises ça. | Toi, tu utilises ça. |
+| 1,6 | Une question, une réponse. | Une question, une réponse. |
+| 3,2 | Mais Claude, c'est ça. | Mais Claude, c'est ça. |
+| 5,0 | Ajoute la mémoire… | Ajoute la mémoire : il se souvient de toi, de ton style, de tes clients. |
+| 9,0 | Ajoute les connecteurs… | Ajoute les connecteurs : il lit tes mails, ton agenda, ton Drive. |
+| 13,0 | Ajoute les skills… | Ajoute les skills : tu expliques une fois, il refait pareil. |
+| 17,0 | Ajoute Créer… | Ajoute Créer : il te sort le tableau, le document, la présentation. |
+| 21,2 | Jusqu'ici… (tampon TOUT GRATUIT) | Jusqu'ici, tout est gratuit. |
+| 23,0 | Et le dernier bloc… | Et le dernier bloc… |
+| 24,6 | Tu confies, il avance sans toi. (Avec l'abonnement Pro) | tu lui confies une tâche, il avance sans toi. Ça, c'est avec Pro. |
+| 28,6 | Claude à son maximum. | Voilà Claude à son maximum. |
+| 30,4 | Tu en es à combien de blocs ? + bouton doré | Enregistre… et dis-moi : tu en es à combien de blocs ? |
+| 33,0 | Toi, tu en utilises combien ? (1, 2… ou les 6 ?) | — (boucle visuelle vers l'ouverture) |
+Total voix ≈ 98 mots ≈ 28–32 s ; durée estimée ≈ 34 s. Relances : 3,2 · 9,0 · 13,0 · 17,0 · 21,2 · 23,0 · 28,6 s (écart max ≈ 6 s).
+
+**Plans / caméra :** 31T.1 fixe (Discuter pulse) → 31T.2–3 push-in ×4 dans Discuter → 31T.4 zoom arrière rapide, contour du bloc allumé → pour chaque tuile : allumage + lueur vers les voisines (fixe), push-in (flou de bougé), zoom plein écran (×1,75 à ×2,5), zoom arrière → 31T.15 tampon « TOUT GRATUIT » → 31T.16 tuile Déléguer verrouillée qui pulse (suspense) → 31T.17 zoom ×2 (cadenas qui s'ouvre) → 31T.19 lumière qui court sur tout le contour → 31T.20 bouton doré → 31T.21 tout s'éteint sauf Discuter (miroir de l'ouverture). Pendant chaque zoom, les autres tuiles passent à 22 % d'opacité et floues.
