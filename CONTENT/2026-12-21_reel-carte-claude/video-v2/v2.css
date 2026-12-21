@@ -1,0 +1,51 @@
+/* Reel n°31 v2 « Tout Claude en une carte » — fond EXACT du n°29 (dégradé pêche → rose → bleu + 3 halos doux), sans bulles ni pastel délavé */
+:root{--ink:#0E1220}
+body{background:linear-gradient(170deg,#FFF4EE 0%,#FDF0F4 48%,#EEF5FD 100%)}
+#sub{display:none}
+.brand2{position:absolute;left:50%;transform:translateX(-50%);top:150px;font:900 30px Inter;letter-spacing:.04em;background:#fff;border-radius:40px;padding:12px 30px;box-shadow:0 16px 30px -14px rgba(40,40,70,.3);z-index:60;white-space:nowrap}
+.brand2 i{font-style:normal;color:#E5484D}
+.ttl{position:absolute;left:0;right:0;text-align:center;font:900 118px/1.0 Inter;letter-spacing:-.055em;color:#0E1220;z-index:30}
+.mk{position:relative;z-index:0;white-space:nowrap}
+.mk:before{content:'';position:absolute;z-index:-1;left:-16px;right:-16px;top:.14em;bottom:.02em;background:#FBD3C3;border-radius:18px 26px 20px 30px;transform:rotate(-1.4deg)}
+.mk.b:before{background:#D6E4FC}
+.kick{position:absolute;left:0;right:0;text-align:center;font:800 46px Inter;letter-spacing:-.02em;color:#4A5165;z-index:30}
+.kick b{color:#0E1220;font-weight:900}
+/* hub Claude 3D */
+.hub{position:absolute;width:184px;height:184px;border-radius:50%;z-index:12;display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(circle at 35% 28%,#fff 0,#FFF3EC 45%,#FBD9CB 100%);border:6px solid #fff;
+ box-shadow:0 0 0 12px rgba(255,255,255,.6),0 0 90px 18px rgba(238,142,123,.45),0 44px 54px -22px rgba(140,70,50,.5),0 12px 20px -8px rgba(90,40,30,.28),inset 0 6px 12px rgba(255,255,255,.95),inset 0 -12px 22px rgba(220,120,90,.22)}
+.hub img{width:108px;height:108px;filter:drop-shadow(0 8px 10px rgba(217,119,87,.45))}
+.hublab{position:absolute;width:184px;text-align:center;font:900 34px Inter;letter-spacing:-.02em;color:#0E1220;z-index:12}
+/* pastilles */
+.pill{position:absolute;height:78px;width:312px;border-radius:39px;display:flex;align-items:center;gap:14px;padding:0 20px 0 11px;font:900 33px Inter;letter-spacing:-.03em;z-index:11;white-space:nowrap;transform-origin:0 50%}
+.pill b{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 32px Inter;flex:none}
+.pill.col{color:#fff;border:3px solid rgba(255,255,255,.9);box-shadow:0 24px 28px -16px var(--sh),0 6px 10px -5px rgba(30,30,60,.22),inset 0 4px 8px rgba(255,255,255,.5),inset 0 -8px 12px rgba(0,0,0,.12)}
+.pill.col b{background:#fff;color:var(--cc);box-shadow:0 4px 8px rgba(0,0,0,.16)}
+.pill.wht{background:#fff;color:#0E1220;border:3px solid #fff;box-shadow:0 14px 22px -14px rgba(40,40,70,.35)}
+.pill.wht b{background:var(--cc);color:#fff}
+.badge{position:absolute;z-index:14;font:900 20px Inter;letter-spacing:.06em;padding:6px 14px;border-radius:13px;white-space:nowrap;transform-origin:0 100%}
+.badge.free{background:#DDF4E6;color:#17784B;border:3px solid #fff;box-shadow:0 8px 14px -8px rgba(20,90,50,.45)}
+.badge.pro{background:#1B1A18;color:#fff;border:3px solid #fff;box-shadow:0 10px 16px -6px rgba(0,0,0,.4)}
+.badge.new{background:linear-gradient(150deg,#F7A7C0,#DE5C8A);color:#fff;border:3px solid #fff;box-shadow:0 10px 16px -6px rgba(200,70,120,.5)}
+/* éléments */
+.it{position:absolute;display:flex;align-items:center;gap:12px;height:44px;font:700 30px/1 Inter;letter-spacing:-.02em;white-space:nowrap;transform-origin:0 50%}
+.it img{width:36px;height:36px;flex:none;border-radius:9px}
+.it span{position:relative;padding:4px 12px 5px 8px;border-radius:12px;background-repeat:no-repeat;background-position:left center}
+.it.on{font-weight:900}
+/* chip haut */
+.chip{position:absolute;left:50%;top:168px;display:flex;align-items:center;gap:16px;background:#fff;border-radius:46px;padding:10px 34px 10px 10px;font:900 40px Inter;letter-spacing:-.025em;color:#0E1220;box-shadow:0 22px 32px -16px rgba(40,40,70,.35);z-index:50;white-space:nowrap}
+.chip b{height:64px;min-width:64px;padding:0 18px;border-radius:32px;color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px}
+/* phrase de branche (porte le sens sans le son) */
+.cap{position:absolute;left:60px;right:60px;top:1560px;display:flex;justify-content:center;z-index:55}
+.cap .in{background:#1B1A18;color:#fff;border-radius:34px;padding:22px 34px;font:900 54px/1.12 Inter;letter-spacing:-.025em;text-align:center;box-shadow:0 18px 36px -10px rgba(40,38,34,.4);max-width:960px}
+.cap .in span{display:inline-block;margin:0}
+.cap .in em{font-style:normal;color:#0E1220;padding:0 .14em;border-radius:14px}
+/* tampon relance */
+.stamp4{position:absolute;left:50%;top:330px;font:900 88px/1 Inter;letter-spacing:-.04em;color:#0E1220;z-index:45;white-space:nowrap;text-align:center}
+.stamp4 small{display:block;font:800 44px Inter;letter-spacing:-.01em;color:#4A5165;margin-top:22px}
+.gold{position:absolute;left:130px;width:820px;height:160px;border-radius:80px;display:flex;align-items:center;justify-content:center;gap:24px;overflow:hidden;z-index:56;
+ background:linear-gradient(160deg,#FFF1B8 0%,#F2CF63 28%,#D9A92F 55%,#F6DC7E 72%,#B8862B 100%);border:4px solid #FFF6D6;
+ box-shadow:0 44px 60px -24px rgba(120,84,10,.55),0 10px 18px -6px rgba(90,60,5,.35),inset 0 4px 10px rgba(255,255,255,.7),inset 0 -8px 14px rgba(120,80,10,.35);color:#3A2705;font:900 58px Inter;letter-spacing:-.02em}
+.gold:after{content:'';position:absolute;top:-20px;bottom:-20px;width:120px;left:var(--sh,62%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);transform:skewX(-20deg)}
+/* fondu haut : la carte s'efface sous la pastille n/5, rien ne se chevauche */
+#cam{-webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 250px,#000 400px);mask-image:linear-gradient(to bottom,transparent 0,transparent 250px,#000 400px)}
