@@ -1,0 +1,279 @@
+{
+ "total": 34,
+ "events": [
+  {
+   "type": "pop",
+   "t": 0.35
+  },
+  {
+   "type": "whoosh",
+   "t": 1.5,
+   "dur": 0.4,
+   "up": true
+  },
+  {
+   "type": "ticks",
+   "t": 1.95,
+   "n": 12,
+   "dur": 0.6
+  },
+  {
+   "type": "ding",
+   "t": 3,
+   "f": 880
+  },
+  {
+   "type": "whoosh",
+   "t": 3.3,
+   "dur": 0.4,
+   "down": true
+  },
+  {
+   "type": "thump",
+   "t": 3.55,
+   "amp": 0.6
+  },
+  {
+   "type": "pop",
+   "t": 4.8
+  },
+  {
+   "type": "whoosh",
+   "t": 5.2,
+   "dur": 0.4,
+   "up": true
+  },
+  {
+   "type": "tick",
+   "t": 5.8,
+   "f": 1800
+  },
+  {
+   "type": "tick",
+   "t": 6.15,
+   "f": 2200
+  },
+  {
+   "type": "tick",
+   "t": 6.45,
+   "f": 2200
+  },
+  {
+   "type": "tick",
+   "t": 6.75,
+   "f": 2200
+  },
+  {
+   "type": "tick",
+   "t": 7.05,
+   "f": 2200
+  },
+  {
+   "type": "ding",
+   "t": 7.45,
+   "f": 988
+  },
+  {
+   "type": "whoosh",
+   "t": 8.2,
+   "dur": 0.4,
+   "down": true
+  },
+  {
+   "type": "pop",
+   "t": 8.6
+  },
+  {
+   "type": "whoosh",
+   "t": 9,
+   "dur": 0.4,
+   "up": true
+  },
+  {
+   "type": "beep",
+   "t": 9.95,
+   "f": 880
+  },
+  {
+   "type": "ticks",
+   "t": 10.62,
+   "n": 10,
+   "dur": 0.4
+  },
+  {
+   "type": "tick",
+   "t": 11.15
+  },
+  {
+   "type": "tick",
+   "t": 11.35
+  },
+  {
+   "type": "ding",
+   "t": 11.6,
+   "f": 1046
+  },
+  {
+   "type": "whoosh",
+   "t": 12.2,
+   "dur": 0.4,
+   "down": true
+  },
+  {
+   "type": "pop",
+   "t": 12.6
+  },
+  {
+   "type": "whoosh",
+   "t": 13,
+   "dur": 0.4,
+   "up": true
+  },
+  {
+   "type": "tick",
+   "t": 13.75,
+   "f": 1800
+  },
+  {
+   "type": "ticks",
+   "t": 14.62,
+   "n": 8,
+   "dur": 0.33
+  },
+  {
+   "type": "tick",
+   "t": 15.3,
+   "f": 2300
+  },
+  {
+   "type": "tick",
+   "t": 15.48,
+   "f": 2300
+  },
+  {
+   "type": "tick",
+   "t": 15.66,
+   "f": 2300
+  },
+  {
+   "type": "tick",
+   "t": 15.84,
+   "f": 2300
+  },
+  {
+   "type": "ding",
+   "t": 16,
+   "f": 988
+  },
+  {
+   "type": "whoosh",
+   "t": 16.2,
+   "dur": 0.4,
+   "down": true
+  },
+  {
+   "type": "pop",
+   "t": 16.6
+  },
+  {
+   "type": "whoosh",
+   "t": 17,
+   "dur": 0.4,
+   "up": true
+  },
+  {
+   "type": "tick",
+   "t": 17.6,
+   "f": 2000
+  },
+  {
+   "type": "tick",
+   "t": 17.92,
+   "f": 2000
+  },
+  {
+   "type": "tick",
+   "t": 18.24,
+   "f": 2000
+  },
+  {
+   "type": "tick",
+   "t": 18.56,
+   "f": 2000
+  },
+  {
+   "type": "ding",
+   "t": 19,
+   "f": 1046
+  },
+  {
+   "type": "whoosh",
+   "t": 20.2,
+   "dur": 0.4,
+   "down": true
+  },
+  {
+   "type": "thunk",
+   "t": 21.15,
+   "amp": 0.8
+  },
+  {
+   "type": "riser",
+   "t": 22.4,
+   "dur": 1.2
+  },
+  {
+   "type": "pop",
+   "t": 23.6
+  },
+  {
+   "type": "whoosh",
+   "t": 23.8,
+   "dur": 0.4,
+   "up": true
+  },
+  {
+   "type": "ticks",
+   "t": 24.2,
+   "n": 8,
+   "dur": 0.4
+  },
+  {
+   "type": "beep",
+   "t": 25.05,
+   "f": 988
+  },
+  {
+   "type": "ding",
+   "t": 25.7,
+   "f": 1175
+  },
+  {
+   "type": "whoosh",
+   "t": 26.9,
+   "dur": 0.4,
+   "down": true
+  },
+  {
+   "type": "thump",
+   "t": 27.2,
+   "amp": 0.5
+  },
+  {
+   "type": "ding",
+   "t": 27.3,
+   "f": 784
+  },
+  {
+   "type": "ding",
+   "t": 29.8,
+   "f": 1318
+  },
+  {
+   "type": "whoosh",
+   "t": 32.6,
+   "dur": 0.5,
+   "down": true
+  }
+ ]
+}

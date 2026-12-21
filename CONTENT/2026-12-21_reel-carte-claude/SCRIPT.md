@@ -64,3 +64,25 @@ Noms d'entreprises, montants et contenus = démo fictive.
 Total voix ≈ 98 mots ≈ 28–32 s ; durée estimée ≈ 34 s. Relances : 3,2 · 9,0 · 13,0 · 17,0 · 21,2 · 23,0 · 28,6 s (écart max ≈ 6 s).
 
 **Plans / caméra :** 31T.1 fixe (Discuter pulse) → 31T.2–3 push-in ×4 dans Discuter → 31T.4 zoom arrière rapide, contour du bloc allumé → pour chaque tuile : allumage + lueur vers les voisines (fixe), push-in (flou de bougé), zoom plein écran (×1,75 à ×2,5), zoom arrière → 31T.15 tampon « TOUT GRATUIT » → 31T.16 tuile Déléguer verrouillée qui pulse (suspense) → 31T.17 zoom ×2 (cadenas qui s'ouvre) → 31T.19 lumière qui court sur tout le contour → 31T.20 bouton doré → 31T.21 tout s'éteint sauf Discuter (miroir de l'ouverture). Pendant chaque zoom, les autres tuiles passent à 22 % d'opacité et floues.
+
+## v3 VIDÉO (21/12/2026) — treemap, fonds validés, vraies interfaces, sans voix
+
+Sorties : `video-v3/out/reel-31-v3.mp4` (34 s, −14 LUFS, controle-reel.sh = PASSE) · `video-v3/out/couverture-31-v3.png` (option 1, 1re image, fondu 0,10 s à 0,78 s) · options de couverture `video-v3/cover/option-1..4.png` + `planche-couvertures.png` · planche `planche-31-v3-video.png`.
+
+Fond : recette exacte de `couvertures/src/puce.html` (3 dégradés radiaux statiques + linéaire 170°, grille 40 px masquée), rien qui bouge. Ni halo, ni glow, ni flash. Ombres neutres deux couches.
+
+Interfaces montrées (reconstitutions HTML de claude.ai, libellés traduits en français — l'interface française réelle n'a pas été vérifiée) :
+| Bloc | Écran | Source (lue le 21/12/2026) | Offre |
+|---|---|---|---|
+| Discuter | claude.ai/new, message tapé, réponse | — | Gratuit |
+| Mémoire | Paramètres › Votre Claude (ex « Mémoire »), « Rechercher et citer tes conversations », « Générer la mémoire à partir de l'historique » | support.claude.com, article 11817273 | Gratuit (« Memory across conversations », claude.com/pricing) |
+| Connecteurs | Paramètres › Connecteurs (Gmail, Google Agenda, Drive, Notion), puis chat avec outil Agenda + brouillon Gmail | claude.com/pricing (« Connect your apps and tools ») | Gratuit |
+| Skills | Paramètres › Capacités : « Créer et modifier des fichiers » + Skills (relance-client, Présentations fourni par Anthropic), puis chat « Skill utilisé » | support.claude.com, article 12512180 | Gratuit (nécessite l'exécution de code) |
+| Créer | artefact « Suivi des devis » dans le panneau de droite | claude.com/pricing (« Create Artifacts », fichiers) | Gratuit |
+| Déléguer | « Tâches planifiées » (lundi 08:00) puis rapport | claude.com/pricing (« Hand off and schedule tasks », Pro) | Pro — **écran reconstitué**, l'UI réelle n'a pas été vue |
+
+Projets : listés sous Pro sur claude.com/pricing le 21/12 → non montrés (le treemap reste « 5 blocs gratuits + 1 Pro »).
+Contenus fictifs : Studio Lumen, Sophie Martin, Café des Arts, Maison Céleste, Atelier Nova, montants (2 400 €, 1 450 €, 980 €, 3 200 €, total 8 030 €, 6 850 €), tarif 450 €/jour — exemples, signalés dans la légende.
+
+Texte à l'écran (porte tout le sens, jamais sur une interface) : 0 « Toi, tu utilises ça. » · 1,5 « Une question, une réponse. » · 3,5 « Mais Claude, c'est ça. » (les 6 blocs se dévoilent) · 4,8 mémoire · 8,6 connecteurs · 12,6 skills · 16,6 créer · 21,1 « Tout est gratuit. » + tampon « 5 BLOCS GRATUITS » · 22,4 « Et le dernier bloc… » · 23,7 « Tu confies. Il avance sans toi. » (Pro) · 27,2 « Claude à son maximum. » · 29,4 « Tu en es à combien de blocs ? » + CTA doré « Enregistre-le » · 32,6 boucle « Toi, tu utilises ça ? ».
+Voix : non posée (clé Google en 402) ; le texte de voix v3 ci-dessus reste prêt.
