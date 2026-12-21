@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°32 « Prompt, skill, agent » — remix n°2 (modèle : REELS_VEILLE/2026-12-21_remix-2/FICHE.md), sans voix (clé Google à 402).
+  Fond : recette de la couverture validée « puce » (dégradé bleu clair → lavande → pêche + fine grille). Statique, sans halo ni lueur.
+  Fil visuel : un escalier 3 marches (Prompt → Skill → Agent), le logo Claude monte d'une marche à chaque bloc.
+  Interfaces : reconstitutions sobres de claude.ai. Tous les contenus d'exemple sont FICTIFS (signalés à l'écran).
+-->
+<base href="../2026-12-18_reel-notion-claude/src/">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#16151A;position:relative;
+ background:radial-gradient(700px 600px at 50% 62%,#FFE3D6 0%,transparent 70%),
+ radial-gradient(900px 700px at 10% 20%,#DDEBFF 0%,transparent 70%),
+ radial-gradient(900px 800px at 95% 90%,#EBDDFF 0%,transparent 70%),
+ linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.06) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 60%,#000 0%,transparent 72%)}
+#stage{position:absolute;inset:0}
+.ttl{position:absolute;left:40px;right:40px;top:200px;text-align:center;font-weight:900;font-size:80px;line-height:1.05;letter-spacing:-3px}
+.ttl .hl{background:linear-gradient(transparent 14%,#FFCDBD 14%,#FFCDBD 90%,transparent 90%);padding:0 12px;border-radius:12px}
+.ttl .hb{background:linear-gradient(transparent 14%,#CFE1FB 14%,#CFE1FB 90%,transparent 90%);padding:0 12px;border-radius:12px}
+.sub2{position:absolute;left:0;right:0;top:400px;text-align:center;font-weight:700;font-size:40px;color:#4A4858}
+/* indicateur de marche */
+.cnt{position:absolute;left:56px;top:96px;background:#fff;border-radius:999px;padding:12px 28px 12px 20px;font:800 32px Inter;display:flex;align-items:center;gap:16px;box-shadow:0 1px 2px rgba(20,20,40,.06),0 8px 24px rgba(40,40,90,.08)}
+.cnt small{font-weight:600;color:#6A6878;font-size:28px}
+/* escalier */
+#st{position:absolute;left:70px;top:600px;width:940px;height:760px;transform-origin:50% 60%}
+.lab{position:absolute;text-align:center;font:900 46px Inter;letter-spacing:-1px}
+.lab small{display:block;font:700 28px Inter;letter-spacing:0;color:#76736B;margin-top:6px}
+/* fenêtre */
+#pn{position:absolute;left:40px;top:520px;width:1000px;height:1140px;border-radius:28px;overflow:hidden;background:#FAF9F5;
+ box-shadow:0 2px 4px rgba(20,20,40,.08),0 30px 70px rgba(40,40,90,.18)}
+#pin{position:absolute;inset:0}
+.bar{height:66px;background:#F1EFE8;display:flex;align-items:center;gap:12px;padding:0 22px;border-bottom:1px solid #E4E1D8}
+.bar .dt{display:flex;gap:9px}.bar .dt i{width:15px;height:15px;border-radius:50%}
+.url{margin-left:14px;flex:1;background:#fff;border:1px solid #E2DFD5;border-radius:12px;height:42px;display:flex;align-items:center;padding:0 16px;font:500 25px Inter;color:#55534C}
+.fic{font:700 21px Inter;color:#8E8A80;background:#fff;border:1px solid #E2DFD5;border-radius:9px;padding:6px 10px;white-space:nowrap}
+.app{position:absolute;top:66px;left:0;right:0;bottom:0}
+.main{position:absolute;inset:0;padding:40px 44px}
+.h1{font:800 44px Inter;letter-spacing:-.6px;margin-bottom:8px}
+.mut{color:#76736B;font:500 30px Inter}
+.card{background:#fff;border:1px solid #E7E3DA;border-radius:20px;padding:26px 28px;margin-top:24px}
+.ubub{align-self:flex-end;max-width:800px;background:#EFEBE1;border-radius:24px;padding:22px 28px;font:500 36px Inter;line-height:1.3;color:#26241F}
+.asst{display:flex;gap:18px;font:400 38px Georgia,'Liberation Serif',serif;line-height:1.38;color:#2A2925}
+.asst img{width:44px;height:44px;flex:none;margin-top:6px}
+.tool{display:inline-flex;align-items:center;gap:12px;background:#F2EFE7;border:1px solid #E5E1D6;border-radius:14px;padding:14px 22px;font:600 34px Inter;color:#3B3934}
+.tool img{width:36px;height:36px}
+.ok2{color:#2E7D52;font-weight:800}
+.inp{position:absolute;left:40px;right:40px;bottom:34px;background:#fff;border:1px solid #DFDBD1;border-radius:28px;min-height:150px;padding:28px 120px 28px 32px;font:500 36px Inter;line-height:1.3;color:#26241F;box-shadow:0 4px 14px rgba(60,50,30,.06)}
+.inp .ph{color:#A19D93}
+.send{position:absolute;right:24px;bottom:24px;width:70px;height:70px;border-radius:18px;background:#D97757;display:flex;align-items:center;justify-content:center}
+.caret{display:inline-block;width:3px;height:38px;background:#26241F;vertical-align:-7px;margin-left:2px}
+.mem{display:flex;align-items:center;gap:16px;font:600 36px Inter;padding:16px 0;border-top:1px solid #F0EDE5}
+.mem:first-child{border-top:none}
+.fm label{display:block;font:700 27px Inter;color:#7A776E;margin:24px 0 10px;letter-spacing:.3px}
+.fm .fv{background:#fff;border:1px solid #DFDBD1;border-radius:16px;padding:22px 24px;font:500 35px Inter;line-height:1.35;min-height:150px}
+.row{display:flex;align-items:center;gap:18px;padding:22px 0;border-top:1px solid #EFECE4;font:600 35px Inter}
+.row:first-child{border-top:none}
+.tg{margin-left:auto;width:80px;height:44px;border-radius:999px;background:#D8D5CC;position:relative;flex:none}
+.tg i{position:absolute;top:4px;left:4px;width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.code{font:500 31px 'DejaVu Sans Mono',monospace;line-height:1.5;color:#2E2C27;white-space:pre}
+.code .k{color:#8A5A2B;font-weight:700}.code .c{color:#9A968C}
+.sheet{border:1px solid #E3E0D7;border-radius:16px;overflow:hidden;background:#fff;margin-top:18px}
+.sheet table{width:100%;border-collapse:collapse;font:600 33px Inter}
+.sheet th{background:#F4F2EC;color:#6C695F;font:700 23px Inter;text-align:left;padding:14px 18px;letter-spacing:.3px}
+.sheet td{padding:20px 18px;border-top:1px solid #EFECE4}
+/* agent : fenêtres */
+.win{position:absolute;width:446px;height:290px;background:#fff;border:1px solid #E5E1D6;border-radius:22px;overflow:hidden;box-shadow:0 1px 2px rgba(20,20,40,.05),0 10px 26px rgba(40,40,90,.09)}
+.win .wh{height:62px;background:#F5F3EE;border-bottom:1px solid #ECE8DF;display:flex;align-items:center;gap:12px;padding:0 18px;font:800 28px Inter}
+.win .wh img{width:34px;height:34px}
+.win .wb{padding:18px 20px;font:700 31px Inter;line-height:1.3;color:#2E2C27}
+.win .wb .mut{font-size:27px}
+.stp{display:flex;align-items:center;gap:14px;font:600 31px Inter;padding:7px 0;color:#3B3934}
+/* bandeau déclencheur */
+.trig{position:absolute;left:50%;top:1712px;transform:translateX(-50%);background:#1F1E1D;color:#fff;border-radius:999px;padding:20px 36px;font:600 36px Inter;white-space:nowrap;display:flex;align-items:center;gap:16px;box-shadow:0 2px 4px rgba(20,20,40,.12),0 14px 30px rgba(20,20,40,.18)}
+.trig b{background:#D97757;color:#fff;font:800 24px Inter;letter-spacing:1px;padding:7px 12px;border-radius:10px}
+.trig small{font:500 28px Inter;color:#CFCBC2}
+/* GPS */
+.gps{position:absolute;left:40px;width:1000px;height:330px;background:#fff;border-radius:28px;display:flex;gap:30px;padding:30px;box-shadow:0 1px 2px rgba(20,20,40,.06),0 14px 34px rgba(40,40,90,.10)}
+.gps .map{width:270px;flex:none;border-radius:20px;background:#EEF1F6;overflow:hidden}
+.gps .tx{flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.gps .tg2{align-self:flex-start;font:800 27px Inter;letter-spacing:1px;padding:7px 14px;border-radius:10px}
+.gps .q{font:800 44px Inter;letter-spacing:-1px;line-height:1.12}
+.gps .ex{font:600 36px Inter;color:#5E5B66}
+.cta{position:absolute;left:50%;top:1712px;transform:translateX(-50%);padding:26px 54px;border-radius:999px;font:800 44px Inter;color:#3A2A00;white-space:nowrap;
+ background:linear-gradient(180deg,#F8DE8C 0%,#EDC25A 55%,#E1AE3F 100%);box-shadow:0 2px 0 rgba(255,255,255,.6) inset,0 2px 4px rgba(80,50,0,.18),0 16px 34px rgba(120,80,10,.22);display:flex;align-items:center;gap:16px}
+.stamp{position:absolute;font:900 44px Inter;letter-spacing:1px;color:#B4432F;border:5px solid #B4432F;border-radius:16px;padding:10px 24px;background:rgba(255,255,255,.9)}
+</style></head><body>
+<div class="grid"></div>
+<div id="stage"></div>
+<script>
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), P=(t,a,d)=>cl((t-a)/d), ios=x=>-(Math.cos(Math.PI*x)-1)/2, eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c1=1.4,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,k)=>a+(b-a)*k;
+const TYPE=(s,t,a,b)=>s.slice(0,Math.round(s.length*cl((t-a)/(b-a))));
+const A='assets/', E=n=>`assets/emoji/${n}.png`;
+const TOTAL=52.0, LOOP=51.0;
+window.REEL={total:TOTAL};
+const FADE=(t,a,d=.25)=>`opacity:${P(t,a,d).toFixed(3)};transform:translateY(${(16*(1-eo(P(t,a,d)))).toFixed(1)}px)`;
+const CAR=t=>Math.floor(t*2.4)%2?'':'<span class="caret"></span>';
+const DOTS=`<div class="dt"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>`;
+const WIN=(url,inner,fic=true)=>`<div class="bar">${DOTS}<div class="url">${url}</div>${fic?'<span class="fic">exemple fictif</span>':''}</div><div class="app">${inner}</div>`;
+const SEND=`<div class="send"><svg width="32" height="32" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+const TG=v=>`<div class="tg" style="background:${v>.5?'#2C6BE0':'#D8D5CC'}"><i style="left:${(4+v*36).toFixed(1)}px"></i></div>`;
+const ASST=(html,t,a)=>`<div class="asst" style="${FADE(t,a)}"><img src="${A}claude.png"><div>${html}</div></div>`;
+function chat(t,cmd,a,b,body,ph='Écris ton message à Claude…'){
+ const sent=t>=b+.1;
+ return `<div class="main"><div style="display:flex;flex-direction:column;gap:26px">${sent?`<div class="ubub">${cmd}</div>`:''}${sent?body:''}</div>
+  ${!sent?`<div style="display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:240px;font:400 56px Georgia,'Liberation Serif',serif;color:#2A2925"><img src="${A}claude.png" style="width:74px">Comment puis-je t'aider ?</div>`:''}
+  <div class="inp">${sent?'<span class="ph">Réponds à Claude…</span>':(t<a?`<span class="ph">${ph}</span>`:TYPE(cmd,t,a,b)+CAR(t))}${SEND}</div></div>`;
+}
+
+/* ---------- escalier (fil visuel) ---------- */
+const SW=280, BOT=700, H=[210,400,590], DX=46, DY=-34;
+const SC=[['Prompt','tu demandes','#FFF4EE','#F6E2D8','#C2603F'],['Skill','tu ranges','#F4F0FF','#E5DDF7','#6A4FD0'],['Agent','tu délègues','#EEF4FF','#DCE6F7','#2C5CC0']];
+function STAIR(t,pos,lit,o=1,scale=1){
+ let svg=`<svg width="940" height="760" viewBox="0 0 940 760" style="position:absolute;left:0;top:0;overflow:visible"><defs><filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#141428" flood-opacity=".07"/><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#28285A" flood-opacity=".12"/></filter></defs>`;
+ let labs='';
+ for(let i=0;i<3;i++){ const x=40+i*SW, h=H[i], y=BOT-h, on=i<lit; const [nm,sb,f1,f2,col]=SC[i];
+  const fr=on?'#FFFFFF':'#F3F4F7', tp=on?f1:'#ECEEF3', sd=on?f2:'#E2E5EC';
+  svg+=`<g filter="url(#sh)"><polygon points="${x},${y} ${x+DX},${y+DY} ${x+SW+DX},${y+DY} ${x+SW},${y}" fill="${tp}"/>`
+   +(i===2?`<polygon points="${x+SW},${y} ${x+SW+DX},${y+DY} ${x+SW+DX},${BOT+DY} ${x+SW},${BOT}" fill="${sd}"/>`:'')
+   +`<rect x="${x}" y="${y}" width="${SW}" height="${h}" fill="${fr}"/><rect x="${x}" y="${y}" width="${SW}" height="8" fill="${on?col:'#D5D8E0'}" opacity="${on?.85:.6}"/></g>`;
+  labs+=`<div class="lab" style="left:${x}px;top:${y+50}px;width:${SW}px;color:${on?'#16151A':'#A6A9B5'}"><span style="color:${on?col:'#B8BBC6'}">${i+1}</span><br>${nm}<small style="color:${on?'#76736B':'#B8BBC6'}">${sb}</small></div>`;
+ }
+ svg+='</svg>';
+ // logo : pos flottante 0..2, saut parabolique
+ const i0=Math.floor(cl(pos,0,2)), f=pos-i0, i1=Math.min(2,i0+1);
+ const cx=i=>40+i*SW+SW/2+DX/2, cy=i=>BOT-H[i]+DY/2;
+ const lx=lerp(cx(i0),cx(i1),f), ly=lerp(cy(i0),cy(i1),f)-150*4*f*(1-f);
+ const sq=f>0&&f<1?1:1-.08*Math.sin(Math.PI*P(t%1000,0,0));
+ const logo=`<div style="position:absolute;left:${(lx-48).toFixed(1)}px;top:${(ly-92).toFixed(1)}px;width:96px;height:96px;background:#fff;border-radius:26px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 4px rgba(20,20,40,.10),0 14px 28px rgba(40,40,90,.16)"><img src="${A}claude.png" style="width:62px"></div>`;
+ return `<div id="st" style="opacity:${o.toFixed(3)};transform:scale(${scale.toFixed(4)})">${svg}${labs}${logo}</div>`;
+}
+/* marche courante (indicateur) */
+function STEP(t){ if(t>=LOOP+.2) return 0; if(t>=30.8) return 2; if(t>=18.6) return 1; return 0; }
+function COUNTER(t){ const s=STEP(t);
+ const bars=[0,1,2].map(i=>`<rect x="${i*18}" y="${30-(i+1)*10}" width="14" height="${(i+1)*10}" rx="3" fill="${i<=s?SC[s][4]:'#DADDE6'}"/>`).join('');
+ return `<div class="cnt"><svg width="52" height="32" viewBox="0 0 52 32">${bars}</svg>Marche ${s+1}/3 <small>${SC[s][0]}</small></div>`; }
+
+/* ---------- panneaux (contenus FICTIFS) ---------- */
+function PROMPT(t){
+ const cmd='Un client m\'a mis 2 étoiles : « colis en retard ». Réponds-lui en 4 lignes, ton calme.';
+ const rep='Bonjour Marc, merci pour votre retour et toutes nos excuses pour ce retard. Votre colis est reparti hier, suivi joint. On reste à votre écoute.';
+ return WIN('claude.ai/new',chat(t,cmd,5.0,6.6,`<div class="asst"><img src="${A}claude.png"><div>${TYPE(rep,t,6.9,8.6)}${t<8.6?CAR(t):''}</div></div>`));
+}
+function INSTR(t){
+ const v='Je vends des bougies artisanales. Je vouvoie mes clients. Toujours une solution concrète.';
+ return WIN('claude.ai/settings/profile',`<div class="main"><div class="h1">Paramètres · Profil</div><div class="mut">Ce que Claude applique dans toutes tes conversations</div>
+  <div class="fm"><label>PRÉFÉRENCES PERSONNELLES</label><div class="fv">${TYPE(v,t,12.6,14.4)}${t<14.4?CAR(t):''}</div></div>
+  <div class="card" style="${FADE(t,14.8)}"><div class="row"><img src="${E('pen')}" style="width:48px">Styles<span class="mut" style="margin-left:auto;font-size:28px">le ton, le format</span></div>
+  <div class="row" style="${FADE(t,15.1)}"><img src="${E('memo')}" style="width:48px">Instructions du projet<span class="mut" style="margin-left:auto;font-size:28px">dans un projet</span></div></div>
+  <div style="margin-top:26px;${FADE(t,15.4)}"><span class="tool" style="background:#E6F4EC;border-color:#BFE3CD;color:#21794B">✓ Enregistré · appliqué partout</span></div></div>`);
+}
+function SKILL(t){
+ if(t<22.4){ const D=[['Ven. 5',19.95],['Ven. 12',20.45],['Ven. 19',20.95]];
+  return WIN('claude.ai/new',`<div class="main"><div class="h1">Chaque vendredi…</div><div class="mut">le même prompt, recopié à la main</div>
+   ${D.map(([d,a],i)=>`<div style="display:flex;gap:20px;align-items:flex-start;margin-top:30px;${FADE(t,a)}"><div style="flex:none;width:130px;background:#fff;border:1px solid #E7E3DA;border-radius:16px;text-align:center;padding:12px 0;font:800 30px Inter"><img src="${E('date')}" style="width:38px;display:block;margin:0 auto 6px">${d}</div><div class="ubub" style="max-width:none;font-size:32px">Fais le récap des ventes de la semaine : par produit, ce qui monte, ce qui baisse, 3 actions.</div></div>`).join('')}</div>`); }
+ if(t<25.0){ const L=[['<span class="c">---</span>',22.6],['<span class="k">name:</span> recap-ventes',22.75],['<span class="k">description:</span> Récap hebdo des',22.9],['  ventes. À utiliser quand on',23.0],['  demande le bilan de la semaine.',23.1],['<span class="c">---</span>',23.2],['1. Lire les ventes de la semaine',23.4],['2. Classer par produit',23.6],['3. Ce qui monte, ce qui baisse',23.8],['4. Proposer 3 actions',24.0]];
+  return WIN('claude.ai/settings/capabilities',`<div class="main"><div style="display:flex;align-items:center;gap:16px"><img src="${E('puzzle')}" style="width:52px"><div class="h1" style="margin:0">recap-ventes/SKILL.md</div></div><div class="mut" style="margin-top:6px">Un fichier : le nom, quand l'utiliser, les étapes</div>
+   <div class="card code">${L.map(([s,a])=>`<div style="${FADE(t,a,.18)}">${s}</div>`).join('')}</div>
+   <div class="card" style="margin-top:20px;${FADE(t,24.2)}"><div class="row">Skills · recap-ventes${TG(ios(P(t,24.35,.3)))}</div></div></div>`); }
+ const R=[['Bougie Figue','42','↑'],['Bougie Cèdre','31','↑'],['Coffret Hiver','12','↓']];
+ return WIN('claude.ai/new',chat(t,'Fais mon récap de la semaine',25.3,26.1,
+  `<div style="${FADE(t,26.3)}"><span class="tool"><img src="${E('puzzle')}">Skill utilisé : recap-ventes <span class="ok2">✓</span></span></div>
+   <div class="card" style="margin-top:0;${FADE(t,26.5)}"><div style="font:800 34px Inter">Récap · semaine 51</div>
+   <div class="sheet"><table><tr><th>PRODUIT</th><th>VENTES</th><th>TENDANCE</th></tr>${R.map((r,i)=>`<tr style="${FADE(t,26.8+i*.25)}"><td>${r[0]}</td><td>${r[1]}</td><td style="color:${r[2]==='↑'?'#21794B':'#B4432F'};font-weight:800">${r[2]}</td></tr>`).join('')}</table></div></div>
+   ${ASST('3 actions : relancer le Coffret Hiver, réassort Figue, mail aux fidèles.',t,27.7)}`,'Écris ton message à Claude…'));
+}
+function AGENT(t){
+ if(t<33.5) return WIN('claude.ai/new',chat(t,'Prépare mon salon pro de jeudi.',32.2,33.2,''));
+ const S=[['Lit ton agenda',34.0],['Retrouve tes clients de la région',35.2],['Rédige les invitations',36.4],['Met à jour la plaquette',37.6]];
+ const W=[[A+'gcal.png','Agenda',34.0,`Jeudi · Salon des créateurs<div class="mut">Lyon · 9 h – 18 h · stand B12</div>`],
+  [A+'gdrive.png','Drive',35.2,`clients-2026.xlsx<div class="mut">18 clients en Rhône-Alpes repérés</div>`],
+  [A+'gmail.png','Gmail',36.4,`Objet : On se voit jeudi ?<div class="mut">18 brouillons prêts à envoyer</div>`],
+  [A+'notion.png','Notion',37.6,`Checklist du stand<div class="mut">✓ Plaquette à jour · ✓ Stock · ✓ TPE</div>`]];
+ const pos=[[44,330],[510,330],[44,640],[510,640]];
+ const done=t>=38.9;
+ return WIN('claude.ai/chat/salon-jeudi',`<div class="main" style="padding:30px 44px">
+  <div style="display:flex;justify-content:flex-end"><div class="ubub" style="font-size:32px;padding:16px 24px">Prépare mon salon pro de jeudi.</div></div>
+  <div style="margin-top:18px">${S.map(([s,a],i)=>{const st=t>=a+1.0?2:t>=a?1:0;return `<div class="stp" style="opacity:${st?1:.35}"><span style="width:34px;text-align:center;font-weight:800;color:${st===2?'#2E7D52':'#D97757'}">${st===2?'✓':st===1?'●':'○'}</span>${s}</div>`}).join('')}</div>
+  ${W.map(([ic,nm,a,body],i)=>{const k=eo(P(t,a,.3)); const ok=t>=a+1.0;
+   return `<div class="win" style="left:${pos[i][0]}px;top:${pos[i][1]}px;opacity:${k.toFixed(3)};transform:translateY(${(20*(1-k)).toFixed(1)}px)"><div class="wh"><img src="${ic}">${nm}<span style="margin-left:auto;color:${ok?'#2E7D52':'#B5B1A7'};font-size:30px">${ok?'✓':'…'}</span></div><div class="wb">${t>=a+.35?body:'<div style="height:14px;width:70%;background:#EEEBE4;border-radius:7px;margin:10px 0"></div><div style="height:14px;width:50%;background:#EEEBE4;border-radius:7px"></div>'}</div></div>`}).join('')}
+  ${done?`<div style="position:absolute;left:44px;right:44px;bottom:30px;${FADE(t,38.9)}">${ASST('<b>C\'est prêt pour jeudi.</b> Tu n\'as plus qu\'à cliquer « Envoyer ».',t,38.9)}</div>`:''}
+ </div>`);
+}
+/* caméra de la fenêtre : zooms sur ce qui se passe */
+function CAM(t){
+ const Z=[[5.0,6.7,1.12,'50% 100%'],[12.5,14.5,1.14,'0% 25%'],[25.2,26.2,1.12,'50% 100%'],[26.3,28.6,1.1,'50% 30%'],[32.1,33.3,1.12,'50% 100%'],
+  [34.0,35.1,1.32,'0% 46%'],[35.2,36.3,1.32,'100% 46%'],[36.4,37.5,1.32,'0% 74%'],[37.6,38.7,1.32,'100% 74%']];
+ for(const [a,b,s,o] of Z){ if(t>=a-.35&&t<=b+.35){ const k=t<a? ios(P(t,a-.35,.35)) : t>b? 1-ios(P(t,b,.35)) : 1; return {s:lerp(1,s,k),o}; } }
+ return {s:1,o:'50% 50%'};
+}
+const SCN=[['p',4.4,11.5,PROMPT],['i',11.9,18.6,INSTR],['s',19.8,30.8,SKILL],['a',32.0,42.4,AGENT]];
+
+/* ---------- titres ---------- */
+function TITLE(t){
+ const L=[[0,'Tu utilises Claude<br>sur la <span class="hl">1re marche</span>.'],[2.0,'Il y en a <span class="hl">3</span>.'],[3.0,'Et chaque marche<br>te fait <span class="hb">gagner</span> du temps.'],
+  [4.4,'1. Le <span class="hl">prompt</span>'],[8.8,'Tu demandes.<br>Il répond. <span class="hl">Une fois</span>.'],[10.2,'Mais demain,<br>tu réexpliques <span class="hb">tout</span>.'],
+  [11.8,'Écris-le <span class="hl">une fois</span>.'],[15.7,'Il l\'applique<br>à <span class="hl">chaque</span> message.'],[17.0,'Et une tâche<br>que tu <span class="hb">refais</span> ?'],
+  [18.6,'2. Le <span class="hl">skill</span>'],[22.4,'Tu ranges<br>la <span class="hl">recette</span>.'],[25.0,'Tu nommes la tâche.<br>Il <span class="hb">reconnaît</span>.'],[29.4,'Et s\'il trouvait<br>les étapes <span class="hb">seul</span> ?'],
+  [30.8,'3. L\'<span class="hl">agent</span>'],[33.6,'Il ouvre tes outils,<br><span class="hb">un par un</span>.'],[38.9,'Tu as donné un <span class="hl">but</span>.<br>Pas des étapes.'],[40.8,'Retiens-le<br>avec un <span class="hb">GPS</span>.'],
+  [42.4,'Prompt :<br>il t\'<span class="hl">indique</span>.'],[43.8,'Skill : trajet<br><span class="hl">enregistré</span>.'],[45.2,'Agent :<br>il <span class="hb">conduit</span>.'],
+  [48.0,'Et toi, tu es<br>sur quelle <span class="hl">marche</span> ?'],[LOOP,'Tu utilises Claude<br>sur la <span class="hl">1re marche</span>.']];
+ let i=0; for(let j=0;j<L.length;j++) if(t>=L[j][0]) i=j;
+ const [a,txt]=L[i]; const k=i===0?1:eo(P(t,a,.28)); const out=i+1<L.length?1-P(t,L[i+1][0]-.12,.12):1;
+ let s=`<div class="ttl" style="opacity:${(k*out).toFixed(3)};transform:translateY(${(18*(1-k)).toFixed(1)}px)">${txt}</div>`;
+ const SUB=[[4.6,8.8,'Ce que tu tapes dans Claude.'],[18.8,22.4,'Un prompt que tu ranges une fois.'],[31.0,33.6,'Tu donnes le but, pas les étapes.']];
+ for(const [a,b,x] of SUB) if(t>=a&&t<b) s+=`<div class="sub2" style="opacity:${(P(t,a,.3)*(1-P(t,b-.15,.15))).toFixed(3)}">${x}</div>`;
+ return s;
+}
+/* bandeau « déclencheur » : comment on lance chaque marche */
+function TRIG(t){
+ const R=[[7.2,11.6,'tu tapes, tu envoies'],[15.6,18.4,'aucun, c\'est automatique'],[27.0,30.6,'tu nommes la tâche <small>· ou /recap-ventes</small>'],[39.4,42.2,'un objectif, en une phrase']];
+ for(const [a,b,x] of R) if(t>=a&&t<b){ const k=back(P(t,a,.4)), o=1-P(t,b-.2,.2);
+  return `<div class="trig" style="transform:translateX(-50%) scale(${k.toFixed(3)});opacity:${(cl(k)*o).toFixed(3)}"><b>DÉCLENCHEUR</b>${x}</div>`; }
+ return '';
+}
+/* analogie GPS */
+function MAP(kind){
+ const road=`<path d="M30 250 C 90 200, 60 140, 140 120 S 230 60, 240 30" fill="none" stroke="#C9D2E3" stroke-width="22" stroke-linecap="round"/><path d="M30 250 C 90 200, 60 140, 140 120 S 230 60, 240 30" fill="none" stroke="${kind===0?'#D97757':kind===1?'#6A4FD0':'#2C5CC0'}" stroke-width="8" stroke-linecap="round" ${kind===0?'stroke-dasharray="18 14"':''}/>`;
+ const end=`<circle cx="240" cy="30" r="16" fill="#16151A"/><circle cx="240" cy="30" r="6" fill="#fff"/>`;
+ const ic=kind===0?`<g transform="translate(150,175)"><rect x="-56" y="-30" width="112" height="60" rx="14" fill="#fff"/><path d="M-20 0 h34 m-12 -12 l12 12 l-12 12" stroke="#16151A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`
+  :kind===1?`<g transform="translate(150,175)"><rect x="-66" y="-30" width="132" height="60" rx="14" fill="#fff"/><text x="0" y="11" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" fill="#6A4FD0">★ Trajet</text></g>`
+  :`<g transform="translate(140,190)"><rect x="-60" y="-26" width="120" height="52" rx="18" fill="#2C5CC0"/><circle cx="-32" cy="30" r="13" fill="#16151A"/><circle cx="32" cy="30" r="13" fill="#16151A"/><rect x="-36" y="-50" width="72" height="34" rx="10" fill="#9DB6E6"/></g>`;
+ return `<svg viewBox="0 0 270 270" width="270" height="270">${road}${end}${ic}</svg>`;
+}
+function GPS(t){
+ const C=[[42.4,'PROMPT','#FBE8E0','#C2603F','« Indique-moi la route. »','Tu conduis, il guide virage par virage.'],
+  [43.8,'SKILL','#ECE5FC','#6A4FD0','« Trajet maison → bureau »','Enregistré une fois. Un clic, même route.'],
+  [45.2,'AGENT','#E4EDFC','#2C5CC0','« Je dois être à Lyon à 9 h. »','Il choisit la route. Il conduit.']];
+ const out=1-P(t,47.7,.3);
+ return C.map(([a,tg,bg,col,q,ex],i)=>{ const k=eo(P(t,a,.35)); const cur=(i===2&&t>=45.2)||(t>=a&&(i+1>2||t<C[i+1][0]));
+  return `<div class="gps" style="top:${560+i*370}px;opacity:${(k*out*(cur?1:.6)).toFixed(3)};transform:translateX(${(60*(1-k)).toFixed(1)}px)"><div class="map">${MAP(i)}</div><div class="tx"><span class="tg2" style="background:${bg};color:${col}">${i+1} · ${tg}</span><div class="q">${q}</div><div class="ex">${ex}</div></div></div>`; }).join('');
+}
+/* ---------- rendu ---------- */
+function render(t){
+ let h=TITLE(t)+COUNTER(t);
+ // escalier : ouverture, deux sauts, fin
+ const ST=[[0,4.4],[18.6,19.8],[30.8,32.0],[48.0,TOTAL+1]];
+ for(const [a,b] of ST) if(t>=a-.3&&t<b+.3){
+  const o=(a===0?1:ios(P(t,a-.3,.3)))*(b>TOTAL?1:1-ios(P(t,b-.1,.35)));
+  let pos=0,lit=1;
+  if(a===0){ lit=t<2.1?1:t<2.4?2:3; }
+  if(a===18.6){ pos=ios(P(t,18.8,.6)); lit=pos>.5?2:1; if(pos>=.5) lit=3, lit=2; }
+  if(a===30.8){ pos=1+ios(P(t,31.0,.6)); lit=pos>1.5?3:2; }
+  if(a===48.0){ pos=2; lit=3; if(t>=LOOP-.1){ const r=ios(P(t,LOOP-.1,.6)); pos=2-2*r; lit=r>.6?1:3; } }
+  let sc=1.1; if(a===0&&t>3.4) sc=lerp(1.1,1.18,ios(P(t,3.4,1.0)));
+  h+=STAIR(t,pos,lit,o,sc);
+ }
+ // fenêtre
+ for(const [id,a,b,fn] of SCN) if(t>=a-.01&&t<b+.35){
+  const e=ios(P(t,a,.4)), x=t>b? ios(P(t,b,.35)) : 0;
+  const c=CAM(t);
+  h+=`<div id="pn" style="opacity:${(e*(1-x)).toFixed(3)};transform:translateY(${(60*(1-e)-40*x).toFixed(1)}px) scale(${lerp(.94,1,e).toFixed(4)})"><div id="pin" style="transform-origin:${c.o};transform:scale(${c.s.toFixed(4)})">${fn(t)}</div></div>`;
+ }
+ if(t>=42.2&&t<48.3) h+=GPS(t);
+ if(t<2.0||(t>=LOOP+.5)){ const k=eo(P(t<2?t:t-LOOP,.3,.3)); h+=`<div style="position:absolute;left:${118-20*(1-k)}px;top:1360px;opacity:${k};font:800 38px Inter;background:#16151A;color:#fff;padding:12px 24px;border-radius:999px">↑ toi, aujourd'hui</div>`; }
+ h+=TRIG(t);
+ if(t>=20.9&&t<22.3){ const k=back(P(t,21.2,.35)); h+=`<div class="stamp" style="left:330px;top:1700px;transform:rotate(-3deg) scale(${k.toFixed(3)});opacity:${cl(k)*(1-P(t,22.0,.25))}">52 FOIS PAR AN</div>`; }
+ if(t>=48.6&&t<LOOP+.1){ const k=back(P(t,48.8,.45)), o=1-P(t,LOOP-.3,.3);
+  h+=`<div class="cta" style="transform:translateX(-50%) scale(${k.toFixed(3)});opacity:${(cl(k)*o).toFixed(3)}"><img src="${E('memo')}" style="width:44px">Enregistre-le</div>`; }
+ document.getElementById('stage').innerHTML=h;
+}
+window.__setTime=render;
+/* ---------- sons (un par geste, sobres) ---------- */
+const EV=[]; const ev=(type,t,o={})=>EV.push({type,t,...o});
+ev('thump',0.05,{amp:.5}); ev('pop',2.1); ev('pop',2.4); ev('ding',3.0,{f:784}); ev('whoosh',4.3,{dur:.4,up:true});
+ev('ticks',5.0,{n:20,dur:1.6}); ev('beep',6.65,{f:880}); ev('ticks',6.9,{n:16,dur:1.7}); ev('pop',7.2); ev('thunk',10.2,{amp:.6});
+ev('whoosh',11.8,{dur:.4}); ev('ticks',12.6,{n:18,dur:1.8}); ev('tick',14.8,{f:2200}); ev('tick',15.1,{f:2200}); ev('ding',15.4,{f:988}); ev('pop',15.6); ev('thunk',17.0,{amp:.6});
+ev('riser',18.0,{dur:.8}); ev('swipe',18.8); ev('ding',19.4,{f:1046}); ev('whoosh',19.8,{dur:.4,up:true});
+[19.95,20.45,20.95].forEach(x=>ev('tick',x,{f:1900})); ev('thump',21.2,{amp:.6});
+ev('whoosh',22.4,{dur:.35}); ev('ticks',22.6,{n:10,dur:1.5}); ev('beep',24.4,{f:988});
+ev('ticks',25.3,{n:10,dur:.8}); ev('beep',26.15,{f:880}); ev('ding',26.3,{f:1046}); [26.8,27.05,27.3].forEach(x=>ev('tick',x,{f:2300})); ev('pop',27.0); ev('thunk',29.4,{amp:.6});
+ev('riser',30.2,{dur:.8}); ev('swipe',31.0); ev('ding',31.6,{f:1175}); ev('whoosh',32.0,{dur:.4,up:true}); ev('ticks',32.2,{n:12,dur:1.0}); ev('beep',33.25,{f:880});
+[34.0,35.2,36.4,37.6].forEach(x=>{ev('swipe',x);ev('tick',x+1.0,{f:2300});}); ev('ding',38.9,{f:1318}); ev('pop',39.4); ev('thump',40.8,{amp:.5});
+[42.4,43.8,45.2].forEach(x=>ev('whoosh',x,{dur:.35})); ev('ding',45.4,{f:988});
+ev('thump',48.0,{amp:.6}); ev('ding',48.8,{f:1318}); ev('whoosh',LOOP-.1,{dur:.5,down:true});
+window.EVENTS=EV;
+render(0);
+</script>
+</body></html>
