@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°31 « Tout Claude en une carte » — remix de la mécanique du reel modèle « All of SEO in One Map » (carte mentale fixe, projecteur branche par branche, éléments illuminés un par un).
+  Faits (pages lues le 21/12/2026) : claude.com/pricing (Free : mémoire entre conversations, connecteurs, artefacts, skills, préférences, mode incognito,
+  Claude Design / Docs / Sheets / Slides / Whiteboards, projets jusqu'à 5 ; Pro : « Hand off and schedule tasks », Claude Code, Claude in Chrome) ;
+  support.claude.com/en/articles/9517075 (projets : documents + contexte, 5 projets en Free) ; support.claude.com/en/articles/11817273 (mémoire) ;
+  code.claude.com/docs/en/skills (SKILL.md, invoqué ou utilisé quand c'est utile) ; code.claude.com/docs/en/sub-agents (sous-agents).
+  Aucun contenu Reflex IA ; aucune donnée chiffrée inventée.
+-->
+<base href="../../2026-12-18_reel-notion-claude/src/"><link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="../../2026-12-21_reel-carte-claude/video/carte.css">
+</head><body>
+<div id="bg"></div>
+<div id="cam"><div id="world"></div><div id="streak"></div></div>
+<div id="hud"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const W=document.getElementById('world'),HUD=document.getElementById('hud'),BGd=document.getElementById('bg'),STR=document.getElementById('streak');
+BGd.innerHTML=`<div class="halo" style="left:-260px;top:-200px;width:900px;height:900px;background:#FFD9C7;opacity:.8"></div>
+<div class="halo" style="left:560px;top:760px;width:900px;height:900px;background:#D6E8FB;opacity:.85"></div>
+<div class="halo" style="left:-200px;top:1300px;width:800px;height:800px;background:#E7DEFB;opacity:.85"></div>`;
+const L={claude:'assets/claude.png',gmail:'assets/gmail.png',gcal:'assets/gcal.png',gdrive:'assets/gdrive.png',notion:'assets/notion.png',slack:'assets/slack.png',canva:'assets/canva.png'};
+</script>
+<script src="../../2026-12-21_reel-carte-claude/video/timeline.js"></script>
+<script src="../../2026-12-21_reel-carte-claude/video/engine-31.js"></script>
+</body></html>

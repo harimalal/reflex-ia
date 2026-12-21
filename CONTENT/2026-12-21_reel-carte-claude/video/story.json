@@ -1,0 +1,162 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.15,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "_note": "Reel n°31 : « Tout Claude en une carte » — remix de la mécanique « All of SEO in One Map » (carte fixe + projecteur branche par branche).",
+ "scenes": [
+  {
+   "id": "intro",
+   "min": 0.8,
+   "sentences": [],
+   "bg": "#F4F2FB",
+   "caption": false,
+   "after": 0
+  },
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Tu connais tout de Claude ?",
+     "cap": "Tu connais tout de Claude?"
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Tout tient sur une carte. Cinq parties.",
+     "cap": "Tout tient sur une carte. Cinq parties."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Un : la mémoire. Il se souvient de tes conversations, et garde tes fichiers.",
+     "cap": "Un: la mémoire. Il se souvient de tes conversations, et garde tes fichiers."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Deux : les connecteurs. Il se branche à ta messagerie, ton agenda, ton Drive.",
+     "cap": "Deux: les connecteurs. Il se branche à ta messagerie, ton agenda, ton Drive."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Trois : les skills. Ta méthode, expliquée une fois, il la réutilise.",
+     "cap": "Trois: les skills. Ta méthode, expliquée une fois, il la réutilise."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Quatre : créer. Des documents, des tableurs, des présentations.",
+     "cap": "Quatre: créer. Des documents, des tableurs, des présentations."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Jusqu'ici, tout est gratuit.",
+     "cap": "Jusqu'ici, tout est gratuit."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Cinq : déléguer. Tu confies une tâche, tu la planifies.",
+     "cap": "Cinq: déléguer. Tu confies une tâche, tu la planifies."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Ça, c'est la partie Pro.",
+     "cap": "Ça, c'est la partie Pro."
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Enregistre cette carte… et dis-moi : tu en utilises combien ?",
+     "cap": "Enregistre cette carte… et dis-moi: tu en utilises combien?"
+    }
+   ],
+   "bg": "#F4F2FB",
+   "caption": true,
+   "min": 0,
+   "after": 1.0
+  }
+ ]
+}

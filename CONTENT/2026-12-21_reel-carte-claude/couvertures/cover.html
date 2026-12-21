@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;position:relative;color:#0E1220}
+.pill{position:absolute;height:92px;border-radius:46px;display:flex;align-items:center;gap:14px;padding:0 28px 0 12px;color:#fff;font:900 40px Inter;letter-spacing:-.03em;border:4px solid rgba(255,255,255,.9);
+ box-shadow:0 30px 34px -18px var(--sh),0 10px 14px -6px rgba(30,30,60,.25),inset 0 4px 8px rgba(255,255,255,.55),inset 0 -8px 12px rgba(0,0,0,.12)}
+.pill b{width:64px;height:64px;border-radius:50%;background:#fff;color:var(--cc);display:flex;align-items:center;justify-content:center;font:900 38px Inter;flex:none;box-shadow:0 4px 8px rgba(0,0,0,.18)}
+.hub{position:absolute;width:250px;height:250px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(circle at 35% 28%,#fff 0,#FFF3EC 45%,#FBD9CB 100%);border:7px solid #fff;
+ box-shadow:0 0 0 16px rgba(255,255,255,.55),0 0 120px 30px rgba(238,142,123,.5),0 56px 66px -24px rgba(140,70,50,.5),0 16px 24px -8px rgba(90,40,30,.3),inset 0 6px 12px rgba(255,255,255,.95),inset 0 -16px 28px rgba(220,120,90,.22)}
+.hub img{width:150px;height:150px;filter:drop-shadow(0 8px 10px rgba(217,119,87,.45))}
+h1{position:absolute;left:0;right:0;text-align:center;font:900 132px/.98 Inter;letter-spacing:-.055em}
+h1 .mk{position:relative;z-index:0;white-space:nowrap;display:inline-block}
+h1 .mk:before{content:'';position:absolute;z-index:-1;left:-20px;right:-20px;top:.16em;bottom:.0em;background:var(--hl);border-radius:22px 30px 24px 34px;transform:rotate(-1.4deg)}
+.wm{position:absolute;left:50%;transform:translateX(-50%);top:312px;background:#fff;border-radius:40px;padding:12px 28px;font:900 28px Inter;letter-spacing:1px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.1)}
+.wm i{font-style:normal;color:#E5765F}
+.sub{position:absolute;left:0;right:0;text-align:center;font:800 40px Inter;color:#3A3846;letter-spacing:-.01em}
+.sub b{background:var(--hl);padding:2px 14px;border-radius:12px}
+svg{position:absolute;left:0;top:0}
+.q{display:inline-block;transform:rotate(-4deg)}
+</style></head><body>
+<div id="app"></div>
+<script>
+const V=+(new URLSearchParams(location.search).get('v')||1);
+const CFG={
+ 1:{bg:'linear-gradient(168deg,#FFE0EC 0%,#FFD0E1 45%,#F9E2F2 100%)',h1:'#FFB6CF',hl:'#FFB3CC',title:'Tout <span class="mk">Claude</span><br>en une carte',sub:'Les <b>5 parties</b> · gratuit ou Pro',halo:'#FFC2D8'},
+ 2:{bg:'linear-gradient(168deg,#D4F4F0 0%,#BEEBE6 45%,#D9F3F6 100%)',hl:'#9FE0D8',title:'Tu connais<br><span class="mk">tout</span> de Claude&#8239;?',sub:'La carte des <b>5 parties</b>',halo:'#A8E6DE'},
+ 3:{bg:'linear-gradient(168deg,#D6E8FF 0%,#C4DBFF 45%,#E3E6FF 100%)',hl:'#A9C6F5',title:'<span class="mk">5 parties.</span><br>1 seule carte.',sub:'Tout Claude, <b>gratuit ou Pro</b>',halo:'#B5D2FF'},
+ 4:{bg:'linear-gradient(168deg,#FFE6D2 0%,#FFD6BC 45%,#FFE9DC 100%)',hl:'#F7B3A3',title:'Tu en utilises<br><span class="mk">combien</span>&#8239;?',sub:'Les <b>5 parties</b> de Claude',halo:'#FFC9AE'}
+}[V];
+document.body.style.background=CFG.bg;
+document.body.style.setProperty('--hl',CFG.hl);
+const B=[['Mémoire','#E5765F','rgba(200,90,70,.55)'],['Connecteurs','#5B93E8','rgba(60,110,200,.55)'],['Skills','#8B6BEB','rgba(110,80,200,.55)'],['Créer','#2FAF84','rgba(30,140,100,.55)'],['Déléguer','#DE5C8A','rgba(200,70,120,.55)']];
+const HX=190,HY=1130, PX=420, ys=[800,970,1130,1290,1460];
+let paths='';
+ys.forEach((y,i)=>{paths+=`<path d="M${HX+125} ${HY} C ${HX+215} ${HY} ${PX-95} ${y} ${PX-6} ${y}" fill="none" stroke="${B[i][1]}" stroke-width="10" stroke-linecap="round" opacity=".85"/>`});
+const pills=B.map(([n,c,sh],i)=>`<div class="pill" style="left:${PX}px;top:${ys[i]-46}px;background:linear-gradient(150deg,${c}CC -40%,${c} 60%);--cc:${c};--sh:${sh};${(V===2&&i>=3)?'filter:grayscale(1) blur(2px);opacity:.55':''}"><b>${i+1}</b>${n}</div>`).join('');
+const dots=ys.map((y,i)=>[0,1,2].map(k=>`<div style="position:absolute;left:${PX+300+k*0}px;top:${y-24+k*16}px;width:${[250,190,120][k]}px;height:10px;border-radius:5px;background:${B[i][1]};opacity:${[.55,.35,.22][k]}"></div>`).join('')).join('');
+document.getElementById('app').innerHTML=`
+<div style="position:absolute;left:-200px;top:200px;width:900px;height:900px;border-radius:50%;background:${CFG.halo};filter:blur(90px);opacity:.9"></div>
+<div style="position:absolute;left:520px;top:1000px;width:800px;height:800px;border-radius:50%;background:#fff;filter:blur(110px);opacity:.6"></div>
+<div class="wm">REFLEX<i>·</i>IA</div>
+<h1 style="top:392px">${CFG.title}</h1>
+<div class="sub" style="top:690px">${CFG.sub}</div>
+<svg width="1080" height="1920">${paths}</svg>
+<div class="hub" style="left:${HX-125}px;top:${HY-125}px"><img src="../../2026-12-18_reel-notion-claude/src/assets/claude.png"></div>
+${pills}${dots}`;
+</script></body></html>

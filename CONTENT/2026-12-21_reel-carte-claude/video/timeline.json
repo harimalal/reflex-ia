@@ -1,0 +1,613 @@
+{
+ "total": 36.57,
+ "scenes": [
+  {
+   "id": "intro",
+   "bg": "#F4F2FB",
+   "caption": false,
+   "start": 0.0,
+   "end": 0.8,
+   "sent": []
+  },
+  {
+   "id": "s0",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 0.8,
+   "end": 3.36,
+   "sent": [
+    {
+     "id": "s0",
+     "voice": "Tu connais tout de Claude ?",
+     "cap": "Tu connais tout de Claude?",
+     "start": 0.9,
+     "end": 2.91,
+     "words": [
+      {
+       "w": "Tu",
+       "t0": 0.95,
+       "t1": 1.105
+      },
+      {
+       "w": "connais",
+       "t0": 1.105,
+       "t1": 1.648
+      },
+      {
+       "w": "tout",
+       "t0": 1.648,
+       "t1": 1.959
+      },
+      {
+       "w": "de",
+       "t0": 1.959,
+       "t1": 2.114
+      },
+      {
+       "w": "Claude?",
+       "t0": 2.114,
+       "t1": 2.89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 3.36,
+   "end": 6.22,
+   "sent": [
+    {
+     "id": "s1",
+     "voice": "Tout tient sur une carte. Cinq parties.",
+     "cap": "Tout tient sur une carte. Cinq parties.",
+     "start": 3.46,
+     "end": 5.77,
+     "words": [
+      {
+       "w": "Tout",
+       "t0": 3.51,
+       "t1": 3.74
+      },
+      {
+       "w": "tient",
+       "t0": 3.74,
+       "t1": 4.027
+      },
+      {
+       "w": "sur",
+       "t0": 4.027,
+       "t1": 4.199
+      },
+      {
+       "w": "une",
+       "t0": 4.199,
+       "t1": 4.372
+      },
+      {
+       "w": "carte.",
+       "t0": 4.372,
+       "t1": 4.888
+      },
+      {
+       "w": "Cinq",
+       "t0": 4.888,
+       "t1": 5.118
+      },
+      {
+       "w": "parties.",
+       "t0": 5.118,
+       "t1": 5.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 6.22,
+   "end": 11.14,
+   "sent": [
+    {
+     "id": "s2",
+     "voice": "Un : la mémoire. Il se souvient de tes conversations, et garde tes fichiers.",
+     "cap": "Un: la mémoire. Il se souvient de tes conversations, et garde tes fichiers.",
+     "start": 6.32,
+     "end": 10.69,
+     "words": [
+      {
+       "w": "Un:",
+       "t0": 6.37,
+       "t1": 6.714
+      },
+      {
+       "w": "la",
+       "t0": 6.714,
+       "t1": 6.829
+      },
+      {
+       "w": "mémoire.",
+       "t0": 6.829,
+       "t1": 7.459
+      },
+      {
+       "w": "Il",
+       "t0": 7.459,
+       "t1": 7.574
+      },
+      {
+       "w": "se",
+       "t0": 7.574,
+       "t1": 7.689
+      },
+      {
+       "w": "souvient",
+       "t0": 7.689,
+       "t1": 8.147
+      },
+      {
+       "w": "de",
+       "t0": 8.147,
+       "t1": 8.262
+      },
+      {
+       "w": "tes",
+       "t0": 8.262,
+       "t1": 8.434
+      },
+      {
+       "w": "conversations,",
+       "t0": 8.434,
+       "t1": 9.409
+      },
+      {
+       "w": "et",
+       "t0": 9.409,
+       "t1": 9.523
+      },
+      {
+       "w": "garde",
+       "t0": 9.523,
+       "t1": 9.81
+      },
+      {
+       "w": "tes",
+       "t0": 9.81,
+       "t1": 9.982
+      },
+      {
+       "w": "fichiers.",
+       "t0": 9.982,
+       "t1": 10.67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 11.14,
+   "end": 16.06,
+   "sent": [
+    {
+     "id": "s3",
+     "voice": "Deux : les connecteurs. Il se branche à ta messagerie, ton agenda, ton Drive.",
+     "cap": "Deux: les connecteurs. Il se branche à ta messagerie, ton agenda, ton Drive.",
+     "start": 11.24,
+     "end": 15.61,
+     "words": [
+      {
+       "w": "Deux:",
+       "t0": 11.29,
+       "t1": 11.725
+      },
+      {
+       "w": "les",
+       "t0": 11.725,
+       "t1": 11.889
+      },
+      {
+       "w": "connecteurs.",
+       "t0": 11.889,
+       "t1": 12.705
+      },
+      {
+       "w": "Il",
+       "t0": 12.705,
+       "t1": 12.814
+      },
+      {
+       "w": "se",
+       "t0": 12.814,
+       "t1": 12.923
+      },
+      {
+       "w": "branche",
+       "t0": 12.923,
+       "t1": 13.304
+      },
+      {
+       "w": "à",
+       "t0": 13.304,
+       "t1": 13.358
+      },
+      {
+       "w": "ta",
+       "t0": 13.358,
+       "t1": 13.467
+      },
+      {
+       "w": "messagerie,",
+       "t0": 13.467,
+       "t1": 14.229
+      },
+      {
+       "w": "ton",
+       "t0": 14.229,
+       "t1": 14.393
+      },
+      {
+       "w": "agenda,",
+       "t0": 14.393,
+       "t1": 14.937
+      },
+      {
+       "w": "ton",
+       "t0": 14.937,
+       "t1": 15.1
+      },
+      {
+       "w": "Drive.",
+       "t0": 15.1,
+       "t1": 15.59
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 16.06,
+   "end": 20.39,
+   "sent": [
+    {
+     "id": "s4",
+     "voice": "Trois : les skills. Ta méthode, expliquée une fois, il la réutilise.",
+     "cap": "Trois: les skills. Ta méthode, expliquée une fois, il la réutilise.",
+     "start": 16.16,
+     "end": 19.94,
+     "words": [
+      {
+       "w": "Trois:",
+       "t0": 16.21,
+       "t1": 16.674
+      },
+      {
+       "w": "les",
+       "t0": 16.674,
+       "t1": 16.828
+      },
+      {
+       "w": "skills.",
+       "t0": 16.828,
+       "t1": 17.344
+      },
+      {
+       "w": "Ta",
+       "t0": 17.344,
+       "t1": 17.447
+      },
+      {
+       "w": "méthode,",
+       "t0": 17.447,
+       "t1": 18.013
+      },
+      {
+       "w": "expliquée",
+       "t0": 18.013,
+       "t1": 18.477
+      },
+      {
+       "w": "une",
+       "t0": 18.477,
+       "t1": 18.632
+      },
+      {
+       "w": "fois,",
+       "t0": 18.632,
+       "t1": 19.044
+      },
+      {
+       "w": "il",
+       "t0": 19.044,
+       "t1": 19.147
+      },
+      {
+       "w": "la",
+       "t0": 19.147,
+       "t1": 19.25
+      },
+      {
+       "w": "réutilise.",
+       "t0": 19.25,
+       "t1": 19.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 20.39,
+   "end": 23.84,
+   "sent": [
+    {
+     "id": "s5",
+     "voice": "Quatre : créer. Des documents, des tableurs, des présentations.",
+     "cap": "Quatre: créer. Des documents, des tableurs, des présentations.",
+     "start": 20.49,
+     "end": 23.39,
+     "words": [
+      {
+       "w": "Quatre:",
+       "t0": 20.54,
+       "t1": 20.944
+      },
+      {
+       "w": "créer.",
+       "t0": 20.944,
+       "t1": 21.308
+      },
+      {
+       "w": "Des",
+       "t0": 21.308,
+       "t1": 21.429
+      },
+      {
+       "w": "documents,",
+       "t0": 21.429,
+       "t1": 21.955
+      },
+      {
+       "w": "des",
+       "t0": 21.955,
+       "t1": 22.076
+      },
+      {
+       "w": "tableurs,",
+       "t0": 22.076,
+       "t1": 22.561
+      },
+      {
+       "w": "des",
+       "t0": 22.561,
+       "t1": 22.683
+      },
+      {
+       "w": "présentations.",
+       "t0": 22.683,
+       "t1": 23.37
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 23.84,
+   "end": 25.82,
+   "sent": [
+    {
+     "id": "s6",
+     "voice": "Jusqu'ici, tout est gratuit.",
+     "cap": "Jusqu'ici, tout est gratuit.",
+     "start": 23.94,
+     "end": 25.37,
+     "words": [
+      {
+       "w": "Jusqu'ici,",
+       "t0": 23.99,
+       "t1": 24.56
+      },
+      {
+       "w": "tout",
+       "t0": 24.56,
+       "t1": 24.736
+      },
+      {
+       "w": "est",
+       "t0": 24.736,
+       "t1": 24.867
+      },
+      {
+       "w": "gratuit.",
+       "t0": 24.867,
+       "t1": 25.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 25.82,
+   "end": 29.56,
+   "sent": [
+    {
+     "id": "s7",
+     "voice": "Cinq : déléguer. Tu confies une tâche, tu la planifies.",
+     "cap": "Cinq: déléguer. Tu confies une tâche, tu la planifies.",
+     "start": 25.92,
+     "end": 29.11,
+     "words": [
+      {
+       "w": "Cinq:",
+       "t0": 25.97,
+       "t1": 26.4
+      },
+      {
+       "w": "déléguer.",
+       "t0": 26.4,
+       "t1": 27.046
+      },
+      {
+       "w": "Tu",
+       "t0": 27.046,
+       "t1": 27.153
+      },
+      {
+       "w": "confies",
+       "t0": 27.153,
+       "t1": 27.53
+      },
+      {
+       "w": "une",
+       "t0": 27.53,
+       "t1": 27.691
+      },
+      {
+       "w": "tâche,",
+       "t0": 27.691,
+       "t1": 28.176
+      },
+      {
+       "w": "tu",
+       "t0": 28.176,
+       "t1": 28.283
+      },
+      {
+       "w": "la",
+       "t0": 28.283,
+       "t1": 28.391
+      },
+      {
+       "w": "planifies.",
+       "t0": 28.391,
+       "t1": 29.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 29.56,
+   "end": 31.83,
+   "sent": [
+    {
+     "id": "s8",
+     "voice": "Ça, c'est la partie Pro.",
+     "cap": "Ça, c'est la partie Pro.",
+     "start": 29.66,
+     "end": 31.38,
+     "words": [
+      {
+       "w": "Ça,",
+       "t0": 29.71,
+       "t1": 30.091
+      },
+      {
+       "w": "c'est",
+       "t0": 30.091,
+       "t1": 30.408
+      },
+      {
+       "w": "la",
+       "t0": 30.408,
+       "t1": 30.535
+      },
+      {
+       "w": "partie",
+       "t0": 30.535,
+       "t1": 30.916
+      },
+      {
+       "w": "Pro.",
+       "t0": 30.916,
+       "t1": 31.36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "bg": "#F4F2FB",
+   "caption": true,
+   "start": 31.83,
+   "end": 36.57,
+   "sent": [
+    {
+     "id": "s9",
+     "voice": "Enregistre cette carte… et dis-moi : tu en utilises combien ?",
+     "cap": "Enregistre cette carte… et dis-moi: tu en utilises combien?",
+     "start": 31.93,
+     "end": 35.42,
+     "words": [
+      {
+       "w": "Enregistre",
+       "t0": 31.98,
+       "t1": 32.58
+      },
+      {
+       "w": "cette",
+       "t0": 32.58,
+       "t1": 32.88
+      },
+      {
+       "w": "carte…",
+       "t0": 32.88,
+       "t1": 33.24
+      },
+      {
+       "w": "et",
+       "t0": 33.24,
+       "t1": 33.36
+      },
+      {
+       "w": "dis-moi:",
+       "t0": 33.36,
+       "t1": 34.02
+      },
+      {
+       "w": "tu",
+       "t0": 34.02,
+       "t1": 34.14
+      },
+      {
+       "w": "en",
+       "t0": 34.14,
+       "t1": 34.26
+      },
+      {
+       "w": "utilises",
+       "t0": 34.26,
+       "t1": 34.74
+      },
+      {
+       "w": "combien?",
+       "t0": 34.74,
+       "t1": 35.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
