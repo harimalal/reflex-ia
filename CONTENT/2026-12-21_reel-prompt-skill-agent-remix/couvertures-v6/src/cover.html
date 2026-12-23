@@ -1,0 +1,93 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--o1:#F08A6E;--o2:#E8765C;--od:#B84E36;--o3:#8E3825;
+      --v1:#9B7BF5;--v2:#7B5CF0;--vd:#5638C4;--v3:#3F2796;
+      --b1:#4C8DF5;--b2:#2F6FE4;--bd:#1F4DB3;--b3:#143582}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;position:relative;color:#16151A;
+ background:radial-gradient(700px 600px at 50% 62%,#FFE3D6 0%,transparent 70%),
+ radial-gradient(900px 700px at 10% 20%,#DDEBFF 0%,transparent 70%),
+ radial-gradient(900px 800px at 95% 90%,#EBDDFF 0%,transparent 70%),
+ linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.07) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 60%,#000 0%,transparent 72%)}
+.pill{position:absolute;top:300px;left:50%;transform:translateX(-50%);background:#fff;border-radius:40px;padding:11px 26px;font-weight:900;font-size:26px;letter-spacing:1px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.08);white-space:nowrap;z-index:9}
+.pill b{color:#EE7B63}
+h1{position:absolute;left:20px;right:20px;text-align:center;font-weight:900;letter-spacing:-3px;line-height:1.04;z-index:9}
+.hl{background:linear-gradient(transparent 10%,#FFB9A3 10%,#FFB9A3 92%,transparent 92%);padding:0 14px;border-radius:16px;display:inline-block;white-space:nowrap;transform:rotate(-1deg)}
+.sub{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:36px;color:#3A3846;letter-spacing:-.5px;white-space:nowrap;z-index:9}
+.sub .o{color:#D9553B}.sub .v{color:#6A48E8}.sub .b{color:#2A62D8}.sub i{font-style:normal;color:#8A879A;margin:0 6px}
+.toi{position:absolute;background:#16151A;color:#fff;font-weight:900;font-size:32px;border-radius:32px;padding:11px 24px;box-shadow:0 10px 24px rgba(0,0,0,.22);white-space:nowrap;z-index:9}
+.word{font-weight:900;color:#fff;line-height:1;white-space:nowrap;text-shadow:0 3px 0 rgba(0,0,0,.14),0 8px 14px rgba(0,0,0,.16)}
+.chip{position:absolute;background:#fff;border-radius:22px;padding:8px 20px;font-weight:900;font-size:30px;letter-spacing:3px;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+/* V1 : escalier */
+.slab{position:absolute;border-radius:36px;display:flex;align-items:center;padding-left:48px}
+/* V2 : colonnes */
+.col{position:absolute;bottom:0}
+.col .front{position:absolute;inset:0;border-radius:6px 6px 0 0;overflow:hidden}
+.col .side{position:absolute;left:100%;top:0;width:52px;height:100%;transform-origin:left top;transform:skewY(-45deg)}
+.col .topf{position:absolute;left:0;bottom:100%;width:100%;height:52px;transform-origin:left bottom;transform:skewX(-45deg)}
+.col .vw{position:absolute;left:0;bottom:34px;width:100%;display:flex;justify-content:center}
+.col .vw .word{writing-mode:vertical-rl;transform:rotate(180deg)}
+.col .lv{position:absolute;top:26px;left:0;right:0;text-align:center;color:#fff}
+.col .lv small{display:block;font-weight:900;font-size:24px;letter-spacing:6px;opacity:.9}
+.col .lv b{display:block;font-weight:900;font-size:104px;line-height:1;text-shadow:0 4px 0 rgba(0,0,0,.14)}
+/* V3 : plaques 3D empilées */
+.stage3{position:absolute;left:0;top:560px;width:1080px;height:980px;perspective:2200px}
+.rig{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(10deg) rotateY(-17deg)}
+.plate{position:absolute;transform-style:preserve-3d;border-radius:40px}
+.plate .ly{position:absolute;inset:0;border-radius:40px}
+.plate .ft{position:absolute;inset:0;border-radius:40px;display:flex;align-items:center;padding-left:56px}
+</style></head><body>
+<div class="grid"></div>
+<div class="pill" id="pill">REFLEX<b>·</b>IA &nbsp;·&nbsp; N°32</div>
+<div id="root"></div>
+<script>
+const V=+(new URLSearchParams(location.search).get('v')||1);const R=document.getElementById('root');
+const C={prompt:['#F08A6E','#E8765C','#B84E36','#8E3825'],skill:['#9B7BF5','#7B5CF0','#5638C4','#3F2796'],agent:['#4C8DF5','#2F6FE4','#1F4DB3','#143582']};
+const grad=(c)=>`linear-gradient(160deg,${c[0]},${c[1]})`;
+const SUB=`<span class="o">tu donnes les virages</span><i>→</i><span class="v">l'itinéraire</span><i>→</i><span class="b">la destination</span>`;
+if(V===1){
+ R.innerHTML=`
+ <h1 style="top:372px;font-size:72px">Claude a 3 niveaux.<br>Tu es au <span class="hl">1er ?</span></h1>
+ ${[
+  ['agent','AGENT',3,252,640,790,250,196],
+  ['skill','SKILL',2,150,930,790,225,180],
+  ['prompt','PROMPT',1,48,1200,790,205,156]
+ ].map(([k,w,n,x,y,W,H,fs])=>{const c=C[k];
+  return `<div class="slab" style="left:${x}px;top:${y}px;width:${W}px;height:${H}px;background:${grad(c)};
+   box-shadow:0 2px 0 rgba(255,255,255,.45) inset,0 -6px 0 rgba(0,0,0,.10) inset,0 10px 0 ${c[2]},0 20px 0 ${c[2]},0 30px 0 ${c[3]},0 40px 24px rgba(40,30,90,.30),0 70px 70px rgba(70,60,140,.20)">
+   <div class="word" style="font-size:${fs}px;letter-spacing:${-fs*.035}px">${w}</div>
+   <div class="chip" style="left:30px;top:-26px;color:${c[1]}">NIVEAU ${n}</div></div>`}).join('')}
+ <div class="toi" style="left:858px;top:1262px">← toi</div>
+ <div class="sub" style="top:1536px">${SUB}</div>`;
+}
+if(V===2){
+ const cols=[['prompt','PROMPT',1,30,700,116],['skill','SKILL',2,372,930,196],['agent','AGENT',3,714,1160,238]];
+ R.innerHTML=`
+ <h1 style="top:366px;left:20px;right:300px;text-align:left;padding-left:20px;font-size:84px">Tu es à<br>quel <span class="hl">niveau ?</span></h1>
+ ${cols.map(([k,w,n,x,H,fs])=>{const c=C[k];
+  return `<div class="col" style="left:${x}px;top:${1500-H}px;width:262px;height:${H}px">
+   <div class="front" style="background:${grad(c)};box-shadow:0 2px 0 rgba(255,255,255,.4) inset">
+    <div class="lv"><small>NIVEAU</small><b>${n}</b></div>
+    <div class="vw" style="top:170px"><div class="word" style="font-size:${fs}px;letter-spacing:${-fs*.03}px">${w}</div></div></div>
+   <div class="side" style="background:linear-gradient(${c[2]},${c[3]})"></div>
+   <div class="topf" style="background:linear-gradient(90deg,${c[0]},${c[0]}CC)"></div>
+  </div>`}).join('')}
+ <div class="toi" style="left:70px;top:684px">toi ↓</div>
+ <div class="sub" style="top:1548px;font-size:33px">${SUB}</div>
+ <style>.col .vw{bottom:30px;top:178px!important}.col .vw .word{align-self:flex-end}</style>`;
+}
+if(V===3){
+ const P=[['agent','AGENT',3,70,0,860,262,206,-120],['skill','SKILL',2,110,318,800,240,184,-40],['prompt','PROMPT',1,150,626,760,222,158,40]];
+ R.innerHTML=`
+ <h1 style="top:372px;font-size:78px">Virages <span class="hl">ou destination ?</span></h1>
+ <div class="stage3"><div class="rig">${P.map(([k,w,n,x,y,W,H,fs,z])=>{const c=C[k];
+  let layers='';for(let i=1;i<=14;i++){const t=i/14;layers+=`<div class="ly" style="transform:translateZ(${-i*4.4}px);background:${i<8?c[2]:c[3]};filter:brightness(${1-t*.18})"></div>`;}
+  return `<div class="plate" style="left:${x}px;top:${y}px;width:${W}px;height:${H}px;transform:translateZ(${z}px);filter:drop-shadow(0 30px 28px rgba(50,40,110,.30))">
+   ${layers}<div class="ft" style="background:${grad(c)};box-shadow:0 2px 0 rgba(255,255,255,.45) inset;transform:translateZ(1px)">
+    <div class="word" style="font-size:${fs}px;letter-spacing:${-fs*.035}px">${w}</div>
+    <div class="chip" style="left:30px;top:-28px;color:${c[1]}">NIVEAU ${n}</div></div></div>`}).join('')}</div></div>
+ <div class="toi" style="left:740px;top:1378px">toi ↓</div>
+ <div class="sub" style="top:1548px">${SUB}</div>`;
+}
+document.fonts.load('900 40px Inter').then(()=>document.fonts.ready).then(()=>{window.READY=true});
+</script></body></html>
