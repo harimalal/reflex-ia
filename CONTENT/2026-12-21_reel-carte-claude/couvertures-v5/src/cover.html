@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/CONTENT/REELS_COMMUN/couv3d/vendor/three.module.js","three/addons/":"/CONTENT/REELS_COMMUN/couv3d/vendor/addons/"}}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;position:relative;color:#16151A;
+ background:radial-gradient(900px 700px at 20% 15%,#FFD9C7 0%,transparent 70%),
+ radial-gradient(900px 800px at 85% 60%,#BFE3FF 0%,transparent 70%),
+ radial-gradient(800px 700px at 30% 95%,#FFC9DA 0%,transparent 70%),
+ linear-gradient(160deg,#FFE7DB 0%,#F6E9FF 50%,#D9EEFF 100%)}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
+.ov{position:absolute;inset:0;z-index:2}
+.pill{position:absolute;top:300px;left:50%;transform:translateX(-50%);background:#fff;border-radius:40px;padding:11px 26px;font-weight:900;font-size:26px;letter-spacing:1px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.08);white-space:nowrap}
+.pill b{color:#EE7B63}
+h1{position:absolute;top:366px;left:20px;right:20px;text-align:center;font-weight:900;font-size:108px;line-height:1.04;letter-spacing:-4.5px}
+.hl{background:linear-gradient(transparent 10%,#FFB9A3 10%,#FFB9A3 92%,transparent 92%);padding:0 16px;border-radius:18px;display:inline-block;white-space:nowrap;transform:rotate(-1.2deg)}
+.sub{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:40px;color:#3A3846;letter-spacing:-.5px}
+.sub b{color:#16151A;font-weight:900}
+.toi{position:absolute;background:#16151A;color:#fff;font-weight:900;font-size:34px;border-radius:34px;padding:12px 26px;box-shadow:0 10px 24px rgba(0,0,0,.22);white-space:nowrap}
+</style></head><body>
+<canvas id="c"></canvas>
+<div class="ov" id="ov"><div class="pill">REFLEX<b>·</b>IA &nbsp;·&nbsp; N°31</div></div>
+<script type="module">
+import {THREE,V,stage,mat,fonts,tex,img,rr,icon,keycap,padlock,phone,shadowify,done,RoundedBoxGeometry,fit} from '/CONTENT/REELS_COMMUN/couv3d/lib.js';
+await fonts();
+const claude=await img('/CONTENT/REELS_COMMUN/couv3d/claude.png');
+const ov=document.getElementById('ov');
+const B=[
+ {k:'chat',n:'Discuter',c:'#E8765C',bg:'#FDE7E0',t:'free'},
+ {k:'mem',n:'Mémoire',c:'#7B5CF0',bg:'#ECE6FF',t:'free'},
+ {k:'plug',n:'Connecteurs',c:'#2F6FE4',bg:'#E1ECFF',t:'free'},
+ {k:'skill',n:'Skills',c:'#1FA463',bg:'#DDF4E6',t:'free'},
+ {k:'make',n:'Créer',c:'#D9901A',bg:'#FFF0D6',t:'free'},
+ {k:'clock',n:'Déléguer',c:'#3B3848',bg:'#E7E6EC',t:'pro'},
+];
+function whiteLogo(g,x,y,s){const c=document.createElement('canvas');c.width=c.height=s;const q=c.getContext('2d');q.drawImage(claude,0,0,s,s);q.globalCompositeOperation='source-in';q.fillStyle='#fff';q.fillRect(0,0,s,s);g.drawImage(c,x,y);}
+// dessus de touche
+function topTex(b,on,{w=512,h=512,big=false}={}){return tex(w,h,(g)=>{
+ const pad=46, isz=big?170:150;
+ if(on){ whiteLogo(g,pad,pad,isz); }
+ else { rr(g,pad,pad,isz,isz,34); g.fillStyle=b.bg; g.fill(); icon(g,b.k,pad+isz*.2,pad+isz*.2,isz*.6,b.c,2.3); }
+ g.fillStyle=on?'#fff':'#55526A'; g.font=`900 ${big?92:(b.n.length>9?60:72)}px Inter`; g.textBaseline='alphabetic';
+ g.fillText(b.n,pad,h-pad-(on?10:72));
+ if(!on){ const pro=b.t==='pro'; g.font='900 34px Inter'; const tw=g.measureText(pro?'PRO':'GRATUIT').width+32;
+  rr(g,pad,h-pad-50,tw,52,14); g.fillStyle=pro?'#16151A':'#D5F2E1'; g.fill(); g.fillStyle=pro?'#fff':'#138A52'; g.fillText(pro?'PRO':'GRATUIT',pad+16,h-pad-12);}
+});}
+
+const S=stage({canvas:document.getElementById('c'),fov:26,cam:[0,13,9.4],look:[0,0,0.2],light:[-5,14,7],shadowSize:9});
+const {scene,camera}=S;
+const H=(html,css)=>{const d=document.createElement('div');d.innerHTML=html;Object.assign(d.firstElementChild.style,css||{});ov.appendChild(d.firstElementChild);};
+const proj=(v)=>{const p=new THREE.Vector3(...v).project(camera);return [(p.x+1)/2*1080,(1-p.y)/2*1920];};
+
+if(V===1){
+ // Clavier de 6 touches, seule Discuter est enfoncée vers le haut (soulevée) et orange
+ ov.insertAdjacentHTML('beforeend',`<h1>Tu utilises<br><span class="hl">1 bloc sur 6</span></h1><div class="sub" style="top:1590px">Les <b>5 autres</b> t'attendent.</div>`);
+ camera.position.set(0.0,12.5,8.6); camera.lookAt(0,0,-0.35);
+ // socle
+ const base=shadowify(new THREE.Mesh(new RoundedBoxGeometry(6.6,0.45,4.6,10,0.4),mat.satin('#F7F4FB',{roughness:.45})));base.position.y=0.225;scene.add(base);
+ const pos=[[-2.1,-1.05],[0,-1.05],[2.1,-1.05],[-2.1,1.05],[0,1.05],[2.1,1.05]];
+ const order=[0,1,2,3,4,5];
+ order.forEach((i,j)=>{const b=B[i];const on=i===0;const [x,z]=pos[j];
+  const k=keycap({w:1.86,h:on?0.62:0.42,d:1.86,r:0.26,material:on?mat.satin('#E8765C',{clearcoat:1,roughness:.28}):mat.matte('#FBFAFE'),top:topTex(b,on)});
+  k.position.set(x,0.45+(on?0.75:0),z); if(on){k.rotation.set(-0.12,0.10,0.06);} scene.add(k);
+  if(!on){const l=padlock(1.35,b.t==='pro'?'#16151A':'#3B3848');l.position.set(x+0.55,0.87,z-0.48);l.rotation.y=-0.25;scene.add(l);}
+ });
+ fit(camera,[base],[70,850,1010,1520],new THREE.Vector3(0,0.4,0));
+ S.render();
+ const [tx,ty]=proj([-2.1,2.1,-1.05]);
+ H(`<div class="toi">toi ↓</div>`,{left:(tx-62)+'px',top:(ty-150)+'px'});
+}
+if(V===2){
+ // Rangée de 6 cubes en diagonale, profondeur forte : Discuter allumé devant, les 5 autres cadenassés qui s'éloignent
+ ov.insertAdjacentHTML('beforeend',`<h1>Débloque<br><span class="hl">tout le potentiel</span><br>de Claude</h1><div class="sub" style="top:1600px"><b>6 blocs.</b> Tu n'en ouvres qu'un.</div>`);
+ camera.fov=42;camera.updateProjectionMatrix();
+ camera.position.set(3.0,6.2,7.2);
+ const objs=[];
+ B.forEach((b,i)=>{const on=i===0;const sz=1.7;
+  const t=tex(512,512,(g)=>{ if(on){whiteLogo(g,116,70,280);g.fillStyle='#fff';g.font='900 76px Inter';g.textAlign='center';g.fillText(b.n,256,450);}
+   else{rr(g,156,60,200,200,52);g.fillStyle=b.bg;g.fill();icon(g,b.k,186,90,140,b.c,2.2);g.fillStyle='#55526A';g.font=`900 ${b.n.length>9?58:68}px Inter`;g.textAlign='center';g.fillText(b.n,256,350);
+    const pro=b.t==='pro';g.font='900 36px Inter';const st=pro?'PRO':'GRATUIT';const ww=g.measureText(st).width+36;rr(g,256-ww/2,390,ww,58,16);g.fillStyle=pro?'#16151A':'#D5F2E1';g.fill();g.fillStyle=pro?'#fff':'#138A52';g.fillText(st,256,432);}
+  });
+  const k=keycap({w:sz,h:sz,d:sz,r:0.28,material:on?mat.satin('#E8765C',{clearcoat:1,roughness:.26}):mat.matte('#FCFBFF'),top:null});
+  // face avant texturée : plan sur la face +z
+  const face=new THREE.Mesh(new THREE.PlaneGeometry(sz-0.3,sz-0.3),new THREE.MeshStandardMaterial({map:t,transparent:true,roughness:.6}));
+  face.position.set(0,sz/2,sz/2+0.003);k.add(face);
+  const x=i*1.22, z=-i*2.5;
+  k.position.set(x,on?0.35:0,z); if(on)k.rotation.set(0,0.42,-0.05); else k.rotation.y=0.42;
+  scene.add(k);objs.push(k);
+  if(!on){const l=padlock(1.5,b.t==='pro'?'#16151A':'#3B3848');l.position.set(0.45,sz,0.2);l.rotation.y=-0.1;k.add(l);}
+ });
+ scene.updateMatrixWorld(true);
+ fit(camera,objs,[70,800,1010,1520]);
+ S.render();
+ const p=new THREE.Vector3();objs[0].getWorldPosition(p);const [tx,ty]=proj([p.x,p.y+1.7,p.z]);
+ H(`<div class="toi">toi ↓</div>`,{left:(tx-62)+'px',top:(ty-110)+'px'});
+}
+if(V===3){
+ // Téléphone 3D : seule l'app Discuter est allumée, l'icône sort de l'écran en 3D
+ ov.insertAdjacentHTML('beforeend',`<h1><span class="hl">5 blocs gratuits.</span><br>Tu en ouvres 1.</h1><div class="sub" style="top:1600px">Le 6<sup>e</sup> est Pro. Les autres, <b>tu passes à côté.</b></div>`);
+ camera.position.set(0,3.2,15.5); camera.lookAt(0,-0.4,0);
+ const scr=tex(1024,2112,(g,w,h)=>{
+  const gr=g.createLinearGradient(0,0,w,h);gr.addColorStop(0,'#FFE3D6');gr.addColorStop(.55,'#EFE6FF');gr.addColorStop(1,'#D6ECFF');g.fillStyle=gr;g.fillRect(0,0,w,h);
+  g.fillStyle='#16151A';g.font='800 46px Inter';g.fillText('9:41',90,110);
+  // notification
+  rr(g,60,200,w-120,170,44);g.fillStyle='rgba(255,255,255,.92)';g.fill();
+  rr(g,96,236,98,98,26);g.fillStyle='#E8765C';g.fill();whiteLogo(g,111,251,68);
+  g.fillStyle='#16151A';g.font='900 46px Inter';g.fillText('Claude',226,282);g.font='600 38px Inter';g.fillStyle='#4A4858';g.fillText('4 blocs gratuits jamais ouverts',226,336);
+  // grille 3x2 d'apps
+  const cx=[170,512,854], cy=[640,1010];
+  B.forEach((b,i)=>{const x=cx[i%3],y=cy[Math.floor(i/3)];const on=i===0;
+   if(on){return;} // Discuter est en 3D
+   rr(g,x-120,y-120,240,240,62);g.fillStyle='rgba(255,255,255,.75)';g.fill();
+   icon(g,b.k,x-56,y-56,112,'#B7B3C6',2.2);
+   // cadenas
+   g.beginPath();g.arc(x+92,y-92,40,0,7);g.fillStyle='#16151A';g.fill();
+   g.strokeStyle='#fff';g.lineWidth=7;rr(g,x+75,y-95,34,26,6);g.fillStyle='#fff';g.fill();g.beginPath();g.arc(x+92,y-96,11,Math.PI,0);g.stroke();
+   g.fillStyle='#8C8997';g.font='700 38px Inter';g.textAlign='center';g.fillText(b.n,x,y+180);g.textAlign='left';
+   if(b.t==='pro'){rr(g,x-44,y+200,88,44,12);g.fillStyle='#16151A';g.fill();g.fillStyle='#fff';g.font='900 28px Inter';g.textAlign='center';g.fillText('PRO',x,y+232);g.textAlign='left';}
+  });
+  g.fillStyle='#16151A';g.font='700 38px Inter';g.textAlign='center';g.fillText('Discuter',170,820);g.textAlign='left';
+  // bouton
+  rr(g,150,1720,w-300,140,70);g.fillStyle='#16151A';g.fill();g.fillStyle='#fff';g.font='900 58px Inter';g.textAlign='center';g.fillText('Débloquer les 5  →',w/2,1810);g.textAlign='left';
+ });
+ const ph=phone({w:5.0,h:10.3,t:0.42,screen:scr,frame:'#2A2733'});
+ ph.position.set(0,0.2,0);ph.rotation.set(-0.08,-0.32,0.04);scene.add(ph);
+ S.ground.position.y=-5.4;S.dl.position.set(-6,10,10);
+ // icône Discuter qui sort de l'écran
+ const app=keycap({w:1.55,h:0.6,d:1.55,r:0.36,material:mat.satin('#E8765C',{clearcoat:1,roughness:.25}),top:tex(512,512,(g)=>{whiteLogo(g,96,96,320);})});
+ app.rotation.set(Math.PI/2-0.08,0,0); // face vers la caméra
+ const grp=new THREE.Group();grp.add(app);
+ // position sur l'écran (coin haut-gauche de la grille) puis sortie vers l'avant
+ const scrW=5.0-0.26, scrH=10.3-0.26; const u=170/1024, vv=640/2112;
+ const lx=(u-.5)*scrW, ly=(.5-vv)*scrH;
+ grp.position.set(lx,ly,0.21+0.02);ph.add(grp);app.position.set(0.45,-0.1,1.05);app.rotation.set(Math.PI/2,0,0);app.rotation.z=0.0;
+ ph.updateMatrixWorld(true); fit(camera,[ph],[230,720,850,1560]);
+ S.render();
+ const p=new THREE.Vector3();app.getWorldPosition(p);const [tx,ty]=proj([p.x,p.y,p.z]);
+ H(`<div class="toi">toi →</div>`,{left:(tx-250)+'px',top:(ty-30)+'px'});
+}
+done(S.render);
+</script></body></html>
