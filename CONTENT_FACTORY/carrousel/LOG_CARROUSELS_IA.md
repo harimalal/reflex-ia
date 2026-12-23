@@ -42,3 +42,7 @@ Dernier carrousel de la série, 8 logos réels collés (Creatopy, Omneky, Canva,
 - Refaire GEO, Avatars, Shorts dans le style le plus récent (workflows et interfaces, sans ordinateur partout).
 - Tester `flux-3-image` 2K sur une couverture (résolution native).
 - Posts LinkedIn / X des carrousels 2 à 6.
+
+### Couvertures reels n°31 et n°32 — 23/12
+ElevenLabs absent de la session → modèle Google `gemini-2.5-flash-image` (clé Google de Hari, validée par lui ; prix public ≈ 30 $ / M jetons image, 1 290 jetons par image ≈ 0,039 $). Format 9:16 natif (768×1344), illustration seule sans texte, titre et étiquettes posés en HTML.
+12 générations, plafond atteint : 8 de base + 4 reprises (n°31 : cadenas manquants sur 2 touches, cadenas sur la tuile orange, 8 boutons au lieu de 6 et texte « ON »). Coût ≈ 12 × 0,039 = **0,46 $**. Deux retouches locales gratuites (`inpaint.py`) : cadenas effacé sur la touche orange et sur l'app orange. Rejetées : p31d v1 et v2 (5 tuiles, cadenas mal placés), p31c v1. Sorties : `CONTENT/2026-12-21_reel-carte-claude/couvertures-v6/`, `CONTENT/2026-12-21_reel-prompt-skill-agent-remix/couvertures-v5/` (prompts dans `src/prompts/`).
