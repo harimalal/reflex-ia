@@ -35,3 +35,28 @@ Tous les exemples à l'écran sont fictifs (étiquette « exemple fictif » sur 
 - Skills dans Claude Code (dossier `nom/SKILL.md`, appel direct `/nom`, déclenchement auto via la description) : https://code.claude.com/docs/en/skills
 - « Claude Code est un agent » repris du modèle ; l'exemple agent (agenda, Drive, Gmail, Notion via connecteurs) est fictif.
 - Aucun chiffre réel inventé : 42/31/12 ventes, 18 clients, stand B12 = données fictives étiquetées. « 52 fois par an » = 52 vendredis.
+
+
+## v2 voix (23/12/2026, retour de Hari) — GPS d'abord, interfaces hyper-réalistes — `voix/`
+Structure : hook → GPS (clé de lecture) → escalier → 3 exemples (badge pictogramme GPS en haut à gauche) → boucle vers le hook → CTA. Voix Sadachbia, une prise (`voix/tts.py`, frontières forcées sur les silences mesurés), durée 50.3 s.
+| t (s) | bloc | voix |
+|---|---|---|
+| 0.1 | hook | Claude a trois niveaux. |
+| 1.7 | hook | Et tu restes au premier. |
+| 2.8 | gps | Pense à un GPS. |
+| 3.8 | gps | Niveau un, le prompt : tu lui donnes chaque virage. |
+| 7.2 | gps | Niveau deux, le skill : ton itinéraire enregistré. |
+| 10.5 | gps | Niveau trois, l'agent : tu donnes la destination. Il conduit. |
+| 15.2 | gps | Maintenant, en vrai. |
+| 16.3 | prompt | Le prompt. Un client te met deux étoiles. |
+| 19.2 | prompt | Tu demandes une réponse calme. Il écrit. |
+| 21.4 | prompt | Mais la semaine prochaine, tu réexpliques tout. |
+| 23.6 | skill | Le skill. Tu ranges la recette une fois, dans un dossier. |
+| 27.4 | skill | Un nom, quand l'utiliser, les étapes. |
+| 30.3 | skill | Ensuite, une commande suffit : slash récap ventes. |
+| 33.5 | skill | Et ton récap sort, toujours au même format. |
+| 35.9 | agent | L'agent. Tu dis juste : prépare mon salon de jeudi. |
+| 39.0 | agent | Il ouvre ton agenda, trouve tes clients, rédige les invitations, coche ta liste. |
+| 44.0 | agent | Toi, tu as juste donné la destination. |
+| 46.4 | fin | Alors, tu restes au niveau un ? |
+| 48.0 | fin | Enregistre-le. |
