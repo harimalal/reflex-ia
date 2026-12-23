@@ -1,0 +1,191 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.1,
+ "une_prise": true,
+ "style": "Dis ce texte comme une créatrice de contenu enthousiaste qui partage une super astuce à une amie : très enjouée, dynamique, souriante, rythme vif, du punch sur les mots forts, une petite complicité, et du suspense sur les points de suspension : ",
+ "_note": "Reel n°31 v4 treemap + analogie smartphone + CTA commentaire — 23/12/2026.",
+ "force_end": {
+  "s8": 22.145,
+  "s9": 25.525,
+  "s10": 27.598
+ },
+ "keep_tail": [
+  "s2"
+ ],
+ "scenes": [
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Toi, tu utilises ça.",
+     "cap": "Toi, tu utilises ça."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08,
+   "lead_override": 0
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Une question, une réponse.",
+     "cap": "Une question, une réponse."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "C'est comme un smartphone… qui ne sert qu'à appeler.",
+     "cap": "C'est comme un smartphone… qui ne sert qu'à appeler."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.25
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Parce que Claude, c'est six blocs.",
+     "cap": "Parce que Claude, c'est six blocs."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.25
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Bloc deux, la mémoire : il retient ton style, tes clients, tes prix.",
+     "cap": "Bloc deux, la mémoire : il retient ton style, tes clients, tes prix."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Bloc trois, les connecteurs : il lit ton agenda, et il écrit le mail.",
+     "cap": "Bloc trois, les connecteurs : il lit ton agenda, et il écrit le mail."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Bloc quatre, les skills : tu expliques une fois, il refait pareil.",
+     "cap": "Bloc quatre, les skills : tu expliques une fois, il refait pareil."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Bloc cinq, la création : il te sort le tableau, prêt à envoyer.",
+     "cap": "Bloc cinq, la création : il te sort le tableau, prêt à envoyer."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et tout ça… c'est gratuit.",
+     "cap": "Et tout ça… c'est gratuit."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.25
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Le dernier bloc, c'est Pro : tu lui confies une tâche, il avance sans toi.",
+     "cap": "Le dernier bloc, c'est Pro : tu lui confies une tâche, il avance sans toi."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.25
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Tu veux débloquer les cinq autres ?",
+     "cap": "Tu veux débloquer les cinq autres ?"
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08
+  },
+  {
+   "id": "s11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Commente CLAUDE, et je t'envoie la carte complète.",
+     "cap": "Commente CLAUDE, et je t'envoie la carte complète."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.08
+  }
+ ]
+}

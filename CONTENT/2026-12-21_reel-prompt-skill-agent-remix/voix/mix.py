@@ -12,6 +12,9 @@ import wave, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SFX = 0.5     # niveau des bruitages : --sfx 0.3
 NAPPE = 1.0   # niveau de la nappe : --sans-nappe (0) ou --nappe 0.5
+# v3 (23/12) : clean_tail modifie trim/*.wav sur place et n'est pas idempotent (2e passe = « Il écrit » coupé) -> --sans-nettoyage pour un re-mix
+NO_CLEAN = '--sans-nettoyage' in sys.argv
+if NO_CLEAN: sys.argv.remove('--sans-nettoyage')
 if '--sans-nappe' in sys.argv: NAPPE = 0.0; sys.argv.remove('--sans-nappe')
 if '--sfx' in sys.argv:
     _i = sys.argv.index('--sfx'); SFX = float(sys.argv[_i + 1]); del sys.argv[_i:_i + 2]
@@ -69,7 +72,7 @@ def clean_tail(p):
 inputs, filters, labels = [], [], []
 for i, s in enumerate(SEGS):
     src, tmp = os.path.join(WORK, 'trim', s['id'] + '.wav'), os.path.join(WORK, 'seg', s['id'] + '.wav')
-    clean_tail(src)   # bout de son parasite en fin de phrase (artefact de synthèse) retiré
+    if not NO_CLEAN: clean_tail(src)   # bout de son parasite en fin de phrase (artefact de synthèse) retiré
     dur = float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]).stdout.strip())
     # fondus courts au début et à la fin de chaque phrase : plus de « clic » de coupure (retour de Hari 7/12)
     r = run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-af', f'aresample=48000,afade=t=in:d=0.015,afade=t=out:st={max(0, dur - 0.09):.3f}:d=0.09', '-ac', '1', tmp])

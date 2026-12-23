@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Toi, tu utilises ça.",
+  "entendu": "Toi, tu utilises ça.",
+  "similarite": 1.0,
+  "parole_s": 1.14,
+  "ok_texte": true,
+  "prise": "unique 0.00-1.19"
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Une question, une réponse.",
+  "entendu": "Une question, une réponse.",
+  "similarite": 1.0,
+  "parole_s": 1.17,
+  "ok_texte": true,
+  "prise": "unique 2.05-3.26"
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "C'est comme un smartphone… qui ne sert qu'à appeler.",
+  "entendu": "C'est comme un smartphone qui ne sert qu'à appeler.",
+  "similarite": 1.0,
+  "parole_s": 2.68,
+  "ok_texte": true,
+  "prise": "unique 3.27-5.97"
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "Parce que Claude, c'est six blocs.",
+  "entendu": "parce que Claude, c'est six blocs.",
+  "similarite": 1.0,
+  "parole_s": 1.58,
+  "ok_texte": true,
+  "prise": "unique 6.70-8.35"
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Bloc deux, la mémoire : il retient ton style, tes clients, tes prix.",
+  "entendu": "Bloc deux, la mémoire. Il te tient ton style, tes clients, tes prix.",
+  "similarite": 0.98,
+  "parole_s": 3.54,
+  "ok_texte": true,
+  "prise": "unique 8.64-12.22"
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Bloc trois, les connecteurs : il lit ton agenda, et il écrit le mail.",
+  "entendu": "Bloc trois, les connecteurs. Il lit ton agenda et il écrit le mail.",
+  "similarite": 1.0,
+  "parole_s": 3.63,
+  "ok_texte": true,
+  "prise": "unique 12.68-16.36"
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Bloc quatre, les skills : tu expliques une fois, il refait pareil.",
+  "entendu": "Bloc quatre, les skills. Tu expliques une fois, il le refait pareil.",
+  "similarite": 0.98,
+  "parole_s": 3.69,
+  "ok_texte": true,
+  "prise": "unique 16.60-20.36"
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "Bloc cinq, la création : il te sort le tableau, prêt à envoyer.",
+  "entendu": "Bloc cinq, la création. Il te sort le tableau prêt à envoyer.",
+  "similarite": 1.0,
+  "parole_s": 3.6,
+  "ok_texte": true,
+  "prise": "unique 20.37-24.03"
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "Et tout ça… c'est gratuit.",
+  "entendu": "Et tout ça, c'est gratuit.",
+  "similarite": 1.0,
+  "parole_s": 1.48,
+  "ok_texte": true,
+  "prise": "unique 24.24-25.76"
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "Le dernier bloc, c'est Pro : tu lui confies une tâche, il avance sans toi.",
+  "entendu": "Le dernier bloc, c'est pro. Tu lui confies une tâche, il avance sans toi.",
+  "similarite": 1.0,
+  "parole_s": 3.2,
+  "ok_texte": true,
+  "prise": "unique 25.98-29.22"
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "Tu veux débloquer les cinq autres ?",
+  "entendu": "Tu veux débloquer les cinq autres ?",
+  "similarite": 1.0,
+  "parole_s": 0.95,
+  "ok_texte": true,
+  "prise": "unique 29.83-30.82"
+ },
+ {
+  "id": "s11",
+  "scene": "s11",
+  "attendu": "Commente CLAUDE, et je t'envoie la carte complète.",
+  "entendu": "Commente Claude et je t'envoie la carte complète.",
+  "similarite": 1.0,
+  "parole_s": 2.14,
+  "ok_texte": true,
+  "prise": "unique 31.37-33.56"
+ }
+]

@@ -92,3 +92,26 @@ Voix : non posée (clé Google en 402) ; le texte de voix v3 ci-dessus reste pr�
 Sortie : `video-v3/out/reel-31-v3-voix.mp4` (30,1 s, −14,2 LUFS, controle-reel.sh = PASSE) · version muette gardée (`reel-31-v3.mp4`) · planche `planche-31-v3-voix.png`.
 Chaîne : `video-v3/voix/` (story.json, tts.py = copie de REELS_COMMUN/tts-sadachbia.py, une prise, coupe de la consigne vérifiée par transcription ; hook = prise séparée n°16 sur 3, 0,87 s ; plan.py ; mix.py ; synth.cjs) → `story-voix.html` = story.html dont le temps est déformé par morceaux pour suivre la voix (ancres AN : début de chaque phrase, et le mot « il / tu / tout » pour les sous-titres d'écran) + sous-titres karaoké en bas (y 1650, sous les interfaces, remontées de 20 px) ; tampon « 5 BLOCS GRATUITS » et CTA doré déplacés sous le titre.
 Texte de voix final : Toi, tu utilises ça. · Une question, une réponse. · Mais Claude, c'est ça. · Ajoute la mémoire : il se souvient de toi, de ton style, de tes clients. · Ajoute les connecteurs : il lit ton agenda, et il écrit le mail. · Ajoute les skills : tu expliques une fois, il refait pareil. · Ajoute Créer : il te sort le tableau, le document, la présentation. · Jusqu'ici, tout est gratuit. · Et le dernier bloc… · Tu lui confies une tâche, il avance sans toi. Ça, c'est avec Pro. · Voilà Claude à son maximum. · Enregistre, et dis-moi : tu en es à combien de blocs ?
+
+
+## v4 (23/12/2026) — analogie du smartphone, interfaces intégrées, CTA commentaire — `video-v4/`
+Retour de Hari : « refais la vidéo des blocs au niveau des dernières (n°32) : script, CTA, effets, transitions, ton de la voix ».
+Structure : hook (« Toi, tu utilises ça. ») → chat réel → **analogie** : la fenêtre se range dans un smartphone dont seule l'app Téléphone est allumée (« qui ne sert qu'à appeler ») → les 6 icônes du téléphone **deviennent** les 6 blocs du treemap → Bloc 2 à 5 (chaque bloc s'ouvre en fenêtre claude.ai et s'y referme ; pictogramme de son app dans la pastille compteur) → « Et tout ça… c'est gratuit » → dernier bloc Pro → retour à 1 bloc, les 5 autres se débloquent → CTA commentaire « CLAUDE ».
+Voix Sadachbia, une prise (consigne « créatrice enthousiaste », coupée et vérifiée par transcription), frontières posées à la main sur les silences/creux d'énergie (`voix/cut.py`), chaque phrase vérifiée (similarité ≥ 0,98). Logos des outils uniquement DANS les interfaces (lignes d'outil « Recherche dans Google Agenda… » → ✓, panneau Connecteurs). Rien d'incliné, aucun halo.
+| t (s) | voix |
+|---|---|
+| 0.1 | Toi, tu utilises ça. |
+| 1.5 | Une question, une réponse. |
+| 3.0 | C'est comme un smartphone… qui ne sert qu'à appeler. |
+| 6.1 | Parce que Claude, c'est six blocs. |
+| 8.1 | Bloc deux, la mémoire : il retient ton style, tes clients, tes prix. |
+| 11.9 | Bloc trois, les connecteurs : il lit ton agenda, et il écrit le mail. |
+| 15.9 | Bloc quatre, les skills : tu expliques une fois, il refait pareil. |
+| 19.8 | Bloc cinq, la création : il te sort le tableau, prêt à envoyer. |
+| 23.7 | Et tout ça… c'est gratuit. |
+| 25.6 | Le dernier bloc, c'est Pro : tu lui confies une tâche, il avance sans toi. |
+| 29.3 | Tu veux débloquer les cinq autres ? |
+| 30.5 | Commente CLAUDE, et je t'envoie la carte complète. |
+
+Statuts gratuit/Pro : repris de la v3 (5 blocs gratuits, tâches planifiées = Pro). « Projets » non cité. Données d'exemple fictives (étiquette « exemple fictif » sur chaque fenêtre).
+**À prévoir pour le CTA** : la « carte complète » promise à ceux qui commentent CLAUDE (PDF ou image du treemap, envoyée en message) doit exister avant publication.

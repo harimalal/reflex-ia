@@ -60,3 +60,19 @@ Structure : hook → GPS (clé de lecture) → escalier → 3 exemples (badge pi
 | 44.0 | agent | Toi, tu as juste donné la destination. |
 | 46.4 | fin | Alors, tu restes au niveau un ? |
 | 48.0 | fin | Enregistre-le. |
+
+## v3 (23/12/2026, retours de Hari) — fin « Commente SKILL », badges dans l'interface, plus d'escalier — `voix/`
+- **0 → 15 s inchangé** (hook, GPS, tuiles) : mêmes images (écart de pixels nul à 2, 4, 7, 10, 12, 14 s) et même voix. Seule différence : vers 14,8 s le téléphone ne s'aplatit plus (artefact de la v2 dû au plan escalier).
+- **Escalier supprimé** : sur « Maintenant, en vrai » (15,2 s), les tuiles 2-3 sortent à droite, la tuile 1 Prompt vient au centre et s'ouvre en fenêtre claude.ai (16,0 s).
+- **Plus de badges ni cartes flottants** : l'avis 2★ est une pièce jointe « COLLÉ » dans le champ de saisie de claude.ai puis dans le message envoyé ; plus de dossier Finder flottant ; panneau Paramètres › Capacités droit et posé ; agent = lignes d'étape dans la réponse de Claude, une par connecteur, dans l'ordre de la voix (Google Agenda → Google Drive → Gmail → Notion), chacune « en cours » (indicateur qui tourne, ligne teintée) puis « fait » (coche + résultat). Résultat Notion visible ≈ 2,3 s.
+- **Zoom** ≤ 1,06 centré : la barre latérale de claude.ai reste dans l'image.
+- **Transitions** : chaque plan est fini (opacité 0, retiré du rendu) avant que le suivant entre ; plus de fantôme de l'ancien plan.
+- **Fin** (voix synthétisée à part, une prise courte, scratchpad `fin32/`, transcription exacte) :
+
+| t (s) | voix | écran |
+|---|---|---|
+| 46.35 | Tu veux passer au niveau deux… ou trois ? | 3 tuiles ; pastille « toi » sur 1 → 2 (47,1) → 3 (47,8) ; tuiles qui s'allument ; « niveau 2 ou 3 ? » surligné + en relief |
+| 48.41 | Commente « skill », et je t'envoie le système. | tuiles en haut ; champ de commentaire, SKILL s'écrit (48,8), clic « Publier » + onde (49,5), commentaire publié ; 50,0 : carte « Le système » (.claude/skills/ avec 3 SKILL.md, exemple) jusqu'à 53,0 |
+
+- Durée 53,0 s. `controle-reel.sh` PASSE (−14,1 LUFS). Ancienne version : `out/reel-32-voix-v1.mp4`, `out/planche-32-voix-v1.png`.
+- **Re-mix** : `python3 -I voix/mix.py --sans-nettoyage <work> voix/out/muet-32.mp4 <mix.mp4>` — `clean_tail` de mix.py modifie trim/*.wav sur place et n'est pas idempotent (une 2e passe coupait « Il écrit »). Ne pas relancer `tts.py` (le texte complet a changé → re-synthèse de toute la prise). Couverture : overlay 0,12 s en tête comme la v2.

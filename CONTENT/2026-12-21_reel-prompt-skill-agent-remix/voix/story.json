@@ -7,7 +7,7 @@
  "tail": 0.15,
  "une_prise": true,
  "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
- "_note": "Reel n°32 v2 voix : GPS d'abord, puis escalier et 3 exemples.",
+ "_note": "Reel n°32 v2 voix : GPS d'abord, puis escalier et 3 exemples. v3 fin (23/12) : CTA « niveau 2 ou 3 ? Commente SKILL », synthétisé à part (scratchpad fin32) ; ne PAS relancer tts.py ici sans revoir (re-synthèse de toute la prise).",
  "scenes": [
   {
    "id": "hook",
@@ -150,13 +150,14 @@
    "sentences": [
     {
      "id": "e1",
-     "voice": "Alors, tu restes au niveau un ?",
-     "cap": "Alors, tu restes au niveau 1 ?"
+     "voice": "Tu veux passer au niveau deux… ou trois ?",
+     "cap": "Tu veux passer au niveau 2… ou 3 ?",
+     "keep_tail": true
     },
     {
      "id": "e2",
-     "voice": "Enregistre-le.",
-     "cap": "Enregistre-le."
+     "voice": "Commente « skill », et je t'envoie le système.",
+     "cap": "Commente SKILL, et je t'envoie le système."
     }
    ]
   }
