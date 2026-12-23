@@ -1,0 +1,191 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.1,
+ "tail": 0.1,
+ "une_prise": true,
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix, un rythme vif, du punch sur les mots forts et du suspense quand il y a des points de suspension : ",
+ "_note": "Reel n°31 v3 treemap « Claude à son maximum » — voix posée le 23/12/2026.",
+ "scenes": [
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Toi, tu utilises ça.",
+     "cap": "Toi, tu utilises ça."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.05,
+   "lead_override": 0
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Une question, une réponse.",
+     "cap": "Une question, une réponse."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.05
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Mais Claude, c'est ça.",
+     "cap": "Mais Claude, c'est ça."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.25
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Ajoute la mémoire : il se souvient de toi, de ton style, de tes clients.",
+     "cap": "Ajoute la mémoire: il se souvient de toi, de ton style, de tes clients."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.15
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Ajoute les connecteurs : il lit ton agenda, et il écrit le mail.",
+     "cap": "Ajoute les connecteurs: il lit ton agenda, et il écrit le mail."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.15
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Ajoute les skills : tu expliques une fois, il refait pareil.",
+     "cap": "Ajoute les skills: tu expliques une fois, il refait pareil."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.15
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Ajoute Créer : il te sort le tableau, le document, la présentation.",
+     "cap": "Ajoute Créer: il te sort le tableau, le document, la présentation."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.2
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Jusqu'ici, tout est gratuit.",
+     "cap": "Jusqu'ici, tout est gratuit."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.35
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Et le dernier bloc…",
+     "cap": "Et le dernier bloc…"
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.5
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Tu lui confies une tâche, il avance sans toi. Ça, c'est avec Pro.",
+     "cap": "Tu lui confies une tâche, il avance sans toi. Ça, c'est avec Pro."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.3
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Voilà Claude à son maximum.",
+     "cap": "Voilà Claude à son maximum."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.2
+  },
+  {
+   "id": "s11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Enregistre, et dis-moi : tu en es à combien de blocs ?",
+     "cap": "Enregistre, et dis-moi: tu en es à combien de blocs?"
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.6
+  }
+ ],
+ "force_end": {
+  "s8": 22.145,
+  "s9": 25.525,
+  "s10": 27.598
+ },
+ "keep_tail": [
+  "s2"
+ ]
+}

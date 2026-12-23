@@ -1,0 +1,111 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Toi, tu utilises ça.",
+  "entendu": "Toi tu utilises ça ?",
+  "similarite": 1.0,
+  "parole_s": 0.87,
+  "ok_texte": true,
+  "prise": "séparée s0-v7-16.wav"
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Une question, une réponse.",
+  "entendu": "Une question, une réponse.",
+  "similarite": 1.0,
+  "parole_s": 1.15,
+  "ok_texte": true
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Mais Claude, c'est ça.",
+  "entendu": "Mais Claude, c'est ça.",
+  "similarite": 1.0,
+  "parole_s": 1.12,
+  "ok_texte": true
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "Ajoute la mémoire : il se souvient de toi, de ton style, de tes clients.",
+  "entendu": "Ajoute de la mémoire. Il se souvient de toi, de ton style, de tes clients.",
+  "similarite": 0.98,
+  "parole_s": 3.29,
+  "ok_texte": true
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "Ajoute les connecteurs : il lit ton agenda, et il écrit le mail.",
+  "entendu": "Ajoute des connecteurs, il lit ton agenda et il écrit le mail.",
+  "similarite": 0.98,
+  "parole_s": 3.05,
+  "ok_texte": true
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "Ajoute les skills : tu expliques une fois, il refait pareil.",
+  "entendu": "Ajoute les skills. Tu expliques une fois, il refait pareil.",
+  "similarite": 1.0,
+  "parole_s": 2.77,
+  "ok_texte": true
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "Ajoute Créer : il te sort le tableau, le document, la présentation.",
+  "entendu": "Rajoute créer, il te sort le tableau, le document, la présentation.",
+  "similarite": 0.99,
+  "parole_s": 3.04,
+  "ok_texte": true
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "Jusqu'ici, tout est gratuit.",
+  "entendu": "Jusqu'ici, tout est gratuit.",
+  "similarite": 1.0,
+  "parole_s": 0.98,
+  "ok_texte": true
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "Et le dernier bloc…",
+  "entendu": "Et le dernier bloc",
+  "similarite": 1.0,
+  "parole_s": 0.65,
+  "ok_texte": true
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "Tu lui confies une tâche, il avance sans toi. Ça, c'est avec Pro.",
+  "entendu": "Tu lui confies une tâche, il avance sans toi. Ça c'est avec Pro.",
+  "similarite": 1.0,
+  "parole_s": 2.85,
+  "ok_texte": true
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "Voilà Claude à son maximum.",
+  "entendu": "Voilà Claude à son maximum.",
+  "similarite": 1.0,
+  "parole_s": 1.78,
+  "ok_texte": true
+ },
+ {
+  "id": "s11",
+  "scene": "s11",
+  "attendu": "Enregistre, et dis-moi : tu en es à combien de blocs ?",
+  "entendu": "Enregistre et dis-moi, t'en es à combien de blocs ?",
+  "similarite": 0.97,
+  "parole_s": 2.17,
+  "ok_texte": true
+ }
+]
