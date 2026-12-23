@@ -1,0 +1,325 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.4,
+ "lead": 0.05,
+ "tail": 0.05,
+ "une_prise": true,
+ "style": "Dis ce texte comme une créatrice de contenu enthousiaste qui partage une super astuce à une amie : très enjouée, dynamique, souriante, rythme vif et descriptif, du punch sur les mots forts, les petites phrases de liaison dites avec élan, et du suspense sur les points de suspension : ",
+ "_note": "Reel n°31 v5 — nouveau début, connecteurs variés, listes orales, liaisons courtes — 23/12/2026.",
+ "force_end": {},
+ "keep_tail": [],
+ "scenes": [
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Je te montre comment utiliser Claude à son plein potentiel.",
+     "cap": "Je te montre comment utiliser Claude à son plein potentiel."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06,
+   "lead_override": 0
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Toi, tu n'utilises que ça.",
+     "cap": "Toi, tu n'utilises que ça."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Une question. Une réponse.",
+     "cap": "Une question. Une réponse."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "C'est comme un smartphone… qui ne sert qu'à appeler.",
+     "cap": "C'est comme un smartphone… qui ne sert qu'à appeler."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Parce que Claude, c'est six blocs.",
+     "cap": "Parce que Claude, c'est six blocs."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Bloc deux : la mémoire.",
+     "cap": "Bloc deux : la mémoire."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Ton style, tes clients, tes prix, ta façon de répondre.",
+     "cap": "Ton style, tes clients, tes prix, ta façon de répondre."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Mais encore.",
+     "cap": "Mais encore."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Bloc trois : les connecteurs.",
+     "cap": "Bloc trois : les connecteurs."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Ton agenda, tes mails, tes fichiers, tes notes, ton équipe, tes visuels.",
+     "cap": "Ton agenda, tes mails, tes fichiers, tes notes, ton équipe, tes visuels."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Il lit. Il écrit. Directement dans tes outils.",
+     "cap": "Il lit. Il écrit. Directement dans tes outils."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Et ce n'est pas tout.",
+     "cap": "Et ce n'est pas tout."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s12",
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Bloc quatre : les skills.",
+     "cap": "Bloc quatre : les skills."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s13",
+   "sentences": [
+    {
+     "id": "s13",
+     "voice": "Une relance, un devis, un compte rendu : tu expliques une fois, il refait pareil.",
+     "cap": "Une relance, un devis, un compte rendu : tu expliques une fois, il refait pareil."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s14",
+   "sentences": [
+    {
+     "id": "s14",
+     "voice": "Encore mieux.",
+     "cap": "Encore mieux."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s15",
+   "sentences": [
+    {
+     "id": "s15",
+     "voice": "Bloc cinq : créer. Un tableau, un document, une présentation, une page.",
+     "cap": "Bloc cinq : créer. Un tableau, un document, une présentation, une page."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s16",
+   "sentences": [
+    {
+     "id": "s16",
+     "voice": "Et tout ça… c'est gratuit.",
+     "cap": "Et tout ça… c'est gratuit."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s17",
+   "sentences": [
+    {
+     "id": "s17",
+     "voice": "Et là…",
+     "cap": "Et là…"
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s18",
+   "sentences": [
+    {
+     "id": "s18",
+     "voice": "Le dernier bloc, c'est Pro.",
+     "cap": "Le dernier bloc, c'est Pro."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  },
+  {
+   "id": "s19",
+   "sentences": [
+    {
+     "id": "s19",
+     "voice": "Le bilan du lundi, la veille, le tri : il avance sans toi.",
+     "cap": "Le bilan du lundi, la veille, le tri : il avance sans toi."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s20",
+   "sentences": [
+    {
+     "id": "s20",
+     "voice": "Tu veux débloquer les cinq autres ?",
+     "cap": "Tu veux débloquer les cinq autres ?"
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.16
+  },
+  {
+   "id": "s21",
+   "sentences": [
+    {
+     "id": "s21",
+     "voice": "Commente CLAUDE, et je t'envoie la carte complète.",
+     "cap": "Commente CLAUDE, et je t'envoie la carte complète."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.06
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><base href="../../../2026-12-18_reel-notion-claude/src/"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;position:relative}
+body.puce{background:radial-gradient(700px 600px at 50% 62%,#FFE3D6 0%,transparent 70%),radial-gradient(900px 700px at 10% 20%,#DDEBFF 0%,transparent 70%),radial-gradient(900px 800px at 95% 90%,#EBDDFF 0%,transparent 70%),linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+body.unique{background:radial-gradient(900px 700px at 20% 15%,#FFD9C7 0%,transparent 70%),radial-gradient(900px 800px at 85% 60%,#BFE3FF 0%,transparent 70%),radial-gradient(800px 700px at 30% 95%,#FFC9DA 0%,transparent 70%),linear-gradient(160deg,#FFE7DB 0%,#F6E9FF 50%,#D9EEFF 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.06) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 62%,#000 0%,transparent 70%)}
+.pill{position:absolute;top:300px;left:50%;transform:translateX(-50%);background:#fff;border-radius:40px;padding:12px 28px;font-weight:900;font-size:28px;letter-spacing:1px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.08)}
+.pill b{color:#EE7B63}
+h1{position:absolute;top:372px;left:0;right:0;text-align:center;font-weight:900;font-size:96px;line-height:1.06;letter-spacing:-3.5px;color:#16151A}
+h1 .hl{background:linear-gradient(transparent 10%,#FFB9A3 10%,#FFB9A3 92%,transparent 92%);padding:0 16px;border-radius:16px;display:inline-block;white-space:nowrap;transform:rotate(-1deg)}
+#tm{position:absolute;left:150px;top:690px;width:780px;height:894px}
+.t{position:absolute;border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:12px;background:rgba(255,255,255,.55);border:1px solid rgba(120,120,160,.16)}
+.t .hd{display:flex;align-items:center;gap:12px;font:800 30px Inter;color:#9C9FAD}
+.t .ic{width:48px;height:48px;border-radius:13px;background:#E3E5EC;display:flex;align-items:center;justify-content:center}
+.t .ic img{width:30px;height:30px;filter:grayscale(1);opacity:.55}
+.t .lk{position:absolute;right:20px;bottom:18px}
+.t.on{background:#fff;border:1px solid #E6E1D8;box-shadow:0 2px 4px rgba(20,20,40,.08),0 24px 50px rgba(40,40,90,.18)}
+.t.on .hd{color:#16151A}.t.on .ic{background:#FBE8E0}.t.on .ic img{filter:none;opacity:1}
+.ln{height:12px;border-radius:6px;background:rgba(150,150,175,.16)}
+.cnt{position:absolute;left:50%;transform:translateX(-50%);top:1640px;background:#fff;border-radius:999px;padding:14px 30px;font:800 40px Inter;color:#16151A;box-shadow:0 2px 4px rgba(20,20,40,.06),0 12px 28px rgba(40,40,90,.12);white-space:nowrap}
+.cnt small{font-weight:600;color:#76736B;font-size:32px}
+.arrow{position:absolute;font:800 38px Inter;background:#16151A;color:#fff;padding:12px 24px;border-radius:999px}
+</style></head><body><div class="grid"></div><div class="pill">REFLEX<b>·</b>IA</div><h1 id="h"></h1><div id="tm"></div><div id="x"></div>
+<script>
+const v=+new URLSearchParams(location.search).get('v')||1;
+const A='assets/',E=n=>A+'emoji/'+n+'.png';
+const H={1:'Tu utilises <span class="hl">1 bloc</span><br>sur 6.',2:'Claude à son<br><span class="hl">maximum</span>.',3:'Toi, tu utilises<br><span class="hl">ça</span>.',4:'5 blocs gratuits<br><span class="hl">que tu rates</span>.'};
+document.body.className=(v===2||v===4)?'unique':'puce';
+document.getElementById('h').innerHTML=H[v];
+const S=780/960;
+const T=[[0,0,560,470,'Connecteurs',A+'gcal.png'],[560,0,400,470,'Créer',E('chart')],[0,470,330,360,'Mémoire',E('bulb')],[330,470,630,360,'Skills',E('puzzle')],[0,830,640,270,'Déléguer',E('date')],[640,830,320,270,'Discuter',A+'claude.png']];
+const LK='<svg class="lk" width="30" height="34" viewBox="0 0 24 28"><rect x="3" y="12" width="18" height="14" rx="3" fill="#B5B8C4"/><path d="M7 12V8a5 5 0 0110 0v4" fill="none" stroke="#B5B8C4" stroke-width="2.6"/></svg>';
+document.getElementById('tm').innerHTML=T.map(([x,y,w,h,n,ic])=>{const on=n==='Discuter';const g=10;
+ return `<div class="t ${on?'on':''}" style="left:${x*S+g/2}px;top:${y*S+g/2}px;width:${w*S-g}px;height:${h*S-g}px"><div class="hd"><div class="ic"><img src="${ic}"></div>${n}</div>${on?'<div style="background:#F4F2EC;border-radius:10px;padding:10px 12px;font:600 21px Inter;color:#3B3A45">Écris une relance…</div><div class="ln" style="width:80%;background:#ECE9E1"></div>':'<div class="ln" style="width:70%"></div><div class="ln" style="width:50%"></div>'+LK}</div>`}).join('');
+let x='';
+if(v===1||v===3) x+=`<div class="cnt">1/6 <small>blocs utilisés</small></div>`;
+if(v===3) x+=`<div class="arrow" style="left:${150+640*S-150}px;top:${690+830*S+80}px">toi →</div>`;
+if(v===4) x+=`<div class="cnt">5/6 <small>sont gratuits</small></div>`;
+document.getElementById('x').innerHTML=x;
+</script></body></html>

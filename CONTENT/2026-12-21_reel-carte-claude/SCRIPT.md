@@ -115,3 +115,33 @@ Voix Sadachbia, une prise (consigne « créatrice enthousiaste », coupée et v�
 
 Statuts gratuit/Pro : repris de la v3 (5 blocs gratuits, tâches planifiées = Pro). « Projets » non cité. Données d'exemple fictives (étiquette « exemple fictif » sur chaque fenêtre).
 **À prévoir pour le CTA** : la « carte complète » promise à ceux qui commentent CLAUDE (PDF ou image du treemap, envoyée en message) doit exister avant publication.
+
+## v5 (23/12/2026) — nouveau début, connecteurs variés, listes orales, liaisons courtes — `video-v5/`
+Retour de Hari : ouvrir sur « Je te montre comment utiliser Claude à son plein potentiel. Toi, tu n'utilises que ça. » ; connecteurs au-delà des mails et de Notion (liste des TYPES à l'oral, logos à l'écran) ; exemples concrets ajoutés à l'oral pour chaque bloc ; phrases très courtes avec des liaisons (« Mais encore. », « Et ce n'est pas tout. », « Encore mieux. », « Et là… »).
+Voix Sadachbia, une prise (frontières posées à la main, `voix/cut.py`), accélérée ×1,06 sauf « Et là… » et la question du CTA ; « Tu veux débloquer les cinq autres ? » refaite à part (`tts-new.py` + `pick.py`) car « cinq autres » s'entendait « cent autres ».
+Ouvertures variées : Mémoire et Déléguer s'ouvrent depuis leur tuile, Connecteurs monte par le bas, Skills s'ouvre après un clic sur la tuile, Créer glisse depuis la droite (onglets Tableau / Document / Présentation / Page qui changent sur chaque mot).
+Connecteurs montrés (tous dans le répertoire officiel, claude.com/connectors et support.claude.com, vérifiés le 23/12/2026) : Google Agenda, Gmail, Google Drive, Notion, Slack, Asana, Canva, Figma. Stripe non vérifié dans le répertoire actuel → pas cité.
+| t (s) | voix |
+|---|---|
+| 0.1 | Je te montre comment utiliser Claude à son plein potentiel. |
+| 2.5 | Toi, tu n'utilises que ça. |
+| 4.1 | Une question. Une réponse. |
+| 5.8 | C'est comme un smartphone… qui ne sert qu'à appeler. |
+| 8.2 | Parce que Claude, c'est six blocs. |
+| 10.2 | Bloc deux : la mémoire. |
+| 12.1 | Ton style, tes clients, tes prix, ta façon de répondre. |
+| 15.8 | Mais encore. |
+| 16.3 | Bloc trois : les connecteurs. |
+| 18.2 | Ton agenda, tes mails, tes fichiers, tes notes, ton équipe, tes visuels. |
+| 23.1 | Il lit. Il écrit. Directement dans tes outils. |
+| 26.5 | Et ce n'est pas tout. |
+| 27.6 | Bloc quatre : les skills. |
+| 29.2 | Une relance, un devis, un compte rendu : tu expliques une fois, il refait pareil. |
+| 34.4 | Encore mieux. |
+| 34.9 | Bloc cinq : créer. Un tableau, un document, une présentation, une page. |
+| 40.5 | Et tout ça… c'est gratuit. |
+| 42.4 | Et là… |
+| 43.0 | Le dernier bloc, c'est Pro. |
+| 44.4 | Le bilan du lundi, la veille, le tri : il avance sans toi. |
+| 48.8 | Tu veux débloquer les cinq autres ? |
+| 51.0 | Commente CLAUDE, et je t'envoie la carte complète. |
