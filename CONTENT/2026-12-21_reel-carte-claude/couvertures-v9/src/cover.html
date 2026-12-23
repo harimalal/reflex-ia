@@ -1,0 +1,105 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/CONTENT/REELS_COMMUN/couv3d/vendor/three.module.js","three/addons/":"/CONTENT/REELS_COMMUN/couv3d/vendor/addons/"}}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;position:relative;color:#16151A;
+ background:radial-gradient(900px 700px at 15% 12%,#FFD9C7 0%,transparent 70%),
+ radial-gradient(900px 800px at 88% 58%,#BFE3FF 0%,transparent 70%),
+ radial-gradient(800px 700px at 30% 98%,#FFC9DA 0%,transparent 70%),
+ linear-gradient(160deg,#FFE7DB 0%,#F6E9FF 50%,#D9EEFF 100%)}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
+.ov{position:absolute;inset:0;z-index:2}
+.pill{position:absolute;top:300px;left:50%;transform:translateX(-50%);background:#fff;border-radius:40px;padding:11px 26px;font-weight:900;font-size:26px;letter-spacing:1px;box-shadow:0 2px 6px rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.08);white-space:nowrap}
+.pill b{color:#EE7B63}
+h1{position:absolute;top:366px;left:20px;right:20px;text-align:center;font-weight:900;font-size:98px;line-height:1.04;letter-spacing:-4.5px}
+.hl{background:linear-gradient(transparent 10%,#FFB9A3 10%,#FFB9A3 92%,transparent 92%);padding:0 16px;border-radius:18px;display:inline-block;white-space:nowrap;transform:rotate(-1.2deg)}
+.sub{position:absolute;left:0;right:0;text-align:center;font-weight:800;font-size:40px;color:#3A3846;letter-spacing:-.5px}
+.sub b{color:#16151A;font-weight:900}
+.toi{position:absolute;background:#16151A;color:#fff;font-weight:900;font-size:36px;border-radius:36px;padding:12px 28px;box-shadow:0 10px 24px rgba(0,0,0,.28);white-space:nowrap;line-height:1}
+.bd{position:absolute;display:flex;align-items:center;gap:14px;background:#fff;border-radius:34px;padding:14px 22px 14px 14px;box-shadow:0 3px 8px rgba(20,10,40,.10),0 16px 32px rgba(20,10,40,.16);white-space:nowrap}
+.bd .ic{width:64px;height:64px;border-radius:24px;display:grid;place-items:center;flex:none}
+.bd .nm{font-weight:900;font-size:46px;letter-spacing:-1.2px;line-height:1;color:#16151A}
+.bd .st{display:inline-block;margin-top:9px;font-weight:900;font-size:23px;letter-spacing:.6px;border-radius:12px;padding:6px 13px;line-height:1}
+.st.me{background:#16151A;color:#fff;margin-left:8px}.st.free{background:#CDEFDD;color:#0E7A47}.st.pro{background:#16151A;color:#fff}
+.bd.stack{flex-direction:column;gap:9px;padding:18px 24px 18px;text-align:center}
+.bd.stack .st{margin-top:7px}
+.bd.big{padding:12px 28px 12px 12px;gap:14px;border-radius:40px}
+.bd.big .ic{width:62px;height:62px;border-radius:21px}
+.bd.big .nm{font-size:50px;letter-spacing:-1.4px;color:#16151A}
+.bd.big .st{font-size:26px}
+</style></head><body>
+<canvas id="c"></canvas>
+<div class="ov" id="ov"><div class="pill">REFLEX<b>·</b>IA &nbsp;·&nbsp; N°31</div></div>
+<script type="module">
+import {THREE,V,stage,mat,fonts,tex,img,rr,ICON,padlock,shadowify,done,RoundedBoxGeometry,fit} from '/CONTENT/REELS_COMMUN/couv3d/lib.js';
+await fonts();
+const claude=await img('/CONTENT/REELS_COMMUN/couv3d/claude.png');
+const ov=document.getElementById('ov');
+function whiteLogo(g,x,y,s){const c=document.createElement('canvas');c.width=c.height=s;const q=c.getContext('2d');q.drawImage(claude,0,0,s,s);q.globalCompositeOperation='source-in';q.fillStyle='#fff';q.fillRect(0,0,s,s);g.drawImage(c,x,y);}
+const SC=110; // pixels de texture par unité
+// treemap 10 x 12 : [clé, x0, z0, w, d]
+const CELLS=[
+ {k:'mem', n:'Mémoire',     c:'#7B5CF0',ic:'#ECE5FF',tone:'#E6DEFF',x:0,z:0,w:4.4,d:2.8,h:.75,t:'free',ax:2.2,az:1.85},
+ {k:'plug',n:'Connecteurs', c:'#2F6FE4',ic:'#DDEAFF',tone:'#D9E8FF',x:4.4,z:0,w:5.6,d:2.8,h:1.0,t:'free',ax:7.4,az:1.75},
+ {k:'skill',n:'Skills',     c:'#1FA463',ic:'#D6F3E3',tone:'#D3F1E1',x:0,z:2.8,w:3,d:4.4,h:1.0,t:'free',ax:1.5,az:5.5,stack:1},
+ {k:'make',n:'Créer',       c:'#D9901A',ic:'#FFEBC7',tone:'#FFEBC7',x:7,z:2.8,w:3,d:4.4,h:.75,t:'free',ax:8.5,az:5.3,stack:1},
+ {k:'chat',n:'Discuter',    c:'#E8765C',ic:'#FDE3DB',tone:'#FFF6F2',x:0,z:7.2,w:5.2,d:2.8,h:1.3,t:'use',ax:2.2,az:8.7},
+ {k:'clock',n:'Déléguer',   c:'#3B3848',ic:'#E4E3EC',tone:'#E2E1EA',x:5.2,z:7.2,w:4.8,d:2.8,h:.6,t:'pro',ax:7.6,az:8.7},
+ {k:'claude',n:'Claude',    c:'#E8765C',x:3,z:2.8,w:4,d:4.4,h:2.1,t:'core',ax:5.6,az:6.3},
+];
+const GAP=.14, CX=5, CZ=5;
+function faceTex(b){const W=Math.round((b.w-GAP*2)*SC),H=Math.round((b.d-GAP*2)*SC);
+ return tex(W*2,H*2,(g)=>{g.scale(2,2);if(b.t==='core'){const s=Math.round(Math.min(W,H)*.62);whiteLogo(g,(W-s)/2,(H-s)/2,s);}});}
+const params={
+ 1:{fov:24,cam:[0.8,15.5,12.5],rotY:-0.20,frame:[78,800,1020,1600]},
+ 2:{fov:28,cam:[-5.5,15.5,11.5],rotY:0.0,frame:[0,780,1080,1610]},
+ 3:{fov:22,cam:[0.5,18,9.5],rotY:0.14,frame:[0,790,1080,1600]},
+}[V];
+const S=stage({canvas:document.getElementById('c'),fov:params.fov,cam:params.cam,look:[0,0,0],light:[-5,16,8],shadowSize:12});
+const {scene,camera}=S;
+const board=new THREE.Group();scene.add(board);
+// socle fin sous le treemap
+const plate=shadowify(new THREE.Mesh(new RoundedBoxGeometry(10.5,.18,10.5,6,.12),mat.satin('#FBF8FF',{roughness:.5})));plate.position.set(0,.09,0);board.add(plate);
+const locks=[];
+CELLS.forEach(b=>{
+ const w=b.w-GAP*2,d=b.d-GAP*2;const x=b.x+b.w/2-CX,z=b.z+b.d/2-CZ;
+ let material;
+ if(b.t==='core')material=mat.satin('#E8765C',{clearcoat:1,roughness:.28});
+ else if(b.t==='use')material=mat.satin('#FFFFFF',{clearcoat:.8,roughness:.3});
+ else material=mat.matte(b.tone,{roughness:.62});
+ const m=shadowify(new THREE.Mesh(new RoundedBoxGeometry(w,b.h,d,8,.2),material));m.position.set(x,.18+b.h/2,z);board.add(m);
+ const top=new THREE.Mesh(new THREE.PlaneGeometry(w-.1,d-.1),new THREE.MeshBasicMaterial({map:faceTex(b),transparent:true,toneMapped:false}));
+ top.rotation.x=-Math.PI/2;top.position.set(x,.18+b.h+.004,z);board.add(top);
+ if(b.t==='free'||b.t==='pro'){const l=padlock(2.4,b.t==='pro'?'#16151A':'#3B3848');l.position.set(x+w/2-.8,.18+b.h,z-d/2+.45);l.rotation.y=-.2;board.add(l);locks.push(l);}
+ if(b.t==='core'){ // léger rebord brillant : bloc central plus haut déjà ; ombre portée via lumière
+ }
+});
+board.rotation.y=params.rotY;
+fit(camera,[plate],params.frame,new THREE.Vector3(0,.5,0));
+S.render();
+const proj=(v)=>{const p=new THREE.Vector3(...v).applyMatrix4(board.matrixWorld).project(camera);return [(p.x+1)/2*1080,(1-p.y)/2*1920];};
+const svg=(k,c,sz=44)=>`<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="${c}" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[k]}"/></svg>`;
+const add=h=>{const t=document.createElement('div');t.innerHTML=h;const n=t.firstElementChild;ov.appendChild(n);return n;};
+const info={};
+CELLS.forEach(b=>{
+ const y=.18+b.h, ax=b.ax-CX, az=b.az-CZ, hw=(b.w-GAP*2)/2;
+ const [cx,cy]=b.t==='core'?proj([ax,.18+b.h*.5,(b.z+b.d-GAP+.02)-CZ]):proj([ax,y,az]);
+ const [l0]=proj([ax-hw,y,az]),[r0]=proj([ax+hw,y,az]);
+ const avail=Math.abs(r0-l0)*.94;
+ const st=b.t==='pro'?'<span class="st pro">PRO</span>':'<span class="st free">GRATUIT</span>'+(b.t==='use'?'<span class="st me">← toi</span>':'');
+ let html;
+ if(b.t==='core')html=`<div class="bd big"><div class="ic" style="background:#FDE3DB"><img src="/CONTENT/REELS_COMMUN/couv3d/claude.png" width="44" height="44"></div><div class="nm">Claude</div></div>`;
+ else{const ic=`<div class="ic" style="background:${b.ic}">${svg(b.k,b.c)}</div>`;
+  html=b.stack?`<div class="bd stack">${ic}<div><div class="nm">${b.n}</div>${st}</div></div>`:`<div class="bd">${ic}<div><div class="nm">${b.n}</div>${st}</div></div>`;}
+ let n=add(html);n.style.left='0px';n.style.top='0px';let w0=n.getBoundingClientRect().width;
+ if(!b.stack&&b.t!=='core'&&avail/w0<.8){n.remove();const ic=`<div class="ic" style="background:${b.ic}">${svg(b.k,b.c)}</div>`;n=add(`<div class="bd stack">${ic}<div><div class="nm">${b.n}</div>${st}</div></div>`);w0=n.getBoundingClientRect().width;}
+ const k=Math.max(.9,Math.min(1.08,avail/w0));
+ n.style.left=cx+'px';n.style.top=cy+'px';n.style.transform=`translate(-50%,-50%) scale(${k})`;
+ info[b.k]={cx,cy,k,h:n.getBoundingClientRect().height,w:n.getBoundingClientRect().width};
+ console.log('badge',b.n,'k=',k.toFixed(2),'font=',(52*k).toFixed(0));
+});
+if(V===1)ov.insertAdjacentHTML('beforeend',`<h1>Claude, c'est 6 blocs.<br><span class="hl">Tu en utilises 1</span></h1><div class="sub" style="top:1600px">Les <b>5 autres</b> t'attendent.</div>`);
+if(V===2)ov.insertAdjacentHTML('beforeend',`<h1>Débloque<br><span class="hl">tout le potentiel</span><br>de Claude</h1><div class="sub" style="top:1610px"><b>6 blocs.</b> Tu n'en ouvres qu'un.</div>`);
+if(V===3)ov.insertAdjacentHTML('beforeend',`<h1><span class="hl">5 blocs gratuits.</span><br>Tu en ouvres 1.</h1><div class="sub" style="top:1600px">Le 6<sup>e</sup> est Pro. Les autres, <b>tu passes à côté.</b></div>`);
+done(S.render);
+</script></body></html>
