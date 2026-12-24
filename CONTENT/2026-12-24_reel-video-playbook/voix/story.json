@@ -1,0 +1,254 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.0,
+ "lead": 0.04,
+ "tail": 0.04,
+ "une_prise": true,
+ "style": "Dis ce texte comme une créatrice de contenu enthousiaste qui partage une super astuce : très enjouée, dynamique, souriante, rythme vif et net, avec une courte pause entre chaque phrase : ",
+ "_note": "Reel n°35 — le skill video-playbook — 24/12/2026. Une prise unique.",
+ "scenes": [
+  {
+   "id": "b0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Tu prends encore des notes devant YouTube ?",
+     "cap": "Tu prends encore des notes devant YouTube?",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Moi, je colle juste le lien.",
+     "cap": "Moi, je colle juste le lien.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Et Claude me rend ça.",
+     "cap": "Et Claude me rend ça.",
+     "hold": 1.3
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Un vrai playbook. Une page par thème.",
+     "cap": "Un vrai playbook. Une page par thème.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Près de deux heures de vidéo, transformées en fiche de révision de pro.",
+     "cap": "Près de deux heures de vidéo, transformées en fiche de révision de pro.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Regarde. La carte de tout ce qu'il y a dedans.",
+     "cap": "Regarde. La carte de tout ce qu'il y a dedans.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "La méthode, transposée à ton métier : freelance, e-commerce, SaaS, formation.",
+     "cap": "La méthode, transposée à ton métier : freelance, e-commerce, SaaS, formation.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Mais encore.",
+     "cap": "Mais encore.",
+     "hold": 0.9
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Des schémas. Partout.",
+     "cap": "Des schémas. Partout.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Les outils avec leurs prix, les pièges, les hacks.",
+     "cap": "Les outils avec leurs prix, les pièges, les hacks.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Encore mieux.",
+     "cap": "Encore mieux.",
+     "hold": 0.9
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Tu passes sur un mot technique : la définition s'affiche.",
+     "cap": "Tu passes sur un mot technique : la définition s'affiche.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b12",
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "Et à la fin, les pépites : à chaque fois, le geste à faire demain.",
+     "cap": "Et à la fin, les pépites : à chaque fois, le geste à faire demain.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b13",
+   "sentences": [
+    {
+     "id": "s13",
+     "voice": "J'en ai déjà cinq, dans ma bibliothèque.",
+     "cap": "J'en ai déjà 5, dans ma bibliothèque.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b14",
+   "sentences": [
+    {
+     "id": "s14",
+     "voice": "Tu veux la voir ?",
+     "cap": "Tu veux la voir?",
+     "hold": 1.0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.22
+  },
+  {
+   "id": "b15",
+   "sentences": [
+    {
+     "id": "s15",
+     "voice": "Commente playbook, et je t'envoie le lien.",
+     "cap": "Commente PLAYBOOK, et je t'envoie le lien.",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 2.4
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°35 « le skill video-playbook » (24/12/2026). Rendu mixte : vraies captures des playbooks publiés (dépôt worthit,
+  app/playbooks, servis en local ; seules les miniatures YouTube des créateurs sont masquées) + 4 plans dessinés en flat premium
+  (notes, lien collé, vidéo → fiche, commentaire). Titre court en haut, sous-titres karaoké en bas. Source : build_story.py.
+-->
+<style>
+@font-face{font-family:Inter;src:local('Inter')}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#16151A;position:relative;
+ background:radial-gradient(700px 600px at 60% 52%,#FFE3D6 0%,transparent 70%),
+ radial-gradient(900px 700px at 8% 18%,#DDEBFF 0%,transparent 70%),
+ radial-gradient(900px 800px at 95% 92%,#EBDDFF 0%,transparent 70%),
+ linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.06) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 55%,#000 0%,transparent 72%)}
+#stage{position:absolute;inset:0}
+.ttl{position:absolute;left:20px;right:20px;top:120px;height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:88px;line-height:1.04;letter-spacing:-3.4px;z-index:30}
+.mk{position:relative;z-index:0;display:inline-block;white-space:nowrap}
+.mk:before{content:'';position:absolute;z-index:-1;left:-8px;right:-8px;top:.1em;bottom:-.02em;border-radius:7px 12px 8px 13px;background:#FFCDBD;transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.card{position:absolute;left:40px;top:330px;width:1000px;height:1271px;border-radius:30px;background:#F6F5F1;overflow:hidden;z-index:20;border:1px solid rgba(20,20,40,.07);
+ box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(20,20,40,.06),0 24px 48px -16px rgba(40,40,90,.28),0 60px 90px -40px rgba(40,40,90,.22)}
+.card img{position:absolute;left:0;top:0;width:1000px;height:auto;display:block;transform-origin:50% 0}
+#sub{position:absolute;left:30px;top:1650px;width:1020px;height:104px;display:none;align-items:center;justify-content:center;white-space:nowrap;font:900 54px/1 Inter;letter-spacing:-.02em;color:#fff;z-index:60}
+#sub .in{display:flex;align-items:center;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:16px;margin:0 .07em}#sub span.on{background:#FFCDBD;color:#16151A}
+
+.card.flat{background:#FBFAF7}
+.fl{position:absolute;inset:0;font-family:Inter,sans-serif;color:#1C1B22}
+.pnl{position:absolute;background:#fff;border-radius:26px;border:1px solid #ECE8E0;box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(30,30,60,.05),0 18px 40px -18px rgba(40,40,90,.22)}
+.lbl{font:700 22px/1 'Inter';letter-spacing:.14em;text-transform:uppercase;color:#8C8A97}
+.mono{font-family:'JetBrains Mono','DejaVu Sans Mono',monospace}
+.fic{position:absolute;font-size:22px;color:#A3A0AC;letter-spacing:.02em}
+</style></head><body>
+<div class="grid"></div><div id="stage"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const SH={"total": 40.21, "xf": 0.14, "shots": [{"id": "notes", "t0": 0, "t1": 1.61, "type": "flat", "flat": "notes", "src": "Dessin : vidéo longue + carnet de notes"}, {"id": "lien", "t0": 1.61, "t1": 2.97, "type": "flat", "flat": "lien", "src": "Dessin : un lien YouTube collé dans Claude (déclencheur du skill video-playbook, SKILL.md)"}, {"id": "accueil", "t0": 2.97, "t1": 4.57, "type": "zoom", "img": "ea_top.png", "z": 0.035, "src": "Playbook « L'entreprise autonome », accueil (worthit/app/playbooks)"}, {"id": "toc", "t0": 4.57, "t1": 7.24, "type": "zoom", "img": "ea_toc.png", "z": 0.04, "src": "Même playbook, menu « Toutes les pages » ouvert"}, {"id": "fiche", "t0": 7.24, "t1": 10.98, "type": "flat", "flat": "fiche", "src": "Dessin : vidéo (horodatages jusqu'à 1:55:14) → playbook de 14 pages et 17 schémas (fichier publié)"}, {"id": "carte", "t0": 10.98, "t1": 13.92, "type": "zoom", "img": "ea_map.png", "z": 0.04, "src": "Carte interactive de la page d'accueil"}, {"id": "table", "t0": 13.92, "t1": 18.82, "type": "pan", "img": "c_table4.png", "x0": 0, "x1": 0, "y0": 0, "y1": 0, "z": 0.05, "src": "Page « La méthode transposable », tableau des huit éléments par métier"}, {"id": "schemas", "t0": 18.82, "t1": 21.37, "type": "swap", "imgs": [["c_boucle.png", 0], ["c_prod.png", 0.92], ["c_acq.png", 1.73]], "src": "Schémas réels : la boucle (méthode), le pipeline (production par agents), le lead magnet (acquisition)"}, {"id": "outils", "t0": 21.37, "t1": 24.59, "type": "swap", "imgs": [["hack_seo-geo.png", 0], ["saas_outil.png", 1.22], ["hack_saas-rentable.png", 2.25]], "src": "Tableau d'outils avec prix (SEO et GEO), calculateur (SaaS rentable), encadré hack (SaaS rentable)"}, {"id": "def", "t0": 24.59, "t1": 28.37, "type": "zoom", "img": "ea_def.png", "z": 0.16, "ox": "22%", "oy": "18%", "src": "Infobulle du lexique au survol du mot « agents »"}, {"id": "pepites", "t0": 28.37, "t1": 32.64, "type": "pan", "img": "ea_pepites_tall.png", "y0": 0, "y1": 1500, "src": "Page « Pépites »"}, {"id": "biblio", "t0": 32.64, "t1": 34.63, "type": "pan", "img": "lib_tall.png", "y0": 0, "y1": 700, "src": "Bibliothèque « OpenSource | The Playbooks » (5 playbooks)"}, {"id": "accueils", "t0": 34.63, "t1": 35.93, "type": "swap", "imgs": [["acc_saas-rentable.png", 0], ["acc_seo-geo.png", 0.32], ["acc_premiers-clients.png", 0.64], ["acc_communaute-apify.png", 0.96]], "src": "Accueils de 4 autres playbooks"}, {"id": "cta", "t0": 35.93, "t1": 40.21, "type": "flat", "flat": "cta", "src": "Dessin : commentaire « PLAYBOOK » → lien envoyé en message"}], "captions": [{"t0": 0.0, "t1": 1.61, "text": "Tu prends encore des notes ?", "hl": "notes"}, {"t0": 1.61, "t1": 2.97, "text": "Je colle juste le lien", "hl": "lien"}, {"t0": 2.97, "t1": 4.57, "text": "Claude me rend ça", "hl": "ça"}, {"t0": 4.57, "t1": 7.24, "text": "Une page par thème", "hl": "thème"}, {"t0": 7.24, "t1": 10.98, "text": "2 h de vidéo = 1 fiche", "hl": "fiche"}, {"t0": 10.98, "t1": 13.92, "text": "La carte de tout", "hl": "carte"}, {"t0": 13.92, "t1": 18.82, "text": "Transposé à ton métier", "hl": "métier"}, {"t0": 18.82, "t1": 20.02, "text": "Mais encore.", "hl": "encore."}, {"t0": 20.02, "t1": 21.37, "text": "Des schémas partout", "hl": "schémas"}, {"t0": 21.37, "t1": 24.59, "text": "Outils, pièges, hacks", "hl": "hacks"}, {"t0": 24.59, "t1": 25.79, "text": "Encore mieux.", "hl": "mieux."}, {"t0": 25.79, "t1": 28.37, "text": "Survole : la définition", "hl": "définition"}, {"t0": 28.37, "t1": 32.64, "text": "Le geste à faire demain", "hl": "demain"}, {"t0": 32.64, "t1": 34.63, "text": "5 playbooks déjà faits", "hl": "5"}, {"t0": 34.63, "t1": 35.93, "text": "Tu veux la voir ?", "hl": "voir"}, {"t0": 35.93, "t1": 40.21, "text": "Commente PLAYBOOK", "hl": "PLAYBOOK"}]}, TL={"total": 40.21, "scenes": [{"id": "b0", "bg": "#fff", "caption": true, "start": 0.0, "end": 1.61, "sent": [{"id": "s0", "voice": "Tu prends encore des notes devant YouTube ?", "cap": "Tu prends encore des notes devant YouTube?", "start": 0.04, "end": 1.35, "words": [{"w": "Tu", "t0": 0.04, "t1": 0.2}, {"w": "prends", "t0": 0.2, "t1": 0.36}, {"w": "encore", "t0": 0.36, "t1": 0.58}, {"w": "des", "t0": 0.58, "t1": 0.63}, {"w": "notes", "t0": 0.58, "t1": 0.72}, {"w": "devant", "t0": 0.72, "t1": 0.96}, {"w": "YouTube?", "t0": 0.96, "t1": 1.34}]}]}, {"id": "b1", "bg": "#fff", "caption": true, "start": 1.61, "end": 2.97, "sent": [{"id": "s1", "voice": "Moi, je colle juste le lien.", "cap": "Moi, je colle juste le lien.", "start": 1.65, "end": 2.71, "words": [{"w": "Moi,", "t0": 1.65, "t1": 1.9}, {"w": "je", "t0": 1.9, "t1": 2.03}, {"w": "colle", "t0": 2.03, "t1": 2.2}, {"w": "juste", "t0": 2.2, "t1": 2.39}, {"w": "le", "t0": 2.39, "t1": 2.56}, {"w": "lien.", "t0": 2.56, "t1": 2.7}]}]}, {"id": "b2", "bg": "#fff", "caption": true, "start": 2.97, "end": 4.57, "sent": [{"id": "s2", "voice": "Et Claude me rend ça.", "cap": "Et Claude me rend ça.", "start": 3.01, "end": 3.82, "words": [{"w": "Et", "t0": 3.01, "t1": 3.2}, {"w": "Claude", "t0": 3.2, "t1": 3.36}, {"w": "me", "t0": 3.36, "t1": 3.48}, {"w": "rend", "t0": 3.48, "t1": 3.58}, {"w": "ça.", "t0": 3.58, "t1": 3.81}]}]}, {"id": "b3", "bg": "#fff", "caption": true, "start": 4.57, "end": 7.24, "sent": [{"id": "s3", "voice": "Un vrai playbook. Une page par thème.", "cap": "Un vrai playbook. Une page par thème.", "start": 4.61, "end": 6.98, "words": [{"w": "Un", "t0": 4.61, "t1": 4.89}, {"w": "vrai", "t0": 4.89, "t1": 5.09}, {"w": "playbook.", "t0": 5.09, "t1": 5.46}, {"w": "Une", "t0": 6.2, "t1": 6.36}, {"w": "page", "t0": 6.36, "t1": 6.55}, {"w": "par", "t0": 6.55, "t1": 6.72}, {"w": "thème.", "t0": 6.72, "t1": 6.97}]}]}, {"id": "b4", "bg": "#fff", "caption": true, "start": 7.24, "end": 10.98, "sent": [{"id": "s4", "voice": "Près de deux heures de vidéo, transformées en fiche de révision de pro.", "cap": "Près de deux heures de vidéo, transformées en fiche de révision de pro.", "start": 7.28, "end": 10.72, "words": [{"w": "Près", "t0": 7.28, "t1": 7.45}, {"w": "de", "t0": 7.45, "t1": 7.73}, {"w": "deux", "t0": 7.73, "t1": 7.9}, {"w": "heures", "t0": 7.9, "t1": 8.05}, {"w": "de", "t0": 8.05, "t1": 8.15}, {"w": "vidéo,", "t0": 8.15, "t1": 8.65}, {"w": "transformées", "t0": 8.86, "t1": 9.27}, {"w": "en", "t0": 9.27, "t1": 9.62}, {"w": "fiche", "t0": 9.62, "t1": 9.8}, {"w": "de", "t0": 9.8, "t1": 9.92}, {"w": "révision", "t0": 9.92, "t1": 10.36}, {"w": "de", "t0": 10.36, "t1": 10.5}, {"w": "pro.", "t0": 10.5, "t1": 10.71}]}]}, {"id": "b5", "bg": "#fff", "caption": true, "start": 10.98, "end": 13.92, "sent": [{"id": "s5", "voice": "Regarde. La carte de tout ce qu'il y a dedans.", "cap": "Regarde. La carte de tout ce qu'il y a dedans.", "start": 11.02, "end": 13.66, "words": [{"w": "Regarde.", "t0": 11.02, "t1": 11.39}, {"w": "La", "t0": 12.44, "t1": 12.62}, {"w": "carte", "t0": 12.62, "t1": 12.79}, {"w": "de", "t0": 12.79, "t1": 12.84}, {"w": "tout", "t0": 12.79, "t1": 12.88}, {"w": "ce", "t0": 12.88, "t1": 13.12}, {"w": "qu'il", "t0": 13.12, "t1": 13.31}, {"w": "y", "t0": 13.31, "t1": 13.42}, {"w": "a", "t0": 13.42, "t1": 13.47}, {"w": "dedans.", "t0": 13.42, "t1": 13.65}]}]}, {"id": "b6", "bg": "#fff", "caption": true, "start": 13.92, "end": 18.82, "sent": [{"id": "s6", "voice": "La méthode, transposée à ton métier : freelance, e-commerce, SaaS, formation.", "cap": "La méthode, transposée à ton métier : freelance, e-commerce, SaaS, formation.", "start": 13.96, "end": 18.56, "words": [{"w": "La", "t0": 13.96, "t1": 14.07}, {"w": "méthode,", "t0": 14.07, "t1": 14.7}, {"w": "transposée", "t0": 14.7, "t1": 15.18}, {"w": "à", "t0": 15.18, "t1": 15.47}, {"w": "ton", "t0": 15.47, "t1": 16.05}, {"w": "métier", "t0": 16.05, "t1": 16.42}, {"w": ":", "t0": 16.42, "t1": 16.73}, {"w": "freelance,", "t0": 16.73, "t1": 17.26}, {"w": "e-commerce,", "t0": 17.46, "t1": 17.9}, {"w": "SaaS,", "t0": 18.11, "t1": 18.31}, {"w": "formation.", "t0": 18.31, "t1": 18.55}]}]}, {"id": "b7", "bg": "#fff", "caption": true, "start": 18.82, "end": 20.02, "sent": [{"id": "s7", "voice": "Mais encore.", "cap": "Mais encore.", "start": 18.86, "end": 19.33, "words": [{"w": "Mais", "t0": 18.86, "t1": 18.97}, {"w": "encore.", "t0": 18.97, "t1": 19.31}]}]}, {"id": "b8", "bg": "#fff", "caption": true, "start": 20.02, "end": 21.37, "sent": [{"id": "s8", "voice": "Des schémas. Partout.", "cap": "Des schémas. Partout.", "start": 20.06, "end": 21.11, "words": [{"w": "Des", "t0": 20.06, "t1": 20.16}, {"w": "schémas.", "t0": 20.16, "t1": 20.58}, {"w": "Partout.", "t0": 20.8, "t1": 21.1}]}]}, {"id": "b9", "bg": "#fff", "caption": true, "start": 21.37, "end": 24.59, "sent": [{"id": "s9", "voice": "Les outils avec leurs prix, les pièges, les hacks.", "cap": "Les outils avec leurs prix, les pièges, les hacks.", "start": 21.41, "end": 24.33, "words": [{"w": "Les", "t0": 21.41, "t1": 21.58}, {"w": "outils", "t0": 21.58, "t1": 22.15}, {"w": "avec", "t0": 22.15, "t1": 22.4}, {"w": "leurs", "t0": 22.4, "t1": 22.62}, {"w": "prix,", "t0": 22.62, "t1": 22.77}, {"w": "les", "t0": 23.15, "t1": 23.36}, {"w": "pièges,", "t0": 23.36, "t1": 23.66}, {"w": "les", "t0": 23.92, "t1": 24.21}, {"w": "hacks.", "t0": 24.21, "t1": 24.32}]}]}, {"id": "b10", "bg": "#fff", "caption": true, "start": 24.59, "end": 25.79, "sent": [{"id": "s10", "voice": "Encore mieux.", "cap": "Encore mieux.", "start": 24.63, "end": 25.06, "words": [{"w": "Encore", "t0": 24.63, "t1": 24.77}, {"w": "mieux.", "t0": 24.77, "t1": 25.05}]}]}, {"id": "b11", "bg": "#fff", "caption": true, "start": 25.79, "end": 28.37, "sent": [{"id": "s11", "voice": "Tu passes sur un mot technique : la définition s'affiche.", "cap": "Tu passes sur un mot technique : la définition s'affiche.", "start": 25.83, "end": 28.11, "words": [{"w": "Tu", "t0": 25.83, "t1": 26.12}, {"w": "passes", "t0": 26.12, "t1": 26.17}, {"w": "sur", "t0": 26.12, "t1": 26.3}, {"w": "un", "t0": 26.3, "t1": 26.35}, {"w": "mot", "t0": 26.3, "t1": 26.42}, {"w": "technique", "t0": 26.42, "t1": 26.58}, {"w": ":", "t0": 26.58, "t1": 26.8}, {"w": "la", "t0": 27.09, "t1": 27.26}, {"w": "définition", "t0": 27.26, "t1": 27.87}, {"w": "s'affiche.", "t0": 27.87, "t1": 28.1}]}]}, {"id": "b12", "bg": "#fff", "caption": true, "start": 28.37, "end": 32.64, "sent": [{"id": "s12", "voice": "Et à la fin, les pépites : à chaque fois, le geste à faire demain.", "cap": "Et à la fin, les pépites : à chaque fois, le geste à faire demain.", "start": 28.41, "end": 32.38, "words": [{"w": "Et", "t0": 28.41, "t1": 28.54}, {"w": "à", "t0": 28.54, "t1": 28.7}, {"w": "la", "t0": 28.7, "t1": 28.75}, {"w": "fin,", "t0": 28.7, "t1": 28.84}, {"w": "les", "t0": 29.4, "t1": 29.61}, {"w": "pépites", "t0": 29.61, "t1": 29.9}, {"w": ":", "t0": 29.9, "t1": 30.01}, {"w": "à", "t0": 30.67, "t1": 30.83}, {"w": "chaque", "t0": 30.83, "t1": 31.05}, {"w": "fois,", "t0": 31.05, "t1": 31.22}, {"w": "le", "t0": 31.51, "t1": 31.68}, {"w": "geste", "t0": 31.68, "t1": 31.86}, {"w": "à", "t0": 31.86, "t1": 31.91}, {"w": "faire", "t0": 31.86, "t1": 32.02}, {"w": "demain.", "t0": 32.02, "t1": 32.37}]}]}, {"id": "b13", "bg": "#fff", "caption": true, "start": 32.64, "end": 34.63, "sent": [{"id": "s13", "voice": "J'en ai déjà cinq, dans ma bibliothèque.", "cap": "J'en ai déjà 5, dans ma bibliothèque.", "start": 32.68, "end": 34.37, "words": [{"w": "J'en", "t0": 32.68, "t1": 32.91}, {"w": "ai", "t0": 32.91, "t1": 33.01}, {"w": "déjà", "t0": 33.01, "t1": 33.26}, {"w": "5,", "t0": 33.26, "t1": 33.5}, {"w": "dans", "t0": 33.67, "t1": 33.83}, {"w": "ma", "t0": 33.83, "t1": 33.98}, {"w": "bibliothèque.", "t0": 33.98, "t1": 34.36}]}]}, {"id": "b14", "bg": "#fff", "caption": true, "start": 34.63, "end": 35.93, "sent": [{"id": "s14", "voice": "Tu veux la voir ?", "cap": "Tu veux la voir?", "start": 34.67, "end": 35.08, "words": [{"w": "Tu", "t0": 34.67, "t1": 34.72}, {"w": "veux", "t0": 34.7, "t1": 34.9}, {"w": "la", "t0": 34.9, "t1": 34.95}, {"w": "voir?", "t0": 34.9, "t1": 35.07}]}]}, {"id": "b15", "bg": "#fff", "caption": true, "start": 35.93, "end": 40.21, "sent": [{"id": "s15", "voice": "Commente playbook, et je t'envoie le lien.", "cap": "Commente PLAYBOOK, et je t'envoie le lien.", "start": 35.97, "end": 37.77, "words": [{"w": "Commente", "t0": 35.97, "t1": 36.51}, {"w": "PLAYBOOK,", "t0": 36.51, "t1": 36.74}, {"w": "et", "t0": 37.02, "t1": 37.14}, {"w": "je", "t0": 37.14, "t1": 37.27}, {"w": "t'envoie", "t0": 37.27, "t1": 37.32}, {"w": "le", "t0": 37.27, "t1": 37.55}, {"w": "lien.", "t0": 37.55, "t1": 37.76}]}]}]};
+const TOTAL=SH.total, XF=SH.xf, SC=1;
+const cl=x=>Math.max(0,Math.min(1,x)), P=(t,a,d)=>cl((t-a)/d), eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+
+const STAR=(sz,col)=>{let r='';for(let i=0;i<12;i++){const a=i*Math.PI/6;r+=`<line x1="${(50+12*Math.cos(a)).toFixed(1)}" y1="${(50+12*Math.sin(a)).toFixed(1)}" x2="${(50+40*Math.cos(a)).toFixed(1)}" y2="${(50+40*Math.sin(a)).toFixed(1)}"/>`;}
+  return `<svg width="${sz}" height="${sz}" viewBox="0 0 100 100" stroke="${col||'#D97757'}" stroke-width="11" stroke-linecap="round">${r}</svg>`;};
+const CUR=(x,y,c)=>`<svg style="position:absolute;left:${x}px;top:${y}px;transform:scale(${1-.12*c});transform-origin:0 0" width="44" height="56" viewBox="0 0 22 28"><path d="M2 2v20l5.2-4.8 3.6 8 3.4-1.5-3.6-7.8H18z" fill="#1C1B22" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+const WAVE=(x,y,p)=>p<=0||p>=1?'':`<div style="position:absolute;left:${x-60*p}px;top:${y-60*p}px;width:${120*p}px;height:${120*p}px;border-radius:50%;border:3px solid rgba(217,119,87,${(.7*(1-p)).toFixed(2)})"></div>`;
+const ICO={
+ play:(c)=>`<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l5.5-3.5z"/></svg>`,
+ pen:(c)=>`<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/></svg>`,
+ pages:(c)=>`<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linejoin="round"><rect x="6" y="3" width="13" height="16" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h10"/><path d="M9 8h7M9 11h7M9 14h4"/></svg>`,
+ check:(c)=>`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`,
+ msg:(c)=>`<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>`,
+};
+const FLAT={
+ notes(L,D){ // vidéo longue qui défile + carnet où l'on recopie à la main
+   const prog=.18+.05*cl(L/D), ln=[0,1,2,3,4].map(i=>{const p=eo(P(L,.1+i*.24,.42));return `<path d="M60 ${120+i*66} q 60 -14 120 0 t 120 0 t 120 0 t 120 0" pathLength="1" stroke-dasharray="1" stroke-dashoffset="${(1-p).toFixed(3)}"/>`;}).join('');
+   return `<div class="fl"><div class="pnl" style="left:70px;top:80px;width:860px;height:470px;overflow:hidden">
+     <div style="position:absolute;inset:0;background:linear-gradient(160deg,#E8EEF9,#EEE6F8)"></div>
+     <div style="position:absolute;left:398px;top:150px">${ICO.play('#6C6A86')}</div>
+     <div style="position:absolute;left:40px;right:40px;bottom:58px;height:10px;border-radius:5px;background:#D7DCE8"><div style="width:${(prog*100).toFixed(1)}%;height:100%;border-radius:5px;background:#D97757"></div></div>
+     <div class="mono" style="position:absolute;left:40px;bottom:16px;font-size:26px;color:#5D5B70">${Math.floor(prog*115)}:${String(Math.floor((prog*6900)%60)).padStart(2,'0')} / 1:55:14</div></div>
+    <div class="pnl" style="left:110px;top:600px;width:780px;height:560px;background:#FFFDF6">
+     <div style="position:absolute;left:44px;top:34px;display:flex;align-items:center;gap:14px">${ICO.pen('#8C8A97')}<span class="lbl">Mes notes · page 3</span></div>
+     <svg style="position:absolute;left:0;top:0" width="780" height="560" fill="none" stroke="#3A3845" stroke-width="5" stroke-linecap="round">${ln}</svg></div></div>`; },
+ lien(L,D){ const url='youtube.com/watch?v=…', n=Math.round(url.length*eo(P(L,.05,.62))), click=P(L,.86,.4), done=eo(P(L,1.0,.3));
+   return `<div class="fl"><div class="lbl" style="position:absolute;left:70px;top:300px">Tu colles le lien</div><div class="pnl" style="left:60px;top:350px;width:880px;height:250px">
+     <div style="position:absolute;left:36px;top:34px;display:flex;align-items:center;gap:16px">${STAR(42)}<span style="font:600 30px Inter;color:#8C8A97">Claude</span></div>
+     <div class="mono" style="position:absolute;left:36px;top:126px;font-size:42px;color:#1C1B22">${url.slice(0,n)}<span style="opacity:${n<url.length?1:0}">|</span></div>
+     <div style="position:absolute;right:30px;bottom:28px;width:64px;height:64px;border-radius:18px;background:${click>0?'#C9674A':'#D97757'};display:flex;align-items:center;justify-content:center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></div></div>
+     ${WAVE(908,540,click)}${CUR(890-40*(1-eo(P(L,.4,.5))),530+60*(1-eo(P(L,.4,.5))),click>0&&click<.3?1:0)}
+     <div class="pnl" style="left:60px;top:660px;width:880px;height:130px;opacity:${done};transform:translateY(${(1-done)*20}px)">
+      <div style="position:absolute;left:34px;top:36px;display:flex;align-items:center;gap:18px"><div style="width:48px;height:48px;border-radius:14px;background:#EAF4EC;display:flex;align-items:center;justify-content:center">${ICO.check('#3F8A57')}</div>
+      <span style="font:600 32px Inter">Skill utilisé : <span class="mono" style="font-size:30px;color:#6C4FD0">video-playbook</span></span></div></div></div>`; },
+ fiche(L,D){ const a=eo(P(L,.1,.5)), ar=eo(P(L,.7,.6)), b=eo(P(L,1.2,.6)), cnt=k=>Math.round(k*eo(P(L,1.4,1.1)));
+   const pg=[0,1,2,3].map(i=>`<div style="position:absolute;left:${40+i*26}px;top:${190-i*18}px;width:260px;height:360px;border-radius:18px;background:${['#EEE8FB','#E5F0EA','#FDEBE3','#fff'][i]};border:1px solid #E6E1EC;transform:rotate(0deg)">
+      <div style="margin:26px;height:12px;width:150px;border-radius:6px;background:${['#B7A6EA','#9CC8AE','#F0B49B','#D97757'][i]}"></div>
+      ${[0,1,2,3].map(k=>`<div style="margin:16px 26px 0;height:9px;border-radius:5px;background:#E3DFE8;width:${190-k*28}px"></div>`).join('')}
+      ${i==3?`<svg style="position:absolute;left:26px;bottom:30px" width="198" height="110" fill="none" stroke="#6C4FD0" stroke-width="3"><rect x="2" y="30" width="52" height="40" rx="8"/><rect x="72" y="30" width="52" height="40" rx="8"/><rect x="142" y="30" width="52" height="40" rx="8"/><path d="M54 50h18M124 50h18"/></svg>`:''}</div>`).join('');
+   return `<div class="fl">
+    <div class="pnl" style="left:50px;top:170px;width:400px;height:720px;opacity:${a};transform:translateY(${(1-a)*24}px)">
+      <div class="lbl" style="position:absolute;left:40px;top:40px">Vidéo</div>
+      <div style="position:absolute;left:168px;top:170px;transform:scale(1.4)">${ICO.play('#6C6A86')}</div>
+      <div style="position:absolute;left:40px;top:340px;font:900 112px/1 Inter;letter-spacing:-4px">1 h 55</div>
+      <div style="position:absolute;left:44px;top:470px;font:500 32px Inter;color:#6E6C7A">de vidéo à regarder</div>
+      <div style="position:absolute;left:40px;right:40px;bottom:50px;height:10px;border-radius:5px;background:#E3E6EE"><div style="width:100%;height:100%;border-radius:5px;background:#C9CDD9"></div></div></div>
+    <svg style="position:absolute;left:452px;top:500px" width="96" height="60" fill="none" stroke="#D97757" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30h76" pathLength="1" stroke-dasharray="1" stroke-dashoffset="${(1-ar).toFixed(3)}"/><path d="M64 12l20 18-20 18" style="opacity:${ar}"/></svg>
+    <div class="pnl" style="left:550px;top:170px;width:400px;height:720px;opacity:${b};transform:translateY(${(1-b)*24}px)">
+      <div class="lbl" style="position:absolute;left:40px;top:40px">Playbook</div>${pg}
+      <div style="position:absolute;left:40px;bottom:46px;display:flex;gap:26px;font:800 52px Inter"><span>${cnt(14)}<span style="font:500 24px Inter;color:#6E6C7A"> pages</span></span><span>${cnt(17)}<span style="font:500 24px Inter;color:#6E6C7A"> schémas</span></span></div></div>
+    <div class="fic" style="left:60px;top:940px;right:60px;text-align:center">exemple réel : le playbook « L'entreprise autonome »</div></div>`; },
+ cta(L,D){ const word='PLAYBOOK', n=Math.round(word.length*eo(P(L,.25,.7))), click=P(L,1.15,.4), sent=eo(P(L,1.3,.3)), card=eo(P(L,1.9,.4));
+   return `<div class="fl"><div class="pnl" style="left:60px;top:250px;width:880px;height:560px">
+     <div style="position:absolute;left:0;right:0;top:30px;text-align:center;font:800 32px Inter">Commentaires</div>
+     <div style="position:absolute;left:40px;top:110px;display:flex;gap:18px;align-items:center;opacity:.9"><div style="width:56px;height:56px;border-radius:50%;background:#E8EEF9;display:flex;align-items:center;justify-content:center;font:700 22px Inter;color:#5A6FB0">CM</div><div><div style="font:600 24px Inter;color:#8C8A97">camille.design · 3 min</div><div style="font:700 30px Inter">PLAYBOOK</div></div></div>
+     <div style="position:absolute;left:40px;top:210px;display:flex;gap:18px;align-items:center;opacity:${sent};transform:translateY(${(1-sent)*14}px)"><div style="width:56px;height:56px;border-radius:50%;background:#FDE3D8;display:flex;align-items:center;justify-content:center;font:700 22px Inter;color:#C9674A">toi</div><div><div style="font:600 24px Inter;color:#8C8A97">toi · à l'instant</div><div style="font:700 30px Inter;color:#C9674A">PLAYBOOK</div></div></div>
+     <div style="position:absolute;left:30px;right:30px;bottom:30px;height:92px;border-radius:46px;border:1.5px solid #E4E0EA;display:flex;align-items:center;padding:0 32px;justify-content:space-between">
+      <span style="font:600 32px Inter;color:${sent>0?'#B3B0BD':'#1C1B22'}">${sent>0?'Ajouter un commentaire…':(word.slice(0,n)+(n<word.length?'|':''))}</span><span style="font:700 30px Inter;color:#5A6FB0">Publier</span></div>
+     ${WAVE(800,500,click)}${CUR(800-50*(1-eo(P(L,.8,.4))),490+40*(1-eo(P(L,.8,.4))),click>0&&click<.3?1:0)}</div>
+    <div class="pnl" style="left:150px;top:880px;width:700px;height:150px;opacity:${card};transform:translateY(${(1-card)*24}px)">
+     <div style="position:absolute;left:36px;top:44px;display:flex;align-items:center;gap:20px"><div style="width:62px;height:62px;border-radius:18px;background:#EAF4EC;display:flex;align-items:center;justify-content:center">${ICO.msg('#3F8A57')}</div>
+     <div><div style="font:800 32px Inter">La bibliothèque des playbooks</div><div style="font:500 26px Inter;color:#3F8A57;margin-top:6px">Lien envoyé en message</div></div></div></div></div>`; },
+};
+function cardHtml(s,t){
+  const L=t-s.t0, D=s.t1-s.t0, p=cl(L/D), e=eio(p);
+  if(s.type==='swap'){ let im=s.imgs[0][0]; s.imgs.forEach(x=>{ if(L>=x[1]) im=x[0]; });
+    return `<div class="card"><img src="img/${im}" style="transform:scale(1.015)"></div>`; }
+  if(s.type==='pan'){ const y=(s.y0+(s.y1-s.y0)*e)*SC, z=1+(s.z||0)*e; return `<div class="card"><img src="img/${s.img}" style="transform-origin:50% 0;transform:translateY(${-y.toFixed(2)}px) scale(${z.toFixed(4)})"></div>`; }
+  if(s.type==='flat') return `<div class="card flat">${FLAT[s.flat](L,D)}</div>`;
+  const z=1+(s.z||.04)*e; const o=(s.ox||'50%')+' '+(s.oy||'0'); return `<div class="card"><img src="img/${s.img}" style="transform-origin:${o};transform:scale(${z.toFixed(4)})"></div>`;
+}
+function shotAt(t){ let k=0; SH.shots.forEach((s,i)=>{ if(t>=s.t0-1e-6) k=i; }); return k; }
+function capHtml(t){
+  const c=SH.captions.find(c=>t>=c.t0&&t<c.t1); if(!c) return '';
+  const a=P(t,c.t0,.24), out=P(t,c.t1-.14,.14); const o=eo(a)*(1-out), dy=(1-eo(a))*26;
+  const m=P(t,c.t0+.15,.32);
+  const words=c.text.split(' ').map(w=>w===c.hl?`<span class="mk" style="--p:${eo(m).toFixed(3)}">${w}</span>`:w).join(' ');
+  return `<div class="ttl" style="opacity:${o.toFixed(3)};transform:translateY(${dy.toFixed(1)}px)"><span>${words}</span></div>`;
+}
+const stage=document.getElementById('stage');
+function render0(t){
+  const k=shotAt(t), s=SH.shots[k], L=t-s.t0; let h='';
+  if(k>0 && L<XF){ const pv=SH.shots[k-1], a=eo(L/XF);
+    h+=`<div style="opacity:${(1-a).toFixed(3)};position:absolute;inset:0;z-index:20">${cardHtml(pv,pv.t1)}</div><div style="opacity:${a.toFixed(3)};position:absolute;inset:0;z-index:21">${cardHtml(s,t)}</div>`; }
+  else h+=cardHtml(s,t);
+  stage.innerHTML=capHtml(t)+h;
+}
+const subIn=document.querySelector('#sub .in'), subBox=document.getElementById('sub');
+const GRP=(()=>{
+  const Wd=[]; TL.scenes.forEach(sc=>{ if(!sc.caption) return; sc.sent.forEach(s=>s.words.forEach(w=>{ if(w.w===':') return; Wd.push({w:w.w.replace('«','').replace('»',''),t0:w.t0,t1:w.t1,se:s.id}); })); });
+  const cv=document.createElement('canvas').getContext('2d'); cv.font='900 54px Inter';
+  const width=ws=>cv.measureText(ws.map(x=>x.w).join(' ')).width+ws.length*14;
+  const G=[]; let cur=[];
+  const GLUE=new Set(['le','la','les','un','une','des','du','de','à','au','en','il','je','tu','ton','tes','ta','ce','et','que','qui','t\'envoie','seul']);
+  const flush=()=>{ while(cur.length){ let n=cur.length; while(n>1&&(n>5||width(cur.slice(0,n))>900)) n--;
+      while(n>1&&n<cur.length&&GLUE.has(cur[n-1].w.toLowerCase())) n--; G.push(cur.slice(0,n)); cur=cur.slice(n); } };
+  Wd.filter(x=>x.w.trim()).forEach(x=>{ const pv=cur[cur.length-1]; if(pv&&(pv.se!==x.se||x.t0-pv.t1>.45)) flush(); cur.push(x); if(/[.,:;!?…]$/.test(x.w)) flush(); });
+  flush();
+  return G.map((ws,i)=>{ const nx=G[i+1]; const last=ws[ws.length-1]; return {ws,t0:ws[0].t0-.06,end:nx?Math.min(nx[0].t0-.06,last.t1+.6):last.t1+.8}; });
+})();
+let shown=-2, spans=[];
+function subs(t){
+  const k=GRP.findIndex(g=>t>=g.t0&&t<g.end);
+  if(k!==shown){ shown=k; subIn.innerHTML=''; spans=k<0?[]:GRP[k].ws.map(x=>{ const s=document.createElement('span'); s.textContent=x.w.replace(/([^\s])([?:!])$/,'$1\u202F$2'); subIn.appendChild(s); return s; }); }
+  if(k<0){ subBox.style.display='none'; return; }
+  subBox.style.display='flex'; const g=GRP[k], p=P(t,g.t0,.14); subBox.style.opacity=cl(p*2.5); subBox.style.transform=`translateY(${(1-eo(p))*22}px)`;
+  g.ws.forEach((x,i)=>{ const nx=g.ws[i+1]; const on=t>=x.t0-.03&&(nx?t<nx.t0-.03:t<g.end); spans[i].className=on?'on':''; });
+}
+const imgs=[...new Set(SH.shots.flatMap(s=>s.img?[s.img]:s.imgs?s.imgs.map(x=>x[0]):[]))];
+window.__ready=Promise.all(imgs.map(f=>new Promise(r=>{ const i=new Image(); i.onload=i.onerror=r; i.src='img/'+f; })));
+function render(t){ render0(t); subs(t); }
+window.__setTime=render; window.__wait=async()=>{ await Promise.all([...document.images].map(i=>i.decode?i.decode().catch(()=>{}):0)); };
+window.REEL={total:TOTAL};
+render(0);
+</script></body></html>

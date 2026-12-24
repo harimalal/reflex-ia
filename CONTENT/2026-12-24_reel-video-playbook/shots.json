@@ -1,0 +1,274 @@
+{
+ "total": 40.21,
+ "xf": 0.14,
+ "shots": [
+  {
+   "id": "notes",
+   "t0": 0,
+   "t1": 1.61,
+   "type": "flat",
+   "flat": "notes",
+   "src": "Dessin : vidéo longue + carnet de notes"
+  },
+  {
+   "id": "lien",
+   "t0": 1.61,
+   "t1": 2.97,
+   "type": "flat",
+   "flat": "lien",
+   "src": "Dessin : un lien YouTube collé dans Claude (déclencheur du skill video-playbook, SKILL.md)"
+  },
+  {
+   "id": "accueil",
+   "t0": 2.97,
+   "t1": 4.57,
+   "type": "zoom",
+   "img": "ea_top.png",
+   "z": 0.035,
+   "src": "Playbook « L'entreprise autonome », accueil (worthit/app/playbooks)"
+  },
+  {
+   "id": "toc",
+   "t0": 4.57,
+   "t1": 7.24,
+   "type": "zoom",
+   "img": "ea_toc.png",
+   "z": 0.04,
+   "src": "Même playbook, menu « Toutes les pages » ouvert"
+  },
+  {
+   "id": "fiche",
+   "t0": 7.24,
+   "t1": 10.98,
+   "type": "flat",
+   "flat": "fiche",
+   "src": "Dessin : vidéo (horodatages jusqu'à 1:55:14) → playbook de 14 pages et 17 schémas (fichier publié)"
+  },
+  {
+   "id": "carte",
+   "t0": 10.98,
+   "t1": 13.92,
+   "type": "zoom",
+   "img": "ea_map.png",
+   "z": 0.04,
+   "src": "Carte interactive de la page d'accueil"
+  },
+  {
+   "id": "table",
+   "t0": 13.92,
+   "t1": 18.82,
+   "type": "pan",
+   "img": "c_table4.png",
+   "x0": 0,
+   "x1": 0,
+   "y0": 0,
+   "y1": 0,
+   "z": 0.05,
+   "src": "Page « La méthode transposable », tableau des huit éléments par métier"
+  },
+  {
+   "id": "schemas",
+   "t0": 18.82,
+   "t1": 21.37,
+   "type": "swap",
+   "imgs": [
+    [
+     "c_boucle.png",
+     0
+    ],
+    [
+     "c_prod.png",
+     0.92
+    ],
+    [
+     "c_acq.png",
+     1.73
+    ]
+   ],
+   "src": "Schémas réels : la boucle (méthode), le pipeline (production par agents), le lead magnet (acquisition)"
+  },
+  {
+   "id": "outils",
+   "t0": 21.37,
+   "t1": 24.59,
+   "type": "swap",
+   "imgs": [
+    [
+     "hack_seo-geo.png",
+     0
+    ],
+    [
+     "saas_outil.png",
+     1.22
+    ],
+    [
+     "hack_saas-rentable.png",
+     2.25
+    ]
+   ],
+   "src": "Tableau d'outils avec prix (SEO et GEO), calculateur (SaaS rentable), encadré hack (SaaS rentable)"
+  },
+  {
+   "id": "def",
+   "t0": 24.59,
+   "t1": 28.37,
+   "type": "zoom",
+   "img": "ea_def.png",
+   "z": 0.16,
+   "ox": "22%",
+   "oy": "18%",
+   "src": "Infobulle du lexique au survol du mot « agents »"
+  },
+  {
+   "id": "pepites",
+   "t0": 28.37,
+   "t1": 32.64,
+   "type": "pan",
+   "img": "ea_pepites_tall.png",
+   "y0": 0,
+   "y1": 1500,
+   "src": "Page « Pépites »"
+  },
+  {
+   "id": "biblio",
+   "t0": 32.64,
+   "t1": 34.63,
+   "type": "pan",
+   "img": "lib_tall.png",
+   "y0": 0,
+   "y1": 700,
+   "src": "Bibliothèque « OpenSource | The Playbooks » (5 playbooks)"
+  },
+  {
+   "id": "accueils",
+   "t0": 34.63,
+   "t1": 35.93,
+   "type": "swap",
+   "imgs": [
+    [
+     "acc_saas-rentable.png",
+     0
+    ],
+    [
+     "acc_seo-geo.png",
+     0.32
+    ],
+    [
+     "acc_premiers-clients.png",
+     0.64
+    ],
+    [
+     "acc_communaute-apify.png",
+     0.96
+    ]
+   ],
+   "src": "Accueils de 4 autres playbooks"
+  },
+  {
+   "id": "cta",
+   "t0": 35.93,
+   "t1": 40.21,
+   "type": "flat",
+   "flat": "cta",
+   "src": "Dessin : commentaire « PLAYBOOK » → lien envoyé en message"
+  }
+ ],
+ "captions": [
+  {
+   "t0": 0.0,
+   "t1": 1.61,
+   "text": "Tu prends encore des notes ?",
+   "hl": "notes"
+  },
+  {
+   "t0": 1.61,
+   "t1": 2.97,
+   "text": "Je colle juste le lien",
+   "hl": "lien"
+  },
+  {
+   "t0": 2.97,
+   "t1": 4.57,
+   "text": "Claude me rend ça",
+   "hl": "ça"
+  },
+  {
+   "t0": 4.57,
+   "t1": 7.24,
+   "text": "Une page par thème",
+   "hl": "thème"
+  },
+  {
+   "t0": 7.24,
+   "t1": 10.98,
+   "text": "2 h de vidéo = 1 fiche",
+   "hl": "fiche"
+  },
+  {
+   "t0": 10.98,
+   "t1": 13.92,
+   "text": "La carte de tout",
+   "hl": "carte"
+  },
+  {
+   "t0": 13.92,
+   "t1": 18.82,
+   "text": "Transposé à ton métier",
+   "hl": "métier"
+  },
+  {
+   "t0": 18.82,
+   "t1": 20.02,
+   "text": "Mais encore.",
+   "hl": "encore."
+  },
+  {
+   "t0": 20.02,
+   "t1": 21.37,
+   "text": "Des schémas partout",
+   "hl": "schémas"
+  },
+  {
+   "t0": 21.37,
+   "t1": 24.59,
+   "text": "Outils, pièges, hacks",
+   "hl": "hacks"
+  },
+  {
+   "t0": 24.59,
+   "t1": 25.79,
+   "text": "Encore mieux.",
+   "hl": "mieux."
+  },
+  {
+   "t0": 25.79,
+   "t1": 28.37,
+   "text": "Survole : la définition",
+   "hl": "définition"
+  },
+  {
+   "t0": 28.37,
+   "t1": 32.64,
+   "text": "Le geste à faire demain",
+   "hl": "demain"
+  },
+  {
+   "t0": 32.64,
+   "t1": 34.63,
+   "text": "5 playbooks déjà faits",
+   "hl": "5"
+  },
+  {
+   "t0": 34.63,
+   "t1": 35.93,
+   "text": "Tu veux la voir ?",
+   "hl": "voir"
+  },
+  {
+   "t0": 35.93,
+   "t1": 40.21,
+   "text": "Commente PLAYBOOK",
+   "hl": "PLAYBOOK"
+  }
+ ]
+}
