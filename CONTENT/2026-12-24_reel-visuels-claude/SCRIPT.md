@@ -98,3 +98,43 @@ Titre fixe + progression « 04/12 » en haut ; colonne des 12 mots à gauche (mo
 
 ## Chaîne v2
 `video-v2/voix/gen.py` (1 synthèse + coupe de la consigne + 18 transcriptions) → `voix/plan.py` → `events.cjs` → `voix/synth.cjs` → `render.cjs --mode svg|ia` (flock /tmp/render.lock) → `voix/mix.py` → couverture (ffmpeg overlay alpha=1, eof_action=pass). Appels Google : 1 synthèse vocale + 24 transcriptions (6 pour couper la consigne, 18 de contrôle) + 12 images.
+
+
+---
+
+# v3 (24/12/2026) — nouvelle accroche, réponses de Claude beaucoup plus visuelles (base : version A dessinée)
+
+Retour de Hari : changer l'accroche ; rendre les réponses de Claude beaucoup plus visuelles (version dessinée en code).
+
+## Hook (skill hook-patterns, 3 ouvertures rivales)
+- **Retenu — contraste avant/après sans l'après (H57/H32) :** « Ton pavé de texte ? Claude le dessine. » (dit en ≈ 2,1 s). Visuel : un vrai pavé de réponse s'écrit dans la carte dès 0 s, puis sur « Claude » il se dissout et la feuille de route se dessine (route, jalons, colis qui roule). Titre fixe : « Claude te répond **en visuel** ».
+- Rival 1 — miroir de comportement (H42) : « Tu lis encore des pavés de Claude ? »
+- Rival 2 — « Stop. » (H48) : « Stop. Claude peut te répondre en dessin. »
+- Boucle : fin « Douze mots. Douze visuels. » → « Commente visuel ».
+
+## Voix — minutage réel
+| t (s) | Voix |
+|---|---|
+| 0.04 | Ton pavé de texte ? Claude le dessine. *(nouvelle prise)* |
+| 2.20 | Ajoute un seul mot à ta demande. *(nouvelle prise)* |
+| 4.27 → 26.1 | En feuille de route. … En avant et après. (+ « Mais encore. », « Encore plus fort. ») *(prise v2 réutilisée)* |
+| 26.1 | Douze mots. Douze visuels. |
+| 28.2 | Commente visuel, et je t'envoie les douze formules. |
+
+Appels Google v3 : 2 synthèses courtes (s0+s1 ; puis s1 refaite car la 1re prise disait « un mois » au lieu de « un mot »), 9 transcriptions (coupe de la consigne + contrôle). Journal : `video-v3/voix/audio/appels.log`. Durée 32,4 s.
+
+## Ce qui change à l'image
+- Carte plus large (690 px, visuel ×1,105), liste resserrée (330 px, toujours lisible).
+- 12 visuels redessinés : moins de texte, orbes 3D (dégradé radial + ombres multicouches), objets illustrés (emoji Noto : bougie, colis, calendrier, pièces…), chiffres en grand, couleurs variées (7 teintes) :
+  feuille de route = vraie route qui serpente + 4 jalons + colis qui roule ; organigramme = losange 3D « Stock ? », branches colorées, colis qui circule ; matrice = 3 colonnes, jauges, B surélevée avec couronne ; frise = pages de calendrier en quinconce, confettis au Jour J ; entonnoir 3D + visiteurs qui tombent + taux de conversion ; iceberg = mer animée, bulles ; cycle = anneau de 5 arcs colorés + cœur ; arbre = vrai arbre (tronc, branches, 3 fruits-orbes, feuilles) ; carte mentale = bulles flottantes ; infographie = barres 3D, étoile, courbe, anneau ; modèle d'affaires = 9 cases illustrées ; avant/après = ⏰ 3 h → ⚡ 10 min.
+- Plus de carte vide : le pavé s'écrit dès 0 s, la feuille de route se construit dès « Claude le dessine », pastille « +1 mot » sur « un seul mot ».
+- La carte « Les 12 formules · envoyées en message » est posée sur la carte de droite (ne recouvre plus la ligne 07).
+- Couverture option 1 « Ton pavé ? Claude le dessine » en 1re image (fondu 0,30–0,42 s). Planche : `video-v3/couvertures/planche-couvertures.png`.
+
+## Limites
+- Les taux de l'entonnoir (12 %, 25 %, 27 %) sont calculés à partir des chiffres fictifs de l'exemple ; « 3 h → 10 min » est un exemple fictif (étiquette « exemple fictif » sur la carte).
+- Accroche dite en ≈ 2,1 s (cible ≤ 2 s : à la limite).
+- CTA : Hari doit avoir « les 12 formules » à envoyer.
+
+## Chaîne v3
+`video-v3/voix/gen-v3.py` (s0+s1, une prise) + `gen-s1.py` (reprise s1) → s2–s17 recoupées dans la prise v2 → `voix/plan.py /tmp/w33v3` → `events.cjs` → `voix/synth.cjs` → `render.cjs --mode svg` (flock /tmp/render.lock) → `voix/mix.py` → couverture option 1 (ffmpeg overlay alpha=1, eof_action=pass) → `out/reel-33-v3.mp4`.

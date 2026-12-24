@@ -1,0 +1,266 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.0,
+ "lead": 0.04,
+ "tail": 0.04,
+ "une_prise": true,
+ "style": "Dis ce texte comme une créatrice de contenu enthousiaste qui partage une super astuce : très enjouée, dynamique, souriante, rythme vif et net, chaque mot de la liste bien articulé, avec une courte pause entre chaque ligne : ",
+ "_note": "Reel n°33 v3 — nouvelle accroche, visuels plus riches — 24/12/2026. s0/s1 : nouvelle prise courte ; s2–s17 : prise v2.",
+ "scenes": [
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Ton pavé de texte ? Claude le dessine.",
+     "cap": "Ton pavé de texte? Claude le dessine."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 2.05,
+   "after": 0
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Ajoute un seul mot à ta demande.",
+     "cap": "Ajoute un seul mot à ta demande."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.75,
+   "after": 0
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "En feuille de route.",
+     "cap": "En feuille de route."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "En organigramme.",
+     "cap": "En organigramme."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "En matrice de décision.",
+     "cap": "En matrice de décision."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "En frise.",
+     "cap": "En frise."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Mais encore.",
+     "cap": "Mais encore."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0.8,
+   "after": 0
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "En entonnoir.",
+     "cap": "En entonnoir."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "En iceberg.",
+     "cap": "En iceberg."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "En cycle.",
+     "cap": "En cycle."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "En arbre.",
+     "cap": "En arbre."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Encore plus fort.",
+     "cap": "Encore plus fort."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0.85,
+   "after": 0
+  },
+  {
+   "id": "s12",
+   "sentences": [
+    {
+     "id": "s12",
+     "voice": "En carte mentale.",
+     "cap": "En carte mentale."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s13",
+   "sentences": [
+    {
+     "id": "s13",
+     "voice": "En infographie.",
+     "cap": "En infographie."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s14",
+   "sentences": [
+    {
+     "id": "s14",
+     "voice": "En modèle d'affaires.",
+     "cap": "En modèle d'affaires."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s15",
+   "sentences": [
+    {
+     "id": "s15",
+     "voice": "En avant et après.",
+     "cap": "En avant et après."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 1.68,
+   "after": 0
+  },
+  {
+   "id": "s16",
+   "sentences": [
+    {
+     "id": "s16",
+     "voice": "Douze mots. Douze visuels.",
+     "cap": "12 mots. 12 visuels."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 2.1,
+   "after": 0
+  },
+  {
+   "id": "s17",
+   "sentences": [
+    {
+     "id": "s17",
+     "voice": "Commente visuel, et je t'envoie les douze formules.",
+     "cap": "Commente « VISUEL », et je t'envoie les 12 formules."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 1.7
+  }
+ ]
+}
