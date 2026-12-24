@@ -1,0 +1,182 @@
+[
+ {
+  "id": "s0",
+  "attendu": "Tu as perdu combien d'artefacts Claude ?",
+  "entendu": "Tu as perdu combien d'artefacts, Claude ?",
+  "similarite": 1.0,
+  "parole_s": 1.7,
+  "ok_texte": true,
+  "prise": "0.00-1.75"
+ },
+ {
+  "id": "s1",
+  "attendu": "Moi, j'en ai cent trente-deux.",
+  "entendu": "Moi, j'en ai cent trente-deux.",
+  "similarite": 1.0,
+  "parole_s": 1.11,
+  "ok_texte": true,
+  "prise": "2.34-3.45"
+ },
+ {
+  "id": "s2",
+  "attendu": "Je les retrouve tous.",
+  "entendu": "Je les retrouve tous.",
+  "similarite": 1.0,
+  "parole_s": 0.58,
+  "ok_texte": true,
+  "prise": "4.18-4.76"
+ },
+ {
+  "id": "s3",
+  "attendu": "Voici mon cockpit.",
+  "entendu": "Voici mon cockpit.",
+  "similarite": 1.0,
+  "parole_s": 0.67,
+  "ok_texte": true,
+  "prise": "5.51-6.18"
+ },
+ {
+  "id": "s4",
+  "attendu": "Mon carnet de bord.",
+  "entendu": "Mon carnet de bord.",
+  "similarite": 1.0,
+  "parole_s": 0.72,
+  "ok_texte": true,
+  "prise": "6.62-7.34"
+ },
+ {
+  "id": "s5",
+  "attendu": "Tout ce que Claude me construit atterrit ici.",
+  "entendu": "Tout ce que Claude me construit atterrit ici.",
+  "similarite": 1.0,
+  "parole_s": 2.3,
+  "ok_texte": true,
+  "prise": "7.78-10.08"
+ },
+ {
+  "id": "s6",
+  "attendu": "Rangé par projet.",
+  "entendu": "Ranger par projet.",
+  "similarite": 0.91,
+  "parole_s": 0.75,
+  "ok_texte": true,
+  "prise": "10.73-11.53"
+ },
+ {
+  "id": "s7",
+  "attendu": "Un artefact. Un lien. Une explication.",
+  "entendu": "Un artefact ? Un lien ? Une explication ?",
+  "similarite": 1.0,
+  "parole_s": 2.35,
+  "ok_texte": true,
+  "prise": "12.42-14.77"
+ },
+ {
+  "id": "s8",
+  "attendu": "Mais encore.",
+  "entendu": "Mais encore ?",
+  "similarite": 1.0,
+  "parole_s": 0.48,
+  "ok_texte": true,
+  "prise": "15.50-15.98"
+ },
+ {
+  "id": "s9",
+  "attendu": "Deux cent quatre-vingt-douze livrables.",
+  "entendu": "Deux cent quatre-vingt-douze livrables.",
+  "similarite": 1.0,
+  "parole_s": 1.42,
+  "ok_texte": true,
+  "prise": "regen"
+ },
+ {
+  "id": "s10",
+  "attendu": "Et c'est Claude qui les range.",
+  "entendu": "Et c'est Claude qui les range.",
+  "similarite": 1.0,
+  "parole_s": 0.74,
+  "ok_texte": true,
+  "prise": "19.41-20.16"
+ },
+ {
+  "id": "s11",
+  "attendu": "Comment ? Avec un skill.",
+  "entendu": "Comment ? Avec un skill.",
+  "similarite": 1.0,
+  "parole_s": 1.45,
+  "ok_texte": true,
+  "prise": "20.81-22.26"
+ },
+ {
+  "id": "s12",
+  "attendu": "Dès qu'il livre quelque chose, il le note : le lien, et pourquoi ça compte.",
+  "entendu": "Dès qu'il livre quelque chose, il le note. Le lien, et pourquoi ça compte.",
+  "similarite": 1.0,
+  "parole_s": 4.55,
+  "ok_texte": true,
+  "prise": "22.81-27.36"
+ },
+ {
+  "id": "s13",
+  "attendu": "Encore mieux.",
+  "entendu": "Encore mieux",
+  "similarite": 1.0,
+  "parole_s": 0.31,
+  "ok_texte": true,
+  "prise": "28.26-28.57"
+ },
+ {
+  "id": "s14",
+  "attendu": "Et quand il faut, un plan d'action : court, moyen, long terme.",
+  "entendu": "Et quand il faut, un plan d'action : court, moyen, long terme.",
+  "similarite": 1.0,
+  "parole_s": 3.56,
+  "ok_texte": true,
+  "prise": "29.33-32.89"
+ },
+ {
+  "id": "s15",
+  "attendu": "Pour le lancer, une phrase suffit :",
+  "entendu": "Pour le lancer, une phrase suffit.",
+  "similarite": 1.0,
+  "parole_s": 1.71,
+  "ok_texte": true,
+  "prise": "33.55-35.26"
+ },
+ {
+  "id": "s16",
+  "attendu": "Mets à jour le cockpit.",
+  "entendu": "Mets à jour le cockpit.",
+  "similarite": 1.0,
+  "parole_s": 0.98,
+  "ok_texte": true,
+  "prise": "regen"
+ },
+ {
+  "id": "s17",
+  "attendu": "Il compare, et il comble les trous.",
+  "entendu": "Il compare, il comble les trous.",
+  "similarite": 0.95,
+  "parole_s": 1.78,
+  "ok_texte": true,
+  "prise": "37.68-39.46"
+ },
+ {
+  "id": "s18",
+  "attendu": "Tu veux le même ?",
+  "entendu": "Tu veux le même ?",
+  "similarite": 1.0,
+  "parole_s": 0.36,
+  "ok_texte": true,
+  "prise": "40.38-40.74"
+ },
+ {
+  "id": "s19",
+  "attendu": "Commente cockpit, et je t'envoie le skill.",
+  "entendu": "Commente cockpit et je t'envoie le skill.",
+  "similarite": 1.0,
+  "parole_s": 1.95,
+  "ok_texte": true,
+  "prise": "41.55-43.50"
+ }
+]

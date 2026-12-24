@@ -14,3 +14,6 @@ Commente COCKPIT et je t'envoie le skill.
 
 ## Avant de publier
 La caption promet « le skill » : envoyer le dossier `RESSOURCE_COCKPIT/cockpit-starter/` (SKILL.md + LISEZMOI.md) à ceux qui commentent COCKPIT. C'est une version simple (un fichier texte), pas la page en ligne de la vidéo.
+
+## Version « vraies captures » (même légende)
+La légende ne change pas : « Commente COCKPIT » reste le mot-clé. Ajout possible en 2e ligne : « Ce que tu vois, ce sont de vraies captures de mon cockpit. »
