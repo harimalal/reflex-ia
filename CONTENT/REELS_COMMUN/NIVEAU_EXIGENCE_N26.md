@@ -1,5 +1,6 @@
 # Niveau d'exigence : la référence n°26 (16/12/2026)
 
+> **Niveau de rendu de référence (24/12) : `NIVEAU_RENDU_N31_N33.md` (n°31 v5, n°32 v3, n°33 v4), palette de procédés, pas un format imposé.**
 > **Mode REMIX (21/12) : `MODE_REMIX.md`** — Hari donne des reels Instagram, on garde la mécanique et on refait tout dans la charte Reflex IA.
 
 > **Légende courte + couverture colorée avec phrase (3–4 options sur une planche) pour chaque reel : `LEGENDE_ET_COUVERTURE.md`.**
