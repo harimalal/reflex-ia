@@ -138,3 +138,40 @@ Appels Google v3 : 2 synthèses courtes (s0+s1 ; puis s1 refaite car la 1re pris
 
 ## Chaîne v3
 `video-v3/voix/gen-v3.py` (s0+s1, une prise) + `gen-s1.py` (reprise s1) → s2–s17 recoupées dans la prise v2 → `voix/plan.py /tmp/w33v3` → `events.cjs` → `voix/synth.cjs` → `render.cjs --mode svg` (flock /tmp/render.lock) → `voix/mix.py` → couverture option 1 (ffmpeg overlay alpha=1, eof_action=pass) → `out/reel-33-v3.mp4`.
+
+# v4 (24/12/2026) — illustrations plates, premium et professionnelles (retour de Hari)
+Seul le style des 13 visuels change (l'ouverture et les 12 mots). Voix, minutage, accroche, mise en page, liste à gauche, sous-titres, CTA et couverture sont ceux de la v3. Aucun appel payant : l'audio de `video-v3/out/voix-33-v3.mp4` est recopié tel quel.
+
+**Style** : flat haut de gamme.
+- Aplats, traits fins de 2 px, coins arrondis cohérents, grille d'alignement et beaucoup d'air.
+- Palette restreinte : orange Claude, violet, bleu, vert sauge, sable, plus des neutres.
+- Icônes linéaires homogènes (famille Lucide, redessinées en SVG) dans des pastilles teintées.
+- Petites capitales grises pour les libellés, chiffres tabulaires.
+- Ombre très légère pour détacher les cartes.
+- Retirés : orbes 3D, emojis, confettis, objets « jouets », reflets et dégradés forts.
+- Animation sobre : traits qui se tracent, fondu et glissé court, chiffres qui défilent, aucun rebond.
+
+**Les 13 visuels** :
+- **Feuille de route** : route en ruban gris, progression orange, 4 jalons à icône et pastille numérotée, drapeau « Mise en vente ».
+- **Organigramme** : flux orthogonal fléché, losange de décision « Stock ? » avec Non / Oui, puis Prévenir / Emballer, Expédier et Livré.
+- **Matrice de décision** : tableau avec la colonne B « Recommandé » encadrée, des pastilles de notation, des libellés agrandis à 23 px, les totaux /20 et « Meilleur choix : B ».
+- **Frise** : axe vertical sauge et cartes alternées ; le Jour J est mis en avant.
+- **Entonnoir** : 4 bandes en aplat, taux 12 / 25 / 27 %, « Fuite principale ».
+- **Iceberg** : partie émergée au trait, partie immergée en aplat bleu, 4 cartes.
+- **Cycle** : anneau en 5 arcs colorés, nœuds à icône, « Client fidèle » au centre.
+- **Arbre** : arborescence descendante (Atelier Lumen → 3 gammes → 6 offres) avec un résumé.
+- **Carte mentale** : nœud central « Newsletter » et 6 cartes.
+- **Infographie** : 4 tuiles (barres, note 4,8 avec étoiles, +18 % avec courbe, anneau 63 %).
+- **Modèle d'affaires** : 9 cases avec un contenu court ; la Proposition est mise en avant.
+- **Avant / après** : deux colonnes, « 3 h → 10 min », croix et coches.
+
+Les données sont toutes fictives (Atelier Lumen) et signalées « exemple fictif ».
+
+## Chaîne v4
+`video-v4/story.html` (bloc V réécrit, CSS `.fb .chip .sc .num .pl .pn`) → `render.cjs --mode svg` (flock /tmp/render.lock) → `out/muet-33-v4.mp4` → audio v3 recopié (`ffmpeg -map 0:v -map 1:a -c copy`) → `out/voix-33-v4.mp4` → couverture v3 option 1 (overlay, fondu 0,30–0,42 s) → `out/reel-33-v4.mp4`.
+
+Contrôle : 32,38 s, −14,2 LUFS, aucun gel, aucune chute brutale, **PASSE**. Planche : `planche-33-v4.png`.
+
+**Couverture v4 (flat)** : 2 options dans `video-v4/couvertures/`, générées par `shot.cjs` ; planche `planche-couvertures.png` faite avec couv-planche.py.
+- Option 1 : la mise en page du reel, avec la feuille de route flat. C'est elle qui est en première image : posée sur `out/voix-33-v4.mp4`, sans couverture, avec un fondu de 0,30 à 0,42 s. Aucune trace de l'ancienne couverture.
+- Option 2 : le contraste « pavé » → feuille de route (`window.__cover2`).
