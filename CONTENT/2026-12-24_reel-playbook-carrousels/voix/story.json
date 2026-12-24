@@ -1,0 +1,182 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.0,
+ "lead": 0.04,
+ "tail": 0.26,
+ "une_prise": true,
+ "style": "Dis ce texte comme une créatrice de contenu enthousiaste qui partage une super astuce : très enjouée, dynamique, souriante, rythme vif et net, avec une courte pause entre chaque ligne : ",
+ "_note": "Reel n°36 — playbook Carrousels Instagram (d'après la masterclass de Chris Do, The Futur) — 24/12/2026. Une prise.",
+ "scenes": [
+  {
+   "id": "s0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Tu postes des carrousels que personne ne swipe ?",
+     "cap": "Tu postes des carrousels que personne ne swipe ?"
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 2.05,
+   "after": 0
+  },
+  {
+   "id": "s1",
+   "sentences": [
+    {
+     "id": "s1",
+     "voice": "Voici cinq règles, tirées d'une masterclass de Chris Do.",
+     "cap": "Voici 5 règles, tirées d'une masterclass de Chris Do."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 3.6,
+   "after": 0
+  },
+  {
+   "id": "s2",
+   "sentences": [
+    {
+     "id": "s2",
+     "voice": "Un. Teste l'idée en une phrase, avant de faire le carrousel.",
+     "cap": "1. Teste l'idée en une phrase, avant de faire le carrousel."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  },
+  {
+   "id": "s3",
+   "sentences": [
+    {
+     "id": "s3",
+     "voice": "Deux. Fixe un seuil : le double de ta moyenne de j'aime.",
+     "cap": "2. Fixe un seuil : le double de ta moyenne de j'aime."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  },
+  {
+   "id": "s4",
+   "sentences": [
+    {
+     "id": "s4",
+     "voice": "Mais encore.",
+     "cap": "Mais encore."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  },
+  {
+   "id": "s5",
+   "sentences": [
+    {
+     "id": "s5",
+     "voice": "Trois. Slide un : trois mots maximum, pour arrêter le pouce.",
+     "cap": "3. Slide 1 : 3 mots maximum, pour arrêter le pouce."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  },
+  {
+   "id": "s6",
+   "sentences": [
+    {
+     "id": "s6",
+     "voice": "Quatre. Entre l'accroche et l'action : huit slides, pas plus.",
+     "cap": "4. Entre l'accroche et l'action : 8 slides, pas plus."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  },
+  {
+   "id": "s7",
+   "sentences": [
+    {
+     "id": "s7",
+     "voice": "Encore mieux.",
+     "cap": "Encore mieux."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  },
+  {
+   "id": "s8",
+   "sentences": [
+    {
+     "id": "s8",
+     "voice": "Cinq. Un seul appel à agir. Pas trois.",
+     "cap": "5. Un seul appel à agir. Pas trois."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0
+  },
+  {
+   "id": "s9",
+   "sentences": [
+    {
+     "id": "s9",
+     "voice": "Et tout ça, Claude me l'a sorti d'une vidéo, en playbook.",
+     "cap": "Et tout ça, Claude me l'a sorti d'une vidéo, en playbook."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 3.5,
+   "after": 0
+  },
+  {
+   "id": "s10",
+   "sentences": [
+    {
+     "id": "s10",
+     "voice": "Treize pages. Des schémas. Dix pépites.",
+     "cap": "13 pages. Des schémas. 10 pépites."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 3.9,
+   "after": 0
+  },
+  {
+   "id": "s11",
+   "sentences": [
+    {
+     "id": "s11",
+     "voice": "Commente carrousel, et je t'envoie le playbook.",
+     "cap": "Commente carrousel, et je t'envoie le playbook."
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 4.6,
+   "after": 0
+  }
+ ]
+}

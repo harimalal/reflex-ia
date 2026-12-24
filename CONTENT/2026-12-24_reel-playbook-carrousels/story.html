@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°36 — « Tu postes des carrousels que personne ne swipe ? » — 24/12/2026.
+  5 règles tirées du playbook « Carrousels Instagram » (transposition par Claude de la masterclass de Chris Do, The Futur, live du 8/02/2020),
+  montrées en avant / après sur des slides FLAT premium (exemples fictifs signalés), puis VRAIES captures du playbook publié
+  (dépôt worthit, app/playbooks/carrousels-instagram, servi en local, thème clair, vignette YouTube de la source masquée).
+  Mise en page validée n°33 : liste à gauche, visuel à droite, nom en gros dessous, sous-titres karaoké. Sobre : aucun halo, flash, badge flottant, rien d'incliné.
+-->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#16151A;position:relative;
+ background:radial-gradient(700px 600px at 60% 52%,#FFE3D6 0%,transparent 70%),
+ radial-gradient(900px 700px at 8% 18%,#DDEBFF 0%,transparent 70%),
+ radial-gradient(900px 800px at 95% 92%,#EBDDFF 0%,transparent 70%),
+ linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.06) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 55%,#000 0%,transparent 80%)}
+#stage{position:absolute;inset:0}
+.ttl{position:absolute;left:24px;right:24px;top:150px;text-align:center;font-weight:900;font-size:86px;line-height:1.03;letter-spacing:-3.2px;z-index:30}
+.hl{display:inline-block;padding:0 14px;border-radius:14px;background:linear-gradient(transparent 12%,#FFCDBD 12%,#FFCDBD 92%,transparent 92%)}
+.credit{position:absolute;left:50%;top:356px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;white-space:nowrap;z-index:30;
+ background:#fff;border:1px solid #E6E3EC;border-radius:999px;padding:9px 20px 9px 10px;font:700 25px Inter;color:#3B3946;box-shadow:0 1px 2px rgba(25,23,40,.05),0 8px 18px -10px rgba(40,40,90,.18)}
+.credit .d{width:30px;height:30px;border-radius:50%;background:#16151A;display:flex;align-items:center;justify-content:center}
+/* liste à gauche */
+.row{position:absolute;left:22px;width:330px;height:74px;border-radius:18px;display:flex;align-items:center;gap:12px;padding:0 12px 0 10px;white-space:nowrap;
+ background:linear-gradient(180deg,#FFFFFF,#F7F6F2);border:1px solid rgba(20,20,40,.06);box-shadow:0 1px 0 #fff inset,0 1px 2px rgba(20,20,40,.05),0 6px 14px -6px rgba(40,40,90,.14);
+ font:700 24px Inter;letter-spacing:-.3px;color:#2A2933;transform-origin:0 50%}
+.row .nb{width:46px;height:46px;border-radius:13px;flex:none;display:flex;align-items:center;justify-content:center;font:800 22px Inter;color:#7D7B8A;background:#EFEEF3;font-variant-numeric:tabular-nums}
+.row.cur{border-color:transparent;box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(20,20,40,.08),0 18px 34px -12px rgba(40,40,90,.32)}
+.row .w{position:relative;z-index:0}
+.row .w:before{content:'';position:absolute;z-index:-1;left:-6px;top:.12em;bottom:.04em;width:calc((100% + 12px) * var(--p,0));border-radius:8px 12px 9px 13px;background:var(--mk,#FFCDBD)}
+/* carte à droite */
+.card{position:absolute;border-radius:32px;background:linear-gradient(180deg,#FFFFFF 0%,#FBFAF7 100%);overflow:hidden;
+ border:1px solid rgba(20,20,40,.06);box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(20,20,40,.06),0 24px 48px -16px rgba(40,40,90,.30),0 60px 90px -40px rgba(40,40,90,.25);z-index:20}
+.lay{position:absolute;inset:0}
+.foot{position:absolute;left:22px;right:22px;bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font:700 18px Inter;color:#9A968C;z-index:5}
+.foot span{background:#fff;border:1px solid #E7E3DA;border-radius:9px;padding:5px 11px;white-space:nowrap}
+/* nom + description */
+.lab{position:absolute;left:0;right:0;top:1446px;text-align:center;z-index:30}
+.lab .n{font:900 76px Inter;letter-spacing:-2.5px;display:inline-block}
+.lab .d{font:700 34px Inter;color:#4A4858;margin-top:4px}
+.pill{position:absolute;font:900 38px Inter;color:#16151A;background:#fff;border-radius:999px;padding:14px 30px;z-index:35;white-space:nowrap;box-shadow:0 2px 4px rgba(20,20,40,.06),0 18px 40px rgba(40,40,90,.18)}
+/* briques FLAT premium (n°33 v4) */
+.fb{position:absolute;background:#fff;border:1px solid #E6E3EC;border-radius:16px;box-shadow:0 1px 2px rgba(25,23,40,.04),0 6px 14px -10px rgba(25,23,40,.12);
+ display:flex;align-items:center;gap:14px;padding:0 18px;font:700 25px/1.18 Inter;color:#1F1E26;overflow:hidden}
+.chip{display:inline-flex;align-items:center;justify-content:center;flex:none}
+.sc{font:700 16px/1 Inter;letter-spacing:1.6px;text-transform:uppercase;white-space:nowrap}
+.num{font-family:Inter;font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-2px;line-height:1}
+.sl{position:absolute;border-radius:18px;overflow:hidden;border:1px solid #E3DFD5;box-shadow:0 1px 2px rgba(25,23,40,.05),0 14px 28px -14px rgba(40,40,90,.28)}
+.tag{position:absolute;display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border-radius:999px;font:800 19px Inter;white-space:nowrap;z-index:3}
+/* fenêtre (vraies captures) */
+.win{position:absolute;border-radius:22px;overflow:hidden;background:#fff;border:1px solid rgba(20,20,40,.08);box-shadow:0 2px 4px rgba(20,20,40,.06),0 24px 48px -16px rgba(40,40,90,.30)}
+.win .bar{height:48px;background:#F3F2EE;border-bottom:1px solid #E6E3DC;display:flex;align-items:center;gap:9px;padding:0 18px;font:600 19px Inter;color:#8E8B83;white-space:nowrap}
+.win .bar i{width:13px;height:13px;border-radius:50%;display:inline-block}
+.win .vp{position:absolute;left:0;right:0;top:48px;bottom:0;overflow:hidden;background:#fff}
+.win .vp img{position:absolute;left:0;top:0;transform-origin:0 0}
+.real{position:absolute;z-index:6;display:inline-flex;align-items:center;gap:8px;background:#16151A;color:#fff;border-radius:999px;padding:7px 15px 7px 9px;font:800 19px Inter;white-space:nowrap}
+.flow{position:absolute;display:flex;align-items:center;gap:14px;white-space:nowrap}
+.flow .st{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E6E3EC;border-radius:18px;padding:12px 20px 12px 12px;font:800 28px Inter;color:#1F1E26;box-shadow:0 1px 2px rgba(25,23,40,.05),0 10px 22px -12px rgba(40,40,90,.22)}
+/* commentaires (CTA) */
+.cs{position:absolute;left:40px;right:40px;top:1030px;height:560px;background:#fff;border-radius:36px;box-shadow:0 2px 4px rgba(20,20,40,.06),0 30px 70px rgba(40,40,90,.22);z-index:42;overflow:hidden}
+.cs .hdl{width:90px;height:9px;border-radius:5px;background:#DCDAE2;margin:16px auto 8px}
+.cs .ht{text-align:center;font:800 32px Inter;padding-bottom:16px;border-bottom:1px solid #EFEDF3}
+.cm{display:flex;gap:18px;padding:22px 32px;align-items:flex-start}
+.av{width:64px;height:64px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font:800 24px Inter;color:#fff}
+.cm .who{font:700 26px Inter;color:#16151A}.cm .who span{font-weight:500;color:#8B8996;margin-left:10px}
+.cm .tx{font:500 32px Inter;color:#2B2A33;margin-top:4px}
+.cm .mk{position:relative;z-index:0;font-weight:800}.cm .mk:before{content:'';position:absolute;z-index:-1;left:-6px;top:.1em;bottom:0;width:calc((100% + 12px) * var(--p,0));border-radius:8px;background:#FFCDBD}
+.ci{position:absolute;left:24px;right:24px;bottom:24px;height:100px;border:2px solid #E6E4EC;border-radius:999px;display:flex;align-items:center;padding:0 20px 0 14px;gap:18px;background:#fff}
+.ci .f{flex:1;font:600 34px Inter;color:#16151A}.ci .f .ph{color:#A3A1AE;font-weight:500}
+.ci .pub{font:800 32px Inter;color:#B9C8F2}.ci .pub.on{color:#2C6BE0}
+.caret{display:inline-block;width:3px;height:30px;background:#26241F;vertical-align:-5px;margin-left:2px}
+.card2{position:absolute;z-index:44;background:#fff;border-radius:22px;padding:16px 26px 16px 16px;display:flex;align-items:center;gap:16px;box-shadow:0 2px 4px rgba(20,20,40,.06),0 18px 40px rgba(40,40,90,.2);font:800 30px Inter;white-space:nowrap}
+/* post Instagram (hook) */
+.post{position:absolute;left:150px;width:780px;background:#fff;border-radius:30px;overflow:hidden;border:1px solid rgba(20,20,40,.07);box-shadow:0 2px 4px rgba(20,20,40,.06),0 30px 60px -20px rgba(40,40,90,.32);z-index:20}
+.post .hd{height:92px;display:flex;align-items:center;gap:16px;padding:0 24px;font:700 27px Inter;color:#1F1E26}
+.post .hd .ava{width:56px;height:56px;border-radius:50%;background:linear-gradient(180deg,#F3D6C8,#E7B9A3);display:flex;align-items:center;justify-content:center}
+.post .ft{height:86px;display:flex;align-items:center;justify-content:center;gap:10px}
+.post .ft i{width:12px;height:12px;border-radius:50%;background:#D7D4DE;display:inline-block}.post .ft i.on{background:#2C6BE0}
+#sub{position:absolute;left:30px;top:1650px;width:1020px;height:104px;display:none;align-items:center;justify-content:center;white-space:nowrap;font:900 54px/1 Inter;letter-spacing:-.02em;color:#fff;z-index:60}
+#sub .in{display:flex;align-items:center;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:16px;margin:0 .07em}#sub span.on{background:#FFCDBD;color:#16151A}
+</style></head><body>
+<div class="grid"></div>
+<div id="stage"></div>
+<div id="sub"><div class="in"></div></div>
+<script src="voix/timeline.js"></script>
+<script>
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), P=(t,a,d)=>cl((t-a)/d), ios=x=>-(Math.cos(Math.PI*x)-1)/2, eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c1=1.4,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,k)=>a+(b-a)*k, f1=x=>(+x).toFixed(1), f3=x=>(+x).toFixed(3);
+const TYPE=(s,t,a,b)=>s.slice(0,Math.round(s.length*cl((t-a)/(b-a))));
+const CLAUDE='../2026-12-18_reel-notion-claude/src/assets/claude.png';
+const TL=window.TIMELINE, SE={}; TL.scenes.forEach(sc=>sc.sent.forEach(s=>SE[s.id]=s));
+const S=id=>SE[id].start, EN=id=>SE[id].end;
+const WT=(id,w)=>{ const x=SE[id].words.find(z=>z.w.replace(/[.,?!:]/g,'').toLowerCase()===w.toLowerCase()); return x?x.t0:SE[id].start; };
+const SC={}; TL.scenes.forEach(sc=>SC[sc.id]=sc);
+const TOTAL=TL.total;
+const CAR=t=>(Math.floor(t*2.2)%2?'':'<span class="caret"></span>');
+/* couleurs flat */
+const FL={o:'#D97757',v:'#7461D8',b:'#3D72D9',g:'#4C9A73',s:'#B48A4E',k:'#1F1E26'};
+const TN={o:'#FBEDE7',v:'#EFECFB',b:'#E9F0FC',g:'#E7F3EC',s:'#F6EFE3',k:'#F1F0F4'};
+const SOFT={o:'#FFCDBD',v:'#E2D8FF',b:'#CFE1FB',g:'#CDEFD9',s:'#F1E1C4'};
+const INK='#1F1E26', MUTE='#7A7887';
+/* icônes linéaires 24×24, trait 2 (famille Lucide, redessinées) */
+const ICO={
+ bulb:['M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5','M9 18h6','M10 22h4'],
+ grid:['r3,3,7,7,1','r14,3,7,7,1','r3,14,7,7,1','r14,14,7,7,1'],
+ check:['M20 6 9 17l-5-5'], x:['M18 6 6 18','M6 6l12 12'],
+ repeat:['M17 2l4 4-4 4','M3 11v-1a4 4 0 0 1 4-4h14','M7 22l-4-4 4-4','M21 13v1a4 4 0 0 1-4 4H3'],
+ heart:['M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z'],
+ chat:['M7.9 20A9 9 0 1 0 4 16.1L2 22z'],
+ send:['M22 2 11 13','M22 2l-7 20-4-9-9-4z'],
+ userplus:['M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2','c9,7,4','M19 8v6','M22 11h-6'],
+ link:['M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71','M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'],
+ clock:['c12,12,10','M12 6v6l4 2'], arrow:['M5 12h14','M12 5l7 7-7 7'], down:['M12 5v14','M19 12l-7 7-7-7'],
+ play:['c12,12,10','M10 8l6 4-6 4z'], book:['M4 19.5A2.5 2.5 0 0 1 6.5 17H20','M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'],
+ eye:['M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z','c12,12,3'], target:['c12,12,10','c12,12,6','c12,12,2'],
+ hand:['M18 11V6a2 2 0 0 0-4 0v5','M14 10V4a2 2 0 0 0-4 0v6','M10 10.5V6a2 2 0 0 0-4 0v8','M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15'],
+};
+function IC(n,s=24,c=INK,sw=2,fill='none'){ const el=(ICO[n]||[]).map(p=>{ const b=p.slice(1).split(',');
+  if(/^c[\d.]/.test(p)) return `<circle cx="${b[0]}" cy="${b[1]}" r="${b[2]}"/>`;
+  if(/^r[\d.]/.test(p)) return `<rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" rx="${b[4]}"/>`;
+  return `<path d="${p}"/>`; }).join('');
+ return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${fill}" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" style="flex:none;display:block">${el}</svg>`; }
+const DOT=(c,ic,s=46)=>`<span class="chip" style="width:${s}px;height:${s}px;border-radius:${s*.3}px;background:${TN[c]}">${IC(ic,s*.52,FL[c],2.2)}</span>`;
+const fx=(k,dy=18)=>`opacity:${f3(cl(k*1.6))};transform:translateY(${f1(dy*(1-eo(cl(k))))}px)`;
+/* ---------- les 5 règles ---------- */
+const IT=[
+ {k:'r1',kw:'Teste en 1 phrase',n:'Teste petit',d:'Une phrase d\'abord, le carrousel ensuite',c:'o',sid:'s2'},
+ {k:'r2',kw:'Seuil × 2',n:'Fixe un seuil',d:'Le double de ta moyenne de j\'aime',c:'v',sid:'s3'},
+ {k:'r3',kw:'Accroche 3 mots',n:'Accroche de 3 mots',d:'Slide 1 : arrêter le pouce',c:'b',sid:'s5'},
+ {k:'r4',kw:'8 slides au milieu',n:'8 slides au milieu',d:'Accroche · 8 cases · action',c:'g',sid:'s6'},
+ {k:'r5',kw:'1 seul appel',n:'Un seul appel à agir',d:'Pas trois. Un.',c:'s',sid:'s8'},
+];
+IT.forEach(o=>o.a=SC[o.sid].start);
+const L0=SC.s1.start, PB=SC.s9.start, P10=SC.s10.start, CS0=SC.s11.start+.05;
+const curI=t=>{ let i=-1; IT.forEach((o,j)=>{ if(t>=o.a-.08) i=j; }); return i; };
+/* ---------- titre ---------- */
+function TOP(t){
+ let h='';
+ const seg=t<L0-.12?0:t<PB-.1?1:t<CS0-.1?2:3;
+ const ttl=['Tu postes des carrousels que personne ne <span class="hl">swipe</span>&nbsp;?','5 règles pour tes <span class="hl">carrousels</span>','Claude en a fait un <span class="hl">playbook</span>','Commente <span class="hl">CARROUSEL</span>'][seg];
+ const a=[0,L0-.12,PB-.1,CS0-.1][seg], k=back(P(t,a,.32));
+ h+=`<div class="ttl" style="opacity:${f3(cl(k*1.4))};transform:scale(${f3(lerp(.94,1,k))})">${ttl}</div>`;
+ if(seg===1){ const kk=eo(P(t,L0+.1,.35));
+  h+=`<div class="credit" style="opacity:${f3(kk)};transform:translateX(-50%) translateY(${f1(10*(1-kk))}px)"><span class="d">${IC('play',18,'#fff',2)}</span>d'après la masterclass de Chris Do · The Futur</div>`; }
+ return h; }
+/* ---------- hook : un post que personne ne swipe ---------- */
+function HOOK(t){
+ if(t>=L0+.3) return '';
+ const y0=470, out=ios(P(t,L0-.35,.4));          // le fil défile : le post s'en va vers le haut
+ const nudge=Math.sin(P(t,.9,.5)*Math.PI)*-46;    // tentative de swipe… qui revient
+ const sl=`<div style="position:relative;height:880px;background:#F4F1EA;overflow:hidden">
+   <div style="position:absolute;left:${f1(48+nudge)}px;top:70px;width:684px;font:600 34px/1.5 Inter;color:#9A968C">Comment bien choisir la hauteur de sa table basse en 2026 : nos conseils pour un salon harmonieux, pratique, élégant, adapté à ton canapé, à tes habitudes, à ta pièce et à ton budget…</div>
+   <div style="position:absolute;right:26px;top:26px;background:rgba(255,255,255,.8);border-radius:999px;padding:6px 14px;font:700 21px Inter;color:#7A7887">1/10</div>
+   <div style="position:absolute;left:26px;bottom:24px;background:#fff;border:1px solid #E7E3DA;border-radius:9px;padding:5px 11px;font:700 18px Inter;color:#9A968C">exemple fictif</div></div>`;
+ let h=`<div class="post" style="top:${f1(y0-90*out)}px;opacity:${f3(1-out)};transform:scale(${f3(lerp(1,.94,out))})"><div class="hd"><div class="ava">${IC('grid',26,'#9C6A55',2)}</div>atelier.meubles<span style="margin-left:auto;color:#B3B0BD">•••</span></div>${sl}
+  <div class="ft">${[...Array(10)].map((_,i)=>`<i class="${i===0?'on':''}"></i>`).join('')}</div></div>`;
+ // le post suivant arrive (flou) : on ne s'arrête pas
+ 
+ return h; }
+/* ---------- liste à gauche ---------- */
+function LIST(t){
+ if(t<L0-.05||t>=PB+.45) return '';
+ const ci=curI(t), out=ios(P(t,PB,.4)); let h='';
+ IT.forEach((it,i)=>{ const y=480+i*92, k=back(P(t,L0+.1+i*.12,.36)); const cur=i===ci, done=i<ci;
+  const mk=cur?ios(P(t,it.a,.35)):done?1:0, sc=cur?lerp(1,1.04,ios(P(t,it.a,.25))):1;
+  h+=`<div class="row ${cur?'cur':''}" style="top:${y}px;opacity:${f3(cl(k*1.5)*(ci>=0&&!cur&&!done?.62:1)*(1-out))};transform:translateX(${f1(-60*(1-cl(k))-420*out)}px) scale(${f3(sc)});--mk:${SOFT[it.c]}">
+   <span class="nb" style="${cur||done?`background:${FL[it.c]};color:#fff`:''}">${i+1}</span><span class="w" style="--p:${f3(mk)}">${it.kw}</span></div>`; });
+ return h; }
+/* ---------- carte à droite ---------- */
+const CX=366, CY=456, CW=690, CH=968;
+function FOOT(fic){ return `<div class="foot"><span>source : playbook, d'après Chris Do</span>${fic?'<span>exemple fictif</span>':''}</div>`; }
+const V={
+ src(k,tt){ // la source : vraie capture du playbook + crédit
+  return `<div class="tag" style="left:24px;top:24px;background:${TN.k};color:${INK}">${IC('book',20,INK,2.2)}La source</div>
+   <div class="win" style="left:24px;top:84px;width:642px;height:520px;${fx(P(tt,.1,.4))}"><div class="bar"><i style="background:#EC6A5E"></i><i style="background:#F4BF4F"></i><i style="background:#61C554"></i><span style="margin-left:8px">Playbook · Carrousels Instagram</span></div>
+    <div class="vp"><img src="img/cap-hero.png" style="width:642px;transform:scale(${f3(lerp(1,1.04,P(tt,0,3)))})"></div></div>
+   <div class="real" style="left:40px;top:548px;${fx(P(tt,.3,.4))}">${IC('eye',18,'#fff',2.2)}vraie capture</div>
+   <div class="fb" style="left:24px;top:630px;width:642px;height:120px;${fx(P(tt,.45,.4))}">${DOT('k','play',58)}<div><div class="sc" style="color:${MUTE}">masterclass · live du 8 février 2020</div><div style="font:800 30px Inter;margin-top:8px">Chris Do · The Futur</div></div></div>
+   <div style="position:absolute;left:333px;top:760px;${fx(P(tt,.7,.3))}">${IC('down',34,'#B7B3C2',2.4)}</div>
+   <div class="fb" style="left:24px;top:806px;width:642px;height:120px;${fx(P(tt,.85,.4))}"><span class="chip" style="width:58px;height:58px;border-radius:17px;background:${TN.o}"><img src="${CLAUDE}" style="width:32px;height:32px"></span><div><div class="sc" style="color:${MUTE}">transposée par Claude</div><div style="font:800 30px Inter;margin-top:8px">en playbook de 13 pages</div></div></div>`; },
+ r1(k,tt){ // tester petit : du plus facile au plus long
+  const A=P(tt,.15,.4), B=P(tt,.55,.4);
+  const step=(y,c,ic,t1,t2,kk,extra='')=>`<div class="fb" style="left:24px;top:${y}px;width:642px;height:132px;${extra}${fx(kk)}">${DOT(c,ic,64)}<div><div style="font:800 30px Inter">${t1}</div><div style="font:600 22px Inter;color:${MUTE};margin-top:6px">${t2}</div></div></div>`;
+  const arr=(y,kk)=>`<div style="position:absolute;left:327px;top:${y}px;${fx(kk,8)}">${IC('down',36,'#B7B3C2',2.4)}</div>`;
+  return `<div class="fb" style="left:24px;top:28px;width:310px;height:132px;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;${fx(A)}"><div style="display:flex;align-items:center;gap:10px">${DOT('o','x',36)}<span class="sc" style="color:${FL.o}">avant</span></div><div style="font:700 24px/1.2 Inter">1 journée sur un carrousel, sans savoir s'il plaira</div></div>
+   <div class="fb" style="left:356px;top:28px;width:310px;height:132px;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;${fx(B)}"><div style="display:flex;align-items:center;gap:10px">${DOT('g','check',36)}<span class="sc" style="color:${FL.g}">après</span></div><div style="font:700 24px/1.2 Inter">1 phrase testée d'abord</div></div>
+   <div class="sc" style="position:absolute;left:24px;top:200px;color:${MUTE};${fx(P(tt,.8,.3))}">l'échelle des tests</div>`+
+   step(240,'o','bulb','Une phrase','un post texte, une story, quelques minutes',P(tt,.95,.4))+arr(384,P(tt,1.25,.3))+
+   `<div style="position:absolute;left:205px;top:432px;width:280px;height:120px;${fx(P(tt,1.35,.4))}"><svg width="280" height="120" style="position:absolute"><path d="M140 3 L277 60 L140 117 L3 60 Z" fill="${TN.v}" stroke="${FL.v}" stroke-width="2.5"/></svg><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 28px Inter;color:${FL.v}">Elle prend ?</div></div>`+
+   arr(564,P(tt,1.6,.3))+step(612,'g','grid','Le carrousel','seulement si oui',P(tt,1.7,.4),`border-color:${MD_G};`)+
+   `<div class="fb" style="left:24px;top:766px;width:642px;height:86px;font:700 23px Inter;color:${MUTE};${fx(P(tt,2.1,.4))}">${IC('repeat',26,FL.o,2.2)}sinon : même idée, autres mots</div>`+FOOT(); },
+ r2(k,tt){ // le seuil
+  const n=Math.round(40*ios(P(tt,.95,.7)));
+  return `<div class="fb" style="left:24px;top:40px;width:642px;height:150px;${fx(P(tt,.1,.4))}">${DOT('v','heart',64)}<div style="flex:1"><div class="sc" style="color:${MUTE}">ta moyenne habituelle</div><div style="font:800 30px Inter;margin-top:8px">sur tes 10 derniers posts</div></div><div class="num" style="font-size:84px;color:${INK}">20</div></div>
+   <div style="position:absolute;left:0;right:0;top:214px;text-align:center;${fx(P(tt,.5,.35))}"><span class="num" style="font-size:74px;color:${FL.v}">× 2</span></div>
+   <div class="fb" style="left:24px;top:318px;width:642px;height:190px;background:${TN.v};border-color:#D3CBF3;${fx(P(tt,.85,.4))}">${DOT('v','target',72)}<div style="flex:1"><div class="sc" style="color:${FL.v}">ton seuil</div><div style="font:800 30px Inter;margin-top:8px">avant de produire</div></div><div class="num" style="font-size:130px;color:${FL.v}">${n}</div></div>
+   <div class="fb" style="left:24px;top:560px;width:642px;height:116px;${fx(P(tt,1.9,.4))}">${DOT('g','check',54)}<div><span style="color:${FL.g}">≥ 40</span> : tu fais le carrousel</div></div>
+   <div class="fb" style="left:24px;top:696px;width:642px;height:116px;${fx(P(tt,2.3,.4))}">${DOT('o','repeat',54)}<div><span style="color:${FL.o}">&lt; 40</span> : tu reformules la phrase</div></div>`+
+   `<div class="foot"><span>exemple du playbook : 20 → 40</span></div>`; },
+ r3(k,tt){ // l'accroche de 3 mots : avant / après
+  const A=P(tt,.1,.4), B=P(tt,.9,.45);
+  return `<div class="tag" style="left:24px;top:28px;background:${TN.o};color:${FL.o};${fx(A)}">${IC('x',18,FL.o,2.6)}avant</div>
+   <div class="sl" style="left:24px;top:78px;width:310px;height:388px;background:#F4F1EA;${fx(A)}"><div style="position:absolute;left:22px;top:28px;right:22px;font:600 21px/1.45 Inter;color:#9A968C">Comment bien choisir la hauteur de sa table basse en 2026 : nos conseils pour un salon harmonieux, pratique et élégant…</div><div style="position:absolute;right:14px;top:12px;font:700 15px Inter;color:#9A968C">1/10</div></div>
+   <div class="tag" style="left:356px;top:28px;background:${TN.g};color:${FL.g};${fx(B)}">${IC('check',18,FL.g,2.6)}après</div>
+   <div class="sl" style="left:356px;top:78px;width:310px;height:388px;background:#FFFDF8;${fx(B)}"><div style="position:absolute;left:24px;right:20px;top:108px;font:900 70px/1 Inter;letter-spacing:-2.5px;color:${INK}"><span style="position:relative;z-index:0">TROP<br>BAS.<span style="position:absolute;z-index:-1;left:-8px;top:.62em;height:.36em;width:calc((100% + 16px)*${f3(ios(P(tt,1.3,.4)))});background:#FFCDBD;border-radius:6px"></span></span></div><div style="position:absolute;left:24px;bottom:28px;font:700 19px Inter;color:${MUTE}">3 critères pour la bonne hauteur →</div><div style="position:absolute;right:14px;top:12px;font:700 15px Inter;color:#9A968C">1/10</div></div>
+   <div class="fb" style="left:24px;top:500px;width:642px;height:130px;${fx(P(tt,1.7,.4))}">${DOT('b','eye',62)}<div><div style="font:800 30px Inter">3 mots maximum</div><div style="font:600 22px Inter;color:${MUTE};margin-top:6px">sinon personne ne va à la slide 2</div></div></div>
+   <div class="fb" style="left:24px;top:650px;width:642px;height:130px;${fx(P(tt,2.2,.4))}">${DOT('o','target',62)}<div><div style="font:800 30px Inter">Et la suite tient la promesse</div><div style="font:600 22px Inter;color:${MUTE};margin-top:6px">une accroche non tenue fait perdre la confiance</div></div></div>`+FOOT(true); },
+ r4(k,tt){ // 10 slides : 1 accroche, 8 cases, 1 action
+  let s=''; for(let i=0;i<10;i++){ const x=24+i*65, kk=back(P(tt,.15+i*.09,.3)); const c=i===0?'o':i===9?'g':'v';
+   s+=`<div class="sl" style="left:${x}px;top:150px;width:57px;height:72px;background:${i===0?TN.o:i===9?TN.g:TN.v};border-color:${i===0?'#F2C9B9':i===9?'#C6E2D3':'#D3CBF3'};opacity:${f3(cl(kk*1.5))};transform:translateY(${f1(14*(1-cl(kk)))}px)"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 24px Inter;color:${FL[c]}">${i+1}</div></div>`; }
+  const B=P(tt,1.25,.4);
+  return `<div class="sc" style="position:absolute;left:24px;top:46px;color:${MUTE}">un carrousel de 10 slides</div>`+s+
+   `<div style="position:absolute;left:24px;top:240px;width:57px;text-align:center;${fx(B)}"><div style="height:3px;background:${FL.o};border-radius:2px"></div><div style="font:800 21px Inter;color:${FL.o};margin-top:8px">A</div></div>
+    <div style="position:absolute;left:89px;top:240px;width:512px;text-align:center;${fx(B)}"><div style="height:3px;background:${FL.v};border-radius:2px"></div><div style="font:800 21px Inter;color:${FL.v};margin-top:8px">I + D</div></div>
+    <div style="position:absolute;left:609px;top:240px;width:57px;text-align:center;${fx(B)}"><div style="height:3px;background:${FL.g};border-radius:2px"></div><div style="font:800 21px Inter;color:${FL.g};margin-top:8px">A</div></div>
+    <div class="fb" style="left:24px;top:336px;width:642px;height:112px;${fx(P(tt,1.6,.4))}">${DOT('o','eye',54)}<div><span class="sc" style="color:${FL.o}">slide 1</span><div style="font:800 27px Inter;margin-top:6px">L'accroche (attention)</div></div></div>
+    <div class="fb" style="left:24px;top:464px;width:642px;height:180px;background:${TN.v};border-color:#D3CBF3;${fx(P(tt,1.95,.4))}"><span class="num" style="font-size:120px;color:${FL.v};width:90px;text-align:center">8</span><div><span class="sc" style="color:${FL.v}">slides 2 à 9</span><div style="font:800 27px Inter;margin-top:6px">L'intérêt et le détail</div><div style="font:600 21px Inter;color:${MUTE};margin-top:4px">les 8 cases du carnet, pas une de plus</div></div></div>
+    <div class="fb" style="left:24px;top:660px;width:642px;height:112px;${fx(P(tt,2.4,.4))}">${DOT('g','hand',54)}<div><span class="sc" style="color:${FL.g}">slide 10</span><div style="font:800 27px Inter;margin-top:6px">L'action</div></div></div>`+
+   `<div class="foot"><span>trame AIDA · source : playbook, d'après Chris Do</span></div>`; },
+ r5(k,tt){ // un seul appel à agir
+  const A=P(tt,.1,.4), X=ios(P(tt,.95,.5)), B=P(tt,1.6,.45);
+  const opts=[['heart','J\'aime'],['chat','Commente'],['send','Partage'],['userplus','Abonne-toi']];
+  let o=''; opts.forEach((q,i)=>{ o+=`<div class="fb" style="left:24px;top:${92+i*92}px;width:310px;height:76px;gap:12px;font-size:24px;opacity:${f3(cl(A*1.6)*(1-.45*X))}">${IC(q[0],26,MUTE,2)}${q[1]}<div style="position:absolute;left:14px;top:37px;height:3px;width:${f1(282*X)}px;background:${FL.o};border-radius:2px"></div></div>`; });
+  return `<div class="tag" style="left:24px;top:28px;background:${TN.o};color:${FL.o};${fx(A)}">${IC('x',18,FL.o,2.6)}avant : 4 demandes</div>`+o+
+   `<div class="tag" style="left:356px;top:28px;background:${TN.g};color:${FL.g};${fx(B)}">${IC('check',18,FL.g,2.6)}après : une seule</div>
+    <div class="sl" style="left:356px;top:92px;width:310px;height:368px;background:#FFFDF8;${fx(B)}"><div style="position:absolute;left:22px;right:22px;top:96px;font:800 30px/1.2 Inter;color:${INK}">Ça t'a servi ?</div>
+     <div style="position:absolute;left:22px;right:22px;top:196px;height:78px;border-radius:999px;background:${FL.o};display:flex;align-items:center;justify-content:center;gap:10px;font:800 27px Inter;color:#fff">${IC('link',24,'#fff',2.4)}Lien en bio</div></div>
+    <div class="fb" style="left:24px;top:520px;width:642px;height:150px;${fx(P(tt,2.1,.4))}">${DOT('s','target',66)}<div><div style="font:800 30px Inter">Un seul appel, à la fin</div><div style="font:600 22px/1.3 Inter;color:${MUTE};margin-top:6px">j'aime, commenter ou partager :<br>tu choisis, tu ne cumules pas</div></div></div>`+FOOT(true); },
+};
+const MD_G='#C6E2D3';
+function CARD(t){
+ if(t<L0-.05||t>=PB+.5) return '';
+ const ci=curI(t), kin=eo(P(t,L0,.45)), out=ios(P(t,PB,.45));
+ let inner='';
+ // contenu courant, avec fondu enchaîné court quand on passe d'une règle à l'autre
+ const layers=[]; if(ci<0) layers.push(['src',t-L0,1]);
+ else { const it=IT[ci]; const kk=P(t,it.a-.05,.3); layers.push([it.k,t-it.a,kk]);
+  const prev=ci===0?'src':IT[ci-1].k, pa=ci===0?L0:IT[ci-1].a; if(kk<1) layers.unshift([prev,t-pa,1-kk]); }
+ layers.forEach(([key,tt,o],j)=>{ inner+=`<div class="lay" style="opacity:${f3(o)};transform:translateX(${f1(j===layers.length-1&&layers.length>1?40*(1-o):(layers.length>1?-40*(1-o):0))}px)">${V[key](1,tt)}</div>`; });
+ return `<div class="card" style="left:${CX}px;top:${CY}px;width:${CW}px;height:${CH}px;opacity:${f3(kin*(1-out))};transform:translateY(${f1(60*(1-kin))}px) scale(${f3(lerp(1,.96,out))})">${inner}</div>`; }
+/* ---------- nom + description ---------- */
+function LABEL(t){
+ if(t>=PB) return '';
+ const ci=curI(t); if(ci<0) return '';
+ const it=IT[ci], k=back(P(t,it.a-.04,.34)), o=1-P(t,PB-.25,.25);
+ return `<div class="lab" style="opacity:${f3(cl(k)*o)}"><div class="n" style="transform:scale(${f3(lerp(.88,1,k))})">${it.n}</div><div class="d">${it.d}</div></div>`; }
+/* liaisons « Mais encore. » / « Encore mieux. » */
+function LINK(t){ let h='';
+ for(const id of ['s4','s7']){ const a=S(id)-.06, b=EN(id)+.25; if(t>=a&&t<b+.2){ const k=back(P(t,a,.3)), o=1-P(t,b,.2);
+  h+=`<div class="pill" style="left:711px;top:1322px;transform:translateX(-50%) scale(${f3(lerp(.7,1,k))});opacity:${f3(cl(k)*o)}">${SE[id].voice}</div>`; } }
+ return h; }
+/* ---------- le playbook : vraies captures ---------- */
+const T13=WT('s10','13'), TSC=WT('s10','Des')-.05, T10=WT('s10','10')-.05;
+function PLAY(t){
+ if(t<PB-.05) return '';
+ const k=eo(P(t,PB+.05,.45)), fin=t>=CS0?ios(P(t,CS0,.45)):0;
+ const X=60, Y=470, W0=960, H0=1130;
+ // flux : masterclass → Claude → playbook
+ const fk=P(t,PB+.15,.5);
+ let h=`<div class="flow" style="left:50%;top:${Y}px;transform:translateX(-50%);opacity:${f3(cl(fk*1.6)*(1-fin))}">
+   <div class="st" style="${fx(P(t,PB+.15,.35))}">${DOT('k','play',48)}Masterclass</div>${IC('arrow',30,'#B7B3C2',2.4)}
+   <div class="st" style="${fx(P(t,PB+.4,.35))}"><span class="chip" style="width:48px;height:48px;border-radius:14px;background:${TN.o}"><img src="${CLAUDE}" style="width:28px;height:28px"></span>Claude</div>${IC('arrow',30,'#B7B3C2',2.4)}
+   <div class="st" style="${fx(P(t,PB+.65,.35))}">${DOT('g','book',48)}Playbook</div></div>`;
+ // fenêtre : vraies captures qui se succèdent
+ const caps=[
+  {a:PB, img:'cap-hero.png', w:W0-2, lab:null, sc:t=>lerp(1,1.06,P(t,PB,3.6)), ty:t=>0},
+  {a:T13-.1, img:'cap-nav.png', w:520, left:220, lab:'13 pages', sc:t=>1, ty:t=>-lerp(0,140,P(t,T13,1.4))},
+  {a:TSC, img:'fig-methode-0.png', w:W0-40, left:20, top:120, lab:'des schémas', sc:t=>lerp(1,1.03,P(t,TSC,1.4)), ty:t=>0},
+  {a:T10, img:'cap-pepites.png', w:W0-2, lab:'10 pépites', sc:t=>lerp(1,1.04,P(t,T10,2.6)), ty:t=>0},
+ ];
+ let ci=0; caps.forEach((c,i)=>{ if(t>=c.a) ci=i; });
+ let vp=''; for(let i=Math.max(0,ci-1);i<=ci;i++){ const c=caps[i]; const o=i===ci?P(t,c.a,.22):1; if(i<ci&&P(t,caps[ci].a,.22)>=1) continue;
+  vp+=`<img src="img/${c.img}" style="left:${c.left||0}px;top:${f1((c.top||0)+c.ty(t))}px;width:${c.w}px;opacity:${f3(o)};transform:scale(${f3(c.sc(t))})">`; }
+ const lab=caps[ci].lab; const lk=lab?back(P(t,caps[ci].a+.05,.3)):0;
+ const wy=Y+110, wh=830;
+ h+=`<div class="win" style="left:${X}px;top:${f1(wy)}px;width:${W0}px;height:${wh}px;opacity:${f3(k*(1-fin))};transform:translateY(${f1(70*(1-k)-120*fin)}px) scale(${f3(lerp(1,.9,fin))})">
+   <div class="bar"><i style="background:#EC6A5E"></i><i style="background:#F4BF4F"></i><i style="background:#61C554"></i><span style="margin-left:8px">Playbook · Carrousels Instagram : quoi poster</span></div><div class="vp">${vp}</div></div>`;
+ if(t<CS0) h+=`<div class="real" style="left:${X+24}px;top:${wy+wh-62}px;opacity:${f3(k)}">${IC('eye',18,'#fff',2.2)}vraies captures du playbook</div>`;
+ if(lab&&t<CS0) h+=`<div class="pill" style="left:540px;top:1462px;transform:translateX(-50%) scale(${f3(lerp(.75,1,lk))});opacity:${f3(cl(lk))}">${lab}</div>`;
+ return h; }
+/* ---------- curseur + CTA ---------- */
+function CUR(x,y,t,click,o=1){ let r='';
+ if(click!=null&&t>=click&&t<click+.6){ const k=eo(P(t,click,.55)); r=`<div style="position:absolute;z-index:46;left:${f1(x-60*k)}px;top:${f1(y-60*k)}px;width:${f1(120*k)}px;height:${f1(120*k)}px;border-radius:50%;border:4px solid rgba(30,30,45,${f3(.45*(1-k))});background:rgba(30,30,45,${f3(.10*(1-k))})"></div>`; }
+ const pr=click!=null&&t>=click&&t<click+.15?.86:1;
+ return r+`<svg style="position:absolute;z-index:47;left:${f1(x-6)}px;top:${f1(y-4)}px;opacity:${f3(o)};transform:scale(${pr});transform-origin:6px 4px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.28))" width="46" height="60" viewBox="0 0 23 30"><path d="M2 2v22l6-5.5 4 9 3.6-1.6-4-8.8H20z" fill="#111" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>`; }
+const MV=(t,a,d,x0,y0,x1,y1)=>{ const k=ios(P(t,a,d)); return [lerp(x0,x1,k),lerp(y0,y1,k)]; };
+const TYP=[CS0+.55,CS0+1.05], PUB=CS0+1.4, CARDT=CS0+2.0;
+function CTA(t){
+ if(t<CS0) return '';
+ const k=eo(P(t,CS0,.45)); const typed=TYPE('CARROUSEL',t,TYP[0],TYP[1]); const posted=t>=PUB+.08;
+ const kw=eo(P(t,CS0+.15,.45));
+ let h=`<div class="win" style="left:200px;top:330px;width:680px;height:470px;opacity:${f3(kw)};transform:translateY(${f1(40*(1-kw))}px)"><div class="bar"><i style="background:#EC6A5E"></i><i style="background:#F4BF4F"></i><i style="background:#61C554"></i><span style="margin-left:8px">Playbook · Carrousels Instagram</span></div><div class="vp"><img src="img/cap-hero.png" style="width:680px"></div></div>`;
+ h+=`<div class="cs" style="transform:translateY(${f1(640*(1-k))}px)"><div class="hdl"></div><div class="ht">Commentaires</div>
+  ${posted?`<div class="cm" style="opacity:${f3(P(t,PUB+.08,.25))};background:${t<PUB+.9?'#F5F8FF':'transparent'}"><div class="av" style="background:#D97757">toi</div><div><div class="who">toi<span>à l'instant</span></div><div class="tx"><span class="mk" style="--p:${f3(ios(P(t,PUB+.2,.3)))}">CARROUSEL</span></div></div></div>`:''}
+  <div class="cm"><div class="av" style="background:#7FA7E8">CM</div><div><div class="who">camille.design<span>3 min</span></div><div class="tx">CARROUSEL</div></div></div>
+  <div class="ci"><div class="av" style="width:72px;height:72px;background:#D97757">toi</div><div class="f">${posted||t<TYP[0]?'<span class="ph">Ajouter un commentaire…</span>':typed+CAR(t)}</div><div class="pub ${typed.length&&!posted?'on':''}">Publier</div></div></div>`;
+ const [cx,cy]=MV(t,TYP[1]-.05,.3,700,1450,975,1530);
+ if(t>=TYP[1]-.1&&t<PUB+.5) h+=CUR(cx,cy,t,PUB);
+ if(t>=CARDT){ const kk=back(P(t,CARDT,.45));
+  h+=`<div class="card2" style="left:540px;top:836px;opacity:${f3(cl(kk))};transform:translateX(-50%) translateY(${f1(24*(1-kk))}px) scale(${f3(lerp(.85,1,kk))})"><span class="chip" style="width:46px;height:46px;border-radius:50%;background:${FL.g}">${IC('check',24,'#fff',2.8)}</span>Le playbook · envoyé en message</div>`; }
+ return h; }
+function render0(t){ document.getElementById('stage').innerHTML=TOP(t)+HOOK(t)+LIST(t)+CARD(t)+LABEL(t)+LINK(t)+PLAY(t)+CTA(t); }
+/* ---------- sous-titres karaoké ---------- */
+const subIn2=document.querySelector('#sub .in'), subBox2=document.getElementById('sub');
+const GRP=(()=>{
+  const Wd=[]; TL.scenes.forEach(sc=>{ if(!sc.caption) return; sc.sent.forEach(s=>s.words.forEach(w=>{ if(w.w===':') return; Wd.push({w:w.w,t0:w.t0,t1:w.t1,se:s.id}); })); });
+  const cv=document.createElement('canvas').getContext('2d'); cv.font='900 54px Inter';
+  const width=ws=>cv.measureText(ws.map(x=>x.w).join(' ')).width+ws.length*14;
+  const G=[]; let cur=[];
+  const GLUE=new Set(['le','la','les','un','une','des','du','de','à','au','en','il','je','tu','ton','tes','ta','ce','et','que','qui','t\'envoie','me','pas','pour','l\'a','d\'une']);
+  const flush=()=>{ while(cur.length){ let n=cur.length; while(n>1&&(n>5||width(cur.slice(0,n))>900)) n--;
+      while(n>1&&n<cur.length&&GLUE.has(cur[n-1].w.toLowerCase())) n--; G.push(cur.slice(0,n)); cur=cur.slice(n); } };
+  Wd.filter(x=>x.w.trim()).forEach(x=>{ const pv=cur[cur.length-1]; if(pv&&(pv.se!==x.se||x.t0-pv.t1>.45)) flush(); cur.push(x); if(/[.,:;!?…]$/.test(x.w)) flush(); });
+  flush();
+  return G.map((ws,i)=>{ const nx=G[i+1]; const last=ws[ws.length-1]; return {ws,t0:ws[0].t0-.06,end:nx?Math.min(nx[0].t0-.06,last.t1+.6):last.t1+.8}; });
+})();
+let shown=-2, spans=[];
+function subs(t){
+  const k=GRP.findIndex(g=>t>=g.t0&&t<g.end);
+  if(k!==shown){ shown=k; subIn2.innerHTML=''; spans=k<0?[]:GRP[k].ws.map(x=>{ const s=document.createElement('span'); s.textContent=x.w.replace(/([^\s])([?:!])$/,'$1\u202F$2'); subIn2.appendChild(s); return s; }); }
+  if(k<0){ subBox2.style.display='none'; return; }
+  subBox2.style.display='flex'; const g=GRP[k], p=P(t,g.t0,.14); subBox2.style.opacity=cl(p*2.5); subBox2.style.transform=`translateY(${(1-eo(p))*22}px)`;
+  g.ws.forEach((x,i)=>{ const nx=g.ws[i+1]; const on=t>=x.t0-.03&&(nx?t<nx.t0-.03:t<g.end); spans[i].className=on?'on':''; });
+}
+function render(t){ render0(t); subs(t); }
+window.__setTime=render; window.REEL={total:TOTAL};
+window.__ready=Promise.all([...Array.from(document.images)].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)));
+// précharge les captures
+['cap-hero.png','cap-nav.png','fig-methode-0.png','cap-pepites.png'].forEach(f=>{ const im=new Image(); im.src='img/'+f; });
+window.__wait=()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)));
+/* ---------- sons (un par geste, sobres) ---------- */
+const EV=[]; const ev=(type,t,o={})=>EV.push({type,t:+t.toFixed(3),...o});
+ev('pop',.06); ev('swipe',.9); ev('thunk',1.25,{amp:.5}); ev('whoosh',L0-.5,{dur:.45,up:true});
+IT.forEach((o,i)=>ev('tick',L0+.1+i*.12,{f:1500+i*80})); ev('pop',L0+.55); ev('pop',L0+.95);
+IT.forEach((o,i)=>{ ev('whoosh',o.a-.08,{dur:.24,up:true}); ev('tick',o.a,{f:1500+i*90}); ev('pop',o.a+.6); ev('pop',o.a+1.2); });
+ev('ticks',IT[1].a+.95,{n:8,dur:.7}); ev('ding',IT[1].a+1.7,{f:988});
+ev('ding',IT[2].a+1.35,{f:1046}); for(let i=0;i<10;i++) ev('tick',IT[3].a+.15+i*.09,{f:1600+i*60}); ev('ding',IT[3].a+2.0,{f:1108});
+ev('flap',IT[4].a+.95); ev('ding',IT[4].a+1.65,{f:1318});
+for(const id of ['s4','s7']) ev('pop',S(id)-.04);
+ev('whoosh',PB,{dur:.45,down:true}); [0,.25,.5].forEach(d=>ev('pop',PB+.2+d)); ev('swipe',T13-.1); ev('swipe',TSC); ev('swipe',T10); ev('ding',T10+.3,{f:1318});
+ev('whoosh',CS0,{dur:.45,up:true}); ev('ticks',TYP[0],{n:8,dur:.5}); ev('tick',PUB,{f:1700}); ev('pop',PUB+.08); ev('ding',CARDT+.1,{f:1046});
+window.EVENTS=EV.slice().sort((a,b)=>a.t-b.t);
+render(0);
+</script>
+</body></html>
