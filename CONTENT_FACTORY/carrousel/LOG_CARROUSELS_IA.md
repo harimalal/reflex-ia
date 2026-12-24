@@ -46,3 +46,8 @@ Dernier carrousel de la série, 8 logos réels collés (Creatopy, Omneky, Canva,
 ### Couvertures reels n°31 et n°32 — 23/12
 ElevenLabs absent de la session → modèle Google `gemini-2.5-flash-image` (clé Google de Hari, validée par lui ; prix public ≈ 30 $ / M jetons image, 1 290 jetons par image ≈ 0,039 $). Format 9:16 natif (768×1344), illustration seule sans texte, titre et étiquettes posés en HTML.
 12 générations, plafond atteint : 8 de base + 4 reprises (n°31 : cadenas manquants sur 2 touches, cadenas sur la tuile orange, 8 boutons au lieu de 6 et texte « ON »). Coût ≈ 12 × 0,039 = **0,46 $**. Deux retouches locales gratuites (`inpaint.py`) : cadenas effacé sur la touche orange et sur l'app orange. Rejetées : p31d v1 et v2 (5 tuiles, cadenas mal placés), p31c v1. Sorties : `CONTENT/2026-12-21_reel-carte-claude/couvertures-v6/`, `CONTENT/2026-12-21_reel-prompt-skill-agent-remix/couvertures-v5/` (prompts dans `src/prompts/`).
+
+## 24/12/2026 — reel n°33 v2, version B (illustrations des 12 visuels)
+- Modèle : `gemini-3.1-flash-lite-image` (clé Google de Hari), le moins cher des 6 modèles image listés par l'API (≈ 0,0336 $ l'image 1K selon les comparateurs publics ; page de prix Google non joignable depuis la session).
+- 12 images générées, 0 reprise (plafond fixé : 16) ; ≈ 1 120 jetons image chacune ; coût estimé ≈ 0,40 $.
+- Fichiers : `CONTENT/2026-12-24_reel-visuels-claude/video-v2/img/` (prompts dans `gen-img.py`, journal `appels.log`).
