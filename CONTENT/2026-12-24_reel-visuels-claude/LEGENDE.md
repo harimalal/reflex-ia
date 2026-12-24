@@ -12,3 +12,15 @@ Commente VISUEL et je t'envoie les 12 formules.
 
 ## Ressource à préparer pour le CTA
 Les 12 formules : « [ton sujet] en feuille de route », « … en organigramme », etc., avec un exemple de demande pour chacune.
+
+
+## v2 (plus direct)
+12 mots qui font dessiner Claude.
+Ajoute-en un à ta demande : feuille de route, organigramme, matrice de décision, frise, entonnoir, iceberg, cycle, arbre, carte mentale, infographie, modèle d'affaires, avant / après.
+Marche aussi avec l'offre gratuite.
+Commente VISUEL et je t'envoie les 12 formules.
+
+### 3 autres premières lignes
+1. Ajoute 1 mot, Claude te dessine la réponse.
+2. Arrête de demander du texte à Claude.
+3. Ton pavé de texte devient un schéma en 1 mot.
