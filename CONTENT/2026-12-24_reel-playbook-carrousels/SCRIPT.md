@@ -34,3 +34,12 @@ Durée : 39.1 s.
 - Les règles viennent de la vidéo de Chris Do, via le playbook ; les exemples de slides (table basse, « TROP BAS. », « Lien en bio ») sont fictifs, construits pour le reel d'après les transpositions du playbook (AVIS).
 - Chiffres non vérifiés de la vidéo (634 abonnés, 200 000 de portée) volontairement non cités.
 - Les captures sont celles du fichier publié servi en local (thème clair, vignette YouTube masquée) ; la page en ligne n'a pas pu être ouverte depuis la session.
+
+## v2 (24/12, retour de Hari « nul » : visuel répétitif, hook faible) — `v2/out/reel-36-v2.mp4`, 38,8 s
+Hooks (question directe « tu ») :
+1. **Retenu** : « Tes carrousels plafonnent à vingt j'aime ? » (2,0 s ; écran : « Bloqué à 20 j'aime ? », un carrousel-pavé plein écran, le compteur monte à 20 et se fige, le pouce essaie de glisser… la slide revient).
+2. « Tu postes des carrousels que personne ne swipe ? » (la v1, jugée faible).
+3. « Ton carrousel meurt à la slide un ? » (moins concret).
+Voix : prise v1 gardée ; seule s0 refaite (Sadachbia, reprise courte, accélérée ×1,1 pour tenir en 2,0 s, transcription 1,00).
+Une mise en scène par plan : hook (post plein écran + compteur 20) → « 5 » géant + 5 slides + vraie capture → phrase géante tapée qui se transforme en 10 slides → compteur géant 20 → 40 + jauge pleine largeur → téléphone dont le feed défile et s'arrête net sur « TROP BAS. » → frise des 10 slides, caméra qui glisse, A / I + D / A, compteur 1 → 8 → 4 boutons, 3 tombent, « Lien en bio » reste et grossit → pile de 4 vraies pages du playbook qui s'ouvre → vraie page qui défile (13 pages, schémas, 10 pépites) → commentaire CARROUSEL.
+Le « 20 j'aime » du hook est un exemple fictif (même ordre de grandeur que l'exemple 20 → 40 de la vidéo).

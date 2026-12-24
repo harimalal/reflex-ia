@@ -22,3 +22,6 @@ Règles d'après la masterclass de Chris Do (The Futur), « Instagram Content St
 
 ## Ressource à envoyer à ceux qui commentent CARROUSEL
 Le lien de la page publique du playbook : https://worthit-48w.pages.dev/playbooks/carrousels-instagram/ (adresse notée dans le cockpit ; NON vérifiée depuis la session, l'hôte y était bloqué : l'ouvrir avant d'envoyer). Variante : partager l'artefact privé « Playbook carrousels Instagram » depuis claude.ai.
+
+## v2
+Première ligne : « Tes carrousels plafonnent à 20 j'aime ? » (le reste de la légende inchangé). Autres premières lignes : « Bloqué à 20 j'aime ? 5 règles d'après Chris Do. » · « La slide qui arrête le pouce. »
