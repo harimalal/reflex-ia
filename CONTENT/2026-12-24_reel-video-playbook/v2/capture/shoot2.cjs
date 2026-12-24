@@ -1,0 +1,15 @@
+const { chromium } = require('playwright'); const fs=require('fs'); const meta=JSON.parse(fs.readFileSync('img/meta.json'));
+(async()=>{const b=await chromium.launch();
+let ctx=await b.newContext({viewport:{width:1280,height:1500},deviceScaleFactor:2});let p=await ctx.newPage();
+await p.goto('http://localhost:8735/playbooks/entreprise-autonome/#accueil');await p.evaluate(()=>document.documentElement.dataset.theme='light');await p.waitForTimeout(700);
+const nav=await p.$('nav.side');const nb=await nav.boundingBox();console.log('nav',nb);await nav.screenshot({path:'img/nav.png'});meta['nav.png']={w:nb.width,h:nb.height};
+await ctx.close();
+ctx=await b.newContext({viewport:{width:820,height:1400},deviceScaleFactor:2});p=await ctx.newPage();
+await p.goto('http://localhost:8735/playbooks/entreprise-autonome/#accueil');await p.evaluate(()=>document.documentElement.dataset.theme='light');await p.addStyleTag({content:'.hero-th,.th{visibility:hidden!important}'});await p.waitForTimeout(600);
+const d=await p.$('#accueil .lede .def');await d.scrollIntoViewIfNeeded();const db=await d.boundingBox();await p.mouse.move(db.x+db.width/2,db.y+db.height/2);await p.waitForTimeout(600);
+const tip=await p.evaluate(()=>{for(const e of document.body.querySelectorAll('*')){const s=getComputedStyle(e);if((s.position==='fixed'||s.position==='absolute')&&e.offsetHeight>20&&/Software|Service/.test(e.innerText||'')){const r=e.getBoundingClientRect();return [r.x,r.y,r.width,r.height]}}});
+const y0=Math.max(0,db.y-260);await p.screenshot({path:'img/def.png',clip:{x:0,y:y0,width:820,height:520}});
+meta['def.png']={term:{x:db.x,y:db.y-y0,w:db.width,h:db.height},tip:{x:tip[0],y:tip[1]-y0,w:tip[2],h:tip[3]},word:await d.innerText()};
+await p.goto('http://localhost:8735/playbooks/');await p.evaluate(()=>document.documentElement.dataset.theme='light');await p.addStyleTag({content:'img{visibility:hidden!important}'});await p.waitForTimeout(600);
+await p.screenshot({path:'img/lib.png',clip:{x:0,y:0,width:820,height:1400}});
+fs.writeFileSync('img/meta.json',JSON.stringify(meta,null,1));await b.close();})();

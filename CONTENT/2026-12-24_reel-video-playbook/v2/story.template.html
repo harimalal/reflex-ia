@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<!--
+  Reel n°35 v2 « le skill video-playbook » (24/12/2026). Une mise en scène différente par plan.
+  Vraies captures (thème clair) des playbooks publiés (worthit/app/playbooks, servis en local ; miniatures YouTube masquées)
+  + plans dessinés (hook, lien collé, compression vidéo → fiche, commentaire). Titre court en haut, sous-titres karaoké en bas.
+-->
+<style>
+@font-face{font-family:Inter;src:local('Inter')}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:#16151A;position:relative;
+ background:radial-gradient(700px 600px at 60% 52%,#FFE3D6 0%,transparent 70%),
+ radial-gradient(900px 700px at 8% 18%,#DDEBFF 0%,transparent 70%),
+ radial-gradient(900px 800px at 95% 92%,#EBDDFF 0%,transparent 70%),
+ linear-gradient(170deg,#EEF4FF 0%,#F7EFFF 55%,#FFEDE6 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(110,130,200,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,130,200,.06) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at 50% 55%,#000 0%,transparent 72%)}
+#stage{position:absolute;inset:0}
+.ttl{position:absolute;left:20px;right:20px;top:110px;height:210px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:90px;line-height:1.04;letter-spacing:-3.4px;z-index:30}
+.mk{position:relative;z-index:0;display:inline-block;white-space:nowrap}
+.mk:before{content:'';position:absolute;z-index:-1;left:-8px;right:-8px;top:.1em;bottom:-.02em;border-radius:7px 12px 8px 13px;background:#FFCDBD;transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.sh{position:absolute;inset:0}
+.card{position:absolute;left:40px;top:340px;width:1000px;height:1260px;border-radius:30px;background:#FBFAF7;overflow:hidden;border:1px solid rgba(20,20,40,.07);
+ box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(20,20,40,.06),0 24px 48px -16px rgba(40,40,90,.28),0 60px 90px -40px rgba(40,40,90,.22)}
+.pnl{position:absolute;background:#fff;border-radius:26px;border:1px solid #ECE8E0;overflow:hidden;box-shadow:0 1px 0 #fff inset,0 2px 4px rgba(30,30,60,.05),0 18px 40px -18px rgba(40,40,90,.24)}
+.lbl{font:700 22px/1 'Inter';letter-spacing:.14em;text-transform:uppercase;color:#8C8A97}
+.mono{font-family:'JetBrains Mono','DejaVu Sans Mono',monospace}
+.fic{position:absolute;font-size:22px;color:#A3A0AC;letter-spacing:.02em}
+.pill{position:absolute;padding:14px 28px;border-radius:40px;background:#1B1A18;color:#fff;font:800 36px Inter}
+#sub{position:absolute;left:30px;top:1650px;width:1020px;height:104px;display:none;align-items:center;justify-content:center;white-space:nowrap;font:900 54px/1 Inter;letter-spacing:-.02em;color:#fff;z-index:60}
+#sub .in{display:flex;align-items:center;padding:14px 20px;border-radius:30px;background:#1B1A18;box-shadow:0 14px 34px -8px rgba(40,38,34,.35)}
+#sub span{padding:.1em .16em;border-radius:16px;margin:0 .07em}#sub span.on{background:#FFCDBD;color:#16151A}
+img{display:block}
+</style></head><body>
+<div class="grid"></div><div id="stage"></div>
+<div id="sub"><div class="in"></div></div>
+<script>
+const TL=__TIMELINE__, META=__META__;
+const TOTAL=TL.total, XF=.16;
+const cl=x=>Math.max(0,Math.min(1,x)), P=(t,a,d)=>cl((t-a)/d), eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, ebk=x=>{const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const STAR=(sz,col)=>{let r='';for(let i=0;i<12;i++){const a=i*Math.PI/6;r+=`<line x1="${(50+12*Math.cos(a)).toFixed(1)}" y1="${(50+12*Math.sin(a)).toFixed(1)}" x2="${(50+40*Math.cos(a)).toFixed(1)}" y2="${(50+40*Math.sin(a)).toFixed(1)}"/>`;}
+  return `<svg width="${sz}" height="${sz}" viewBox="0 0 100 100" stroke="${col||'#D97757'}" stroke-width="11" stroke-linecap="round">${r}</svg>`;};
+const CUR=(x,y,c)=>`<svg style="position:absolute;left:${x}px;top:${y}px;z-index:9;transform:scale(${1-.12*c});transform-origin:0 0" width="50" height="64" viewBox="0 0 22 28"><path d="M2 2v20l5.2-4.8 3.6 8 3.4-1.5-3.6-7.8H18z" fill="#1C1B22" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+const WAVE=(x,y,p)=>p<=0||p>=1?'':`<div style="position:absolute;z-index:8;left:${x-70*p}px;top:${y-70*p}px;width:${140*p}px;height:${140*p}px;border-radius:50%;border:4px solid rgba(217,119,87,${(.75*(1-p)).toFixed(2)})"></div>`;
+const PLAY=(sz,c)=>`<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l5.5-3.5z"/></svg>`;
+const CHECK=c=>`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
+const MSG=c=>`<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>`;
+const tc=s=>{s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return `${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`};
+const VID=6914; // 1:55:14
+const im=(f,css)=>`<img src="img/${f}" style="${css||''}">`;
+
+// ---------- plans ----------
+const SHOTS=[
+ {id:'hook',t0:0,t1:2.0},{id:'lien',t0:2.0,t1:3.4},{id:'absorbe',t0:3.4,t1:5.0},{id:'pages',t0:5.0,t1:7.65},
+ {id:'fiche',t0:7.65,t1:11.4},{id:'carte',t0:11.4,t1:14.3},{id:'metiers',t0:14.3,t1:19.25},{id:'mosaique',t0:19.25,t1:21.8},
+ {id:'outils',t0:21.8,t1:25.05},{id:'definition',t0:25.05,t1:28.8},{id:'pepites',t0:28.8,t1:33.05},{id:'biblio',t0:33.05,t1:36.35},{id:'cta',t0:36.35,t1:TOTAL}];
+const CAPS=[
+ {t0:-.3,t1:2.0,text:'2 h de vidéo.<br>Tu en retiens <span class="mk" style="--p:VAR">quoi ?</span>',m:.25},
+ {t0:2.0,t1:3.4,text:'Je colle le <span class="mk" style="--p:VAR">lien</span>'},
+ {t0:3.4,t1:5.0,text:'Claude me rend <span class="mk" style="--p:VAR">ça</span>'},
+ {t0:5.0,t1:7.65,text:'Une page par <span class="mk" style="--p:VAR">thème</span>'},
+ {t0:7.65,t1:11.4,text:'2 h de vidéo = <span class="mk" style="--p:VAR">1 fiche</span>'},
+ {t0:11.4,t1:14.3,text:'La <span class="mk" style="--p:VAR">carte</span> de tout'},
+ {t0:14.3,t1:19.25,text:'Transposé à ton <span class="mk" style="--p:VAR">métier</span>'},
+ {t0:19.25,t1:21.8,text:'Des <span class="mk" style="--p:VAR">schémas</span> partout'},
+ {t0:21.8,t1:25.05,text:'Outils, <span class="mk" style="--p:VAR">prix</span>, pièges'},
+ {t0:25.05,t1:28.8,text:'Survole : la <span class="mk" style="--p:VAR">définition</span>'},
+ {t0:28.8,t1:33.05,text:'Le geste à faire <span class="mk" style="--p:VAR">demain</span>'},
+ {t0:33.05,t1:36.35,text:'<span class="mk" style="--p:VAR">5 playbooks</span> déjà faits'},
+ {t0:36.35,t1:TOTAL+1,text:'Commente <span class="mk" style="--p:VAR">PLAYBOOK</span>'}];
+
+const R={
+ hook(L,t){ // timecode géant qui file jusqu'à 1:55:14 + carnet qui déborde
+  const p=eo(P(L,0,1.35)), sec=VID*p, k=P(L,.05,1.7);
+  const lines=Math.floor(4+26*eio(k)), pages=1+Math.floor(13*eio(P(L,.35,1.5)));
+  let ln=''; for(let i=0;i<Math.min(lines,13);i++) ln+=`<div style="height:12px;margin:0 0 26px;border-radius:6px;background:#3A3845;opacity:${.85-.03*i};width:${[520,610,470,580,640,500,560,600,450,620,540,590,480][i]}px"></div>`;
+  const stack=[...Array(Math.min(pages,6))].map((_,i)=>`<div style="position:absolute;left:${150+i*16}px;top:${930+i*16}px;width:780px;height:560px;border-radius:22px;background:#FFFDF6;border:1px solid #E9E3D4;box-shadow:0 10px 26px -14px rgba(40,40,90,.25)"></div>`).reverse().join('');
+  return `<div class="sh">
+   <div style="position:absolute;left:0;right:0;top:350px;text-align:center;font:900 210px/1 Inter;letter-spacing:-8px;color:#16151A;font-variant-numeric:tabular-nums">${tc(sec)}</div>
+   <div style="position:absolute;left:60px;right:60px;top:610px;height:30px;border-radius:15px;background:#D8DCE8;overflow:hidden"><div style="width:${(p*100).toFixed(2)}%;height:100%;background:#D97757"></div></div>
+   <div style="position:absolute;left:${60+960*p-26}px;top:599px;width:52px;height:52px;border-radius:50%;background:#C9674A;border:6px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.18)"></div>
+   <div class="mono" style="position:absolute;left:60px;top:670px;font-size:34px;color:#6E6C7A">${tc(sec)} / 1:55:14</div>
+   ${stack}
+   <div style="position:absolute;left:150px;top:930px;width:780px;height:560px;border-radius:22px;background:#FFFDF6;border:1px solid #E9E3D4;overflow:hidden;box-shadow:0 20px 40px -18px rgba(40,40,90,.3)">
+    <div style="position:absolute;left:44px;top:34px;display:flex;justify-content:space-between;right:44px"><span class="lbl">Mes notes</span><span class="lbl" style="color:#C9674A">page ${pages}</span></div>
+    <div style="position:absolute;left:44px;top:100px">${ln}</div>
+    <div style="position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#FFFDF6)"></div></div></div>`; },
+ lien(L){ const url='youtube.com/watch?v=…', n=Math.round(url.length*eo(P(L,.05,.55))), click=P(L,.78,.4), done=eo(P(L,.95,.3)), z=1.0+.06*eo(P(L,0,1.4));
+  const cx=eo(P(L,.35,.4));
+  return `<div class="sh" style="transform:scale(${z});transform-origin:50% 48%">
+   <div class="pnl" style="left:40px;top:560px;width:1000px;height:330px">
+    <div style="position:absolute;left:44px;top:40px;display:flex;align-items:center;gap:18px">${STAR(52)}<span style="font:600 36px Inter;color:#8C8A97">Claude</span></div>
+    <div class="mono" style="position:absolute;left:44px;top:150px;font-size:58px;color:#1C1B22;letter-spacing:-1px">${url.slice(0,n)}<span style="opacity:${n<url.length?1:0}">|</span></div>
+    <div style="position:absolute;right:34px;bottom:34px;width:82px;height:82px;border-radius:22px;background:${click>0?'#C9674A':'#D97757'};display:flex;align-items:center;justify-content:center"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></div></div>
+   ${WAVE(965,815,click)}${CUR(950-60*(1-cx),800+80*(1-cx),click>0&&click<.3?1:0)}
+   <div class="pnl" style="left:40px;top:930px;width:1000px;height:140px;opacity:${done};transform:translateY(${(1-done)*20}px)">
+    <div style="position:absolute;left:40px;top:40px;display:flex;align-items:center;gap:20px"><div style="width:58px;height:58px;border-radius:16px;background:#EAF4EC;display:flex;align-items:center;justify-content:center">${CHECK('#3F8A57')}</div>
+    <span style="font:600 38px Inter">Skill utilisé : <span class="mono" style="font-size:36px;color:#6C4FD0">video-playbook</span></span></div></div></div>`; },
+ absorbe(L){ // la vidéo entre dans Claude, ressort en pages qui se déploient
+  const a=eio(P(L,0,.45)), st=P(L,.35,.35), f=k=>eo(P(L,.45+Math.abs(k-2)*.13,.45));
+  const vx=540-300+0, vy=430+380*a, vs=1-.75*a, vo=1-P(L,.45,.12);
+  const PG=['ea_hero.png','ea_map.png','ea_table.png','fig_prod.png','pep0.png'];
+  const pos=[[-270,60],[-140,25],[0,0],[140,25],[270,60]];
+  const deck=PG.map((g,k)=>{const e=f(k), x=540+pos[k][0]*e-220, y=620+pos[k][1]*e+(1-e)*80; return `<div class="pnl" style="left:${x}px;top:${y}px;width:440px;height:620px;z-index:${k==2?5:4-Math.abs(k-2)};opacity:${cl(e*1.6)};transform:scale(${(.55+.45*e)*(1-.08*Math.abs(k-2))})"><img src="img/${g}" style="width:440px;height:620px;object-fit:cover;object-position:top"></div>`}).join('');
+  const sp=st>0&&st<1?1+.18*Math.sin(st*Math.PI):1;
+  return `<div class="sh">
+   <div class="pnl" style="left:${vx}px;top:${vy-150}px;width:600px;height:340px;opacity:${vo};transform:scale(${vs});transform-origin:50% 100%;background:linear-gradient(160deg,#E8EEF9,#EEE6F8)">
+    <div style="position:absolute;left:250px;top:110px">${PLAY(100,'#6C6A86')}</div><div class="mono" style="position:absolute;left:30px;bottom:24px;font-size:30px;color:#5D5B70">1:55:14</div></div>
+   <div style="position:absolute;left:480px;top:${770}px;width:120px;height:120px;border-radius:34px;background:#fff;border:1px solid #ECE8E0;display:flex;align-items:center;justify-content:center;transform:scale(${sp*(1-.6*f(2))});opacity:${1-f(2)};box-shadow:0 14px 30px -14px rgba(40,40,90,.3)">${STAR(80)}</div>
+   ${deck}</div>`; },
+ pages(L,D){ // le vrai sommaire : 14 pages rangées par thème (défilement) + compteur
+  const y=-(1700*eio(P(L,.1,D-.2))), n=Math.round(14*eo(P(L,.2,1.6))), o=eo(P(L,0,.3));
+  return `<div class="sh"><div class="card" style="opacity:${o}">
+    <div style="position:absolute;left:40px;top:0;width:560px;height:1260px;overflow:hidden;border-right:1px solid #ECE8E0">${im('nav.png',`width:560px;transform:translateY(${y.toFixed(1)}px)`)}</div>
+    <div style="position:absolute;left:640px;top:360px;width:320px;text-align:center">
+     <div style="font:900 220px/1 Inter;letter-spacing:-8px;font-variant-numeric:tabular-nums">${n}</div>
+     <div style="font:700 40px Inter;color:#6E6C7A;margin-top:10px">pages</div>
+     <div style="margin:46px auto 0;width:220px;height:2px;background:#E4E0EA"></div>
+     <div style="font:900 120px/1 Inter;letter-spacing:-4px;margin-top:46px;color:#0A7A52;opacity:${eo(P(L,1.2,.4))}">5</div>
+     <div style="font:700 40px Inter;color:#6E6C7A;margin-top:10px;opacity:${eo(P(L,1.2,.4))}">thèmes</div></div>
+    <div class="fic" style="left:40px;bottom:22px">vraie capture · playbook « L'entreprise autonome »</div></div></div>`; },
+ fiche(L){ // 2 h de vidéo compressées physiquement en une fiche
+  const sq=eio(P(L,.5,1.3)), fl=eo(P(L,1.6,.6)), cnt=k=>Math.round(k*eo(P(L,1.9,1.1)));
+  const fr=[...Array(12)].map((_,i)=>`<div style="flex:1;margin:0 0 ${10*(1-sq)}px;border-radius:${14*(1-sq)+4}px;background:${['#E8EEF9','#EEE6F8','#FDEBE3','#E5F0EA'][i%4]};display:flex;align-items:center;padding-left:24px"><span class="mono" style="font-size:${26*(1-sq)+.01}px;color:#5D5B70;opacity:${1-sq}">${tc(i*VID/11)}</span></div>`).join('');
+  const h=1100-(1100-300)*sq, w=520+(840-520)*sq;
+  return `<div class="sh">
+   <div style="position:absolute;left:${540-w/2}px;top:${430+(1100-h)/2}px;width:${w}px;height:${h}px;display:flex;flex-direction:column;opacity:${1-fl}">${fr}</div>
+   <div class="pnl" style="left:120px;top:560px;width:840px;height:${300+520*fl}px;opacity:${fl};transform:translateY(${(1-fl)*30}px)">
+    <div style="position:absolute;left:44px;top:40px" class="lbl">Ta fiche</div>
+    <div style="position:absolute;left:44px;top:96px;right:44px;height:420px;border-radius:18px;overflow:hidden;border:1px solid #ECE8E0">${im('ea_hero.png','width:752px')}</div>
+    <div style="position:absolute;left:44px;bottom:40px;display:flex;gap:44px;font:900 84px/1 Inter;letter-spacing:-3px"><span>${cnt(14)}<span style="font:600 32px Inter;color:#6E6C7A;letter-spacing:0"> pages</span></span><span>${cnt(17)}<span style="font:600 32px Inter;color:#6E6C7A;letter-spacing:0"> schémas</span></span></div></div>
+   <div class="fic" style="left:0;right:0;top:1540px;text-align:center">vidéo de 1:55:14 · playbook « L'entreprise autonome »</div></div>`; },
+ carte(L,D){ // la carte en plein écran, la caméra plonge dedans
+  const z=1+1.15*eio(P(L,.6,D-.7)), o=eo(P(L,0,.3));
+  return `<div class="sh"><div class="card" style="opacity:${o};background:#EDF5F0">${im('ea_map.png',`position:absolute;left:30px;top:20px;width:940px;transform-origin:50% 6%;transform:scale(${z.toFixed(4)})`)}
+    <div class="fic" style="left:40px;bottom:22px;z-index:2">vraie capture · la carte du playbook</div></div></div>`; },
+ metiers(L,D,t){ // tableau réel des 4 métiers, chaque colonne s'allume quand la voix la nomme
+  const S=1000/820, cols=META['ea_table.png'].cols.slice(1), T=[17.23,17.96,18.61,18.81];
+  let act=-1; T.forEach((x,i)=>{ if(t>=x-.05) act=i; });
+  const z=1+.05*eio(P(L,0,D));
+  const ov=cols.map((c,i)=>{const on=i===act, k=on?P(t,T[i]-.05,.18):0;
+    return `<div style="position:absolute;left:${c[0]*S}px;top:0;width:${c[1]*S}px;height:${934.8*S}px;background:${act<0?'transparent':(on?'rgba(255,205,189,'+(.28*k).toFixed(3)+')':'rgba(251,250,247,.62)')};${on?'box-shadow:inset 0 0 0 4px rgba(217,119,87,.9);border-radius:12px':''}"></div>`}).join('');
+  return `<div class="sh"><div class="card" style="background:#fff"><div style="position:absolute;left:0;top:40px;width:1000px;transform-origin:50% 0;transform:scale(${z.toFixed(4)})">${im('ea_table.png','width:1000px')}${ov}</div>
+   <div class="fic" style="left:40px;bottom:22px">vraie capture · « Les huit éléments, par métier »</div></div></div>`; },
+ mosaique(L){ // mur de vrais schémas qui se remplit
+  const F=['fig_boucle.png','fig_prod.png','fig_acq.png','fig_stack.png','fig_lancer.png','fig_plan.png'], T=[.05,.4,.75,1.3,1.6,1.9];
+  const pos=[[40,340,490,300],[550,340,490,600],[40,660,490,280],[40,960,490,280],[550,960,490,280],[40,1260,1000,280]];
+  const tiles=F.map((f,i)=>{const e=ebk(P(L,T[i],.4)), p=pos[i]; return `<div class="pnl" style="left:${p[0]}px;top:${p[1]}px;width:${p[2]}px;height:${p[3]}px;opacity:${cl(P(L,T[i],.2))};transform:scale(${(.85+.15*e).toFixed(3)});display:flex;align-items:center;justify-content:center;padding:14px">${im(f,'max-width:100%;max-height:100%;object-fit:contain')}</div>`}).join('');
+  const me=P(L,.1,.2)*(1-P(L,1.0,.2));
+  return `<div class="sh">${tiles}<div class="pill" style="left:390px;top:1560px;opacity:${me};z-index:6">Mais encore.</div></div>`; },
+ outils(L,D,t){ // vrai tableau d'outils et de prix, surligné ligne par ligne
+  const S=1000/786, rows=META['seo_outils.png'].rows, T=[22.08,22.6,23.12,23.6,23.9,24.42];
+  const hl=rows.slice(1).map((r,i)=>{const k=eo(P(t,T[i],.25)); return `<div style="position:absolute;left:0;top:${r[0]*S}px;width:${1000*k}px;height:${r[1]*S}px;background:rgba(255,205,189,.42);border-radius:8px"></div>`}).join('');
+  const chip=(x,txt,c,t0)=>{const e=eo(P(t,t0,.3));return `<div class="pnl" style="left:${x}px;top:1110px;width:440px;height:110px;opacity:${e};transform:translateY(${(1-e)*20}px);display:flex;align-items:center;gap:20px;padding:0 34px"><div style="width:20px;height:20px;border-radius:50%;background:${c}"></div><span style="font:800 40px Inter">${txt}</span></div>`};
+  return `<div class="sh"><div class="card" style="background:#fff">
+   <div class="lbl" style="position:absolute;left:40px;top:44px">Playbook SEO et GEO · Outils</div>
+   <div style="position:absolute;left:0;top:100px;width:1000px">${hl}${im('seo_outils.png','width:1000px;position:relative')}</div>
+   <div class="fic" style="left:40px;bottom:22px">vraie capture · prix relevés en nov. 2026</div></div>
+   ${chip(80,'Les pièges','#E0A33A',23.86)}${chip(560,'Les hacks','#6C4FD0',24.71)}</div>`; },
+ definition(L,D,t){ // curseur sur un mot technique, la définition s'ouvre en très grand
+  const S=1000/820, m=META['def.png'], tx=m.term.x*S, ty=m.term.y*S, z=1+.25*eio(P(t,25.3,1.5));
+  const cm=eo(P(t,26.4,.6)), hov=t>=27.35, big=ebk(P(t,27.7,.45)), tp=m.tip;
+  const cx=tx+m.term.w*S*.5, cy=ty+m.term.h*S*.6;
+  const pill=P(L,.05,.2)*(1-P(L,.85,.2));
+  return `<div class="sh"><div class="card" style="background:#EDF5F0"><div style="position:absolute;left:0;top:280px;width:1000px;transform-origin:${cx}px ${cy}px;transform:scale(${z.toFixed(4)})">
+    ${im(hov?'def.png':'def0.png','width:1000px')}${CUR(cx-260*(1-cm),cy+200*(1-cm),0)}</div>
+    <div class="fic" style="left:40px;bottom:22px">vraie capture · lexique au survol</div></div>
+   <div class="pnl" style="left:70px;top:1180px;width:940px;height:${tp.h*S*2.6}px;opacity:${cl(P(t,27.7,.15))};transform:scale(${(.6+.4*big).toFixed(3)});transform-origin:50% 0;z-index:7;background:#fff">${im('def.png',`position:absolute;left:${-tp.x*S*2.6}px;top:${-tp.y*S*2.6}px;width:${1000*2.6}px`)}</div>
+   <div class="pill" style="left:380px;top:1180px;opacity:${pill};z-index:6">Encore mieux.</div></div>`; },
+ pepites(L,D,t){ // les pépites : des cartes qu'on retourne
+  const T=[29.95,30.55,31.15];
+  const cards=['pep0.png','pep1.png','pep2.png'].map((f,i)=>{const k=eio(P(t,T[i],.5)), a=180*(1-k), front=a<90;
+   return `<div style="position:absolute;left:70px;top:${370+i*400}px;width:940px;height:370px;perspective:2400px">
+    <div class="pnl" style="inset:0;width:940px;height:370px;transform:rotateY(${front?a:a-180}deg);background:${front?'#fff':'linear-gradient(140deg,#E5F0EA,#DDEBFF)'}">
+    ${front?im(f,'width:940px;height:370px;object-fit:cover;object-position:top'):`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 64px Inter;color:#0A7A52;letter-spacing:-2px">Pépite ${i+1}</div>`}</div></div>`}).join('');
+  return `<div class="sh">${cards}<div class="fic" style="left:70px;top:1590px">vraies captures · page « Pépites »</div></div>`; },
+ biblio(L,D,t){ // la bibliothèque : 5 playbooks rangés comme des livres
+  const B=['entreprise-autonome','premiers-clients','saas-rentable','seo-geo','communaute-apify'], C=['#0A7A52','#D97757','#6C4FD0','#2F6FD6','#E0A33A'];
+  const z=1+.04*eio(P(t,35.1,1.1));
+  const rows=B.map((b,i)=>{const e=eo(P(t,33.15+i*.22,.4)); return `<div class="pnl" style="left:${70-(1-e)*500}px;top:${370+i*228}px;width:940px;height:200px;opacity:${cl(e*1.5)}">
+    <div style="position:absolute;left:0;top:0;bottom:0;width:22px;background:${C[i]}"></div>
+    <div style="position:absolute;left:40px;top:0;width:900px;height:200px;overflow:hidden">${im('cov_'+b+'.png','width:860px;margin-top:6px')}</div></div>`}).join('');
+  const n=Math.round(5*eo(P(t,33.3,1.1)));
+  return `<div class="sh" style="transform:scale(${z});transform-origin:50% 40%">${rows}
+   <div style="position:absolute;right:60px;top:1500px;font:900 64px Inter;letter-spacing:-2px">${n}<span style="font:600 32px Inter;color:#6E6C7A;letter-spacing:0"> / 5 dans la bibliothèque</span></div></div>`; },
+ cta(L){ const word='PLAYBOOK', n=Math.round(word.length*eo(P(L,.2,.7))), click=P(L,1.1,.4), sent=eo(P(L,1.25,.3)), card=eo(P(L,1.8,.4));
+  return `<div class="sh"><div class="pnl" style="left:60px;top:420px;width:960px;height:600px">
+    <div style="position:absolute;left:0;right:0;top:34px;text-align:center;font:800 36px Inter">Commentaires</div>
+    <div style="position:absolute;left:44px;top:120px;display:flex;gap:18px;align-items:center;opacity:.9"><div style="width:62px;height:62px;border-radius:50%;background:#E8EEF9;display:flex;align-items:center;justify-content:center;font:700 24px Inter;color:#5A6FB0">CM</div><div><div style="font:600 26px Inter;color:#8C8A97">camille.design · 3 min</div><div style="font:700 34px Inter">PLAYBOOK</div></div></div>
+    <div style="position:absolute;left:44px;top:230px;display:flex;gap:18px;align-items:center;opacity:${sent};transform:translateY(${(1-sent)*14}px)"><div style="width:62px;height:62px;border-radius:50%;background:#FDE3D8;display:flex;align-items:center;justify-content:center;font:700 24px Inter;color:#C9674A">toi</div><div><div style="font:600 26px Inter;color:#8C8A97">toi · à l'instant</div><div style="font:700 34px Inter;color:#C9674A">PLAYBOOK</div></div></div>
+    <div style="position:absolute;left:30px;right:30px;bottom:30px;height:100px;border-radius:50px;border:1.5px solid #E4E0EA;display:flex;align-items:center;padding:0 34px;justify-content:space-between">
+     <span style="font:600 36px Inter;color:${sent>0?'#B3B0BD':'#1C1B22'}">${sent>0?'Ajouter un commentaire…':(word.slice(0,n)+(n<word.length?'|':''))}</span><span style="font:700 34px Inter;color:#5A6FB0">Publier</span></div>
+    ${WAVE(860,540,click)}${CUR(860-50*(1-eo(P(L,.7,.4))),530+40*(1-eo(P(L,.7,.4))),click>0&&click<.3?1:0)}</div>
+   <div class="pnl" style="left:140px;top:1090px;width:800px;height:160px;opacity:${card};transform:translateY(${(1-card)*24}px)">
+    <div style="position:absolute;left:40px;top:46px;display:flex;align-items:center;gap:22px"><div style="width:66px;height:66px;border-radius:18px;background:#EAF4EC;display:flex;align-items:center;justify-content:center">${MSG('#3F8A57')}</div>
+    <div><div style="font:800 34px Inter">La bibliothèque des playbooks</div><div style="font:500 28px Inter;color:#3F8A57;margin-top:6px">Lien envoyé en message</div></div></div></div></div>`; },
+};
+function shotHtml(s,t){ const L=t-s.t0, D=s.t1-s.t0; return R[s.id](L,D,t); }
+function shotAt(t){ let k=0; SHOTS.forEach((s,i)=>{ if(t>=s.t0-1e-6) k=i; }); return k; }
+function capHtml(t){
+  const c=CAPS.find(c=>t>=c.t0&&t<c.t1); if(!c) return '';
+  const a=P(t,c.t0,.24), out=P(t,c.t1-.14,.14); const o=(c.t0<0?1:eo(a))*(1-out), dy=(c.t0<0?0:(1-eo(a))*26);
+  const m=c.m!=null?eo(P(t,c.m,.32)):eo(P(t,c.t0+.15,.32));
+  return `<div class="ttl" style="opacity:${o.toFixed(3)};transform:translateY(${dy.toFixed(1)}px)"><span>${c.text.replace('VAR',m.toFixed(3))}</span></div>`;
+}
+const stage=document.getElementById('stage');
+function render0(t){
+  const k=shotAt(t), s=SHOTS[k], L=t-s.t0; let h='';
+  if(k>0 && L<XF){ const pv=SHOTS[k-1], a=eo(L/XF);
+    h+=`<div style="opacity:${(1-a).toFixed(3)};position:absolute;inset:0">${shotHtml(pv,pv.t1-1e-3)}</div><div style="opacity:${a.toFixed(3)};position:absolute;inset:0">${shotHtml(s,t)}</div>`; }
+  else h+=shotHtml(s,t);
+  stage.innerHTML=capHtml(t)+h;
+}
+const subIn=document.querySelector('#sub .in'), subBox=document.getElementById('sub');
+const GRP=(()=>{
+  const Wd=[]; TL.scenes.forEach(sc=>{ if(!sc.caption) return; sc.sent.forEach(s=>s.words.forEach(w=>{ if(w.w===':') return; Wd.push({w:w.w.replace('«','').replace('»',''),t0:w.t0,t1:w.t1,se:s.id}); })); });
+  const cv=document.createElement('canvas').getContext('2d'); cv.font='900 54px Inter';
+  const width=ws=>cv.measureText(ws.map(x=>x.w).join(' ')).width+ws.length*14;
+  const G=[]; let cur=[];
+  const GLUE=new Set(['le','la','les','un','une','des','du','de','à','au','en','il','je','tu','ton','tes','ta','ce','et','que','qui','t\'envoie','seul']);
+  const flush=()=>{ while(cur.length){ let n=cur.length; while(n>1&&(n>5||width(cur.slice(0,n))>900)) n--;
+      while(n>1&&n<cur.length&&GLUE.has(cur[n-1].w.toLowerCase())) n--; G.push(cur.slice(0,n)); cur=cur.slice(n); } };
+  Wd.filter(x=>x.w.trim()).forEach(x=>{ const pv=cur[cur.length-1]; if(pv&&(pv.se!==x.se||x.t0-pv.t1>.45)) flush(); cur.push(x); if(/[.,:;!?…]$/.test(x.w)) flush(); });
+  flush();
+  return G.map((ws,i)=>{ const nx=G[i+1]; const last=ws[ws.length-1]; return {ws,t0:ws[0].t0-.06,end:nx?Math.min(nx[0].t0-.06,last.t1+.6):last.t1+.8}; });
+})();
+let shown=-2, spans=[];
+function subs(t){
+  const k=GRP.findIndex(g=>t>=g.t0&&t<g.end);
+  if(k!==shown){ shown=k; subIn.innerHTML=''; spans=k<0?[]:GRP[k].ws.map(x=>{ const s=document.createElement('span'); s.textContent=x.w.replace(/([^\s])([?:!])$/,'$1\u202F$2'); subIn.appendChild(s); return s; }); }
+  if(k<0){ subBox.style.display='none'; return; }
+  subBox.style.display='flex'; const g=GRP[k], p=P(t,g.t0,.14); subBox.style.opacity=cl(p*2.5); subBox.style.transform=`translateY(${(1-eo(p))*22}px)`;
+  g.ws.forEach((x,i)=>{ const nx=g.ws[i+1]; const on=t>=x.t0-.03&&(nx?t<nx.t0-.03:t<g.end); spans[i].className=on?'on':''; });
+}
+const IMGS=['nav.png','ea_map.png','ea_table.png','ea_hero.png','fig_boucle.png','fig_prod.png','fig_acq.png','fig_stack.png','fig_lancer.png','fig_plan.png','seo_outils.png','def.png','def0.png','pep0.png','pep1.png','pep2.png','cov_entreprise-autonome.png','cov_premiers-clients.png','cov_saas-rentable.png','cov_seo-geo.png','cov_communaute-apify.png'];
+window.__ready=Promise.all(IMGS.map(f=>new Promise(r=>{ const i=new Image(); i.onload=i.onerror=r; i.src='img/'+f; })));
+function render(t){ render0(t); subs(t); }
+window.__setTime=render; window.__wait=async()=>{ await Promise.all([...document.images].map(i=>i.decode?i.decode().catch(()=>{}):0)); };
+window.REEL={total:TOTAL};
+render(0);
+</script></body></html>

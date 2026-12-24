@@ -1,0 +1,29 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "gap_sentence": 0.2,
+ "gap_scene": 0.0,
+ "lead": 0.04,
+ "tail": 0.04,
+ "une_prise": true,
+ "style": "Dis ce texte comme une créatrice de contenu enthousiaste qui partage une super astuce : très enjouée, dynamique, souriante, rythme vif et net, avec une courte pause entre chaque phrase : ",
+ "_note": "Reel n°35 v2 — nouveau hook seulement (une prise courte).",
+ "scenes": [
+  {
+   "id": "b0",
+   "sentences": [
+    {
+     "id": "s0",
+     "voice": "Deux heures de vidéo… tu en retiens quoi ?",
+     "cap": "Deux heures de vidéo… tu en retiens quoi ?",
+     "hold": 0
+    }
+   ],
+   "bg": "#fff",
+   "caption": true,
+   "min": 0,
+   "after": 0.2
+  }
+ ]
+}
