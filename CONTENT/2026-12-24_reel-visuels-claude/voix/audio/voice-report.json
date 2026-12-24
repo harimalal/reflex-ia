@@ -1,0 +1,202 @@
+[
+ {
+  "id": "s0",
+  "scene": "s0",
+  "attendu": "Ajoute un mot… et Claude te dessine la réponse.",
+  "entendu": "Ajoute un mot et Claude te dessine la réponse.",
+  "similarite": 1.0,
+  "parole_s": 3.29,
+  "ok_texte": true,
+  "prise": "unique 0.00-3.34"
+ },
+ {
+  "id": "s1",
+  "scene": "s1",
+  "attendu": "Regarde. Sans le mot : un pavé de texte.",
+  "entendu": "Regarde, sans le mot, un pavé de texte.",
+  "similarite": 1.0,
+  "parole_s": 2.45,
+  "ok_texte": true,
+  "prise": "unique 4.10-6.70"
+ },
+ {
+  "id": "s2",
+  "scene": "s2",
+  "attendu": "Avec le mot : un schéma, prêt à montrer.",
+  "entendu": "Avec le mot, un schéma, prêt à monter.",
+  "similarite": 0.99,
+  "parole_s": 2.58,
+  "ok_texte": true,
+  "prise": "unique 7.05-9.80"
+ },
+ {
+  "id": "s3",
+  "scene": "s3",
+  "attendu": "En feuille de route : ton lancement, étape par étape.",
+  "entendu": "En feuille de route, ton lancement étape par étape.",
+  "similarite": 1.0,
+  "parole_s": 2.47,
+  "ok_texte": true,
+  "prise": "unique 10.45-13.00"
+ },
+ {
+  "id": "s4",
+  "scene": "s4",
+  "attendu": "En organigramme : tes commandes, sans oubli.",
+  "entendu": "En organigramme, tes commandes sans oublier",
+  "similarite": 0.98,
+  "parole_s": 2.21,
+  "ok_texte": true,
+  "prise": "unique 13.35-15.70"
+ },
+ {
+  "id": "s5",
+  "scene": "s5",
+  "attendu": "En matrice de décision : le bon outil, noté.",
+  "entendu": "En matrice de décision, le bon outil. Noté !",
+  "similarite": 1.0,
+  "parole_s": 2.77,
+  "ok_texte": true,
+  "prise": "unique 16.05-18.98"
+ },
+ {
+  "id": "s6",
+  "scene": "s6",
+  "attendu": "En frise : ton salon, jour par jour.",
+  "entendu": "En frise ton salon jour par jour.",
+  "similarite": 1.0,
+  "parole_s": 2.28,
+  "ok_texte": true,
+  "prise": "unique 19.50-22.00"
+ },
+ {
+  "id": "s7",
+  "scene": "s7",
+  "attendu": "Mais encore.",
+  "entendu": "Mais encore ?",
+  "similarite": 1.0,
+  "parole_s": 0.43,
+  "ok_texte": true,
+  "prise": "unique 22.50-23.15"
+ },
+ {
+  "id": "s8",
+  "scene": "s8",
+  "attendu": "En entonnoir.",
+  "entendu": "en entonnoir",
+  "similarite": 1.0,
+  "parole_s": 0.63,
+  "ok_texte": true,
+  "prise": "unique 23.72-24.60"
+ },
+ {
+  "id": "s9",
+  "scene": "s9",
+  "attendu": "En iceberg.",
+  "entendu": "Un iceberg",
+  "similarite": 0.9,
+  "parole_s": 0.6,
+  "ok_texte": true,
+  "prise": "unique 25.02-25.75"
+ },
+ {
+  "id": "s10",
+  "scene": "s10",
+  "attendu": "En cycle.",
+  "entendu": "cycle",
+  "similarite": 0.77,
+  "parole_s": 0.49,
+  "ok_texte": false,
+  "prise": "unique 26.12-27.00"
+ },
+ {
+  "id": "s11",
+  "scene": "s11",
+  "attendu": "En arbre.",
+  "entendu": "En arbre.",
+  "similarite": 1.0,
+  "parole_s": 0.5,
+  "ok_texte": true,
+  "prise": "unique 27.48-28.24"
+ },
+ {
+  "id": "s12",
+  "scene": "s12",
+  "attendu": "Encore plus fort.",
+  "entendu": "Encore plus fort",
+  "similarite": 1.0,
+  "parole_s": 0.8,
+  "ok_texte": true,
+  "prise": "unique 28.85-29.70"
+ },
+ {
+  "id": "s13",
+  "scene": "s13",
+  "attendu": "En carte mentale.",
+  "entendu": "Carte mentale.",
+  "similarite": 0.9,
+  "parole_s": 0.68,
+  "ok_texte": true,
+  "prise": "unique 30.10-30.92"
+ },
+ {
+  "id": "s14",
+  "scene": "s14",
+  "attendu": "En infographie.",
+  "entendu": "En infographie,",
+  "similarite": 1.0,
+  "parole_s": 0.65,
+  "ok_texte": true,
+  "prise": "unique 31.52-32.32"
+ },
+ {
+  "id": "s15",
+  "scene": "s15",
+  "attendu": "En modèle d'affaires.",
+  "entendu": "En modèle d'affaires,",
+  "similarite": 1.0,
+  "parole_s": 1.14,
+  "ok_texte": false,
+  "prise": "séparée s15-v7-29.wav"
+ },
+ {
+  "id": "s16",
+  "scene": "s16",
+  "attendu": "En avant, après.",
+  "entendu": "En avant et après.",
+  "similarite": 1.0,
+  "parole_s": 0.94,
+  "ok_texte": false,
+  "prise": "séparée s16-v7-27.wav"
+ },
+ {
+  "id": "s17",
+  "scene": "s17",
+  "attendu": "Et ça marche aussi avec la version gratuite.",
+  "entendu": "Et ça marche aussi avec la version gratuite.",
+  "similarite": 1.0,
+  "parole_s": 2.06,
+  "ok_texte": true,
+  "prise": "unique 36.00-38.30"
+ },
+ {
+  "id": "s18",
+  "scene": "s18",
+  "attendu": "Douze mots. Douze visuels.",
+  "entendu": "Douze mots, douze visuels.",
+  "similarite": 1.0,
+  "parole_s": 1.68,
+  "ok_texte": true,
+  "prise": "unique 38.75-40.55"
+ },
+ {
+  "id": "s19",
+  "scene": "s19",
+  "attendu": "Commente « visuel », et je t'envoie les douze formules.",
+  "entendu": "Commente visuel et je t'envoie les douze formules.",
+  "similarite": 1.0,
+  "parole_s": 2.41,
+  "ok_texte": true,
+  "prise": "unique 41.10-43.56"
+ }
+]
