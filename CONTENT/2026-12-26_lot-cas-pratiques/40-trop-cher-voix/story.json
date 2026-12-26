@@ -1,0 +1,100 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "force_end": {},
+ "style": "Dis ce texte comme une personne complice qui explique une astuce à un ami : souriante, posée, chaque mot bien articulé, sans te presser : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "« C'est trop cher. » Tu réponds quoi ?",
+     "cap": "« C'est trop cher. » Tu réponds quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "brut",
+   "sentences": [
+    {
+     "id": "brut",
+     "voice": "Tu colles le mail dans Claude, et tu écris : réponds.",
+     "cap": "Tu colles le mail dans Claude, et tu écris : réponds."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Il propose un paiement en plusieurs fois. Tu n'as jamais dit ça !",
+     "cap": "Il propose un paiement en plusieurs fois. Tu n'as jamais dit ça !"
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "sentences": [
+    {
+     "id": "un",
+     "voice": "Alors, un : demande-lui de te poser trois questions d'abord.",
+     "cap": "Alors, un : demande-lui de te poser trois questions d'abord."
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "sentences": [
+    {
+     "id": "deux",
+     "voice": "Deux : réponds en vrac. Pas de remise, mais j'enlève le blog.",
+     "cap": "Deux : réponds en vrac. Pas de remise, mais j'enlève le blog."
+    }
+   ]
+  },
+  {
+   "id": "trois",
+   "sentences": [
+    {
+     "id": "trois",
+     "voice": "Trois : montre-lui un vrai mail à toi, et dis : écris comme moi.",
+     "cap": "Trois : montre-lui un vrai mail à toi, et dis : écris comme moi."
+    }
+   ]
+  },
+  {
+   "id": "mail",
+   "sentences": [
+    {
+     "id": "mail",
+     "voice": "Et voilà. Court, clair, et zéro remise.",
+     "cap": "Et voilà. Court, clair, et zéro remise."
+    }
+   ]
+  },
+  {
+   "id": "autres",
+   "sentences": [
+    {
+     "id": "autres",
+     "voice": "Ça marche aussi pour un retard, un refus, un impayé.",
+     "cap": "Ça marche aussi pour un retard, un refus, un impayé."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "cta",
+     "voice": "Commente MAIL, je t'envoie les trois phrases.",
+     "cap": "Commente MAIL, je t'envoie les trois phrases."
+    }
+   ]
+  }
+ ]
+}

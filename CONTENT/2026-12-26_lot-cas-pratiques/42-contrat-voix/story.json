@@ -1,0 +1,90 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "force_end": {},
+ "style": "Dis ce texte comme une personne enjouée et complice qui montre une trouvaille à un ami : vive, souriante, articulée : ",
+ "scenes": [
+  {
+   "id": "ouverture",
+   "sentences": [
+    {
+     "id": "ouverture",
+     "voice": "Tu signes sans lire ? Pose ces quatre questions à ton contrat.",
+     "cap": "Tu signes sans lire ? Pose ces quatre questions à ton contrat."
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "sentences": [
+    {
+     "id": "e1",
+     "voice": "D'abord, dépose le PDF dans Gemini Notebook. C'est gratuit.",
+     "cap": "D'abord, dépose le PDF dans Gemini Notebook. C'est gratuit."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "sentences": [
+    {
+     "id": "e2",
+     "voice": "Un : qu'est-ce qui se renouvelle tout seul ?",
+     "cap": "Un : qu'est-ce qui se renouvelle tout seul ?"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "sentences": [
+    {
+     "id": "e3",
+     "voice": "Deux : comment j'arrête, et combien de temps avant ?",
+     "cap": "Deux : comment j'arrête, et combien de temps avant ?"
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "sentences": [
+    {
+     "id": "e4",
+     "voice": "Trois : qu'est-ce que je paie, si j'arrête ?",
+     "cap": "Trois : qu'est-ce que je paie, si j'arrête ?"
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "sentences": [
+    {
+     "id": "e5",
+     "voice": "Quatre : qu'est-ce qu'ils peuvent changer sans me demander ?",
+     "cap": "Quatre : qu'est-ce qu'ils peuvent changer sans me demander ?"
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "sentences": [
+    {
+     "id": "e6",
+     "voice": "Mais il peut se tromper. Alors clique le petit numéro : il t'ouvre la ligne exacte.",
+     "cap": "Mais il peut se tromper. Alors clique le petit numéro : il t'ouvre la ligne exacte."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente CLAUSE, je t'envoie les questions.",
+     "cap": "Commente CLAUSE, je t'envoie les questions."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+// node image.cjs <dossier> <échantillons> t1 t2 …
+(async()=>{const [,,out,N,...ts]=process.argv;require('fs').mkdirSync(out,{recursive:true});const {p,url,fin}=await require('./serveur.cjs')();p.setDefaultTimeout(600000);const a=Date.now();await p.goto(url('story.html'));await p.waitForFunction('window.PRET');console.log('charge',Date.now()-a);
+for(const t of ts){const b=Date.now();await p.evaluate(([t,N])=>window.rendre(t,N),[+t,+N]);await p.screenshot({path:`${out}/${(+t).toFixed(2).padStart(5,'0')}.jpg`,type:'jpeg',quality:93});console.log(t,Date.now()-b,'ms')}await fin()})().catch(e=>{console.log(e.message.slice(0,500));process.exit(1)});

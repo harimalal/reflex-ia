@@ -1,0 +1,24 @@
+{
+ "modele": "gemini-3.1-flash-lite-image",
+ "plafond_images": 10,
+ "images": [
+  {
+   "n": 1,
+   "nom": "ecran-vertical",
+   "refs": [],
+   "tokens_in": 166,
+   "tokens_out": 1534,
+   "date": "2026-12-26T17:01:43"
+  },
+  {
+   "n": 2,
+   "nom": "ecran-proche",
+   "refs": [
+    "ecran-vertical.jpg"
+   ],
+   "tokens_in": 1219,
+   "tokens_out": 1403,
+   "date": "2026-12-26T17:01:56"
+  }
+ ]
+}

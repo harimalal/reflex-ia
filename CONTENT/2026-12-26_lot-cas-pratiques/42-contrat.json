@@ -1,0 +1,137 @@
+{
+ "modele": "feuille-de-route",
+ "theme": "nuit",
+ "outil": "gemini",
+ "titre": "Tu signes *sans lire ?*|Pose ces _4 questions_",
+ "sous_titre": "à ton contrat, avec Gemini Notebook",
+ "etiquette_livrable": "À FAIRE",
+ "etapes": [
+  {
+   "icone": "file-up",
+   "role": "Dépose",
+   "titre": "Ton contrat en PDF",
+   "points": [],
+   "livrable": "Gratuit. Masque le confidentiel",
+   "etiquette": "BON À SAVOIR",
+   "min": 4.4,
+   "vue": {
+    "type": "depot",
+    "barre": "notebooklm.google.com",
+    "bouton": "Créer un carnet",
+    "zone": "Dépose ton PDF ici",
+    "fait": "1 source : contrat.pdf"
+   }
+  },
+  {
+   "icone": "refresh-cw",
+   "role": "Question 1",
+   "titre": "Ce qui repart seul",
+   "min": 3.9,
+   "demande": {
+    "question": "Qu’est-ce qui se renouvelle tout seul ?",
+    "reponse": "Le contrat repart pour *12 mois* sans action de ta part.",
+    "numero": 1,
+    "article": "Article 4. Reconduction",
+    "mention": "exemple inventé",
+    "extrait": "À la fin de la période, le contrat {repart pour douze mois,} aux mêmes conditions."
+   },
+   "livrable": "Une alerte dans ton agenda"
+  },
+  {
+   "icone": "door-open",
+   "role": "Question 2",
+   "titre": "Comment en sortir",
+   "min": 3.9,
+   "demande": {
+    "question": "Comment j’arrête, et combien de temps avant ?",
+    "reponse": "Par lettre, *3 mois avant* la fin.",
+    "numero": 2,
+    "article": "Article 5. Arrêt",
+    "mention": "exemple inventé",
+    "extrait": "Le client écrit au prestataire {trois mois avant la fin} de la période."
+   },
+   "livrable": "La lettre, prête dès aujourd’hui"
+  },
+  {
+   "icone": "receipt-euro",
+   "role": "Question 3",
+   "titre": "Le prix de la sortie",
+   "min": 3.9,
+   "demande": {
+    "question": "Qu’est-ce que je paie, si j’arrête ?",
+    "reponse": "Tous les *mois restants.*",
+    "numero": 3,
+    "article": "Article 6. Somme due",
+    "mention": "exemple inventé",
+    "extrait": "En cas d’arrêt, {les mois qui restent sont dus en entier} par le client."
+   },
+   "livrable": "Demande un plafond, par écrit"
+  },
+  {
+   "icone": "trending-up",
+   "role": "Question 4",
+   "titre": "Ce qui peut changer",
+   "min": 3.9,
+   "demande": {
+    "question": "Qu’est-ce qu’ils peuvent changer sans me demander ?",
+    "reponse": "Le *prix* de l’abonnement.",
+    "numero": 4,
+    "article": "Article 7. Évolution",
+    "mention": "exemple inventé",
+    "extrait": "{Le prix peut évoluer.} Le client est informé sur la page des conditions."
+   },
+   "livrable": "Demande un préavis de hausse"
+  },
+  {
+   "icone": "mouse-pointer-click",
+   "role": "Vérifie",
+   "titre": "Clique le petit numéro",
+   "points": [],
+   "livrable": "Relis la vraie ligne, puis signe",
+   "min": 4.9,
+   "vue": {
+    "type": "citation",
+    "barre": "Gemini Notebook",
+    "reponse": "Le contrat repart pour *12 mois* sans action de ta part.",
+    "numero": 1,
+    "document": [
+     "Article 2. Durée. Douze mois, dès la signature.",
+     "Article 3. Prix. Vingt-neuf euros par mois.",
+     "Article 4. Reconduction. Le contrat {repart pour douze mois,} aux mêmes conditions.",
+     "Article 5. Arrêt. Trois mois avant la fin."
+    ]
+   }
+  }
+ ],
+ "cta": {
+  "icone": "send",
+  "haut": "Les questions, prêtes à coller",
+  "texte": "Commente CLAUSE"
+ },
+ "voix": {
+  "ouverture": "Tu signes sans lire ? Pose ces quatre questions à ton contrat.",
+  "e1": "D'abord, dépose le PDF dans Gemini Notebook. C'est gratuit.",
+  "e2": "Un : qu'est-ce qui se renouvelle tout seul ?",
+  "e3": "Deux : comment j'arrête, et combien de temps avant ?",
+  "e4": "Trois : qu'est-ce que je paie, si j'arrête ?",
+  "e5": "Quatre : qu'est-ce qu'ils peuvent changer sans me demander ?",
+  "e6": "Mais il peut se tromper. Alors clique le petit numéro : il t'ouvre la ligne exacte.",
+  "fin": "Commente CLAUSE, je t'envoie les questions."
+ },
+ "musique": "pouls",
+ "sources": [
+  {
+   "fait": "gratuité, citations, limites",
+   "valeur": "voir FAITS.md du dossier 2026-12-26_reel-clause",
+   "url": "https://support.google.com/gemininotebook/answer/16213268",
+   "date": "2026-12-26"
+  }
+ ],
+ "signature": {
+  "titre": "Contrat d’abonnement",
+  "texte": "Article 4. À la fin de la période, le contrat {repart pour douze mois,} aux mêmes conditions, sauf lettre reçue {trois mois avant.}",
+  "alerte": "Un an de plus !",
+  "y": 590,
+  "duree": 1.75
+ }
+}

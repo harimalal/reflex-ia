@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ouverture",
+  "scene": "ouverture",
+  "attendu": "Tu signes sans lire ? Pose ces quatre questions à ton contrat.",
+  "entendu": "Articulés. Tu signes sans lire ? Pose ces quatre questions à ton contrat.",
+  "similarite": 0.92,
+  "parole_s": 4.36,
+  "ok_texte": true
+ },
+ {
+  "id": "e1",
+  "scene": "e1",
+  "attendu": "D'abord, dépose le PDF dans Gemini Notebook. C'est gratuit.",
+  "entendu": "D'abord, dépose le PDF dans Gemini Notebook, c'est gratuit.",
+  "similarite": 1.0,
+  "parole_s": 3.07,
+  "ok_texte": true
+ },
+ {
+  "id": "e2",
+  "scene": "e2",
+  "attendu": "Un : qu'est-ce qui se renouvelle tout seul ?",
+  "entendu": "Un, qu'est-ce qui se renouvelle tout seul ?",
+  "similarite": 1.0,
+  "parole_s": 1.94,
+  "ok_texte": true
+ },
+ {
+  "id": "e3",
+  "scene": "e3",
+  "attendu": "Deux : comment j'arrête, et combien de temps avant ?",
+  "entendu": "Deux. Comment j'arrête et combien de temps avant ?",
+  "similarite": 1.0,
+  "parole_s": 2.56,
+  "ok_texte": true
+ },
+ {
+  "id": "e4",
+  "scene": "e4",
+  "attendu": "Trois : qu'est-ce que je paie, si j'arrête ?",
+  "entendu": "Trois. Qu'est-ce que je fais si j'arrête ?",
+  "similarite": 0.95,
+  "parole_s": 2.4,
+  "ok_texte": true
+ },
+ {
+  "id": "e5",
+  "scene": "e5",
+  "attendu": "Quatre : qu'est-ce qu'ils peuvent changer sans me demander ?",
+  "entendu": "Qu'est-ce qu'ils peuvent changer sans me demander ?",
+  "similarite": 0.93,
+  "parole_s": 2.41,
+  "ok_texte": true
+ },
+ {
+  "id": "e6",
+  "scene": "e6",
+  "attendu": "Mais il peut se tromper. Alors clique le petit numéro : il t'ouvre la ligne exacte.",
+  "entendu": "Mais il peut se tromper. Alors clique le petit numéro, il t'ouvre la ligne exacte",
+  "similarite": 1.0,
+  "parole_s": 4.04,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente CLAUSE, je t'envoie les questions.",
+  "entendu": "Commande close, je t'envoie les questions.",
+  "similarite": 0.91,
+  "parole_s": 1.86,
+  "ok_texte": true
+ }
+]

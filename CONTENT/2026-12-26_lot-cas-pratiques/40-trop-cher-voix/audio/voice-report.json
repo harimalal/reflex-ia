@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "« C'est trop cher. » Tu réponds quoi ?",
+  "entendu": "C'est trop cher. Ou tu réponds quoi ?",
+  "similarite": 0.95,
+  "parole_s": 1.77,
+  "ok_texte": true
+ },
+ {
+  "id": "brut",
+  "scene": "brut",
+  "attendu": "Tu colles le mail dans Claude, et tu écris : réponds.",
+  "entendu": "Tu colles le mail dans Claude et tu écris réponse.",
+  "similarite": 0.98,
+  "parole_s": 2.26,
+  "ok_texte": true
+ },
+ {
+  "id": "piege",
+  "scene": "piege",
+  "attendu": "Il propose un paiement en plusieurs fois. Tu n'as jamais dit ça !",
+  "entendu": "Il propose un paiement en plusieurs fois. Tu n'as jamais dit ça !",
+  "similarite": 1.0,
+  "parole_s": 2.62,
+  "ok_texte": true
+ },
+ {
+  "id": "un",
+  "scene": "un",
+  "attendu": "Alors, un : demande-lui de te poser trois questions d'abord.",
+  "entendu": "Alors un, demande-lui de te poser trois questions d'abord.",
+  "similarite": 1.0,
+  "parole_s": 2.85,
+  "ok_texte": true
+ },
+ {
+  "id": "deux",
+  "scene": "deux",
+  "attendu": "Deux : réponds en vrac. Pas de remise, mais j'enlève le blog.",
+  "entendu": "Deux, réponds en vrac, pas de remise, mais j'enlève le blog.",
+  "similarite": 1.0,
+  "parole_s": 3.18,
+  "ok_texte": true
+ },
+ {
+  "id": "trois",
+  "scene": "trois",
+  "attendu": "Trois : montre-lui un vrai mail à toi, et dis : écris comme moi.",
+  "entendu": "Trois, montre-lui un vrai mail à toi et dis écris comme moi.",
+  "similarite": 1.0,
+  "parole_s": 3.62,
+  "ok_texte": true
+ },
+ {
+  "id": "mail",
+  "scene": "mail",
+  "attendu": "Et voilà. Court, clair, et zéro remise.",
+  "entendu": "Et voilà ! Court, clair et zéro remise.",
+  "similarite": 1.0,
+  "parole_s": 2.93,
+  "ok_texte": true
+ },
+ {
+  "id": "autres",
+  "scene": "autres",
+  "attendu": "Ça marche aussi pour un retard, un refus, un impayé.",
+  "entendu": "Ça marche aussi pour un retard, un refus, un impayé.",
+  "similarite": 1.0,
+  "parole_s": 2.44,
+  "ok_texte": true
+ },
+ {
+  "id": "cta",
+  "scene": "cta",
+  "attendu": "Commente MAIL, je t'envoie les trois phrases.",
+  "entendu": "Commente mail, je t'envoie les trois phrases.",
+  "similarite": 1.0,
+  "parole_s": 2.04,
+  "ok_texte": true
+ }
+]

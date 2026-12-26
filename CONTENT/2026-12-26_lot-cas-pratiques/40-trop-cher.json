@@ -1,0 +1,201 @@
+{
+ "modele": "camera-tableau",
+ "theme": {
+  "base": "papier",
+  "a1": "#2F6BFF",
+  "a2": "#17150F",
+  "sura1": "#FFFFFF"
+ },
+ "sans_camera": true,
+ "bas": 1450,
+ "st": 1500,
+ "jalons": [
+  "Ses questions",
+  "Tes réponses",
+  "Ton style"
+ ],
+ "cacher": false,
+ "fils": {
+  "brut": [
+   {
+    "toi": "[mail de Nadia] Réponds à ce mail."
+   },
+   {
+    "claude": [
+     "Bonjour Nadia,",
+     "Merci pour votre retour et pour votre franchise.",
+     "Je peux adapter le devis à votre budget en ajustant le contenu du projet, par exemple en commençant par les pages essentielles et en ajoutant le reste plus tard.",
+     "Quel budget aviez-vous en tête, et qu’est-ce qui est indispensable pour vous au lancement ? Je vous proposerai ensuite une version revue.",
+     "Si c’est surtout le règlement en une fois qui pose problème, nous pouvons aussi parler d’un {paiement en plusieurs fois.}"
+    ]
+   }
+  ],
+  "methode": [
+   {
+    "toi": "[mail de Nadia] N’écris rien encore. {Pose-moi trois questions courtes d’abord.}"
+   },
+   {
+    "claude": [
+     "1. Pouvez-vous baisser le prix ?",
+     "2. Que pourriez-vous retirer du site ?",
+     "3. Connaissez-vous son budget ?"
+    ]
+   },
+   {
+    "toi": "1. Non. 2. Je peux enlever le blog : 1 400 €. 3. Non."
+   },
+   {
+    "toi": "Écris comme moi. Voici mon dernier mail : « Bonjour Paul, c’est noté pour jeudi… »"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "blocs": [
+    {
+     "type": "titre",
+     "texte": "« Trop cher. »|*Tu réponds quoi ?*",
+     "part": 0.62
+    },
+    {
+     "type": "mail",
+     "nom": "Nadia",
+     "objet": "Re : devis site",
+     "texte": "Bonjour, merci pour votre devis de 1 800 € pour mon site. {C’est au‑dessus de mon budget.} Vous pouvez faire un geste ? Bonne journée, Nadia",
+     "marque_t": 0.25,
+     "taille": 52,
+     "part": 1
+    }
+   ],
+   "min": 2.3
+  },
+  {
+   "id": "brut",
+   "type": "fil",
+   "fil": "brut",
+   "de": 0,
+   "a": 2,
+   "vite": 60,
+   "debit": 40,
+   "min": 2.7
+  },
+  {
+   "id": "piege",
+   "type": "fil",
+   "suite": true,
+   "fil": "brut",
+   "de": 2,
+   "a": 2,
+   "couleur": "rouge",
+   "marque": 1,
+   "marque_t": 0.06,
+   "note": "Tu n’as jamais dit ça",
+   "zoom": 0.16,
+   "min": 2.9
+  },
+  {
+   "id": "un",
+   "jalon": 0,
+   "type": "fil",
+   "fil": "methode",
+   "de": 0,
+   "a": 2,
+   "marque": 0,
+   "marque_t": 0.55,
+   "vite": 44,
+   "min": 4.4
+  },
+  {
+   "id": "deux",
+   "jalon": 1,
+   "type": "fil",
+   "suite": true,
+   "fil": "methode",
+   "de": 2,
+   "a": 3,
+   "vite": 26,
+   "min": 4.0
+  },
+  {
+   "id": "trois",
+   "jalon": 2,
+   "type": "fil",
+   "suite": true,
+   "fil": "methode",
+   "de": 3,
+   "a": 4,
+   "vite": 30,
+   "min": 4.0
+  },
+  {
+   "id": "mail",
+   "type": "mail",
+   "barre": "Nouveau message",
+   "nom": "Sam",
+   "objet": "à Nadia",
+   "teinte": "#2F6BFF",
+   "direct": true,
+   "envoyer": true,
+   "couleur": "vert",
+   "taille": 56,
+   "marque_t": 0.45,
+   "texte": [
+    "Bonjour Nadia,",
+    "C’est noté pour votre budget. {Je ne baisse pas le prix,} mais je peux enlever le blog : le site passe alors à {1 400 €.} Dites-moi si cela vous convient.",
+    "Bonne journée,|Sam"
+   ],
+   "min": 4.6
+  },
+  {
+   "id": "autres",
+   "type": "liste",
+   "titre": "Même méthode pour",
+   "items": [
+    {
+     "icone": "alarm-clock",
+     "texte": "Annoncer un retard"
+    },
+    {
+     "icone": "hand",
+     "texte": "Refuser un projet"
+    },
+    {
+     "icone": "banknote",
+     "texte": "Relancer un impayé"
+    }
+   ],
+   "min": 2.7
+  }
+ ],
+ "voix": {
+  "hook": "« C'est trop cher. » Tu réponds quoi ?",
+  "brut": "Tu colles le mail dans Claude, et tu écris : réponds.",
+  "piege": "Il propose un paiement en plusieurs fois. Tu n'as jamais dit ça !",
+  "un": "Alors, un : demande-lui de te poser trois questions d'abord.",
+  "deux": "Deux : réponds en vrac. Pas de remise, mais j'enlève le blog.",
+  "trois": "Trois : montre-lui un vrai mail à toi, et dis : écris comme moi.",
+  "mail": "Et voilà. Court, clair, et zéro remise.",
+  "autres": "Ça marche aussi pour un retard, un refus, un impayé.",
+  "cta": "Commente MAIL, je t'envoie les trois phrases."
+ },
+ "cta": {
+  "mot": "MAIL",
+  "promesse": "Tes 3 phrases sont là",
+  "apercu": [
+   "N’écris rien encore. Pose-moi trois questions courtes d’abord.",
+   "Tes réponses : 1. … 2. … 3. …",
+   "Écris comme moi. Voici mon dernier mail : …"
+  ]
+ },
+ "musique": "calme",
+ "sources": [
+  {
+   "fait": "échange réel avec Claude, cliente inventée",
+   "valeur": "1 800 €, 1 400 € 1 800 € 1 400 €",
+   "url": "CONTENT/2026-12-26_lot-cas-pratiques/FAITS.md",
+   "date": "2026-12-26"
+  }
+ ],
+ "voix_style": "Dis ce texte comme une personne complice qui explique une astuce à un ami : souriante, posée, chaque mot bien articulé, sans te presser : "
+}

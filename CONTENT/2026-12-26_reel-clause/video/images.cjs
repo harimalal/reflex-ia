@@ -1,0 +1,8 @@
+// node images.cjs <dossier> t1,t2,… : rend des images fixes avec le vrai moteur
+const {chromium}=require('/opt/node22/lib/node_modules/playwright');const http=require('http'),fs=require('fs'),path=require('path');
+const ty={'.html':'text/html','.js':'text/javascript','.json':'application/json','.png':'image/png','.woff2':'font/woff2'};
+exports.serveur=()=>new Promise(r=>{const s=http.createServer((q,a)=>fs.readFile(path.join(__dirname,decodeURIComponent(q.url.split('?')[0])),(e,d)=>{if(e){a.writeHead(404);return a.end()}a.writeHead(200,{'content-type':ty[path.extname(q.url.split('?')[0])]||'application/octet-stream'});a.end(d)}));s.listen(0,()=>r(s))});
+exports.page=async(b,s)=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('console',m=>{if(m.type()==='error'||m.type()==='warning')console.log(m.text().slice(0,300))});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto(`http://localhost:${s.address().port}/story.html?w=${exports.w||1080}`);await p.waitForFunction('window.READY===true',null,{timeout:120000});return p};
+exports.lance=()=>chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+if(require.main===module)(async()=>{const[o,l]=process.argv.slice(2);fs.mkdirSync(o,{recursive:true});const s=await exports.serveur(),b=await exports.lance(),p=await exports.page(b,s);
+ for(const t of l.split(',')){const a=Date.now();await p.evaluate(t=>window.__setTime(t),+t);await p.screenshot({path:`${o}/${(+t).toFixed(2).padStart(5,'0')}.jpg`,type:'jpeg',quality:90});console.log(t,Date.now()-a,'ms')}await b.close();s.close()})();
