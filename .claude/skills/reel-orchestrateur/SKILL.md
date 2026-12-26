@@ -5,6 +5,8 @@ description: Chef d'orchestre de la fabrique de reels Reflex IA. À utiliser qua
 
 # Orchestrateur de reels
 
+> **Pour produire vite sur une thématique, commence par le skill `video-agentique`** : 9 modèles paramétrables, éprouvés sur les références de Hari (26/12/2026). Cet orchestrateur reste la procédure des reels uniques, dessinés sur mesure.
+
 Un lot = 3 reels **totalement différents** : autre source, autre format, autre style, autre structure, autre son. Le registre le vérifie, pas l'intuition.
 
 ## Les trois gisements (un reel par gisement dans chaque lot)
