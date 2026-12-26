@@ -28,7 +28,7 @@
      "3 documents, *3 styles*"
     ]
    ],
-   "min": 2.6
+   "min": 2.2
   },
   {
    "type": "app",
@@ -64,7 +64,38 @@
      "Ta charte tient *sur une page*"
     ]
    ],
-   "min": 3.2
+   "min": 3.0,
+   "cadres": [
+    {
+     "r": [
+      606,
+      74,
+      708,
+      140
+     ],
+     "t": 1.35,
+     "fin": 1.85
+    },
+    {
+     "r": [
+      608,
+      283,
+      704,
+      266
+     ],
+     "t": 1.85,
+     "fin": 2.35
+    },
+    {
+     "r": [
+      606,
+      612,
+      708,
+      100
+     ],
+     "t": 2.35
+    }
+   ]
   },
   {
    "type": "app",
@@ -183,81 +214,39 @@
    "type": "accelere",
    "id": "accelere",
    "code": [
-    "<div id=x style=\"position:absolute;left:20px;top:20px\">",
-    "<div style=\"width:560px;height:792px;overflow:hidden;position:relative;backg",
-    "<div style=\"transform:scale(0.8);transform-origin:0 0;width:700px\">",
-    "<div class=d style=\"width:700px;height:990px;background:#fff;font-family:Wor",
-    "<div style=\"height:18px;background:#1D4B3C\">",
-    "</div>",
-    "<div style=\"padding:44px 58px\">",
-    "<div style=\"display:flex;align-items:center;gap:17.759999999999998px;font-fa",
-    "<svg width=74 height=74 viewBox=\"0 0 60 60\" style=\"display:block;flex:none\">",
-    "<circle cx=30 cy=30 r=29 fill=\"#1D4B3C\"/>",
-    "<path d=\"M16 41L30 15L44 41L30 34Z\" fill=\"#fff\"/>",
-    "<path d=\"M15 48h30\" stroke=\"#F4C93E\" stroke-width=\"4\" stroke-linecap=\"round\"",
-    "</svg>Cap Limpide</div>",
-    "<div style=\"display:flex;justify-content:space-between;align-items:flex-end;",
-    "<div style=\"font:700 44px/1 Brico;white-space:nowrap;letter-spacing:-.04em;c",
-    "<div style=\"text-align:right;line-height:1.4;font-weight:500\">Léa Marchetti<",
-    "</div>",
-    "<div style=\"margin-top:44px;border-radius:14px;overflow:hidden;border:2px so",
-    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;background",
-    "<span style=\"text-align:left\">Ce que tu reçois</span>",
-    "<span style=\"text-align:right\">Qté</span>",
-    "<span style=\"text-align:right\">Prix</span>",
-    "<span style=\"text-align:right\">Total</span>",
-    "</div>",
-    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;padding:17",
-    "<span style=\"text-align:left;font-weight:500\">Séances en visio</span>",
-    "<span style=\"text-align:right;font-weight:500\">6</span>",
-    "</div>",
-    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;padding:17",
-    "<span style=\"text-align:left;font-weight:500\">Audit de ta page de vente</spa",
-    "<span style=\"text-align:right;font-weight:500\">1</span>",
-    "</div>",
-    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;padding:17",
-    "<span style=\"text-align:left;font-weight:500\">Messages prêts à envoyer</span",
-    "<span style=\"text-align:right;font-weight:500\">1</span>",
-    "</div>",
-    "</div>",
-    "<div style=\"margin:24px 0 0 auto;width:300px;background:#F4C93E;border-radiu",
-    "<span>Total</span>",
-    "</div>",
-    "<div style=\"margin-top:44px;line-height:1.45;font-weight:500\">Valable 30 jou",
-    "<div style=\"margin-top:32px;border-bottom:2px solid #1D4B3C;width:300px;heig",
-    "</div>",
-    "<div style=\"position:absolute;left:0;right:0;bottom:0;padding:20px 58px;back",
-    "</div>",
-    "</div>",
-    "</div>",
-    "</div>",
-    "<div style=\"position:absolute;left:20px;top:836px\">",
-    "<div style=\"width:560px;height:379.20000000000005px;overflow:hidden;position",
-    "<div style=\"transform:scale(0.8);transform-origin:0 0;width:700px\">",
-    "<div class=d style=\"width:700px;height:474px;background:#fff;font-family:Wor",
-    "<div style=\"background:#1D4B3C;padding:18px 34px\">",
-    "<div style=\"display:flex;align-items:center;gap:14px;font:700 30px Brico;let",
-    "<svg width=54 height=54 viewBox=\"0 0 60 60\" style=\"display:block;flex:none\">",
-    "<circle cx=30 cy=30 r=29 fill=\"#1D4B3C\" stroke=\"#fff\" stroke-width=\"1.5\" />",
-    "<path d=\"M16 41L30 15L44 41L30 34Z\" fill=\"#fff\"/>",
-    "<path d=\"M15 48h30\" stroke=\"#F4C93E\" stroke-width=\"4\" stroke-linecap=\"round\"",
-    "</svg>Cap Limpide</div>",
-    "</div>",
-    "<div style=\"padding:26px 34px\">",
-    "<p style=\"margin-bottom:14px;font:700 30px Brico;color:#1D4B3C\">Une offre cl",
-    "<p style=\"margin-bottom:14px;\">Un programme en ligne pour les solos qui ne s",
-    "<p style=\"margin-bottom:14px;\">Chaque semaine : une vidéo, un exercice, une ",
-    "<div style=\"display:inline-block;background:#F4C93E;color:#22231F;border-rad",
-    "</div>",
-    "</div>",
-    "</div>",
-    "</div>",
-    "</div>",
-    "<div style=\"position:absolute;left:20px;top:1240px;width:560px;background:#f",
+    "<!doctype html><html lang=\"fr\"><head>",
+    "<meta charset=\"utf-8\"><title>Cap Limpide</title><meta name=\"viewport\" conten",
+    "<style>",
+    "@font-face{font-family:'Bricolage Grotesque';font-weight:800;src:local('__no",
+    "@font-face{font-family:'Work Sans';font-weight:400;src:local('__none__'),url",
+    "@font-face{font-family:'Work Sans';font-weight:700;src:local('__none__'),url",
+    ":root{--vert:#1D4B3C;--jaune:#F4C93E;--brume:#E3ECE4;--encre:#222624;--titre",
+    "*{box-sizing:border-box;margin:0;padding:0}",
+    "body{font-family:var(--texte);color:var(--encre);background:#fff;font-size:2",
+    "h1{grid-column:1;font:800 68px/1.03 var(--titre);letter-spacing:-.025em;colo",
+    "h1::after{content:\"\";display:block;width:88px;height:8px;background:var(--ja",
+    "main>p{grid-column:1;max-width:34em}",
+    "main>p+p{margin-top:12px}",
+    ".offre{grid-column:2;grid-row:1/4;align-self:center;background:var(--brume);",
+    "button:hover{background:#153a2e}",
+    "button:focus-visible{outline:4px solid var(--jaune);outline-offset:3px}",
+    ".p{font-weight:700;color:var(--vert);order:-1;font:800 34px/1.2 var(--titre)",
+    "footer{height:14px;background:var(--vert)}",
+    "@media(max-width:820px){header{padding:24px}main{display:block;padding:8px 2",
+    "</style>",
+    "</head>",
+    "<body>",
+    "<header><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"56\" height=\"56\" aria-",
+    "<main>",
+    "<h1>Une offre claire en 6 semaines</h1>",
+    "<p>Un programme en ligne pour les solos qui ne savent pas expliquer ce qu’il",
+    "<p>Chaque semaine : une vidéo, un exercice, une séance en groupe.</p>",
+    "</div></main>",
+    "<footer></footer>",
     "</body>",
     "</html>"
    ],
-   "secondes": 196,
+   "secondes": 127,
    "etapes": [
     [
      0,
@@ -282,7 +271,7 @@
    ],
    "apercus": [
     {
-     "t0": 0.1,
+     "t0": -0.1,
      "t1": 0.5,
      "image": "img/08-etroit-1.jpg",
      "blocs": [
@@ -290,41 +279,41 @@
        20,
        20,
        560,
-       150
-      ],
-      [
-       20,
-       170,
-       560,
        120
       ],
       [
        20,
-       290,
+       140,
        560,
-       240
+       130
       ],
       [
        20,
-       530,
+       270,
        560,
-       282
+       230
       ],
       [
        20,
-       836,
+       500,
        560,
-       100
+       220
       ],
       [
        20,
-       936,
+       760,
        560,
-       279
+       150
       ],
       [
        20,
-       1240,
+       910,
+       560,
+       349
+      ],
+      [
+       20,
+       1290,
        560,
        90
       ]
@@ -339,41 +328,41 @@
        20,
        20,
        560,
-       100
+       130
       ],
       [
        20,
-       120,
+       150,
        560,
-       220
+       190
       ],
       [
        20,
        340,
        560,
-       130
+       100
       ],
       [
        20,
-       470,
+       440,
        560,
-       342
+       280
       ],
       [
        20,
-       836,
-       560,
-       86
-      ],
-      [
-       20,
-       936,
+       760,
        560,
        86
       ],
       [
        20,
-       1036,
+       860,
+       560,
+       86
+      ],
+      [
+       20,
+       960,
        560,
        100
       ]
@@ -386,15 +375,15 @@
      1.75,
      690,
      440,
-     0.4,
+     0.3,
      1
     ],
     [
-     1.3,
+     0.5,
      1.66,
      1275,
      560,
-     0.5
+     0.45
     ]
    ],
    "etiquettes": [
@@ -403,11 +392,12 @@
      "Il lit, *puis il refait*"
     ],
     [
-     1.4,
+     0.9,
      "Bloc par bloc, *en accéléré*"
     ]
    ],
-   "min": 7.4
+   "min": 5.6,
+   "fichier_code": "page-de-vente.html"
   },
   {
    "type": "app",
@@ -420,7 +410,7 @@
      "image": "img/08-avant.jpg"
     },
     {
-     "t": 0.7,
+     "t": 0.8,
      "image": "img/08-apres.jpg"
     }
    ],
@@ -440,7 +430,7 @@
      "Avant"
     ],
     [
-     0.7,
+     0.8,
      "Après : *une seule marque*"
     ]
    ],
@@ -546,34 +536,34 @@
      "Tout *suit*"
     ]
    ],
-   "min": 3.6,
+   "min": 3.2,
    "cadres": [
     {
      "r": [
-      604,
-      56,
-      357,
-      500
+      603,
+      55,
+      359,
+      445
      ],
      "t": 0.6,
      "fin": 1.2
     },
     {
      "r": [
-      604,
-      610,
-      722,
-      493
+      603,
+      553,
+      724,
+      647
      ],
      "t": 1.2,
      "fin": 1.8
     },
     {
      "r": [
-      969,
-      56,
-      357,
-      500
+      968,
+      55,
+      359,
+      445
      ],
      "t": 1.8,
      "fin": 2.6
@@ -599,6 +589,13 @@
      570,
      0.4,
      1
+    ],
+    [
+     1.2,
+     1.49,
+     940,
+     600,
+     0.6
     ]
    ],
    "etiquettes": [
@@ -607,31 +604,31 @@
      "Aucun prix *n’a bougé*"
     ],
     [
-     2.4,
+     3.0,
      "Commente CHARTE",
      "appel"
     ]
    ],
-   "min": 4.6,
+   "min": 5.4,
    "cadres": [
     {
      "r": [
-      1194,
-      465,
-      96,
-      59
+      1251,
+      248,
+      82,
+      40
      ],
-     "t": 0.5,
+     "t": 0.6,
      "vert": 1
     },
     {
      "r": [
-      1155,
-      1112,
-      111,
-      66
+      1220,
+      788,
+      92,
+      50
      ],
-     "t": 1.1,
+     "t": 1.4,
      "vert": 1
     }
    ]
@@ -639,10 +636,21 @@
  ],
  "sources": [
   {
-   "fait": "entreprise, prix et documents inventés",
-   "valeur": "700 €, 540 €, 120 €, 40 €, 90 €, 290 €",
-   "url": "exemple fictif",
+   "fait": "test réel : trois fichiers modifiés par un agent neuf, mots et montants comparés par script ; marque et prix inventés",
+   "valeur": "127 s, 3 documents, 700 €",
+   "url": "CONTENT/2026-12-26_lot-creatif-educatif/preuves/08/",
    "date": "2026-12-26"
   }
- ]
+ ],
+ "voix": {
+  "hook": "Tes documents ? On dirait trois marques.",
+  "charte": "Mets ta charte sur une seule page : logo, couleurs, polices.",
+  "phrase": "Donne-la à Claude avec tes documents, et précise bien : ne change aucun mot, aucun prix.",
+  "accelere": "Il refait la proposition, le post, puis la page. Et il compare chaque mot.",
+  "apres": "Avant. Après. Cette fois, on te reconnaît.",
+  "demande": "Tu préfères une autre couleur ? Une phrase suffit.",
+  "suit": "Le vert devient framboise, partout.",
+  "fin": "Et le total n'a pas bougé : sept cents euros. Commente CHARTE, je t'envoie le modèle."
+ },
+ "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : "
 }

@@ -1,0 +1,26 @@
+coupe candidate 3.65 s : Souriante, vive, mais posée.
+coupe candidate 4.75 s : Vive mais posée, chaque mot bien articulé.
+coupe candidate 6.32 s : Chaque mot bien articulé. Tu recolles
+coupe candidate 6.60 s : Chaque mot bien articulé. Tu me colles encore.
+coupe candidate 8.85 s : Tu recolles encore cette consigne ! Chaque sem...
+consigne de style coupée : 8.85 s retirées
+frontière hook 1.53 s (accord 0.98)
+frontière phrase 8.68 s (accord 0.94)
+frontière fichier 14.91 s (accord 0.95)
+frontière ajout 18.36 s (accord 0.76)
+frontière quatre 23.38 s (accord 0.67)
+frontière resultat 29.45 s (accord 0.84)
+phrases générées cette fois (appels facturés) : 1 / 7 · durée de parole cumulée : 33.6 s
+hook 1.00  1.48 s  Tu recolles encore cette consigne.
+phrase 0.94  6.96 s  Chaque semaine, le même pavé. Alors, une dernière fois, ajoute ces mots. Fais-en
+fichier 0.95  6.02 s  un skill. Claude écrit ta méthode dans un petit fichier et cette ligne lui dit quand s'en servir.
+ajout 0.76  2.59 s  Tu l'actives une seule fois. Le mardi suivant   [TEXTE DIFFÉRENT]
+quatre 0.67  4.81 s  Tu joins tes notes et tu tapes quatre mots. Il reconnaît le travail   [TEXTE DIFFÉRENT]
+resultat 0.84  5.71 s  Tout seul. Ton histoire, l'idée, l'exercice, la question, tout y est.   [TEXTE DIFFÉRENT]
+fin 0.91  6.03 s  Vérifie juste les faits. Le prix, c'est bon. Comment est-ce qu'il... Je t'envoie le modèle.
+À VÉRIFIER ajout | attendu : Tu l'actives une seule fois. | entendu : Tu l'actives une seule fois. Le mardi suivant
+À VÉRIFIER quatre | attendu : Le mardi suivant, tu joins tes notes, et tu tapes quatre mots. | entendu : Tu joins tes notes et tu tapes quatre mots. Il reconnaît le travail
+À VÉRIFIER resultat | attendu : Il reconnaît le travail tout seul. Ton histoire, l'idée, l'exercice, la question : tout y est. | entendu : Tout seul. Ton histoire, l'idée, l'exercice, la question, tout y est.
+Coupe mal placée : ajoute "force_end": {"<id de la phrase d’avant>": <seconde>} dans le contenu, puis relance (aucun nouvel appel de voix).
+durées {'hook': 1.48, 'phrase': 6.963, 'fichier': 6.022, 'ajout': 2.592, 'quatre': 4.808, 'resultat': 5.714, 'fin': 6.03} · total 33.6 s
+FINI

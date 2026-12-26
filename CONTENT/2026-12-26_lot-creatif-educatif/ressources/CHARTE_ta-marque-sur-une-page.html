@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ta marque sur une page</title>
+<meta name="description" content="Le modèle de charte d’une page et la phrase pour l’appliquer à tes documents avec Claude.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Ta marque sur une page</h1><p>Logo, couleurs, polices, trois règles. <mark>Une page suffit</mark> pour que tous tes documents se ressemblent.</p><h2>La charte à remplir</h2><div class="q"><p>Marque : [nom]
+Logo : [fichier], toujours en haut à gauche
+Couleur principale : [nom et code, par exemple Vert sapin #1D4B3C]
+Couleur d’accent : [nom et code], par petites touches
+Fond clair : [nom et code]
+Titres : [police]
+Textes : [police]
+Interdits : [par exemple pas de dégradé, pas d’ombre]</p><button type="button">Copier</button></div><h2>La phrase, avec la charte et tes fichiers</h2><div class="q"><p>Applique ma charte à ces 3 documents : logo, couleurs, polices. Ne change aucun mot, aucun prix.</p><button type="button">Copier</button></div><div class="q"><p>Compare chaque document à l’original : liste les mots et les montants qui ont changé.</p><button type="button">Copier</button></div><h2>Pour changer d’avis</h2><div class="q"><p>Le vert devient framboise. Partout.</p><button type="button">Copier</button></div><h2>À vérifier</h2><ul><li>Garde les originaux : travaille sur des copies.</li><li>Compare les totaux et les dates à l’œil.</li><li>Ouvre le document Word et la présentation sur ton ordinateur : une police absente est remplacée.</li><li>Une police gratuite, comme celles de Google Fonts, évite les mauvaises surprises.</li></ul><h2>Le test du reel</h2><p>Marque et prix inventés, vrais fichiers : trois documents refaits en 127 secondes, la couleur changée en 15. Mots et montants comparés par un petit programme : identiques. Seules deux petites fleurs décoratives ont laissé la place au logo.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

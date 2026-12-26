@@ -1,0 +1,23 @@
+coupe candidate 3.95 s : Souriante, vive mais posée, chaque mot bien articulé.
+coupe candidate 7.90 s : Ces documents, on dirait trop Marc. Mais ta charte
+consigne de style coupée : 7.90 s retirées
+frontière hook 1.73 s (accord 0.79)
+frontière charte 5.34 s (accord 0.99)
+frontière phrase 11.00 s (accord 1.00)
+frontière accelere 16.25 s (accord 0.99)
+frontière apres 20.47 s (accord 0.98)
+frontière demande 23.47 s (accord 0.98)
+frontière suit 25.61 s (accord 0.96)
+phrases générées cette fois (appels facturés) : 1 / 8 · durée de parole cumulée : 25.7 s
+hook 0.97  1.68 s  Ces documents ? On dirait trois marques.
+charte 0.94  2.88 s  Méta-charte sur une seule page. Logo, couleurs, police.
+phrase 0.99  4.93 s  Donne-là à Claude avec tes documents et précise bien. Ne change aucun mot. Aucun prix.
+accelere 0.97  4.45 s  Puis il refait la proposition, le post, puis la page. Et il compare chaque mot.
+apres 1.00  3.24 s  Avant. Après. Cette fois, on te reconnaît.
+demande 1.00  2.11 s  Tu préfères une autre couleur ? Une phrase suffit.
+suit 0.81  1.36 s  Le verre devient framboise.   [TEXTE DIFFÉRENT]
+fin 1.00  5.09 s  Et le total n'a pas bougé. Sept cents euros. Commente charte, je t'envoie le modèle.
+À VÉRIFIER suit | attendu : Le vert devient framboise, partout. | entendu : Le verre devient framboise.
+Coupe mal placée : ajoute "force_end": {"<id de la phrase d’avant>": <seconde>} dans le contenu, puis relance (aucun nouvel appel de voix).
+durées {'hook': 1.675, 'charte': 2.883, 'phrase': 4.93, 'accelere': 4.45, 'apres': 3.237, 'demande': 2.109, 'suit': 1.359, 'fin': 5.095} · total 25.7 s
+FINI

@@ -18,8 +18,8 @@ Communs : `id`, `etiquette` ou `etiquettes: [[s, texte, "rouge"|"appel"?]]`, `ca
 |---|---|---|
 | `xl` | un tableur | `fichier`, `feuilles{nom:{l,large,lignes}}`, `pas[{t,onglet,cel,fx,rouge}]` |
 | `claude` | la phrase qui s'écrit | `texte`, `fichier`, `conseil`, `accueil` |
-| `accelere` | étapes, chronomètre réel, vrai code, écrans dessinés bloc par bloc | `code[]`, `secondes`, `etapes[[part, texte, "rouge"?]]`, `apercus[{t0,t1,image,blocs,erreur}]` (images étroites 600 × 1420) |
-| `app` | vraies captures 1920 × 1404 | `vues[{t,image}]`, `souris[[t,x,y,clic?]]`, `cadres[{r,t,fin,vert}]` |
+| `accelere` | étapes, chronomètre réel, vrai code, écrans dessinés bloc par bloc | `code[]`, `secondes`, `etapes[[part, texte, "rouge"?]]`, `apercus[{t0,t1,image,blocs,erreur}]` (images étroites 600 × 1420), `fichier_code` (nom affiché au-dessus du code) |
+| `app` | vraies captures 1920 × 1404 | `vues[{t,image}]`, `souris[[t,x,y,clic?]]`, `cadres[{r,t,fin,vert}]`, `frappe: [début, fin]` (bruit de clavier pendant qu'une phrase s'écrit) |
 
 ## Méthode
 1. Fabriquer un fichier inventé réaliste, avec deux défauts ordinaires notés à part.

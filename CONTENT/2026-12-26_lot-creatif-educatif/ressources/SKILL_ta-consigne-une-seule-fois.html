@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ta consigne, une seule fois</title>
+<meta name="description" content="Le modèle de skill Claude pour ne plus recoller la même consigne chaque semaine.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Ta consigne, une seule fois</h1><p>Une consigne que tu recolles chaque semaine peut devenir un skill : un petit fichier que Claude relit tout seul. <mark>Ensuite, quelques mots suffisent.</mark></p><h2>La phrase pour le créer</h2><p>Dans la discussion où tu viens de recoller ta consigne :</p><div class="q"><p>Tu vois cette consigne ? Je la recolle chaque mardi. Fais-en un skill : à chaque newsletter, applique la même méthode sans que je la répète.</p><button type="button">Copier</button></div><h2>Le modèle à adapter</h2><div class="q"><p>---
+name: newsletter-mardi
+description: Écrit ma newsletter avec ma méthode habituelle (tutoiement, 150 mots au plus, mots simples, histoire vécue, idée à retenir, exercice de 5 minutes, une question). À utiliser dès que je demande une newsletter, même sans rappeler la consigne.
+---
+
+# Newsletter du mardi
+
+## Ma consigne
+- Tutoiement.
+- 150 mots au plus.
+- Des mots de tous les jours, des phrases courtes.
+
+## Ordre
+1. Une histoire vécue.
+2. L'idée à retenir.
+3. Un exercice faisable en 5 minutes.
+4. Une seule question, qui termine le texte.
+
+## L'histoire
+Elle doit être vraie et venir de moi. Ne l'invente jamais. S'il n'y en a pas, demande-la avant d'écrire.
+
+## Avant d'envoyer
+Compte les mots, vérifie l'ordre et la question finale. Corrige avant de répondre.</p><button type="button">Copier</button></div><p>La ligne « description » compte le plus : c’est elle qui dit à Claude quand s’en servir. Écris-y les mots que tu tapes vraiment.</p><h2>Pas à pas</h2><ol><li>Dans Claude, ouvre les réglages et vérifie que l’exécution de code est activée : les skills en ont besoin.</li><li>Colle la phrase, relis le fichier proposé, corrige ce qui n’est pas toi.</li><li>Ajoute le skill à ta liste et active-le.</li><li>Ouvre une <mark>nouvelle</mark> discussion et demande ta newsletter en quelques mots.</li><li>Vérifie qu’il a bien pris le skill, puis relis les faits.</li></ol><h2>Cinq consignes à transformer</h2><ul><li>Ta réponse aux demandes de devis</li><li>Ton format de post</li><li>Le compte rendu de tes appels</li><li>La fiche d’un nouveau produit</li><li>Ta relecture avant publication</li></ul><h2>Le test du reel</h2><p>Créatrice et notes inventées, vrai essai : dans une nouvelle demande, avec trois skills disponibles, Claude a choisi le bon à partir de « Newsletter sur mes prix » et rendu 70 mots. L’exercice a été un peu développé par rapport aux notes : relis toujours.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

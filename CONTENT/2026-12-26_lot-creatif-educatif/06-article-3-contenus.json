@@ -29,7 +29,7 @@
    "titre": "Page Claire",
    "adresse": "Blog / Page de vente",
    "heure": "mar. 17:20",
-   "min": 2.4,
+   "min": 2.6,
    "apres": 0,
    "vues": [
     {
@@ -44,20 +44,24 @@
    "type": "demande",
    "app": "claude",
    "heure": "mar. 17:20",
-   "min": 5,
+   "min": 9.9,
    "apres": 0,
    "dossier": "article-page-vente",
-   "taille": 74,
+   "taille": 66,
    "texte": "Lis l’article. Lance trois agents : un carrousel, un post et un script de 30 secondes. Garde les 3 mêmes erreurs. Change seulement *la forme.*",
    "conseil": "l’article est *dans le dossier*",
-   "etiquette": "Tape cette phrase"
+   "etiquette": "Tape cette phrase",
+   "frappe": [
+    1.0,
+    8.4
+   ]
   },
   {
    "id": "agents",
    "type": "capture",
    "app": "claude",
    "heure": "mar. 17:20",
-   "min": 5,
+   "min": 4.4,
    "apres": 0,
    "vues": [
     {
@@ -65,52 +69,60 @@
      "image": "img/06-agents-00.jpg"
     },
     {
-     "t": 0.5,
+     "t": 0.4,
      "image": "img/06-agents-01.jpg"
     },
     {
-     "t": 0.8,
+     "t": 0.6,
      "image": "img/06-agents-02.jpg"
     },
     {
-     "t": 1.0999999999999999,
+     "t": 0.8,
      "image": "img/06-agents-03.jpg"
     },
     {
-     "t": 1.4,
+     "t": 1.0,
      "image": "img/06-agents-04.jpg"
     },
     {
-     "t": 1.7,
+     "t": 1.2,
      "image": "img/06-agents-05.jpg"
     },
     {
-     "t": 1.9999999999999998,
+     "t": 1.4,
      "image": "img/06-agents-06.jpg"
     },
     {
-     "t": 2.3000000000000003,
+     "t": 1.6,
      "image": "img/06-agents-07.jpg"
     },
     {
-     "t": 2.6,
+     "t": 1.8,
      "image": "img/06-agents-08.jpg"
     },
     {
-     "t": 2.9,
+     "t": 2.0,
      "image": "img/06-agents-09.jpg"
     },
     {
-     "t": 3.2,
+     "t": 2.2,
      "image": "img/06-agents-10.jpg"
     },
     {
-     "t": 3.5,
+     "t": 2.4,
      "image": "img/06-agents-11.jpg"
     },
     {
-     "t": 3.8,
+     "t": 2.6,
      "image": "img/06-agents-12.jpg"
+    },
+    {
+     "t": 2.8,
+     "image": "img/06-agents-13.jpg"
+    },
+    {
+     "t": 3.0,
+     "image": "img/06-agents-14.jpg"
     }
    ],
    "etiquette": "3 agents en même temps"
@@ -122,24 +134,28 @@
    "titre": "Carrousel",
    "adresse": "carrousel-page-vente",
    "heure": "mar. 17:20",
-   "min": 3.2,
+   "min": 3.6,
    "apres": 0,
    "vues": [
     {
-     "t": 0,
+     "t": 0.0,
      "image": "img/06-carrousel-0.jpg"
     },
     {
-     "t": 0.8,
+     "t": 0.75,
      "image": "img/06-carrousel-1.jpg"
     },
     {
-     "t": 1.6,
+     "t": 1.5,
      "image": "img/06-carrousel-2.jpg"
     },
     {
-     "t": 2.4000000000000004,
+     "t": 2.25,
      "image": "img/06-carrousel-3.jpg"
+    },
+    {
+     "t": 3.0,
+     "image": "img/06-carrousel-4.jpg"
     }
    ],
    "etiquette": "À faire défiler"
@@ -151,7 +167,7 @@
    "titre": "Post",
    "adresse": "post-page-vente",
    "heure": "mar. 17:20",
-   "min": 2,
+   "min": 2.4,
    "apres": 0,
    "vues": [
     {
@@ -168,7 +184,7 @@
    "titre": "Script",
    "adresse": "script-page-vente",
    "heure": "mar. 17:20",
-   "min": 2.4,
+   "min": 2.8,
    "apres": 0,
    "vues": [
     {
@@ -185,7 +201,7 @@
    "titre": "Relecture",
    "adresse": "carrousel, post, script",
    "heure": "mar. 17:20",
-   "min": 4,
+   "min": 5.4,
    "apres": 0,
    "vues": [
     {
@@ -193,25 +209,25 @@
      "image": "img/06-meme-fond-0.jpg"
     },
     {
-     "t": 0.65,
+     "t": 0.7,
      "image": "img/06-meme-fond-1.jpg"
     },
     {
-     "t": 1.1,
+     "t": 1.2,
      "image": "img/06-meme-fond-2.jpg"
     },
     {
-     "t": 1.55,
+     "t": 1.7,
      "image": "img/06-meme-fond-3.jpg"
     }
    ],
    "etiquettes": [
     [
      0,
-     "Même fond, 3 formes"
+     "Mêmes erreurs, *3 formes*"
     ],
     [
-     2.2,
+     2.9,
      "Commente ARTICLE",
      1
     ]
@@ -220,28 +236,21 @@
  ],
  "sources": [
   {
-   "fait": "article du blog Page Claire",
-   "valeur": "3 erreurs",
-   "url": "exemple fictif",
-   "date": "2026-12-26"
-  },
-  {
-   "fait": "page de vente montrée",
-   "valeur": "formation newsletter, 4 semaines, 190 €",
-   "url": "exemple fictif",
-   "date": "2026-12-26"
-  },
-  {
-   "fait": "carrousel (maquette)",
-   "valeur": "5 slides",
-   "url": "exemple fictif",
-   "date": "2026-12-26"
-  },
-  {
-   "fait": "script (maquette)",
-   "valeur": "30 secondes, repères 0:00 à 0:30",
-   "url": "exemple fictif",
+   "fait": "test réel : trois agents lancés en même temps sur le même article ; article et marque inventés",
+   "valeur": "3 agents, 5 slides, 30 s, 190 €, 4 semaines",
+   "url": "CONTENT/2026-12-26_lot-creatif-educatif/preuves/06/",
    "date": "2026-12-26"
   }
- ]
+ ],
+ "voix": {
+  "hook": "Ton article peut devenir trois contenus.",
+  "article": "Tu l'as déjà écrit. Et il dort sur ton blog.",
+  "phrase": "Mets-le dans un dossier, et demande trois agents : un carrousel, un post, un script. La règle : garde les mêmes idées, change seulement la forme.",
+  "agents": "Les trois travaillent en même temps. Une minute plus tard, c'est là.",
+  "carrousel": "Un carrousel, à faire défiler.",
+  "post": "Un post, prêt à coller.",
+  "script": "Et un script, à lire face caméra.",
+  "fin": "Relis bien : mêmes erreurs, trois formes. Commente ARTICLE, je t'envoie la phrase."
+ },
+ "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : "
 }

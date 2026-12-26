@@ -7,7 +7,7 @@
   {
    "id": "accroche",
    "type": "capture",
-   "min": 2.4,
+   "min": 2.1,
    "titre": "Vélina · Paiement",
    "adresse": "velina.exemple/paiement",
    "heure": "ven. 16:42",
@@ -19,7 +19,7 @@
    ],
    "notes": [
     {
-     "texte": "« Ça marche pas » ne suffit pas",
+     "texte": "« Ça marche pas »|ne suffit pas",
      "t": -1,
      "y": 410,
      "x": 90,
@@ -38,14 +38,14 @@
    "etiquettes": [
     [
      0,
-     "Ta page bug ?"
+     "Ta page bugue ?"
     ]
    ]
   },
   {
    "id": "bouton",
    "type": "capture",
-   "min": 3.4,
+   "min": 3.8,
    "titre": "Vélina · Paiement",
    "adresse": "velina.exemple/paiement",
    "heure": "ven. 16:42",
@@ -67,7 +67,7 @@
     {
      "texte": "Tu dis :|« Ça marche pas »",
      "t": 0.15,
-     "fin": 1.6,
+     "fin": 1.2,
      "y": 560,
      "x": 118,
      "taille": 64,
@@ -75,7 +75,7 @@
     },
     {
      "texte": "Dis :|« Le bouton Payer ne réagit pas »",
-     "t": 1.7,
+     "t": 1.3,
      "y": 560,
      "x": 118,
      "taille": 64,
@@ -91,7 +91,7 @@
       776,
       164
      ],
-     "t": 1.7
+     "t": 1.5
     }
    ],
    "cam": [
@@ -111,7 +111,7 @@
   {
    "id": "message",
    "type": "capture",
-   "min": 3.2,
+   "min": 3.0,
    "titre": "Vélina · Paiement",
    "adresse": "velina.exemple/paiement",
    "heure": "ven. 16:42",
@@ -125,7 +125,7 @@
     {
      "texte": "Tu dis :|« Y a une erreur »",
      "t": 0.15,
-     "fin": 1.3,
+     "fin": 0.9,
      "y": 400,
      "x": 118,
      "taille": 64,
@@ -133,7 +133,7 @@
     },
     {
      "texte": "Dis :|« Erreur : prix introuvable »",
-     "t": 1.4,
+     "t": 1.0,
      "y": 400,
      "x": 118,
      "taille": 64,
@@ -159,7 +159,7 @@
   {
    "id": "depuis",
    "type": "capture",
-   "min": 4,
+   "min": 3.7,
    "titre": "Vélina · Paiement",
    "adresse": "velina.exemple/paiement",
    "heure": "ven. 16:42",
@@ -181,7 +181,7 @@
     {
      "texte": "Tu dis :|« Hier, ça allait »",
      "t": 0.15,
-     "fin": 1.9,
+     "fin": 1.5,
      "y": 410,
      "x": 118,
      "taille": 64,
@@ -189,7 +189,7 @@
     },
     {
      "texte": "Dis :|« Depuis que j’ai ajouté le code promo »",
-     "t": 2.0,
+     "t": 1.6,
      "y": 410,
      "x": 118,
      "taille": 64,
@@ -205,7 +205,7 @@
       772,
       116
      ],
-     "t": 2.0
+     "t": 1.7
     }
    ],
    "cam": [
@@ -225,11 +225,10 @@
   {
    "id": "demande",
    "type": "demande",
-   "min": 5.6,
+   "min": 5.8,
    "dossier": "page-paiement",
    "taille": 62,
    "texte": "Le bouton Payer ne réagit pas. Message : « prix introuvable ». C’est depuis que j’ai ajouté le code promo. Corrige juste ça, puis teste et montre-moi.",
-   "conseil": "jamais « répare tout »",
    "cam": [
     1.02,
     889,
@@ -240,9 +239,51 @@
    "etiquette": "4. Un seul bug à la fois"
   },
   {
+   "id": "trouve",
+   "type": "reponse",
+   "min": 5.4,
+   "titre": "Trouvé : *le prix effacé*",
+   "pas": 178,
+   "lignes": [
+    {
+     "icone": "crosshair",
+     "texte": "Cause : le code promo",
+     "t": 0.5
+    },
+    {
+     "icone": "wrench",
+     "texte": "Une ligne réparée",
+     "t": 2.7
+    },
+    {
+     "icone": "circle-check",
+     "texte": "Avec le code : 232 €",
+     "t": 3.6
+    },
+    {
+     "icone": "circle-check",
+     "texte": "Sans le code : 290 €",
+     "t": 4.2
+    }
+   ],
+   "cam": [
+    1.02,
+    889,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquettes": [
+    [
+     0,
+     "Il répare, *puis il teste*"
+    ]
+   ]
+  },
+  {
    "id": "resultat",
    "type": "capture",
-   "min": 3.8,
+   "min": 3.9,
    "titre": "Vélina · Paiement",
    "adresse": "velina.exemple/paiement",
    "heure": "ven. 16:42",
@@ -256,7 +297,7 @@
      ]
     },
     {
-     "t": 1.5,
+     "t": 1.0,
      "image": "img/05-paye.jpg"
     }
    ],
@@ -289,8 +330,8 @@
   {
    "id": "fin",
    "type": "reponse",
-   "min": 3.8,
-   "titre": "À dire quand *ça bug*",
+   "min": 3.6,
+   "titre": "Quand *ça bugue*",
    "lignes": [
     {
      "icone": "mouse-pointer-click",
@@ -319,19 +360,36 @@
    "etiquettes": [
     [
      0,
-     "Garde ces 4 infos",
+     "Commente BUG",
      true
     ]
-   ]
+   ],
+   "pas": 178
   }
  ],
  "sources": [
   {
-   "fait": "Page de paiement Vélina, formation à 290 €, code LANCE20, total 232 €",
-   "valeur": "290 € / 232 €",
-   "url": "exemple fictif",
+   "fait": "test réel : page de démonstration réparée par un agent neuf avec la seule phrase affichée ; page et prix inventés",
+   "valeur": "290 €, 232 €, 4 infos",
+   "url": "CONTENT/2026-12-26_lot-creatif-educatif/preuves/05/",
    "date": "2026-12-26"
   }
  ],
- "demo": true
+ "demo": true,
+ "voix": {
+  "accroche": "Arrête de lui dire : ça marche pas.",
+  "bouton": "Dis plutôt ce que tu vois : le bouton Payer ne réagit pas.",
+  "message": "Recopie le message, mot pour mot : prix introuvable.",
+  "depuis": "Et surtout, dis depuis quand : depuis que j'ai ajouté le code promo.",
+  "demande": "Colle le tout dans Claude. Et termine par : corrige juste ça, puis teste, et montre-moi.",
+  "trouve": "En moins de trente secondes, il trouve : le code promo effaçait le prix. Il corrige, puis il teste trois cas.",
+  "resultat": "Reclique toi-même. Deux cent trente-deux euros, paiement confirmé.",
+  "fin": "Commente BUG, je t'envoie la phrase à compléter."
+ },
+ "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : ",
+ "force_end": {
+  "message": 8.79,
+  "depuis": 12.5,
+  "demande": 18.41
+ }
 }

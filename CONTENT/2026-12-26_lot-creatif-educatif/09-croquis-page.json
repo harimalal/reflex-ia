@@ -51,7 +51,7 @@
      1
     ],
     [
-     0.3,
+     0.2,
      2.3,
      1080,
      900,
@@ -64,7 +64,7 @@
      "Même raturé, *ça suffit*"
     ]
    ],
-   "min": 2.4
+   "min": 2.6
   },
   {
    "type": "app",
@@ -81,23 +81,23 @@
      "image": "img/09-phrase-1.jpg"
     },
     {
-     "t": 1.52,
+     "t": 1.6,
      "image": "img/09-phrase-2.jpg"
     },
     {
-     "t": 2.04,
+     "t": 2.2,
      "image": "img/09-phrase-3.jpg"
     },
     {
-     "t": 2.56,
+     "t": 2.8,
      "image": "img/09-phrase-4.jpg"
     },
     {
-     "t": 3.08,
+     "t": 3.4,
      "image": "img/09-phrase-5.jpg"
     },
     {
-     "t": 3.6,
+     "t": 4.0,
      "image": "img/09-phrase-6.jpg"
     }
    ],
@@ -124,11 +124,11 @@
      "La photo, *puis la phrase*"
     ],
     [
-     3.9,
+     3.6,
      "Précise *ce qui ne bouge pas*"
     ]
    ],
-   "min": 6.8,
+   "min": 7.0,
    "souris": [
     [
      -1,
@@ -147,12 +147,12 @@
      1130
     ],
     [
-     5.4,
+     5.8,
      1000,
      1130
     ],
     [
-     6.2,
+     6.5,
      1317,
      854,
      1
@@ -166,7 +166,7 @@
       229,
       53
      ],
-     "t": 4.0
+     "t": 4.1
     },
     {
      "r": [
@@ -175,148 +175,167 @@
       363,
       53
      ],
-     "t": 4.0
-    }
-   ]
-  },
-  {
-   "type": "app",
-   "id": "doute",
-   "titre": "Claude",
-   "adresse": "claude.ai",
-   "vues": [
-    {
-     "t": 0,
-     "image": "img/09-change-0.jpg"
+     "t": 4.1
     }
    ],
-   "cam": [
-    [
-     0,
-     1.85,
-     405,
-     560,
-     0.4,
-     1
-    ]
-   ],
-   "etiquettes": [
-    [
-     0,
-     "Un doute ? *Il demande*"
-    ]
-   ],
-   "min": 2.6,
-   "cadres": [
-    {
-     "r": [
-      138,
-      410,
-      534,
-      99
-     ],
-     "t": 0.5
-    }
+   "frappe": [
+    1.0,
+    4.0
    ]
   },
   {
    "type": "accelere",
    "id": "accelere",
+   "fichier_code": "page.html",
    "code": [
-    "<div style=\"width:600px;min-height:1420px;background:#fff;color:#15233B;font",
-    "<div id=b0 style=\"display:flex;justify-content:space-between;align-items:cen",
+    "<!doctype html>",
+    "<html lang=\"fr\">",
+    "<head>",
+    "<meta charset=\"utf-8\">",
+    "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+    "<title>Petit Pas — une habitude à la fois</title>",
+    "<style>/* … */</style>",
+    "</head>",
+    "<body>",
+    "<div class=\"haut\">",
+    "  <header class=\"col\">",
+    "    <div class=\"logo\">Petit Pas</div>",
+    "    <button class=\"lien\" id=\"connexion\" type=\"button\">connexion</button>",
+    "  </header>",
+    "  <div class=\"col\">",
+    "    <h1>une habitude<br>à la fois.</h1>",
+    "    <div class=\"traits\" aria-hidden=\"true\"></div>",
+    "    <section class=\"tel\" aria-labelledby=\"auj\">",
+    "      <div class=\"encoche\" aria-hidden=\"true\"></div>",
+    "      <h2 id=\"auj\">Aujourd’hui</h2>",
+    "      <ul class=\"taches\" id=\"taches\">",
+    "        <li><label><input type=\"checkbox\" checked><span>Lire 5 pages</span><",
+    "        <li><label><input type=\"checkbox\" checked><span>Ranger 10 min</span>",
+    "        <li><label><input type=\"checkbox\"><span>Écrire 3 lignes</span></labe",
+    "      </ul>",
+    "    </section>",
+    "  </div>",
     "</div>",
-    "<div id=b1 style=\"padding:16px 32px 6px\">",
-    "<div style=\"font-size:78px;line-height:.93;font-weight:900;letter-spacing:-.",
-    "</div>",
-    "<div id=b2 style=\"padding:18px 32px 6px;display:grid;place-items:center\">",
-    "<svg viewBox=\"0 0 520 300\" width=520 height=300 style=\"display:block\">",
-    "<path d=\"M92 300V48a40 40 0 0 1 40-40h256a40 40 0 0 1 40 40v252z\" fill=\"#152",
-    "<path d=\"M106 300V50a28 28 0 0 1 28-28h252a28 28 0 0 1 28 28v250z\" fill=\"#ff",
-    "<rect x=222 y=32 width=76 height=14 rx=7 fill=\"#15233B\"/>",
-    "<g font-family=\"Archivo\" fill=\"#15233B\">",
-    "<text x=130 y=92 font-size=30 font-weight=900 letter-spacing=\"-1\">Aujourd’hu",
-    "<g transform=\"translate(0 112)\">",
-    "<rect x=126 y=0 width=268 height=52 rx=13 fill=\"#FFB98F\"/>",
-    "<circle cx=154 cy=26 r=15 fill=\"#15233B\" stroke=\"#15233B\" stroke-width=3 />",
-    "<path d=\"M147 26l5 6 10-12\" fill=none stroke=\"#fff\" stroke-width=4 stroke-li",
-    "<text x=182 y=34 font-size=24 font-weight=700>Lire 5 pages</text>",
-    "</g>",
-    "<g transform=\"translate(0 174)\">",
-    "<rect x=126 y=0 width=268 height=52 rx=13 fill=\"#FFB98F\"/>",
-    "<circle cx=154 cy=26 r=15 fill=\"#15233B\" stroke=\"#15233B\" stroke-width=3 />",
-    "<path d=\"M147 26l5 6 10-12\" fill=none stroke=\"#fff\" stroke-width=4 stroke-li",
-    "<text x=182 y=34 font-size=24 font-weight=700>Ranger 10 min</text>",
-    "</g>",
-    "<g transform=\"translate(0 236)\">",
-    "<rect x=126 y=0 width=268 height=52 rx=13 fill=\"#EEF2F7\"/>",
-    "<circle cx=154 cy=26 r=15 fill=\"#fff\" stroke=\"#15233B\" stroke-width=3 />",
-    "<text x=182 y=34 font-size=24 font-weight=700>Écrire 3 lignes</text>",
-    "</g>",
-    "</g>",
-    "</svg>",
-    "</div>",
-    "<div id=b3 style=\"padding:16px 32px 28px\">",
-    "<div id=bt style=\"background:#FF6A1F;color:#15233B;text-align:center;font-we",
-    "</div>",
-    "<div id=b4 style=\"padding:22px 32px 26px;background:#EEF2F7;color:#15233B\">",
-    "<div style=\"font-size:34px;font-weight:900;letter-spacing:-.04em;margin-bott",
-    "<div class=t0 style=\"display:flex;justify-content:space-between;font-size:27",
-    "</div>",
-    "<div class=t1 style=\"display:flex;justify-content:space-between;font-size:27",
-    "</div>",
-    "<div class=t2 style=\"display:flex;justify-content:space-between;font-size:27",
-    "</div>",
-    "<div class=t3 style=\"display:flex;justify-content:space-between;font-size:27",
-    "</div>",
-    "</div>",
-    "<div id=b5 style=\"padding:26px 32px 30px\">",
-    "<div style=\"font-size:34px;font-weight:900;letter-spacing:-.04em;margin-bott",
-    "<div style=\"display:grid;grid-template-columns:repeat(7,1fr);gap:10px;text-a",
-    "<div>",
-    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
-    "<path d=\"M20 6 9 17l-5-5\"/>",
-    "</svg>",
-    "</div>L</div>",
-    "<div>",
-    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
-    "<path d=\"M20 6 9 17l-5-5\"/>",
-    "</svg>",
-    "</div>M</div>",
-    "<div>",
-    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
-    "<path d=\"M20 6 9 17l-5-5\"/>",
-    "</svg>",
-    "</div>M</div>",
-    "<div>",
-    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
-    "<path d=\"M20 6 9 17l-5-5\"/>",
-    "</svg>",
-    "</div>J</div>",
-    "<div>",
-    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
-    "<path d=\"M20 6 9 17l-5-5\"/>",
-    "</svg>",
-    "</div>V</div>",
-    "<div>",
-    "</div>S</div>",
-    "<div>",
-    "</div>D</div>",
-    "</div>",
-    "</div>",
-    "</div>",
+    "<main>",
+    "  <div class=\"col action\"><button class=\"cta\" id=\"essayer\" type=\"button\">Ess",
+    "  <section class=\"col tarifs\" aria-labelledby=\"tt\">",
+    "    <h2 id=\"tt\">Tarifs par mois</h2>",
+    "    <ul>",
+    "      <li><button type=\"button\" class=\"formule\"><span class=\"nom\">Découverte",
+    "      <li><button type=\"button\" class=\"formule\"><span class=\"nom\">Solo</span",
+    "      <li><button type=\"button\" class=\"formule\"><span class=\"nom\">Duo</span>",
+    "      <li><button type=\"button\" class=\"formule\"><span class=\"nom\">Famille</s",
+    "    </ul>",
+    "  </section>",
+    "  <section class=\"semaine\" aria-labelledby=\"st\">",
+    "    <div class=\"col\">",
+    "      <h2 id=\"st\">7 jours, 7 petits pas</h2>",
+    "      <div class=\"jours\" id=\"jours\"></div>",
+    "      <p class=\"bilan\" id=\"bilan\" aria-live=\"polite\"></p>",
+    "    </div>",
+    "  </section>",
+    "</main>",
+    "<dialog id=\"inscription\" aria-labelledby=\"ti\">",
+    "  <button type=\"button\" class=\"fermer\" aria-label=\"Fermer\">×</button>",
+    "  <form id=\"form\">",
+    "    <h3 id=\"ti\">Votre premier petit pas</h3>",
+    "    <p id=\"choix\" hidden></p>",
+    "    <label class=\"champ\">Prénom<input name=\"prenom\" required maxlength=\"30\" ",
+    "    <label class=\"champ\">Habitude<input name=\"habitude\" required maxlength=\"",
+    "    <label class=\"champ\">Heure<input name=\"heure\" type=\"time\" required value",
+    "    <button class=\"cta\" type=\"submit\">C’est parti</button>",
+    "    <p class=\"note\">Maquette : rien n’est envoyé, tout reste dans ce navigat",
+    "  </form>",
+    "  <div id=\"merci\" hidden>",
+    "    <h3 id=\"bravo\" tabindex=\"-1\"></h3>",
+    "    <p id=\"recap\"></p>",
+    "    <button class=\"cta\" type=\"button\" id=\"voir\">Voir ma journée</button>",
+    "  </div>",
+    "</dialog>",
+    "<dialog id=\"compte\" aria-labelledby=\"tc\">",
+    "  <button type=\"button\" class=\"fermer\" aria-label=\"Fermer\">×</button>",
+    "  <h3 id=\"tc\"></h3>",
+    "  <p id=\"texte\"></p>",
+    "  <button class=\"cta\" type=\"button\" id=\"suite\"></button>",
+    "  <p class=\"note\">Maquette : il n’y a pas encore de vrais comptes.</p>",
+    "</dialog>",
+    "<script>",
+    "const $=s=>document.querySelector(s);",
+    "const insc=$('#inscription'),compte=$('#compte'),form=$('#form');",
+    "let profil=null,formule='';",
+    "const heureFr=h=>h.replace(':',' h ').replace(/^0/,'');",
+    "const lire=()=>{try{return JSON.parse(localStorage.getItem('petitpas'))}catc",
+    "function ajouter(p){",
+    "  let li=$('#mienne');",
+    "  if(!li){li=document.createElement('li');li.id='mienne';",
+    "    li.innerHTML='<label><input type=\"checkbox\"><span><b></b><small></small>",
+    "    $('#taches').append(li)}",
+    "  li.querySelector('b').textContent=p.habitude;",
+    "  li.querySelector('small').textContent='à '+heureFr(p.heure);",
+    "  li.querySelector('input').checked=false;",
+    "}",
+    "profil=lire();",
+    "if(profil&&profil.habitude&&profil.heure)ajouter(profil);else profil=null;",
+    "function ouvrir(nom){",
+    "  formule=nom||'';",
+    "  form.reset();form.hidden=false;$('#merci').hidden=true;",
+    "  insc.setAttribute('aria-labelledby','ti');",
+    "  $('#choix').hidden=!formule;$('#choix').textContent='Formule choisie : '+f",
+    "  insc.showModal();",
+    "}",
+    "$('#essayer').onclick=()=>ouvrir();",
+    "document.querySelectorAll('.formule').forEach(b=>b.onclick=()=>ouvrir(b.quer",
+    "form.onsubmit=e=>{",
+    "  e.preventDefault();",
+    "  const d=new FormData(form),p={prenom:d.get('prenom').trim(),habitude:d.get",
+    "  for(const k of ['prenom','habitude']){",
+    "    const c=form.elements[k];",
+    "    if(!p[k]){c.value='';c.reportValidity();return}",
+    "  }",
+    "  profil=p;try{localStorage.setItem('petitpas',JSON.stringify(p))}catch(err)",
+    "  ajouter(p);",
+    "  form.hidden=true;$('#merci').hidden=false;",
+    "  insc.setAttribute('aria-labelledby','bravo');",
+    "  $('#bravo').textContent='Bravo '+p.prenom+' !';",
+    "  $('#recap').textContent='« '+p.habitude+' » à '+heureFr(p.heure)+' est ajo",
+    "  $('#bravo').focus();",
+    "};",
+    "$('#voir').onclick=()=>{insc.close();$('#mienne').scrollIntoView({block:'cen",
+    "$('#connexion').onclick=()=>{",
+    "  $('#tc').textContent=profil?'Re-bonjour '+profil.prenom+' !':'Pas encore i",
+    "  $('#texte').textContent=profil?'Votre habitude « '+profil.habitude+' » vou",
+    "  $('#suite').textContent=profil?'Voir ma journée':'Essayer gratuitement';",
+    "  compte.showModal();",
+    "};",
+    "$('#suite').onclick=()=>{compte.close();profil?$('#mienne').scrollIntoView({",
+    "document.querySelectorAll('.fermer').forEach(b=>b.onclick=()=>b.closest('dia",
+    "const noms=['Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche",
+    "noms.forEach((n,i)=>{",
+    "  const b=document.createElement('button');b.type='button';b.className='jour",
+    "  b.setAttribute('aria-label',n);b.setAttribute('aria-pressed',i<5);",
+    "  b.innerHTML='<span class=\"rond\"><svg viewBox=\"0 0 40 40\" aria-hidden=\"true",
+    "  b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed'",
+    "  $('#jours').append(b);",
+    "});",
+    "function bilan(){const n=document.querySelectorAll('.jour[aria-pressed=true]",
+    "bilan();",
+    "</script>",
     "</body>",
     "</html>"
    ],
-   "secondes": 148,
+   "secondes": 70,
    "etapes": [
     [
      0,
-     "Lit le croquis"
+     "Lit ton écriture"
     ],
     [
-     0.1,
-     "Pose le titre et le dessin"
+     0.12,
+     "Pose le titre"
+    ],
+    [
+     0.26,
+     "Dessine le téléphone"
     ],
     [
      0.42,
@@ -327,75 +346,68 @@
      "Recopie les 4 tarifs"
     ],
     [
-     0.84,
+     0.74,
      "Les 7 jours"
+    ],
+    [
+     0.88,
+     "Teste le bouton"
     ]
    ],
    "apercus": [
     {
-     "t0": 0.08,
-     "t1": 0.9,
-     "image": "img/09-etroit-1.jpg",
+     "t0": -0.1,
+     "t1": 0.44,
+     "image": "img/09-reel-etroit-1.jpg",
      "blocs": [
       [
        0,
        0,
        600,
-       77
+       118
+      ],
+      [
+       24,
+       94,
+       552,
+       241
+      ],
+      [
+       24,
+       423,
+       552,
+       557
+      ],
+      [
+       24,
+       927,
+       552,
+       125
+      ]
+     ]
+    },
+    {
+     "t0": 0.52,
+     "t1": 0.9,
+     "image": "img/09-reel-etroit-2.jpg",
+     "blocs": [
+      [
+       0,
+       0,
+       600,
+       300
+      ],
+      [
+       22,
+       305,
+       560,
+       601
       ],
       [
        0,
-       77,
+       999,
        600,
-       167
-      ],
-      [
-       0,
-       244,
-       600,
-       324
-      ],
-      [
-       0,
-       568,
-       600,
-       127
-      ],
-      [
-       0,
-       768,
-       600,
-       75
-      ],
-      [
-       0,
-       843,
-       600,
-       59
-      ],
-      [
-       0,
-       902,
-       600,
-       59
-      ],
-      [
-       0,
-       961,
-       600,
-       59
-      ],
-      [
-       0,
-       1020,
-       600,
-       59
-      ],
-      [
-       0,
-       1006,
-       600,
-       209
+       421
       ]
      ]
     }
@@ -406,15 +418,15 @@
      1.75,
      690,
      440,
-     0.4,
+     0.3,
      1
     ],
     [
-     1.0,
+     0.45,
      1.66,
      1275,
      560,
-     0.5
+     0.45
     ]
    ],
    "etiquettes": [
@@ -423,82 +435,150 @@
      "Il lit *ton dessin*"
     ],
     [
-     1.1,
+     0.8,
      "Bloc par bloc, *en accéléré*"
     ]
    ],
-   "min": 7.0
+   "min": 6.6
   },
   {
    "type": "app",
-   "id": "change",
-   "titre": "Claude",
-   "adresse": "claude.ai",
+   "id": "compris",
+   "titre": "Ton croquis, ta page",
+   "adresse": "page.html",
    "vues": [
     {
      "t": 0,
-     "image": "img/09-change-0.jpg"
+     "image": "img/09-reel-duo-0.jpg"
     },
     {
-     "t": 1.0,
-     "image": "img/09-change-1.jpg"
-    },
-    {
-     "t": 1.6,
-     "image": "img/09-change-2.jpg"
-    },
-    {
-     "t": 2.2,
-     "image": "img/09-change-3.jpg"
-    },
-    {
-     "t": 3.7,
-     "image": "img/09-change-4.jpg"
-    },
-    {
-     "t": 4.6,
-     "image": "img/09-change-5.jpg"
+     "t": 2.75,
+     "image": "img/09-reel-duo-1.jpg"
     }
    ],
    "cam": [
     [
      0,
      1.45,
-     1311,
+     960,
      570,
      0.4,
      1
-    ],
-    [
-     0.9,
-     1.8,
-     405,
-     930,
-     0.5
-    ],
-    [
-     3.9,
-     1.45,
-     1311,
-     570,
-     0.6
     ]
    ],
    "etiquettes": [
     [
      0,
-     "Ta page est là"
+     "Rayé ? *Il garde 3 €*"
     ],
     [
-     1.0,
+     2.75,
+     "Et le bouton *est orange*"
+    ]
+   ],
+   "min": 5.0,
+   "cadres": [
+    {
+     "r": [
+      1134,
+      234,
+      182,
+      68
+     ],
+     "t": 0.5,
+     "fin": 2.75
+    },
+    {
+     "r": [
+      666,
+      724,
+      587,
+      137
+     ],
+     "t": 1.1,
+     "fin": 2.75,
+     "vert": 1
+    },
+    {
+     "r": [
+      1090,
+      50,
+      238,
+      190
+     ],
+     "t": 3.0
+    },
+    {
+     "r": [
+      622,
+      684,
+      675,
+      148
+     ],
+     "t": 3.4,
+     "vert": 1
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "change",
+   "titre": "Claude",
+   "adresse": "page.html",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/09-reel-change-0.jpg"
+    },
+    {
+     "t": 0.5,
+     "image": "img/09-reel-change-1.jpg"
+    },
+    {
+     "t": 1.2,
+     "image": "img/09-reel-change-2.jpg"
+    },
+    {
+     "t": 1.9,
+     "image": "img/09-reel-change-3.jpg"
+    },
+    {
+     "t": 2.6,
+     "image": "img/09-reel-change-4.jpg"
+    },
+    {
+     "t": 3.3,
+     "image": "img/09-reel-change-5.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.8,
+     405,
+     930,
+     0.4,
+     1
+    ],
+    [
+     2.75,
+     1.45,
+     1311,
+     700,
+     0.5
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
      "Demande *un changement*"
     ],
     [
-     4.6,
+     3.3,
      "Fond jaune, *tarifs en haut*"
     ]
    ],
-   "min": 7.2,
+   "min": 5.4,
    "souris": [
     [
      -1,
@@ -506,7 +586,7 @@
      1200
     ],
     [
-     3.4,
+     2.4,
      612,
      934,
      1
@@ -515,32 +595,40 @@
    "cadres": [
     {
      "r": [
-      962,
-      369,
-      698,
-      366
+      993,
+      579,
+      634,
+      679
      ],
-     "t": 5.2
+     "t": 3.8
     }
+   ],
+   "frappe": [
+    0.5,
+    1.9
    ]
   },
   {
    "type": "app",
    "id": "fin",
    "titre": "Petit Pas",
-   "adresse": "page d’accueil",
+   "adresse": "page.html",
    "vues": [
     {
      "t": 0,
-     "image": "img/09-ligne-0.jpg"
+     "image": "img/09-reel-site-1.jpg"
     },
     {
-     "t": 1.1,
-     "image": "img/09-ligne-1.jpg"
+     "t": 0.9,
+     "image": "img/09-reel-site-2.jpg"
     },
     {
-     "t": 2.2,
-     "image": "img/09-ligne-2.jpg"
+     "t": 1.7,
+     "image": "img/09-reel-site-3.jpg"
+    },
+    {
+     "t": 2.7,
+     "image": "img/09-reel-site-4.jpg"
     }
    ],
    "cam": [
@@ -553,11 +641,11 @@
      1
     ],
     [
-     1.2,
-     1.5,
+     0.95,
+     1.45,
      960,
-     600,
-     0.5
+     730,
+     0.4
     ]
    ],
    "etiquettes": [
@@ -566,12 +654,12 @@
      "Teste *le bouton*"
     ],
     [
-     3.0,
+     2.9,
      "Commente CROQUIS",
      "appel"
     ]
    ],
-   "min": 5.0,
+   "min": 5.5,
    "souris": [
     [
      -1,
@@ -579,21 +667,20 @@
      1100
     ],
     [
-     1.0,
+     0.85,
      960,
-     735,
+     728,
      1
     ],
     [
-     1.7,
-     884,
-     428,
-     1
+     1.5,
+     900,
+     1050
     ],
     [
-     2.2,
+     2.6,
      960,
-     558,
+     959,
      1
     ]
    ]
@@ -601,10 +688,20 @@
  ],
  "sources": [
   {
-   "fait": "application et prix inventés",
-   "valeur": "0 €, 3 €, 4 €, 5 €, 8 €",
-   "url": "exemple fictif",
+   "fait": "test réel : page construite par un agent neuf à partir du dessin ; application et prix inventés",
+   "valeur": "70 s, 0 €, 3 €, 4 €, 5 €, 8 €, 7 jours",
+   "url": "CONTENT/2026-12-26_lot-creatif-educatif/preuves/09/",
    "date": "2026-12-26"
   }
- ]
+ ],
+ "voix": {
+  "hook": "Ce croquis va devenir une page.",
+  "rature": "Oui, même raturé. Même avec une note en rouge.",
+  "phrase": "Prends-le en photo, donne-le à Claude, et colle cette phrase : mêmes blocs, même ordre, mes prix.",
+  "accelere": "Il lit ton écriture. Il pose le titre, le téléphone, le bouton, puis les tarifs.",
+  "compris": "Et il a compris : trois euros, pas l'ancien prix. Et le bouton est bien orange.",
+  "change": "Tu changes d'avis ? Demande : fond jaune, et les tarifs sous le titre.",
+  "fin": "Clique sur le bouton : l'inscription s'ouvre. Commente CROQUIS, je t'envoie la phrase."
+ },
+ "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : "
 }

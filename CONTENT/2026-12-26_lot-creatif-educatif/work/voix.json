@@ -1,0 +1,60 @@
+{
+ "04-skill": {
+  "hook": "Tu recolles encore cette consigne ?",
+  "phrase": "Chaque semaine, le même pavé. Alors une dernière fois, ajoute ces mots : fais-en un skill.",
+  "fichier": "Claude écrit ta méthode dans un petit fichier. Et cette ligne lui dit quand s'en servir.",
+  "ajout": "Tu l'actives une seule fois.",
+  "quatre": "Le mardi suivant, tu joins tes notes, et tu tapes quatre mots.",
+  "resultat": "Il reconnaît le travail tout seul. Ton histoire, l'idée, l'exercice, la question : tout y est.",
+  "fin": "Vérifie juste les faits : le prix, c'est le bon. Commente SKILL, je t'envoie le modèle."
+ },
+ "05-ca-bug": {
+  "accroche": "Arrête de lui dire : ça marche pas.",
+  "bouton": "Dis plutôt ce que tu vois : le bouton Payer ne réagit pas.",
+  "message": "Recopie le message, mot pour mot : prix introuvable.",
+  "depuis": "Et surtout, dis depuis quand : depuis que j'ai ajouté le code promo.",
+  "demande": "Colle le tout dans Claude. Et termine par : corrige juste ça, puis teste, et montre-moi.",
+  "trouve": "En moins de trente secondes, il trouve : le code promo effaçait le prix. Il corrige, puis il teste trois cas.",
+  "resultat": "Reclique toi-même. Deux cent trente-deux euros, paiement confirmé.",
+  "fin": "Commente BUG, je t'envoie la phrase à compléter."
+ },
+ "09-croquis-page": {
+  "hook": "Ce croquis va devenir une page.",
+  "rature": "Oui, même raturé. Même avec une note en rouge.",
+  "phrase": "Prends-le en photo, donne-le à Claude, et colle cette phrase : mêmes blocs, même ordre, mes prix.",
+  "accelere": "Il lit ton écriture. Il pose le titre, le téléphone, le bouton, puis les tarifs.",
+  "compris": "Et il a compris : trois euros, pas l'ancien prix. Et le bouton est bien orange.",
+  "change": "Tu changes d'avis ? Demande : fond jaune, et les tarifs sous le titre.",
+  "fin": "Clique sur le bouton : l'inscription s'ouvre. Commente CROQUIS, je t'envoie la phrase."
+ },
+ "06-article-3-contenus": {
+  "hook": "Ton article peut devenir trois contenus.",
+  "article": "Tu l'as déjà écrit. Et il dort sur ton blog.",
+  "phrase": "Mets-le dans un dossier, et demande trois agents : un carrousel, un post, un script. La règle : garde les mêmes idées, change seulement la forme.",
+  "agents": "Les trois travaillent en même temps. Une minute plus tard, c'est là.",
+  "carrousel": "Un carrousel, à faire défiler.",
+  "post": "Un post, prêt à coller.",
+  "script": "Et un script, à lire face caméra.",
+  "fin": "Relis bien : mêmes erreurs, trois formes. Commente ARTICLE, je t'envoie la phrase."
+ },
+ "08-charte": {
+  "hook": "Tes documents ? On dirait trois marques.",
+  "charte": "Mets ta charte sur une seule page : logo, couleurs, polices.",
+  "phrase": "Donne-la à Claude avec tes documents, et précise bien : ne change aucun mot, aucun prix.",
+  "accelere": "Il refait la proposition, le post, puis la page. Et il compare chaque mot.",
+  "apres": "Avant. Après. Cette fois, on te reconnaît.",
+  "demande": "Tu préfères une autre couleur ? Une phrase suffit.",
+  "suit": "Le vert devient framboise, partout.",
+  "fin": "Et le total n'a pas bougé : sept cents euros. Commente CHARTE, je t'envoie le modèle."
+ },
+ "10-bilan-vendredi": {
+  "hook": "Vendredi, seize heures. T'as gagné combien ?",
+  "fichiers": "La réponse est là, mais éparpillée : paiements, abonnés, messages, agenda.",
+  "phrase": "Donne ces quatre fichiers à Claude, et demande ton bilan sur une page. Ajoute surtout : dis-moi ce qui te paraît bizarre.",
+  "accelere": "Il lit tout, il compte, et il croise les fichiers.",
+  "page": "Mille sept cent huit euros encaissés. Vingt-quatre abonnés. Deux clients à qui répondre.",
+  "bizarre": "Et là, surprise : Sarah a payé deux fois. Elle l'a écrit mardi, et personne n'a répondu.",
+  "verif": "Vérifie dans ton fichier : deux paiements, à une minute d'écart.",
+  "fin": "Commente BILAN, je t'envoie la phrase."
+ }
+}
