@@ -3,7 +3,7 @@
  "theme": "papier",
  "decor": "plein",
  "demo": true,
- "musique": "calme",
+ "musique": "aucune",
  "scenes": [
   {
    "id": "hook",
@@ -12,7 +12,7 @@
    "titre": "Mes contenus",
    "adresse": "articles / page-de-vente",
    "heure": "mar. 17:20",
-   "min": 2.6,
+   "min": 2.24,
    "apres": 0,
    "vues": [
     {
@@ -29,7 +29,7 @@
    "titre": "Page Claire",
    "adresse": "Blog / Page de vente",
    "heure": "mar. 17:20",
-   "min": 2.6,
+   "min": 2.96,
    "apres": 0,
    "vues": [
     {
@@ -44,7 +44,7 @@
    "type": "demande",
    "app": "claude",
    "heure": "mar. 17:20",
-   "min": 9.9,
+   "min": 8.87,
    "apres": 0,
    "dossier": "article-page-vente",
    "taille": 66,
@@ -52,8 +52,8 @@
    "conseil": "l’article est *dans le dossier*",
    "etiquette": "Tape cette phrase",
    "frappe": [
-    1.0,
-    8.4
+    0.88,
+    7.37
    ]
   },
   {
@@ -61,7 +61,7 @@
    "type": "capture",
    "app": "claude",
    "heure": "mar. 17:20",
-   "min": 4.4,
+   "min": 3.36,
    "apres": 0,
    "vues": [
     {
@@ -69,59 +69,59 @@
      "image": "img/06-agents-00.jpg"
     },
     {
-     "t": 0.4,
+     "t": 0.31,
      "image": "img/06-agents-01.jpg"
     },
     {
-     "t": 0.6,
+     "t": 0.46,
      "image": "img/06-agents-02.jpg"
     },
     {
-     "t": 0.8,
+     "t": 0.61,
      "image": "img/06-agents-03.jpg"
     },
     {
-     "t": 1.0,
+     "t": 0.76,
      "image": "img/06-agents-04.jpg"
     },
     {
-     "t": 1.2,
+     "t": 0.92,
      "image": "img/06-agents-05.jpg"
     },
     {
-     "t": 1.4,
+     "t": 1.07,
      "image": "img/06-agents-06.jpg"
     },
     {
-     "t": 1.6,
+     "t": 1.22,
      "image": "img/06-agents-07.jpg"
     },
     {
-     "t": 1.8,
+     "t": 1.37,
      "image": "img/06-agents-08.jpg"
     },
     {
-     "t": 2.0,
+     "t": 1.53,
      "image": "img/06-agents-09.jpg"
     },
     {
-     "t": 2.2,
+     "t": 1.68,
      "image": "img/06-agents-10.jpg"
     },
     {
-     "t": 2.4,
+     "t": 1.83,
      "image": "img/06-agents-11.jpg"
     },
     {
-     "t": 2.6,
+     "t": 1.99,
      "image": "img/06-agents-12.jpg"
     },
     {
-     "t": 2.8,
+     "t": 2.14,
      "image": "img/06-agents-13.jpg"
     },
     {
-     "t": 3.0,
+     "t": 2.29,
      "image": "img/06-agents-14.jpg"
     }
    ],
@@ -134,7 +134,7 @@
    "titre": "Carrousel",
    "adresse": "carrousel-page-vente",
    "heure": "mar. 17:20",
-   "min": 3.6,
+   "min": 2.26,
    "apres": 0,
    "vues": [
     {
@@ -142,19 +142,19 @@
      "image": "img/06-carrousel-0.jpg"
     },
     {
-     "t": 0.75,
+     "t": 0.47,
      "image": "img/06-carrousel-1.jpg"
     },
     {
-     "t": 1.5,
+     "t": 0.94,
      "image": "img/06-carrousel-2.jpg"
     },
     {
-     "t": 2.25,
+     "t": 1.41,
      "image": "img/06-carrousel-3.jpg"
     },
     {
-     "t": 3.0,
+     "t": 1.88,
      "image": "img/06-carrousel-4.jpg"
     }
    ],
@@ -167,7 +167,7 @@
    "titre": "Post",
    "adresse": "post-page-vente",
    "heure": "mar. 17:20",
-   "min": 2.4,
+   "min": 2.32,
    "apres": 0,
    "vues": [
     {
@@ -184,7 +184,7 @@
    "titre": "Script",
    "adresse": "script-page-vente",
    "heure": "mar. 17:20",
-   "min": 2.8,
+   "min": 2.36,
    "apres": 0,
    "vues": [
     {
@@ -201,7 +201,7 @@
    "titre": "Relecture",
    "adresse": "carrousel, post, script",
    "heure": "mar. 17:20",
-   "min": 5.4,
+   "min": 5.53,
    "apres": 0,
    "vues": [
     {
@@ -209,15 +209,15 @@
      "image": "img/06-meme-fond-0.jpg"
     },
     {
-     "t": 0.7,
+     "t": 0.72,
      "image": "img/06-meme-fond-1.jpg"
     },
     {
-     "t": 1.2,
+     "t": 1.23,
      "image": "img/06-meme-fond-2.jpg"
     },
     {
-     "t": 1.7,
+     "t": 1.74,
      "image": "img/06-meme-fond-3.jpg"
     }
    ],
@@ -252,5 +252,5 @@
   "script": "Et un script, à lire face caméra.",
   "fin": "Relis bien : mêmes erreurs, trois formes. Commente ARTICLE, je t'envoie la phrase."
  },
- "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : "
+ "voix_style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
 }

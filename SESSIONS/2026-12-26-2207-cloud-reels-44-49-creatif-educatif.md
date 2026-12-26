@@ -9,3 +9,8 @@
 ## Reste à faire
 - Mettre en ligne les six ressources (`ressources/`) avant publication.
 - Écouter les voix : la synchronisation est vérifiée par transcription, pas à l'oreille.
+
+## Version 2 du son (retour de Hari)
+- Voix trop monotone : consigne « posée » remplacée par le ton enjoué choisi (extrait A), images recalées sur le nouveau débit.
+- Bruit en fin de vidéo : bloc C2PA du WAV de Google lu comme du son ; corrigé dans `tts-sadachbia.py`. Des reels plus anciens l'ont aussi (au moins n°40 et 42), non refaits.
+- Musique de fond et carillon retirés, dans ces six vidéos et par défaut.

@@ -3,7 +3,7 @@ import json,os,re
 W=os.path.dirname(os.path.abspath(__file__));D=os.path.dirname(W);C='claude.ai'
 P=json.load(open(W+'/04-positions.json'));P9=json.load(open(W+'/09-positions.json'));Q=json.load(open(W+'/09-reel-positions.json'));E=Q['ecrans'];VO=json.load(open(W+'/voix.json'))
 FI=json.load(open(W+'/04-fiche-positions.json'))['04-fiche-4.d']
-ST='Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : '
+ST="Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
 im=lambda n:f'img/{n}.jpg'
 def app(id,titre,adr,vues,cam,et,min,**k): return dict(type='app',id=id,titre=titre,adresse=adr,vues=[dict(t=t,image=im(n)) for t,n in vues],cam=cam,etiquettes=et,min=min,**k)
 def tape(b,n,t0,t1): return [(0 if i==0 else round(t0+(t1-t0)*(i-1)/(n-2),2),f'{b}-{i}') for i in range(n)]
@@ -17,7 +17,7 @@ src=lambda f,v,u:[dict(fait=f,valeur=v,url=u,date='2026-12-26')]
 B='CONTENT/2026-12-26_lot-creatif-educatif/preuves/'
 # ---------- 04 skill
 ec=ctr(P['04-phrase-7.env']);ea=ctr(P['04-quatre-3.env']);aj=ctr(P['04-ajout-0.aj']);d=P['04-skill-6.d2']
-garder('04-skill',dict(modele='ecran-biais',theme='papier',musique='vif',scenes=[
+garder('04-skill',dict(modele='ecran-biais',theme='papier',musique='aucune',scenes=[
  app('hook','Claude',C,[(0,'04-historique')],[[0,1.45,1110,570]],[[0,'Tu recolles *encore* ça ?']],2.3,cadres=[dict(r=r(P['04-historique.rep'][i],6),t=.05+.4*i) for i in range(3)]),
  app('phrase','Claude',C,tape('04-phrase',8,.9,4.4),[[0,1.45,1110,570,.4,1],[.6,1.88,1110,900,.7]],[[0,'La même, *chaque mardi*'],[2.6,'Tape-la *une dernière fois*'],[5.6,'Ajoute : *fais-en un skill*']],8.0,souris=[[-1,1000,1010],[.6,900,760,1],[1.1,1000,1080],[6.6,1000,1080],[7.4,ec[0],ec[1],1]],cadres=[dict(r=r(P['04-phrase-7.cle']),t=5.7)],frappe=[.9,4.4]),
  app('fichier','newsletter-mardi','SKILL.md',[(0,'04-fiche-0'),(.45,'04-fiche-1'),(.95,'04-fiche-2'),(1.45,'04-fiche-3'),(1.95,'04-fiche-4')],[[0,1.45,930,600,.4,1],[2.5,1.5,915,470,.6]],[[0,'Claude *écrit ta méthode*'],[2.6,'Cette ligne *le déclenche*']],5.0,cadres=[dict(r=r(FI,8),t=2.9)],frappe=[.1,1.9]),
@@ -45,7 +45,7 @@ ok=ctr([616+51*z,8+558*z,328*z,73*z])
 code=[l[:76] for l in re.sub(r'<style>.*?</style>','<style>/* … */</style>',re.sub(r'base64,[^)]*',' … ',open(W+'/09-page-reelle-1.html').read()),flags=re.S).split('\n') if l.strip()]
 code=[l for l in code if not re.search(r'\d[\d .,]*\s?(%|€|\$|k\b|M\b|milli|fois|×)',l)][:200]
 K=600/430;sy=Q['sy'];bk=lambda k,h=0:[round(max(0,Q[k]['x']*K-6)),round((Q[k]['y']-sy)*K)-6,round(min(600,Q[k]['width']*K+16)),round((h or Q[k]['height'])*K)+14]
-garder('09-croquis-page',dict(modele='ecran-biais',theme='papier',musique='vif',scenes=[
+garder('09-croquis-page',dict(modele='ecran-biais',theme='papier',musique='aucune',scenes=[
  app('hook','Photos','IMG_2047.jpg',[(0,'09-visionneuse')],[[0,1.45,972,570]],[[0,'Ce croquis devient *une page*']],2.4),
  app('rature','Photos','IMG_2047.jpg',[(0,'09-visionneuse')],[[0,1.45,960,570,.4,1],[.2,2.3,1080,900,.7]],[[0,'Même raturé, *ça suffit*']],2.6),
  app('phrase','Claude',C,tape('09-phrase',7,1.0,4.0),[[0,1.5,1110,600,.4,1],[.7,1.85,1110,800,.7]],[[0,'La photo, *puis la phrase*'],[3.6,'Précise *ce qui ne bouge pas*']],7.0,souris=[[-1,1000,1080],[.6,900,680,1],[1.1,1000,1130],[5.8,1000,1130],[6.5,e9[0],e9[1],1]],cadres=[dict(r=[c[0]-6,c[1]-5,c[2]+12,c[3]+10],t=4.1) for c in cle],frappe=[1.0,4.0]),

@@ -1,24 +1,18 @@
-coupe candidate 3.72 s : Souriante, vive, mais posée, chaque mot
-coupe candidate 4.79 s : Vive, mais posée. Chaque mot bien articulé.
-coupe candidate 6.19 s : Chaque mot bien articulé.
-Vendredi
-coupe candidate 8.55 s : Vendredi 16h. Tu as gagné combien ?
-consigne de style coupée : 8.55 s retirées
-frontière hook 2.80 s (accord 0.96)
-frontière fichiers 9.14 s (accord 0.96)
-frontière phrase 15.93 s (accord 0.94)
-frontière accelere 19.27 s (accord 1.00)
-frontière page 25.57 s (accord 0.97)
-frontière bizarre 30.47 s (accord 0.96)
-frontière verif 34.22 s (accord 0.95)
-phrases générées cette fois (appels facturés) : 1 / 8 · durée de parole cumulée : 30.1 s
-hook 0.96  2.79 s  Vendredi, seize heures. Tu as gagné combien ?
-fichiers 0.98  5.58 s  La réponse est là, mais éparpillée. Paiement, abonné, message, agenda.
-phrase 1.00  5.73 s  Donne ces quatre fichiers à Claude et demande ton bilan sur une page. Ajoute surtout dis-moi ce qui te paraît bizarre.
-accelere 0.91  2.40 s  Ils lient tout, ils comptent, et ils croisent les fichiers.
-page 1.00  4.42 s  Mille sept cent huit euros encaissés. Vingt-quatre abonnés. Deux clients à qui répondre.
-bizarre 0.96  4.60 s  Surprise. Sarah a payé deux fois. Elle l'a écrit mardi et personne n'a répondu.
-verif 0.97  2.77 s  Vérifie dans ton fichier de paiement à une minute d'écart.
-fin 1.00  1.81 s  Commente bilan, je t'envoie la phrase.
-durées {'hook': 2.787, 'fichiers': 5.576, 'phrase': 5.73, 'accelere': 2.404, 'page': 4.42, 'bizarre': 4.598, 'verif': 2.775, 'fin': 1.81} · total 30.1 s
+frontière hook 2.30 s (accord 1.00)
+frontière fichiers 7.64 s (accord 0.98)
+frontière phrase 15.40 s (accord 1.00)
+frontière accelere 18.67 s (accord 1.00)
+frontière page 23.33 s (accord 0.98)
+frontière bizarre 28.95 s (accord 1.00)
+frontière verif 33.24 s (accord 1.00)
+phrases générées cette fois (appels facturés) : 0 / 8 · durée de parole cumulée : 30.1 s
+hook 1.00  2.25 s  Vendredi seize heures. T'as gagné combien ?
+fichiers 1.00  4.77 s  La réponse est là, mais éparpillée : paiements, abonnés, messages, agenda.
+phrase 1.00  6.50 s  Donne ces quatre fichiers à Claude et demande ton bilan sur une page. Ajoute surtout : dis-moi ce qui te paraît bizarre.
+accelere 1.00  2.52 s  Il lit tout, il compte, et il croise les fichiers.
+page 1.00  4.34 s  Mille sept cent huit euros encaissés, vingt-quatre abonnés, deux clients à qui répondre.
+bizarre 1.00  4.83 s  Et là, surprise ! Sarah a payé deux fois. Elle l'a écrit mardi et personne n'a répondu.
+verif 1.00  3.24 s  Vérifie dans ton fichier, deux paiements à une minute d'écart.
+fin 1.00  1.62 s  Commente bilan, je t'envoie la phrase.
+durées {'hook': 2.249, 'fichiers': 4.771, 'phrase': 6.5, 'accelere': 2.52, 'page': 4.339, 'bizarre': 4.834, 'verif': 3.24, 'fin': 1.615} · total 30.1 s
 FINI

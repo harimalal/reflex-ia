@@ -61,6 +61,8 @@ Aucune des deux n'est copiée : on reprend la grammaire, pas les visuels.
 - **Pas de ralentissement ×1,25** (la voix est déjà vive) ; pas de `tempo` accéléré. Les reels n°11 à 18 déjà livrés ne sont pas refaits.
 - Mix : `REELS_COMMUN/mix-v8.py` (anti-clic).
 
+- **26/12/2026, confirmé par Hari** : ce ton enjoué est le défaut de `video-moteur/voix.py`. Ne jamais l'adoucir en « posé » (voix jugée monotone sur les n°44 à 49 v1). **Pas de musique de fond, pas de carillon** : voix et petits bruitages secs seulement. Aucun bruit après le dernier mot (cause corrigée : bloc C2PA du WAV de Google lu comme du son).
+
 ## Règle de travail : demander le format (Hari, 11/12/2026)
 Avant chaque nouvelle demande de veille ou de lot de reels, poser la question du format à Hari (plateformes, durée, niche, nombre d'idées, sortie attendue). Voir `VEILLE_SHORTS.md`.
 

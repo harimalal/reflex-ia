@@ -1,7 +1,7 @@
 {
  "modele": "ecran-biais",
  "theme": "papier",
- "musique": "vif",
+ "musique": "aucune",
  "voix": {
   "hook": "Vendredi, seize heures. T'as gagné combien ?",
   "fichiers": "La réponse est là, mais éparpillée : paiements, abonnés, messages, agenda.",
@@ -12,7 +12,7 @@
   "verif": "Vérifie dans ton fichier : deux paiements, à une minute d'écart.",
   "fin": "Commente BILAN, je t'envoie la phrase."
  },
- "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : ",
+ "voix_style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
  "scenes": [
   {
    "type": "app",
@@ -43,7 +43,7 @@
      "Et qui a payé *2 fois ?*"
     ]
    ],
-   "min": 3.0
+   "min": 2.53
   },
   {
    "type": "app",
@@ -72,7 +72,7 @@
      "La réponse est *éparpillée*"
     ]
    ],
-   "min": 5.8,
+   "min": 5.05,
    "cadres": [
     {
      "r": [
@@ -81,8 +81,8 @@
       804,
       434
      ],
-     "t": 2.4,
-     "fin": 3.3
+     "t": 2.07,
+     "fin": 2.85
     },
     {
      "r": [
@@ -91,8 +91,8 @@
       394,
       404
      ],
-     "t": 3.3,
-     "fin": 4.1
+     "t": 2.85,
+     "fin": 3.54
     },
     {
      "r": [
@@ -101,8 +101,8 @@
       394,
       404
      ],
-     "t": 4.1,
-     "fin": 4.9
+     "t": 3.54,
+     "fin": 4.23
     },
     {
      "r": [
@@ -111,8 +111,8 @@
       804,
       424
      ],
-     "t": 4.9,
-     "fin": 5.8
+     "t": 4.23,
+     "fin": 5.0
     }
    ]
   },
@@ -127,31 +127,31 @@
      "image": "img/10-phrase-0.jpg"
     },
     {
-     "t": 0.8,
+     "t": 0.89,
      "image": "img/10-phrase-1.jpg"
     },
     {
-     "t": 1.3,
+     "t": 1.45,
      "image": "img/10-phrase-2.jpg"
     },
     {
-     "t": 1.8,
+     "t": 2.01,
      "image": "img/10-phrase-3.jpg"
     },
     {
-     "t": 2.3,
+     "t": 2.57,
      "image": "img/10-phrase-4.jpg"
     },
     {
-     "t": 2.9,
+     "t": 3.24,
      "image": "img/10-phrase-5.jpg"
     },
     {
-     "t": 4.1,
+     "t": 4.59,
      "image": "img/10-phrase-6.jpg"
     },
     {
-     "t": 4.7,
+     "t": 5.26,
      "image": "img/10-phrase-7.jpg"
     }
    ],
@@ -165,7 +165,7 @@
      1
     ],
     [
-     0.5,
+     0.56,
      1.8,
      1110,
      560,
@@ -186,7 +186,7 @@
      "La phrase *qui change tout*"
     ]
    ],
-   "min": 6.5,
+   "min": 7.27,
    "souris": [
     [
      -1,
@@ -194,23 +194,23 @@
      900
     ],
     [
-     0.5,
+     0.56,
      900,
      440,
      1
     ],
     [
-     0.9,
+     1.01,
      1000,
      860
     ],
     [
-     5.4,
+     6.04,
      1000,
      860
     ],
     [
-     6.0,
+     6.71,
      1317,
      741,
      1
@@ -224,7 +224,7 @@
       378,
       53
      ],
-     "t": 4.95
+     "t": 5.54
     },
     {
      "r": [
@@ -233,12 +233,12 @@
       126,
       53
      ],
-     "t": 4.95
+     "t": 5.54
     }
    ],
    "frappe": [
-    0.8,
-    4.7
+    0.89,
+    5.26
    ]
   },
   {
@@ -428,7 +428,7 @@
      1
     ],
     [
-     0.5,
+     0.36,
      1.66,
      1275,
      560,
@@ -445,7 +445,7 @@
      "Fini en *54 secondes*"
     ]
    ],
-   "min": 4.8
+   "min": 3.42
   },
   {
    "type": "app",
@@ -458,11 +458,11 @@
      "image": "img/10-page-1.jpg"
     },
     {
-     "t": 2.05,
+     "t": 2.02,
      "image": "img/10-page-2.jpg"
     },
     {
-     "t": 3.25,
+     "t": 3.2,
      "image": "img/10-page-3.jpg"
     }
    ],
@@ -476,14 +476,14 @@
      1
     ],
     [
-     2.0,
+     1.97,
      2.0,
      1190,
      480,
      0.45
     ],
     [
-     3.2,
+     3.15,
      2.0,
      700,
      900,
@@ -504,7 +504,7 @@
      "À qui *répondre*"
     ]
    ],
-   "min": 5.0,
+   "min": 4.92,
    "cadres": [
     {
      "r": [
@@ -514,7 +514,7 @@
       92
      ],
      "t": 0.3,
-     "fin": 2.0,
+     "fin": 1.97,
      "vert": 1
     },
     {
@@ -524,8 +524,8 @@
       473,
       92
      ],
-     "t": 2.4,
-     "fin": 3.2,
+     "t": 2.36,
+     "fin": 3.15,
      "vert": 1
     },
     {
@@ -535,7 +535,7 @@
       473,
       92
      ],
-     "t": 3.6
+     "t": 3.54
     }
    ]
   },
@@ -550,7 +550,7 @@
      "image": "img/10-bizarre.jpg"
     },
     {
-     "t": 2.45,
+     "t": 2.57,
      "image": "img/10-lettre.jpg"
     }
    ],
@@ -574,7 +574,7 @@
      "Et personne *n’a répondu*"
     ]
    ],
-   "min": 5.0,
+   "min": 5.24,
    "cadres": [
     {
      "r": [
@@ -583,8 +583,8 @@
       410,
       110
      ],
-     "t": 0.7,
-     "fin": 2.45
+     "t": 0.73,
+     "fin": 2.57
     },
     {
      "r": [
@@ -593,7 +593,7 @@
       303,
       88
      ],
-     "t": 3.4
+     "t": 3.56
     }
    ]
   },
@@ -618,7 +618,7 @@
      1
     ],
     [
-     0.5,
+     0.57,
      1.5,
      925,
      500,
@@ -631,7 +631,7 @@
      "Vérifie *dans ton fichier*"
     ]
    ],
-   "min": 3.4,
+   "min": 3.87,
    "cadres": [
     {
      "r": [
@@ -640,7 +640,7 @@
       796,
       160
      ],
-     "t": 0.9
+     "t": 1.02
     }
    ]
   },
@@ -672,7 +672,7 @@
      "appel"
     ]
    ],
-   "min": 2.9
+   "min": 2.52
   }
  ],
  "sources": [

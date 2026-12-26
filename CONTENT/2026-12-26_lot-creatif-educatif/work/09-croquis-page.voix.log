@@ -1,23 +1,15 @@
-coupe candidate 4.47 s : Souriante, vive mais posée, chaque mot
-coupe candidate 5.41 s : Vive mais posée, chaque mot bien articulé.
-coupe candidate 6.89 s : Chaque mot bien articulé.
-
-Socrate
-coupe candidate 9.43 s : Ce croquis va devenir une page.
-consigne de style coupée : 9.43 s retirées
-frontière hook 2.18 s (accord 1.00)
-frontière rature 5.40 s (accord 1.00)
-frontière phrase 12.43 s (accord 0.97)
-frontière accelere 18.50 s (accord 1.00)
-frontière compris 24.23 s (accord 1.00)
-frontière change 27.66 s (accord 0.98)
-phrases générées cette fois (appels facturés) : 1 / 7 · durée de parole cumulée : 29.0 s
-hook 1.00  2.12 s  Ce croquis va devenir une page.
-rature 0.99  2.27 s  Oui, même raturée. Même avec une note en rouge.
-phrase 0.97  6.14 s  Prends-le en photo, donne-le à Claude et colle cette phrase : Même bloc, même ordre, mais prix.
-accelere 0.97  5.34 s  Il lit ton écriture. Il pose le titre, le téléphone, le bouton, puis il est tarif.
-compris 1.00  4.62 s  Et il a compris, trois euros, pas l'ancien prix. Et le bouton est bien orange.
-change 1.00  3.22 s  Tu changes d'avis ? demande fond jaune et les tarifs sous le titre.
-fin 1.00  5.28 s  Clique sur le bouton. L'inscription s'ouvre. Commente croquis, je t'envoie la phrase.
-durées {'hook': 2.124, 'rature': 2.267, 'phrase': 6.14, 'accelere': 5.337, 'compris': 4.62, 'change': 3.218, 'fin': 5.283} · total 29.0 s
-FINI
+frontière hook 2.04 s (accord 1.00)
+frontière rature 5.34 s (accord 0.97)
+frontière phrase 11.33 s (accord 0.97)
+frontière accelere 16.98 s (accord 1.00)
+frontière compris 21.93 s (accord 1.00)
+frontière change 26.04 s (accord 0.95)
+phrases générées cette fois (appels facturés) : 0 / 7 · durée de parole cumulée : 27.5 s
+hook 1.00  1.98 s  Ce croquis va devenir une page
+rature 0.93  2.85 s  Oui, même rassurer. Même avec une note en rouge.
+phrase 0.97  5.50 s  Prends-le en photo, donne-le à Claude et colle cette phrase : Même bloc, même ordre, même prix.
+accelere 1.00  4.98 s  Il lit ton écriture, il pose le titre, le téléphone, le bouton, puis les tarifs.
+compris 1.00  4.55 s  Et il a compris, trois euros, pas l'ancien prix. Et le bouton est bien orange.
+change 0.97  3.33 s  Tu changes d'avis ? Demande fond jaune et les tarifs sous-titres.
+fin 1.00  4.29 s  Clique sur le bouton. L'inscription s'ouvre. Commente croquis, je t'envoie la phrase.
+durées {'hook': 1.984, 'rature': 2.847, 'phrase': 5.498, 'accelere': 4.982, 'compris': 4.548, 'change': 3.333, 'fin': 4.292} · total 27.5 s

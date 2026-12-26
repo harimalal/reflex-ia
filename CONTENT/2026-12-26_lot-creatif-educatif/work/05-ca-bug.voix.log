@@ -1,28 +1,19 @@
-coupe candidate 3.40 s : Souriante, vive, mais posée. Chaque mot
-coupe candidate 4.25 s : Vive, mais posée, chaque mot bien articulé.
-coupe candidate 5.05 s : mais posé, chaque mot bien articulé.
-coupe candidate 5.90 s : Chaque mot bien articulé. Arrête de lui
-coupe candidate 8.16 s : Arrête de lui dire ça marche pas.
-consigne de style coupée : 8.16 s retirées
-frontière accroche 1.73 s (accord 1.00)
-frontière bouton 5.69 s (accord 1.00)
-frontière message 10.63 s (accord 0.75)
-frontière depuis 13.90 s (accord 0.55)
-frontière demande 18.41 s (accord 0.79)
-frontière trouve 24.37 s (accord 0.92)
-frontière resultat 28.28 s (accord 0.97)
-phrases générées cette fois (appels facturés) : 1 / 8 · durée de parole cumulée : 25.8 s
-accroche 1.00  1.59 s  Arrête de lui dire ça marche pas.
-bouton 1.00  3.42 s  Dis plutôt ce que tu vois. Le bouton payer ne réagit pas.
-message 0.77  4.14 s  Recopie le message, mot pour mot, prix introuvable, et surtout dit depuis quand.   [TEXTE DIFFÉRENT]
-depuis 0.57  2.81 s  Depuis que j'ai ajouté le code promo. Colle le tout dans Claude.   [TEXTE DIFFÉRENT]
-demande 0.81  3.73 s  Et termine par corrige juste ça puis teste et montre-moi.   [TEXTE DIFFÉRENT]
-trouve 0.97  5.21 s  En moins de trente secondes, il trouve. Le code promo efface le prix. Il corrige, puis il teste trois cas.
-resultat 1.00  2.92 s  Reclique toi-même, deux cent trente-deux euros, paiement confirmé.
-fin 0.99  1.99 s  Comment BUG, je t'envoie la phrase à compléter.
-À VÉRIFIER message | attendu : Recopie le message, mot pour mot : prix introuvable. | entendu : Recopie le message, mot pour mot, prix introuvable, et surtout dit depuis quand.
-À VÉRIFIER depuis | attendu : Et surtout, dis depuis quand : depuis que j'ai ajouté le code promo. | entendu : Depuis que j'ai ajouté le code promo. Colle le tout dans Claude.
-À VÉRIFIER demande | attendu : Colle le tout dans Claude. Et termine par : corrige juste ça, puis teste, et montre-moi. | entendu : Et termine par corrige juste ça puis teste et montre-moi.
-Coupe mal placée : ajoute "force_end": {"<id de la phrase d’avant>": <seconde>} dans le contenu, puis relance (aucun nouvel appel de voix).
-durées {'accroche': 1.589, 'bouton': 3.425, 'message': 4.138, 'depuis': 2.814, 'demande': 3.735, 'trouve': 5.208, 'resultat': 2.917, 'fin': 1.988} · total 25.8 s
-FINI
+coupe candidate 5.94 s : Arrête de lui dire ça marche pas. Dis plutôt
+consigne de style coupée : 5.94 s retirées
+frontière accroche 2.10 s (accord 1.00)
+frontière bouton 5.58 s (accord 1.00)
+frontière message 8.90 s (accord 1.00)
+frontière depuis 12.89 s (accord 1.00)
+frontière demande 19.08 s (accord 1.00)
+frontière trouve 25.92 s (accord 0.97)
+frontière resultat 30.30 s (accord 1.00)
+phrases générées cette fois (appels facturés) : 1 / 8 · durée de parole cumulée : 28.3 s
+accroche 1.00  2.05 s  Arrête de lui dire ça marche pas.
+bouton 1.00  3.19 s  Dis plutôt ce que tu vois. Le bouton payer ne réagit pas.
+message 1.00  2.48 s  Recopie le message mot pour mot. Prix introuvable.
+depuis 1.00  3.62 s  Et surtout, dis depuis quand ? Depuis que j'ai ajouté le code promo.
+demande 1.00  5.04 s  Colle le tout dans Claude. Et termine par corrige juste ça puis teste et montre-moi.
+trouve 0.97  6.01 s  En moins de trente secondes, il trouve. Le code promo efface le prix. Il corrige, puis il teste trois cas.
+resultat 1.00  3.51 s  Reclique toi-même, deux cent trente-deux euros, paiement confirmé.
+fin 0.99  2.40 s  Comment BUG, je t'envoie la phrase à compléter.
+durées {'accroche': 2.048, 'bouton': 3.19, 'message': 2.48, 'depuis': 3.617, 'demande': 5.041, 'trouve': 6.013, 'resultat': 3.513, 'fin': 2.404} · total 28.3 s

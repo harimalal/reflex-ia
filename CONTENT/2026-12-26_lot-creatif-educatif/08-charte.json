@@ -1,7 +1,7 @@
 {
  "modele": "ecran-biais",
  "theme": "papier",
- "musique": "vif",
+ "musique": "aucune",
  "scenes": [
   {
    "type": "app",
@@ -28,7 +28,7 @@
      "3 documents, *3 styles*"
     ]
    ],
-   "min": 2.2
+   "min": 2.07
   },
   {
    "type": "app",
@@ -51,7 +51,7 @@
      1
     ],
     [
-     1.0,
+     1.16,
      1.52,
      962,
      600,
@@ -64,7 +64,7 @@
      "Ta charte tient *sur une page*"
     ]
    ],
-   "min": 3.0,
+   "min": 3.67,
    "cadres": [
     {
      "r": [
@@ -73,8 +73,8 @@
       708,
       140
      ],
-     "t": 1.35,
-     "fin": 1.85
+     "t": 1.57,
+     "fin": 2.15
     },
     {
      "r": [
@@ -83,8 +83,8 @@
       704,
       266
      ],
-     "t": 1.85,
-     "fin": 2.35
+     "t": 2.15,
+     "fin": 2.73
     },
     {
      "r": [
@@ -93,7 +93,7 @@
       708,
       100
      ],
-     "t": 2.35
+     "t": 2.73
     }
    ]
   },
@@ -108,27 +108,27 @@
      "image": "img/08-phrase-0.jpg"
     },
     {
-     "t": 1.0,
+     "t": 0.8,
      "image": "img/08-phrase-1.jpg"
     },
     {
-     "t": 1.48,
+     "t": 1.19,
      "image": "img/08-phrase-2.jpg"
     },
     {
-     "t": 1.96,
+     "t": 1.57,
      "image": "img/08-phrase-3.jpg"
     },
     {
-     "t": 2.44,
+     "t": 1.96,
      "image": "img/08-phrase-4.jpg"
     },
     {
-     "t": 2.92,
+     "t": 2.34,
      "image": "img/08-phrase-5.jpg"
     },
     {
-     "t": 3.4,
+     "t": 2.73,
      "image": "img/08-phrase-6.jpg"
     }
    ],
@@ -142,7 +142,7 @@
      1
     ],
     [
-     0.7,
+     0.56,
      1.75,
      1110,
      860,
@@ -159,7 +159,7 @@
      "La limite *à écrire*"
     ]
    ],
-   "min": 6.6,
+   "min": 5.29,
    "souris": [
     [
      -1,
@@ -167,23 +167,23 @@
      1010
     ],
     [
-     0.6,
+     0.48,
      900,
      770,
      1
     ],
     [
-     1.1,
+     0.88,
      1000,
      1120
     ],
     [
-     5.2,
+     4.17,
      1000,
      1120
     ],
     [
-     6.0,
+     4.81,
      1317,
      943,
      1
@@ -197,7 +197,7 @@
       288,
       53
      ],
-     "t": 3.8
+     "t": 3.05
     },
     {
      "r": [
@@ -206,7 +206,7 @@
       263,
       53
      ],
-     "t": 3.8
+     "t": 3.05
     }
    ]
   },
@@ -379,7 +379,7 @@
      1
     ],
     [
-     0.5,
+     0.45,
      1.66,
      1275,
      560,
@@ -396,7 +396,7 @@
      "Bloc par bloc, *en accéléré*"
     ]
    ],
-   "min": 5.6,
+   "min": 5.03,
    "fichier_code": "page-de-vente.html"
   },
   {
@@ -410,7 +410,7 @@
      "image": "img/08-avant.jpg"
     },
     {
-     "t": 0.8,
+     "t": 0.65,
      "image": "img/08-apres.jpg"
     }
    ],
@@ -434,7 +434,7 @@
      "Après : *une seule marque*"
     ]
    ],
-   "min": 3.6
+   "min": 2.91
   },
   {
    "type": "app",
@@ -447,15 +447,15 @@
      "image": "img/08-change-0.jpg"
     },
     {
-     "t": 0.7,
+     "t": 0.63,
      "image": "img/08-change-1.jpg"
     },
     {
-     "t": 1.3,
+     "t": 1.17,
      "image": "img/08-change-2.jpg"
     },
     {
-     "t": 1.9,
+     "t": 1.71,
      "image": "img/08-change-3.jpg"
     }
    ],
@@ -469,7 +469,7 @@
      1
     ],
     [
-     0.4,
+     0.36,
      1.85,
      1110,
      740,
@@ -482,7 +482,7 @@
      "Change *une* couleur"
     ]
    ],
-   "min": 3.6,
+   "min": 3.24,
    "souris": [
     [
      -1,
@@ -490,7 +490,7 @@
      960
     ],
     [
-     3.0,
+     2.7,
      1317,
      828,
      1
@@ -508,15 +508,15 @@
      "image": "img/08-apres.jpg"
     },
     {
-     "t": 0.6,
+     "t": 0.42,
      "image": "img/08-bascule-1.jpg"
     },
     {
-     "t": 1.2,
+     "t": 0.84,
      "image": "img/08-bascule-2.jpg"
     },
     {
-     "t": 1.8,
+     "t": 1.26,
      "image": "img/08-framboise.jpg"
     }
    ],
@@ -536,7 +536,7 @@
      "Tout *suit*"
     ]
    ],
-   "min": 3.2,
+   "min": 2.24,
    "cadres": [
     {
      "r": [
@@ -545,8 +545,8 @@
       359,
       445
      ],
-     "t": 0.6,
-     "fin": 1.2
+     "t": 0.42,
+     "fin": 0.84
     },
     {
      "r": [
@@ -555,8 +555,8 @@
       724,
       647
      ],
-     "t": 1.2,
-     "fin": 1.8
+     "t": 0.84,
+     "fin": 1.26
     },
     {
      "r": [
@@ -565,8 +565,8 @@
       359,
       445
      ],
-     "t": 1.8,
-     "fin": 2.6
+     "t": 1.26,
+     "fin": 1.82
     }
    ]
   },
@@ -591,7 +591,7 @@
      1
     ],
     [
-     1.2,
+     1.05,
      1.49,
      940,
      600,
@@ -609,7 +609,7 @@
      "appel"
     ]
    ],
-   "min": 5.4,
+   "min": 4.72,
    "cadres": [
     {
      "r": [
@@ -618,7 +618,7 @@
       82,
       40
      ],
-     "t": 0.6,
+     "t": 0.52,
      "vert": 1
     },
     {
@@ -628,7 +628,7 @@
       92,
       50
      ],
-     "t": 1.4,
+     "t": 1.22,
      "vert": 1
     }
    ]
@@ -652,5 +652,5 @@
   "suit": "Le vert devient framboise, partout.",
   "fin": "Et le total n'a pas bougé : sept cents euros. Commente CHARTE, je t'envoie le modèle."
  },
- "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : "
+ "voix_style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
 }

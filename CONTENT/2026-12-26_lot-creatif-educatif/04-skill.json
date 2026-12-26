@@ -1,7 +1,7 @@
 {
  "modele": "ecran-biais",
  "theme": "papier",
- "musique": "vif",
+ "musique": "aucune",
  "scenes": [
   {
    "type": "app",
@@ -28,7 +28,7 @@
      "Tu recolles *encore* ça ?"
     ]
    ],
-   "min": 2.3,
+   "min": 2.06,
    "cadres": [
     {
      "r": [
@@ -37,7 +37,7 @@
       652,
       192
      ],
-     "t": 0.05
+     "t": 0.04
     },
     {
      "r": [
@@ -46,7 +46,7 @@
       652,
       192
      ],
-     "t": 0.45
+     "t": 0.4
     },
     {
      "r": [
@@ -55,7 +55,7 @@
       652,
       192
      ],
-     "t": 0.8500000000000001
+     "t": 0.76
     }
    ]
   },
@@ -70,31 +70,31 @@
      "image": "img/04-phrase-0.jpg"
     },
     {
-     "t": 0.9,
+     "t": 0.6,
      "image": "img/04-phrase-1.jpg"
     },
     {
-     "t": 1.48,
+     "t": 0.99,
      "image": "img/04-phrase-2.jpg"
     },
     {
-     "t": 2.07,
+     "t": 1.38,
      "image": "img/04-phrase-3.jpg"
     },
     {
-     "t": 2.65,
+     "t": 1.77,
      "image": "img/04-phrase-4.jpg"
     },
     {
-     "t": 3.23,
+     "t": 2.16,
      "image": "img/04-phrase-5.jpg"
     },
     {
-     "t": 3.82,
+     "t": 2.55,
      "image": "img/04-phrase-6.jpg"
     },
     {
-     "t": 4.4,
+     "t": 2.94,
      "image": "img/04-phrase-7.jpg"
     }
    ],
@@ -108,7 +108,7 @@
      1
     ],
     [
-     0.6,
+     0.4,
      1.88,
      1110,
      900,
@@ -129,7 +129,7 @@
      "Ajoute : *fais-en un skill*"
     ]
    ],
-   "min": 8.0,
+   "min": 5.34,
    "souris": [
     [
      -1,
@@ -137,23 +137,23 @@
      1010
     ],
     [
-     0.6,
+     0.4,
      900,
      760,
      1
     ],
     [
-     1.1,
+     0.73,
      1000,
      1080
     ],
     [
-     6.6,
+     4.41,
      1000,
      1080
     ],
     [
-     7.4,
+     4.94,
      1317,
      995,
      1
@@ -167,12 +167,12 @@
       246,
       59
      ],
-     "t": 5.7
+     "t": 3.8
     }
    ],
    "frappe": [
-    0.9,
-    4.4
+    0.6,
+    2.94
    ]
   },
   {
@@ -186,19 +186,19 @@
      "image": "img/04-fiche-0.jpg"
     },
     {
-     "t": 0.45,
+     "t": 0.39,
      "image": "img/04-fiche-1.jpg"
     },
     {
-     "t": 0.95,
+     "t": 0.82,
      "image": "img/04-fiche-2.jpg"
     },
     {
-     "t": 1.45,
+     "t": 1.25,
      "image": "img/04-fiche-3.jpg"
     },
     {
-     "t": 1.95,
+     "t": 1.68,
      "image": "img/04-fiche-4.jpg"
     }
    ],
@@ -212,7 +212,7 @@
      1
     ],
     [
-     2.5,
+     2.15,
      1.5,
      915,
      470,
@@ -229,7 +229,7 @@
      "Cette ligne *le déclenche*"
     ]
    ],
-   "min": 5.0,
+   "min": 4.3,
    "cadres": [
     {
      "r": [
@@ -238,12 +238,12 @@
       710,
       106
      ],
-     "t": 2.9
+     "t": 2.49
     }
    ],
    "frappe": [
-    0.1,
-    1.9
+    0.09,
+    1.63
    ]
   },
   {
@@ -257,7 +257,7 @@
      "image": "img/04-ajout-0.jpg"
     },
     {
-     "t": 1.05,
+     "t": 0.91,
      "image": "img/04-ajout-1.jpg"
     }
    ],
@@ -277,7 +277,7 @@
      "Active-le *une seule fois*"
     ]
    ],
-   "min": 2.2,
+   "min": 1.91,
    "souris": [
     [
      -1,
@@ -285,7 +285,7 @@
      760
     ],
     [
-     1.0,
+     0.87,
      1373,
      293,
      1
@@ -303,15 +303,15 @@
      "image": "img/04-quatre-0.jpg"
     },
     {
-     "t": 1.9,
+     "t": 1.77,
      "image": "img/04-quatre-1.jpg"
     },
     {
-     "t": 2.4,
+     "t": 2.24,
      "image": "img/04-quatre-2.jpg"
     },
     {
-     "t": 2.9,
+     "t": 2.71,
      "image": "img/04-quatre-3.jpg"
     }
    ],
@@ -325,7 +325,7 @@
      1
     ],
     [
-     0.4,
+     0.37,
      1.88,
      1110,
      640,
@@ -342,7 +342,7 @@
      "Seulement *4 mots*"
     ]
    ],
-   "min": 4.2,
+   "min": 3.92,
    "souris": [
     [
      -1,
@@ -350,15 +350,15 @@
      900
     ],
     [
-     3.7,
+     3.45,
      1317,
      666,
      1
     ]
    ],
    "frappe": [
-    1.9,
-    2.9
+    1.77,
+    2.71
    ]
   },
   {
@@ -372,19 +372,19 @@
      "image": "img/04-resultat-0.jpg"
     },
     {
-     "t": 2.6,
+     "t": 1.87,
      "image": "img/04-resultat-1.jpg"
     },
     {
-     "t": 3.4,
+     "t": 2.45,
      "image": "img/04-resultat-2.jpg"
     },
     {
-     "t": 4.2,
+     "t": 3.02,
      "image": "img/04-resultat-3.jpg"
     },
     {
-     "t": 5.3,
+     "t": 3.81,
      "image": "img/04-resultat-4.jpg"
     }
    ],
@@ -398,14 +398,14 @@
      1
     ],
     [
-     2.2,
+     1.58,
      1.62,
      1466,
      470,
      0.6
     ],
     [
-     5.0,
+     3.6,
      1.62,
      1466,
      690,
@@ -422,7 +422,7 @@
      "Ta méthode, *sans la répéter*"
     ]
    ],
-   "min": 7.6,
+   "min": 5.47,
    "cadres": [
     {
      "r": [
@@ -431,8 +431,8 @@
       397,
       68
      ],
-     "t": 0.4,
-     "fin": 2.1
+     "t": 0.29,
+     "fin": 1.51
     },
     {
      "r": [
@@ -441,7 +441,7 @@
       612,
       187
      ],
-     "t": 2.8,
+     "t": 2.02,
      "vert": 1
     },
     {
@@ -451,7 +451,7 @@
       612,
       68
      ],
-     "t": 3.6,
+     "t": 2.59,
      "vert": 1
     },
     {
@@ -461,7 +461,7 @@
       612,
       227
      ],
-     "t": 4.4,
+     "t": 3.17,
      "vert": 1
     },
     {
@@ -471,7 +471,7 @@
       612,
       68
      ],
-     "t": 5.5,
+     "t": 3.96,
      "vert": 1
     }
    ]
@@ -508,7 +508,7 @@
      "appel"
     ]
    ],
-   "min": 6.2,
+   "min": 4.43,
    "cadres": [
     {
      "r": [
@@ -517,7 +517,7 @@
       265,
       57
      ],
-     "t": 0.6,
+     "t": 0.42,
      "vert": 1
     },
     {
@@ -527,7 +527,7 @@
       572,
       227
      ],
-     "t": 1.3,
+     "t": 0.91,
      "vert": 1
     }
    ]
@@ -550,12 +550,5 @@
   "resultat": "Il reconnaît le travail tout seul. Ton histoire, l'idée, l'exercice, la question : tout y est.",
   "fin": "Vérifie juste les faits : le prix, c'est le bon. Commente SKILL, je t'envoie le modèle."
  },
- "voix_style": "Dis ce texte comme une personne complice qui montre une astuce à un ami : souriante, vive mais posée, chaque mot bien articulé : ",
- "force_end": {
-  "phrase": 9.35,
-  "fichier": 14.87,
-  "ajout": 16.68,
-  "quatre": 20.81,
-  "resultat": 29.4
- }
+ "voix_style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : "
 }

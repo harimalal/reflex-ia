@@ -6,7 +6,7 @@ code=[l[:76] for l in open(D+'/preuves/10/bilan.html').read().split('\n') if l.s
 e=c(P['10-phrase-7.env']);cl=P['10-phrase-7.cle'];cl=cl if isinstance(cl[0],list) else [cl];sr=P['10-verif.sar'];sr=sr if isinstance(sr[0],list) else [sr]
 q=lambda k,m=0:[max(0,x) if i<2 else x for i,x in enumerate(r(P[k],m))]
 N=[P[f'10-page.n{i}'] for i in range(4)]
-json.dump(dict(modele='ecran-biais',theme='papier',musique='vif',voix=o['voix'],voix_style=o['voix_style'],scenes=[
+json.dump(dict(modele='ecran-biais',theme='papier',musique='aucune',voix=o['voix'],voix_style=o['voix_style'],scenes=[
  app('hook','Ma semaine','ven. 18 déc., 16 h',[(0,'hook')],[[0,1.45,932,570]],[[0,'Ta semaine : *combien ?*'],[1.6,'Et qui a payé *2 fois ?*']],3.0),
  app('fichiers','Ma semaine','4 fichiers',[(0,'quatre')],[[0,1.45,932,570,.4,1]],[[0,'La réponse est *éparpillée*']],5.8,cadres=[dict(r=r(P['10-quatre.'+k],2),t=t,fin=g) for k,t,g in(('a',2.4,3.3),('b',3.3,4.1),('c',4.1,4.9),('d',4.9,5.8))]),
  app('phrase','Claude','claude.ai',[(t,f'phrase-{i}') for i,t in enumerate([0,.8,1.3,1.8,2.3,2.9,4.1,4.7])],[[0,1.55,1110,420,.4,1],[.5,1.8,1110,560,.6]],[[0,'Tes *4 fichiers*'],[1.4,'Une page, *4 réponses*'],[3.7,'La phrase *qui change tout*']],6.5,souris=[[-1,1000,900],[.5,900,440,1],[.9,1000,860],[5.4,1000,860],[6.0,e[0],e[1],1]],cadres=[dict(r=r(x,5),t=4.95) for x in cl],frappe=[.8,4.7]),
