@@ -1,0 +1,12 @@
+// papiers.html -> tex/*.png + tex/index.json (tailles CSS). NODE_PATH=$(npm root -g) node textures.cjs [id ...]
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const ids={une:1.6,titre:1.8,c4:1.2,c3:1.2,c2:1.2,c1:1.2,c1v:1.2,bandeau4:1.4,annG:2,annD:2,tit4:1.4,annonce:1.6,essai4:1.5,essai3:1.5,essai2:1.5,essai1:1.5,off4:1.5,off3:1.5,off2:1.5,off1:1.5,off1b:1.5,mode:1.2,patron:1.6,ext_face:2,ext:1.6,carte:2,plan:1.3,tit2:1.4,tel:1.8,bul1:1.4,bul2:1.4,fond1:.8,fondP:.8,tit1:1.4,mail:1.5,mailtxt:1.6,ruban:1.6,parles:1.5,coupon:1.5,scotch:1.4,cv3:1.5,past:1.5,uneC:1.5,rep:1.4,reptxt:1.6,tampon:1.6};
+(async()=>{const b=await chromium.launch(),only=process.argv.slice(2);const J='tex/index.json';const idx=fs.existsSync(J)?JSON.parse(fs.readFileSync(J)):{};
+if(!only.length)for(const k in idx)if(/^k\d/.test(k))delete idx[k];const by={};for(const k in ids)(by[ids[k]]??=[]).push(k);
+for(const d in by){const p=await b.newPage({viewport:{width:1800,height:1200},deviceScaleFactor:+d});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+path.resolve('papiers.html'));await p.waitForFunction('window.PRET');await p.addStyleTag({content:'html,body{background:transparent!important}'});
+ const L=by[d].slice();if(+d===1.4)L.push(...await p.$$eval('.k',a=>a.map(e=>e.id)));
+ for(const id of L){if(only.length&&!only.some(o=>id.startsWith(o)))continue;const e=await p.$('#'+id);const bb=await e.boundingBox();await e.screenshot({path:`tex/${id}.png`,omitBackground:true});idx[id]=[Math.round(bb.width*10)/10,Math.round(bb.height*10)/10]}
+ const bords=sel=>p.$eval(sel,e=>{const o=e.getBoundingClientRect();return[...e.children].map(l=>{const xs=[];const w=document.createTreeWalker(l,4);while(w.nextNode()){const n=w.currentNode;for(let i=0;i<n.data.length;i++){const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+1);xs.push((r.getBoundingClientRect().right-o.left)/o.width)}}return xs})});
+ if(+d===1.6){idx._mt=await bords('#mailtxt');idx._rt=await bords('#reptxt')}if(+d===1.5){const sous=(a,b)=>p.evaluate(([a,b])=>{const o=document.getElementById(b).getBoundingClientRect(),e=document.getElementById(a).getBoundingClientRect();return[(e.left-o.left)/o.width-.5,(e.right-o.left)/o.width-.5,.5-(e.bottom-o.top)/o.height]},[a,b]);idx._car=await sous('car','essai3');idx._dic=await sous('dic','essai1')}if(+d===1.8)idx._ti=await bords('#titre');
+ await p.close()}
+fs.writeFileSync(J,JSON.stringify(idx));await b.close();console.log(Object.keys(idx).length)})();

@@ -1,0 +1,360 @@
+{
+ "modele": "gemini-3.1-flash-lite-image",
+ "plafond_images": 36,
+ "images": [
+  {
+   "n": 1,
+   "nom": "cast",
+   "refs": [],
+   "tokens_in": 342,
+   "tokens_out": 1513,
+   "date": "2026-12-26T01:04:43"
+  },
+  {
+   "n": 2,
+   "nom": "mur",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1481,
+   "tokens_out": 1558,
+   "date": "2026-12-26T01:05:07"
+  },
+  {
+   "n": 3,
+   "nom": "bureau_a",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1462,
+   "tokens_out": 1490,
+   "date": "2026-12-26T01:05:07"
+  },
+  {
+   "n": 4,
+   "nom": "boite",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1467,
+   "tokens_out": 1565,
+   "date": "2026-12-26T01:05:07"
+  },
+  {
+   "n": 5,
+   "nom": "petit",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1498,
+   "tokens_out": 1582,
+   "date": "2026-12-26T01:05:53"
+  },
+  {
+   "n": 6,
+   "nom": "oeil",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1383,
+   "tokens_out": 1428,
+   "date": "2026-12-26T01:05:53"
+  },
+  {
+   "n": 7,
+   "nom": "tour",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1521,
+   "tokens_out": 1727,
+   "date": "2026-12-26T01:05:53"
+  },
+  {
+   "n": 8,
+   "nom": "trois",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1458,
+   "tokens_out": 1532,
+   "date": "2026-12-26T01:05:56"
+  },
+  {
+   "n": 9,
+   "nom": "carte",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1399,
+   "tokens_out": 1495,
+   "date": "2026-12-26T01:05:56"
+  },
+  {
+   "n": 10,
+   "nom": "nuage",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1459,
+   "tokens_out": 1719,
+   "date": "2026-12-26T01:05:58"
+  },
+  {
+   "n": 11,
+   "nom": "coffret",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1450,
+   "tokens_out": 1553,
+   "date": "2026-12-26T01:06:13"
+  },
+  {
+   "n": 12,
+   "nom": "accessoires",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1394,
+   "tokens_out": 1506,
+   "date": "2026-12-26T01:06:14"
+  },
+  {
+   "n": 13,
+   "nom": "micro",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1405,
+   "tokens_out": 1581,
+   "date": "2026-12-26T01:06:14"
+  },
+  {
+   "n": 14,
+   "nom": "gros",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1483,
+   "tokens_out": 1523,
+   "date": "2026-12-26T01:15:45"
+  },
+  {
+   "n": 15,
+   "nom": "grand",
+   "refs": [
+    "cast.jpg"
+   ],
+   "tokens_in": 1476,
+   "tokens_out": 1524,
+   "date": "2026-12-26T01:15:45"
+  },
+  {
+   "n": 16,
+   "nom": "trois_b",
+   "refs": [
+    "trois.jpg"
+   ],
+   "tokens_in": 1233,
+   "tokens_out": 1427,
+   "date": "2026-12-26T01:21:07"
+  },
+  {
+   "n": 17,
+   "nom": "boite_b",
+   "refs": [
+    "boite.jpg"
+   ],
+   "tokens_in": 1238,
+   "tokens_out": 1388,
+   "date": "2026-12-26T01:21:08"
+  },
+  {
+   "n": 18,
+   "nom": "bureau_b",
+   "refs": [
+    "bureau_a.jpg"
+   ],
+   "tokens_in": 1243,
+   "tokens_out": 1458,
+   "date": "2026-12-26T01:21:08"
+  },
+  {
+   "n": 19,
+   "nom": "gros_b",
+   "refs": [
+    "gros.jpg"
+   ],
+   "tokens_in": 1221,
+   "tokens_out": 1442,
+   "date": "2026-12-26T01:21:11"
+  },
+  {
+   "n": 20,
+   "nom": "nuage_vide",
+   "refs": [
+    "nuage.jpg"
+   ],
+   "tokens_in": 1226,
+   "tokens_out": 1406,
+   "date": "2026-12-26T01:21:12"
+  },
+  {
+   "n": 21,
+   "nom": "oeil_b",
+   "refs": [
+    "oeil.jpg"
+   ],
+   "tokens_in": 1226,
+   "tokens_out": 1393,
+   "date": "2026-12-26T01:21:12"
+  },
+  {
+   "n": 22,
+   "nom": "boite_c",
+   "refs": [
+    "boite.jpg"
+   ],
+   "tokens_in": 1235,
+   "tokens_out": 1406,
+   "date": "2026-12-26T01:21:15"
+  },
+  {
+   "n": 23,
+   "nom": "coffret_plein",
+   "refs": [
+    "coffret.jpg"
+   ],
+   "tokens_in": 1235,
+   "tokens_out": 1354,
+   "date": "2026-12-26T01:21:15"
+  },
+  {
+   "n": 24,
+   "nom": "oeil_c",
+   "refs": [
+    "oeil.jpg"
+   ],
+   "tokens_in": 1229,
+   "tokens_out": 1383,
+   "date": "2026-12-26T01:21:15"
+  },
+  {
+   "n": 25,
+   "nom": "trois_c",
+   "refs": [
+    "trois.jpg"
+   ],
+   "tokens_in": 1232,
+   "tokens_out": 1414,
+   "date": "2026-12-26T01:21:37"
+  },
+  {
+   "n": 26,
+   "nom": "nuage_b",
+   "refs": [
+    "nuage.jpg"
+   ],
+   "tokens_in": 1228,
+   "tokens_out": 1439,
+   "date": "2026-12-26T01:21:37"
+  },
+  {
+   "n": 27,
+   "nom": "bureau_c",
+   "refs": [
+    "bureau_a.jpg"
+   ],
+   "tokens_in": 1250,
+   "tokens_out": 1416,
+   "date": "2026-12-26T01:21:37"
+  },
+  {
+   "n": 28,
+   "nom": "gros_c",
+   "refs": [
+    "gros.jpg"
+   ],
+   "tokens_in": 1223,
+   "tokens_out": 1355,
+   "date": "2026-12-26T01:21:40"
+  },
+  {
+   "n": 29,
+   "nom": "carte_b",
+   "refs": [
+    "carte.jpg"
+   ],
+   "tokens_in": 1226,
+   "tokens_out": 1399,
+   "date": "2026-12-26T01:21:40"
+  },
+  {
+   "n": 30,
+   "nom": "tour2",
+   "refs": [
+    "tour.jpg"
+   ],
+   "tokens_in": 1304,
+   "tokens_out": 1495,
+   "date": "2026-12-26T01:21:40"
+  },
+  {
+   "n": 31,
+   "nom": "assis",
+   "refs": [
+    "nuage.jpg"
+   ],
+   "tokens_in": 1285,
+   "tokens_out": 1457,
+   "date": "2026-12-26T09:22:28"
+  },
+  {
+   "n": 32,
+   "nom": "trois_c2",
+   "refs": [
+    "trois_c.jpg"
+   ],
+   "tokens_in": 1228,
+   "tokens_out": 1346,
+   "date": "2026-12-26T09:22:28"
+  },
+  {
+   "n": 33,
+   "nom": "trois2",
+   "refs": [
+    "trois.jpg"
+   ],
+   "tokens_in": 1224,
+   "tokens_out": 1370,
+   "date": "2026-12-26T09:22:28"
+  },
+  {
+   "n": 34,
+   "nom": "bureau_c2",
+   "refs": [
+    "bureau_c.jpg",
+    "cast.jpg"
+   ],
+   "tokens_in": 2339,
+   "tokens_out": 1396,
+   "date": "2026-12-26T09:22:29"
+  }
+ ],
+ "prix_estime_par_image_usd": 0.034,
+ "total_images": 34,
+ "total_estime_usd": 1.16,
+ "reste_plafond": 2,
+ "voix": {
+  "modele": "gemini-3.8-flash-tts",
+  "syntheses": "5 (4 prises complètes + 1 reprise)",
+  "jetons_audio_releves": [
+   1408,
+   1647,
+   1513,
+   593
+  ],
+  "note": "jetons de la première prise non relevés ; plus des transcriptions de contrôle gemini-3.5-flash. Montant exact à lire dans la console Google."
+ }
+}

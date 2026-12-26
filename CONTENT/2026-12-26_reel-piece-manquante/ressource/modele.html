@@ -1,0 +1,78 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>La recette de la pièce manquante</title>
+<style>
+@font-face{font-family:Baloo;src:url({{BALOO}});font-weight:800}
+:root{--encre:#3F2620;--doux:#6E5148;--papier:#FFF8EA;--carte:#FFFFFF;--trait:#EADBC4;--orange:#B5431F;--peche:#FFD9C7;--bleu:#D6ECF7;--vert:#DDEFE1}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:32px 20px 72px}h1,h2,h3{font-family:Baloo,system-ui;font-weight:800;line-height:1.15;text-wrap:balance}h1{font-size:clamp(34px,7vw,54px);margin:20px 0 10px}h2{font-size:30px;margin:56px 0 12px}h3{font-size:21px;margin:26px 0 6px}
+p{margin:0 0 14px;max-width:68ch}a{color:var(--orange)}img{max-width:100%;display:block}.hero{width:100%;border-radius:20px}.chapo{font-size:20px;color:var(--doux)}
+.carte{background:var(--carte);border:1px solid var(--trait);border-radius:16px;padding:20px 22px;margin:16px 0}.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.trois .carte{margin:0}.trois b{font-family:Baloo;font-size:20px;display:block}.n{font-family:Baloo;color:var(--orange);font-size:34px;line-height:1}
+.duo{display:grid;grid-template-columns:1fr 260px;gap:26px;align-items:center}.duo img{border-radius:16px}
+.tab{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;min-width:620px;background:var(--carte);border-radius:12px;overflow:hidden}th,td{border:1px solid var(--trait);padding:10px 12px;text-align:left;vertical-align:top;font-size:15.5px}th{background:var(--peche);font-family:Baloo}td.v{height:42px}
+.msg{white-space:pre-line;background:var(--bleu);border-radius:14px;padding:16px 18px;margin:10px 0 4px;position:relative}.msg i{font-style:normal;background:#fff;border-radius:6px;padding:1px 6px}button{font:700 14px system-ui;border:1px solid var(--trait);background:#fff;color:var(--encre);border-radius:10px;padding:8px 14px;cursor:pointer;margin:4px 0 12px}button:focus-visible{outline:3px solid var(--orange)}
+.src{font-size:14px;color:var(--doux)}.alerte{background:var(--peche);border-radius:16px;padding:18px 22px;margin:16px 0}.alerte p:last-child{margin:0}ul,ol{padding-left:22px}li{margin:6px 0}.eti{display:inline-block;font-size:13px;font-weight:700;border-radius:8px;padding:1px 8px;background:var(--vert)}.eti.i{background:var(--bleu)}
+@media(max-width:680px){.trois,.duo{grid-template-columns:1fr}.duo img{max-width:240px}}@media print{button{display:none}body{background:#fff}}
+</style></head><body><main>
+<img class="hero" src="{{HERO}}" alt="Deux personnages en pâte à modeler retirent la pièce centrale d'un puzzle encadré">
+<h1>La recette de la pièce manquante</h1>
+<p class="chapo">Envoyer un objet incomplet à cinq clients que tu veux vraiment, puis revenir avec la pièce. Voici comment le faire pour ton métier.</p>
+
+<h2>L'histoire, et ce qu'elle prouve</h2>
+<p>Émile Geeraert, du studio Hexa, la raconte sur la chaîne opensource. Son équipe écrivait à des entreprises&nbsp;: cinq mails, cinq messages LinkedIn, environ 0,1&nbsp;% de réponses. Elle a ensuite envoyé un puzzle encadré au logo de l'entreprise visée, une pièce en moins, avec une carte&nbsp;: «&nbsp;La pièce manquante pour que votre site fasse déclic&nbsp;». Puis un message&nbsp;: «&nbsp;J'ai la pièce&nbsp;». Il annonce 50&nbsp;% de réponses et trois clients signés.</p>
+<p>C'est un seul cas, raconté par la personne qui l'a mené. Prends-le comme une idée à tester, pas comme un résultat garanti.</p>
+<div class="trois"><div class="carte"><span class="n">1</span><b>5 clients rêvés</b>Peu de noms, bien choisis.</div><div class="carte"><span class="n">2</span><b>1 objet incomplet</b>Il parle d'eux, et il lui manque quelque chose.</div><div class="carte"><span class="n">3</span><b>La pièce, en relance</b>Ton message a une vraie raison d'exister.</div></div>
+
+<h2>1. Choisir tes 5 comptes</h2>
+<div class="duo"><p>Pars d'une question&nbsp;: quels cinq clients changeraient ton année s'ils signaient&nbsp;? Note ensuite chaque nom de 0 à 2 sur les cinq critères du tableau. Garde ceux qui ont 7 ou plus. Si tu n'en trouves pas cinq, commence avec trois.</p><img src="{{NUAGE}}" alt="Cinq clients en pâte assis sur un nuage"></div>
+<div class="tab"><table><tr><th>Critère</th><th>0</th><th>1</th><th>2</th></tr>
+<tr><td><b>Enjeu</b></td><td>Petit contrat</td><td>Contrat moyen</td><td>Il change ton année</td></tr>
+<tr><td><b>Personne</b></td><td>Aucun nom</td><td>Un nom, rôle flou</td><td>Le nom de celle ou celui qui décide</td></tr>
+<tr><td><b>Moment</b></td><td>Rien de visible</td><td>Un indice</td><td>Un signe récent&nbsp;: recrutement, nouveau site, ouverture</td></tr>
+<tr><td><b>Preuve</b></td><td>Rien à montrer</td><td>Un cas voisin</td><td>Un cas dans leur métier</td></tr>
+<tr><td><b>Adresse</b></td><td>Inconnue</td><td>Accueil général</td><td>Un bureau où l'objet arrive bien</td></tr></table></div>
+<div class="tab"><table><tr><th>Entreprise</th><th>Personne</th><th>Pourquoi maintenant</th><th>Note /10</th></tr><tr><td class="v"></td><td></td><td></td><td></td></tr><tr><td class="v"></td><td></td><td></td><td></td></tr><tr><td class="v"></td><td></td><td></td><td></td></tr><tr><td class="v"></td><td></td><td></td><td></td></tr><tr><td class="v"></td><td></td><td></td><td></td></tr></table></div>
+
+<h2>2. Fabriquer l'objet incomplet</h2>
+<div class="duo"><p>Le bon objet remplit trois conditions&nbsp;: il parle d'eux et pas de toi, le manque se voit en une seconde, et la pièce absente correspond à ce que tu vends. Si tu dois expliquer le manque, change d'objet.</p><img src="{{COFFRET}}" alt="Coffret de neuf cases dont la case centrale est vide"></div>
+<div class="tab"><table><tr><th>Métier</th><th>L'objet</th><th>Ce qui manque</th><th>Ce que tu apportes ensuite</th></tr>
+<tr><td><b>Création de sites</b> <span class="eti">masterclass</span></td><td>Une maquette imprimée de leur page d'accueil</td><td>Un bloc, découpé net</td><td>Le bloc réécrit pour leur site</td></tr>
+<tr><td><b>Boutique, marque</b> <span class="eti">masterclass</span></td><td>Un coffret d'échantillons</td><td>Une case vide</td><td>Le produit choisi pour leurs clients</td></tr>
+<tr><td><b>Logiciel</b> <span class="eti">masterclass</span></td><td>Un puzzle encadré à leur logo</td><td>Une pièce</td><td>La pièce, et une démonstration de 10 minutes</td></tr>
+<tr><td><b>Formation</b> <span class="eti">masterclass</span></td><td>Un manuel au nom de leur équipe</td><td>Un chapitre&nbsp;: le titre est là, les pages non</td><td>Le chapitre, à lire ensemble</td></tr>
+<tr><td><b>Photo, vidéo</b> <span class="eti i">notre idée</span></td><td>Trois petits cadres de leur quartier ou de leur métier</td><td>Le troisième cadre est vide</td><td>La photo prise chez eux</td></tr>
+<tr><td><b>Conseil, gestion</b> <span class="eti i">notre idée</span></td><td>Un tableau de bord imprimé, avec leurs chiffres publics</td><td>Une case marquée «&nbsp;?&nbsp;»</td><td>Le chiffre, et comment tu l'as trouvé</td></tr></table></div>
+<p class="src">«&nbsp;Masterclass&nbsp;»&nbsp;: exemples transposés à partir de la masterclass. «&nbsp;Notre idée&nbsp;»&nbsp;: proposés par nous, non testés.</p>
+<p><b>Budget.</b> Nous estimons l'objet à quelques dizaines d'euros par compte. Écris ton plafond avant de commencer, livraison comprise.</p>
+
+<h2>3. Écrire la carte</h2>
+<p>Une phrase, à la main si possible. Pas de prix, pas de catalogue, pas de demande de rendez-vous.</p>
+<h3>L'originale</h3><div class="msg">La pièce manquante pour que votre site fasse déclic.</div>
+<h3>À remplir</h3><div class="msg" id="c1">Il manque <i>une pièce</i> à <i>ce qu'ils ont déjà</i> pour <i>le résultat qu'ils veulent</i>.
+C'est moi qui l'ai.
+<i>Prénom, numéro direct</i></div><button data-c="c1">Copier la carte</button>
+<p>Exemple pour une formation&nbsp;: «&nbsp;Il manque un chapitre à ce manuel pour que vos nouveaux soient à l'aise dès la première semaine. C'est moi qui l'ai.&nbsp;»</p>
+
+<h2>4. Relancer avec la pièce</h2>
+<div class="duo"><p>Trois jours après la livraison, envoie une photo de la vraie pièce, dans ta main. Tu ne demandes pas «&nbsp;avez-vous vu mon message&nbsp;?&nbsp;». Tu dis que tu as ce qui manque.</p><img src="{{ENV}}" alt="Enveloppe ouverte"></div>
+<h3>Trois jours après la livraison</h3><div class="msg" id="m1">Bonjour <i>prénom</i>, vous avez reçu <i>l'objet</i> avec un trou au milieu.
+J'ai la pièce. <i>[photo de la pièce]</i>
+Je vous l'apporte ou je vous l'envoie&nbsp;?</div><button data-c="m1">Copier le message</button>
+<h3>Une semaine plus tard, sans réponse</h3><div class="msg" id="m2">Bonjour <i>prénom</i>, la pièce est toujours sur mon bureau.
+Elle correspond à <i>une chose précise vue chez eux</i>. Je peux vous montrer l'idée en 10 minutes, <i>deux créneaux</i>.
+Si ce n'est pas le moment, dites-le-moi et je vous la poste quand même.</div><button data-c="m2">Copier le message</button>
+<h3>Et après&nbsp;?</h3><p>Poste la pièce avec un mot aimable, et arrête-toi là. Deux relances suffisent&nbsp;: l'objet reste sur leur bureau. Ce rythme et ces deux messages sont nos propositions, à adapter.</p>
+
+<h2>5. Mesurer</h2>
+<div class="tab"><table><tr><th></th><th>Compte 1</th><th>Compte 2</th><th>Compte 3</th><th>Compte 4</th><th>Compte 5</th></tr><tr><td>Objet reçu le</td><td class="v"></td><td></td><td></td><td></td><td></td></tr><tr><td>Réponse (oui, non)</td><td class="v"></td><td></td><td></td><td></td><td></td></tr><tr><td>Échange fait</td><td class="v"></td><td></td><td></td><td></td><td></td></tr><tr><td>Signé</td><td class="v"></td><td></td><td></td><td></td><td></td></tr><tr><td>Coût total</td><td class="v"></td><td></td><td></td><td></td><td></td></tr></table></div>
+<ul><li><b>Attends quatre semaines</b> avant de juger. Certains objets dorment à l'accueil.</li><li><b>Sur cinq envois, chaque réponse pèse 20 points.</b> C'est trop peu pour parler d'un taux&nbsp;: regarde qui répond et ce qu'on te dit.</li><li><b>Un seul calcul compte&nbsp;:</b> ce que rapporte un client signé, moins le coût des cinq objets et de ton temps.</li><li><b>Zéro réponse&nbsp;?</b> Change d'objet ou de cible, pas la virgule du message.</li></ul>
+
+<h2>6. Les limites</h2>
+<div class="alerte"><p><b>La photo d'un puzzle qui n'existe pas&nbsp;: à éviter.</b> D'après la masterclass, une partie des envois suivants montrait une photo générée d'un puzzle jamais envoyé. On ignore quelle part des 50&nbsp;% de réponses en vient.</p><p>Nous le déconseillons&nbsp;: faire croire à un envoi peut être jugé trompeur, et la confiance disparaît dès que la personne s'en rend compte. Tu peux montrer une image si tu écris clairement «&nbsp;voici ce que je te prépare&nbsp;», puis envoyer le vrai objet.</p></div>
+<ul><li><b>Ça s'use.</b> Une idée vue partout ne surprend plus. Invente ton objet plutôt que de refaire le puzzle.</li><li><b>Ça ne vaut que pour de gros contrats.</b> «&nbsp;Si c'est pour un panier moyen de 50 balles, personne ne le fait&nbsp;», dit l'invité.</li><li><b>Leur logo leur appartient.</b> Garde-le pour l'objet que tu leur envoies, et demande leur accord avant d'en publier une photo.</li><li><b>Certaines entreprises refusent les cadeaux.</b> Reste sur un objet de faible valeur, utile à la démonstration.</li><li><b>L'objet ouvre la porte, il ne vend pas.</b> Prépare la suite avant d'envoyer.</li></ul>
+
+<h2>Avant de poster les colis</h2>
+<ol><li>J'ai le nom et l'adresse de chaque personne.</li><li>On comprend ce qui manque sans lire la carte.</li><li>La pièce existe et je l'ai chez moi.</li><li>J'ai pris une photo de chaque objet et de chaque pièce.</li><li>La date de relance est dans mon agenda.</li></ol>
+
+<h2>Crédit</h2>
+<p>D'après le témoignage d'<b>Émile Geeraert (Hexa)</b> dans la vidéo «&nbsp;SaaS&nbsp;: comment trouver tes premiers clients quand personne ne te connaît&nbsp;», chaîne <b>opensource</b>. <a href="https://www.youtube.com/watch?v=MCR5Zmmg-bE&amp;t=435s">Voir le passage du puzzle, à 7:15</a>. Les photos générées sont évoquées à 8:38, le nombre de clients visés à 49:30.</p>
+<p class="src">Chiffres donnés par l'invité, relevés le 12 novembre 2026, non vérifiés auprès d'une autre source. Fiche préparée par Reflex IA, sans lien avec Hexa ni la chaîne opensource. Décembre 2026.</p>
+</main><script>document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.c).innerText,a=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copié'}catch(e){b.textContent='Sélectionne le texte pour le copier'}setTimeout(()=>b.textContent=a,1800)})</script></body></html>

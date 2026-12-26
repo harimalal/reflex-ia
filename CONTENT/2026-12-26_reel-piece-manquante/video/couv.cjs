@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const path=require('path');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log(e.message));await p.goto('file://'+path.resolve(__dirname,'story.html'));await p.evaluate(()=>window.__ready);
+for(const n of [1,2,3]){await p.evaluate(n=>{window.COUV=n;window.__setTime(0)},n);await p.screenshot({path:path.resolve(__dirname,`../couvertures/option-${n}.png`)})}await b.close()})();

@@ -1,0 +1,11 @@
+/* node render.cjs --out x.mp4 --frames dir [--draft] : 12 poses par seconde réellement calculées, chaque image de 30 i/s reprend la pose courante. */
+const {chromium}=require('playwright');const {spawnSync}=require('child_process');const fs=require('fs'),path=require('path');
+const arg=(k,d)=>{const i=process.argv.indexOf('--'+k);return i>-1?process.argv[i+1]:d};const draft=process.argv.includes('--draft'),W=+arg('workers','2'),OUT=path.resolve(arg('out')),FR=path.resolve(arg('frames'));
+(async()=>{fs.mkdirSync(FR,{recursive:true});const b=await chromium.launch();const pg=[];for(let i=0;i<W;i++){const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+path.resolve(__dirname,'story.html'));await p.evaluate(()=>window.__ready);pg.push(p)}
+const R=await pg[0].evaluate(()=>({t:REEL.total,c:TL.couv}));const N=Math.round(R.t*30),t0=Date.now();const cle=i=>{const t=i/30;return t<R.c?'c':String(Math.floor(t*12+1e-6)).padStart(5,'0')};const uniq=[...new Map([...Array(N).keys()].map(i=>[cle(i),i])).entries()];
+const de=+arg('de','-1'),aa=+arg('a','999');if(de>=0)for(let k=uniq.length-1;k>=0;k--){const t=uniq[k][1]/30;if(t<de||t>aa)uniq.splice(k,1)}const err=[];await Promise.all(pg.map(async(p,w)=>{for(let k=w;k<uniq.length;k+=W){const [c,i]=uniq[k];await p.evaluate(t=>window.__setTime(t),i/30+1e-4);await p.screenshot({path:`${FR}/${c}.png`})}}));await b.close();
+if(0)fs.writeFileSync(FR+'/liste.txt',[...Array(N).keys()].map(i=>`file '${FR}/${cle(i)}.png'\nduration ${1/30}`).join('\n'));
+const L=FR+'/seq';fs.rmSync(L,{recursive:true,force:true});fs.mkdirSync(L);for(let i=0;i<N;i++)fs.symlinkSync(`${FR}/${cle(i)}.png`,`${L}/${String(i).padStart(5,'0')}.png`);
+const vf=draft?'scale=360:640,format=yuv420p':'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p';
+const r=spawnSync('ffmpeg',['-y','-loglevel','error','-framerate','30','-i',L+'/%05d.png','-vf',vf,'-c:v','libx264','-preset',draft?'veryfast':'slow','-crf',draft?'26':'19','-profile:v','high','-r','30','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart',OUT],{stdio:'inherit'});
+console.log(N,'images,',uniq.length,'poses,',((Date.now()-t0)/1000).toFixed(0),'s, ffmpeg',r.status)})();
