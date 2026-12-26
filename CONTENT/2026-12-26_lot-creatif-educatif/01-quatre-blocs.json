@@ -1,0 +1,235 @@
+{
+ "modele": "camera-tableau",
+ "theme": "papier",
+ "sans_camera": true,
+ "bas": 1660,
+ "st": 1730,
+ "musique": "calme",
+ "jalons": [
+  "Contexte",
+  "Tâche",
+  "Contraintes",
+  "Format"
+ ],
+ "fils": {
+  "flou": [
+   {
+    "toi": "Fais-moi un mail pour relancer un client."
+   },
+   {
+    "claude": [
+     "Bonjour {[Nom du client]},",
+     "Je me permets de revenir vers vous au sujet de notre offre.",
+     "N’hésitez pas à me contacter pour toute question.",
+     "Cordialement,|{[Votre nom]}"
+    ]
+   }
+  ],
+  "blocs": [
+   {
+    "toi": "*Contexte :* Inès a reçu mon offre de coaching après notre appel. Silence depuis 12 jours. Elle hésite sur le rythme."
+   },
+   {
+    "claude": [
+     "Bonjour Inès,",
+     "Je me permets de revenir vers vous {au sujet de l’offre de coaching, envoyée il y a 12 jours après notre appel.}",
+     "N’hésitez pas à me contacter pour toute question."
+    ]
+   },
+   {
+    "toi": "*Tâche :* écris la relance. But : qu’elle choisisse entre une et deux séances par semaine."
+   },
+   {
+    "claude": [
+     "Bonjour Inès,",
+     "Je reviens vers vous au sujet de l’offre de coaching, envoyée il y a 12 jours. Je comprends que le choix du rythme demande réflexion.",
+     "{Préférez-vous une ou deux séances par semaine ?}",
+     "Je reste à votre disposition."
+    ]
+   },
+   {
+    "toi": "*Contraintes :* trois phrases maximum, ton simple, aucune remise."
+   },
+   {
+    "claude": [
+     "Bonjour Inès,",
+     "{Il me manque une seule réponse pour démarrer : une ou deux séances par semaine ?}",
+     "Je mets l’offre à jour ensuite."
+    ]
+   },
+   {
+    "toi": "*Format :* un objet clair, le mail, puis ma signature : Maxime, coach business."
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "accroche",
+   "min": 2.4,
+   "blocs": [
+    {
+     "type": "titre",
+     "part": 0.62,
+     "texte": "Offre envoyée,|*zéro réponse*",
+     "note": "4 blocs pour écrire la bonne relance"
+    },
+    {
+     "type": "mail",
+     "part": 1,
+     "barre": "Messages envoyés",
+     "nom": "Inès Caron",
+     "objet": "Offre de coaching · il y a 12 jours",
+     "teinte": "#6A4DE0",
+     "taille": 54,
+     "texte": [
+      "Bonjour Inès,",
+      "Merci pour notre appel ! Voici votre offre : trois mois de coaching, {1 200 €}.",
+      "À bientôt,|Maxime"
+     ],
+     "marque_t": 0.4
+    }
+   ]
+  },
+  {
+   "id": "flou",
+   "min": 4.6,
+   "type": "fil",
+   "fil": "flou",
+   "a": 2,
+   "titre": "Demande floue",
+   "taille": 56,
+   "marque": 1,
+   "marque_t": 0.66,
+   "fin": 0.6,
+   "note": "Un mail pour personne",
+   "note_x": 300,
+   "couleur": "rouge",
+   "zoom": 0
+  },
+  {
+   "id": "contexte",
+   "jalon": 0,
+   "min": 4.8,
+   "type": "fil",
+   "fil": "blocs",
+   "de": 0,
+   "a": 2,
+   "titre": "Claude",
+   "taille": 54,
+   "marque": 1,
+   "marque_t": 0.68,
+   "fin": 0.62,
+   "note": "Il connaît le dossier",
+   "note_x": 300,
+   "couleur": "vert",
+   "zoom": 0
+  },
+  {
+   "id": "tache",
+   "jalon": 1,
+   "min": 4.8,
+   "type": "fil",
+   "fil": "blocs",
+   "de": 2,
+   "a": 4,
+   "titre": "Claude",
+   "taille": 50,
+   "marque": 3,
+   "marque_t": 0.68,
+   "fin": 0.62,
+   "note": "Inès n’a qu’à choisir",
+   "note_x": 330,
+   "couleur": "vert",
+   "zoom": 0
+  },
+  {
+   "id": "contraintes",
+   "jalon": 2,
+   "min": 4.8,
+   "type": "fil",
+   "fil": "blocs",
+   "de": 4,
+   "a": 6,
+   "titre": "Claude",
+   "taille": 50,
+   "marque": 5,
+   "marque_t": 0.68,
+   "fin": 0.62,
+   "note": "Plus court, plus direct",
+   "note_x": 290,
+   "couleur": "vert",
+   "zoom": 0
+  },
+  {
+   "id": "format",
+   "jalon": 3,
+   "min": 2.4,
+   "type": "fil",
+   "fil": "blocs",
+   "de": 6,
+   "a": 7,
+   "titre": "Claude",
+   "taille": 50,
+   "fin": 0.8
+  },
+  {
+   "id": "resultat",
+   "jalon": 3,
+   "min": 3.6,
+   "type": "mail",
+   "envoyer": true,
+   "barre": "Nouveau message",
+   "nom": "Inès Caron",
+   "objet": "Votre coaching : une ou deux séances ?",
+   "teinte": "#6A4DE0",
+   "couleur": "vert",
+   "taille": 64,
+   "marque_t": 0.25,
+   "texte": [
+    "Bonjour {Inès},",
+    "Il me manque une seule réponse pour démarrer : {une ou deux séances par semaine ?}",
+    "Je mets l’offre à jour ensuite.",
+    "Maxime,|coach business"
+   ]
+  },
+  {
+   "id": "modele",
+   "min": 4.2,
+   "blocs": [
+    {
+     "type": "titre",
+     "part": 0.36,
+     "texte": "Recopie *ces 4 lignes*"
+    },
+    {
+     "type": "page",
+     "part": 1,
+     "url": "ma demande à Claude",
+     "titre": "Ma demande",
+     "lignes": [
+      "*Contexte :* qui, quoi, depuis quand",
+      "*Tâche :* écris…, pour obtenir…",
+      "*Contraintes :* longueur, ton, interdits",
+      "*Format :* objet, mail, signature"
+     ]
+    }
+   ],
+   "jalon": 4
+  }
+ ],
+ "sources": [
+  {
+   "fait": "Montant de l’offre de coaching envoyée à Inès Caron",
+   "valeur": "1 200 €",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  },
+  {
+   "fait": "Offre envoyée il y a 12 jours",
+   "valeur": "12 jours",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ],
+ "demo": true
+}

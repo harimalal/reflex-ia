@@ -1,0 +1,122 @@
+{
+ "modele": "stylo",
+ "papier": "cahier",
+ "demo": true,
+ "musique": "calme",
+ "encre": "#1D2A6B",
+ "pages": [
+  {
+   "id": "p1",
+   "type": "couverture",
+   "titre": "Ne colle jamais ça",
+   "surligne": "dans une IA",
+   "note": "Et voici ce que tu colles à la place.",
+   "dessins": [
+    "key-round",
+    "landmark",
+    "id-card",
+    "file-lock"
+   ],
+   "min": 4
+  },
+  {
+   "id": "p2",
+   "type": "liste",
+   "titre": "Tu allais coller ça ?",
+   "puces": true,
+   "taille": 58,
+   "points": [
+    "« Bonjour, c’est *Claire Morvan*.",
+    "Tél. : *06 00 00 00 12*",
+    "Ta formation à 690 €, je peux payer en 3 fois ?",
+    "Mon RIB : *FR76 0000…*",
+    "Mon accès élève : *Morvan2027!* Merci ! »"
+   ],
+   "min": 6
+  },
+  {
+   "id": "p3",
+   "type": "liste",
+   "titre": "Ça reste chez toi",
+   "points": [
+    "Un *mot de passe*, un code reçu",
+    "Une *clé* d’accès à un logiciel",
+    "Le *RIB* d’un client",
+    "Une *pièce d’identité*, même en photo",
+    "Un contrat *confidentiel*",
+    "Le *fichier clients* complet"
+   ],
+   "min": 6,
+   "taille": 60
+  },
+  {
+   "id": "p4",
+   "type": "tableau",
+   "titre": "À la place, tu colles",
+   "colonnes": [
+    "Dans le mail",
+    "Dans l’IA"
+   ],
+   "lignes": [
+    [
+     "Claire Morvan",
+     "CLIENTE A"
+    ],
+    [
+     "06 00 00 00 12",
+     "rien, on l’enlève"
+    ],
+    [
+     "FR76 0000…",
+     "« RIB reçu »"
+    ],
+    [
+     "Morvan2027!",
+     "rien, jamais"
+    ],
+    [
+     "690 € en 3 fois",
+     "690 € en 3 fois"
+    ]
+   ],
+   "min": 6
+  },
+  {
+   "id": "p5",
+   "type": "liste",
+   "titre": "La phrase à recopier",
+   "puces": true,
+   "taille": 64,
+   "points": [
+    "« Réponds à ce mail de CLIENTE A : [ton mail nettoyé].",
+    "Mon but : [accepter en 3 fois].",
+    "Garde CLIENTE A tel quel.",
+    "S’il te manque une info, *demande-la-moi* avant. »"
+   ],
+   "min": 6
+  },
+  {
+   "id": "p6",
+   "type": "schema",
+   "titre": "Ton réflexe",
+   "noeuds": [
+    "Copier dans une note",
+    "Remplacer les noms",
+    "Coller dans l’IA",
+    "Remettre les vrais noms"
+   ],
+   "retour": "mail suivant",
+   "retenir": "*Un doute ?* Tu ne colles pas.",
+   "min": 6,
+   "texte": "Avant d’envoyer, tu fais ça :"
+  }
+ ],
+ "sources": [
+  {
+   "fait": "Message d’exemple d’une cliente de formation en ligne : Claire Morvan, 06 00 00 00 12, FR76 0000, Morvan2027!, 690 € en 3 fois",
+   "valeur": "690 € ; 3 ; 06 00 00 00 12 ; FR76 0000 ; 2027",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ]
+}

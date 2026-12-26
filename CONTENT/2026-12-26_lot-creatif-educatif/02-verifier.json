@@ -1,0 +1,248 @@
+{
+ "modele": "ecran-demo",
+ "theme": "papier",
+ "decor": "plein",
+ "demo": true,
+ "musique": "calme",
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "capture",
+   "app": "navigateur",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "heure": "jeu. 10:12",
+   "min": 2.6,
+   "apres": 0,
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/02-reponse.jpg"
+    }
+   ],
+   "etiquette": "Cet article *n’existe pas*"
+  },
+  {
+   "id": "mail",
+   "type": "capture",
+   "app": "navigateur",
+   "titre": "Messagerie",
+   "adresse": "Boîte de réception",
+   "heure": "jeu. 10:12",
+   "min": 2.2,
+   "apres": 0,
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/02-mail.jpg"
+    }
+   ],
+   "etiquette": "Un abonnement à annuler"
+  },
+  {
+   "id": "phrase",
+   "type": "capture",
+   "app": "navigateur",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "heure": "jeu. 10:12",
+   "min": 5,
+   "apres": 0,
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/02-phrase-00.jpg"
+    },
+    {
+     "t": 0.51,
+     "image": "img/02-phrase-01.jpg"
+    },
+    {
+     "t": 0.6699999999999999,
+     "image": "img/02-phrase-02.jpg"
+    },
+    {
+     "t": 0.83,
+     "image": "img/02-phrase-03.jpg"
+    },
+    {
+     "t": 0.99,
+     "image": "img/02-phrase-04.jpg"
+    },
+    {
+     "t": 1.15,
+     "image": "img/02-phrase-05.jpg"
+    },
+    {
+     "t": 1.31,
+     "image": "img/02-phrase-06.jpg"
+    },
+    {
+     "t": 1.4700000000000002,
+     "image": "img/02-phrase-07.jpg"
+    },
+    {
+     "t": 1.63,
+     "image": "img/02-phrase-08.jpg"
+    },
+    {
+     "t": 1.79,
+     "image": "img/02-phrase-09.jpg"
+    },
+    {
+     "t": 1.9500000000000002,
+     "image": "img/02-phrase-10.jpg"
+    },
+    {
+     "t": 2.11,
+     "image": "img/02-phrase-11.jpg"
+    },
+    {
+     "t": 2.27,
+     "image": "img/02-phrase-12.jpg"
+    },
+    {
+     "t": 2.43,
+     "image": "img/02-phrase-13.jpg"
+    },
+    {
+     "t": 2.5900000000000003,
+     "image": "img/02-phrase-14.jpg"
+    },
+    {
+     "t": 2.75,
+     "image": "img/02-phrase-15.jpg"
+    },
+    {
+     "t": 2.91,
+     "image": "img/02-phrase-16.jpg"
+    },
+    {
+     "t": 3.0700000000000003,
+     "image": "img/02-phrase-17.jpg"
+    },
+    {
+     "t": 3.23,
+     "image": "img/02-phrase-18.jpg"
+    }
+   ],
+   "etiquette": "Joins le PDF, tape ça"
+  },
+  {
+   "id": "tri",
+   "type": "capture",
+   "app": "navigateur",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "heure": "jeu. 10:12",
+   "min": 4,
+   "apres": 0,
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/02-tri-0.jpg"
+    },
+    {
+     "t": 0.7,
+     "image": "img/02-tri-1.jpg"
+    },
+    {
+     "t": 1.2,
+     "image": "img/02-tri-2.jpg"
+    },
+    {
+     "t": 1.7,
+     "image": "img/02-tri-3.jpg"
+    },
+    {
+     "t": 2.2,
+     "image": "img/02-tri-4.jpg"
+    }
+   ],
+   "etiquette": "3 lignes *non vérifiées*"
+  },
+  {
+   "id": "document",
+   "type": "capture",
+   "app": "navigateur",
+   "titre": "conditions-nuvoplan.pdf",
+   "adresse": "conditions-nuvoplan.pdf",
+   "heure": "jeu. 10:12",
+   "min": 4.2,
+   "apres": 0,
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/02-doc-14.jpg"
+    },
+    {
+     "t": 1.7,
+     "image": "img/02-doc-6.jpg"
+    }
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Ouvre le document"
+    ],
+    [
+     1.7,
+     "Article 6 : *50 %*, pas 100"
+    ]
+   ]
+  },
+  {
+   "id": "envoi",
+   "type": "capture",
+   "app": "navigateur",
+   "titre": "Messagerie",
+   "adresse": "Nouveau message",
+   "heure": "jeu. 10:12",
+   "min": 3.4,
+   "apres": 0,
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/02-envoi.jpg"
+    }
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Tu demandes le bon montant"
+    ],
+    [
+     1.5,
+     "Commente SOURCE",
+     1
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "fait": "abonnement annuel au logiciel Nuvoplan",
+   "valeur": "240 €, renouvelé le 1er février 2027",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  },
+  {
+   "fait": "réponse erronée de l’IA (maquette)",
+   "valeur": "article 14, 100 %, à tout moment",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  },
+  {
+   "fait": "conditions Nuvoplan, article 6",
+   "valeur": "50 % dans les 30 jours après le renouvellement ; 9 articles, 3 pages",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  },
+  {
+   "fait": "remboursement demandé",
+   "valeur": "120 € = 50 % de 240 €",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "modele": "feuille-de-route",
+ "theme": "encre",
+ "demo": true,
+ "outil": "claude",
+ "musique": "vif",
+ "titre": "Un vocal après l’appel,|*ta semaine est écrite*",
+ "sous_titre": "un appel de coaching, cinq contenus à relire",
+ "etiquette_livrable": "VÉRIFIE",
+ "etapes": [
+  {
+   "icone": "mic",
+   "role": "Fin de l’appel",
+   "titre": "Tu parles, à chaud",
+   "etiquette": "COMMENT",
+   "points": [
+    {
+     "icone": "phone",
+     "texte": "« Elle annonce son prix »"
+    },
+    {
+     "icone": "trending-down",
+     "texte": "« Elle le baisse toute seule »"
+    },
+    {
+     "icone": "ban",
+     "texte": "« On ne lui a rien demandé ! »"
+    },
+    {
+     "icone": "volume-x",
+     "texte": "« Dire le prix, puis se taire »"
+    },
+    {
+     "icone": "circle-question-mark",
+     "texte": "« Elle dit : et si c’est non ? »"
+    }
+   ],
+   "livrable": "Avec le micro de ton clavier",
+   "quand": "17 h 40"
+  },
+  {
+   "icone": "claude",
+   "role": "La phrase",
+   "titre": "Tu ajoutes ceci",
+   "min": 4.6,
+   "etiquette": "VÉRIFIE",
+   "demande": {
+    "question": "Voici mon vocal. Fais-en 5 contenus, un par jour. Mes mots, aucun nom, rien d’inventé.",
+    "reponse": "Ta semaine est prête.",
+    "article": "Du lundi au vendredi",
+    "mention": "",
+    "extrait": "Tout est écrit. {Il me manque : ta réponse à « et si c’est non ? »}"
+   },
+   "livrable": "Il demande au lieu d’inventer"
+  },
+  {
+   "icone": "message-square-quote",
+   "role": "Lundi",
+   "quand": "post",
+   "titre": "Le déclic de l’appel",
+   "min": 4.2,
+   "demande": {
+    "question": "Écris le post de lundi.",
+    "reponse": "Je pars du prix baissé.",
+    "article": "Post du lundi",
+    "mention": "sans nom",
+    "extrait": "Une cliente annonce son prix. {Elle le baisse toute seule.} On ne lui avait rien demandé. Et toi, tu fais pareil ?"
+   },
+   "livrable": "Personne ne peut la reconnaître"
+  },
+  {
+   "icone": "layers",
+   "role": "Mardi",
+   "quand": "carrousel",
+   "titre": "Ton prix, slide par slide",
+   "points": [
+    {
+     "icone": "tag",
+     "texte": "1. Tu annonces ton prix"
+    },
+    {
+     "icone": "trending-down",
+     "texte": "2. Tu le baisses tout seul"
+    },
+    {
+     "icone": "ban",
+     "texte": "3. On n’avait rien demandé"
+    },
+    {
+     "icone": "volume-x",
+     "texte": "4. Dis-le, puis tais-toi"
+    },
+    {
+     "icone": "phone",
+     "texte": "5. Essaie au prochain appel"
+    }
+   ],
+   "livrable": "Tout vient de ton vocal ?"
+  },
+  {
+   "icone": "clapperboard",
+   "role": "Mercredi",
+   "quand": "vidéo",
+   "titre": "Ce que tu dis, face caméra",
+   "min": 4.2,
+   "vue": {
+    "type": "source",
+    "barre": "Script du mercredi",
+    "mention": "à lire debout",
+    "reponse": "Phrase prise dans ton vocal",
+    "document": [
+     "Regarde la caméra.",
+     "{« Elle le baisse toute seule. »}",
+     "Laisse un silence.",
+     "« Dire le prix, puis se taire. »"
+    ]
+   },
+   "livrable": "Lis-la à voix haute, une fois"
+  },
+  {
+   "icone": "circle-question-mark",
+   "role": "Jeudi",
+   "quand": "réponse",
+   "titre": "La question de l’appel",
+   "min": 4.2,
+   "demande": {
+    "question": "Elle dit : et si c’est non ?",
+    "reponse": "Il me manque ta réponse.",
+    "article": "Réponse à publier",
+    "mention": "story",
+    "extrait": "« Je dis mon prix, je me tais. Et si c’est non ? » Moi, je réponds : {[ta réponse].} Et toi ?"
+   },
+   "livrable": "Ta réponse, avec tes mots"
+  },
+  {
+   "icone": "mail",
+   "role": "Vendredi",
+   "quand": "mail",
+   "titre": "Le mail à ta liste",
+   "points": [
+    {
+     "icone": "mail",
+     "texte": "Objet : ton prix, sans rabais"
+    },
+    {
+     "icone": "user",
+     "texte": "Bonjour [prénom],"
+    },
+    {
+     "icone": "phone",
+     "texte": "Un appel m’a fait réfléchir."
+    },
+    {
+     "icone": "volume-x",
+     "texte": "L’exercice : dire, se taire"
+    }
+   ],
+   "livrable": "Envoie-le d’abord à toi"
+  }
+ ],
+ "cta": {
+  "icone": "bookmark",
+  "haut": "La phrase est dans la vidéo",
+  "texte": "Garde-la pour *ce soir*"
+ },
+ "sources": [
+  {
+   "fait": "Appel de coaching, horaire et contenus d’exemple : 17 h 40, 5 contenus",
+   "valeur": "17 h 40 ; 5",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ]
+}

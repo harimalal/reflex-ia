@@ -1,0 +1,610 @@
+{
+ "modele": "ecran-biais",
+ "theme": "papier",
+ "musique": "vif",
+ "scenes": [
+  {
+   "type": "app",
+   "id": "hook",
+   "titre": "Photos",
+   "adresse": "IMG_2047.jpg",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/09-visionneuse.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     972,
+     570
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Ce croquis devient *une page*"
+    ]
+   ],
+   "min": 2.4
+  },
+  {
+   "type": "app",
+   "id": "rature",
+   "titre": "Photos",
+   "adresse": "IMG_2047.jpg",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/09-visionneuse.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     960,
+     570,
+     0.4,
+     1
+    ],
+    [
+     0.3,
+     2.3,
+     1080,
+     900,
+     0.7
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Même raturé, *ça suffit*"
+    ]
+   ],
+   "min": 2.4
+  },
+  {
+   "type": "app",
+   "id": "phrase",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/09-phrase-0.jpg"
+    },
+    {
+     "t": 1.0,
+     "image": "img/09-phrase-1.jpg"
+    },
+    {
+     "t": 1.52,
+     "image": "img/09-phrase-2.jpg"
+    },
+    {
+     "t": 2.04,
+     "image": "img/09-phrase-3.jpg"
+    },
+    {
+     "t": 2.56,
+     "image": "img/09-phrase-4.jpg"
+    },
+    {
+     "t": 3.08,
+     "image": "img/09-phrase-5.jpg"
+    },
+    {
+     "t": 3.6,
+     "image": "img/09-phrase-6.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     1110,
+     600,
+     0.4,
+     1
+    ],
+    [
+     0.7,
+     1.85,
+     1110,
+     800,
+     0.7
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "La photo, *puis la phrase*"
+    ],
+    [
+     3.9,
+     "Précise *ce qui ne bouge pas*"
+    ]
+   ],
+   "min": 6.8,
+   "souris": [
+    [
+     -1,
+     1000,
+     1080
+    ],
+    [
+     0.6,
+     900,
+     680,
+     1
+    ],
+    [
+     1.1,
+     1000,
+     1130
+    ],
+    [
+     5.4,
+     1000,
+     1130
+    ],
+    [
+     6.2,
+     1317,
+     854,
+     1
+    ]
+   ],
+   "cadres": [
+    {
+     "r": [
+      1097,
+      616,
+      229,
+      53
+     ],
+     "t": 4.0
+    },
+    {
+     "r": [
+      878,
+      663,
+      363,
+      53
+     ],
+     "t": 4.0
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "doute",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/09-change-0.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.85,
+     405,
+     560,
+     0.4,
+     1
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Un doute ? *Il demande*"
+    ]
+   ],
+   "min": 2.6,
+   "cadres": [
+    {
+     "r": [
+      138,
+      410,
+      534,
+      99
+     ],
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "type": "accelere",
+   "id": "accelere",
+   "code": [
+    "<div style=\"width:600px;min-height:1420px;background:#fff;color:#15233B;font",
+    "<div id=b0 style=\"display:flex;justify-content:space-between;align-items:cen",
+    "</div>",
+    "<div id=b1 style=\"padding:16px 32px 6px\">",
+    "<div style=\"font-size:78px;line-height:.93;font-weight:900;letter-spacing:-.",
+    "</div>",
+    "<div id=b2 style=\"padding:18px 32px 6px;display:grid;place-items:center\">",
+    "<svg viewBox=\"0 0 520 300\" width=520 height=300 style=\"display:block\">",
+    "<path d=\"M92 300V48a40 40 0 0 1 40-40h256a40 40 0 0 1 40 40v252z\" fill=\"#152",
+    "<path d=\"M106 300V50a28 28 0 0 1 28-28h252a28 28 0 0 1 28 28v250z\" fill=\"#ff",
+    "<rect x=222 y=32 width=76 height=14 rx=7 fill=\"#15233B\"/>",
+    "<g font-family=\"Archivo\" fill=\"#15233B\">",
+    "<text x=130 y=92 font-size=30 font-weight=900 letter-spacing=\"-1\">Aujourd’hu",
+    "<g transform=\"translate(0 112)\">",
+    "<rect x=126 y=0 width=268 height=52 rx=13 fill=\"#FFB98F\"/>",
+    "<circle cx=154 cy=26 r=15 fill=\"#15233B\" stroke=\"#15233B\" stroke-width=3 />",
+    "<path d=\"M147 26l5 6 10-12\" fill=none stroke=\"#fff\" stroke-width=4 stroke-li",
+    "<text x=182 y=34 font-size=24 font-weight=700>Lire 5 pages</text>",
+    "</g>",
+    "<g transform=\"translate(0 174)\">",
+    "<rect x=126 y=0 width=268 height=52 rx=13 fill=\"#FFB98F\"/>",
+    "<circle cx=154 cy=26 r=15 fill=\"#15233B\" stroke=\"#15233B\" stroke-width=3 />",
+    "<path d=\"M147 26l5 6 10-12\" fill=none stroke=\"#fff\" stroke-width=4 stroke-li",
+    "<text x=182 y=34 font-size=24 font-weight=700>Ranger 10 min</text>",
+    "</g>",
+    "<g transform=\"translate(0 236)\">",
+    "<rect x=126 y=0 width=268 height=52 rx=13 fill=\"#EEF2F7\"/>",
+    "<circle cx=154 cy=26 r=15 fill=\"#fff\" stroke=\"#15233B\" stroke-width=3 />",
+    "<text x=182 y=34 font-size=24 font-weight=700>Écrire 3 lignes</text>",
+    "</g>",
+    "</g>",
+    "</svg>",
+    "</div>",
+    "<div id=b3 style=\"padding:16px 32px 28px\">",
+    "<div id=bt style=\"background:#FF6A1F;color:#15233B;text-align:center;font-we",
+    "</div>",
+    "<div id=b4 style=\"padding:22px 32px 26px;background:#EEF2F7;color:#15233B\">",
+    "<div style=\"font-size:34px;font-weight:900;letter-spacing:-.04em;margin-bott",
+    "<div class=t0 style=\"display:flex;justify-content:space-between;font-size:27",
+    "</div>",
+    "<div class=t1 style=\"display:flex;justify-content:space-between;font-size:27",
+    "</div>",
+    "<div class=t2 style=\"display:flex;justify-content:space-between;font-size:27",
+    "</div>",
+    "<div class=t3 style=\"display:flex;justify-content:space-between;font-size:27",
+    "</div>",
+    "</div>",
+    "<div id=b5 style=\"padding:26px 32px 30px\">",
+    "<div style=\"font-size:34px;font-weight:900;letter-spacing:-.04em;margin-bott",
+    "<div style=\"display:grid;grid-template-columns:repeat(7,1fr);gap:10px;text-a",
+    "<div>",
+    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
+    "<path d=\"M20 6 9 17l-5-5\"/>",
+    "</svg>",
+    "</div>L</div>",
+    "<div>",
+    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
+    "<path d=\"M20 6 9 17l-5-5\"/>",
+    "</svg>",
+    "</div>M</div>",
+    "<div>",
+    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
+    "<path d=\"M20 6 9 17l-5-5\"/>",
+    "</svg>",
+    "</div>M</div>",
+    "<div>",
+    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
+    "<path d=\"M20 6 9 17l-5-5\"/>",
+    "</svg>",
+    "</div>J</div>",
+    "<div>",
+    "<svg width=36 height=36 viewBox=\"0 0 24 24\" fill=none stroke=\"#fff\" stroke-w",
+    "<path d=\"M20 6 9 17l-5-5\"/>",
+    "</svg>",
+    "</div>V</div>",
+    "<div>",
+    "</div>S</div>",
+    "<div>",
+    "</div>D</div>",
+    "</div>",
+    "</div>",
+    "</div>",
+    "</body>",
+    "</html>"
+   ],
+   "secondes": 148,
+   "etapes": [
+    [
+     0,
+     "Lit le croquis"
+    ],
+    [
+     0.1,
+     "Pose le titre et le dessin"
+    ],
+    [
+     0.42,
+     "Le bouton, *en orange*"
+    ],
+    [
+     0.55,
+     "Recopie les 4 tarifs"
+    ],
+    [
+     0.84,
+     "Les 7 jours"
+    ]
+   ],
+   "apercus": [
+    {
+     "t0": 0.08,
+     "t1": 0.9,
+     "image": "img/09-etroit-1.jpg",
+     "blocs": [
+      [
+       0,
+       0,
+       600,
+       77
+      ],
+      [
+       0,
+       77,
+       600,
+       167
+      ],
+      [
+       0,
+       244,
+       600,
+       324
+      ],
+      [
+       0,
+       568,
+       600,
+       127
+      ],
+      [
+       0,
+       768,
+       600,
+       75
+      ],
+      [
+       0,
+       843,
+       600,
+       59
+      ],
+      [
+       0,
+       902,
+       600,
+       59
+      ],
+      [
+       0,
+       961,
+       600,
+       59
+      ],
+      [
+       0,
+       1020,
+       600,
+       59
+      ],
+      [
+       0,
+       1006,
+       600,
+       209
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.75,
+     690,
+     440,
+     0.4,
+     1
+    ],
+    [
+     1.0,
+     1.66,
+     1275,
+     560,
+     0.5
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Il lit *ton dessin*"
+    ],
+    [
+     1.1,
+     "Bloc par bloc, *en accéléré*"
+    ]
+   ],
+   "min": 7.0
+  },
+  {
+   "type": "app",
+   "id": "change",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/09-change-0.jpg"
+    },
+    {
+     "t": 1.0,
+     "image": "img/09-change-1.jpg"
+    },
+    {
+     "t": 1.6,
+     "image": "img/09-change-2.jpg"
+    },
+    {
+     "t": 2.2,
+     "image": "img/09-change-3.jpg"
+    },
+    {
+     "t": 3.7,
+     "image": "img/09-change-4.jpg"
+    },
+    {
+     "t": 4.6,
+     "image": "img/09-change-5.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     1311,
+     570,
+     0.4,
+     1
+    ],
+    [
+     0.9,
+     1.8,
+     405,
+     930,
+     0.5
+    ],
+    [
+     3.9,
+     1.45,
+     1311,
+     570,
+     0.6
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Ta page est là"
+    ],
+    [
+     1.0,
+     "Demande *un changement*"
+    ],
+    [
+     4.6,
+     "Fond jaune, *tarifs en haut*"
+    ]
+   ],
+   "min": 7.2,
+   "souris": [
+    [
+     -1,
+     300,
+     1200
+    ],
+    [
+     3.4,
+     612,
+     934,
+     1
+    ]
+   ],
+   "cadres": [
+    {
+     "r": [
+      962,
+      369,
+      698,
+      366
+     ],
+     "t": 5.2
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "fin",
+   "titre": "Petit Pas",
+   "adresse": "page d’accueil",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/09-ligne-0.jpg"
+    },
+    {
+     "t": 1.1,
+     "image": "img/09-ligne-1.jpg"
+    },
+    {
+     "t": 2.2,
+     "image": "img/09-ligne-2.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     960,
+     570,
+     0.4,
+     1
+    ],
+    [
+     1.2,
+     1.5,
+     960,
+     600,
+     0.5
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Teste *le bouton*"
+    ],
+    [
+     3.0,
+     "Commente CROQUIS",
+     "appel"
+    ]
+   ],
+   "min": 5.0,
+   "souris": [
+    [
+     -1,
+     900,
+     1100
+    ],
+    [
+     1.0,
+     960,
+     735,
+     1
+    ],
+    [
+     1.7,
+     884,
+     428,
+     1
+    ],
+    [
+     2.2,
+     960,
+     558,
+     1
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "fait": "application et prix inventés",
+   "valeur": "0 €, 3 €, 4 €, 5 €, 8 €",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ]
+}

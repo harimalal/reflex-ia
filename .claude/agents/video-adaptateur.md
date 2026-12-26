@@ -25,5 +25,8 @@ Tu fais entrer un sujet dans un moule sans le forcer. Tu ne touches jamais à `m
 ## Rendu
 Chemins de `contenu.json` et de la planche, texte de la voix, faits à revérifier, ce dont tu doutes. Rien d'autre.
 
+## Univers des exemples
+Business en ligne, grand public : e-commerce, coaching, formation, solo-entrepreneur, créateur, SaaS, startup. Jamais artisan, chantier, commerce local.
+
 ## Interdits
 Chiffre inventé ; faux témoignage ; faux commentaires de personnes ; accroche que la vidéo ne tient pas ; nom de client ; santé. Pas de commit.

@@ -1,0 +1,337 @@
+{
+ "modele": "ecran-demo",
+ "theme": "papier",
+ "decor": "plein",
+ "musique": "calme",
+ "scenes": [
+  {
+   "id": "accroche",
+   "type": "capture",
+   "min": 2.4,
+   "titre": "Vélina · Paiement",
+   "adresse": "velina.exemple/paiement",
+   "heure": "ven. 16:42",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/05-bug.jpg"
+    }
+   ],
+   "notes": [
+    {
+     "texte": "« Ça marche pas » ne suffit pas",
+     "t": -1,
+     "y": 410,
+     "x": 90,
+     "w": 820,
+     "taille": 88
+    }
+   ],
+   "cadres": [],
+   "cam": [
+    1,
+    889,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquettes": [
+    [
+     0,
+     "Ta page bug ?"
+    ]
+   ]
+  },
+  {
+   "id": "bouton",
+   "type": "capture",
+   "min": 3.4,
+   "titre": "Vélina · Paiement",
+   "adresse": "velina.exemple/paiement",
+   "heure": "ven. 16:42",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/05-bug.jpg",
+     "clic": [
+      560,
+      882
+     ]
+    },
+    {
+     "t": 0.9,
+     "image": "img/05-bug-clic.jpg"
+    }
+   ],
+   "notes": [
+    {
+     "texte": "Tu dis :|« Ça marche pas »",
+     "t": 0.15,
+     "fin": 1.6,
+     "y": 560,
+     "x": 118,
+     "taille": 64,
+     "w": 755
+    },
+    {
+     "texte": "Dis :|« Le bouton Payer ne réagit pas »",
+     "t": 1.7,
+     "y": 560,
+     "x": 118,
+     "taille": 64,
+     "vert": true,
+     "w": 755
+    }
+   ],
+   "cadres": [
+    {
+     "r": [
+      78,
+      800,
+      776,
+      164
+     ],
+     "t": 1.7
+    }
+   ],
+   "cam": [
+    1.14,
+    1000,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquettes": [
+    [
+     0,
+     "1. Nomme ce que tu vois"
+    ]
+   ]
+  },
+  {
+   "id": "message",
+   "type": "capture",
+   "min": 3.2,
+   "titre": "Vélina · Paiement",
+   "adresse": "velina.exemple/paiement",
+   "heure": "ven. 16:42",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/05-bug.jpg"
+    }
+   ],
+   "notes": [
+    {
+     "texte": "Tu dis :|« Y a une erreur »",
+     "t": 0.15,
+     "fin": 1.3,
+     "y": 400,
+     "x": 118,
+     "taille": 64,
+     "w": 755
+    },
+    {
+     "texte": "Dis :|« Erreur : prix introuvable »",
+     "t": 1.4,
+     "y": 400,
+     "x": 118,
+     "taille": 64,
+     "vert": true,
+     "w": 755
+    }
+   ],
+   "cadres": [],
+   "cam": [
+    1.13,
+    760,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquettes": [
+    [
+     0,
+     "2. Recopie le message"
+    ]
+   ]
+  },
+  {
+   "id": "depuis",
+   "type": "capture",
+   "min": 4,
+   "titre": "Vélina · Paiement",
+   "adresse": "velina.exemple/paiement",
+   "heure": "ven. 16:42",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/05-avant.jpg",
+     "clic": [
+      700,
+      602
+     ]
+    },
+    {
+     "t": 1.3,
+     "image": "img/05-bug.jpg"
+    }
+   ],
+   "notes": [
+    {
+     "texte": "Tu dis :|« Hier, ça allait »",
+     "t": 0.15,
+     "fin": 1.9,
+     "y": 410,
+     "x": 118,
+     "taille": 64,
+     "w": 755
+    },
+    {
+     "texte": "Dis :|« Depuis que j’ai ajouté le code promo »",
+     "t": 2.0,
+     "y": 410,
+     "x": 118,
+     "taille": 64,
+     "vert": true,
+     "w": 755
+    }
+   ],
+   "cadres": [
+    {
+     "r": [
+      80,
+      541,
+      772,
+      116
+     ],
+     "t": 2.0
+    }
+   ],
+   "cam": [
+    1.14,
+    860,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquettes": [
+    [
+     0,
+     "3. Dis depuis quand"
+    ]
+   ]
+  },
+  {
+   "id": "demande",
+   "type": "demande",
+   "min": 5.6,
+   "dossier": "page-paiement",
+   "taille": 62,
+   "texte": "Le bouton Payer ne réagit pas. Message : « prix introuvable ». C’est depuis que j’ai ajouté le code promo. Corrige juste ça, puis teste et montre-moi.",
+   "conseil": "jamais « répare tout »",
+   "cam": [
+    1.02,
+    889,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquette": "4. Un seul bug à la fois"
+  },
+  {
+   "id": "resultat",
+   "type": "capture",
+   "min": 3.8,
+   "titre": "Vélina · Paiement",
+   "adresse": "velina.exemple/paiement",
+   "heure": "ven. 16:42",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/05-repare.jpg",
+     "clic": [
+      560,
+      882
+     ]
+    },
+    {
+     "t": 1.5,
+     "image": "img/05-paye.jpg"
+    }
+   ],
+   "notes": [
+    {
+     "texte": "Payer marche",
+     "t": 2.0,
+     "y": 410,
+     "x": 230,
+     "taille": 84,
+     "vert": true,
+     "w": 780
+    }
+   ],
+   "cadres": [],
+   "cam": [
+    1.02,
+    889,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquettes": [
+    [
+     0,
+     "5. Teste toi-même"
+    ]
+   ]
+  },
+  {
+   "id": "fin",
+   "type": "reponse",
+   "min": 3.8,
+   "titre": "À dire quand *ça bug*",
+   "lignes": [
+    {
+     "icone": "mouse-pointer-click",
+     "texte": "Le bouton ou la page"
+    },
+    {
+     "icone": "message-square-text",
+     "texte": "Le message exact"
+    },
+    {
+     "icone": "clock",
+     "texte": "Depuis quel changement"
+    },
+    {
+     "icone": "crosshair",
+     "texte": "Un seul bug à la fois"
+    }
+   ],
+   "cam": [
+    1.02,
+    889,
+    500,
+    0
+   ],
+   "apres": 0,
+   "etiquettes": [
+    [
+     0,
+     "Garde ces 4 infos",
+     true
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "fait": "Page de paiement Vélina, formation à 290 €, code LANCE20, total 232 €",
+   "valeur": "290 € / 232 €",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ],
+ "demo": true
+}

@@ -1,0 +1,535 @@
+{
+ "modele": "ecran-biais",
+ "theme": "papier",
+ "musique": "vif",
+ "scenes": [
+  {
+   "type": "app",
+   "id": "hook",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/04-historique.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     1110,
+     570
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Tu recolles *encore* ça ?"
+    ]
+   ],
+   "min": 2.6,
+   "cadres": [
+    {
+     "r": [
+      814,
+      84,
+      652,
+      192
+     ],
+     "t": 0.1
+    },
+    {
+     "r": [
+      814,
+      441,
+      652,
+      192
+     ],
+     "t": 0.55
+    },
+    {
+     "r": [
+      814,
+      798,
+      652,
+      192
+     ],
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "phrase",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/04-phrase-0.jpg"
+    },
+    {
+     "t": 0.9,
+     "image": "img/04-phrase-1.jpg"
+    },
+    {
+     "t": 1.35,
+     "image": "img/04-phrase-2.jpg"
+    },
+    {
+     "t": 1.8,
+     "image": "img/04-phrase-3.jpg"
+    },
+    {
+     "t": 2.25,
+     "image": "img/04-phrase-4.jpg"
+    },
+    {
+     "t": 2.7,
+     "image": "img/04-phrase-5.jpg"
+    },
+    {
+     "t": 3.15,
+     "image": "img/04-phrase-6.jpg"
+    },
+    {
+     "t": 3.6,
+     "image": "img/04-phrase-7.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     1110,
+     570,
+     0.4,
+     1
+    ],
+    [
+     0.7,
+     1.88,
+     1110,
+     900,
+     0.7
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Tape-la *une dernière fois*"
+    ],
+    [
+     3.9,
+     "La phrase *qui change tout*"
+    ]
+   ],
+   "min": 6.8,
+   "souris": [
+    [
+     -1,
+     1000,
+     1010
+    ],
+    [
+     0.6,
+     900,
+     760,
+     1
+    ],
+    [
+     1.1,
+     1000,
+     1080
+    ],
+    [
+     5.4,
+     1000,
+     1080
+    ],
+    [
+     6.2,
+     1317,
+     995,
+     1
+    ]
+   ],
+   "cadres": [
+    {
+     "r": [
+      876,
+      754,
+      246,
+      59
+     ],
+     "t": 4.0
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "fichier",
+   "titre": "newsletter-du-mardi",
+   "adresse": "SKILL.md",
+   "vues": [
+    {
+     "t": 0.0,
+     "image": "img/04-skill-0.jpg"
+    },
+    {
+     "t": 0.5,
+     "image": "img/04-skill-1.jpg"
+    },
+    {
+     "t": 1.0,
+     "image": "img/04-skill-2.jpg"
+    },
+    {
+     "t": 1.5,
+     "image": "img/04-skill-3.jpg"
+    },
+    {
+     "t": 2.0,
+     "image": "img/04-skill-4.jpg"
+    },
+    {
+     "t": 2.5,
+     "image": "img/04-skill-5.jpg"
+    },
+    {
+     "t": 3.0,
+     "image": "img/04-skill-6.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     930,
+     570,
+     0.4,
+     1
+    ],
+    [
+     4.5,
+     1.62,
+     935,
+     480,
+     0.7
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Claude *écrit ta méthode*"
+    ],
+    [
+     4.5,
+     "Cette ligne *la déclenche*"
+    ]
+   ],
+   "min": 7.2,
+   "cadres": [
+    {
+     "r": [
+      606,
+      196,
+      660,
+      192
+     ],
+     "t": 5.1
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "ajout",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/04-ajout.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     1110,
+     570,
+     0.4,
+     1
+    ],
+    [
+     0.5,
+     1.85,
+     1110,
+     640,
+     0.6
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Ajoute-le *une seule fois*"
+    ]
+   ],
+   "min": 2.6,
+   "souris": [
+    [
+     -1,
+     1000,
+     760
+    ],
+    [
+     1.6,
+     1287,
+     498,
+     1
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "id": "quatre",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/04-quatre-0.jpg"
+    },
+    {
+     "t": 0.9,
+     "image": "img/04-quatre-1.jpg"
+    },
+    {
+     "t": 1.4,
+     "image": "img/04-quatre-2.jpg"
+    },
+    {
+     "t": 1.9,
+     "image": "img/04-quatre-3.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     1110,
+     590,
+     0.4,
+     1
+    ],
+    [
+     0.5,
+     1.88,
+     1110,
+     700,
+     0.6
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Le mardi suivant : *4 mots*"
+    ]
+   ],
+   "min": 4.2,
+   "souris": [
+    [
+     -1,
+     1000,
+     900
+    ],
+    [
+     3.5,
+     1317,
+     666,
+     1
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "id": "resultat",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/04-resultat-0.jpg"
+    },
+    {
+     "t": 1.9,
+     "image": "img/04-resultat-1.jpg"
+    },
+    {
+     "t": 2.4,
+     "image": "img/04-resultat-2.jpg"
+    },
+    {
+     "t": 2.9,
+     "image": "img/04-resultat-3.jpg"
+    },
+    {
+     "t": 3.4,
+     "image": "img/04-resultat-4.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     675,
+     570,
+     0.4,
+     1
+    ],
+    [
+     1.5,
+     1.45,
+     1471,
+     570,
+     0.6
+    ],
+    [
+     4.1,
+     1.75,
+     1466,
+     740,
+     0.6
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Il reconnaît *le travail*"
+    ],
+    [
+     1.6,
+     "Ta méthode, *toute seule*"
+    ]
+   ],
+   "min": 6.6,
+   "cadres": [
+    {
+     "r": [
+      322,
+      245,
+      447,
+      68
+     ],
+     "t": 0.4,
+     "fin": 1.5
+    },
+    {
+     "r": [
+      1161,
+      399,
+      610,
+      161
+     ],
+     "t": 4.5,
+     "vert": 1
+    },
+    {
+     "r": [
+      1161,
+      572,
+      610,
+      127
+     ],
+     "t": 4.85,
+     "vert": 1
+    },
+    {
+     "r": [
+      1161,
+      711,
+      610,
+      127
+     ],
+     "t": 5.2,
+     "vert": 1
+    },
+    {
+     "r": [
+      1161,
+      851,
+      610,
+      93
+     ],
+     "t": 5.55,
+     "vert": 1
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "fin",
+   "titre": "Newsletters",
+   "adresse": "notes et newsletter",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/04-verif.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     632,
+     570,
+     0.4,
+     1
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Vérifie *les chiffres*"
+    ],
+    [
+     2.4,
+     "Commente SKILL",
+     "appel"
+    ]
+   ],
+   "min": 4.6,
+   "cadres": [
+    {
+     "r": [
+      330,
+      168,
+      265,
+      57
+     ],
+     "t": 0.5,
+     "vert": 1
+    },
+    {
+     "r": [
+      340,
+      687,
+      570,
+      161
+     ],
+     "t": 1.1,
+     "vert": 1
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "fait": "newsletter, notes et prix inventés",
+   "valeur": "450 €",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ]
+}

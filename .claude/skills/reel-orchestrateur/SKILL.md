@@ -38,7 +38,8 @@ Un réalisateur peut tenir lui-même les étapes 3 à 6 d'un reel, en lisant la 
 
 ## Règles qui ne bougent pas
 - Aucune donnée inventée ; chaque chiffre a sa source datée dans `FAITS.md`. Exemple fictif = signalé à l'écran.
-- Public : indépendants, petites entreprises, bâtisseurs IA non développeurs.
+- Public : entrepreneurs en ligne, solos, startups, bâtisseurs IA non développeurs.
+- **Univers des exemples (Hari, 26/12)** : business en ligne, grand public et intemporel (e-commerce, coaching, formation en ligne, solo-entrepreneur, créateur, SaaS, startup). Jamais artisan, chantier, commerce de quartier ou métier manuel. Le cas se reconnaît en une seconde.
 - Voix Sadachbia en une prise (`tts-sadachbia.py`), 1080×1920, −14 LUFS, sous-titres lisibles sans le son.
 - Refusés par Hari : même écran d'un plan à l'autre, visuel trop vide, hook qui n'arrête pas le pouce, badges flottants, halos, fonds sombres, captures collées sans mise en scène, objets « jouet » bâclés.
 - Argent : Google TTS et images Google au modèle le moins cher, dans le plafond écrit au brief ; tout autre crédit (vidIQ, Picsart) demande l'accord de Hari. Clés jamais affichées.

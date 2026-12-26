@@ -1,0 +1,648 @@
+{
+ "modele": "ecran-biais",
+ "theme": "papier",
+ "musique": "vif",
+ "scenes": [
+  {
+   "type": "app",
+   "id": "hook",
+   "titre": "Mes documents",
+   "adresse": "Cap Limpide",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/08-avant.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     965,
+     570
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "3 documents, *3 styles*"
+    ]
+   ],
+   "min": 2.6
+  },
+  {
+   "type": "app",
+   "id": "charte",
+   "titre": "ma-charte.pdf",
+   "adresse": "Cap Limpide",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/08-charte.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     960,
+     570,
+     0.4,
+     1
+    ],
+    [
+     1.0,
+     1.52,
+     962,
+     600,
+     0.7
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Ta charte tient *sur une page*"
+    ]
+   ],
+   "min": 3.2
+  },
+  {
+   "type": "app",
+   "id": "phrase",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/08-phrase-0.jpg"
+    },
+    {
+     "t": 1.0,
+     "image": "img/08-phrase-1.jpg"
+    },
+    {
+     "t": 1.48,
+     "image": "img/08-phrase-2.jpg"
+    },
+    {
+     "t": 1.96,
+     "image": "img/08-phrase-3.jpg"
+    },
+    {
+     "t": 2.44,
+     "image": "img/08-phrase-4.jpg"
+    },
+    {
+     "t": 2.92,
+     "image": "img/08-phrase-5.jpg"
+    },
+    {
+     "t": 3.4,
+     "image": "img/08-phrase-6.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     1110,
+     600,
+     0.4,
+     1
+    ],
+    [
+     0.7,
+     1.75,
+     1110,
+     860,
+     0.7
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "La charte et les *3 fichiers*"
+    ],
+    [
+     3.7,
+     "La limite *à écrire*"
+    ]
+   ],
+   "min": 6.6,
+   "souris": [
+    [
+     -1,
+     1000,
+     1010
+    ],
+    [
+     0.6,
+     900,
+     770,
+     1
+    ],
+    [
+     1.1,
+     1000,
+     1120
+    ],
+    [
+     5.2,
+     1000,
+     1120
+    ],
+    [
+     6.0,
+     1317,
+     943,
+     1
+    ]
+   ],
+   "cadres": [
+    {
+     "r": [
+      1008,
+      798,
+      288,
+      53
+     ],
+     "t": 3.8
+    },
+    {
+     "r": [
+      879,
+      845,
+      263,
+      53
+     ],
+     "t": 3.8
+    }
+   ]
+  },
+  {
+   "type": "accelere",
+   "id": "accelere",
+   "code": [
+    "<div id=x style=\"position:absolute;left:20px;top:20px\">",
+    "<div style=\"width:560px;height:792px;overflow:hidden;position:relative;backg",
+    "<div style=\"transform:scale(0.8);transform-origin:0 0;width:700px\">",
+    "<div class=d style=\"width:700px;height:990px;background:#fff;font-family:Wor",
+    "<div style=\"height:18px;background:#1D4B3C\">",
+    "</div>",
+    "<div style=\"padding:44px 58px\">",
+    "<div style=\"display:flex;align-items:center;gap:17.759999999999998px;font-fa",
+    "<svg width=74 height=74 viewBox=\"0 0 60 60\" style=\"display:block;flex:none\">",
+    "<circle cx=30 cy=30 r=29 fill=\"#1D4B3C\"/>",
+    "<path d=\"M16 41L30 15L44 41L30 34Z\" fill=\"#fff\"/>",
+    "<path d=\"M15 48h30\" stroke=\"#F4C93E\" stroke-width=\"4\" stroke-linecap=\"round\"",
+    "</svg>Cap Limpide</div>",
+    "<div style=\"display:flex;justify-content:space-between;align-items:flex-end;",
+    "<div style=\"font:700 44px/1 Brico;white-space:nowrap;letter-spacing:-.04em;c",
+    "<div style=\"text-align:right;line-height:1.4;font-weight:500\">Léa Marchetti<",
+    "</div>",
+    "<div style=\"margin-top:44px;border-radius:14px;overflow:hidden;border:2px so",
+    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;background",
+    "<span style=\"text-align:left\">Ce que tu reçois</span>",
+    "<span style=\"text-align:right\">Qté</span>",
+    "<span style=\"text-align:right\">Prix</span>",
+    "<span style=\"text-align:right\">Total</span>",
+    "</div>",
+    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;padding:17",
+    "<span style=\"text-align:left;font-weight:500\">Séances en visio</span>",
+    "<span style=\"text-align:right;font-weight:500\">6</span>",
+    "</div>",
+    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;padding:17",
+    "<span style=\"text-align:left;font-weight:500\">Audit de ta page de vente</spa",
+    "<span style=\"text-align:right;font-weight:500\">1</span>",
+    "</div>",
+    "<div style=\"display:grid;grid-template-columns:1fr 60px 80px 90px;padding:17",
+    "<span style=\"text-align:left;font-weight:500\">Messages prêts à envoyer</span",
+    "<span style=\"text-align:right;font-weight:500\">1</span>",
+    "</div>",
+    "</div>",
+    "<div style=\"margin:24px 0 0 auto;width:300px;background:#F4C93E;border-radiu",
+    "<span>Total</span>",
+    "</div>",
+    "<div style=\"margin-top:44px;line-height:1.45;font-weight:500\">Valable 30 jou",
+    "<div style=\"margin-top:32px;border-bottom:2px solid #1D4B3C;width:300px;heig",
+    "</div>",
+    "<div style=\"position:absolute;left:0;right:0;bottom:0;padding:20px 58px;back",
+    "</div>",
+    "</div>",
+    "</div>",
+    "</div>",
+    "<div style=\"position:absolute;left:20px;top:836px\">",
+    "<div style=\"width:560px;height:379.20000000000005px;overflow:hidden;position",
+    "<div style=\"transform:scale(0.8);transform-origin:0 0;width:700px\">",
+    "<div class=d style=\"width:700px;height:474px;background:#fff;font-family:Wor",
+    "<div style=\"background:#1D4B3C;padding:18px 34px\">",
+    "<div style=\"display:flex;align-items:center;gap:14px;font:700 30px Brico;let",
+    "<svg width=54 height=54 viewBox=\"0 0 60 60\" style=\"display:block;flex:none\">",
+    "<circle cx=30 cy=30 r=29 fill=\"#1D4B3C\" stroke=\"#fff\" stroke-width=\"1.5\" />",
+    "<path d=\"M16 41L30 15L44 41L30 34Z\" fill=\"#fff\"/>",
+    "<path d=\"M15 48h30\" stroke=\"#F4C93E\" stroke-width=\"4\" stroke-linecap=\"round\"",
+    "</svg>Cap Limpide</div>",
+    "</div>",
+    "<div style=\"padding:26px 34px\">",
+    "<p style=\"margin-bottom:14px;font:700 30px Brico;color:#1D4B3C\">Une offre cl",
+    "<p style=\"margin-bottom:14px;\">Un programme en ligne pour les solos qui ne s",
+    "<p style=\"margin-bottom:14px;\">Chaque semaine : une vidéo, un exercice, une ",
+    "<div style=\"display:inline-block;background:#F4C93E;color:#22231F;border-rad",
+    "</div>",
+    "</div>",
+    "</div>",
+    "</div>",
+    "</div>",
+    "<div style=\"position:absolute;left:20px;top:1240px;width:560px;background:#f",
+    "</body>",
+    "</html>"
+   ],
+   "secondes": 196,
+   "etapes": [
+    [
+     0,
+     "Lit la charte"
+    ],
+    [
+     0.12,
+     "Refait la proposition"
+    ],
+    [
+     0.36,
+     "Refait la page de vente"
+    ],
+    [
+     0.56,
+     "Refait le post"
+    ],
+    [
+     0.84,
+     "Compare chaque mot et chaque prix"
+    ]
+   ],
+   "apercus": [
+    {
+     "t0": 0.1,
+     "t1": 0.5,
+     "image": "img/08-etroit-1.jpg",
+     "blocs": [
+      [
+       20,
+       20,
+       560,
+       150
+      ],
+      [
+       20,
+       170,
+       560,
+       120
+      ],
+      [
+       20,
+       290,
+       560,
+       240
+      ],
+      [
+       20,
+       530,
+       560,
+       282
+      ],
+      [
+       20,
+       836,
+       560,
+       100
+      ],
+      [
+       20,
+       936,
+       560,
+       279
+      ],
+      [
+       20,
+       1240,
+       560,
+       90
+      ]
+     ]
+    },
+    {
+     "t0": 0.54,
+     "t1": 0.84,
+     "image": "img/08-etroit-2.jpg",
+     "blocs": [
+      [
+       20,
+       20,
+       560,
+       100
+      ],
+      [
+       20,
+       120,
+       560,
+       220
+      ],
+      [
+       20,
+       340,
+       560,
+       130
+      ],
+      [
+       20,
+       470,
+       560,
+       342
+      ],
+      [
+       20,
+       836,
+       560,
+       86
+      ],
+      [
+       20,
+       936,
+       560,
+       86
+      ],
+      [
+       20,
+       1036,
+       560,
+       100
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.75,
+     690,
+     440,
+     0.4,
+     1
+    ],
+    [
+     1.3,
+     1.66,
+     1275,
+     560,
+     0.5
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Il lit, *puis il refait*"
+    ],
+    [
+     1.4,
+     "Bloc par bloc, *en accéléré*"
+    ]
+   ],
+   "min": 7.4
+  },
+  {
+   "type": "app",
+   "id": "apres",
+   "titre": "Mes documents",
+   "adresse": "Cap Limpide",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/08-avant.jpg"
+    },
+    {
+     "t": 0.7,
+     "image": "img/08-apres.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     962,
+     570,
+     0.4,
+     1
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Avant"
+    ],
+    [
+     0.7,
+     "Après : *une seule marque*"
+    ]
+   ],
+   "min": 3.6
+  },
+  {
+   "type": "app",
+   "id": "demande",
+   "titre": "Claude",
+   "adresse": "claude.ai",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/08-change-0.jpg"
+    },
+    {
+     "t": 0.7,
+     "image": "img/08-change-1.jpg"
+    },
+    {
+     "t": 1.3,
+     "image": "img/08-change-2.jpg"
+    },
+    {
+     "t": 1.9,
+     "image": "img/08-change-3.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.5,
+     1110,
+     600,
+     0.4,
+     1
+    ],
+    [
+     0.4,
+     1.85,
+     1110,
+     740,
+     0.6
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Change *une* couleur"
+    ]
+   ],
+   "min": 3.6,
+   "souris": [
+    [
+     -1,
+     1000,
+     960
+    ],
+    [
+     3.0,
+     1317,
+     828,
+     1
+    ]
+   ]
+  },
+  {
+   "type": "app",
+   "id": "suit",
+   "titre": "Mes documents",
+   "adresse": "Cap Limpide",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/08-apres.jpg"
+    },
+    {
+     "t": 0.6,
+     "image": "img/08-bascule-1.jpg"
+    },
+    {
+     "t": 1.2,
+     "image": "img/08-bascule-2.jpg"
+    },
+    {
+     "t": 1.8,
+     "image": "img/08-framboise.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     965,
+     570,
+     0.4,
+     1
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Tout *suit*"
+    ]
+   ],
+   "min": 3.6,
+   "cadres": [
+    {
+     "r": [
+      604,
+      56,
+      357,
+      500
+     ],
+     "t": 0.6,
+     "fin": 1.2
+    },
+    {
+     "r": [
+      604,
+      610,
+      722,
+      493
+     ],
+     "t": 1.2,
+     "fin": 1.8
+    },
+    {
+     "r": [
+      969,
+      56,
+      357,
+      500
+     ],
+     "t": 1.8,
+     "fin": 2.6
+    }
+   ]
+  },
+  {
+   "type": "app",
+   "id": "fin",
+   "titre": "Avant et après",
+   "adresse": "proposition.docx",
+   "vues": [
+    {
+     "t": 0,
+     "image": "img/08-verif.jpg"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.45,
+     942,
+     570,
+     0.4,
+     1
+    ]
+   ],
+   "etiquettes": [
+    [
+     0,
+     "Aucun prix *n’a bougé*"
+    ],
+    [
+     2.4,
+     "Commente CHARTE",
+     "appel"
+    ]
+   ],
+   "min": 4.6,
+   "cadres": [
+    {
+     "r": [
+      1194,
+      465,
+      96,
+      59
+     ],
+     "t": 0.5,
+     "vert": 1
+    },
+    {
+     "r": [
+      1155,
+      1112,
+      111,
+      66
+     ],
+     "t": 1.1,
+     "vert": 1
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "fait": "entreprise, prix et documents inventés",
+   "valeur": "700 €, 540 €, 120 €, 40 €, 90 €, 290 €",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "modele": "schema-vivant",
+ "theme": "ciel",
+ "forme": "rails",
+ "demo": true,
+ "musique": "calme",
+ "duree": 8,
+ "surtitre": "Vendredi, 16 h",
+ "titre": "Ta semaine *sur une page*",
+ "sous_titre": "_« Chaque vendredi, fais mon bilan : une page, 4 cases. »_",
+ "moyeu": "claude",
+ "lignes": [
+  {
+   "icone": "stripe",
+   "titre": "Les ventes",
+   "cases": [
+    "Paiement",
+    "Offre",
+    "Remboursé ?",
+    "Ventes"
+   ],
+   "exemple": [
+    "Léa, mardi",
+    "formation, 290 €",
+    "non",
+    "Léa : + 290 €"
+   ]
+  },
+  {
+   "icone": "users",
+   "titre": "Les abonnés",
+   "cases": [
+    "Inscription",
+    "Venu d’où ?",
+    "Bienvenue",
+    "Abonnés"
+   ],
+   "exemple": [
+    "Hugo, jeudi",
+    "post de mardi",
+    "mail ouvert",
+    "Hugo : + 1"
+   ]
+  },
+  {
+   "icone": "gmail",
+   "titre": "Les messages clients",
+   "cases": [
+    "Reçu",
+    "Répondu ?",
+    "Depuis",
+    "À répondre"
+   ],
+   "exemple": [
+    "Inès, accès au cours",
+    "pas encore",
+    "2 jours",
+    "Inès : à répondre"
+   ]
+  },
+  {
+   "icone": "agenda",
+   "titre": "La semaine d’après",
+   "cases": [
+    "Premier appel",
+    "Avec qui ?",
+    "À préparer",
+    "Lundi matin"
+   ],
+   "exemple": [
+    "appel découverte",
+    "Karim",
+    "ses 3 questions",
+    "9 h 30, Karim"
+   ]
+  },
+  {
+   "icone": "file-text",
+   "titre": "*Ton bilan*, à relire",
+   "cases": [
+    "Ventes :|1 740 €",
+    "Abonnés :|+ 38",
+    "À répondre :|Inès",
+    "Lundi :|9 h 30, Karim"
+   ],
+   "exemple": [
+    "Léa, comptée",
+    "Hugo, compté",
+    "tu réponds ?",
+    "bon week-end"
+   ]
+  }
+ ],
+ "cta": {
+  "icone": "bookmark",
+  "texte": "Enregistre pour vendredi"
+ },
+ "sources": [
+  {
+   "fait": "Semaine d’exemple d’une formation en ligne : 6 ventes à 290 € = 1 740 €, + 38 abonnés, 2 jours sans réponse, appel lundi 9 h 30, bilan à 16 h, 4 cases",
+   "valeur": "290 € ; 1 740 € ; 6 ; 38 ; 1 ; 2 ; 3 ; 9 h 30 ; 16 h ; 4",
+   "url": "exemple fictif",
+   "date": "2026-12-26"
+  }
+ ]
+}
