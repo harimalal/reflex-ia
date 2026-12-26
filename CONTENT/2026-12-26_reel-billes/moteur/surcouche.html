@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Rubik;font-weight:700;src:url(polices/rubik-700.ttf)}@font-face{font-family:Rubik;font-weight:600;src:url(polices/rubik-600.ttf)}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Rubik}
+#st,#mn{position:absolute;left:0;width:1080px;text-align:center;white-space:nowrap}#st{top:1486px;transform:translateY(-50%)}#mn{top:1567px;transform:translateY(-50%)}
+#st span{display:inline-block;background:#FFF9F0;color:#2B1238;font-weight:700;font-size:47px;line-height:1;padding:16px 30px 18px;border-radius:30px;box-shadow:0 10px 26px rgba(43,18,56,.20)}#st b{color:#E03C06;font-weight:700}
+#mn span{display:inline-block;background:#2B1238;color:#FFF9F0;font-weight:600;font-size:43px;line-height:1;padding:8px 24px 11px;border-radius:20px}
+</style><div id="st"></div><div id="mn"></div><script>
+window.st_=(s,y)=>{st.style.top=y+'px';mn.innerHTML='';st.innerHTML='<span>'+s.replace(/\*(.+?)\*/g,'<b>$1</b>')+'</span>';return st.firstChild.getBoundingClientRect().toJSON()}
+window.mn_=s=>{st.innerHTML='';mn.innerHTML='<span>'+s+'</span>';return mn.firstChild.getBoundingClientRect().toJSON()}
+</script>

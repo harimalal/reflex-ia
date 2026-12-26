@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le calculateur de billes : Zapier, Make ou n8n</title>
+<style>
+:root{--encre:#2B1238;--doux:#6B5876;--fond:#FFF6EA;--carte:#fff;--trait:#EADFD3;--z:#D93A08;--n:#C4124E;--m:#5A1FD6}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 18px 72px}h1{font-size:clamp(30px,6vw,46px);line-height:1.08;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}h2{font-size:25px;margin:52px 0 10px;letter-spacing:-.01em}
+.chapo{font-size:19px;color:var(--doux);max-width:60ch;margin:0}
+.panneau{background:var(--carte);border:1px solid var(--trait);border-radius:18px;padding:22px;margin-top:26px}
+.champs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}label{display:block;font-weight:600;font-size:15px}label small{display:block;font-weight:400;color:var(--doux)}
+input,select{width:100%;margin-top:6px;font:inherit;padding:10px 12px;border:1.5px solid #CDBFB2;border-radius:10px;background:#fff;color:inherit}input:focus-visible,select:focus-visible{outline:3px solid #FFB98A;border-color:var(--z)}
+.res{display:grid;gap:14px;margin-top:22px}.o{display:grid;grid-template-columns:120px 1fr;gap:4px 16px;align-items:center;border-top:1px solid var(--trait);padding-top:14px}.o b{font-size:18px}.o p{grid-column:2;margin:0;font-size:15px;color:var(--doux)}
+.barre{height:26px;background:#F5ECE2;border-radius:13px;position:relative}.barre i{display:block;height:100%;border-radius:13px;min-width:13px;transition:width .25s}.v{font-variant-numeric:tabular-nums;font-weight:700}
+#verdict{margin-top:20px;padding:15px 18px;border-radius:12px;background:#FFE6D0;font-weight:600}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:640px;font-size:15.5px;background:var(--carte)}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--trait);vertical-align:top}th{font-size:14px;color:var(--doux);font-weight:600}td{font-variant-numeric:tabular-nums}
+ul{padding-left:20px}li{margin:7px 0}a{color:var(--m)}footer{margin-top:48px;font-size:14.5px;color:var(--doux)}
+@media(max-width:520px){.o{grid-template-columns:1fr}.o p{grid-column:1}}@media(prefers-reduced-motion:reduce){.barre i{transition:none}}
+</style></head><body><main>
+<h1>Combien de billes pour ton dollar ?</h1>
+<p class="chapo">Une bille, c'est une automatisation complète, du déclencheur à la dernière action. Décris la tienne : le calcul se fait tout seul.</p>
+<div class="panneau"><div class="champs">
+<label>Actions par passage<small>sans compter le déclencheur</small><input id="a" type="number" min="1" max="100" value="3"></label>
+<label>Passages par mois<small>combien de fois ça se lance</small><input id="p" type="number" min="1" max="1000000" value="500"></label>
+<label>Paiement<small>à l'année ou au mois</small><select id="f"><option value="an">À l'année</option><option value="mois">Au mois</option></select></label>
+</div><div class="res" id="res"></div><div id="verdict" role="status"></div></div>
+<h2>Trois exemples déjà calculés</h2><p>Forfaits d'entrée payés à l'année.</p><div class="t"><table id="ex"></table></div>
+<h2>Ce que chacun compte</h2>
+<ul><li><b>Zapier</b> compte chaque action réussie. Le déclencheur est gratuit.</li><li><b>Make</b> compte chaque étape, déclencheur compris. S'il vérifie toutes les 15 minutes au lieu d'être prévenu, il dépense environ 2 880 crédits par mois rien qu'à regarder.</li><li><b>n8n Cloud</b> compte un passage entier, qu'il ait 2 ou 40 étapes.</li><li><b>n8n chez toi</b> ne compte rien. Tu paies le serveur, tu installes, tu mets à jour, tu répares.</li></ul>
+<h2>Avant de payer</h2>
+<ul><li>L'offre gratuite de Make donne 1 000 crédits par mois : 250 passages d'une chaîne à 3 actions, pour zéro.</li><li>Payé à l'année et jusqu'à 6 actions, Make donne plus de billes que n8n Cloud. À partir de 7, c'est l'inverse.</li><li>Une étape d'IA ou une boucle sur 500 lignes fait grimper le compteur de Zapier et de Make. Teste une semaine avant de choisir.</li></ul>
+<footer><b>Prix relevés le 26 décembre 2026.</b> Zapier Professional : 19,99 $ par mois à l'année, 29,99 $ au mois, 750 tâches. Make Core : 12 $ ou 16 $, 10 000 crédits. n8n Cloud Starter : 20 € ou 24 €, 2 500 exécutions. 1 € = 1,0704 $ (BCE, 18 décembre 2026). Vérifie toujours la page officielle : <a href="https://zapier.com/pricing">Zapier</a>, <a href="https://www.make.com/en/pricing">Make</a>, <a href="https://n8n.io/pricing/">n8n</a>. Au-delà d'un forfait, le calcul multiplie le forfait d'entrée ; le palier supérieur de chaque outil peut revenir moins cher.</footer>
+</main><script>
+const EUR=1.0704,O=[{n:'Zapier',c:'var(--z)',an:19.99,mois:29.99,u:750,k:a=>a,un:'tâches'},{n:'n8n Cloud',c:'var(--n)',an:20*EUR,mois:24*EUR,u:2500,k:a=>1,un:'exécution'},{n:'Make',c:'var(--m)',an:12,mois:16,u:10000,k:a=>a+1,un:'crédits'}];
+const nf=x=>x.toLocaleString('fr-FR',{maximumFractionDigits:0}),px=x=>x.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' $',$=i=>document.getElementById(i);
+const calc=(o,a,f)=>o.u/o.k(a)/o[f],bi=x=>x<1?'moins de 1':nf(Math.floor(x));
+function maj(){const a=Math.max(1,Math.floor(+$('a').value)||1),p=Math.max(1,Math.floor(+$('p').value)||1),f=$('f').value,R=O.map(o=>({o,b:calc(o,a,f),q:Math.ceil(p*o.k(a)/o.u)})),M=Math.max(...R.map(r=>r.b));
+$('res').innerHTML=R.map(({o,b,q})=>`<div class="o"><b>${o.n}</b><div class="barre"><i style="width:${Math.max(2,b/M*100)}%;background:${o.c}"></i></div><p><span class="v">${bi(b)} bille${b>=2?'s':''}</span> par dollar · ${o.k(a)} ${o.k(a)>1?o.un:o.un.replace(/s$/,'')} par passage · pour ${nf(p)} passages : ${q} forfait${q>1?'s':''}, soit ${px(q*o[f])} par mois</p></div>`).join('');
+const m=[...R].sort((x,y)=>x.q*x.o[f]-y.q*y.o[f])[0];$('verdict').textContent=`Pour ton volume, le moins cher des trois est ${m.o.n} : ${px(m.q*m.o[f])} par mois.`}
+['a','p','f'].forEach(i=>$(i).addEventListener('input',maj));maj();
+$('ex').innerHTML='<tr><th>Automatisation</th><th>Zapier</th><th>n8n Cloud</th><th>Make</th></tr>'+[['Formulaire → tableau → mail → message à l\'équipe',3],['Nouvelle vente → message à l\'équipe',1],['Commande → facture, stock, suivi, relance… 10 actions',10]].map(([t,a])=>`<tr><td>${t}</td>`+O.map(o=>`<td>${bi(calc(o,a,'an'))} / dollar</td>`).join('')+'</tr>').join('');
+</script></body></html>
