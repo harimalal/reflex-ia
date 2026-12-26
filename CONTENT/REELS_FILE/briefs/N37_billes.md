@@ -1,0 +1,15 @@
+# N°37 « Les billes » — dossier `CONTENT/2026-12-26_reel-billes/`
+
+- **Gisement** : comparatif du site. `src/content/blog/blog_2026-08-15_n8n-vs-zapier-vs-make-guide-complet-2026.md` et `blog_2026-08-07_make-vs-n8n…`.
+- **Format prouvé** : simulation physique, comme la série « One Dart Through [ville] » (630 000 vues en 9 jours) : on lance, on regarde, la chute est physique. On reprend la mécanique, rien d'autre.
+- **Idée** : « 1 dollar d'automatisation, ça fait combien de billes ? » Une bille = une unité facturée. Chaque outil a son bocal. On lâche. Zapier en reçoit quelques-unes, le suivant davantage, le dernier déborde et noie l'écran.
+- **Style** : studio photo lumineux, couleur franche, billes de verre ou de laque très belles, vrais bocaux en verre, lumière douce, ombres de contact, profondeur de champ. Référence mentale : film publicitaire « satisfaisant », pas démo three.js. C'est là que tout se joue : des matériaux et une lumière crédibles (carte d'environnement, reflets, réfraction ou bon simulacre, anticrénelage), sinon Hari dira « jouet ».
+- **Physique vraie** : moteur de corps rigides (rapier3d-compat ou cannon-es, npm est joignable), simulation calculée une fois et enregistrée (positions par image), puis rendu. Le nombre de billes affiché = le nombre réellement lâché.
+- **Son** : chaque choc utile fait un tintement de verre ou de laque (déclenché par les contacts de la simulation), pluie qui gronde au débordement. Un peu d'air entre les phrases pour l'écouter. Voix courte : c'est la simulation qui parle.
+
+## Honnêteté du calcul (le point le plus important)
+Prix relevés dans l'article, à revérifier avec deux sources : Zapier Professional 19,99 $/mois pour 750 tâches (engagement annuel) ; Make Core 9 $/mois pour 10 000 crédits (une source tierce donne 12 à 16 $) ; n8n Cloud Starter 20 €/mois en annuel ou 24 € en mensuel pour 2 500 exécutions ; n8n installé chez soi : exécutions illimitées, serveur à 5–7 €/mois.
+**Les unités ne sont pas les mêmes** : Zapier compte chaque action, Make chaque étape, n8n une exécution entière quel que soit le nombre d'étapes. Un simple « tâches par dollar » tromperait. Choisis donc un **scénario concret identique** (par exemple : un formulaire reçu → une ligne dans un tableau → un mail → un message à l'équipe) et calcule combien de fois 1 dollar le fait tourner chez chacun : une bille = un scénario entier. Écris le calcul complet dans `FAITS.md`, y compris ce que chaque outil compte ou ne compte pas (le déclencheur chez Zapier, l'interrogation périodique chez Make), et adapte les quantités, l'ordre et la chute au résultat vrai. Euros et dollars : ne les mélange pas sans le dire. Mention à l'écran courte et lisible : scénario, offre, date.
+La chute doit être vraie et utile : gratuit en exécutions ne veut pas dire gratuit, il faut l'installer et l'entretenir. Finir par « lequel est pour toi ».
+- **Mot-clé** : BILLES. **Ressource** : le tableau du coût réel pour 3 scénarios, avec un calculateur simple (page HTML autonome).
+- **Images payantes** : aucune.
