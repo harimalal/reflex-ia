@@ -1,0 +1,7 @@
+coupe candidate 9.59 s : Vendredi 16h. T'as gagné combien ?
+consigne de style coupée : 9.59 s retirées
+phrases générées cette fois (appels facturés) : 1 / 1 · durée de parole cumulée : 15.2 s
+extrait 0.10 15.17 s  Vendredi seize heures. Tu as gagné combien ? La réponse est là, mais éparpillée. Paiements, abonnés, messages, agenda. Donne ces quatre fichiers à Claude et demande ton bilan sur une page. Ajoute surtout, dis-moi ce qui te paraît bizarre. Commande bilan, je t'envoie la phrase.   [TEXTE DIFFÉRENT]
+À VÉRIFIER extrait | attendu : Vendredi, seize heures. T'as gagné combien ? La réponse est là, mais éparpillée : paiements, abonnés, messages, agenda. Donne ces quatre fichiers à Claude, et demande ton bilan sur une page. Ajoute surtout : dis-moi ce qui te paraît bizarre. Commente BILAN, je t'envoie la phrase. | entendu : Vendredi seize heures. Tu as gagné combien ? La réponse est là, mais éparpillée. Paiements, abonnés, messages, agenda. Donne ces quatre fichiers à Claude et demande ton bilan sur une page. Ajoute surtout, dis-moi ce qui te paraît bizarre. Commande bilan, je t'envoie la phrase.
+Coupe mal placée : ajoute "force_end": {"<id de la phrase d’avant>": <seconde>} dans le contenu, puis relance (aucun nouvel appel de voix).
+durées {'extrait': 15.173} · total 15.2 s
