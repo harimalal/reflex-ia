@@ -29,3 +29,5 @@ Communs : `id`, `etiquette` ou `etiquettes: [[s, texte, "rouge"|"appel"?]]`, `ca
 5. Planche serrée, corriger les cadrages, voix, vidéo, `controle-reel.sh`.
 
 Commandes, voix, thèmes : skill `video-moteur`.
+
+**Changement de scène = coupe franche.** Jamais de fondu depuis le blanc : même deux images blanches se voient comme un bug (critique du 26/12/2026).

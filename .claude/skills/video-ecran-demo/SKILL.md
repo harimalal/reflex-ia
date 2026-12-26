@@ -32,3 +32,5 @@ Communs : `id`, `etiquette` (28 signes) ou `etiquettes: [[seconde, texte, appel?
 - Rien d'important sous y = 1500 (sous-titres).
 
 Exemple : `exemples/factures.json`. Commandes : skill `video-moteur`.
+
+**Changement de scène = coupe franche.** Jamais de fondu depuis le blanc : même deux images blanches se voient comme un bug (critique du 26/12/2026).

@@ -20,7 +20,7 @@ const rec=['Bilan de la semaine','Module 7, plan','Post de mardi','Réponses cli
 const B=rd('bilan.html');
 const cadreB=(l,h,x,y,k,extra='')=>B.replace('</style>',`${polices}html{background:#D5DAE3;height:${h}px;overflow:hidden}body{position:absolute;left:${x}px;top:${y}px;transform:scale(${k});transform-origin:0 0;margin:0!important}${extra}</style>`);
 // même texte, fenêtre étroite : la partie « bizarre » en grand
-const etroitB=B.replace('</style>',`${polices}html{background:#D5DAE3;height:1404px;overflow:hidden}body{position:absolute;left:560px;top:0;width:800px;padding:26px 20px;font-size:29px}header,.grille,footer{display:none}.biz{margin:0;padding:22px 30px}.biz h2{font-size:46px}.cas{grid-template-columns:1fr;gap:8px;padding:20px 0}.cas .n{font-size:96px}.cas strong{font-size:36px;line-height:1.18;display:block;margin-bottom:8px}.cas br{display:none}.src{font-size:22px}</style>`);
+const etroitB=B.replace('</style>',`${polices}html{background:#D5DAE3;height:1404px;overflow:hidden}body{position:absolute;left:560px;top:0;width:800px;padding:26px 20px;font-size:29px}header,.grille,footer{display:none}.biz{margin:0;padding:22px 30px}.biz h2{font-size:46px}.cas{grid-template-columns:1fr;gap:8px;padding:20px 0}.cas .n{font-size:96px}.cas strong{font-size:36px;line-height:1.18;display:block;margin-bottom:8px}.cas br{display:none}.src{font-size:22px}.cas:nth-of-type(n+2){opacity:.12}</style>`);
 const S=msg.find(m=>/Sarah/.test(m.de));
 const lettre=page(css,lateral+fen(560,120,800,760,'messages.txt',`<div style="padding:36px 40px;font-size:35px;line-height:1.36"><div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:46px">${S.de}</b><span style="color:#6C7482;font-size:28px">${S.q[0]} ${S.q[1]}, ${S.q[2]}</span></div><div id=obj style="font-weight:700;margin:20px 0;display:inline-block">${S.o}</div><div>${S.t}</div><div id=rep style="margin-top:40px;display:inline-block;background:#FFE8E5;color:#C3261A;font-weight:700;border-radius:12px;padding:12px 22px">${S.r}</div></div>`));
 G.captures(async s=>{
@@ -28,7 +28,8 @@ G.captures(async s=>{
  for(const[i,p]of[0,.13,.27,.42,.57,.72,.86,1].entries())await s('10-phrase-'+i,chat(rec,saisie(PH,p,{top:150,pj,pan:'et'})),{mes:{cle:'.cle',env:'#env',sai:'#sai'}});
  const c=[...Array(4)].map((_,i)=>`.grille section:nth-child(${i+1}) .n`);
  await s('10-page',cadreB(1920,1404,410,0,1),{mes:{n0:c[0],n1:c[1],n2:c[2],n3:c[3]}});
- await s('10-entier',cadreB(1920,1404,552,14,.745),{mes:{biz:'.biz'}});
+ for(const i of[1,2,3])await s('10-page-'+i,cadreB(1920,1404,410,0,1,`.grille section:not(:nth-child(${i})),.biz{opacity:.13}`));
+ await s('10-entier',cadreB(1920,1404,552,14,.745,'.biz,footer{opacity:.1}'),{mes:{biz:'.biz'}});
  await s('10-bizarre',etroitB,{mes:{n:'.cas:nth-of-type(1) .n',t:'.cas:nth-of-type(1) strong'}});
  await s('10-lettre',lettre,{mes:{rep:'#rep',obj:'#obj'}});
  await s('10-verif',page(css,lateral+fen(560,60,800,1000,'paiements.csv',tab(24.5,25))+fen(560,1090,800,300,'messages.txt',mail(S,28))),{mes:{sar:'.sarah'}});

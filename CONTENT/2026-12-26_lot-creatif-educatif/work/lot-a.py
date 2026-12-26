@@ -33,7 +33,7 @@ S['bouton']['notes'][0]['fin']=1.2;S['bouton']['notes'][1]['t']=1.3;S['bouton'][
 S['message']['notes'][0]['fin']=.9;S['message']['notes'][1]['t']=1.0;S['message']['min']=3.0
 S['depuis']['notes'][0]['fin']=1.5;S['depuis']['notes'][1]['t']=1.6;S['depuis']['cadres'][0]['t']=1.7;S['depuis']['min']=3.7
 S['demande']['min']=5.8;S['demande'].pop('conseil',None);S['accroche']['etiquettes']=[[0,'Ta page bugue ?']]
-S['trouve']=dict(id='trouve',type='reponse',min=5.4,titre='Trouvé : *le prix effacé*',pas=178,lignes=[dict(icone='crosshair',texte='Cause : le code promo',t=.5),dict(icone='wrench',texte='Une ligne réparée',t=2.7),dict(icone='circle-check',texte='Avec le code : 232 €',t=3.6),dict(icone='circle-check',texte='Sans le code : 290 €',t=4.2)],cam=[1.02,889,500,0],apres=0,etiquettes=[[0,'Il répare, *puis il teste*']])
+S['trouve']=dict(id='trouve',type='reponse',min=5.4,titre='Trouvé : *le prix effacé*',pas=178,lignes=[dict(icone='crosshair',texte='Cause : le code promo',t=1.5),dict(icone='circle-check',texte='Avec le code : 232 €',t=3.3),dict(icone='circle-check',texte='Sans le code : 290 €',t=3.8),dict(icone='circle-check',texte='Deux clics : 232 €',t=4.3)],cam=[1.02,889,500,0],apres=0,etiquettes=[[0,'Il répare, *puis il teste*']])
 S['resultat'].update(min=3.9);S['resultat']['vues'][1]['t']=1.0;S['resultat']['vues'][0]['clic']=[560,882];S['resultat']['notes'][0]['t']=2.0
 S['fin'].update(min=3.6,pas=178,titre='Quand *ça bugue*',etiquettes=[[0,'Commente BUG',True]])
 o['scenes']=[S[k] for k in('accroche','bouton','message','depuis','demande','trouve','resultat','fin')]
