@@ -1,0 +1,75 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=base.css><script src=logos.js></script>
+<style>
+.f{background:#fff;font-family:Schib;color:#0E1330}
+.z{font-family:Schib;font-weight:900}
+.sub{position:absolute;left:60px;right:120px;top:1470px;text-align:center;font:800 58px/1.18 Schib;letter-spacing:-.025em;color:#0E1330}
+.h{position:absolute;left:70px;top:210px;font:900 132px/.94 Schib;letter-spacing:-.05em;color:#0E1330}
+.lg{position:absolute;width:var(--s);height:var(--s);margin:calc(var(--s)/-2) 0 0 calc(var(--s)/-2);border-radius:26%;background:#fff;border:calc(var(--s)*.075) solid var(--c);display:grid;place-items:center;overflow:hidden}
+.lg svg{width:58%;height:58%;display:block}.lg b{font:900 calc(var(--s)*.25)/1 Schib;letter-spacing:-.05em;color:var(--c)}
+.pan{position:absolute;background:#0E1330;color:#fff;display:flex;align-items:center;gap:26px;border-radius:10px;padding:22px 34px;font:800 58px/1 Schib;letter-spacing:-.03em}
+.pan i{font-style:normal;background:#fff;color:#0E1330;border-radius:50%;width:74px;height:74px;display:grid;place-items:center;font-weight:900;font-size:46px}
+</style><body><script>
+// Notes du comparatif du blog (sur 5) : facilité, puissance, écosystème/export, prix
+const D={Lovable:[5,3,4,3],Base44:[5,3,2,2],Replit:[4,4,5,2],Emergent:[4,4,3,2],Bolt:[4,3,3,2],v0:[3,4,4,2]};
+const TOT={Lovable:15,Replit:15,v0:13,Emergent:13,Bolt:12,Base44:12};
+const COL={Lovable:'#FF3E7F',Base44:'#1540FF',Replit:'#7A3BFF',Emergent:'#00A88F',Bolt:'#FF7A00',v0:'#0E1330'};
+const ST=['Facile','Puissant','Export','Prix'],TI={5:'S',4:'A',3:'B',2:'C'},TC={5:'#FFE45C',4:'#D3E9FF',3:'#E6DDFF',2:'#FFCBBF'};
+const N=Object.keys(D);
+// rang dans la voie, pour des lignes parallèles
+const slot=(n,k)=>{const l=N.filter(m=>D[m][k]==D[n][k]);return [l.indexOf(n),l.length]};
+const logo=(n,x,y,s,extra='')=>!LG[n]?`<div style="position:absolute;left:${x}px;top:${y}px;height:${s*.72}px;transform:translate(-50%,-50%);border-radius:${s*.36}px;background:${COL[n]};border:${s*.055}px solid #fff;box-shadow:0 0 0 ${s*.04}px #0E1330;color:#fff;font:900 ${s*.33}px/1 Schib;letter-spacing:-.03em;display:flex;align-items:center;padding:0 ${s*.2}px">${n}</div>`:`<div class=lg style="left:${x}px;top:${y}px;--s:${s}px;--c:${COL[n]};${extra}">${LG[n]||`<b>${n=='Base44'?'Base44':'Emerg.'}</b>`}</div>`;
+// géométrie : X(k) station, Y(tier,slot)
+function map(o){const {x0,dx,y0,laneH,sw,gap,from=0,to=3,pre=0,post=0,hi=null,logos=[],r=40}=o;
+ const X=k=>x0+(k-from)*dx,Y=(n,k)=>{const[i,l]=slot(n,k);return y0+(5-D[n][k])*laneH+laneH/2+(i-(l-1)/2)*gap};
+ let s='';
+ [5,4,3,2].forEach((t,i)=>{s+=`<rect x=-10 y=${y0+i*laneH} width=1100 height=${laneH} fill="${TC[t]}"/>`});
+ const order=hi?N.filter(n=>n!=hi).concat(hi):N;
+ order.forEach(n=>{let d=`M${X(from)-pre} ${Y(n,from)}`;for(let k=from;k<to;k++){const a=X(k),b=X(k+1),ya=Y(n,k),yb=Y(n,k+1),dy=yb-ya;
+   if(Math.abs(dy)<2){d+=`H${b}`;continue}
+   const sl=Math.min(Math.abs(dy),dx*.42),mid=(a+b)/2+ (slot(n,k)[0]-1.5)*gap*.55,q=Math.min(r,sl*.4,Math.abs(dy)*.4),sg=Math.sign(dy);
+   const ax=mid-sl/2,bx=mid+sl/2,len=Math.hypot(sl,dy),ux=sl/len,uy=dy/len;
+   d+=`H${ax-q}Q${ax} ${ya} ${ax+ux*q} ${ya+uy*q}L${bx-ux*q} ${yb-uy*q}Q${bx} ${yb} ${bx+q} ${yb}`}
+   d+=`H${X(to)+post}`;
+   const dim=hi&&n!=hi;
+   s+=`<path d="${d}" fill=none stroke="#fff" stroke-width=${sw+9} stroke-linejoin=round opacity=${dim?.9:1} /><path d="${d}" fill=none stroke="${COL[n]}" stroke-width=${sw} stroke-linejoin=round opacity=${dim?.26:1} />`});
+ // arrêts : pastille allongée qui relie les lignes d'une même voie
+ for(let k=from;k<=to;k++)[5,4,3,2].forEach(t=>{const g=N.filter(n=>D[n][k]==t);if(!g.length)return;const ys=g.map(n=>Y(n,k)),a=Math.min(...ys),b=Math.max(...ys),R=sw*.86;s+=`<rect x=${X(k)-R} y=${a-R} width=${2*R} height=${b-a+2*R} rx=${R} fill="#fff" stroke="#0E1330" stroke-width=${Math.max(7,sw*.24)} />`});
+ return {svg:s,X,Y}}
+const f=h=>document.write(`<section class=f>${h}</section>`);
+const svg=s=>`<svg class=full viewBox="0 0 1080 1920">${s}</svg>`;
+const PC={5:'#0E1330',4:'#0E1330',3:'#0E1330',2:'#0E1330'};
+const tl=(y0,laneH,fs)=>[5,4,3,2].map((t,i)=>{const w=fs*1.2;return `<rect x=0 y=${y0+i*laneH} width=${w} height=${laneH} fill="${PC[t]}"/><rect x=0 y=${y0+i*laneH} width=${w} height=${laneH} fill="none" stroke="#fff" stroke-width=6 /><text x=${w/2} y=${y0+i*laneH+laneH/2+fs*.36} text-anchor=middle class=z font-size=${fs} fill="${TC[t]}">${TI[t]}</text>`}).join('');
+const pan=(k,x=70,y=215)=>`<div class=pan style="left:${x}px;top:${y}px"><i>${k+1}</i>${['Facile à utiliser','Puissant','Tu peux tout exporter','Prix prévisible'][k]}</div>`;
+
+// 1 — la chute, en très gros
+f(svg(`<rect width=1080 height=985 fill="#FFD60A"/><rect y=985 width=1080 height=935 fill="#FF8A78"/>
+<path d="M-40 700H270Q370 700 425 785L640 1115Q695 1200 800 1200H1130" fill=none stroke="#fff" stroke-width=176 /><path d="M-40 700H270Q370 700 425 785L640 1115Q695 1200 800 1200H1130" fill=none stroke="${COL.Base44}" stroke-width=138 />
+<circle cx=170 cy=700 r=112 fill="#fff" stroke="#0E1330" stroke-width=26 /><text x=170 y=757 class=z font-size=160 text-anchor=middle fill="#0E1330">S</text>
+<circle cx=880 cy=1200 r=112 fill="#fff" stroke="#0E1330" stroke-width=26 /><text x=880 y=1257 class=z font-size=160 text-anchor=middle fill="#0E1330">C</text>
+<g transform="translate(532 950) rotate(56.9)"><rect x=-190 y=-62 width=380 height=124 rx=34 fill="#fff" stroke="#0E1330" stroke-width=16 /><path d="M128 -54h26a28 28 0 0 1 28 28v52a28 28 0 0 1-28 28h-26z" fill="#0E1330"/>${[-158,-86,-14,58].map(x=>`<rect x=${x} y=-34 width=54 height=68 rx=12 fill="${COL.Base44}"/>`).join('')}</g>`)
++`<div class=h>Classé S.<br>Puis C.</div>`+logo('Base44',800,860,150)+`<div class=sub>C’est le même outil.</div>`);
+
+// 2 — station Facile
+(()=>{const m=map({x0:760,dx:900,y0:400,laneH:250,sw:34,gap:62,from:0,to:0,pre:900,post:500});
+f(svg(m.svg+tl(400,250,130))+pan(0)+N.map(n=>logo(n,{Lovable:330,Base44:560,Replit:300,Emergent:460,Bolt:630,v0:460}[n],m.Y(n,0),{Lovable:120,Base44:104,Replit:96,Emergent:78,Bolt:96,v0:140}[n])).join('')+`<div class=sub>Six outils pour créer une app<br>sans coder. Deux en S.</div>`)})();
+
+// 3 — vers Puissant, Base44 mis en avant
+(()=>{const m=map({x0:260,dx:600,y0:400,laneH:250,sw:34,gap:56,from:0,to:1,pre:400,post:400,hi:'Base44',r:60});
+f(svg(m.svg+tl(400,250,110))+pan(1)+logo('Base44',572,(m.Y('Base44',0)+m.Y('Base44',1))/2,150)+['Lovable','Replit','Emergent','Bolt','v0'].map(n=>logo(n,n=='Emergent'?985:1000,m.Y(n,1),52)).join('')+`<div class=sub>Tu demandes plus ?<br>Base44 descend en B.</div>`)})();
+
+// 4 — Export
+(()=>{const m=map({x0:250,dx:580,y0:400,laneH:250,sw:34,gap:56,from:1,to:2,pre:400,post:400,r:60});
+f(svg(m.svg+tl(400,250,110))+pan(2)+logo('Replit',980,m.Y('Replit',2),150)+logo('Base44',972,m.Y('Base44',2),104)+`<div class=sub>Tu veux repartir avec tout ?<br>Replit monte. Base44 tombe.</div>`)})();
+
+// 5 — Prix
+(()=>{const m=map({x0:250,dx:530,y0:400,laneH:250,sw:34,gap:42,from:2,to:3,pre:400,post:500,r:50});
+f(svg(m.svg+tl(400,250,110)+`<text x=790 y=560 class=z font-size=64 text-anchor=middle fill="#0E1330">personne</text><text x=790 y=812 class=z font-size=64 text-anchor=middle fill="#0E1330">personne</text>`)+pan(3)+logo('Lovable',950,m.Y('Lovable',3),130)+['Base44','Replit','Emergent','Bolt','v0'].map(n=>logo(n,{Base44:925,Replit:1010,Emergent:925,Bolt:1010,v0:890}[n],m.Y(n,3),n=='Base44'||n=='Emergent'?50:70)).join('')+`<div class=sub>Et sur le prix ?<br>Aucun ne mérite un S.</div>`)})();
+
+// 6 — le plan complet
+(()=>{const m=map({x0:205,dx:205,y0:440,laneH:176,sw:17,gap:27,from:0,to:3,pre:300,post:400,r:26});
+f(svg(m.svg+tl(440,176,84)+ST.map((t,k)=>`<text x=${m.X(k)} y=412 class=z font-size=36 text-anchor=middle fill="#0E1330">${t}</text>`).join('')
++`<rect x=880 y=440 width=200 height=704 fill="#fff"/>`)
++`<div class=h style="font-size:88px;top:225px">Et toi, tu descends où ?</div>`
++N.map(n=>logo(n,960,440+54+Object.keys(TOT).indexOf(n)*119,LG[n]?92:66)).join('')
++`<div style="position:absolute;left:60px;top:1180px;width:900px;display:grid;gap:12px">${[['Lovable','Ta première app'],['Replit','Garder la main sur tout'],['v0','Un écran soigné']].map(([n,t])=>`<div style="background:${COL[n]};color:#fff;border-radius:10px;height:84px;display:flex;align-items:center;padding:0 28px;font:800 44px Schib;letter-spacing:-.02em;justify-content:space-between"><span>${t}</span><span style="font-weight:900">${n} →</span></div>`).join('')}</div><div class=sub style="top:1500px">Écris MÉTRO, je t’envoie le plan.</div>`)})();
+</script>

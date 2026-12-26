@@ -1,0 +1,59 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=base.css>
+<style>
+.f{font-family:Any;color:#101010;background:#fff}
+.a{position:absolute;white-space:nowrap;line-height:.8;transform-origin:0 0;font-family:Any;font-weight:900}
+.sub{position:absolute;left:60px;right:120px;top:1500px;text-align:center;font:800 54px/1.15 Any;font-stretch:88%;letter-spacing:-.01em}
+</style><body>
+<svg width=0 height=0 style="position:absolute"></svg>
+<script>
+const G='#DDF93C',P='#B69CFF',K='#101010',O='#FF5B2E';
+// mot étiré pour remplir exactement une boîte : largeur par l'axe wdth puis ajustement
+const CAP=.675,ASC=.6775;let id=0;const jobs=[];
+const fit=(t,x,y,w,h,o={})=>{const i='w'+(id++);jobs.push([i,x,y,w,h]);return `<div id=${i} class=a style="font-size:300px;font-stretch:${o.st||100}%;font-weight:${o.wt||900};color:${o.c||K};${o.css||''}"><span>${t}</span></div>`};
+const f=(bg,h)=>document.write(`<section class=f style="background:${bg}">${h}</section>`);
+const cnt=(n,p,x=850,y=230)=>`<svg style="position:absolute;left:${x}px;top:${y}px" width=150 height=150 viewBox="0 0 150 150"><circle cx=75 cy=75 r=60 fill=none stroke="${K}" stroke-width=14 opacity=.15 /><circle cx=75 cy=75 r=60 fill=none stroke="${K}" stroke-width=14 stroke-dasharray="${377*p} 999" transform="rotate(-90 75 75)"/><text x=75 y=98 text-anchor=middle font-family=Any font-weight=900 font-size=66>${n}</text></svg>`;
+const num=(t)=>`<div style="position:absolute;left:70px;top:250px;font:900 92px/1 Any;font-stretch:120%">${t}</div>`;
+
+// 1 duel
+f(G,`<svg class=full viewBox="0 0 1080 1920"><path d="M0 1010C160 930 260 1070 420 985S700 900 830 985S1000 1040 1080 940V1920H0Z" fill="${P}"/></svg>
+${fit('GRATUIT',60,250,960,620,{st:60})}
+${fit('PAYANT',60,1090,960,300,{st:100})}
+<div style="position:absolute;left:470px;top:918px;width:150px;height:150px;border-radius:50%;background:#101010;color:#fff;display:grid;place-items:center;font:900 62px Any;font-stretch:90%">ou</div>
+<div class=sub>5 fonctions de Claude.<br>2 secondes chacune.</div>`);
+
+// 2 question 1 : le mot vit dans un tableur
+(()=>{let c='';const L=['UN VRAI','FICHIER','EXCEL ?'];const W=960/7,H=250;const cells=L.map(l=>l.replace(' ','').split('')); const rows=[['U','N','V','R','A','I',''],['F','I','C','H','I','E','R'],['E','X','C','E','L','?','']];
+rows.forEach((r,j)=>r.forEach((ch,i)=>{const x=60+i*W,y=520+j*H;const sel=j==2&&i==5;c+=`<rect x=${x} y=${y} width=${W} height=${H} fill="${sel?G:'#fff'}" stroke="${K}" stroke-width=${sel?14:4} />`}));
+let t='';rows.forEach((r,j)=>r.forEach((ch,i)=>{if(ch)t+=fit(ch,60+i*W+16,520+j*H+26,W-32,H-52,{st:ch=='I'?110:70})}));
+f('#fff',num('1<span style="opacity:.25">/5</span>')+cnt(2,.7)+`<svg class=full viewBox="0 0 1080 1920">${c}${'ABCDEFG'.split('').map((l,i)=>`<text x=${60+i*W+W/2} y=496 text-anchor=middle font-family=Any font-weight=700 font-size=40 opacity=.5>${l}</text>`).join('')}<path d="M60 1270H1020" stroke="${K}" stroke-width=14 /></svg>${t}<div class=sub>Claude te crée un tableau,<br>prêt à ouvrir. Alors ?</div>`)})();
+
+// 3 réponse : GRATUIT écrase PAYANT
+f(G,`<svg class=full viewBox="0 0 1080 1920"><rect y=1290 width=1080 height=120 fill="${P}"/></svg>
+${fit('GRA',50,230,980,500,{st:90})}${fit('TUIT',50,770,980,500,{st:90})}
+${fit('PAYANT',50,1308,980,84,{st:150})}
+<div class=sub>Oui. Dans l’offre gratuite.</div>`);
+
+// 4 question 2 : la voix, lettres en onde
+(()=>{const row=(t,y0,H,ph)=>{const n=t.length,w=960/n;return t.split('').map((ch,i)=>{const k=.32+.68*Math.abs(Math.sin(i*1.05+ph));const h=H*k;return ch==' '?'':fit(ch,60+i*w+5,y0+(H-h)/2,w-10,h,{st:70})}).join('')};
+f(P,num('2<span style="opacity:.35">/5</span>')+cnt(1,.35)+row('DICTER',430,480,.9)+row('TES MAILS',950,430,.35)+`<div class=sub>Tu parles, Claude écrit<br>dans ta boîte mail.</div>`)})();
+
+// 5 question 3 : lettres en volume
+(()=>{const ex=(c1)=>Array.from({length:26},(_,i)=>`${i+1}px ${i+1}px 0 ${c1}`).join(',');
+f('#fff',num('3<span style="opacity:.25">/5</span>')+cnt(2,.9)+fit('UN OBJET',60,440,890,220,{st:80,c:P,css:`-webkit-text-stroke:0;text-shadow:${ex(K)};`})+fit('EN 3D',60,730,880,590,{st:80,c:G,css:`text-shadow:${ex(K)};`})+`<div class=sub>Tu le décris,<br>il le modélise.</div>`)})();
+
+// 6 score
+f(O,`${fit('3',50,240,560,1010,{st:80})}${fit('/5',650,760,360,490,{st:70,c:'#fff'})}
+<div style="position:absolute;left:650px;top:270px;font:900 104px/.92 Any;font-stretch:80%">ou<br>mieux<br>?</div>
+<div style="position:absolute;left:60px;top:1290px;width:900px;height:130px;background:#fff;border:10px solid #101010;border-radius:70px;display:flex;align-items:center;padding:0 46px;font:800 54px Any;font-stretch:85%">Ton score<span style="width:8px;height:66px;background:#101010;margin-left:14px"></span></div>
+<div class=sub>Écris-le en commentaire.<br>Sans tricher.</div>`);
+
+document.fonts.load('900 300px Any').then(()=>document.fonts.ready).then(()=>{const cv=document.createElement('canvas').getContext('2d');
+ jobs.forEach(([i,x,y,w,h])=>{const e=document.getElementById(i),sp=e.firstChild,t=sp.textContent;const st=getComputedStyle(e);
+  // boîte d'encre réelle par canvas
+  const c=document.createElement('canvas');c.width=2600;c.height=520;const g=c.getContext('2d',{willReadFrequently:true});g.canvas.style.fontStretch=st.fontStretch;
+  // rendu : on mesure par le DOM (largeur) et les métriques de capitales (hauteur)
+  const r=sp.getBoundingClientRect();const capH=300*CAP;const sx=w/r.width,sy=h/capH;
+  const base=ASC*300; e.style.transform=`translate(${x}px,${y}px) scale(${sx},${sy}) translate(0,${-(base-capH)}px)`;e.style.left=0;e.style.top=0;})});
+</script>
+<script>
+</script>

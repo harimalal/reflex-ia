@@ -1,0 +1,121 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=base.css>
+<style>.s{font-family:Fig;font-weight:800;font-size:60px;fill:#1B1A22;text-anchor:middle;letter-spacing:-.02em}.h{font-family:Fig;font-weight:900;fill:#1B1A22;letter-spacing:-.045em}.m{font-family:Fig;font-weight:800;fill:#1B1A22;letter-spacing:-.02em}</style><body><script>
+const I='#1B1A22',W=9;
+const f=(bg,inner)=>document.write(`<section class=f style="background:${bg}"><svg class=full viewBox="0 0 1080 1920" stroke-linecap=round stroke-linejoin=round >${inner}</svg></section>`);
+const L=(d,w=W,c=I)=>`<path d="${d}" fill=none stroke="${c}" stroke-width=${w} />`;
+const F=(d,c,w=W)=>`<path d="${d}" fill="${c}" stroke="${I}" stroke-width=${w} />`;
+const tube=(d,c,w=44)=>L(d,w+2*W)+L(d,w,c);
+const SK1='#8A5238',SK2='#F0BE9B';
+// tête : cercle + un seul trait de nez ; yeux en points ; humeur
+function face(x,y,r,o){const {m='neutre',dir=1,sk=SK2,blink=0}=o;const e=r*.34,ey=y-r*.06;
+ let s='';
+ s+= blink?L(`M${x+dir*r*.14-e-11} ${ey}h22M${x+dir*r*.14+e-11} ${ey}h22`,7):`<circle cx=${x+dir*r*.14-e} cy=${ey} r=8 fill="${I}"/><circle cx=${x+dir*r*.14+e} cy=${ey} r=8 fill="${I}"/>`;
+ s+=L(`M${x+dir*r*.16} ${ey+4}q${dir*20} ${r*.2} ${-dir*2} ${r*.24}`,6);
+ const mx=x+dir*r*.14,my=y+r*.5;
+ s+={neutre:L(`M${mx-20} ${my}h40`,7),triste:L(`M${mx-24} ${my+8}q24 -20 48 0`,7),joie:`<path d="M${mx-34} ${my-10}q34 54 68 0z" fill="#fff" stroke="${I}" stroke-width=7 />`,oh:`<ellipse cx=${mx} cy=${my} rx=13 ry=17 fill="${I}"/>`,rire:`<path d="M${mx-44} ${my-16}q44 80 88 0z" fill="${I}"/>`,moue:L(`M${mx-22} ${my+4}q14 -14 24 -4t22 -2`,7)}[m];
+ if(o.br) s+={col:L(`M${x+dir*r*.14-e-20} ${ey-34}l34 16M${x+dir*r*.14+e+20} ${ey-34}l-34 16`,8),inq:L(`M${x+dir*r*.14-e-18} ${ey-26}l32 -12M${x+dir*r*.14+e+18} ${ey-26}l-32 -12`,7),haut:L(`M${x+dir*r*.14-e-16} ${ey-36}q16 -12 32 0M${x+dir*r*.14+e-16} ${ey-36}q16 -12 32 0`,7)}[o.br];
+ return s}
+// Léa : corps triangle, chignon
+function leaHead(x,y,r,o={}){const h='#26202B';return `<circle cx=${x-r*.35} cy=${y-r*1.28} r=${r*.42} fill="${h}"/>`+`<circle cx=${x} cy=${y} r=${r} fill="${SK1}" stroke="${I}" stroke-width=${W} />`+`<path d="M${x-r} ${y+r*.05}A${r} ${r} 0 0 1 ${x+r*.93} ${y-r*.36}Q${x+r*.1} ${y-r*.32} ${x-r*.32} ${y-r*.62}Q${x-r*.42} ${y-r*.05} ${x-r} ${y+r*.05}Z" fill="${h}" stroke="${I}" stroke-width=${W} />`+face(x,y,r,{sk:SK1,...o})+`<circle cx=${x-r*.86} cy=${y+r*.5} r=11 fill="#FFD447" stroke="${I}" stroke-width=5 />`}
+// Marc : corps rectangle, lunettes, barbe
+function marcHead(x,y,r,o={}){const d=o.dir??1,h='#C4572B';const e=r*.34,cx=x+d*r*.14;return `<circle cx=${x} cy=${y} r=${r} fill="${SK2}" stroke="${I}" stroke-width=${W} />`+F(`M${x-r} ${y+r*.12}A${r} ${r} 0 0 0 ${x+r} ${y+r*.12}Q${x+r*.62} ${y+r*.1} ${x+r*.5} ${y+r*.34}Q${cx} ${y+r*.2} ${x-r*.5} ${y+r*.34}Q${x-r*.62} ${y+r*.1} ${x-r} ${y+r*.12}Z`,h)+F(`M${x-r*.98} ${y-r*.16}Q${x-r*1.02} ${y-r*1.18} ${x} ${y-r*1.12}Q${x+r*1.02} ${y-r*1.18} ${x+r*.98} ${y-r*.16}Q${x+r*.6} ${y-r*.6} ${x+r*.1} ${y-r*.56}T${x-r*.98} ${y-r*.16}Z`,h)+face(x,y,r,o)+`<g fill=none stroke="${I}" stroke-width=7 ><circle cx=${cx-e} cy=${y-r*.06} r=27 /><circle cx=${cx+e} cy=${y-r*.06} r=27 /><path d="M${cx-e+27} ${y-r*.06}h${2*e-54}"/></g>`}
+const devis=(x,y,w,rot,c='#fff',txt=1)=>`<g transform="translate(${x} ${y}) rotate(${rot})"><rect x=${-w/2} y=${-w*.65} width=${w} height=${w*1.3} rx=8 fill="${c}" stroke="${I}" stroke-width=${W*.8} />${txt?`<text class=m x=0 y=${-w*.34} font-size=${w*.23} text-anchor=middle >DEVIS</text>`:''}${L(`M${-w*.32} ${-w*.12}h${w*.64}M${-w*.32} ${w*.08}h${w*.64}M${-w*.32} ${w*.28}h${w*.36}`,w*.035+2)}</g>`;
+const sub=(a,b='')=>`<text class=s x=520 y=${b?1492:1530}>${a}</text>`+(b?`<text class=s x=520 y=1566>${b}</text>`:'');
+const G=1330; // la ligne unique, même hauteur d'une image à l'autre
+const COR='#F2603C',TEAL='#1F7A8C',YEL='#FFD447';
+
+// 1 — le silence
+f('#FFC53D',`
+<text class=h x=70 y=310 font-size=138>Il n’a jamais</text><text class=h x=70 y=436 font-size=138>répondu.</text>
+${L(`M-20 ${G}H250V1050H820V${G}H1100`)}<g transform="translate(0 60)">
+${F('M330 990 520 600 640 990Z',COR)}
+${tube('M556 690Q640 800 590 880L560 760',COR,40)}
+${tube('M492 690Q392 800 462 955',COR,40)}
+<circle cx=474 cy=966 r=26 fill="${SK1}" stroke="${I}" stroke-width=${W} />
+${leaHead(530,610,108,{m:'moue',br:'inq',dir:1})}
+<circle cx=594 cy=716 r=28 fill="${SK1}" stroke="${I}" stroke-width=${W} />
+${F('M640 990h210l58-168H700Z','#fff')}<circle cx=790 cy=905 r=15 fill="${I}"/>
+${L('M640 990H880',14)}
+<g transform="translate(20 0)">${F('M800 560h150a30 30 0 0 1 30 30v90a30 30 0 0 1-30 30h-96l-46 44v-44h-8a30 30 0 0 1-30-30v-90a30 30 0 0 1 30-30Z','#fff')}<g fill="${I}"><circle cx=822 cy=636 r=11 /><circle cx=875 cy=636 r=11 /><circle cx=928 cy=636 r=11 opacity=.25 /></g></g>
+${F('M300 990v-86h84v86Z','#fff')}${L('M300 928q-44 0-40 30t40 12')}${L('M326 880q-14-22 0-42t0-42M360 880q-14-22 0-42')}
+</g>${sub('Et tu crois savoir pourquoi.')}`);
+
+// 2 — ce qu'elle imagine
+f('#FF8A73',`
+${F('M150 760C40 740 30 560 160 520C150 360 330 270 460 330C540 210 780 220 820 340C980 330 1050 500 960 610C1030 740 880 860 760 810C680 900 480 900 420 820C320 880 180 860 150 760Z','#fff')}
+<circle cx=470 cy=900 r=30 fill="#fff" stroke="${I}" stroke-width=${W} /><circle cx=432 cy=966 r=17 fill="#fff" stroke="${I}" stroke-width=${W} />
+<g transform="translate(20 -14)">
+${F('M440 800V640h210v160Z',TEAL)}
+${tube('M452 672Q330 660 330 560',TEAL,38)}${tube('M640 672Q760 650 742 548',TEAL,38)}
+<circle cx=330 cy=548 r=25 fill="${SK2}" stroke="${I}" stroke-width=${W} /><circle cx=742 cy=536 r=25 fill="${SK2}" stroke="${I}" stroke-width=${W} />
+${marcHead(545,550,94,{m:'rire',br:'col',dir:0})}
+<g transform="translate(300 470) rotate(-18)">${F('M-52 40 -40-44 6-24 50-50 44 44 4 28Z','#fff')}${L('M-22 0 14 8',6)}</g><g transform="translate(770 460) rotate(20)">${F('M-52 40 -40-44 6-24 50-50 44 44 4 28Z','#fff')}${L('M-16 4 20-4',6)}</g></g>
+<text class=h x=745 y=722 font-size=62>Quoi ?!</text>
+${L(`M-20 ${G}H1100`)}
+<g transform="translate(-85 -286) scale(1.2)">${tube(`M300 1290V${G-2}`,'#26202B',30)}${tube(`M400 1290V${G-2}`,'#26202B',30)}
+${F('M200 1290 345 1090 490 1290Z',COR)}
+${tube('M300 1165Q230 1160 262 1100',COR,34)}${tube('M392 1165Q470 1160 432 1100',COR,34)}
+${leaHead(346,1096,84,{m:'triste',br:'inq',dir:1})}
+<circle cx=262 cy=1112 r=23 fill="${SK1}" stroke="${I}" stroke-width=${W} /><circle cx=432 cy=1112 r=23 fill="${SK1}" stroke="${I}" stroke-width=${W} /></g>
+${sub('« Trop cher. Je l’ai vexé. »')}`);
+
+// 3 — la réalité chez lui
+(()=>{let st='';const cs=['#fff','#FFE9A8','#fff','#CFE3FF','#fff','#fff','#FFD0C2'];let y=1190;const rnd=i=>((i*73)%17)/17;
+for(let i=0;i<27;i++){const h=34,w=330+rnd(i)*110,x=640+(rnd(i+3)-.5)*70+Math.sin(i/4)*26;const d=i==9;st+=`<rect x=${x-w/2} y=${y-h*(i+1)} width=${w} height=${h} rx=7 fill="${d?COR:cs[i%7]}" stroke="${I}" stroke-width=7 />`;if(d)st+=`<text class=m x=${x-60} y=${y-h*i-6} font-size=28 style="fill:#fff" text-anchor=middle >TON DEVIS</text>`}
+f('#8DBBF2',`<text class=h x=70 y=330 font-size=112>Chez</text><text class=h x=70 y=434 font-size=112>lui.</text>
+${L(`M-20 ${G}H120V1190H960V${G}H1100`)}${st}
+${F('M190 1190V900h190v290Z',TEAL)}
+${tube('M205 950Q120 1040 200 1140',TEAL,40)}${tube('M366 950Q470 960 452 840',TEAL,40)}
+${marcHead(285,810,104,{m:'oh',br:'haut',dir:1})}
+<circle cx=452 cy=826 r=26 fill="${SK2}" stroke="${I}" stroke-width=${W} /><circle cx=206 cy=1146 r=26 fill="${SK2}" stroke="${I}" stroke-width=${W} />
+${L('M150 700l-34-30M210 660l-14-44M400 690l30-32',8)}
+${F('M850 1190v-60h80v60Z','#fff')}${L('M930 1146q36 0 34 20t-34 10',7)}
+${L("M985 868H905M931 842l-28 26 28 26",11)}
+${sub('Ton devis ? Il est là-dessous.')}`)})();
+
+// 4 — la relance part seule
+f('#7CCB9A',`<text class=h x=70 y=340 font-size=118>Jour 5.</text>
+<g transform="translate(790 300)"><rect x=-90 y=-84 width=180 height=176 rx=24 fill="#fff" stroke="${I}" stroke-width=${W} /><path d="M-90 -40v-20a24 24 0 0 1 24-24H66a24 24 0 0 1 24 24v20Z" fill="${COR}" stroke="${I}" stroke-width=${W} />${L('M-44 -106v36M44 -106v36')}<text class=h x=0 y=66 font-size=110 text-anchor=middle >5</text></g>
+${L(`M-20 ${G}H70V1120L190 1010 310 1120V${G}H380C520 ${G} 560 1180 500 1060S330 800 470 700S740 700 720 840S520 960 560 820S760 560 900 620`)}
+${L(`M1100 ${G}H1010V1060H730V${G}H380`)}
+${F(`M70 1120 190 1010 310 1120V${G}H70Z`,'#fff')}${F(`M160 ${G}v-110h64v110Z`,COR)}<rect x=106 y=1140 width=46 height=46 rx=6 fill="${YEL}" stroke="${I}" stroke-width=7 />
+${L('M40 1128 190 990 340 1128',14)}
+${F(`M730 1060h280v${G-1060}H730Z`,TEAL)}${[0,1,2].map(i=>[0,1].map(j=>`<rect x=${768+i*76} y=${1100+j*88} width=48 height=52 rx=6 fill="${i==1&&j==0?YEL:'#fff'}" stroke="${I}" stroke-width=7 />`).join('')).join('')}
+<g transform="translate(905 620) rotate(-16)">${F('M-100 -64h200v128h-200Z','#fff')}${L('M-100 -64 0 20 100 -64')}<circle cx=0 cy=22 r=24 fill="${COR}" stroke="${I}" stroke-width=7 /></g>
+${L('M760 560l-60-10M780 640l-70 20',8)}
+${sub('Une relance part,','sans que tu y penses.')}`);
+
+// 5 — il le retrouve
+f('#C3A8F5',`
+${L(`M-20 ${G}H1100`)}
+<g>${[[170,1270,-12],[300,1296,8],[840,1290,-6],[960,1262,14],[720,1305,4],[60,1300,6]].map(([x,y,r],i)=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect x=-90 y=-26 width=180 height=52 rx=7 fill="${['#fff','#FFE9A8','#CFE3FF'][i%3]}" stroke="${I}" stroke-width=7 /></g>`).join('')}</g>
+${tube(`M440 1200V${G-10}h-34`,'#2B2A3A',44)}${tube(`M590 1200V${G-10}h34`,'#2B2A3A',44)}
+${F('M390 1210V820h250v390Z',TEAL)}
+${tube('M408 880Q250 830 262 660',TEAL,46)}${tube('M622 880Q760 960 700 1040',TEAL,46)}
+${marcHead(515,700,124,{m:'oh',br:'haut',dir:-1})}
+<circle cx=262 cy=650 r=29 fill="${SK2}" stroke="${I}" stroke-width=${W} />
+${devis(250,500,190,-10)}
+<g transform="translate(705 1030) rotate(12)"><rect x=-46 y=-84 width=92 height=160 rx=18 fill="#fff" stroke="${I}" stroke-width=${W} /><circle cx=0 cy=-20 r=20 fill="${COR}"/>${L('M-22 24h44M-22 44h26',6)}</g><circle cx=690 cy=1066 r=27 fill="${SK2}" stroke="${I}" stroke-width=${W} />
+${L('M110 420l-46-26M120 520H62M390 400l36-40',9)}
+${F('M610 300h330a40 40 0 0 1 40 40v110a40 40 0 0 1-40 40H740l-70 60v-60h-60a40 40 0 0 1-40-40V340a40 40 0 0 1 40-40Z','#fff')}<text class=h x=775 y=425 font-size=84 text-anchor=middle >Ah mince !</text>
+${sub('« Je ne l’avais pas vu. »')}`);
+
+// 6 — la chute
+f('#FFC53D',`
+<text class=h x=70 y=330 font-size=104>Il n’avait pas</text><text class=h x=70 y=434 font-size=104>dit non.</text>
+${L(`M-20 ${G}H1100`)}
+${tube(`M250 1210L215 ${G-10}h-26`,'#26202B',36)}${tube(`M350 1210L378 ${G-10}h26`,'#26202B',36)}
+${F('M130 1220 310 800 480 1220Z',COR)}
+${tube('M270 890Q150 800 190 680',COR,42)}
+${tube(`M720 1200V${G-10}h-26`,'#2B2A3A',44)}${tube(`M850 1200V${G-10}h26`,'#2B2A3A',44)}
+${F('M670 1210V830h230v380Z',TEAL)}
+${tube('M884 890Q990 950 930 1050',TEAL,44)}
+${tube('M345 890Q440 1010 535 975',COR,42)}${tube('M690 890Q620 1010 548 975',TEAL,42)}
+<circle cx=528 cy=974 r=30 fill="${SK1}" stroke="${I}" stroke-width=${W} /><circle cx=558 cy=980 r=30 fill="${SK2}" stroke="${I}" stroke-width=${W} />
+${L('M540 910v-46M590 918l26-40M490 918l-26-40',9)}
+${leaHead(312,770,112,{m:'joie',br:'haut',dir:1})}
+${marcHead(785,720,114,{m:'neutre',br:'haut',dir:-1})}<path d="M735 770q34 52 68 0z" fill="#fff" stroke="${I}" stroke-width=7 />
+<circle cx=190 cy=668 r=27 fill="${SK1}" stroke="${I}" stroke-width=${W} />${devis(170,570,140,-8,'#fff',0)}<path d="M136 610q20-30 36 0t44-14" fill=none stroke="${COR}" stroke-width=10 />
+<circle cx=928 cy=1060 r=27 fill="${SK2}" stroke="${I}" stroke-width=${W} />
+${sub('Il n’avait pas vu.')}`);
+</script>

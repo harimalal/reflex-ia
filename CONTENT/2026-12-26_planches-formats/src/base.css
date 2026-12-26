@@ -1,0 +1,8 @@
+@font-face{font-family:Any;src:url(../assets/fonts/anybody-latin-standard-normal.woff2);font-weight:100 900;font-stretch:50% 150%}
+@font-face{font-family:Bric;src:url(../assets/fonts/bricolage-grotesque-latin-standard-normal.woff2);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:Schib;src:url(../assets/fonts/schibsted-grotesk-latin-wght-normal.woff2);font-weight:400 900}
+@font-face{font-family:Fig;src:url(../assets/fonts/figtree-latin-wght-normal.woff2);font-weight:300 900}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff}
+.f{position:relative;width:1080px;height:1920px;overflow:hidden;margin-bottom:40px}
+.f svg.full{position:absolute;inset:0;width:1080px;height:1920px}
