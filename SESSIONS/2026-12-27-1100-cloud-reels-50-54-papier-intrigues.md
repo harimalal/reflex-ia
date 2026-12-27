@@ -14,3 +14,16 @@
 - Hari valide, rien n'est publié.
 - Mettre en ligne les pages : COUPABLE, MEFIANT, OUI, TICKET, REBOURS (et celles des lots précédents : SKILL, BUG, CROQUIS, ARTICLE, CHARTE, BILAN, MAIL, FACTURE, CLAUSE, APPLI).
 - Question ouverte : corriger la fin des anciens reels touchés par le bruit ?
+
+## Suite : skill, sujets, vidéos et légendes rangés (cockpit et Notion)
+
+**Demande** : un skill pour ce format, au cockpit dans un projet « Création de contenu », avec tous les sujets, toutes les vidéos finales et leurs légendes, et la même chose dans Notion.
+
+**Fait**
+- Skill `video-papier` complété : choix du sujet, étapes jusqu'à la livraison, corrections issues des critiques, `references/sujets.md`. Copie dans le dépôt appmee.
+- Cockpit (`cockpit-db`) : projet `contenu` créé (il n'existait pas), skill `video-papier`, 62 idées (14 faites, 48 en réserve), 53 reels (n°1 à 54 sans le 37) avec lien MP4 et légende, 4 liens utiles. Rien d'existant modifié.
+- Notion : page skill avec zip, base « Sujets vidéos Reflex IA » (62 sujets), 33 fiches ajoutées à « Publications réseaux Reflex IA » (n°21 à 54 sans le 37), en « À valider », sauf 35 et 36 en « Brouillon » (refusés). Aperçu 720p dans les fiches 50 à 54 : Notion limite chaque fichier à 5 Mo.
+- Légendes manquantes écrites : n°21 à 25, 27 et 28 (`CONTENT/REELS_INSTAGRAM/LEGENDES_21_A_28.md`), à relire par Hari.
+
+**À corriger**
+- Reel n°28 : vers 41 s, la barre d'adresse montre `reflexi-ai.com` ; le site est `reflex-ia.com` (`astro.config.mjs`). `.claude/CLAUDE.md` porte la même adresse erronée.
