@@ -16,12 +16,12 @@ export default (S)=>{const SOL=1300,R=230,H=3220,ligne=(i,y=600)=>y-(i*R+R/2-H/2
  son(S.appel+.35,'tele',.45);
  obj('bande',{x:540,y:ligne(0,1700),w:880,h:H,z:-10,rang:2,ajour:false,nx:10,ny:90,bombe:6,de:S.appel-.1,a:S.toi+.1,k:[[S.appel,.6,{y:ligne(1,640)},'out'],[S.appel+.6,1.9,{y:ligne(13,640)},'io'],[S.stop-.55,1.05,{y:ligne(8,470)},'io'],[S.toi-.35,.4,{y:ligne(8,470)-2600},'in']]});
  for(let i=0;i<13;i++)son(S.appel+.7+i*.13,'imprime',.22);for(let i=0;i<8;i++)son(S.stop-.5+i*.11,'imprime',.25);
- obj('duree',{x:800,y:930,w:420,z:60,rang:7,r:5,entre:[S.appel+.75,700,0,.35,'pose',.6],sort:[S.appel+2.0,700,0,.3,null]});
+ obj('duree',{x:540,y:250,w:560,z:120,rang:9,r:-3,entre:[S.appel+.75,900,0,.35,'clac',.7],sort:[S.appel+2.4,-1100,0,.35,null]});
  obj('reflechir',{x:540,y:890,w:900,z:120,rang:9,r:-2,entre:[S.appel+2.45,0,500,.32,'pose',.6],sort:[S.phrase-.15,0,-1300,.4]});
  // --- la phrase à recopier
  obj('feuille',{x:540,y:560,w:960,z:130,rang:12,r:.5,entre:[S.phrase-.1,0,-1300,.5,'papier',.6],sort:[S.stop-.5,0,-1400,.42]});
- obj('demande',{x:470,y:628,z:146,rang:13,ajour:false,lettres:1,mat:{transparent:true,depthWrite:false},ombre:false,r:.5,d:{p:0},de:S.phrase+.25,k:[[S.phrase+.28,1.9,{p:1},'lin']],sort:[S.stop-.5,0,-1400,.42,null]});
- for(let i=0;i<34;i++)son(S.phrase+.3+i*.055+(i*7%5)*.004,'frappe',.12,(i%7-3)/12);
+ obj('demande',{x:470,y:628,z:146,rang:13,ajour:false,lettres:1,mat:{transparent:true,depthWrite:false},ombre:false,r:.5,d:{p:0},de:S.phrase+.15,k:[[S.phrase+.2,1.75,{p:1},'lin']],sort:[S.stop-.5,0,-1400,.42,null]});
+ for(let i=0;i<34;i++)son(S.phrase+.22+i*.05+(i*7%5)*.004,'frappe',.12,(i%7-3)/12);
  // --- stop
  obj('heure',{x:540,y:890,w:800,z:120,rang:9,r:-3,entre:[S.stop+.1,0,700,.32,'clac',.9],k:[[S.stop+1.15,.12,{s:1.08},'out'],[S.stop+1.3,.2,{s:1}]],sort:[S.citation-.28,-1200,0,.35]});
  obj('doigt',{x:850,y:230,w:330,z:170,rang:11,r:10,entre:[S.stop+1.05,60,-1100,.28,'clac',1],sort:[S.citation-.25,100,-1300,.35,null]});
@@ -39,17 +39,17 @@ export default (S)=>{const SOL=1300,R=230,H=3220,ligne=(i,y=600)=>y-(i*R+R/2-H/2
  for(let i=0;i<42;i++){const a=Math.sin(i*91.7)*.5+.5,b=Math.sin(i*47.3+2)*.5+.5,x=150+a*780,y=1190-Math.floor(i/7)*85-b*70,t=S.noie+.02+i*.024;obj('f'+i%4,{x,y,w:215,r:(b-.5)*46,z:104+i*3.2,rang:10,bombe:7,entre:[t,(a-.5)*300,-1500,.42,i%6?null:'papier',.35],sort:[S.noie+1.42+(i%9)*.025,(a>.5?1:-1)*1000,300+b*500,.42,null]})}
  obj('q42',{x:540,y:430,w:860,z:250,rang:12,r:-2,entre:[S.noie+.5,0,-900,.32,'clac',.8],sort:[S.noie+1.38,0,-900,.3]});
  obj('p900',{x:400,y:520,w:560,z:130,rang:10,r:-3,entre:[S.noie+1.5,-900,0,.3,'pose',.6],k:[[S.noie+2.05,.25,{x:330,r:-9}]],sort:[S.message-.3,-900,0,.35]});
- souligne([[120,560],[330,520],[580,450]],{e:12,rang:10.5,z:150,col:'#1e1a17',d:{p:0},k:[[S.noie+1.88,.22,{p:1}]],a:S.message-.3});son(S.noie+1.88,'crayon',.5);
+ souligne([[120,560],[330,520],[580,450]],{e:12,rang:10.5,z:150,col:'#1e1a17',d:{p:0},k:[[S.noie+1.88,.22,{p:1}],[S.message-.3,.35,{dx:-900},'in']],a:S.message+.05});son(S.noie+1.88,'crayon',.5);
  obj('p750',{x:720,y:700,w:560,z:160,rang:11,r:4,entre:[S.noie+2.0,900,0,.3,'pose',.6],sort:[S.message-.3,900,0,.35,null]});
  obj('personne',{x:540,y:980,w:900,z:190,rang:12,r:-3,de:S.noie+2.4,d:{s:1.9},k:[[S.noie+2.4,.13,{s:1},'in']],sort:[S.message-.28,0,1100,.35,null]});son(S.noie+2.52,'tampon',.9);
  // --- le message, tapé, puis la date collée au trou
- const vole={k:[[S.ajoute_f+.05,.5,{x:1500,y:-300,s:.35,r:28},'in']],a:S.ajoute_f+.56};
+ const vole={k:[[F-.6,.5,{x:1500,y:-300,s:.35,r:28},'in']],a:F-.09};
  obj('mess',{x:540,y:650,w:960,z:130,rang:12,r:-.5,entre:[S.message-.15,0,1300,.48,'papier',.6],...vole});
- obj('messtxt',{x:480,y:720,z:146,rang:13,ajour:false,lettres:1,mat:{transparent:true,depthWrite:false},ombre:false,r:-.5,d:{p:0},de:S.message+.7,k:[[S.message+.8,4.4,{p:1},'lin'],...vole.k],a:vole.a});
- for(let i=0;i<54;i++)son(S.message+.82+i*.081+(i*7%5)*.004,'frappe',.12,(i%7-3)/12);
- obj('date',{x:660,y:864,w:640,z:170,rang:14,r:1,entre:[S.ajoute-.05,900,300,.4,'clac',.8],k:vole.k,a:vole.a});son(S.ajoute_f+.05,'papier',.6,.4);
+ obj('messtxt',{x:480,y:720,z:146,rang:13,ajour:false,lettres:1,mat:{transparent:true,depthWrite:false},ombre:false,r:-.5,d:{p:0},de:S.message+.25,k:[[S.message+.3,3.6,{p:1},'lin'],...vole.k],a:vole.a});
+ for(let i=0;i<54;i++)son(S.message+.32+i*.066+(i*7%5)*.004,'frappe',.12,(i%7-3)/12);
+ obj('date',{x:660,y:864,w:640,z:170,rang:14,r:1,entre:[S.ajoute-.35,900,300,.4,'clac',.8],k:vole.k,a:vole.a});son(F-.6,'papier',.6,.4);
  // --- la boucle : le OUI revient, et cette fois il s'arrête
  perso('oui',{w:400,hj:250,x:1450,sol:SOL+20,rang:7,z:60,sens0:-1,de:F-.1,k:[[F,.8,{x:770},'out'],[F+.85,.18,{saut:70},'out'],[F+1.03,.18,{saut:0},'in'],[F+1.4,.18,{saut:50},'out'],[F+1.58,.18,{saut:0},'in']]});
  obj('coupon',{x:540,y:470,w:780,z:150,rang:15,r:-1.5,entre:[F+.05,0,-1200,.45,'pose',.8],k:[[F+.9,2,{r:.6}]]});
- camera([[0,2.4,{zoom:1.05}],[S.appel-.2,.5,{zoom:1}],[S.appel+.6,2.6,{zoom:1.05}],[S.phrase-.1,.5,{zoom:1}],[S.phrase+.6,2.4,{zoom:1.05,y:900}],[S.stop-.45,.4,{zoom:1,y:960}],[S.stop+1.1,.14,{zoom:1.09,y:900},'out'],[S.citation-.2,.4,{zoom:1,y:960}],[S.citation+.3,2.4,{zoom:1.07,y:900}],[S.oui-.1,.4,{zoom:1,y:960}],[S.oui+.5,1,{zoom:1.06}],[S.toi-.2,.4,{zoom:1}],[S.toi+.4,1.7,{zoom:1.05}],[S.noie+.1,.3,{zoom:1}],[S.noie+1.5,1.3,{zoom:1.05}],[S.message-.2,.4,{zoom:1}],[S.message+.7,4.2,{zoom:1.06,y:880}],[S.ajoute_f,.4,{zoom:1,y:960}],[F+.4,2,{zoom:1.04}]]);
+ camera([[0,2.4,{zoom:1.05}],[S.appel-.2,.5,{zoom:1}],[S.appel+.6,2.6,{zoom:1.05}],[S.phrase-.1,.5,{zoom:1}],[S.phrase+.6,2.4,{zoom:1.05,y:900}],[S.stop-.45,.4,{zoom:1,y:960}],[S.stop+1.1,.14,{zoom:1.09,y:900},'out'],[S.citation-.2,.4,{zoom:1,y:960}],[S.citation+.3,2.4,{zoom:1.07,y:900}],[S.oui-.1,.4,{zoom:1,y:960}],[S.oui+.5,1,{zoom:1.06}],[S.toi-.2,.4,{zoom:1}],[S.toi+.4,1.7,{zoom:1.05}],[S.noie+.1,.3,{zoom:1}],[S.noie+1.5,1.3,{zoom:1.05}],[S.message-.2,.4,{zoom:1}],[S.message+.7,4.2,{zoom:1.06,y:880}],[F-.6,.4,{zoom:1,y:960}],[F+.4,2,{zoom:1.04}]]);
 }

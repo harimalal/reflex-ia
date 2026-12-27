@@ -13,7 +13,7 @@ export default (S)=>{const SOL=1300,F=S.fin;
  const H=5960,Y=l=>600-(l-H/2);
  obj('ticket',{x:540,y:Y(-1500),w:820,h:H,z:0,rang:4,ajour:false,nx:8,ny:120,bombe:6,de:S.an-.3,k:[[S.an-.3,.55,{y:Y(330)},'out'],[S.an+.35,2.9,{y:Y(5500)},'io'],[S.phrase+.9,.01,{}],[S.phrase+1.95,.45,{y:Y(9500)},'in']],a:S.phrase+2.45});
  for(let i=0;i<16;i++)son(S.an+.4+i*.17,'imprime',.22);
- obj('n126',{x:540,y:980,w:840,z:110,rang:9,r:-3,entre:[S.an+1.15,0,900,.34,'clac',.8],sort:[S.phrase-.1,1100,0,.36]});
+ obj('n126',{x:540,y:610,w:840,z:110,rang:9,r:-3,entre:[S.an+1.15,0,900,.34,'clac',.8],sort:[S.phrase-.1,1100,0,.36]});
  perso('oeil',{w:300,hj:230,x:-250,sol:SOL+30,rang:11,z:130,de:S.an+2.35,k:[[S.an+2.4,.6,{x:330},'out'],[S.an+3.1,.14,{tete:10}],[S.an+3.3,.75,{x:-300},'in']],a:S.phrase+.2});
  // --- on enlève son nom, puis la phrase à recopier
  obj('iban',{x:540,y:560,w:940,z:120,rang:10,r:1,entre:[S.phrase-.1,0,-1000,.4,'pose',.7],sort:[S.phrase+2.05,0,1500,.42]});
@@ -25,8 +25,8 @@ export default (S)=>{const SOL=1300,F=S.fin;
  perso('pub',{w:860,hj:400,x:1550,sol:SOL+10,rang:7,z:60,sens0:-1,de:S.pub-.25,k:[[S.pub-.2,.75,{x:540},'out'],[S.double-.4,.6,{x:-600},'in']]});
  obj('tulesais',{x:540,y:480,w:800,z:140,rang:11,r:-4,de:S.pub+1.25,d:{s:2},k:[[S.pub+1.25,.13,{s:1},'in']],sort:[S.double-.4,-1200,0,.4,null]});son(S.pub+1.37,'tampon',.9);
  // --- le même outil, deux fois : un jumeau sort de derrière l'autre
- perso('s1',{w:500,hj:340,x:1450,sol:SOL-20,rang:7,z:70,sens0:-1,de:S.double-.2,k:[[S.double-.15,.65,{x:540},'out'],[S.double+.95,.4,{x:275},'pose'],[S.essai-.35,.5,{x:-400},'in']]});
- perso('s2',{w:500,hj:340,x:540,sol:SOL+20,rang:6,z:40,de:S.double+.9,k:[[S.double+.95,.4,{x:803},'pose'],[S.double+1.4,.2,{trepigne:.4}],[S.essai-.35,.5,{x:1500,trepigne:0},'in']]});son(S.double+.97,'boing',.5);
+ perso('s1',{w:440,hj:340,x:1450,sol:SOL-20,rang:7,z:70,sens0:-1,de:S.double-.2,k:[[S.double-.15,.65,{x:540},'out'],[S.double+.95,.4,{x:300},'pose'],[S.essai-.35,.5,{x:-400},'in']]});
+ perso('s2',{w:440,hj:340,x:540,sol:SOL+20,rang:6,z:40,de:S.double+.9,k:[[S.double+.95,.4,{x:770},'pose'],[S.double+1.4,.2,{trepigne:.4}],[S.essai-.35,.5,{x:1500,trepigne:0},'in']]});son(S.double+.97,'boing',.5);
  obj('e150',{x:540,y:420,w:720,z:150,rang:11,r:-2.5,entre:[S.double+1.75,0,-900,.32,'clac',.9],sort:[S.essai-.3,0,-900,.35]});
  // --- l'essai gratuit : l'étiquette se retourne, sept mois s'en vont
  const G=S.essai+1.0;
@@ -35,10 +35,10 @@ export default (S)=>{const SOL=1300,F=S.fin;
  for(let i=0;i<7;i++){euro(G+.2+i*.15,330,760,.42,0,{e:'io'});son(G+.55+i*.15,'piece',.5,.2)}
  obj('e174',{x:540,y:420,w:720,z:150,rang:11,r:2.5,entre:[S.essai+1.95,0,-900,.32,'clac',.9],sort:[S.hausse-.3,0,-900,.35]});
  // --- la newsletter monte l'escalier : hauteurs à l'échelle des prix (12, 19, 29)
- const h=[12,19,29].map(v=>v*27),cx=[205,540,875],A=[S.hausse+1.15,S.hausse+1.95,S.hausse+2.75];
- h.forEach((v,i)=>{aplat(['#fbf6ea','#ffd9c2','#d97757'][i],330,v,{x:cx[i],y:SOL+60+v/2,z:10+i,rang:3,ombre:true,de:S.hausse-.2,d:{y:SOL+60+v},k:[[S.hausse-.15+i*.1,.4,{y:SOL+60-v/2},'pose']],a:S.total+.05});
+ const h=[12,19,29].map(v=>v*27),cx=[190,490,790],A=[S.hausse+1.15,S.hausse+1.95,S.hausse+2.75];
+ h.forEach((v,i)=>{aplat(['#fbf6ea','#ffd9c2','#d97757'][i],294,v,{x:cx[i],y:SOL+60+v/2,z:10+i,rang:3,ombre:true,de:S.hausse-.2,d:{y:SOL+60+v},k:[[S.hausse-.15+i*.1,.4,{y:SOL+60-v/2},'pose']],a:S.total+.05});
   obj('m'+(i+1),{x:cx[i],y:SOL+60-v+86,w:230,z:40,rang:9,r:[-2,1,-1][i],de:A[i],d:{s:1.6},k:[[A[i],.13,{s:1},'in']],a:S.total+.05});son(A[i]+.1,'tampon',.55+.1*i)});
- perso('nm',{w:330,hj:150,x:-300,sol:SOL+60-h[0],rang:8,z:60,de:S.hausse-.1,volume:.3,d:{saut:0},k:[[S.hausse,.7,{x:cx[0]},'out'],
+ perso('nm',{w:310,hj:150,x:-300,sol:SOL+60-h[0],rang:8,z:60,de:S.hausse-.1,volume:.3,d:{saut:0},k:[[S.hausse,.7,{x:cx[0]},'out'],
    [A[1]-.32,.32,{x:cx[1],sol:SOL+60-h[1]},'io'],[A[1]-.32,.16,{saut:90},'out'],[A[1]-.16,.16,{saut:0},'in'],
    [A[2]-.32,.32,{x:cx[2],sol:SOL+60-h[2]},'io'],[A[2]-.32,.16,{saut:90},'out'],[A[2]-.16,.16,{saut:0},'in'],[A[2]+.1,.2,{s:1.12},'pose'],[S.total-.35,.45,{x:1500},'in']]});
  // --- le total
@@ -47,9 +47,11 @@ export default (S)=>{const SOL=1300,F=S.fin;
  // --- avant de couper, vérifie : c'est toi qui coches
  obj('verif',{x:540,y:600,w:940,z:120,rang:10,r:.8,entre:[S.verifie-.1,1200,0,.42,'pose',.7],sort:[F-.35,0,-1300,.4]});
  perso('oeil',{w:290,hj:200,x:-250,sol:SOL+20,rang:11,z:130,de:S.verifie+.6,k:[[S.verifie+.7,.7,{x:230},'out'],[S.verifie+2.6,.2,{tete:12},'pose'],[F-.4,.4,{x:-300},'in']]});
- const cy=i=>492+i*111;
- [[0,0],[1,1],[2,0],[3,0]].forEach(([i,ok])=>{const t=S.verifie+2.5+i*.36,x=918;const q={e:15,rang:11,z:150,col:ok?'#2f6b4f':'#c4532f',a:F-.35};
-  if(ok)souligne([[x-34,cy(i)-6],[x-8,cy(i)+26],[x+48,cy(i)-46]],{...q,d:{p:0},k:[[t,.22,{p:1}]]});else{souligne([[x-34,cy(i)-34],[x,cy(i)],[x+34,cy(i)+34]],{...q,d:{p:0},k:[[t,.12,{p:1}]]});souligne([[x+34,cy(i)-34],[x,cy(i)],[x-34,cy(i)+34]],{...q,d:{p:0},k:[[t+.12,.12,{p:1}]]})}son(t,'crayon',.45,.3)});
+ const cy=i=>437+i*126.5;
+ [[0,0],[1,1],[2,0],[3,0]].forEach(([i,ok])=>{const t=S.verifie+2.5+i*.36,x=918;const q={e:15,rang:11,z:150,col:ok?'#2f6b4f':'#c4532f',a:F+.08},va=[F-.35,.4,{dy:-1300},'in'];
+  if(ok)souligne([[x-34,cy(i)-6],[x-8,cy(i)+26],[x+48,cy(i)-46]],{...q,d:{p:0},k:[[t,.22,{p:1}],va]});else{souligne([[x-34,cy(i)-34],[x,cy(i)],[x+34,cy(i)+34]],{...q,d:{p:0},k:[[t,.12,{p:1}],va]});souligne([[x+34,cy(i)-34],[x,cy(i)],[x-34,cy(i)+34]],{...q,d:{p:0},k:[[t+.12,.12,{p:1}],va]})}son(t,'crayon',.45,.3)});
+ // c'est TA main qui coche
+ obj('doigt',{x:1020,y:2900,w:800,z:200,rang:12,de:S.verifie+1.7,r:186,k:[[S.verifie+1.75,.6,{y:1440},'out'],...[1,2,3].map(i=>[S.verifie+2.62+(i-1)*.36,.2,{y:1440+i*126.5}]),[F-.4,.5,{y:2950},'in']],a:F+.12});
  // --- la boucle : les pièces rentrent
  for(let i=0;i<8;i++){const t=F+.15+i*.2;euro(t,1300,330,1.0,i%4);son(t+.95,'piece',.35,-.2)}
  obj('coupon',{x:540,y:500,w:900,z:150,rang:15,r:-1.5,entre:[F-.02,0,-1200,.45,'pose',.8],k:[[F+.9,2,{r:.6}]]});
