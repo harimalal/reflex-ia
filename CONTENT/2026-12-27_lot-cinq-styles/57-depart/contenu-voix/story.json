@@ -1,0 +1,113 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "force_end": {
+  "six": 21.25,
+  "paie": 27.5
+ },
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Réunion finie. Qui fait quoi ?",
+     "cap": "Réunion finie. Qui fait quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "reu",
+   "sentences": [
+    {
+     "id": "reu",
+     "voice": "Vingt-six minutes, quatre personnes. « Super réunion, tout est calé ! »",
+     "cap": "Vingt-six minutes, quatre personnes. « Super réunion, tout est calé ! »"
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Donne les notes à Claude : liste chaque action. Quoi, qui, pour quand. Si personne n'a dit « je m'en occupe », écris : sans conducteur.",
+     "cap": "Donne les notes à Claude : liste chaque action. Quoi, qui, pour quand. Si personne n'a dit « je m'en occupe », écris : sans conducteur."
+    }
+   ]
+  },
+  {
+   "id": "six",
+   "sentences": [
+    {
+     "id": "six",
+     "voice": "Les témoignages : Marco, jeudi. La vidéo : Sami, mercredi. Six trains peuvent partir.",
+     "cap": "Les témoignages : Marco, jeudi. La vidéo : Sami, mercredi. Six trains peuvent partir."
+    }
+   ]
+  },
+  {
+   "id": "trois",
+   "sentences": [
+    {
+     "id": "trois",
+     "voice": "Et trois… sans conducteur !",
+     "cap": "Et trois… sans conducteur !"
+    }
+   ]
+  },
+  {
+   "id": "paie",
+   "sentences": [
+    {
+     "id": "paie",
+     "voice": "Tester le paiement : tout le monde a dit oui. Personne n'a dit moi !",
+     "cap": "Tester le paiement : tout le monde a dit oui. Personne n'a dit moi !"
+    }
+   ]
+  },
+  {
+   "id": "autres",
+   "sentences": [
+    {
+     "id": "autres",
+     "voice": "Prévenir les anciens élèves ? « On devrait. » Répondre aux questions ? « On verra. »",
+     "cap": "Prévenir les anciens élèves ? « On devrait. » Répondre aux questions ? « On verra. »"
+    }
+   ]
+  },
+  {
+   "id": "geste",
+   "sentences": [
+    {
+     "id": "geste",
+     "voice": "Renvoie la liste à l'équipe. Un prénom par ligne, aujourd'hui.",
+     "cap": "Renvoie la liste à l'équipe. Un prénom par ligne, aujourd'hui."
+    }
+   ]
+  },
+  {
+   "id": "verifie",
+   "sentences": [
+    {
+     "id": "verifie",
+     "voice": "Et relis les dates : « d'ici le quinze », c'est quel mois ?",
+     "cap": "Et relis les dates : « d'ici le quinze », c'est quel mois ?"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente DÉPART, je t'envoie la phrase.",
+     "cap": "Commente DÉPART, je t'envoie la phrase."
+    }
+   ]
+  }
+ ]
+}

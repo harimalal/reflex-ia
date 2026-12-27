@@ -1,0 +1,100 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "On te doit de l'argent. Et tu t'excuses ?",
+     "cap": "On te doit de l'argent. Et tu t'excuses ?"
+    }
+   ]
+  },
+  {
+   "id": "mail",
+   "sentences": [
+    {
+     "id": "mail",
+     "voice": "« Désolé de te déranger. Un petit rappel. Ce n'est pas urgent… »",
+     "cap": "« Désolé de te déranger. Un petit rappel. Ce n'est pas urgent… »"
+    }
+   ]
+  },
+  {
+   "id": "compte",
+   "sentences": [
+    {
+     "id": "compte",
+     "voice": "Quatre-vingt-dix-neuf mots. Et le montant ? Absent !",
+     "cap": "Quatre-vingt-dix-neuf mots. Et le montant ? Absent !"
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Dis à Claude : enlève de ce mail tout ce qui s'excuse. Garde-le poli. Mets le montant, la date et une seule action.",
+     "cap": "Dis à Claude : enlève de ce mail tout ce qui s'excuse. Garde-le poli. Mets le montant, la date et une seule action."
+    }
+   ]
+  },
+  {
+   "id": "dehors",
+   "sentences": [
+    {
+     "id": "dehors",
+     "voice": "Désolé ? Dehors. Petit ? Dehors. Si jamais ? Dehors. Pas urgent ? Dehors !",
+     "cap": "Désolé ? Dehors. Petit ? Dehors. Si jamais ? Dehors. Pas urgent ? Dehors !"
+    }
+   ]
+  },
+  {
+   "id": "reste",
+   "sentences": [
+    {
+     "id": "reste",
+     "voice": "Il reste cinquante-trois mots. Mille quatre cent quatre-vingts euros. Le douze décembre. Un lien.",
+     "cap": "Il reste cinquante-trois mots. Mille quatre cent quatre-vingts euros. Le douze décembre. Un lien."
+    }
+   ]
+  },
+  {
+   "id": "poli",
+   "sentences": [
+    {
+     "id": "poli",
+     "voice": "Et c'est toujours poli : « Merci, et belle journée. »",
+     "cap": "Et c'est toujours poli : « Merci, et belle journée. »"
+    }
+   ]
+  },
+  {
+   "id": "verifie",
+   "sentences": [
+    {
+     "id": "verifie",
+     "voice": "Avant d'envoyer, regarde ton compte. L'argent est peut-être déjà là !",
+     "cap": "Avant d'envoyer, regarde ton compte. L'argent est peut-être déjà là !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente PAYÉ, je t'envoie la phrase.",
+     "cap": "Commente PAYÉ, je t'envoie la phrase."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "voix": {
+  "hook": "Tu réponds encore à la même question ?",
+  "foule": "Soixante messages de clients. Soixante phrases différentes.",
+  "phrase": "Colle-les dans Claude : regroupe-les par vraie question, compte, et dis-moi la seule chose à changer.",
+  "douze": "Douze demandent quel cadre choisir. Dix veulent corriger leur commande.",
+  "vingt": "Et vingt-trois demandent, chacun à sa façon : elle est où, ma commande ?",
+  "cause": "Le coupable ? Ton mail de confirmation. « À très vite ! » Aucune date.",
+  "change": "Ajoute la date de livraison, et le jour où le colis part.",
+  "verifie": "Promets seulement une date que tu tiens. Sinon, ils reviennent tous !",
+  "fin": "Commente FILE, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Tu réponds *encore*|à la même question ?",
+  "foule": "*60 messages* de clients./60 phrases|*différentes*.",
+  "phrase": "Colle-les dans Claude :/regroupe-les par|*vraie question*,/compte, et dis-moi|la *seule chose* à changer.",
+  "douze": "*12* demandent|quel cadre choisir./*10* veulent corriger|leur commande.",
+  "vingt": "Et *23* demandent,|chacun à sa façon :/*elle est où,|ma commande ?*",
+  "cause": "Le coupable ?/Ton *mail de confirmation*./« À très vite ! »/*Aucune date.*",
+  "change": "Ajoute la *date de livraison*,/et le jour|où *le colis part*.",
+  "verifie": "Promets seulement|une date *que tu tiens*./Sinon,|ils reviennent *tous* !",
+  "fin": "Commente *FILE*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "foule": 0.6,
+  "phrase": 0.5,
+  "douze": 1.5,
+  "vingt": 0.5,
+  "cause": 0.9,
+  "change": 0.6,
+  "verifie": 0.9,
+  "fin": 0.5
+ }
+}

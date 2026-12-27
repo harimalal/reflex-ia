@@ -1,0 +1,100 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tu réponds encore à la même question ?",
+     "cap": "Tu réponds encore à la même question ?"
+    }
+   ]
+  },
+  {
+   "id": "foule",
+   "sentences": [
+    {
+     "id": "foule",
+     "voice": "Soixante messages de clients. Soixante phrases différentes.",
+     "cap": "Soixante messages de clients. Soixante phrases différentes."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Colle-les dans Claude : regroupe-les par vraie question, compte, et dis-moi la seule chose à changer.",
+     "cap": "Colle-les dans Claude : regroupe-les par vraie question, compte, et dis-moi la seule chose à changer."
+    }
+   ]
+  },
+  {
+   "id": "douze",
+   "sentences": [
+    {
+     "id": "douze",
+     "voice": "Douze demandent quel cadre choisir. Dix veulent corriger leur commande.",
+     "cap": "Douze demandent quel cadre choisir. Dix veulent corriger leur commande."
+    }
+   ]
+  },
+  {
+   "id": "vingt",
+   "sentences": [
+    {
+     "id": "vingt",
+     "voice": "Et vingt-trois demandent, chacun à sa façon : elle est où, ma commande ?",
+     "cap": "Et vingt-trois demandent, chacun à sa façon : elle est où, ma commande ?"
+    }
+   ]
+  },
+  {
+   "id": "cause",
+   "sentences": [
+    {
+     "id": "cause",
+     "voice": "Le coupable ? Ton mail de confirmation. « À très vite ! » Aucune date.",
+     "cap": "Le coupable ? Ton mail de confirmation. « À très vite ! » Aucune date."
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "sentences": [
+    {
+     "id": "change",
+     "voice": "Ajoute la date de livraison, et le jour où le colis part.",
+     "cap": "Ajoute la date de livraison, et le jour où le colis part."
+    }
+   ]
+  },
+  {
+   "id": "verifie",
+   "sentences": [
+    {
+     "id": "verifie",
+     "voice": "Promets seulement une date que tu tiens. Sinon, ils reviennent tous !",
+     "cap": "Promets seulement une date que tu tiens. Sinon, ils reviennent tous !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente FILE, je t'envoie la phrase.",
+     "cap": "Commente FILE, je t'envoie la phrase."
+    }
+   ]
+  }
+ ]
+}

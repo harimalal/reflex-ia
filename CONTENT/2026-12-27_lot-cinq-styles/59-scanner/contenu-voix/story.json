@@ -1,0 +1,103 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "force_end": {
+  "meme": 22.7,
+  "previent": 26.62
+ },
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Regarde ce que tu colles dans l'IA.",
+     "cap": "Regarde ce que tu colles dans l'IA."
+    }
+   ]
+  },
+  {
+   "id": "mail",
+   "sentences": [
+    {
+     "id": "mail",
+     "voice": "Une cliente veut être remboursée. Tu copies son mail, tu colles, tu envoies.",
+     "cap": "Une cliente veut être remboursée. Tu copies son mail, tu colles, tu envoies."
+    }
+   ]
+  },
+  {
+   "id": "scan",
+   "sentences": [
+    {
+     "id": "scan",
+     "voice": "Au scanner : son nom, son téléphone, son adresse… et son IBAN !",
+     "cap": "Au scanner : son nom, son téléphone, son adresse… et son IBAN !"
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "sentences": [
+    {
+     "id": "test",
+     "voice": "Est-ce que Claude en a besoin ? Vrai test, deux fois : une avec tout, une sans rien de personnel.",
+     "cap": "Est-ce que Claude en a besoin ? Vrai test, deux fois : une avec tout, une sans rien de personnel."
+    }
+   ]
+  },
+  {
+   "id": "meme",
+   "sentences": [
+    {
+     "id": "meme",
+     "voice": "Deux bonnes réponses. La cliente est remboursée, trois cent quatre-vingt-dix euros.",
+     "cap": "Deux bonnes réponses. La cliente est remboursée, trois cent quatre-vingt-dix euros."
+    }
+   ]
+  },
+  {
+   "id": "previent",
+   "sentences": [
+    {
+     "id": "previent",
+     "voice": "Et avec l'IBAN, Claude prévient : ne le recopiez pas !",
+     "cap": "Et avec l'IBAN, Claude prévient : ne le recopiez pas !"
+    }
+   ]
+  },
+  {
+   "id": "remplace",
+   "sentences": [
+    {
+     "id": "remplace",
+     "voice": "Alors, avant de coller : le nom devient CLIENTE. Le reste, tu l'effaces.",
+     "cap": "Alors, avant de coller : le nom devient CLIENTE. Le reste, tu l'effaces."
+    }
+   ]
+  },
+  {
+   "id": "garde",
+   "sentences": [
+    {
+     "id": "garde",
+     "voice": "Garde seulement les faits : le prix, la date, le problème.",
+     "cap": "Garde seulement les faits : le prix, la date, le problème."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente SCANNER, je t'envoie la liste.",
+     "cap": "Commente SCANNER, je t'envoie la liste."
+    }
+   ]
+  }
+ ]
+}

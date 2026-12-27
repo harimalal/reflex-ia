@@ -1,0 +1,41 @@
+{
+ "voix": {
+  "hook": "Réunion finie. Qui fait quoi ?",
+  "reu": "Vingt-six minutes, quatre personnes. « Super réunion, tout est calé ! »",
+  "phrase": "Donne les notes à Claude : liste chaque action. Quoi, qui, pour quand. Si personne n'a dit « je m'en occupe », écris : sans conducteur.",
+  "six": "Les témoignages : Marco, jeudi. La vidéo : Sami, mercredi. Six trains peuvent partir.",
+  "trois": "Et trois… sans conducteur !",
+  "paie": "Tester le paiement : tout le monde a dit oui. Personne n'a dit moi !",
+  "autres": "Prévenir les anciens élèves ? « On devrait. » Répondre aux questions ? « On verra. »",
+  "geste": "Renvoie la liste à l'équipe. Un prénom par ligne, aujourd'hui.",
+  "verifie": "Et relis les dates : « d'ici le quinze », c'est quel mois ?",
+  "fin": "Commente DÉPART, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Réunion finie./*Qui fait quoi ?*",
+  "reu": "26 minutes,|4 personnes./« Super réunion,|*tout est calé !* »",
+  "phrase": "Donne les notes à Claude :/liste chaque action./*Quoi, qui, pour quand.*/Si personne n’a dit|« je m’en occupe »,/écris :|*SANS CONDUCTEUR*.",
+  "six": "Les témoignages :|*Marco, jeudi*./La vidéo :|*Sami, mercredi*./*Six trains*|peuvent partir.",
+  "trois": "Et *trois*…/*sans conducteur !*",
+  "paie": "Tester le paiement :/tout le monde a dit *oui*./Personne n’a dit *moi* !",
+  "autres": "Prévenir les anciens élèves ?/*« On devrait. »*/Répondre aux questions ?/*« On verra. »*",
+  "geste": "Renvoie la liste|à l’équipe./*Un prénom par ligne*,|aujourd’hui.",
+  "verifie": "Et relis les dates :/« d’ici le 15 »,|c’est *quel mois* ?",
+  "fin": "Commente *DÉPART*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "reu": 0.6,
+  "phrase": 0.5,
+  "six": 1.3,
+  "trois": 0.5,
+  "paie": 0.9,
+  "autres": 0.5,
+  "geste": 0.6,
+  "verifie": 0.4,
+  "fin": 0.5
+ },
+ "force_end": {
+  "six": 21.25,
+  "paie": 27.5
+ }
+}

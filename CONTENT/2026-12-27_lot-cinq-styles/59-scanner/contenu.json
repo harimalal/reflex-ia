@@ -1,0 +1,38 @@
+{
+ "voix": {
+  "hook": "Regarde ce que tu colles dans l'IA.",
+  "mail": "Une cliente veut être remboursée. Tu copies son mail, tu colles, tu envoies.",
+  "scan": "Au scanner : son nom, son téléphone, son adresse… et son IBAN !",
+  "test": "Est-ce que Claude en a besoin ? Vrai test, deux fois : une avec tout, une sans rien de personnel.",
+  "meme": "Deux bonnes réponses. La cliente est remboursée, trois cent quatre-vingt-dix euros.",
+  "previent": "Et avec l'IBAN, Claude prévient : ne le recopiez pas !",
+  "remplace": "Alors, avant de coller : le nom devient CLIENTE. Le reste, tu l'effaces.",
+  "garde": "Garde seulement les faits : le prix, la date, le problème.",
+  "fin": "Commente SCANNER, je t'envoie la liste."
+ },
+ "sous": {
+  "hook": "Regarde *ce que tu colles*|dans l’IA.",
+  "mail": "Une cliente veut être|*remboursée*./Tu copies son mail,|tu colles, *tu envoies*.",
+  "scan": "Au scanner :/son *nom*, son *téléphone*,/son *adresse*…/et *son IBAN !*",
+  "test": "Est-ce que Claude|*en a besoin* ?/Vrai test, *deux fois* :/une *avec tout*,/une *sans rien*|de personnel.",
+  "meme": "*Deux bonnes réponses.*/La cliente est remboursée,|*390 €*.",
+  "previent": "Et avec l’IBAN,|Claude *prévient* :/ne le recopiez *pas* !",
+  "remplace": "Alors, *avant de coller* :/le nom devient *CLIENTE*./Le reste,|tu *l’effaces*.",
+  "garde": "Garde seulement *les faits* :/le prix, la date,|le problème.",
+  "fin": "Commente *SCANNER*,/je t’envoie|la liste."
+ },
+ "avant": {
+  "mail": 0.5,
+  "scan": 0.7,
+  "test": 1.0,
+  "meme": 1.0,
+  "previent": 0.8,
+  "remplace": 0.7,
+  "garde": 0.6,
+  "fin": 0.5
+ },
+ "force_end": {
+  "meme": 22.7,
+  "previent": 26.62
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "voix": {
+  "hook": "Ton idée résiste à combien de coups ?",
+  "idee": "Un abonnement à dix-neuf euros : tu relis des posts, en illimité. Objectif, deux cents abonnés.",
+  "phrase": "Demande à Claude : joue le boss final de mon idée. Trois coups, du plus faible au plus mortel.",
+  "c1": "Premier coup : une IA le fait gratuitement. Tu encaisses.",
+  "c2": "Deuxième coup : tes abonnés s'en vont. Ça pique.",
+  "c3": "Troisième coup : tu réussis.",
+  "mort": "Deux cents abonnés, trois posts chacun : cent heures de relecture par semaine. Game over !",
+  "survie": "Alors, change les règles. Quatre posts par mois, soixante-dix-neuf euros, quarante-huit clients.",
+  "gagne": "Même revenu. Moins de huit heures par semaine !",
+  "verifie": "Mais un boss vaincu ne paie pas. Trouve d'abord cinq vrais clients.",
+  "fin": "Commente BOSS, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Ton idée résiste|à *combien de coups* ?",
+  "idee": "Un abonnement à *19 €* :/tu relis des posts,|en *illimité*./Objectif :|*200 abonnés*.",
+  "phrase": "Demande à Claude :/joue le *boss final*|de mon idée./*Trois coups*, du plus faible|au plus mortel.",
+  "c1": "Premier coup :/une IA le fait|*gratuitement*./Tu encaisses.",
+  "c2": "Deuxième coup :/tes abonnés *s’en vont*./Ça pique.",
+  "c3": "Troisième coup :/*tu réussis*.",
+  "mort": "200 abonnés,|3 posts chacun :/*100 heures* de relecture|par semaine./*Game over !*",
+  "survie": "Alors, *change les règles*./4 posts par mois,|*79 €*,/*48 clients*.",
+  "gagne": "Même revenu./Moins de *8 heures*|par semaine !",
+  "verifie": "Mais un boss vaincu|ne paie pas./Trouve d’abord|*5 vrais clients*.",
+  "fin": "Commente *BOSS*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "idee": 0.7,
+  "phrase": 0.45,
+  "c1": 1.2,
+  "c2": 0.5,
+  "c3": 0.6,
+  "mort": 0.9,
+  "survie": 0.8,
+  "gagne": 0.4,
+  "verifie": 0.6,
+  "fin": 0.4
+ }
+}

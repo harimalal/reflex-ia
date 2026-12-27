@@ -1,0 +1,120 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Ton idée résiste à combien de coups ?",
+     "cap": "Ton idée résiste à combien de coups ?"
+    }
+   ]
+  },
+  {
+   "id": "idee",
+   "sentences": [
+    {
+     "id": "idee",
+     "voice": "Un abonnement à dix-neuf euros : tu relis des posts, en illimité. Objectif, deux cents abonnés.",
+     "cap": "Un abonnement à dix-neuf euros : tu relis des posts, en illimité. Objectif, deux cents abonnés."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Demande à Claude : joue le boss final de mon idée. Trois coups, du plus faible au plus mortel.",
+     "cap": "Demande à Claude : joue le boss final de mon idée. Trois coups, du plus faible au plus mortel."
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "sentences": [
+    {
+     "id": "c1",
+     "voice": "Premier coup : une IA le fait gratuitement. Tu encaisses.",
+     "cap": "Premier coup : une IA le fait gratuitement. Tu encaisses."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "sentences": [
+    {
+     "id": "c2",
+     "voice": "Deuxième coup : tes abonnés s'en vont. Ça pique.",
+     "cap": "Deuxième coup : tes abonnés s'en vont. Ça pique."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "sentences": [
+    {
+     "id": "c3",
+     "voice": "Troisième coup : tu réussis.",
+     "cap": "Troisième coup : tu réussis."
+    }
+   ]
+  },
+  {
+   "id": "mort",
+   "sentences": [
+    {
+     "id": "mort",
+     "voice": "Deux cents abonnés, trois posts chacun : cent heures de relecture par semaine. Game over !",
+     "cap": "Deux cents abonnés, trois posts chacun : cent heures de relecture par semaine. Game over !"
+    }
+   ]
+  },
+  {
+   "id": "survie",
+   "sentences": [
+    {
+     "id": "survie",
+     "voice": "Alors, change les règles. Quatre posts par mois, soixante-dix-neuf euros, quarante-huit clients.",
+     "cap": "Alors, change les règles. Quatre posts par mois, soixante-dix-neuf euros, quarante-huit clients."
+    }
+   ]
+  },
+  {
+   "id": "gagne",
+   "sentences": [
+    {
+     "id": "gagne",
+     "voice": "Même revenu. Moins de huit heures par semaine !",
+     "cap": "Même revenu. Moins de huit heures par semaine !"
+    }
+   ]
+  },
+  {
+   "id": "verifie",
+   "sentences": [
+    {
+     "id": "verifie",
+     "voice": "Mais un boss vaincu ne paie pas. Trouve d'abord cinq vrais clients.",
+     "cap": "Mais un boss vaincu ne paie pas. Trouve d'abord cinq vrais clients."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente BOSS, je t'envoie la phrase.",
+     "cap": "Commente BOSS, je t'envoie la phrase."
+    }
+   ]
+  }
+ ]
+}
