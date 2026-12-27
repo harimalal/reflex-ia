@@ -27,3 +27,5 @@
 
 **À corriger**
 - Reel n°28 : vers 41 s, la barre d'adresse montre `reflexi-ai.com` ; le site est `reflex-ia.com` (`astro.config.mjs`). `.claude/CLAUDE.md` porte la même adresse erronée.
+- Reels n°27 (les deux versions) et n°7 / 7b : des projets privés sont visibles à l'écran. À corriger avant publication ; alerte posée dans les fiches Notion.
+- La version « Ordi fermé » du n°27 montre aussi l'adresse `reflexi-ai.com`.
