@@ -1,0 +1,40 @@
+{
+ "voix": {
+  "hook": "Tu paies encore ça ?",
+  "an": "Un an de dépenses. Cent vingt-six lignes. Personne ne les relit.",
+  "phrase": "Enlève ton nom et ton numéro de compte. Puis demande : qu'est-ce que je paie en double, et qu'est-ce qui a augmenté sans que je le voie ?",
+  "pub": "La pub ? Oui, c'est le plus gros. Mais ça, tu le sais.",
+  "double": "Le même outil, prélevé deux fois : cent cinquante euros.",
+  "essai": "L'essai gratuit, jamais arrêté : cent soixante-quatorze.",
+  "hausse": "Ta newsletter : douze, dix-neuf, vingt-neuf euros par mois. Sans un bruit !",
+  "total": "Total des fuites : cinq cent cinquante-trois euros.",
+  "verifie": "Avant de couper, vérifie. Claude voit ce que tu paies. Pas ce que tu utilises.",
+  "fin": "Commente TICKET, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Tu paies|*encore ça* ?",
+  "an": "*Un an* de dépenses./*126 lignes.*/Personne|ne les relit.",
+  "phrase": "Enlève *ton nom* et|*ton numéro de compte*./Puis demande :/ce que je paie|*en double*,/et ce qui a *augmenté*|sans que je le voie.",
+  "pub": "La pub ? Oui,|c’est le plus gros./Mais ça,|*tu le sais*.",
+  "double": "Le même outil,|*prélevé deux fois* :/*150 €.*",
+  "essai": "L’essai gratuit,|*jamais arrêté* :/*174 €.*",
+  "hausse": "Ta newsletter :/12, 19, *29 € par mois*./*Sans un bruit !*",
+  "total": "Total des fuites :/*553 €.*",
+  "verifie": "Avant de couper, *vérifie*./Claude voit|ce que tu *paies*./Pas ce que|tu *utilises*.",
+  "fin": "Commente *TICKET*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "an": 1.15,
+  "phrase": 0.45,
+  "pub": 1.3,
+  "double": 0.45,
+  "essai": 0.4,
+  "hausse": 0.4,
+  "total": 0.5,
+  "verifie": 0.55,
+  "fin": 0.4
+ },
+ "force_end": {
+  "phrase": 11.39
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "voix": {
+  "hook": "Ton lancement est déjà en retard.",
+  "large": "On est le douze janvier. Tu lances le deux mars. Sept semaines, c'est large, non ?",
+  "phrase": "Donne ta liste à Claude, et demande : pars de la fin, et remonte jusqu'à aujourd'hui.",
+  "remonte": "Les annonces. Les mails. La page. Les testeurs. Le tournage.",
+  "depasse": "Il arrive à aujourd'hui… et il continue !",
+  "six": "Six janvier. Il fallait commencer la semaine dernière.",
+  "trou": "Mais Claude voit un trou : pendant que tes testeurs regardent, toi, tu attends.",
+  "glisse": "Il y glisse le paiement et les mails.",
+  "avance": "Même date. Et maintenant, un jour d'avance !",
+  "verifie": "Relis juste les durées : c'est toi qui les connais.",
+  "fin": "Commente REBOURS, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Ton lancement est|*déjà en retard*.",
+  "large": "On est le *12 janvier*./Tu lances le *2 mars*./*Sept semaines*,|c’est large, non ?",
+  "phrase": "Donne *ta liste* à Claude,|et demande :/« *Pars de la fin*, et/remonte jusqu’à|*aujourd’hui*. »",
+  "remonte": "Les annonces./Les mails./La page./Les testeurs./Le tournage.",
+  "depasse": "Il arrive|à *aujourd’hui*…/et il *continue* !",
+  "six": "*6 janvier.*/Il fallait commencer|*la semaine dernière*.",
+  "trou": "Mais Claude|voit *un trou* :/pendant que tes testeurs|regardent,/toi, *tu attends*.",
+  "glisse": "Il y glisse|*le paiement et les mails*.",
+  "avance": "*Même date.*/Et maintenant,|*un jour d’avance* !",
+  "verifie": "Relis juste *les durées* :/c’est toi|qui les connais.",
+  "fin": "Commente *REBOURS*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "large": 0.95,
+  "phrase": 0.45,
+  "remonte": 1.35,
+  "depasse": 0.4,
+  "six": 0.5,
+  "trou": 0.5,
+  "glisse": 0.4,
+  "avance": 0.45,
+  "verifie": 0.4,
+  "fin": 0.4
+ },
+ "force_end": {
+  "remonte": 16.66,
+  "depasse": 19.4
+ }
+}

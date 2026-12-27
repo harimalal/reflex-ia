@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qui fait fuir tes clients ?</title>
+<meta name="description" content="La phrase pour trouver dans tes avis clients la vraie raison des mauvaises notes.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Qui fait fuir tes clients ?</h1><p>Tes clients l’ont déjà écrit. <mark>Le plus répété n’est pas toujours le coupable.</mark></p><h2>La phrase</h2><p>Exporte tes avis (note et texte), enlève les noms, puis colle :</p><div class="q"><p>Qui fait fuir mes clients ? Donne-moi un seul coupable, avec les phrases qui le prouvent.</p><button type="button">Copier</button></div><h2>Pour écarter les faux coupables</h2><div class="q"><p>Pour chaque reproche, compte combien de fois il apparaît et quelle note l’accompagne. Lesquels agacent sans faire partir ?</p><button type="button">Copier</button></div><h2>Avant d’agir</h2><ul><li>Relis les phrases citées dans tes avis : elles doivent y être mot pour mot.</li><li>Moins de 20 avis ? Prends le résultat comme une piste, pas comme une preuve.</li><li>Corrige une seule chose, puis regarde les avis suivants.</li></ul><h3>Exemple du reel</h3><p>41 avis inventés, 11 notés 1 ou 2. Neuf parlaient de la couleur, différente de la photo. Le prix revenait souvent, mais toujours avec 4 ou 5 étoiles.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

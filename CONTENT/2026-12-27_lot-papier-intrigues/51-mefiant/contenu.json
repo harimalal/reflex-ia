@@ -1,0 +1,41 @@
+{
+ "voix": {
+  "hook": "Ton client part à cette phrase.",
+  "laquelle": "Laquelle ? Demande à Claude de jouer ton client le plus méfiant.",
+  "phrase": "Lis ma page de vente. Arrête-toi à la phrase exacte où tu pars.",
+  "reste": "Le titre ? Il reste. Le programme ? Il reste.",
+  "part": "« Des centaines d'élèves ont transformé leur vie. » Et là, il se lève.",
+  "pourquoi": "Pas un nom. Pas un chiffre. Alors il ne croit plus le reste.",
+  "change": "Je change la phrase : ma première formation, je l'ai vendue depuis ma cuisine, à onze personnes.",
+  "croit": "Et là, il écrit : j'y ai cru, parce que c'est petit et précis.",
+  "plusbas": "Bon, il est reparti. Mais plus bas ! Alors tu corriges, et tu recommences.",
+  "fin": "Commente MÉFIANT, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Ton client part|*à cette phrase*.",
+  "laquelle": "Laquelle ?/Demande à Claude|de jouer ton client/*le plus méfiant*.",
+  "phrase": "« Lis ma page de vente./Arrête-toi|à la *phrase exacte*/*où tu pars*. »",
+  "reste": "Le titre ? *Il reste.*/Le programme ? *Il reste.*",
+  "part": "« Des *centaines* d’élèves/ont transformé *leur vie*. »/Et là,|*il se lève*.",
+  "pourquoi": "Pas un nom./Pas un chiffre./Alors il ne croit plus|*le reste*.",
+  "change": "Je change la phrase :/« Ma première formation,|je l’ai vendue/depuis *ma cuisine*,|à *onze personnes*. »",
+  "croit": "Et là, il écrit :/« J’y ai cru,/parce que c’est|*petit et précis*. »",
+  "plusbas": "Bon, il est *reparti*./Mais *plus bas* !/Alors tu corriges,|et tu recommences.",
+  "fin": "Commente *MÉFIANT*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "laquelle": 0.35,
+  "phrase": 0.35,
+  "reste": 1.2,
+  "part": 0.45,
+  "pourquoi": 0.5,
+  "change": 0.5,
+  "croit": 0.4,
+  "plusbas": 0.5,
+  "fin": 0.45
+ },
+ "force_end": {
+  "croit": 30.26,
+  "plusbas": 35.29
+ }
+}

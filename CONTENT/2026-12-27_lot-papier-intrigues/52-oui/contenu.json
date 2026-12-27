@@ -1,0 +1,46 @@
+{
+ "voix": {
+  "hook": "Elle a dit oui. Tu l'as raté.",
+  "appel": "Un appel de vingt et une minutes. Et à la fin : je vais y réfléchir.",
+  "phrase": "Donne la transcription à Claude. Demande : à quel moment était-elle prête à dire oui ?",
+  "stop": "Onze minutes quarante-deux. Stop !",
+  "citation": "Si on commence début janvier, le premier appel tombe quel jour ?",
+  "oui": "C'était ça, le oui !",
+  "toi": "Et toi, tu as répondu : attends, il faut que je t'explique le module.",
+  "noie": "Quarante-deux fiches. Et une remise que personne n'avait demandée.",
+  "message": "Alors Claude écrit le message : tu m'as demandé quand tombait le premier appel, et je ne t'ai pas répondu.",
+  "ajoute": "Ajoute la date, relis, envoie.",
+  "fin": "Commente OUI, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Elle a dit *oui*./Tu l’as *raté*.",
+  "appel": "Un appel|de *21 minutes*./Et à la fin :/« Je vais y *réfléchir*. »",
+  "phrase": "Donne *la transcription*|à Claude./Demande : à quel moment/était-elle prête|*à dire oui* ?",
+  "stop": "*11 minutes 42.*/*Stop !*",
+  "citation": "« Si on commence|début janvier,/le premier appel|tombe *quel jour* ? »",
+  "oui": "C’était ça,|*le oui* !",
+  "toi": "Et toi, tu as répondu :/« Attends, il faut/que je t’explique|*le module*. »",
+  "noie": "*42 fiches.*/Et une remise que personne|*n’avait demandée*.",
+  "message": "Alors Claude|*écrit le message* :/« Tu m’as demandé quand|tombait le premier appel,/et je ne t’ai|*pas répondu*. »",
+  "ajoute": "Ajoute *la date*,|relis, envoie.",
+  "fin": "Commente *OUI*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "appel": 0.5,
+  "phrase": 0.45,
+  "stop": 1.45,
+  "citation": 0.35,
+  "oui": 0.3,
+  "toi": 0.45,
+  "noie": 0.4,
+  "message": 0.5,
+  "ajoute": 0.4,
+  "fin": 0.45
+ },
+ "force_end": {
+  "toi": 23.97,
+  "noie": 28.09,
+  "message": 34.0,
+  "ajoute": 36.84
+ }
+}

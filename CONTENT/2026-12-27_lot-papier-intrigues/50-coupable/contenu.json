@@ -1,0 +1,43 @@
+{
+ "voix": {
+  "hook": "Qui fait fuir tes clients ?",
+  "suspects": "Trois suspects. Le prix. La livraison. Ou la photo.",
+  "phrase": "J'ai donné quarante et un avis à Claude. Et j'ai demandé un seul coupable, avec les phrases qui le prouvent.",
+  "prix": "Le prix ? Tout le monde en parle ! Mais ces clients-là mettent quatre ou cinq étoiles. Innocent.",
+  "colis": "La livraison ? Elle agace. Elle ne fait pas fuir.",
+  "pires": "Reste les pires notes. Onze avis. Et neuf disent la même chose :",
+  "citation": "Je l'attendais beige, il est presque jaune.",
+  "photo": "C'était la photo !",
+  "refais": "Refais-la à la lumière du jour, et compare avec le vrai sac.",
+  "fin": "Commente COUPABLE, je t'envoie la phrase."
+ },
+ "sous": {
+  "hook": "Qui fait fuir|*tes clients* ?",
+  "suspects": "*Trois* suspects./Le prix./La livraison./Ou *la photo*.",
+  "phrase": "J’ai donné *41 avis*|à Claude./Et j’ai demandé|*un seul coupable*,/avec les phrases|*qui le prouvent*.",
+  "prix": "Le prix ?|Tout le monde en parle !/Mais ces clients-là|mettent *4 ou 5 étoiles*./*Innocent.*",
+  "colis": "La livraison ?|Elle agace./Elle ne fait|*pas fuir*.",
+  "pires": "Reste|*les pires notes*./Onze avis./Et *neuf* disent|la même chose :",
+  "citation": "« Je l’attendais *beige*,/il est presque *jaune*. »",
+  "photo": "C’était|*la photo* !",
+  "refais": "Refais-la|*à la lumière du jour*,/et compare|avec *le vrai sac*.",
+  "fin": "Commente *COUPABLE*,/je t’envoie|la phrase."
+ },
+ "avant": {
+  "suspects": 0.85,
+  "phrase": 0.4,
+  "prix": 1.0,
+  "colis": 0.4,
+  "pires": 0.45,
+  "citation": 0.3,
+  "photo": 0.6,
+  "refais": 0.55,
+  "fin": 0.45
+ },
+ "force_end": {
+  "hook": 0.8,
+  "suspects": 4.81,
+  "phrase": 10.81,
+  "prix": 16.26
+ }
+}
