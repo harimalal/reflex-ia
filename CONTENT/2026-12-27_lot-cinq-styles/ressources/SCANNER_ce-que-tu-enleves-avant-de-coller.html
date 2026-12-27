@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ce que tu enlèves avant de coller</title>
+<meta name="description" content="La liste des données à retirer d’un mail client avant de le donner à une IA.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Ce que tu enlèves avant de coller</h1><p>L’IA a besoin des faits. <mark>Pas de l’identité de ta cliente.</mark></p><h2>À enlever</h2><ul><li>Le nom, remplacé par [CLIENTE] ou [CLIENT]</li><li>Le téléphone et l’adresse mail</li><li>L’adresse postale</li><li>L’IBAN et tout numéro de carte</li><li>Les mots de passe et codes</li><li>Tout ce qui touche à la vie privée et ne sert pas à répondre</li></ul><h2>À garder</h2><ul><li>Le prix</li><li>Les dates</li><li>Le problème, avec ses mots</li><li>Tes conditions</li></ul><h2>La phrase</h2><div class="q"><p>Écris ma réponse à cette cliente : courte, humaine, sans discuter.</p><button type="button">Copier</button></div><h2>Pour aller plus vite</h2><p>Prépare ce modèle une fois et remplis-le à chaque message :</p><div class="q"><p>De : [CLIENTE]
+Elle a acheté : [produit], [prix], le [date]
+Son problème : [ses mots]
+Mes conditions : [ta règle]
+Date du jour : [date]</p><button type="button">Copier</button></div><h3>Le test du reel</h3><p>Même demande, deux fois, avec une cliente inventée. Avec tout : remboursement accepté, et Claude conseille de ne pas recopier l’IBAN. Sans rien de personnel : remboursement accepté aussi, en plus court. Deux essais ne prouvent pas tout, mais ici les coordonnées n’ont servi à rien.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>
