@@ -11,7 +11,17 @@ mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90
 .q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
 button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
 li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
-</style></head><body><main><h1>Ce que tu enlèves avant de coller</h1><p>L’IA a besoin des faits. <mark>Pas de l’identité de ta cliente.</mark></p><h2>À enlever</h2><ul><li>Le nom, remplacé par [CLIENTE] ou [CLIENT]</li><li>Le téléphone et l’adresse mail</li><li>L’adresse postale</li><li>L’IBAN et tout numéro de carte</li><li>Les mots de passe et codes</li><li>Tout ce qui touche à la vie privée et ne sert pas à répondre</li></ul><h2>À garder</h2><ul><li>Le prix</li><li>Les dates</li><li>Le problème, avec ses mots</li><li>Tes conditions</li></ul><h2>La phrase</h2><div class="q"><p>Écris ma réponse à cette cliente : courte, humaine, sans discuter.</p><button type="button">Copier</button></div><h2>Pour aller plus vite</h2><p>Prépare ce modèle une fois et remplis-le à chaque message :</p><div class="q"><p>De : [CLIENTE]
+</style></head><body><main><h1>Ce que tu enlèves avant de coller</h1><p>L’IA a besoin des faits. <mark>Pas de l’identité de ta cliente.</mark></p><h2>À enlever</h2><ul><li>Le nom, remplacé par [CLIENTE] ou [CLIENT]</li><li>Le téléphone et l’adresse mail</li><li>L’adresse postale</li><li>L’IBAN et tout numéro de carte</li><li>Les mots de passe et codes</li><li>Tout ce qui touche à la vie privée et ne sert pas à répondre</li></ul><h2>À garder</h2><ul><li>Le prix</li><li>Les dates</li><li>Le problème, avec ses mots</li><li>Tes conditions</li></ul><h2>Le système à copier-coller</h2><p>Copie tout, remplace ce qui est entre crochets, envoie à Claude :</p><div class="q"><p>Tu m’aides à répondre à un mail de client. J’ai enlevé ses infos personnelles : c’est normal, ne me les demande pas.
+
+1. Écris ma réponse à ce client : courte, humaine, sans discuter.
+2. Sers-toi seulement des faits donnés ci-dessous.
+3. S’il manque un fait pour répondre, pose-moi la question. N’invente rien.
+4. S’il reste une info personnelle dans ce que j’ai collé, dis-le-moi avant de répondre.
+
+Son message : [colle le mail, avec [CLIENT] à la place du nom, sans téléphone, adresse ni IBAN]
+Prix : [prix]
+Date : [date]
+Mes conditions : [ce que tu acceptes]</p><button type="button">Copier</button></div><h2>La version courte, celle du reel</h2><div class="q"><p>Écris ma réponse à cette cliente : courte, humaine, sans discuter.</p><button type="button">Copier</button></div><h2>Pour aller plus vite</h2><p>Prépare ce modèle une fois et remplis-le à chaque message :</p><div class="q"><p>De : [CLIENTE]
 Elle a acheté : [produit], [prix], le [date]
 Son problème : [ses mots]
 Mes conditions : [ta règle]

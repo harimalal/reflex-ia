@@ -1,0 +1,42 @@
+{
+ "voix": {
+  "a": "Une phrase de ta page de vente fait fuir tes clients !",
+  "b": "Pour la trouver, demande à Claude de jouer un client méfiant, et de te dire à quel moment il s'en va.",
+  "c": "Il lit le titre, ça va. Le programme, ça va aussi. Mais juste après…",
+  "d": "Des centaines d'élèves ont transformé leur vie. Et là, il s'en va ! Pourquoi ? Aucun nom, aucun chiffre : il n'y croit pas.",
+  "e": "Alors tu mets du vrai : ma première formation, je l'ai vendue depuis ma cuisine, à onze personnes.",
+  "f": "Cette fois, il y croit, parce que c'est petit et précis.",
+  "g": "C'est gagné ? Pas encore : il part plus bas. Donc tu corriges, et tu recommences.",
+  "h": "Commente MÉFIANT, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.75,
+  "c": 9.1,
+  "d": 13.1,
+  "e": 20.85,
+  "f": 26.3,
+  "g": 29.6,
+  "h": 33.95
+ },
+ "sous": {
+  "a": "*Une phrase* de ta page|de vente/fait *fuir tes clients* !",
+  "b": "Pour *la trouver*,/demande à Claude|de jouer *un client méfiant*,/et de te dire|*à quel moment il s’en va*.",
+  "c": "Il lit le titre, *ça va*./Le programme, *ça va aussi*./Mais *juste après*…",
+  "d": "« Des *centaines* d’élèves|ont transformé leur vie. »/Et là, *il s’en va !*/*Pourquoi ?*/*Aucun nom*, *aucun chiffre* :/il *n’y croit pas*.",
+  "e": "Alors tu mets *du vrai* :/« Ma première formation,|je l’ai vendue/depuis *ma cuisine*,|à *onze personnes*. »",
+  "f": "Cette fois, *il y croit*,/parce que c’est|*petit et précis*.",
+  "g": "C’est *gagné* ?/*Pas encore* :|il part *plus bas*./Donc tu *corriges*,|et tu *recommences*.",
+  "h": "Commente *MÉFIANT*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation, boucle ouverte",
+  "c": "suspense",
+  "d": "retournement 1",
+  "e": "geste",
+  "f": "réponse",
+  "g": "retournement 2",
+  "h": "appel"
+ }
+}

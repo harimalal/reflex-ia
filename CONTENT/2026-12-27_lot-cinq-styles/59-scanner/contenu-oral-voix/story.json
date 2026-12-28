@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "a",
+   "sentences": [
+    {
+     "id": "a",
+     "voice": "Tu colles tes mails dans l'IA ? Attention !",
+     "cap": "Tu colles tes mails dans l'IA ? Attention !"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "sentences": [
+    {
+     "id": "b",
+     "voice": "Une cliente veut son argent. Tu colles son mail pour que Claude réponde.",
+     "cap": "Une cliente veut son argent. Tu colles son mail pour que Claude réponde."
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "sentences": [
+    {
+     "id": "c",
+     "voice": "Sauf que tu viens de donner son nom, son téléphone, son adresse, et même son IBAN !",
+     "cap": "Sauf que tu viens de donner son nom, son téléphone, son adresse, et même son IBAN !"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "sentences": [
+    {
+     "id": "d",
+     "voice": "Mais est-ce qu'il en a besoin ? J'ai testé deux fois : une fois avec toutes ses infos, une fois sans.",
+     "cap": "Mais est-ce qu'il en a besoin ? J'ai testé deux fois : une fois avec toutes ses infos, une fois sans."
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "sentences": [
+    {
+     "id": "e",
+     "voice": "Résultat : les deux réponses sont bonnes. Ses infos ne servaient à rien !",
+     "cap": "Résultat : les deux réponses sont bonnes. Ses infos ne servaient à rien !"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "sentences": [
+    {
+     "id": "f",
+     "voice": "Et Claude te le dit lui-même : ne recopiez pas son IBAN.",
+     "cap": "Et Claude te le dit lui-même : ne recopiez pas son IBAN."
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "sentences": [
+    {
+     "id": "g",
+     "voice": "Donc avant de coller, remplace son nom par CLIENTE, et enlève toutes ses coordonnées.",
+     "cap": "Donc avant de coller, remplace son nom par CLIENTE, et enlève toutes ses coordonnées."
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "sentences": [
+    {
+     "id": "h",
+     "voice": "Et garde juste ce qui sert à répondre : le prix, la date, et le problème.",
+     "cap": "Et garde juste ce qui sert à répondre : le prix, la date, et le problème."
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "sentences": [
+    {
+     "id": "i",
+     "voice": "Commente SCANNER, je t'envoie le système à copier-coller.",
+     "cap": "Commente SCANNER, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

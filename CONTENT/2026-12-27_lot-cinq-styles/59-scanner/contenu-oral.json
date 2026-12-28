@@ -1,0 +1,46 @@
+{
+ "voix": {
+  "a": "Tu colles tes mails dans l'IA ? Attention !",
+  "b": "Une cliente veut son argent. Tu colles son mail pour que Claude réponde.",
+  "c": "Sauf que tu viens de donner son nom, son téléphone, son adresse, et même son IBAN !",
+  "d": "Mais est-ce qu'il en a besoin ? J'ai testé deux fois : une fois avec toutes ses infos, une fois sans.",
+  "e": "Résultat : les deux réponses sont bonnes. Ses infos ne servaient à rien !",
+  "f": "Et Claude te le dit lui-même : ne recopiez pas son IBAN.",
+  "g": "Donc avant de coller, remplace son nom par CLIENTE, et enlève toutes ses coordonnées.",
+  "h": "Et garde juste ce qui sert à répondre : le prix, la date, et le problème.",
+  "i": "Commente SCANNER, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.55,
+  "c": 6.95,
+  "d": 11.6,
+  "e": 18.4,
+  "f": 22.75,
+  "g": 26.55,
+  "h": 31.7,
+  "i": 35.75
+ },
+ "sous": {
+  "a": "Tu colles *tes mails*|dans l’IA ? *Attention !*",
+  "b": "Une cliente veut|*son argent*./Tu colles *son mail*|pour que Claude réponde.",
+  "c": "*Sauf que* tu viens de donner/*son nom*, *son téléphone*,/*son adresse*,|et même *son IBAN* !",
+  "d": "Mais est-ce qu’il en a|*besoin* ?/J’ai testé *deux fois* :/une fois *avec* toutes ses infos,/une fois *sans*.",
+  "e": "Résultat : les *deux réponses*|sont bonnes./Ses infos ne servaient|*à rien* !",
+  "f": "Et Claude te le dit|*lui-même* :/ne recopiez *pas*|son IBAN.",
+  "g": "Donc *avant de coller*,/remplace son nom|par *CLIENTE*,/et *enlève* toutes|ses coordonnées.",
+  "h": "Et garde juste|*ce qui sert à répondre* :/*le prix*, *la date*,|et *le problème*.",
+  "i": "Commente *SCANNER*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation",
+  "c": "retournement 1",
+  "d": "relance, boucle ouverte",
+  "e": "réponse, retournement 2",
+  "f": "relance",
+  "g": "geste",
+  "h": "règle",
+  "i": "appel"
+ }
+}

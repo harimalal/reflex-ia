@@ -51,7 +51,7 @@ On te doit de l'argent. Et tu t'excuses ?
 
 « Désolé de te déranger », « un petit rappel », « pas du tout urgent »… 99 mots, et le montant n'y est même pas. Claude enlève les excuses, garde la politesse et ajoute le montant, la date et un lien. Il reste 53 mots.
 
-Commente PAYÉ, je t'envoie la phrase.
+Commente PAYÉ, je t'envoie le système à copier-coller.
 
 Facture inventée, vrai test. Regarde ton compte avant d'envoyer.
 
@@ -67,7 +67,7 @@ Regarde ce que tu colles dans l'IA.
 
 Un mail de cliente, et tout part avec : son nom, son téléphone, son adresse, son IBAN. J'ai fait le test deux fois, avec et sans. Les deux réponses remboursent la cliente et tiennent la route. Claude n'avait besoin que des faits.
 
-Commente SCANNER, je t'envoie la liste.
+Commente SCANNER, je t'envoie le système à copier-coller.
 
 Cliente et coordonnées inventées, vrai test.
 

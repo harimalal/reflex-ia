@@ -18,6 +18,9 @@ tools: Read, Grep, Glob, WebSearch, Write
 - `HOOKS.md` du dossier : le hook choisi
 - Les sources du sujet
 
+## Règle n° 1 (Hari, 28/12/2026)
+Le texte se comprend les yeux fermés : phrases complètes, mots simples, comme à un ami. Tableau et exemples : section « Texte oral » de `.claude/skills/video-libre/SKILL.md`. Fin : « Commente X, je t'envoie le système à copier-coller. »
+
 ## Méthode
 1. **0–3 s** : le hook choisi, mot pour mot.
 2. **Avant 5 s** : une boucle ouverte qui ne sera résolue qu'à la fin. Exemples : « Et le premier cache un piège. », « Attends le dernier. »

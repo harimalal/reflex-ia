@@ -11,7 +11,19 @@ mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90
 .q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
 button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
 li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
-</style></head><body><main><h1>La relance qui ne s’excuse pas</h1><p>Tu as fait le travail. <mark>Tu ne déranges personne.</mark></p><h2>La phrase</h2><p>Colle ton mail, puis le montant, la date limite et le numéro de la facture :</p><div class="q"><p>Enlève de ce mail tout ce qui s’excuse. Garde-le poli. Mets le montant, la date et une seule action.</p><button type="button">Copier</button></div><h2>Le résultat à adapter</h2><div class="q"><p>Objet : Facture n° [numéro], [montant], échue le [date]
+</style></head><body><main><h1>La relance qui ne s’excuse pas</h1><p>Tu as fait le travail. <mark>Tu ne déranges personne.</mark></p><h2>Le système à copier-coller</h2><p>Copie tout, remplace ce qui est entre crochets, envoie à Claude :</p><div class="q"><p>Tu m’aides à relancer un client qui n’a pas payé. Voici mon mail, puis les infos de la facture.
+
+1. Enlève de ce mail tout ce qui s’excuse. Garde-le poli.
+2. Mets le montant, la date limite et une seule action : payer avec le lien.
+3. Fais-le tenir en moins de 60 mots.
+4. S’il manque une info, demande-la-moi. N’invente rien.
+5. À la fin, donne-moi la liste des mots que tu as enlevés.
+
+Mon mail : [colle ton mail, avec [CLIENT] à la place du nom]
+Montant : [montant]
+Facture : [numéro et date]
+À payer avant le : [date]
+Lien de paiement : [lien]</p><button type="button">Copier</button></div><h2>La version courte, celle du reel</h2><p>Colle ton mail, puis le montant, la date limite et le numéro de la facture :</p><div class="q"><p>Enlève de ce mail tout ce qui s’excuse. Garde-le poli. Mets le montant, la date et une seule action.</p><button type="button">Copier</button></div><h2>Le résultat à adapter</h2><div class="q"><p>Objet : Facture n° [numéro], [montant], échue le [date]
 
 Bonjour [prénom],
 

@@ -1,0 +1,46 @@
+{
+ "voix": {
+  "a": "Tes clients partent, mais pourquoi ?",
+  "b": "Tu vends des sacs en ligne. C'est le prix, la livraison, ou les photos ?",
+  "c": "Ne devine pas : donne tes avis clients à Claude, et demande la vraie raison, avec des preuves.",
+  "d": "Tu penses au prix ? Sauf que ceux qui trouvent ça cher mettent quatre ou cinq étoiles !",
+  "e": "La livraison, alors ? C'est long, mais ça passe.",
+  "f": "Et là, surprise : dans les onze pires avis, neuf parlent de la même chose, la couleur !",
+  "g": "Le problème, c'était la photo !",
+  "h": "Refais-la en plein jour, avec la vraie couleur.",
+  "i": "Commente COUPABLE, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.0,
+  "c": 5.9,
+  "d": 11.6,
+  "e": 16.6,
+  "f": 19.75,
+  "g": 24.9,
+  "h": 26.9,
+  "i": 29.75
+ },
+ "sous": {
+  "a": "Tes clients *partent*,|mais *pourquoi* ?",
+  "b": "Tu vends *des sacs*|en ligne./C’est *le prix*,|*la livraison*,/ou *les photos* ?",
+  "c": "*Ne devine pas* :/donne *tes avis clients*|à Claude,/et demande *la vraie raison*,|avec *des preuves*.",
+  "d": "Tu penses *au prix* ?/*Sauf que* ceux qui|trouvent ça cher/mettent *4 ou 5 étoiles* !",
+  "e": "*La livraison*, alors ?/C’est long,|mais *ça passe*.",
+  "f": "Et là, *surprise* :/dans les *11 pires avis*,/*neuf* parlent|de la même chose,/*la couleur* !",
+  "g": "Le problème,|c’était *la photo* !",
+  "h": "Refais-la *en plein jour*,/avec *la vraie couleur*.",
+  "i": "Commente *COUPABLE*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation, boucle ouverte",
+  "c": "solution",
+  "d": "retournement 1",
+  "e": "fausse piste",
+  "f": "retournement 2",
+  "g": "réponse",
+  "h": "geste",
+  "i": "appel"
+ }
+}

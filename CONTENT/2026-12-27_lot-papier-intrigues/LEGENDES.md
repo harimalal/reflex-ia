@@ -3,7 +3,7 @@ Qui fait fuir tes clients ?
 
 Donne tes avis à Claude et demande un seul coupable, avec les phrases qui le prouvent. Ici, tout le monde parlait du prix. Ces clients-là mettaient 4 ou 5 étoiles. Le vrai coupable se cachait dans les pires notes : la couleur sur les photos.
 
-Commente COUPABLE, je t'envoie la phrase.
+Commente COUPABLE, je t'envoie le système à copier-coller.
 
 Boutique et avis inventés, vrai test. Enlève les noms de tes clients avant de coller.
 
@@ -19,7 +19,7 @@ Ton client part à une phrase précise. Trouve-la.
 
 Demande à Claude de jouer ton client le plus méfiant et de s'arrêter à la phrase où il s'en va. Corrige-la, puis recommence : il repartira plus bas, et c'est bon signe.
 
-Commente MÉFIANT, je t'envoie la phrase.
+Commente MÉFIANT, je t'envoie le système à copier-coller.
 
 Page inventée, vrai test, deux passages. Ça ne remplace pas de vrais clients : ça t'aide à voir ce qu'ils ne te diront pas.
 

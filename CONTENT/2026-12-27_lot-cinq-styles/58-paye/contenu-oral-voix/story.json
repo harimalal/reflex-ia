@@ -1,0 +1,81 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "a",
+   "sentences": [
+    {
+     "id": "a",
+     "voice": "Ton client ne te paie pas ? Regarde ton mail.",
+     "cap": "Ton client ne te paie pas ? Regarde ton mail."
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "sentences": [
+    {
+     "id": "b",
+     "voice": "Tu écris : désolé, petit rappel, pas urgent. Mais le pire, c'est ce que tu oublies : combien il te doit !",
+     "cap": "Tu écris : désolé, petit rappel, pas urgent. Mais le pire, c'est ce que tu oublies : combien il te doit !"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "sentences": [
+    {
+     "id": "c",
+     "voice": "Donne ce mail à Claude. Dis-lui : enlève les excuses, reste poli, et mets le montant, la date et le lien pour payer.",
+     "cap": "Donne ce mail à Claude. Dis-lui : enlève les excuses, reste poli, et mets le montant, la date et le lien pour payer."
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "sentences": [
+    {
+     "id": "d",
+     "voice": "Regarde, il enlève toutes tes excuses. Mais du coup, est-ce que ton mail devient trop sec ?",
+     "cap": "Regarde, il enlève toutes tes excuses. Mais du coup, est-ce que ton mail devient trop sec ?"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "sentences": [
+    {
+     "id": "e",
+     "voice": "Pas du tout ! Il est presque deux fois plus court, et on voit tout de suite combien payer, avant quand, et avec quel lien.",
+     "cap": "Pas du tout ! Il est presque deux fois plus court, et on voit tout de suite combien payer, avant quand, et avec quel lien."
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "sentences": [
+    {
+     "id": "f",
+     "voice": "Et il dit même merci. Un seul piège : avant d'envoyer, vérifie que l'argent n'est pas déjà arrivé !",
+     "cap": "Et il dit même merci. Un seul piège : avant d'envoyer, vérifie que l'argent n'est pas déjà arrivé !"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "sentences": [
+    {
+     "id": "g",
+     "voice": "Commente PAYÉ, je t'envoie le système à copier-coller.",
+     "cap": "Commente PAYÉ, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}
