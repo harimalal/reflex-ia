@@ -39,7 +39,7 @@ const NPF=90,pf=new T.InstancedMesh(new T.IcosahedronGeometry(1,1),lam('#eafff5'
 const nuage=(t,t0,x,z,n=14,r=2.4,l=.7,h=.4,g=.42)=>{const k=(t-t0)/l;if(k<=0||k>=1)return;for(let i=0;i<n&&ip<NPF;i++){const a=i/n*6.283+i*1.7,d=r*(.45+.55*((i*37%10)/10))*out(k),s=g*(.6+.5*((i*53%10)/10))*Math.sin(PI*Math.pow(k,.6));mm.makeScale(s,s*.8,s).setPosition(x+Math.cos(a)*d,s*.5+h*k*((i*29%10)/10),z+Math.sin(a)*d*.6);pf.setMatrixAt(ip++,mm)}};
 const h1=(i,k)=>{const s=Math.sin(i*127.1+k*311.7)*43758.5453;return s-Math.floor(s)};
 
-film({async prepare(S,TT){S0=S;TT.SUB.forEach(q=>{q[2]=q[2].replace(/\*([^*|]+)\|([^*]+)\*/g,'*$1*|*$2*')});for(const c of[TT.S.vingt-.62,TT.S.cause-.42,TT.S.change-.36,TT.S.change_f+.15,TT.S.verifie-.2,TT.S.fin-.42,TT.S.phrase-.42])for(const q of TT.SUB)if(q[0]<c-.3&&q[1]>c&&!TT.SUB.some(z=>z!==q&&z[0]<=c&&z[1]>c))q[1]=c;await document.fonts.load('60px Lilita');await chargeGlyphes();
+film({async prepare(S,TT){S0=S;TT.SUB.forEach(q=>{q[2]=q[2].replace(/\*([^*]+)\*/g,(m,x)=>x.split('|').map(y=>`*${y}*`).join('|'))});for(const c of[TT.S.vingt-.62,TT.S.cause-.42,TT.S.change-.36,TT.S.change_f+.15,TT.S.verifie-.2,TT.S.fin-.42,TT.S.phrase-.42])for(const q of TT.SUB)if(q[0]<c-.3&&q[1]>c&&!TT.SUB.some(z=>z!==q&&z[0]<=c&&z[1]>c))q[1]=c;await document.fonts.load('60px Lilita');await chargeGlyphes();
   const TX=await(await fetch('/messages.json')).json();TX.forEach(m=>MSG[m.n]=m.texte);
   const place=B.place=sol(sc);TR=troupe(sc,N);
   // ========== repères de temps
