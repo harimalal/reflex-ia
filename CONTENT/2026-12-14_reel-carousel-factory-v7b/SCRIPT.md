@@ -18,10 +18,10 @@ Chaîne : `tts.py` → `plan.py` → `cover-safe.cjs . --check` + `cover.cjs` + 
 8. Commente « carrousel » si tu veux le même système. (pas de « je t'envoie »)
 
 ## Visuels
-- Principe : la vraie slide « Trois accords » (Les Confits) ; halo bleu sur le contenu (Fond), halo violet sur le look (Forme) ; puis deux cartes « Le contenu » (vrais textes de la slide) + « Le look » (vraie palette, logo rogné de la slide) au-dessus de la slide réduite.
+- Principe : la vraie slide « Trois pulls » (Ma boutique (marque d'exemple)) ; halo bleu sur le contenu (Fond), halo violet sur le look (Forme) ; puis deux cartes « Le contenu » (vrais textes de la slide) + « Le look » (vraie palette, logo rogné de la slide) au-dessus de la slide réduite.
 - Briques : cartes Données / Charte / Modèle (vraies photos, vraie phrase, vrai kicker, vraies palettes, logos rognés) ; 4 vrais modèles (Liste, Pas à pas, Coulisses, Pédagogie, comme au v6).
-- Commande : Données / Charte / Modèle convergent vers Claude (points qui circulent le long des liens), la commande s'écrit (mise en scène), le curseur valide, 3 vraies slides Confits sortent + palette.
-- Bascule : maquette schématique du modèle « Liste » (titre + 3 lignes numérotées) ; balayage Reflex IA → Les Confits → EndoReconversion → Reflex IA : seules couleurs, police et logo (rogné des vraies slides) changent ; halo vert sur la structure (« même modèle »), halo violet sur la palette (« forme »).
+- Commande : Données / Charte / Modèle convergent vers Claude (points qui circulent le long des liens), la commande s'écrit (mise en scène), le curseur valide, 3 slides Boutique sortent + palette.
+- Bascule : maquette schématique du modèle « Liste » (titre + 3 lignes numérotées) ; balayage Reflex IA → Ma boutique (marque d'exemple) → Mon coaching (marque d'exemple) → Reflex IA : seules couleurs, police et logo (rogné des vraies slides) changent ; halo vert sur la structure (« même modèle »), halo violet sur la palette (« forme »).
 - Relecture : les 11 vraies slides du carrousel Reflex IA « Agent IA autonome » cochées une par une (loupe), puis gros plan : halos titre, pagination (chiffres), logo, tampon « Vérifié ✓ ».
 - Payoff / CTA : repris de la v7 (boucle sur la slide du hook, commentaire « carrousel »).
 - Couverture : même couverture que la v7 + étiquette « Le principe expliqué ».

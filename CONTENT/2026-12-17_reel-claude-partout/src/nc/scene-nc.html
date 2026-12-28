@@ -261,11 +261,11 @@ const GHCOMMITS=(list,hl=-1)=>`<div class="gh" style="height:100%">${GHH}
 /* ===== dossier ===== */
 const FOLDER=(x,y,w,label='.claude',cls='',open=0,extra='')=>`<div class="fold ${cls}" style="left:${x}px;top:${y}px;width:${w}px;height:${Math.round(w*.72)}px;${extra}"><div class="tab"></div><div class="bk"></div>
  <div class="fr" style="height:${Math.round(w*.62)}px;transform:rotateX(${-open}deg)">${label}</div></div>`;
-const SK=['reel-factory-reflexia','studio-lancement-app','video-playbook','cadrage-projet','maestro','cockpit','turf-backtest','turf-bilan-reunion','turf-collecte-donnees','turf-protocole-course'];
+const SK=['reel-factory-reflexia','studio-lancement-app','video-playbook','cadrage-projet','maestro','cockpit','hook-patterns','script-ami','reel-orchestrateur','video-papier'];
 const SKF=(x,y,name,lit=false,extra='')=>`<div class="skf fold v ${lit?'lit':''}" style="left:${x}px;top:${y}px;${extra}"><div class="tab"></div><div class="bk"></div><div class="fr" style="height:170px">${name}</div></div>`;
 
 /* ===== éditeur CLAUDE.md (vrai texte) ===== */
-const MD=[[1,'<span class="h"># REFLEX IA — Contexte de session</span>'],[2,''],[3,'Tu travailles sur Reflex IA, un site de contenu'],[4,'SEO sur les outils IA pour entrepreneurs'],[5,'URL : https://reflexi-ai.com'],[6,''],[7,'<span class="h">## Stack</span>'],[8,''],[9,'- Framework : Astro (src/content/blog/…)'],[10,'- Déploiement : Cloudflare Pages, push sur main'],
+const MD=[[1,'<span class="h"># REFLEX IA — Contexte de session</span>'],[2,''],[3,'Tu travailles sur Reflex IA, un site de contenu'],[4,'SEO sur les outils IA pour entrepreneurs'],[5,'URL : https://reflex-ia.com'],[6,''],[7,'<span class="h">## Stack</span>'],[8,''],[9,'- Framework : Astro (src/content/blog/…)'],[10,'- Déploiement : Cloudflare Pages, push sur main'],
  [55,'<span class="h">## Règles absolues</span>'],[56,''],[57,'- <span class="k">Jamais de données inventées</span> dans les articles'],[58,'- <span class="q">`npm run build`</span> DOIT être vert AVANT tout push'],[59,'- Toujours grep les classes CSS avant un composant']];
 const EDITOR=(sel=-1,from=0,to=15)=>`<div class="ed">${MD.slice(from,to).map(([n,t],i)=>`<span class="row ${i+from===sel?'sel':''}"><span class="ln">${n}</span>${t}</span>`).join('')}</div>`;
 </script><script src="frames-nc.js"></script><script>

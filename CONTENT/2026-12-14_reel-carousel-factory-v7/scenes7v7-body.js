@@ -1,6 +1,6 @@
 /* ===== reel n°7 v7 « Carousel Factory » (14/12/2026). Règles HOOKS_ET_STRUCTURES.md : ouverture 0,7 s, hook résultat d'abord dès 0,8 s
    (la vraie slide change de marque sur place, grand recul de caméra collé à la phrase), structure S7 système, boucle, CTA court.
-   Vrai : slides Reflex IA (carrousel n°4), Les Confits, EndoReconversion ; palettes, logos rognés, modèles réels (assets du n°7 v6).
+   Vrai : slides Reflex IA (carrousel n°4), Ma boutique (marque d'exemple), Mon coaching (marque d'exemple) ; palettes, logos rognés, modèles réels (assets du n°7 v6).
    Mise en scène : la commande tapée à Claude, la publication Instagram et le commentaire. ===== */
 const S7 = k => `assets/slides/${k}.jpg`, SW7 = 540, SH7 = 675;
 const PAL7 = { rx: ['#FFD93B', '#6C5CE7', '#0F1020'], cf: ['#F2A03D', '#B3204D', '#4E2750'], co: ['#1F7A4F', '#BFE8D2', '#FAF4E8'] };
@@ -60,12 +60,12 @@ scene('systeme', ['Trois choses à Claude', 'Mes données', 'Ma charte', 'Un mod
   const C = [0, 1, 2].map(() => carte(root, 50, 470, 980, 960)); C.forEach(c => { c.style.zIndex = 5; c.dataset.bleed = ''; });
   const head = (c, txt, col) => { lab7(c, txt, 40, 30, 600, col, 56); bx(c, 40, 104, 900, 3, 'background:#ECEAF3'); };
   head(C[0], 'Données', '#3B8BD4'); head(C[1], 'Charte', VIO7); head(C[2], 'Modèle', '#19A974');
-  const dT = bx(C[0], 40, 130, 900, 180, 'border-radius:18px;background:#F4F3F8'); lab7(dT, 'Texte', 24, 14, 300, '#6A6B80', 28); ui(dT, '« Dans une confiture, chaque ingrédient travaille. »', 24, 66, 840, 96, 'font:700 34px/1.25 Georgia,serif;color:#23233A;white-space:normal');
+  const dT = bx(C[0], 40, 130, 900, 180, 'border-radius:18px;background:#F4F3F8'); lab7(dT, 'Texte', 24, 14, 300, '#6A6B80', 28); ui(dT, '« Dans une armoire, chaque pièce a son rôle. »', 24, 66, 840, 96, 'font:700 34px/1.25 Georgia,serif;color:#23233A;white-space:normal');
   const dP = bx(C[0], 40, 330, 900, 440, 'border-radius:18px;background:#F4F3F8'); lab7(dP, 'Photos', 24, 14, 300, '#6A6B80', 28);
   const ph = ['f201', 'f301', 'f401'].map((k, i) => capture(dP, S7(k), 40 + i * 290, 66, 270, SW7, SH7));
   const dA = bx(C[0], 40, 790, 900, 140, 'border-radius:18px;background:#F4F3F8'); lab7(dA, 'Angle', 24, 14, 300, '#6A6B80', 28); const ang = ui(dA, 'Bien choisir', 24, 58, 360, 66, `justify-content:center;border-radius:33px;background:${CF7};font:800 32px/1 var(--font);color:#fff;white-space:nowrap`);
   const cC = bx(C[1], 40, 130, 900, 330, 'border-radius:18px;background:#F4F3F8'); lab7(cC, 'Couleurs', 24, 14, 300, '#6A6B80', 28);
-  [['Reflex IA', 'rx'], ['Confitures', 'cf'], ['Coaching', 'co']].forEach(([n, k], i) => { ui(cC, n, 24, 74 + i * 82, 240, 64, 'font:800 30px/1 var(--font);white-space:nowrap'); PAL7[k].forEach((c, j) => bx(cC, 300 + j * 150, 74 + i * 82, 130, 64, `border-radius:14px;background:${c};border:2px solid #E4E2EE`)); });
+  [['Reflex IA', 'rx'], ['Boutique', 'cf'], ['Coaching', 'co']].forEach(([n, k], i) => { ui(cC, n, 24, 74 + i * 82, 240, 64, 'font:800 30px/1 var(--font);white-space:nowrap'); PAL7[k].forEach((c, j) => bx(cC, 300 + j * 150, 74 + i * 82, 130, 64, `border-radius:14px;background:${c};border:2px solid #E4E2EE`)); });
   const cF = bx(C[1], 40, 480, 900, 200, 'border-radius:18px;background:#F4F3F8'); lab7(cF, 'Police', 24, 14, 300, '#6A6B80', 28);
   ui(cF, 'Aa', 40, 70, 180, 110, 'font:900 96px/1 var(--font);color:#0F1020'); ui(cF, 'Aa', 260, 70, 180, 110, `font:700 96px/1 Georgia,serif;color:${CF7}`); ui(cF, 'Aa', 480, 70, 180, 110, `font:800 96px/1 var(--font);color:${CO7};letter-spacing:-.04em`);
   const cL = bx(C[1], 40, 700, 900, 230, 'border-radius:18px;background:#F4F3F8'); lab7(cL, 'Logo', 24, 14, 300, '#6A6B80', 28);
@@ -90,7 +90,7 @@ scene('systeme', ['Trois choses à Claude', 'Mes données', 'Ma charte', 'Un mod
     mods.forEach(({ a, c }, i) => { haloUpd(mh[i], t, a, i < 2 ? mods[i + 1].a : m.end); c.b.style.transform = `scale(${(1 + .05 * Math.max(0, Math.sin(P(t, a, .5) * Math.PI))).toFixed(3)})`; }); };
 });
 
-/* ----- 3 — une seule commande : gros plan sur le champ de Claude (la commande s'écrit), recul, les vraies slides Confits sortent à leur charte ----- */
+/* ----- 3 — une seule commande : gros plan sur le champ de Claude (la commande s'écrit), recul, les slides Boutique sortent à leur charte ----- */
 scene('commande', ['Une seule commande', 'À la bonne charte'], (root, m) => {
   const s6 = S(m, 's6'), tSl = wt(s6, 'slides') - .1, tCh = wt(s6, 'charte') - .1;
   const hd = titres(root, [['Une seule ' + kc('commande', '#D97757'), s6.start - .1], ['À la bonne ' + kc('charte', CF7), tCh]]);
@@ -101,7 +101,7 @@ scene('commande', ['Une seule commande', 'À la bonne charte'], (root, m) => {
   const OUT = ['f102', 'f201', 'f301'].map((k, i) => { const c = capture(root, S7(k), 70 + i * 320, 880, 300, SW7, SH7, 'border:5px solid #fff'); c.b.style.zIndex = 5; return c; });
   const pal = PAL7.cf.map((c, j) => { const e = bx(root, 300 + j * 170, 1290, 150, 90, `border-radius:20px;background:${c};border:4px solid #fff;box-shadow:0 10px 24px rgba(20,15,50,.2)`); e.style.zIndex = 6; return e; });
   const hl = halo(root, 70, 880, 940, 375, CF7); hl.style.zIndex = 7;
-  const FULL = 'Fais le carrousel : nouvelles données, charte Confits, modèle Liste';
+  const FULL = 'Fais le carrousel : nouvelles données, charte Boutique, modèle Liste';
   const tT0 = s6.start + .1, tT1 = tSl - .25, tEnter = tT1 + .1;
   const hand = makeHand(root, handPath({ t: s6.start - .2, x: 980, y: 1300 }, [{ t: tEnter, x: 880, y: 720 }], { t: m.end, x: 960, y: 820 }), [tEnter]);
   ev('whoosh', s6.start - .15, { dur: .45 }); ticks(tT0 + .1, 12, 2500); ev('pop', tEnter, { amp: .45 }); OUT.forEach((_, i) => ev('pop', tSl + .1 + i * .2, { amp: .4 })); ev('ding', tCh + .2, { f: 1568 });

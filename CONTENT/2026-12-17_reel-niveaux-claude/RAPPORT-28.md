@@ -51,5 +51,5 @@ La version finale (`out/reel-28.mp4`) est la version corrigée.
 - Simulation par IA ≠ vrais viewers : sert à comparer et repérer les moments faibles, pas à prédire des vues ; les taux d'engagement simulés (50 % de commentaires, 68 % d'enregistrements) sont très au-dessus du réel.
 - Lors du test précédent, la simulation **ne départageait pas les accroches à 3 s** (le contrôle n°1 faisait jeu égal) ; ici elle le fait, mais le même modèle note les deux runs : à confirmer avec `calibration.csv` après publication.
 - Les courbes simulées sont bimodales (on part tôt ou on reste jusqu'au bout) ; le modèle voit toute la vidéo.
-- Démonstrations fictives (Atelier Nova, Sophie, Café des Arts…) : la légende Instagram doit le dire. Seule preuve réelle : reflexi-ai.com (build et commit `cdab3f8`).
+- Démonstrations fictives (Atelier Nova, Sophie, Café des Arts…) : la légende Instagram doit le dire. Seule preuve réelle : reflex-ia.com (build et commit `cdab3f8`).
 - Prix « Pro 20 $/mois » affiché tel que lu sur claude.com (page servie en dollars, hors taxes) ; à revérifier la veille de la publication.

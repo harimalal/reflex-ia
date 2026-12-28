@@ -16,9 +16,9 @@ Chaîne : `tts.py` → `plan.py` → `cover-safe.cjs --check` + `cover.cjs` + `l
 5. Commente « carrousel », je te l'envoie.
 
 ## Visuels
-- Hook : grande slide unique (vraies slides Reflex IA n°4 / Les Confits / EndoReconversion) qui change de marque sur place (balayage jaune), palette réelle à droite, grand recul de caméra (×1,5 → ×1) collé à la phrase ; puis les trois slides en éventail + crayon barré.
+- Hook : grande slide unique (vraies slides Reflex IA n°4 / Ma boutique (marque d'exemple) / Mon coaching (marque d'exemple)) qui change de marque sur place (balayage jaune), palette réelle à droite, grand recul de caméra (×1,5 → ×1) collé à la phrase ; puis les trois slides en éventail + crayon barré.
 - Système : Claude au centre et trois entrées, puis une grande carte par entrée (Données, Charte, Modèle), halo sur chaque mot dit (vrais éléments des slides, vraies palettes, logos rognés, 3 vrais modèles).
-- Commande : fenêtre Claude, la commande s'écrit (mise en scène, texte du v6), curseur clique, 3 vraies slides Confits sortent + palette Confits.
+- Commande : fenêtre Claude, la commande s'écrit (mise en scène, texte du v6), curseur clique, 3 slides Boutique sortent + palette Boutique.
 - CTA : publication Instagram (mise en scène) avec la vraie slide Reflex IA, « carrousel » tapé, Publier cliqué.
 - Couverture : mosaïque de vraies slides des 3 univers floutée et assombrie, hook en gros, 3 slides nettes en éventail, pastille N°7.
 

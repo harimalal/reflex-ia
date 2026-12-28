@@ -137,7 +137,7 @@ const TREE=(x,y,n=10)=>`<div class="tree" style="left:${x}px;top:${y}px">`+[
 const T=(html,top,cls='')=>`<div class="t ${cls}" style="top:${top}px">${html}</div>`;
 const BRANCH=`<div class="brand">REFLEX<i>•</i>IA</div>`;
 const BLK=(n,t)=>`<div class="blk"><b>${n}</b>${t}</div>`;
-const SKILLS=['reel-factory-reflexia','studio-lancement-app','video-playbook','cadrage-projet','maestro','cockpit','turf-backtest','turf-bilan-reunion','turf-collecte-donnees','turf-protocole-course'];
+const SKILLS=['reel-factory-reflexia','studio-lancement-app','video-playbook','cadrage-projet','maestro','cockpit','hook-patterns','script-ami','reel-orchestrateur','video-papier'];
 const SKCARD=(x,y,name,rot=0,on=false,w=330)=>`<div class="card" style="left:${x}px;top:${y}px;width:${w}px;padding:22px 24px;border-radius:32px;transform:rotate(${rot}deg);${on?'outline:6px solid #B5A6FA;':''}display:flex;align-items:center;gap:16px">
  <div class="ico i-sk" style="width:64px;height:64px;border-radius:20px;font-size:30px">✦</div><div style="font:800 ${w>380?30:25}px/1.15 Inter;word-break:break-word">${name}<div style="font:700 19px Inter;color:#8E86C9;margin-top:4px">${on?'chargé ✓':'SKILL.md'}</div></div></div>`;
 const AGENT=(x,y,name,role,st)=>`<div class="tile" style="left:${x}px;top:${y}px;width:282px;height:340px;border-radius:50px">
@@ -205,7 +205,7 @@ const F=[
  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">${Array.from({length:8},(_,i)=>`<div style="height:300px;border-radius:20px;background:linear-gradient(170deg,${['#E4ECFD','#EEE8FD','#E2F3EA','#FCE9E4'][i%4]},#fff);border:2px solid #EEF0F5;display:flex;align-items:flex-end;padding:10px;font:800 18px Inter;color:#6B7385">27A.${i+1}</div>`).join('')}</div></div>`},
 // 15 ce site
 {t:28.6,v:["C'est avec ça que j'ai construit ce site,",7],h:()=>T(`Pas que du <span class="mk">code.</span>`,150,'s')+`<div class="chip abs" style="left:64px;top:260px;font-size:30px">Construit avec Claude Code</div>`+
- `<div class="br" style="left:50px;top:380px;width:980px;height:1060px"><div class="bar"><span class="dot" style="background:#FF6058"></span><span class="dot" style="background:#FFBD2E"></span><span class="dot" style="background:#28C840"></span><div class="url">reflexi-ai.com</div></div>
+ `<div class="br" style="left:50px;top:380px;width:980px;height:1060px"><div class="bar"><span class="dot" style="background:#FF6058"></span><span class="dot" style="background:#FFBD2E"></span><span class="dot" style="background:#28C840"></span><div class="url">reflex-ia.com</div></div>
  <img src="${IMG.hero}" style="width:100%;display:block"></div><div class="stamp" style="left:640px;top:1300px;color:#3D67C9;border-color:#6E9FF0">LE SITE</div>`},
 // 16 mes carrousels
 {t:30.6,v:["mes carrousels… et cette vidéo.",1],h:()=>T(`Pas que du <span class="mk">code.</span>`,150,'s')+`<div class="chip abs" style="left:64px;top:260px;font-size:30px">Construit avec Claude Code</div>`+

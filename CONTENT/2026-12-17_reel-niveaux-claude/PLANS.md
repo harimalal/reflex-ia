@@ -30,7 +30,7 @@ Instants estimés à 2,6 mots/s ; la voix réelle sera ≈ 25 % plus rapide (rec
 | 28.22 | 41.3 s | « Huit : Claude Code. » | Onglet 8 claude.ai/code : commande « crée le site d'Atelier Nova » | ZOOM sur le champ | clavier | G |
 | 28.23 | 42.6 s | « Il construit… » | 3 agents NOMMÉS en grand : Designer → Développeur → Testeur, chacun avec ce qu'il produit | TRAVELLING vertical | 3 pops + dings | G |
 | 28.24 | 43.6 s | « …ton logiciel. » | Le site fini d'Atelier Nova (hero, services, formulaire de devis) ; tampon EN LIGNE | DÉZOOM sur la page | whoosh + tampon | G |
-| 28.25 | 44.7 s | « Ce site, je l'ai construit comme ça. » | VRAI site reflexi-ai.com (article OpenClaw) + vraie sortie npm run build / commit cdab3f8 | WHIP vers le vrai site | tampon VRAI SITE |  |
+| 28.25 | 44.7 s | « Ce site, je l'ai construit comme ça. » | VRAI site reflex-ia.com (article OpenClaw) + vraie sortie npm run build / commit cdab3f8 | WHIP vers le vrai site | tampon VRAI SITE |  |
 | 28.26 | 47.7 s | « Six, sept, huit : avec l'abonnement Pro. » | Pile des 8 onglets : 1–5 GRATUIT, 6–8 PRO ; prix affiché en note | ZOOM ARRIÈRE | 3 dings dorés |  |
 | 28.27 | 50.8 s | « Enregistre… et dis-moi ton niveau. » | Miroir de la couverture : fenêtre à 8 onglets ouverts + bouton doré | ZOOM ARRIÈRE final | même son que l'ouverture + ding doré |  |
 

@@ -26,7 +26,7 @@ L = [
 ("« Huit : Claude Code. »", "Onglet 8 claude.ai/code : commande « crée le site d'Atelier Nova »", "ZOOM sur le champ", "clavier"),
 ("« Il construit… »", "3 agents NOMMÉS en grand : Designer → Développeur → Testeur, chacun avec ce qu'il produit", "TRAVELLING vertical", "3 pops + dings"),
 ("« …ton logiciel. »", "Le site fini d'Atelier Nova (hero, services, formulaire de devis) ; tampon EN LIGNE", "DÉZOOM sur la page", "whoosh + tampon"),
-("« Ce site, je l'ai construit comme ça. »", "VRAI site reflexi-ai.com (article OpenClaw) + vraie sortie npm run build / commit cdab3f8", "WHIP vers le vrai site", "tampon VRAI SITE"),
+("« Ce site, je l'ai construit comme ça. »", "VRAI site reflex-ia.com (article OpenClaw) + vraie sortie npm run build / commit cdab3f8", "WHIP vers le vrai site", "tampon VRAI SITE"),
 ("« Six, sept, huit : avec l'abonnement Pro. »", "Pile des 8 onglets : 1–5 GRATUIT, 6–8 PRO ; prix affiché en note", "ZOOM ARRIÈRE", "3 dings dorés"),
 ("« Enregistre… et dis-moi ton niveau. »", "Miroir de la couverture : fenêtre à 8 onglets ouverts + bouton doré", "ZOOM ARRIÈRE final", "même son que l'ouverture + ding doré"),
 ]
@@ -40,7 +40,7 @@ sh = Image.new('RGB', (cols * (W + 16) + 16, top + rows * (H + cap + 20)), (243,
 F = lambda n, s: ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-%s.otf' % n, s)
 d.text((20, 14), "Reel n°28 · « Tu utilises Claude… au niveau 1 ? » — DA interface Claude + zoom", font=F('Black', 52), fill=(14, 18, 32))
 d.text((22, 86), "Planche avant voix · 27 images · ≈ 53 s estimées à 2,6 mots/s (≈ 40 s à la vitesse réelle de Sadachbia) · onglets = niveaux · commande zoomée → workflow → résultat abouti", font=F('Medium', 25), fill=(90, 98, 117))
-d.text((22, 122), "Exemples d'Atelier Nova, Café des Arts, Studio Lumen, Maison Céleste = FICTIFS (démo). Seule preuve réelle : reflexi-ai.com (image 25). Faits produits : claude.com/pricing, /product/cowork, /skills, /connectors, support.claude.com (17/12/2026).", font=F('Medium', 21), fill=(150, 90, 60))
+d.text((22, 122), "Exemples d'Atelier Nova, Café des Arts, Studio Lumen, Maison Céleste = FICTIFS (démo). Seule preuve réelle : reflex-ia.com (image 25). Faits produits : claude.com/pricing, /product/cowork, /skills, /connectors, support.claude.com (17/12/2026).", font=F('Medium', 21), fill=(150, 90, 60))
 x0 = 22
 for k, v in NAMES.items():
     d.rounded_rectangle((x0, 170, x0 + 28, 198), 8, fill=COL[k]); d.text((x0 + 36, 170), f"{k} : {v}", font=F('Bold', 21), fill=(40, 44, 60)); x0 += 36 + d.textlength(f"{k} : {v}", font=F('Bold', 21)) + 24

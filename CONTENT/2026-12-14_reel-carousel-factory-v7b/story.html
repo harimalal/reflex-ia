@@ -785,7 +785,7 @@ const makePixelCursor = (root, pts, clicks = [], opts = {}) => makeHand(root, pt
 
 /* ===== reel n°7b « Carousel Factory, le principe » (14/12/2026). Règles HOOKS_ET_STRUCTURES.md : ouverture 0,7 s, hook résultat d'abord dès 0,8 s (même hook que la v7),
    puis le PRINCIPE : séparer le fond (données) et la forme (charte + modèle) → une commande → changer la charte suffit → relecture slide par slide → boucle → CTA.
-   Vrai : slides Reflex IA (carrousels n°4 et « Agent IA autonome »), Les Confits, EndoReconversion ; palettes, logos rognés, modèles réels (assets du n°7 v6/v7).
+   Vrai : slides Reflex IA (carrousels n°4 et « Agent IA autonome »), Ma boutique (marque d'exemple), Mon coaching (marque d'exemple) ; palettes, logos rognés, modèles réels (assets du n°7 v6/v7).
    Schéma / mise en scène : la maquette du modèle « Liste » recolorée (bascule de charte), la commande tapée à Claude, la publication Instagram et le commentaire. ===== */
 const S7 = k => `assets/slides/${k}.jpg`, SW7 = 540, SH7 = 675;
 const PAL7 = { rx: ['#FFD93B', '#6C5CE7', '#0F1020'], cf: ['#F2A03D', '#B3204D', '#4E2750'], co: ['#1F7A4F', '#BFE8D2', '#FAF4E8'] };
@@ -833,7 +833,7 @@ scene('hook', ['Trois marques', 'Rien redessiné'], (root, m) => {
 });
 
 
-/* ----- 2 — le principe : la vraie slide « Trois accords » ; halo bleu sur le contenu (fond), halo violet sur le look (forme) ; puis les deux cartes « contenu » / « look » se séparent au-dessus ----- */
+/* ----- 2 — le principe : la vraie slide « Trois pulls » ; halo bleu sur le contenu (fond), halo violet sur le look (forme) ; puis les deux cartes « contenu » / « look » se séparent au-dessus ----- */
 ORIG.principe = ['#F1EFFD', 'rgba(59,139,212,.12)', 'rgba(108,92,231,.14)']; ORIG.bascule = ['#F6F5FB', 'rgba(108,92,231,.14)', 'rgba(255,214,0,.12)']; ORIG.controle = ['#EAF7F1', 'rgba(25,169,116,.14)', 'rgba(59,139,212,.08)']; ORIG.bascule = ['#F6F5FB', 'rgba(108,92,231,.14)', 'rgba(255,214,0,.12)']; ORIG.controle = ['#EAF7F1', 'rgba(25,169,116,.14)', 'rgba(59,139,212,.08)'];
 scene('principe', ['Le principe : fond ≠ forme', 'Contenu + look'], (root, m) => {
   const s2 = S(m, 's2'), s2b = S(m, 's2b'), tF = wt(s2, 'fond'), tM = wt(s2, 'forme'), tC = wt(s2b, 'contenu'), tL = wt(s2b, 'look');
@@ -846,7 +846,7 @@ scene('principe', ['Le principe : fond ≠ forme', 'Contenu + look'], (root, m) 
   /* les deux cartes : contenu (les vrais textes de la slide) / look (palette, police, logo rognés de la vraie slide) */
   const cA = carte(root, 40, 470, 480, 520), cB = carte(root, 560, 470, 480, 520); [cA, cB].forEach(c => { c.style.zIndex = 6; c.dataset.bleed = ''; c.dataset.deco = ''; });
   lab7(cA, 'Le contenu', 30, 24, 400, '#3B8BD4', 44); lab7(cB, 'Le look', 30, 24, 400, VIO7, 44);
-  ['Trois accords', '1 · Figue et chèvre frais', '2 · Cerise noire et brebis', '3 · Abricot et comté'].forEach((s, i) => ui(cA, s, 30, 110 + i * 92, 430, 76, `font:${i ? 700 : 900} ${i ? 30 : 42}px/1.1 var(--font);color:#23233A;white-space:nowrap;border-bottom:2px solid #ECEAF3`));
+  ['Trois pulls', '1 · Le col roulé', '2 · Le gilet', '3 · Le col rond'].forEach((s, i) => ui(cA, s, 30, 110 + i * 92, 430, 76, `font:${i ? 700 : 900} ${i ? 30 : 42}px/1.1 var(--font);color:#23233A;white-space:nowrap;border-bottom:2px solid #ECEAF3`));
   PAL7.cf.forEach((c, j) => bx(cB, 30 + j * 140, 110, 120, 120, `border-radius:20px;background:${c};border:3px solid #E4E2EE`));
   ui(cB, 'Aa', 30, 260, 200, 110, `font:700 96px/1 Georgia,serif;color:${CF7}`); detail7(cB, 'f102', 30, 30, 120, 26, 30, 400, 400);
   const plus = ui(root, '+', 490, 680, 100, 100, `justify-content:center;font:900 90px/1 var(--font);color:#0F1020`); plus.style.zIndex = 7; plus.dataset.deco = '';
@@ -867,12 +867,12 @@ scene('systeme', ['Fond : mes données', 'Forme : la charte', 'Puis le modèle']
   const C = [0, 1, 2].map(() => carte(root, 50, 470, 980, 960)); C.forEach(c => { c.style.zIndex = 5; c.dataset.bleed = ''; });
   const head = (c, txt, col) => { lab7(c, txt, 40, 30, 600, col, 56); bx(c, 40, 104, 900, 3, 'background:#ECEAF3'); };
   head(C[0], 'Données', '#3B8BD4'); head(C[1], 'Charte', VIO7); head(C[2], 'Modèle', '#19A974');
-  const dT = bx(C[0], 40, 130, 900, 180, 'border-radius:18px;background:#F4F3F8'); lab7(dT, 'Texte', 24, 14, 300, '#6A6B80', 28); ui(dT, '« Dans une confiture, chaque ingrédient travaille. »', 24, 66, 840, 96, 'font:700 34px/1.25 Georgia,serif;color:#23233A;white-space:normal');
+  const dT = bx(C[0], 40, 130, 900, 180, 'border-radius:18px;background:#F4F3F8'); lab7(dT, 'Texte', 24, 14, 300, '#6A6B80', 28); ui(dT, '« Dans une armoire, chaque pièce a son rôle. »', 24, 66, 840, 96, 'font:700 34px/1.25 Georgia,serif;color:#23233A;white-space:normal');
   const dP = bx(C[0], 40, 330, 900, 440, 'border-radius:18px;background:#F4F3F8'); lab7(dP, 'Photos', 24, 14, 300, '#6A6B80', 28);
   const ph = ['f201', 'f301', 'f401'].map((k, i) => capture(dP, S7(k), 40 + i * 290, 66, 270, SW7, SH7));
   const dA = bx(C[0], 40, 790, 900, 140, 'border-radius:18px;background:#F4F3F8'); lab7(dA, 'Angle', 24, 14, 300, '#6A6B80', 28); const ang = ui(dA, 'Bien choisir', 24, 58, 360, 66, `justify-content:center;border-radius:33px;background:${CF7};font:800 32px/1 var(--font);color:#fff;white-space:nowrap`);
   const cC = bx(C[1], 40, 130, 900, 330, 'border-radius:18px;background:#F4F3F8'); lab7(cC, 'Couleurs', 24, 14, 300, '#6A6B80', 28);
-  [['Reflex IA', 'rx'], ['Confitures', 'cf'], ['Coaching', 'co']].forEach(([n, k], i) => { ui(cC, n, 24, 74 + i * 82, 240, 64, 'font:800 30px/1 var(--font);white-space:nowrap'); PAL7[k].forEach((c, j) => bx(cC, 300 + j * 150, 74 + i * 82, 130, 64, `border-radius:14px;background:${c};border:2px solid #E4E2EE`)); });
+  [['Reflex IA', 'rx'], ['Boutique', 'cf'], ['Coaching', 'co']].forEach(([n, k], i) => { ui(cC, n, 24, 74 + i * 82, 240, 64, 'font:800 30px/1 var(--font);white-space:nowrap'); PAL7[k].forEach((c, j) => bx(cC, 300 + j * 150, 74 + i * 82, 130, 64, `border-radius:14px;background:${c};border:2px solid #E4E2EE`)); });
   const cF = bx(C[1], 40, 480, 900, 200, 'border-radius:18px;background:#F4F3F8'); lab7(cF, 'Police', 24, 14, 300, '#6A6B80', 28);
   ui(cF, 'Aa', 40, 70, 180, 110, 'font:900 96px/1 var(--font);color:#0F1020'); ui(cF, 'Aa', 260, 70, 180, 110, `font:700 96px/1 Georgia,serif;color:${CF7}`); ui(cF, 'Aa', 480, 70, 180, 110, `font:800 96px/1 var(--font);color:${CO7};letter-spacing:-.04em`);
   const cL = bx(C[1], 40, 700, 900, 230, 'border-radius:18px;background:#F4F3F8'); lab7(cL, 'Logo', 24, 14, 300, '#6A6B80', 28);
@@ -895,7 +895,7 @@ scene('systeme', ['Fond : mes données', 'Forme : la charte', 'Puis le modèle']
     glisse(note, t, mods[3].a + .3, 0, 30, .4); };
 });
 
-/* ----- 4 — la commande : les trois briques convergent vers Claude (points qui circulent le long des liens), la commande s'écrit, puis les vraies slides Confits sortent ----- */
+/* ----- 4 — la commande : les trois briques convergent vers Claude (points qui circulent le long des liens), la commande s'écrit, puis les slides Boutique sortent ----- */
 scene('commande', ['Claude assemble les trois', 'À la bonne charte'], (root, m) => {
   const s6 = S(m, 's6'), s7 = S(m, 's7'), tCmd = wt(s6, 'commande'), tSl = wt(s7, 'slides') - .1, tCh = wt(s7, 'charte') - .1;
   const hd = titres(root, [[kc('Claude', '#D97757') + 'assemble les trois', s6.start - .1], ['À la bonne ' + kc('charte', CF7), tCh]]);
@@ -910,7 +910,7 @@ scene('commande', ['Claude assemble les trois', 'À la bonne charte'], (root, m)
   const Wn = bx(root, 50, 1080, 980, 250, 'border-radius:30px;background:#1E1D1A;box-shadow:0 30px 70px rgba(20,15,50,.35)'); Wn.style.zIndex = 6; Wn.dataset.bleed = '';
   const fld = bx(Wn, 24, 24, 932, 202, 'border-radius:22px;background:#2B2A26;border:3px solid #D97757');
   const cmd = ui(fld, '', 28, 0, 870, 202, `font:600 40px/1.3 ${MONO7};color:#F0EEE6;white-space:normal`);
-  const FULL = 'Fais le carrousel : données Confits, charte Confits, modèle Liste';
+  const FULL = 'Fais le carrousel : données Boutique, charte Boutique, modèle Liste';
   const OUT = ['f102', 'f201', 'f301'].map((k, i) => { const c = capture(root, S7(k), 70 + i * 320, 820, 300, SW7, SH7, 'border:5px solid #fff'); c.b.style.zIndex = 7; return c; });
   const pal = PAL7.cf.map((c, j) => { const e = bx(root, 300 + j * 170, 1230, 150, 90, `border-radius:20px;background:${c};border:4px solid #fff;box-shadow:0 10px 24px rgba(20,15,50,.2)`); e.style.zIndex = 7; return e; });
   const hl = halo(root, 70, 820, 940, 375, CF7); hl.style.zIndex = 8;
@@ -932,8 +932,8 @@ scene('commande', ['Claude assemble les trois', 'À la bonne charte'], (root, m)
 /* ----- 5 — la bascule : maquette du modèle « Liste » (schéma) ; seule la charte change (couleurs, police, logo rogné des vraies slides), la structure reste ----- */
 const TH7 = {
   rx: { bg: '#F7F5FF', ink: '#0F1020', acc: '#6C5CE7', hl: '#FFD93B', font: "900 64px/1.05 var(--font)", logo: ['ra01', 30, 18, 130, 34], nom: 'Reflex IA' },
-  cf: { bg: '#4E2750', ink: '#FFFFFF', acc: '#F2A03D', hl: '#B3204D', font: "700 66px/1.05 Georgia,serif", logo: ['f102', 30, 30, 120, 26], nom: 'Les Confits' },
-  co: { bg: '#FAF4E8', ink: '#1F7A4F', acc: '#1F7A4F', hl: '#BFE8D2', font: "800 64px/1.05 var(--font)", logo: ['e01', 10, 10, 260, 40], nom: 'EndoReconversion' } };
+  cf: { bg: '#4E2750', ink: '#FFFFFF', acc: '#F2A03D', hl: '#B3204D', font: "700 66px/1.05 Georgia,serif", logo: ['f102', 30, 30, 120, 26], nom: 'Ma boutique' },
+  co: { bg: '#FAF4E8', ink: '#1F7A4F', acc: '#1F7A4F', hl: '#BFE8D2', font: "800 64px/1.05 var(--font)", logo: ['e01', 10, 10, 260, 40], nom: 'Mon coaching' } };
 function maquette7(p, th, x, y, w, h) {
   const b = bx(p, x, y, w, h, `border-radius:26px;overflow:hidden;background:${th.bg};border:6px solid #fff;box-shadow:0 30px 70px rgba(20,15,50,.30)`);
   const [k, sx, sy, sw, sh] = th.logo; detail7(b, k, sx, sy, sw, sh, 40, 36, 260);

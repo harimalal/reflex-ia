@@ -298,10 +298,10 @@ shot({ a: tLog + .05, b: B(11), out: 'whip',
     <div class="srv"><div style="font-size:28px">${EM('pen')} Design<small style="font-size:22px">charte et maquettes</small></div><div style="font-size:28px">${EM('home')} Vitrine<small style="font-size:22px">5 à 10 pages</small></div><div style="font-size:28px">${EM('chart')} SEO<small style="font-size:22px">textes optimisés</small></div></div></div>`),
   hud: t => LV(8) + TT(`Il construit<br><span class="mk v">ton logiciel.</span>`, 160, 's') + STP(t, tLog + .35, 'EN LIGNE', 700, 1400, 'st-g', -7) });
 
-/* Preuve réelle : ce site (reflexi-ai.com, vraie sortie du build, vrai commit) */
+/* Preuve réelle : ce site (reflex-ia.com, vraie sortie du build, vrai commit) */
 shot({ a: B(11), b: B(12), inn: 'whip', out: 'zoom',
   cam: t => camAt([[B(11), Z(540, 660, 1.0, 700)], [B(11) + .9, Z(540, 1150, 1.08, 1140)], [B(12), Z(540, 1180, 1.1, 1160)]], t),
-  scene: () => BWX(30, 380, 1020, 760, TABS2(7, STATES(7)), 'reflexi-ai.com/blog', `<div class="site blogp"><div class="nv" style="font-size:24px"><b style="font-size:36px">Reflex<i>·</i>IA</b><span>Outils IA</span><span>Guides</span></div>
+  scene: () => BWX(30, 380, 1020, 760, TABS2(7, STATES(7)), 'reflex-ia.com/blog', `<div class="site blogp"><div class="nv" style="font-size:24px"><b style="font-size:36px">Reflex<i>·</i>IA</b><span>Outils IA</span><span>Guides</span></div>
     <div class="hdr"><div class="crumb" style="font-size:24px">Accueil › Agents IA</div><h1 style="font-size:54px">Combien coûte OpenClaw ? Prix réel et alternatives (2026)</h1><span class="pill" style="font-size:24px">Agents IA auto-hébergés</span></div></div>`) +
     `<div class="win dark" style="left:30px;top:1000px;width:1020px;height:480px;transform:rotate(-1deg)"><div class="tb"><i class="tl r"></i><i class="tl y"></i><i class="tl g"></i><div class="ti">reflex-ia — claude</div></div><div class="cc L"><span class="gr">⏺</span> <b>Bash</b>(npm run build)\n  <span class="dm">⎿</span>  <span class="gr">✅ Liens internes OK</span>\n     <span class="dm">(132 fichiers vérifiés)</span>\n<span class="gr">⏺</span> <b>Bash</b>(git push)\n  <span class="dm">⎿ cdab3f8</span></div></div>`,
   hud: t => LV(8) + TT(`<span class="mk c">Ce site,</span><br>construit comme ça.`, 160, 's') + STP(t, B(11) + .5, 'VRAI SITE', 640, 960, 'st-b', -8) });
