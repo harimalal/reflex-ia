@@ -15,3 +15,7 @@
 - Films 60 à 65 : rendus arrêtés, à refaire après validation d'une planche.
 - Choix de Hari : direction 1 (interface) **avec l'avatar**, variantes selon le sujet, la thématique et la couleur de fond. Six couvertures faites : `couvertures/couvertures.html` + `couvertures.cjs`, avatars détourés par `couvertures/avatars.py` (pose, côté, polo, bouche, humeur). Planche : `couvertures/PLANCHE_COUVERTURES.jpg`.
 - Suite : planche des six vidéos (un style différent chacune), à valider avant tout rendu.
+- Recherche faite (`RECHERCHE.md`) : cinq textes contredisaient nos preuves. Six textes réécrits dans `outils/textes.py` (pas encore enregistrés ; `contenu.json` et les voix sont ceux de l'ancienne version). Contrôle script-ami : 6/6 PASSE.
+- Planche des six styles : `planche/PLANCHE_VIDEOS_1.jpg` et `_2.jpg`. **En attente de validation** avant voix et rendu.
+- À refaire après validation : `film.html`, voix, légendes (`LEGENDES.md` contient encore les anciennes affirmations), ressources à relire.
+- N°65 : attendre une vraie photo de notes de Hari, sinon ne pas parler de « vraie lecture ».
