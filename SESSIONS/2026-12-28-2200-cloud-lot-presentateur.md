@@ -7,3 +7,9 @@
 - Nouveau : `video-libre/dom.js` et `dom.css`, chaîne `outils/produire.sh`.
 - Avec chaque vidéo : couverture, légende, page de ressource, fiche Notion « À valider », ligne du cockpit.
 - Point d'arrêt : validation de Hari, puis mise en ligne des six pages de ressource avant toute publication.
+
+## Couvertures : retours de Hari
+- Icônes à plat : refusées. Matières (velours, pâte à modeler, broderie) : refusées, « trop artistique ». Illustration au trait sur aplat : refusée, « oudaté ».
+- Demande : moderne, rédactionnel, imagé, IA. Un style différent par vidéo ; la couverture peut garder un seul format.
+- Quatre directions proposées : `couvertures/essais/PLANCHE_4_DIRECTIONS.jpg` (interface, photo studio, magazine, verre lumineux). En attente de son choix.
+- Films 60 à 65 : rendus arrêtés, à refaire après validation d'une planche.
