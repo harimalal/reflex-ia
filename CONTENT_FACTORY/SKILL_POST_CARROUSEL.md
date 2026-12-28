@@ -73,7 +73,7 @@ Seulement sans texte : le texte et les chiffres restent en HTML. Générateurs e
 
 - Chaque chiffre, score et prix vient de la fiche d'atomes ou de la fiche de test. Notes : celles de l'article (G2), jamais un score /20 inventé pour le visuel.
 - Pas de « tests terrain » pour un comparatif compilé : `src` dit « compilé ».
-- Domaine : **reflexi-ai.com**.
+- Domaine : **reflex-ia.com**.
 - 8 slides max, 5 lignes max sur une slide `rows`/`final`, titres de 4 à 10 mots.
 
 ## Schéma `carrousel.json`

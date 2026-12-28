@@ -8,12 +8,12 @@
 | Verrouillé (jamais laissé au modèle) | Libre (c'est là que naît la variété) |
 |---|---|
 | Texte, chiffres, logos : HTML, vérifiés contre la fiche | L'**angle** (archétype) et la **position** |
-| Marque : pastille REFLEX●IA, numéro n/N, surligneur jaune, CTA reflexi-ai.com | Le **concept visuel** et les **images générées sans texte** |
+| Marque : pastille REFLEX●IA, numéro n/N, surligneur jaune, CTA reflex-ia.com | Le **concept visuel** et les **images générées sans texte** |
 | Format 1080×1350 (4:5), marges sûres, 6 blocs max par slide | L'**enchaînement** des types de slide (12 types) |
 | Contrôles automatiques bloquants | La **couleur de fond par rôle** de chaque slide |
 
 Pourquoi le v1.1 échouait au premier essai : le générateur dessinait le texte (accents, chiffres, logos déformés), la composition était décrite en mots (interprétation libre), le contrôle était subjectif. Ici, le générateur ne fait que des images sans texte ; le reste est du code.
-Domaine : **reflexi-ai.com** (le v1.1 écrivait reflex-ia.com, à ne pas reprendre).
+Domaine : **reflex-ia.com**.
 
 ## Étapes (dans l'ordre, chacune produit un fichier)
 

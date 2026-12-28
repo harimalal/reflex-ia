@@ -76,7 +76,7 @@ Sources : nealschaffer.com/linkedin-post · socialk.it/en/blog/linkedin-best-pra
 [texte du post]
 ```
 ```comment
-Le détail et les sources : https://reflexi-ai.com/blog/[permalink]/
+Le détail et les sources : https://reflex-ia.com/blog/[permalink]/
 ```
 ````
 

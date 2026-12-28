@@ -38,7 +38,7 @@ Dernier carrousel de la série, 8 logos réels collés (Creatopy, Omneky, Canva,
 ## À faire / ouvert
 
 - Agrandissement 2K gratuit (Real-ESRGAN) : fait pour le carrousel pubs IA (`hires/` + PDF 2K) ; à appliquer aux 5 autres carrousels (≈ 130 s la slide, 51 slides ≈ 1 h 50) si Hari valide le rendu.
-- Remplacer `reflexi-ai.com` par `reflex-ia.com` dans CLAUDE.md, le skill V2 et 14 fichiers texte (posts LinkedIn / X, atomes) — en attente de l'accord de Hari.
+- Fait le 28/12/2026 : adresse `reflex-ia.com` corrigée dans CLAUDE.md, les skills et le modèle de carrousel. Reste à vérifier dans les anciens posts déjà écrits (`CONTENT/`).
 - Refaire GEO, Avatars, Shorts dans le style le plus récent (workflows et interfaces, sans ordinateur partout).
 - Tester `flux-3-image` 2K sur une couverture (résolution native).
 - Posts LinkedIn / X des carrousels 2 à 6.

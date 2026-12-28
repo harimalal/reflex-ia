@@ -12,6 +12,8 @@ Ces deux livrables font partie de la génération vidéo, au même titre que la 
 - Aucune affirmation chiffrée non sourcée (« la plupart des gens » = à adoucir ou à sourcer).
 
 ## 2. Couverture : toujours créée, colorée, avec une phrase
+> **Format en vigueur (Hari, 28/12/2026), prioritaire sur les points ci-dessous :** fond de couleur unie (un ton pour le mur, un plus foncé pour le sol), **un seul titre** (deux lignes, la seconde sur bande orange #D97757), **une seule image** qui montre le concept (l'objet ou le geste, pas une capture d'écran). Ni pastille Reflex IA, ni numéro, ni sous-titre. Style papier découpé par défaut ; un reel qui a son propre univers garde le sien avec la même règle.
+> Modèle : `CONTENT/2026-12-28_couvertures-papier/film.js` (une couverture par seconde), rendu `node .claude/skills/video-papier/rendre.cjs <dossier> couverture sortie.png --t i.5`.
 - **Toujours une image de couverture** 1080×1920, tout le contenu important entre y = 300 et y = 1620, lisible dans le recadrage 3:4 de la grille et en miniature de 300 px.
 - **Fond COLORÉ, jamais noir ni sombre** : on oublie tous les fonds noirs. Couleur dans la charte (charte C et variantes : bleu, lavande, corail, pêche, menthe, rose poudré), **différente d'un reel à l'autre** (consulter les couvertures déjà publiées dans `CONTENT/REELS_INSTAGRAM/` pour ne pas répéter deux fois la même dominante d'affilée).
 - **Toujours une phrase** : le hook du reel (≤ 6 mots, gros, surlignage pastel).

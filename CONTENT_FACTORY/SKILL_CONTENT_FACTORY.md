@@ -34,7 +34,7 @@ Extraire de la source **uniquement** des éléments qui y figurent, chacun avec 
 ## Règle à retenir
 ## Citation (si l'article en a une)
 ## Lien
-URL : https://reflexi-ai.com/blog/[permalink]/
+URL : https://reflex-ia.com/blog/[permalink]/
 ```
 
 5 à 10 faits chiffrés. Si l'article signale une contradiction entre sources, l'atome la garde. Un chiffre qui n'est pas dans atomes.md n'apparaîtra dans aucun post : le script de contrôle le refuse.

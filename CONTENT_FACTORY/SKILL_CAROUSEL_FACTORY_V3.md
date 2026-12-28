@@ -101,7 +101,7 @@ Lire chaque PNG brut (pas une planche) et vérifier, dans cet ordre :
 4. **Pagination** `n/N` et nom de la marque `REFLEX•IA`.
 5. **Emplacements magenta** : nombre exact ; position cohérente avec le nom d'outil écrit à côté.
 6. **Interdits** : emoji, plante, tasse, carnet, ordinateur sans interface, texte anglais décoratif, chiffre inventé dans une maquette.
-7. **CTA** : `reflex-ia.com` (le domaine `reflexi-ai.com` de CLAUDE.md et du V2 est faux).
+7. **CTA** : `reflex-ia.com` (avec un seul « i » : seule adresse du site).
 
 Réponse à une faute :
 - **Faute isolée** (un chiffre, une virgule) sur fond quasi uni → `scripts/carousel-fixtext.py` (inpainting + Inter), recadrage de contrôle avant de remplacer.
@@ -141,7 +141,7 @@ Limites connues : sortie 832×1040 (petits textes flous au zoom ; l'option 2K gr
 
 ## Pièges rencontrés (à ne pas refaire)
 
-- Domaine `reflexi-ai.com` dans les CTA (corrigé sur 3 carrousels ; encore présent dans CLAUDE.md, le V2 et 14 fichiers texte).
+- Mauvaise adresse du site dans les CTA : toujours `reflex-ia.com` (corrigé partout dans les consignes le 28/12/2026).
 - Anciennes versions écrasées sans copie : garder `ancienne-version/` quand une slide est refaite sur retour de Hari.
 - Régénérer toutes les slides pour une retouche : ne refaire que les slides concernées (le reste ne se refait pas).
 - Écran trop sage : demander des maquettes d'interface réalistes (barre latérale, onglets, cartes), pas un ordinateur posé sur un bureau.

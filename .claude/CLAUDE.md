@@ -1,7 +1,7 @@
 # REFLEX IA — Contexte de session
 
 Tu travailles sur Reflex IA, un site de contenu SEO sur les outils IA pour entrepreneurs francophones.
-URL : https://reflexi-ai.com
+URL : https://reflex-ia.com
 Repo : https://github.com/harimalal/reflex-ia
 
 ## Stack
