@@ -23,7 +23,7 @@ export default (S)=>{const SOL=1300,F=S.fin;
  for(let i=0;i<38;i++)son(S.phrase+2.52+i*.054+(i*7%5)*.004,'frappe',.12,(i%7-3)/12);
  // --- la pub : gros suspect, fausse piste
  perso('pub',{w:860,hj:400,x:1550,sol:SOL+10,rang:7,z:60,sens0:-1,de:S.pub-.25,k:[[S.pub-.2,.75,{x:540},'out'],[S.double-.4,.6,{x:-600},'in']]});
- obj('tulesais',{x:540,y:480,w:800,z:140,rang:11,r:-4,de:S.pub+1.25,d:{s:2},k:[[S.pub+1.25,.13,{s:1},'in']],sort:[S.double-.4,-1200,0,.4,null]});son(S.pub+1.37,'tampon',.9);
+ obj('tulesais',{x:540,y:480,w:800,z:140,rang:11,r:-4,de:S.pub+2.08,d:{s:2},k:[[S.pub+2.08,.13,{s:1},'in']],sort:[S.double-.4,-1200,0,.4,null]});son(S.pub+2.2,'tampon',.9);
  // --- le même outil, deux fois : un jumeau sort de derrière l'autre
  perso('s1',{w:440,hj:340,x:1450,sol:SOL-20,rang:7,z:70,sens0:-1,de:S.double-.2,k:[[S.double-.15,.65,{x:540},'out'],[S.double+.95,.4,{x:300},'pose'],[S.essai-.35,.5,{x:-400},'in']]});
  perso('s2',{w:440,hj:340,x:540,sol:SOL+20,rang:6,z:40,de:S.double+.9,k:[[S.double+.95,.4,{x:770},'pose'],[S.double+1.4,.2,{trepigne:.4}],[S.essai-.35,.5,{x:1500,trepigne:0},'in']]});son(S.double+.97,'boing',.5);

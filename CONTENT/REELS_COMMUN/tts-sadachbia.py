@@ -91,7 +91,10 @@ def clean_tail(p):
             while j < len(on) and on[j]: j += 1
             runs.append((i, j)); i = j
         else: i += 1
-    while len(runs) > 1 and (runs[-1][1] - runs[-1][0]) * .02 < .3 and (runs[-1][0] - runs[-2][1]) * .02 >= .12:
+    # un vrai dernier mot (« moi ! », « envoie », « un lien ») est fort et dure : on ne retire que ce qui est très bref ou faible (corrigé le 27/12/2026)
+    faible = lambda r: (r[1] - r[0]) * .02 < .08 or max(db[r[0]:r[1]]) < -28
+    while len(runs) > 1 and (runs[-1][1] - runs[-1][0]) * .02 < .3 and (runs[-1][0] - runs[-2][1]) * .02 >= .12 and faible(runs[-1]):
+        print('fin retirée : %.2f s à %.0f dB dans %s' % ((runs[-1][1] - runs[-1][0]) * .02, max(db[runs[-1][0]:runs[-1][1]]), os.path.basename(p)), flush=True)
         runs.pop()
     if not runs: return
     end = min(len(smp), (runs[-1][1] + 6) * win)

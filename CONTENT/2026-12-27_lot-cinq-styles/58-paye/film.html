@@ -1,0 +1,341 @@
+<!doctype html><meta charset="utf-8"><title>PAYÉ</title>
+<style>
+@font-face{font-family:S;src:url(/moteur/fonts/schibsted-grotesk-latin-wght-normal.woff2);font-weight:400 900}
+html,body{margin:0;background:#E4160F;overflow:hidden}canvas{position:absolute;left:0;top:0}
+#sub{position:absolute;left:0;width:1080px;top:1512px;transform:translateY(-50%);text-align:center;font:900 62px/86px S;letter-spacing:-.03em;word-spacing:.06em;color:#F7EEDB}
+#sub .l{display:inline-block;background:#111014;padding:0 22px 4px;margin:-1px 0}#sub b{color:#D97757;font-weight:900}
+</style>
+<canvas id="c" width="1080" height="1920"></canvas><div id="sub"></div>
+<script src="/matter.min.js"></script>
+<script type="module">
+import {film,son,suite,seg,io,out,inn,pose,rebond,cl,mix,alea} from '/libre/libre.js';
+import {G,X,setCtx,charger,mes,fit,txt,pile,flux} from '/typo.js';
+const N='#111014',CR='#F7EEDB',RO='#E4160F',BL='#1B3BDB',JA='#FFD20A',RS='#FF9EC6',VE='#00A05A',OR='#D97757';
+const SOL=1392,TAU=Math.PI*2;
+const cv=document.getElementById('c');setCtx(cv.getContext('2d'));
+const plat=c=>{X.fillStyle=c;X.fillRect(-900,-900,2900,3800)},rect=(x,y,w,h,c)=>{X.fillStyle=c;X.fillRect(x,y,w,h)};
+// ressort analytique : 0 → 1 avec dépassement ; choc amorti : 0 → 0
+const res=(u,w=13,a=8)=>u<=0?0:1-Math.exp(-a*u)*(Math.cos(w*u)+a/w*Math.sin(w*u));
+const choc=(u,w=34,a=7)=>u<=0?0:Math.exp(-a*u)*Math.sin(w*u);
+const secousse=(t,L)=>{let x=0,y=0,r=0;for(const[a,f]of L){const u=t-a;if(u<0||u>1)continue;y+=f*choc(u,46,8);x+=f*.45*choc(u,61,9);r+=f*.00022*choc(u,38,8)}X.translate(540+x,960+y);X.rotate(r);X.translate(-540,-960)};
+const bosse=(u,d,h)=>u<=0||u>=d?0:4*h*(u/d)*(1-u/d);   // saut balistique
+const groupe=f=>{X.save();f();X.restore()};
+let K={},grain,taches;
+
+/* ───────── 1. HOOK ───────── */
+const MONT='1\u00a0480\u00a0€';
+function montant(t){const q=fit(MONT,968);return{q,sy:1.62,x:56,y:SOL}}
+function sHook(t){const S=K.S;plat(RO);
+  const z0=S.hook_f-.03,z1=S.mail-.06,A=montant(),lev=suite(t,0,[[.74,.42,1,'pose'],[S.hook+1.44,.1,0,'in'],[S.hook+1.66,.3,.55,'pose']]),ang=lev*.062+choc(t-.0,30,7)*.02;
+  const Z=seg(t,z0,z1);
+  // centre du trou du 0
+  const m=mes(MONT),l0=m.g[3],tr=K.trou0,cx=A.x+(l0.x+tr.x)*A.q,cy=A.y+tr.y*A.q*A.sy;
+  const zoom=Math.exp(3.75*inn(Z)*.55+3.75*Z*Z*.45);
+  X.save();if(Z>0){const e=io(Z);X.translate(mix(cx,540,e),mix(cy,960,e));X.scale(zoom,zoom);X.translate(-cx,-cy)}
+  X.save();secousse(t,K.chocs);
+  plat(RO);rect(-300,SOL,1700,1400,RS);
+  // titre : quatre lignes, soulevées par le choc
+  K.titre.forEach((l,i)=>{const jaune=i>1;txt(l.s,l.x,l.y,l.t,{c:jaune?JA:CR,f:(j,n)=>{const u=t+.075-(3-i)*.03-Math.abs(j-n/2)*.004,h=[16,24,34,46][i]*(.6+.4*Math.sin(j*2.1+i));const u2=t-(S.hook+1.54)-(3-i)*.03;return{y:-bosse(u,.42,h)-bosse(u-.42,.22,h*.25)-bosse(u2,.3,h*.5)-3*Math.sin(t*3+i+j*.7),r:(bosse(u,.42,1)*.05+bosse(u2,.3,1)*.03)*(j%2?1:-1)}}})});
+  // Désolé, minuscule, coincé dessous
+  const u=t-.86;if(u>0&&lev>.02||t>S.hook+1.5){const ec=1-seg(t,S.hook+1.44,S.hook+1.53)*(1-.86*res(t-S.hook-1.64,16,8)),px=suite(t,330,[[.86,.62,112,'out'],[S.hook+1.72,.5,74,'out']]);
+    txt('Désolé',px+3*Math.sin(t*41),SOL-1,88,{c:CR,sy:Math.max(.1,ec)*(1+.05*Math.sin(t*23)),sx:1+(1-ec)*.55,f:(j)=>({y:-Math.abs(Math.sin(t*15-j*.8))*7*seg(t,.86,.95)*(1-seg(t,1.4,1.48))})})}
+  // le montant : pivote sur son coin droit
+  X.save();X.translate(1030,SOL);X.rotate(ang);const ecr=1-.17*Math.exp(-t*9)*Math.cos(t*26)+.05*choc(t-S.hook-1.54,40,9);X.translate(-1030,0);
+  txt(MONT,A.x,0,A.q,{c:N,sy:A.sy*ecr,sx:1});X.restore();
+  X.restore();
+  // la contre-forme du 0 devient la page suivante
+  if(Z>0){X.save();X.translate(A.x+l0.x*A.q,A.y);X.scale(A.q,A.q*A.sy);X.clip(K.trou0.p);X.setTransform(1,0,0,1,0,0);const e=out(Z);X.translate(540,960);X.scale(mix(.35,1,e),mix(.35,1,e));X.translate(-540,-960);sMail(t);X.restore()}
+  X.restore()}
+
+/* ───────── 2 et 3. MAIL, COMPTE ───────── */
+const EXC=[[10,13],[24,26],[30,31],[46,50],[64,67],[69,70],[74,75],[80,81],[82,86]];   // ce qui s'excuse
+const estExc=i=>EXC.some(([a,b])=>i>=a&&i<=b);
+function posMail(i,t){const E=K.etats;let v={...E[0].P[i]};for(let k=1;k<E.length;k++){const a=E[k-1].P[i],b=E[k].P[i],u=t-E[k].t-Math.min(.16,Math.abs(i-E[k].f)*.003);if(u<=0)break;const r=res(u,14,12);v.x+=(b.x-a.x)*r;v.y+=(b.y-a.y)*r;v.s+=(b.s-a.s)*r;v.sy+=(b.sy-a.sy)*r}v.s=Math.max(8,v.s);return v}
+function dort(i,n,u,t){ // les lettres s'affaissent l'une sur l'autre
+  const d=seg(u,(n-i)*.045,(n-i)*.045+.42),b=d<1?d*d:1;return{r:b*(.2+.045*i)+.012*Math.sin(t*2.6+i*.3)*b,px:.45,y:0,sy:1+b*.035*Math.sin(t*3.1)}}
+function motMail(i,t,o={}){const S=K.S,M=K.M,v=posMail(i,t),w=M[i].w;let c=N,f=null,sx=1,k=0,sy=v.sy;
+  if(estExc(i)){const e=EXC.find(([a,b])=>i>=a&&i<=b);const q=K.dit[e[0]]??S.mail_f+.06+e[0]*.002;if(t>q+(i-e[0])*.05)c=RO}
+  const big=v.s>90;
+  if(w=='désolé'&&i==10&&big){const u=t-S.mail-.24;f=j=>({y:-bosse(u-j*.03,.24,26),sy:1+.09*Math.exp(-Math.max(0,u)*2)*Math.sin(t*17+j)})}
+  if(i==31&&big)f=j=>({y:-bosse(t-S.mail-1.78-j*.028,.2,30)});
+  if(i==67&&big)f=(j,n)=>dort(j,n,t-S.mail-2.62,t);
+  if(big&&!f)f=j=>({y:-3*Math.sin(t*5+j)});
+  X.save();if(o.a)o.a(v);txt(w,v.x,v.y,v.s,{c,sy,sx,k,f});X.restore();return v}
+function sMail(t){const S=K.S,c0=S.compte-.36,M=K.M;
+  plat(CR);X.save();secousse(t,K.chocs);
+  const w=seg(t,c0,c0+.22);if(w>0)rect(-400,mix(SOL,-60,io(w)),1900,2400,JA);
+  // compteur : il grossit de chaque mot avalé
+  const n=M.reduce((s,_,i)=>s+(t>=K.arr[i]?1:0),0),p=seg(t,K.arr[0]-.1,K.arr[98]),done=t-K.arr[98];
+  const C=K.c99;
+  if(n>0||p>0){const q=mix(.16,1,p*p*(3-2*p))*(1+.05*Math.sin(t*90)*(p<1?1:0))*(1+.12*choc(done,30,8));const u2=t-(S.compte+.68);txt(String(Math.max(1,n)),C.x,C.y,C.t*q,{c:BL,f:(j)=>({y:-bosse(u2-j*.05,.3,46),r:choc(done,20,6)*.05*(j?1:-1)})})}
+  for(let i=0;i<99;i++){const dep=K.arr[i]-.32;if(t<dep){X.save();X.beginPath();X.rect(-200,-200,1500,SOL+200);X.clip();motMail(i,t);X.restore();continue}const u=seg(t,dep,K.arr[i]);if(u>=1)continue;const v=posMail(i,t),e=inn(u);const tx=C.x+C.t*.35*mix(.2,1,p),ty=C.y-C.t*.35*mix(.2,1,p);X.save();X.translate(mix(v.x,tx,e),mix(v.y,ty,e)-Math.sin(u*Math.PI)*70);X.rotate(e*(i%2?.9:-.9));txt(M[i].w,0,0,v.s*mix(1,.35,e),{c:estExc(i)?RO:N});X.restore()}
+  if(w<=0)rect(-400,SOL,1900,900,JA);
+  // « mots »
+  const um=t-S.compte-.4;if(um>0){const L=K.lmots;const y=L.y-bosseChute(um,300);txt('mots',L.x,y,L.t,{c:N,sy:1-.25*choc(um-.17,26,8)})}
+  // le trou à la place du montant
+  const H=K.trou,h0=S.compte+.66,uh=t-h0;
+  if(uh>0){const tr=seg(uh,0,.16);const g=n=>out(seg(tr,n*.2,n*.2+.4));X.fillStyle=N;const e=7;
+    if(uh<.2){X.fillRect(H.x,H.y,H.w*g(0),e);X.fillRect(H.x+H.w-e,H.y,e,H.h*g(1));X.fillRect(H.x+H.w*(1-g(2)),H.y+H.h-e,H.w*g(2),e);X.fillRect(H.x,H.y+H.h*(1-g(3)),e,H.h*g(3))}
+    else sTrou(t,H);
+    const uf=uh-.2;if(uf>0&&uf<1.1){X.save();const a=uf*uf*5.5;X.translate(H.x+H.w,H.y+H.h+Math.max(0,uf-.16)**2*7200);X.rotate(-Math.min(1.1,a*.55));X.fillStyle='#E8BC00';X.fillRect(-H.w+10,-H.h+14,H.w,H.h);X.fillStyle=JA;X.fillRect(-H.w,-H.h,H.w,H.h);X.restore()}}
+  X.restore()}
+const bosseChute=(u,h)=>{const T=.17;if(u<T)return h*(1-(u/T)**2);const v=u-T;return bosse(v,.2,h*.12)+bosse(v-.2,.1,h*.02)};
+function sTrou(t,H){const S=K.S;X.save();X.beginPath();X.rect(H.x,H.y,H.w,H.h);X.clip();plat(BL);
+  // tranche du papier : ombre franche en haut et à gauche
+  X.fillStyle='#0D1C73';X.beginPath();X.moveTo(H.x,H.y);X.lineTo(H.x+H.w,H.y);X.lineTo(H.x+H.w,H.y+24);X.lineTo(H.x+24,H.y+24);X.lineTo(H.x+24,H.y+H.h);X.lineTo(H.x,H.y+H.h);X.fill();
+  const u=t-(S.compte+1.46),so=seg(t,S.compte_f+.2,S.compte_f+.42);const L=K.absent;
+  txt('Absent',L.x,L.y+(1-res(u,17,9))*420+inn(so)*460,L.t,{c:CR,f:(j)=>({y:(1-res(u-j*.022,17,9))*120+4*Math.sin(t*6+j)})});
+  txt('!',L.xe,L.y+(1-res(u-.16,17,9))*560+inn(so)*460,L.t,{c:CR,r:.16*choc(u-.2,22,4)});
+  X.restore()}
+function sCompte(t){const S=K.S,z0=S.compte_f+.24,z1=S.phrase-.06,Z=seg(t,z0,z1);if(Z<=0)return sMail(t);const H=K.trou,cx=H.x+H.w/2,cy=H.y+H.h/2,e=io(Z),z=Math.exp(2.25*Z*Z);X.save();X.translate(mix(cx,540,e),mix(cy,960,e));X.scale(z,z);X.translate(-cx,-cy);sMail(t);X.restore()}
+
+/* ───────── 4. LA PHRASE ───────── */
+const PS=1.2;
+function sPhrase(t){const S=K.S;plat(BL);const L=K.ph;
+  const d=t<S.phrase?1:0;
+  // le point final rebondit de mot en mot, puis se pose
+  const P=K.pt,tt=t;if(tt>P[0][0]){let k=0;while(k<P.length-1&&tt>=P[k+1][0])k++;let x,y,r=P[k][3],ec=0;if(k<P.length-1){const[a,b]=[P[k],P[k+1]],u=(tt-a[0])/(b[0]-a[0]),h=Math.min(150,Math.max(46,(b[0]-a[0])*170))+Math.max(0,a[2]-b[2])*.15;x=mix(a[1],b[1],u);y=mix(a[2],b[2],u)-4*h*u*(1-u);r=mix(a[3],b[3],u);ec=Math.exp(-(tt-a[0])*28)*.4}else{x=P[k][1];y=P[k][2];ec=.45*Math.exp(-(tt-P[k][0])*9)*Math.cos((tt-P[k][0])*32)}
+    X.fillStyle=k==P.length-1?CR:JA;X.beginPath();X.ellipse(x,y-r*(1-ec),r*(1+ec*.6),r*(1-ec),0,0,TAU);X.fill()}
+  L.forEach((l,i)=>{const a=S.phrase-.14+i*.15,u=t-a;if(u<=0)return;const e=1-Math.exp(-u*11)*(1+0*u),dx=(1-e)*(i%2?1300:-1300);
+    if(i==0){const m=l;txt('Dis à',m.x+dx,m.y,m.t,{c:CR});const q=m.t*(1+.0),rx=m.xc+dx;const p=res(u-.2,15,8);X.save();if(p<.12){X.beginPath();X.rect(0,0,0,0);X.clip()}X.translate(rx,m.y-.355*q);X.scale(1,Math.max(.02,p));rect(-.13*q,-.5*q,m.wc+.26*q,1.0*q,OR);txt('Claude',0,.355*q,q,{c:N});X.restore();txt(':',m.xd+dx,m.y,q,{c:CR});return}
+    // chaque mot s'allume quand la voix le dit
+    let ox=l.x+dx;for(const w of l.mots){const on=t>=w.t&&t<w.f;txt(w.w,ox,l.y,l.t,{c:on?JA:CR,sy:PS});ox+=(mes(w.w).w+.2)*l.t}});}
+
+/* ───────── 5. DEHORS ───────── */
+const SG=[[-9,RS,RO],[1.26,JA,BL],[2.72,VE,CR],[4.2,RO,JA]];
+function corps(t){const D=K.S.dehors,u=t-D,i=u*120;for(const b of K.corps){if(u<b.t0||!b.tr.length)continue;const k=Math.min(b.tr.length-1,Math.max(0,(u-b.t0)*120)),a=b.tr[Math.floor(k)],c=b.tr[Math.min(b.tr.length-1,Math.floor(k)+1)],f=k%1;X.save();X.translate(mix(a[0],c[0],f),mix(a[1],c[1],f));X.rotate(mix(a[2],c[2],f));X.scale(b.s,b.s);X.translate(-b.cx,-b.cy);X.fillStyle=N;X.fill(G[b.c].p);X.restore()}}
+function sDehors(t){const S=K.S,u=t-S.dehors,k=SG.findLastIndex(s=>u>=s[0]);plat(SG[k][1]);const us=u-SG[k][0];
+  X.save();secousse(t,K.chocs);const roul=[-.0,.0,-.0,0][k]+(us<.6?.03*(k%2?1:-1)*Math.exp(-us*9):0);X.translate(540,SOL);X.rotate(roul);X.translate(-540,-SOL);
+  rect(-400,SOL,1900,1200,[RO,BL,JA,BL][k]);
+  if(k==0){const L=K.d1;
+    if(u<K.K1){const peur=seg(u,.36,K.K1);txt('Désolé',L.x+3*Math.sin(t*44),SOL,L.t,{c:N,sy:1-.24*peur,sx:1-.06*peur,k:-.1*peur,f:j=>({y:-bosse(u-.02-j*.035,.24,30)-Math.abs(Math.sin(t*4+j*.6))*5})})}
+    corps(t);
+    // la jambe
+    const th=u<.42?2.75:u<K.K1?mix(2.75,1.5,inn(seg(u,.42,K.K1))):mix(1.5,.665,res(u-K.K1,9.5,6.5));const J=K.jambe;
+    if(u>.4){const pas=[CR,JA,RS],ech=[];for(let e=3;e>0;e--){const uu=u-e*.034;const a=uu<.42?2.75:uu<K.K1?mix(2.75,1.5,inn(seg(uu,.42,K.K1))):mix(1.5,.665,res(uu-K.K1,9.5,6.5));if(Math.abs(a-th)>.03)ech.push([a,[CR,JA,'#FF5B87'][e-1]])}
+      for(const[a,c]of ech)txt('Dehors',J.x,J.y,J.t,{r:a,c,oy:.35});txt('Dehors',J.x,J.y,J.t,{r:th,c:RO,oy:.35})}}
+  if(k==1){const L=K.d2,o1=K.TR;const h=u<o1-.14?.13:mix(.13,1.45,res(u-(o1-.14),22,13));
+    const ouv=1.12*(res(seg(u,o1,o1+.12)*.12,16,2)>0?Math.min(1,(seg(u,o1,o1+.13))**2):0)*(1-out(seg(u,o1+.27,o1+.38)))+.12*choc(u-o1-.13,30,9)*(u<o1+.27?1:0)+.05*choc(u-o1-.38,34,8);
+    corps(t);
+    // petit, tout seul au milieu du vide
+    if(u<K.PT){const e=u-1.26,py=L.y-L.cap*h-20,saute=bosse(e-.12,.2,34)+bosse(e-.42,.17,18)+bosse(u-(o1-.14),.3,50);txt('petit',L.px,py-saute,92,{c:N,f:j=>({y:-Math.abs(Math.sin(t*9+j*1.1))*3})})}
+    const demi=(s,gauche)=>{X.save();const hp=.72*L.t*h;X.translate(gauche?L.x:L.x+L.w,L.y-hp);X.rotate(gauche?ouv:-ouv);txt(s,0,hp,L.t,{c:BL,sy:h,a:gauche?'g':'d'});X.restore()};demi('Deh',1);demi('ors',0)}
+  if(k==2){const L=K.d3,r0=K.RS;const det=u-r0;const comp=u<r0?mix(1,.24,io(seg(u,2.98,r0-.03))):mix(.24,1,res(det,17,3.6));const H=L.t*.72*L.sy*comp;
+    corps(t);
+    if(u<r0){const e=u-2.72;txt('Si jamais',L.jx,L.y-H-4-bosse(e-.05,.24,60),L.jt,{c:N,f:j=>({y:-bosse(e-.3-j*.03,.18,14)-3*Math.sin(t*12+j)})})}
+    txt('Dehors',L.x+(comp<.6?4*Math.sin(t*70)*seg(u,3.2,r0):0),L.y,L.t,{c:CR,sy:L.sy*comp,sx:1+(1-comp)*.12,f:(j)=>({y:0,k:.1*choc(det-.02*j,19,4)})})}
+  if(k==3){const L=K.d4,a0=K.AS,e=u-4.2;corps(t);
+    const inc=1-res(u-(a0-.1),16,8),gl=j=>{let g=0;for(let i=0;i<9;i++)g+=Math.exp(-Math.max(0,u-(a0+.1+i*.036+.2))*18)*(u>a0+.3+i*.036?1:0);return g};
+    const rend=u>K.BU?.35*choc(u-K.BU,20,5):0;
+    // Pas urgent, endormi sur son tiret
+    const sort=seg(u,a0-.05,a0+.12);rect(L.lx-inn(sort)*1300,L.ly+10,L.lw,22,N);
+    if(u>a0-.12)txt('Dehors',L.x,L.y-inc*900,L.t,{c:JA,sy:L.sy,f:(j)=>j==3?{s:1+.2*Math.min(1.6,gl())+rend*1.5,py:-.27,r:0}:{y:0,r:(j-3)*.05*Math.min(1,gl()*.6),x:(j<3?-1:1)*Math.min(1.4,gl())*9,py:-.27}});
+    const m=mes('Pas urgent');m.g.forEach((l,i)=>{const p=res(e-i*.025,15,8),x=L.lx+20+l.x*L.pt,y=L.ly,d=dort(i,9,e-.1,t);const ua=u-(a0+.1+(8-i)*.036),s=seg(ua,0,.26);if(s>=1)return;const q=inn(s),g=G[l.c];X.save();const bx=x+.45*L.pt,by=y+(1-p)*-0;const ax=mix(bx,L.ox,q)+Math.sin(s*Math.PI)*170,ay=mix(by,L.oy,q)+Math.sin(s*Math.PI)*40;X.translate(ax,ay);X.rotate((d.r||0)*Math.min(1,p)+q*5);X.scale(L.pt*mix(1,.12,q)*(1-s*.3),L.pt*mix(1,.16,q)*(1+s*.7)*d.sy*Math.max(.02,p));X.translate(-.45,0);X.fillStyle=N;X.fill(g.p);X.restore()})}
+  X.restore()}
+
+/* ───────── 6. RESTE ───────── */
+function sReste(t){const S=K.S;plat(CR);const u=t-S.reste,F=K.F,t0=S.reste-.05;
+  X.save();secousse(t,K.chocs);
+  const rng=K.dal;const fin=K.rg; // instant où les dalles rentrent dans le mail
+  const z=t-fin;
+  // le mail se resserre
+  const ec=1; const dm=t-(S.reste+K.u1480);const pou=dm>-.02&&z<0?1:0;
+  const recul=mix(1,0,0);
+  X.save();
+  if(z<.02||1){const M=K.M,FP=t>K.dalles[2].t+.12?F.P:F.P0;
+    for(const q of K.morph){const v={x:0,y:0,s:0};const d=q.d;
+      if(q.a>=0&&q.b>=0){const A=K.base[q.a],B=FP[q.b],r=res(t-t0-.12-d,10.5,8.5);v.x=mix(A.x,B.x,r);v.y=mix(A.y,B.y,r);v.s=mix(A.s,B.s,r);txt(r>.5?F.M[q.b].w:M[q.a].w,v.x,v.y,v.s,{c:q.b==K.lienA&&0?OR:N})}
+      else if(q.a>=0){const A=K.base[q.a],e=t-t0-d*.7;if(e>.75)continue;const y=e>0?e*e*4200-e*260:0;txt(M[q.a].w,A.x+(e>0?q.vx*e:0),A.y+y,A.s,{c:estExc(q.a)?RO:N,r:e>0?q.vr*e:0})}
+      else{const B=FP[q.b],r=res(t-t0-.45-d,15,9);if(r>0)txt(F.M[q.b].w,B.x,B.y+(1-r)*30,B.s*Math.max(.01,r),{c:N})}}}
+  X.restore();
+  rect(-400,SOL,1900,900,VE);
+  // compteur 99 → 53, dans l'angle
+  const cn=Math.round(mix(99,53,io(seg(t,t0+.1,S.reste+.86)))),uc=res(t-t0-.1,13,8),ch=t-(S.reste+K.u1480)+.03;
+  if(ch<.4&&uc>0){const L=K.l53,dy=(1-uc)*700+Math.max(0,ch)**2*9000;txt(String(cn),L.x,L.y+dy,L.t,{c:BL,f:j=>({y:-bosse(t-S.reste-.86-j*.05,.26,40)})});txt('mots',L.xm,L.y+dy,L.tm,{c:N})}
+  // trois dalles : elles tombent, s'empilent, puis rentrent à leur place
+  const D=K.dalles;const cach=z>0?1-out(seg(z,.05,.4)):dm>0?1:0;
+  D.forEach((d,i)=>{const ud=t-d.t;if(ud<-.3)return;let y=d.y,sc=1,sq=0;const T=.24;
+    if(ud<0){y=d.y-1500*(1-((ud+.3)/.3)**2)}
+    else{sq=.16*Math.exp(-ud*10)*Math.cos(ud*30);y-=0}
+    // les suivantes écrasent celles du dessous
+    let des=0;for(let k=i+1;k<3;k++){const w=t-D[k].t;if(w>0)sq+=.09*Math.exp(-w*10)*Math.cos(w*30)}
+    for(let k=0;k<i;k++){let s=0;if(t>D[k].t){const w=t-D[k].t;s=.16*Math.exp(-w*10)*Math.cos(w*30);for(let j=k+1;j<3;j++){const w2=t-D[j].t;if(w2>0)s+=.09*Math.exp(-w2*10)*Math.cos(w2*30)}}des+=s*D[k].h}
+    if(ud<0)des=0;const h=d.h*(1-sq);let R={x:-20,y:y+des+(d.h-h),w:1120,h};
+    const e=z-.02-(2-i)*.09;let r=0;if(e>0){r=res(e,10,9);const b=d.but;R={x:mix(R.x,b.x,r),y:mix(R.y,b.y,r),w:mix(R.w,b.w,r),h:mix(R.h,b.h,r)}}
+    if(r>.93){const hop=-bosse(z-.95-(i==1?0:i==0?.18:.36),.24,26);X.fillStyle=CR;X.fillRect(R.x,R.y,R.w,R.h);X.fillStyle=OR;X.fillRect(R.x,R.y+hop,R.w,R.h);for(const j of d.mots){const B=F.P[j];txt(F.M[j].w,B.x,B.y+hop,B.s,{c:N})}}
+    else{rect(R.x,R.y,R.w,R.h,[OR,OR,OR][i]);if(r<.05)rect(R.x,R.y+R.h-8,R.w,8,CR);X.save();X.beginPath();X.rect(R.x,R.y,R.w,R.h);X.clip();X.translate(R.x,R.y);X.scale(R.w/1120,R.h/d.h);for(const l of d.L)txt(l.s,l.x+20,l.y,l.t,{c:N,sy:l.sy,f:j=>({y:-bosse(ud-.5-j*.05,.24,20)-bosse(ud-(i==0?1.0:9)-j*.05,.24,16)})});X.restore()}});
+  // un trait suit la lecture de la dernière ligne
+  X.restore()}
+
+/* ───────── 7. POLI ───────── */
+function sPoli(t){const S=K.S,F=K.F,a=S.poli+.42,u=t-a;
+  if(u<=0)return sReste(t);
+  const w=io(seg(u,0,.22));if(w<1)sReste(t);
+  X.save();secousse(t,K.chocs);
+  X.save();X.beginPath();const by=F.P[K.iMerci].y-20;X.rect(-50,mix(by,-60,w),1200,mix(0,2100,w));X.clip();plat(RS);X.restore();
+  const P=K.poli;P.forEach((l,i)=>{const j=K.iMerci+l.i,B=F.P[j],r=res(u-.02-i*.03,11,8.5);const x=mix(B.x,l.x,r),y=mix(B.y,l.y,r),s=mix(B.s,l.t,r),sy=mix(1,l.sy,r);
+    const b0=l.b;txt(F.M[j].w,x,y,s,{c:i==0?RO:BL,sy,f:(q,n)=>{const e=t-b0-q*.035,sal=e>0?(e<.34?io(e/.34):1-res(e-.62,11,6)):0;return{k:sal*.5,sy:1-sal*.2,y:-2.5*Math.sin(t*3+q*.6)}}})});
+  X.restore()}
+
+/* ───────── 8. VERIFIE ───────── */
+function sVerifie(t){const S=K.S,a=S.verifie-.42,u=t-a,V=K.v;plat(VE);X.save();secousse(t,K.chocs);
+  // relevé qui se déroule, puis s'arrête sur la bonne ligne
+  const dy=suite(t,2100,[[a,.62,0,'pose'],[S.verifie+1.5,.4,-V.mont,'pose']]);
+  X.save();X.translate(0,dy);
+  V.titre.forEach((l,i)=>txt(l.s,l.x,l.y,l.t,{c:CR,sy:l.sy,f:j=>({y:-bosse(t-S.verifie-.86-i*.22-j*.02,.24,34)})}));
+  const p=suite(t,0,[[S.verifie+1.9,.26,1,'pose'],[S.verifie+2.34,.24,0,'pose'],[S.verifie+2.62,.26,1,'pose'],[S.verifie_f+.02,.3,.5,'pose']])+.03*Math.sin(t*19)*seg(t,S.verifie_f,S.verifie_f+.1);
+  const etat=t<S.verifie+1.66?2:p>.72?1:p<.28?0:2;
+  V.lignes.forEach((l,i)=>{const on=i==V.cible,c=on?CR:N,g=seg(t,S.verifie-.05+i*.26,S.verifie+.5+i*.26);rect(60,l.y+30,900*out(seg(g,0,.5)),6,N);
+    const z=on?['—\u00a0€',MONT,'?'][etat]:'—\u00a0€',m0=60+(on?mes('Camille').w*l.t+20:0),m1=960-mes(z).w*l.t-20;if(on&&g>0)txt('Camille',60,l.y,l.t,{c});
+    for(let x=on?m0:60;x<mix(60,m1,g);x+=on?34:26)txt('.',x,l.y,l.t,{c});if(g>=1)txt(z,960,l.y+(on?-bosse(t%.5,.25,10)*(etat==2):0),l.t,{c:on?(etat==1?JA:CR):N,a:'d'})});
+  X.restore();
+  // l'interrupteur : deux parenthèses, un point
+  const ui=t-(S.verifie+1.58);if(ui>0){const I=K.int,r=res(ui,14,8);
+    X.save();X.translate(0,(1-r)*900);
+    X.save();const kx=mix(I.x0,I.x1,p);
+    // le texte est coupé par le point : à gauche « pas encore », à droite « déjà là »
+    X.save();X.beginPath();X.rect(I.gx,I.y-400,kx-I.gx,800);X.clip();txt('déjà là\u00a0?',I.tx1,I.ty,I.t1,{c:JA});X.restore();
+    X.save();X.beginPath();X.rect(kx,I.y-400,I.dx-kx,800);X.clip();txt('pas encore',I.tx2,I.ty,I.t2,{c:N});X.restore();
+    X.fillStyle=CR;X.beginPath();X.arc(kx,I.y,I.r,0,TAU);X.fill();
+    txt('(',I.px,I.py,I.pt,{c:CR,sy:I.sy});txt(')',I.pd,I.py,I.pt,{c:CR,sy:I.sy,a:'d'});X.restore();X.restore()}
+  X.restore()}
+
+/* ───────── 9. FIN ───────── */
+function sFin(t){const S=K.S,u=t-S.fin;plat(RO);X.save();secousse(t,K.chocs);plat(RO);rect(-300,SOL,1700,1400,RS);const Q=K.fin;
+  // Désolé tente de rentrer par le bord droit, marche sur la dalle, se fait renvoyer
+  const g=K.g1,h=Q.h;
+  const saut=bosse(t-g,.34,120)+(t>K.g2?bosse(t-K.g2,.5,150):0),ecr=t>g-.16&&t<g?.12*Math.sin(seg(t,g-.16,g)*Math.PI):0;
+  const top=SOL-h;
+  const ue=t-(g-.98);if(ue>0){const e=t-g;let x,y,r=0;const s=96;if(e<0){x=1100-suite(t,0,[[g-.98,.3,190,'out'],[g-.6,.28,450,'out']]);const hop=Math.abs(Math.sin(ue*13))*14*(ue<.68?1:.25);y=top-4-hop+ecr*h;r=0}else{x=650+e*2300;y=top-4-e*1900+e*e*2400;r=e*7}
+    X.save();X.translate(x+140,y-34);X.rotate(r);txt('Désolé',-140,34,s,{c:JA,f:j=>({y:e<0?-Math.abs(Math.sin(t*14-j*.7))*5:0})});X.restore()}
+  // la dalle PAYÉ
+  const ud=t-(S.fin+.02),tomb=ud<0?-1500*(1-((ud+.26)/.26)**2):0;if(ud>-.26){X.save();X.translate(0,SOL+tomb-saut);X.rotate(-saut*.00028);const sq=1-.1*Math.exp(-Math.max(0,ud)*10)*Math.cos(ud*30)*(ud>0?1:0)-ecr;X.scale(1,sq);rect(-60,-h,1200,h,N);
+    'PAYÉ'.split('').forEach((c,i)=>{const L=Q.L[i],a=S.fin+[.4,.47,.54,.64][i],v=t-a;if(v<-.14)return;const p=cl((v+.14)/.14),z=i<3?mix(2.2,1,p*p):mix(5,1,p*p),w=v>0?1-.08*choc(v,38,8):1;X.save();X.translate(L.cx,L.cy);if(i==3)X.rotate(mix(-.5,-.09,p*p));X.scale(z*w,z*w);txt(c,-L.w/2,L.dy,Q.pt,{c:OR,sy:Q.ps});X.restore()});
+    X.restore()}
+  const uc=t-(S.fin-.3);txt('Commente',Q.x,Q.y-(1-res(uc,13,8))*700,Q.t,{c:CR,sy:Q.sy,f:j=>({y:-bosse(t-S.fin-.62-j*.012,.26,36)-3*Math.sin(t*3+j)})});
+  X.restore()}
+
+/* ───────── MONTAGE ───────── */
+function image(t){const S=K.S;X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='source-over';
+  const cp0=S.dehors-.62,cp1=S.dehors-.2,pg0=S.reste-.4,pg1=S.reste+.06,v0=S.verifie-.42,f0=S.fin-.32;
+  if(t<0){X.translate(0,54);sHook(1.14)}   // couverture : titre dans le recadrage 3:4 de la grille
+  else if(t<S.mail-.06)sHook(t);
+  else if(t<S.phrase-.06)sCompte(t);
+  else if(t<cp1){if(t<cp0)sPhrase(t);else{sDehors(t);const e=inn(seg(t,cp0+.1,cp1)),y0=1180,y1=560,ec=4*(seg(t,cp0,cp0+.1));
+      for(const h of[1,0]){X.save();X.translate((h?-1:1)*(e*1500+ec*3),(h?-1:1)*(e*-160)+(h?-1:1)*ec*2);X.rotate((h?-1:1)*e*.12);X.beginPath();if(h){X.moveTo(-200,-200);X.lineTo(1280,-200);X.lineTo(1280,y1-80);X.lineTo(-200,y0+80)}else{X.moveTo(-200,y0+80);X.lineTo(1280,y1-80);X.lineTo(1280,2200);X.lineTo(-200,2200)}X.closePath();X.clip();sPhrase(t);X.restore()}}}
+  else if(t<pg0)sDehors(t);
+  else if(t<pg1){sReste(t);const e=seg(t,pg0,pg1);X.save();X.translate(1080,1920);X.rotate(e*e*1.15);X.translate(-1080,-1920+e*e*e*700);X.beginPath();X.rect(0,0,1080,1920);X.clip();sDehors(t);X.restore()}
+  else if(t<S.poli+.42)sReste(t);
+  else if(t<v0)sPoli(t);
+  else if(t<v0+.6){sVerifie(t);const e=pose(seg(t,v0,v0+.62));X.save();X.translate(0,-2100*e);X.beginPath();X.rect(0,0,1080,1920);X.clip();sPoli(t);X.restore()}
+  else if(t<f0)sVerifie(t);
+  else{const e=seg(t,f0,f0+.24);if(e<1)sVerifie(t);X.save();X.beginPath();X.rect(0,0,1080,1920*io(e));X.clip();sFin(t);X.restore()}
+  X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='multiply';X.drawImage(grain,0,0);X.globalCompositeOperation='screen';X.drawImage(taches,0,0);X.globalCompositeOperation='source-over'}
+
+function papier(){const r=alea(58),mk=(f)=>{const c=document.createElement('canvas');c.width=1080;c.height=1920;const x=c.getContext('2d'),d=x.createImageData(1080,1920);f(d.data);x.putImageData(d,0,0);return[c,x]};
+  const B=new Float32Array(69*122);for(let i=0;i<B.length;i++)B[i]=r();
+  const nz=(x,y)=>{const u=x/16,v=y/16,i=u|0,j=v|0,a=u-i,b=v-j;return mix(mix(B[j*69+i],B[j*69+i+1],a),mix(B[(j+1)*69+i],B[(j+1)*69+i+1],a),b)};
+  [grain]=mk(p=>{for(let i=0,y=0;y<1920;y++)for(let x=0;x<1080;x++,i+=4){const v=255-r()*13-nz(x,y)*6;p[i]=p[i+1]=v;p[i+2]=v-1;p[i+3]=255}});
+  let x;[taches,x]=mk(p=>{for(let i=0,y=0;y<1920;y++)for(let x=0;x<1080;x++,i+=4){const q=r(),n=nz(x,y);const v=q>.988-.02*(n>.62)?18+r()*46:r()*7;p[i]=p[i+1]=p[i+2]=v;p[i+3]=255}})}
+
+/* ───────── PRÉPARATION ───────── */
+async function prepare(S,T){await charger();papier();K.S=S;const D=S.dehors;
+  const tr=G['0'].trou;let xs=tr.p.map(p=>p[0]),ys=tr.p.map(p=>p[1]);K.trou0={p:new Path2D(tr.d),x:(Math.min(...xs)+Math.max(...xs))/2,y:(Math.min(...ys)+Math.max(...ys))/2};
+  // hook
+  {const L=pile(['On te doit','de l’argent.'],50,980,222,24);const y=L[1].y;const t2=fit('t’excuses ?',980);const a={s:'Et tu',x:50,t:t2,y:y+58+.703*t2},b={s:'t’excuses ?',x:50,t:t2,y:0};b.y=a.y+26+.72*t2;K.titre=[...L,a,b]}
+  // mail
+  const br=['Camille,','!2','Tom'];const src="Bonjour Camille,¶ J’espère que tu vas bien ! Je suis vraiment désolé de te déranger, je sais que tu es très occupée en ce moment. Je me permets de t’envoyer un petit rappel concernant ma facture du 12 novembre pour la création de ta page de vente. Sauf erreur de ma part, il me semble que je n’ai pas encore reçu le règlement. Ce n’est pas du tout urgent, mais si jamais tu avais un petit moment pour regarder, ce serait super gentil. Encore désolé pour le dérangement, et n’hésite pas si tu as la moindre question !¶ Belle journée,¶ Tom";
+  const dec=s=>s.replace(/ ([!?])/g,'\u00a0$1').replace(/1 480 €\./g,'1\u00a0480\u00a0€.').split(' ').map(w=>({w:w.replace('¶',''),br:w.includes('¶')}));
+  const M=K.M=dec(src);if(M.length!=99)throw Error('99 mots attendus : '+M.length);
+  const f=(...a)=>flux(M,...a);const y=236;
+  K.etats=[{t:0,f:0,P:f({y,t:54,lead:1.075,para:.3})},
+    {t:S.mail+.12,f:10,P:f({y,t:40,lead:1.06,gros:[{a:10,b:13,L:[[10,10,930,1.25],[11,12,930,1],[13,13,930,1]]}]})},
+    {t:S.mail+1.5,f:30,P:f({y,t:40,lead:1.06,gros:[{a:29,b:31,L:[[29,29,430,1],[31,31,930,1.7]]}]})},
+    {t:S.mail+2.34,f:65,P:f({y,t:40,lead:1.06,gros:[{a:62,b:67,L:[[62,63,930,1],[64,66,930,1],[67,67,930,1.15,.3]]}]})}];K.base=K.etats[0].P;
+  {const P=K.etats[2].P;P[30]={x:P[29].x+mes('un').w*P[29].s+40,y:P[29].y,s:70,sy:1}}
+  K.dit={10:S.mail+.24,30:S.mail+1.6,64:S.mail+2.5};
+  // compteur
+  K.arr=M.map((_,i)=>S.compte-.06+i*.0068);const t99=fit('99',900);K.c99={x:50,y:0,t:t99};const H=.717*t99;const sc=560/H;K.c99.t*=sc;K.c99.y=228+560;K.lmots={x:56,y:K.c99.y+196,t:250};
+  K.trou={x:60,y:1030,w:900,h:352};{const t1=fit('Absent',700);K.absent={x:110,t:t1,y:1030+176+.36*t1,xe:110+700+34}}
+  // phrase
+  {const W=900,L=['Enlève de ce mail','tout ce qui','s’excuse.','Garde-le poli.','Mets le montant,','la date et une','seule action'];const l0=pile(['Dis à Claude :'],60,W,232,0)[0];const m=mes('Dis à Claude :'),q=l0.t;l0.t*=.985;const li=pile(['Enlève de ce mail','tout ce qui s’excuse.','Garde-le poli.','Mets le montant,','la date et une','seule action.'],60,W,l0.y+58,0,{desc:.8,sy:[PS,PS,PS,PS,PS,PS]});
+    const bas=li[5].y,g=(1364-bas)/5;li.forEach((l,i)=>{l.y+=g*i});
+    const xc=m.g[4].x*q;Object.assign(l0,{t:q,xc:60+xc,wc:(m.g[9].x+G['e'].b[2])*q-xc,xd:60+m.g[10].x*q+16});K.ph=[l0,...li];l0.xc+=6;
+    const p=S.phrase,tm=[[.82,.98,1.14,1.24,1.56],[1.78,1.94,2.02,2.14,2.56],[2.8,3.12,3.44],[3.56,3.74,3.84,4.2],[4.3,4.4,4.78,4.88,4.98],[5.06,5.28,5.62]];
+    K.pt=[[p+.5,l0.xd+.1*q,l0.y-.6*q,17]];
+    li.forEach((l,i)=>{let ox=l.x;const ws=(i==5?'seule action':l.s).split(' ');l.mots=ws.map((w,j)=>{const wd=mes(w).w*l.t,cap=/[A-ZÉdltkbh]/.test(w[Math.floor(w.length/2)]);const o={w,t:p+tm[i][j],f:p+tm[i][j+1]};const mid=mes(w).g[Math.floor(mes(w).g.length/2)],gb=G[mid.c].b;K.pt.push([o.t,ox+(mid.x+(gb[0]+gb[2])/2)*l.t,l.y+gb[1]*l.t*PS-2,17]);ox+=wd+.2*l.t;return o})});
+    const z=li[5],mz=mes('seule action.'),pg=mz.g[mz.g.length-1],pb=G['.'].b;K.pt.push([p+5.66,z.x+(pg.x+(pb[0]+pb[2])/2)*z.t,z.y,(pb[2]-pb[0])/2*z.t])}
+  // dehors
+  K.K1=.72;K.TR=2.2;K.PT=2.23;K.RS=3.54;K.AS=5.04;K.BU=5.56;
+  K.d1={t:fit('Désolé',700),x:300};K.jambe={x:128,y:262,t:1090/mes('Dehors').w};
+  {const t=fit('Dehors',960);K.d2={x:60,w:960,y:930,t,cap:.732*t,px:470};}
+  {const t=fit('Dehors',900);K.d3={x:60,t,y:1200,sy:2.7,jt:fit('Si jamais',760),jx:130}}
+  {const t=fit('Dehors',900),sy=1.35,m=mes('Dehors'),l=m.g[3],b=G['o'].b;K.d4={x:60,t,sy,y:560,ox:60+(l.x+(b[0]+b[2])/2)*t,oy:560-.265*t*sy,lx:80,lw:860,ly:960,pt:fit('Pas urgent',760)}}
+  physique(D,S);
+  // reste
+  {const rep="Bonjour Camille,¶ J’espère que tu vas bien.¶ La facture n°\u00a02026-31 du 12 novembre, pour la création de ta page de vente, était à payer avant le 12 décembre. Je n’ai pas encore reçu le règlement de 1 480 €.¶ Peux-tu la régler avec ce lien : [lien de paiement] ?¶ Merci et belle journée,¶ Tom";
+    const F=K.F={M:dec(rep.replace(' :','\u00a0:'))};F.P=flux(F.M,{x:60,W:920,y:240,t:61,lead:1.12,para:.55});F.P0=flux(F.M,{x:60,W:920,y:240,t:46,lead:1.1,para:.45});
+    const A=M.map(m=>m.w),B=F.M.map(m=>m.w),nx=s=>s.replace(/[.,]$/,'').toLowerCase();const n=A.length,m=B.length,L=[...Array(n+1)].map(()=>Array(m+1).fill(0));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=nx(A[i])==nx(B[j])?1+L[i+1][j+1]:Math.max(L[i+1][j],L[i][j+1]);
+    K.morph=[];const r=alea(7);let i=0,j=0;const pu=(a,b)=>K.morph.push({a,b,d:(a>=0?a/99:b/m)*.24,vx:(r()-.5)*420,vr:(r()-.5)*7});while(i<n||j<m){if(i<n&&j<m&&nx(A[i])==nx(B[j]))pu(i++,j++);else if(j>=m||(i<n&&L[i+1][j]>=L[i][j+1]))pu(i++,-1);else pu(-1,j++)}
+    K.iMerci=B.indexOf('Merci');K.u1480=1.66;
+    const f53=fit('53',520);K.l53={x:50,y:1352,t:f53*1.02,xm:612,tm:fit('mots',330)};
+    const du=S.reste_f-S.reste,t3=du>4.2?4.24:4.0;
+    const ds=[{h:466,s:[MONT]},{h:400,s:['à payer avant le','12 décembre']},{h:300,s:['Un lien']}];let yb=SOL;const ts=[S.reste+K.u1480+.04,S.reste+3.3,S.reste+t3];
+    K.dalles=ds.map((d,i)=>{yb-=d.h;const o={h:d.h,y:yb,t:ts[i]};if(i==0){const t=fit(MONT,1000);o.L=[{s:MONT,x:40,y:d.h-52,t,sy:(d.h-110)/(.717*t)}]}if(i==1){const t=fit('12 décembre',1000),t0=88;o.L=[{s:'à payer avant le',x:42,y:112,t:t0,sy:1},{s:'12 décembre',x:40,y:d.h-48,t,sy:(d.h-48-150)/(.75*t)}]}if(i==2){const t=fit('Un lien',760);o.L=[{s:'Un lien',x:40,y:d.h-50,t,sy:(d.h-100)/(.745*t)}]}return o});
+    const ii=(a,b)=>{const x=[];for(let k=a;k<=b;k++)x.push(k);return x},i48=B.findIndex(w=>w.startsWith('1\u00a0480')),i12=B.lastIndexOf('12'),il=B.findIndex(w=>w.startsWith('[lien'));[[i48,i48],[i12,i12+1],[il,il+2]].forEach(([a,b],k)=>{const P=F.P,s=P[a].s,mb=k==2?mes('paiement]').w*s:mes(B[b].replace(/\.$/,'')).w*s;K.dalles[k].mots=ii(a,b);K.dalles[k].but={x:P[a].x-9,y:P[a].y-.8*s,w:P[b].x+mb-P[a].x+18,h:1.02*s}});
+    K.rg=ts[2]+.56;F.lignes=[a=>a];for(const[k,o]of[[0,i48],[1,i12],[2,il]])if(F.P[K.dalles[k].mots.at(-1)].y!=F.P[o].y)console.log('ERR surlignage sur deux lignes',k)}
+  // poli
+  {const L=pile(['Merci','et belle','journée,'],56,910,236,46,{sy:[1.3,1.5,1.45],desc:.75});const e=L[1];const be=e.x+(mes('et').w+.2)*e.t;K.poli=[{i:0,...L[0],b:S.poli+.72},{i:1,...e,b:S.poli+1.12},{i:2,...e,x:be,b:S.poli+1.2},{i:3,...L[2],b:S.poli+1.36}]}
+  // verifie
+  {const ti=pile(['Regarde','ton compte'],60,900,236,34,{sy:[1.25,1.35]});const y0=ti[1].y+170,l=[];for(let i=0;i<4;i++)l.push({y:y0+i*128+(i>2?26:0)+(i>=2?14:0),t:i==2?fit('Camille.....1 480 €',900):74,r:mes('—\u00a0€').w});K.v={titre:ti,lignes:l,cible:2,mont:0};
+    const yi=0;K.v.mont=l[2].y-385;
+    const py=1370,pt=330/.95,I=K.int={px:30,pd:1010,py:1190,pt:640,sy:1,y:1190+640*(G['('].b[1]+G['('].b[3])/2,r:122};I.x0=I.px+.22*I.pt+I.r-6;I.x1=I.pd-.22*I.pt-I.r+6;I.gx=I.px+60;I.dx=I.pd-60;I.t1=fit('déjà là\u00a0?',I.x1-I.x0-20);I.tx1=I.x0-I.r+4;I.t2=fit('pas encore',I.x1-I.x0-20);I.tx2=I.x0+I.r+16;I.ty=I.y+.24*I.t1}
+  // fin
+  {const t=fit('Commente',960),pt=fit('PAYE',960),ps=1.42;const m=mes('PAYÉ'),h=.977*pt*ps+110;const L=m.g.map((l,i)=>{const b=G[l.c].b,w=(b[2]-b[0])*pt,cx=60+(l.x+(b[0]+b[2])/2)*pt,cy=-52-.36*pt*ps;return{w,cx,cy,dy:.36*pt*ps}});K.fin={x:60,y:228+.74*t*1.5,t,sy:1.5,pt,ps,h,L};K.g1=S.fin_f+.72;K.g2=T.total-.32}
+  // secousses : [instant, force]
+  const z=K.dalles;K.chocs=[[-.01,46],[S.hook+1.54,30],[K.arr[98],22],[S.compte+.57,16],[S.compte+.86,14],[D-.32,10],[D+K.K1,40],[D+1.26,8],[D+K.TR+.13,26],[D+2.72,8],[D+K.RS,30],[D+4.2,8],[D+K.AS+.02,24],[D+K.BU,18],[z[0].t,58],[z[1].t,42],[z[2].t,30],[S.fin+.02,34],[S.fin+.4,10],[S.fin+.47,10],[S.fin+.54,10],[S.fin+.64,40],[K.g1+.34,26]];
+  // sous-titres recalés sur les attaques réelles de la voix (mesurées sur les fichiers son)
+  const DEB={hook:[-.05,1.16],mail:[.12,1.52,2.36],compte:[-.05,.66,1.44],phrase:[-.05,.74,2.72,3.48],dehors:[-.05,1.3,2.72,4.22],reste:[-.05,1.6,3.16,t3v(S)],poli:[-.05,.7],verifie:[-.05,1.76],fin:[-.05,.86]};
+  const l=[];for(const k in DEB)DEB[k].forEach((d,i)=>l.push([S[k]+d,DEB[k][i+1]!=null?S[k]+DEB[k][i+1]:S[k+'_f']+({poli:.12,verifie:.24}[k]??.45)]));if(l.length!=T.SUB.length)throw Error('sous-titres '+l.length+' / '+T.SUB.length);
+  l.forEach((a,i)=>{T.SUB[i][0]=a[0];T.SUB[i][1]=Math.min(a[1],l[i+1]?.[0]??99)});T.SUB[0][0]=0;
+  bruits(S,T,D)}
+const t3v=S=>S.reste_f-S.reste>4.2?4.18:3.96;
+
+function physique(D,S){const{Engine,Bodies,Body,Composite,Vertices,Events}=Matter,E=Engine.create();E.gravity.scale=.0056;E.positionIterations=12;E.velocityIterations=10;const st={isStatic:true,friction:.8,restitution:.25},W=E.world;
+  const mur=Bodies.rectangle(1080+200,-1500,400,7000,st);Composite.add(W,[Bodies.rectangle(540,SOL+200,3400,400,st),Bodies.rectangle(-200,-1500,400,7000,st),mur]);const r=alea(4),L=[];
+  const pose=(s,x,y,t,o)=>mes(s).g.map((l,i)=>({t0:o.t(i),c:l.c,s:t,x:x+l.x*t,y,sy:o.sy||1,v:o.v(i),w:o.w(i),tr:[]}));
+  const d1=K.d1,d2=K.d2,d3=K.d3,d4=K.d4;
+  L.push(...pose('Désolé',d1.x,SOL-2,d1.t,{t:()=>K.K1,v:i=>[44-i*3+r()*8,-14-r()*26],w:()=>.1+r()*.35}));
+  L.push(...pose('petit',d2.px,d2.y-d2.cap*1.45-60,92,{t:()=>K.PT,v:i=>[(i-2)*.7,20+r()*5],w:i=>(r()-.5)*.25}));
+  L.push(...pose('Si jamais',d3.jx,d3.y-d3.t*.72*d3.sy*.5,d3.jt,{t:()=>K.RS+.03,v:i=>[(i-3.5)*1.6,-56-r()*9],w:i=>(r()-.5)*.35}));
+  L.push(...mes('Pas urgent').g.map((l,i)=>({t0:K.BU+i*.035,c:l.c,s:120,x:d4.ox-30,y:d4.oy+30,v:[(i%2?1:-1)*(4+r()*14),-6+r()*10],w:(r()-.5)*.5,tr:[]})));
+  const der=new Map;let u=K.K1-.01;K.toc=[];Events.on(E,'collisionStart',e=>{for(const p of e.pairs){for(const b of[p.bodyA,p.bodyB]){if(b.isStatic||!b.L)continue;const v=b.speed;if(v>9&&u-(der.get(b)??-9)>.22){der.set(b,u);K.toc.push([D+u,Math.min(1,v/45)*Math.min(1,b.L.s/200),cl((b.position.x-540)/600,-1,1)])}}}});
+  const fin=S.reste-D+.15,pen=S.reste-D-.42;
+  while(u<fin){for(const l of L)if(!l.body&&u>=l.t0){const g=G[l.c],pts=g.c.flatMap(c=>c.p).map(p=>({x:p[0]*l.s,y:p[1]*l.s})),h=Vertices.hull(pts),c=Vertices.centre(h);l.cx=c.x/l.s;l.cy=c.y/l.s;l.t0=u;const b=Bodies.fromVertices(l.x+c.x,l.y+c.y,[h],{friction:.45,restitution:.32,frictionAir:.004,slop:.5});b.L=l;l.body=b;Body.setPosition(b,{x:l.x+c.x,y:l.y+c.y});Body.setVelocity(b,{x:l.v[0],y:l.v[1]});Body.setAngularVelocity(b,l.w);Composite.add(W,b)}
+    if(u>pen){E.gravity.x=1.1*seg(u,pen,pen+.2);if(!K.ote){K.ote=1;Composite.remove(W,mur);for(const l of L)if(l.body)l.body.friction=.05}}
+    for(const l of L)if(l.body)l.tr.push([l.body.position.x,l.body.position.y,l.body.angle]);
+    Engine.update(E,1000/120);u+=1/120}
+  K.corps=L}
+
+function bruits(S,T,D){const z=K.dalles;
+  son(.0,'sourd',1);son(.03,'casse',.45,-.2);son(.86,'grince',.35,-.5);son(1.0,'petitpas',.3,-.6);son(1.16,'petitpas',.3,-.6);son(1.32,'petitpas',.25,-.7);son(S.hook+1.53,'sourd',.75);son(S.hook+1.55,'ecrase',.45,-.6);son(S.hook_f,'plonge',.55);
+  son(S.mail+.16,'presse',.55);son(S.mail+1.54,'presse',.55,-.1);son(S.mail+1.62,'petitpas',.35,-.2);son(S.mail+2.36,'presse',.55,.1);son(S.mail+2.75,'affaisse',.4,.2);son(S.mail_f+.08,'papier',.4);
+  son(S.compte-.36,'glisse',.45);for(let i=0;i<99;i+=6)son(K.arr[i],'type',.3+.2*i/99,(i%4-1.5)*.25);son(K.arr[98],'sourd',.28);son(S.compte+.57,'clap',.45,-.4);son(S.compte+.68,'massicot',.6,.1);son(S.compte+.98,'glisse',.45,.2);son(S.compte+1.46,'ressort',.26);son(S.compte_f+.3,'plonge',.5);
+  K.ph.forEach((l,i)=>{son(S.phrase-.1+i*.15,'glisse',.16,i%2?.5:-.5);son(S.phrase+.1+i*.15,'clap',.24,i%2?.3:-.3)});K.pt.slice(1,-1).forEach(p=>son(p[0],'goutte',.22,(p[1]-540)/600));son(K.pt.at(-1)[0],'clap',.5,.5);
+  son(D-.62,'massicot',.75);son(D-.5,'dechire',.35);
+  son(D+.0,'petitpas',.3);son(D+.5,'fouet',.6,-.3);son(D+K.K1,'coup',1,.1);
+  son(D+1.26,'presse',.55);son(D+1.44,'petitpas',.35);son(D+1.7,'petitpas',.3);son(D+K.TR-.14,'clap',.5);son(D+K.TR+.1,'trappe',.9);son(D+K.TR+.38,'trappe',.6);
+  son(D+2.72,'presse',.55);son(D+3.0,'tend',.5);son(D+K.RS,'ressort',.55);
+  son(D+4.2,'presse',.55);son(D+4.45,'affaisse',.4);son(D+K.AS,'clap',.7);son(D+K.AS+.1,'aspire',.9);son(D+K.BU,'pop',.8);
+  K.toc.sort((a,b)=>b[1]-a[1]).slice(0,34).forEach(([t,v,p])=>son(t,'toc',.12+.4*v,p));
+  son(S.reste-.4,'glisse',.6,.4);son(S.reste-.1,'sourd',.45,.6);son(S.reste+.1,'papier',.45);for(let i=0;i<9;i++)son(S.reste+.12+i*.085,'type',.3,.2);son(S.reste+.9,'clap',.5,-.3);
+  son(z[0].t,'sourd',1);son(z[0].t,'presse',.5);son(z[1].t,'sourd',.42);son(z[2].t,'sourd',.7);z.forEach((d,i)=>{son(K.rg+.02+(2-i)*.09,'glisse',.35);son(K.rg+.24+(2-i)*.09,'clap',.42,.2)});
+  son(S.poli+.42,'plonge',.4);son(S.poli+.62,'presse',.4);son(S.poli+.74,'courbe',.4,-.3);son(S.poli+1.14,'courbe',.35);son(S.poli+1.38,'courbe',.4,.3);
+  son(S.verifie-.42,'imprime',.5);son(S.verifie+.2,'clap',.45);son(S.verifie+1.5,'glisse',.4);for(const d of[1.96,2.4,2.68])son(S.verifie+d,'bascule',.65,d==2.4?-.4:.4);son(S.verifie_f+.1,'bascule',.4);
+  son(S.fin-.32,'glisse',.45);son(S.fin+.02,'sourd',.45);[.4,.47,.54].forEach((d,i)=>son(S.fin+d,'presse',.45,-.5+i*.3));son(S.fin+.64,'tampon',1,.4);
+  for(let i=0;i<4;i++)son(K.g1-.92+i*.15,'petitpas',.35,.7);son(K.g1,'coup',.9,.4);son(K.g1+.06,'fouet',.4,.7);son(K.g1+.34,'sourd',.7);son(K.g2,'glisse',.35)}
+await document.fonts.load('900 100px S');
+// espace fine absente de la police : espace insécable à la place
+{const e=document.getElementById('sub');new MutationObserver(()=>{if(e.innerHTML.includes('\u202f'))e.innerHTML=e.innerHTML.replaceAll('\u202f','\u00a0')}).observe(e,{childList:true})}
+film({prepare,image});
+</script>

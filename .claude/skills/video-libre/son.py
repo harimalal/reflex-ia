@@ -79,7 +79,7 @@ for k,t,d in J['voix']:
     try:w=wave.open(f"{D}/contenu-voix/{k}.wav")
     except FileNotFoundError:continue
     x=np.frombuffer(w.readframes(w.getnframes()),dtype='<i2').astype(float)/32768;x=resample_poly(x,SR,w.getframerate());a=int(.03*SR);x[-a:]*=np.linspace(1,0,a);x[:a//3]*=np.linspace(0,1,a//3);i=int(t*SR);x=x[:N-i];v[i:i+len(x)]+=x
-fx=np.clip(fx/ max(1,np.abs(fx).max())*.8,-1,1)
+fx=np.clip(fx/ max(1,np.abs(fx).max())*.8,-1,1)*float(json.load(open(D+'/contenu.json')).get('bruits',1)) # contenu.json : "bruits": 0.8 baisse tous les bruits du film
 wavfile.write(D+'/tex/voix.wav',SR,(np.clip(v,-1,1)*32767).astype('int16'));wavfile.write(D+'/tex/bruits.wav',SR,(fx*32767).astype('int16'))
 G="[0:a]highpass=f=80,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=140,loudnorm=I=-16:TP=-2:LRA=9,aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[v][k1];[1:a]volume=.62[f];[f][k1]sidechaincompress=threshold=0.05:ratio=2.4:attack=6:release=160[fd];[v][fd]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.89[m]"
 I=['-i',D+'/tex/voix.wav','-i',D+'/tex/bruits.wav'];L='loudnorm=I=-14:TP=-1.5:LRA=11'

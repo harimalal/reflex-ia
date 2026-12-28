@@ -7,7 +7,7 @@ description: Moteur nu pour inventer un univers visuel entier (jeu en pixels, fo
 Lot témoin : `CONTENT/2026-12-27_lot-cinq-styles/` (n°55 à 59), cinq styles sans rapport entre eux.
 
 ## Un dossier de film
-- `contenu.json` : `voix`, `sous` (`/` = nouvel écran, `|` = ligne, `*mot*` = accent), `avant` (silence avant chaque phrase), `fin`.
+- `contenu.json` : `voix`, `sous` (`/` = nouvel écran, `|` = ligne, `*mot*` = accent), `avant` (silence avant chaque phrase), `fin`, `bruits` (niveau de tous les bruitages, 1 par défaut ; 0.75 si la voix est couverte).
 - `film.html` : toute l'image. Il importe `/libre/libre.js` et appelle `film({prepare(S,T){…}, image(t,S,T){…}})`.
 - `sons.py` (facultatif) : un bruit = une fonction sans argument, avec `tt, no, bp, lp, nrm, SR` déjà là.
 
