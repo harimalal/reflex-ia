@@ -12,8 +12,8 @@
    "sentences": [
     {
      "id": "hook",
-     "voice": "Tu passes encore ta matinée à trier tes mails ?",
-     "cap": "Tu passes encore ta matinée à trier tes mails ?"
+     "voice": "Tu classes ce merci ? Tu vas perdre une vente !",
+     "cap": "Tu classes ce merci ? Tu vas perdre une vente !"
     }
    ]
   },
@@ -22,48 +22,8 @@
    "sentences": [
     {
      "id": "situation",
-     "voice": "Ce matin, tu en as douze. Un remboursement, un devis, des pubs, tout est mélangé.",
-     "cap": "Ce matin, tu en as douze. Un remboursement, un devis, des pubs, tout est mélangé."
-    }
-   ]
-  },
-  {
-   "id": "demande",
-   "sentences": [
-    {
-     "id": "demande",
-     "voice": "Relie ta boîte à Claude, et dis-lui : chaque matin, trie mes mails et prépare les réponses. N'envoie rien.",
-     "cap": "Relie ta boîte à Claude, et dis-lui : chaque matin, trie mes mails et prépare les réponses. N'envoie rien."
-    }
-   ]
-  },
-  {
-   "id": "tri",
-   "sentences": [
-    {
-     "id": "tri",
-     "voice": "Le temps de ton café, c'est rangé : trois pour toi, quatre réponses déjà prêtes, et cinq classés.",
-     "cap": "Le temps de ton café, c'est rangé : trois pour toi, quatre réponses déjà prêtes, et cinq classés."
-    }
-   ]
-  },
-  {
-   "id": "doute",
-   "sentences": [
-    {
-     "id": "doute",
-     "voice": "Mais est-ce qu'il peut rater un message important ? Regarde celui de Lina.",
-     "cap": "Mais est-ce qu'il peut rater un message important ? Regarde celui de Lina."
-    }
-   ]
-  },
-  {
-   "id": "merci",
-   "sentences": [
-    {
-     "id": "merci",
-     "voice": "Il dit : merci, bien reçu. Toi, tu l'aurais classé direct !",
-     "cap": "Il dit : merci, bien reçu. Toi, tu l'aurais classé direct !"
+     "voice": "Ce matin, tu as douze mails. Lina écrit : merci, bien reçu. Donc toi, tu passes au suivant.",
+     "cap": "Ce matin, tu as douze mails. Lina écrit : merci, bien reçu. Donc toi, tu passes au suivant."
     }
    ]
   },
@@ -72,8 +32,38 @@
    "sentences": [
     {
      "id": "surprise",
-     "voice": "Sauf que tout en bas, elle écrit : au fait, ton lien de paiement ne marche plus !",
-     "cap": "Sauf que tout en bas, elle écrit : au fait, ton lien de paiement ne marche plus !"
+     "voice": "Sauf que tout en bas, elle ajoute : au fait, ton lien de paiement ne marche plus !",
+     "cap": "Sauf que tout en bas, elle ajoute : au fait, ton lien de paiement ne marche plus !"
+    }
+   ]
+  },
+  {
+   "id": "fait",
+   "sentences": [
+    {
+     "id": "fait",
+     "voice": "Et c'est normal de le rater. Au travail, la plupart des mails sont survolés en moins d'une minute.",
+     "cap": "Et c'est normal de le rater. Au travail, la plupart des mails sont survolés en moins d'une minute."
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Alors donne tes mails à Claude, et dis-lui : trie mes mails et prépare les réponses. N'envoie rien.",
+     "cap": "Alors donne tes mails à Claude, et dis-lui : trie mes mails et prépare les réponses. N'envoie rien."
+    }
+   ]
+  },
+  {
+   "id": "tri",
+   "sentences": [
+    {
+     "id": "tri",
+     "voice": "Il en met trois pour toi, il prépare quatre brouillons à finir, et il classe les cinq autres.",
+     "cap": "Il en met trois pour toi, il prépare quatre brouillons à finir, et il classe les cinq autres."
     }
    ]
   },
@@ -82,8 +72,8 @@
    "sentences": [
     {
      "id": "tete",
-     "voice": "Et Claude l'a mis tout en haut de ta pile, parce que sans ce lien, personne ne peut te payer.",
-     "cap": "Et Claude l'a mis tout en haut de ta pile, parce que sans ce lien, personne ne peut te payer."
+     "voice": "Et tout en haut de ta pile, il y a qui ? Lina ! Parce qu'il a lu son mail jusqu'au bout.",
+     "cap": "Et tout en haut de ta pile, il y a qui ? Lina ! Parce qu'il a lu son mail jusqu'au bout."
     }
    ]
   },

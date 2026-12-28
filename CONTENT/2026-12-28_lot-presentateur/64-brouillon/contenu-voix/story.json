@@ -12,8 +12,8 @@
    "sentences": [
     {
      "id": "hook",
-     "voice": "Ta page de vente est encore en brouillon ?",
-     "cap": "Ta page de vente est encore en brouillon ?"
+     "voice": "Ta page de vente a un trou en plein milieu !",
+     "cap": "Ta page de vente a un trou en plein milieu !"
     }
    ]
   },
@@ -22,8 +22,8 @@
    "sentences": [
     {
      "id": "situation",
-     "voice": "Regarde celui-là : coaching visio, quatre séances, mettre un bouton. Personne ne va acheter ça !",
-     "cap": "Regarde celui-là : coaching visio, quatre séances, mettre un bouton. Personne ne va acheter ça !"
+     "voice": "Au départ, tu as un brouillon : coaching visio, quatre séances, mettre un bouton.",
+     "cap": "Au départ, tu as un brouillon : coaching visio, quatre séances, mettre un bouton."
     }
    ]
   },
@@ -32,8 +32,8 @@
    "sentences": [
     {
      "id": "demande",
-     "voice": "Donne-le à Claude, et dis : transforme mon brouillon en page de vente, et dis-moi ce qui manque.",
-     "cap": "Donne-le à Claude, et dis : transforme mon brouillon en page de vente, et dis-moi ce qui manque."
+     "voice": "Tu le donnes à Claude, et tu dis : transforme-le en page de vente, et dis-moi ce qui manque.",
+     "cap": "Tu le donnes à Claude, et tu dis : transforme-le en page de vente, et dis-moi ce qui manque."
     }
    ]
   },
@@ -42,18 +42,8 @@
    "sentences": [
     {
      "id": "montage",
-     "voice": "Le titre se pose, tes quatre séances se rangent, ton bouton arrive. On dirait que c'est fini !",
-     "cap": "Le titre se pose, tes quatre séances se rangent, ton bouton arrive. On dirait que c'est fini !"
-    }
-   ]
-  },
-  {
-   "id": "trou",
-   "sentences": [
-    {
-     "id": "trou",
-     "voice": "Sauf qu'il y a un trou rouge au milieu de ta page. Tu sais ce que c'est ?",
-     "cap": "Sauf qu'il y a un trou rouge au milieu de ta page. Tu sais ce que c'est ?"
+     "voice": "Le titre se pose, tes séances se rangent, ton bouton arrive. On dirait que c'est fini !",
+     "cap": "Le titre se pose, tes séances se rangent, ton bouton arrive. On dirait que c'est fini !"
     }
    ]
   },
@@ -62,8 +52,18 @@
    "sentences": [
     {
      "id": "prix",
-     "voice": "C'est ton prix ! Dans ton brouillon, tu avais écrit : pas cher, avec deux points d'interrogation.",
-     "cap": "C'est ton prix ! Dans ton brouillon, tu avais écrit : pas cher, avec deux points d'interrogation."
+     "voice": "Sauf que là, il laisse un trou. Tu sais pourquoi ? Il manque ton prix ! Toi, tu avais écrit : pas cher, avec deux points d'interrogation.",
+     "cap": "Sauf que là, il laisse un trou. Tu sais pourquoi ? Il manque ton prix ! Toi, tu avais écrit : pas cher, avec deux points d'interrogation."
+    }
+   ]
+  },
+  {
+   "id": "loi",
+   "sentences": [
+    {
+     "id": "loi",
+     "voice": "Et le pire, c'est qu'en France, si tu vends à des particuliers, donner ton prix est obligatoire !",
+     "cap": "Et le pire, c'est qu'en France, si tu vends à des particuliers, donner ton prix est obligatoire !"
     }
    ]
   },
@@ -72,8 +72,8 @@
    "sentences": [
     {
      "id": "fini",
-     "voice": "Claude ne l'invente pas, il te le demande. Tu mets deux cent quarante euros, et là, ta page est prête.",
-     "cap": "Claude ne l'invente pas, il te le demande. Tu mets deux cent quarante euros, et là, ta page est prête."
+     "voice": "Donc tu mets deux cent quarante euros. Et il te réclame encore deux choses : le lien du bouton, et la durée d'une séance.",
+     "cap": "Donc tu mets deux cent quarante euros. Et il te réclame encore deux choses : le lien du bouton, et la durée d'une séance."
     }
    ]
   },
@@ -82,8 +82,8 @@
    "sentences": [
     {
      "id": "piege",
-     "voice": "Avant de l'envoyer, ouvre-la sur ton téléphone, parce que tes clients la liront là.",
-     "cap": "Avant de l'envoyer, ouvre-la sur ton téléphone, parce que tes clients la liront là."
+     "voice": "Alors demande toujours ce qui manque, parce que sinon, il peut l'inventer à ta place.",
+     "cap": "Alors demande toujours ce qui manque, parce que sinon, il peut l'inventer à ta place."
     }
    ]
   },

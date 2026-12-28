@@ -13,8 +13,10 @@ Ces deux livrables font partie de la génération vidéo, au même titre que la 
 
 ## 2. Couverture : toujours créée, colorée, avec une phrase
 > **Format en vigueur (Hari, 28/12/2026), prioritaire sur les points ci-dessous :** fond de couleur unie (un ton pour le mur, un plus foncé pour le sol), **un seul titre** (deux lignes, la seconde sur bande orange #D97757), **une seule image** qui montre le concept (l'objet ou le geste, pas une capture d'écran). Ni pastille Reflex IA, ni numéro, ni sous-titre. **Le style de l'image suit celui de la vidéo** : le papier découpé n'est pas le style par défaut (Hari, 28/12/2026 : « je ne valide pas le style papier coupé pour toutes mes vidéos »).
+> **Jamais coupé sur le mur (Hari, 28/12/2026)** : titre et sujet entiers dans le carré central, y = 420 à 1500, à 60 px des bords. Instagram coupe le haut et le bas (3:4 : y 240 à 1680 ; carré : y 420 à 1500). `CONTENT/2026-12-28_lot-presentateur/couvertures/couvertures.cjs` le vérifie seul.
+> **Avec le présentateur** : format des n°60 à 65, l'avatar, une fenêtre géante, un fond de couleur propre au sujet.
 > Exemple en papier : `CONTENT/2026-12-28_couvertures-papier/film.js` (une couverture par seconde), rendu `node .claude/skills/video-papier/rendre.cjs <dossier> couverture sortie.png --t i.5`.
-- **Toujours une image de couverture** 1080×1920, tout le contenu important entre y = 300 et y = 1620, lisible dans le recadrage 3:4 de la grille et en miniature de 300 px.
+- **Toujours une image de couverture** 1080×1920, tout le contenu important entre y = 420 et y = 1500, lisible dans le recadrage 3:4 de la grille et en miniature de 300 px.
 - **Fond COLORÉ, jamais noir ni sombre** : on oublie tous les fonds noirs. Couleur dans la charte (charte C et variantes : bleu, lavande, corail, pêche, menthe, rose poudré), **différente d'un reel à l'autre** (consulter les couvertures déjà publiées dans `CONTENT/REELS_INSTAGRAM/` pour ne pas répéter deux fois la même dominante d'affilée).
 - **Toujours une phrase** : le hook du reel (≤ 6 mots, gros, surlignage pastel).
 - **Une illustration simple, claire, précise** : un seul objet ou une seule scène qui dit le sujet d'un coup d'œil (pas de composition chargée, pas de petits textes).

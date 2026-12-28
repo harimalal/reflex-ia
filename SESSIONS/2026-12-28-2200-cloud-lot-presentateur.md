@@ -19,3 +19,17 @@
 - Planche des six styles : `planche/PLANCHE_VIDEOS_1.jpg` et `_2.jpg`. **En attente de validation** avant voix et rendu.
 - À refaire après validation : `film.html`, voix, légendes (`LEGENDES.md` contient encore les anciennes affirmations), ressources à relire.
 - N°65 : attendre une vraie photo de notes de Hari, sinon ne pas parler de « vraie lecture ».
+
+## Production des six vidéos (planche validée par Hari)
+- Hari : « Je valide », avec trois demandes : titres jamais coupés sur le mur de publication, bouche propre (deux traits au-dessus de la barbe à supprimer), logo figé (couronne à la hauteur du bouton du milieu, à l'aplomb de la pointe du col ; une main peut passer devant).
+- Couvertures : titre et avatar descendus dans le carré central ; `couvertures.cjs` signale tout titre hors du carré.
+- Présentateur : logo posé une seule fois, au même endroit, après les mouvements ; plis du visage effacés ; une seule moustache.
+- Six voix refaites sur les textes corrigés, six films refaits (interface géante, écran de biais, magazine, écran coupé, avant / après, cahier annoté).
+- Légendes et ressources alignées sur les vrais textes : plus de « réponses déjà préparées », plus de « vraie lecture ».
+
+## Fonds refusés, tout remis à plat
+- Les six films en fonds unis : refusés (« laid », « très basique »), rendus arrêtés avant la fin. Leurs `film.html` restent dans le dépôt mais ne sont pas à livrer.
+- Mini-série avec des personnages récurrents : refusée. **Aucun personnage à part l'avatar.** Un concept et un style graphique différents par vidéo.
+- Images clés cinématiques avec titre posé dessus (verre, réseau, prisme, stade, vue éclatée, enquête) : refusées. Hors du dépôt.
+- Niveau attendu : les films en papier découpé et en matière modelée, **leur processus et pas leur style** (monde entier inventé, une matière, objets qui jouent, intrigue, un plan par phrase, planche, critique).
+- Toujours valables : textes, six voix, corrections du présentateur, règle du carré central pour les couvertures.

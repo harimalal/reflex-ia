@@ -1,87 +1,51 @@
-<!doctype html><meta charset="utf-8"><title>Réservations</title><link rel="stylesheet" href="/libre/dom.css">
+<!doctype html><meta charset="utf-8"><title>60 · Interface géante</title><link rel="stylesheet" href="/libre/dom.css"><link rel="stylesheet" href="film.css">
 <style>
-body{background:#cfae86}h1{color:#1f2330}h1 b{color:#c4522d}
-#dec{position:absolute;inset:-80px;transform-origin:50% 40%}
-#mur{left:0;top:0;width:1240px;height:1100px;background:radial-gradient(900px 700px at 25% 20%,#f6e8d4,#e2c8a4 70%,#cda97b)}
-#table{left:0;top:1060px;width:1240px;height:1020px;background:repeating-linear-gradient(91deg,rgba(60,30,10,.10) 0 3px,transparent 3px 46px),linear-gradient(#b27f54,#75492c)}
-#flou{filter:blur(7px)}
-#ordi{left:70px;top:430px;width:940px;height:690px;transform-origin:50% 60%}
-#cadre{position:absolute;inset:0;background:#1d1f25;border-radius:34px;padding:20px 20px 24px;box-shadow:0 60px 70px rgba(50,25,8,.45),inset 0 0 0 3px #4a4d57}
-#ecran{position:relative;width:100%;height:100%;border-radius:16px;overflow:hidden;background:#fbf8f3}
-#socle{position:absolute;left:-46px;right:-46px;top:684px;height:44px;background:linear-gradient(#a7abb5,#5e626d);border-radius:8px 8px 40px 40px;box-shadow:0 34px 40px rgba(50,25,8,.5)}
-.v{position:absolute;inset:0;display:none}.v img.p{width:100%;display:block}
-#reflet{position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.20) 48%,rgba(255,255,255,.05) 56%,transparent 60%);pointer-events:none}
-.barre{height:58px;background:#e9e2d6;display:flex;align-items:center;padding-left:24px;font:600 26px 'Work Sans';color:#77705f}.barre i{width:18px;height:18px;border-radius:9px;background:#cfc5b4;margin-right:10px}
-.bul{position:absolute;font:700 40px 'Work Sans';padding:16px 30px;border-radius:30px;white-space:nowrap}
-.cur{position:absolute;left:0;top:0;width:60px;z-index:8}.cur span{position:absolute;left:44px;top:52px;font:800 38px 'Work Sans';color:#fff;padding:6px 20px;border-radius:14px;white-space:nowrap}
-#lampe{left:0;top:0;width:1080px;height:1920px;background:radial-gradient(700px 600px at 50% 40%,transparent 60%,rgba(60,25,5,.28));pointer-events:none}
-.gros{position:absolute;left:0;right:0;text-align:center;font:800 104px/1.04 'Bricolage Grotesque';letter-spacing:-2px}
-</style><body>
-<div id="dec"><div class="a" id="mur"></div><div class="a" id="table"></div>
- <svg class="a" id="flou" style="left:60px;top:520px" width="1200" height="700" viewBox="0 0 1200 700"><g fill="#4f7d52"><path d="M60 520C-30 380-10 220 60 120C120 240 130 400 60 520Z"/><path d="M70 520C120 380 210 330 290 330C270 440 180 520 70 520Z"/><path d="M50 520C0 440-80 420-140 430C-110 510-40 540 50 520Z"/></g><path d="M-40 510h200l-24 150h-150z" fill="#b5532f"/><circle cx="1090" cy="610" r="92" fill="#f4ede0"/><circle cx="1090" cy="610" r="70" fill="#5a3620"/></svg></div>
-<div class="a" id="ordi"><div id="cadre"><div id="ecran">
- <div class="v" id="msg" style="background:#efe7da"></div>
- <div class="v" id="pro" style="background:#262932;color:#fff;padding:52px 50px"><div style="display:flex;align-items:center;gap:20px;font:800 50px 'Bricolage Grotesque'"><img src="/papier/logo-claude.svg" width="62">Claude</div><div id="txt" style="margin-top:46px;font:700 66px/1.26 'Work Sans'"></div><div id="env" style="position:absolute;right:44px;bottom:40px;width:104px;height:104px;border-radius:52px;background:#D97757"><svg viewBox="0 0 104 104"><path d="M52 76V30M32 50l20-22 20 22" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
- <div class="v" id="web"><div class="barre"><i></i><i></i><i></i>&nbsp; ta page de réservation</div><div id="imgs"></div></div>
- <div id="reflet"></div></div></div><div id="socle"></div></div>
-<div class="a" id="lampe"></div><span class="ex">exemple</span>
-<section id="hook"><h1 data-t="Tes réservations,|*sans coder*"></h1></section>
-<section id="situation"><h1 data-t="10 messages|*pour 1 heure*"></h1></section>
-<section id="demande"><h1 data-t="Tu écris|*une phrase*"></h1></section>
-<section id="page"><h1 data-t="Ta page|*marche !*"></h1></section>
-<section id="double"><h1 data-t="2 clients,|*la même heure !*"></h1></section>
-<section id="correction"><h1 data-t="Une phrase|*de plus*"></h1></section>
-<section id="resultat"><h1 data-t="Déjà pris ?|*C’est barré.*"></h1></section>
-<section id="piege"><h1 data-t="Réserve 2 fois|*toi-même*"></h1></section>
-<section id="fin"><h1 data-t="Commente|*APPEL*"></h1></section>
-<div class="a c" id="r1" style="left:80px;top:905px;width:920px;padding:30px 40px;font:800 52px 'Work Sans';color:#1f6b45;border-left:26px solid #2f7a55">C’est réservé, Lina : mar. 14 h</div>
-<div class="a c" id="r2" style="left:80px;top:1045px;width:920px;padding:30px 40px;font:800 52px 'Work Sans';color:#b52d24;border-left:26px solid #d9443a">C’est réservé, Hugo : mar. 14 h</div>
-<div class="a champ" id="com" style="left:120px;top:1050px;width:840px"><span>Commente</span><b>APPEL</b></div>
+body{background:linear-gradient(#2419d8,#4a2ff0)}
+#h1,#h2{position:absolute;width:1700px;height:1700px;border-radius:50%}#h1{left:-900px;top:900px;background:radial-gradient(#ff8f6e,transparent 68%)}#h2{left:400px;top:300px;background:radial-gradient(#8a3bff,transparent 68%)}
+.sl{position:absolute;background:#fff;border-radius:56px;display:grid;place-items:center;font:800 96px 'Inter Display';letter-spacing:-3px;box-shadow:0 40px 80px rgba(10,5,60,.35);text-align:center}
+.bu{position:absolute;left:70px;top:250px;width:940px;background:#fff;border-radius:56px 56px 56px 14px;padding:52px 56px;font:600 74px/1.22 Inter;box-shadow:0 40px 80px rgba(10,5,60,.35)}.bu small{display:flex;align-items:center;gap:18px;font:800 46px Inter;margin-bottom:24px;color:#6a6c84}
+.ok{font-size:104px}.ok i{font-style:normal;display:block;font-size:72px;margin-top:14px;letter-spacing:-2px}
+.q{position:absolute;left:70px;width:940px;height:190px;border-radius:44px;background:#fff;padding:26px 44px;font:600 42px Inter;color:#7b7e96}.q b{display:block;font:800 66px Inter;color:#15152a;margin-top:4px}
+</style><body><div id="h1"></div><div id="h2"></div>
+<section id="hook"><div class="sl o" id="g" style="left:110px;top:330px;width:860px;height:600px;font-size:340px;letter-spacing:-18px;border-radius:120px">14 h</div></section>
+<section id="situation"><div class="bu"><small><img src="/papier/logo-claude.svg" width="56">Toi, à Claude</small><span id="p1"></span></div><div id="s1"></div></section>
+<section id="page"><div id="jj"></div><div id="s2"></div><div class="sl ok" id="k1" style="left:70px;top:330px;width:940px;height:460px"><div>Mardi, 14 h<i style="color:#0a8f62">✓ C’est réservé, Lina</i></div></div></section>
+<section id="double"><div class="sl ok" id="k2" style="left:70px;top:230px;width:940px;height:400px"><div>Mardi, 14 h<i style="color:#0a8f62">✓ C’est réservé, Lina</i></div></div><div class="sl" id="b14" style="left:300px;top:720px;width:480px;height:320px;font-size:190px">14 h</div><div class="sl ok o" id="k3" style="left:70px;top:690px;width:940px;height:400px"><div>Mardi, 14 h<i>✓ C’est réservé, Hugo</i></div></div></section>
+<section id="correction"><div class="bu"><small><img src="/papier/logo-claude.svg" width="56">Tu ajoutes</small><span id="p2"></span></div><div id="s3"></div></section>
+<section id="resultat"><div class="sl" id="r9" style="left:70px;top:250px;width:450px;height:300px">9 h</div><div class="sl" id="r16" style="left:560px;top:250px;width:450px;height:300px">16 h</div><div class="sl" id="r14" style="left:70px;top:600px;width:940px;height:440px;font-size:270px;letter-spacing:-12px">14 h<div id="tr" style="position:absolute;left:150px;top:200px;width:640px;height:26px;border-radius:13px;background:#D97757;transform-origin:0 50%"></div></div></section>
+<section id="doute"><div class="sl" id="ag" style="left:140px;top:250px;width:800px;height:800px;display:block;overflow:hidden;border-radius:90px"><div style="width:800px;background:#2a6fdb;height:190px;color:#fff;font:800 76px/185px 'Inter Display';letter-spacing:-2px">Google Agenda</div><div id="ca" style="width:800px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:36px"></div><div class="o" id="gr" style="position:absolute;left:60px;right:60px;bottom:50px;height:180px;border-radius:90px;font:800 100px/172px 'Inter Display'">gratuit</div></div></section>
+<section id="piege"><div id="qq"><div class="q sh" style="top:250px">Ta question 1<b>Tu vends quoi ?</b></div><div class="q sh" style="top:470px">Ta question 2<b>Tu bloques où ?</b></div></div><div class="sl" id="t14" style="left:220px;top:400px;width:640px;height:400px;font-size:250px;letter-spacing:-10px">14 h</div><div class="sl o" id="tn" style="left:120px;top:860px;width:840px;height:190px;font-size:88px">2ᵉ fois : refusé ?</div></section>
+<section id="fin"><div class="sl" id="com" style="left:70px;top:330px;width:940px;height:620px;border-radius:110px;display:block;padding-top:80px"><div style="font:700 84px Inter;color:#6a6c84;letter-spacing:-2px">Commente</div><div class="o" style="margin:34px 60px 0;border-radius:80px;font:900 230px/310px 'Inter Display';letter-spacing:-8px">APPEL</div></div></section>
+<span class="ex" style="color:#fff">exemple</span>
 <script type="module">
-import {film,son,suite,seg,io,out,pose,rebond,cl,mix} from '/libre/libre.js';
-import {$,$$,met,flot,vient,secoue,tape,scenes,quand} from '/libre/dom.js';
-const IM=['v1-accueil','v1-Lina-choix','v1-Lina-fin','v1-Hugo-choix','v1-Hugo-fin','v2-accueil','v2-apres','v2-Hugo-fin'];
-const M=[['d','On se voit mardi ?'],['g','Mardi, pas possible'],['d','Jeudi alors ?'],['g','Jeudi, je regarde'],['d','Tu as pu voir ?'],['g','Plutôt vendredi'],['d','Vendredi, complet'],['g','Lundi ?'],['d','Lundi, 10 h ?'],['g','Ah non, 11 h']];
-let joue,Q,TT={},cles;
-const vue=(v,im)=>{for(const k of['msg','pro','web'])$('#'+k).style.display=k==v?'block':'none';if(im)$$('#imgs img').forEach(i=>i.style.display=i.dataset.i==im?'block':'none')};
-// caméra du téléphone : l'ordinateur tourne, s'approche ; clés [t, {ry,rx,s,x,y}]
-const cam=t=>{let v={ry:-11,rx:5,s:1,x:0,y:0};for(const[a,d,c]of cles){if(t<a)break;const e=io(seg(t,a,a+d));for(const k in c)v[k]=mix(v[k],c[k],e)}return v};
-// curseur : chemin [t, x, y, clic?] en px écran d'ordinateur (900 de large)
-const curseur=(id,t,ch,fin=1e9)=>{const e=$(id);if(t<ch[0][0]-.3||t>fin){e.style.display='none';return}e.style.display='block';let x=ch[0][1]+260,y=ch[0][2]+260,k=1;let av=ch[0][0]-.3;for(const[a,X,Y,c]of ch){const u=io(seg(t,av,a));x=mix(x,X,u);y=mix(y,Y,u);av=a;if(c)k-=.28*Math.sin(Math.PI*seg(t,a-.04,a+.16));if(t<a)break;av=Math.max(a,av)}met(e,{x:x+2*Math.sin(t*5),y:y+2*Math.cos(t*4),s:k})};
-const FLE='<svg width="60" height="70" viewBox="0 0 60 70"><path d="M5 4l46 40H27L15 65z" fill="#fff" stroke="#1f2330" stroke-width="5" stroke-linejoin="round"/></svg>';
-film({async prepare(S,T){
- Q=quand(S,T);$('#imgs').innerHTML=IM.map(i=>`<img class="p" data-i="${i}" src="/cap/${i}.png">`).join('')+['Lina','Hugo','Toi'].map((n,i)=>`<div class="cur" id="c${n}">${FLE}<span style="background:${['#2f7a55','#d9443a','#3b5bdb'][i]}">${n}</span></div>`).join('');
- $('#msg').innerHTML=M.map(([c,m],i)=>`<div class="bul" id="b${i}" style="${c=='d'?'right:36px;background:#2f7a55;color:#fff':'left:36px;background:#fff'};top:${26+i*114}px">${m}</div>`).join('');
- await Promise.all($$('img').map(i=>i.decode().catch(()=>{})));
- const a=TT;a.lina=Q('page','mardi');a.conf=Q('page','confirme')+.15;a.hugo=Q('double','la même');a.oui=Q('double','et ta page')+.25;a.barre=Q('resultat','barré');a.autre=Q('resultat','une autre');a.e1=Q('piege','réserve')+.1;a.e2=Q('piege','2 fois')+.45;a.casse=Q('piege','si ça');
- cles=[[0,1.6,{ry:-6,s:1.04}],[S.situation-.15,.6,{ry:8,rx:3,s:1.02}],[S.demande-.15,.6,{ry:-5,rx:2,s:1.08}],[S.page-.15,.6,{ry:7,s:1.02}],[a.lina-.3,.7,{ry:3,s:1.1,x:0}],[S.double-.15,.6,{ry:-8,s:1.04}],[a.hugo,.6,{ry:-3,s:1.1}],[S.correction-.15,.6,{ry:6,rx:2,s:1.08}],[S.resultat-.15,.6,{ry:-7,s:1.04}],[a.barre-.2,.6,{ry:0,s:1.12}],[S.piege-.15,.6,{ry:8,s:1.05}],[S.fin-.15,.7,{ry:-9,rx:5,s:.92,y:30}]];
- M.forEach((_,i)=>son(S.situation+.15+i*.33,i%2?'pop':'pop',.42,i%2?-.3:.3));son(0,'pose',.6);
- for(const[k,n]of[['demande',10],['correction',7]]){for(let i=0;i<n;i++)son(S[k]+.12+i*.1,'touche',.3)}
- [a.lina,a.conf,a.hugo,a.oui-.1,a.e1,a.e2,a.autre+.25].forEach(x=>son(x,'clic',.7));son(a.conf+.1,'clochette',.35);son(a.oui+.05,'buzz',.6);son(a.barre,'barre',.7);son(a.autre-.05,'buzz',.35);son(a.casse,'clochette',.35);
- for(const k of['situation','demande','page','double','correction','resultat','piege'])son(S[k]-.12,'souffle',.4,-.2);son(S.fin,'pose',.6);
+import {film,son,suite,seg,out,cl,mix} from '/libre/libre.js';import {$,$$,met,flot,vient,secoue,tape,scenes,quand} from '/libre/dom.js';
+const P1='Fais-moi une page où mes clients réservent un appel.',P2='Un créneau déjà pris doit disparaître.';let joue,a={};
+const cur=(id,c,n)=>document.body.insertAdjacentHTML('beforeend',`<div class="cu" id="${id}"><svg viewBox="0 0 24 24"><path d="M3 2l7 19 3-8 8-3z" fill="${c}" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><b style="background:${c}">${n}</b></div>`);
+// curseur : clés [instant d'arrivée, x, y, clic ?]
+const va=(id,t,k,o=1)=>{let x=k[0][1],y=k[0][2],s=1;for(const[q,X,Y,c]of k){const u=out(seg(t,q-.45,q));x=mix(x,X,u);y=mix(y,Y,u);if(c)s-=.2*Math.sin(Math.PI*seg(t,q,q+.2))}met(id,{x:x-20,y:y-10+flot(t,1,3),s,o})};
+const presse=(t,q)=>1-.09*Math.sin(Math.PI*seg(t,q,q+.24));
+film({sous:false,async prepare(S,T){const Q=quand(S,T);cur('cL','#0fae7c','Lina');cur('cH','#15152a','Hugo');cur('cT','#2a6fdb','Toi');
+ $('#s1').innerHTML=['9 h','14 h','16 h'].map((h,i)=>`<div class="sl" style="left:${70+i*325}px;top:${700}px;width:290px;height:200px">${h}</div>`).join('')+'<div class="sl" style="left:70px;top:940px;width:940px;height:160px;background:#15152a;color:#fff;font-size:80px">Je réserve</div>';
+ $('#jj').innerHTML=['Lundi','Mardi','Jeudi'].map((h,i)=>`<div class="sl" style="left:${70+i*325}px;top:250px;width:290px;height:230px;font-size:80px">${h}</div>`).join('');
+ $('#s2').innerHTML=['9 h','14 h','16 h'].map((h,i)=>`<div class="sl" style="left:${70+i*325}px;top:540px;width:290px;height:420px;font-size:104px">${h}</div>`).join('');
+ $('#s3').innerHTML=['9 h','14 h','16 h'].map((h,i)=>`<div class="sl ${i==1?'o':''}" style="left:${70+i*325}px;top:740px;width:290px;height:300px">${h}</div>`).join('');$('#ca').innerHTML=[...Array(8)].map(()=>'<div style="height:150px;border-radius:26px;background:#eef1fa"></div>').join('');
+ a={dis:Q('correction','disparaître')+.1,m:Q('page','mardi')+.15,h:Q('page','14 heures')+.2,k:Q('page','c’est réservé')-.1,hh:Q('double','la même')+.1,oui:Q('double','et ta page')+.15,ba:Q('resultat','barré')-.05,au:Q('resultat','une autre')+.15,g:Q('doute','gratuitement')-.1,ag:Q('doute','Google')-.35,t0:Q('piege','Et avant')-.1,t1:Q('piege','réserve')+.1,t2:Q('piege','la même')};
+ son(.35,'clic',.9,-.3);son(.8,'clic',.9,.3);son(.86,'buzz',.55);for(let i=0;i<13;i++)son(S.situation+.1+i*.09,'touche',.28);[0,.1,.2,.32].forEach(d=>son(S.situation+1.9+d,'pop',.5));
+ for(const x of[a.m,a.h,a.hh,a.au,a.t1,a.t2])son(x,'clic',.8);son(a.k,'clochette',.4);son(a.oui,'boum',.7);son(a.oui+.05,'buzz',.55);for(let i=0;i<10;i++)son(S.correction+.1+i*.1,'touche',.28);son(a.dis,'souffle',.7);son(a.ba,'barre',.8);son(a.au+.05,'clochette',.35);son(a.ag,'pop',.6);son(a.g,'boum',.5);son(S.piege,'pop',.5);son(S.piege+.4,'pop',.5);son(a.t2+.1,'buzz',.5);son(S.fin,'boum',.5);
+ for(const k of['situation','page','double','correction','resultat','piege'])son(S[k]-.12,'souffle',.35);
  joue=scenes(S,T,{
-  hook:()=>vue('web','v1-accueil'),
-  situation:(u,t)=>{vue('msg');const n=M.filter((_,i)=>t>S.situation+.15+i*.33).length,y=-Math.max(0,suite(t,0,M.map((_,i)=>[S.situation+.15+i*.33,.25,Math.max(0,(i-4)*114),'out'])));M.forEach((_,i)=>{const v=vient(t,S.situation+.15+i*.33,.28);met('#b'+i,{y:y+(1-v)*60,s:.7+.3*v,o:v>0?1:0})})},
-  demande:(u,t)=>{vue('pro');tape('#txt','Fais-moi une page où mes clients réservent un appel.',seg(u,.05,1.15));met('#env',{s:1-.15*Math.sin(Math.PI*seg(t,S.demande_f-.05,S.demande_f+.15))+.03*Math.sin(t*4)})},
-  page:(u,t)=>vue('web',t<a.lina?'v1-accueil':t<a.conf?'v1-Lina-choix':'v1-Lina-fin'),
-  double:(u,t)=>vue('web',t<a.hugo?'v1-accueil':t<a.oui-.1?'v1-Hugo-choix':'v1-Hugo-fin'),
-  correction:(u,t)=>{vue('pro');tape('#txt','Un créneau déjà pris doit disparaître.',seg(u,.05,.95));met('#env',{s:1-.15*Math.sin(Math.PI*seg(t,S.correction_f-.05,S.correction_f+.15))+.03*Math.sin(t*4)})},
-  resultat:(u,t)=>vue('web',t<a.barre?'v2-accueil':'v2-apres'),
-  piege:(u,t)=>vue('web',t<a.e1?'v2-accueil':t<a.e2?'v1-Lina-choix':t<a.casse?'v1-Lina-choix':'v2-apres'),
-  fin:()=>vue('web','v2-apres')})},
- image(t,S,T){joue(t);const a=TT,c=cam(t),tr=secoue(t,a.oui,16)+secoue(t,a.autre,8);
-  // tremblement naturel d'un téléphone tenu à la main
-  const hx=5*Math.sin(t*1.3)+2.4*Math.sin(t*3.1+1),hy=4*Math.sin(t*1.7+2)+2*Math.sin(t*3.7),hr=.35*Math.sin(t*1.1+.5);
-  met('#dec',{x:hx*.5-c.ry*3,y:hy*.5,r:hr*.5,s:1+(c.s-1)*.35});met('#ordi',{x:hx+c.x+tr,y:hy+c.y,r:hr,s:c.s,p:`perspective(1900px) rotateY(${c.ry}deg) rotateX(${c.rx}deg)`});
-  met('#reflet',{x:-c.ry*26+hx*4});
-  const W=1.0,X=i=>[165,450,735][i],Y=265;
-  $$('.cur').forEach(e=>e.style.display='none');
-  if(t>=S.page-.1&&t<S.double-.1)curseur('#cLina',t,[[a.lina,X(1),Y,1],[a.conf,430,540,1]]);
-  if(t>=S.double-.1&&t<S.correction-.1)curseur('#cHugo',t,[[a.hugo,X(1),Y,1],[a.oui-.1,480,540,1]]);
-  if(t>=S.resultat-.1&&t<S.piege-.1)curseur('#cHugo',t,[[a.autre-.35,X(1),Y,1],[a.autre+.25,X(2),Y,1]]);
-  if(t>=S.piege-.1&&t<S.fin-.1)curseur('#cToi',t,[[a.e1,X(1),Y,1],[a.e1+.4,430,540,1],[a.e2,X(1),Y,1],[a.casse+.6,600,430]]);
-  const boite=(e,a,z,dy=0)=>{const v=t>=z?0:vient(t,a,.35);met(e,{y:(1-v)*90+dy+flot(t,1,3),s:.8+.2*v,o:v>0?Math.min(1,v*2):0,r:-1.2})};
-  if(t<S.double-.1)boite('#r1',a.conf+.12,1e9,90);else boite('#r1',S.double,S.correction-.1);
-  boite('#r2',a.oui,S.correction-.1);const k=secoue(t,a.oui+.1,12);$('#r1').style.marginLeft=k+'px';boite('#com',S.fin+.05,1e9);}
-});
+  hook:(u,t)=>{const k=secoue(t,.86,26);met('#g',{x:k,s:presse(t,.35)*presse(t,.8)*(1+.03*Math.sin(t*3)),r:-4+k*.08})},
+  situation:(u,t)=>{tape('#p1',P1,seg(u,.05,1.7));$$('#s1 .sl').forEach((e,i)=>{const v=vient(t,S.situation+1.85+i*.1);met(e,{y:(1-v)*160,s:.6+.4*v,o:cl(v*2)})})},
+  page:(u,t)=>{const f=seg(t,a.k-.1,a.k+.12);$$('#jj .sl').forEach((e,i)=>{const v=vient(t,S.page-.05+i*.06,.35);e.classList.toggle('o',i==1&&t>a.m);met(e,{y:(1-v)*-120,s:i==1?presse(t,a.m):1,o:cl(v*2)*(1-f)})});$$('#s2 .sl').forEach((e,i)=>{const v=vient(t,a.m+.05+i*.06,.35);e.classList.toggle('o',i==1&&t>a.h);met(e,{y:(1-v)*140,s:i==1?presse(t,a.h):1,o:cl(v*2)*(1-f)})});const v=vient(t,a.k,.4);met('#k1',{s:.5+.5*v,r:-3*v,o:cl(v*3)})},
+  double:(u,t)=>{const v=vient(t,S.double-.1,.4),w=vient(t,a.oui,.35),k=secoue(t,a.oui+.05,20);met('#k2',{r:-3,x:k,y:mix(100,0,v)});met('#b14',{s:presse(t,a.hh)*vient(t,S.double+.1),o:1-seg(t,a.oui,a.oui+.1)});met('#k3',{s:.5+.5*w,r:3*w,x:-k,o:cl(w*3)})},
+  correction:(u,t)=>{tape('#p2',P2,seg(u,.3,1.8));const f=seg(t,a.dis,a.dis+.3);$$('#s3 .sl').forEach((e,i)=>{const v=vient(t,S.correction+.1+i*.08);met(e,{y:(1-v)*140,s:i==1?1-f*.7:1,r:i==1?f*14:0,o:cl(v*2)*(i==1?1-f:1)})})},
+  resultat:(u,t)=>{const p=t>a.ba,v=seg(t,a.ba,a.ba+.25),k=secoue(t,a.ba+.05,12);met('#r9',{o:1});met('#r16',{s:presse(t,a.au)*(1+.05*vient(t,a.au))});$('#r16').style.background=t>a.au?'#0fae7c':'#fff';$('#r16').style.color=t>a.au?'#fff':'';const e=$('#r14');met(e,{x:k});e.style.background=p?'#cfcaf7':'#fff';e.style.color=p?'#8d88c4':'';met('#tr',{sx:v,o:v?1:0})},
+  doute:(u,t)=>{const v=vient(t,a.ag,.45),b=vient(t,S.doute,.4),z=vient(t,a.g,.35);met('#ag',{s:.4+.6*b,r:mix(-8,0,v)+flot(t,2,1)*.3,o:cl(b*3)});met('#gr',{s:z,o:z>0?1:0});$$('#ca div').forEach((e,i)=>e.style.background=t>a.ag+.15*i?(i%3==1?'#0fae7c':'#cfdcf7'):'#eef1fa')},
+  piege:(u,t)=>{const f=seg(t,a.t0,a.t0+.2);$$('.q').forEach((e,i)=>{const v=vient(t,S.piege+i*.4,.4);met(e,{x:(1-v)*300-f*1100,o:cl(v*2)})});const v=vient(t,a.t0+.05,.4);met('#t14',{s:v*presse(t,a.t1)*presse(t,a.t2),x:secoue(t,a.t2+.1,16),o:cl(v*3)});$('#t14').classList.toggle('o',t>a.t1);const w=vient(t,a.t2+.15,.35);met('#tn',{s:w,o:cl(w*3),r:-2})},
+  fin:(u,t)=>{const v=vient(t,S.fin-.05,.45);met('#com',{s:.6+.4*v,r:mix(8,-3,v),y:flot(t,1,5),o:cl(v*3)})}})},
+ image(t,S,T){joue(t);met('#h1',{x:60*Math.sin(t*.5),y:40*Math.cos(t*.4)});met('#h2',{x:70*Math.cos(t*.45),y:50*Math.sin(t*.6)});
+  const h=t<S.situation-.1,L=t>=S.page-.1&&t<a.k,D=t>=S.double-.1&&t<a.oui,R=t>=S.resultat-.1&&t<S.doute-.1,P=t>=a.t0&&t<S.fin-.1;
+  if(h)va('#cL',t,[[0,190,900],[.35,300,800,1],[1.4,260,840]]);else va('#cL',t,[[S.page,800,1040],[a.m,560,400,1],[a.h,560,790,1]],L?1:0);
+  if(h)va('#cH',t,[[0,780,900],[.8,740,760,1],[1.6,700,800]]);else if(R)va('#cH',t,[[S.resultat,900,1080],[a.ba-.05,640,880,1],[a.au,760,420,1]]);else va('#cH',t,[[S.double,820,1060],[a.hh,600,900,1]],D?1:0);
+  va('#cT',t,[[a.t0,900,1080],[a.t1,560,640,1],[a.t1+.35,720,760],[a.t2,560,640,1]],P?1:0)}});
 </script>

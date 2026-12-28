@@ -12,8 +12,8 @@
    "sentences": [
     {
      "id": "hook",
-     "voice": "Tu veux une page de réservation, sans coder ?",
-     "cap": "Tu veux une page de réservation, sans coder ?"
+     "voice": "Tu viens de donner quatorze heures à deux clients !",
+     "cap": "Tu viens de donner quatorze heures à deux clients !"
     }
    ]
   },
@@ -22,18 +22,8 @@
    "sentences": [
     {
      "id": "situation",
-     "voice": "Aujourd'hui, un client veut un appel, et vous échangez dix messages pour trouver une heure.",
-     "cap": "Aujourd'hui, un client veut un appel, et vous échangez dix messages pour trouver une heure."
-    }
-   ]
-  },
-  {
-   "id": "demande",
-   "sentences": [
-    {
-     "id": "demande",
-     "voice": "Alors tu dis à Claude : fais-moi une page où mes clients réservent un appel.",
-     "cap": "Alors tu dis à Claude : fais-moi une page où mes clients réservent un appel."
+     "voice": "Pourtant, ta page de réservation est toute neuve. Claude te l'a faite avec une seule phrase.",
+     "cap": "Pourtant, ta page de réservation est toute neuve. Claude te l'a faite avec une seule phrase."
     }
    ]
   },
@@ -42,8 +32,8 @@
    "sentences": [
     {
      "id": "page",
-     "voice": "Et voilà ta page. Lina choisit mardi, quatorze heures, elle confirme : c'est réservé !",
-     "cap": "Et voilà ta page. Lina choisit mardi, quatorze heures, elle confirme : c'est réservé !"
+     "voice": "Lina arrive, elle choisit mardi, quatorze heures. Elle confirme, c'est réservé !",
+     "cap": "Lina arrive, elle choisit mardi, quatorze heures. Elle confirme, c'est réservé !"
     }
    ]
   },
@@ -52,8 +42,8 @@
    "sentences": [
     {
      "id": "double",
-     "voice": "Sauf que Hugo arrive, il choisit la même heure… et ta page lui dit oui aussi !",
-     "cap": "Sauf que Hugo arrive, il choisit la même heure… et ta page lui dit oui aussi !"
+     "voice": "Sauf que Hugo arrive juste après, il prend la même heure… et ta page lui dit oui aussi !",
+     "cap": "Sauf que Hugo arrive juste après, il prend la même heure… et ta page lui dit oui aussi !"
     }
    ]
   },
@@ -62,8 +52,8 @@
    "sentences": [
     {
      "id": "correction",
-     "voice": "Pas de panique, tu ajoutes une seule phrase : un créneau déjà pris doit disparaître.",
-     "cap": "Pas de panique, tu ajoutes une seule phrase : un créneau déjà pris doit disparaître."
+     "voice": "Alors tu ajoutes une phrase à Claude : un créneau déjà pris doit disparaître.",
+     "cap": "Alors tu ajoutes une phrase à Claude : un créneau déjà pris doit disparaître."
     }
    ]
   },
@@ -72,8 +62,18 @@
    "sentences": [
     {
      "id": "resultat",
-     "voice": "Cette fois, mardi quatorze heures est barré. Hugo doit choisir une autre heure !",
-     "cap": "Cette fois, mardi quatorze heures est barré. Hugo doit choisir une autre heure !"
+     "voice": "Et là, quatorze heures est barré. Hugo doit choisir une autre heure !",
+     "cap": "Et là, quatorze heures est barré. Hugo doit choisir une autre heure !"
+    }
+   ]
+  },
+  {
+   "id": "doute",
+   "sentences": [
+    {
+     "id": "doute",
+     "voice": "Mais est-ce que tu en as vraiment besoin ? Pour un simple rendez-vous, Google Agenda le fait déjà, gratuitement.",
+     "cap": "Mais est-ce que tu en as vraiment besoin ? Pour un simple rendez-vous, Google Agenda le fait déjà, gratuitement."
     }
    ]
   },
@@ -82,8 +82,8 @@
    "sentences": [
     {
      "id": "piege",
-     "voice": "Donc avant de partager ta page, réserve deux fois toi-même. C'est là que tu vois si ça casse !",
-     "cap": "Donc avant de partager ta page, réserve deux fois toi-même. C'est là que tu vois si ça casse !"
+     "voice": "Ta page à toi, c'est pour poser tes questions. Et avant de la partager, réserve deux fois la même heure !",
+     "cap": "Ta page à toi, c'est pour poser tes questions. Et avant de la partager, réserve deux fois la même heure !"
     }
    ]
   },

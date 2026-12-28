@@ -14,7 +14,7 @@ export const lignes=(e,t,a,pas=.09)=>$$('.li',e).forEach((l,i)=>{const u=vient(t
 export const titre=h=>h.split('|').map(l=>`<span class="li" style="display:block;overflow:hidden;padding:.02em .1em .12em;margin-bottom:-.12em"><span style="display:inline-block">${l.replace(/\*(.+?)\*/g,'<b>$1</b>')}</span></span>`).join('');
 // scènes : {cle:(u,t,section)=>…}, u = secondes depuis le début de la phrase ; <section id="cle"> affichée de sa phrase à la suivante
 export function scenes(S,T,F,avance=.1){const K=Object.keys(F),D=K.map((k,i)=>i?S[k]-avance:0);$$('h1[data-t]').forEach(h=>h.innerHTML=titre(h.dataset.t));
-  return t=>{let n=0;while(n<K.length-1&&t>=D[n+1])n++;K.forEach((k,i)=>{const e=document.getElementById(k);if(e)e.style.display=i==n?'block':'none'});const k=K[n],e=document.getElementById(k),h=$('h1[data-t]',e);if(h)lignes(h,t,n?D[n]+.04:-9);F[k](t-S[k],t,e)}}
+  return t=>{let n=0;while(n<K.length-1&&t>=D[n+1])n++;K.forEach((k,i)=>{const e=document.getElementById(k);if(e)e.style.display=i==n?'block':'none'});const k=K[n],e=document.getElementById(k),h=e&&$('h1[data-t]',e);if(h)lignes(h,t,n?D[n]+.04:-9);F[k](t-S[k],t,e)}}
 // instant où un mot est prononcé, estimé d'après sa place dans la phrase (« sous » d'un seul tenant)
 export const quand=(S,T)=>(k,mot)=>{const s=T.SUB[T.V.findIndex(v=>v[0]==k)][2],i=s.indexOf(mot);if(i<0)throw Error(`« ${mot} » absent de ${k}`);return S[k]+(S[k+'_f']-S[k])*i/s.length};
 export const LOGO='<img src="/papier/logo-claude.svg" style="width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.3em">';

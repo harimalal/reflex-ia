@@ -1,12 +1,12 @@
 # Copie vidéos et couvertures, met à jour INDEX et registre. python3 outils/livrer.py 60 61…
 import sys,os,json,shutil,subprocess,glob,unicodedata
 D=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=os.path.dirname(D);I=C+'/REELS_INSTAGRAM/'
-L={60:('« Tu veux une page de réservation, sans coder ? » : la page accepte deux clients à la même heure, une phrase la corrige','APPEL','page de reservation','page puis double reservation puis correction','ecran filme au telephone sur un bureau','bois et clics','vrai test, exemple inventé'),
-61:('« Tu passes encore ta matinée à trier tes mails ? » : 12 mails triés, l’urgence était cachée dans un merci','CAFÉ','tri des mails du matin','tri puis message cache','motion design a plat','cartes et tampon','vrai tri, mails inventés'),
-62:('« Tu fais une vidéo, et tu ne la postes qu’une fois ? » : cinq posts tirés de la vraie vidéo n°58','CINQ','une video en cinq posts','bande puis cinq sorties','coulisses table de montage','pellicule et papier','vraie vidéo, vrais posts'),
-63:('« Tableur ou Notion ? » : un duel en deux manches, le verdict dépend de ce que tu fais','DUEL','tableur ou notion pour ses clients','duel en deux manches','duel a frontiere mobile','coups et clochette','vraie réponse, clients inventés'),
-64:('« Ta page de vente est encore en brouillon ? » : les lignes deviennent une page, il manque le prix','BROUILLON','brouillon en page de vente','montage puis trou','fichier vivant','page et pose','vraie page, offre inventée'),
-65:('« Ta réunion est finie, mais qui fait quoi ? » : une photo de notes, et la facture que personne n’a prise','NOTES','photo de notes de reunion','liste puis ligne sans prenom','cahier au stylo','stylo et papier','vraie lecture, réunion inventée')}
+L={60:('« Tu viens de donner 14 h à 2 clients ! » : la page de réservation dit oui deux fois, une phrase la corrige','APPEL','page de reservation','erreur puis page puis correction puis doute','interface geante','clics et chocs','vrai test, clients inventés'),
+61:('« Tu classes ce merci ? Tu vas perdre une vente ! » : l’urgence cachée en bas du mail, 12 mails triés en 3, 4 et 5','CAFÉ','tri des mails du matin','merci classe puis ligne cachee puis tri','ecran filme de biais','clics et souffles','vrai tri, mails inventés'),
+62:('« Attention, Claude t’invente des souvenirs ! » : cinq posts tirés de la vraie vidéo n°58, un faux souvenir, la phrase qui l’empêche','CINQ','une video en cinq posts','alerte puis cinq posts puis erreur','magazine','pages tournees','vraie vidéo, vrais posts'),
+63:('« Tu comptes tes clients, ou tu les rappelles ? » : tableur ou Notion, une seule question pour choisir','DUEL','tableur ou notion pour ses clients','question puis duel puis verdict','ecran coupe en deux','coups et clochette','vraie réponse, clients inventés'),
+64:('« Ta page de vente a un trou en plein milieu ! » : le prix manque, et deux autres choses','BROUILLON','brouillon en page de vente','trou puis brouillon puis montage','avant apres a barre','barre et pose','vraie page, offre inventée'),
+65:('« Ta réunion est finie, et personne ne fait rien ! » : une page de notes devient une liste, la facture n’a aucun prénom','NOTES','photo de notes de reunion','notes puis liste puis deux manques','cahier annote','stylo et papier','exemple : notes et réunion inventées')}
 idx=open(I+'INDEX.md').read();rf=C+'/REELS_FILE/registre.json';R=json.load(open(rf))
 for n in map(int,sys.argv[1:]):
     t,m,su,stc,sty,snd,pr=L[n];d=glob.glob(f'{D}/{n}-*')[0];src=f'{d}/{os.path.basename(d)}.mp4';k=unicodedata.normalize('NFD',m).encode('ascii','ignore').decode();res=os.path.basename(glob.glob(f'{D}/ressources/{k}_*.html')[0])

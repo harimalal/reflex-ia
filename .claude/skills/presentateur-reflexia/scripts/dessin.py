@@ -1,5 +1,5 @@
-"""Finition d'une pose : agrandie 2x, netteté, couleur du polo, petit R royal couronné. Même rendu que le modèle validé.
-dessiner(images, couleur, positions) -> images 1792x2400 (un seul navigateur pour tout le lot)."""
+"""Finition d'une pose : agrandie 2x, netteté, couleur du polo. Le petit R royal couronné est un calque à part. Même rendu que le modèle validé.
+dessiner(images, couleur, dossier) -> images 1792x2400 (un seul navigateur pour tout le lot)."""
 import base64, json, os, subprocess, tempfile
 import cv2, numpy as np
 from fontTools.ttLib import TTFont
@@ -35,14 +35,26 @@ def _colorer(im, couleur):
     n = cv2.cvtColor(t.astype(np.uint8), cv2.COLOR_HSV2BGR).astype(np.float32); a = (polo / 255.)[..., None]
     return (n * a + im * (1 - a)).astype(np.uint8)
 
-def dessiner(images, couleur, positions, dossier):
+def logo_fixe(dossier, taille, cx, cy_couronne):
+    """calque transparent du logo : milieu de la couronne en (cx, cy_couronne), pixels de l'image finale"""
+    W, H = taille; k = .2267; cy = cy_couronne + 60 * k
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}"><g transform="translate({cx},{cy}) scale({k}) translate(-1800,-2420)">{blason(1800, 2420)}</g></svg>')
+    h = os.path.join(dossier, 'logo.html'); d = os.path.join(dossier, 'logo.png')
+    open(h, 'w').write('<style>*{margin:0}svg{display:block}</style>' + svg)
+    js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:%d,height:%d},deviceScaleFactor:2});"
+          "await p.goto('file://%s');await p.screenshot({path:'%s',omitBackground:true});await b.close()})()") % (W, H, h, d)
+    subprocess.run(['node', '-e', js], check=True, timeout=60)
+    im = cv2.imread(d, cv2.IMREAD_UNCHANGED).astype(np.float32); im[..., :3] *= im[..., 3:] / 255      # alpha prémultiplié
+    return cv2.resize(im, (W, H), interpolation=cv2.INTER_AREA)
+
+def dessiner(images, couleur, dossier):
     pages, sorties, taille = [], [], None
-    for i, (src, (rx, ry)) in enumerate(zip(images, positions)):
+    for i, src in enumerate(images):
         im = cv2.resize(src, None, fx=2, fy=2, interpolation=cv2.INTER_LANCZOS4)
         im = cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.4), -.35, 0)
         H, W = im.shape[:2]; taille = (W, H)
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}"><image href="{_uri(_colorer(im, COULEURS[couleur]))}" width="{W}" height="{H}"/>'
-               f'<g transform="translate({W*rx:.0f},{H*ry:.0f}) scale({W/2688*.68:.3f}) translate(-1800,-2420)">{blason(1800, 2420)}</g></svg>')
+               '</svg>')   # le logo est posé image par image : voir logo_fixe
         s = os.path.join(dossier, f'p{i}.svg'); d = os.path.join(dossier, f'p{i}.png')
         open(s, 'w').write(svg); pages.append([s, d]); sorties.append(d)
     js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:%d,height:%d}});"

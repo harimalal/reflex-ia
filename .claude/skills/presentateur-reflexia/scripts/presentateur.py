@@ -8,7 +8,7 @@ import atexit, cv2, numpy as np, sys, os, subprocess, wave, json, random, tempfi
 sys.dont_write_bytecode = True
 from PIL import Image, ImageDraw, ImageFont
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
-from dessin import dessiner, COULEURS
+from dessin import dessiner, logo_fixe, COULEURS
 ASSETS = os.path.join(ICI, '..', 'assets')
 FPS = 30; W, H = 1080, 1920; IW, IH = 896, 1200
 JOB = json.load(open(sys.argv[1], encoding='utf-8')); BASE_JOB = os.path.dirname(os.path.abspath(sys.argv[1]))
@@ -16,7 +16,17 @@ TMP = tempfile.mkdtemp(prefix='presentateur-')
 def chemin(p): return p if os.path.isabs(p) else os.path.join(BASE_JOB, p)
 def lire(f):
     im = cv2.imread(os.path.join(ASSETS, f)); assert im is not None, f
-    return cv2.resize(im, (IW, IH), interpolation=cv2.INTER_AREA)
+    im = cv2.resize(im, (IW, IH), interpolation=cv2.INTER_AREA)
+    if f.startswith('bouches/'): im = np.where(im.max(2, keepdims=True) * 0 + CADRE > 0, im, lire('poses/repos.png')).astype(np.uint8)
+    if f == 'bouches/ferme.png': im = cv2.inpaint(im, PLIS_F, 4, cv2.INPAINT_TELEA)
+    return cv2.inpaint(im, PLIS, 4, cv2.INPAINT_TELEA) if f.startswith(('poses/', 'bouches/', 'corps')) else im
+# plis du sourire effacés (demande de Hari) : deux traits au-dessus de la barbe et un petit sur la joue ; la bouche remplace toute la moustache, sinon elle se voit en double
+PLIS = np.zeros((IH, IW), np.uint8)
+for q in ([(405, 423), (391, 432), (379, 444), (372, 456), (371, 468)], [(520, 420), (531, 430), (544, 441), (551, 453), (553, 467)], [(569, 442), (567, 458), (562, 477)]):
+    cv2.polylines(PLIS, [np.array(q, np.int32)], False, 255, 9)
+PLIS_F = np.zeros((IH, IW), np.uint8)
+for q in ([(397, 445), (388, 451), (381, 457), (377, 465), (375, 482)], [(526, 440), (537, 446), (546, 456), (550, 466), (551, 482)]): cv2.polylines(PLIS_F, [np.array(q, np.int32)], False, 255, 6)
+CADRE = np.zeros((IH, IW, 1), np.uint8); CADRE[436:561, 373:553] = 1
 def masque(c, r, f):
     m = np.zeros((IH, IW), np.float32); cv2.ellipse(m, c, r, 0, 0, 360, 1, -1); return cv2.GaussianBlur(m, (0, 0), f)[..., None]
 def poser(a, b, m): return (b * m + a * (1 - m)).astype(np.uint8)
@@ -27,7 +37,7 @@ corps = lire('corps.png'); VISAGE = masque((448, 390), (112, 150), 4)
 BRAS={'repos':[],'mi':[((822,1015),(420,885))],'index':[((788,1010),(730,470))],'paume':[((90,1030),(550,790))],
       'deux':[((835,1030),(740,550))],'pouce':[((100,1010),(565,805))],'mains':[((90,1010),(265,845)),((820,1010),(585,845))],'jointes':[((65,1010),(455,805)),((830,1010),(455,805))]}
 bouches = {b: lire(f'bouches/{b}.png') for b in ('ferme', 'petit', 'grand', 'rond', 'sourire')}
-MB = masque((461, 494), (70, 46), 5); clos = lire('yeux.png'); MY = np.maximum(masque((396, 350), (46, 30), 4), masque((527, 350), (46, 30), 4))
+MB = np.zeros((IH, IW), np.float32); cv2.fillPoly(MB, [np.array([(377, 438), (549, 438), (549, 500), (522, 540), (490, 556), (432, 556), (400, 540), (377, 500)], np.int32)], 1.); MB = cv2.GaussianBlur(MB, (0, 0), 2)[..., None]; clos = lire('yeux.png'); MY = np.maximum(masque((396, 350), (46, 30), 4), masque((527, 350), (46, 30), 4))
 MARGE = 40; BLANC = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (33, 33))
 # ---------- voix (piste parlée seule : c'est elle qui anime la bouche ; elle n'est pas recoupée)
 VOIX = chemin(JOB['voix']); wav = os.path.join(TMP, 'voix.wav')
@@ -90,18 +100,24 @@ hasard = random.Random(7); CLIGNE = [1.9]
 while CLIGNE[-1] < T: CLIGNE.append(CLIGNE[-1] + hasard.uniform(5, 8))
 # ---------- poses finies (dessin, logo, détourage)
 POLO = JOB.get('polo', 'marine'); assert POLO in COULEURS, f'polo : {list(COULEURS)}'
-RPOS = {'g': (.685, .592), 'd': (.612, .592)}      # à droite le micro est de ce côté : R un peu plus au centre
+# logo figé (demande de Hari) : couronne à la hauteur du bouton du milieu (y 732), à l'aplomb de la pointe du col ; une main qui passe est devant
+LOGO = logo_fixe(TMP, (IW, IH), 572, 732); LOGO_D = logo_fixe(TMP, (IW, IH), 896 - 356, 732)[:, ::-1]
+def poser_logo(im, cote):
+    c = LOGO if cote == 'g' else LOGO_D; x0 = 500 if cote == 'g' else 284; z = np.s_[700:810, x0:x0 + 140]
+    b, g, r = [v.astype(int) for v in cv2.split(im[z])]
+    peau = cv2.morphologyEx((((r - b) > 30) & (r > 70)).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+    peau = cv2.dilate(cv2.morphologyEx(peau, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8)), np.ones((11, 11), np.uint8))
+    a = c[z][..., 3:] / 255 * (1 - cv2.GaussianBlur(peau.astype(np.float32), (0, 0), .7))[..., None]
+    plein = c[z][..., :3] / np.maximum(c[z][..., 3:] / 255, 1e-3)
+    im[z] = np.clip(plein * a + im[z] * (1 - a), 0, 255).astype(np.uint8)
 def preparer(cles):
     srcs = []
     for nom, cote in cles:
         s = poser(lire(f'poses/{nom}.png'), corps, VISAGE); srcs.append(cv2.flip(s, 1) if cote == 'd' else s)
-    finis = dessiner(srcs, POLO, [RPOS[c] for _, c in cles], TMP)
+    finis = dessiner(srcs, POLO, TMP)
     return {k: detourer(k[1], s, cv2.resize(f, (IW, IH), interpolation=cv2.INTER_AREA)) for k, s, f in zip(cles, srcs, finis)}
 def detourer(cote, src, im):
-    b,g,r=[v.astype(int) for v in cv2.split(src)]          # une main ou un bras qui passe sur le logo reste devant
-    peau=cv2.dilate((((r-b)>30)&(r>70)&(r<200)).astype(np.uint8),np.ones((7,7),np.uint8))
-    z=np.zeros_like(peau);x0=525 if cote=='g' else 460;z[625:830,x0:x0+180]=1;im=np.where((peau&z)[...,None]>0,src,im)
-    if cote=='d':im=cv2.flip(im,1)       # le R est pré-retourné : il se lit à l'endroit après le retournement final
+    if cote=='d':im=cv2.flip(im,1)       # retournée à la fin, avec le micro
     b,g,r=[v.astype(int) for v in cv2.split(cv2.medianBlur(im,3))]
     fond=(((r-b>55)&(g>115)&(r>170))|((r>195)&(g>145))).astype(np.uint8);_,lab=cv2.connectedComponents(fond,connectivity=4)
     bord=np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]]));bord=bord[bord>0]
@@ -109,8 +125,7 @@ def detourer(cote, src, im):
     blanc=((np.minimum(np.minimum(r,g),b)>190)|((r-b>55)&(g>115)&(r>170))).astype(np.uint8)
     _,l3,st3,cen3=cv2.connectedComponentsWithStats(blanc,connectivity=4)
     for j in range(1,len(st3)):           # vides enfermés (entre bras et buste, entre doigts) ; dents et yeux sont plus haut
-        rx=614 if cote=='g' else 348            # le logo R (doré) n'est pas un vide
-        if st3[j,4]>150 and not (abs(cen3[j,0]-rx)<85 and abs(cen3[j,1]-712)<95) and (cen3[j,1]>640 or cen3[j,0]>640 or cen3[j,0]<290):a[l3==j]=0
+        if st3[j,4]>150 and (cen3[j,1]>640 or cen3[j,0]>640 or cen3[j,0]<290):a[l3==j]=0
     _,l2,st,_=cv2.connectedComponentsWithStats((a>100).astype(np.uint8));a*=(l2==1+np.argmax(st[1:,4])).astype(np.uint8)
     a=cv2.GaussianBlur(cv2.erode(a,np.ones((3,3),np.uint8)),(0,0),.7)
     return np.dstack([im,a])
@@ -168,6 +183,7 @@ def perso(i):
     oui = 12 * np.sin(np.pi * min(1, max(0, (u - .1) / .45))) if hum in ('appel', 'affirmation') else 0            # hochement
     img = tete(img, .65 * (incl + 1.4 * np.sin(t * 1.7) + .8 * np.sin(t * 2.9 + 1)), .55 * (tour + 5 * np.sin(t * 1.3)) + .75 * non,
                4 * v + 2 * np.sin(t * 2.3) + oui, sour + 3 * v)
+    buste = img[..., :3].copy(); poser_logo(buste, cote); img = np.dstack([buste, img[..., 3]])
     img = cv2.copyMakeBorder(img, 0, 0, MARGE, MARGE, cv2.BORDER_CONSTANT)
     al = img[..., 3]; bl = cv2.GaussianBlur(cv2.dilate(al, BLANC), (0, 0), .9); a_ = al.astype(np.float32)[..., None] / 255
     rgb = (img[..., :3] * a_ + np.array((250, 252, 252), np.float32) * (1 - a_)).astype(np.uint8)

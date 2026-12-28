@@ -1,79 +1,48 @@
-<!doctype html><meta charset="utf-8"><title>Mails</title><link rel="stylesheet" href="/libre/dom.css">
+<!doctype html><meta charset="utf-8"><title>61 · Écran filmé de biais</title><link rel="stylesheet" href="/libre/dom.css"><link rel="stylesheet" href="film.css">
 <style>
-body{background:#1e5e63}h1{color:#fffaf2}h1 b{color:#ffc4a0}.ex{color:#fff}
-section{background:transparent}
-.m{position:absolute;left:0;top:0;width:400px;height:128px;background:#fff;border-radius:26px;box-shadow:0 18px 34px rgba(4,30,32,.32);display:flex;align-items:center;gap:20px;padding:0 24px;font:800 38px 'Work Sans';color:#1f2330;white-space:nowrap}
-.m i{width:18px;height:72px;border-radius:9px;background:#c9c4ba;flex:none}
-#rond{left:150px;top:380px;width:780px;height:780px}
-.col{position:absolute;top:0;width:310px;text-align:center;color:#fff;font:800 44px/1.1 'Bricolage Grotesque'}.col b{display:block;font-size:150px;line-height:1}
-#gm{position:absolute;left:70px;top:430px;width:940px;height:760px;background:#fff;border-radius:44px;overflow:hidden;box-shadow:0 40px 70px rgba(4,30,32,.4)}
-#gt{position:absolute;left:0;top:0;width:940px;padding:54px 60px;font:600 58px/1.5 'Work Sans';color:#3a3f4d}#gt strong{font:800 90px/1.1 'Bricolage Grotesque';color:#1f2330;display:block;margin-bottom:24px}
-#ps{display:inline;background:linear-gradient(#ffd9cf,#ffd9cf) no-repeat 0 0/0% 100%;font:800 82px/1.32 'Work Sans';color:#c8321f}
-#tampon{position:absolute;right:40px;top:560px;font:800 110px 'Bricolage Grotesque';color:#2c7a52;border:12px solid #2c7a52;border-radius:26px;padding:4px 44px 14px;background:rgba(255,255,255,.9)}
-.et{position:absolute;left:110px;width:860px;height:200px;border-radius:44px;display:flex;align-items:center;padding:0 46px;gap:40px;font:800 74px 'Bricolage Grotesque';box-shadow:0 26px 50px rgba(4,30,32,.35)}
-#fondr{position:absolute;inset:0}
-</style><body>
-<svg class="a" id="fondr" width="1080" height="1920"><circle id="o1" r="520" fill="#246c71"/><circle id="o2" r="330" fill="#195257"/><circle id="alerte" cx="540" cy="860" r="1300" fill="#c8402c"/></svg><span class="ex">exemple</span>
-<section id="hook"><h1 data-t="Tes mails, triés|*avant ton café*"></h1>
- <svg class="a" id="rond" viewBox="0 0 780 780"><circle cx="390" cy="390" r="330" fill="#fffaf2" stroke="#123f43" stroke-width="26"/><path id="part" fill="#ffc4a0"/><g stroke="#123f43" stroke-width="16" stroke-linecap="round">${T}</g><path id="gh" d="M390 390V230" stroke="#123f43" stroke-width="30" stroke-linecap="round"/><path id="gm2" d="M390 390V120" stroke="#D97757" stroke-width="18" stroke-linecap="round"/><circle cx="390" cy="390" r="26" fill="#123f43"/></svg></section>
-<section id="situation"><h1 data-t="12 mails,|*tous mélangés*"></h1></section>
-<section id="demande"><h1 data-t="Chaque matin,|*il s’en occupe*"></h1>
- <svg class="a" id="lien" style="left:0;top:380px" width="1080" height="300"><path id="fil" d="M300 150H780" stroke="#ffc4a0" stroke-width="14" stroke-dasharray="26 22" stroke-linecap="round"/><g id="env"><rect x="110" y="60" width="240" height="176" rx="26" fill="#fff"/><path d="M124 84l106 84 106-84" stroke="#1e5e63" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
- <div class="a" id="cla" style="left:750px;top:430px;width:200px;height:200px;border-radius:56px;background:#fffaf2;padding:36px"><img src="/papier/logo-claude.svg" width="128"></div>
- <div class="a dit" id="dit" style="left:70px;top:690px;width:940px"><small><img src="/papier/logo-claude.svg">Dis à Claude</small><div id="txt"></div></div></section>
-<section id="tri"><h1 data-t="Rangés,|*le temps d’un café*"></h1></section>
-<section id="doute"><h1 data-t="Il a raté|*un message ?*"></h1></section>
-<section id="merci"><h1 data-t="« Merci »…|*on classe !*"></h1></section>
-<section id="surprise"><h1 data-t="Sauf que…|*tout en bas !*"></h1></section>
-<div id="gm"><div id="gt"><strong>Merci, bien reçu !</strong>Le document est parfait, je le montre à mon associé ce soir.<br>Bonne journée.<br>Lina<br><br><br><span id="ps">PS : au fait, ton lien de paiement ne marche plus.</span></div><div id="tampon">Classé</div></div>
-<section id="tete"><h1 data-t="Lina passe|*tout en haut*"></h1><svg class="a" id="chaine" style="left:240px;top:930px" width="600" height="280" viewBox="0 0 600 280"><g id="ch1"><rect x="40" y="90" width="230" height="110" rx="55" fill="none" stroke="#fffaf2" stroke-width="34"/></g><g id="ch2"><rect x="330" y="90" width="230" height="110" rx="55" fill="none" stroke="#ffc4a0" stroke-width="34"/></g><path id="ecl" d="M300 30v44M262 48l16 38M338 48l-16 38M300 262v-44" stroke="#fff" stroke-width="14" stroke-linecap="round"/></svg></section>
-<section id="piege"><h1 data-t="Toujours|*cette règle*"></h1>
- <div class="et" id="e0" style="top:420px;background:#fffaf2"><img src="/papier/logo-claude.svg" width="96">Il prépare</div><div class="et" id="e1" style="top:660px;background:#ffc4a0"><svg width="96" height="96" viewBox="0 0 96 96"><path d="M4 48C26 14 70 14 92 48C70 82 26 82 4 48Z" fill="#fff" stroke="#1f2330" stroke-width="8"/><circle cx="48" cy="48" r="16" fill="#1f2330"/></svg>Tu relis</div><div class="et" id="e2" style="top:900px;background:#D97757;color:#fff"><svg width="96" height="96" viewBox="0 0 96 96"><path d="M6 44L90 8 66 88 46 56z" fill="#fff"/></svg>Tu envoies</div></section>
-<section id="fin"><h1 data-t="Commente|*CAFÉ*"></h1><div class="a champ" id="com" style="left:120px;top:1040px;width:840px"><span>Commente</span><b>CAFÉ</b></div></section>
-<div id="cartes"></div>
-<svg class="a" id="tasse" style="left:390px;top:950px" width="300" height="270" viewBox="0 0 300 270"><path id="vap" stroke="#fffaf2" stroke-width="11" fill="none" stroke-linecap="round" opacity=".75"/><path d="M225 130h20a42 42 0 0 1 0 84h-30" stroke="#D97757" stroke-width="24" fill="none"/><path d="M50 100h185v85a70 70 0 0 1-70 70h-45a70 70 0 0 1-70-70z" fill="#D97757" stroke="#140d05" stroke-width="8"/></svg>
+body{background:linear-gradient(#cfeadf 0 1180px,#a3cfbd 1180px)}
+#ec{position:absolute;left:0;top:190px;width:1200px;height:940px;background:#1d2024;border-radius:44px;padding:28px;transform-origin:50% 50%;box-shadow:-50px 70px 90px rgba(10,60,45,.4)}
+#in{position:relative;width:100%;height:100%;background:#fff;border-radius:20px;overflow:hidden}.v{position:absolute;inset:0;display:none;background:#fff}
+#pied{position:absolute;left:0;width:1080px;top:1120px;height:120px;background:radial-gradient(520px 50px at 50% 50%,rgba(10,60,45,.35),transparent)}
+.ti{position:relative;z-index:5;background:#fff;font:800 58px Inter;padding:32px 48px;border-bottom:3px solid #e8ebf0;letter-spacing:-1px;white-space:nowrap}
+.ml{position:absolute;left:0;width:100%;height:132px;display:flex;gap:28px;align-items:center;padding:0 48px;border-bottom:3px solid #eceff3;font:500 50px Inter;color:#6c7286;white-space:nowrap;background:#fff}.ml b{color:#15152a;min-width:190px}.ml i{width:76px;height:76px;border-radius:50%;flex:none}.ml.on{background:#fff0e8;color:#15152a}.ml.o b{color:#fff}
+#rf{position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.28) 48%,rgba(255,255,255,.06) 56%,transparent 60%)}
+.co{position:absolute;top:0;height:100%;width:33.4%;text-align:center;overflow:hidden}.co .n{font-size:330px;padding-top:120px}.co .l{font:700 56px Inter;margin-top:20px}
+.pt{position:absolute;width:300px;height:74px;border-radius:18px;background:#fff;box-shadow:0 14px 30px rgba(20,30,60,.25);font:700 42px/70px Inter;padding-left:28px;white-space:nowrap}
+</style><body><div id="pied"></div>
+<div id="ec"><div id="in">
+<div class="v" id="v1"><div class="ti">Boîte de réception <span style="color:#D97757">12</span></div><div id="ls" class="abs" style="top:136px"></div></div>
+<div class="v" id="v2"><div id="lm" style="padding:70px 90px;font:500 76px/1.5 Inter;color:#444a5c"><b style="color:#15152a;font-size:92px">Lina</b><br>Merci, bien reçu !<br>Bonne journée.<div style="height:560px;color:#c3c8d4;font-size:50px;padding-top:80px">Lina Morel<br>Coach</div><div class="o" id="ps" style="border-radius:36px;padding:40px 48px;font:800 88px/1.18 Inter;letter-spacing:-2px">PS : au fait, ton lien de paiement ne marche plus</div></div></div>
+<div class="v" id="v3" style="background:#fff6d9"><div id="mm" style="position:absolute;left:0;right:0;top:120px;text-align:center"><div style="font:700 66px Inter">Un mail, au travail</div><div class="d9" style="font-size:300px;margin-top:40px">&lt; 1 min</div><div style="margin:60px auto 0;width:860px;height:50px;border-radius:25px;background:#eadfb4;overflow:hidden"><div id="ba" class="o" style="height:100%;width:100%;transform-origin:0 50%"></div></div><div style="font:500 40px Inter;color:#7a7256;margin-top:40px">Source : Microsoft, 2025</div></div></div>
+<div class="v" id="v4" style="background:#262932;color:#fff"><div style="padding:64px 70px"><div style="display:flex;align-items:center;gap:24px;font:800 62px Inter"><img src="/papier/logo-claude.svg" width="76">Claude</div><div id="pr" style="margin-top:46px;font:700 92px/1.2 Inter;letter-spacing:-2px"></div></div></div>
+<div class="v" id="v5"></div>
+<div class="v" id="v6"><div class="ti">Pour toi, tout de suite</div><div style="position:absolute;left:40px;top:160px;width:1060px;height:250px;border:10px dashed #D97757;border-radius:40px;font:900 180px/220px 'Inter Display';text-align:center;color:#D97757">?</div><div class="ml o" id="t1" style="top:136px;height:300px;font:800 66px Inter"><i style="background:#fff;width:130px;height:130px"></i><span>Lina<br>Lien de paiement cassé</span></div><div class="ml" id="t2" style="top:440px;height:200px"><i style="background:#5b8def"></i><b>Hugo</b>Appel à 11 h, d’accord ?</div><div class="ml" id="t3" style="top:644px;height:200px"><i style="background:#3fb68b"></i><b>Nadia</b>Remboursement</div></div>
+<div class="v" id="v7"><div class="ti">Brouillon pour Lina</div><div style="padding:44px 60px;font:600 90px/1.3 Inter;letter-spacing:-2px;color:#15152a">Merci Lina, je répare le lien et je te le renvoie.</div><div class="o" id="en" style="position:absolute;left:60px;bottom:60px;border-radius:70px;padding:0 70px;font:800 92px/200px Inter">Tu envoies</div></div>
+<div class="v" id="v8" style="background:#fff3ec"><div style="text-align:center;padding-top:110px;font:700 90px Inter;color:#6c7286">Commente</div><div class="o d9" style="margin:50px 90px 0;border-radius:90px;font-size:300px;line-height:420px;text-align:center">CAFÉ</div></div>
+<div id="rf"></div></div></div><span class="ex">mails inventés</span>
 <script type="module">
-import {film,son,suite,seg,io,out,pose,rebond,cl,mix} from '/libre/libre.js';
-import {$,$$,met,flot,vient,part,secoue,tape,scenes,quand} from '/libre/dom.js';
-// ordre de réception ; g : 0 pour toi, 1 réponse prête, 2 classé
-const M=[['Remboursée ?',0],['Un devis ?',1],['Reçu 9 €',2],['Merci !',0],['7 idées',2],['Tes dispos',1],['Facture',1],['3 visites',2],['Appel de 9 h',0],['Nouveautés',2],['Une question',1],['Ton colis',2]];
-const CO=['#d9443a','#e8a93a','#3a9d6a'],X0=[22,385,748];
-const vrac=i=>({x:[60,560,300][i%3]+[0,40,-30,20][i%4],y:400+Math.floor(i/3)*185+[0,30,-20][i%3],r:[-9,6,-4,11,-7,3][i%6]});
-const rang=M.map((m,i)=>M.slice(0,i).filter(n=>n[1]==m[1]).length);
-const vap=t=>[95,150,205].map((x,i)=>{const a=14*Math.sin(t*2.6+i*1.4);return `M${x} 78q${a} -16 0 -32t0 -32`}).join('');
-let joue,Q,A={};
-film({async prepare(S,T){Q=quand(S,T);
- $('#rond g').innerHTML=[...Array(12)].map((_,i)=>`<path d="M390 88v34" transform="rotate(${i*30} 390 390)"/>`).join('');
- $('#cartes').innerHTML=M.map(([n,g],i)=>`<div class="m" id="m${i}"><i></i>${n}</div>`).join('');
- await Promise.all($$('img').map(i=>i.decode().catch(()=>{})));
- A.t=M.map((_,i)=>S.tri+.1+i*.1);A.ps=Q('surprise','au fait')-.1;A.haut=Q('tete','tout en haut');A.casse=Q('tete','sans ce lien');A.p=[Q('piege','il prépare'),Q('piege','tu relis'),Q('piege','c’est toi')];A.cl=Q('merci','classé');A.c=[Q('tri','3 pour'),Q('tri','4 r'),Q('tri','et 5')];
- son(0,'pose',.5);M.forEach((_,i)=>{son(S.situation+.05+i*.12,'tac',.45,(i%3-1)*.4);son(A.t[i],'pop',.35,(M[i][1]-1)*.5)});for(let i=0;i<12;i++)son(S.demande+Math.max(0,Q('demande','chaque')-S.demande)-.3+i*.09,'touche',.28);
- A.c.forEach((x,i)=>son(x,'clochette',.18+i*.05));son(S.doute+.35,'souffle',.5);son(A.cl,'tampon',.8);son(A.ps-.5,'souffle',.6);son(A.ps+.1,'boum',.9);son(A.haut,'boum',.6);son(A.casse,'buzz',.5);A.p.forEach((x,i)=>son(x,i==2?'clic':'pose',.6));son(S.fin,'pose',.6);for(const k of['situation','demande','tete','piege'])son(S[k]-.12,'souffle',.35);
- A.dem=Q('demande','chaque')-.3;
+import {film,son,suite,seg,io,out,cl,mix} from '/libre/libre.js';import {$,$$,met,flot,vient,secoue,tape,scenes,quand} from '/libre/dom.js';
+const PR='Trie mes mails et prépare les réponses. N’envoie rien.',M=[['#8f9bb3','Promo','-20 % ce soir'],['#e6a93c','Lina','Merci, bien reçu !'],['#5b8def','Hugo','On décale l’appel ?'],['#b58ae8','Paul','Tu fais des devis ?'],['#3fb68b','Nadia','Remboursement'],['#8f9bb3','Info','Ta facture est là'],['#d97fa5','Zoé','Une question'],['#8f9bb3','Promo','Dernier jour !'],['#5b8def','Sam','Merci pour l’appel'],['#8f9bb3','Lettre','Le lundi en bref'],['#b58ae8','Inès','Dispo jeudi ?'],['#8f9bb3','Info','Mise à jour']];
+let joue,a={},C=[];const vue=n=>$$('.v').forEach(e=>e.style.display=e.id=='v'+n?'block':'none');
+film({sous:false,async prepare(S,T){const Q=quand(S,T);
+ $('#ls').innerHTML=M.map(([c,n,x],i)=>`<div class="ml" id="m${i}" style="top:${i*135}px"><i style="background:${c}"></i><b>${n}</b>${x}</div>`).join('');
+ $('#v5').innerHTML=[['3','pour toi','o',''],['4','brouillons','','background:#ffd86b'],['5','classés','','background:#dfe6ee']].map(([n,l,c,s],i)=>`<div class="co ${c}" style="left:${i*33.3}%;${s}"><div class="n d9">${n}</div><div class="l">${l}</div></div>`).join('')+M.map((m,i)=>`<div class="pt" id="p${i}">${m[1]}</div>`).join('');
+ a={passe:Q('situation','Donc')-.05,li:Q('situation','Lina')-.1,ps:Q('surprise','au fait')-.25,n3:Q('tri','3'),n4:Q('tri','4'),n5:Q('tri','5'),li2:Q('tete','Lina')-.1,bas:Q('tete','lu'),toi:Q('piege','toi')-.1};
+ // caméra : ry, rx, échelle, x, y
+ C=[[0,.01,-23,5,1,20,0],[.2,1.5,-21,4,1.16,60,60],[S.situation-.1,.6,-24,6,.93,-20,0],[a.li,.5,-20,4,1.12,40,70],[a.passe,.5,-24,5,.95,-20,0],[S.surprise-.12,.55,-14,3,.98,0,10],[a.ps,.7,-10,2,1.06,0,0],[S.fait-.12,.6,18,4,.88,-10,0],[S.demande-.12,.6,-18,5,.9,-20,0],[S.tri-.12,.6,16,5,.88,-10,0],[S.tete-.12,.6,-22,5,.94,-10,0],[a.li2,.5,-14,3,1.04,20,60],[a.bas+.15,.7,-20,5,.92,-20,0],[S.piege-.12,.6,17,5,.88,-10,0],[S.fin-.12,.7,-14,6,.86,-20,0]];
+ son(.05,'pose',.5);for(let i=0;i<5;i++)son(S.situation+.1+i*.1,'tac',.4);son(a.li,'clic',.6);son(a.passe+.15,'souffle',.6);son(a.ps,'souffle',.5);son(a.ps+.5,'boum',.75);son(S.fait+.15,'barre',.5);for(let i=0;i<13;i++)son(S.demande+.5+i*.14,'touche',.28);
+ [a.n3,a.n4,a.n5].forEach((x,i)=>{son(x-.1,'pop',.6,(i-1)*.4);son(x+.1,'tac',.5,(i-1)*.4)});son(a.li2,'clochette',.45);son(a.bas,'souffle',.4);son(a.toi+.15,'clic',.9);son(S.fin,'boum',.5);for(const k of['situation','surprise','fait','demande','tri','tete','piege'])son(S[k]-.12,'souffle',.35);
  joue=scenes(S,T,{
-  hook:(u,t)=>{const h=t*1.1+.15,an=h/3*2*Math.PI*.9;met('#rond',{s:.97+.03*Math.sin(t*3),r:secoue(t,.02,5)});$('#gh').setAttribute('transform',`rotate(${270+an*180/Math.PI/3} 390 390)`);$('#gm2').setAttribute('transform',`rotate(${an*180/Math.PI*4} 390 390)`);const a0=Math.PI,a1=a0+an/3,P=a=>`${390+300*Math.cos(a)} ${390+300*Math.sin(a)}`;$('#part').setAttribute('d',`M390 390L${P(a0)}A300 300 0 0 1 ${P(a1)}Z`)},
-  situation:()=>{},
-  demande:(u,t)=>{met('#lien',{x:-60*(1-vient(t,S.demande-.05))});$('#fil').setAttribute('stroke-dashoffset',-t*120);$('#fil').setAttribute('opacity',seg(u,.3,.6));met('#cla',{s:vient(t,S.demande+.2),r:flot(t,2,2)});met('#dit',{y:(1-vient(t,A.dem-.2))*200,o:seg(t,A.dem-.2,A.dem)});tape('#txt','Chaque matin, trie mes mails et prépare les réponses. N’envoie rien.',seg(t,A.dem,A.dem+1.15))},
-  tri:()=>{},doute:()=>{},merci:()=>{},surprise:()=>{},
-  tete:(u,t)=>{const e=seg(t,A.casse-.1,A.casse+.35),b=out(e);met('#chaine',{y:flot(t,1,4),o:seg(t,A.casse-.7,A.casse-.4),x:secoue(t,A.casse,10)});$('#ch1').setAttribute('transform',`translate(${40-b*46} ${b*16}) rotate(${-b*12} 155 145)`);$('#ch2').setAttribute('transform',`translate(${-40+b*46} ${b*16}) rotate(${b*12} 445 145)`);$('#ecl').setAttribute('opacity',e>0?1-.5*seg(t,A.casse+.3,A.casse+.9):0)},
-  piege:(u,t)=>[0,1,2].forEach(i=>{const v=vient(t,A.p[i]-.12,.4);met('#e'+i,{x:(1-v)*(i%2?900:-900),r:flot(t,i,.7),s:1+.05*Math.sin(Math.PI*seg(t,A.p[i]+.1,A.p[i]+.4))})}),
-  fin:(u,t)=>met('#com',{y:(1-vient(t,S.fin+.05))*200+flot(t,1,4)})})},
- image(t,S,T){joue(t);
-  $('#o1').setAttribute('cx',200+60*Math.sin(t*.5));$('#o1').setAttribute('cy',500+80*Math.cos(t*.4));$('#o2').setAttribute('cx',930+50*Math.cos(t*.6));$('#o2').setAttribute('cy',1150+90*Math.sin(t*.45));
-  const al=seg(t,A.ps-.25,A.ps+.15)*(1-seg(t,S.tete-.15,S.tete+.2));$('#alerte').setAttribute('r',1350*io(al));
-  const L=3;M.forEach(([n,g],i)=>{const e=$('#m'+i),v=vrac(i);let x=v.x,y=v.y+flot(t,i,5),r=v.r+flot(t,i,1.2),s=1,o=0,c='#c9c4ba',z=i;
-   if(t<S.situation-.1){}else if(t<S.demande-.1){const a=S.situation+.05+i*.12,u=vient(t,a,.34);o=u>0?1:0;y-=(1-u)*700;const q=part(t,S.demande-.32,.22);y+=q*900}
-   else if(t>=S.tri-.1&&t<S.doute+.45){const a=A.t[i],u=io(seg(t,a,a+.42)),tx=X0[g],ty=640+rang[i]*(g==2?96:112);o=1;if(t>=a)c=CO[g];x=mix(x,tx,u);y=mix(y-20,ty,u)-120*Math.sin(Math.PI*u);r=mix(r,0,u);s=mix(1,.78,u);
-     if(t>S.doute-.1){const d=seg(t,S.doute-.1,S.doute+.25);if(i==3){z=30;s=mix(.78,1.5,io(d));x=mix(tx,230,io(d));y=mix(ty,650,io(d));o=1-seg(t,S.doute+.4,S.doute+.45)}else o=1-d}}
-   else if(t>=S.tete-.1&&t<S.piege-.1&&g==0){const k={0:0,8:1,3:2}[i],h=io(seg(t,A.haut-.15,A.haut+.35)),pos=i==3?mix(2,0,h):k+h;o=1;c=i==3?'#D97757':CO[0];x=110;y=430+pos*160+(i==3?-60*Math.sin(Math.PI*h):0)+flot(t,i,3);s=i==3?1+.08*Math.sin(Math.PI*h)+.03*h:1;r=i==3?-3*Math.sin(Math.PI*h):0;z=i==3?30:i}
-   e.style.width=(t>=S.tete-.1&&t<S.piege-.1)?'860px':'400px';e.style.fontSize=(t>=S.tete-.1&&t<S.piege-.1)?'58px':'46px';e.style.transformOrigin=(t>=S.tete-.1&&t<S.piege-.1)?'50% 50%':'0 0';e.style.zIndex=z;if(i==3)e.lastChild.data=t>=A.haut?'Lina : lien cassé':'Merci !';e.firstChild.style.background=c;met(e,{x,y,r,s,o})});
-  // colonnes du tri
-  if(!$('#cols')){const d=document.createElement('div');d.id='cols';d.innerHTML=['pour toi','prêtes','classés'].map((n,g)=>`<div class="col" id="k${g}" style="left:${X0[g]}px;top:400px;color:${['#ffb3a6','#ffd98a','#a9e6c4'][g]}"><b></b>${n}</div>`).join('');document.body.insertBefore(d,$('#cartes'))}
-  [0,1,2].forEach(g=>{const n=M.filter((m,i)=>m[1]==g&&t>=A.t[i]+.35).length,v=t>=S.tri-.05&&t<S.doute?1:0;$('#k'+g+' b').textContent=n;met('#k'+g,{s:1+.18*Math.sin(Math.PI*seg(t,A.c[g],A.c[g]+.35)),o:v})});
-  // tasse : au tri et à la fin
-  $('#vap').setAttribute('d',vap(t));const tz=t>=S.fin-.1;met('#tasse',tz?{y:-420+flot(t,1,4),s:1.75*vient(t,S.fin-.05,.45)}:t>=S.tri&&t<S.doute-.1?{x:-355,y:20,s:.8*vient(t,S.tri+.1,.4)}:{o:0});
-  // le mail de Lina, en grand
-  const gv=t>=S.doute+.35&&t<S.tete-.1;if(gv){const v=vient(t,S.doute+.35,.45),d=io(seg(t,A.ps-.55,A.ps-.05));met('#gm',{s:v*(1+.03*Math.sin(t*1.6)),r:-1+flot(t,1,.6)+secoue(t,A.ps+.1,1.4),x:secoue(t,A.cl,8)});$('#gt').style.transform=`translateY(${(-d*478).toFixed(1)}px)`;$('#ps').style.backgroundSize=`${100*seg(t,A.ps,S.surprise_f-.2)}% 100%`;const c=vient(t,A.cl-.1,.22);met('#tampon',{s:t<A.cl-.1?0:mix(2.4,1,c),r:-9,o:t<A.cl-.1?0:1-seg(t,S.surprise-.05,S.surprise+.2)})}else met('#gm',{o:0});
- }
-});
+  hook:(u,t)=>{vue(1);M.forEach((_,i)=>met('#m'+i,{}));$('#m1').classList.add('on');met('#m1',{s:1+.03*Math.sin(t*5)});},
+  situation:(u,t)=>{vue(1);const p=t>a.passe,y=-seg(t,S.situation+.1,S.situation+.9)*600*(1-io(seg(t,a.li-.6,a.li)))-io(seg(t,a.passe,a.passe+1.4))*700;M.forEach((_,i)=>met('#m'+i,{y:y,x:i==1&&p?-1300*seg(t,a.passe,a.passe+.35):0}));$('#m1').classList.toggle('on',t>a.li)},
+  surprise:(u,t)=>{vue(2);met('#lm',{y:-suite(t,0,[[a.ps,.6,700,'io']]),x:secoue(t,a.ps+.5,14)});met('#ps',{s:1+.03*Math.sin((t-a.ps)*6)*cl((t-a.ps)*2)})},
+  fait:(u,t)=>{vue(3);met('#ba',{sx:1-seg(t,S.fait+.3,S.fait_f-.2)});met('#mm',{s:mix(.85,1,vient(t,S.fait-.05))})},
+  demande:(u,t)=>{vue(4);tape('#pr',PR,seg(t,S.demande+.45,S.demande_f-.5))},
+  tri:(u,t)=>{vue(5);const L=[a.n3,a.n4,a.n5],g=i=>i<3?0:i<7?1:2,o=[1,2,4,3,6,8,10,0,5,7,9,11];$$('.co').forEach((e,i)=>{const z=seg(t,L[i],L[i]+.12);met(e.children[0],{s:mix(1.5,1,vient(t,L[i],.3)),o:z});met(e.children[1],{o:z})});
+   o.forEach((m,k)=>{const c=g(k),r=k-[0,3,7][c],v=seg(t,L[c]-.35+r*.05,L[c]+.05+r*.05),w=io(v);met('#p'+m,{x:mix([20,400,790][c]+(r*83%70),40+c*381,w),y:mix(60+r*[230,190,150][c],548+r*68,w),r:mix((k%3-1)*5,(r%2?2:-2),w),o:1})})},
+  tete:(u,t)=>{vue(6);const v=vient(t,a.li2,.4);met('#t1',{s:mix(.9,1,v),o:1,x:(1-seg(t,a.li2-.05,a.li2+.2))*1200});met('#t2',{});met('#t3',{})},
+  piege:(u,t)=>{vue(7);met('#en',{s:(1+.05*vient(t,a.toi))*(1-.1*Math.sin(Math.PI*seg(t,a.toi+.15,a.toi+.4))),o:seg(t,a.toi-.4,a.toi-.2)})},
+  fin:()=>vue(8)})},
+ image(t,S,T){joue(t);let k=C[0].slice(2);for(const c of C){if(t<c[0])break;const u=io(seg(t,c[0],c[0]+c[1]));k=k.map((q,i)=>mix(q,c[2+i],u))}
+  const[ry,rx,s,x,y]=k;met('#ec',{x:x-60+3*Math.sin(t*1.1),y:y+flot(t,1,3),s,r:1.5+.25*Math.sin(t*.9),p:`perspective(2300px) rotateY(${(ry+.8*Math.sin(t*.7)).toFixed(3)}deg) rotateX(${rx}deg)`});met('#rf',{x:-ry*22+30*Math.sin(t*.6)})}});
 </script>

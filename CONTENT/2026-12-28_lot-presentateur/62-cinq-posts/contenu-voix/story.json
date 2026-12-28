@@ -12,8 +12,8 @@
    "sentences": [
     {
      "id": "hook",
-     "voice": "Tu fais une vidéo, et tu ne la postes qu'une fois ?",
-     "cap": "Tu fais une vidéo, et tu ne la postes qu'une fois ?"
+     "voice": "Attention, Claude t'invente des souvenirs !",
+     "cap": "Attention, Claude t'invente des souvenirs !"
     }
    ]
   },
@@ -22,28 +22,8 @@
    "sentences": [
     {
      "id": "situation",
-     "voice": "Celle-là, on l'a vraiment faite. Elle dure trente-huit secondes, et il y a cinq posts cachés dedans !",
-     "cap": "Celle-là, on l'a vraiment faite. Elle dure trente-huit secondes, et il y a cinq posts cachés dedans !"
-    }
-   ]
-  },
-  {
-   "id": "demande",
-   "sentences": [
-    {
-     "id": "demande",
-     "voice": "Donne le texte de ta vidéo à Claude, et dis : trouve cinq idées différentes dedans, et fais un post avec chacune.",
-     "cap": "Donne le texte de ta vidéo à Claude, et dis : trouve cinq idées différentes dedans, et fais un post avec chacune."
-    }
-   ]
-  },
-  {
-   "id": "doute",
-   "sentences": [
-    {
-     "id": "doute",
-     "voice": "Mais du coup, tu vas répéter cinq fois la même chose ? Pas du tout, regarde.",
-     "cap": "Mais du coup, tu vas répéter cinq fois la même chose ? Pas du tout, regarde."
+     "voice": "On lui a donné le texte d'une vraie vidéo, et on a dit : trouve cinq idées dedans, et fais un post avec chacune.",
+     "cap": "On lui a donné le texte d'une vraie vidéo, et on a dit : trouve cinq idées dedans, et fais un post avec chacune."
     }
    ]
   },
@@ -52,8 +32,8 @@
    "sentences": [
     {
      "id": "un",
-     "voice": "Les mots à enlever de ton mail, ça fait un carrousel. Ton oubli, ça fait une histoire pour LinkedIn.",
-     "cap": "Les mots à enlever de ton mail, ça fait un carrousel. Ton oubli, ça fait une histoire pour LinkedIn."
+     "voice": "Et ça marche ! Les mots à enlever de ton mail, ça fait un carrousel. Les conseils courts partent sur X.",
+     "cap": "Et ça marche ! Les mots à enlever de ton mail, ça fait un carrousel. Les conseils courts partent sur X."
     }
    ]
   },
@@ -62,8 +42,8 @@
    "sentences": [
     {
      "id": "deux",
-     "voice": "Tes trois conseils courts partent sur X, et la vérification devient un e-mail.",
-     "cap": "Tes trois conseils courts partent sur X, et la vérification devient un e-mail."
+     "voice": "La vérification devient un e-mail, et ton idée la plus forte devient ta miniature.",
+     "cap": "La vérification devient un e-mail, et ton idée la plus forte devient ta miniature."
     }
    ]
   },
@@ -72,8 +52,28 @@
    "sentences": [
     {
      "id": "surprise",
-     "voice": "Et le meilleur, c'est la dernière : ta première phrase devient ta miniature !",
-     "cap": "Et le meilleur, c'est la dernière : ta première phrase devient ta miniature !"
+     "voice": "Et ton post LinkedIn ? Il écrit : ma relance ratait, j'oubliais le montant. Sauf que toi, tu n'as jamais dit ça !",
+     "cap": "Et ton post LinkedIn ? Il écrit : ma relance ratait, j'oubliais le montant. Sauf que toi, tu n'as jamais dit ça !"
+    }
+   ]
+  },
+  {
+   "id": "correction",
+   "sentences": [
+    {
+     "id": "correction",
+     "voice": "Alors tu ajoutes une phrase : n'invente rien sur moi, et si tu veux une histoire, demande-la-moi.",
+     "cap": "Alors tu ajoutes une phrase : n'invente rien sur moi, et si tu veux une histoire, demande-la-moi."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "Et cette fois, il enlève le faux souvenir, et il te pose la question !",
+     "cap": "Et cette fois, il enlève le faux souvenir, et il te pose la question !"
     }
    ]
   },
@@ -82,8 +82,8 @@
    "sentences": [
     {
      "id": "piege",
-     "voice": "Avant de poster, relis chaque texte à voix haute. Si tu ne le dirais pas, change-le !",
-     "cap": "Avant de poster, relis chaque texte à voix haute. Si tu ne le dirais pas, change-le !"
+     "voice": "Mais relis quand même toutes les phrases qui commencent par je, parce que c'est ton nom en dessous.",
+     "cap": "Mais relis quand même toutes les phrases qui commencent par je, parce que c'est ton nom en dessous."
     }
    ]
   },

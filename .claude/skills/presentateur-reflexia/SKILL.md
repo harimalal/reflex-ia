@@ -48,7 +48,9 @@ Poses : `repos mi index paume deux pouce mains jointes`. Voix : texte écrit ave
 
 ## Contrôle avant livraison
 1. La sortie dit « déformation : aucun repli » (sinon : doigts ou traits dédoublés).
-2. Images de contrôle regardées : sous-titres sur une ligne, synchrones ; aucun autre texte caché, bas du buste hors champ, logo R entier, cinq doigts.
+2. Images de contrôle regardées : sous-titres sur une ligne, synchrones ; aucun autre texte caché, bas du buste hors champ, cinq doigts.
+3. **Logo figé** : couronne à la hauteur du bouton du milieu, à l'aplomb de la pointe du col, jamais déplacé d'une pose à l'autre. Une main qui passe est devant lui (accepté par Hari).
+4. **Bouche** : une seule moustache, aucun trait de pli au-dessus de la barbe (`PLIS` et `CADRE` dans `presentateur.py`).
 
 ## Règles de Hari (chacune vient d'un refus)
 | Règle | Refusé |
@@ -60,6 +62,9 @@ Poses : `repos mi index paume deux pouce mains jointes`. Voix : texte écrit ave
 | Lèvres du modèle n°05 (`assets/bouches/`) | lèvres trop claires |
 | Polo à col, couleur unie foncée, petit R doré, micro podcast | motifs, croix, col blanc, gros logo |
 | Fabrication locale ou Google peu cher ; pas de vidIQ pour lui | animation vidIQ |
+
+## Couverture et mur de publication
+Titre et sujet dans le carré central (y 420 à 1500), marges de 60 px : le mur Instagram coupe le haut et le bas (3:4 : y 240 à 1680 ; ancien carré : y 420 à 1500). Modèle et contrôle : `CONTENT/2026-12-28_lot-presentateur/couvertures/couvertures.cjs`.
 
 ## Nouvelle pose
 `python3 $K/generer-pose.py nom "…"` (≈ 0,034 $), regarder l'image, ajouter `(coude, main)` en pixels 896×1200 dans `BRAS` et la pose dans une humeur de `HUMEURS`, puis relancer les images de contrôle.
