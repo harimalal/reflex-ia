@@ -4,7 +4,8 @@ from concurrent.futures import ThreadPoolExecutor
 ICI=os.path.dirname(os.path.abspath(__file__));M='gemini-3.1-flash-lite-image'
 E=("Edit this illustration. Keep absolutely everything identical and pixel-aligned: face, head position, hair, beard, torso, polo, collar, microphone, colours, bold outlines, white sticker border, orange background, framing and scale. "
 "Change ONLY the arms. The arm must stay naturally attached: shoulder, short navy sleeve, elbow, forearm, hand, all connected in one continuous drawing. Correct anatomy, five fingers. New pose: ")
-S={'mi':"the forearm on the right side of the picture is half raised in front of the belly, hand relaxed and half open, on the way up.",
+S={'jointes':"both arms bent with elbows out to the sides, both hands clasped together with fingers interlaced in front of the middle of the chest, calm and confident; the hands are clearly visible below the collar and do not hide the face.",
+'mi':"the forearm on the right side of the picture is half raised in front of the belly, hand relaxed and half open, on the way up.",
 'index':"the arm on the right side of the picture is bent, hand raised beside his shoulder, index finger pointing straight up.",
 'paume':"the arm on the right side of the picture is bent, open hand palm up at chest height, held slightly out to the side, explaining.",
 'deux':"the arm on the right side of the picture is bent, hand raised beside his shoulder showing two fingers (index and middle), palm facing the viewer.",

@@ -6,6 +6,9 @@ E="Edit this illustration. Keep absolutely everything identical and pixel-aligne
 H=("Using the exact drawing style, skin tone and bold black outlines of this character, draw ONLY one single bare forearm with its hand, nothing else: no body, no head, no microphone, no sleeve, no text, no white sticker border. "
 "Background: one plain flat pure green (#00B140). The forearm is long and comes up from the bottom edge of the picture, the hand large in the upper half. Five fingers, anatomically correct. Gesture: ")
 S={'corps':E+"the arms: remove the raised forearm and thumbs-up hand completely; both arms simply hang down along his sides, hands out of view; show the plain navy polo where the hand was.",
+'buste':E+"the arms: remove BOTH arms entirely, including both short sleeves and all bare skin of the arms. Keep only head, neck, collar, shoulders, chest and torso of the navy polo and the microphone. The shoulders are rounded and the sides of the torso go straight down, with the same black outline and white sticker border. Orange background where the arms were.",
+'repos':H+"relaxed hand seen from the back, fingers together and loosely curled, as when hands rest one on the other.",
+'ouverte':H+"open hand seen slightly from the side, fingers together pointing up, thumb apart, as when speaking calmly.",
 'yeux':E+"the eyes: both eyes fully closed, as in a natural blink, simple curved eyelid lines.",
 'paume':H+"open relaxed hand, palm up, fingers slightly spread, explaining.",
 'index':H+"index finger pointing straight up, other fingers folded.",
