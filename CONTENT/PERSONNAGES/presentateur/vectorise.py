@@ -1,7 +1,12 @@
 """Convertit une base en aplats en vrai SVG. python3 vectorise.py v6/f4-base.png v6/f4.svg [nb_couleurs]. Fond transparent si FOND=0."""
 import sys,os,cv2,numpy as np,vtracer,tempfile
 src,dst=sys.argv[1:3];n=int(sys.argv[3]) if len(sys.argv)>3 else 22
-im=cv2.imread(src);im=cv2.bilateralFilter(im,7,22,5);im=cv2.resize(im,None,fx=3,fy=3,interpolation=cv2.INTER_CUBIC)
+im=cv2.imread(src)
+if os.environ.get('OR'):  # OR="x0,y0,x1,y1" : chaîne, croix et liseré forcés en or franc avant conversion
+    x0,y0,x1,y1=(int(a) for a in os.environ['OR'].split(','));z=im[y0:y1,x0:x1];h=cv2.cvtColor(z,cv2.COLOR_BGR2HSV)
+    m=(h[...,0]>=10)&(h[...,0]<=32)&(h[...,1]>=35)&(h[...,2]>=150)
+    m=cv2.dilate(m.astype(np.uint8),np.ones((2,2),np.uint8))>0;z[m]=(70,180,232)
+im=cv2.bilateralFilter(im,7,22,5);im=cv2.resize(im,None,fx=3,fy=3,interpolation=cv2.INTER_CUBIC)
 lab=cv2.cvtColor(im,cv2.COLOR_BGR2LAB);H,W=lab.shape[:2]
 # couleurs apprises sur les zones calmes seulement (pas sur les bords lissés)
 g=cv2.morphologyEx(cv2.cvtColor(im,cv2.COLOR_BGR2GRAY),cv2.MORPH_GRADIENT,np.ones((5,5)))
