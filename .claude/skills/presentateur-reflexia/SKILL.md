@@ -10,8 +10,15 @@ Personnage dessiné, bouche calée sur la voix, gestes, clignements, tantôt à 
 
 ## Place à laisser dans la vidéo (à régler AVANT de fabriquer le fond)
 - Le présentateur occupe **tout ce qui est sous y = 1250** (image 1080×1920), d'un côté puis de l'autre.
-- Titres, **sous-titres**, chiffres, captures : tous **au-dessus de y = 1230**. Les moteurs vidéo placent souvent les sous-titres vers 1400 : remonter leur position.
-- Regarder les images de contrôle : le moindre texte caché = refaire le fond, pas déplacer le présentateur.
+- Titres, chiffres, captures : **au-dessus de y = 1230**.
+- **Sous-titres : jamais dans le fond.** Fabriquer le fond sans sous-titres ; le moteur les pose lui-même.
+
+## Sous-titres (règle de Hari, 28/12/2026)
+- En bas, **devant le présentateur** (y = 1660). Ne jamais les déplacer ailleurs.
+- **Une ligne, jamais deux** : le moteur découpe le texte.
+- **Toujours sur fond noir**, avec l'un des deux effets, lettre par lettre :
+  `"sous_titres": "couleur"` (les lettres changent de couleur) ou `"curseur"` (cadre qui glisse, `"teinte": "jaune"` ou `"blanc"`).
+- Le texte de chaque phrase va dans `phrases[].texte`, exactement comme il est dit.
 
 ## Utiliser
 ```bash
@@ -22,8 +29,11 @@ python3 $K/presentateur.py travail.json sortie.mp4                    # puis la 
 `travail.json` (chemins relatifs à ce fichier) :
 ```json
 {"voix": "voix.wav", "fond": "fond.mp4", "polo": "bordeaux",
- "phrases": [{"debut": 0.0, "humeur": "accroche"}, {"debut": 2.75, "humeur": "etapes"},
-             {"debut": 5.5, "humeur": "negation"}, {"debut": 8.1, "humeur": "appel"}]}
+ "sous_titres": "couleur",
+ "phrases": [{"debut": 0.0, "humeur": "accroche", "texte": "Tu veux gagner du temps ?"},
+             {"debut": 2.75, "humeur": "etapes", "texte": "Une tâche, une phrase à Claude, et c'est fait."},
+             {"debut": 5.5, "humeur": "negation", "texte": "Et tu n'as rien à coder."},
+             {"debut": 8.1, "humeur": "appel", "texte": "Allez, à toi de jouer !"}]}
 ```
 | Clé | Valeurs |
 |---|---|
@@ -38,7 +48,7 @@ Poses : `repos mi index paume deux pouce mains jointes`. Voix : texte écrit ave
 
 ## Contrôle avant livraison
 1. La sortie dit « déformation : aucun repli » (sinon : doigts ou traits dédoublés).
-2. Images de contrôle regardées : aucun texte caché, bas du buste hors champ, logo R entier, cinq doigts.
+2. Images de contrôle regardées : sous-titres sur une ligne, synchrones ; aucun autre texte caché, bas du buste hors champ, logo R entier, cinq doigts.
 
 ## Règles de Hari (chacune vient d'un refus)
 | Règle | Refusé |

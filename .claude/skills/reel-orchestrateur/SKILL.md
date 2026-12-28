@@ -37,7 +37,7 @@ Un réalisateur peut tenir lui-même les étapes 3 à 6 d'un reel, en lisant la 
 6. Livraison : `CONTENT/REELS_INSTAGRAM/`, `INDEX.md`, registre, commit, push, envoi des fichiers et légendes à Hari. Jamais de publication sans son accord.
 
 ## Règles qui ne bougent pas
-- **Présentateur animé sur chaque nouveau reel** (skill `presentateur-reflexia`) : le réalisateur garde tout texte et sous-titre au-dessus de y = 1230, puis incruste le présentateur avant le contrôle.
+- **Présentateur animé sur chaque nouveau reel** (skill `presentateur-reflexia`) : le réalisateur garde les titres au-dessus de y = 1230, fait le fond sans sous-titres, puis incruste présentateur et sous-titres (une ligne, fond noir, en bas devant lui) avant le contrôle.
 - Aucune donnée inventée ; chaque chiffre a sa source datée dans `FAITS.md`. Exemple fictif = signalé à l'écran.
 - Public : entrepreneurs en ligne, solos, startups, bâtisseurs IA non développeurs.
 - **Univers des exemples (Hari, 26/12)** : business en ligne, grand public et intemporel (e-commerce, coaching, formation en ligne, solo-entrepreneur, créateur, SaaS, startup). Jamais artisan, chantier, commerce de quartier ou métier manuel. Le cas se reconnaît en une seconde.

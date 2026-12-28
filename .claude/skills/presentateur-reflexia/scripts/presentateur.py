@@ -6,7 +6,7 @@
 Format de travail.json : voir SKILL.md. Aucun appel payant : tout est calculé ici."""
 import atexit, cv2, numpy as np, sys, os, subprocess, wave, json, random, tempfile
 sys.dont_write_bytecode = True
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
 from dessin import dessiner, COULEURS
 ASSETS = os.path.join(ICI, '..', 'assets')
@@ -36,7 +36,7 @@ w = wave.open(wav); sr = w.getframerate(); y = np.frombuffer(w.readframes(w.getn
 FOND = JOB.get('fond', '#1e5e63'); VIDEO = not FOND.startswith('#') and FOND.lower().rsplit('.', 1)[-1] in ('mp4', 'mov', 'webm', 'mkv')
 def duree(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
 T = duree(chemin(FOND)) if VIDEO else len(y) / sr + .5; N = int(T * FPS)
-y = np.concatenate([y, np.zeros(max(0, int(T * sr) - len(y) + sr), np.float32)])
+y0 = y; y = np.concatenate([y, np.zeros(max(0, int(T * sr) - len(y) + sr), np.float32)])
 pas = 2; rms = []; cen = []
 for i in range(0, N, pas):
     z = y[int(i / FPS * sr):int((i + pas) / FPS * sr)]; rms.append(np.sqrt((z ** 2).mean()))
@@ -174,12 +174,58 @@ def perso(i):
     rgba = np.dstack([cv2.cvtColor(rgb, cv2.COLOR_BGR2RGB), bl])
     if cote == 'd': rgba = rgba[:, ::-1]
     return cv2.resize(rgba, (int((IW + 2 * MARGE) * S_), int(IH * S_)), interpolation=cv2.INTER_AREA), cote
+# ---------- sous-titres : UNE ligne, fond noir, devant le présentateur ; ils suivent la voix lettre par lettre
+STYLE = JOB.get('sous_titres', 'couleur'); assert STYLE in ('couleur', 'curseur', 'aucun'), 'sous_titres : couleur, curseur ou aucun'
+TEINTES = {'jaune': (255, 212, 0), 'blanc': (255, 255, 255)}; TEINTE = TEINTES[JOB.get('teinte', 'jaune')]
+FST = ImageFont.truetype(os.path.join(ASSETS, 'police', 'work-sans-700.ttf'), 54); Y_ST = 1660; LARGE = 940
+parle = np.cumsum(np.repeat([1.0 if r >= ref * .14 else .05 for r in rms], pas)[:N])   # les silences n'avancent presque pas
+def couper(phrase):
+    """une phrase trop longue est coupée à la virgule la plus proche du milieu, sinon entre deux mots"""
+    if FST.getlength(phrase) <= LARGE: return [phrase]
+    mots = phrase.split(); assert len(mots) > 1, f'mot trop long pour une ligne : {phrase}'
+    def ecart(k): return abs(len(' '.join(mots[:k])) - len(phrase) / 2) - (8 if mots[k - 1][-1] in ',;:' else 0)
+    k = min(range(1, len(mots)), key=ecart)
+    return couper(' '.join(mots[:k])) + couper(' '.join(mots[k:]))
+def lignes(texte):
+    phrases = ['']
+    for mot in texte.split():
+        if phrases[-1] and phrases[-1][-1] in '.!?': phrases.append(mot)
+        else: phrases[-1] = (phrases[-1] + ' ' + mot).strip()
+    return [l for ph in phrases for l in couper(ph)]
+ST = []          # (première image, dernière image exclue, ligne)
+for k, p in enumerate(PHR if STYLE != 'aucun' else []):
+    if not p.get('texte'): continue
+    a = int(p['debut'] * FPS); b = int(PHR[k + 1]['debut'] * FPS) if k + 1 < len(PHR) else min(N, int(len(y0) / sr * FPS) + 8)
+    ls = lignes(p['texte']); poids = np.cumsum([0] + [len(l) for l in ls]) / sum(len(l) for l in ls)
+    avance = (parle[a:b] - parle[a]) / max(1e-9, parle[b - 1] - parle[a])
+    bornes = [a + int(np.searchsorted(avance, v)) for v in poids[:-1]] + [b]
+    ST += [(bornes[j], bornes[j + 1], l) for j, l in enumerate(ls)]
+if STYLE != 'aucun' and not ST: print('attention : aucun « texte » dans les phrases, donc pas de sous-titres')
+def sous_titre(img, i):
+    for a, b, l in ST:
+        if a <= i < b: break
+    else: return img
+    d = ImageDraw.Draw(img); larg = FST.getlength(l); x = (W - larg) / 2
+    d.rounded_rectangle((x - 30, Y_ST - 48, x + larg + 30, Y_ST + 48), 22, fill=(8, 8, 8))
+    # la lecture finit un peu avant le changement de ligne, pour voir la dernière lettre
+    fait = (parle[i] - parle[a]) / max(1e-9, parle[b - 1] - parle[a]); pos = min(len(l) - 1e-3, fait * 1.08 * len(l))
+    if STYLE == 'couleur':
+        n = int(pos) + 1
+        d.text((x, Y_ST), l, font=FST, fill=(255, 255, 255), anchor='lm')
+        d.text((x, Y_ST), l[:n], font=FST, fill=TEINTE if TEINTE != (255, 255, 255) else TEINTES['jaune'], anchor='lm')
+    else:
+        d.text((x, Y_ST), l, font=FST, fill=(255, 255, 255), anchor='lm')
+        n = int(pos); u = doux((pos - n - .5) * 2)                    # glisse d'une lettre à la suivante
+        def case(j): j = min(j, len(l) - 1); g = x + FST.getlength(l[:j]); return g, g + max(16, FST.getlength(l[j]))
+        (g0, d0), (g1, d1) = case(n), case(n + 1)
+        d.rounded_rectangle((g0 + (g1 - g0) * u - 6, Y_ST - 38, d0 + (d1 - d0) * u + 6, Y_ST + 38), 10, outline=TEINTE, width=5)
+    return img
 def incruster(fond, i):
     t = i / FPS; p, cote = perso(i); arrivee = max(d_ for d_, c in COTE if t >= d_)
     change = [d_ for n, (d_, c) in enumerate(COTE) if n and c != COTE[n - 1][1] and t >= d_]
     gl = (1 - aller((t - (change[-1] if change else 0)) / .3)) * 220
     saut = 9 * np.sin(np.pi * min(1, (t - max(p_ for p_, _ in PLAN if p_ <= t)) / .22))
-    q = Image.fromarray(p); fond.paste(q, (OX[cote] - int(MARGE * S_), int(OY + 3 * np.sin(t * 2 * np.pi / 3.4) + gl - saut)), q); return fond
+    q = Image.fromarray(p); fond.paste(q, (OX[cote] - int(MARGE * S_), int(OY + 3 * np.sin(t * 2 * np.pi / 3.4) + gl - saut)), q); return sous_titre(fond, i)
 # ---------- fond : couleur, image ou vidéo (ramenée en 1080x1920 ; la dernière image reste si besoin)
 def fonds():
     if not VIDEO:

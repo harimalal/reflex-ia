@@ -12,4 +12,4 @@ Lire les fiches `expert-hook`, `reel-directeur-artistique`, `expert-script`, `ex
 Ne pas commiter, ne pas publier, ne pas toucher aux autres dossiers. Rapport : durée, texte minuté, défauts vus, coût réel, chemins.
 
 ## Présentateur (validé par Hari le 28/12/2026)
-Chaque nouvelle vidéo verticale porte le présentateur animé : suivre le skill `presentateur-reflexia`. Tout texte et sous-titre reste au-dessus de y = 1230 ; le présentateur est incrusté en dernier, sur la vidéo finie.
+Chaque nouvelle vidéo verticale porte le présentateur animé : suivre le skill `presentateur-reflexia`. Les titres restent au-dessus de y = 1230 et le fond se fait sans sous-titres ; le présentateur et les sous-titres (une ligne, fond noir, en bas devant lui) sont incrustés en dernier.
