@@ -1,0 +1,20 @@
+# Piliers et styles des reels (validés par Hari, 28/12/2026)
+
+**Niche : les entrepreneurs solo en ligne qui ne codent pas.** Tout reel entre dans un de ces piliers, sinon il ne se fait pas.
+
+| Pilier | Exemples |
+|---|---|
+| 1. Construire sans coder | un Excel devient une application, une idée devient un site |
+| 2. **Automatise une tâche** | relances, mails clients, comptes rendus de réunion |
+| 3. Fabriquer son contenu | carrousels, reels, miniatures, avec les coulisses |
+| 4. Choisir le bon outil | duels, vrais prix, classements tirés des articles |
+
+## Styles : large, jamais restrictif
+- Montrer tout ce que Claude Code sait produire : un style différent d'une vidéo à l'autre, sur un vrai sujet. L'utile avant l'artistique.
+- Trois familles demandées : illustration SVG, motion design, écran comme filmé au téléphone. S'y ajoutent fichier vivant, duel, coulisses.
+- **Reprendre aussi les styles des liens Instagram envoyés par Hari** (fiches dans `CONTENT/REELS_VEILLE/`, modèles `video-*`), ceux à venir, et en inventer d'autres. On reprend la mécanique, jamais le texte ni les images de l'auteur.
+- Le papier découpé est un style parmi d'autres, jamais celui par défaut.
+- **Une planche à valider avant de lancer quoi que ce soit** (voix, rendu).
+
+## Présentateur
+Il parle en bas de la vidéo, bouche calée sur la voix. Homme adulte de type malgache, peau noire, cheveux ras avec des vagues, lunettes rectangulaires sans monture, polo uni à coupe carrée avec « Millésime » cousu en italique (fil noir ou or). Couleur du polo différente à chaque vidéo. Parfois une casquette avec un badge uni au contour doré, « REFLEX IA » cousu en doré. Propositions : `CONTENT/PERSONNAGES/presentateur/` (choix de Hari en attente).
