@@ -19,3 +19,12 @@ Dans chaque dossier vidéo : `index.html` (galerie à regarder), `PLAYBOOK.md` (
 1. Modifier `_atelier/contenu/<dossier>.py` (jamais les fichiers générés).
 2. Nouvelle planche : l'ajouter dans `_atelier/images.py`, ou poser un `.webp` dans `_atelier/img/`.
 3. `python3 PLAYBOOK/_atelier/generer.py`
+
+## En ligne (pages privées)
+- Styles et formats : https://claude.ai/artifact/VNfgpRpd4DchpPjBgbnnGL
+- Créer une planche : https://claude.ai/artifact/NrX5V6vC3kNYr4LhF2M6xp
+- Skills vidéo : https://claude.ai/artifact/5T7nVQEdA8p2stQeyjxhdX
+- Légendes, couvertures, sous-titres : https://claude.ai/artifact/9rnHRQ7BXqcQSZWWEiHoHk
+- Images et présentateur : https://claude.ai/artifact/1rCdbFxybquZ8xDPAHPcyH
+
+Version en ligne : `VIDEOS=<dossier des vidéos 360 px> python3 PLAYBOOK/_atelier/generer.py <dossier de sortie>`.
