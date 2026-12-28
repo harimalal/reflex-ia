@@ -183,8 +183,10 @@ def couper(phrase):
     """une phrase trop longue est coupée à la virgule la plus proche du milieu, sinon entre deux mots"""
     if FST.getlength(phrase) <= LARGE: return [phrase]
     mots = phrase.split(); assert len(mots) > 1, f'mot trop long pour une ligne : {phrase}'
-    def ecart(k): return abs(len(' '.join(mots[:k])) - len(phrase) / 2) - (8 if mots[k - 1][-1] in ',;:' else 0)
-    k = min(range(1, len(mots)), key=ecart)
+    milieu_ = lambda k: abs(len(' '.join(mots[:k])) - len(phrase) / 2)
+    virgules = [k for k in range(1, len(mots)) if mots[k - 1][-1] in ',;:'
+                and max(FST.getlength(' '.join(mots[:k])), FST.getlength(' '.join(mots[k:]))) <= LARGE]
+    k = min(virgules or range(1, len(mots)), key=milieu_)
     return couper(' '.join(mots[:k])) + couper(' '.join(mots[k:]))
 def lignes(texte):
     phrases = ['']
