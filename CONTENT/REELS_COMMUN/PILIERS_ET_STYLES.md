@@ -17,4 +17,4 @@
 - **Une planche à valider avant de lancer quoi que ce soit** (voix, rendu).
 
 ## Présentateur
-Il parle en bas de la vidéo, bouche calée sur la voix. Homme adulte de type malgache, peau noire, cheveux ras avec des vagues, lunettes rectangulaires sans monture, polo uni à coupe carrée avec « Millésime » cousu en italique (fil noir ou or). Couleur du polo différente à chaque vidéo. Parfois une casquette avec un badge uni au contour doré, « REFLEX IA » cousu en doré. Propositions : `CONTENT/PERSONNAGES/presentateur/` (choix de Hari en attente).
+Il parle en bas de la vidéo, bouche calée sur la voix. **Dernière demande (28/12/2026) :** homme adulte de type malgache, peau noire, esprit bidouilleur sans cliché (ni capuche ni code vert), cheveux lisses, côtés courts, barbe de 5 jours tracée, lunettes rectangulaires sans monture, polo uni à coupe carrée avec logo « REFLEX IA », couleur différente à chaque vidéo, pas de casquette. Propositions : `CONTENT/PERSONNAGES/presentateur/planche-v3.png` (choix de Hari en attente).
