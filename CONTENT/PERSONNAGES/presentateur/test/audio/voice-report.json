@@ -1,0 +1,29 @@
+[
+ {
+  "id": "a",
+  "scene": "a",
+  "attendu": "Tu veux gagner du temps ? Regarde en haut, je te montre.",
+  "entendu": "Si tu veux gagner du temps, regarde en haut, je te montre.",
+  "similarite": 0.97,
+  "parole_s": 2.02,
+  "ok_texte": true
+ },
+ {
+  "id": "b",
+  "scene": "b",
+  "attendu": "Une tâche, une phrase à Claude, et c'est fait.",
+  "entendu": "Une tâche, une phrase à Claude, et c'est fait.",
+  "similarite": 1.0,
+  "parole_s": 2.22,
+  "ok_texte": true
+ },
+ {
+  "id": "c",
+  "scene": "c",
+  "attendu": "Allez, à toi de jouer !",
+  "entendu": "[Audio Transcription / Transcription de l'audio]",
+  "similarite": 0.31,
+  "parole_s": 0.62,
+  "ok_texte": false
+ }
+]
