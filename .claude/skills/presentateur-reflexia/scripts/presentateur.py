@@ -175,8 +175,8 @@ def perso(i):
     if cote == 'd': rgba = rgba[:, ::-1]
     return cv2.resize(rgba, (int((IW + 2 * MARGE) * S_), int(IH * S_)), interpolation=cv2.INTER_AREA), cote
 # ---------- sous-titres : UNE ligne, fond noir, devant le présentateur ; ils suivent la voix lettre par lettre
-STYLE = JOB.get('sous_titres', 'couleur'); assert STYLE in ('couleur', 'curseur', 'aucun'), 'sous_titres : couleur, curseur ou aucun'
-TEINTES = {'jaune': (255, 212, 0), 'blanc': (255, 255, 255)}; TEINTE = TEINTES[JOB.get('teinte', 'jaune')]
+STYLE = JOB.get('sous_titres', 'couleur'); assert STYLE in ('couleur', 'aucun'), 'sous_titres : couleur ou aucun (le curseur encadré a été refusé)'
+JAUNE = (255, 212, 0)
 FST = ImageFont.truetype(os.path.join(ASSETS, 'police', 'work-sans-700.ttf'), 54); Y_ST = 1660; LARGE = 940
 parle = np.cumsum(np.repeat([1.0 if r >= ref * .14 else .05 for r in rms], pas)[:N])   # les silences n'avancent presque pas
 def couper(phrase):
@@ -211,16 +211,8 @@ def sous_titre(img, i):
     d.rounded_rectangle((x - 30, Y_ST - 48, x + larg + 30, Y_ST + 48), 22, fill=(8, 8, 8))
     # la lecture finit un peu avant le changement de ligne, pour voir la dernière lettre
     fait = (parle[i] - parle[a]) / max(1e-9, parle[b - 1] - parle[a]); pos = min(len(l) - 1e-3, fait * 1.08 * len(l))
-    if STYLE == 'couleur':
-        n = int(pos) + 1
-        d.text((x, Y_ST), l, font=FST, fill=(255, 255, 255), anchor='lm')
-        d.text((x, Y_ST), l[:n], font=FST, fill=TEINTE if TEINTE != (255, 255, 255) else TEINTES['jaune'], anchor='lm')
-    else:
-        d.text((x, Y_ST), l, font=FST, fill=(255, 255, 255), anchor='lm')
-        n = int(pos); u = doux((pos - n - .5) * 2)                    # glisse d'une lettre à la suivante
-        def case(j): j = min(j, len(l) - 1); g = x + FST.getlength(l[:j]); return g, g + max(16, FST.getlength(l[j]))
-        (g0, d0), (g1, d1) = case(n), case(n + 1)
-        d.rounded_rectangle((g0 + (g1 - g0) * u - 6, Y_ST - 38, d0 + (d1 - d0) * u + 6, Y_ST + 38), 10, outline=TEINTE, width=5)
+    d.text((x, Y_ST), l, font=FST, fill=(255, 255, 255), anchor='lm')
+    d.text((x, Y_ST), l[:int(pos) + 1], font=FST, fill=JAUNE, anchor='lm')
     return img
 def incruster(fond, i):
     t = i / FPS; p, cote = perso(i); arrivee = max(d_ for d_, c in COTE if t >= d_)

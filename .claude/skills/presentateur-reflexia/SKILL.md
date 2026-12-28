@@ -16,8 +16,8 @@ Personnage dessiné, bouche calée sur la voix, gestes, clignements, tantôt à 
 ## Sous-titres (règle de Hari, 28/12/2026)
 - En bas, **devant le présentateur** (y = 1660). Ne jamais les déplacer ailleurs.
 - **Une ligne, jamais deux** : le moteur découpe le texte.
-- **Toujours sur fond noir**, avec l'un des deux effets, lettre par lettre :
-  `"sous_titres": "couleur"` (les lettres changent de couleur) ou `"curseur"` (cadre qui glisse, `"teinte": "jaune"` ou `"blanc"`).
+- **Toujours sur fond noir, les lettres passent du blanc au jaune une par une** (`"sous_titres": "couleur"`, par défaut).
+  Choisi par Hari le 28/12/2026 ; le cadre qui glisse sur les lettres est **refusé**, ne pas le reproposer.
 - Le texte de chaque phrase va dans `phrases[].texte`, exactement comme il est dit.
 
 ## Utiliser
