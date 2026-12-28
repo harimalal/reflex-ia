@@ -44,7 +44,7 @@ poses={k:detoure(f'{k[0]}_{k[1]}') for k in CLES}
 def piece(f,m):
     im=cv2.resize(cv2.imread(f),(BW,BH),interpolation=cv2.INTER_AREA);a=cv2.resize(m,(BW,BH))[...,None]
     g=(cv2.cvtColor(im,cv2.COLOR_BGR2RGB),a);return {'g':g,'d':(g[0][:,::-1],a[:,::-1])}
-bouches={b:piece(f'test/v/{b}.png',bouche) for b in ('ferme','petit','grand','rond')};clos=piece('test/p/yeux.png',yeux)
+bouches={b:piece(f'test/v05/{b}.png',bouche) for b in ('ferme','petit','grand','rond')};clos=piece('test/p/yeux.png',yeux)
 def coller(img,pc):
     im,a=pc;out=img.copy();out[...,:3]=(im*a+img[...,:3]*(1-a)).astype(np.uint8);return out
 # 3. voix
@@ -61,7 +61,7 @@ ref=np.percentile([r for r in rms if r>300],70);seuil=np.percentile([c for r,c i
 formes=['ferme' if r<ref*.12 else 'grand' if r>ref*.95 else 'rond' if c<=seuil and r>ref*.35 else 'petit' for r,c in zip(rms,cen)]
 brut=np.clip(np.interp(np.arange(N),np.arange(len(rms))*pas,rms)/ref,0,1.4);voix=np.convolve(brut,np.hanning(11)/np.hanning(11).sum(),'same')
 # 4. animation
-CLIGNE=[int(t*FPS) for t in (.85,2.75,3.9,5.55)]
+CLIGNE=[int(t*FPS) for t in (1.6,6.8)]
 PLAN=plan(t1,t2)
 def aller(u):u=min(1,max(0,u));c=1.7;return 1+(c+1)*(u-1)**3+c*(u-1)**2
 yy,xx=np.mgrid[0:BH,0:BW].astype(np.float32)
