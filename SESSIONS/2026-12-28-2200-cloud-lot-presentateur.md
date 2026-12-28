@@ -33,3 +33,9 @@
 - Images clés cinématiques avec titre posé dessus (verre, réseau, prisme, stade, vue éclatée, enquête) : refusées. Hors du dépôt.
 - Niveau attendu : les films en papier découpé et en matière modelée, **leur processus et pas leur style** (monde entier inventé, une matière, objets qui jouent, intrigue, un plan par phrase, planche, critique).
 - Toujours valables : textes, six voix, corrections du présentateur, règle du carré central pour les couvertures.
+
+## Suite : un rendu par vidéo
+- Maquette en bois (n°60) et objets sur table (n°65) construits puis écartés : trop loin du business et de la tech, et mélange avec des écrans refusé.
+- Règle notée dans `PILIERS_ET_STYLES.md` : outil = 100 % écrans filmés ; histoire = 100 % illustration moderne.
+- n°60 refait 100 % écrans filmés (vraies captures du test), contrôle PASSE, envoyé à Hari. Moteur d'écran : `outils/plateau.js`.
+- n°65 : trois styles illustrés envoyés au choix (`couvertures/styles-illustres-65.jpg`). Arrêt en attente du choix.
