@@ -13,3 +13,5 @@
 - Demande : moderne, rédactionnel, imagé, IA. Un style différent par vidéo ; la couverture peut garder un seul format.
 - Quatre directions proposées : `couvertures/essais/PLANCHE_4_DIRECTIONS.jpg` (interface, photo studio, magazine, verre lumineux). En attente de son choix.
 - Films 60 à 65 : rendus arrêtés, à refaire après validation d'une planche.
+- Choix de Hari : direction 1 (interface) **avec l'avatar**, variantes selon le sujet, la thématique et la couleur de fond. Six couvertures faites : `couvertures/couvertures.html` + `couvertures.cjs`, avatars détourés par `couvertures/avatars.py` (pose, côté, polo, bouche, humeur). Planche : `couvertures/PLANCHE_COUVERTURES.jpg`.
+- Suite : planche des six vidéos (un style différent chacune), à valider avant tout rendu.

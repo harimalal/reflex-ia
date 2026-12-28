@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+__dirname+'/couvertures.html');await p.evaluate(()=>document.fonts.ready);
+for(const n of [60,61,62,63,64,65]){const h=await p.locator(`#c${n} h1`).boundingBox();if(h.x+h.width>1050)console.log(n,'titre trop large',h.width);await p.locator('#c'+n).screenshot({path:`${__dirname}/couverture-${n}.png`})}await b.close()})()
