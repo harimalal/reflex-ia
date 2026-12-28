@@ -38,3 +38,18 @@ export const ECRAN=`<style>.dalle{position:absolute;inset:0;background:#fff;disp
 export const page=(imgs,titre)=>`<div class="nav"><div class="b"><i style="left:36px;background:#ff5f57"></i><i style="left:78px;background:#febc2e"></i><i style="left:120px;background:#28c840"></i><span>${titre}</span></div>${imgs.map(i=>`<img src="ecran/${i}.png" data-i="${i}">`).join('')}<svg class="cur" viewBox="0 0 24 24"><path d="M4 2l15 12-7 .8L8.6 21z" fill="#111" stroke="#fff" stroke-width="1.6"/></svg></div>`;
 export const montre=(id,i)=>document.querySelectorAll(`#${id} [data-i]`).forEach(e=>e.style.display=e.dataset.i==i?'block':'none');
 export const souris=(id,x,y,clic=0)=>{$('#'+id+' .cur').style.transform=`translate(${x}px,${y}px) scale(${1-.16*clic})`};
+// Aides communes aux films d'écran : caméra par étapes [[instant, vue]], relais des scènes, écran de commentaire, surligneur
+export const vues=(id,t,K,d=.6)=>{let v={x:700,y:640,z:.86,ry:-13,rx:5,rz:1.4,...K[0][1]};for(const[a,b,e]of K.slice(1)){const k=io(seg(t,a,a+(e||d)));for(const c in b)v[c]=mix(v[c],b[c],k)}filme(id,v)};
+export const montrer=(id,k)=>{$('#'+id).style.display=k?'block':'none'};
+export const relais=(S,F)=>{const K=Object.keys(F),D=K.map((k,i)=>i?S[k]-.08:0);return t=>{let n=0;while(n<K.length-1&&t>=D[n+1])n++;K.forEach((k,i)=>$('#'+k).style.display=i==n?'block':'none');const l=document.querySelectorAll('#'+K[n]+' .dalle');if(l.length==1)l[0].style.display='block';F[K[n]](t)}};
+export const scene=(id,...h)=>`<section id="${id}">${h.join('')}</section>`;
+export const sur=(id,k,c='#ffe45c')=>{$('#'+id).style.background=`linear-gradient(${c},${c}) no-repeat 0 60%/${(100*cl(k)).toFixed(1)}% 82%`};
+export const apparait=(id,k,dy=60)=>{const e=$('#'+id);e.style.opacity=cl(k*1.6);e.style.transform=`translateY(${(1-out(cl(k)))*dy}px)`};
+const CUR='<svg class="cur" viewBox="0 0 24 24"><path d="M4 2l15 12-7 .8L8.6 21z" fill="#111" stroke="#fff" stroke-width="1.6"/></svg>';
+export const curseur=CUR;
+export const commentaire=id=>`<div class="cm"><h3>Commentaires</h3><div class="li" style="top:260px">Ajoute un commentaire pour recevoir le système</div><div class="in" id="${id}"></div><div class="pu">Publier</div>${CUR}</div>`;
+export const appel=(e,id,mot,t,a,v={})=>{ecrit(id,mot,seg(t,a+.15,a+.65));const m=glisse(t,a+.7,.5);souris(e,mix(900,1200,m),mix(900,570,m),seg(t,a+1.25,a+1.32)-seg(t,a+1.4,a+1.5));filme(e,{x:700,y:560,z:mix(.71,.75,glisse(t,a+.1,1.2)),ry:-12,...v})};
+export const barre=t=>`<div class="bar"><i style="left:36px;background:#ff5f57"></i><i style="left:78px;background:#febc2e"></i><i style="left:120px;background:#28c840"></i><span>${t}</span></div>`;
+export const COMMUN=ECRAN+`<style>.bar{position:absolute;left:0;right:0;top:0;height:112px;background:#eef1f5}.bar i{position:absolute;top:42px;width:26px;height:26px;border-radius:50%}.bar span{position:absolute;left:210px;right:60px;top:24px;height:64px;border-radius:32px;background:#fff;font:500 30px/64px Inter;text-align:center;color:#67645c}
+.fe{position:absolute;inset:0;background:#fff}.cm{position:absolute;inset:0;background:#fff}.cm h3{font:700 54px/150px Inter;text-align:center;border-bottom:2px solid #e6e6e6}.cm .li{position:absolute;left:80px;font:500 44px/1.3 Inter;color:#8a8a8a}.cm .in{position:absolute;left:60px;right:60px;top:480px;height:190px;border:4px solid #dbdbdb;border-radius:95px;font:800 112px/182px 'Inter Display';padding-left:70px;color:#D97757;letter-spacing:-.02em}.cm .pu{position:absolute;right:120px;top:530px;font:700 52px/90px Inter;color:#0095f6}
+.cm .in u{height:110px;width:6px;background:#D97757;display:inline-block;vertical-align:-14px}</style>`;

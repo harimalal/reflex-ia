@@ -40,3 +40,7 @@
 - n°60 refait 100 % écrans filmés (vraies captures du test), contrôle PASSE, envoyé à Hari. Moteur d'écran : `outils/plateau.js`.
 - n°65 : trois styles illustrés envoyés au choix (`couvertures/styles-illustres-65.jpg`). Arrêt en attente du choix.
 - Retour de Hari : styles illustrés refusés ; toutes les vidéos en écran filmé, clair et lumineux. n°60 éclairci et relancé.
+
+## Suite : n°61 à 65, cinq concepts d'écran filmé (en attente de validation de Hari)
+- 61 téléphone filmé, 62 toile géante, 63 duel en écran coupé, 64 page qui se monte, 65 photo qui devient une liste. Planches : `planches/61.jpg` à `65.jpg` (`python3 outils/planche.py <film> <jpg> <secondes…>`, avec présentateur et sous-titres).
+- Critique indépendante passée, corrections faites. Rendu : après accord seulement, `NP=4 bash outils/produire.sh <film>`.
