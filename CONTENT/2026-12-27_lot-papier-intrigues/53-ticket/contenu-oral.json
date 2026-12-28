@@ -1,0 +1,50 @@
+{
+ "voix": {
+  "a": "Tu paies des abonnements pour rien ?",
+  "b": "Regarde ton relevé : cent vingt-six lignes en un an. Qui relit ça ?",
+  "c": "Enlève ton nom et ton numéro de compte, donne-le à Claude, et demande ce que tu paies en double, et ce qui a augmenté.",
+  "d": "La pub, c'est le plus gros. Mais ça, tu le savais.",
+  "e": "Par contre, le même outil, tu le paies deux fois !",
+  "f": "Et cet essai gratuit, tu ne l'as jamais arrêté.",
+  "g": "Et le pire : ta newsletter est passée de douze à vingt-neuf euros par mois, et tu n'as rien vu !",
+  "h": "Au total, cinq cent cinquante-trois euros en un an !",
+  "i": "Avant de couper, vérifie : Claude voit ce que tu paies, pas ce que tu utilises.",
+  "j": "Commente TICKET, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.3,
+  "c": 6.15,
+  "d": 13.5,
+  "e": 16.55,
+  "f": 19.75,
+  "g": 23.1,
+  "h": 28.4,
+  "i": 31.4,
+  "j": 35.9
+ },
+ "sous": {
+  "a": "Tu paies des abonnements|*pour rien* ?",
+  "b": "Regarde ton relevé :/*126 lignes* en un an./*Qui relit ça ?*",
+  "c": "*Enlève* ton nom|et ton numéro de compte,/donne-le *à Claude*,/et demande ce que|tu paies *en double*,/et ce qui a *augmenté*.",
+  "d": "*La pub*, c’est le plus gros./Mais ça, *tu le savais*.",
+  "e": "Par contre, *le même outil*,/tu le paies *deux fois* !",
+  "f": "Et cet *essai gratuit*,/tu ne l’as|*jamais arrêté*.",
+  "g": "Et *le pire* :/ta newsletter est passée/de *12* à *29 €* par mois,/et tu n’as *rien vu* !",
+  "h": "Au total, *553 €*|en un an !",
+  "i": "Avant de couper, *vérifie* :/Claude voit|ce que tu *paies*,/pas ce que tu *utilises*.",
+  "j": "Commente *TICKET*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation",
+  "c": "solution, boucle ouverte",
+  "d": "fausse piste",
+  "e": "retournement 1",
+  "f": "ça monte",
+  "g": "retournement 2",
+  "h": "réponse",
+  "i": "piège",
+  "j": "appel"
+ }
+}

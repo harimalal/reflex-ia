@@ -1,0 +1,46 @@
+{
+ "voix": {
+  "a": "Tu réponds toujours à la même question ?",
+  "b": "Tu vends des affiches en ligne, et tu reçois soixante messages.",
+  "c": "Donne-les à Claude. Demande-lui de les regrouper, de les compter, et de te dire la seule chose à changer.",
+  "d": "Douze demandent quel cadre choisir, dix veulent corriger leur commande.",
+  "e": "Mais le plus gros groupe, vingt-trois personnes, demande la même chose : elle est où, ma commande ?",
+  "f": "Et ça vient de toi : ton mail de confirmation ne donne aucune date !",
+  "g": "Donc tu ajoutes la date de livraison, et le jour où le colis part.",
+  "h": "Attention, promets une date que tu tiens, sinon ils reviennent tous !",
+  "i": "Commente FILE, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.35,
+  "c": 5.95,
+  "d": 12.3,
+  "e": 16.35,
+  "f": 22.3,
+  "g": 27.1,
+  "h": 31.75,
+  "i": 35.6
+ },
+ "sous": {
+  "a": "Tu réponds toujours|à *la même question* ?",
+  "b": "Tu vends *des affiches*|en ligne,/et tu reçois|*60 messages*.",
+  "c": "Donne-les *à Claude*./Demande-lui de *les regrouper*,|de *les compter*,/et de te dire|*la seule chose à changer*.",
+  "d": "*12* demandent|quel *cadre* choisir,/*10* veulent *corriger*|leur commande.",
+  "e": "Mais *le plus gros groupe*,|*23 personnes*,/demande la même chose :/« Elle est où,|*ma commande* ? »",
+  "f": "Et ça vient *de toi* :/ton mail de confirmation/ne donne *aucune date* !",
+  "g": "Donc tu ajoutes|*la date de livraison*,/et *le jour*|où le colis part.",
+  "h": "*Attention*, promets|une date *que tu tiens*,/sinon ils reviennent *tous* !",
+  "i": "Commente *FILE*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation",
+  "c": "solution, boucle ouverte",
+  "d": "fausse piste",
+  "e": "retournement 1",
+  "f": "retournement 2, réponse",
+  "g": "geste",
+  "h": "piège",
+  "i": "appel"
+ }
+}

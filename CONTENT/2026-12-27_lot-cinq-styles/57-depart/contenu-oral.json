@@ -1,0 +1,50 @@
+{
+ "voix": {
+  "a": "Ta réunion est finie, mais qui fait quoi ?",
+  "b": "Vingt-six minutes, quatre personnes, et tout le monde dit : super, tout est calé !",
+  "c": "Donne tes notes à Claude, et demande-lui la liste : quoi faire, qui le fait, et pour quand. Et si personne ne s'en occupe, il écrit : sans conducteur.",
+  "d": "Pour six tâches, c'est clair : Marco fait les témoignages pour jeudi, Sami fait la vidéo pour mercredi.",
+  "e": "Mais trois tâches n'ont personne !",
+  "f": "Tester le paiement : tout le monde a dit oui, personne n'a dit moi !",
+  "g": "Prévenir les anciens élèves ? On devrait. Répondre aux questions ? On verra.",
+  "h": "Donc renvoie la liste, avec un prénom sur chaque ligne.",
+  "i": "Et vérifie les dates : le quinze, mais de quel mois ?",
+  "j": "Commente DÉPART, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.5,
+  "c": 7.15,
+  "d": 15.95,
+  "e": 22.35,
+  "f": 24.8,
+  "g": 28.55,
+  "h": 33.2,
+  "i": 36.4,
+  "j": 39.65
+ },
+ "sous": {
+  "a": "Ta réunion est finie,/mais *qui fait quoi* ?",
+  "b": "*26 minutes*, *4 personnes*,/et tout le monde dit :/« Super, *tout est calé* ! »",
+  "c": "Donne *tes notes* à Claude,/et demande-lui *la liste* :/*quoi* faire, *qui* le fait,|et *pour quand*./Et si *personne*|ne s’en occupe,/il écrit :|*SANS CONDUCTEUR*.",
+  "d": "Pour *6 tâches*, c’est clair :/Marco fait les témoignages|pour *jeudi*,/Sami fait la vidéo|pour *mercredi*.",
+  "e": "Mais *3 tâches*|n’ont *personne* !",
+  "f": "Tester *le paiement* :/tout le monde a dit *oui*,/personne n’a dit *moi* !",
+  "g": "Prévenir|les anciens élèves ?/« *On devrait.* »/Répondre aux questions ?/« *On verra.* »",
+  "h": "Donc renvoie *la liste*,/avec *un prénom*|sur chaque ligne.",
+  "i": "Et *vérifie les dates* :/le 15, mais|de *quel mois* ?",
+  "j": "Commente *DÉPART*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation",
+  "c": "solution, boucle ouverte",
+  "d": "ça va",
+  "e": "retournement 1",
+  "f": "retournement 2",
+  "g": "ça continue",
+  "h": "geste",
+  "i": "piège",
+  "j": "appel"
+ }
+}

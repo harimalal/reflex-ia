@@ -11,7 +11,16 @@ mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90
 .q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
 button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
 li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
-</style></head><body><main><h1>La question derrière tes messages</h1><p>Tes clients écrivent tous différemment. <mark>Ils demandent souvent la même chose.</mark></p><h2>La phrase</h2><p>Copie tes derniers messages reçus, enlève les noms, ajoute le mail que le client reçoit après l’achat, puis colle :</p><div class="q"><p>Voici [nombre] messages de clients. Regroupe-les par vraie question et compte. Puis dis-moi la seule chose à changer pour en recevoir le moins possible.</p><button type="button">Copier</button></div><h2>Le mail de confirmation à compléter</h2><div class="q"><p>Merci pour votre commande !
+</style></head><body><main><h1>La question derrière tes messages</h1><p>Tes clients écrivent tous différemment. <mark>Ils demandent souvent la même chose.</mark></p><h2>Le système à copier-coller</h2><p>Copie tout, remplace ce qui est entre crochets, envoie à Claude :</p><div class="q"><p>Voici [nombre] messages de clients. J’ai enlevé les noms.
+
+1. Regroupe-les par vraie question et compte. Le total doit faire [nombre].
+2. Classe les groupes, du plus gros au plus petit.
+3. Pour le plus gros, trouve d’où vient la question dans le mail que mes clients reçoivent après l’achat.
+4. Dis-moi la seule chose à changer pour en recevoir le moins possible.
+5. Réécris ce mail avec le changement. Laisse les dates vides, je les complète.
+
+Les messages : [colle-les]
+Mon mail après l’achat : [colle-le]</p><button type="button">Copier</button></div><h2>La version courte, celle du reel</h2><p>Copie tes derniers messages reçus, enlève les noms, ajoute le mail que le client reçoit après l’achat, puis colle :</p><div class="q"><p>Voici [nombre] messages de clients. Regroupe-les par vraie question et compte. Puis dis-moi la seule chose à changer pour en recevoir le moins possible.</p><button type="button">Copier</button></div><h2>Le mail de confirmation à compléter</h2><div class="q"><p>Merci pour votre commande !
 
 Livraison prévue : au plus tard le [date], par [transporteur].
 Votre colis part le [date]. Vous recevrez le lien de suivi ce jour-là. D’ici là, il est normal de ne rien recevoir.

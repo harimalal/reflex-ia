@@ -1,0 +1,54 @@
+{
+ "voix": {
+  "a": "Ta cliente était prête à acheter. Tu l'as raté !",
+  "b": "Vous parlez vingt et une minutes, et elle finit par : je vais y réfléchir.",
+  "c": "Donne le texte de l'appel à Claude, et demande-lui à quel moment elle voulait dire oui.",
+  "d": "Regarde, à onze minutes quarante-deux.",
+  "e": "Elle demande : le premier appel tombe quel jour ?",
+  "f": "C'était ça, son oui !",
+  "g": "Sauf que toi, tu pars dans tes explications.",
+  "h": "Tu lui parles de quarante-deux fiches, et même d'une remise !",
+  "i": "C'est perdu ? Non ! Claude t'écrit un message qui répond enfin à sa question.",
+  "j": "Tu ajoutes la bonne date, tu relis, et tu envoies.",
+  "k": "Commente OUI, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 3.0,
+  "c": 7.4,
+  "d": 12.35,
+  "e": 14.75,
+  "f": 17.85,
+  "g": 19.6,
+  "h": 22.1,
+  "i": 25.5,
+  "j": 30.2,
+  "k": 33.5
+ },
+ "sous": {
+  "a": "Ta cliente était|*prête à acheter*./*Tu l’as raté !*",
+  "b": "Vous parlez *21 minutes*,/et elle finit par :/« Je vais y *réfléchir*. »",
+  "c": "Donne *le texte de l’appel*|à Claude,/et demande-lui/*à quel moment*|elle voulait *dire oui*.",
+  "d": "Regarde,|à *11 minutes 42*.",
+  "e": "Elle demande :/le premier appel|tombe *quel jour* ?",
+  "f": "C’était ça, *son oui* !",
+  "g": "*Sauf que* toi, tu pars|dans *tes explications*.",
+  "h": "Tu lui parles|de *42 fiches*,/et même|d’*une remise* !",
+  "i": "C’est *perdu* ? *Non !*/Claude t’écrit un message/qui *répond enfin*|à sa question.",
+  "j": "Tu ajoutes *la bonne date*,/tu relis, et *tu envoies*.",
+  "k": "Commente *OUI*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation",
+  "c": "solution, boucle ouverte",
+  "d": "suspense",
+  "e": "indice",
+  "f": "réponse",
+  "g": "retournement 1",
+  "h": "ça empire",
+  "i": "relance + retournement 2",
+  "j": "geste",
+  "k": "appel"
+ }
+}

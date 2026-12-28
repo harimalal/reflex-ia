@@ -1,0 +1,54 @@
+{
+ "voix": {
+  "a": "Ton lancement est déjà en retard !",
+  "b": "On est le douze janvier, tu lances ta formation le deux mars. Large, non ?",
+  "c": "Donne ta liste de tâches à Claude, et demande-lui de partir de la fin, et de remonter jusqu'à aujourd'hui.",
+  "d": "Il compte les annonces, les mails, la page de vente, les testeurs, et le tournage.",
+  "e": "Et là, problème : ça dépasse aujourd'hui !",
+  "f": "Il fallait commencer le six janvier. C'est raté ?",
+  "g": "Non ! Pendant que tes testeurs regardent, toi, tu attends.",
+  "h": "Donc tu fais les mails à ce moment-là.",
+  "i": "Même date de lancement, et un jour d'avance !",
+  "j": "Vérifie juste si les durées sont bonnes.",
+  "k": "Commente REBOURS, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.35,
+  "c": 6.75,
+  "d": 12.8,
+  "e": 18.15,
+  "f": 20.8,
+  "g": 23.65,
+  "h": 27.05,
+  "i": 29.2,
+  "j": 31.95,
+  "k": 34.25
+ },
+ "sous": {
+  "a": "Ton lancement est|*déjà en retard* !",
+  "b": "On est le *12 janvier*,/tu lances ta formation|le *2 mars*./*Large, non ?*",
+  "c": "Donne *ta liste de tâches*|à Claude,/et demande-lui|de *partir de la fin*,/et de *remonter*|jusqu’à aujourd’hui.",
+  "d": "Il compte *les annonces*,|*les mails*,/*la page de vente*,/*les testeurs*,|et *le tournage*.",
+  "e": "Et là, *problème* :/ça *dépasse*|aujourd’hui !",
+  "f": "Il fallait commencer|le *6 janvier*./*C’est raté ?*",
+  "g": "*Non !* Pendant que|tes testeurs regardent,/toi, *tu attends*.",
+  "h": "Donc tu fais *les mails*|*à ce moment-là*.",
+  "i": "*Même date* de lancement,/et *un jour d’avance* !",
+  "j": "Vérifie juste|si *les durées* sont bonnes.",
+  "k": "Commente *REBOURS*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation",
+  "c": "solution",
+  "d": "suspense",
+  "e": "retournement 1",
+  "f": "relance, boucle ouverte",
+  "g": "retournement 2",
+  "h": "geste",
+  "i": "réponse",
+  "j": "piège",
+  "k": "appel"
+ }
+}

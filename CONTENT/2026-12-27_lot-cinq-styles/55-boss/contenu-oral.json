@@ -1,0 +1,54 @@
+{
+ "voix": {
+  "a": "Ton idée de business est-elle solide ?",
+  "b": "Tu vends un abonnement à dix-neuf euros : tu relis des posts en illimité. Tu vises deux cents abonnés.",
+  "c": "Avant de te lancer, demande à Claude d'attaquer ton idée trois fois, du plus faible au plus mortel.",
+  "d": "Un : une IA fait ça gratuitement. Tu tiens bon.",
+  "e": "Deux : tes abonnés s'en vont. Ça fait mal.",
+  "f": "Et trois : tu réussis. Où est le problème ?",
+  "g": "Deux cents abonnés, trois posts chacun : ça fait cent heures de travail par semaine ! Impossible.",
+  "h": "Alors change l'offre : quatre posts par mois, à soixante-dix-neuf euros, pour quarante-huit clients.",
+  "i": "Tu gagnes presque pareil, en moins de huit heures par semaine !",
+  "j": "Mais avant tout ça, trouve cinq vrais clients.",
+  "k": "Commente BOSS, je t'envoie le système à copier-coller."
+ },
+ "debuts": {
+  "a": 0.05,
+  "b": 2.45,
+  "c": 7.95,
+  "d": 13.65,
+  "e": 16.95,
+  "f": 20.0,
+  "g": 22.65,
+  "h": 28.45,
+  "i": 33.4,
+  "j": 36.5,
+  "k": 39.4
+ },
+ "sous": {
+  "a": "Ton idée de business|est-elle *solide* ?",
+  "b": "Tu vends un abonnement|à *19 €* :/tu relis des posts|en *illimité*./Tu vises *200 abonnés*.",
+  "c": "Avant de te lancer,/demande à Claude|d’*attaquer ton idée*/*trois fois*, du plus faible|au *plus mortel*.",
+  "d": "*Un* : une IA fait ça|*gratuitement*./Tu *tiens bon*.",
+  "e": "*Deux* : tes abonnés|*s’en vont*./Ça *fait mal*.",
+  "f": "Et *trois* : *tu réussis*./Où est *le problème* ?",
+  "g": "*200 abonnés*,|*3 posts* chacun :/ça fait *100 heures*|de travail par semaine !/*Impossible.*",
+  "h": "Alors *change l’offre* :/*4 posts* par mois,|à *79 €*,/pour *48 clients*.",
+  "i": "Tu gagnes *presque pareil*,/en *moins de 8 heures*|par semaine !",
+  "j": "Mais avant tout ça,/trouve *5 vrais clients*.",
+  "k": "Commente *BOSS*,/je t’envoie *le système*|*à copier-coller*."
+ },
+ "role": {
+  "a": "accroche",
+  "b": "situation",
+  "c": "solution, boucle ouverte",
+  "d": "coup 1",
+  "e": "coup 2",
+  "f": "relance",
+  "g": "retournement",
+  "h": "geste",
+  "i": "réponse",
+  "j": "piège",
+  "k": "appel"
+ }
+}

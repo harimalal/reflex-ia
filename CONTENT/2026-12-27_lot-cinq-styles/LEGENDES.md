@@ -3,7 +3,7 @@ Ton idée résiste à combien de coups ?
 
 Demande à Claude de jouer le boss final de ton idée. Ici, les deux premiers coups font mal. Le troisième tue : l'idée marche, et 200 abonnés demandent 100 heures de relecture par semaine.
 
-Commente BOSS, je t'envoie la phrase.
+Commente BOSS, je t'envoie le système à copier-coller.
 
 Idée inventée, vrai test. Changer les règles sur le papier ne suffit pas : trouve d'abord cinq vrais clients.
 
@@ -19,7 +19,7 @@ Tu réponds encore à la même question ?
 
 60 messages, 60 phrases différentes. Une fois regroupés par Claude, 23 demandent la même chose : elle est où, ma commande ? Le mail de confirmation disait « à très vite ». Sans date.
 
-Commente FILE, je t'envoie la phrase.
+Commente FILE, je t'envoie le système à copier-coller.
 
 Boutique et messages inventés, vrai test. Enlève les noms avant de coller, et ne promets qu'une date que tu tiens.
 
@@ -35,7 +35,7 @@ Réunion finie. Qui fait quoi ?
 
 « Super réunion, tout est calé ! » Claude relit les notes : neuf actions, dont trois sans personne pour s'en occuper. Pour le test du paiement, tout le monde a dit oui. Personne n'a dit moi.
 
-Commente DÉPART, je t'envoie la phrase.
+Commente DÉPART, je t'envoie le système à copier-coller.
 
 Réunion inventée, vrai test. Préviens l'équipe avant d'enregistrer, et relis les dates.
 

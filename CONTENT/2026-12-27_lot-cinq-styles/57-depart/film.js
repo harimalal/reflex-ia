@@ -17,7 +17,7 @@ async function prepare(S,T){
   const gr=document.createElement('canvas');gr.width=gr.height=300;const gx=gr.getContext('2d'),gi=gx.createImageData(300,300),ra=alea(5);for(let i=0;i<90000;i++){const v=150+ra()*105;gi.data.set([v,v,v*.97,255],i*4)}gx.putImageData(gi,0,0);document.getElementById('grain').style.backgroundImage=`url(${gr.toDataURL()})`;
   // instants des mots (mesurés dans la voix), relatifs au début de chaque phrase
   const W={hook:[0,.98],reu:[0,2.75],phrase:[0,1.26,2.57,4.62,6.1],six:[0,2.24,4.6],trois:[0,.9],paie:[0,1,2.24],autres:[0,1.32,2.57,3.8],geste:[0,1.47],verifie:[0,1.33],fin:[0,.92]};
-  {let j=0;for(const k in W)for(const o of W[k]){if(T.SUB[j]){if(j)T.SUB[j][0]=S[k]+o-.05;if(j)T.SUB[j-1][1]=Math.min(T.SUB[j-1][1]>T.SUB[j][0]?T.SUB[j][0]:Math.max(T.SUB[j-1][1],Math.min(T.SUB[j][0],S[k]>T.SUB[j-1][1]?T.SUB[j-1][1]:T.SUB[j][0])),T.SUB[j][0])}j++}T.SUB.at(-1)[1]=S.fin_f+.45}
+  if(!T.oral){let j=0;for(const k in W)for(const o of W[k]){if(T.SUB[j]){if(j)T.SUB[j][0]=S[k]+o-.05;if(j)T.SUB[j-1][1]=Math.min(T.SUB[j-1][1]>T.SUB[j][0]?T.SUB[j][0]:Math.max(T.SUB[j-1][1],Math.min(T.SUB[j][0],S[k]>T.SUB[j-1][1]?T.SUB[j-1][1]:T.SUB[j][0])),T.SUB[j][0])}j++}T.SUB.at(-1)[1]=S.fin_f+.45}
   const w=(k,o)=>S[k]+o;
   const V={ines:valise('Inès',2.0,2.5,.85,C.brique),marco:valise('Marco',2.25,2.0,.9,C.mout),lou:valise('Lou',1.75,1.75,.95,'#2f8f72'),sami:valise('Sami',2.1,2.25,.85,'#7b4526')};const noms=['ines','marco','lou','sami'],XV=[-3.42,-1.12,1.05,3.25];
   const pan=x=>cl(x/5,-.8,.8);

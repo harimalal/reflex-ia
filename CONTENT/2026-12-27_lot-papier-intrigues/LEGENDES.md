@@ -35,7 +35,7 @@ Elle a dit oui. Tu l'as raté.
 
 Donne la transcription de ton appel à Claude et demande à quel moment la personne était prête. Ici, c'était à 11 min 42. La réponse ? Un module, 42 fiches, et une remise que personne n'avait demandée.
 
-Commente OUI, je t'envoie la phrase.
+Commente OUI, je t'envoie le système à copier-coller.
 
 Appel inventé, vrai test. Demande l'accord de la personne avant d'enregistrer, et enlève son nom.
 
@@ -51,7 +51,7 @@ Tu paies encore ça ?
 
 Un an de dépenses, 126 lignes, une question à Claude. Un outil prélevé deux fois, un essai jamais arrêté, une newsletter passée de 12 à 29 €. Total : 553 € de fuites.
 
-Commente TICKET, je t'envoie la phrase.
+Commente TICKET, je t'envoie le système à copier-coller.
 
 Dépenses inventées, vrai test. Enlève ton nom et ton numéro de compte. Et vérifie avant de couper : Claude voit ce que tu paies, pas ce que tu utilises.
 
@@ -67,7 +67,7 @@ Ton lancement est déjà en retard.
 
 Sept semaines, ça paraît large. Donne ta liste à Claude et demande-lui de partir de la fin : il fallait commencer le 6 janvier. Puis il trouve un trou, y glisse deux tâches, et te rend un jour d'avance.
 
-Commente REBOURS, je t'envoie la phrase.
+Commente REBOURS, je t'envoie le système à copier-coller.
 
 Lancement inventé, vrai test. Les durées viennent de toi : relis-les, tout le plan repose dessus.
 

@@ -11,13 +11,27 @@ mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90
 .q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
 button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
 li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
-</style></head><body><main><h1>Ton lancement depuis la fin</h1><p>Un planning qui part d’aujourd’hui te rassure. <mark>Un planning qui part de la fin te dit la vérité.</mark></p><h2>Ta liste</h2><div class="q"><p>Date de sortie : [jour et heure]
+</style></head><body><main><h1>Ton lancement depuis la fin</h1><p>Un planning qui part d’aujourd’hui te rassure. <mark>Un planning qui part de la fin te dit la vérité.</mark></p><h2>Le système à copier-coller</h2><p>Copie tout, remplace ce qui est entre crochets, envoie à Claude :</p><div class="q"><p>Tu m’aides à savoir si je suis en retard sur mon lancement.
+
+1. Pars de la date de sortie et remonte, tâche par tâche, jusqu’à aujourd’hui.
+2. Quand fallait-il commencer ?
+3. Si c’est trop tard, trouve les jours où j’attends et propose ce que je peux y faire, sans rien supprimer.
+4. Donne-moi le nouveau planning, avec les dates et la marge qui reste.
+5. S’il manque une durée, demande-la-moi.
+
+Date de sortie : [jour et heure]
+Aujourd’hui : [date]
+Je travaille : [du lundi au vendredi], une tâche à la fois
+Mes tâches, dans l’ordre :
+- [tâche] : [nombre] jours
+- [tâche] : [nombre] jours
+- [tâche où j’attends quelqu’un] : [nombre] jours, j’attends</p><button type="button">Copier</button></div><h2>Ta liste</h2><div class="q"><p>Date de sortie : [jour et heure]
 Aujourd’hui : [date]
 Je travaille [seule ou à plusieurs], du [lundi] au [vendredi], une tâche à la fois.
 
 Ce qu’il reste à faire, dans l’ordre :
 - [tâche] : [nombre] jours
 - [tâche] : [nombre] jours
-- [tâche où j’attends quelqu’un] : [nombre] jours, j’attends</p><button type="button">Copier</button></div><h2>La phrase</h2><div class="q"><p>Pars de la date de sortie et remonte, tâche par tâche, jusqu’à aujourd’hui. Quand fallait-il commencer ? Si c’est trop tard, trouve les jours où j’attends et propose ce que je peux y faire, sans rien supprimer.</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Tes durées : si le tournage prend 14 jours et pas 12, le plan change.</li><li>Les jours fériés et tes jours off : dis-les.</li><li>Garde au moins un jour de marge.</li></ul><h3>Exemple du reel</h3><p>39 jours de travail pour 35 jours disponibles. En plaçant le paiement et les mails pendant que les testeurs regardent, il reste un jour de marge.</p></main><script>
+- [tâche où j’attends quelqu’un] : [nombre] jours, j’attends</p><button type="button">Copier</button></div><h2>La version courte, celle du reel</h2><div class="q"><p>Pars de la date de sortie et remonte, tâche par tâche, jusqu’à aujourd’hui. Quand fallait-il commencer ? Si c’est trop tard, trouve les jours où j’attends et propose ce que je peux y faire, sans rien supprimer.</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Tes durées : si le tournage prend 14 jours et pas 12, le plan change.</li><li>Les jours fériés et tes jours off : dis-les.</li><li>Garde au moins un jour de marge.</li></ul><h3>Exemple du reel</h3><p>39 jours de travail pour 35 jours disponibles. En plaçant le paiement et les mails pendant que les testeurs regardent, il reste un jour de marge.</p></main><script>
 document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
 </script>
