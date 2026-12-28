@@ -39,3 +39,4 @@
 - Règle notée dans `PILIERS_ET_STYLES.md` : outil = 100 % écrans filmés ; histoire = 100 % illustration moderne.
 - n°60 refait 100 % écrans filmés (vraies captures du test), contrôle PASSE, envoyé à Hari. Moteur d'écran : `outils/plateau.js`.
 - n°65 : trois styles illustrés envoyés au choix (`couvertures/styles-illustres-65.jpg`). Arrêt en attente du choix.
+- Retour de Hari : styles illustrés refusés ; toutes les vidéos en écran filmé, clair et lumineux. n°60 éclairci et relancé.

@@ -22,13 +22,9 @@ Il parle en bas de la vidéo, bouche calée sur la voix. **Modèle validé par H
 ## Sous-titres (validés par Hari, 28/12/2026)
 Une seule ligne, fond noir, en bas devant le présentateur ; les lettres passent du blanc au jaune une par une. Le cadre qui glisse sur les lettres est refusé. Posés par le skill `presentateur-reflexia`.
 
-## Un rendu par vidéo, jamais de mélange (Hari, 28/12/2026)
-| Sujet | Rendu | Du début à la fin |
-|---|---|---|
-| Tutoriel, démonstration, outil | **Écrans filmés** de trois quarts, comme à l'iPhone | vraies interfaces, vrais logos, vraies captures du test |
-| Histoire, idée, conseil | **Illustration moderne** | univers business, tech, IA, design |
-
-- Jamais d'écran d'interface dans une vidéo illustrée, jamais de décor créatif dans une vidéo d'écrans.
-- Un seul personnage : le présentateur. Pas de fond uni.
-- Refusé : jouet en bois, carnet et nappe, matières artisanales, tout ce qui s'éloigne du business et de la tech.
-- Un style illustré différent par vidéo ; textes de l'image en français, écrits par nous.
+## Le rendu des vidéos : écran filmé, clair et lumineux (Hari, 28/12/2026)
+- Du début à la fin : de vrais écrans filmés de trois quarts, comme à l'iPhone. Vraies interfaces, vrais logos, vraies captures du test.
+- **Clair et lumineux** : blancs francs, couleurs vives, pas de coins sombres, pas de voile gris ni crème.
+- Jamais de mélange entre écrans et décor créatif. Un seul personnage : le présentateur.
+- Refusé : maquette en bois, carnet et nappe, bureau en volume, illustration de magazine, affiche graphique.
+- Moteur : `CONTENT/2026-12-28_lot-presentateur/outils/plateau.js` (`ecran`, `filme`, `claude`, `page`) ; exemple : n°60.
