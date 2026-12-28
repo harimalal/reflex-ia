@@ -30,7 +30,7 @@ LOT=[(CFG['m'],CFG['c'],CFG['r'],racine+'.png')] if CFG else [(n,c,(.67,.685),f'
 for nom,c,(rx,ry),dst in LOT:
     svg=(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}"><defs>{motif(nom)}<mask id="p" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}"><image href="{uri(polo)}" width="{W}" height="{H}"/></mask></defs>'
          f'<image href="{uri(recolore(c))}" width="{W}" height="{H}"/><g mask="url(#p)"><rect width="{W}" height="{H}" fill="url(#m)" transform="scale(1)"/></g>'
-         f'<g transform="translate({W*rx:.0f},{H*ry:.0f}) scale({W/2688:.3f}) translate(-1800,-2420)">{g["blason"](1800,2420)}</g></svg>')
+         f'<g transform="translate({W*rx:.0f},{H*ry:.0f}) scale({W/2688*(CFG.get('k',1) if CFG else 1):.3f}) translate(-1800,-2420)">{g["blason"](1800,2420)}</g></svg>')
     f=tempfile.mktemp(suffix='.svg');open(f,'w').write(svg);pages.append([f,dst])
 js="""const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:%d,height:%d}});for(const [s,d] of %s){await p.goto('file://'+s);await p.screenshot({path:d})}await b.close()})()"""%(W,H,json.dumps(pages))
 subprocess.run(['node','-e',js],check=True);print(W,H,len(pages),'images')
