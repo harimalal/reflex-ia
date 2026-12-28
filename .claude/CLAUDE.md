@@ -30,6 +30,7 @@ Repo : https://github.com/harimalal/reflex-ia
 - `CONTENT/REELS_COMMUN/PILIERS_ET_STYLES.md` — **piliers, styles et présentateur des reels, validés par Hari : à lire avant tout reel**
 - `.claude/skills/script-ami/` — **texte parlé de toute vidéo** : comme à un ami, compréhensible les yeux fermés, structure de rétention, contrôle `controle-script.py`, dix scripts de référence (n°50 à 59)
 - `CONTENT_FACTORY/SKILL_VOIX_REFLEXIA.md` — voix de marque (le bâtisseur qui prouve), à charger pour tout contenu publié ; plan et analyse dans `CONTENT_FACTORY/`
+- `PLAYBOOK/README.md` — **playbooks vidéo (28/12/2026)** : styles et formats (toutes les vidéos et planches), créer une planche, skills, légendes/couvertures/sous-titres, images et présentateur ; à compléter après chaque lot dans `PLAYBOOK/_atelier/contenu/`, puis `python3 PLAYBOOK/_atelier/generer.py`
 - `PLAYBOOK/2026-11-seo-indexation-gsc/PLAYBOOK.md` — **procédure d'indexation Search Console à suivre** : audit du code avant de croire le rapport, 5 correctifs (slash final, filtres `#f=`, index de recherche stable, redirections sans chaîne, maillage ciblé), mesures avant/après, test sur la preview Cloudflare, pièges ; journal `SESSION_LOG.md` dans le même dossier
 
 ## Crons disponibles

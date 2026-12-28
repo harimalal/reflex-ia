@@ -1,0 +1,21 @@
+# Playbooks Reflex IA
+
+Un playbook = ce qu'on a fait, comment, ce qui a été refusé, et comment le refaire. Skill utilisé : `.claude/skills/playbook/`.
+
+| Playbook | Pour |
+|---|---|
+| `2026-12-styles-formats-reels/` | Toutes les vidéos et leurs planches, rangées par style ; quel format pour quel sujet |
+| `2026-12-creer-une-planche/` | Fabriquer une planche et la faire valider avant toute vidéo |
+| `2026-12-skills-video/` | Les skills et agents vidéo, leur ordre, comment en créer un |
+| `2026-12-legendes-couvertures-sous-titres/` | Légende, couverture, sous-titres, ressource promise |
+| `2026-12-images-et-personnage/` | Le présentateur et les images, avec les prompts exacts |
+| `2026-11-seo-indexation-gsc/` | Indexation Search Console |
+| `2026-09-titres-et-navigation/` | Titres et navigation du site |
+| `2026-08-seo-indexation/` | Première campagne d'indexation |
+
+Dans chaque dossier vidéo : `index.html` (galerie à regarder), `PLAYBOOK.md` (à lire), `SLIDES.html` (à raconter, flèches du clavier), `SESSION_LOG.md` (historique).
+
+## Mettre à jour un playbook vidéo
+1. Modifier `_atelier/contenu/<dossier>.py` (jamais les fichiers générés).
+2. Nouvelle planche : l'ajouter dans `_atelier/images.py`, ou poser un `.webp` dans `_atelier/img/`.
+3. `python3 PLAYBOOK/_atelier/generer.py`
