@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "a",
+   "sentences": [
+    {
+     "id": "a",
+     "voice": "Tu réponds toujours à la même question ?",
+     "cap": "Tu réponds toujours à la même question ?"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "sentences": [
+    {
+     "id": "b",
+     "voice": "Tu vends des affiches en ligne, et tu reçois soixante messages.",
+     "cap": "Tu vends des affiches en ligne, et tu reçois soixante messages."
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "sentences": [
+    {
+     "id": "c",
+     "voice": "Donne-les à Claude. Demande-lui de les regrouper, de les compter, et de te dire la seule chose à changer.",
+     "cap": "Donne-les à Claude. Demande-lui de les regrouper, de les compter, et de te dire la seule chose à changer."
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "sentences": [
+    {
+     "id": "d",
+     "voice": "Douze demandent quel cadre choisir, dix veulent corriger leur commande.",
+     "cap": "Douze demandent quel cadre choisir, dix veulent corriger leur commande."
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "sentences": [
+    {
+     "id": "e",
+     "voice": "Mais le plus gros groupe, vingt-trois personnes, demande la même chose : elle est où, ma commande ?",
+     "cap": "Mais le plus gros groupe, vingt-trois personnes, demande la même chose : elle est où, ma commande ?"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "sentences": [
+    {
+     "id": "f",
+     "voice": "Et ça vient de toi : ton mail de confirmation ne donne aucune date !",
+     "cap": "Et ça vient de toi : ton mail de confirmation ne donne aucune date !"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "sentences": [
+    {
+     "id": "g",
+     "voice": "Donc tu ajoutes la date de livraison, et le jour où le colis part.",
+     "cap": "Donc tu ajoutes la date de livraison, et le jour où le colis part."
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "sentences": [
+    {
+     "id": "h",
+     "voice": "Attention, promets une date que tu tiens, sinon ils reviennent tous !",
+     "cap": "Attention, promets une date que tu tiens, sinon ils reviennent tous !"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "sentences": [
+    {
+     "id": "i",
+     "voice": "Commente FILE, je t'envoie le système à copier-coller.",
+     "cap": "Commente FILE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

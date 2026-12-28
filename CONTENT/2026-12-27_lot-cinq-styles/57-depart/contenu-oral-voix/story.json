@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "a",
+   "sentences": [
+    {
+     "id": "a",
+     "voice": "Ta réunion est finie, mais qui fait quoi ?",
+     "cap": "Ta réunion est finie, mais qui fait quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "sentences": [
+    {
+     "id": "b",
+     "voice": "Vingt-six minutes, quatre personnes, et tout le monde dit : super, tout est calé !",
+     "cap": "Vingt-six minutes, quatre personnes, et tout le monde dit : super, tout est calé !"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "sentences": [
+    {
+     "id": "c",
+     "voice": "Donne tes notes à Claude, et demande-lui la liste : quoi faire, qui le fait, et pour quand. Et si personne ne s'en occupe, il écrit : sans conducteur.",
+     "cap": "Donne tes notes à Claude, et demande-lui la liste : quoi faire, qui le fait, et pour quand. Et si personne ne s'en occupe, il écrit : sans conducteur."
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "sentences": [
+    {
+     "id": "d",
+     "voice": "Pour six tâches, c'est clair : Marco fait les témoignages pour jeudi, Sami fait la vidéo pour mercredi.",
+     "cap": "Pour six tâches, c'est clair : Marco fait les témoignages pour jeudi, Sami fait la vidéo pour mercredi."
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "sentences": [
+    {
+     "id": "e",
+     "voice": "Mais trois tâches n'ont personne !",
+     "cap": "Mais trois tâches n'ont personne !"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "sentences": [
+    {
+     "id": "f",
+     "voice": "Tester le paiement : tout le monde a dit oui, personne n'a dit moi !",
+     "cap": "Tester le paiement : tout le monde a dit oui, personne n'a dit moi !"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "sentences": [
+    {
+     "id": "g",
+     "voice": "Prévenir les anciens élèves ? On devrait. Répondre aux questions ? On verra.",
+     "cap": "Prévenir les anciens élèves ? On devrait. Répondre aux questions ? On verra."
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "sentences": [
+    {
+     "id": "h",
+     "voice": "Donc renvoie la liste, avec un prénom sur chaque ligne.",
+     "cap": "Donc renvoie la liste, avec un prénom sur chaque ligne."
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "sentences": [
+    {
+     "id": "i",
+     "voice": "Et vérifie les dates : le quinze, mais de quel mois ?",
+     "cap": "Et vérifie les dates : le quinze, mais de quel mois ?"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "sentences": [
+    {
+     "id": "j",
+     "voice": "Commente DÉPART, je t'envoie le système à copier-coller.",
+     "cap": "Commente DÉPART, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

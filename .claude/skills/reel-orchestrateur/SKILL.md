@@ -21,7 +21,7 @@ Un lot = 3 reels **totalement différents** : autre source, autre format, autre 
 | 2 Choix | `reel-stratege` | 3 briefs (gisement, angle, format, promesse, preuve) |
 | 3 Hook | `expert-hook` | 10 hooks → 3 rivaux → 1 |
 | 4 Style | `reel-directeur-artistique` | un univers visuel jamais utilisé, règles et interdits |
-| 5 Texte | `expert-script` puis `expert-structure` | voix minutée, plans |
+| 5 Texte | `expert-script` (skill `script-ami`) puis `expert-structure` | voix minutée, plans |
 | 6 Réalisation | `reel-realisateur` | planche, **arrêt**, puis vidéo |
 | 7 Critique | `reel-critique` | verdict sur images, sans connaître les intentions |
 | 8 Légende | `reel-legende` | caption, premières lignes, mot-clé, ressource |

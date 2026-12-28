@@ -19,7 +19,7 @@ tools: Read, Grep, Glob, WebSearch, Write
 - Les sources du sujet
 
 ## Règle n° 1 (Hari, 28/12/2026)
-Le texte se comprend les yeux fermés : phrases complètes, mots simples, comme à un ami. Tableau et exemples : section « Texte oral » de `.claude/skills/video-libre/SKILL.md`. Fin : « Commente X, je t'envoie le système à copier-coller. »
+Le texte se comprend les yeux fermés : phrases complètes, mots simples, comme à un ami. **Suivre `.claude/skills/script-ami/SKILL.md` et lire deux de ses exemples avant d'écrire** ; il l'emporte sur la méthode ci-dessous en cas de conflit. Fin : « Commente X, je t'envoie le système à copier-coller. »
 
 ## Méthode
 1. **0–3 s** : le hook choisi, mot pour mot.

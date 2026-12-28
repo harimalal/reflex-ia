@@ -1,0 +1,121 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "a",
+   "sentences": [
+    {
+     "id": "a",
+     "voice": "Ton idée de business est-elle solide ?",
+     "cap": "Ton idée de business est-elle solide ?"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "sentences": [
+    {
+     "id": "b",
+     "voice": "Tu vends un abonnement à dix-neuf euros : tu relis des posts en illimité. Tu vises deux cents abonnés.",
+     "cap": "Tu vends un abonnement à dix-neuf euros : tu relis des posts en illimité. Tu vises deux cents abonnés."
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "sentences": [
+    {
+     "id": "c",
+     "voice": "Avant de te lancer, demande à Claude d'attaquer ton idée trois fois, du plus faible au plus mortel.",
+     "cap": "Avant de te lancer, demande à Claude d'attaquer ton idée trois fois, du plus faible au plus mortel."
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "sentences": [
+    {
+     "id": "d",
+     "voice": "Un : une IA fait ça gratuitement. Tu tiens bon.",
+     "cap": "Un : une IA fait ça gratuitement. Tu tiens bon."
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "sentences": [
+    {
+     "id": "e",
+     "voice": "Deux : tes abonnés s'en vont. Ça fait mal.",
+     "cap": "Deux : tes abonnés s'en vont. Ça fait mal."
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "sentences": [
+    {
+     "id": "f",
+     "voice": "Et trois : tu réussis. Où est le problème ?",
+     "cap": "Et trois : tu réussis. Où est le problème ?"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "sentences": [
+    {
+     "id": "g",
+     "voice": "Deux cents abonnés, trois posts chacun : ça fait cent heures de travail par semaine ! Impossible.",
+     "cap": "Deux cents abonnés, trois posts chacun : ça fait cent heures de travail par semaine ! Impossible."
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "sentences": [
+    {
+     "id": "h",
+     "voice": "Alors change l'offre : quatre posts par mois, à soixante-dix-neuf euros, pour quarante-huit clients.",
+     "cap": "Alors change l'offre : quatre posts par mois, à soixante-dix-neuf euros, pour quarante-huit clients."
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "sentences": [
+    {
+     "id": "i",
+     "voice": "Tu gagnes presque pareil, en moins de huit heures par semaine !",
+     "cap": "Tu gagnes presque pareil, en moins de huit heures par semaine !"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "sentences": [
+    {
+     "id": "j",
+     "voice": "Mais avant tout ça, trouve cinq vrais clients.",
+     "cap": "Mais avant tout ça, trouve cinq vrais clients."
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "sentences": [
+    {
+     "id": "k",
+     "voice": "Commente BOSS, je t'envoie le système à copier-coller.",
+     "cap": "Commente BOSS, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}
