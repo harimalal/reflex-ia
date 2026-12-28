@@ -5,6 +5,7 @@
   python3 presentateur.py travail.json dossier --images 1 3 5.5   images de contrôle
 Format de travail.json : voir SKILL.md. Aucun appel payant : tout est calculé ici."""
 import atexit, cv2, numpy as np, sys, os, subprocess, wave, json, random, tempfile
+sys.dont_write_bytecode = True
 from PIL import Image
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
 from dessin import dessiner, COULEURS
