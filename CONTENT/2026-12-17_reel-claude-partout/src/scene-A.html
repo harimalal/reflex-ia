@@ -192,7 +192,7 @@ const F=[
 // 12 onze skills
 {t:20.8,v:['Ici : onze skills, un seul dépôt.',2],h:()=>BLK(2,'Les skills')+`<div class="abs" style="left:60px;top:250px;font:900 300px/1 Inter;letter-spacing:-.06em;color:#7D66EC">11</div>`+
  `<div class="t s" style="top:330px;left:420px;width:600px">skills,<br><span class="mk v">un seul dépôt.</span></div>`+
- [...SKILLS,'turf-…'].slice(0,11).map((n,i)=>SKCARD(60+(i%3)*325,620+Math.floor(i/3)*190,n.replace('turf-…','+ 1 autre'),[-2,1,-1,2][i%4],false,300)).join('')},
+ [...SKILLS,'+ 1 autre'].slice(0,11).map((n,i)=>SKCARD(60+(i%3)*325,620+Math.floor(i/3)*190,n,[-2,1,-1,2][i%4],false,300)).join('')},
 // 13 bloc 3 agents en chaîne
 {t:23.8,v:['Trois : les agents.',3],h:()=>BLK(3,'Les agents')+T(`Des <span class="mk g">experts</span><br>que tu crées.`,270,'s')+
  AGENT(40,620,'expert-hook','10 accroches','✓ fait')+`<div class="flow" style="left:322px;top:790px;width:78px"></div>`+AGENT(400,700,'expert-script','le texte','✓ fait')+
