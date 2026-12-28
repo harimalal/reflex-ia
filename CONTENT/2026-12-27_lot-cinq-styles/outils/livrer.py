@@ -1,4 +1,5 @@
 # Copie vidéos et couvertures, met à jour INDEX et registre. python3 livrer.py 50 51
+# Un encodage du 57 dure ~2 min : lancer en arrière-plan, sans timeout, et vérifier la durée du fichier livré.
 import sys,os,json,shutil,subprocess
 D=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=os.path.dirname(D);I=C+'/REELS_INSTAGRAM/'
 L={55:('55-boss','« Ton idée tient 3 coups ? » : une idée d’abonnement affronte un boss en pixels','BOSS',None,'tester une idee avant de la lancer','trois coups puis revanche','jeu video en pixels','consoles 16 bits'),
