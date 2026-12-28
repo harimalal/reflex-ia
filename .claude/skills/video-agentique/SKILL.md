@@ -73,3 +73,6 @@ Décortiquer avant de produire. Si le moule existe, adapter. Sinon, créer le mo
 
 ## Coût constaté (26/12/2026)
 Rendu d'une vidéo de 8 à 17 s : moins de 30 s de calcul. Vidéo muette : 0. Vidéo parlée : 1 appel de voix + les transcriptions de contrôle.
+
+## Présentateur (validé par Hari le 28/12/2026)
+Chaque nouvelle vidéo verticale porte le présentateur animé : suivre le skill `presentateur-reflexia`. Tout texte et sous-titre reste au-dessus de y = 1230 ; le présentateur est incrusté en dernier, sur la vidéo finie.

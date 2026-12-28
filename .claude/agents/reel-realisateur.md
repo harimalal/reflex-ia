@@ -10,3 +10,6 @@ Lire les fiches `expert-hook`, `reel-directeur-artistique`, `expert-script`, `ex
 4. Voix, minutage recalé sur la vraie voix, son (un geste = un son), rendu sous `flock /tmp/render.lock` si le rendu prend tous les cœurs, `controle-reel.sh` = PASSE, planche de la vraie vidéo.
 5. Couverture : 3 options (`couv-planche.py`), la meilleure en première image (≤ 0,42 s). `LEGENDE.md`.
 Ne pas commiter, ne pas publier, ne pas toucher aux autres dossiers. Rapport : durée, texte minuté, défauts vus, coût réel, chemins.
+
+## Présentateur (validé par Hari le 28/12/2026)
+Chaque nouvelle vidéo verticale porte le présentateur animé : suivre le skill `presentateur-reflexia`. Tout texte et sous-titre reste au-dessus de y = 1230 ; le présentateur est incrusté en dernier, sur la vidéo finie.
