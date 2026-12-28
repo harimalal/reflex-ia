@@ -1,0 +1,77 @@
+<!doctype html><meta charset="utf-8"><title>Notes</title><link rel="stylesheet" href="/libre/dom.css">
+<style>
+@font-face{font-family:Cav;src:url(/moteur/fonts/caveat-latin-wght-normal.woff2);font-weight:400 700}
+body{background:#8a6a52}
+#bois{position:absolute;inset:-60px;background:repeating-linear-gradient(88deg,rgba(40,18,4,.14) 0 4px,transparent 4px 70px),repeating-linear-gradient(90deg,rgba(255,220,180,.05) 0 30px,transparent 30px 190px),linear-gradient(#94735a,#775742)}
+#cahier{position:absolute;left:44px;top:70px;width:992px;height:1960px;background:#fffdf6;box-shadow:0 30px 60px rgba(30,12,0,.45);transform-origin:50% 30%;border-radius:6px 20px 20px 6px}
+#cahier .r{position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 93px,#b9d2ea 93px 96px)}#cahier .g{position:absolute;left:112px;top:0;bottom:0;width:4px;background:#e58b85}
+#cahier .t{position:absolute;left:34px;width:36px;height:36px;border-radius:18px;background:#6b4d39;box-shadow:inset 0 5px 6px rgba(0,0,0,.4)}
+h1{font:700 142px/1 Cav;letter-spacing:-1px;color:#23356b;top:118px}h1 b{color:#c4522d}
+.ec{position:absolute;left:0;top:0;font:700 88px/1.05 Cav;color:#23356b;white-space:nowrap;transform-origin:0 50%;padding:0 14px 8px 4px}.ec mark{color:inherit;padding:0 14px;border-radius:14px 6px 16px 8px}
+#stylo{position:absolute;left:0;top:0;width:330px;height:330px;z-index:12;transform-origin:0 0}
+#photo{position:absolute;left:0;top:0;width:760px;height:760px;padding:22px;background:#fff;box-shadow:0 30px 60px rgba(30,12,0,.45)}#photo img{width:100%;display:block}
+#viseur{position:absolute;left:0;top:0;width:560px;height:800px;border:26px solid #1f2330;border-radius:70px;box-shadow:0 0 0 6px #4a4d57,0 40px 70px rgba(0,0,0,.4);overflow:hidden}#viseur i{position:absolute;left:50%;bottom:30px;margin-left:-55px;width:110px;height:110px;border-radius:60px;border:12px solid #fff;background:rgba(255,255,255,.45)}
+#flash{position:absolute;inset:0;background:#fff;z-index:15}
+.tr{fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style><body><div id="bois"></div><div id="cahier"><div class="r"></div><div class="g"></div><div class="t" style="top:240px"></div><div class="t" style="top:900px"></div><div class="t" style="top:1560px"></div></div><span class="ex" style="z-index:20;color:#fff;top:20px">exemple</span>
+<section id="hook"><h1 class="m" data-m="Ta réunion finie,|*qui fait quoi ?*"></h1></section>
+<section id="situation"><h1 class="m" data-m="Une page|*de gribouillis*"></h1></section>
+<section id="demande"><h1 class="m" data-m="Une photo,|*une phrase*"></h1></section>
+<section id="liste"><h1 class="m" data-m="Il lit|*ton écriture*"></h1></section>
+<section id="doute"><h1 class="m" data-m="Une ligne|*sans prénom*"></h1></section>
+<section id="facture"><h1 class="m" data-m="Personne|*ne l’a prise !*"></h1></section>
+<section id="enjeu"><h1 class="m" data-m="Mets un prénom|*tout de suite*"></h1></section>
+<section id="piege"><h1 class="m" data-m="Envoie-la|*le jour même*"></h1></section>
+<section id="fin"><h1 class="m" data-m="Commente|*NOTES*"></h1></section>
+<svg class="a" id="des" width="1080" height="1920" style="left:0;top:0;z-index:6"></svg>
+<div id="photo"><img src="/notes.png"></div><div id="viseur"><i></i></div><div id="ecs"></div><div id="flash"></div>
+<svg id="stylo" viewBox="0 0 330 330" style="filter:drop-shadow(18px 26px 12px rgba(40,18,4,.35))"><path d="M2 2l46 22 226 226-34 34L22 50z" fill="#1f2330"/><path d="M2 2l46 22-26 26z" fill="#d8b98a"/><path d="M2 2l18 9-9 10z" fill="#23356b"/><path d="M274 250l30 30c10 10 10 22 2 30s-20 8-30-2l-34-26z" fill="#D97757"/><path d="M52 42l200 200" stroke="#fff" stroke-width="6" opacity=".25"/></svg>
+<script type="module">
+import {film,son,suite,seg,io,out,pose,cl,mix} from '/libre/libre.js';
+import {$,$$,met,flot,vient,part,secoue,tape,scenes,quand} from '/libre/dom.js';
+let joue,Q,A={},K,EC,TR,H=[];
+// un tracé du dessin : se dessine de a à b
+const trait=(id,d,c,w)=>`<path class="tr" id="${id}" d="${d}" stroke="${c}" stroke-width="${w}" pathLength="1" stroke-dasharray="1.02" stroke-dashoffset="1.02"/>`;
+const bon=(x,c)=>`<g id="bo${x}"><circle cx="${x}" cy="620" r="62"/><path d="M${x} 682v190M${x} 740l-70 60M${x} 740l70 60M${x} 872l-52 130M${x} 872l52 130"/><path d="M${x-24} 640q24 22 48 0M${x-22} 606v6M${x+22} 606v6"/></g>`;
+film({async prepare(S,T){Q=quand(S,T);
+ $$('h1.m').forEach(h=>h.innerHTML=h.dataset.m.split('|').map(l=>`<span class="li" style="display:block"><span style="display:inline-block;padding:0 .1em">${l.replace(/\*(.+?)\*/g,'<b>$1</b>')}</span></span>`).join(''));
+ A.photo=Q('demande','en photo')+.45;A.dit=Q('demande','fais la liste')-.7;A.l=[Q('liste','Lina'),Q('liste','Hugo'),Q('liste','et toi')];A.q=Q('doute','Il reste');A.f=Q('facture','la facture')-.1;A.oui=Q('facture','Tout le monde');A.per=Q('facture','Mais personne');A.ar=Q('enjeu','te fait payer')-.2;A.nom=Q('enjeu','tu mets')+.1;A.env=Q('piege','Envoie');A.dat=Q('piege','les dates');
+ // lignes manuscrites : [id, texte, x, y, taille, début, durée, scènes visibles de..à]
+ const f=S.fin-.1;
+ EC=[['q1','?',430,430,600,-9,.25,-1,S.situation-.1,'#c4522d'],
+  ['d1','« Fais la liste :',170,570,112,A.dit,.4,S.demande,S.liste-.1],['d2','qui fait quoi,',170,700,112,A.dit+.42,.35,S.demande,S.liste-.1],['d3','et pour quand. »',170,830,112,A.dit+.8,.35,S.demande,S.liste-.1],['d4','à Claude',180,480,80,A.dit-.5,.3,S.demande,S.liste-.1,'#c4522d'],
+  ['l1','<mark style="background:#ffe27a">Lina</mark> le devis, vendredi',170,455,100,A.l[0]-.1,.8,S.liste,S.piege-.1],['l2','<mark style="background:#bfe8c9">Hugo</mark> la page, lundi',170,605,100,A.l[1]-.1,.75,S.liste,S.piege-.1],['l3','<mark style="background:#ffd0c0">Toi</mark> rappeler le client',170,755,100,A.l[2]-.1,.75,S.liste,S.piege-.1],
+  ['l4','la facture !',470,935,118,A.f,.45,A.f-.05,S.piege-.1,'#d9443a'],['l5','?',240,900,170,A.q+.2,.2,S.doute,A.nom,'#c4522d'],['l6','<mark style="background:#ffd0c0">Toi</mark>',215,935,112,A.nom+.1,.4,A.nom,S.piege-.1],
+  ['o1','oui oui !',150,470,84,A.oui+.15,.2,A.oui,S.enjeu-.1],['o2','il faut !',440,440,84,A.oui+.45,.2,A.oui,S.enjeu-.1],['o3','oui oui !',735,470,84,A.oui+.7,.2,A.oui,S.enjeu-.1],
+  ['p1','<mark style="background:#ffe27a">vendredi</mark> 15 ou 16 ?',180,960,104,A.dat-.1,.6,S.piege,S.fin-.1]];
+ $('#ecs').innerHTML=EC.map(e=>`<div class="ec" id="${e[0]}" style="font-size:${e[4]}px;${e[9]?`color:${e[9]}`:''}">${e[1]}</div>`).join('');
+ const X='#d9443a',I='#23356b';
+ $('#des').innerHTML=trait('t1','M455 990C470 905 940 890 968 985S600 1110 455 1000',X,11)+trait('t2','M190 1060q22-10 210 0','#23356b',8)+`<g id="gens" class="tr" stroke="${I}" stroke-width="13">${bon(250)}${bon(540)}${bon(830)}</g>`+trait('t3','M560 1080q100 80 210 0M770 1080l-10 44M770 1080l-46 4',X,11)+`<g id="avion"><path d="M0 60L300 0 180 190 130 110z" fill="#fff" stroke="${I}" stroke-width="10" stroke-linejoin="round"/><path d="M130 110L300 0M130 110l-10 90 60-60" fill="#dfe8f2" stroke="${I}" stroke-width="10" stroke-linejoin="round"/></g>`+trait('t4','M150 860C300 700 340 900 480 780','#9bb0cf',9)+trait('t5','M190 1110q240 26 600-6',X,11)+trait('t6','M250 760h580v170H420l-90 80v-80h-80z',I,13)+trait('t7','M300 890q210 26 480-6','#D97757',13);
+ await Promise.all($$('img').map(i=>i.decode().catch(()=>{})));
+ $$('.ec').forEach(e=>e._l=e.getBoundingClientRect().width);
+ EC.forEach(e=>{if(e[5]>0)son(e[5],'gribouille',.55)});son(.02,'gribouille',.6);son(S.situation,'page',.7);son(A.photo,'flash',.6);son(S.liste-.1,'page',.6);son(A.f+.5,'gribouille',.7);son(A.per,'boum',.5);son(A.env,'souffle',.7,.3);son(A.dat+.6,'gribouille',.5);son(S.fin,'gribouille',.6);son(S.fin+.5,'gribouille',.5);
+ K=Object.keys(S).filter(k=>!k.endsWith('_f'));joue=scenes(S,T,Object.fromEntries(K.map(k=>[k,(u,t,e)=>{// titre écrit à la main : dévoilé de gauche à droite
+   $$('h1 .li>span',e).forEach((l,i)=>{const a=k=='hook'?-9:S[k]-.05+i*.28,p=seg(t,a,a+.32);l.style.clipPath=`inset(-20% ${100*(1-p)}% -20% -5%)`;l.style.transform=`rotate(${-1.5+i*.6}deg)`})}])))},
+ image(t,S,T){joue(t);
+  const n=K.findLastIndex(k=>t>=S[k]-.1),debut=n>0?S[K[n]]-.1:-9,tz=[1,0,1,1,0,1,0,1,1][Math.max(0,n)];
+  met('#cahier',{x:flot(t,1,3)+secoue(t,A.per,10),y:flot(t,0,3),r:-1+flot(t,2,.35)+.8*(1-out(seg(t,debut,debut+.4))),s:1+.012*(1-out(seg(t,debut,debut+.4)))});met('#bois',{x:flot(t,3,5)});
+  let pen=null;
+  EC.forEach(([id,,x,y,q,a,d,v0,v1])=>{const e=$('#'+id),p=seg(t,a,a+d),vis=t>=v0-.1&&t<v1&&(p>0);if(id=='q1'){met(e,{x:x+flot(t,1,5),y:y-60,r:6+flot(t,2,3)+secoue(t,.02,6),s:1+.03*Math.sin(t*4),o:vis?1:0});return}
+   let o=1;if(id[0]=='l'&&id<'l4'&&t>A.oui-.1&&t<S.enjeu)o=0;if((id=='l4'||id=='l5')&&t>A.oui-.1&&t<S.enjeu-.1)o=id=='l4'?1:0;
+   let Y=y;if(id=='l4'&&t>A.oui-.1&&t<S.enjeu-.1)Y=1010;
+   met(e,{x:x+flot(t,id.charCodeAt(1),1.5),y:Y,r:-1.6,o:vis?o:0});e.style.clipPath=p<1?`inset(-30% ${100*(1-p)}% -30% -5%)`:'none';if(vis&&p>0&&p<1)pen=[x+(e._l||500)*p,Y+q*.75-Math.abs(Math.sin(t*38))*q*.35]});
+  const tr=(id,a,d,z)=>{if(id=='t2'&&t>A.oui-.1&&t<S.enjeu-.1)z=0;const p=t<z?seg(t,a,a+d):0,e=$('#'+id);e.setAttribute('stroke-dashoffset',1.02*(1-io(p)));e.style.opacity=p>0?1:0;if(p>0&&p<1){const q=e.getPointAtLength(e.getTotalLength()*io(p));pen=[q.x,q.y]}};
+  tr('t1',A.f+.45,.55,A.oui-.1);tr('t2',S.doute+.15,.3,A.nom+.05);tr('t3',A.ar,.4,S.piege-.1);tr('t5',A.dat+.55,.4,S.fin-.1);tr('t4',A.env+.2,.5,A.dat-.15);tr('t6',S.fin+.1,.55,1e9);tr('t7',S.fin+1,.3,1e9);
+  const g=t>=A.oui-.1&&t<S.enjeu-.1;met('#gens',{o:g?seg(t,A.oui-.1,A.oui+.1):0,y:20});[250,540,830].forEach((x,i)=>{const non=seg(t,A.per,A.per+.2);$('#bo'+x).setAttribute('transform',`translate(${non*[-26,0,26][i]} ${-14*Math.abs(Math.sin(t*6+i))*(1-non)}) rotate(${flot(t,i,2)+non*[-7,4,7][i]} ${x} 1000)`)});
+  // photo des notes, téléphone, flash
+  const ph=t>=S.situation-.1&&t<A.dit-.55;let q=vient(t,S.situation-.05,.45),z=io(seg(t,A.photo+.15,A.photo+.6)),w=io(seg(t,S.situation+1.2,S.situation_f));
+  met('#photo',{x:160+flot(t,1,4)+w*8,y:430+(1-q)*900-z*900*0,r:mix(-3,4,w)+flot(t,2,1),s:(1+.05*w)*(1-.75*z),o:ph?1-seg(t,A.photo+.5,A.photo+.65):0});
+  const vi=t>=S.demande-.1&&t<A.dit-.5,vq=vient(t,S.demande,.4);met('#viseur',{x:260+flot(t,3,6),y:400+(1-vq)*1200+z*900,r:flot(t,1,1.4),o:vi?1:0});$('#flash').style.opacity=t>A.photo&&t<A.photo+.4?.95*(1-seg(t,A.photo+.03,A.photo+.4)):0;$('#flash').style.display=t>A.photo&&t<A.photo+.4?'block':'none';
+  const av=seg(t,A.env-.1,A.dat-.2),va=t>=S.piege-.1&&t<A.dat-.15;$('#avion').setAttribute('transform',`translate(${mix(200,560,out(seg(t,S.piege-.05,A.env+.7)))+flot(t,1,14)+Math.pow(seg(t,A.dat-.7,A.dat-.15),2)*900} ${mix(860,560,out(seg(t,S.piege-.05,A.env+.7)))+flot(t,2,14)-Math.pow(seg(t,A.dat-.7,A.dat-.15),2)*300}) rotate(${-6+flot(t,1,4)}) scale(1.35)`);$('#avion').style.opacity=va?1:0;
+  // le mot à commenter
+  if(!$('#mc')){const d=document.createElement('div');d.id='mc';d.className='ec';d.style.cssText='font-size:150px;color:#c4522d';d.textContent='NOTES';$('#ecs').append(d)}const m=seg(t,S.fin+.6,S.fin+1);met('#mc',{x:370,y:752,r:-1.5,o:m>0?1:0});$('#mc').style.clipPath=m<1?`inset(-30% ${100*(1-m)}% -30% 0)`:'none';if(m>0&&m<1)pen=[370+340*m,850-Math.abs(Math.sin(t*38))*50];
+  // le stylo : sur le trait en cours, sinon posé hors du chemin
+  const pr=pen||[880+flot(t,1,6),1030+flot(t,2,6)];met('#stylo',{x:pr[0],y:pr[1],r:pen?0:14,s:pen?1:.8,o:pen||n==0||n==8?1:0});
+ }
+});
+</script>

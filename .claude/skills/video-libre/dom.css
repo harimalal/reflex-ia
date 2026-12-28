@@ -1,0 +1,8 @@
+/* Base des films en HTML avec présentateur : titres de la planche validée (Bricolage Grotesque / Work Sans). */
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden}body{font-family:'Work Sans';color:#1f2330;position:relative}
+section{position:absolute;inset:0;overflow:hidden;display:none}.a{position:absolute}
+h1{position:absolute;left:40px;right:40px;top:120px;font:800 104px/1.04 'Bricolage Grotesque';text-align:center;letter-spacing:-2px;z-index:9}h1 b{color:#D97757}
+.ex{position:absolute;right:44px;top:56px;font:600 32px 'Work Sans';opacity:.65;z-index:20}
+.c{background:#fff;border-radius:34px;box-shadow:0 24px 50px rgba(20,15,10,.22)}
+.dit{background:#1f2330;color:#fff;border-radius:34px;padding:44px 48px;font:700 58px/1.28 'Work Sans';box-shadow:0 30px 60px rgba(20,15,10,.35)}.dit small{display:flex;align-items:center;gap:16px;font:800 44px 'Bricolage Grotesque';margin-bottom:22px}.dit small img{width:52px;height:52px}
+.champ{background:#fff;border-radius:60px;box-shadow:0 24px 50px rgba(20,15,10,.25);padding:34px 44px;font:700 60px 'Work Sans';display:flex;align-items:center;justify-content:space-between}.champ b{color:#D97757;font:800 84px 'Bricolage Grotesque'}

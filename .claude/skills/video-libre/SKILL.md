@@ -23,6 +23,17 @@ film({ async prepare(S,T){ /* construire la scène ; son(S.hook,'pose',.7,panora
 `S.scene` et `S.scene_f` : début et fin de chaque phrase, calés sur la vraie voix. `T.total` : durée.
 Polices : `/moteur/fonts/…`, `/papier/fonts/…`, ou un `.woff2` dans le dossier du film.
 
+## Film avec présentateur : partir de `dom.js` et `dom.css`
+Un film en simples sections HTML, sans 3D (exemples : `CONTENT/2026-12-28_lot-presentateur/60…65`). `<link rel="stylesheet" href="/libre/dom.css">` puis :
+```js
+import {$,$$,met,flot,vient,secoue,tape,scenes,quand} from '/libre/dom.js';
+joue=scenes(S,T,{hook:(u,t)=>{…},demande:(u,t)=>{…}});   // <section id="hook"> affichée le temps de sa phrase ; <h1 data-t="ligne|*accent*">
+quand(S,T)('demande','cinq idées')                        // instant où le mot est dit, pris dans `sous` (apostrophe ’)
+```
+- Tout ce qui compte entre y = 110 et y = 1230 ; pas de `#sub` : le présentateur pose les sous-titres.
+- Chaîne complète d'un film (fond, son, présentateur, contrôle) : `bash CONTENT/2026-12-28_lot-presentateur/outils/produire.sh 60-reservations`.
+- Ne jamais relire une position dans `style.transform` sans accepter les espaces : le navigateur réécrit le texte.
+
 ## Commandes
 ```bash
 M=.claude/skills/video-libre

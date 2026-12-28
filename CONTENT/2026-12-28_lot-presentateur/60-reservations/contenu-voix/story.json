@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tu veux une page de réservation, sans coder ?",
+     "cap": "Tu veux une page de réservation, sans coder ?"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Aujourd'hui, un client veut un appel, et vous échangez dix messages pour trouver une heure.",
+     "cap": "Aujourd'hui, un client veut un appel, et vous échangez dix messages pour trouver une heure."
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Alors tu dis à Claude : fais-moi une page où mes clients réservent un appel.",
+     "cap": "Alors tu dis à Claude : fais-moi une page où mes clients réservent un appel."
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "sentences": [
+    {
+     "id": "page",
+     "voice": "Et voilà ta page. Lina choisit mardi, quatorze heures, elle confirme : c'est réservé !",
+     "cap": "Et voilà ta page. Lina choisit mardi, quatorze heures, elle confirme : c'est réservé !"
+    }
+   ]
+  },
+  {
+   "id": "double",
+   "sentences": [
+    {
+     "id": "double",
+     "voice": "Sauf que Hugo arrive, il choisit la même heure… et ta page lui dit oui aussi !",
+     "cap": "Sauf que Hugo arrive, il choisit la même heure… et ta page lui dit oui aussi !"
+    }
+   ]
+  },
+  {
+   "id": "correction",
+   "sentences": [
+    {
+     "id": "correction",
+     "voice": "Pas de panique, tu ajoutes une seule phrase : un créneau déjà pris doit disparaître.",
+     "cap": "Pas de panique, tu ajoutes une seule phrase : un créneau déjà pris doit disparaître."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "Cette fois, mardi quatorze heures est barré. Hugo doit choisir une autre heure !",
+     "cap": "Cette fois, mardi quatorze heures est barré. Hugo doit choisir une autre heure !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Donc avant de partager ta page, réserve deux fois toi-même. C'est là que tu vois si ça casse !",
+     "cap": "Donc avant de partager ta page, réserve deux fois toi-même. C'est là que tu vois si ça casse !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente APPEL, je t'envoie le système à copier-coller.",
+     "cap": "Commente APPEL, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

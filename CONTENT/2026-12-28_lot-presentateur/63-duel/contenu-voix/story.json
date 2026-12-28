@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Pour suivre tes clients, tu prends un tableur ou Notion ?",
+     "cap": "Pour suivre tes clients, tu prends un tableur ou Notion ?"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Les deux sont gratuits pour commencer quand tu es seul. Donc ce n'est pas le prix qui va t'aider.",
+     "cap": "Les deux sont gratuits pour commencer quand tu es seul. Donc ce n'est pas le prix qui va t'aider."
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "sentences": [
+    {
+     "id": "un",
+     "voice": "Première question : combien on te doit ? Là, le tableur est imbattable. Il additionne tout, tout seul.",
+     "cap": "Première question : combien on te doit ? Là, le tableur est imbattable. Il additionne tout, tout seul."
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "sentences": [
+    {
+     "id": "deux",
+     "voice": "Mais deuxième question : Lina t'a dit quoi, mardi ? Dans ta petite case, on ne voit plus rien !",
+     "cap": "Mais deuxième question : Lina t'a dit quoi, mardi ? Dans ta petite case, on ne voit plus rien !"
+    }
+   ]
+  },
+  {
+   "id": "notion",
+   "sentences": [
+    {
+     "id": "notion",
+     "voice": "Dans Notion, Lina a sa page entière : l'appel, le devis, et le jour où tu dois la relancer.",
+     "cap": "Dans Notion, Lina a sa page entière : l'appel, le devis, et le jour où tu dois la relancer."
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Tu hésites encore ? Montre ta liste à Claude, et demande : tableur ou Notion, lequel me fait gagner du temps ?",
+     "cap": "Tu hésites encore ? Montre ta liste à Claude, et demande : tableur ou Notion, lequel me fait gagner du temps ?"
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "sentences": [
+    {
+     "id": "verdict",
+     "voice": "Ici, il a répondu Notion : il y a un seul calcul, mais quatre clients à rappeler !",
+     "cap": "Ici, il a répondu Notion : il y a un seul calcul, mais quatre clients à rappeler !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Surtout, ne garde pas les deux, sinon tu ne sauras plus quelle liste est à jour.",
+     "cap": "Surtout, ne garde pas les deux, sinon tu ne sauras plus quelle liste est à jour."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente DUEL, je t'envoie le système à copier-coller.",
+     "cap": "Commente DUEL, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

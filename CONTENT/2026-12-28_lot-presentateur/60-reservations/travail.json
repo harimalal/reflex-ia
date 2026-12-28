@@ -1,0 +1,62 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "marine",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Tu veux une page de réservation, sans coder ?",
+   "cote": "g"
+  },
+  {
+   "debut": 2.078,
+   "humeur": "explication",
+   "texte": "Aujourd’hui, un client veut un appel, et vous échangez 10 messages pour trouver une heure.",
+   "cote": "g"
+  },
+  {
+   "debut": 6.003,
+   "humeur": "etapes",
+   "texte": "Alors tu dis à Claude : fais-moi une page où mes clients réservent un appel.",
+   "cote": "g"
+  },
+  {
+   "debut": 8.775,
+   "humeur": "affirmation",
+   "texte": "Et voilà ta page. Lina choisit mardi, 14 heures, elle confirme : c’est réservé !",
+   "cote": "g"
+  },
+  {
+   "debut": 13.326,
+   "humeur": "negation",
+   "texte": "Sauf que Hugo arrive, il choisit la même heure… et ta page lui dit oui aussi !",
+   "cote": "d"
+  },
+  {
+   "debut": 17.283,
+   "humeur": "etapes",
+   "texte": "Pas de panique, tu ajoutes une seule phrase : un créneau déjà pris doit disparaître.",
+   "cote": "d"
+  },
+  {
+   "debut": 21.733,
+   "humeur": "affirmation",
+   "texte": "Cette fois, mardi 14 heures est barré. Hugo doit choisir une autre heure !",
+   "cote": "d"
+  },
+  {
+   "debut": 25.202,
+   "humeur": "explication",
+   "texte": "Donc avant de partager ta page, réserve 2 fois toi-même. C’est là que tu vois si ça casse !",
+   "cote": "d"
+  },
+  {
+   "debut": 29.366,
+   "humeur": "appel",
+   "texte": "Commente APPEL, je t’envoie le système à copier-coller.",
+   "cote": "g"
+  }
+ ]
+}

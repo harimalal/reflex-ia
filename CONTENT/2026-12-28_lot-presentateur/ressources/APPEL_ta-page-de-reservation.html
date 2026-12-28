@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ta page de réservation</title>
+<meta name="description" content="Le texte à coller dans Claude pour créer une page où tes clients réservent un appel.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Ta page de réservation</h1><p>Une phrase crée la page. <mark>Le test à deux clients la rend fiable.</mark></p><h2>Le système à copier-coller</h2><p>Remplis les cases entre crochets, puis colle tout dans Claude :</p><div class="q"><p>Fais-moi une page où mes clients réservent un appel.
+
+1. Mes créneaux : [lundi 10 h, mardi 14 h, jeudi 9 h]. Durée : [30 minutes], en [visio].
+2. Le client choisit un créneau, écrit son prénom et son e-mail, puis confirme.
+3. Un créneau déjà pris doit disparaître, même si deux clients cliquent en même temps.
+4. Préviens-moi à chaque réservation : [mon e-mail].
+5. Avant de me la donner, réserve deux fois le même créneau et montre-moi ce qui se passe.
+6. Dis-moi ensuite, étape par étape, comment la mettre en ligne et où sont gardées les réservations.</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Réserve deux fois la même heure depuis deux téléphones.</li><li>Regarde si le message d’alerte arrive vraiment chez toi.</li><li>Tu gardes des prénoms et des e-mails : dis-le sur la page, et ne demande rien de plus.</li><li>Tu préfères un service tout fait ? Un outil de prise de rendez-vous fait aussi ce travail.</li></ul><h3>Exemple du reel</h3><p>Première version : Lina et Hugo ont tous les deux réservé mardi 14 h. Après la phrase « Un créneau déjà pris doit disparaître. », Hugo a été refusé et il restait 2 créneaux sur 3.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

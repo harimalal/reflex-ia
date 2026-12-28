@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Ta réunion est finie, mais qui fait quoi ?",
+     "cap": "Ta réunion est finie, mais qui fait quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Toi, tu as une page de gribouillis. Et demain, plus personne ne se souviendra de rien !",
+     "cap": "Toi, tu as une page de gribouillis. Et demain, plus personne ne se souviendra de rien !"
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Prends ta page en photo, donne-la à Claude, et dis : fais la liste, qui fait quoi, et pour quand.",
+     "cap": "Prends ta page en photo, donne-la à Claude, et dis : fais la liste, qui fait quoi, et pour quand."
+    }
+   ]
+  },
+  {
+   "id": "liste",
+   "sentences": [
+    {
+     "id": "liste",
+     "voice": "Il lit ton écriture : Lina fait le devis pour vendredi, Hugo finit la page lundi, et toi, tu rappelles le client.",
+     "cap": "Il lit ton écriture : Lina fait le devis pour vendredi, Hugo finit la page lundi, et toi, tu rappelles le client."
+    }
+   ]
+  },
+  {
+   "id": "doute",
+   "sentences": [
+    {
+     "id": "doute",
+     "voice": "C'est tout ? Non ! Il reste une ligne, et devant, il n'y a aucun prénom.",
+     "cap": "C'est tout ? Non ! Il reste une ligne, et devant, il n'y a aucun prénom."
+    }
+   ]
+  },
+  {
+   "id": "facture",
+   "sentences": [
+    {
+     "id": "facture",
+     "voice": "C'est la facture ! Tout le monde a dit oui oui, il faut. Mais personne ne l'a prise !",
+     "cap": "C'est la facture ! Tout le monde a dit oui oui, il faut. Mais personne ne l'a prise !"
+    }
+   ]
+  },
+  {
+   "id": "enjeu",
+   "sentences": [
+    {
+     "id": "enjeu",
+     "voice": "Et c'est justement elle qui te fait payer. Alors tu mets un prénom devant, tout de suite.",
+     "cap": "Et c'est justement elle qui te fait payer. Alors tu mets un prénom devant, tout de suite."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Envoie la liste le jour même, et relis bien les dates : il peut mal lire ton écriture.",
+     "cap": "Envoie la liste le jour même, et relis bien les dates : il peut mal lire ton écriture."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente NOTES, je t'envoie le système à copier-coller.",
+     "cap": "Commente NOTES, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "voix": {
+  "hook": "Tu veux une page de réservation, sans coder ?",
+  "situation": "Aujourd'hui, un client veut un appel, et vous échangez dix messages pour trouver une heure.",
+  "demande": "Alors tu dis à Claude : fais-moi une page où mes clients réservent un appel.",
+  "page": "Et voilà ta page. Lina choisit mardi, quatorze heures, elle confirme : c'est réservé !",
+  "double": "Sauf que Hugo arrive, il choisit la même heure… et ta page lui dit oui aussi !",
+  "correction": "Pas de panique, tu ajoutes une seule phrase : un créneau déjà pris doit disparaître.",
+  "resultat": "Cette fois, mardi quatorze heures est barré. Hugo doit choisir une autre heure !",
+  "piege": "Donc avant de partager ta page, réserve deux fois toi-même. C'est là que tu vois si ça casse !",
+  "fin": "Commente APPEL, je t'envoie le système à copier-coller."
+ },
+ "sous": {
+  "hook": "Tu veux une page de réservation, sans coder ?",
+  "situation": "Aujourd’hui, un client veut un appel, et vous échangez 10 messages pour trouver une heure.",
+  "demande": "Alors tu dis à Claude : fais-moi une page où mes clients réservent un appel.",
+  "page": "Et voilà ta page. Lina choisit mardi, 14 heures, elle confirme : c’est réservé !",
+  "double": "Sauf que Hugo arrive, il choisit la même heure… et ta page lui dit oui aussi !",
+  "correction": "Pas de panique, tu ajoutes une seule phrase : un créneau déjà pris doit disparaître.",
+  "resultat": "Cette fois, mardi 14 heures est barré. Hugo doit choisir une autre heure !",
+  "piege": "Donc avant de partager ta page, réserve 2 fois toi-même. C’est là que tu vois si ça casse !",
+  "fin": "Commente APPEL, je t’envoie le système à copier-coller."
+ },
+ "avant": {
+  "fin": 0.35
+ },
+ "fin": 1.3
+}

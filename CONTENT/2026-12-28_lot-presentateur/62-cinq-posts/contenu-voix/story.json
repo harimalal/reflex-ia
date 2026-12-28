@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tu fais une vidéo, et tu ne la postes qu'une fois ?",
+     "cap": "Tu fais une vidéo, et tu ne la postes qu'une fois ?"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Celle-là, on l'a vraiment faite. Elle dure trente-huit secondes, et il y a cinq posts cachés dedans !",
+     "cap": "Celle-là, on l'a vraiment faite. Elle dure trente-huit secondes, et il y a cinq posts cachés dedans !"
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Donne le texte de ta vidéo à Claude, et dis : trouve cinq idées différentes dedans, et fais un post avec chacune.",
+     "cap": "Donne le texte de ta vidéo à Claude, et dis : trouve cinq idées différentes dedans, et fais un post avec chacune."
+    }
+   ]
+  },
+  {
+   "id": "doute",
+   "sentences": [
+    {
+     "id": "doute",
+     "voice": "Mais du coup, tu vas répéter cinq fois la même chose ? Pas du tout, regarde.",
+     "cap": "Mais du coup, tu vas répéter cinq fois la même chose ? Pas du tout, regarde."
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "sentences": [
+    {
+     "id": "un",
+     "voice": "Les mots à enlever de ton mail, ça fait un carrousel. Ton oubli, ça fait une histoire pour LinkedIn.",
+     "cap": "Les mots à enlever de ton mail, ça fait un carrousel. Ton oubli, ça fait une histoire pour LinkedIn."
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "sentences": [
+    {
+     "id": "deux",
+     "voice": "Tes trois conseils courts partent sur X, et la vérification devient un e-mail.",
+     "cap": "Tes trois conseils courts partent sur X, et la vérification devient un e-mail."
+    }
+   ]
+  },
+  {
+   "id": "surprise",
+   "sentences": [
+    {
+     "id": "surprise",
+     "voice": "Et le meilleur, c'est la dernière : ta première phrase devient ta miniature !",
+     "cap": "Et le meilleur, c'est la dernière : ta première phrase devient ta miniature !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Avant de poster, relis chaque texte à voix haute. Si tu ne le dirais pas, change-le !",
+     "cap": "Avant de poster, relis chaque texte à voix haute. Si tu ne le dirais pas, change-le !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente CINQ, je t'envoie le système à copier-coller.",
+     "cap": "Commente CINQ, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

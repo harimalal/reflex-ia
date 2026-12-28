@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Ta page de vente est encore en brouillon ?",
+     "cap": "Ta page de vente est encore en brouillon ?"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Regarde celui-là : coaching visio, quatre séances, mettre un bouton. Personne ne va acheter ça !",
+     "cap": "Regarde celui-là : coaching visio, quatre séances, mettre un bouton. Personne ne va acheter ça !"
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Donne-le à Claude, et dis : transforme mon brouillon en page de vente, et dis-moi ce qui manque.",
+     "cap": "Donne-le à Claude, et dis : transforme mon brouillon en page de vente, et dis-moi ce qui manque."
+    }
+   ]
+  },
+  {
+   "id": "montage",
+   "sentences": [
+    {
+     "id": "montage",
+     "voice": "Le titre se pose, tes quatre séances se rangent, ton bouton arrive. On dirait que c'est fini !",
+     "cap": "Le titre se pose, tes quatre séances se rangent, ton bouton arrive. On dirait que c'est fini !"
+    }
+   ]
+  },
+  {
+   "id": "trou",
+   "sentences": [
+    {
+     "id": "trou",
+     "voice": "Sauf qu'il y a un trou rouge au milieu de ta page. Tu sais ce que c'est ?",
+     "cap": "Sauf qu'il y a un trou rouge au milieu de ta page. Tu sais ce que c'est ?"
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "C'est ton prix ! Dans ton brouillon, tu avais écrit : pas cher, avec deux points d'interrogation.",
+     "cap": "C'est ton prix ! Dans ton brouillon, tu avais écrit : pas cher, avec deux points d'interrogation."
+    }
+   ]
+  },
+  {
+   "id": "fini",
+   "sentences": [
+    {
+     "id": "fini",
+     "voice": "Claude ne l'invente pas, il te le demande. Tu mets deux cent quarante euros, et là, ta page est prête.",
+     "cap": "Claude ne l'invente pas, il te le demande. Tu mets deux cent quarante euros, et là, ta page est prête."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Avant de l'envoyer, ouvre-la sur ton téléphone, parce que tes clients la liront là.",
+     "cap": "Avant de l'envoyer, ouvre-la sur ton téléphone, parce que tes clients la liront là."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente BROUILLON, je t'envoie le système à copier-coller.",
+     "cap": "Commente BROUILLON, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

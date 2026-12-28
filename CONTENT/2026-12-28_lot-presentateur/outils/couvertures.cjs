@@ -1,0 +1,2 @@
+// Six couvertures. node outils/couvertures.cjs → <film>/couverture.png
+const {chromium}=require('playwright'),fs=require('fs'),D=__dirname+'/..';(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+__dirname+'/couvertures.html');await p.evaluate(()=>document.fonts.ready);for(const f of fs.readdirSync(D).filter(x=>/^6\d-/.test(x)))await p.locator('#c'+f.slice(0,2)).screenshot({path:`${D}/${f}/couverture.png`});await b.close()})()

@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8"><title>Brouillon</title><link rel="stylesheet" href="/libre/dom.css">
+<style>
+body{background:#d9e6f5}h1 b{color:#c4522d}
+#fd{position:absolute;inset:0;background:radial-gradient(700px 600px at 20% 30%,#eef5fc,transparent),radial-gradient(800px 700px at 90% 70%,#bfd4ec,transparent)}
+#doc{position:absolute;left:0;top:0;width:640px;height:760px;background:#fff;border-radius:18px;box-shadow:0 34px 60px rgba(30,60,100,.28);transform-origin:50% 50%}
+#doc .b{height:74px;border-bottom:3px solid #e6ebf2;display:flex;align-items:center;padding-left:28px;font:700 32px 'Work Sans';color:#7a8494;gap:16px}#doc .b svg{width:34px}
+.lg{position:absolute;left:0;top:0;font:500 54px 'Work Sans';color:#4a5160;white-space:nowrap;transform-origin:0 50%}.lg u{text-decoration:none;background:linear-gradient(#ffd3c4,#ffd3c4) no-repeat 0 0/0 100%}
+.bl{position:absolute;left:0;top:0;transform-origin:0 0}
+#pg{position:absolute;left:0;top:0;width:560px;height:900px;background:#fff;border-radius:34px;box-shadow:0 34px 70px rgba(30,60,100,.32);overflow:hidden;transform-origin:0 0}
+#pg img{position:absolute}
+#tel{position:absolute;left:0;top:0;width:440px;height:810px;background:#1f2330;border-radius:58px;padding:20px;box-shadow:0 40px 70px rgba(30,60,100,.4)}#tel div{border-radius:40px;width:400px;height:770px;overflow:hidden;background:#fff}#tel img{width:400px;display:block}
+#voile{position:absolute;inset:0;background:#1f2330}
+#zoom{position:absolute;left:90px;top:560px;width:900px}
+</style><body><div id="fd"></div><span class="ex">exemple</span><div id="doc"><div class="b"><svg viewBox="0 0 34 40"><path d="M2 2h20l10 10v26H2z" fill="#9db6d6"/></svg>brouillon.txt</div></div><div id="pg"></div><div id="lgs"></div>
+<section id="hook"><h1 data-t="Ton brouillon devient|*une page de vente*"></h1></section>
+<section id="situation"><h1 data-t="Personne|*n’achète ça*"></h1></section>
+<section id="demande"><h1 data-t="Donne-le|*tel quel*"></h1><div class="a dit" id="dit" style="left:60px;top:560px;width:960px"><small><img src="/papier/logo-claude.svg">Dis à Claude</small><div id="txt"></div></div></section>
+<section id="montage"><h1 data-t="La page|*se monte*"></h1></section>
+<section id="trou"><h1 data-t="C’est quoi,|*ce trou rouge ?*"></h1></section>
+<section id="prix"><h1 data-t="Ton prix,|*« pas cher ?? »*"></h1></section>
+<section id="fini"><h1 data-t="Il demande,|*il n’invente pas*"></h1></section>
+<section id="piege"><h1 data-t="Ouvre-la sur|*ton téléphone*"></h1><div id="tel"><div><img src="/cap/page-finie.png"></div></div></section>
+<section id="fin"><h1 data-t="Commente|*BROUILLON*"></h1><div class="a champ" id="com" style="left:80px;top:1070px;width:920px"><span>Commente</span><b style="font-size:72px">BROUILLON</b></div></section>
+<script type="module">
+import {film,son,suite,seg,io,out,pose,cl,mix} from '/libre/libre.js';
+import {$,$$,met,flot,vient,part,secoue,tape,scenes,quand} from '/libre/dom.js';
+const L=['mon offre','coaching visio','pas cher ??','4 séances','pour les indés','un plan ensemble','mettre un bouton'];
+// blocs réels de la page (captures) : x, y, largeur dans la page de 560 px ; lignes du brouillon qui les nourrissent
+const B={titre:[0,0,560,[0,1]],liste:[0,335,560,[3,4,5]],trou:[40,713,480,[2]],prix:[40,713,480,[]],bouton:[40,848,480,[6]]};
+let joue,Q,A={};
+film({async prepare(S,T){Q=quand(S,T);
+ $('#lgs').innerHTML=L.map((l,i)=>`<div class="lg" id="l${i}"><u>${l}</u></div>`).join('');$('#pg').innerHTML=Object.entries(B).map(([k,b])=>`<img id="b-${k}" src="/cap/${k}.png" style="left:${b[0]}px;top:${b[1]}px;width:${b[2]}px">`).join('')+'<div id="vo" style="position:absolute;inset:0;background:rgba(20,28,45,.72)"></div><img id="tr2" src="/cap/trou.png" style="left:40px;top:713px;width:480px">';$('#pg').style.height='975px';
+ await Promise.all($$('img').map(i=>i.decode().catch(()=>{})));
+ A.s=[Q('situation','coaching'),Q('situation','4 s'),Q('situation','mettre')];A.non=Q('situation','Personne');A.dem=Q('demande','transforme')-.35;
+ A.b={titre:Q('montage','titre')-.1,liste:Q('montage','4 séances')-.1,bouton:Q('montage','ton bouton')-.1,trou:S.trou-.1};A.rouge=Q('trou','trou rouge')-.2;A.q=Q('prix','2 points')-.1;A.pc=Q('prix','pas cher')-.15;A.eu=Q('fini','240')-.1;A.ok=Q('fini','prête');
+ son(0,'page',.6);A.s.forEach(x=>son(x,'barre',.5));son(A.non,'boum',.6);for(let i=0;i<13;i++)son(A.dem+i*.09,'touche',.28);['titre','liste','bouton'].forEach(k=>{son(A.b[k]-.1,'souffle',.4);son(A.b[k]+.42,'pose',.65)});son(A.rouge,'buzz',.55);son(A.pc,'pose',.5);[0,.22].forEach(x=>son(A.q+x,'pop',.6));for(let i=0;i<4;i++)son(A.eu+i*.1,'touche',.4);son(A.eu+.5,'clochette',.35);son(S.piege,'souffle',.5);son(S.fin,'pose',.6);
+ const vide=()=>{};
+ joue=scenes(S,T,{hook:vide,situation:vide,demande:(u,t)=>{met('#dit',{y:(1-vient(t,S.demande+.05))*500,r:flot(t,1,.5)});tape('#txt','Transforme mon brouillon en page de vente, et dis-moi ce qui manque.',seg(t,A.dem,A.dem+1.15))},montage:vide,trou:vide,prix:vide,fini:vide,
+  piege:(u,t)=>{met('#tel',{x:320,y:410+(1-vient(t,S.piege))*900+flot(t,1,5),r:-3+flot(t,2,1)});$('#tel img').style.transform=`translateY(${-suite(t,0,[[S.piege+.7,.8,-0,'io'],[S.piege+1,1.1,-0,'io']])}px)`},
+  fin:(u,t)=>met('#com',{y:(1-vient(t,S.fin+.05))*300+flot(t,1,4)})})},
+ image(t,S,T){joue(t);
+  // le brouillon : position du document, puis chaque ligne vit seule
+  const P=t<S.situation-.1?{x:220+flot(t,1,4),y:420+flot(t,0,5),r:-5+flot(t,1,1.4)+secoue(t,.02,4),s:1}:t<S.demande-.1?{x:220,y:430+flot(t,0,3),r:mix(-5,0,io(seg(t,S.situation-.1,S.situation+.3)))+secoue(t,A.non,3),s:mix(1,1.06,io(seg(t,S.situation-.1,S.situation+.4)))}:t<S.montage-.1?{x:mix(220,220,1),y:mix(430,60+300,io(seg(t,S.demande-.1,S.demande+.3))),r:0,s:mix(1.06,.5,io(seg(t,S.demande-.1,S.demande+.3)))}:null;
+  const mont=t>=S.montage-.1&&t<S.trou-.1,pr=t>=S.prix-.1&&t<S.fini-.1;
+  if(P&&t<S.demande-.1){met('#doc',P)}else if(P){met('#doc',{x:220,y:P.y+380*0,r:flot(t,1,1),s:P.s,o:1-seg(t,S.demande+.12,S.demande+.3)})}
+  else if(mont){const v=io(seg(t,S.montage-.1,S.montage+.25));met('#doc',{x:-90-200*(1-v),y:380+flot(t,1,4),r:-4,s:.72,o:1-seg(t,A.b.bouton+.5,A.b.bouton+.8)})}
+  else if(pr){met('#doc',{x:220,y:430+(1-vient(t,S.prix-.05))*800,r:-2+flot(t,1,.8),s:1.08})}else met('#doc',{o:0});
+  const m=/translate\((-?[\d.]+)px,\s*(-?[\d.]+)px\)\s*rotate\((-?[\d.]+)deg\)\s*scale\((-?[\d.]+)/.exec($('#doc').style.transform)||[0,0,0,0,1],[,dx,dy,dr,ds]=m.map(Number),od=+$('#doc').style.opacity;
+  const R=dr*Math.PI/180,pt=(x,y)=>{const a=(x-320)*ds,b=(y-380)*ds;return[dx+320+a*Math.cos(R)-b*Math.sin(R),dy+380+a*Math.sin(R)+b*Math.cos(R)]};
+  // la page : cadre et blocs réels
+  const pg=t>=S.montage+.1&&t<S.prix-.1||t>=S.fini-.1&&t<S.piege-.1;let ps=.84,px=470,py=395;if(t>=S.trou-.1&&t<S.prix-.1){const z=io(seg(t,A.rouge-.35,A.rouge+.25));ps=mix(.84,1.55,z);px=mix(io(seg(t,S.trou-.1,S.trou+.2))*-165+470,540-280*1.55,z);py=mix(395,800-767*1.55,z)}else if(t>=S.fini-.1){const z=1-io(seg(t,A.eu+.7,A.eu+1.3));ps=mix(.84,1.55,z);px=mix(305,540-280*1.55,z);py=mix(395,800-767*1.55,z)}else if(mont){px=mix(470,305,io(seg(t,A.b.bouton+.6,A.b.bouton+1)))}
+  met('#pg',{x:px+flot(t,1,3),y:py+(t<S.trou?(1-vient(t,S.montage+.1,.4))*700:0)+flot(t,2,3),s:ps,o:pg?1:0});$('#pg').style.clipPath=ps>.841?`inset(${Math.max(0,(385-py)/ps)}px 0 0 0 round 34px)`:'none';
+  const vo=t<S.fini?seg(t,A.rouge-.2,A.rouge+.1):1-seg(t,A.eu,A.eu+.3);
+  const vu={titre:t>A.b.titre+.42,liste:t>A.b.liste+.42,bouton:t>A.b.bouton+.42,trou:t>=S.montage+.1&&t<A.eu,prix:t>=A.eu};for(const k in B){const a=A.b[k];met('#b-'+k,{s:k=='prix'?1+.12*Math.sin(Math.PI*seg(t,A.eu,A.eu+.35)):a&&k!='trou'?1+.05*Math.sin(Math.PI*seg(t,a+.42,a+.66)):1,o:vu[k]?(k=='trou'&&vo>0?0:1):0})}
+  $('#vo').style.opacity=vo;met('#tr2',{o:vo>0&&t<A.eu?1:0,s:1+.05*Math.sin(t*9)});
+  L.forEach((l,i)=>{const e=$('#l'+i),[x,y]=pt(56,150+i*88);let o=od,s=ds,X=x,Y=y-34,r=dr;
+   const u=$('u',e);let h=0;if(t<S.demande){const j={1:0,3:1,6:2}[i];if(j!=null&&t>S.situation)h=seg(t,A.s[j]-.05,A.s[j]+.3)}
+   if(t<S.situation){Y+=flot(t,i,5);X+=flot(t,i+3,4)}
+   if(mont){const k=Object.keys(B).find(k=>B[k][3].includes(i)),a=A.b[k];if(k!='trou'){const v=io(seg(t,a-.06,a+.4)),b=B[k];X=mix(x,470+(b[0]+60)*.84,v);Y=mix(y-34,395+(b[1]+60+B[k][3].indexOf(i)*100)*.84,v)-90*Math.sin(Math.PI*v);s=mix(ds,.8,v);r=mix(dr,0,v)+14*Math.sin(Math.PI*v);if(v>0)o=1-seg(t,a+.38,a+.46)}}
+   if(pr){if(i==2){const v=vient(t,A.pc,.4);X=mix(x,150,v);Y=mix(y-34,690,v);s=mix(ds,2.35,v);r=mix(dr,-3,v);o=1;e.style.zIndex=5;h=seg(t,A.pc,A.pc+.3);if(v>0)$('u',e).innerHTML='pas cher '+[0,1].map(j=>`<span style="display:inline-block;color:#d9443a;font-weight:800;transform:translateY(${-26*Math.abs(Math.sin(Math.PI*2*seg(t,A.q+j*.22,A.q+.8+j*.22)))}px) scale(${1+.35*seg(t,A.q+j*.22,A.q+j*.22+.15)})">?</span>`).join('&#8202;&#8202;&#8202;')}else o=od*(1-.75*seg(t,A.pc,A.pc+.3))}else if(i==2)u.textContent=l;
+   u.style.backgroundSize=`${h*100}% 100%`;e.style.fontWeight=i==2&&pr?700:500;met(e,{x:X,y:Y,s,r,o})});
+  if(t>=S.fin-.1){$('#pg').style.clipPath='none';const v=vient(t,S.fin,.45);met('#pg',{x:372+flot(t,1,4),y:390+(1-v)*800,s:.6,r:2,o:1})}
+ }
+});
+</script>

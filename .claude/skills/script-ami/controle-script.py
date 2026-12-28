@@ -10,7 +10,7 @@ for a,b in zip(K,K[1:]):
     if a in D and b in D and est(a)>D[b]-D[a]+.35: avis.append(f'{a} : ≈ {est(a):.1f} s pour {D[b]-D[a]:.1f} s de place')
 if tot and D.get(K[-1]) and D[K[-1]]+est(K[-1])>tot: err.append('l’appel dépasse la fin')
 T=' '.join(V.values())
-r=re.findall(r"\bmais\b|sauf que|le pire|surprise|par contre|pas encore|problème :|pas du tout|\bnon !",T,re.I)
+r=re.findall(r"\bmais\b|sauf qu|le pire|surprise|par contre|pas encore|problème :|pas du tout|\bnon !",T,re.I)
 if not r: err.append('aucun retournement')
 elif len(r)<2: avis.append('un seul retournement repéré par les mots-clés : vérifier que le second existe')
 if T.count('?')<1: avis.append('aucune question : la boucle ne se rouvre pas')

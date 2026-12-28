@@ -1,0 +1,68 @@
+<!doctype html><meta charset="utf-8"><title>Cinq posts</title><link rel="stylesheet" href="/libre/dom.css">
+<style>
+body{background:#f2b441}h1{color:#1f2330}h1 b{color:#fff;text-shadow:0 5px 0 rgba(150,90,0,.35)}
+#grille{position:absolute;inset:-140px;background:repeating-linear-gradient(90deg,rgba(140,85,0,.13) 0 4px,transparent 4px 120px),repeating-linear-gradient(rgba(140,85,0,.13) 0 4px,transparent 4px 120px)}
+#tel{position:absolute;left:300px;top:390px;width:480px;height:800px;background:#1f2330;border-radius:58px;padding:22px;box-shadow:0 40px 60px rgba(90,50,0,.4)}#tel div{width:100%;height:100%;border-radius:40px;overflow:hidden;position:relative}#tel img,.im{position:absolute;left:0;top:0;width:100%;display:none}
+#lec{position:absolute;left:300px;top:1090px;width:480px;height:16px}
+#bande{position:absolute;left:0;top:560px;height:330px;background:#1f2330;box-shadow:0 30px 50px rgba(90,50,0,.4);display:flex;padding:46px 20px;gap:12px;width:4300px}#bande>div{width:138px;height:238px;overflow:hidden;border-radius:10px;flex:none;position:relative;background:#e4160f}#bande img{width:138px;display:block;margin-top:-4px}
+#bande:before,#bande:after{content:"";position:absolute;left:0;right:0;height:18px;background:repeating-linear-gradient(90deg,#f2b441 0 22px,transparent 22px 48px)}#bande:before{top:14px}#bande:after{bottom:14px}
+.rep{position:absolute;width:300px;height:360px;font:800 40px/1.12 'Work Sans';padding:34px 28px}.rep u{display:block;height:20px;border-radius:10px;background:#e3ddd2;margin-top:22px;text-decoration:none}
+.sl{position:absolute;width:390px;height:360px;border-radius:28px;box-shadow:0 26px 44px rgba(90,50,0,.35);padding:22px 34px;font:800 58px/1.08 'Bricolage Grotesque';color:#fff}.sl s{text-decoration-thickness:12px;text-decoration-color:#1f2330}
+.lk{position:absolute;padding:40px 44px;font:600 44px/1.32 'Work Sans'}.lk .q{display:flex;gap:20px;align-items:center;font:800 40px 'Bricolage Grotesque';margin-bottom:22px}.lk .q i{width:76px;height:76px;border-radius:38px;background:#1e5e63}
+.tw{position:absolute;left:80px;width:920px;padding:34px 40px;font:700 46px/1.24 'Work Sans'}
+.et{position:absolute;font:800 44px 'Bricolage Grotesque';background:#1f2330;color:#fff;border-radius:20px;padding:10px 28px 14px;white-space:nowrap}
+#mini{left:60px;top:430px;width:960px;height:540px;background:#e4160f;overflow:hidden;font:800 100px/1.04 'Bricolage Grotesque';color:#fff;padding:66px 60px}#mini b{color:#ffd20a}
+#mot span{border-radius:12px;padding:2px 6px}
+</style><body><div id="grille"></div>
+<section id="hook"><h1 data-t="1 vidéo,|*5 posts*"></h1></section>
+<section id="situation"><h1 data-t="38 secondes,|*5 posts cachés*"></h1></section>
+<section id="demande"><h1 data-t="Cinq idées,|*pas une seule*"></h1><div class="a dit" id="dit" style="left:60px;top:470px;width:960px"><small><img src="/papier/logo-claude.svg">Dis à Claude</small><div id="txt"></div></div><div class="a c" id="fic" style="left:300px;top:1010px;width:480px;padding:28px 34px;font:800 42px 'Work Sans'">texte de ta vidéo</div></section>
+<section id="doute"><h1 data-t="5 fois|*la même chose ?*"></h1><div id="reps"></div></section>
+<section id="un"><h1 data-t="Une idée|*par post*"></h1>
+ <div id="car"><div class="sl" style="background:#e4160f">Ton mail de relance s’excuse trop</div><div class="sl" style="background:#1b3bdb"><s>Désolé</s></div><div class="sl" style="background:#00915a"><s>Petit rappel</s></div><div class="sl" style="background:#c4522d"><s>Pas urgent</s></div></div>
+ <div class="c lk" id="lk" style="left:80px;top:480px;width:920px"><div class="q"><i></i>Toi, sur LinkedIn</div>On croit qu’une relance rate parce qu’elle est trop sèche.<br><br>La mienne ratait pour une autre raison : <b id="oub">j’oubliais de dire combien on me devait.</b></div></section>
+<section id="deux"><h1 data-t="Chacun|*sa place*"></h1>
+ <div class="c tw" id="t0" style="top:430px"><b>1/</b> Deux fois plus court, sans devenir sec.</div><div class="c tw" id="t1" style="top:650px"><b>2/</b> Enlève les excuses. Garde le merci.</div><div class="c tw" id="t2" style="top:870px"><b>3/</b> Montant, date, lien. Rien d’autre.</div>
+ <div class="c lk" id="ma" style="left:80px;top:470px;width:920px"><div style="border-bottom:4px solid #eee;padding-bottom:26px;margin-bottom:26px;color:#77705f">Objet : <b style="color:#1f2330">Avant de relancer, regarde ton compte</b></div>Une relance envoyée à quelqu’un qui a déjà payé, ça se rattrape mal.<br><b>Trente secondes : ouvre ton compte, puis envoie.</b></div></section>
+<section id="surprise"><h1 data-t="Ta 1re phrase,|*ta miniature !*"></h1><div class="a c" id="mini"><div id="mi0">On te doit<br>de l’argent.</div><b id="mi1">Et tu<br>t’excuses ?</b><svg class="a" style="right:36px;top:120px" width="300" height="320" viewBox="0 0 300 320"><g transform="rotate(8 150 160)"><rect x="24" y="60" width="250" height="190" rx="22" fill="#fff"/><path d="M36 80l113 92 113-92" stroke="#1f2330" stroke-width="16" fill="none"/></g><path id="croix" d="M40 40l220 240" stroke="#1f2330" stroke-width="30" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/></svg></div></section>
+<section id="piege"><h1 data-t="Relis|*à voix haute*"></h1><div class="a c" id="mot" style="left:70px;top:430px;width:940px;padding:54px;font:700 64px/1.42 'Work Sans'"></div><svg class="a" id="onde" style="left:70px;top:960px" width="940" height="240"></svg></section>
+<section id="fin"><h1 data-t="Commente|*CINQ*"></h1><div class="a champ" id="com" style="left:120px;top:1060px;width:840px"><span>Commente</span><b>CINQ</b></div></section>
+<div id="tel"><div></div></div><div id="bande"></div><div id="ets"></div>
+<script type="module">
+import {film,son,suite,seg,io,out,pose,cl,mix,alea} from '/libre/libre.js';
+import {$,$$,met,flot,vient,part,secoue,tape,scenes,quand} from '/libre/dom.js';
+const NOM=['Carrousel','LinkedIn','Fil X','E-mail','Miniature'],CO=['#e4160f','#1e5e63','#1f2330','#c4522d','#1b3bdb'],SEC=[9,5,24,30,1],P='Une relance envoyée à quelqu’un qui a déjà payé, ça se rattrape mal.'.split(' ');
+let joue,Q,A={};
+film({async prepare(S,T){Q=quand(S,T);
+ $('#tel div').innerHTML=[...Array(76)].map((_,i)=>`<img src="/im/f${String(i+1).padStart(2,'0')}.jpg">`).join('');
+ $('#bande').innerHTML=[...Array(28)].map((_,i)=>`<div><img src="/im/f${String(Math.round(i*2.7)+1).padStart(2,'0')}.jpg"></div>`).join('');
+ $('#ets').innerHTML=NOM.map((n,i)=>`<div class="et" id="n${i}" style="background:${CO[i]};left:0;top:0">${n}</div>`).join('');
+ $('#reps').innerHTML=[0,1,2,3,4].map(i=>`<div class="c rep" id="r${i}">Ton client ne te paie pas ?<u></u><u></u><u style="width:60%"></u></div>`).join('');
+ $('#mot').innerHTML=P.map(m=>`<span>${m}</span>`).join(' ');$('#onde').innerHTML=[...Array(30)].map((_,i)=>`<rect x="${i*31+8}" width="17" rx="8" fill="#fff"/>`).join('');
+ await Promise.all($$('img').map(i=>i.decode().catch(()=>{})));
+ A.cinq=Q('situation','5 posts');A.dem=S.demande+.7;A.non=Q('doute','Pas du tout');A.car=Q('un','Les mots');A.lk=Q('un','Ton oubli');A.h=Q('un','histoire');A.x=Q('deux','Tes');A.ma=Q('deux','la vérif');A.mi=Q('surprise','ta première');A.m0=S.surprise+.15;A.min=Q('surprise','ta miniature');
+ son(0,'pose',.6);for(let i=0;i<5;i++){son(A.cinq-.1+i*.13,'pop',.5,(i-2)*.25);son(S.doute+.05+i*.16,'tac',.5,(i-2)*.25);son(A.non+i*.05,'pop',.3,(i-2)*.2)}for(let i=0;i<12;i++)son(A.dem+i*.09,'touche',.28);
+ for(let i=0;i<4;i++)son(A.car+.15+i*.3,i?'barre':'pose',.5,-.2+i*.15);son(A.lk-.1,'page',.6);[0,1,2].forEach(i=>son(A.x+.1+i*.34,'pop',.5));son(A.ma-.1,'page',.6);son(A.mi,'pose',.6);son(A.min-.3,'boum',.8);son(A.min,'barre',.6);son(S.fin,'pose',.6);for(const k of['situation','demande','un','deux','surprise','piege'])son(S[k]-.12,'souffle',.35);
+ joue=scenes(S,T,{hook:()=>{},situation:()=>{},
+  demande:(u,t)=>{met('#dit',{y:(1-vient(t,S.demande-.05))*300,r:flot(t,0,.5)});tape('#txt','Trouve cinq idées différentes dedans, et fais un post avec chacune.',seg(t,A.dem,A.dem+1.1));const v=vient(t,S.demande+.25);met('#fic',{y:(1-v)*260-io(seg(t,A.dem-.5,A.dem))*70,r:-3+flot(t,1,1),o:v>0?1:0})},
+  doute:(u,t)=>[0,1,2,3,4].forEach(i=>{const v=vient(t,S.doute+.05+i*.16,.34),b=part(t,A.non+i*.05,.4);met('#r'+i,{x:[50,390,730,220,560][i]+(i-2)*b*260,y:(i<3?430:820)+(1-v)*-500+b*(i<3?-900:900)+flot(t,i,5),r:[-4,2,5,-3,4][i]+b*60*(i%2?1:-1),o:v>0?1-b:0});}),
+  un:(u,t)=>{const s=io(seg(t,A.lk-.3,A.lk+.05));$$('#car .sl').forEach((e,i)=>{const v=vient(t,A.car+.02+i*.3-.1,.4);met(e,{x:60+i*185-s*1300,y:440+i*100+(1-v)*500+flot(t,i,5),r:-1.5+i*1,o:v>0?1:0});const q=$('s',e);if(q)q.style.textDecorationColor=t>A.car+.35+i*.3?'#1f2330':'transparent'});met('#lk',{x:(1-s)*1200,r:flot(t,1,.6),s:1});$('#oub').style.background=`linear-gradient(#ffd98a,#ffd98a) no-repeat 0 0/${100*seg(t,A.h-.2,A.h+.7)}% 100%`},
+  deux:(u,t)=>{const s=io(seg(t,A.ma-.3,A.ma+.05));[0,1,2].forEach(i=>{const v=vient(t,A.x+i*.34-.05,.36);met('#t'+i,{x:-s*1300,y:(1-v)*200+flot(t,i,3),s:.85+.15*v,r:(i-1)*.8,o:v>0?1:0})});met('#ma',{x:(1-s)*1200,r:flot(t,1,.6)})},
+  surprise:(u,t)=>{const v=vient(t,A.m0,.45),z=vient(t,A.min-.35,.4);met('#mini',{s:.62*v+.38*z,r:-3+3*z+flot(t,1,.7),y:120*(1-z)+20});met('#mi0',{o:seg(t,A.mi,A.mi+.2)});met('#mi1',{o:z>0?1:0,s:z||.01});$('#mi1').style.display='inline-block';$('#mi1').style.transformOrigin='0 50%';$('#croix').setAttribute('stroke-dashoffset',1-seg(t,A.min-.05,A.min+.2))},
+  piege:(u,t)=>{const n=seg(t,S.piege+.6,S.piege_f-.4)*P.length;$$('#mot span').forEach((e,i)=>{e.style.background=i<=n&&i>n-1?'#f2b441':'transparent';e.style.color=i<=n?'#1f2330':'#a9a297'});met('#mot',{r:-1+flot(t,1,.5)});$$('#onde rect').forEach((r,i)=>{const h=22+190*Math.abs(Math.sin(t*7+i*.9)*Math.sin(t*2.3+i*.35))*(.35+.65*Math.sin(Math.PI*(i+.5)/30));r.setAttribute('height',h);r.setAttribute('y',120-h/2)})},
+  fin:(u,t)=>met('#com',{y:(1-vient(t,S.fin+.05))*200+flot(t,1,4)})})},
+ image(t,S,T){joue(t);met('#grille',{x:-(t*14%120),y:-(t*8%120)});
+  const im=Math.floor((t*2)%76);$$('#tel img').forEach((e,i)=>e.style.display=i==im?'block':'none');
+  const h=t<S.situation-.1,f=t>=S.fin-.1;
+  met('#tel',h?{r:-4+flot(t,1,1.2),s:.94+.03*Math.sin(t*2.6),x:suite(t,0,[[.9,.5,-190]])}:f?{s:.62*vient(t,S.fin-.05,.4),y:-120+flot(t,1,5),r:flot(t,2,1)}:t<S.situation+.25?{s:.94-.8*seg(t,S.situation-.1,S.situation+.25),x:-190,r:-4,o:1-seg(t,S.situation+.1,S.situation+.25)}:{o:0});
+  const si=t>=S.situation-.1&&t<S.demande-.1;met('#bande',si?{x:1080*(1-out(seg(t,S.situation-.1,S.situation+.5)))-suite(t,0,[[S.situation+.3,S.demande-S.situation-.5,620,'lin']]),r:0}:{o:0});
+  NOM.forEach((n,i)=>{const e='#n'+i;
+   if(h){const v=vient(t,1.05+i*.13,.34);met(e,{x:620+(1-v)*-200,y:440+i*140+flot(t,i,4),r:[3,-2,2,-3,1][i],o:v>0?1:0,s:1.15});}
+   else if(si){const v=vient(t,A.cinq-.1+i*.13,.34);met(e,{x:[70,400,740,200,600][i],y:(i<3?455:930)+(1-v)*(i<3?-120:120)+flot(t,i,4),r:[-3,2,3,2,-3][i],o:v>0?1:0,s:1.1})}
+   else if(t>=S.un-.1&&t<S.piege-.1){const D=[A.car-.1,A.lk-.1,A.x-.1,A.ma-.1,A.m0,S.piege-.1],a=t>=D[i]&&t<D[i+1];met(e,a?{x:80,y:[1130,1130,1130,1130,1130][i],s:1.35*vient(t,D[i],.35),r:-2+flot(t,1,.8)}:{o:0});$(e).style.transformOrigin='0 50%'}
+   else if(t>=S.doute-.1&&t<S.un-.1){const v=vient(t,A.non+.3+i*.07,.32);met(e,{x:[70,560,120,640,330][i],y:[470,560,760,830,1010][i]+flot(t,i,5),s:1.45*v,r:[-4,3,3,-3,2][i],o:v>0?1:0})}
+   else if(f){const v=vient(t,S.fin+.1+i*.08,.35),an=[[90,480],[60,690],[90,900],[760,560],[730,800]][i];met(e,{x:an[0],y:an[1]+flot(t,i,6),s:v,r:[-4,3,-3,4,-2][i],o:v>0?1:0})}
+   else met(e,{o:0})});
+ }
+});
+</script>
