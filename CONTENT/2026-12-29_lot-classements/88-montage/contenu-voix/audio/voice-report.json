@@ -2,10 +2,10 @@
  {
   "id": "hook",
   "scene": "hook",
-  "attendu": "Monter tes vidéos : quelle IA ?",
-  "entendu": "Monter tes vidéos ? Quelle IA ?",
+  "attendu": "Faire tes vidéos avec l'IA : laquelle ?",
+  "entendu": "Faire tes vidéos avec l'IA, laquelle ?",
   "similarite": 1.0,
-  "parole_s": 1.62,
+  "parole_s": 2.25,
   "ok_texte": true
  },
  {
@@ -14,25 +14,25 @@
   "attendu": "Huit outils, notés sur le rendu, l'IA, le montage et le prix.",
   "entendu": "Huit outils notés sur le rendu, l'IA, le montage et le prix.",
   "similarite": 1.0,
-  "parole_s": 3.87,
+  "parole_s": 5.11,
   "ok_texte": true
  },
  {
   "id": "reste",
   "scene": "reste",
-  "attendu": "Cinq hors du podium. Le meilleur, Runway : un rendu de cinéma, mais des essais ratés qui coûtent.",
-  "entendu": "Cinq hors du podium. Le meilleur, Runway, un rendu de cinéma, mais des essais ratés qui coûtent.",
+  "attendu": "Cinq hors du podium. Le meilleur des cinq, Runway : un rendu de cinéma, mais des essais ratés qui coûtent.",
+  "entendu": "Cinq. Hors du podium, le meilleur des cinq, Runway. Un rendu de cinéma, mais des essais ratés qui coûtent.",
   "similarite": 1.0,
-  "parole_s": 7.14,
+  "parole_s": 5.96,
   "ok_texte": true
  },
  {
   "id": "trois",
   "scene": "trois",
   "attendu": "Troisième : Descript. Tu montes en effaçant du texte. Mais son IA est moins forte.",
-  "entendu": "Troisièmement, Descript. Tu montes en effaçant du texte, mais son IA est moins forte.",
-  "similarite": 0.97,
-  "parole_s": 5.18,
+  "entendu": "Troisième : Descript. Tu montes en effaçant du texte, mais son IA est moins forte.",
+  "similarite": 1.0,
+  "parole_s": 4.82,
   "ok_texte": true
  },
  {
@@ -41,16 +41,16 @@
   "attendu": "Et surprise : il y a deux premiers !",
   "entendu": "Et surprise, il y a deux premiers.",
   "similarite": 1.0,
-  "parole_s": 2.04,
+  "parole_s": 1.58,
   "ok_texte": true
  },
  {
   "id": "capcut",
   "scene": "capcut",
   "attendu": "CapCut : gratuit et plein de modèles. Mais moins d'IA que HeyGen.",
-  "entendu": "CapCut, gratuit et plein de modèles. Mais moins d'IA que HeyGen.",
+  "entendu": "CapCut, gratuit et plein de modèles, mais moins d'IA que HeyGen.",
   "similarite": 1.0,
-  "parole_s": 4.67,
+  "parole_s": 3.2,
   "ok_texte": true
  },
  {
@@ -59,7 +59,7 @@
   "attendu": "HeyGen : des avatars doublés en plusieurs langues. Mais le montage est limité.",
   "entendu": "HeyGen, des avatars doublés en plusieurs langues, mais le montage est limité.",
   "similarite": 1.0,
-  "parole_s": 4.61,
+  "parole_s": 3.92,
   "ok_texte": true
  },
  {
@@ -68,7 +68,7 @@
   "attendu": "Seul sur les réseaux ? Commence par CapCut.",
   "entendu": "Seul sur les réseaux ? Commence par CapCut.",
   "similarite": 1.0,
-  "parole_s": 2.08,
+  "parole_s": 1.92,
   "ok_texte": true
  },
  {
@@ -77,7 +77,7 @@
   "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
   "entendu": "Commente Reflexia, je t'envoie le système à copier-coller.",
   "similarite": 0.98,
-  "parole_s": 3.07,
+  "parole_s": 2.28,
   "ok_texte": true
  }
 ]

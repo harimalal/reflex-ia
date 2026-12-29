@@ -5,7 +5,7 @@
   "attendu": "Quelle IA d'image ? Ça dépend du critère !",
   "entendu": "Quelle IA d'image ? Ça dépend du critère.",
   "similarite": 1.0,
-  "parole_s": 2.49,
+  "parole_s": 1.88,
   "ok_texte": true
  },
  {
@@ -14,14 +14,14 @@
   "attendu": "Neuf outils. À chaque critère, le gagnant change.",
   "entendu": "Neuf outils. À chaque critère, le gagnant change.",
   "similarite": 1.0,
-  "parole_s": 2.68,
+  "parole_s": 2.52,
   "ok_texte": true
  },
  {
   "id": "qualite",
   "scene": "qualite",
   "attendu": "La qualité ? Midjourney gagne. Mais pas d'essai gratuit.",
-  "entendu": "La qualité ? Midjourney gagne, mais pas d'essai gratuit.",
+  "entendu": "La qualité ? Midjourney gagne. Mais pas d'essai gratuit.",
   "similarite": 1.0,
   "parole_s": 3.1,
   "ok_texte": true
@@ -29,28 +29,28 @@
  {
   "id": "controle",
   "scene": "controle",
-  "attendu": "Le contrôle ? Leonardo : tu lui apprends ton propre style.",
-  "entendu": "Le contrôle. Leonardo. Tu lui apprends ton propre style.",
+  "attendu": "Le contrôle ? Leonardo : tu lui apprends ton style. Mais son rendu reste sous Midjourney.",
+  "entendu": "Le contrôle, Leonardo. Tu lui apprends ton style, mais son rendu reste sous Midjourney.",
   "similarite": 1.0,
-  "parole_s": 3.25,
+  "parole_s": 4.94,
   "ok_texte": true
  },
  {
   "id": "poly",
   "scene": "poly",
   "attendu": "La variété ? Canva, Firefly, Freepik. Mais Canva a la qualité la plus basse.",
-  "entendu": "La variété ? Canva, Firefly, Freepik. Mais Canva a la qualité la plus basse.",
+  "entendu": "La variété. Canva, Firefly, Freepik. Mais Canva a la qualité la plus basse.",
   "similarite": 1.0,
-  "parole_s": 5.13,
+  "parole_s": 5.23,
   "ok_texte": true
  },
  {
   "id": "prix",
   "scene": "prix",
   "attendu": "Le prix ? Canva et NightCafe. Et Midjourney finit avec les derniers !",
-  "entendu": "Le prix ? Canva et NightCafe. Et Midjourney finit avec les derniers",
+  "entendu": "Le prix ? Canva et NightCafe. Et Midjourney finit avec les derniers.",
   "similarite": 1.0,
-  "parole_s": 4.62,
+  "parole_s": 3.81,
   "ok_texte": true
  },
  {
@@ -59,25 +59,25 @@
   "attendu": "Au total, c'est Leonardo qui gagne : dix-sept sur vingt.",
   "entendu": "Au total, c'est Leonardo qui gagne. Dix-sept sur vingt.",
   "similarite": 1.0,
-  "parole_s": 2.77,
+  "parole_s": 2.79,
   "ok_texte": true
  },
  {
   "id": "cas",
   "scene": "cas",
   "attendu": "Du texte dans l'image ? Ideogram. Une pub ? Firefly, pensé pour les droits.",
-  "entendu": "Du texte dans l'image ? Ideogram. Une pub ? Firefly. Pensé pour les droits.",
-  "similarite": 1.0,
-  "parole_s": 5.08,
+  "entendu": "Du texte dans l'image ? Ideogram. Une pub ? Firefly, pensée pour les droits.",
+  "similarite": 0.99,
+  "parole_s": 4.81,
   "ok_texte": true
  },
  {
   "id": "fin",
   "scene": "fin",
   "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
-  "entendu": "Commente Réflex IA, je t'envoie le système à copier-coller.",
-  "similarite": 0.99,
-  "parole_s": 2.65,
+  "entendu": "Commente Flexia, je t'envoie le système à copier-coller.",
+  "similarite": 0.98,
+  "parole_s": 2.16,
   "ok_texte": true
  }
 ]
