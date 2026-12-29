@@ -34,3 +34,11 @@ Attendre l'accord de Hari sur les nouvelles planches. Ensuite : voix, rendus, cr
 - **Note finale (vidéo finie ou dernière planche)** : 71 81 · 72 81 · 73 85 · 74 79,8 · 75 79,8 · 76 77 · 77 80,5 · 78 74,5 · 79 81 · 80 84,5. Les 76 et 78 ont été corrigées après cette note, sans nouvelle note. Porte 4 non verte : 74, 75, 76, 78.
 - Derniers essais : `preuves/78/devis-skills.json` (6 sur 6), `preuves/79/opus-exact.json` (3 messages, 5 sur 5).
 - Notion (« À valider ») et cockpit : dix fiches ajoutées. À faire : pages à envoyer en ligne, première ligne des titres à vérifier sur téléphone (zone haute d'Instagram).
+
+## Rangement (demande de Hari)
+- Notion = base de publication et de tous les contenus : 11 lignes ajoutées (carrousel 1, anciens posts LinkedIn/X et carrousels), statut « Brouillon », avec liens vers les fichiers. Publication passée de ces anciens contenus non vérifiée.
+- Cockpit = livrables et artefacts seulement (pas les légendes) : 12 entrées ajoutées.
+- Playbook `PLAYBOOK/2026-12-reel-factory/` créé ; en ligne avec « Styles et formats » (reels 60 à 80 ajoutés).
+- Adresse reflexi-ai.com remplacée par reflex-ia.com dans les posts.
+- Script : les « lignes » signalées par `controle-script.py` sont des blocs de sous-titres, pas des phrases. Le contrôle signale désormais les phrases de plus de 18 mots et les accroches de plus de 2,5 s. Écarts restants : accroche n°71, 74, 75 ; phrase longue n°73, 76 ; appel de 3,2 à 4 s.
+- En attente : mise en ligne des pages à envoyer sur reflex-ia.com.

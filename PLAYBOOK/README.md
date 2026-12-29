@@ -5,6 +5,7 @@ Un playbook = ce qu'on a fait, comment, ce qui a été refusé, et comment le re
 | Playbook | Pour |
 |---|---|
 | `2026-12-styles-formats-reels/` | Toutes les vidéos et leurs planches, rangées par style ; quel format pour quel sujet |
+| `2026-12-reel-factory/` | Produire des reels sans intervention : accroches, phases, notes, contrôle des faits |
 | `2026-12-creer-une-planche/` | Fabriquer une planche et la faire valider avant toute vidéo |
 | `2026-12-skills-video/` | Les skills et agents vidéo, leur ordre, comment en créer un |
 | `2026-12-legendes-couvertures-sous-titres/` | Légende, couverture, sous-titres, ressource promise |
@@ -26,5 +27,6 @@ Dans chaque dossier vidéo : `index.html` (galerie à regarder), `PLAYBOOK.md` (
 - Skills vidéo : https://claude.ai/artifact/5T7nVQEdA8p2stQeyjxhdX
 - Légendes, couvertures, sous-titres : https://claude.ai/artifact/9rnHRQ7BXqcQSZWWEiHoHk
 - Images et présentateur : https://claude.ai/artifact/1rCdbFxybquZ8xDPAHPcyH
+- La Reel Factory : https://claude.ai/artifact/DcayBPxX8cQ9aVQhQaCc1N
 
 Version en ligne : `VIDEOS=<dossier des vidéos 360 px> python3 PLAYBOOK/_atelier/generer.py <dossier de sortie>`.

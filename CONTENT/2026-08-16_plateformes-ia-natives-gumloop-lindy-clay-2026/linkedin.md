@@ -21,5 +21,5 @@ Chiffres compilés de G2 et des pages de prix (août 2026), pas mesurés sur mon
 #Gumloop #AgentsIA
 ```
 ```comment
-Le comparatif complet des 6 plateformes : https://reflexi-ai.com/blog/gumloop-lindy-clay-plateformes-ia-native-2026/
+Le comparatif complet des 6 plateformes : https://reflex-ia.com/blog/gumloop-lindy-clay-plateformes-ia-native-2026/
 ```

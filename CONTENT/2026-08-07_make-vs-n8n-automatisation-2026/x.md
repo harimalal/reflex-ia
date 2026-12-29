@@ -18,7 +18,7 @@ Commencez par Make. Passez à n8n le jour où quelqu'un peut le maintenir, ou qu
 5/ Ma pépite : le nœud HTTP de n8n, qui connecte n'importe quelle API, même maison. Le red flag : un n8n auto-hébergé sans personne pour le maintenir tombe sans prévenir.
 ```
 ```post
-6/ Position construite sur des sources compilées, pas testée par moi. Le comparatif : https://reflexi-ai.com/blog/make-vs-n8n-automatisation-2026/
+6/ Position construite sur des sources compilées, pas testée par moi. Le comparatif : https://reflex-ia.com/blog/make-vs-n8n-automatisation-2026/
 ```
 ### X-1 · règle
 ```post

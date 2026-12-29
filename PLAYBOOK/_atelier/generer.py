@@ -127,7 +127,7 @@ def journal(P):
     return '\n'.join(o + ['', '## Coût et temps', '', J['cout'], '', '## Point d’arrêt', '', J['arret'], '', '## Suite', ''] + [f'- {x}' for x in J['suite']] + [''])
 def charger(f):
     sp = importlib.util.spec_from_file_location('c', f); m = importlib.util.module_from_spec(sp); sys.dont_write_bytecode = True; sp.loader.exec_module(m); return m.P
-for f in sorted(glob.glob(ICI + '/contenu/2*.py')):
+for f in sorted(glob.glob(ICI + '/contenu/2*' + os.environ.get('SEUL', '') + '*.py')):
     P = charger(f); P['dossier'] = os.path.basename(f)[:-3]; D = f'{PB}/{P["dossier"]}'; os.makedirs(D, exist_ok=True)
     pg = Page(P); h = pg.html()
     def rel(m): return os.path.relpath(pg.vid[m[1]], D)

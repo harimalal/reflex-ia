@@ -17,7 +17,7 @@ Pour une première app : Supabase en gratuit. Ne choisissez pas votre base sur s
 5/ Ma pépite : Baserow, pour sortir d'un tableur no-code. Open source, auto-hébergeable, dès 5 $ par mois.
 ```
 ```post
-6/ Position construite sur des sources compilées, pas testée par moi. Les 3 000 $ viennent d'un seul témoignage. Les 8 bases : https://reflexi-ai.com/blog/bases-donnees-supabase-firebase-mongodb-2026/
+6/ Position construite sur des sources compilées, pas testée par moi. Les 3 000 $ viennent d'un seul témoignage. Les 8 bases : https://reflex-ia.com/blog/bases-donnees-supabase-firebase-mongodb-2026/
 ```
 ### X-1 · red flag
 ```post

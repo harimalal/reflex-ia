@@ -28,5 +28,5 @@ Position construite sur des sources compilées, pas mesurée sur ma propre insta
 #IA #Agents
 ```
 ```comment
-Le coût réel d'OpenClaw, avec le verdict par profil : https://reflexi-ai.com/blog/combien-coute-openclaw-prix-reel-alternatives-2026/
+Le coût réel d'OpenClaw, avec le verdict par profil : https://reflex-ia.com/blog/combien-coute-openclaw-prix-reel-alternatives-2026/
 ```

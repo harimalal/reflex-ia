@@ -17,7 +17,7 @@ Ne payez pas pour transcrire vos réunions. Fathom le fait gratuitement, sans li
 5/ Red flag : Otter.ai. Les minutes de transcription mensuelles sont passées de 6 000 à 1 200, pour un prix en hausse.
 ```
 ```post
-6/ Position construite sur des sources compilées, pas testée par moi. Les 8 outils comparés : https://reflexi-ai.com/blog/notes-reunion-transcription-ia-2026/
+6/ Position construite sur des sources compilées, pas testée par moi. Les 8 outils comparés : https://reflex-ia.com/blog/notes-reunion-transcription-ia-2026/
 ```
 ### X-1 · pépite
 ```post

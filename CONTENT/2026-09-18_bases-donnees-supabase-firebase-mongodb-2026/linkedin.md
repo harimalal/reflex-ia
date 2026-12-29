@@ -21,5 +21,5 @@ Position construite sur des sources compilées (G2, Capterra, pages officielles)
 #Supabase #NoCode
 ```
 ```comment
-Les 8 bases comparées, avec la pépite et les red flags : https://reflexi-ai.com/blog/bases-donnees-supabase-firebase-mongodb-2026/
+Les 8 bases comparées, avec la pépite et les red flags : https://reflex-ia.com/blog/bases-donnees-supabase-firebase-mongodb-2026/
 ```

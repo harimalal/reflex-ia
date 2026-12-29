@@ -24,5 +24,5 @@ Position construite sur des sources compilées. Pas testée par moi côte à cô
 #Podcast #IA
 ```
 ```comment
-Le comparatif complet, avec verdict par profil : https://reflexi-ai.com/blog/descript-vs-riverside-podcastle-podcast-ia/
+Le comparatif complet, avec verdict par profil : https://reflex-ia.com/blog/descript-vs-riverside-podcastle-podcast-ia/
 ```

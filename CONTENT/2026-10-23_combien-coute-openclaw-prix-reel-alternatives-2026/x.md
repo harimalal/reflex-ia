@@ -18,7 +18,7 @@ OpenClaw est gratuit. Avant de changer de modèle pour baisser la facture, rédu
 5/ Pour qui : OpenClaw si vous êtes à l'aise avec un terminal (budget visé : 6 à 13 $ par mois). Manus si vous ne voulez aucun serveur. Hermes à tester après avoir réglé le heartbeat.
 ```
 ```post
-6/ La règle : fixez la limite de dépense chez le fournisseur d'API avant de brancher une messagerie. Position construite sur des sources compilées. Le comparatif : https://reflexi-ai.com/blog/combien-coute-openclaw-prix-reel-alternatives-2026/
+6/ La règle : fixez la limite de dépense chez le fournisseur d'API avant de brancher une messagerie. Position construite sur des sources compilées. Le comparatif : https://reflex-ia.com/blog/combien-coute-openclaw-prix-reel-alternatives-2026/
 ```
 ### X-1 · red flag
 ```post

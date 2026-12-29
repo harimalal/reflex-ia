@@ -23,5 +23,5 @@ Chiffres compilés de pages de tarification et de comparatifs publiés, consult�
 #ClaudeCode #AgentsIA
 ```
 ```comment
-Le comparatif des 6 agents, prix et pièges : https://reflexi-ai.com/blog/agents-code-ia-autonomes-claude-code-codex-devin-2026/
+Le comparatif des 6 agents, prix et pièges : https://reflex-ia.com/blog/agents-code-ia-autonomes-claude-code-codex-devin-2026/
 ```

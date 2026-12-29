@@ -27,5 +27,5 @@ Position construite sur des sources compilées, pas testée par moi sur un même
 #NoCode #IA
 ```
 ```comment
-Le comparatif des 6 app builders IA, avec le verdict par profil : https://reflexi-ai.com/blog/app-builders-ia-lovable-bolt-replit-2026/
+Le comparatif des 6 app builders IA, avec le verdict par profil : https://reflex-ia.com/blog/app-builders-ia-lovable-bolt-replit-2026/
 ```

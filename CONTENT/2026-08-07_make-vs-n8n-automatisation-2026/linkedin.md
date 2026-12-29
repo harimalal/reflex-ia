@@ -27,5 +27,5 @@ Position construite sur des sources compilées, pas testée par moi sur un même
 #Automatisation #NoCode
 ```
 ```comment
-Le comparatif Make vs n8n, prix réels et verdict par profil : https://reflexi-ai.com/blog/make-vs-n8n-automatisation-2026/
+Le comparatif Make vs n8n, prix réels et verdict par profil : https://reflex-ia.com/blog/make-vs-n8n-automatisation-2026/
 ```

@@ -17,7 +17,7 @@ Ne choisissez pas votre outil de podcast sur un classement. Choisissez sur ce qu
 5/ Ma pépite : la transcription de Riverside, plus de 100 langues contre 25 pour Descript. Décisif avec des invités étrangers.
 ```
 ```post
-6/ Position construite sur des sources compilées, pas testée côte à côte par moi. Le comparatif : https://reflexi-ai.com/blog/descript-vs-riverside-podcastle-podcast-ia/
+6/ Position construite sur des sources compilées, pas testée côte à côte par moi. Le comparatif : https://reflex-ia.com/blog/descript-vs-riverside-podcastle-podcast-ia/
 ```
 ### X-1 · red flag
 ```post

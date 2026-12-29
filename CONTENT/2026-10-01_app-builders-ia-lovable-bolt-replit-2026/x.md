@@ -18,7 +18,7 @@ Ne choisissez pas un app builder IA sur sa démo. Choisissez celui que vous pour
 5/ Ma pépite : Emergent, qui génère le front et le back pour une app avec paiements. Mais il saute de 20 à 200 $ sans palier.
 ```
 ```post
-6/ La règle : vérifier l'export complet et poser un plafond avant de construire. Position construite sur des sources compilées. Le comparatif : https://reflexi-ai.com/blog/app-builders-ia-lovable-bolt-replit-2026/
+6/ La règle : vérifier l'export complet et poser un plafond avant de construire. Position construite sur des sources compilées. Le comparatif : https://reflex-ia.com/blog/app-builders-ia-lovable-bolt-replit-2026/
 ```
 ### X-1 · red flag
 ```post

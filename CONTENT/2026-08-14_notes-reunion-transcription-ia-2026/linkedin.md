@@ -22,5 +22,5 @@ Position construite sur des sources compilées (pages officielles, G2, Capterra)
 #IA #Productivité
 ```
 ```comment
-Les 8 outils comparés, avec le verdict par profil : https://reflexi-ai.com/blog/notes-reunion-transcription-ia-2026/
+Les 8 outils comparés, avec le verdict par profil : https://reflex-ia.com/blog/notes-reunion-transcription-ia-2026/
 ```
