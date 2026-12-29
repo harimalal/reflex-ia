@@ -31,3 +31,6 @@ Attendre l'accord de Hari sur les nouvelles planches. Ensuite : voix, rendus, cr
 - **Vidéos finies jugées** : 77 annonçait une page vide (faux), 76 montrait une phrase différente de la phrase testée, 78 laissait croire à un test dans Skills. Essais refaits (`preuves/75/exact.json`, `preuves/76/exact.json`, `preuves/78/skills.json`), voix et images refaites.
 - **Règle ajoutée** : contrôle des faits contre les réponses brutes, phrase à copier testée mot pour mot.
 - Rien n'est publié.
+- **Note finale (vidéo finie ou dernière planche)** : 71 81 · 72 81 · 73 85 · 74 79,8 · 75 79,8 · 76 77 · 77 80,5 · 78 74,5 · 79 81 · 80 84,5. Les 76 et 78 ont été corrigées après cette note, sans nouvelle note. Porte 4 non verte : 74, 75, 76, 78.
+- Derniers essais : `preuves/78/devis-skills.json` (6 sur 6), `preuves/79/opus-exact.json` (3 messages, 5 sur 5).
+- Notion (« À valider ») et cockpit : dix fiches ajoutées. À faire : pages à envoyer en ligne, première ligne des titres à vérifier sur téléphone (zone haute d'Instagram).

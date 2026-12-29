@@ -137,7 +137,7 @@ Arrête d’empiler les agents IA. Même ceux qui fabriquent Claude le conseille
 
 Huit assistants, c’est huit endroits où corriger ton prix.
 
-L’autre façon : un seul assistant, et une fiche par tâche. 32 demandes en vrac, 8 fiches : la bonne 31 fois. Et la dernière ? Claude a demandé « un post ou ta newsletter ? » au lieu de deviner. Et ton prix, écrit une seule fois : le devis le reprend tout seul (3 essais sur 3).
+L’autre façon : un seul assistant, et une fiche par tâche. 32 demandes en vrac, 8 fiches : la bonne 31 fois. Et la dernière ? Claude a demandé « un post ou ta newsletter ? » au lieu de deviner. Et ton prix, écrit une seule fois : le devis le reprend tout seul (6 essais sur 6).
 
 Commente FICHE, je t’envoie le système à copier-coller.
 
@@ -159,7 +159,7 @@ La phrase qui arrête tout : « Dès que vous êtes d’accord, écrivez FIN. »
 
 Commente ARRÊT, je t’envoie le système à copier-coller.
 
-Nous coupions à 24 messages : la vraie fin est inconnue. Le premier nom venu n’est pas toujours le bon.
+Nous coupions à 24 messages : la vraie fin est inconnue. Le mot FIN arrête tout seulement si ton outil le surveille. Le premier nom venu n’est pas toujours le bon.
 
 Autres premières lignes :
 1. « Au revoir ! » « À bientôt ! » « À bientôt ! »

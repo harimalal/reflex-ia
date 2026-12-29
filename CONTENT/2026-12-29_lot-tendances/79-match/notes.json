@@ -87,5 +87,22 @@
    "réplique « Non, merci à toi ! » absente des essais"
   ],
   "corrige": "Vraies répliques « Au revoir, et merci à toi ! », « À bientôt ! » (voix refaite) ; cadrage élargi ; étiquette « Tout ça, tu le paies » agrandie"
+ },
+ {
+  "tour": 7,
+  "juge": "reel-critique",
+  "sur": "vidéo finie",
+  "notes": {
+   "accroche": 9,
+   "comprehension": 8,
+   "valeur": 7,
+   "retention": 8,
+   "image": 8,
+   "style": 9
+  },
+  "bloquants": [
+   "phrase affichée différente de la phrase testée"
+  ],
+  "corrige": "Cinq essais refaits avec la phrase affichée : 3 messages, 5 fois sur 5 (opus-exact.json) ; limite ajoutée à la légende"
  }
 ]

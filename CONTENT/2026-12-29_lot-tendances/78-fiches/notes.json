@@ -87,5 +87,22 @@
   },
   "bloquants": [],
   "corrige": "Test refait avec huit vraies fiches Skills : 31 sur 32 et une question posée ; prix « dans tes instructions » ; accroche : sept assistants s’effacent"
+ },
+ {
+  "tour": 7,
+  "juge": "reel-critique",
+  "sur": "vidéo finie",
+  "notes": {
+   "accroche": 8,
+   "comprehension": 7,
+   "valeur": 7,
+   "retention": 8,
+   "image": 7,
+   "style": 8
+  },
+  "bloquants": [
+   "devis testé dans d’autres conditions que celles montrées"
+  ],
+  "corrige": "Six essais refaits avec les fiches dans Skills et le prix dans les instructions : 6 sur 6 (devis-skills.json) ; vraie demande et vraie réponse à l’écran ; menu Skills indiqué ; vide comblé"
  }
 ]
