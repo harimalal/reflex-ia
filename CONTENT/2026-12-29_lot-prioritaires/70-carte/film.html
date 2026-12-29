@@ -1,0 +1,62 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="/polices.css"><style>
+body{background:#bfe6f5}h1{top:120px;font:800 104px/1.02 Bricolage;letter-spacing:-.035em;color:#0c2b52}
+h1 .l{display:block;overflow:hidden;padding:.04em 0 .14em;margin-bottom:-.14em}h1 .l span{display:inline-block}
+.p{position:absolute;left:0;top:0;white-space:nowrap;background:#fff;border-radius:30px;padding:18px 34px 22px;font:700 44px/1.1 Bricolage;color:#0c2b52;box-shadow:0 18px 40px #0b3a6638;transform-origin:50% 100%}
+.p b{display:block;font:800 78px/1 Bricolage;letter-spacing:-.03em;color:#D97757}.p i{position:absolute;left:50%;top:100%;width:5px;height:70px;margin-left:-2px;background:#fff}
+.p.s{padding:10px 20px 13px;font-size:36px;border-radius:22px}.p.s i{height:34px}.p.bas i{display:none}
+.p.q{background:#0c2b52;color:#fff;font:800 60px/1 Bricolage;padding:18px 32px 22px}.p.q i{background:#0c2b52}
+#chrono{position:absolute;left:70px;top:1075px;font:800 120px/1 Bricolage;color:#0c2b52;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#src{position:absolute;left:0;right:0;text-align:center;top:250px;font:700 34px/1.2 Bricolage;color:#0c2b52cc}
+</style><body><h1></h1><div id="chrono"></div><div id="src">Voitures 100 % électriques en circulation · data.gouv.fr</div></body>
+<script type="importmap">{"imports":{"three":"/papier/lib/three.module.js"}}</script>
+<script type="module">
+import {film,son,cl,mix,seg,io,out,pose,fr} from '/libre/libre.js';import {quand,met} from '/libre/dom.js';import {T,studio,mat,camera,pop} from './trois.js';
+const E=60,CX=306,CY=300;let V,D=[],K,q,cam,H,titres,P=[];
+const pt=(x,y)=>[(x-CX)/E,(CY-y)/E];
+function formes(d){const L=[];let c=null,x=0,y=0;const J=d.match(/[a-zA-Z]|-?[\d.]+(?:e-?\d+)?/g);let i=0,m='m';while(i<J.length){if(/[a-z]/i.test(J[i])){m=J[i++];if(m=='z'||m=='Z'){[x,y]=c[0];continue}}
+  if(m=='m'||m=='M'){const X=+J[i++],Y=+J[i++];if(m=='M'||!c){x=X;y=Y}else{x+=X;y+=Y}c=[[x,y]];L.push(c);m=m=='m'?'l':'L'}else if(m=='l'){x+=+J[i++];y+=+J[i++];c.push([x,y])}else if(m=='L'){x=+J[i++];y=+J[i++];c.push([x,y])}else if(m=='h'){x+=+J[i++];c.push([x,y])}else if(m=='v'){y+=+J[i++];c.push([x,y])}else if(m=='H'){x=+J[i++];c.push([x,y])}else if(m=='V'){y=+J[i++];c.push([x,y])}else throw Error('chemin '+m)}
+  return L.filter(l=>l.length>3)}
+const fine=l=>{const o=[l[0]];for(const p of l)if(Math.hypot(p[0]-o.at(-1)[0],p[1]-o.at(-1)[1])>3.2)o.push(p);return o};
+const C1=new T.Color('#f4fbff'),C2=new T.Color('#4aa8f0'),C3=new T.Color('#1d4fd8'),OR=new T.Color('#D97757'),tmp=new T.Color();
+const grad=(o,v)=>v<.45?o.copy(C1).lerp(C2,v/.45):o.copy(C2).lerp(C3,cl((v-.45)/.55));
+film({sous:false,async prepare(S,TT){q=quand(S,TT);
+ V=studio({ciel:'#d6f1ff',sol:'#9fd4f2',haut:70,fov:30,soleil:[-9,-10,14],force:2.9,ombre:9,envI:1});V.S.background=new T.Color('#a9def4');V.S.fog=new T.Fog('#c9ecf9',44,90);cam=V.cam;cam.up.set(0,0,1);
+ const J=await(await fetch('/departements.json')).json();
+ // mer : courbes de profondeur autour de la côte
+ const c=document.createElement('canvas');c.width=c.height=2048;const x=c.getContext('2d');x.fillStyle='#8fd0ee';x.fillRect(0,0,2048,2048);x.setTransform(2.05,0,0,2.05,1024-CX*2.05,1024-CY*2.05);x.lineJoin='round';
+ [[330,'#98d6f1'],[250,'#a3dcf4'],[180,'#b0e3f6'],[120,'#bfeaf9'],[70,'#d0f1fb'],[32,'#e6f9fe']].forEach(([w,k])=>{x.strokeStyle=k;x.lineWidth=w;for(const d of J)x.stroke(new Path2D(d[1]))});
+ const tx=new T.CanvasTexture(c);tx.colorSpace=T.SRGBColorSpace;tx.anisotropy=8;const l=2048/2.05/E;const mer=new T.Mesh(new T.PlaneGeometry(l,l),new T.MeshStandardMaterial({map:tx,roughness:.55}));mer.receiveShadow=true;mer.position.z=-.02;V.S.add(mer);
+ const loin=new T.Mesh(new T.PlaneGeometry(200,200),mat('#8fd0ee',{r:.55}));loin.position.z=-.05;V.S.add(loin);
+ const mxN=57867,mxP=7.76;
+ for(const [id,p,nom,n,tot,pc] of J){const L=formes(p).map(fine).filter(l=>l.length>3);const sh=L.map(l=>new T.Shape(l.map(a=>new T.Vector2(...pt(...a)))));
+  const g=new T.ExtrudeGeometry(sh,{depth:1,bevelEnabled:false});const M=mat('#fff',{r:.42});const m=new T.Mesh(g,M);m.castShadow=m.receiveShadow=true;V.S.add(m);
+  const big=L.reduce((a,b)=>a.length>b.length?a:b),b=big.reduce((a,p)=>[a[0]+p[0]/big.length,a[1]+p[1]/big.length],[0,0]);const [X,Y]=pt(...b);
+  for(const f of sh){const b=new T.LineLoop(new T.BufferGeometry().setFromPoints(f.getPoints().map(a=>new T.Vector3(a.x,a.y,1.0))),new T.LineBasicMaterial({color:'#2f86c4',transparent:true,opacity:.55}));b.position.z=.004;m.add(b)}
+  D.push({id:id.toLowerCase(),nom,n:n/mxN,p:pc/mxP,m,M,X,Y,big:['92','13','78','69','75','31','06'].includes(id)})}
+ const g=k=>D.find(d=>d.id==k);
+ const pill=(cls,html,X,Y,Z,a,b)=>{const e=document.createElement('div');e.className='p '+cls;e.innerHTML=html+'<i></i>';document.body.append(e);P.push({e,X,Y,Z,a,b})};
+ const at=(id,cls,html,a,b)=>{const d=g(id);pill(cls,html,d.X,d.Y,()=>d.h+.1,a,b)};
+ H=S;K={vague:S.situation-.2,n:q('nombre','la France'),tomb:q('attends','Demande'),p:S.part-.1,sept:S.sept};
+ const qs=S.situation_f-.95;['44','69','31'].forEach((k,i)=>{at(k,'q','?',qs+i*.16,S.demande+.1);son(qs+i*.16,'tac',.7)});
+ at('13','',"Bouches-du-Rhône<b>"+fr('57 867')+"</b>",q('nombre','les Bouches'),K.tomb);at('92','',"Hauts-de-Seine<b>7,76 %</b>",q('part','les Hauts'),q('part','Et 3e')+.3);at('2b','',"Haute-Corse<b>6,08 %</b>",q('part','la Haute-Corse')-.5,S.sept);
+ [['92','Hauts-de-Seine',0],['13','Bouches-du-Rhône',3],['69','Rhône',4],['31','Haute-Garonne',5],['06','Alpes-Maritimes',6]].forEach(([k,n,i])=>{at(k,k=='13'?'s bas':'s',n+(k=='92'?' · Paris · Yvelines':''),S.sept+.35+i*.14,S.piege+.2);son(S.sept+.35+i*.14,'pop',.5)});
+ titres=[[0,S.situation,"L’État a ouvert|*ses données*"],[S.situation,S.demande,"Tu vends pour les|voitures électriques"],[S.demande,K.n-.1,"Où y a-t-il|*le plus* de voitures|électriques ?"],[K.n-.1,S.attends,"En nombre"],[S.attends,K.p,"Marseille ?|*Attends.*"],[K.p,S.sept,"En proportion"],[S.sept,S.piege,"*7 départements*|dans les deux listes"],[S.piege,S.fin,"La date du fichier ?|*1er janvier 2026*"],[S.fin,99,"Commente|*CARTE*"]];
+ const pr={cam:camera(cam,[[0,[-3,-27,7.5],[.2,.2,1.4]],[0,[2,-29,18],[0,-.3,.5],3.4],[S.situation-.2,[.4,-27,30.5],[.42,-.3,0],1.6],[S.demande,[2.5,-28,28.5],[.42,-.3,0],5],[K.n-.6,[-6,-30,17],[0,-.2,.9],1.4],[q('nombre','les Bouches')-.7,[9,-25,13],[1.4,-1.9,1.5],1.6],[S.attends,[7.8,-23.5,12],[1.7,-2.1,1.4],2.4],[K.p-.2,[-5,-25,15],[0,.4,1.3],1.5],[q('part','Et 3e')-.1,[11,-25,13],[1.9,-1.5,1],1.5],[S.sept-.1,[.4,-29,28],[.42,-.2,.3],1.5],[S.piege,[1.5,-28,29],[.42,-.2,.2],4],[S.fin-.1,[-3,-28,11],[.2,.2,1.2],1.5]],.08)};K.cam=pr.cam;
+ for(const[t,n,v]of[[.05,'souffle',.7],[K.vague,'souffle',.5],[S.demande,'barre',.6],[K.n,'souffle',.9],[q('nombre','les Bouches'),'boum',.8],[S.attends,'buzz',.35],[K.tomb,'souffle',.6],[K.p,'souffle',.9],[q('part','les Hauts'),'boum',.8],[q('part','la Haute-Corse')-.5,'clochette',.6],[S.piege,'tac',.6],[S.fin,'clochette',.5]])son(t,n,v)},
+ image(t,S){K.cam(t);
+  for(const d of D){const av=(d.X+5)/10,ret=(5-d.Y)/10*.9;                             // la levée part du nord
+   const vg=(1-io(seg(t,K.vague,K.vague+.9)))*(.12+.88*d.n)*out(seg(t,-.5,1.1+av*.6))+(1-io(seg(t,K.vague,K.vague+.9)))*.25*Math.max(0,Math.sin(t*3.2-d.X*.9-d.Y*.5));
+   const n=pose(seg(t,K.n+ret,K.n+ret+.8))*(1-io(seg(t,K.tomb+av*.25,K.tomb+av*.25+.7)))*d.n;
+   const p=pose(seg(t,K.p+ret*.7,K.p+ret*.7+.8))*(1-io(seg(t,S.sept-.25,S.sept+.5)))*d.p;
+   const s=(d.big?pose(seg(t,S.sept+.2,S.sept+.9))*.42:0)*(1-io(seg(t,S.fin-.2,S.fin+.5)));
+   const f=io(seg(t,S.fin-.1,S.fin+1))*(d.n*.9+.2*Math.max(0,Math.sin(t*3.2-d.X*.9)));
+   const sc=t>S.demande-.3&&t<K.n+1?.34*Math.max(0,1-Math.abs(((t-S.demande)*3.4%13.5-5.5)-d.X-d.Y*.4)/1.3)*(1-seg(t,K.n-.3,K.n+.3)):0;
+   const h=Math.max(vg,n,p,s,f,sc,0);d.h=.18+h*3.7;d.m.scale.z=d.h;grad(d.M.color,cl(h));
+   const o=(d.id=='13'?seg(t,q('nombre','les Bouches')-.2,q('nombre','les Bouches')+.2)*(1-seg(t,K.tomb,K.tomb+.3)):0)+(d.id=='92'?seg(t,q('part','les Hauts')-.2,q('part','les Hauts')+.2)*(1-seg(t,S.sept-.2,S.sept)):0)+(d.id.toLowerCase()=='2b'?seg(t,q('part','la Haute-Corse')-.6,q('part','la Haute-Corse')-.2)*(1-seg(t,S.sept-.2,S.sept)):0)+(d.big?seg(t,S.sept+.2,S.sept+.6)*(1-seg(t,S.fin,S.fin+.5)):0);d.M.color.lerp(OR,cl(o))}
+  V.rendu();const v=new T.Vector3();
+  for(const o of P){const a=Math.min(pop(t,o.a),1-seg(t,o.b-.2,o.b));if(a<=.01){o.e.style.visibility='hidden';continue}v.set(o.X,o.Y,o.Z()).project(cam);const bas=o.e.classList.contains('bas');if(bas){v.set(o.X,o.Y-.6,0).project(cam)}const x=(v.x+1)*540,y=(1-v.y)*960,w=o.e.offsetWidth,h=o.e.offsetHeight,px=cl(x-w/2,40,1040-w),dy=o.e.classList.contains('s')?34:70;o.e.querySelector('i').style.left=(x-px)+'px';o.e.style.transformOrigin=(x-px)+'px 100%';met(o.e,{x:px,y:bas?y+14:Math.max(y-h-dy,o.e.classList.contains('s')?300:345),s:a,o:1})}
+  const T0=titres.find(z=>t<z[1]),e=document.querySelector('h1');const L=T0[2].split('|');e.innerHTML=L.map((l,i)=>`<span class="l"><span style="transform:translateY(${(1-(T0[0]?out(seg(t,T0[0]+i*.09,T0[0]+.35+i*.09)):1))*115}%)">${fr(l).replace(/\*(.+?)\*/g,'<b>$1</b>')}</span></span>`).join('');
+  const c=document.getElementById('chrono'),u=seg(t,S.demande+1.2,K.n+.2);met(c,{o:t>S.demande+1&&t<S.attends-.2&&t<q('nombre','les Bouches')?1:0});c.textContent=Math.round(u*40)+' s';
+  met('#src',{o:(t>K.n+.5&&t<S.attends)||(t>K.p+.5&&t<S.sept-.2)?1:0});
+ }});
+</script>

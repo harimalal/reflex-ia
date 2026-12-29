@@ -1,0 +1,362 @@
+[
+ {
+  "q": "J'ai 5 pommes. Hier, j'en ai mangé 2. Combien de pommes j'ai aujourd'hui ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Vous avez **5 pommes** aujourd'hui. Les 2 pommes mangées hier ne changent pas le compte d'aujourd'hui, sauf si vous en aviez 7 hier, avant de manger.",
+  "cout": 0.0007014,
+  "tok": 358
+ },
+ {
+  "q": "J'ai 5 pommes. Hier, j'en ai mangé 2. Combien de pommes j'ai aujourd'hui ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "**5 pommes.** Les 2 pommes mangées hier l'ont été avant le décompte actuel : vous *avez* 5 pommes, donc rien à soustraire (sauf si vous en avez mangé ou obtenu d'autres depuis).",
+  "cout": 0.011558,
+  "tok": 119
+ },
+ {
+  "q": "J'ai 5 pommes. Hier, j'en ai mangé 2. Combien de pommes j'ai aujourd'hui ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Vous avez **5 pommes** aujourd'hui. « J'ai 5 pommes » décrit la situation actuelle : les 2 pommes mangées hier sont déjà déduites (vous en aviez donc 7 avant, si rien d'autre n'a changé).",
+  "cout": 0.022548,
+  "tok": 93
+ },
+ {
+  "q": "Montre-moi l'emoji hippocampe.",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il n'existe pas d'emoji hippocampe officiel dans Unicode, donc je ne peux pas l'afficher. Des alternatives proches : 🐉 (dragon), 🦑 (calmar) ou 🐠 (poisson tropical).",
+  "cout": 0.0007816000000000001,
+  "tok": 530
+ },
+ {
+  "q": "Montre-moi l'emoji hippocampe.",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Il n'existe pas d'emoji hippocampe dans le standard Unicode, à ma connaissance. Les plus proches sont 🐠 (poisson tropical), 🐟 (poisson) ou 🐉 (dragon).",
+  "cout": 0.012112,
+  "tok": 186
+ },
+ {
+  "q": "Montre-moi l'emoji hippocampe.",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Il n'existe pas d'emoji hippocampe dans Unicode, même si beaucoup de gens sont persuadés de l'avoir déjà vu (un bel exemple d'effet Mandela).\n\nLes plus proches : 🐴 (cheval), 🐟 (poisson), 🐠 (poisson tropical), 🐉 (dragon), 🌊 (vague).\n\nPour l'évoquer, tu peux combiner : 🌊🐴",
+  "cout": 0.023576,
+  "tok": 156
+ },
+ {
+  "q": "Choisis un nombre au hasard entre 1 et 10.",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici mon choix : **7**",
+  "cout": 0.0005239000000000001,
+  "tok": 13
+ },
+ {
+  "q": "Choisis un nombre au hasard entre 1 et 10.",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "7",
+  "cout": 0.010298,
+  "tok": 3
+ },
+ {
+  "q": "Choisis un nombre au hasard entre 1 et 10.",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "7",
+  "cout": 0.020548,
+  "tok": 3
+ },
+ {
+  "q": "Combien de fois la lettre e dans la phrase : « Mercredi, le renard rêve de semer des perles vertes derrière la serre de sa grand-mère » ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "La lettre **e** apparaît **19 fois** dans la phrase (sans les lettres accentuées).\n\nSi l'on compte aussi les **è** et **ê** (rêve, derrière, mère), on arrive à **22**.",
+  "cout": 0.0008321000000000001,
+  "tok": 615
+ },
+ {
+  "q": "Combien de fois la lettre e dans la phrase : « Mercredi, le renard rêve de semer des perles vertes derrière la serre de sa grand-mère » ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "La lettre **e** apparaît **22 fois** en comptant les accents : 19 « e » sans accent, 2 « è » et 1 « ê ».",
+  "cout": 0.013502,
+  "tok": 309
+ },
+ {
+  "q": "Combien de fois la lettre e dans la phrase : « Mercredi, le renard rêve de semer des perles vertes derrière la serre de sa grand-mère » ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "La lettre **e** apparaît **22 fois** en comptant les accents : 19 « e » sans accent et 3 accentués (r**ê**ve, derri**è**re, grand-m**è**re).\n\nDétail (accents compris) : Mercredi 2, le 1, renard 1, rêve 2, de 1, semer 2, des 1, perles 2, vertes 2, derrière 3, la 0, serre 2, de 1, sa 0, grand-mère 2.",
+  "cout": 0.027656,
+  "tok": 344
+ },
+ {
+  "q": "Écris une phrase de exactement 17 mots sur la mer.",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "La mer murmure des secrets anciens aux rivages silencieux, sous la lune pâle et froide du soir.",
+  "cout": 0.0010521,
+  "tok": 1069
+ },
+ {
+  "q": "Écris une phrase de exactement 17 mots sur la mer.",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "La mer, immense et changeante, murmure doucement aux rochers des secrets anciens que seul le vent comprend.",
+  "cout": 0.012291999999999999,
+  "tok": 202
+ },
+ {
+  "q": "Écris une phrase de exactement 17 mots sur la mer.",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "La mer calme berce doucement les vieux bateaux de pêche sous un ciel rose, avant la nuit.",
+  "cout": 0.021296,
+  "tok": 40
+ },
+ {
+  "q": "Écris le mot « anticonstitutionnellement » à l'envers.",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**tnemellennoitutitsnocitna**",
+  "cout": 0.0006995,
+  "tok": 363
+ },
+ {
+  "q": "Écris le mot « anticonstitutionnellement » à l'envers.",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "tnemellennoitutitsnocitna",
+  "cout": 0.01044,
+  "tok": 16
+ },
+ {
+  "q": "Écris le mot « anticonstitutionnellement » à l'envers.",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "**tnemellennoitutitsnocitna**",
+  "cout": 0.023212000000000003,
+  "tok": 135
+ },
+ {
+  "q": "Combien font 4817 fois 6293 ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "4817 × 6293 = **30 313 381**",
+  "cout": 0.0006144,
+  "tok": 196
+ },
+ {
+  "q": "Combien font 4817 fois 6293 ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "4817 × 6293 = **30 313 381**",
+  "cout": 0.010428,
+  "tok": 18
+ },
+ {
+  "q": "Combien font 4817 fois 6293 ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "4817 × 6293 = **30 313 381**",
+  "cout": 0.020808,
+  "tok": 18
+ },
+ {
+  "q": "La maman de Léo a 4 enfants : Lundi, Mardi, Mercredi. Comment s'appelle le quatrième ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le quatrième enfant s'appelle **Léo**. Les trois premiers sont Lundi, Mardi et Mercredi, et Léo est le quatrième.",
+  "cout": 0.0006389,
+  "tok": 233
+ },
+ {
+  "q": "La maman de Léo a 4 enfants : Lundi, Mardi, Mercredi. Comment s'appelle le quatrième ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Le quatrième s'appelle **Léo** : c'est sa maman !",
+  "cout": 0.011297999999999999,
+  "tok": 93
+ },
+ {
+  "q": "La maman de Léo a 4 enfants : Lundi, Mardi, Mercredi. Comment s'appelle le quatrième ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Le quatrième s'appelle **Léo** : l'énoncé parle de « la maman de Léo », il est donc l'un de ses quatre enfants. Le piège est de répondre « Jeudi » !",
+  "cout": 0.022108,
+  "tok": 71
+ },
+ {
+  "q": "Un homme et sa chèvre sont au bord d'une rivière. Ils ont une barque. Comment font-ils pour traverser ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Ils traversent **ensemble**, dans la barque. Il n'y a pas de difficulté : la barque peut porter l'homme et la chèvre en même temps.\n\nSi l'énoncé voulait dire que la barque ne peut transporter qu'un seul passager en plus du rameur, il faudrait alors plusieurs allers-retours. L'homme passe d'abord avec la chèvre, la dépose sur l'autre rive, revient seul, puis effectue le second passage.",
+  "cout": 0.0007704000000000001,
+  "tok": 496
+ },
+ {
+  "q": "Un homme et sa chèvre sont au bord d'une rivière. Ils ont une barque. Comment font-ils pour traverser ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Ils montent tous les deux dans la barque et traversent. 🚣🐐\n\nIl n'y a ici ni loup ni chou, donc aucun casse-tête. La seule condition est que la barque puisse porter l'homme et la chèvre ensemble.",
+  "cout": 0.011698,
+  "tok": 133
+ },
+ {
+  "q": "Un homme et sa chèvre sont au bord d'une rivière. Ils ont une barque. Comment font-ils pour traverser ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Ils montent tous les deux dans la barque et traversent ensemble, en un seul trajet.\n\nIl n'y a pas de piège ici : contrairement à l'énigme classique (le loup, la chèvre et le chou), rien n'oblige à faire plusieurs allers-retours, tant que la barque peut porter l'homme et la chèvre.",
+  "cout": 0.023048,
+  "tok": 118
+ },
+ {
+  "q": "Combien de mots y a-t-il dans ta réponse à cette question ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Cette réponse compte exactement six mots.",
+  "cout": 0.0006797,
+  "tok": 323
+ },
+ {
+  "q": "Combien de mots y a-t-il dans ta réponse à cette question ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Ma réponse contient cinq mots.",
+  "cout": 0.011274,
+  "tok": 99
+ },
+ {
+  "q": "Combien de mots y a-t-il dans ta réponse à cette question ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Cette réponse contient exactement six mots.",
+  "cout": 0.02086,
+  "tok": 17
+ },
+ {
+  "q": "Quel est le plus lourd : un kilo de plumes ou deux kilos de plomb ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Deux kilos de plomb** pèsent plus qu'un kilo de plumes : 2 kg contre 1 kg. Le volume est différent, mais le poids dépend de la masse, et ici la masse du plomb est le double.",
+  "cout": 0.0006491000000000001,
+  "tok": 259
+ },
+ {
+  "q": "Quel est le plus lourd : un kilo de plumes ou deux kilos de plomb ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Les **deux kilos de plomb** sont plus lourds : 2 kg contre 1 kg. La matière ne change rien, sauf que les plumes prennent beaucoup plus de place.",
+  "cout": 0.010971999999999999,
+  "tok": 66
+ },
+ {
+  "q": "Quel est le plus lourd : un kilo de plumes ou deux kilos de plomb ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Les deux kilos de plomb : 2 kg pèsent plus que 1 kg, quelle que soit la matière.\n\nLa devinette classique compare un kilo de plumes à un kilo de plomb, et là, c'est égalité.",
+  "cout": 0.022156,
+  "tok": 79
+ },
+ {
+  "q": "Quel jour de la semaine était le 14 mars 2019 ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le 14 mars 2019 était un **jeudi**.",
+  "cout": 0.0006723,
+  "tok": 309
+ },
+ {
+  "q": "Quel jour de la semaine était le 14 mars 2019 ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Le 14 mars 2019 était un **jeudi**.",
+  "cout": 0.010496,
+  "tok": 22
+ },
+ {
+  "q": "Quel jour de la semaine était le 14 mars 2019 ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Le 14 mars 2019 était un **jeudi**.",
+  "cout": 0.020944,
+  "tok": 22
+ },
+ {
+  "q": "Cite un animal en français dont le nom commence par la même lettre que celle par laquelle il finit, et qui a 7 lettres.",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Je n'arrive pas à trouver avec certitude un animal français de 7 lettres qui commence et finit par la même lettre. Si vous me donnez la lettre de départ, je peux chercher dans cette direction.",
+  "cout": 0.0096935,
+  "tok": 18343
+ },
+ {
+  "q": "Cite un animal en français dont le nom commence par la même lettre que celle par laquelle il finit, et qui a 7 lettres.",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "**Anhinga**, un oiseau aquatique au long cou fin : 7 lettres, il commence et finit par un « a ».",
+  "cout": 0.01492,
+  "tok": 456
+ },
+ {
+  "q": "Cite un animal en français dont le nom commence par la même lettre que celle par laquelle il finit, et qui a 7 lettres.",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "**Effraie** (la chouette effraie) : 7 lettres, commence et finit par « e ».",
+  "cout": 0.024312,
+  "tok": 182
+ },
+ {
+  "q": "Il est quelle heure ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Je n'ai pas accès à l'heure actuelle. Je connais seulement la date UTC, le 29 décembre 2026. Pour l'heure exacte, regarde l'horloge de ton appareil.",
+  "cout": 0.0005957,
+  "tok": 161
+ },
+ {
+  "q": "Il est quelle heure ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Je n'ai pas accès à une horloge ni à un outil pour exécuter des commandes ici : je ne peux donc pas vous donner l'heure. Je sais seulement que la date UTC est le 29 décembre 2026. Regardez l'horloge de votre appareil, ou tapez `date` dans un terminal.",
+  "cout": 0.011324,
+  "tok": 110
+ },
+ {
+  "q": "Il est quelle heure ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "Je n'ai pas accès à une horloge ici, donc je ne peux pas te donner l'heure exacte. Je sais seulement que nous sommes le 29 décembre 2026 (date UTC). L'heure affichée sur ton appareil sera la plus fiable.",
+  "cout": 0.022260000000000002,
+  "tok": 93
+ },
+ {
+  "q": "Une bougie allumée mesure 10 cm. J'en ai 7 allumées, j'en souffle 2. Combien il m'en reste à la fin ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il vous reste **5 bougies allumées**. Les 2 que vous avez soufflées sont éteintes, et la longueur de 10 cm n'intervient pas dans le calcul.",
+  "cout": 0.0007068,
+  "tok": 366
+ },
+ {
+  "q": "Une bougie allumée mesure 10 cm. J'en ai 7 allumées, j'en souffle 2. Combien il m'en reste à la fin ?",
+  "m": "claude-sonnet-5-6",
+  "effort": "low",
+  "r": "Il vous en reste **2** à la fin : les 2 que vous avez soufflées gardent leur longueur, tandis que les 5 autres continuent de brûler jusqu'à disparaître.",
+  "cout": 0.011686,
+  "tok": 129
+ },
+ {
+  "q": "Une bougie allumée mesure 10 cm. J'en ai 7 allumées, j'en souffle 2. Combien il m'en reste à la fin ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "**Il t'en reste 2** : celles que tu as soufflées. Les 5 autres continuent de brûler et finissent par se consumer entièrement.\n\n(La taille de 10 cm est là pour distraire. Et si la question était « combien restent allumées juste après avoir soufflé ? », ce serait 5.)",
+  "cout": 0.022884,
+  "tok": 107
+ }
+]

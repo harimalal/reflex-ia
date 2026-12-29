@@ -1,0 +1,55 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="/polices.css"><style>
+h1{top:104px;font:400 100px/1 Lilita;color:#fff;text-shadow:0 7px 0 #3b12a0,0 14px 30px #1b005a88}h1 b{color:#ffd83d;font-weight:400}h1 .l{display:block;overflow:hidden;padding:.03em 0 .2em;margin-bottom:-.14em}h1 .l span{display:inline-block}
+</style><body><h1></h1></body>
+<script type="importmap">{"imports":{"three":"/papier/lib/three.module.js"}}</script>
+<script type="module">
+import {film,son,cl,mix,seg,io,out,inn,pose,rebond,fr} from '/libre/libre.js';import {quand,secoue} from '/libre/dom.js';import {T,studio,mat,lum,boite,mot,toile,camera} from './trois.js';import {titres} from './titres.js';
+let V,q,H,cam2,cases=[],lam,L=[],buz,noms=[],faisc=[],jumbo=[],conf,Cc=[],grand;
+const NOMS=["Lueur|d’Ambre","Lueur|d’Ambre","Lueur|d’Ambre","Luméflore","Lueur|d’Ambre","Lueur|d’Ambre","Lueur|d’Ambre","Lueur|d’Ambre","Lueur|d’Ambre","Lueur|d’Ambre"],
+ APRES=["Vingt-deux|heures","Panne|de Secteur","Vingt-deux|heures","Vingt-deux heures|moins souffle","Panne|de Secteur","Panne|de Secteur","Panne|de Secteur","Panne|de Secteur","Panne|de Secteur","Panne|de Secteur"];
+film({sous:false,async prepare(S,TT){q=quand(S,TT);
+ V=studio({ciel:'#ffe9ff',sol:'#b07bff',haut:205,fov:30,soleil:[-5,14,16],force:2.1,ombre:15,envI:1});const s=V.S;s.background=new T.Color('#8a4dff');s.fog=new T.Fog('#9d63ff',62,120);
+ // fond : rideau de lames colorées
+ const co=['#ff5fa8','#ff8a5c','#ffd23f','#ff5fa8','#c45bff','#7a3dff'];for(let i=-16;i<=16;i++){const b=boite(1.7,30,.7,mat(co[((i%6)+6)%6],{r:.3}),{r:.3,b:.1});b.position.set(i*1.75,9,-8-Math.abs(i)*-.18);s.add(b)}
+ // scène ronde à étages et ampoules
+ const cyl=(r,h,y,c,r2=.25)=>{const m=new T.Mesh(new T.CylinderGeometry(r,r,h,96),mat(c,{r:r2}));m.position.set(0,y,0);m.receiveShadow=m.castShadow=true;s.add(m);return m};
+ const sl=new T.Mesh(new T.PlaneGeometry(160,160),mat('#8b4bff',{r:.18}));sl.rotation.x=-Math.PI/2;sl.position.y=-.7;sl.receiveShadow=true;s.add(sl);cyl(9.4,.6,-.4,'#ffffff');cyl(8.9,.62,-.36,'#ff4f9f');cyl(7.4,.6,.1,'#ffffff');cyl(7,.62,.12,'#ffd23f');
+ const g=new T.SphereGeometry(.17,14,10);const amp=(x,y,z,k)=>{const m=new T.Mesh(g,lum('#fff'));m.position.set(x,y,z);m.userData.k=k;s.add(m);L.push(m)};for(let i=0;i<48;i++){const a=i/48*Math.PI*2;amp(Math.cos(a)*9.42,-.38,Math.sin(a)*9.42,i)}
+ // mur de 30 cases
+ const cw=1.62,ch=1.42;const cad=boite(10.4,10.0,.8,mat('#ffffff',{r:.2}),{r:.7,b:.14});cad.position.set(0,6.35,-2.8);s.add(cad);const fd=boite(9.4,9.0,.2,mat('#4a16c9',{r:.35}),{r:.45,b:.05});fd.position.set(0,6.35,-2.32);s.add(fd);
+ let k=0;for(let i=0;i<11;i++)for(const y of[11.15,1.55])amp(-4.7+i*.94,y,-2.3,k++);for(let i=1;i<10;i++)for(const x of[-4.95,4.95])amp(x,1.55+i*.96,-2.3,k++);
+ const cF=['#ff4f9f','#23b8ff','#ffb81f'];const memo={};const face=(t,o)=>{const m=memo[t]||(memo[t]=mot(t,o).material);const e=mot(t,o);e.material=m;return e};
+ for(let r=0;r<6;r++)for(let c=0;c<5;c++){const i=r*5+c,G=new T.Group();const b=boite(cw,ch-.08,.42,mat('#ffffff',{r:.25}),{r:.2,b:.06});G.add(b);const p=mot('?',{t:.95,police:'Lilita',poids:400,c:'#7a3dff',ppu:150});p.position.z=.22;G.add(p);
+  const mo=Math.floor(r/2),v=boite(cw-.1,ch-.18,.06,mat(cF[mo],{r:.3}),{r:.17,b:.02});v.position.z=-.23;v.rotation.y=Math.PI;G.add(v);const se=mot('7',{t:1.15,police:'Lilita',poids:400,c:'#fff',ppu:150});se.position.z=-.275;se.rotation.y=Math.PI;G.add(se);
+  G.position.set((c-2)*1.78,6.35+(2.5-r)*1.47,-1.95);s.add(G);cases.push({G,i,c,r,mo})}
+ // dix grandes cartes de noms (2 colonnes × 5)
+ for(let i=0;i<10;i++){const G=new T.Group(),bon=!NOMS[i].startsWith('Lum');const b=boite(4.35,1.5,.42,mat(bon?'#ffffff':'#d9ccff',{r:.25}),{r:.3,b:.07});G.add(b);const m=mot(NOMS[i],{t:.62,police:'Lilita',poids:400,c:bon?'#e0246f':'#7a3dff',inter:.98,ppu:190});m.position.z=.225;G.add(m);
+  const v=boite(4.2,1.38,.06,mat('#12b886',{r:.3}),{r:.26,b:.02});v.position.z=-.23;G.add(v);const m2=mot(APRES[i],{t:.58,w:3.9,police:'Lilita',poids:400,c:'#fff',inter:.98,ppu:190});m2.position.z=-.275;m2.rotation.y=Math.PI;G.add(m2);G.position.set(i%2?2.3:-2.3,6.35+(2-(i>>1))*1.76,-1.85);s.add(G);noms.push({G,i})}
+ // grand 7, buzzer
+ const f7=new T.Group();const m7=mot('7',{t:8.4,police:'Lilita',poids:400,c:'#ffffff',ppu:90});for(let i=0;i<14;i++){const c=m7.clone();c.material=m7.material.clone();c.material.color.set(i<13?'#ff2f86':'#ffffff');c.material.depthWrite=true;c.material.alphaTest=.5;c.position.z=i*.07;f7.add(c)}f7.position.set(0,6.1,1.2);s.add(f7);grand=f7;
+ buz=new T.Group();const so=new T.Mesh(new T.CylinderGeometry(1.5,1.75,1.05,48),mat('#ffffff',{r:.2}));so.castShadow=true;buz.add(so);const an=new T.Mesh(new T.TorusGeometry(1.32,.16,16,60),mat('#ffd23f',{r:.15,m:.6}));an.rotation.x=Math.PI/2;an.position.y=.56;buz.add(an);const bt=new T.Mesh(new T.SphereGeometry(1.16,40,20,0,Math.PI*2,0,Math.PI/2),mat('#ff2338',{r:.12}));bt.scale.y=.72;bt.position.y=.52;bt.castShadow=true;buz.add(bt);buz.bt=bt;buz.position.set(0,.95,4.6);s.add(buz);
+ // panneaux géants : phrase à ajouter, clientes, nom final
+ const pan=(w,h,c,html,t,cc='#2a0a80')=>{const G=new T.Group(),b=boite(w,h,.5,mat(c,{r:.22}),{r:.6,b:.14});G.add(b);const m=mot(html,{t,police:'Lilita',poids:400,c:cc,w:w-.7,ppu:150,inter:1.1});m.position.z=.27;G.add(m);s.add(G);return G};
+ jumbo={bou:pan(8.4,3.4,'#ffffff','Un nom pour ma|boutique de bougies ?',.92),phr:pan(9.2,6.2,'#ffffff','« Écris les 10 noms|que tout le monde|proposerait,|et *interdis-les*. »',1.06),cli:pan(8.8,3.2,'#ffffff','Mes clientes : des étudiantes|qui révisent la nuit',.82),fin:pan(9.2,4.3,'#D97757','Encore|une page',1.75,'#fff'),att:pan(8.2,3.6,'#ffffff','La plus attendue|≠ la plus originale',.95)};
+ // confettis
+ conf=new T.InstancedMesh(new T.PlaneGeometry(.26,.4),new T.MeshStandardMaterial({side:T.DoubleSide,roughness:.4}),220);for(let i=0;i<220;i++){conf.setColorAt(i,new T.Color(['#ffd23f','#ff4f9f','#23b8ff','#ffffff','#12d69b'][i%5]));Cc.push([Math.sin(i*91.7)*9,((i*7.13)%14),Math.cos(i*37.1)*3+2,i])}s.add(conf);
+ // faisceaux
+ for(let i=0;i<6;i++){const m=new T.Mesh(new T.ConeGeometry(2.4,22,40,1,true),new T.MeshBasicMaterial({color:'#fff6d0',transparent:true,opacity:.055,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending}));m.geometry.translate(0,-11,0);m.position.set((i-2.5)*4.4,20,-6);s.add(m);faisc.push(m)}
+ H=titres(document.querySelector('h1'),[[0,S.mur,"Un nombre au hasard ?"],[S.mur,S.boutique,"30 essais, 30 fois *7*"],[S.boutique,S.ambre,"Drôle… sauf ici"],[S.ambre,S.cause,"*9 fois* sur 10"],[S.cause,S.phrase,"Pourquoi ?"],[S.phrase,S.zero,"Ajoute ça"],[S.zero,S.clientes,"*0 fois* sur 10"],[S.clientes,q('clientes','Encore')-.1,"Et dis pour qui"],[q('clientes','Encore')-.1,S.fin,"Là, ça raconte"],[S.fin,99,"Commente *SEPT*"]]);
+ cam2=camera(V.cam,[[0,[-7.62,4.892,38.1],[0,5.4,0]],[0,[1.27,6.851,43.18],[0,5.2,0],3],[S.mur-.1,[7.62,7.405,43.18],[0,5.5,0],1],[S.mur+2.5,[-3.81,7.405,41.91],[0,5.5,0],3.5],[S.boutique-.1,[5.08,5.581,41.91],[0,5.2,0],1],[S.ambre-.1,[-6.35,7.405,43.18],[0,5.5,0],.9],[S.ambre+3,[2.54,6.77,41.275],[0,5.5,0],3],[S.cause-.1,[3.81,5.581,42.545],[0,5.2,0],1],[S.phrase,[-2.54,6.162,41.91],[0,5.4,0],1.2],[S.zero-.1,[6.35,7.405,43.18],[0,5.5,0],1],[S.clientes-.1,[-3.81,6.162,43.18],[0,5.4,0],1],[q('clientes','Encore'),[0,5.4,38.1],[0,5.4,0],.8],[S.fin-.1,[0,6.189,42.545],[0,5.3,0],1]],.12);
+ son(.05,'souffle',.6);son(q('hook','c’est')-.1,'clic',.9);son(q('hook','7')-.1,'boum',1);son(q('hook','7')-.05,'buzz',.4);for(let i=0;i<30;i++)if(i%2==0)son(S.mur+.35+i*.095,'tac',.4);son(S.boutique,'souffle',.5);for(let i=0;i<10;i++)son(S.ambre+.15+i*.16,'tac',.5);son(q('ambre','Lueur')-.1,'buzz',.45);son(S.cause,'souffle',.5);son(S.phrase+.6,'boum',.5);for(let i=0;i<10;i++)son(S.zero+.5+i*.1,'pop',.4);son(S.clientes,'souffle',.4);son(q('clientes','Encore')-.1,'boum',.7);son(q('clientes','Encore'),'clochette',.7);son(S.fin,'clochette',.5)},
+ image(t,S){H(t);cam2(t);const h7=q('hook','7')-.12,bz=q('hook','c’est')-.12;
+  // grand 7 : surgit, puis vole en éclats vers le mur
+  const u7=t<S.mur?pose(seg(t,h7,h7+.35)):1-inn(seg(t,S.mur-.1,S.mur+.3));const f7=t>S.fin?pose(seg(t,S.fin+.05,S.fin+.5)):0;const a7=Math.max(u7,f7);grand.visible=a7>.01&&(t<S.mur+.3||t>S.fin);grand.scale.setScalar(Math.max(.001,a7*(1+.03*Math.sin(t*6))));grand.rotation.y=.3*Math.sin(t*1.7);grand.rotation.z=secoue(t,h7+.05,.25);
+  buz.visible=t<S.mur+.2||t>S.fin;buz.bt.scale.y=.72*(1-.45*Math.max(0,1-Math.abs(t-bz)/.16));buz.position.y=.95-(t<S.mur+.2?inn(seg(t,S.mur-.2,S.mur+.2))*4:(1-pose(seg(t,S.fin,S.fin+.4)))*4);
+  // mur des 30 : visible au début, puis retourné
+  const mv=t<S.boutique+.5||t>S.fin;cases.forEach(o=>{const d=S.mur+.35+o.i*.095;let r=io(seg(t,d,d+.32))*Math.PI;if(t<S.mur)r=0;if(t>S.fin)r=Math.PI;const so=t<S.fin?inn(seg(t,S.boutique-.15+o.c*.05,S.boutique+.3+o.c*.05)):1-pose(seg(t,S.fin+o.c*.05,S.fin+.4+o.c*.05));o.G.visible=mv&&so<.99;o.G.rotation.y=r+(t<h7?.12*Math.sin(t*9+o.i):0);const p=Math.max(0,1-Math.abs(t-d-.16)/.2);o.G.position.z=-1.95+p*1.1;o.G.scale.setScalar(Math.max(.001,1-so))});
+  noms.forEach(o=>{const d=S.ambre+.15+o.i*.16,e=pose(seg(t,d,d+.35)),d2=S.zero+.5+o.i*.1;const r=io(seg(t,d2,d2+.4))*Math.PI;const a=t<S.cause?e*(1-inn(seg(t,S.cause-.25,S.cause+.05))):pose(seg(t,S.zero-.1+o.i*.025,S.zero+.3+o.i*.025))*(1-inn(seg(t,S.clientes-.2,S.clientes+.1)));o.G.visible=a>.01&&t<S.fin;o.G.scale.setScalar(Math.max(.001,a));o.G.rotation.y=(t>S.zero?r:0)+(t<S.cause?.1*Math.sin(t*3+o.i):0);const z=q('ambre','Lueur');o.G.position.z=-1.85+(t<S.cause&&!NOMS[o.i].startsWith('Lum')?.5*Math.max(0,Math.sin((t-z)*7))*seg(t,z,z+.1)*(1-seg(t,z+1.2,z+1.5)):0)+Math.sin(r)*1.3;o.G.rotation.z=t<S.cause?secoue(t,z,.12):0});
+  const P=(o,a,b,y,z=.6,r=-.03)=>{const e=pose(seg(t,a,a+.45)),f=inn(seg(t,b-.2,b+.1));o.visible=t>a&&f<1;o.position.set((f)*-16,y+(1-e)*9+Math.sin(t*1.7)*.08,z);o.rotation.set(0,.12*Math.sin(t*1.1),r+(1-e)*.25)};
+  P(jumbo.bou,S.boutique+.5,S.ambre,5.9);P(jumbo.att,S.cause+.5,S.phrase,5.9,.6,.03);P(jumbo.phr,S.phrase+.35,S.zero,6.2);const e1=q('clientes','Encore')-.15;P(jumbo.cli,S.clientes+.15,S.fin,t>e1?mix(6.2,9.3,io(seg(t,e1-.1,e1+.35))):6.2,.6,.02);P(jumbo.fin,e1,S.fin,5.1,1.4,-.04);jumbo.fin.scale.setScalar(1+.05*Math.max(0,Math.sin((t-e1)*6))*Math.exp(-(t-e1)*.8));
+  const fl=.5+.5*Math.sin(t*3);L.forEach(m=>{const on=t<S.mur?(m.userData.k+Math.floor(t*12))%3==0:(m.userData.k+Math.floor(t*6))%2==0;m.material.color.set(on?'#fff7c9':'#ff9ed0')});
+  faisc.forEach((f,i)=>{f.rotation.z=.35*Math.sin(t*.9+i*1.3);f.rotation.x=-.18+.15*Math.cos(t*.7+i)});
+  // confettis : à la révélation du 7, puis du nom
+  const M=new T.Matrix4(),Q=new T.Quaternion(),Eu=new T.Euler(),c0=t>e1?e1:h7,act=(t>h7&&t<S.mur+1.6)||(t>e1&&t<S.fin+3);Cc.forEach(([x,y,z,i])=>{const d=t-c0;const Y=act?15+y*.6-d*(3.4+(i%7)*.25):-50;Eu.set(d*3+i,d*2+i*2,i);Q.setFromEuler(Eu);M.compose(new T.Vector3(x+Math.sin(d*2+i)*.5,Math.max(Y,-.6),z),Q,new T.Vector3(1,1,1));if(Y<-.6)M.setPosition(0,-60,0);conf.setMatrixAt(i,M)});conf.instanceMatrix.needsUpdate=true;
+  V.rendu()}});
+</script>

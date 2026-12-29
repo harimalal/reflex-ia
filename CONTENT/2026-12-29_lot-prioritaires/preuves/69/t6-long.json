@@ -1,0 +1,86 @@
+[
+ {
+  "q": "Je vends des carnets en ligne. Trouve-moi trois idées de promo pour janvier.",
+  "entree": 2573,
+  "sortie": 761,
+  "cache": 0,
+  "r": "Voici trois idées pour janvier 2027 :\n\n1. **« Nouvelle année, nouveau carnet » (du 1er au 15 janvier)**\nUn lot de 3 carnets à prix réduit, chacun avec un usage : objectifs, journal, idées. Vous pouvez ajouter une page « Mes intentions 2027 » à imprimer. C'est une bonne façon d'augmenter le panier moyen au moment des bonnes résolutions.\n\n2. **Le défi « 31 jours d'écriture » (tout le mois)**\nPour tout carnet acheté, offrez un calendrier PDF avec une question ou un exercice par jour. Invitez vos clients à partager leurs pages et faites gagner un carnet à l'un d'eux. Le coût est faible et vous restez visible tout le mois sans baisser vos prix.\n\n3. **« Un pour moi, un à offrir » (du 18 au 31 janvier)**\nLe second carnet à -50 %, à garder ou à offrir. L'offre relance les ventes dans la deuxième quinzaine, souvent plus calme.\n\nSi vous vendez en France, les soldes d'hiver devraient commencer le mercredi 6 janvier. Pour employer le mot « soldes », les articles doivent avoir été proposés à la vente et payés depuis au moins un mois. Sinon, parlez plutôt de « promo » ou d'« offre ».\n\nAvant de fixer les remises, vérifiez votre marge, frais de port compris. Je peux aussi rédiger l'e-mail ou les publications pour l'idée qui vous plaît."
+ },
+ {
+  "q": "Développe la deuxième.",
+  "entree": 3347,
+  "sortie": 845,
+  "cache": 2571,
+  "r": "# Le défi « 31 jours d'écriture »\n\n**Le principe :** chaque carnet acheté donne droit à un calendrier PDF avec une consigne par jour. Comme le 1er janvier est dans trois jours, prévoyez aussi que ceux qui commandent plus tard peuvent commencer à tout moment.\n\n## Le calendrier (une page)\n\n| Semaine | Thème | Exemples de consignes |\n|---|---|---|\n| 1 (jours 1 à 7) | Faire le point | « Trois moments de 2026 à garder » ; « Ce que je laisse derrière moi » |\n| 2 (jours 8 à 14) | Observer | « Décrivez ce que vous voyez par la fenêtre » ; « Un son entendu aujourd'hui » |\n| 3 (jours 15 à 21) | Imaginer | « Une journée idéale, heure par heure » ; « Une lettre à vous dans un an » |\n| 4 (jours 22 à 31) | Avancer | « Un petit pas pour cette semaine » ; « Ce que ce mois m'a appris » |\n\n## La communication\n\n- **Dès maintenant :** annonce du défi, avec une photo d'un carnet ouvert.\n- **Chaque lundi :** la consigne de la semaine et une de vos propres pages.\n- **Mi-janvier :** relance « Il n'est pas trop tard pour commencer ».\n- **31 janvier :** clôture et tirage au sort.\n\n## Le concours\n\nFaites gagner un carnet parmi les personnes qui partagent une page avec **#31JoursDeCarnet** (vérifiez que ce mot-dièse n'est pas déjà utilisé). Publiez un court règlement : dates, conditions, lot, mode de tirage. Le plus simple est d'ouvrir la participation sans obligation d'achat.\n\n## Texte d'annonce prêt à publier\n\n> ✍️ En janvier, on écrit !\n> Pour tout carnet commandé, recevez notre calendrier « 31 jours d'écriture » : une consigne par jour, cinq minutes suffisent.\n> Partagez vos pages avec #31JoursDeCarnet et tentez de gagner un carnet.\n\nVoulez-vous que je rédige les 31 consignes au complet ?"
+ },
+ {
+  "q": "Écris le mail pour l'annoncer.",
+  "entree": 4211,
+  "sortie": 504,
+  "cache": 3343,
+  "r": "**Objet :** 31 jours d'écriture : votre calendrier est offert ✍️\n**Aperçu :** Une consigne par jour, cinq minutes suffisent.\n\n---\n\nBonjour [Prénom],\n\nEt si janvier commençait par une page ?\n\nNous lançons le défi **« 31 jours d'écriture »** : une consigne par jour pour faire le point, observer, imaginer et avancer. Pas besoin de savoir « bien écrire », cinq minutes suffisent.\n\n**Comment participer ?**\n1. Commandez le carnet qui vous plaît.\n2. Recevez gratuitement le calendrier en PDF.\n3. Écrivez à votre rythme. Vous commencez après le 1er janvier ? Aucun problème.\n\n**Envie de partager ?** Publiez une page avec **#31JoursDeCarnet** avant le 31 janvier et tentez de gagner un carnet. La participation au tirage est libre, sans obligation d'achat ([voir le règlement]).\n\nVotre première consigne : *« Trois moments de 2026 à garder. »*\n\n**[Je choisis mon carnet]**\n\nBelle année d'écriture,\n[Votre prénom]\n[Nom de la boutique]\n\n---\n\nAvant l'envoi, remplacez les crochets, ajoutez les liens et vérifiez que le PDF part bien avec chaque commande. Je vous conseille de l'envoyer le 30 ou le 31 décembre."
+ },
+ {
+  "q": "Raccourcis-le.",
+  "entree": 4728,
+  "sortie": 200,
+  "cache": 4207,
+  "r": "**Objet :** 31 jours d'écriture, calendrier offert ✍️\n\nBonjour [Prénom],\n\nEn janvier, on écrit ! Pour tout carnet commandé, recevez gratuitement notre calendrier PDF : **une consigne par jour, cinq minutes suffisent.**\n\nPartagez une page avec **#31JoursDeCarnet** avant le 31 janvier pour tenter de gagner un carnet (sans obligation d'achat, [règlement]).\n\n**[Je choisis mon carnet]**\n\nBelle année d'écriture,\n[Votre prénom]"
+ },
+ {
+  "q": "Propose trois objets de mail.",
+  "entree": 4943,
+  "sortie": 71,
+  "cache": 4724,
+  "r": "1. **31 jours d'écriture : votre calendrier est offert ✍️**\n2. **Et si janvier commençait par une page ?**\n3. **Cinq minutes par jour, rien que pour vous**"
+ },
+ {
+  "q": "Écris le post Instagram qui va avec.",
+  "entree": 5033,
+  "sortie": 228,
+  "cache": 4939,
+  "r": "✍️ **En janvier, on écrit !**\n\n31 jours, 31 consignes, cinq minutes par jour.\n\n📓 Pour tout carnet commandé, le calendrier PDF est offert.\n🎁 Partagez une page avec #31JoursDeCarnet avant le 31 janvier et tentez de gagner un carnet (sans obligation d'achat, règlement en bio).\n\nPremière consigne : *« Trois moments de 2026 à garder. »*\nQuel serait le vôtre ? 👇\n\n🔗 Lien en bio\n\n#31JoursDeCarnet #Carnet #Ecriture #Journaling #Papeterie #NouvelleAnnee"
+ },
+ {
+  "q": "Donne une version plus drôle.",
+  "entree": 5276,
+  "sortie": 314,
+  "cache": 5029,
+  "r": "📓 **Votre carnet est vide. Il le prend très mal.**\n\nEn janvier, offrez-lui 31 jours d'attention : une consigne par jour, cinq minutes chrono. C'est moins que le temps passé à chercher quoi regarder ce soir. 🍿\n\n✅ Calendrier PDF offert avec tout carnet commandé\n✅ Ratures autorisées\n✅ Écriture de médecin acceptée\n🎁 Partagez une page avec #31JoursDeCarnet avant le 31 janvier et tentez de gagner un carnet (sans obligation d'achat, règlement en bio)\n\nPremière consigne : *« Trois moments de 2026 à garder. »*\n(« La raclette » compte. Trois fois, non.) 🧀\n\n🔗 Lien en bio\n\n#31JoursDeCarnet #Carnet #Ecriture #Journaling #Papeterie #HumourDuLundi"
+ },
+ {
+  "q": "Écris la réponse à une cliente qui demande si la promo marche sur les frais de port.",
+  "entree": 5624,
+  "sortie": 210,
+  "cache": 5272,
+  "r": "Bonjour [Prénom],\n\nMerci pour votre message ! L'offre de janvier porte sur le calendrier « 31 jours d'écriture », offert en PDF pour tout carnet commandé. Les frais de port restent donc aux conditions habituelles : [montant ou seuil de gratuité].\n\nLe calendrier étant numérique, il n'ajoute rien à votre colis ni aux frais d'envoi.\n\nBelle journée et, je l'espère, belle année d'écriture ✍️\n[Votre prénom]"
+ },
+ {
+  "q": "Écris la fiche produit du carnet ligné.",
+  "entree": 5855,
+  "sortie": 436,
+  "cache": 5620,
+  "r": "# Carnet ligné [nom du modèle]\n\n**Vos idées méritent mieux qu'un coin de ticket de caisse.**\n\nUn carnet ligné pour tenir un journal, prendre des notes ou relever le défi « 31 jours d'écriture ». Ouvrez-le, datez la première page, le reste suit.\n\n**Caractéristiques**\n- Format : [A5 / autre]\n- Pages : [nombre], lignées\n- Papier : [grammage] g/m², [couleur]\n- Couverture : [matière, couleur]\n- Reliure : [cousue / collée / spirale]\n- Détails : [marque-page, élastique, pochette]\n- Fabrication : [lieu]\n\n**Vous l'aimerez pour**\n- écrire droit sans y penser ;\n- le glisser dans un sac [si le format le permet] ;\n- l'offrir, ou le garder (on ne juge pas).\n\n🎁 **En janvier :** le calendrier « 31 jours d'écriture » (PDF) est offert avec votre carnet.\n\n**Prix :** [montant] €\n\nComplétez les crochets ou envoyez-moi les caractéristiques, et j'ajusterai le texte. Pensez à retirer la mention de l'offre le 1er février."
+ },
+ {
+  "q": "Et celle du carnet à points.",
+  "entree": 6306,
+  "sortie": 396,
+  "cache": 5851,
+  "r": "# Carnet à points [nom du modèle]\n\n**Ni lignes, ni cases : juste ce qu'il faut pour ne pas partir de travers.**\n\nDes points discrets qui guident l'écriture comme le dessin. Idéal pour un bullet journal, des listes, des croquis ou des plans d'aménagement du salon qui ne verront jamais le jour.\n\n**Caractéristiques**\n- Format : [A5 / autre]\n- Pages : [nombre], à points, espacement [5 mm / autre]\n- Papier : [grammage] g/m², [couleur]\n- Couverture : [matière, couleur]\n- Reliure : [cousue / collée / spirale]\n- Détails : [marque-page, élastique, pochette]\n- Fabrication : [lieu]\n\n**Vous l'aimerez pour**\n- tracer tableaux et calendriers droits ;\n- mélanger texte et dessins sur la même page ;\n- changer de mise en page quand l'envie vous prend.\n\n🎁 **En janvier :** le calendrier « 31 jours d'écriture » (PDF) est offert avec votre carnet.\n\n**Prix :** [montant] €"
+ },
+ {
+  "q": "Fais-moi un planning de publication sur une semaine.",
+  "entree": 6725,
+  "sortie": 452,
+  "cache": 6302,
+  "r": "# Semaine de lancement (30 décembre au 5 janvier)\n\n| Jour | Canal | Publication |\n|---|---|---|\n| Mercredi 30 déc. | E-mail | Annonce du défi (version courte) |\n| Jeudi 31 déc. | Instagram | Post drôle « Votre carnet est vide » |\n| Vendredi 1er janv. | Story | Consigne du jour 1, avec votre propre page |\n| Samedi 2 janv. | Instagram | Carrousel : les consignes de la première semaine |\n| Dimanche 3 janv. | Story | Sondage : « Ligné ou à points ? » |\n| Lundi 4 janv. | Instagram | Le carnet ligné, photographié ouvert |\n| Mardi 5 janv. | Instagram | Le carnet à points, avec un exemple de mise en page |\n\n**Avant mercredi :** préparez le PDF, mettez le règlement en ligne et le lien en bio, et vérifiez que le calendrier part bien avec une commande test."
+ },
+ {
+  "q": "Résume tout ça en cinq lignes.",
+  "entree": 7196,
+  "sortie": 246,
+  "cache": 6721,
+  "r": "1. **Trois promos :** lot de 3 carnets, défi « 31 jours d'écriture » (retenu et développé), second carnet à -50 %.\n2. **Le défi :** calendrier PDF offert avec tout carnet, concours #31JoursDeCarnet sans obligation d'achat jusqu'au 31 janvier.\n3. **Textes prêts :** e-mail et sa version courte, trois objets, deux posts Instagram, réponse sur les frais de port.\n4. **Fiches produit :** carnets ligné et à points, à compléter (format, papier, prix).\n5. **Lancement :** du 30 décembre au 5 janvier, après avoir préparé PDF, règlement, liens et commande test."
+ }
+]
