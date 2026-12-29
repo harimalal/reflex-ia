@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Monter tes vidéos. Quelle IA ?",
+            "thoughtSignature": "EuIHCt8HAVjVB3umlUwjTFwomr0Z4wHDAzvgoSYTIpoXoBTBoYb0LgphaNZQjsPmAeDYXwwedDEiZ8EARQL1mcBYpQDyBlHH/ue2iQUWkJ1/oMnfugIYxhwo16oSNgrk5wQSmecfqriOlfQFh125IqEoScEPQamnNxpzvAkVqUPf0gVbrsC2G52zqQGIwEHsC4TfVFLCmw+jlT0pfXVM/3fOHDBS5bb/giGdZQWldG4AR+r/p5u+noG3TwZEnuP/DMS6jONIXL0399hjlZm7KRmh0f9B5pZvrGhnhptsgfiPXrQedXeDsJZvxIbXzC6K2013SuEqGYwhJCeGoNPXrAjCWoUYljKjjtyg8/eduGdvFlPGrEG2EaoUT7xb6ZH0JD3xWoZ3JhQyC5gBHRj73T+Mfpd9383ozkZO8kTQEPJmUM/5AsK9e1DZCLqA1ELb0Vr+4rMUnpweJJXi5SaASJOcd9paCXPTNfB10h3LGua7fh7K2n4THNz6Xt6Ho8LxL9NLbsct8on0pguMEunbgm+F/1xxvSm16+u/fHM+ZoVHtihW2L/FpBgstq6g5+20shLI98ysBUTYWMnywOhXyY5dBYjPqwtdHy8yfZ0yeuGwbU93eJ0CIe6Gk3ikvkuqseYvQQy1LoYcSV9BNR/S9pirLK70lTbGOmdyKZAqt1TIrGz07r/rpoWJo61tMkwgYhFrq6oR/ax9FV5xwUtlfnaQLUgHgLDbah5w9pnxq+W4ym/Tubjp/Wt5gr2PTTwutoh2gQHU9TAYmAC5+m+nxJiApbxgEt3qYvpHFkQc633uWTcGZ55UCiMH15YtHjlmvoEXdkFX57L5FZ09Ali24AV9om3UK7AbnrenApRgDCB/2O4QgiVn85H8h2WPW9NY1CyIu2xBkWuoNFV8NtKVoAVt7MXTFOrO623qeMEY5J5KtgV8oy8ew3eztsbzr1dw5KHD262uLlq2o6Wo+ms6wJhb3obC/JgAw7Mc3+bk/sUehlxYwFnPNG0jmP1xGkYWPMZjC4xgZSvVQb2WwmjJb/VbezUgIozjwnQB6UHsfXHBsXo7G9Dk59XIKsRKZVNji22caYnEa5wZBQ9jRGbcJl1hWoQTjFD2tpif1T7v5+X9ObrcXnASRt13PQswdTlOIUBw+No7LZEC3nrq+Y2cMxNTN3IstKZpTFstJA9YS5nB6FEU8tAa166r5w3DSSWmdNOpOSXV3iymwELXGOlP1KJ3uREIXUAKf9XVATDab6U0CB7mwEa9lo4QgssPXouxlItOKgqnUrL77E1mFVCWrVVZs4K/QtsiXrdHFcmTPIEU97DP+w=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 117,
+    "candidatesTokenCount": 7,
+    "totalTokenCount": 325,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 51
+      }
+    ],
+    "thoughtsTokenCount": 201,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "0ho0a-CaE9i_xdIPysjZqQQ"
+}

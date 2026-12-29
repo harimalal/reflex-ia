@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Fathom, le meilleur gratuit. Parfait si tu es seul.",
+            "thoughtSignature": "EpMHCpAHAVjVB3vGo0R7B9vTPPP/zEZVoUsK0z7OnaPv2vXV35ws9PaQJrGGDwWyYWBQQEdb0f/vry+rNIgrARFAUtPap07pHwNWNCl/JzBFE8YcfbPE/N+w3AeUECIiV5vwU+8KvTm9Fy1WvXz0I286r6AH5F3tUzd404bBG1tL2D9K54dH4Ml8odPmK2kYfo1xHxrDMethxXR2cptGm7z+GXSGZiuCzWG0a3ZZML1KUxTPbL2ISYz3oAWH1J2C2AJsh81IOIrNeBX6L53l2Vc7sMOjNe4Aqx0C3+75BIwBVtN9fv3DXZ7URI6SEAxdmWiH8ZlW4/4/v8ZswCIeriTNZLpbQhVC/TCkyAK7Kmd45PwDxbsrRntPiESZzmBfjIAR4mEM4rAtnQ9aBWRYI1/0kY9MDnav7VHFGr2y56vxRZnwloRj1Jx4F7TlckbnbbAxoAfwzJkDQZsiBfkttyxlXRovHb60P2RaI++Yv9eefeTofJwkT9WqQmQF0ruGk975wE6RA58TXjczisxv9HNm0HGtp7i+eM4tZv2DFSN+xkN4Sb65ub4bovJEUi0k+X9NhBshMjWF1t4KVgCDOt9QxIPBAwV8pHh2M+5zKf83XZfotGJqXrvEnwfhLjpR80bzBtHAalumY0B4udk+WLCvtsBELNYiIRTtT069WuPWFmgXUMhMZR5PAzbprvJ+PIWWsNkLnrF7qE4wpKmUvrOP7f+b8BTRVB+aLFWssu0sqMPtY7el2YyAhkUqrMDXJ5+8I+zQOQ2u8Qfrog0n8KTtk4Q//FShwogxzTSNJpANmwZXr1Qh4XXHGAlC16unBxpHq/0QiLFGr748ipqteCKtErhORDvDIOfwjtohWkTSPtKUfrhoCLC9hxU92icApjTm1MRkGO5e1rKTN2BpVXcp//ueDVUfi+Iyg6c/u5NR+xn9QHF7fmjs+mZbP3BH98PGO5Fv5TgkbGwfvYinTtRzMxYqsRbK84HfkQ7o68S0+VdqrBWGqCcfOQCw2q57NPyea2P/XLTLWikD2uEw+RsKPmSB+Jf52XOdKioTBMl4GBsPH9lhTFW6cuxQuuZ/s/+vbPms9Q140U+M4V6ry1s0e+3+dWMWOFlOmeiBU46SFXuZV2xvoDWiRSwhGjDtjhHvovySdMZENsIkF8Jm5nMib6v4YOrFT6aA0S+HY2ZpqUX+qKkoAACR7A1lQVJAUNqi6DPC"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 145,
+    "candidatesTokenCount": 14,
+    "totalTokenCount": 391,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 79
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 232,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "yxk0a_rnDPqlo_UP6JORgQ8"
+}

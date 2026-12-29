@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Ton appli sans coder ? Le classement IA.",
+            "thoughtSignature": "Eu0ECuoEAVjVB3sH3qHzxUPqFoF5mFAGA004kgq0dEtpgb79onJjFZ0Ze5MjVxmdMI4w7ZDOk7k5e37V0lgFmyqgafpEUEWAWRM/aUGZ/EmA/mgEc8N0U+fTsqJFPd/9C0hcbYruSd0pW5LrUvErcBXmDPoqE7Na7huS6xaET/fZq0YA+vkRvcfpiXCg3fsamf4BUyqqPwuGekBDfpgty3FKbP3xQuQVf3dcxwx1nHXivRMIm6m2E5+0/p8ieIkFMYszboDDAxRC7D4JN6dl+JeCey2D4wJSRxUjsNek02vr1h+Ko88DwyTpJF5Gmwtbcrd+6TEF6Bhcq8IWjdh8GE1fKL+iBzYsc0UBQ3otcY2eGdRtP2DCwqvdYC3j1YayUBrz7O5hEz81M7Bypc1FB7bBWb+UOCLBQyb9fgHt8yUndqKgFXgOdl1MR/BqXEPxDSt8+xEfsx5WnzHWw+P8KcYtq//69VuHcgyoKT61gLkK/2CIZGiv//DzGGjm06zzaBaF4P1Lqh1z9oN7L5nXxb+KW5XQCq3mbdwJpyhKzUt8Nbs/2SiP9znYub3GVaDpr9f7TP1hVlbj1sffHNKXEQBqBwb5QWgXLv+YjpstOCWpPwtb99lhWtyUh6Pq2RzxEYskLRsD0U6NaQvIwRCiqO10+EfuRmF4hlkRtY+Knm4Nm3tW7HEKwCGRJBncwSKTd+zQDWReHzQgz9NTDsbmZV7BJt21VPYMtQw+MroIVOYb8YKpqaF7N02LMs6vxLjLP/D4mZaGUBUF5oL8GBGIKfZzHcs+MNcXhy81dnCX97I5NM6gZknOxsH6SPTW/0bc"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 9,
+    "totalTokenCount": 224,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      }
+    ],
+    "thoughtsTokenCount": 118,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "SBo0a6fmOt3hytMP2ITpkQs"
+}

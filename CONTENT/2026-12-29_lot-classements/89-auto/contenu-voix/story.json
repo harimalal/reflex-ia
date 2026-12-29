@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Automatiser avec l'IA : quel outil ?",
+     "cap": "Automatiser avec l'IA : quel outil ?"
+    }
+   ]
+  },
+  {
+   "id": "axes",
+   "sentences": [
+    {
+     "id": "axes",
+     "voice": "À droite, le plus simple. En haut, le plus puissant.",
+     "cap": "À droite, le plus simple. En haut, le plus puissant."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "sentences": [
+    {
+     "id": "code",
+     "voice": "En haut à gauche : CrewAI et LangGraph. Très puissants, mais il faut coder.",
+     "cap": "En haut à gauche : CrewAI et LangGraph. Très puissants, mais il faut coder."
+    }
+   ]
+  },
+  {
+   "id": "n8n",
+   "sentences": [
+    {
+     "id": "n8n",
+     "voice": "n8n et Flowise te donnent le contrôle. Prévois un peu de technique.",
+     "cap": "n8n et Flowise te donnent le contrôle. Prévois un peu de technique."
+    }
+   ]
+  },
+  {
+   "id": "zapier",
+   "sentences": [
+    {
+     "id": "zapier",
+     "voice": "Zapier est le plus simple. Sauf que la facture peut grimper vite.",
+     "cap": "Zapier est le plus simple. Sauf que la facture peut grimper vite."
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "sentences": [
+    {
+     "id": "make",
+     "voice": "Make et Gumloop : sans code, et bien équilibrés.",
+     "cap": "Make et Gumloop : sans code, et bien équilibrés."
+    }
+   ]
+  },
+  {
+   "id": "dify",
+   "sentences": [
+    {
+     "id": "dify",
+     "voice": "Et le mieux noté ? Dify : dix-neuf sur vingt !",
+     "cap": "Et le mieux noté ? Dify : dix-neuf sur vingt !"
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou n8n.",
+     "cap": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou n8n."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Réflexia, je t'envoie le système à copier-coller.",
+     "cap": "Commente Réflexia, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

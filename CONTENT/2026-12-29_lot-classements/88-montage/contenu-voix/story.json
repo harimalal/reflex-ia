@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Monter tes vidéos : quelle IA ?",
+     "cap": "Monter tes vidéos : quelle IA ?"
+    }
+   ]
+  },
+  {
+   "id": "crit",
+   "sentences": [
+    {
+     "id": "crit",
+     "voice": "On note le rendu, les avatars, la facilité de montage et le prix.",
+     "cap": "On note le rendu, les avatars, la facilité de montage et le prix."
+    }
+   ]
+  },
+  {
+   "id": "reste",
+   "sentences": [
+    {
+     "id": "reste",
+     "voice": "Hors podium : Runway pour les images de cinéma, Synthesia pour la formation, InVideo et Pictory pour partir d'un texte.",
+     "cap": "Hors podium : Runway pour les images de cinéma, Synthesia pour la formation, InVideo et Pictory pour partir d'un texte."
+    }
+   ]
+  },
+  {
+   "id": "trois",
+   "sentences": [
+    {
+     "id": "trois",
+     "voice": "Troisième : Descript. Tu montes ta vidéo en effaçant du texte. Parfait pour un podcast.",
+     "cap": "Troisième : Descript. Tu montes ta vidéo en effaçant du texte. Parfait pour un podcast."
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "sentences": [
+    {
+     "id": "deux",
+     "voice": "Et surprise : il y a deux premiers !",
+     "cap": "Et surprise : il y a deux premiers !"
+    }
+   ]
+  },
+  {
+   "id": "capcut",
+   "sentences": [
+    {
+     "id": "capcut",
+     "voice": "CapCut, pour tes vidéos courtes, avec un gratuit généreux.",
+     "cap": "CapCut, pour tes vidéos courtes, avec un gratuit généreux."
+    }
+   ]
+  },
+  {
+   "id": "heygen",
+   "sentences": [
+    {
+     "id": "heygen",
+     "voice": "HeyGen, pour parler plusieurs langues avec un avatar. Sauf que ses quotas peuvent changer sans prévenir.",
+     "cap": "HeyGen, pour parler plusieurs langues avec un avatar. Sauf que ses quotas peuvent changer sans prévenir."
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Tu filmes et tu publies seul ? Commence par CapCut.",
+     "cap": "Tu filmes et tu publies seul ? Commence par CapCut."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Réflexia, je t'envoie le système à copier-coller.",
+     "cap": "Commente Réflexia, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Quatre critères : facile, puissant, libre de partir.",
+            "thoughtSignature": "EpQICpEIAVjVB3vEXWnj/ucCOS6wcYOluVbB1J0BnK0qQ3IFWCchRfcpGnXESwfLBwNOnt7Spsh3wnYHiPZIWJj2qXi5bYvbpBX0+9qbT5dMJ7P4h0Z5DllquVqy5DGdnlyFY1vVtMPhbWp5eSe71UdGt+YREraZV9KjeaXRHb22g8/pGhCeiaZ+3DGe0wiVdvtx7+P++c9r8Tm6Feugutyz9ZQ2PSzRoga/VTcvOMU56aVAeXMY+GumsIpJgU831Tg9EZ/pmaBBythdyvhlNjr1DKJ3/bySJi+VDMN+GBe3Cehjg/CF+wxoO7JfQfSBIvKxQg2ZnM15/SnKTBLqOHMPgejocez63GzMCObky+cV2sEGHgEz7aJNDEchI5WNYxNsUk0SSnxoGe2cu7H9+BpJIGp3W1bK4whKMNNApbFFlUPx6djlY2DuAmyKKbFHn0BcrMjpKJAC0tIDS0sJpMLkqaEmq7kR2SkTIXU+jsjSwAHqNwPF2ANp/OdUiZHQ9WnDisTz3+k4S0okS8cNm3lwoiZsylvzPYQAhfPMZNIEi+7DuOsE/qyKEj+kX2WhFSJIc5xCPbfbdlRrivlu5QfM/Dg+2/yE9AB6O+Bm11JdrXQN+N8BXjKUqklzZm5qkAw8Vvpf8z+e80ZYoha5i/JVR1QXra68rpsebDx19X5pDkIPI8IjuQeLG7TJLD/GeliKnyKkyHdzPqOFq9ga+8IcWkIv7hrZyXSoj6M6BhmSd3ZoBgtPeV+sbrLmZ8arU6Dt8JhyLxgCJl8c+JetJaVdYZ+WJsCAslcoQ0OqIA1e4ceXCIe5Q7zIzlXK/qv5KggxnJFqsIZZ7vgRKvADhMKWz6m+DJCLPcbhJqBP/ZiAkt/2aHxijfeaTKnsW4JY1H71dJtI9Je6Y1OBHRBwlgyJtcSVZsZNSmHN+D/cMpQsrihwJThijcXep7OvyUsVn9guLzogrHwjCg3YLV8uwuH7+VNT7ZEIHzxvlMntS+NPel+bWlWTf6E2LfUFkEsph6/QM+LVrl2D25R7Zbuov6dRRDYvBVltRI1s+w2JTL6+L79jrMNXp6qwaeNfOVmgqRmyfCuwcEEE/8V0O733L9EuAqNuB+X3g+dzqN0wYjjj8O1bZb4+igla7gnCXdyqGLqVXoAdbDrFG/nPxLi6NTm1qf0KJ8hLWR1fCnbRotj5/h5m1OhRzuox4367UgtCzGXYr7ncJHo3sTn2735ifHUTVw4Rd4VIYtlQHYYrvGCFB+msVWnksn5HlbsPtGmqvQ9E/NjP9ZEV5KS4bpEOxrDHImIvmD/fTYxwVUAnqC/vZ7QCPystJtY59JVefEqDjmi1Lu7bUzi6Cmjg6DBoK0uynqx0VvmHfEeA98JgQ1JWrMsv2dLA"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 166,
+    "candidatesTokenCount": 12,
+    "totalTokenCount": 403,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 100
+      }
+    ],
+    "thoughtsTokenCount": 225,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "VRo0a4eDHe-h5NoPoOy7yAM"
+}

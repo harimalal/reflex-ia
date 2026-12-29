@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Ton appli sans coder, le classement IA.\n\nQuatre critères.",
+            "thoughtSignature": "Eu8JCuwJAVjVB3vt/nnlbcrdLZJlqOEr4pRLnig6d3/aHM0/ZIQmiFKvYcPTP0d47vOvnz8FxwK3lY0KeaD/Ma5s0drYE5wyJgxAHiU+25x8FyT3s5tfeefsjbS5lAZ8yUPz0SddRCCMFUrZAs682qxAipdYPs0grIqLNYuqno38nk6l9Kt+SYF0S4jz0ec7+x6x6oVf/ynJslLZ1CKH1nW0XO93GkkZM5Hfe84gDrsKngSxguCVGS+MiKviXeJaX5aYnOJRQytw0Gr1BnfE/UTtN+3y8nTiS9V23HGuA+9u4+3bOECYIb37sMhIxJl+agqRsxphp6euUrzvKJhjLfTTaIidE7MCMICVyAs26Q4dzo7sisi+tn+6OKy55+26bHhaE0dAQu8G5ipd/3mB+ys3yWA4cBDGq6CM2y+1NjLZ24Z0MOdy2qDs6DGezfDNDwL02HQCZG9z4U3nyt3lOtkPavfGnmjX5ANL3e9Cc+9I9GYLPitOpkXKuhRpIMnAA/+MYZjkJ38Bf3euxCGfqULbgg3LzIoYLMqr/EmkwbLiv//5L4TVF3XYYvSbShN32D3D92iisW/87oJkgWFDvtlrP3SqnJDpoAZ7EMrBesKRc2J+9UsYKtBSAZT918Vu65lv8ODwTPPWSWiWlU2y+RtayVAy1RDbTeMRBB2ginXivgnukG1MPw1CwnWhz+YMgoBICP29XonvY4Yl/Q3x6Lu6anNUaqxD6xzPCF+Z2pGKBuI+nGOmN4Gfa4pR7Bxv2L+iBpFNHlYTcLbvOmzCXGigyMmzHPyveToVQUqdpCLXodsL4RlrczBDe8aU2e0fggVgASFmF+CCQ8ThC+m1+QUCwXQq6C2GfDet4t/sOtnGz32qcm7ecFvUd3B0ALaJGHc2Kibh0ilOomXbZHa/bt6OPVsbE2IPX0srefKv62y2sfQZ3WtwuRNoSsWqtv7XzLU6gFWs1v70nL+Qte4gC792/+qBpuZJMzmJA/ahegr/IbyzT/CP8HrDNAlUnS0VVHKgMqyS705+aOmmlIYvinRH0gSJRWcMKFDe7iyexoMEMMFJ4Fbs91h4ruuqrYbYi7lYQkYbr9Nqcq0ujFly6Sz60dqh9mn9DPuQmOKkRpyxCIG0loXQPRpJuKK7HcFBn0J9hY1FRbK7XzJdytlEgV1pT+RjqnQ6613ofIEwLZiZLTtT27gAI6UEf5V8Ssg4tbzkimpZaYoEbqP3RbXUZ2lti7QmWq/XiWWMA35NILMsi3hMNnbn4XIswgP4f+E1tEbHIAPoWdbRabZHexUV6jZvnlIvz7fuxszHNvVV2XKB3VHEHDZn0NTJihLJDhjeiZWxcAyWoYa0SCytTp8dwBnYqPv7N129/0CzmYbWMQYFIsYTqiIqpR+/6rNQ6TvDin+3zDaNl7uDyZu8QXI7AXVMtjXFEDMQq8R97Itfrk3vgduae4g0r80E7s1yUj3EwNVu0kvVttfa4hGvbqCg7WBzmBzjr4ck9YFWxQxAcQpOwQxJd+0dmFMKfFs6CiHLgHQC0JWWTafaCCHFMbBHsXgHTrpm59Sjq84ZE9CK1jIiJ9SCjE/jTxYvvMVJF4DYC7Xghv953FajSqgUs3qeR0Kl/4OQKaqMUnhSgkU5hIrJdMnDRSZ1ukLZSJJTILsfB81pGGOP4gaT6MTJCY2zsNc7"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 171,
+    "candidatesTokenCount": 14,
+    "totalTokenCount": 503,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 105
+      }
+    ],
+    "thoughtsTokenCount": 318,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "Uho0a6nJIcyiytMPlY7wWA"
+}

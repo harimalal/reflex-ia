@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "Ton appli, sans coder ? Le classement IA !",
+  "entendu": "Ton appli sans coder ? Le classement IA.",
+  "similarite": 1.0,
+  "parole_s": 2.19,
+  "ok_texte": true
+ },
+ {
+  "id": "crit",
+  "scene": "crit",
+  "attendu": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible.",
+  "entendu": "Quatre critères : facile, puissant, libre de partir et un prix prévisible.",
+  "similarite": 1.0,
+  "parole_s": 5.48,
+  "ok_texte": true
+ },
+ {
+  "id": "bas",
+  "scene": "bas",
+  "attendu": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui.",
+  "entendu": "En bas, Base quarante-quatre fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui.",
+  "similarite": 0.92,
+  "parole_s": 6.63,
+  "ok_texte": true
+ },
+ {
+  "id": "milieu",
+  "scene": "milieu",
+  "attendu": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient.",
+  "entendu": "au milieu, V zéro pour de belles interfaces. Émergeant, pour une application avec des clients qui paient.",
+  "similarite": 0.95,
+  "parole_s": 5.42,
+  "ok_texte": true
+ },
+ {
+  "id": "haut",
+  "scene": "haut",
+  "attendu": "Et tout en haut, deux à égalité : quinze sur vingt !",
+  "entendu": "Et tout en haut, deux à égalité : quinze sur vingt.",
+  "similarite": 1.0,
+  "parole_s": 2.98,
+  "ok_texte": true
+ },
+ {
+  "id": "replit",
+  "scene": "replit",
+  "attendu": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper.",
+  "entendu": "Replit met ton projet en ligne vite, sauf que la facture peut grimper.",
+  "similarite": 1.0,
+  "parole_s": 3.35,
+  "ok_texte": true
+ },
+ {
+  "id": "lovable",
+  "scene": "lovable",
+  "attendu": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple.",
+  "entendu": "Et si tu ne codes pas du tout, prends Lovable, le plus simple.",
+  "similarite": 1.0,
+  "parole_s": 3.25,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
+  "entendu": "Commente ReflexIA, je t'envoie le système à copier-coller.",
+  "similarite": 0.98,
+  "parole_s": 2.71,
+  "ok_texte": true
+ }
+]

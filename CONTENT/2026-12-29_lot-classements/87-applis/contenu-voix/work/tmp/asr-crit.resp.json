@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Quatre critères : facile, puissant, libre de partir et un prix prévisible.",
+            "thoughtSignature": "EtUKCtIKAVjVB3sqgYRnhCwvKEHLbqBEqyhk7sfOb6i5Fl+aPEmmh54YojWAMXxT+KCCn+BqpEKdaEBn5PHpPh5ZEGN8vjWYXF2maKpOUTExAVVvqmnZ+tIKsn0sYd363PxGQ5xb3HiVn1I4Ohut8pYQEzwo0Mx6UlyLO9K0QO/P57ND2okfdHmuDP6RRuDLm9g7ljlffch57OqA6F3XDphU4YIXgzRaSheuzJXKYDXa0cNfIRS9+nLdTT+9Wo2PPZLSX2d6TGOD2u0WlZt5+JZmFt7uwHCFAA8eNnAq7/MAMgaMe5D9HsBCMiqsVDoFRQGefWIUWX+hxO5v8F+iMAncDAwc1qIhrB6gMY9QpUjtdMITZluZaoPd9W2q03JMhHTVRD7kwNVCDB4icl4Vg8E62dUIUgg4Gh2LdfaQtvY4frP/lEyN0l+Fmcmg1vop+GGlfT3355yF3qu3UXe0g0sINwrNR4h31EhAmFVa0RfTAF+U6o1MMeGZkbnLgNvhJafbMlWODo5tq9QM4zIpro/F/IWnHntZHmF8EXkZZ6YWYbOQP6kVyCZJILmlA6tKmnRCNAmr82Ks/R0WsV773zxkIRWlj3Z/OQS9gUadSLdOHTNCmDzOAkoBYP/sTN3zTzZkGYWJwM9WAGqnXDZGTjqqRMsEN7skgKTPrzlYmd0qKsD59RuMqJvLbbOQVf14cZtp6sWC/69ADqKquEzuog06Cwml4b15N1T6WOr4/0UknZNNdGkrIgRNdpbvH5oBhDDP0rniuQkgjXdoZTEeTDfQxo+exh/yN/Kf46tvJbgC8fCszMDWnb3hXPc4wLbl+VH3HHrsyMbsFtUjA2dnNqBBdUuQaady0sbd7qIboKalnPxTYdXPaoJksANNK0NqWk4ktYrbogQGlhCknW9OQZoq5+LSwHe7MohuBx+keAfokGnpZxSIaTs1GQz2OgCBgDL4GQv7BZIl7NeVaiJFTAWE8vzn+lHPMiDXHHicNl7HRr9q7+0FKX44qr/c91N7oeyfLdyeEvu1+/QUpZWQm+aDvwLJaGiXhvNZx9NfMphvtah0/VcyPUaiyi6GVkUqMwUEEHGev2YjB2t6VBTSoRNknSgsLIxzSRk12Cg2FqNYWmhF8xb7SerE5pYl7WVBDXPjQnIoEf1xyJnZJ9nAtW/ESGfuj6ORyUNl4evw5kszZykS8sf8WiHouvAxVjnCPi8R6ZidFN0TtXZxqHipGuZWkWRL1ESwMb/7D+HYisanJ9nyW3RgN/eY+m1fy3WRC4tzsFbJesLb6XdaKA/C6DK6A0OOEERBUxl5pOdvkcR2k/hERqH89tnfTNj3Q7N2u1VPpa4PbraQuq82obMpOHA80gh+7J7X+9Jwi9NQ4jsotu/1mi7YB/4XZx8Ut3jlgN+vvzUiqYqoff7MzziiqDNSvT+HDtl13NfjiMXJgxidx2pKWrGmKOOki5ZvXjvZ07/l5hcdWiMuo7GWY/HDJQE+FDlNclwGPtnycHmMIUOQcYzn/7H/M4lKqfdxs+8xdwF+59Gr4ZC0lcFz6708LvTd2IUoaI/Nm3ABPjG8Sk41WNlcMRWbJ9jb1DYnbe77XDnk4zEoIWbOXLu9ZrSzhdChIsMIb+Xwi9Qq36A7oCgL2/h/UqopH1hhyc9c0rTrbYidcx+fFqPDqnVVBjDJN6uOr/q1l51fF+J/2mo/iWcuDLHlrJkYK8dYE4FWdKvVm5Na2nnUwa2wQfXEDiy2anIkwhs4ycVqVI1ejjaW7AG/OFfiksQxiAGtpLpNG7ml1kys96eqAFi4tANdGCsgc3RiBqDgpvPL"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 212,
+    "candidatesTokenCount": 17,
+    "totalTokenCount": 564,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 137
+      }
+    ],
+    "thoughtsTokenCount": 335,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "nho0a7CFF8buiLMPyvmFqAQ"
+}

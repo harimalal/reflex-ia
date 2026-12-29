@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "Monter tes vidéos : quelle IA ?",
+  "entendu": "Monter tes vidéos, quelle IA ?",
+  "similarite": 1.0,
+  "parole_s": 1.98,
+  "ok_texte": true
+ },
+ {
+  "id": "crit",
+  "scene": "crit",
+  "attendu": "On note le rendu, les avatars, la facilité de montage et le prix.",
+  "entendu": "On note le rendu, les avatars, la facilité de montage et le prix.",
+  "similarite": 1.0,
+  "parole_s": 4.33,
+  "ok_texte": true
+ },
+ {
+  "id": "reste",
+  "scene": "reste",
+  "attendu": "Hors podium : Runway pour les images de cinéma, Synthesia pour la formation, InVideo et Pictory pour partir d'un texte.",
+  "entendu": "Hors podium : Runway pour les images de cinéma, Synthesia pour la formation, InVideo et Pictory pour partir d'un texte.",
+  "similarite": 1.0,
+  "parole_s": 7.29,
+  "ok_texte": true
+ },
+ {
+  "id": "trois",
+  "scene": "trois",
+  "attendu": "Troisième : Descript. Tu montes ta vidéo en effaçant du texte. Parfait pour un podcast.",
+  "entendu": "Troisième : Descript. Tu montes ta vidéo en effaçant du texte. Parfait pour un podcast.",
+  "similarite": 1.0,
+  "parole_s": 5.19,
+  "ok_texte": true
+ },
+ {
+  "id": "deux",
+  "scene": "deux",
+  "attendu": "Et surprise : il y a deux premiers !",
+  "entendu": "Et surprise, il y a deux premiers.",
+  "similarite": 1.0,
+  "parole_s": 2.12,
+  "ok_texte": true
+ },
+ {
+  "id": "capcut",
+  "scene": "capcut",
+  "attendu": "CapCut, pour tes vidéos courtes, avec un gratuit généreux.",
+  "entendu": "CapCut pour tes vidéos courtes avec un plan gratuit généreux.",
+  "similarite": 0.96,
+  "parole_s": 2.63,
+  "ok_texte": true
+ },
+ {
+  "id": "heygen",
+  "scene": "heygen",
+  "attendu": "HeyGen, pour parler plusieurs langues avec un avatar. Sauf que ses quotas peuvent changer sans prévenir.",
+  "entendu": "HeyGen, pour parler plusieurs langues avec un avatar, sauf que ses quotas peuvent changer sans prévenir.",
+  "similarite": 1.0,
+  "parole_s": 4.89,
+  "ok_texte": true
+ },
+ {
+  "id": "choix",
+  "scene": "choix",
+  "attendu": "Tu filmes et tu publies seul ? Commence par CapCut.",
+  "entendu": "Tu filmes et tu publies seul ? Commence par CapCut.",
+  "similarite": 1.0,
+  "parole_s": 2.63,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
+  "entendu": "Commente reflexia, je t'envoie le système à copier-coller.",
+  "similarite": 0.98,
+  "parole_s": 2.9,
+  "ok_texte": true
+ }
+]

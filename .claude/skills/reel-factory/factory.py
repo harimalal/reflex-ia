@@ -33,7 +33,8 @@ def lot(L):
             m=3 if v=='concept-objet' else 1
             if F.count(v)>m: e.append(f'lot : format {v} pris {F.count(v)} fois')
         if fam.count('concept')>max(1,round(n*.3)): e.append('lot : trop de concepts imagés (30 % au plus)')
-        if n>=5 and len(set(fam))<3: e.append('lot : il faut des fenêtres, des écrans filmés et un concept')
+        # série de classements demandée par Hari (29/12/2026) : un visuel de classement différent par vidéo suffit
+        if n>=5 and len(set(fam))<3 and set(fam)!={'classement'}: e.append('lot : il faut des fenêtres, des écrans filmés et un concept')
         o=[x.get('objet') for x in X if x.get('format')=='concept-objet']
         if len(set(o))<len(o) or None in o: e.append('lot : chaque concept a son propre « objet »')
     return e

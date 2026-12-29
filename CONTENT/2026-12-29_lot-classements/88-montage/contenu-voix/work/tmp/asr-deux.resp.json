@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Et surprise, il y a deux premiers.",
+            "thoughtSignature": "EpEICo4IAVjVB3sjkLSWh+sDwq6wGiL8Pka7JfQCQPHzISVCh5m0nxX6uI4NXb/mSY92cRlv262G+F72Pgsmw0T/yrp5SpUR0gDqRs6b568eCYNLnXYxPWdmvXX2jCplKGAYGmHPQrHM15mu+c9XWDo0aRRhvxps1ZdxqpGS7/x63konYH9kvguWhFBmkyi+abZSagdMsFDcr4jZXx5Vb2iupisNyXG+7oL+WqMSueRUWpRrviR3klbO0b/dpZsaZkToGZ1tSoR20fouxLdam50SZNTV3bBE7e1KmXgPLj5g8fEqlyjraqU7ETuKPi2cWYeKGwYYkizs8OCP9RYp54B8A3OS1/Gi9skfMUfVfaDeu6xttyxQFTY8jW0HLnf7UiW5ZF/lbXvwwe3/rHWYwXh6OYbFM56BZ8SDzwz1JTLRtKfkKVLhzorW0gz/QIpzuYYKs/iGWBVV/FtZ+GESR1T+XCc2So8bOdKx3su3e+gV1/FcdJsP8JX3eHfcer04VUekq0exiPRg1eUmaMXBTttq2EmgGiU1bovXZ4TdV6bMSWpIakIqn5m64uY810V8w2gWvZ0dZW7BesQ4lVhhM4qIkHXB5C2p/SNCJWaSDlIzIa3AZHGZy+IJMHQPhVS3Yw6WtOpv5Hw++8SUWqMUhnN98M3lDvwm7ecRf47SY1lPfRfuVKmBPv7Cv4kOEZ+ux3zsDyqHr/Vb9lShlryTorX3+pEsjYeUIP2PiF0G76J0NrHWAbPrBn+hDu+XhHU1rWOgYhdFUMjpcE/JqNB4Sh2pPvtV6pDYlpFC2+2krttyuV3/heX7/4noxFYxWPaSg0Ef0eQPu0LXj6ZHDF4M9jywnPnbtOwv/4kxM8D1NzX0WN8YPEkjgGWJR+Bz+brnqnMaSpKIKZjQtJtV8kkaSeheWZH55La7yHxRS8CPva1i0G/gJUnoEHVjuNnIGJEz903qN8vwzyYacg08w32Lgnhdj7cm6gehdf0tmn6LiFrwhfnKBuWxB2A8JgsGQnKYTabhF576lonqvQwEH00JG5rA//1Z8DjpXiKBN1EFjRBRagmrMXtmw7trfMag+hVZwUcv6c0qWJqVdFL9vmhjex3bz06qbR3iQ/29rC2v8f1ipMt6WBtFEoahDb5yQ75zJl3ndT//ibbolZe+GrNwWi3P1n8ccZiRkVcnstu/31NHOFBbeldIo0cA+PKBxjsyEyN4os3+BWuJ084G2AGIZi4M+aoJyRgpOwHlwg5ya+hVwDSI2Wh6J+uRhI9IX2QqeCLjOfJ9FwSGbJPFsgcC2tL/jdKe4KTvkkbgmIHLDJWcf2QlTzO9zR1wSWPW1q1DWafSmSvBlsBgARYVK7HflxqcYqKzLNsFlHWrsoX2BTxi3kDf"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 128,
+    "candidatesTokenCount": 9,
+    "totalTokenCount": 383,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 53
+      }
+    ],
+    "thoughtsTokenCount": 246,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "Lxs0a-HnKb26iLMPtc7IkQg"
+}

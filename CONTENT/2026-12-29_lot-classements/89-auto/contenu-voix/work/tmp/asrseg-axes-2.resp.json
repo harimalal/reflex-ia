@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "À droite, le plus simple. En haut",
+            "thoughtSignature": "EuAGCt0GAVjVB3t6ETrXV/G+jRxf3Cdoju7KIXgVC1TIkM5cSiXrbNLyT5l4oYbtZ1sH5xYdGhjTHP+F1ZiGEH6Q4UhKbxw4Cn9Y9CWEL7P2GYi/eAhBZYVKrK6NLfhqNJ1wNA3VJLgWdljxHA3LCjvLp1dUkg77sQn1/gKP0K52gra+wVYSzzce/P3Wbjt9Xtoi7Up5ou8ZiclZQImwtFQyexVLF5wa74Pi0uBqWZXbd+yiDRs+fmja6fkPiwSq9UtDoHlFT2E5h4smJXANFGpUBxd4eeP1MOSxLt5DthdZijmiU4SHGZvreV2Ws3CnvFMy7ue6uUHMAH39BKAUvbrQL1VO3eclxR6tg0jqQroUqIqx9bxc2F41a8d4FHwfapUynddDw8bAH4BfrL8aknW3+7AFS/Qic0yVNQl/17Iv/2UhwboSGcT4+ADqwdwx9sRLmfX9Sj5wIkfO4H8z1l/E4OOvNeN/HJEBH1MgPkcrw3MPa/OZiL3KHenGrpSPR24xnAAKRuJNV+dTGGZQz3O/gfdm2+hCesdUofZsbMl2X9P5ni+Bh5lf/6759grJ5eG3Xb+BH+J0tqZlWn8C8ilsaBU1fha0PkFxMVvr8rfANYpNz+Ru33ejLgfFl81iakbJAot6cky1dLTdx6XOj6vtlpKWQFT5HJpZ+Ux8utfneQUAFkGYG7nE1ngZyrCaHDOU4aWc3Mdbvpj/2pdq3RQFXM16XL77onGW3z7OotYjRhktJwOa228OLVbwMlsWcaTC55z7o5w4uyqHpL/MORGWQrqKlD6EHUQKtlTjHySPkgjS7ufYVt91F8mQl5sc612hYTaQQdFiwj6t4EGsx/useQPKk+0kkifLuX8jx6e8XmuTKTOiWzMNY8oMs/xhGiSxHE7g/Piy3uAByt+8eiNQkBhQVdKqjYapqy7j1WVAC7d8o+P97+JDWszqj3jy9Z5kX2gOmPmLrrJ/IwNWpktw6T6cIC5/EKaLwchcmHdusrogLNlBgNsK2WajwY2chY89BpgkGQkD5XHBQTbHBIX45aaSV6kRYlf/gHevIksVzH9LCD49g5bAQEV5WtNZztukVanytMHuqntiwKGadqFx/jOXzkcKGstCmarBM+Guca6zP6plVdJNjuH/WymMr6pb"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 117,
+    "candidatesTokenCount": 9,
+    "totalTokenCount": 349,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 51
+      }
+    ],
+    "thoughtsTokenCount": 223,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "RBg0a5iDE-uko_UP0qySyQE"
+}

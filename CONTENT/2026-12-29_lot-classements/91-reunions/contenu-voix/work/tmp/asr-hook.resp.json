@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Des notes d'appel ? Laisse l'IA faire !",
+            "thoughtSignature": "Eq4GCqsGAVjVB3viPwFFQZ6r9nbiVmKFgPVTNRLd1a+rR7PLcyNYLr3GW9wBAcWRbJsly3fgsSK9hrfUbyr6wK+8ufuir+Nf0Ws+WsDudC/kTpHDXxwPutBGcptfzuLIvGg3VVRclefRvNdzmOi+HC8EScTNzU4k6Yyk0PtB0nxFekjYP2h7t+Hko0UloKQFZzF33X0Q+a33feGTuSICZrCdojEF8LV90bvdeW75bl6ke8QiGQlHCc9BTg0n/duVCL1675uQ8AxvXQIOundqtkVU4xiOhr6RYJDkXtzyiIj+qBI4MnURHgjgc2sBCsz3qr4NadvF5DWmcrcSFh9sfJu1emF5qlfaMoZFfRE/Zxf5MzmB+thJCQfE+BUu4jlRahy7iPBmWVL4GTH4+UX74Bi1F2D0OW9dL7DFgX4M3vyJS6xLr+GptuQrIooFY2/wSyOu3sUCrb/QZA0x1na0eZNsCaoY/Y7AlMkQuOrL2zUQ9lMEj9DBJ683zi7w/dcap15VSicR//olE0vnoOXwD7NYnKYVva7AvZuuA7UP28dk3SvOUbQdJhYbpzpjN0yVAkyOxRDhb96nJg3fcohdhTgXrDbyO7YKNXpUfwbM3ucD7L86L0RWu+lSIEH+SLcZo9Tmi2tZB6sWhPdB2skw+QMfybMNUudGWHc6WYuxwI8SXkDm8W80O9hBJo/MLp7rPx6ODmAo35y8zDGnuWpNnCiI0Wq++ggKr1FVEC3KOeoxJdXlZOfTLOr3ycO4LbqTv3n5n6UrXUJBtbKP4/w4R5eVTO6hkDdMNzBvTsG7GftxMg0UwI6sZ6vgudbNmOHy8bEdil2z6C6OWNf0V7HpACKUenq7Ao3Jthwkxt12FywChoKo8cXskFB8XOkZRDS2kxMniRa+wwmPzB5CeYt5e9f20hUvD7ZjCT5qz/PlP4D3/LUY0xFdmP/Ks/7f/hH1alIU9WGaFU2OrA3iRggmXB+t7CLBpNG7DF/RmMiWQ2xW/3FXzWTdjhL1tGW001jAG9qrqZjUKO0qrelaAsRdHhm7EGEpHJGow5OSuSCUmO00OjO958VjQmFEAyajVFUPew=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 124,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 332,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 49
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      }
+    ],
+    "thoughtsTokenCount": 195,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "CRo0a4L4MIejo_UP5PPG4QU"
+}

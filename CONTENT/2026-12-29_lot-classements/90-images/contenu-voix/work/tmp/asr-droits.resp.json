@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Pour une pub, vérifie les droits. Firefly est pensé pour ça.",
+            "thoughtSignature": "Eo8ICowIAVjVB3us0mDlMB92kOSQgYDW+8Fq78/9FfvHg3/kXUbummqvN/Mi7xdmHJFfc7hC7PIXmhQ5iS+lsaFuhP3SioaOgSkzhu1iz1iQR75acvKyivJ1FnbLefqr1kXNvgmKZPd2oT7SPtpZWskmOwNzQZ7lCR+b6h6DLT1wMrHsllDaymfECOKEPTuzNejEsaE4za+3W9v/fxvjnHmvWtlwLoLndaAKvpUkz9CvPM1btlXFmtwmkMPnSXnZiyNebWXb5dbjhtoigFBsXx6DXbheCQJs/Dn0CUD2y2qYp/NJrMB7gar8xURsw2Qxpip1FaxrRftounbD3MLpyeqFh6xGAQUXQHcCSc3UC/OkGq+VG89W8h97Z8TJTJo6cvYYpYkG0Qf4/Wrx1t0HXwcn1RaHOAm++pY3C1qR7R7LJgrlXWN2zP+5G+8IzeHmkhzUAGA6WmjsCeOf9exqoY4Cu4xm49bGJbeUidNWNCiMPjeZ0qpjbo4lU89NwycbzibAP3I6Ksql+Jzn4+BKHq+gPrsavcvcofR54EMyIVsZlem9Ab0TvUbNq2t6v/dcB+adr4rap0OZTp3kcbpMYy93JysFvSUxfk652Huv+lKseBvGolK0ZGU7YWwwYCcEUswLeD8thrAke73JJDEzw0ieVJeihX9s1dd/psn8QFEOPKb75g1JYrMhNE3hJt9EiuNQpmMtcC9I0vaYr7hzwfVmY3BItNZ+ra775GEampbL1xphRb0u6FDHrjfnC7Z9kaZnRZt7r7DAsTz5ATVIZBVxvvwPh8EhcXLXJMaEpR2vr/hO29pGnhK2j94HAAtnlst7JcNJL+FLLCfhSHRYfItJZzreID5SMPL0SoqDrDoujcTUMfTheP3ETmm5vZwTn17drDI7UzX9SyTkGRuiEVTYJ0pwe3eIk+nIXHlQPqyF9KsKk2wAEaprldC3NqrZnuTn1+1pr7XQE99YBWHfwVzH0T2wcmEowbjLChIjpDWm68RS7r7yoWXwqSuukXmBmwhRZv8VaR3fFhlRFkmdxnkUAa3srJQYJbIGYbTZLyCDVEtJ0dorOrC7dsYrJExXNmzpX97DAi0zMKkZGn2LxwhU3l//JUcNNB9E4Azxd9MUc7bGmPB9OZh7nvMlv7zXCpP82NkXehJ5YYqPGyzZzz/EtyNBhd1jnIFZg+ZuiHe0M17S5tqT3BRIAolA3E8ga6L8Gt1Xj7FsbyQaqK4r326Nj1ObVJB28M9TC/E9px/qLswk0JvqVCx32XW2SnQfybkJqGCcNcq0j/hWKpDrl0Q9QMxbl5E/auZyGV9R0mlW8y3Utl3mQZCBN4ykgn4Vo6JmwoqE8U0oYCryiKt0mzhiFqlm7JEJAoYRUcij+Tp/NA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 150,
+    "candidatesTokenCount": 16,
+    "totalTokenCount": 433,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      }
+    ],
+    "thoughtsTokenCount": 267,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "Thk0a5zULc3h5NoP8dXimAU"
+}

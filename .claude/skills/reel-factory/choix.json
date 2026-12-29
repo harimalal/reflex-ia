@@ -1,17 +1,161 @@
-{"angles":{
- "geste":{"quand":"tu fais quelque chose de banal, et c'est ça qui rate","structure":["B"],"formats":["avant-apres","texte-annote","ecran-filme-tuto"]},
- "mythe":{"quand":"une croyance qu'on a testée","structure":["S5","C"],"formats":["tableau-resultats","quiz","concept-objet"]},
- "enquete":{"quand":"un résultat injuste dont la cause est cachée","structure":["C"],"formats":["concept-objet","face-a-face","papier"]},
- "liste":{"quand":"plusieurs endroits, réglages ou outils","structure":["D"],"formats":["concept-objet","liste-cochee","classement"]},
- "tuto":{"quand":"un réglage ou une commande à refaire ce soir","structure":["S4","B"],"formats":["ecran-filme-tuto","ecran-biais"]},
- "demo":{"quand":"Claude fabrique quelque chose de montrable","structure":["S6"],"formats":["ecran-filme-page","ecran-agents"]},
- "systeme":{"quand":"une organisation, des rôles, un enchaînement","structure":["S2","S7"],"formats":["schema","feuille-de-route"]},
- "recit":{"quand":"une expérience à raconter, avec une chute","structure":["C","S8"],"formats":["concept-objet","conversation","papier"]},
- "comparaison":{"quand":"plusieurs versions ou outils côte à côte","structure":["S12","S5"],"formats":["ecran-filme-galerie","face-a-face","classement"]}},
-"formats":{
- "avant-apres":"fenetre","texte-annote":"fenetre","tableau-resultats":"fenetre","face-a-face":"fenetre","liste-cochee":"fenetre","conversation":"fenetre","schema":"fenetre","classement":"fenetre","quiz":"fenetre","feuille-de-route":"fenetre",
- "ecran-filme-tuto":"filme","ecran-filme-page":"filme","ecran-filme-galerie":"filme","ecran-biais":"filme","ecran-agents":"filme",
- "concept-objet":"concept","papier":"concept"},
-"notes":{"accroche":20,"comprehension":20,"valeur":20,"retention":15,"image":15,"style":10},
-"mots":["SYSTÈME","PROMPT","SKILL","CODE","REFLEXIA"],
-"seuil":80,"plancher":7,"tours_max":3}
+{
+ "angles": {
+  "geste": {
+   "quand": "tu fais quelque chose de banal, et c'est ça qui rate",
+   "structure": [
+    "B"
+   ],
+   "formats": [
+    "avant-apres",
+    "texte-annote",
+    "ecran-filme-tuto"
+   ]
+  },
+  "mythe": {
+   "quand": "une croyance qu'on a testée",
+   "structure": [
+    "S5",
+    "C"
+   ],
+   "formats": [
+    "tableau-resultats",
+    "quiz",
+    "concept-objet"
+   ]
+  },
+  "enquete": {
+   "quand": "un résultat injuste dont la cause est cachée",
+   "structure": [
+    "C"
+   ],
+   "formats": [
+    "concept-objet",
+    "face-a-face",
+    "papier"
+   ]
+  },
+  "liste": {
+   "quand": "plusieurs endroits, réglages ou outils",
+   "structure": [
+    "D"
+   ],
+   "formats": [
+    "concept-objet",
+    "liste-cochee",
+    "classement"
+   ]
+  },
+  "tuto": {
+   "quand": "un réglage ou une commande à refaire ce soir",
+   "structure": [
+    "S4",
+    "B"
+   ],
+   "formats": [
+    "ecran-filme-tuto",
+    "ecran-biais"
+   ]
+  },
+  "demo": {
+   "quand": "Claude fabrique quelque chose de montrable",
+   "structure": [
+    "S6"
+   ],
+   "formats": [
+    "ecran-filme-page",
+    "ecran-agents"
+   ]
+  },
+  "systeme": {
+   "quand": "une organisation, des rôles, un enchaînement",
+   "structure": [
+    "S2",
+    "S7"
+   ],
+   "formats": [
+    "schema",
+    "feuille-de-route"
+   ]
+  },
+  "recit": {
+   "quand": "une expérience à raconter, avec une chute",
+   "structure": [
+    "C",
+    "S8"
+   ],
+   "formats": [
+    "concept-objet",
+    "conversation",
+    "papier"
+   ]
+  },
+  "comparaison": {
+   "quand": "plusieurs versions ou outils côte à côte",
+   "structure": [
+    "S12",
+    "S5"
+   ],
+   "formats": [
+    "ecran-filme-galerie",
+    "face-a-face",
+    "classement"
+   ]
+  },
+  "classement": {
+   "quand": "plusieurs outils notés par nos comparatifs : rang, usage et profil (Hari, 29/12/2026 : format tier list du n°26, un visuel de classement différent par vidéo)",
+   "structure": [
+    "D"
+   ],
+   "formats": [
+    "tier-list",
+    "podium",
+    "carte-position",
+    "course-criteres",
+    "radar",
+    "classement"
+   ]
+  }
+ },
+ "formats": {
+  "avant-apres": "fenetre",
+  "texte-annote": "fenetre",
+  "tableau-resultats": "fenetre",
+  "face-a-face": "fenetre",
+  "liste-cochee": "fenetre",
+  "conversation": "fenetre",
+  "schema": "fenetre",
+  "classement": "fenetre",
+  "quiz": "fenetre",
+  "feuille-de-route": "fenetre",
+  "ecran-filme-tuto": "filme",
+  "ecran-filme-page": "filme",
+  "ecran-filme-galerie": "filme",
+  "ecran-biais": "filme",
+  "ecran-agents": "filme",
+  "concept-objet": "concept",
+  "papier": "concept",
+  "tier-list": "classement",
+  "podium": "classement",
+  "carte-position": "classement",
+  "course-criteres": "classement",
+  "radar": "classement"
+ },
+ "notes": {
+  "accroche": 20,
+  "comprehension": 20,
+  "valeur": 20,
+  "retention": 15,
+  "image": 15,
+  "style": 10
+ },
+ "mots": [
+  "SYSTÈME",
+  "PROMPT",
+  "SKILL",
+  "CODE",
+  "REFLEXIA"
+ ],
+ "seuil": 80,
+ "plancher": 7,
+ "tours_max": 3
+}

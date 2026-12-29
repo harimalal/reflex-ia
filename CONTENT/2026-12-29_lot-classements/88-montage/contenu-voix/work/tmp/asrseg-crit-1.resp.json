@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "On note : le rendu, les avatars, la facilité de montage",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 158,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 532,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 92
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 361,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "3xo0a6SpFKLgytMPpcP02Ac"
+}

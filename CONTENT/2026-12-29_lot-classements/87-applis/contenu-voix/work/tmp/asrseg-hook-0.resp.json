@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Ton appli sans coder ? Le classement IA",
+            "thoughtSignature": "Es4GCssGAVjVB3va6j0eXmIv0MQak7Sy3m00h6p70UZdLagT4zR4vCjK82bxEqGk5M1AQ53fv+6Lmk1cak4lu9Ug/aSTuwjww6mX7AkAzzBcOgikDO56jBGDxvYj+LUTrmDaLcHNzwXdMKTfvuHPKRg5Dvjr/azimyWBUpOI1Heexf2b2kI1bG7s9oQtWMl1WJnaqhDjSVey3EPf5Wjo7MkLN6G+annAiFkZgyFTaPSJlmc/GJWA/RrfzM2rcruQlhDpgoV2017E9wc+U8APrrHGTlDrpiI75C3Gg39ltnyTK4aR6JPNMGZZqMBeNY330okdaoS4JxYjD6QJrQaKyBS2psOy/vOj74KmOCrKD34E7zPAnNC7VId9VQR7s5NR7GZw5FFCdYdD6mbp0f11F2s3NKNElD64W6FLpXQBpTabHEJwNS7b3E67dqxevgGFlQWJOZggagx9baLQqxLrgsqZPzXpHK1x2FSM9NPlZCtp7EdxLj87e71fcHus+OHGIS5NNKuqauzyBifxGdYmh0LsefMIJzJxgBXNd4zXP5vkz/qJOV5IczPHGZI4AlBRJ82sl4NcmZ5wE+Hp7kWlWtG0+tcEguz04506KKIMUFsWZuuZTqCv4yaFMv36SOhInyR3KN1Y4+KqMdWowJGwJJGlKWPUidynMGrr+vkIPtlioaRDFAXgQKv3F+SXoYj/fge3JVInvFofGTVtPl2Aa7mQAmcJG49740/h77bJfNq6BDUm+fqS/57ThYKgqRcfniMiNQus8hovJH3XB2IfUk2oKFFqiAYExEEi+ifyg+7clgP33TduClYMaGoUXQbwOS7lvgc40U8pfeiJnp59PHyAZ0ofamH1IH5uIAdxR38alRe5d0dlXTGACIJIhoNbaKsSFt5S3ArwxKK4EjAsSwaZzNYRwhsh9F2f081ZPiTUT6bJP25IDrSUq7sm0PDhv1BfldtYxVExvBF1cjsYNnza1EBlmHhbTjPDpMaByitROJbLvcsXbQj3afjH4aHX5TtP5HhG72hWgoDQ1q4D2o5h4AxTHQL+N13+VRst80QqYvhG91epgOPux+Arl0wA9ckrZUkNhVifi2g5yuvcElan5HEd0UFzHA9Fn2OMswzL"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 123,
+    "candidatesTokenCount": 8,
+    "totalTokenCount": 291,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 57
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 160,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "Sxo0a6y-ENOiytMPlOzq4A4"
+}

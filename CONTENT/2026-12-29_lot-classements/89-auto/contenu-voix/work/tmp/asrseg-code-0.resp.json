@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "En haut à gauche, CrewAI et LangGraph. Très puissant, mais faut coder.",
+            "thoughtSignature": "EvkHCvYHAVjVB3seJaBpRqzZDmq5usL8VbxMUean0+uYHLAOkFm9971u5blTPW2r/wV74gDu4ZmzkOlmPQ/095tSHDo6F2J9h+psAefG+MxqTI8G1JnW+E4ZF+mUunuTsVKQWper0J8OWcLe9HjwaSLVcIDsUsvyw1+DZRf8Ne3TKV2t0sNL3XftIteVcU0t5cPTJxzB4hXeVOf/MA0iPg1B9W9aHyqvMFs3qStOQZg2TI8XoPgkfHS0xgvavIuZjC7bpp0X5ZLlA6ki2nFh1gsp2ccY4Aupk+FMjfoe6lyf+78vnioZc9m0HuxDXCh9a0GaCXzkpdVUp4Ok3Q5U9UPmqbnn+iUHaJXVRLx6a9s1LAeBwcToQAk1zVPjesFsgPTVv7jEocoT96AXDh9IoKjAbf9WViEWSdWZUOtFbfMKePVsOjoDMqLUYW0s+MHWnD8uq4rds0Ne5ZYqx/mfbyTVCj1bfZ5ULszh9/WQ+o8kcw2iczc8mDwNs7DF7lTVrA4hfPikhjhZRdwy8n0UwDte4Wy/Z6qzIjNGsGkJS9oVS4bXjmPwfHL1Ow4U+z9/NYnhzwRONctEZPDjwxLp3++LW7isOXrdJeyrBTDVCZcIyvNqk32TLe+iQTidGTfoXyh2Y/d7W8/JbJ8smkgWx/D9/Tu8Pw5crglWgUVG2ZguwzJyfKc3EP+AwfW/I5JImiwqiYbSM4CVLc2YBDi+VfuRYu3of26OcW4OF27ELm1L9SA5z5HuxzPy27HTVNNPvgYdgIppRw2GjtlO1yTnZbW9aG023523EdrbJqzMumrZ0N6Wa7tGhdck1rG6QWjUQFKXptvIXYA0AsiPVwnxnX1jka5QrTx1Rjqn0o0chq/sZ5tHMdU9j1MtDZywtmztv33ofUmQmeSYoJ1FXYsDyNWQF9y5HatkfE0SneNUspmqxShBv2uVs8fQyJvJU2oB38KfXSOecoCn6OJh4/nKKszYgGsS71bVv4ADAlZkXEOk2Eo7FJnisF+k/3wdR27+RG2CEkNKVCm9Ggq1DyNPcbrq4GOsCyFjGdzeMeHZvG5mncc2YTCXF5Z1RfPtDEW9rISbBaaiamm0p/Iz+jrHMkPS5Wur0ltgVG4UP7Wehw5SF0IP5NzXQsqCgTeC8SnPJvkV3cvOsReQB29ISZtkOCa3YXjgxcUezebW0+KNg2V5DLD00tu/UCIpi6MAVpE+gmQQyHsTx0Tb2ctwEysdnnnByGPIRAk3m3D+meEVoZ3IayLOaNujHD6xCD3Yd8AiKGTQ0v4+ewNi9P7Eq7cY7gxyyixdX2VzJCuCa9ellD/x2s2lyZo5FEg0xqEgiea3KKmx5DsJ92nTjFYZ"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 180,
+    "candidatesTokenCount": 18,
+    "totalTokenCount": 425,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 114
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 227,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "Rhg0a_icKYfkwbUPx8zd8As"
+}

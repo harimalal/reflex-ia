@@ -1,0 +1,62 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "vert",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Automatiser avec l’IA : quel outil ?",
+   "cote": "g"
+  },
+  {
+   "debut": 2.378,
+   "humeur": "explication",
+   "texte": "À droite, le plus simple. En haut, le plus puissant.",
+   "cote": "g"
+  },
+  {
+   "debut": 5.504,
+   "humeur": "negation",
+   "texte": "En haut à gauche : CrewAI et LangGraph. Très puissants, mais il faut coder.",
+   "cote": "g"
+  },
+  {
+   "debut": 10.189,
+   "humeur": "explication",
+   "texte": "n8n et Flowise te donnent le contrôle. Prévois un peu de technique.",
+   "cote": "g"
+  },
+  {
+   "debut": 14.424,
+   "humeur": "negation",
+   "texte": "Zapier est le plus simple. Sauf que la facture peut grimper vite.",
+   "cote": "d"
+  },
+  {
+   "debut": 17.083,
+   "humeur": "affirmation",
+   "texte": "Make et Gumloop : sans code, et bien équilibrés.",
+   "cote": "d"
+  },
+  {
+   "debut": 20.148,
+   "humeur": "accroche",
+   "texte": "Et le mieux noté ? Dify : 19 sur 20 !",
+   "cote": "d"
+  },
+  {
+   "debut": 23.45,
+   "humeur": "calme",
+   "texte": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou n8n.",
+   "cote": "d"
+  },
+  {
+   "debut": 28.941,
+   "humeur": "appel",
+   "texte": "Commente REFLEXIA, je t’envoie le système à copier-coller.",
+   "cote": "g"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tes notes d'appel ? Laisse l'IA faire !",
+     "cap": "Tes notes d'appel ? Laisse l'IA faire !"
+    }
+   ]
+  },
+  {
+   "id": "crit",
+   "sentences": [
+    {
+     "id": "crit",
+     "voice": "Quatre branches : précision, connexions, fonctions et prix. Plus la forme est grande, mieux c'est.",
+     "cap": "Quatre branches : précision, connexions, fonctions et prix. Plus la forme est grande, mieux c'est."
+    }
+   ]
+  },
+  {
+   "id": "fathom",
+   "sentences": [
+    {
+     "id": "fathom",
+     "voice": "Fathom : le meilleur gratuit, parfait si tu es seul.",
+     "cap": "Fathom : le meilleur gratuit, parfait si tu es seul."
+    }
+   ]
+  },
+  {
+   "id": "fireflies",
+   "sentences": [
+    {
+     "id": "fireflies",
+     "voice": "Fireflies remplit ton fichier clients tout seul.",
+     "cap": "Fireflies remplit ton fichier clients tout seul."
+    }
+   ]
+  },
+  {
+   "id": "fellow",
+   "sentences": [
+    {
+     "id": "fellow",
+     "voice": "Fellow prépare l'ordre du jour et suit les actions.",
+     "cap": "Fellow prépare l'ordre du jour et suit les actions."
+    }
+   ]
+  },
+  {
+   "id": "granola",
+   "sentences": [
+    {
+     "id": "granola",
+     "voice": "Granola : aucun robot dans l'appel. Mais pas de lien avec ton fichier clients.",
+     "cap": "Granola : aucun robot dans l'appel. Mais pas de lien avec ton fichier clients."
+    }
+   ]
+  },
+  {
+   "id": "otter",
+   "sentences": [
+    {
+     "id": "otter",
+     "voice": "Sauf qu'Otter, lui, fait face à une plainte sur l'usage des transcriptions.",
+     "cap": "Sauf qu'Otter, lui, fait face à une plainte sur l'usage des transcriptions."
+    }
+   ]
+  },
+  {
+   "id": "top",
+   "sentences": [
+    {
+     "id": "top",
+     "voice": "Et en tête, à égalité : Fathom et Fireflies, dix-huit sur vingt !",
+     "cap": "Et en tête, à égalité : Fathom et Fireflies, dix-huit sur vingt !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Et préviens toujours avant d'enregistrer.",
+     "cap": "Et préviens toujours avant d'enregistrer."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Réflexia, je t'envoie le système à copier-coller.",
+     "cap": "Commente Réflexia, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

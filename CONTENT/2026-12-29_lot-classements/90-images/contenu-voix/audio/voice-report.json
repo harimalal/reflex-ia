@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "Quelle IA d'image ? Change de critère !",
+  "entendu": "Quelle IA d'image ? Change de critères.",
+  "similarite": 0.99,
+  "parole_s": 2.18,
+  "ok_texte": true
+ },
+ {
+  "id": "qualite",
+  "scene": "qualite",
+  "attendu": "La qualité ? Midjourney passe devant : cinq sur cinq.",
+  "entendu": "La qualité ? Midjourney passe devant. Cinq sur cinq.",
+  "similarite": 1.0,
+  "parole_s": 3.02,
+  "ok_texte": true
+ },
+ {
+  "id": "controle",
+  "scene": "controle",
+  "attendu": "Le contrôle du résultat ? Leonardo, seul à cinq sur cinq.",
+  "entendu": "Le contrôle du résultat, Leonardo seul a cinq sur cinq.",
+  "similarite": 0.98,
+  "parole_s": 3.53,
+  "ok_texte": true
+ },
+ {
+  "id": "poly",
+  "scene": "poly",
+  "attendu": "La variété ? Canva, Firefly et Freepik.",
+  "entendu": "La variété ? Canva, Firefly et Freepik.",
+  "similarite": 1.0,
+  "parole_s": 2.87,
+  "ok_texte": true
+ },
+ {
+  "id": "prix",
+  "scene": "prix",
+  "attendu": "Le prix ? Canva et NightCafe. Et Midjourney finit avec les derniers !",
+  "entendu": "Le prix, Canva et NightCafé. Et Midjourney finit avec les derniers.",
+  "similarite": 0.98,
+  "parole_s": 3.93,
+  "ok_texte": true
+ },
+ {
+  "id": "total",
+  "scene": "total",
+  "attendu": "Sauf qu'au total, c'est Leonardo qui gagne : dix-sept sur vingt.",
+  "entendu": "Sauf qu'au total, c'est Leonardo qui gagne. Dix-sept sur vingt.",
+  "similarite": 1.0,
+  "parole_s": 3.14,
+  "ok_texte": true
+ },
+ {
+  "id": "texte",
+  "scene": "texte",
+  "attendu": "Du texte lisible dans l'image ? Ideogram. Un logo que tu peux agrandir ? Recraft.",
+  "entendu": "Du texte lisible dans l'image ? Ideogram. Un logo que tu peux agrandir ? Recraft.",
+  "similarite": 1.0,
+  "parole_s": 4.72,
+  "ok_texte": true
+ },
+ {
+  "id": "droits",
+  "scene": "droits",
+  "attendu": "Pour une pub, vérifie les droits : Firefly est pensé pour ça.",
+  "entendu": "Pour une pub, vérifie les droits. Firefly est pensé pour ça.",
+  "similarite": 1.0,
+  "parole_s": 2.96,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
+  "entendu": "Commente Reflexia, je t'envoie le système à copier-coller.",
+  "similarite": 0.98,
+  "parole_s": 2.41,
+  "ok_texte": true
+ }
+]

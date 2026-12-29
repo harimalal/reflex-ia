@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Automatisé avec l'IA. Quel outil ?",
+            "thoughtSignature": "EswECskEAVjVB3tUkaGXEEYl6RX9ZpQ4nSmnuMXVT48ZerJ5X8JqB/Fx3KzBDvfapC4k04hsFFSU6JSUE6UGo0n9B4lcp1HtkkAPPMtYb0elRkhcIGRZwP2sqrh+UXWBtmMMmtyksyewXLfd538Px+ymIY2oNuAua6F4rCCS5YNGy6TRsqTD4LUgflsdx64OS6yhvmQ7QsUKVYD8HfqT+5iT6Z8hnFnMadZfWh3VKl44j/5RjMAV/2rwYmadzLUW9hjHE0Xg4QAebnDBekI/QDqnmjJNdqYIn/+HNiUBf2hOW4LEsfdtePPs2J70K3B/mo7NJjoqZ9ezyXX7ji9j+NXnblkwaXJDfDW3OltMjP4ifmY//WiLy2TFKugj4/Zr+XrZbeZBIcVG1WbGojwPc/dcZ0cKl5+kAJ7zGP+KnmE8o2ibtuhXbqX/ioj8IfKvYg6u113tLMv2btnEjR6jESfec7+Fk1xe3N5NpcHCnJWWIkUyaNY1PJXS/S/CtZyOmsUrRfUbWzRuxTwX7kh5ZgGLt+ArlFdY0F2WE0EbDs0Ly6ij9ayIEdPUqpewwDj0TK6mtP0oY5KqOSMO0LFsofO0GzY+Ex4BNqi7cz9Na8CTQBNEYGB/Fof9vKmVn4P9NoMBffYkHdzM9aZLEDMIJnqNB2JCY3E7HsnYVt1aDugjRGXY02E/4OGJJbPBmBIO2S1gfhsHHqI4kyWF/aG/nVVpCo9DX/t6n7lzl9batvkD9lSUcRCF4uQZ5K902VU39bfaFaA2EDFPgcsxvFJv"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 230,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 122,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "LRg0a9PWAqejo_UPrYnd0Ak"
+}

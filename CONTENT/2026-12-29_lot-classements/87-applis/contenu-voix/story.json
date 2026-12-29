@@ -1,0 +1,91 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Ton appli, sans coder ? Le classement IA !",
+     "cap": "Ton appli, sans coder ? Le classement IA !"
+    }
+   ]
+  },
+  {
+   "id": "crit",
+   "sentences": [
+    {
+     "id": "crit",
+     "voice": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible.",
+     "cap": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible."
+    }
+   ]
+  },
+  {
+   "id": "bas",
+   "sentences": [
+    {
+     "id": "bas",
+     "voice": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui.",
+     "cap": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui."
+    }
+   ]
+  },
+  {
+   "id": "milieu",
+   "sentences": [
+    {
+     "id": "milieu",
+     "voice": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient.",
+     "cap": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient."
+    }
+   ]
+  },
+  {
+   "id": "haut",
+   "sentences": [
+    {
+     "id": "haut",
+     "voice": "Et tout en haut, deux à égalité : quinze sur vingt !",
+     "cap": "Et tout en haut, deux à égalité : quinze sur vingt !"
+    }
+   ]
+  },
+  {
+   "id": "replit",
+   "sentences": [
+    {
+     "id": "replit",
+     "voice": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper.",
+     "cap": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper."
+    }
+   ]
+  },
+  {
+   "id": "lovable",
+   "sentences": [
+    {
+     "id": "lovable",
+     "voice": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple.",
+     "cap": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Réflexia, je t'envoie le système à copier-coller.",
+     "cap": "Commente Réflexia, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

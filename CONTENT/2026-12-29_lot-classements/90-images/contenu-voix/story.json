@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Quelle IA d'image ? Change de critère !",
+     "cap": "Quelle IA d'image ? Change de critère !"
+    }
+   ]
+  },
+  {
+   "id": "qualite",
+   "sentences": [
+    {
+     "id": "qualite",
+     "voice": "La qualité ? Midjourney passe devant : cinq sur cinq.",
+     "cap": "La qualité ? Midjourney passe devant : cinq sur cinq."
+    }
+   ]
+  },
+  {
+   "id": "controle",
+   "sentences": [
+    {
+     "id": "controle",
+     "voice": "Le contrôle du résultat ? Leonardo, seul à cinq sur cinq.",
+     "cap": "Le contrôle du résultat ? Leonardo, seul à cinq sur cinq."
+    }
+   ]
+  },
+  {
+   "id": "poly",
+   "sentences": [
+    {
+     "id": "poly",
+     "voice": "La variété ? Canva, Firefly et Freepik.",
+     "cap": "La variété ? Canva, Firefly et Freepik."
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Le prix ? Canva et NightCafe. Et Midjourney finit avec les derniers !",
+     "cap": "Le prix ? Canva et NightCafe. Et Midjourney finit avec les derniers !"
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "sentences": [
+    {
+     "id": "total",
+     "voice": "Sauf qu'au total, c'est Leonardo qui gagne : dix-sept sur vingt.",
+     "cap": "Sauf qu'au total, c'est Leonardo qui gagne : dix-sept sur vingt."
+    }
+   ]
+  },
+  {
+   "id": "texte",
+   "sentences": [
+    {
+     "id": "texte",
+     "voice": "Du texte lisible dans l'image ? Ideogram. Un logo que tu peux agrandir ? Recraft.",
+     "cap": "Du texte lisible dans l'image ? Ideogram. Un logo que tu peux agrandir ? Recraft."
+    }
+   ]
+  },
+  {
+   "id": "droits",
+   "sentences": [
+    {
+     "id": "droits",
+     "voice": "Pour une pub, vérifie les droits : Firefly est pensé pour ça.",
+     "cap": "Pour une pub, vérifie les droits : Firefly est pensé pour ça."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Réflexia, je t'envoie le système à copier-coller.",
+     "cap": "Commente Réflexia, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

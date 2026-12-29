@@ -1,0 +1,3 @@
+#!/bin/bash
+# Planche rapide sans présentateur : bash outils/pl.sh 70-carte sortie.jpg 1 5 9 …
+cd "$(dirname "$0")/.."; f=$1; o=$2; shift 2; timeout ${LIM:-110} node ../../.claude/skills/video-libre/rendre.cjs $f planche $o --t "$@" --col ${COL:-6} --l 330 2>&1 | tail -6

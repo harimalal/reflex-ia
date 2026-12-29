@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="clair.css"><style></style><body></body><script type="module">
+import {film,son,cl,mix,seg,io,out,inn,pose,rebond} from '/libre/libre.js';import {quand,secoue} from '/libre/dom.js';import {plan,win,tape,LOGO} from './clair.js';import {ligne,pile,gros,pil,V,O,G,R,N} from './kit.js';import {OUTILS,logo,tuile,fiche,criteres,source,jete} from './rank.js';let P;const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+film({sous:false,async prepare(S,TT){const q=quand(S,TT);P=plan();
+P.titres([[0,S.crit,'Monter tes vidéos :|*quelle IA ?*'],[S.crit,S.reste,'Jugés sur|*4 critères*'],[S.reste,S.trois,'Hors podium|*mais utiles*'],[S.trois,S.deux,'3e : Descript|*15 sur 20*'],[S.deux,S.choix,'2 premiers|*16 sur 20*'],[S.choix,S.fin,'Tu es seul ?|*CapCut*'],[S.fin,99,'Commente|*REFLEXIA*']]);
+// marches du podium : hook, puis à partir de Descript
+const marche=(x,h,txt,c,a,b,k)=>P.add(`<div style="height:${h}px;border-radius:30px 30px 8px 8px;background:linear-gradient(180deg,${c},${c}CC);box-shadow:0 26px 40px -18px rgba(40,30,90,.45);display:grid;place-items:center;color:#fff;font:900 ${h>200?150:110}px Inter">${txt}</div>`,{x,y:780-h,w:300,ht:h,a,b,de:'y'});
+[[70,240,O],[390,240,O],[710,150,V]].forEach(([x,h,c],i)=>{marche(x,h,'?',c,-1,S.crit);marche(x,h,i<2?'1':'3',c,S.trois-.1,99)});
+['heygen','capcut','descript','runway','synthesia'].forEach((k,i)=>{const e=P.add(tuile(k,150,32),{x:[125,445,765,235,655][i],y:i<3?820:1010,w:190,a:-1,b:S.crit,de:'z'});e.ex=t=>({x:12*Math.sin(t*2.2+i),y:16*Math.cos(t*2+i*2),r:6*Math.sin(t*1.4+i)})});
+criteres(P,[['Le rendu','image nette, voix crédible'],['L’IA et les avatars','générer, doubler, animer'],['La facilité','monter sans être monteur'],['Le prix','ce que tu paies pour ce volume']],{a:S.crit+.05,b:S.reste,y:360,pas:170});
+const hr=[['runway','14',S.reste+.1],['synthesia','13',q('reste','Synthesia')],['invideo','12',q('reste','InVideo')],['pictory','12',q('reste','Pictory')],['lumen5','7',q('reste','Pictory')+.6]];
+hr.forEach(([k,n,a],i)=>{son(a,'tac',.4);P.add(`<div class="c" style="height:82px;display:flex;align-items:center;gap:24px;padding:0 30px;border-radius:26px">${logo(k,60)}<b style="font:800 42px Inter;letter-spacing:-.03em;flex:1">${OUTILS[k][0]}</b><b style="font:900 46px Inter">${n}/20</b></div>`,{x:60,y:340+i*92,w:960,a,b:S.trois,de:'d'})});
+fiche(P,'runway',{a:S.reste+.3,b:q('reste','Synthesia'),faire:'des plans façon cinéma à partir d’un texte',qui:'créateur de pubs avancé'});
+fiche(P,'synthesia',{a:q('reste','Synthesia'),b:q('reste','InVideo'),faire:'une formation en plusieurs langues, sans tourner',qui:'formation en ligne, équipes'});
+fiche(P,'invideo',{a:q('reste','InVideo'),b:S.trois,faire:'transformer un texte en vidéo (Pictory aussi)',qui:'un brouillon vidéo pressé'});
+const pl=(k,x,h,a,i)=>{const e=P.add(tuile(k,150,34),{x,y:780-h-200,w:190,a,z:12});jete(e,a,540-x-95,1000-(780-h-200),i)};
+pl('descript',765,150,S.trois+.2,1);pl('capcut',445,240,S.capcut,0);pl('heygen',125,240,S.heygen,3);
+fiche(P,'descript',{a:S.trois+.4,b:S.deux,note:'15/20',faire:'couper ta vidéo en effaçant des mots, nettoyer la voix',qui:'podcast et vidéos longues'});
+P.add(`<div class="c" style="padding:44px;text-align:center"><div class="n" style="font-size:190px;color:#D97757">16/20</div><p style="font:800 46px Inter">Deux outils, même note</p></div>`,{x:120,y:830,w:840,a:S.deux,b:S.capcut,de:'z'});
+fiche(P,'capcut',{a:S.capcut,b:S.heygen,note:'16/20',faire:'des vidéos verticales avec modèles et sous-titres en un clic',qui:'créateur seul sur les réseaux'});
+fiche(P,'heygen',{a:S.heygen,b:S.choix,note:'16/20',faire:'traduire ta vidéo : ta voix, tes lèvres synchronisées',qui:'marque en plusieurs langues',piege:'les quotas « illimités » changent'});
+pile(P,[['SEUL','CapCut, puis Descript pour le long format',S.choix,G],['LANGUES','HeyGen',S.choix+.5,V],['CINÉ','Runway',S.choix+.9,N]],{y:810,h:110,pas:126,b:S.fin});
+pile(P,[['SEUL','<b>CapCut</b>',S.fin,G],['LANGUES','<b>HeyGen</b>',S.fin+.15,V],['PODCAST','<b>Descript</b>',S.fin+.3,N]],{y:810,h:96,pas:108,bruit:'tac'});
+source(P,S.reste,S.fin,1228);P.fin(S,'REFLEXIA',1140);
+await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))},image(t){P.rendu(t)}});</script>

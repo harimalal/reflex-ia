@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Quelle IA d'image ?",
+            "thoughtSignature": "EskJCsYJAVjVB3vDHdozDXzMbAqDvHFw9+05vuDDGiRdgLSqxiUw3VqFzDSvNmM74GgUP3jFNkRk6sonrP23sNIbvwH5wz1pXenmLk48OFoGt2iaQM9z0FvRPWvMm0EBr/l/59tKTfChJ0QvDL1pNHr/J0eA/8uLxA6s4jZEUjAKkoVzozUAr4OZgNJtZFf7NCIC8Q7tQcA31EI91lRyj9LKjog6+EOC9FmjQ4hiKyDGdQ2sRJuwRSdAM5r/anAolAopY3dIVYMzukOrueAuj14GcGr3TCBMemaDWSpoYELKp2ECDb2/eTBTaFomHGHoVe8Ssrsvarz9BHCH3EBvxpdaQiqWgrbDxZTEIB2lkl+up25sZy8ZBw6wbWTE2jG1ivlrjQM8hkz1xO9wsth4FFsOHBDiFL/BIGOq4osicQRyFLCM0nAFTslQ8Uw0WRUprXTD7rBSTUg9OZ1Uz82NzstbXIYrqg34HYHbhNf1daENPx5UKFzn8qTno2MTroDADezZrs7EqbrYmlW1alMNquA+3xGw9LKUdlrPjDSoeKwOEpxOM+J0e8pV3xRXkL05HQmBwHt9UqGuzhkT/AJ0nkP6Wui+K4VEyHUJTQTSR9bLgJ+S0fn+ZaYJzyg0/I4rKr8uar4J6H7Y0f5m7Ao7jjQDstinLM+gtL7pOvuVUEu8oOA33yWj1ub9dxheVGe1uEzMacdvxL15XtpUJZoClj3KohDQE7mA4xEGvCCMJuSeIGfDPBj2E0dF2dEc/AJE5Lv6yzQnNPc85ZrGnBTEy9XXvz8oDsGsoANVuqx88kZYqeD4tQzl17Pkv1nV0h0lEhiHuxaCHapdcezeqxjcJwfuthGYmiPOtO8wUxLxYL6VOx/cyxaZLcGhK6frGlazkbeW2b40poYbaPU35CvxCxD786DZ170l7sApzOnF5N5ANL+rGAm3muYSPte6y2D92i+u03qCKBcxHOzhreNHvM6rklQvgtYFutQzKwo/m/qnUstvnpYbhM+UpDtBkquMhjsSYt2wyE58yMiCHxdEOfUyLKgtPIJEWHLIrfPCimFZh7/z1UxPrDSQtJxXUc1pf9w10lp4xoNLlcNzu7T8HE+xQQ8hqQeVex9c3h7Zz/2JSOr0L46JUVhv4MK2maRKZE4VKKbiyT9fxhrgnfhKwYlEIJjJUr5u86807xfE6vaOpuVRd3xGedESMUguDKP6dBKq2DrbRmqxYBcshLtqBjEaP4WHLwZm9B7jOt6JJp6avDZgjMABgaGXNHuEcVLs/6jVGUZYZ6B0pDH/D+QuO4ZX0eZhfsNEklK5maNvp8IknDeL7Kef/Ja4kOlHT7fviJQurWk+1BKZsMuhYgp7vq0yA7DzCu57Tg+6ikfEarPJinuKLf5ZYp4q9ivEIQXqhYJov39qVpcvKqA3Iit8eFuuPjZINhqRTL2mWZvEe/Lcbb14j2llQq2oq69CEl2rFzfqOkENYL4j2z8HCxQr08o6EptCMSZqZ7ZL7d8XmIc04xF7W7B2rbctpO95KpX+T9KDqK1+l5QJrwkCeOkZ8SgOz5Jq/tFPhi6evq2ReF0vxuoTu3Qm8ROw/Ub8ei6J3NjVBLSaB3DcNRZ4kO8NVnO66gQa6gnXLsiNaQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 92,
+    "candidatesTokenCount": 6,
+    "totalTokenCount": 406,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 26
+      }
+    ],
+    "thoughtsTokenCount": 308,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "6xg0a4ivLo_iytMP0LHM-AM"
+}

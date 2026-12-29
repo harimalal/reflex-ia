@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "En bas à gauche, CrewAI et LangGraph. Très puissants, mais faut coder.",
+            "thoughtSignature": "EscLCsQLAVjVB3shnOrkT3X1DyNSAitHMjrPj5E8X5phgwnrUttj8dOM01y+EkgDj+mdsb4cDb54Ws2Xk4ymAAaB11dB94M8v6EHFhA5EqcZAQV9qPYlu+NVt/K/CK84+o99emUEyCvri3c8p4vDgO1CFlGYINJbQessdt+lv8dvKyjFQHIASgQDPW9WuBmxBSBNUgJRJ20BtWRCnMqYNBbWUphD4GcJ3vIUOGtaPj5KLIcPzHY+Oo2COo2QMAbayK8fh2fSIJMyLV6mcefpZDhTUoP7idGK+HA3ePGKJFQs3eB47iRw8XA0aQLq7fXreeg7d/AY0Ar2J+sDlj/RvfWeowgF2timsRLVnbEQARcSU6OLmmsYcTfZD1OpzvGn3Vun05ZZmmA0Thxs+H4GT2QVGErxirLvyBcISdftp65GvcHpswd5dvt1viUPuFDce79fZuc7+dgTdTm9+z1SJFO6G0a8ZHMLR0iUwrsxY4i5XLtQ09X7lc8JYLSy+Wr2rUYRXNqMuwyAgiqmblI9nIneZflLrMpRy9bhMucXt+5JmZ0zRWP7ZTUutpbdtntpeEkw6RdA10pPpEtSj238lszfgFQHRSxah7LvWaXvtSUZiioJZRnJzY7plo+7ch7vwxHyriIHkgNzvvnO9scSbkZyl5wFTtKfieVwgmkI1sCdOwz5OMdQJtMy8j0C3IVvme+NlrW43tdXCy2Bq6Au850lPnbL2TMuPPmowCTqX6eYokX6CT1/GqGYJg74+Iyiapin8KwseeVaRcSBCV1s50XlOdi6ozv4klpbZI4eoJNpUJvxNUmnOxHJzx5bB6RL4TiRyjK9eb9LXJ3j+2avTJ/eoATHzTMuqWIs9juxwww0jy0hefuq2vnxxLGpZ4ziitsttcUvrwEa10wwW8GK8DCbA/4tU3Mkgzb8mnLswJoZUazMrp3utg2OIYC99Lg7v34hnM061qvQemanNGodLS5+geuF0WwUmfHgWf7MYx2f94A5QfmeuX3l3TTdZOWpNvmqXPi/SU/SIR8O9/UdUcTWVCFGfdOib6h3DdriZSwO6fFFG3LHgbTuG1/Yr8IAk1yZMTH8e9x012o/72cfm3NCVPR9nNb+pDJ34iWDIWRUmcbdGU4/q5TIp/tAnMte2Dz0ptItt8nPsIAT4/h/6WFfChGeTZEEwoCF26Yw8OuBJEm84XznFhgxslCGuzMjQ816G42quXkcb5MEEbQNvNjIOLkTQe5u/AGmPqP54rNtMiO3KNXqSU/9pzEYOhDZ3O6KKj4VqxGFjxdymTISza73xTL1ISAHwiXh6eFghkAL+ct6qNrSI6SRjnHfQhwAW221LQ1miK70YlDcXm+RJDn10PpoFDuTeQs0getprBmXh424yPmtf0fmkCa0YPylLf03TdFp8Tyy74qjqEh3LHRUY5ZH69+84k0JxKPQy1fHvt94XPHNP3PSee4l11M1nF1mxP1PA89j92aQATnOKyxVVwC54TWKVmN3tKRjakLX7xjkjBusSriApseM/CIh+PohtREtuNyjJZUz7aBVYZnmH5aeNyrugF7ypvbl25pGsO2+Gbih8Yf4HUBrG90gLDEYOFjTe2LkfgGzKuk3EykglLEfgCiC9rq5t01ichlua73aLrN1dGTS8MDyOtHmEkTLV1TgL3yYw7I3/kmPbZ0iV9hchLV1Zb47fq84FypNDa9x72mC9pWQewbkXLuJcltL+3AauSiyeJZKGFw7SKFfdpfTSdeqGhKs6MEFYtHzt9LOsIAfTcplG8ztA+cceEysH3NNcMvfX897urXuyEWD/QTVFb70ZC8Yx3GwaYr8ZYaZJHDHIMxcg0zjrWzwu9SdLXR26Sfp9NGQZh427ovAbG8VQiM3lkV+cYCwwOx6Xfd7l83I2Tg5nB14+VFTayoYDbTvoUGQux7HWIkPGWv9TLu3+RIvDqovyDZ71gfBXUxuYMGkvGV3"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 195,
+    "candidatesTokenCount": 19,
+    "totalTokenCount": 585,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 129
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 371,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "SBg0a_vKPPbdytMPkerWqAk"
+}

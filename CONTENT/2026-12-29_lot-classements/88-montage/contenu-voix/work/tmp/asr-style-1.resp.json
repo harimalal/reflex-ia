@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Monter tes vidéos. Quelle IA ?",
+            "thoughtSignature": "Ev8FCvwFAVjVB3tOCwRPFnSoXWKOr6Pe/b/m1s41lUbR9e8m77oqTv85huTnZatEeIxlkHdoEy9CxbCBGWXcaXruF9ibSnrvfFrEcrjKGGtw4tXAKQFNpj/ojzUczxY3wCYDUzUNtU8HA+j4HPOvtt2Op2Ph5mrodwIH8BxfQhtfUAnmpeI4QCW/UUx86O5ieQiHqz1cDQ7Lei38PeulSJAxEuoPt2liQUBHjh16352SVu5+4R/z+CD07CLkpfJf82L7fdgvQRcQc6idt7SRdApCOfQTR3cp61y6Hh3f1AXiXhir/tWMwFye+YtOusmTrk+zLEAvtFxixWpzuiYjWFd0u5Vl+dyHtNa0jXmCGOX+yFAScfH0ZbtTg07ofUD3poMXtuTiY3cbYKS/mPZwL9xdLTZplCQpSiarwQl2q4tebgxSAqBHmYtmG5mVXWXrrG4WicAfiLM7UzlugW/9PcZd673Q1DNLuUyMHpEg5IBDyV8ehksOv56l2vD3BYD651DXcdP3jOQDX0oX5eEML7g/GZdAwntt7XdH7UaHg1KdSL3mq81rtrpx+CzJWAVQG4fy1842eXpPt80bidoiCWkdng3Ayd3h2CNkGVdIS0euM3aDzIM6czTQaVIrDwUa8xRx9KgWyLTaBeER97PS80CPPCV8TPZaiyBvrm9gY3odh2ZcPIp+c+8/Zobwra/fTUqZrL9HRfMNid4T0wfi43LzWnYZE4hLcd+4rvStV2PN48W/6W9BeOJ9B/oAqz0URcvP2r1fGZSHU0KOnKOnaOJmJa/kTXd7lpt+SJt4hqR/gSTpAP9dVMfTtXnsTstVcJrnZY2v1PbLTxm74u91Nq6YejqHGaM0w8cmVnk9G1F5Ct8gIfIBcxXMc+WOb2kdzbq2l0TszPW4Bl86/HNysmZSDFH8oJEXn2D+rj3oqrP5UIwOr6H2rbvcNRCyjrrX4ftaePtSrboOh5Sz04CexN0jLlRUcHg+pW9YtgIeP/A74t78YC9t6LVOLLT+li51hNw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 7,
+    "totalTokenCount": 253,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 149,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "0Bo0a_fJB4viytMP8PiT-AE"
+}

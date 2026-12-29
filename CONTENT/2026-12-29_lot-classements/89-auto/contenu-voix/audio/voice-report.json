@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "Automatiser avec l'IA : quel outil ?",
+  "entendu": "Automatiser avec l'IA : quel outil ?",
+  "similarite": 1.0,
+  "parole_s": 2.17,
+  "ok_texte": true
+ },
+ {
+  "id": "axes",
+  "scene": "axes",
+  "attendu": "À droite, le plus simple. En haut, le plus puissant.",
+  "entendu": "À droite, le plus simple. En haut, le plus puissant.",
+  "similarite": 1.0,
+  "parole_s": 2.97,
+  "ok_texte": true
+ },
+ {
+  "id": "code",
+  "scene": "code",
+  "attendu": "En haut à gauche : CrewAI et LangGraph. Très puissants, mais il faut coder.",
+  "entendu": "En haut à gauche, Crew AI et LangGraph, très puissants, mais faut coder.",
+  "similarite": 0.97,
+  "parole_s": 4.52,
+  "ok_texte": true
+ },
+ {
+  "id": "n8n",
+  "scene": "n8n",
+  "attendu": "n8n et Flowise te donnent le contrôle. Prévois un peu de technique.",
+  "entendu": "N huit N et Flowise te donnent le contrôle. Prévoir un peu de technique.",
+  "similarite": 0.93,
+  "parole_s": 4.08,
+  "ok_texte": true
+ },
+ {
+  "id": "zapier",
+  "scene": "zapier",
+  "attendu": "Zapier est le plus simple. Sauf que la facture peut grimper vite.",
+  "entendu": "Zapier est le plus simple, sauf que la facture peut grimper vite.",
+  "similarite": 1.0,
+  "parole_s": 2.5,
+  "ok_texte": true
+ },
+ {
+  "id": "make",
+  "scene": "make",
+  "attendu": "Make et Gumloop : sans code, et bien équilibrés.",
+  "entendu": "Make et GameLoop, sans code et bien équilibrés.",
+  "similarite": 0.97,
+  "parole_s": 2.9,
+  "ok_texte": true
+ },
+ {
+  "id": "dify",
+  "scene": "dify",
+  "attendu": "Et le mieux noté ? Dify : dix-neuf sur vingt !",
+  "entendu": "Et le mieux noté, Dify, dix-neuf sur vingt.",
+  "similarite": 1.0,
+  "parole_s": 3.14,
+  "ok_texte": true
+ },
+ {
+  "id": "choix",
+  "scene": "choix",
+  "attendu": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou n8n.",
+  "entendu": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou N-huit-N ?",
+  "similarite": 0.96,
+  "parole_s": 5.14,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
+  "entendu": "Comment ? Reflexia ? Je t'envoie le système à copier-coller.",
+  "similarite": 0.97,
+  "parole_s": 2.77,
+  "ok_texte": true
+ }
+]

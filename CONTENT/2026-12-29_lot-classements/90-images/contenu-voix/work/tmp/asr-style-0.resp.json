@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Quelle IA d'image change de critère ? La",
+            "thoughtSignature": "EuQFCuEFAVjVB3sPqbUSY9D0khxSZo1uTZGUqD2qhK/2qtysVjNdOQiLEXLdIqWIdi11QB1T1Wc38B1s71hQG6ANzKTv0idhmSzME/Jfnja3qqHsNUEadl4Fv8r23YzY3L19wpH07TYlhcL8DKE0c24P+WOuj3nHvhN4oagNs2IkmCLnXOe5B6Ixr88x7qlsSUVG1c7LVOhOzCYRciiYSjBNfhoivg/SuMZxrkA0lSFAUVmUin+gvKg8vfv8eU4UW6bTmrD2dAFFcClvCpnqo7nxaaA4cSliFXS1+1iyrGPBClV3W2CaYm6WwbbJX83U9TIC8Xljy8LJzN0q2ZRWTIvxgxWinHA9XQkilzo3Et9OOpbLKCK5G8KBp65pR6akDige/DLrPmXwd/sAhUmHWLxLUB+lK/Yh2fwTgTUe8eukXIa2mrbhG94QRHvFZKhJKCH2MwQswAVl9Y5taa6SZGsgwMOMyxjltlNohQ5ky/WwaBcMXz5uEoCxBgjwC4ootW5GFjeVZNCWLHtwlgPuJOzbn7+3h3Hkf2+YjwCtmNXGy/vixg7KChLMDxUaHkJvfvOIGjGlOIuOTprD6PYHdD2XU8Wsc7edlR/43c7xC6SaQJd9+nFNUS7HHO13BlXTMZgPHyKIFmVVPBJa+8qGGQKLIDo7EqOC2ok34rH4v99kMxtIdG4Dr5ROVoE/CuqfCRIdm3ad6g8IOxIiB6oZ1qfTi1Zluoz2F4NCbafJT9tTYjCtZzDcrkwID+cIK6uObfSoYb2nFHGTY7fLDbXYPRK2U30FhlmIOZCX1jIRFMk9kxhPt2qqHHuJJM/qFsQEZW+EmR3WZKYgvy7f3Pg0hzZxbQxbn3o0G0mN3jv/ORSW869OuOk8zdZIALBHWpTFZVQqAjud8BpFirGmPa3JOkeDBIQKdjzfR3KW8xT4xl0oa1Sda96WNNrh6hxVJiUJIAQU0vGfZN9RT/qPsPmlE1jVQutEzWY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 268,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      }
+    ],
+    "thoughtsTokenCount": 160,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "4xg0a9fqEajiytMPgomuEQ"
+}

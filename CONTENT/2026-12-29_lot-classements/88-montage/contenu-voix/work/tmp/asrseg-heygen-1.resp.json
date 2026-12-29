@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "HeyGen, pour parler plusieurs langues avec un avatar. Sauf que ses quotas peuvent changer sans prévenir.",
+            "thoughtSignature": "EtIJCs8JAVjVB3ur4iimCz3xyYcLI3rbPxvkCVC9jlxHv3YwY0bspOBsTNbQu3o7oZNBuJoZ6jU4gWmkfbe4vdtVslH8ljaJUTZfLuf6sHLc17FMz8vJYn1aN/vBKGerjPWkccUlgk74tS3oSsk58LZMfGC7pHV6TzoKOWw5zmcoA+UnryHJ8RN/gCEs759K572XQbs/L1wSbhkCU0kHyJCmZpH43Vu/0iWAjNqN2W42kpcsEBSP9MHv8Vr+jeZ9HIrIrSpu8q0oiKKi/4XVpv6y0T0I/3w2yDewBeJVek9lkHPTOVTEtCkt4U4bTvZp7jXwMTK+tJ0DUb6LcM/ICvCnff176wQFsqFTgX6zwkdGz6KqBXsjjEAaXBYi870u1yLTriE7W+gJKs+vRW8byFZEJmwxkDRWBfr66RmHG5jRCOVOQsy8gTI/7lRsG22aNSxMXIFf5rniCHQMPY1lC8e4+FgIpI+Oy6MX+a7kGkfn87m2z2P/XXGR4shNgwS3PbMjANehIvqte+p6XGbFCT9Qptp0Zzic6yz/Euj88kjO/AeKdgw4pSrUORldkHihYT77EtGRgGkCAvSTQA2jS8TzLlLaWPLcoYGoMbQNrc9U99Y4gNIz8cfQq1Sn4FSe7+q3frno23Z58ZNhAAUufgzXLYX/GRMxM+W5Z1aQeHo1sCtWSAN1/0KYRDFsMOSaOw+2rR3lX9r5AezIJWBrrYOfMIdQzWb//S6ZTOpdmlGtjUYbceHvXXXCxG/sRYEJh7JX5SZKPVnN3MURZgqcCAITWgcI1TkeZPGm8KAK7cR7QrHZiv67mu0cO1ud4WBc0yZARzbOW1R1cJjaVSukUNaQpgH1b3j84JyofnNqmwO5kuJx3mBucL14tIoXYLc0v0mFXSg+qGeWMp2+qeOwmSp1uSIKkvJfsR/g3wWr6Emhz7TjQEiAk9+xOGGFADB/+jAojz6+MEROMBh2orQ7Reik7jQuOOzoD6BJ+srA3jjL9OJC+aMiyftXPcbum80qqulg3tR419osrhFlem9Zu8yyfhWcZT0mAusZLkrw6z87wLxgqInCHaOF9D78pobXAnHDUYpE63HNLMGaZtxL3RGZ7xkQd3V/D/qe086BDIb6n9g7D4ua/d4oadIRyz4BieIWtpCk1CtoAzSkknK/43ZBRs4VbAjODDcU8Cuf/noa1QC1pZN6f6c33HUXOVCXDkZTNYtjJdzGILIyxMin4l4r0Rq4SC3ZjuW+Ep6zrrE7GnDuBFG5m3aBA8Mcp8trV8Wr6EjbJzUANP3cqwNIXaCCFYuqFrjPiFhFDqUk8ZyDAXw+6vkABqV3x2bK1f2yB0eien6ORqeGHO7D2FWgl+iMUCKW4wC4xBn7rKJ6gNUi3OBji1iC0hvLARRPc976rhmTQHIe4U92Gij7eBybrNoK8I0gFZ/C/+5CkI7EF2NL8izRPjkydobNFLe4a0wiiFFc2nmk+mi2fGuHLs0RMzP+LCRNKs7hWK8fJNxsN7Cm2gpvDtfSQhfSt2Q+hsWUFn/kOeCHiTP99rGhrJATmDkwrmUyRN7gzb1PvijnCKUWgkBP5/1XdK+/4t8cuo7k5qTMrbDFjhHILxmBUuVYVqhP46srvmPzsDkvFKZhz1nf2Yy4vA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 189,
+    "candidatesTokenCount": 21,
+    "totalTokenCount": 487,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 123
+      }
+    ],
+    "thoughtsTokenCount": 277,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "Fhs0a-S9B5zhytMPiauI2Qk"
+}
