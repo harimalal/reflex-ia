@@ -71,7 +71,7 @@ Dossiers : `.claude/skills/presentateur-reflexia`, `CONTENT/PERSONNAGES/presenta
 5. **Faire valider une image unique** : elle devient la base de toutes les autres.
 6. **Générer les poses depuis cette base** : bras et mains dessinés avec le corps, jamais collés après.
 7. **Dessiner cinq bouches** : fermée, petite, grande, ronde, sourire. Le son choisit laquelle.
-8. **Ajouter la vie** : clignement toutes les 5 à 8 s, tête qui penche, geste selon l'humeur de la phrase.
+8. **Ajouter la vie** : clignement toutes les 5 à 8 s, tête qui penche, geste posé toutes les 5 à 6 s, doigts selon les chiffres du texte.
 9. **Contrôler les déformations** : le script refuse si un trait se plie ou se dédouble.
 
 **Regarder à chaque image**

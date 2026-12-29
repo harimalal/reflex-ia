@@ -69,6 +69,7 @@ On n'invente pas une accroche. On prend celle de la vidéo qui a surperformé **
 - Pas de mélange écran et décor dans une même vidéo.
 - **Fond unique, non négociable** : `clair.css` (pêche, rose, bleu très pâles et flous). Aucun fond coloré.
 - Titre noir, mot clé surligné en pêche ; présentateur en bas, sous-titres une ligne.
+- **Gestes du présentateur (validé par Hari le 29/12/2026)** : posé, droit, viril, pédagogue ; un changement de bras toutes les 5 à 6 s ; les doigts suivent les chiffres (1, 2, 3). Automatique dans `presentateur.py` : écrire les nombres dans `phrases[].texte`, détail dans `presentateur-reflexia`.
 
 Moteurs prêts : `CONTENT/2026-12-29_lot-tendances/outils/` — `mkc.sh` et `clair.js` (fenêtres ; `P.ecran()` = écran filmé), `mk.sh`, `trois.js` et `commun.js` (objets 3D sur fond clair), `planches/faire.sh`, `produire.sh`.
 

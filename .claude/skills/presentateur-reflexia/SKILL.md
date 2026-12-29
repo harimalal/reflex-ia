@@ -46,7 +46,7 @@ python3 $K/presentateur.py travail.json sortie.mp4                    # puis la 
 
 Poses : `repos mi index paume deux pouce mains jointes ouvert montre menton surprise trois croise`.
 
-## Gestes et visage (Hari, 29/12/2026)
+## Gestes et visage (validé par Hari le 29/12/2026 : « c'est parfait »)
 **Le personnage** : charismatique, droit, viril, posé, très pédagogue et avenant. Aucun geste trop féminin.
 - **Un changement de bras toutes les 5 à 6 secondes** (`TENUE`), jamais toutes les 1 à 2 secondes (refusé). Seuls un chiffre et l'appel final changent le geste plus tôt.
 - **Les doigts suivent le texte** : un (`index`), deux, trois (`CHIFFRES`).
