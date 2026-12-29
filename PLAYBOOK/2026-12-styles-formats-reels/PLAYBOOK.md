@@ -21,12 +21,27 @@ On part du sujet, jamais de l'envie d'un effet. Un lot de trois vidéos ne conti
 | Un concept abstrait | **Analogie** (GPS, smartphone) | 34 à 55 s | n°31, 32 |
 | Une liste de visuels ou de mots | **Flat premium**, liste à gauche et visuel à droite | 32 s | n°33 |
 | Un vrai test raconté comme une enquête | **Papier découpé** (`video-papier`), seulement si le sujet l’appelle | 33 à 39 s | n°50 à 54 |
+| Un outil ou une tâche à montrer, avec le présentateur | **Écran filmé lumineux** (`CONTENT/2026-12-28_lot-presentateur/outils/plateau.js`) | 33 à 40 s | n°60 à 65 |
 | Un sujet qui mérite son propre monde | **Univers libre** (`video-libre`) | 38 à 42 s | n°55 à 59 |
 | Un sujet à résumer, sans voix | **Une page**, **schéma vivant**, **mécanismes**, **concept** | 8 à 15 s | planches des modèles |
 
 ## Les dix-huit familles, du plus récent au plus ancien
 
 Chaque famille montre ses vidéos, puis ses planches. Les vidéos sont allégées pour cette page ; les originaux en 1080×1920 sont dans `CONTENT/REELS_INSTAGRAM/`.
+
+### Écran filmé, clair et lumineux, avec le présentateur
+
+De vraies interfaces filmées de trois quarts, comme avec un téléphone, et un concept par vidéo : calendrier, téléphone, toile géante, écran coupé en deux, page qui se monte, photo qui devient une liste.
+
+Vidéos : [N°60 · Ton créneau, réservé 2 fois](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-60.mp4) · [N°61 · Tu classes ce merci ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-61.mp4) · [N°62 · Claude t'invente des souvenirs](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-62.mp4) · [N°63 · Tableur ou Notion ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-63.mp4) · [N°64 · Ta page a un trou](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-64.mp4) · [N°65 · Réunion finie, personne ne fait rien](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-65.mp4)
+
+Planches : [N°61 · téléphone filmé](../_atelier/img/p-2026-12-28-lot-presentateur-61.webp) · [N°62 · toile géante](../_atelier/img/p-2026-12-28-lot-presentateur-62.webp) · [N°63 · duel](../_atelier/img/p-2026-12-28-lot-presentateur-63.webp) · [N°64 · page qui se monte](../_atelier/img/p-2026-12-28-lot-presentateur-64.webp) · [N°65 · photo lue](../_atelier/img/p-2026-12-28-lot-presentateur-65.webp)
+
+Validé par Hari après plusieurs refus : fonds unis, maquette en bois, nappe et carnet, styles illustrés, écran trop gris.
+
+**À garder :** jamais de décor créatif et d'interface dans la même vidéo ; blancs francs, couleurs vives ; tout au-dessus de y = 1230.
+
+Dossiers : `CONTENT/2026-12-28_lot-presentateur`
 
 ### Univers libres : un film, un monde
 
@@ -270,7 +285,7 @@ Premier lot avec le présentateur : réservations sans coder, mails triés, 1 vi
 
 Planches : [Sujets A à F](../_atelier/img/p-2026-12-28-planche-presentateur-planche.webp)
 
-En attente du choix de Hari.
+Les six sujets ont été produits : n°60 à 65.
 
 Dossiers : `CONTENT/2026-12-28_planche-presentateur`
 
