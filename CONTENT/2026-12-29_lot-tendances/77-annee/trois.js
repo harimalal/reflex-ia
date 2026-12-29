@@ -2,7 +2,7 @@
 import * as T from 'three';import {cl,mix,seg,io,out,pose,alea} from '/libre/libre.js';export {T};
 const col=c=>new T.Color(c);
 export function studio({ciel='#ffffff',sol='#e8eef7',cle='#fff',fov=30,ombre=14,expo=1,haut=300,envI=1,soleil=[6,12,8],force=2.4,flou=null}={}){
-  const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(1080,1920,false);R.setPixelRatio(1);R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=expo;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+  const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});R.setSize(1080,1920,false);R.setPixelRatio(1);R.setClearColor(0,0);R.toneMapping=T.NeutralToneMapping;R.toneMappingExposure=expo;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
   Object.assign(R.domElement.style,{position:'absolute',inset:0,width:'1080px',height:'1920px'});document.body.prepend(R.domElement);
   const S=new T.Scene(),cam=new T.PerspectiveCamera(fov,1080/1920,.1,400);cam.setViewOffset(1080,1920,0,haut,1080,1920);
   // boîte à lumières pour les reflets

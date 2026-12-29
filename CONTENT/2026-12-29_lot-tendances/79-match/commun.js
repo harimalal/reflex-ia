@@ -1,9 +1,9 @@
 // Pièces partagées des dix films : fond dégradé, sol, cartes, photos, robot. Chaque film garde son univers.
 import {T,boite,mat,lum,toile,mot,ech,pop} from './trois.js';import {seg,cl,io,out,pose} from '/libre/libre.js';
-export function fond(V,L){const c=document.createElement('canvas');c.width=4;c.height=512;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,512);L.forEach((k,i)=>g.addColorStop(i/(L.length-1),k));x.fillStyle=g;x.fillRect(0,0,4,512);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;V.S.background=t}
-export function sol(V,c,o={}){const m=new T.Mesh(new T.PlaneGeometry(160,160),mat(c,{r:.4,...o}));m.rotation.x=-Math.PI/2;m.receiveShadow=true;V.S.add(m);return m}
+export function fond(){} // le fond pastel est celui de la page (clair.css)
+export function sol(V){const m=new T.Mesh(new T.PlaneGeometry(160,160),new T.ShadowMaterial({color:'#5a4a7a',opacity:.17}));m.rotation.x=-Math.PI/2;m.receiveShadow=true;V.S.add(m);return m}
 // carte épaisse avec texte : f = police, c = couleur du texte
-export function carte(txt,{w=0,h=0,t=.5,f='Outfit',p=900,c='#14213d',fd='#ffffff',e=.25,r=.22,inter=1.14,al='center'}={}){const m=mot(txt,{t,police:f,poids:p,c,w:w?w-.4:0,inter,al,ppu:Math.min(260,110/t)});const W=w||m.W+.4,Hh=h||m.H+.25,b=boite(W,Hh,e,mat(fd,{r:.3}),{r,b:Math.min(.06,e/3)});m.position.z=e/2+.012;b.add(m);b.W=W;b.H=Hh;b.txt=m;return b}
+export function carte(txt,{w=0,h=0,t=.5,f='Inter',p=900,c='#0F1020',fd='#ffffff',e=.25,r=.22,inter=1.14,al='center'}={}){const m=mot(txt,{t,police:f,poids:p,c,w:w?w-.4:0,inter,al,ppu:Math.min(260,110/t)});const W=w||m.W+.4,Hh=h||m.H+.25,b=boite(W,Hh,e,mat(fd,{r:.3}),{r,b:Math.min(.06,e/3)});m.position.z=e/2+.012;b.add(m);b.W=W;b.H=Hh;b.txt=m;return b}
 export async function image(url){const t=await new T.TextureLoader().loadAsync(url);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t}
 export function panneau(tx,w,h,{e=.18,fd='#ffffff',bord=.12}={}){const b=boite(w+bord*2,h+bord*2,e,mat(fd,{r:.3}),{r:.14,b:.05});const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:tx,toneMapped:false}));m.position.z=e/2+.012;b.add(m);b.im=m;return b}
 // apparaît en rebond à a, s'en va avant b
