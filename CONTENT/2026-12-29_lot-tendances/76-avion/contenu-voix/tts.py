@@ -126,14 +126,14 @@ if CFG.get('une_prise'):
             e0 = subprocess.run(['ffmpeg', '-i', orig, '-af', 'silencedetect=n=-35dB:d=0.25', '-f', 'null', '-'], capture_output=True, text=True).stderr
             ss = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', e0)]; se = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', e0)]
             cands = [(a, b) for a, b in zip(ss, se) if 2.5 < a < 12.0]
-            first = norm(SENTS[0]['voice'])[:12]; cut = None
+            p1 = norm(SENTS[0]['voice']); first = p1[:12]; cut = None
             for k, (a, b) in enumerate(cands):
                 seg = os.path.join(WORK, 'tmp', 'style-%d.wav' % k)
                 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % b, '-t', '3.0', '-i', orig, '-ar', '24000', '-ac', '1', seg], check=True)
                 bodyA = {'contents': [{'parts': [{'text': "Transcris exactement, en français, ce qui est dit dans cet audio. Réponds uniquement par la transcription."}, {'inlineData': {'mimeType': 'audio/wav', 'data': base64.b64encode(open(seg, 'rb').read()).decode()}}]}]}
                 h = texte(call(CFG['asr_model'], bodyA, 'asr-style-%d' % k))
                 print('coupe candidate %.2f s : %s' % (b, h[:60]), flush=True)
-                if norm(h)[:8] and difflib.SequenceMatcher(None, norm(h)[:12], first).ratio() >= .7: cut = b; break
+                if norm(h)[:8] and (difflib.SequenceMatcher(None, norm(h)[:12], first).ratio() >= .7 or difflib.SequenceMatcher(None, norm(h)[:len(p1)], p1).ratio() >= .75): cut = b; break
             if cut is None: sys.exit('consigne de style : aucune coupe ne fait commencer la prise par la 1re phrase')
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % max(0, cut - .05), '-i', orig, '-c', 'copy', rawall], check=True)
             print('consigne de style coupée : %.2f s retirées' % cut, flush=True)

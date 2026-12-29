@@ -43,6 +43,9 @@ def p3(L,f):
     e=[];h=f'{L}/{f}/film.html';p=f'{L}/planches/{f}.jpg'
     if not os.path.exists(h): return ['film.html absent']
     if 'clair.css' not in open(h).read(): e.append("fond : clair.css absent (fonds colorés interdits)")
+    bruits=set(re.findall(r"son\([^;]*?,'([a-z]+)',\.?\d",open(h).read()));dispo=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../video-libre/son.py')).read()+(open(f'{L}/{f}/sons.py').read() if os.path.exists(f'{L}/{f}/sons.py') else '')
+    manque=[b for b in bruits if f'def {b}(' not in dispo and f"'{b}'" not in dispo]
+    if manque: e.append('bruits introuvables (copier sons.py dans le film) : '+', '.join(manque))
     if not os.path.exists(p): e.append('planche absente')
     elif os.path.getmtime(p)<os.path.getmtime(h): e.append('planche plus vieille que le film : la refaire')
     return e

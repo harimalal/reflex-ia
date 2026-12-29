@@ -99,9 +99,9 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #productivite
 
 # N°76 · AVION
-Une astuce bizarre quand l’IA écrit des phrases trop longues : la règle des manuels d’avion.
+Tes clients ne comprennent rien à tes explications ? Dis ça à Claude.
 
-La règle : 20 mots maximum par phrase, une seule action à la fois.
+« Réécris ça comme un manuel d’avion : une action par phrase, 20 mots maximum. »
 
 12 textes testés : plus une seule phrase trop longue. Et la surprise : le texte n’est pas plus court. Il est juste plus facile à suivre.
 
@@ -123,7 +123,7 @@ Trois objectifs avec une barre qui avance. Douze mois à ouvrir. L’argent pré
 
 Commente ANNÉE, je t’envoie le système à copier-coller.
 
-Page vraiment fabriquée, chiffres d’exemple. Tout reste dans ton navigateur : garde une copie.
+Page vraiment fabriquée, chiffres d’exemple. Tout reste dans ton navigateur : ouvre-la toujours sur le même ordinateur.
 
 Autres premières lignes :
 1. Trois tâches par jour. La quatrième est interdite.

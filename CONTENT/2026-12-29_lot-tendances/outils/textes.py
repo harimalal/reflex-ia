@@ -51,7 +51,7 @@ F={
 '76-avion':dict(polo='bordeaux',cote='d',t=[
 ('hook','accroche',"Tes clients comprennent rien ? Dis ça à Claude !",None),
 ('situation','explication',"Ta cliente doit relier son nom de domaine à sa boutique. Claude lui explique, avec des phrases qui montent à trente mots.","Ta cliente doit relier son nom de domaine à sa boutique. Claude lui explique, avec des phrases qui montent à 30 mots."),
-('perdue','negation',"Elle lit, elle se perd, et elle t'appelle.",None),
+('perdue','negation',"Elle lit tout. Elle ne comprend rien. Et elle t'appelle !",None),
 ('regle','etapes',"Dans l'aviation, il y a une règle pour ça : vingt mots maximum par phrase, et une seule action à la fois.","Dans l'aviation, il y a une règle pour ça : 20 mots maximum par phrase, et une seule action à la fois."),
 ('phrase','etapes',"Donc tu dis à Claude : réécris ça comme un manuel d'avion. Une action par phrase, vingt mots maximum.","Donc tu dis à Claude : réécris ça comme un manuel d'avion. Une action par phrase, 20 mots maximum."),
 ('resultat','affirmation',"Ouvrez la rubrique Domaines. Notez les valeurs. Lancez la vérification. Et ça décolle !",None),
@@ -81,7 +81,7 @@ F={
 ('merci','negation',"Sauf que personne ne leur a dit d'arrêter. Alors elles se remercient. Merci à toi ! Non, merci à toi !",None),
 ('coupe','etapes',"Vingt-quatre messages, et c'est nous qui avons coupé. Cinq essais, cinq fois pareil !","24 messages, et c'est nous qui avons coupé. 5 essais, 5 fois pareil !"),
 ('paie','accroche',"Le nom est trouvé, le travail est fini. Mais chaque message coûte, et ces politesses, c'est toi qui les paies !",None),
-('regle','etapes',"Le remède tient en une phrase : dès que vous êtes d'accord, écrivez FIN.",None),
+('regle','etapes',"Le remède tient en une seule phrase : dès que vous êtes d'accord, écrivez le mot fin.","Le remède tient en une seule phrase : dès que vous êtes d'accord, écrivez le mot FIN."),
 ('resultat','affirmation',"On relance cinq fois. Trois messages, le nom est trouvé, et tout s'arrête !","On relance 5 fois. 3 messages, le nom est trouvé, et tout s'arrête !"),
 ('piege','calme',"Un piège : elles prennent la première idée venue. Donc demande dix noms avant de choisir.","Un piège : elles prennent la 1re idée venue. Donc demande 10 noms avant de choisir."),CTA('ARRÊT')]),
 '80-jumeaux':dict(polo='anthracite',cote='d',t=[
