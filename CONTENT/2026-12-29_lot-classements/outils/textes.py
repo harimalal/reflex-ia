@@ -51,6 +51,18 @@ F={
 ('fathom','affirmation',"Fathom : précis, et gratuit sans limite. Mais il se branche à moins d'outils.",None),
 ('fireflies','explication',"Fireflies remplit tout seul ton fichier clients. Mais son gratuit est limité.",None),
 ('choix','calme',"Tu bosses seul ? Fathom. Tu vends au téléphone ? Fireflies. Et préviens avant d'enregistrer.",None),CTA]),
+'92-course':dict(polo='vert',cote='d',t=[
+('hook','accroche',"Quelle IA pour créer ton appli ?",None),
+('regle','etapes',"Six font la course. Et la moins chère finit dernière !","6 font la course. Et la moins chère finit dernière !"),
+('facile','explication',"Chaque point gagné fait avancer. La facilité d'abord : Base44 et Lovable filent devant !",None),
+('puissance','affirmation',"La puissance, ensuite. Replit et Emergent reviennent. Quatre à égalité !","La puissance, ensuite. Replit et Emergent reviennent. 4 à égalité !"),
+('sortie','negation',"Sauf que… tu veux partir avec ton appli ? Base44 cale : ta base de données reste chez eux.",None),
+('prix','negation',"Reste le prix. Emergent saute de vingt à deux cents dollars. Et Bolt brûle tes jetons à corriger ses bugs.","Reste le prix. Emergent saute de 20 à 200 $. Et Bolt brûle tes jetons à corriger ses bugs."),
+('replit','negation',"Replit était en tête, mais certains ont payé trois fois leur abonnement !","Replit était en tête, mais certains ont payé 3 fois leur abonnement !"),
+('egal','accroche',"Lovable revient. Quinze partout !","Lovable revient. 15 partout !"),
+('gagne','affirmation',"On départage sur la facilité : Lovable gagne !",None),
+('piege','calme',"Son piège ? Tes crédits fondent à chaque retouche. Alors écris tout ton projet avant de commencer.",None),
+('fin','appel',"Commente Lovable, je t'envoie le système à copier-coller.","Commente LOVABLE, je t'envoie le système à copier-coller.")]),
 }
 if __name__=='__main__':
     for f,c in F.items():

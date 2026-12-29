@@ -105,15 +105,16 @@ Chaque critère sur 10. Note = somme pondérée sur 100.
 `python3 $F etat <lot>` montre les six portes vertes pour chaque vidéo, tout est commité et poussé, et Hari a reçu les vidéos avec un tableau : n°, sujet, angle, format, note de départ → note finale.
 Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laquelle et pourquoi.
 
-## Classements d'outils (angle « classement », retour de Hari du 29/12/2026 : « des maquettes à 6/10 »)
-Moteur : `CONTENT/2026-12-29_lot-classements/outils/scene.js` (exemples : les films 87 à 91 dans `outils/films/`).
-- **Un seul plan continu, chaque logo est un objet qui voyage** : en vrac dès la 1re image, puis rangé en colonne à droite, puis la fiche, puis sa place dans le graphique, puis le récapitulatif. Jamais des logos posés dans des cases d'un plan à l'autre.
-- **Aéré et sobre** : encre, gris, une seule couleur d'accent (pêche). Pas de rangs ni de badges en couleurs vives ; seuls les logos gardent leurs couleurs.
-- **Chaque outil = une force et une faiblesse**, dites à l'oral (« X fait… Mais… ») et montrées en même temps : fiche avec les 4 critères de la grille en points (force en pêche, faiblesse en pointillé), un « + » et un « − ».
-- Les critères sont ceux de la grille du comparatif (pas le prix seul) ; chaque note et chaque phrase viennent de `preuves/NN/grille.txt`.
-- Ne jamais montrer une note avant de la révéler (égalité, podium) : places vides « ? » jusqu'à la phrase.
-- Fin : récapitulatif « ton cas → outil », les logos y viennent depuis le graphique.
-- Un visuel différent par vidéo du lot : tier list, podium, carte à deux axes, barres reclassées par critère, radar, échelle de notes.
+## Classements d'outils (consigne de Hari, 29/12/2026 : mélanger la recette du n°26 et celle du papier)
+**Refusés** : graphiques et jauges, logos rangés en colonne puis posés dans des cases, captures du site zoomées (films 87 à 91, « pauvre et ennuyeux »). Ne pas reprendre `outils/scene.js` ni `v4.js`.
+Essai en attente de son avis : `CONTENT/2026-12-29_lot-classements/92-course/` (course 3D, `film.html` + `coureur.js`).
+- **Chercher l'histoire dans les notes par critère** : qui mène au début, qui tombe, qui revient. Choisir le comparatif où l'ordre change, pas un sujet au hasard.
+- **Un seul monde pour tout le film, où la note est un geste physique** (la distance parcourue, à l'échelle). Le classement en direct bouge avec lui.
+- **Le fond est le lieu de l'histoire**, jamais un dégradé abstrait (Hari, 29/12/2026 : « le fond ne va pas avec le concept »). Une course = un stade : ciel, piste, pelouse, public (`stade.js`). Tons clairs et mats, public éclairci, pour que les logos dominent.
+- **Les logos jouent** (jambes, chute, saut) : pas forcément en papier.
+- **Une mise en scène par outil, qui montre son vrai défaut** (la vitre qui garde la base de données, la marche de 20 à 200 $). Jamais deux fois la même.
+- Suspect, fausse piste, retournement, départage, piège du vainqueur. Chaque chiffre vient de l'article.
+- Un plan par idée : large, gros plan, côté, plongée, face. Titre au-dessus de y = 330, l'action entre 340 et 1080, une ligne « + » ou « − » à 1100.
 
 ## Quand Hari refuse quelque chose
 Écrire la règle ici ou dans `choix.json`, et si possible dans `factory.py` pour qu'elle bloque toute seule. Un refus ne doit pas se produire deux fois.

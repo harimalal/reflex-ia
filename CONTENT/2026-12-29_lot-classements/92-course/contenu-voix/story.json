@@ -1,0 +1,123 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {
+  "replit": 32.6
+ },
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Quelle IA pour créer ton appli ?",
+     "cap": "Quelle IA pour créer ton appli ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Six font la course. Et la moins chère finit dernière !",
+     "cap": "Six font la course. Et la moins chère finit dernière !"
+    }
+   ]
+  },
+  {
+   "id": "facile",
+   "sentences": [
+    {
+     "id": "facile",
+     "voice": "Chaque point gagné fait avancer. La facilité d'abord : Base44 et Lovable filent devant !",
+     "cap": "Chaque point gagné fait avancer. La facilité d'abord : Base44 et Lovable filent devant !"
+    }
+   ]
+  },
+  {
+   "id": "puissance",
+   "sentences": [
+    {
+     "id": "puissance",
+     "voice": "La puissance, ensuite. Replit et Emergent reviennent. Quatre à égalité !",
+     "cap": "La puissance, ensuite. Replit et Emergent reviennent. Quatre à égalité !"
+    }
+   ]
+  },
+  {
+   "id": "sortie",
+   "sentences": [
+    {
+     "id": "sortie",
+     "voice": "Sauf que… tu veux partir avec ton appli ? Base44 cale : ta base de données reste chez eux.",
+     "cap": "Sauf que… tu veux partir avec ton appli ? Base44 cale : ta base de données reste chez eux."
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Reste le prix. Emergent saute de vingt à deux cents dollars. Et Bolt brûle tes jetons à corriger ses bugs.",
+     "cap": "Reste le prix. Emergent saute de vingt à deux cents dollars. Et Bolt brûle tes jetons à corriger ses bugs."
+    }
+   ]
+  },
+  {
+   "id": "replit",
+   "sentences": [
+    {
+     "id": "replit",
+     "voice": "Replit était en tête, mais certains ont payé trois fois leur abonnement !",
+     "cap": "Replit était en tête, mais certains ont payé trois fois leur abonnement !"
+    }
+   ]
+  },
+  {
+   "id": "egal",
+   "sentences": [
+    {
+     "id": "egal",
+     "voice": "Lovable revient. Quinze partout !",
+     "cap": "Lovable revient. Quinze partout !"
+    }
+   ]
+  },
+  {
+   "id": "gagne",
+   "sentences": [
+    {
+     "id": "gagne",
+     "voice": "On départage sur la facilité : Lovable gagne !",
+     "cap": "On départage sur la facilité : Lovable gagne !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Son piège ? Tes crédits fondent à chaque retouche. Alors écris tout ton projet avant de commencer.",
+     "cap": "Son piège ? Tes crédits fondent à chaque retouche. Alors écris tout ton projet avant de commencer."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Lovable, je t'envoie le système à copier-coller.",
+     "cap": "Commente Lovable, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}
