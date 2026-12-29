@@ -78,7 +78,7 @@ F={
 ('hook','accroche',"Deux IA toutes seules, ça parle de quoi ?","2 IA toutes seules, ça parle de quoi ?"),
 ('situation','explication',"Tu fais travailler une IA avec une autre ? Regarde bien ! Ici, elles cherchent un nom de newsletter.",None),
 ('accord','affirmation',"Elles se mettent d'accord en quelques messages. Super, non ?",None),
-('merci','negation',"Sauf que personne ne leur a dit d'arrêter. Alors elles se remercient. Merci à toi ! Non, merci à toi !",None),
+('merci','negation',"Sauf que personne ne leur a dit d'arrêter. Alors elles n'en finissent plus. Au revoir, et merci à toi ! À bientôt ! À bientôt !",None),
 ('coupe','etapes',"Vingt-quatre messages, et c'est nous qui avons coupé. Cinq essais, cinq fois pareil !","24 messages, et c'est nous qui avons coupé. 5 essais, 5 fois pareil !"),
 ('paie','accroche',"Le nom est trouvé, le travail est fini. Mais chaque message coûte, et ces politesses, c'est toi qui les paies !",None),
 ('regle','etapes',"Le remède tient en une seule phrase : dès que vous êtes d'accord, écrivez le mot fin.","Le remède tient en une seule phrase : dès que vous êtes d'accord, écrivez le mot FIN."),

@@ -153,7 +153,7 @@ Autres premières lignes :
 # N°79 · ARRÊT
 Deux IA toutes seules, ça parle de quoi ? On a testé.
 
-Leur mission : trouver un nom de newsletter. D’accord en quelques messages… puis « merci à toi », « non, merci à toi ». 24 messages, et c’est nous qui avons coupé. 5 fois sur 5.
+Leur mission : trouver un nom de newsletter. D’accord en quelques messages… puis « au revoir, et merci à toi », « à bientôt », « à bientôt ». 24 messages, et c’est nous qui avons coupé. 5 fois sur 5.
 
 La phrase qui arrête tout : « Dès que vous êtes d’accord, écrivez FIN. » 3 messages, 5 fois sur 5.
 
@@ -162,7 +162,7 @@ Commente ARRÊT, je t’envoie le système à copier-coller.
 Nous coupions à 24 messages : la vraie fin est inconnue. Le premier nom venu n’est pas toujours le bon.
 
 Autres premières lignes :
-1. « Merci à toi ! » « Non, merci à toi ! »
+1. « Au revoir ! » « À bientôt ! » « À bientôt ! »
 2. Personne ne leur avait dit d’arrêter.
 3. Ces politesses, c’est toi qui les paies.
 
