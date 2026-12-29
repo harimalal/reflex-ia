@@ -44,3 +44,8 @@
 ## Suite : n°61 à 65, cinq concepts d'écran filmé (en attente de validation de Hari)
 - 61 téléphone filmé, 62 toile géante, 63 duel en écran coupé, 64 page qui se monte, 65 photo qui devient une liste. Planches : `planches/61.jpg` à `65.jpg` (`python3 outils/planche.py <film> <jpg> <secondes…>`, avec présentateur et sous-titres).
 - Critique indépendante passée, corrections faites. Rendu : après accord seulement, `NP=4 bash outils/produire.sh <film>`.
+
+## Vidéos 61 à 65 livrées, puis 30 nouveaux sujets (29/12/2026)
+- 61 à 65 rendues, contrôlées, envoyées à Hari ; 65 recadrée (tableau coupé à 17–19 s). Notion « À valider » et cockpit remplis (couvertures Notion non jointes).
+- Retour de Hari : « c'est pas mal, mais la valeur ajoutée du sujet est pauvre ». Demande : partir des vidéos qui surperforment (vidIQ : IA, Claude, outils, éducatif), garder accroche, fil rouge et mécanique, changer tout le visuel ; 30 sujets.
+- Livré : `CONTENT/REELS_VEILLE/2026-12-29_30-sujets-vidiq/` (30 crédits vidIQ, reste 115). Suite : Hari choisit, puis tests réels, planches, vidéos.
