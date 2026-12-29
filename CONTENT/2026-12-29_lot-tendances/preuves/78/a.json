@@ -1,0 +1,514 @@
+[
+ {
+  "q": "Julie ne m'a toujours pas payé les 450 € de mars",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.02288,
+  "tok": 4
+ },
+ {
+  "q": "le client Orso a 3 semaines de retard de règlement",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.022848,
+  "tok": 4
+ },
+ {
+  "q": "comment je demande mon argent sans fâcher Karim ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.022856,
+  "tok": 4
+ },
+ {
+  "q": "facture 118 toujours en attente",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.022784000000000002,
+  "tok": 4
+ },
+ {
+  "q": "je veux parler de mes horaires de travail sur Insta",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.022827999999999998,
+  "tok": 3
+ },
+ {
+  "q": "trouve un truc à publier demain sur ma nouvelle offre",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.022851999999999997,
+  "tok": 3
+ },
+ {
+  "q": "une idée courte pour mon compte sur le prix juste",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.02282,
+  "tok": 3
+ },
+ {
+  "q": "il me faut du contenu pour mes abonnés, sujet : dire non",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.025408,
+  "tok": 130
+ },
+ {
+  "q": "Nadia veut savoir combien coûterait la refonte de son site",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.022872,
+  "tok": 4
+ },
+ {
+  "q": "chiffre-moi un accompagnement de 3 mois pour Paul",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.022888000000000002,
+  "tok": 4
+ },
+ {
+  "q": "une cliente me demande mon prix pour un logo",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.022824,
+  "tok": 4
+ },
+ {
+  "q": "prépare ma proposition pour l'agence Volt",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.022832,
+  "tok": 4
+ },
+ {
+  "q": "Quelqu'un a mis 2 étoiles : « livraison trop longue »",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.022912000000000002,
+  "tok": 4
+ },
+ {
+  "q": "Marc a laissé 5 étoiles et parle de ma patience",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.022872,
+  "tok": 4
+ },
+ {
+  "q": "on me critique publiquement sur Google",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.022792,
+  "tok": 4
+ },
+ {
+  "q": "une cliente écrit « déçue par la couleur » sous mon produit",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.02288,
+  "tok": 4
+ },
+ {
+  "q": "décris mon nouveau carnet A5 pour la boutique",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "fiche",
+  "cout": 0.022876,
+  "tok": 5
+ },
+ {
+  "q": "je mets en vente une lampe, il me faut le texte",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "fiche",
+  "cout": 0.022860000000000002,
+  "tok": 5
+ },
+ {
+  "q": "le texte de vente du sac bleu est vide",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "fiche",
+  "cout": 0.022836000000000002,
+  "tok": 5
+ },
+ {
+  "q": "présente mon tapis de yoga dans le catalogue",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "fiche",
+  "cout": 0.022860000000000002,
+  "tok": 5
+ },
+ {
+  "q": "voilà mes notes de l'appel de ce matin avec l'équipe",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.022908,
+  "tok": 5
+ },
+ {
+  "q": "on a parlé une heure avec Zoé, qu'est-ce qu'on a décidé ?",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.022972,
+  "tok": 5
+ },
+ {
+  "q": "fais le point de la visio de lundi",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.022812,
+  "tok": 5
+ },
+ {
+  "q": "mets au propre l'échange avec mon associé",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.022836000000000002,
+  "tok": 5
+ },
+ {
+  "q": "un client n'arrive pas à se connecter à sa formation",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.022827999999999998,
+  "tok": 3
+ },
+ {
+  "q": "Sarah me dit que son lien de téléchargement ne marche plus",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.02286,
+  "tok": 3
+ },
+ {
+  "q": "« où est mon colis ? » me demande Hugo",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.022812,
+  "tok": 3
+ },
+ {
+  "q": "comment on change son mot de passe ? c'est Léo qui demande",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.022851999999999997,
+  "tok": 3
+ },
+ {
+  "q": "il faut écrire à ma liste jeudi",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.022856,
+  "tok": 6
+ },
+ {
+  "q": "mon mail de la semaine : j'ai raté mon lancement",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.022904,
+  "tok": 6
+ },
+ {
+  "q": "prépare l'envoi du mois à mes 900 inscrits",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.022904,
+  "tok": 6
+ },
+ {
+  "q": "je veux raconter mon burn-out évité à mes lecteurs",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.022912,
+  "tok": 6
+ },
+ {
+  "q": "Julie ne m'a toujours pas payé les 450 € de mars",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.0006647,
+  "tok": 179
+ },
+ {
+  "q": "le client Orso a 3 semaines de retard de règlement",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.0005764,
+  "tok": 4
+ },
+ {
+  "q": "comment je demande mon argent sans fâcher Karim ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.0006305999999999999,
+  "tok": 112
+ },
+ {
+  "q": "facture 118 toujours en attente",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "relance",
+  "cout": 0.0005748000000000001,
+  "tok": 4
+ },
+ {
+  "q": "je veux parler de mes horaires de travail sur Insta",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.0006449,
+  "tok": 141
+ },
+ {
+  "q": "trouve un truc à publier demain sur ma nouvelle offre",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.000648,
+  "tok": 146
+ },
+ {
+  "q": "une idée courte pour mon compte sur le prix juste",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.0006507,
+  "tok": 153
+ },
+ {
+  "q": "il me faut du contenu pour mes abonnés, sujet : dire non",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "post",
+  "cout": 0.0006699,
+  "tok": 189
+ },
+ {
+  "q": "Nadia veut savoir combien coûterait la refonte de son site",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.0006805,
+  "tok": 211
+ },
+ {
+  "q": "chiffre-moi un accompagnement de 3 mois pour Paul",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.0006804000000000001,
+  "tok": 210
+ },
+ {
+  "q": "une cliente me demande mon prix pour un logo",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.0006383,
+  "tok": 129
+ },
+ {
+  "q": "prépare ma proposition pour l'agence Volt",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "devis",
+  "cout": 0.0006625000000000001,
+  "tok": 177
+ },
+ {
+  "q": "Quelqu'un a mis 2 étoiles : « livraison trop longue »",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.0005780000000000001,
+  "tok": 4
+ },
+ {
+  "q": "Marc a laissé 5 étoiles et parle de ma patience",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.000577,
+  "tok": 4
+ },
+ {
+  "q": "on me critique publiquement sur Google",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.0006565,
+  "tok": 167
+ },
+ {
+  "q": "une cliente écrit « déçue par la couleur » sous mon produit",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "avis",
+  "cout": 0.0006812,
+  "tok": 212
+ },
+ {
+  "q": "décris mon nouveau carnet A5 pour la boutique",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "fiche",
+  "cout": 0.0006516,
+  "tok": 154
+ },
+ {
+  "q": "je mets en vente une lampe, il me faut le texte",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "fiche",
+  "cout": 0.0006467,
+  "tok": 145
+ },
+ {
+  "q": "le texte de vente du sac bleu est vide",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "fiche : fiche",
+  "cout": 0.0005781,
+  "tok": 9
+ },
+ {
+  "q": "présente mon tapis de yoga dans le catalogue",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "fiche",
+  "cout": 0.0006427000000000001,
+  "tok": 137
+ },
+ {
+  "q": "voilà mes notes de l'appel de ce matin avec l'équipe",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.0006824,
+  "tok": 214
+ },
+ {
+  "q": "on a parlé une heure avec Zoé, qu'est-ce qu'on a décidé ?",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.0006735,
+  "tok": 193
+ },
+ {
+  "q": "fais le point de la visio de lundi",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.0006689999999999999,
+  "tok": 192
+ },
+ {
+  "q": "mets au propre l'échange avec mon associé",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "reunion",
+  "cout": 0.0007096000000000001,
+  "tok": 272
+ },
+ {
+  "q": "un client n'arrive pas à se connecter à sa formation",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.0006589,
+  "tok": 169
+ },
+ {
+  "q": "Sarah me dit que son lien de téléchargement ne marche plus",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.0006607,
+  "tok": 171
+ },
+ {
+  "q": "« où est mon colis ? » me demande Hugo",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.0006535000000000001,
+  "tok": 159
+ },
+ {
+  "q": "comment on change son mot de passe ? c'est Léo qui demande",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "support",
+  "cout": 0.0006795,
+  "tok": 209
+ },
+ {
+  "q": "il faut écrire à ma liste jeudi",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.0006921000000000001,
+  "tok": 237
+ },
+ {
+  "q": "mon mail de la semaine : j'ai raté mon lancement",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.0006548000000000001,
+  "tok": 160
+ },
+ {
+  "q": "prépare l'envoi du mois à mes 900 inscrits",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.0006473000000000001,
+  "tok": 145
+ },
+ {
+  "q": "je veux raconter mon burn-out évité à mes lecteurs",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "newsletter",
+  "cout": 0.0007075,
+  "tok": 265
+ }
+]

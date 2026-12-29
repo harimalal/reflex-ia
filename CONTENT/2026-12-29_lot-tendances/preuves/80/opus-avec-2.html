@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo, l'agenda des coachs en ligne</title>
+<meta name="description" content="Vos clients réservent leur séance dans vos créneaux libres.">
+<style>
+:root { --creme: #FBF3E4; --vert: #0F4C3A; --corail: #FF6B4A; --trait: #0F4C3A33; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--creme); color: var(--vert); font: 18px/1.5 "Avenir Next", Avenir, "Segoe UI", sans-serif; }
+a { color: inherit; text-underline-offset: 5px; }
+:focus-visible { outline: 3px solid var(--corail); outline-offset: 3px; }
+header, main, .reserver, footer { max-width: 1440px; margin: auto; padding: 24px clamp(20px, 4vw, 64px); }
+header, footer { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.logo { font-size: 28px; font-weight: 800; letter-spacing: -.04em; text-decoration: none; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 4vw, 72px); align-items: center; padding-block: 32px 88px; }
+h1 { font-size: clamp(56px, 7.6vw, 124px); line-height: .92; letter-spacing: -.055em; font-weight: 800; }
+main p { max-width: 32ch; margin: 32px 0; font-size: 21px; }
+.bouton { display: inline-block; background: var(--corail); color: var(--vert); font: inherit; font-size: 20px; font-weight: 800; padding: 14px 26px; border: 0; border-radius: 6px; text-decoration: none; cursor: pointer; }
+.bouton:hover { background: var(--vert); color: var(--creme); }
+.agenda { border: 2px solid var(--vert); border-radius: 10px; overflow-x: auto; min-width: 0; }
+.agenda h2 { font-size: 20px; padding: 14px 18px; border-bottom: 2px solid var(--vert); position: sticky; left: 0; }
+.grille { display: grid; grid-template-columns: 52px repeat(5, minmax(98px, 1fr)); grid-template-rows: 48px repeat(18, 27px); min-width: 560px; padding-right: 8px; }
+.jour { grid-row: 1; align-self: center; text-align: center; font-size: 15px; font-weight: 700; }
+.jour[aria-current] { text-decoration: underline 3px var(--corail); text-underline-offset: 6px; }
+.heure { grid-column: 1 / -1; border-top: 1px solid var(--trait); font-size: 13px; padding: 2px 0 0 10px; }
+.rdv { grid-column: var(--j); grid-row: var(--h) / span var(--d, 2); margin: 2px 3px; padding: 5px 8px; border: 2px solid var(--vert); border-radius: 5px; background: var(--vert); color: var(--creme); font: 700 13px/1.3 inherit; font-family: inherit; font-size: 13px; line-height: 1.3; text-align: left; overflow: hidden; }
+.rdv small { display: block; font-size: 12px; font-weight: 400; }
+.libre { background: var(--creme); color: var(--vert); border: 2px dashed var(--corail); cursor: pointer; }
+.libre:hover { border-style: solid; }
+.libre[aria-pressed=true] { background: var(--vert); color: var(--creme); border-style: solid; }
+.reserver { border-top: 2px solid var(--vert); padding-block: 72px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.reserver h2 { font-size: clamp(34px, 4vw, 58px); line-height: 1.02; letter-spacing: -.04em; }
+form { display: flex; flex-wrap: wrap; gap: 12px; align-self: end; }
+label { width: 100%; font-weight: 700; }
+input { flex: 1 1 220px; min-width: 0; font: inherit; color: inherit; background: transparent; border: 2px solid var(--vert); border-radius: 6px; padding: 12px 16px; }
+footer { font-size: 15px; border-top: 1px solid var(--trait); }
+@media (max-width: 960px) { main, .reserver { grid-template-columns: minmax(0, 1fr); } h1 { font-size: clamp(52px, 15vw, 112px); } }
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">Tempo</a><a href="/connexion">Se connecter</a></header>
+<main>
+  <div>
+    <h1>Coachez. Tempo cale le reste.</h1>
+    <p>Ouvrez vos créneaux, partagez votre lien. Vos clients choisissent leur séance sans vous écrire.</p>
+    <a class="bouton" href="#inscription">Ouvrir mon agenda</a>
+  </div>
+  <section class="agenda" aria-labelledby="semaine" tabindex="0">
+    <h2 id="semaine">Exemple de semaine</h2>
+    <div class="grille">
+      <span class="jour" style="grid-column:2">Lun</span><span class="jour" style="grid-column:3">Mar</span><span class="jour" style="grid-column:4">Mer</span><span class="jour" style="grid-column:5">Jeu</span><span class="jour" style="grid-column:6">Ven</span>
+      <span class="heure" style="grid-row:2">9 h</span><span class="heure" style="grid-row:4">10 h</span><span class="heure" style="grid-row:6">11 h</span>
+      <span class="heure" style="grid-row:8">12 h</span><span class="heure" style="grid-row:10">13 h</span><span class="heure" style="grid-row:12">14 h</span>
+      <span class="heure" style="grid-row:14">15 h</span><span class="heure" style="grid-row:16">16 h</span><span class="heure" style="grid-row:18">17 h</span>
+      <div class="rdv" style="--j:2;--h:2">Inès M.<small>9 h, bilan</small></div>
+      <div class="rdv" style="--j:2;--h:6;--d:3">Hugo et Léa<small>11 h, séance duo de 1 h 30</small></div>
+      <button class="rdv libre" style="--j:2;--h:14" aria-pressed="false"><span>Libre</span><small>lundi, 15 h</small></button>
+      <div class="rdv" style="--j:3;--h:4">Karim B.<small>10 h, suivi</small></div>
+      <div class="rdv" style="--j:3;--h:13;--d:3">Atelier sommeil<small>14 h 30, en groupe</small></div>
+      <button class="rdv libre" style="--j:4;--h:3" aria-pressed="false"><span>Libre</span><small>mercredi, 9 h 30</small></button>
+      <div class="rdv" style="--j:4;--h:7">Sofia R.<small>11 h 30, suivi</small></div>
+      <div class="rdv" style="--j:5;--h:2;--d:3">Paul D.<small>9 h, première séance</small></div>
+      <button class="rdv libre" style="--j:5;--h:12" aria-pressed="false"><span>Libre</span><small>jeudi, 14 h</small></button>
+      <div class="rdv" style="--j:5;--h:17">Awa N.<small>16 h 30, suivi</small></div>
+      <div class="rdv" style="--j:6;--h:5">Marc T.<small>10 h 30, bilan</small></div>
+      <button class="rdv libre" style="--j:6;--h:10" aria-pressed="false"><span>Libre</span><small>vendredi, 13 h</small></button>
+    </div>
+  </section>
+</main>
+<section class="reserver" id="inscription">
+  <h2>Votre prochaine séance se réserve sans un seul message.</h2>
+  <form action="/inscription" method="post"><label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email" required><button class="bouton">Créer mon compte</button></form>
+</section>
+<footer><span>Tempo, pour les coachs en ligne</span><a href="mailto:bonjour@tempo.example">Nous écrire</a></footer>
+<script>
+const auj = new Date(), n = auj.getDay(), lundi = new Date(auj);
+lundi.setDate(auj.getDate() + (n === 6 ? 2 : 1 - n));
+document.querySelectorAll('.jour').forEach((el, i) => { const d = new Date(lundi); d.setDate(lundi.getDate() + i); el.textContent += ' ' + d.getDate(); if (d.toDateString() === auj.toDateString()) el.setAttribute('aria-current', 'date'); });
+document.getElementById('semaine').textContent = 'Semaine du ' + lundi.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
+document.querySelectorAll('.libre').forEach(b => b.onclick = () => { const pris = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', pris); b.firstChild.textContent = pris ? 'Réservé' : 'Libre'; });
+</script>
+</body>
+</html>

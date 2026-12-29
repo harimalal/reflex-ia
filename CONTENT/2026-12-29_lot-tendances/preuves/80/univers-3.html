@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo · Les rendez-vous des coachs en ligne</title>
+<style>
+:root { --fond: #c9d3dc; --encre: #14181d; --rouge: #d3221f; --clair: #f6f8f9; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--fond); color: var(--encre); font: 400 1rem/1.45 "Helvetica Neue", Arial, sans-serif; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--encre); outline-offset: 4px; }
+.couv { position: relative; min-height: 100vh; padding: 1.2rem 4vw 2rem; overflow: hidden; display: flex; flex-direction: column; }
+nav { display: flex; justify-content: space-between; gap: 1rem; font-size: .9rem; position: relative; z-index: 3; }
+nav div { display: flex; gap: 1.5rem; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+h1, h2, .gros { font-family: Didot, "Bodoni MT", "Bodoni 72", "Playfair Display", Georgia, serif; font-weight: 400; }
+h1 { font-size: 27.5vw; line-height: .85; letter-spacing: -.05em; text-align: center; color: var(--rouge); margin: 1vw 0 0 -.05em; }
+.modele { position: absolute; z-index: 1; left: 50%; bottom: 0; height: 82%; transform: translateX(-50%); }
+.titres { position: relative; z-index: 2; flex: 1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 34vw; align-content: space-between; padding-top: 3vw; row-gap: 2.5rem; }
+.titres > :nth-child(even) { text-align: right; }
+h2 { font-size: clamp(1.7rem, 3.1vw, 3.2rem); line-height: 1.02; margin-bottom: .5rem; text-wrap: balance; }
+h2 em { color: var(--rouge); }
+.titres p { max-width: 28ch; }
+.titres > :nth-child(even) p { margin-left: auto; }
+.btn { display: inline-block; margin-top: 1rem; padding: .9rem 1.5rem; background: var(--encre); color: var(--clair); text-decoration: none; }
+.btn:hover { background: var(--rouge); }
+.suite { background: var(--clair); padding: 6rem 4vw; display: grid; grid-template-columns: 1fr 1.4fr; gap: 3rem 8vw; }
+.gros { font-size: clamp(2.4rem, 5.5vw, 5.5rem); line-height: 1; }
+dl { border-top: 1px solid; }
+dl div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 1.3rem 0; border-bottom: 1px solid; }
+dt { font-family: Didot, "Bodoni MT", Georgia, serif; font-size: 1.4rem; line-height: 1.1; }
+footer { background: var(--encre); color: var(--clair); padding: 2rem 4vw; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; }
+@media (max-width: 760px) {
+  nav div a:first-child { display: none; }
+  .modele { position: static; transform: none; height: 60vw; margin: -4vw auto 0; }
+  .titres, .suite { grid-template-columns: 1fr; }
+  .titres > :nth-child(even) { text-align: left; }
+  .titres > :nth-child(even) p { margin-left: 0; }
+  dl div { grid-template-columns: 1fr; gap: .3rem; }
+}
+</style>
+</head>
+<body>
+<header class="couv">
+  <nav><span>L'agenda des coachs en ligne</span><div><a href="#sommaire">Sommaire</a><a href="#connexion">Connexion</a></div></nav>
+  <h1>Tempo</h1>
+  <!-- Silhouette de couverture : un chapeau-horloge, dessiné en SVG -->
+  <svg class="modele" viewBox="0 0 400 560" aria-hidden="true">
+    <path d="M20 560C30 430 90 385 165 368L168 300H238L240 368C315 385 370 430 380 560Z" fill="#14181d"/>
+    <path d="M165 368L202 450L240 368L238 300H168Z" fill="#f6f8f9"/>
+    <path d="M140 180C136 262 160 326 204 328C248 326 270 262 264 180Z" fill="#f6f8f9"/>
+    <path d="M187 288Q204 278 221 288Q204 304 187 288Z" fill="#d3221f"/>
+    <g transform="rotate(-14 200 150)">
+      <ellipse cx="200" cy="150" rx="190" ry="88" fill="#14181d"/>
+      <ellipse cx="200" cy="143" rx="172" ry="74" fill="none" stroke="#f6f8f9" stroke-width="5" stroke-dasharray="2 61.5"/>
+      <path d="M200 143L122 112M200 143L306 118" stroke="#f6f8f9" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="200" cy="143" r="9" fill="#d3221f"/>
+    </g>
+  </svg>
+  <div class="titres">
+    <section><h2>La fin du « tu es dispo <em>quand ?</em> »</h2><p>Un lien, vos créneaux, et le client choisit.</p></section>
+    <section><h2>Fuseaux horaires : portez-les <em>avec aisance</em></h2><p>Chacun voit l'heure de chez lui.</p></section>
+    <section><h2>Coachs, reprenez <em>le tempo</em></h2><p>Vos rendez-vous en ligne, enfin bien coupés.</p><a class="btn" href="#inscription">Créer mon agenda</a></section>
+    <section><h2>Le rappel, ce <em>basique</em> indispensable</h2><p>Il part avant la séance, sans que vous y pensiez.</p></section>
+  </div>
+</header>
+<main class="suite" id="sommaire">
+  <p class="gros">Dans ce numéro, votre semaine tombe juste.</p>
+  <dl>
+    <div><dt>Réserver</dt><dd>Vous ouvrez vos plages, vos clients réservent depuis une page à votre nom.</dd></div>
+    <div><dt>Respirer</dt><dd>Une pause se glisse entre deux séances, de la durée que vous fixez.</dd></div>
+    <div><dt>Déplacer</dt><dd>Un empêchement ? Le client choisit un autre créneau, votre agenda suit.</dd></div>
+    <div><dt>Retrouver</dt><dd>Le lien visio et vos notes attendent au même endroit, à l'heure dite.</dd></div>
+  </dl>
+</main>
+<footer id="inscription"><span>Tempo, pour les coachs en ligne</span><a href="mailto:bonjour@tempo.example">bonjour@tempo.example</a></footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+@font-face{font-family:Lilita;src:url(polices/lilita-one-latin-400-normal.woff2)}
+@font-face{font-family:Unbounded;src:url(polices/unbounded-latin-700-normal.woff2);font-weight:700}@font-face{font-family:Unbounded;src:url(polices/unbounded-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Barlow;src:url(polices/barlow-condensed-latin-700-normal.woff2);font-weight:700}@font-face{font-family:Barlow;src:url(polices/barlow-condensed-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Bricolage;src:url(polices/bricolage-grotesque-latin-700-normal.woff2);font-weight:700}@font-face{font-family:Bricolage;src:url(polices/bricolage-grotesque-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:Outfit;src:url(polices/outfit-latin-700-normal.woff2);font-weight:700}@font-face{font-family:Outfit;src:url(polices/outfit-latin-900-normal.woff2);font-weight:900}
+@font-face{font-family:Sora;src:url(polices/sora-latin-700-normal.woff2);font-weight:700}@font-face{font-family:Sora;src:url(polices/sora-latin-800-normal.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;position:relative}
+h1{position:absolute;left:50px;right:50px;text-align:center;transform-origin:50% 50%}h1 b{color:#D97757}

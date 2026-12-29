@@ -1,0 +1,28 @@
+{
+ "voix": {
+  "hook": "Arrête d'écrire « humanise ce texte » !",
+  "situation": "Claude écrit un mail pour ta formation. Ça sent l'IA, alors tu lui dis : humanise !",
+  "test": "On a essayé douze fois. Douze fois, il commence par « Bonjour », et il vouvoie tes clients.",
+  "cause": "Il écrit comme un humain, d'accord. Mais pas comme toi ! Normal, il ne t'a jamais lu.",
+  "geste": "Donc colle-lui un vrai mail à toi, et dis-lui : copie ma façon d'écrire.",
+  "mots": "Ensuite, donne-lui tes mots interdits : ravi, n'hésite pas, accompagner. Allez, dehors !",
+  "resultat": "Et là, douze fois sur douze : « Salut, petit mot rapide ». Il a même repris ta signature !",
+  "piege": "Relis quand même les dates et les prix. Il copie ton style, il ne connaît pas tes chiffres.",
+  "fin": "Commente STYLE, je t'envoie le système à copier-coller."
+ },
+ "sous": {
+  "hook": "Arrête d’écrire « humanise ce texte » !",
+  "situation": "Claude écrit un mail pour ta formation. Ça sent l’IA, alors tu lui dis : humanise !",
+  "test": "On a essayé 12 fois. 12 fois, il commence par « Bonjour », et il vouvoie tes clients.",
+  "cause": "Il écrit comme un humain, d’accord. Mais pas comme toi ! Normal, il ne t’a jamais lu.",
+  "geste": "Donc colle-lui un vrai mail à toi, et dis-lui : copie ma façon d’écrire.",
+  "mots": "Ensuite, donne-lui tes mots interdits : ravi, n’hésite pas, accompagner. Allez, dehors !",
+  "resultat": "Et là, 12 fois sur 12 : « Salut, petit mot rapide ». Il a même repris ta signature !",
+  "piege": "Relis quand même les dates et les prix. Il copie ton style, il ne connaît pas tes chiffres.",
+  "fin": "Commente STYLE, je t’envoie le système à copier-coller."
+ },
+ "avant": {
+  "fin": 0.35
+ },
+ "fin": 1.3
+}

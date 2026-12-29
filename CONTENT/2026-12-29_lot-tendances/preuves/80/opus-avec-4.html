@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo, l'agenda des coachs en ligne</title>
+<meta name="description" content="Tempo permet à vos clients de réserver leurs séances de coaching dans vos créneaux libres.">
+<style>
+:root{--creme:#FBF3E4;--vert:#0F4C3A;--corail:#FF6B4A;--encre:#06261C;--trait:#0F4C3A33}
+*{box-sizing:border-box;margin:0}
+body{background:var(--creme);color:var(--vert);font:17px/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--corail);outline-offset:3px}
+header,main,.suite,footer{max-width:1440px;margin:auto;padding:24px clamp(20px,4vw,64px)}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:26px;font-weight:800;letter-spacing:-.04em;text-decoration:none}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,4vw,72px);align-items:center;padding-block:40px 88px}
+h1{font-size:clamp(56px,7.6vw,124px);line-height:.92;letter-spacing:-.055em;font-weight:800}
+.intro{font-size:20px;max-width:32ch;margin:32px 0}
+.cta{display:inline-block;background:var(--corail);color:var(--encre);font-weight:700;padding:16px 26px;border-radius:6px;text-decoration:none}
+.cta:hover{background:var(--vert);color:var(--creme)}
+.agenda{border:2px solid var(--vert);border-radius:10px;overflow:hidden}
+.barre{display:flex;justify-content:space-between;gap:16px;background:var(--vert);color:var(--creme);padding:14px 18px}
+.barre h2{font-size:17px}
+.defile{overflow-x:auto}
+.grille{display:grid;grid-template-columns:52px repeat(5,minmax(92px,1fr));grid-template-rows:56px repeat(16,28px);min-width:530px;padding:0 8px 10px 0}
+.jour{grid-row:1;place-self:center;font-size:14px;padding:3px 9px;border-radius:5px}
+.jour.auj{background:var(--vert);color:var(--creme);font-weight:700}
+.heure{grid-column:1/-1;border-top:1px solid var(--trait);font-size:12px;padding:3px 0 0 10px}
+.rdv,.libre{grid-column:var(--j);grid-row:var(--h)/span var(--d,2);margin:2px 3px;padding:5px 8px;border-radius:5px;font:600 13px/1.3 inherit;font-family:inherit;font-size:13px;line-height:1.3;text-align:left;overflow:hidden}
+.rdv{background:var(--vert);color:var(--creme)}
+.rdv small{display:block;font-size:12px;font-weight:400}
+.libre{background:var(--creme);color:var(--vert);border:1.5px dashed var(--vert);cursor:pointer}
+.libre:hover,.libre[aria-pressed=true]{background:var(--corail);color:var(--encre);border:1.5px solid var(--corail)}
+.aide{border-top:1px solid var(--trait);padding:12px 18px;font-size:14px}
+.suite{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,4vw,72px);border-top:2px solid var(--vert);padding-block:72px}
+.suite h2{font-size:clamp(32px,3.6vw,54px);line-height:1.05;letter-spacing:-.035em}
+.suite p{max-width:58ch}.suite p+p{margin-top:18px}
+footer{font-size:14px;padding-bottom:40px}
+@media(max-width:960px){main,.suite{grid-template-columns:minmax(0,1fr)}h1{font-size:clamp(52px,15vw,112px)}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#">Tempo</a><a href="#connexion">Se connecter</a></header>
+<main>
+  <div>
+    <h1>Coachez. Tempo cale le reste.</h1>
+    <p class="intro">Vos clients choisissent une séance dans vos créneaux libres. Vous la retrouvez dans votre semaine.</p>
+    <a class="cta" href="#inscription">Créer mon agenda</a>
+  </div>
+  <section class="agenda" aria-labelledby="semaine">
+    <div class="barre"><h2 id="semaine">Cette semaine</h2><span id="compte" aria-live="polite"></span></div>
+    <div class="defile"><div class="grille" id="grille"></div></div>
+    <p class="aide">Essayez : cliquez sur un créneau libre pour le réserver.</p>
+  </section>
+</main>
+<section class="suite" id="inscription">
+  <h2>Un lien à partager, plus d'allers-retours.</h2>
+  <div>
+    <p>Indiquez vos heures de travail et la durée de vos séances. Tempo affiche uniquement les moments où vous êtes disponible.</p>
+    <p>Envoyez votre lien par message ou placez-le sur votre site. Le client réserve, le créneau se ferme pour les autres.</p>
+  </div>
+</section>
+<footer>Tempo, l'application de rendez-vous des coachs en ligne.</footer>
+<script>
+const grille = document.getElementById('grille'), auj = new Date(), lundi = new Date(auj);
+lundi.setDate(auj.getDate() - (auj.getDay() + 6) % 7);
+const ajoute = (tag, classe, html, style) => {
+  const e = document.createElement(tag); e.className = classe; e.innerHTML = html; e.style.cssText = style; return grille.appendChild(e);
+};
+for (let h = 9; h < 17; h++) ajoute('div', 'heure', h + ' h', `grid-row:${(h - 9) * 2 + 2}/span 2`);
+const jours = [0, 1, 2, 3, 4].map(i => { const d = new Date(lundi); d.setDate(lundi.getDate() + i); return d; });
+jours.forEach((d, i) => ajoute('div', 'jour' + (d.toDateString() === auj.toDateString() ? ' auj' : ''),
+  d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric' }), `grid-column:${i + 2}`));
+// [jour, heure de début, durée en heures, client, séance] ; sans client, le créneau est libre
+const seances = [[0,9,1,'Inès M.','Bilan'],[0,11,1],[0,14,1.5,'Karim B.','Prise de poste'],[1,10,1.5,'Louise T.','Objectifs'],[1,13,1],[1,15,1,'Hugo P.','Suivi'],
+  [2,9,1],[2,11,1,'Nadia R.','Suivi'],[2,14,2,'Atelier','Groupe de 6'],[3,9.5,1,'Paul G.','Découverte'],[3,13,1,'Inès M.','Suivi'],[3,15.5,1],[4,10,1,'Salomé D.','Bilan'],[4,12,1],[4,14,1.5,'Yanis C.','Prise de parole']];
+const heure = h => Math.floor(h) + ' h' + (h % 1 ? ' 30' : '');
+const compte = () => document.getElementById('compte').textContent = grille.querySelectorAll('.rdv,[aria-pressed=true]').length + ' séances';
+seances.forEach(([j, h, d, nom, type]) => {
+  const e = ajoute(nom ? 'div' : 'button', nom ? 'rdv' : 'libre', nom ? `${nom}<small>${type}</small>` : `Libre<br>${heure(h)}`, `--j:${j + 2};--h:${(h - 9) * 2 + 2};--d:${d * 2}`);
+  if (nom) return;
+  e.type = 'button'; e.setAttribute('aria-pressed', 'false');
+  e.onclick = () => { const pris = e.getAttribute('aria-pressed') === 'false'; e.setAttribute('aria-pressed', pris); e.innerHTML = `${pris ? 'Réservé' : 'Libre'}<br>${heure(h)}`; compte(); };
+});
+compte();
+</script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon année 2027</title>
+<style>
+:root{
+  --ink:#12263a; --soft:#4d6070; --line:#d5e0e5; --page:#eef5f7; --card:#fff;
+  --yellow:#ffd03b; --sky:#84d5ea; --coral:#ff9f80; --green:#8bd8a5; --deep:#0b7a4b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.4 "Avenir Next",Avenir,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #0067b8;outline-offset:2px}
+.page{width:100%;max-width:1200px;margin:0 auto;padding:28px 0 40px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px}
+h1{margin:0;font-size:92px;line-height:.85;font-weight:800;letter-spacing:-.04em}
+h2{margin:0;font-size:22px;line-height:1.2;font-weight:750}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tools button{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:14px}
+.tools button:hover{border-color:var(--ink)}
+#alert{color:#a32810;font-size:14px;margin:0}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 344px;gap:24px;align-items:start}
+.main{display:grid;gap:30px;min-width:0}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:12px}
+.head p{margin:0;color:var(--soft);font-size:14px}
+
+textarea,input[type=text]{width:100%;min-width:0;border:0;background:transparent;border-radius:5px;padding:3px 5px}
+textarea{display:block;resize:none;overflow:hidden}
+textarea:hover,input[type=text]:hover{box-shadow:inset 0 0 0 1px rgba(18,38,58,.35)}
+::placeholder{color:var(--soft);opacity:1}
+input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;margin:2px 0 0;border:2px solid var(--ink);border-radius:5px;background:#fff;display:grid;place-content:center;cursor:pointer}
+input[type=checkbox]:checked{background:var(--ink)}
+input[type=checkbox]:checked::after{content:"";width:12px;height:12px;background:#fff;clip-path:polygon(12% 46%,0 60%,38% 96%,100% 18%,86% 5%,36% 68%)}
+
+.goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.goal{border-radius:14px;padding:16px;display:flex;flex-direction:column}
+.goal:nth-child(1){background:var(--yellow)}
+.goal:nth-child(2){background:var(--sky)}
+.goal:nth-child(3){background:var(--coral)}
+.goal .num{font-size:76px;line-height:1;font-weight:800;letter-spacing:-.04em;padding:0 5px}
+.goal .label{font-size:20px;line-height:1.25;font-weight:700}
+.progress{display:flex;align-items:center;gap:10px;margin:12px 0 14px;padding:0 5px}
+.progress strong{font-size:22px;min-width:58px;text-align:right}
+.bar{flex:1;height:14px;background:#fff;border-radius:7px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .3s}
+.steps{list-style:none;margin:0;padding:0 0 0 5px;display:grid;gap:5px}
+.steps li{display:flex;align-items:flex-start;gap:5px;font-size:15px}
+.del{flex:none;width:26px;height:26px;border:0;background:transparent;border-radius:5px;font-size:18px;line-height:1}
+.del:hover{background:#fff}
+.add{align-self:flex-start;margin:8px 0 0 5px;padding:5px 0;border:0;background:transparent;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.month{--c:var(--sky);text-align:left;background:var(--card);border:2px solid transparent;border-top:8px solid var(--c);border-radius:10px;padding:10px;min-height:132px;display:flex;flex-direction:column}
+.month:hover{border-color:var(--c)}
+.month[aria-expanded=true]{background:var(--c);border-color:var(--c)}
+.month b{font-size:19px;line-height:1.2}
+.month .focus{font-size:13px;line-height:1.3;margin:4px 0 10px;overflow-wrap:anywhere}
+.month.now b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.dots{display:flex;gap:4px;margin-top:auto}
+.dots i{width:12px;height:12px;border:2px solid var(--ink);border-radius:3px;background:#fff}
+.dots i.on{background:var(--ink)}
+.q0{--c:var(--sky)}.q1{--c:var(--green)}.q2{--c:var(--yellow)}.q3{--c:var(--coral)}
+.weeks{margin-top:12px;background:var(--card);border-radius:14px;border-top:8px solid var(--c);padding:18px 20px}
+.weeks-head{display:flex;gap:16px;align-items:center;margin-bottom:10px}
+.weeks-head h3{margin:0;font-size:34px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.weeks-head textarea{font-size:17px;flex:1}
+.week{display:grid;grid-template-columns:22px 165px minmax(0,1fr);gap:12px;align-items:start;padding:9px 0;border-top:1px solid var(--line)}
+.week span{font-weight:650;padding:3px 0}
+.done textarea{text-decoration:line-through;text-decoration-thickness:1px}
+
+.tasks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.task{background:var(--card);border-radius:14px;padding:14px 16px 16px;min-height:140px}
+.task div{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.task b{font-size:52px;line-height:1;font-weight:800}
+.task input[type=checkbox]{width:32px;height:32px;margin:0}
+.task textarea{font-size:18px;line-height:1.3;margin-left:-5px}
+.task.done{background:var(--green)}
+
+.money{background:var(--card);border-radius:14px;padding:20px;border-top:8px solid var(--deep)}
+.money .big{font-size:58px;line-height:1;font-weight:800;letter-spacing:-.04em;color:var(--deep);margin:14px 0 2px;white-space:nowrap}
+.money p{margin:0}
+.money .plan{font-size:18px;margin-bottom:12px}
+.money .bar{background:#dfebe6}
+.money .bar i{background:var(--deep)}
+.money .gap{font-size:14px;color:var(--soft);margin:10px 0 16px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{text-align:left;font-weight:650;font-size:15px;padding:0}
+thead th{font-size:13px;color:var(--soft);padding-bottom:6px}
+thead th:not(:first-child){text-align:right;padding-right:6px}
+tbody tr{border-top:1px solid var(--line)}
+td{padding:7px 0 7px 6px}
+td input[type=text]{text-align:right;font-size:18px;font-weight:650;background:var(--page);padding:5px 6px}
+td .in:not(:placeholder-shown){background:#c9efd7}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+@media(max-width:1240px){.page{padding-left:20px;padding-right:20px}}
+@media(max-width:1020px){.layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){
+  header{flex-direction:column;align-items:flex-start}
+  h1{font-size:72px}
+  .goals,.tasks{grid-template-columns:minmax(0,1fr)}
+  .months{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .month b{font-size:16px}
+  .head,.weeks-head{flex-direction:column;align-items:stretch;gap:4px}
+  .week{grid-template-columns:22px minmax(0,1fr)}
+  .week textarea{grid-column:2}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1><span class="sr">Mon année </span>2027</h1>
+    <div class="tools">
+      <p id="alert" role="alert"></p>
+      <button type="button" id="empty">Tout vider</button>
+      <button type="button" id="example">Remettre l'exemple</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <main class="main">
+      <section aria-labelledby="t1">
+        <div class="head"><h2 id="t1">Mes 3 objectifs</h2><p>Coche une étape, la barre avance.</p></div>
+        <div class="goals" id="goals"></div>
+      </section>
+      <section aria-labelledby="t2">
+        <div class="head"><h2 id="t2">Mes 12 mois</h2><p>Un carré par semaine, plein quand elle est faite.</p></div>
+        <div class="months" id="months"></div>
+        <div id="weeks"></div>
+      </section>
+      <section aria-labelledby="t3">
+        <div class="head"><h2 id="t3">Mes 3 tâches du jour</h2><p id="today"></p></div>
+        <ol class="tasks" id="tasks"></ol>
+      </section>
+    </main>
+
+    <aside class="money" aria-labelledby="t4">
+      <h2 id="t4">Argent encaissé</h2>
+      <p class="big" id="sumIn"></p>
+      <p class="plan" id="sumPlan"></p>
+      <div class="bar"><i id="moneyBar"></i></div>
+      <p class="gap" id="gap"></p>
+      <table>
+        <thead><tr><th scope="col">Mois</th><th scope="col">Prévu (€)</th><th scope="col">Encaissé (€)</th></tr></thead>
+        <tbody id="money"></tbody>
+      </table>
+    </aside>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var YEAR=2027, KEY="mon-annee-2027";
+var MONTHS=["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"];
+var $=function(id){return document.getElementById(id)};
+
+function dayKey(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+
+/* Semaines du lundi au dimanche, coupées aux limites du mois */
+function weeksOf(m){
+  var last=new Date(YEAR,m+1,0).getDate(), out=[], a=1;
+  while(a<=last){
+    var wd=(new Date(YEAR,m,a).getDay()+6)%7, b=Math.min(last,a+6-wd);
+    out.push([a,b]); a=b+1;
+  }
+  return out;
+}
+function weekLabel(m,w){
+  var first=w[0]===1?"1er":w[0], name=MONTHS[m].toLowerCase();
+  return w[0]===w[1]?first+" "+name:first+" au "+w[1]+" "+name;
+}
+
+function blank(){
+  return {
+    goals:[0,1,2].map(function(){return {num:"",label:"",steps:[]}}),
+    months:MONTHS.map(function(_,m){return {focus:"",weeks:weeksOf(m).map(function(){return {text:"",done:false}})}}),
+    money:MONTHS.map(function(){return {plan:null,got:null}}),
+    tasks:[0,1,2].map(function(){return {text:"",done:false}}),
+    day:dayKey(), open:0
+  };
+}
+
+function sample(){
+  var s=blank();
+  function steps(list,n){return list.map(function(t,i){return {text:t,done:i<n}})}
+  s.goals=[
+    {num:"40",label:"élèves",steps:steps(["Page d'inscription en ligne","10 élèves inscrits","20 élèves inscrits","30 élèves inscrits","40 élèves inscrits"],1)},
+    {num:"24",label:"vidéos",steps:steps(["Liste des 24 sujets","6 vidéos publiées","12 vidéos publiées","18 vidéos publiées","24 vidéos publiées"],1)},
+    {num:"4",label:"semaines de vacances",steps:steps(["Dates bloquées dans l'agenda","Semaine 1, en avril","Semaine 2, en juillet","Semaine 3, en août","Semaine 4, en décembre"],1)}
+  ];
+  var focus=["Lancer l'année","Remplir le groupe 1","Démarrer le groupe 1","Souffler une semaine","Récolter des avis","Bilan de mi-année","Suivi et repos","Préparer la rentrée","Ouvrir le groupe 2","Démarrer le groupe 2","Dernières places","Clore et se reposer"];
+  var weeks={
+    0:["Repos et agenda de l'année","Mettre la page d'inscription en ligne","Tourner les vidéos 1 et 2","Dix appels découverte","Bilan du mois et factures"],
+    1:["Publier la vidéo 3","Atelier gratuit en direct","Relancer les inscrits de l'atelier","Fermer les inscriptions du groupe 1"],
+    2:["Première séance du groupe 1","Tourner les vidéos 5 et 6","","","Point individuel avec chaque élève"],
+    3:["","","Vacances, semaine 1","","Tourner les vidéos 7 et 8"],
+    6:["","","Vacances, semaine 2","",""],
+    7:["","","Vacances, semaine 3","","Écrire la page du groupe 2",""],
+    8:["Ouvrir les inscriptions du groupe 2","","","",""],
+    11:["","Bilan de l'année","","Vacances, semaine 4","Préparer 2028"]
+  };
+  s.months.forEach(function(m,i){
+    m.focus=focus[i];
+    m.weeks.forEach(function(w,j){w.text=(weeks[i]&&weeks[i][j])||""});
+  });
+  [2400,2400,2800,3200,3200,3600,2000,1200,4000,4000,4200,3000].forEach(function(v,i){s.money[i].plan=v});
+  s.money[0].got=2150;
+  s.tasks=["Appeler deux personnes intéressées","Écrire le script de la prochaine vidéo","Envoyer le compte rendu aux élèves"].map(function(t){return {text:t,done:false}});
+  return s;
+}
+
+function valid(s){
+  return s&&Array.isArray(s.goals)&&s.goals.length===3&&s.goals.every(function(g){return g&&Array.isArray(g.steps)})
+    &&Array.isArray(s.months)&&s.months.length===12
+    &&s.months.every(function(m,i){return m&&Array.isArray(m.weeks)&&m.weeks.length===weeksOf(i).length})
+    &&Array.isArray(s.money)&&s.money.length===12&&Array.isArray(s.tasks)&&s.tasks.length===3;
+}
+var state;
+try{state=JSON.parse(localStorage.getItem(KEY))}catch(e){state=null}
+if(!valid(state))state=sample();
+
+function save(){
+  try{localStorage.setItem(KEY,JSON.stringify(state));$("alert").textContent=""}
+  catch(e){$("alert").textContent="Ce navigateur bloque l'enregistrement : tes changements seront perdus à la fermeture."}
+}
+
+/* Petits outils d'interface */
+function el(tag,cls,text){
+  var n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(text!=null)n.textContent=text;
+  return n;
+}
+function grow(t){t.style.height="auto";t.style.height=t.scrollHeight+"px"}
+function growAll(){document.querySelectorAll("textarea").forEach(grow)}
+function area(obj,key,label,ph,cls,after){
+  var t=el("textarea",cls);
+  t.rows=1;t.value=obj[key];t.placeholder=ph;t.setAttribute("aria-label",label);
+  t.addEventListener("input",function(){
+    t.value=t.value.replace(/\n/g," ");
+    obj[key]=t.value;grow(t);save();if(after)after();
+  });
+  t.addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.isComposing){e.preventDefault();t.blur()}});
+  return t;
+}
+function check(obj,label,after){
+  var c=el("input");
+  c.type="checkbox";c.checked=!!obj.done;c.setAttribute("aria-label",label);
+  c.addEventListener("change",function(){obj.done=c.checked;save();after()});
+  return c;
+}
+
+/* Objectifs */
+function renderGoals(){
+  var root=$("goals");root.textContent="";
+  state.goals.forEach(function(g,i){
+    var card=el("article","goal"), num=el("input","num");
+    num.type="text";num.value=g.num;num.placeholder="0";num.maxLength=5;
+    num.setAttribute("aria-label","Chiffre de l'objectif "+(i+1));
+    num.addEventListener("input",function(){g.num=num.value;save()});
+    card.append(num,area(g,"label","Nom de l'objectif "+(i+1),"Mon objectif","label"));
+
+    var p=el("div","progress"),bar=el("div","bar"),fill=el("i"),pct=el("strong");
+    bar.setAttribute("role","progressbar");bar.setAttribute("aria-label","Avancement de l'objectif "+(i+1));
+    bar.setAttribute("aria-valuemin","0");bar.setAttribute("aria-valuemax","100");
+    bar.append(fill);p.append(bar,pct);card.append(p);
+    function update(){
+      var n=g.steps.filter(function(s){return s.done}).length;
+      var v=g.steps.length?Math.round(n/g.steps.length*100):0;
+      fill.style.width=v+"%";pct.textContent=v+" %";bar.setAttribute("aria-valuenow",v);
+    }
+
+    var list=el("ul","steps");
+    function addRow(s){
+      var li=el("li"),del=el("button","del","×");
+      li.classList.toggle("done",s.done);
+      del.type="button";del.title="Supprimer l'étape";del.setAttribute("aria-label","Supprimer l'étape");
+      del.addEventListener("click",function(){
+        g.steps.splice(g.steps.indexOf(s),1);li.remove();update();save();add.focus();
+      });
+      var t=area(s,"text","Texte de l'étape","Nouvelle étape");
+      li.append(check(s,"Étape faite",function(){li.classList.toggle("done",s.done);update()}),t,del);
+      list.append(li);grow(t);
+      return t;
+    }
+    var add=el("button","add","Ajouter une étape");
+    add.type="button";
+    add.addEventListener("click",function(){
+      var s={text:"",done:false};g.steps.push(s);save();update();addRow(s).focus();
+    });
+    g.steps.forEach(addRow);
+    card.append(list,add);root.append(card);update();
+  });
+}
+
+/* Mois et semaines */
+function fillMonth(b,i){
+  var m=state.months[i],n=m.weeks.filter(function(w){return w.done}).length;
+  b.textContent="";
+  b.append(el("b","",MONTHS[i]),el("span","focus",m.focus));
+  var d=el("span","dots");d.setAttribute("aria-hidden","true");
+  m.weeks.forEach(function(w){d.append(el("i",w.done?"on":""))});
+  b.append(d,el("span","sr",n+" semaines faites sur "+m.weeks.length));
+  b.setAttribute("aria-expanded",String(state.open===i));
+}
+function refreshMonths(){Array.from($("months").children).forEach(fillMonth)}
+function renderMonths(){
+  var root=$("months"),now=new Date();root.textContent="";
+  MONTHS.forEach(function(_,i){
+    var b=el("button","month q"+Math.floor(i/3));
+    b.type="button";b.setAttribute("aria-controls","weeks");
+    if(now.getFullYear()===YEAR&&now.getMonth()===i)b.classList.add("now");
+    b.addEventListener("click",function(){
+      state.open=state.open===i?null:i;save();refreshMonths();renderWeeks();
+    });
+    fillMonth(b,i);root.append(b);
+  });
+}
+function renderWeeks(){
+  var root=$("weeks"),i=state.open;root.textContent="";
+  if(i==null||!state.months[i])return;
+  var m=state.months[i],box=el("div","weeks q"+Math.floor(i/3)),h=el("div","weeks-head");
+  h.append(el("h3","",MONTHS[i]),area(m,"focus","Priorité du mois","La priorité du mois","",refreshMonths));
+  box.append(h);
+  weeksOf(i).forEach(function(range,j){
+    var w=m.weeks[j],label=weekLabel(i,range),row=el("div","week"+(w.done?" done":""));
+    row.append(
+      check(w,"Semaine faite : "+label,function(){row.classList.toggle("done",w.done);refreshMonths()}),
+      el("span","",label),
+      area(w,"text","Plan de la semaine : "+label,"À prévoir")
+    );
+    box.append(row);
+  });
+  root.append(box);
+  box.querySelectorAll("textarea").forEach(grow);
+}
+
+/* Tâches du jour : les tâches non faites restent le lendemain */
+function rollDay(){
+  if(state.day===dayKey())return false;
+  var keep=state.tasks.filter(function(t){return !t.done&&t.text.trim()});
+  while(keep.length<3)keep.push({text:"",done:false});
+  state.tasks=keep;state.day=dayKey();save();
+  return true;
+}
+function renderTasks(){
+  var root=$("tasks");root.textContent="";
+  $("today").textContent=new Date().toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  state.tasks.forEach(function(t,i){
+    var li=el("li","task"+(t.done?" done":"")),top=el("div"),a=area(t,"text","Tâche "+(i+1),"Écris ta tâche");
+    top.append(el("b","",i+1),check(t,"Tâche "+(i+1)+" faite",function(){li.classList.toggle("done",t.done)}));
+    li.append(top,a);root.append(li);grow(a);
+  });
+}
+
+/* Argent */
+function fmt(v){return v.toLocaleString("fr-FR",{maximumFractionDigits:2})}
+function parse(t){
+  var v=parseFloat(t.replace(/[\s€]/g,"").replace(",","."));
+  return isFinite(v)&&v>=0?v:null;
+}
+function moneyInput(row,key,label){
+  var n=el("input",key==="got"?"in":"");
+  n.type="text";n.inputMode="decimal";n.placeholder="–";n.setAttribute("aria-label",label);
+  function show(){n.value=row[key]==null?"":fmt(row[key])}
+  n.addEventListener("input",function(){row[key]=parse(n.value);save();totals()});
+  n.addEventListener("blur",show);
+  n.addEventListener("focus",function(){n.select()});
+  n.addEventListener("keydown",function(e){if(e.key==="Enter")n.blur()});
+  show();
+  return n;
+}
+function renderMoney(){
+  var root=$("money");root.textContent="";
+  state.money.forEach(function(r,i){
+    var tr=el("tr"),th=el("th","",MONTHS[i]),a=el("td"),b=el("td");
+    th.scope="row";
+    a.append(moneyInput(r,"plan","Prévu en "+MONTHS[i].toLowerCase()));
+    b.append(moneyInput(r,"got","Encaissé en "+MONTHS[i].toLowerCase()));
+    tr.append(th,a,b);root.append(tr);
+  });
+  totals();
+}
+function totals(){
+  var plan=0,got=0,due=0,count=0;
+  state.money.forEach(function(r){
+    plan+=r.plan||0;
+    if(r.got!=null){got+=r.got;due+=r.plan||0;count++}
+  });
+  var big=$("sumIn");
+  big.textContent=fmt(got)+" €";
+  big.style.fontSize=big.textContent.length>8?"40px":"";
+  $("sumPlan").textContent="sur "+fmt(plan)+" € prévus dans l'année";
+  $("moneyBar").style.width=(plan?Math.min(100,got/plan*100):0)+"%";
+  var diff=Math.round((got-due)*100)/100,where=count>1?" sur les "+count+" mois encaissés.":" sur le mois encaissé.";
+  $("gap").textContent=!count?"Aucun mois encaissé pour l'instant."
+    :diff===0?"Pile le montant prévu"+where
+    :fmt(Math.abs(diff))+" € de "+(diff>0?"plus":"moins")+" que prévu"+where;
+}
+
+function renderAll(){renderGoals();renderMonths();renderWeeks();renderTasks();renderMoney();growAll()}
+$("empty").addEventListener("click",function(){
+  if(confirm("Effacer toutes tes données et partir d'une page vide ?")){state=blank();save();renderAll()}
+});
+$("example").addEventListener("click",function(){
+  if(confirm("Remplacer toutes tes données par l'exemple ?")){state=sample();save();renderAll()}
+});
+function checkDay(){if(rollDay()){renderTasks();renderMonths()}}
+document.addEventListener("visibilitychange",function(){if(!document.hidden)checkDay()});
+setInterval(checkDay,60000);
+window.addEventListener("resize",growAll);
+
+rollDay();
+renderAll();
+save();
+})();
+</script>
+</body>
+</html>

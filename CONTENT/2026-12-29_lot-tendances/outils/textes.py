@@ -1,0 +1,101 @@
+# Textes parlés du lot. python3 outils/textes.py → <film>/contenu.json (voix, sous) ; colonnes : id, humeur, voix, sous-titre si différent
+import json,os
+D=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CTA=lambda m:('fin','appel',f"Commente {m}, je t'envoie le système à copier-coller.",None)
+F={
+'71-style':dict(polo='bordeaux',cote='g',t=[
+('hook','accroche',"Arrête d'écrire « humanise ce texte » !",None),
+('situation','explication',"Claude écrit un mail pour ta formation. Ça sent l'IA, alors tu lui dis : humanise !",None),
+('test','etapes',"On a essayé douze fois. Douze fois, il commence par « Bonjour », et il vouvoie tes clients.","On a essayé 12 fois. 12 fois, il commence par « Bonjour », et il vouvoie tes clients."),
+('cause','negation',"Il écrit comme un humain, d'accord. Mais pas comme toi ! Normal, il ne t'a jamais lu.",None),
+('geste','etapes',"Donc colle-lui un vrai mail à toi, et dis-lui : copie ma façon d'écrire.",None),
+('mots','explication',"Ensuite, donne-lui tes mots interdits : ravi, n'hésite pas, accompagner. Allez, dehors !",None),
+('resultat','affirmation',"Et là, douze fois sur douze : « Salut, petit mot rapide ». Il a même repris ta signature !","Et là, 12 fois sur 12 : « Salut, petit mot rapide ». Il a même repris ta signature !"),
+('piege','calme',"Relis quand même les dates et les prix. Il copie ton style, il ne connaît pas tes chiffres.",None),CTA('STYLE')]),
+'72-poli':dict(polo='vert',cote='d',t=[
+('hook','accroche',"Dire « s'il te plaît » à Claude, ça sert à rien ?",None),
+('regle','explication',"On lui a posé les mêmes calculs sur quatre tons : poli, normal, sec, et carrément méchant.","On lui a posé les mêmes calculs sur 4 tons : poli, normal, sec, et carrément méchant."),
+('bouton','etapes',"Trente essais par ton. On tourne le bouton, et on compte les bonnes réponses.","30 essais par ton. On tourne le bouton, et on compte les bonnes réponses."),
+('score','affirmation',"Poli : trente sur trente ! Et méchant ? Trente sur trente aussi !","Poli : 30 sur 30 ! Et méchant ? 30 sur 30 aussi !"),
+('relance','accroche',"Donc rien ne change ? Si. Il y a un truc qui change tout.",None),
+('objet','negation',"Demande-lui l'objet d'un mail pour ta promo. Même avec « merci infiniment », il écrit cinquante-trois caractères. Trop long pour un téléphone !","Demande-lui l'objet d'un mail pour ta promo. Même avec « merci infiniment », il écrit 53 caractères. Trop long pour un téléphone !"),
+('limite','affirmation',"Maintenant, ajoute : trente-cinq caractères maximum. Douze essais, et douze fois, ça rentre !","Maintenant, ajoute : 35 caractères maximum. 12 essais, et 12 fois, ça rentre !"),
+('morale','calme',"Donc reste poli si tu veux. Mais surtout, donne-lui une limite.",None),CTA('LIMITE')]),
+'73-pince':dict(polo='marine',cote='g',t=[
+('hook','accroche',"L'IA conseille ton concurrent, à cause de ta page !",None),
+('situation','explication',"Une cliente demande à Claude : quel sac pour prendre l'avion avec mon ordinateur ?",None),
+('deux','etapes',"Il lit deux pages. La tienne dit : qualité exceptionnelle, design unique. L'autre donne la taille, et la place pour l'ordinateur.","Il lit 2 pages. La tienne dit : qualité exceptionnelle, design unique. L'autre donne la taille, et la place pour l'ordinateur."),
+('score','negation',"On a essayé quarante fois. Et quarante fois, il a choisi l'autre !","On a essayé 40 fois. Et 40 fois, il a choisi l'autre !"),
+('cher','accroche',"Le pire, c'est que ton sac était moins cher.",None),
+('faits','etapes',"Alors on a enlevé les compliments, et on a mis des faits : la taille, le poids, l'ordinateur qui rentre dedans.",None),
+('resultat','affirmation',"Même question, quarante nouveaux essais. Cette fois, quarante fois, c'est toi !","Même question, 40 nouveaux essais. Cette fois, 40 fois, c'est toi !"),
+('piege','calme',"Mais n'écris que des choses vraies. Si l'ordinateur ne rentre pas, ta cliente te le renvoie !",None),CTA('PAGE')]),
+'74-casiers':dict(polo='anthracite',cote='d',t=[
+('hook','accroche',"Tu effaces une discussion ChatGPT ? Il en reste !",None),
+('situation','explication',"Tu lui as parlé d'un client, d'un contrat, de tes chiffres. Tu supprimes la discussion, et tu te dis : c'est réglé.",None),
+('attends','negation',"Sauf que non. Il reste trois casiers à ouvrir.","Sauf que non. Il reste 3 casiers à ouvrir."),
+('memoire','etapes',"Le premier, c'est la mémoire. Ce qu'il a retenu sur toi peut rester, même sans la discussion.","Le 1er, c'est la mémoire. Ce qu'il a retenu sur toi peut rester, même sans la discussion."),
+('fichiers','explication',"Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part !","Le 2e, c'est la bibliothèque. Ton contrat peut être rangé là, à part !"),
+('liens','etapes',"Et le troisième, on l'oublie toujours : les liens que tu as partagés. Va voir la liste, et supprime ceux qui traînent.","Et le 3e, on l'oublie toujours : les liens que tu as partagés. Va voir la liste, et supprime ceux qui traînent."),
+('temporaire','affirmation',"Et la prochaine fois ? Ouvre une discussion temporaire. Elle n'entre pas dans la mémoire.",None),
+('piege','calme',"Attention, elle peut quand même être gardée trente jours, par sécurité. Donc le nom du client, tu l'enlèves avant !","Attention, elle peut quand même être gardée 30 jours, par sécurité. Donc le nom du client, tu l'enlèves avant !"),CTA('CASIER')]),
+'75-reglages':dict(polo='noir',cote='g',t=[
+('hook','accroche',"Ton Claude est mal réglé. Trois phrases suffisent !","Ton Claude est mal réglé. 3 phrases suffisent !"),
+('situation','negation',"Demande-lui une idée pour vendre plus en janvier. Il te sort plus de deux cents mots, valables pour n'importe qui.","Demande-lui une idée pour vendre plus en janvier. Il te sort plus de 200 mots, valables pour n'importe qui."),
+('ou','explication',"Va dans les réglages, et cherche la case Instructions. Mais elle est vide ! C'est ça, le problème.",None),
+('un','etapes',"Première phrase : qui tu es. Je vends des cours de yoga en ligne, à des mamans débordées.","1re phrase : qui tu es. Je vends des cours de yoga en ligne, à des mamans débordées."),
+('deux','etapes',"Deuxième phrase : comment il répond. Moins de quatre-vingts mots, et une seule idée.","2e phrase : comment il répond. Moins de 80 mots, et une seule idée."),
+('trois','accroche',"Et la troisième, c'est la plus forte : s'il te manque une info, demande-moi au lieu de deviner.","Et la 3e, c'est la plus forte : s'il te manque une info, demande-moi au lieu de deviner."),
+('resultat','affirmation',"Même question. Et là : un défi, cinq jours, dix minutes de yoga par jour. Quatre fois plus court, et c'est pour elles !","Même question. Et là : un défi, 5 jours, 10 minutes de yoga par jour. 4 fois plus court, et c'est pour elles !"),
+('piege','calme',"Et si ton activité change, change la phrase. Sinon, il conseille ton ancienne boîte !",None),CTA('RÉGLAGE')]),
+'76-avion':dict(polo='bordeaux',cote='d',t=[
+('hook','accroche',"Claude t'écrit des pavés ? Exige un manuel d'avion !",None),
+('situation','explication',"Ta cliente doit relier son nom de domaine à sa boutique. Claude lui explique, avec des phrases de trente mots.","Ta cliente doit relier son nom de domaine à sa boutique. Claude lui explique, avec des phrases de 30 mots."),
+('perdue','negation',"Elle lit, elle se perd, et elle t'appelle.",None),
+('regle','etapes',"Dans l'aviation, il y a une règle pour ça : vingt mots maximum par phrase, et une seule action à la fois.","Dans l'aviation, il y a une règle pour ça : 20 mots maximum par phrase, et une seule action à la fois."),
+('phrase','etapes',"Donc tu dis à Claude : réécris ça comme un manuel d'avion. Une phrase, une action.",None),
+('resultat','affirmation',"Ouvrez la page. Notez les valeurs. Lancez la vérification. Et ça décolle !",None),
+('surprise','accroche',"Douze essais, et plus une seule phrase trop longue. Mais surprise : le texte n'est pas plus court !","12 essais, et plus une seule phrase trop longue. Mais surprise : le texte n'est pas plus court !"),
+('morale','calme',"Il est juste plus facile à suivre. Teste les étapes toi-même, une fois, avant de l'envoyer.",None),CTA('AVION')]),
+'77-annee':dict(polo='vert',cote='g',t=[
+('hook','accroche',"Ton année deux mille vingt-sept, sur une seule page !","Ton année 2027, sur une seule page !"),
+('demande','explication',"Tu demandes à Claude : mes trois objectifs, mes douze mois, mes trois tâches du jour, et l'argent.","Tu demandes à Claude : mes 3 objectifs, mes 12 mois, mes 3 tâches du jour, et l'argent."),
+('objectifs','etapes',"Et il te fabrique la page. Tu coches une étape, et la barre avance.",None),
+('mois','etapes',"Tu cliques sur un mois, et tu vois ses semaines.",None),
+('argent','negation',"À droite, l'argent : ce que tu avais prévu, et ce qui est vraiment rentré. Ici, il manque deux cent cinquante euros. Ça pique, mais tu le vois !","À droite, l'argent : ce que tu avais prévu, et ce qui est vraiment rentré. Ici, il manque 250 €. Ça pique, mais tu le vois !"),
+('secret','accroche',"Mais le meilleur, c'est ce que tu interdis : trois tâches par jour, et pas une de plus.","Mais le meilleur, c'est ce que tu interdis : 3 tâches par jour, et pas une de plus."),
+('piege','calme',"Un seul piège : tout est gardé dans ton navigateur. Si tu changes d'ordinateur, ta page est vide.",None),CTA('ANNÉE')]),
+'78-fiches':dict(polo='marine',cote='d',t=[
+('hook','accroche',"Arrête de créer un agent par tâche !",None),
+('situation','explication',"Un pour les mails, un pour les devis, un pour les posts… et tu te retrouves avec huit assistants.","Un pour les mails, un pour les devis, un pour les posts… et tu te retrouves avec 8 assistants."),
+('prix','negation',"Et le jour où ton prix change, tu dois le répéter huit fois !","Et le jour où ton prix change, tu dois le répéter 8 fois !"),
+('idee','affirmation',"Ceux qui fabriquent Claude conseillent l'inverse : un seul assistant, avec des fiches de méthode.",None),
+('fiche','etapes',"Une fiche, c'est tout bête. Relancer une facture : le montant, la date, et une seule question.",None),
+('test','accroche',"Mais est-ce qu'il ouvre la bonne ? On lui a donné huit fiches, et trente-deux demandes en vrac.","Mais est-ce qu'il ouvre la bonne ? On lui a donné 8 fiches, et 32 demandes en vrac."),
+('resultat','affirmation',"« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! Trente-deux sur trente-deux.","« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! 32 sur 32."),
+('morale','calme',"Et ton prix ? Tu le changes une fois, dans une seule fiche. Mais relis avant d'envoyer !",None),CTA('FICHE')]),
+'79-match':dict(polo='noir',cote='g',t=[
+('hook','accroche',"On a laissé deux IA discuter seules. Écoute la fin !",None),
+('situation','explication',"Mission toute simple : trouvez un nom de newsletter, à deux.",None),
+('accord','affirmation',"Elles se mettent d'accord en quelques messages. Super, non ?",None),
+('merci','negation',"Sauf que personne ne leur a dit d'arrêter. Alors elles se remercient. Merci à toi ! Non, merci à toi !",None),
+('coupe','etapes',"Vingt-quatre messages, et c'est nous qui avons coupé. Cinq essais, cinq fois pareil !","24 messages, et c'est nous qui avons coupé. 5 essais, 5 fois pareil !"),
+('paie','accroche',"Et le jour où tes agents travaillent sans toi, ces politesses, c'est toi qui les paies.",None),
+('regle','etapes',"Le remède tient en une phrase : dès que vous êtes d'accord, écrivez FIN.",None),
+('resultat','affirmation',"On relance cinq fois. Trois messages, le nom est trouvé, et tout s'arrête !","On relance 5 fois. 3 messages, le nom est trouvé, et tout s'arrête !"),
+('piege','calme',"Un piège : elles prennent la première idée venue. Donc demande dix noms avant de choisir.","Un piège : elles prennent la 1re idée venue. Donc demande 10 noms avant de choisir."),CTA('ARRÊT')]),
+'80-jumeaux':dict(polo='anthracite',cote='d',t=[
+('hook','accroche',"Ton site fait avec l'IA a des jumeaux !",None),
+('situation','explication',"On a demandé dix fois la même page à Claude : une appli de rendez-vous pour coachs.","On a demandé 10 fois la même page à Claude : une appli de rendez-vous pour coachs."),
+('jumeaux','negation',"Dix fois, le texte à gauche et l'agenda à droite. Et six fois, presque le même titre !","10 fois, le texte à gauche et l'agenda à droite. Et 6 fois, presque le même titre !"),
+('violet','explication',"Et le fameux violet des sites IA ? Zéro ! Maintenant, il fait surtout du vert.",None),
+('relance','accroche',"Pour en sortir, ajoute trois mots à ta demande : « comme si c'était ».","Pour en sortir, ajoute 3 mots à ta demande : « comme si c'était »."),
+('univers','etapes',"Comme si c'était une affiche de concert. Un ticket de cinéma. La couverture d'un magazine !",None),
+('morale','affirmation',"C'est la même appli. Mais là, on se souvient de toi !",None),
+('piege','calme',"Garde juste ton bouton bien visible. Beau, c'est bien. Mais il faut qu'on clique !",None),CTA('AFFICHE')]),
+}
+if __name__=='__main__':
+    for f,c in F.items():
+        os.makedirs(f'{D}/{f}',exist_ok=True);p=f'{D}/{f}/contenu.json';o=json.load(open(p)) if os.path.exists(p) else {}
+        o.update(voix={k:v for k,_,v,_ in c['t']},sous={k:(s or v).replace("'","’") for k,_,v,s in c['t']},avant=dict(fin=.35),fin=1.3);json.dump(o,open(p,'w'),ensure_ascii=False,indent=1)
+        print(f,sum(len(v.split()) for v in o['voix'].values()),'mots')

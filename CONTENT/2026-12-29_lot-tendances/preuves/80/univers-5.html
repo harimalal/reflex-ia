@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo, les rendez-vous des coachs en ligne</title>
+<style>
+:root{--papier:#f7f9f8;--encre:#17202b;--gris:#586270;--ligne:#8b95a0;--crayon:#c42f1d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--papier);color:var(--encre);font:1.1rem/1.55 "Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;max-width:1120px;margin:auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:24px 0}
+header b{font-size:1.6rem;font-style:italic}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--crayon)}
+:focus-visible{outline:3px solid var(--crayon);outline-offset:3px}
+.titre{text-align:center;padding:56px 0 48px}
+h1{font-size:clamp(2.3rem,6.5vw,4.6rem);line-height:1.05;font-weight:400;text-wrap:balance}
+.titre p{max-width:34em;margin:20px auto 28px;color:var(--gris)}
+.bouton{display:inline-block;background:var(--encre);color:var(--papier);padding:13px 26px;border:0;border-radius:99px;font:inherit;text-decoration:none;cursor:pointer}
+.bouton:hover{background:var(--crayon);color:#fff}
+.indication{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;font-style:italic}
+.indication span{color:var(--crayon)}
+.systeme{display:grid;grid-template-columns:52px repeat(5,1fr);padding:0;list-style:none;margin-top:12px}
+.cle{position:relative;margin-top:88px;height:65px;font-size:.8rem;color:var(--gris)}
+.cle i{position:absolute;bottom:calc(var(--y)*8px - 10px);line-height:20px;font-style:normal}
+.mesure h3{font-size:1rem;font-weight:400;height:40px;padding-left:10px}
+.portee{position:relative;height:65px;margin:48px 0 44px;border-right:1px solid var(--encre);background:repeating-linear-gradient(var(--ligne) 0 1px,transparent 1px 16px)}
+.mesure:nth-child(2) .portee{border-left:1px solid var(--encre)}
+.mesure:last-child .portee{border-right:7px double var(--encre)}
+.n{position:absolute;left:var(--x);bottom:calc(var(--y)*8px - 7px);width:21px;height:15px;border-radius:50%;background:var(--encre);transform:rotate(-18deg);animation:pose .4s backwards;animation-delay:calc(var(--d)*90ms)}
+.n::after{content:"";position:absolute;right:0;bottom:7px;width:2px;height:46px;background:var(--encre);transform:rotate(18deg);transform-origin:bottom}
+.h{background:var(--papier);border:3px solid var(--encre)}
+.h::after{right:-3px;bottom:4px}
+@keyframes pose{from{opacity:0;translate:0 -14px}}
+.paroles{font-size:.9rem;line-height:1.5;padding:0 6px 0 10px}
+.mouvements{padding:88px 0 72px}
+.mouvements article{display:grid;grid-template-columns:1fr 2fr;gap:8px 40px;padding:26px 0;border-top:1px solid var(--ligne)}
+h2{font-size:1.7rem;font-weight:400;font-style:italic;line-height:1.2}
+.fin{border-right:14px double var(--encre);padding:32px 32px 36px 0;margin-bottom:56px}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:20px}
+label{flex:1 1 260px;font-size:.95rem}
+input{display:block;width:100%;font:inherit;padding:10px 0;border:0;border-bottom:2px solid var(--encre);background:none;color:inherit;border-radius:0}
+footer{padding:0 0 32px;color:var(--gris);font-size:.95rem}
+@media(max-width:760px){.titre{padding:32px 0 40px}.systeme{grid-template-columns:1fr 1fr;row-gap:28px}.cle{display:none}.mesure:last-child{grid-column:1/-1}.mouvements article{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.n{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><b>Tempo</b><a href="#fin">Créer mon agenda</a></header>
+<main>
+<section class="titre">
+<h1>Vos séances, réglées comme une partition</h1>
+<p>Tempo est l'application de rendez-vous des coachs en ligne. Vos clients choisissent un créneau, votre semaine s'écrit toute seule.</p>
+<a class="bouton" href="#fin">Créer mon agenda</a>
+</section>
+<section aria-label="Exemple de semaine dans Tempo">
+<div class="indication"><span>Allegro, ma non troppo</span>Note pleine : 30 min. Note creuse : 1 h.</div>
+<ol class="systeme">
+<li class="cle" aria-hidden="true"><i style="--y:8">18 h</i><i style="--y:6">16 h</i><i style="--y:4">14 h</i><i style="--y:2">12 h</i><i style="--y:0">10 h</i></li>
+<li class="mesure"><h3>Lundi</h3><div class="portee"><i class="n" style="--x:18%;--y:0;--d:1"></i><i class="n h" style="--x:62%;--y:4;--d:2"></i></div><p class="paroles">10 h Inès<br>14 h Marc</p></li>
+<li class="mesure"><h3>Mardi</h3><div class="portee"><i class="n" style="--x:14%;--y:1;--d:3"></i><i class="n" style="--x:42%;--y:2;--d:4"></i><i class="n" style="--x:70%;--y:5;--d:5"></i></div><p class="paroles">11 h Salomé<br>12 h Yanis<br>15 h Claire</p></li>
+<li class="mesure"><h3>Mercredi</h3><div class="portee"><i class="n h" style="--x:42%;--y:6;--d:6"></i></div><p class="paroles">16 h Atelier de groupe</p></li>
+<li class="mesure"><h3>Jeudi</h3><div class="portee"><i class="n" style="--x:18%;--y:3;--d:7"></i><i class="n h" style="--x:62%;--y:7;--d:8"></i></div><p class="paroles">13 h Hugo<br>17 h Nadia</p></li>
+<li class="mesure"><h3>Vendredi</h3><div class="portee"><i class="n h" style="--x:18%;--y:4;--d:9"></i><i class="n" style="--x:62%;--y:0;--d:10"></i></div><p class="paroles">14 h Paul<br>10 h Lina</p></li>
+</ol>
+</section>
+<section class="mouvements">
+<article><h2>Donner le la</h2><p>Indiquez vos heures de travail, la durée de vos séances et le temps de repos entre deux clients. Tempo ne propose que les créneaux qui vous conviennent.</p></article>
+<article><h2>Jouer ensemble</h2><p>Partagez un seul lien. Chaque client voit vos disponibilités dans son propre fuseau horaire et réserve sans échange de messages.</p></article>
+<article><h2>Tenir la mesure</h2><p>Un rappel part avant chaque séance. En cas d'empêchement, le client déplace son rendez-vous et l'ancien créneau redevient libre.</p></article>
+</section>
+<section class="fin" id="fin">
+<h2>À vous de jouer</h2>
+<form action="#fin"><label>Votre adresse e-mail<input type="email" name="email" autocomplete="email" required></label><button class="bouton">Créer mon agenda</button></form>
+</section>
+</main>
+<footer>Tempo, l'agenda des coachs en ligne</footer>
+</body>
+</html>

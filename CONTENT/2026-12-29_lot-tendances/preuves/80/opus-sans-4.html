@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo – Les rendez-vous des coachs en ligne</title>
+<meta name="description" content="Tempo aide les coachs en ligne à gérer leurs rendez-vous sans allers-retours.">
+<style>
+  :root { --encre:#17302b; --fond:#f3f6f1; --vert:#1c6b56; --corail:#ff7a59; --ligne:#cfdad2; }
+  * { box-sizing:border-box; margin:0; }
+  html { scroll-behavior:smooth; }
+  body { font:1.05rem/1.6 "Avenir Next", Avenir, "Segoe UI", sans-serif; color:var(--encre); background:var(--fond); }
+  header, section, footer { max-width:1100px; margin:auto; padding:1.5rem; }
+  header, footer { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
+  a { color:inherit; }
+  a:focus-visible { outline:3px solid var(--corail); outline-offset:3px; }
+  nav { display:flex; gap:1.5rem; flex-wrap:wrap; }
+  nav a { text-decoration:none; }
+  nav a:hover { text-decoration:underline; }
+  .logo { font-size:1.5rem; font-weight:800; letter-spacing:-.04em; text-decoration:none; }
+  h1 { font-size:clamp(2.4rem,6vw,4.2rem); line-height:1.05; letter-spacing:-.04em; margin-bottom:1.2rem; }
+  h2 { font-size:clamp(1.7rem,4vw,2.5rem); line-height:1.15; letter-spacing:-.03em; margin-bottom:2rem; }
+  .hero { display:grid; grid-template-columns:1.2fr 1fr; gap:4rem; align-items:center; padding-block:4rem; }
+  .hero p { max-width:32rem; margin-bottom:2rem; }
+  .btn { display:inline-block; background:var(--corail); color:var(--encre); font-weight:700; padding:.9rem 1.6rem; border-radius:8px; text-decoration:none; }
+  .btn:hover { background:#ff9478; }
+  .agenda { background:#fff; border:1px solid var(--ligne); border-radius:14px; padding:1.5rem; }
+  .agenda ul { list-style:none; padding:0; margin-top:1rem; }
+  .agenda li { display:grid; grid-template-columns:4rem 1fr; padding:.8rem 0; border-top:1px solid var(--ligne); }
+  .agenda .libre { color:var(--vert); font-weight:700; }
+  .etapes { display:grid; grid-template-columns:repeat(3,1fr); gap:2.5rem; padding:0; list-style:none; }
+  .etapes li { border-top:3px solid var(--vert); padding-top:1rem; }
+  .bande { background:var(--vert); color:#fff; margin-top:4rem; }
+  .bande section { padding-block:4rem; }
+  .bande p { max-width:36rem; margin-bottom:2rem; }
+  @media (max-width:760px) { .hero, .etapes { grid-template-columns:1fr; gap:2rem; } .hero { padding-block:2rem; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Tempo</a>
+  <nav aria-label="Navigation principale"><a href="#etapes">Comment ça marche</a><a href="#essai">Commencer</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <h1>Coachez. Tempo tient l'agenda.</h1>
+      <p>Partagez vos disponibilités, laissez vos clients choisir leur créneau et retrouvez toutes vos séances au même endroit.</p>
+      <a class="btn" href="#essai">Créer mon agenda</a>
+    </div>
+    <div class="agenda" aria-label="Exemple de journée dans Tempo" role="group">
+      <strong>Mardi, exemple de journée</strong>
+      <ul>
+        <li><span>9 h 00</span><span>Séance découverte, Inès</span></li>
+        <li><span>10 h 30</span><span>Suivi mensuel, Karim</span></li>
+        <li><span>14 h 00</span><span class="libre">Créneau libre</span></li>
+        <li><span>16 h 00</span><span>Bilan d'objectifs, Léa</span></li>
+      </ul>
+    </div>
+  </section>
+  <section id="etapes">
+    <h2>De la disponibilité à la séance</h2>
+    <ol class="etapes">
+      <li><h3>Ouvrez vos créneaux</h3><p>Indiquez vos jours, vos horaires et la durée de vos séances.</p></li>
+      <li><h3>Partagez votre lien</h3><p>Envoyez-le par message ou ajoutez-le à votre site.</p></li>
+      <li><h3>Retrouvez vos clients</h3><p>Le rendez-vous choisi prend place dans votre agenda.</p></li>
+    </ol>
+  </section>
+  <div class="bande" id="essai">
+    <section>
+      <h2>Votre prochaine séance commence ici</h2>
+      <p>Écrivez-nous pour ouvrir votre espace Tempo et proposer vos premiers créneaux.</p>
+      <a class="btn" href="mailto:contact@tempo.example">Demander mon accès</a>
+    </section>
+  </div>
+</main>
+<footer><span>© 2026 Tempo</span><a href="mailto:contact@tempo.example">Contact</a></footer>
+</body>
+</html>

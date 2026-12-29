@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo · Les rendez-vous des coachs en ligne</title>
+<style>
+:root{--fond:#15171a;--volet:#23262b;--trait:#0b0c0e;--jaune:#ffd23f;--blanc:#f4f1e8;--gris:#a3a7ae;--vert:#7fe0a0;--rouge:#ff8a70}
+*{box-sizing:border-box;margin:0}
+body{background:var(--fond);color:var(--blanc);font:17px/1.55 "Helvetica Neue",Arial,sans-serif}
+.cadre{max-width:1120px;margin:auto;padding:0 24px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blanc);outline-offset:3px}
+.signal{background:var(--jaune);color:#15171a}
+.signal .cadre{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:14px;padding-bottom:14px}
+.logo{font-size:26px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
+nav{display:flex;gap:24px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:64px 0 40px}
+h1{font-size:clamp(36px,6vw,68px);line-height:1.04;letter-spacing:-.035em;max-width:15ch;text-wrap:balance}
+.hero p{color:var(--gris);font-size:20px;max-width:52ch;margin:20px 0 28px}
+.bouton{display:inline-block;background:var(--jaune);color:#15171a;font-weight:700;padding:14px 24px;border-radius:4px;text-decoration:none}
+.bouton:hover{background:var(--blanc)}
+.tableau{background:var(--trait);border-radius:8px;padding:20px}
+table{width:100%;border-collapse:separate;border-spacing:0 4px;font-family:"Courier New",monospace;font-weight:700}
+caption{text-align:left;font:700 24px "Helvetica Neue",Arial,sans-serif;color:var(--jaune);padding-bottom:12px}
+th{text-align:left;font:500 14px "Helvetica Neue",Arial,sans-serif;color:var(--gris);padding:4px 14px}
+td{padding:13px 14px;font-size:19px;text-transform:uppercase;background:linear-gradient(var(--volet) 49%,var(--trait) 49%,var(--trait) 52%,#1d2024 52%);transform-origin:top;animation:volet .5s ease-out backwards;animation-delay:calc(var(--i)*90ms)}
+td:first-child{color:var(--jaune)}
+.ok{color:var(--vert)}.non{color:var(--rouge)}.go{color:var(--jaune)}
+@keyframes volet{from{transform:rotateX(-90deg);opacity:0}}
+.note{color:var(--gris);font-size:14px;padding-top:10px}
+.portes{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding:72px 0}
+.porte b{display:inline-block;background:var(--jaune);color:#15171a;font-size:24px;line-height:1;padding:9px 13px;border-radius:4px}
+h2{font-size:22px;margin:16px 0 6px}
+.porte p{color:var(--gris)}
+.appel{border-top:1px solid #3a3e45;padding:48px 0 64px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.appel h2{font-size:32px;letter-spacing:-.02em;margin:0}
+@media(max-width:700px){nav a:not(:last-child),th:nth-child(3),td:nth-child(3){display:none}.portes{grid-template-columns:1fr}.tableau{padding:12px 8px}td{font-size:14px;padding:12px 7px}th{padding:4px 7px}.hero{padding-top:44px}}
+@media(prefers-reduced-motion:reduce){td{animation:none}}
+</style>
+</head>
+<body>
+<header class="signal"><div class="cadre">
+<a class="logo" href="#">Tempo</a>
+<nav aria-label="Principale"><a href="#tableau">Le tableau</a><a href="#portes">Fonctionnement</a><a href="#compte">Créer mon agenda</a></nav>
+</div></header>
+<main class="cadre">
+<section class="hero">
+<h1>Vos séances partent à l'heure.</h1>
+<p>Tempo réunit les rendez-vous des coachs en ligne sur un seul tableau. Vos clients réservent, vous voyez qui arrive et quand.</p>
+<a class="bouton" href="#compte">Créer mon agenda</a>
+</section>
+<section class="tableau" id="tableau">
+<table>
+<caption>Départs du jour</caption>
+<thead><tr><th scope="col">Heure</th><th scope="col">Séance</th><th scope="col">Client</th><th scope="col">Statut</th></tr></thead>
+<tbody>
+<tr style="--i:0"><td>09:00</td><td>Bilan sportif</td><td>Inès M.</td><td>Terminé</td></tr>
+<tr style="--i:1"><td>10:30</td><td>Prise de parole</td><td>Karim B.</td><td class="go">En cours</td></tr>
+<tr style="--i:2"><td>12:00</td><td>Nutrition</td><td>Louise T.</td><td class="ok">Confirmé</td></tr>
+<tr style="--i:3"><td>14:15</td><td>Carrière</td><td>Hugo P.</td><td class="non">Reporté</td></tr>
+<tr style="--i:4"><td>16:00</td><td>Yoga du dos</td><td>Awa D.</td><td class="ok">Confirmé</td></tr>
+<tr style="--i:5"><td>17:30</td><td>Créneau libre</td><td>—</td><td>Ouvert</td></tr>
+</tbody>
+</table>
+<p class="note">Exemple de journée, noms fictifs.</p>
+</section>
+<section class="portes" id="portes">
+<div class="porte"><b>A1</b><h2>Ouvrez vos créneaux</h2><p>Indiquez vos jours, vos durées de séance et vos pauses.</p></div>
+<div class="porte"><b>A2</b><h2>Partagez votre lien</h2><p>Le client choisit une heure libre, sans échange de messages.</p></div>
+<div class="porte"><b>A3</b><h2>Suivez le tableau</h2><p>Confirmé, reporté, terminé : chaque séance affiche son statut.</p></div>
+</section>
+<section class="appel" id="compte"><h2>Prochain départ : votre agenda.</h2><a class="bouton" href="#">Créer mon agenda</a></section>
+</main>
+</body>
+</html>

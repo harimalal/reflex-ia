@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo — Les rendez-vous des coachs en ligne</title>
+<style>
+  :root { --tapis: #17493a; --carte: #fdfdfb; --encre: #1b1d22; --rouge: #c3202f; }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; padding: 32px 16px; color: var(--encre);
+    background: radial-gradient(circle at 50% 35%, #226650, var(--tapis) 70%); font: 17px/1.5 Georgia, "Times New Roman", serif; }
+  .carte { position: relative; width: min(100%, 580px); background: var(--carte); border-radius: 26px;
+    padding: 34px 74px; box-shadow: 0 2px 0 #cfd2cc, 0 24px 50px rgba(0, 0, 0, .4); }
+  .coin { position: absolute; width: 50px; text-align: center; color: var(--rouge); font-size: 36px; font-weight: 700; line-height: .95; }
+  .coin span { display: block; font-size: 30px; }
+  .haut { top: 22px; left: 14px; }
+  .bas { bottom: 22px; right: 14px; transform: rotate(180deg); }
+  .cadre { border: 2px solid var(--encre); border-radius: 8px; overflow: hidden; }
+  .moitie { padding: 38px 30px; text-align: center; }
+  .marque { color: var(--rouge); font-size: 22px; font-weight: 700; margin-bottom: 14px; }
+  h1 { font-size: clamp(31px, 6.5vw, 44px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+  .moitie p { margin: 16px auto 24px; max-width: 34ch; }
+  .bouton { display: inline-block; padding: 13px 24px; border-radius: 8px; background: var(--rouge); color: #fff;
+    font-weight: 700; text-decoration: none; }
+  .bouton:hover { background: #9d1522; }
+  a:focus-visible { outline: 3px solid var(--encre); outline-offset: 3px; }
+  .milieu { display: flex; align-items: center; justify-content: center; gap: 18px; padding: 12px;
+    background: var(--encre); color: #fff; font-size: 24px; }
+  .milieu .r { color: #ff7480; }
+  .atouts { list-style: none; padding: 30px; display: grid; gap: 20px; }
+  .atouts li { display: grid; grid-template-columns: 38px 1fr; gap: 12px; }
+  .atouts b { display: block; font-size: 19px; line-height: 1.3; }
+  .enseigne { font-size: 32px; line-height: 1; }
+  .rouge { color: var(--rouge); }
+  .connexion { padding: 0 30px 30px; text-align: center; }
+  .connexion a { color: var(--encre); text-underline-offset: 4px; }
+  @media (max-width: 520px) {
+    .carte { padding: 92px 16px; border-radius: 20px; }
+    .haut { top: 16px; left: 8px; }
+    .bas { bottom: 16px; right: 8px; }
+    .moitie { padding: 30px 18px; }
+    .atouts { padding: 26px 18px; }
+  }
+</style>
+</head>
+<body>
+<main class="carte">
+  <div class="coin haut" aria-hidden="true">T<span>♥&#xFE0E;</span></div>
+  <div class="cadre">
+    <section class="moitie">
+      <div class="marque">Tempo</div>
+      <h1>Vos séances, bien distribuées.</h1>
+      <p>L'application de rendez-vous des coachs en ligne. Vos clients choisissent un créneau, vous gardez la main.</p>
+      <a class="bouton" href="#inscription">Créer mon agenda</a>
+    </section>
+    <div class="milieu" aria-hidden="true">
+      <span>♠&#xFE0E;</span><span class="r">♥&#xFE0E;</span><span>♣&#xFE0E;</span><span class="r">♦&#xFE0E;</span>
+    </div>
+    <ul class="atouts">
+      <li><span class="enseigne" aria-hidden="true">♠&#xFE0E;</span>
+        <div><b>Vos horaires</b>Ouvrez les plages qui vous conviennent, fermez les autres.</div></li>
+      <li><span class="enseigne rouge" aria-hidden="true">♥&#xFE0E;</span>
+        <div><b>Vos clients</b>Ils réservent seuls, depuis un simple lien à partager.</div></li>
+      <li><span class="enseigne" aria-hidden="true">♣&#xFE0E;</span>
+        <div><b>Vos séances</b>Tous les rendez-vous de la semaine sur une seule page.</div></li>
+      <li><span class="enseigne rouge" aria-hidden="true">♦&#xFE0E;</span>
+        <div><b>Vos imprévus</b>Un empêchement ? Déplacez la séance sans tout réorganiser.</div></li>
+    </ul>
+    <p class="connexion">Déjà dans la partie ? <a href="#connexion">Se connecter</a></p>
+  </div>
+  <div class="coin bas" aria-hidden="true">T<span>♥&#xFE0E;</span></div>
+</main>
+</body>
+</html>

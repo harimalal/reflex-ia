@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo, l'agenda des coachs en ligne</title>
+<style>
+:root{--creme:#FBF3E4;--vert:#0F4C3A;--corail:#FF6B4A;--encre:#0A2A20;--ligne:#DDD6C2}
+*{box-sizing:border-box;margin:0}
+body{background:var(--creme);color:var(--encre);font:17px/1.5 "Avenir Next",Avenir,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--corail);outline-offset:3px}
+header,main,footer{max-width:1360px;margin:auto;padding:24px clamp(20px,4vw,56px)}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.logo{font-size:26px;font-weight:800;letter-spacing:-.04em;color:var(--vert);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,4vw,64px);align-items:center;padding:24px 0 80px}
+h1{font-size:clamp(56px,7.4vw,116px);line-height:.92;letter-spacing:-.055em;font-weight:800;color:var(--vert)}
+.hero p{font-size:20px;max-width:30em;margin:28px 0}
+.cta{display:inline-block;background:var(--corail);color:var(--encre);font-weight:700;padding:15px 26px;border-radius:6px;text-decoration:none}
+.cta:hover{background:var(--vert);color:var(--creme)}
+.agenda{background:#FFFCF5;border:2px solid var(--vert);border-radius:10px;overflow:hidden}
+.barre{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;background:var(--vert);color:var(--creme);padding:12px 18px}
+.barre h2{font-size:17px}
+.defile{overflow-x:auto}
+.grille{display:grid;grid-template-columns:46px repeat(5,1fr);grid-template-rows:58px repeat(18,25px);min-width:560px;padding:0 8px 8px 0}
+.jour{grid-row:1;text-align:center;font-size:13px;padding-top:7px}
+.jour b{display:block;font-size:20px;line-height:1.2}
+.jour.auj{color:var(--creme);background:var(--vert);border-radius:0 0 6px 6px;margin:0 3px 5px}
+.h{grid-column:1/-1;border-top:1px solid var(--ligne);font-size:12px;padding:2px 0 0 10px}
+.rdv{margin:2px 3px;padding:4px 7px;border:0;border-radius:4px;background:#CFE0D3;color:var(--encre);font:12px/1.3 inherit;font-family:inherit;font-size:12px;line-height:1.3;text-align:left;overflow:hidden}
+.rdv b{display:block}
+.plein{background:var(--vert);color:var(--creme)}
+.libre{background:var(--creme);border:1.5px dashed var(--vert);cursor:pointer}
+.libre:hover,.libre[aria-pressed=true]{background:var(--corail);border-style:solid}
+.suite{border-top:2px solid var(--vert);padding:64px 0;display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,4vw,64px)}
+.suite h2{font-size:clamp(32px,3.6vw,52px);line-height:1.05;letter-spacing:-.035em;color:var(--vert)}
+dt{font-weight:700;font-size:20px}
+dd{margin:4px 0 26px;max-width:36em}
+footer{font-size:15px;border-top:1px solid var(--ligne)}
+@media(max-width:900px){.hero,.suite{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#haut">Tempo</a><a href="#fonctionnement">Comment ça marche</a></header>
+<main id="haut">
+<section class="hero">
+<div>
+<h1>Vous coachez. Tempo cale le reste.</h1>
+<p>Partagez vos créneaux libres. Vos clients choisissent le leur, et la séance s'inscrit dans votre semaine.</p>
+<a class="cta" href="#agenda">Essayer un créneau</a>
+</div>
+<div class="agenda" id="agenda">
+<div class="barre"><h2 id="mois">Cette semaine</h2><span id="etat" aria-live="polite">Cliquez sur un créneau libre</span></div>
+<div class="defile"><div class="grille" id="grille">
+<div class="rdv" style="grid-area:2/2/span 2"><b>Inès M.</b>9h, bilan</div>
+<div class="rdv plein" style="grid-area:6/2/span 3"><b>Groupe course</b>11h, visio</div>
+<button class="rdv libre" style="grid-area:13/2/span 2" data-h="lundi à 14h30"><b>Libre</b>14h30</button>
+<div class="rdv" style="grid-area:4/3/span 2"><b>Karim B.</b>10h, suivi</div>
+<div class="rdv" style="grid-area:12/3/span 3"><b>Léa et Tom</b>14h, nutrition</div>
+<button class="rdv libre" style="grid-area:17/3/span 2" data-h="mardi à 16h30"><b>Libre</b>16h30</button>
+<button class="rdv libre" style="grid-area:3/4/span 2" data-h="mercredi à 9h30"><b>Libre</b>9h30</button>
+<div class="rdv plein" style="grid-area:10/4/span 4"><b>Atelier sommeil</b>13h, 8 inscrits</div>
+<div class="rdv" style="grid-area:2/5/span 3"><b>Paul D.</b>9h, 1re séance</div>
+<div class="rdv" style="grid-area:7/5/span 2"><b>Awa S.</b>11h30, suivi</div>
+<button class="rdv libre" style="grid-area:14/5/span 2" data-h="jeudi à 15h"><b>Libre</b>15h</button>
+<div class="rdv" style="grid-area:5/6/span 2"><b>Hugo R.</b>10h30, bilan</div>
+<div class="rdv plein" style="grid-area:12/6/span 3"><b>Groupe yoga</b>14h, visio</div>
+</div></div>
+</div>
+</section>
+<section class="suite" id="fonctionnement">
+<h2>Une semaine claire, sans dix messages pour trouver une heure.</h2>
+<dl>
+<dt>Vous ouvrez vos heures</dt><dd>Indiquez quand vous travaillez et combien dure une séance. Le reste de votre temps demeure privé.</dd>
+<dt>Vos clients réservent</dt><dd>Un lien suffit. Ils voient les créneaux libres et choisissent celui qui leur convient.</dd>
+<dt>Votre semaine se remplit</dt><dd>Séances individuelles et groupes se rangent au même endroit, jour par jour.</dd>
+</dl>
+</section>
+</main>
+<footer><span>Tempo, pour les coachs en ligne</span><a href="#haut">Haut de page</a></footer>
+<script>
+const g=document.getElementById('grille'),etat=document.getElementById('etat'),auj=new Date(),lundi=new Date(auj),j=auj.getDay();
+lundi.setDate(auj.getDate()+(j===6?2:j===0?1:1-j));
+document.getElementById('mois').textContent='Semaine du '+lundi.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+let fond='';
+for(let h=0;h<9;h++)fond+=`<div class="h" style="grid-row:${2+h*2}/span 2">${9+h}h</div>`;
+['lun.','mar.','mer.','jeu.','ven.'].forEach((n,i)=>{const d=new Date(lundi);d.setDate(lundi.getDate()+i);
+fond+=`<div class="jour${d.toDateString()===auj.toDateString()?' auj':''}" style="grid-column:${i+2}">${n}<b>${d.getDate()}</b></div>`});
+g.insertAdjacentHTML('afterbegin',fond);
+g.querySelectorAll('.libre').forEach(b=>b.onclick=()=>{const pris=b.getAttribute('aria-pressed')!=='true';
+b.setAttribute('aria-pressed',pris);b.firstChild.textContent=pris?'Réservé':'Libre';
+etat.textContent=pris?'Réservé : '+b.dataset.h:'Créneau de nouveau libre'});
+</script>
+</body>
+</html>

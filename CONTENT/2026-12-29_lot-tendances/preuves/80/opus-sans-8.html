@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo – Les rendez-vous des coachs en ligne</title>
+<meta name="description" content="Tempo aide les coachs en ligne à partager leurs disponibilités et à gérer leurs séances.">
+<style>
+  :root { --encre:#17322d; --doux:#51665f; --fond:#f3f7f4; --vert:#0f6b57; --soleil:#ffc94d; --trait:#d3dfd9; }
+  * { box-sizing:border-box; margin:0; }
+  html { scroll-behavior:smooth; }
+  body { font:1.05rem/1.6 "Avenir Next","Segoe UI",system-ui,sans-serif; color:var(--encre); background:var(--fond); }
+  .cadre { width:min(1080px,100% - 2.5rem); margin-inline:auto; }
+  header .cadre { display:flex; justify-content:space-between; align-items:center; padding-block:1.4rem; }
+  .logo { font-size:1.5rem; font-weight:800; letter-spacing:-.04em; color:inherit; text-decoration:none; }
+  nav { display:flex; gap:1.5rem; }
+  nav a { color:inherit; text-underline-offset:.3em; }
+  h1, h2 { line-height:1.1; letter-spacing:-.03em; text-wrap:balance; }
+  h1 { font-size:clamp(2.4rem,6vw,4.1rem); }
+  h2 { font-size:clamp(1.7rem,4vw,2.5rem); }
+  .hero { display:grid; grid-template-columns:1.15fr 1fr; gap:3.5rem; align-items:center; padding-block:4rem 6rem; }
+  .hero p { margin:1.4rem 0 2rem; font-size:1.2rem; color:var(--doux); max-width:34rem; }
+  .bouton { display:inline-block; padding:.85rem 1.5rem; border-radius:.6rem; background:var(--vert); color:#fff; font-weight:700; text-decoration:none; }
+  .bouton:hover { background:var(--encre); }
+  a:focus-visible { outline:3px solid var(--soleil); outline-offset:3px; }
+  .agenda { background:#fff; border:1px solid var(--trait); border-radius:1rem; padding:1.5rem; }
+  .agenda ul { list-style:none; padding:0; margin-top:1rem; }
+  .agenda li { display:grid; grid-template-columns:4rem 1fr; padding:.85rem 0; border-top:1px solid var(--trait); }
+  .agenda time { font-weight:700; font-variant-numeric:tabular-nums; }
+  .agenda small { display:block; color:var(--doux); }
+  .agenda .libre { background:var(--soleil); border:0; border-radius:.6rem; margin-inline:-.75rem; padding-inline:.75rem; }
+  .agenda .libre small { color:inherit; }
+  .etapes { background:#fff; padding-block:5rem; }
+  .etapes ol { display:grid; grid-template-columns:repeat(3,1fr); gap:2.5rem; margin-top:2.5rem; padding-left:1.2rem; }
+  .etapes li::marker { color:var(--vert); font-weight:800; }
+  .etapes p { color:var(--doux); }
+  .final { padding-block:5rem; text-align:center; }
+  .final p { margin:1rem 0 1.8rem; color:var(--doux); }
+  footer { border-top:1px solid var(--trait); padding-block:1.5rem; font-size:.95rem; color:var(--doux); }
+  @media (max-width:760px) {
+    .hero, .etapes ol { grid-template-columns:1fr; }
+    .hero { gap:2.5rem; padding-block:2rem 4rem; }
+  }
+</style>
+</head>
+<body>
+<header><div class="cadre">
+  <a class="logo" href="#">Tempo</a>
+  <nav><a href="#etapes">Fonctionnement</a><a href="#essai">Essayer</a></nav>
+</div></header>
+<main>
+  <section class="cadre hero">
+    <div>
+      <h1>Vos séances se réservent sans vous.</h1>
+      <p>Partagez un lien, vos clients choisissent un créneau libre. Vous gardez votre énergie pour le coaching.</p>
+      <a class="bouton" href="#essai">Créer mon agenda</a>
+    </div>
+    <div class="agenda" aria-label="Exemple de journée dans Tempo">
+      <strong>Exemple : votre mardi</strong>
+      <ul>
+        <li><time>09:00</time><div>Séance découverte<small>30 min, en visio</small></div></li>
+        <li><time>10:30</time><div>Suivi mensuel<small>60 min, en visio</small></div></li>
+        <li class="libre"><time>14:00</time><div><b>Créneau libre</b><small>Ouvert à la réservation</small></div></li>
+        <li><time>16:00</time><div>Bilan d'objectifs<small>45 min, en visio</small></div></li>
+      </ul>
+    </div>
+  </section>
+  <section class="etapes" id="etapes"><div class="cadre">
+    <h2>Prêt en trois étapes</h2>
+    <ol>
+      <li><h3>Posez vos horaires</h3><p>Indiquez vos jours, la durée de vos séances et les pauses à protéger.</p></li>
+      <li><h3>Partagez votre lien</h3><p>Dans un e-mail, sur votre site ou dans votre bio, il mène à vos créneaux.</p></li>
+      <li><h3>Accueillez vos clients</h3><p>Chaque réservation rejoint votre agenda, et le créneau se ferme.</p></li>
+    </ol>
+  </div></section>
+  <section class="cadre final" id="essai">
+    <h2>Donnez le bon tempo à vos journées</h2>
+    <p>Commencez par ouvrir un seul créneau cette semaine.</p>
+    <a class="bouton" href="/inscription">Ouvrir mon premier créneau</a>
+  </section>
+</main>
+<footer><div class="cadre">Tempo, l'agenda des coachs en ligne</div></footer>
+</body>
+</html>

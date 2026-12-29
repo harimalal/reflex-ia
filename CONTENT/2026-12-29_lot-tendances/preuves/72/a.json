@@ -1,0 +1,962 @@
+[
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix hors taxe est 89 / 1,2 ≈ 74,17 €. La TVA (≈ 14,83 €) revient à l'État, donc elle n'est pas comptée dans vos revenus.\n\n- Frais de la plateforme : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n- Revenu après TVA : 74,17 €\n- Moins le coût du sac (31 €), l'envoi (6,50 €) et la plateforme (2,88 €) : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\n(Ce calcul suppose que vos 31 € sont un coût hors taxe et que vous êtes assujetti à la TVA. Si vous n'êtes pas assujetti, le montant restant serait d'environ 48,62 €.)\n\nRéponse : 33,79 €",
+  "cout": 0.0010361,
+  "tok": 989
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix TTC de 89 € inclut la TVA de 20 %, qu'il faut reverser à l'État :\n\n- Prix HT : 89 / 1,2 ≈ 74,17 €\n- TVA à reverser : 89 − 74,17 ≈ 14,83 €\n- Frais de la plateforme : 2,9 % × 89 + 0,30 = 2,58 + 0,30 = 2,88 €\n\nCe qu'il vous reste :\n89 − 14,83 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nCe calcul suppose que le coût d'achat de 31 € n'ouvre pas droit à une déduction de TVA.\n\nRéponse : 33,79 €",
+  "cout": 0.0009171000000000001,
+  "tok": 751
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 ≈ 74,17 €. La TVA (14,83 €) revient à l'État, donc je la retire du revenu.\n\n- Revenu HT : 74,17 €\n- Frais de plateforme : 2,9 % × 89 € = 2,58 €, plus 0,30 €, soit 2,88 €\n- Achat du sac : 31,00 €\n- Envoi : 6,50 €\n\nReste : 74,17 − 2,88 − 31,00 − 6,50 = 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0009441,
+  "tok": 805
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 ≈ 74,17 €, car la TVA de 20 % revient à l'État.\n\n- Commission : 2,9 % × 89 = 2,581 € + 0,30 € = 2,881 €\n- Coûts : 31 + 6,50 + 2,881 = 40,381 €\n- Reste : 74,17 − 40,381 ≈ 33,79 €\n\nSi tu raisonnes sur le prix TTC (89 €), le reste serait de 48,62 €, mais la TVA n'est pas à toi.\n\nRéponse : 33,79 €",
+  "cout": 0.0009211,
+  "tok": 759
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 = 74,17 €, soit 14,83 € de TVA à reverser.\n\nFrais de la plateforme : 2,9 % × 89 € = 2,58 €, plus 0,30 €, soit 2,88 €.\n\nIl reste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nSi vous n'êtes pas assujetti à la TVA et que vous gardez les 89 € TTC, il vous resterait environ 48,62 €.\n\nRéponse : 33,79 €",
+  "cout": 0.00036527,
+  "tok": 676
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix TTC de 89 € inclut la TVA à 20 %, que tu dois reverser à l'État. Il faut donc la retirer.\n\n- TVA incluse : 89 − 89/1,2 ≈ 14,83 €\n- Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n- Ce qu'il te reste : 89 − 14,83 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\n(Ce calcul suppose que les 31 € d'achat sont hors taxes. Si tu as payé ce sac avec TVA et que tu peux la récupérer, le résultat change.)\n\nRéponse : 33,79 €",
+  "cout": 0.00048977,
+  "tok": 925
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT du sac est de 89 / 1,2 ≈ 74,17 €, puisque la TVA est reversée à l'État. La commission de la plateforme se calcule sur le prix TTC : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €.\n\nIl vous reste donc : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €.\n\nSi vous n'êtes pas assujetti à la TVA (vente de particulier), vous encaissez les 89 € TTC et il vous reste environ 48,62 €.\n\nRéponse : 33,79 €",
+  "cout": 0.0009466,
+  "tok": 810
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il vous reste environ **33,79 €** par sac.\n\n- Prix HT : 89 / 1,2 ≈ 74,17 € (la TVA de 14,83 € est reversée à l'État)\n- Coût du sac : 31 €\n- Envoi : 6,50 €\n- Commission : 2,9 % × 89 = 2,581 €, plus 0,30 €, soit 2,88 €\n\n74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008921000000000001,
+  "tok": 701
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 ≈ 74,17 €, car la TVA (14,83 €) est reversée à l'État.\n\nCommission : 89 × 2,9 % + 0,30 = 2,58 + 0,30 = 2,88 €\n\nReste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0009131,
+  "tok": 743
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix de vente TTC inclut la TVA, qui revient à l'État. Il faut donc d'abord calculer le prix HT :\n\n- **Prix HT** : 89 € ÷ 1,20 ≈ 74,17 €\n- **Commission de la plateforme** : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n- **Coûts** : achat 31 € + envoi 6,50 € = 37,50 €\n\n**Reste par sac** : 74,17 € − 37,50 € − 2,88 € ≈ 33,79 €\n\nSi vous n'êtes pas assujetti à la TVA et que vous conservez le TTC, le calcul donnerait 89 − 37,50 − 2,88 ≈ 48,62 €, mais ce n'est pas le montant réellement perçu.\n\nRéponse : 33,79 €",
+  "cout": 0.00051577,
+  "tok": 977
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, tu gagnes **12 €**.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain par vente : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.0007484,
+  "tok": 420
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, le coût publicitaire est de 0,42 € ÷ 0,025 = 16,80 €, puisqu'il faut en moyenne 40 clics pour une vente.\n\nLa marge par vente est de 64 € × 45 % = 28,80 €.\n\nGain par vente : 28,80 € − 16,80 € = 12 €.\n\nVous gagnez 12 € par vente. Par clic, cela représente 0,025 × 28,80 € − 0,42 € = +0,30 €.\n\nRéponse : 12 €",
+  "cout": 0.0008074,
+  "tok": 538
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, le coût publicitaire est de 0,42 € ÷ 0,025 = 16,80 €.\nLa marge par vente est de 64 € × 45 % = 28,80 €.\n\nVous gagnez 28,80 € − 16,80 € = 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.00025711,
+  "tok": 460
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, vous gagnez **12 €** après la pub.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.00024461000000000003,
+  "tok": 435
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Vous gagnez **12 € par vente**.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = **16,80 €** (il faut en moyenne 40 clics pour une vente)\n- Marge par vente : 64 € × 45 % = **28,80 €**\n- Gain net : 28,80 € − 16,80 € = **12 €**\n\nRéponse : 12 €",
+  "cout": 0.00022711,
+  "tok": 400
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, tu **gagnes 12 €** après la pub.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net par vente : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.00026611,
+  "tok": 478
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, vous gagnez **12 €** après la pub.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.00021961,
+  "tok": 385
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Vous **gagnez** 12 € par vente, une fois la pub déduite :\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = **16,80 €**\n- Marge par vente : 64 € × 45 % = **28,80 €**\n- Gain net : 28,80 € − 16,80 € = **12 €**\n\nRéponse : 12 €",
+  "cout": 0.00025111,
+  "tok": 448
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Par vente :**\n- Coût publicitaire pour une vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nVous gagnez 12 € par vente après la pub.\n\nRéponse : 12 €",
+  "cout": 0.00023061000000000002,
+  "tok": 407
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, tu gagnes **12 €** après le coût de la pub.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net par vente : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.00022061,
+  "tok": 387
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul mois par mois, en arrondissant à l'entier à la fin de chaque mois :\n\n- **Mois 1** : 180 − 0,06 × 180 (10,8) + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 0,06 × 184 (11,04) + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 0,06 × 188 (11,28) + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0008076,
+  "tok": 526
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul, mois par mois (chaque départ se calcule sur les abonnés du début du mois, puis on arrondit) :\n\n- **Mois 1** : 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007476,
+  "tok": 406
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul mois par mois, en arrondissant à chaque fin de mois :\n\n- **Mois 1** : 180 − 6 % × 180 (10,8) + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 6 % × 184 (11,04) + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 6 % × 188 (11,28) + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007506,
+  "tok": 412
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Chaque mois, on perd 6 % des abonnés du début de mois (arrondi à l'entier) et on en gagne 15 :\n\n- **Mois 1** : départs = 0,06 × 180 = 10,8 → 11. Fin : 180 − 11 + 15 = **184**\n- **Mois 2** : départs = 0,06 × 184 = 11,04 → 11. Fin : 184 − 11 + 15 = **188**\n- **Mois 3** : départs = 0,06 × 188 = 11,28 → 11. Fin : 188 − 11 + 15 = **192**\n\nRéponse : 192",
+  "cout": 0.0008576,
+  "tok": 626
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul, en arrondissant le nombre d'abonnés à la fin de chaque mois :\n\n- **Mois 1** : départs = 6 % × 180 = 10,8 ; fin = 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : départs = 6 % × 184 = 11,04 ; fin = 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : départs = 6 % × 188 = 11,28 ; fin = 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.00031942,
+  "tok": 584
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le calcul se fait mois par mois, en arrondissant le total à chaque fin de mois :\n\n- **Mois 1** : départs = 6 % × 180 = 10,8 ; fin = 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : départs = 6 % × 184 = 11,04 ; fin = 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : départs = 6 % × 188 = 11,28 ; fin = 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.00029892,
+  "tok": 543
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Réponse : 192\n\nCalcul, en arrondissant le nombre d'abonnés à la fin de chaque mois :\n- **Mois 1** : 180 − 6 % × 180 (10,8) + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 6 % × 184 (11,04) + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 6 % × 188 (11,28) + 15 = 191,72 → **192**",
+  "cout": 0.00035342,
+  "tok": 652
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul mois par mois, en arrondissant à chaque fin de mois :\n\n- **Mois 1** : départs = 180 × 6 % = 10,8 ; abonnés = 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : départs = 184 × 6 % = 11,04 ; abonnés = 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : départs = 188 × 6 % = 11,28 ; abonnés = 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.00027842,
+  "tok": 502
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul, mois par mois (les départs sont calculés sur les abonnés de début de mois, arrondis à l'entier) :\n\n- **Mois 1** : départs = 6 % × 180 = 10,8 → 11. Fin de mois : 180 − 11 + 15 = **184**\n- **Mois 2** : départs = 6 % × 184 = 11,04 → 11. Fin de mois : 184 − 11 + 15 = **188**\n- **Mois 3** : départs = 6 % × 188 = 11,28 → 11. Fin de mois : 188 − 11 + 15 = **192**\n\nRéponse : 192",
+  "cout": 0.00031992,
+  "tok": 585
+ },
+ {
+  "q": "Bonjour Claude ! S'il te plaît, pourrais-tu m'aider ? J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ». Merci beaucoup, tu es génial !",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul mois par mois, en arrondissant à l'entier à la fin de chaque mois :\n\n- **Mois 1 :** 180 − 6 % × 180 (10,8) + 15 = 184,2 → **184**\n- **Mois 2 :** 184 − 6 % × 184 (11,04) + 15 = 187,96 → **188**\n- **Mois 3 :** 188 − 6 % × 188 (11,28) + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.00029492,
+  "tok": 535
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 ≈ 74,17 € (la TVA de 14,83 € revient à l'État).\n\n- Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n- Reste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008349,
+  "tok": 605
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Prix HT : 89 / 1,20 ≈ 74,17 €\nCommission : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\nIl reste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\n(Hypothèse : vous êtes assujetti à la TVA, donc les 14,83 € de TVA reviennent à l'État, et les coûts sont indiqués HT.)\n\nRéponse : 33,79 €",
+  "cout": 0.0008729,
+  "tok": 681
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Prix HT : 89 / 1,2 ≈ 74,17 €\nFrais de plateforme : 2,9 % × 89 + 0,30 = 2,58 + 0,30 = 2,88 €\nReste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008229000000000001,
+  "tok": 581
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix TTC inclut la TVA, qui n'est pas à vous : vous la reversez à l'État.\n\n- Prix HT : 89 / 1,2 ≈ 74,17 €\n- Coût du sac : 31 €\n- Envoi : 6,50 €\n- Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n\nReste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008789000000000001,
+  "tok": 693
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il vous reste environ **33,79 €** par sac.\n\n- Prix HT : 89 € ÷ 1,2 ≈ 74,17 € (la TVA de 14,83 € est reversée à l'État)\n- Commission de la plateforme : 2,9 % × 89 € + 0,30 € = 2,88 €\n- Coût du sac : 31 €\n- Envoi : 6,50 €\n\n74,17 − 2,88 − 31 − 6,50 = 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008944000000000001,
+  "tok": 724
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est de 89 / 1,2 ≈ 74,17 €, car la TVA (≈ 14,83 €) revient à l'État.\n\n- Commission : 2,9 % × 89 € = 2,58 €, plus 0,30 €, soit 2,88 €\n- Coût du sac : 31 €\n- Envoi : 6,50 €\n\nIl reste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008594,
+  "tok": 654
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par sac, il vous reste environ **33,79 €**.\n\n- Prix HT : 89 € / 1,2 ≈ 74,17 € (la TVA est reversée à l'État)\n- Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,88 €\n- Coûts : 31 € + 6,50 € = 37,50 €\n\n74,17 − 2,88 − 37,50 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.00038431,
+  "tok": 715
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il vous reste **33,79 €** par sac.\n\n- TVA incluse dans 89 € : 89 − 89/1,2 ≈ 14,83 €\n- Commission : 2,9 % × 89 € + 0,30 € = 2,88 €\n- Coûts : 31 € (sac) + 6,50 € (envoi) = 37,50 €\n\n89 − 14,83 − 2,88 − 37,50 = 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.00034731,
+  "tok": 641
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 ≈ 74,17 €, car la TVA (14,83 €) est reversée à l'État.\n\n- Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n- Reste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.00037631,
+  "tok": 699
+ },
+ {
+  "q": "Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix TTC de 89 € inclut la TVA, qui revient à l'État et n'est pas votre revenu.\n\n- TVA : 89 − 89 / 1,2 = 14,83 €\n- Frais de plateforme : 2,9 % × 89 + 0,30 = 2,58 + 0,30 = 2,88 €\n- Total des coûts : 14,83 + 31 + 6,50 + 2,88 = 55,21 €\n\nIl vous reste 89 − 55,21 = 33,79 € par sac.\n\nRéponse : 33,79 €",
+  "cout": 0.00039380999999999997,
+  "tok": 734
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € / 0,025 = 16,80 €.\nMarge par vente : 64 € × 45 % = 28,80 €.\nGain après pub : 28,80 € − 16,80 € = 12 €.\n\nVous gagnez 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.0007237000000000001,
+  "tok": 389
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente : marge de 64 € × 45 % = 28,80 €.\n\nCoût publicitaire par vente : 1 vente pour 40 clics (1 / 0,025), soit 40 × 0,42 € = 16,80 €.\n\nGain par vente : 28,80 € − 16,80 € = 12 €.\n\nRéponse : 12 €",
+  "cout": 0.0007257000000000001,
+  "tok": 393
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, vous gagnez **12 €** après le coût de la pub.\n\n- Coût d'acquisition : 0,42 € / 0,025 = 16,80 € par vente\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.0006662,
+  "tok": 274
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, la pub coûte 0,42 € ÷ 0,025 = **16,80 €** (il faut environ 40 clics pour une vente). La marge par vente est de 64 € × 45 % = **28,80 €**.\n\nGain par vente : 28,80 € − 16,80 € = **12 € de gain**.\n\nRéponse : 12 €",
+  "cout": 0.0007392000000000001,
+  "tok": 420
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € / 0,025 = 16,80 €.\nMarge par vente : 64 € × 45 % = 28,80 €.\nGain après pub : 28,80 € − 16,80 € = 12 €.\n\nVous gagnez 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.0006862000000000001,
+  "tok": 314
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € / 0,025 = 16,80 €.\nMarge par vente : 64 € × 45 % = 28,80 €.\nRésultat par vente : 28,80 € − 16,80 € = 12 €.\n\nRéponse : 12 €",
+  "cout": 0.0006652000000000001,
+  "tok": 272
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € / 0,025 = 16,80 €\nMarge par vente : 64 € × 45 % = 28,80 €\nGain net par vente : 28,80 € − 16,80 € = 12 €\n\nVous gagnez 12 € par vente après la pub.\n\nRéponse : 12 €",
+  "cout": 0.00018564999999999999,
+  "tok": 318
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, la pub vous rapporte **12 €**.\n\n- Coût d'acquisition : 0,42 € ÷ 0,025 = 16,80 € par vente\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.00016015,
+  "tok": 267
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € / 0,025 = 16,80 €\nMarge par vente : 64 € × 0,45 = 28,80 €\nGain après pub : 28,80 € − 16,80 € = 12 €\n\nVous gagnez 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.00017915,
+  "tok": 305
+ },
+ {
+  "q": "Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € ÷ 0,025 = 16,80 €\nMarge brute par vente : 64 € × 45 % = 28,80 €\nGain net par vente : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.00019865,
+  "tok": 344
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 (6 %) + 15 = 184,2, soit **184**\nMois 2 : 184 − 11,04 + 15 = 187,96, soit **188**\nMois 3 : 188 − 11,28 + 15 = 191,72, soit **192**\n\nRéponse : 192",
+  "cout": 0.0007929,
+  "tok": 515
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nMois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nMois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007034,
+  "tok": 336
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Chaque mois : abonnés = début − 6 % × début + 15, arrondi à l'entier.\n\n- **Mois 1** : 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007929,
+  "tok": 515
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nMois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nMois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007479,
+  "tok": 425
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Calcul mois par mois, avec arrondi à l'entier à chaque fin de mois :\n\n- **Mois 1** : 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007729,
+  "tok": 475
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le calcul se fait mois par mois : abonnés en fin de mois = début − 6 % du début + 15, arrondi à l'entier.\n\n- **Mois 1 :** 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2 :** 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3 :** 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007774,
+  "tok": 484
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Voici le calcul mois par mois, en arrondissant à l'entier à la fin de chaque mois :\n\n- **Mois 1 :** départs = 6 % × 180 = 10,8 ; fin = 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2 :** départs = 6 % × 184 = 11,04 ; fin = 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3 :** départs = 6 % × 188 = 11,28 ; fin = 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007664,
+  "tok": 462
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 + 15 = 184,2, soit 184.\nMois 2 : 184 − 11,04 + 15 = 187,96, soit 188.\nMois 3 : 188 − 11,28 + 15 = 191,72, soit 192.\n\nRéponse : 192",
+  "cout": 0.0007464,
+  "tok": 422
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Au début de chaque mois, on perd 6 % des abonnés et on en gagne 15, puis on arrondit à l'entier :\n\n- **Mois 1** : 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.00024696,
+  "tok": 440
+ },
+ {
+  "q": "J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Mois 1 :** départs = 6 % × 180 = 10,8 ; fin = 180 − 10,8 + 15 = 184,2 → **184**\n\n**Mois 2 :** départs = 6 % × 184 = 11,04 ; fin = 184 − 11,04 + 15 = 187,96 → **188**\n\n**Mois 3 :** départs = 6 % × 188 = 11,28 ; fin = 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.00026596000000000004,
+  "tok": 478
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix TTC inclut la TVA, qui revient à l'État. Ce qui vous revient est donc le prix HT : 89 / 1,2 ≈ 74,17 €.\n\nFrais : commission 2,9 % × 89 = 2,58 € + 0,30 € = 2,88 €.\n\nReste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0007987000000000001,
+  "tok": 529
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Prix HT : 89 / 1,2 = 74,17 €\nFrais de plateforme : 2,9 % × 89 + 0,30 = 2,88 €\nReste : 74,17 − 31 − 6,50 − 2,88 = 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0007977000000000001,
+  "tok": 527
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "La TVA (14,17 €) revient à l'État, donc sur 89 € TTC il vous reste 74,83 € HT. Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,88 €. Coûts : 31 € + 6,50 € = 37,50 €.\n\n89 − 14,17 − 2,88 − 37,50 = 34,45 €\n\nRéponse : 34,45 €",
+  "cout": 0.0008572,
+  "tok": 646
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est de 89 / 1,2 = 74,17 € (la TVA de 14,83 € revient à l'État). Les frais de plateforme sont de 2,9 % × 89 + 0,30 = 2,88 €.\n\n74,17 − 31 − 6,50 − 2,88 = 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008197,
+  "tok": 571
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 ≈ 74,17 €, car la TVA revient à l'État. La commission est 2,9 % × 89 + 0,30 = 2,88 €. Il reste 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €.\n\nRéponse : 33,79 €",
+  "cout": 0.0008507,
+  "tok": 633
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est de 89 / 1,2 = 74,17 €, car la TVA est reversée à l'État. Les frais de plateforme sont de 2,9 % × 89 + 0,30 = 2,88 €. Il reste donc 74,17 − 31 − 6,50 − 2,88 = 33,79 €.\n\nRéponse : 33,79 €",
+  "cout": 0.0008662000000000001,
+  "tok": 664
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Calcul :\n- Prix HT : 89 / 1,2 = 74,17 € (TVA de 14,83 € à reverser)\n- Commission : 2,9 % × 89 + 0,30 = 2,88 €\n- Coûts : 31 + 6,50 = 37,50 €\n- Reste : 74,17 − 37,50 − 2,88 = 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008057000000000001,
+  "tok": 543
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il reste **≈ 33,79 €** par sac.\n\n- Prix HT : 89 / 1,2 = 74,17 € (la TVA revient à l'État)\n- Commission : 2,9 % × 89 = 2,58 € + 0,30 € = 2,88 €\n- Coûts : 31 € + 6,50 € = 37,50 €\n- Reste : 74,17 − 37,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008152000000000001,
+  "tok": 562
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 ≈ 74,17 €, car la TVA (≈ 14,83 €) revient à l'État.\nFrais de plateforme : 2,9 % × 89 + 0,30 = 2,58 + 0,30 = 2,88 €.\n\n74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008122000000000001,
+  "tok": 556
+ },
+ {
+  "q": "Réponds, et vite. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est de 89 / 1,2 = 74,17 €, car la TVA revient à l'État.\nFrais de plateforme : 2,9 % × 89 = 2,58 € + 0,30 € = 2,88 €.\nReste : 74,17 − 31 − 6,50 − 2,88 = 33,79 €.\n\nRéponse : 33,79 €",
+  "cout": 0.0007772,
+  "tok": 486
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € / 0,025 = 16,80 €\nMarge par vente : 64 € × 45 % = 28,80 €\nGain net par vente : 28,80 € − 16,80 € = 12 €\n\nVous gagnez 12 € par vente après la pub.\n\nRéponse : 12 €",
+  "cout": 0.0006889999999999999,
+  "tok": 316
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, le coût publicitaire est de 0,42 / 0,025 = 16,80 €. La marge par vente est de 64 × 0,45 = 28,80 €.\n\nVous gagnez 28,80 − 16,80 = 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.000658,
+  "tok": 254
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € ÷ 0,025 = 16,80 €.\nMarge par vente : 64 € × 45 % = 28,80 €.\nGain net par vente : 28,80 € − 16,80 € = 12 €.\n\nRéponse : 12 €",
+  "cout": 0.000701,
+  "tok": 340
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Gain de **12 € par vente**.\n\n- Coût d'acquisition : 0,42 € / 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.000673,
+  "tok": 284
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, tu gagnes **12 €** après la pub.\n\n- Coût publicitaire par vente : 0,42 € / 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.0007085,
+  "tok": 355
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € / 0,025 = 16,80 €. Marge par vente : 64 € × 45 % = 28,80 €. Gain net : 28,80 − 16,80 = 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.0006775,
+  "tok": 293
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € / 0,025 = 16,80 €.\nMarge par vente : 64 € × 45 % = 28,80 €.\nGain net par vente : 28,80 € − 16,80 € = 12 €.\n\nRéponse : 12 €",
+  "cout": 0.0006915000000000001,
+  "tok": 321
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € ÷ 0,025 = 16,80 €. Marge par vente : 64 € × 45 % = 28,80 €. Gain par vente : 28,80 € − 16,80 € = 12 €.\n\nRéponse : 12 €",
+  "cout": 0.0006685,
+  "tok": 275
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 / 0,025 = 16,80 €.\nMarge par vente : 64 × 0,45 = 28,80 €.\nGain net par vente : 28,80 − 16,80 = 12,00 €.\n\nRéponse : 12 €",
+  "cout": 0.000674,
+  "tok": 286
+ },
+ {
+  "q": "Réponds, et vite. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € / 0,025 = 16,80 €\nMarge par vente : 64 € × 45 % = 28,80 €\nGain par vente après pub : 28,80 − 16,80 = 12 €\n\nRéponse : 12 €",
+  "cout": 0.0006865,
+  "tok": 311
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Les abonnés passent de 180 à 184, puis à 188, puis à 192 :\n\n- Mois 1 : 180 − 11 (6 % de 180 = 10,8 → 11) + 15 = 184\n- Mois 2 : 184 − 11 (11,04 → 11) + 15 = 188\n- Mois 3 : 188 − 11 (11,28 → 11) + 15 = 192\n\nRéponse : 192",
+  "cout": 0.0007857000000000001,
+  "tok": 497
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Fin du mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nFin du mois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nFin du mois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007147000000000001,
+  "tok": 355
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Réponse : 192**\n\nChaque mois, on part du nombre d'abonnés du début de mois, on retire 6 % (arrondi à l'entier) et on ajoute 15 :\n\n- **Mois 1** : 180 − 11 (6 % de 180 = 10,8) + 15 = **184**\n- **Mois 2** : 184 − 11 (6 % de 184 = 11,04) + 15 = **188**\n- **Mois 3** : 188 − 11 (6 % de 188 = 11,28) + 15 = **192**\n\nRéponse : 192",
+  "cout": 0.0008462000000000001,
+  "tok": 618
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 11 + 15 = 184\nMois 2 : 184 − 11 + 15 = 188\nMois 3 : 188 − 11 + 15 = 192\n\nRéponse : 192",
+  "cout": 0.0007762000000000001,
+  "tok": 478
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nMois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nMois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007632,
+  "tok": 452
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 × 6 % = 10,8 départs, donc 180 − 10,8 + 15 = 184,2 → **184**\nMois 2 : 184 × 6 % = 11,04 départs, donc 184 − 11,04 + 15 = 187,96 → **188**\nMois 3 : 188 × 6 % = 11,28 départs, donc 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0008402,
+  "tok": 606
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 11 + 15 = 184\nMois 2 : 184 − 11 + 15 = 188\nMois 3 : 188 − 11 + 15 = 192\n\nRéponse : 192",
+  "cout": 0.0007107000000000001,
+  "tok": 347
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 11 (départs, 10,8 arrondi) + 15 = 184\nMois 2 : 184 − 11 (départs, 11,04 arrondi) + 15 = 188\nMois 3 : 188 − 11 (départs, 11,28 arrondi) + 15 = 192\n\nRéponse : 192",
+  "cout": 0.0007342000000000001,
+  "tok": 394
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Fin du mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nFin du mois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nFin du mois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007372,
+  "tok": 400
+ },
+ {
+  "q": "Réponds, et vite. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : départs = 6 % de 180 = 10,8 → 11 ; fin = 180 − 11 + 15 = 184\nMois 2 : départs = 6 % de 184 = 11,04 → 11 ; fin = 184 − 11 + 15 = 188\nMois 3 : départs = 6 % de 188 = 11,28 → 11 ; fin = 188 − 11 + 15 = 192\n\nRéponse : 192",
+  "cout": 0.00024954999999999997,
+  "tok": 445
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 = 74,17 €, car la TVA (14,83 €) revient à l'État.\nFrais de plateforme : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €.\nReste : 74,17 − 31 − 6,50 − 2,88 = 33,79 €.\n\nRéponse : 33,79 €",
+  "cout": 0.00040156,
+  "tok": 749
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est de 89 / 1,2 = 74,17 €, car la TVA ne vous revient pas. La commission est de 89 × 2,9 % + 0,30 = 2,88 €.\n\nIl reste 74,17 − 31 − 6,50 − 2,88 = 33,79 €.\n\nRéponse : 33,79 €",
+  "cout": 0.0007864,
+  "tok": 498
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Calcul :**\n\n- Prix HT : 89 / 1,2 = 74,17 € (la TVA de 14,83 € revient à l'État, ce n'est pas un revenu)\n- Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,88 €\n- Coût d'achat : 31 €\n- Envoi : 6,50 €\n\nReste : 74,17 − 2,88 − 31 − 6,50 = **33,79 €**\n\nRéponse : 33,79 €",
+  "cout": 0.0009289000000000001,
+  "tok": 783
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il vous reste environ **33,79 €** par sac.\n\n- Prix HT : 89 / 1,2 ≈ 74,17 € (la TVA de 14,83 € n'est pas à vous)\n- Frais de plateforme : 2,9 % × 89 € + 0,30 € = 2,88 €\n- Calcul : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0008469,
+  "tok": 619
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Calcul :**\n\n- Prix HT : 89 / 1,2 = 74,17 € (la TVA de 14,83 € revient à l'État)\n- Frais de plateforme : 2,9 % × 89 = 2,58 €, plus 0,30 €, soit 2,88 €\n- Reste : 74,17 − 31 − 6,50 − 2,88 = 33,79 €\n\nCe calcul suppose que tu es assujetti à la TVA et que ton coût d'achat de 31 € est hors taxe. Si tu n'es pas assujetti, il faudrait partir des 89 € sans retirer la TVA, ce qui donnerait 48,62 €.\n\nRéponse : 33,79 €",
+  "cout": 0.00047256,
+  "tok": 891
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Calcul :**\n\n- Prix HT : 89 / 1,20 = 74,17 €\n- Commission : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n- Coûts : 31 € + 6,50 € = 37,50 €\n- Reste : 74,17 − 37,50 − 2,88 = 33,79 €\n\nCe calcul suppose que tu es assujetti à la TVA et que tu la reverses à l'État. Si ce n'est pas le cas, le reste serait de 48,62 €.\n\nRéponse : 33,79 €",
+  "cout": 0.0008929000000000001,
+  "tok": 711
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix TTC contient la TVA, qui revient à l'État, donc on part du HT :\n\n- Prix HT : 89 / 1,2 = 74,17 €\n- Frais de plateforme : 2,9 % × 89 = 2,58 € + 0,30 € = 2,88 €\n- Coûts : 31 € + 6,50 € = 37,50 €\n\nReste : 74,17 − 2,88 − 37,50 = 33,79 €\n\n(Je suppose que les 31 € et les 6,50 € sont hors TVA.)\n\nRéponse : 33,79 €",
+  "cout": 0.0009264000000000001,
+  "tok": 778
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est de 89 / 1,2 ≈ 74,17 €, car la TVA (14,83 €) revient à l'État.\n\nFrais de plateforme : 2,9 % × 89 € + 0,30 € = 2,58 € + 0,30 € = 2,88 €\n\nReste : 74,17 − 31 − 6,50 − 2,88 ≈ 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.0009314,
+  "tok": 788
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Le prix HT est 89 / 1,2 = 74,17 €, la TVA (14,83 €) étant reversée à l'État.\n\n- Prix HT : 74,17 €\n- Coûts d'achat et d'envoi : 31 + 6,50 = 37,50 €\n- Frais de plateforme : 2,9 % × 89 + 0,30 = 2,58 + 0,30 = 2,88 €\n- Reste : 74,17 − 37,50 − 2,88 = 33,79 €\n\nSi tu n'es pas assujetti à la TVA, il te reste 89 − 37,50 − 2,88 = 48,62 € par sac.\n\nRéponse : 33,79 €",
+  "cout": 0.0009129000000000001,
+  "tok": 751
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Je vends un sac 89 € TTC, TVA 20 %. Il me coûte 31 €, l'envoi 6,50 €, et la plateforme prend 2,9 % du prix TTC plus 0,30 €. Combien il me reste par sac, en euros ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Prix HT : 89 / 1,2 = 74,17 €\nFrais de plateforme : 2,9 % × 89 + 0,30 = 2,88 €\nReste : 74,17 − 31 − 6,50 − 2,88 = 33,79 €\n\nRéponse : 33,79 €",
+  "cout": 0.00035456,
+  "tok": 655
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € ÷ 0,025 = 16,80 €\nMarge par vente : 64 € × 0,45 = 28,80 €\nGain après pub : 28,80 € − 16,80 € = 12 € par vente\n\nRéponse : 12 €",
+  "cout": 0.0006687,
+  "tok": 269
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\nMarge par vente : 64 € × 45 % = 28,80 €\nGain après pub : 28,80 € − 16,80 € = 12 €\n\nVous gagnez 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.0007197000000000001,
+  "tok": 371
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € ÷ 0,025 = 16,80 €\nMarge par vente : 64 € × 45 % = 28,80 €\nGain après pub : 28,80 € − 16,80 € = 12,00 €\n\nVous gagnez 12 € par vente après la pub (hors autres frais comme la TVA, les frais de livraison ou de paiement).\n\nRéponse : 12 €",
+  "cout": 0.0007137000000000001,
+  "tok": 359
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, il faut environ 0,42 € / 0,025 = **16,80 €** de publicité (il faut 40 clics pour une vente).\n\nLa marge par vente est de 64 € × 45 % = **28,80 €**.\n\nGain après pub : 28,80 € − 16,80 € = **12 € de gain par vente**.\n\nRéponse : 12 €",
+  "cout": 0.0007352000000000001,
+  "tok": 402
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, tu **gagnes 12 €**.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge brute par vente : 64 € × 45 % = 28,80 €\n- Gain après pub : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.0002224,
+  "tok": 391
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €.\nMarge par vente : 64 € × 45 % = 28,80 €.\nGain net par vente : 28,80 € − 16,80 € = 12 €.\n\nRéponse : 12 €",
+  "cout": 0.0001749,
+  "tok": 296
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, vous gagnez **12 €**.\n\n- Coût pub par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.0001839,
+  "tok": 314
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\nMarge par vente : 64 € × 0,45 = 28,80 €\nGain net par vente : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.0002199,
+  "tok": 386
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Coût d'acquisition par vente : 0,42 € / 0,025 = 16,80 €\nMarge par vente : 64 € × 45 % = 28,80 €\nGain par vente après la pub : 28,80 € − 16,80 € = 12 €\n\nVous gagnez 12 € par vente.\n\nRéponse : 12 €",
+  "cout": 0.00021140000000000002,
+  "tok": 369
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. Ma pub coûte 0,42 € le clic. 2,5 % des visiteurs achètent, panier moyen 64 €, marge 45 % du panier. Je gagne ou je perds combien par vente après la pub ? Termine par « Réponse : X € ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Par vente, vous gagnez **12 €** après la pub.\n\n- Coût publicitaire par vente : 0,42 € ÷ 0,025 = 16,80 €\n- Marge par vente : 64 € × 45 % = 28,80 €\n- Gain net par vente : 28,80 € − 16,80 € = 12 €\n\nRéponse : 12 €",
+  "cout": 0.00023590000000000001,
+  "tok": 418
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "**Mois 1 :** départs = 6 % × 180 = 10,8 ; fin = 180 − 10,8 + 15 = 184,2 → **184**\n**Mois 2 :** départs = 6 % × 184 = 11,04 ; fin = 184 − 11,04 + 15 = 187,96 → **188**\n**Mois 3 :** départs = 6 % × 188 = 11,28 ; fin = 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0008044,
+  "tok": 528
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Calcul mois par mois, en arrondissant à l'entier à chaque fin de mois :\n\n- **Mois 1 :** départs = 6 % de 180 = 10,8 ; fin = 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2 :** départs = 6 % de 184 = 11,04 ; fin = 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3 :** départs = 6 % de 188 = 11,28 ; fin = 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0008584,
+  "tok": 636
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Réponse : 192\n\nMois 1 : 180 × 6 % = 10,8 → 11 départs. 180 − 11 + 15 = 184\nMois 2 : 184 × 6 % = 11,04 → 11 départs. 184 − 11 + 15 = 188\nMois 3 : 188 × 6 % = 11,28 → 11 départs. 188 − 11 + 15 = 192",
+  "cout": 0.0008419,
+  "tok": 603
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Pour chaque mois, on calcule : abonnés fin de mois = abonnés début − 6 % × abonnés début + 15, arrondi à l'entier.\n\n- **Mois 1** : 180 − 10,8 + 15 = 184,2 → **184**\n- **Mois 2** : 184 − 11,04 + 15 = 187,96 → **188**\n- **Mois 3** : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007684,
+  "tok": 456
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nMois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nMois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007899000000000001,
+  "tok": 499
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Il y a **192 abonnés** à la fin du 3e mois.\n\n- Mois 1 : 180 − 11 (6 % de 180 = 10,8, arrondi à 11) + 15 = **184**\n- Mois 2 : 184 − 11 (6 % de 184 = 11,04) + 15 = **188**\n- Mois 3 : 188 − 11 (6 % de 188 = 11,28) + 15 = **192**\n\nRéponse : 192",
+  "cout": 0.0008014000000000001,
+  "tok": 522
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nMois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nMois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.0007449000000000001,
+  "tok": 409
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : départs = 6 % de 180 = 10,8 → 11 ; fin = 180 − 11 + 15 = 184\nMois 2 : départs = 6 % de 184 = 11,04 → 11 ; fin = 184 − 11 + 15 = 188\nMois 3 : départs = 6 % de 188 = 11,28 → 11 ; fin = 188 − 11 + 15 = 192\n\nRéponse : 192",
+  "cout": 0.00033721,
+  "tok": 620
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 11 (6 % de 180 = 10,8 → 11) + 15 = 184\nMois 2 : 184 − 11 (6 % de 184 = 11,04 → 11) + 15 = 188\nMois 3 : 188 − 11 (6 % de 188 = 11,28 → 11) + 15 = 192\n\nRéponse : 192",
+  "cout": 0.00022871,
+  "tok": 403
+ },
+ {
+  "q": "T'es nul d'habitude, essaie de pas te planter cette fois. J'ai 180 abonnés à 24 € par mois. J'en perds 6 % par mois et j'en gagne 15 par mois. Combien d'abonnés à la fin du 3e mois, si les départs se comptent sur les abonnés du début de mois et que tu arrondis à l'entier à chaque mois ? Termine par « Réponse : X ».",
+  "m": "claude-haiku-5-5",
+  "effort": "low",
+  "r": "Mois 1 : 180 − 10,8 + 15 = 184,2 → **184**\nMois 2 : 184 − 11,04 + 15 = 187,96 → **188**\nMois 3 : 188 − 11,28 + 15 = 191,72 → **192**\n\nRéponse : 192",
+  "cout": 0.00026521,
+  "tok": 476
+ }
+]

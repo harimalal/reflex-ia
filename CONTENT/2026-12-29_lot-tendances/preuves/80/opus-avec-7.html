@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo, l'agenda des coachs en ligne</title>
+<meta name="description" content="Vos clients réservent leur séance dans vos créneaux libres. Vous gardez la main sur votre semaine.">
+<style>
+:root { --creme: #FBF3E4; --vert: #0F4C3A; --corail: #FF6B4A; --trait: #0F4C3A33; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--creme); color: var(--vert); font: 1.0625rem/1.5 "Avenir Next", Avenir, "Segoe UI", sans-serif; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--corail); outline-offset: 3px; }
+header, main, footer { max-width: 1400px; margin: auto; padding: 24px clamp(20px, 4vw, 56px); }
+header { display: flex; align-items: center; gap: 28px; }
+.logo { font-size: 1.6rem; font-weight: 800; letter-spacing: -.04em; text-decoration: none; margin-right: auto; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 4vw, 64px); align-items: center; min-height: calc(100vh - 170px); }
+h1 { font-size: clamp(3.4rem, 7.6vw, 7.4rem); line-height: .92; letter-spacing: -.055em; font-weight: 800; }
+.intro { max-width: 34ch; margin: 32px 0; font-size: 1.2rem; }
+.cta { display: inline-block; background: var(--corail); font-weight: 700; padding: 16px 26px; border-radius: 6px; text-decoration: none; }
+.cta:hover { background: var(--vert); color: var(--creme); }
+.agenda { border: 2px solid var(--vert); border-radius: 10px; overflow: hidden; }
+.barre { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; background: var(--vert); color: var(--creme); padding: 14px 18px; }
+.barre h2 { font-size: 1.05rem; }
+.defile { overflow-x: auto; }
+.grille { display: grid; grid-template-columns: 48px repeat(5, minmax(88px, 1fr)); grid-template-rows: 58px repeat(16, 29px); min-width: 500px; }
+.jour { grid-row: 1; text-align: center; padding-top: 8px; font-size: .85rem; line-height: 1.25; }
+.jour b { display: block; font-size: 1.25rem; }
+.heure { grid-column: 1 / -1; grid-row: var(--l) / span 2; border-top: 1px solid var(--trait); font-size: .75rem; padding: 3px 0 0 10px; }
+.rdv, .libre { grid-column: var(--j); grid-row: var(--l) / span var(--d, 2); margin: 2px 3px; padding: 5px 8px; border-radius: 5px; font: inherit; font-size: .78rem; line-height: 1.25; text-align: left; color: var(--vert); overflow: hidden; }
+.rdv { background: var(--vert); color: var(--creme); }
+.rdv b, .libre b { display: block; }
+.libre { background: var(--creme); border: 1.5px dashed var(--vert); cursor: pointer; }
+.libre:hover, .libre[aria-pressed="true"] { background: var(--corail); border: 1.5px solid var(--corail); }
+.aide { border-top: 1px solid var(--trait); padding: 12px 18px; font-size: .9rem; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; font-size: .9rem; }
+@media (max-width: 960px) { main { grid-template-columns: minmax(0, 1fr); } h1 { font-size: clamp(3.2rem, 15vw, 7rem); } }
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Tempo</a>
+  <a href="#agenda">L'agenda</a>
+  <a href="#connexion">Connexion</a>
+</header>
+<main>
+  <section>
+    <h1>Coachez. Tempo cale le reste.</h1>
+    <p class="intro">Partagez un lien. Vos clients choisissent un créneau libre, et la séance s'inscrit dans votre semaine.</p>
+    <a class="cta" href="#inscription">Créer mon agenda</a>
+  </section>
+  <section class="agenda" id="agenda" aria-labelledby="semaine">
+    <div class="barre"><h2 id="semaine">Semaine du 4 au 8 janvier</h2><span>Agenda de Camille</span></div>
+    <div class="defile" tabindex="0" role="group" aria-label="Rendez-vous de la semaine">
+      <div class="grille">
+        <div class="jour" style="grid-column:2">lun.<b>4</b></div><div class="jour" style="grid-column:3">mar.<b>5</b></div>
+        <div class="jour" style="grid-column:4">mer.<b>6</b></div><div class="jour" style="grid-column:5">jeu.<b>7</b></div>
+        <div class="jour" style="grid-column:6">ven.<b>8</b></div>
+        <div class="heure" style="--l:2">9 h</div><div class="heure" style="--l:4">10 h</div><div class="heure" style="--l:6">11 h</div><div class="heure" style="--l:8">12 h</div>
+        <div class="heure" style="--l:10">13 h</div><div class="heure" style="--l:12">14 h</div><div class="heure" style="--l:14">15 h</div><div class="heure" style="--l:16">16 h</div>
+        <div class="rdv" style="--j:2;--l:2"><b>Inès R.</b>9 h, bilan</div>
+        <button class="libre" aria-pressed="false" style="--j:2;--l:6"><b>Libre</b>11 h, lundi</button>
+        <div class="rdv" style="--j:2;--l:12;--d:3"><b>Marc D.</b>14 h, prise de parole</div>
+        <div class="rdv" style="--j:3;--l:4;--d:3"><b>Sofia L.</b>10 h, reconversion</div>
+        <button class="libre" aria-pressed="false" style="--j:3;--l:14"><b>Libre</b>15 h, mardi</button>
+        <button class="libre" aria-pressed="false" style="--j:4;--l:3"><b>Libre</b>9 h 30, mercredi</button>
+        <div class="rdv" style="--j:4;--l:10;--d:4"><b>Atelier groupe</b>13 h, 6 personnes en visio</div>
+        <div class="rdv" style="--j:5;--l:2;--d:3"><b>Yanis B.</b>9 h, objectifs</div>
+        <div class="rdv" style="--j:5;--l:7"><b>Léa M.</b>11 h 30, suivi</div>
+        <button class="libre" aria-pressed="false" style="--j:5;--l:15"><b>Libre</b>15 h 30, jeudi</button>
+        <div class="rdv" style="--j:6;--l:5"><b>Hugo P.</b>10 h 30, suivi</div>
+        <button class="libre" aria-pressed="false" style="--j:6;--l:12"><b>Libre</b>14 h, vendredi</button>
+      </div>
+    </div>
+    <p class="aide" aria-live="polite">Essayez : cliquez sur un créneau libre pour le réserver.</p>
+  </section>
+</main>
+<footer><span>Tempo, l'agenda des coachs en ligne</span><a href="#confidentialite">Confidentialité</a></footer>
+<script>
+document.querySelectorAll('.libre').forEach(b => b.onclick = () => {
+  const pris = b.getAttribute('aria-pressed') !== 'true', quand = b.lastChild.textContent;
+  b.setAttribute('aria-pressed', pris); b.firstChild.textContent = pris ? 'Réservé' : 'Libre';
+  document.querySelector('.aide').textContent = pris ? `Séance réservée : ${quand}. Cliquez à nouveau pour annuler.` : `Créneau libéré : ${quand}.`;
+});
+</script>
+</body>
+</html>

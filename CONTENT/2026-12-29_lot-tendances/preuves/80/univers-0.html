@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo · Les rendez-vous des coachs en ligne</title>
+<meta name="description" content="Tempo, l'application de rendez-vous pour coachs en ligne.">
+<style>
+:root { --encre:#14213d; --jaune:#ffc928; --rouge:#d92b1c; --clair:#fff6d6; }
+* { box-sizing:border-box; margin:0; }
+body { background:var(--jaune); color:var(--encre); font:500 1.1rem/1.5 "Avenir Next","Segoe UI",sans-serif; }
+a { color:inherit; }
+a:focus-visible { outline:4px solid var(--rouge); outline-offset:4px; }
+h1, h2, .gros { font-family:Impact,"Haettenschweiler","Arial Narrow Bold",sans-serif; font-weight:400; text-transform:uppercase; line-height:.95; }
+.affiche { min-height:100vh; min-height:100svh; display:flex; flex-direction:column; justify-content:space-between; gap:1.5rem; padding:clamp(1rem,3vw,2.5rem); overflow:hidden; position:relative; isolation:isolate; }
+.affiche::before { content:""; position:absolute; z-index:-1; width:95vmax; aspect-ratio:1; right:-32vmax; top:-22vmax; border-radius:50%; background:repeating-radial-gradient(circle,var(--rouge) 0 2.6vmax,var(--jaune) 2.6vmax 4vmax); animation:pouls 2s ease-in-out infinite alternate; }
+@keyframes pouls { to { transform:scale(1.05); } }
+nav { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+nav a { background:var(--encre); color:var(--clair); padding:.6rem 1rem; text-decoration:none; font-weight:700; }
+h1 { font-size:clamp(6rem,34vw,34rem); line-height:.8; margin-left:-.03em; transform:rotate(-4deg); transform-origin:left; }
+.bas { display:grid; grid-template-columns:1.4fr 1fr; gap:1.5rem; align-items:end; background:var(--encre); color:var(--clair); padding:clamp(1.2rem,3vw,2.2rem); }
+.bas .gros { font-size:clamp(1.9rem,4.6vw,4rem); }
+.bas p + p { margin-top:.8rem; max-width:42ch; }
+.billet { justify-self:end; background:var(--rouge); color:#fff; text-decoration:none; padding:1.1rem 1.8rem; font-size:clamp(1.4rem,2.4vw,2.1rem); border-left:5px dashed var(--encre); transition:transform .2s; }
+.billet:hover { transform:rotate(-2deg) scale(1.04); }
+.programme { background:var(--clair); padding:clamp(3rem,8vw,7rem) clamp(1rem,6vw,6rem); }
+h2 { font-size:clamp(2.6rem,8vw,6.5rem); margin-bottom:2rem; }
+.programme li { display:grid; grid-template-columns:1.2fr 1fr; gap:.5rem 2rem; align-items:center; padding:1.4rem 0; border-top:4px solid var(--encre); }
+.programme ul { list-style:none; padding:0; }
+.programme .gros { font-size:clamp(1.8rem,5vw,4rem); }
+.programme li:nth-child(2) .gros { color:var(--rouge); }
+.rappel { background:var(--rouge); color:#fff; text-align:center; padding:clamp(3.5rem,9vw,8rem) 1rem; }
+.rappel .billet { display:inline-block; background:var(--encre); border-color:var(--rouge); }
+footer { background:var(--encre); color:var(--clair); padding:1.5rem; text-align:center; }
+@media (max-width:700px) {
+  .bas, .programme li { grid-template-columns:1fr; }
+  .billet { justify-self:start; }
+}
+@media (prefers-reduced-motion:reduce) { .affiche::before { animation:none; } .billet { transition:none; } }
+</style>
+</head>
+<body>
+<header class="affiche">
+  <nav aria-label="Navigation principale">
+    <a href="#programme">Au programme</a>
+    <a href="#connexion">Connexion</a>
+  </nav>
+  <h1>Tempo</h1>
+  <div class="bas">
+    <div>
+      <p class="gros">Vos coachings,<br>à guichets ouverts</p>
+      <p>L'application de rendez-vous des coachs en ligne. Vous donnez vos horaires, vos clients choisissent leur séance.</p>
+    </div>
+    <a class="billet gros" href="#inscription">Ouvrir mon agenda</a>
+  </div>
+</header>
+<main>
+  <section class="programme" id="programme">
+    <h2>Au programme</h2>
+    <ul>
+      <li><h3 class="gros">La réservation</h3><p>Partagez un lien. Vos clients voient vos créneaux libres et réservent sans échange de messages.</p></li>
+      <li><h3 class="gros">Le rappel</h3><p>Chaque client reçoit un message avant sa séance, avec l'heure et le lien pour vous rejoindre.</p></li>
+      <li><h3 class="gros">La tournée</h3><p>Toute votre semaine sur un seul écran, y compris les séances déplacées ou annulées.</p></li>
+    </ul>
+  </section>
+  <section class="rappel" id="inscription">
+    <h2>En scène&nbsp;!</h2>
+    <a class="billet gros" href="mailto:bonjour@tempo.example">Demander mon accès</a>
+  </section>
+</main>
+<footer id="connexion">Déjà inscrit&nbsp;? <a href="mailto:bonjour@tempo.example">Écrivez-nous pour vous connecter</a></footer>
+</body>
+</html>

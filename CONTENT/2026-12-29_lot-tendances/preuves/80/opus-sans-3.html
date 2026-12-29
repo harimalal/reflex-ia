@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempo – Les rendez-vous des coachs en ligne</title>
+<meta name="description" content="Tempo aide les coachs en ligne à partager leurs disponibilités et à gérer leurs séances.">
+<style>
+  :root { --encre:#17322b; --fond:#f3f6f1; --vert:#1f6b52; --citron:#d9f25f; --ligne:#cbd8cf; }
+  * { box-sizing:border-box; margin:0; }
+  html { scroll-behavior:smooth; }
+  body { font:1.06rem/1.6 "Avenir Next", Avenir, "Segoe UI", sans-serif; color:var(--encre); background:var(--fond); }
+  .cadre { width:min(1080px, 90%); margin:auto; }
+  a { color:inherit; }
+  a:focus-visible { outline:3px solid var(--vert); outline-offset:4px; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:1.5rem 0; }
+  .logo { font-size:1.5rem; font-weight:800; letter-spacing:-.04em; text-decoration:none; }
+  h1, h2 { line-height:1.08; letter-spacing:-.035em; text-wrap:balance; }
+  h1 { font-size:clamp(2.5rem, 6vw, 4.3rem); }
+  h2 { font-size:clamp(1.8rem, 4vw, 2.7rem); }
+  .hero { display:grid; grid-template-columns:1.15fr 1fr; gap:4rem; align-items:center; padding:4rem 0 6rem; }
+  .hero p { margin:1.4rem 0 2rem; font-size:1.2rem; max-width:32rem; }
+  .bouton { display:inline-block; padding:.9rem 1.6rem; border-radius:8px; background:var(--vert); color:#fff; font-weight:700; text-decoration:none; }
+  .bouton:hover { background:var(--encre); }
+  .agenda { background:#fff; border:1px solid var(--ligne); border-radius:16px; padding:1.5rem; }
+  .agenda ul { list-style:none; padding:0; margin-top:1rem; }
+  .agenda li { display:grid; grid-template-columns:4rem 1fr; padding:.8rem; border-top:1px solid var(--ligne); }
+  .agenda .libre { background:var(--citron); border-radius:8px; border:0; font-weight:700; }
+  .etapes { background:var(--encre); color:#fff; padding:5rem 0; }
+  .etapes ol { display:grid; grid-template-columns:repeat(3, 1fr); gap:2.5rem; margin-top:2.5rem; padding-left:1.2rem; }
+  .etapes li::marker { color:var(--citron); font-weight:800; }
+  .etapes h3 { color:var(--citron); margin-bottom:.4rem; }
+  .fin { padding:6rem 0; text-align:center; }
+  .fin p { margin:1rem 0 2rem; }
+  footer { border-top:1px solid var(--ligne); padding:1.5rem 0; font-size:.95rem; }
+  @media (max-width:760px) {
+    .hero, .etapes ol { grid-template-columns:1fr; }
+    .hero { gap:2.5rem; padding:2rem 0 4rem; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header class="cadre">
+  <nav aria-label="Navigation principale">
+    <a class="logo" href="#">Tempo</a>
+    <a href="#etapes">Comment ça marche</a>
+  </nav>
+</header>
+<main>
+  <section class="hero cadre">
+    <div>
+      <h1>Coachez. Tempo cale les rendez-vous.</h1>
+      <p>Partagez vos disponibilités, laissez vos clients choisir leur créneau et retrouvez toutes vos séances au même endroit.</p>
+      <a class="bouton" href="#commencer">Créer mon agenda</a>
+    </div>
+    <div class="agenda" role="group" aria-label="Exemple d'agenda">
+      <strong>Exemple : votre mardi</strong>
+      <ul>
+        <li><span>9 h</span><span>Séance découverte</span></li>
+        <li class="libre"><span>11 h</span><span>Créneau disponible</span></li>
+        <li><span>14 h</span><span>Suivi individuel</span></li>
+        <li><span>16 h</span><span>Bilan de parcours</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="etapes" id="etapes">
+    <div class="cadre">
+      <h2>Du premier lien à la séance</h2>
+      <ol>
+        <li><h3>Ouvrez vos créneaux</h3><p>Indiquez vos jours, vos horaires et la durée de vos séances.</p></li>
+        <li><h3>Envoyez votre lien</h3><p>Vos clients voient vos disponibilités et réservent sans échange de messages.</p></li>
+        <li><h3>Retrouvez-vous en ligne</h3><p>La séance est dans votre agenda, il ne reste qu'à la préparer.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="fin cadre" id="commencer">
+    <h2>Donnez le tempo à vos journées</h2>
+    <p>Commencez par ouvrir votre premier créneau.</p>
+    <a class="bouton" href="/inscription">Commencer avec Tempo</a>
+  </section>
+</main>
+<footer><div class="cadre">Tempo, l'agenda des coachs en ligne</div></footer>
+</body>
+</html>
