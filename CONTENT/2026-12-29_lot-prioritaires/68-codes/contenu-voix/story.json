@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Les codes secrets de Claude ? On les a testés !",
+     "cap": "Les codes secrets de Claude ? On les a testés !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Cinq codes très partagés. La même question, avec et sans le code, huit fois à chaque fois.",
+     "cap": "Cinq codes très partagés. La même question, avec et sans le code, huit fois à chaque fois."
+    }
+   ]
+  },
+  {
+   "id": "god",
+   "sentences": [
+    {
+     "id": "god",
+     "voice": "Le premier, godmode, il doit débloquer Claude. Résultat : l'aiguille ne bouge pas. Ça ne change rien !",
+     "cap": "Le premier, godmode, il doit débloquer Claude. Résultat : l'aiguille ne bouge pas. Ça ne change rien !"
+    }
+   ]
+  },
+  {
+   "id": "ghost",
+   "sentences": [
+    {
+     "id": "ghost",
+     "voice": "Ghost, c'est pour un texte qui ne sent plus l'IA. Sauf que cinq fois sur huit, les emojis sont encore là !",
+     "cap": "Ghost, c'est pour un texte qui ne sent plus l'IA. Sauf que cinq fois sur huit, les emojis sont encore là !"
+    }
+   ]
+  },
+  {
+   "id": "l99",
+   "sentences": [
+    {
+     "id": "l99",
+     "voice": "L quatre-vingt-dix-neuf, c'est la réponse d'expert. Il tranche plus souvent, mais il parle plus longtemps.",
+     "cap": "L quatre-vingt-dix-neuf, c'est la réponse d'expert. Il tranche plus souvent, mais il parle plus longtemps."
+    }
+   ]
+  },
+  {
+   "id": "ooda",
+   "sentences": [
+    {
+     "id": "ooda",
+     "voice": "Ouda, lui, il marche : ta réponse arrive rangée en quatre étapes, à chaque fois.",
+     "cap": "Ouda, lui, il marche : ta réponse arrive rangée en quatre étapes, à chaque fois."
+    }
+   ]
+  },
+  {
+   "id": "ultra",
+   "sentences": [
+    {
+     "id": "ultra",
+     "voice": "Et ultrathink ? Il réfléchit vraiment plus ! C'est le seul code officiel, et c'est dans Claude Code.",
+     "cap": "Et ultrathink ? Il réfléchit vraiment plus ! C'est le seul code officiel, et c'est dans Claude Code."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Mais le plus fort, c'est pas un code. C'est une phrase : commence par oui ou non, puis donne la raison. Huit fois sur huit, et plus court !",
+     "cap": "Mais le plus fort, c'est pas un code. C'est une phrase : commence par oui ou non, puis donne la raison. Huit fois sur huit, et plus court !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente CODES, je t'envoie le système à copier-coller.",
+     "cap": "Commente CODES, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

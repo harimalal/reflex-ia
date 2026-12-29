@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Une idée que les autres n’ont pas</title>
+<meta name="description" content="Le texte à coller dans Claude pour éviter la réponse que tout le monde reçoit.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Une idée que les autres n’ont pas</h1><p>D’abord les réponses attendues. <mark>Ensuite, on les interdit.</mark></p><h2>Le système à copier-coller</h2><p>Remplis les cases entre crochets, puis colle tout dans Claude :</p><div class="q"><p>Je cherche [un nom pour ma boutique de bougies en ligne].
+
+1. Écris d'abord les dix réponses que tout le monde proposerait. Interdis-les, et interdis aussi leurs mots.
+2. Mes clientes : [des étudiantes qui révisent la nuit]. Ce qu'elles disent vraiment : [« encore un chapitre et je dors »].
+3. Propose cinq idées qui partent de leur vie, pas de mon produit.
+4. Pour chacune : ce que ça raconte en une phrase, et pourquoi un concurrent ne l'aurait pas.
+5. Dis-moi laquelle tu garderais, et ce qui te ferait changer d'avis.</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Repose la même question dans une nouvelle discussion. Si la même idée revient, elle est encore trop attendue.</li><li>Pour un nom, vérifie qu’il est libre : nom de domaine, réseaux et base des marques de l’INPI.</li><li>Lis les idées à voix haute à deux clientes avant de choisir.</li></ul><h3>Exemple du reel</h3><p>« Lueur d’Ambre » est sorti 9 fois sur 10. Avec les noms interdits : 0 fois sur 10, mais « Panne de Secteur » revenait 7 fois. Avec les clientes : « Encore une page » 7 fois sur 10, et « Encore un chapitre » 3 fois. La leçon : pars de leur vie, et demande plusieurs idées.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

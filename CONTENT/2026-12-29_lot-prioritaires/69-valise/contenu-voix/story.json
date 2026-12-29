@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Ton quota Claude fond ? C'est ta conversation !",
+     "cap": "Ton quota Claude fond ? C'est ta conversation !"
+    }
+   ]
+  },
+  {
+   "id": "valise",
+   "sentences": [
+    {
+     "id": "valise",
+     "voice": "Imagine une valise. À chaque message, Claude la rouvre, et il relit tout depuis le début.",
+     "cap": "Imagine une valise. À chaque message, Claude la rouvre, et il relit tout depuis le début."
+    }
+   ]
+  },
+  {
+   "id": "douze",
+   "sentences": [
+    {
+     "id": "douze",
+     "voice": "On a posé douze petites questions à la suite. À la fin, il avait relu soixante et un mille morceaux de mots !",
+     "cap": "On a posé douze petites questions à la suite. À la fin, il avait relu soixante et un mille morceaux de mots !"
+    }
+   ]
+  },
+  {
+   "id": "groupe",
+   "sentences": [
+    {
+     "id": "groupe",
+     "voice": "Ensuite, on a mis les douze questions dans un seul message. Tu sais combien ? Deux mille sept cents !",
+     "cap": "Ensuite, on a mis les douze questions dans un seul message. Tu sais combien ? Deux mille sept cents !"
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "sentences": [
+    {
+     "id": "un",
+     "voice": "Donc, premier réflexe : tu groupes tes questions.",
+     "cap": "Donc, premier réflexe : tu groupes tes questions."
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "sentences": [
+    {
+     "id": "deux",
+     "voice": "Deuxième réflexe : tu changes de sujet ? Nouvelle discussion. Sinon, tu traînes tes vieux messages pour rien.",
+     "cap": "Deuxième réflexe : tu changes de sujet ? Nouvelle discussion. Sinon, tu traînes tes vieux messages pour rien."
+    }
+   ]
+  },
+  {
+   "id": "doute",
+   "sentences": [
+    {
+     "id": "doute",
+     "voice": "Mais tu vas perdre tout ce qu'il sait ? Non !",
+     "cap": "Mais tu vas perdre tout ce qu'il sait ? Non !"
+    }
+   ]
+  },
+  {
+   "id": "trois",
+   "sentences": [
+    {
+     "id": "trois",
+     "voice": "Avant de partir, tu lui demandes : « Résume tout en cinq lignes. » Tu colles ça dans la nouvelle discussion, et tu voyages léger.",
+     "cap": "Avant de partir, tu lui demandes : « Résume tout en cinq lignes. » Tu colles ça dans la nouvelle discussion, et tu voyages léger."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente VALISE, je t'envoie le système à copier-coller.",
+     "cap": "Commente VALISE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tu appuies sur Entrée. Il se passe quoi, là-dessous ?",
+     "cap": "Tu appuies sur Entrée. Il se passe quoi, là-dessous ?"
+    }
+   ]
+  },
+  {
+   "id": "coupe",
+   "sentences": [
+    {
+     "id": "coupe",
+     "voice": "D'abord, ta phrase tombe, et elle est coupée en petits morceaux.",
+     "cap": "D'abord, ta phrase tombe, et elle est coupée en petits morceaux."
+    }
+   ]
+  },
+  {
+   "id": "nombres",
+   "sentences": [
+    {
+     "id": "nombres",
+     "voice": "Ensuite, chaque morceau devient des nombres. Et les mots qui vont ensemble se rapprochent.",
+     "cap": "Ensuite, chaque morceau devient des nombres. Et les mots qui vont ensemble se rapprochent."
+    }
+   ]
+  },
+  {
+   "id": "devine",
+   "sentences": [
+    {
+     "id": "devine",
+     "voice": "Et là, Claude cherche le mot suivant. Le matin, je bois un… café ! On a essayé vingt fois. Vingt fois, café.",
+     "cap": "Et là, Claude cherche le mot suivant. Le matin, je bois un… café ! On a essayé vingt fois. Vingt fois, café."
+    }
+   ]
+  },
+  {
+   "id": "boucle",
+   "sentences": [
+    {
+     "id": "boucle",
+     "voice": "Il pose ce mot, et il recommence. Un mot, puis un autre, jusqu'au point final.",
+     "cap": "Il pose ce mot, et il recommence. Un mot, puis un autre, jusqu'au point final."
+    }
+   ]
+  },
+  {
+   "id": "banal",
+   "sentences": [
+    {
+     "id": "banal",
+     "voice": "Sauf que si tu écris : mon entreprise vend des… il répond : produits. Il ne te connaît pas, alors il met le mot le plus banal !",
+     "cap": "Sauf que si tu écris : mon entreprise vend des… il répond : produits. Il ne te connaît pas, alors il met le mot le plus banal !"
+    }
+   ]
+  },
+  {
+   "id": "detail",
+   "sentences": [
+    {
+     "id": "detail",
+     "voice": "Ajoute juste une phrase : mes clients courent des marathons. Et là, il répond : chaussures. Vingt fois sur vingt !",
+     "cap": "Ajoute juste une phrase : mes clients courent des marathons. Et là, il répond : chaussures. Vingt fois sur vingt !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Donc avant d'appuyer, donne-lui un vrai détail. Et vérifie les faits, parce qu'un mot probable, c'est pas toujours un mot vrai.",
+     "cap": "Donc avant d'appuyer, donne-lui un vrai détail. Et vérifie les faits, parce qu'un mot probable, c'est pas toujours un mot vrai."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente ENTRÉE, je t'envoie le système à copier-coller.",
+     "cap": "Commente ENTRÉE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

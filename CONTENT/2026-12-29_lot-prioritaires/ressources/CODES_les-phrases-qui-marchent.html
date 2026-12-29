@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les phrases qui marchent</title>
+<meta name="description" content="Des phrases claires à coller dans Claude à la place des codes secrets.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Les phrases qui marchent</h1><p>Pas de code. <mark>Dis simplement ce que tu veux.</mark></p><h2>Le système à copier-coller</h2><p>Remplis les cases entre crochets, puis colle tout dans Claude :</p><div class="q"><p>[Ma question : est-ce que je dois lancer une offre à l'abonnement ?]
+
+Commence par oui ou non. Puis donne la raison principale, et ce qui te ferait changer d'avis.
+
+Si j'ai besoin de plus, je te demanderai une de ces trois choses :
+- « Range ta réponse en quatre étapes : ce que tu vois, ce que ça veut dire, ce que tu choisis, ce que je fais demain. »
+- « Écris comme je parle : phrases courtes, aucun emoji, aucune formule toute faite. »
+- « Prends ton temps : cherche ce qui pourrait rendre ta réponse fausse avant de me la donner. »</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Teste ta phrase trois fois, dans trois discussions neuves. Une seule bonne réponse peut être un hasard.</li><li>Ultrathink est documenté par Anthropic pour Claude Code. Les quatre autres codes ne le sont pas.</li><li>Un oui ou un non reste un avis : regarde surtout la raison.</li></ul><h3>Exemple du reel</h3><p>Huit essais par code sur Claude Sonnet. Sans rien : oui ou non 4 fois sur 8, en 171 mots. Avec la phrase : 8 fois sur 8, en 159 mots. Sur Opus, il disait déjà oui ou non sans aide : teste sur ton modèle.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

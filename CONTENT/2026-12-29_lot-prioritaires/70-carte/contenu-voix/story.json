@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "L'État a ouvert ses données. Branche Claude dessus !",
+     "cap": "L'État a ouvert ses données. Branche Claude dessus !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Imagine : tu vends en ligne des accessoires pour voitures électriques. Tu fais ta pub où ?",
+     "cap": "Imagine : tu vends en ligne des accessoires pour voitures électriques. Tu fais ta pub où ?"
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Tu connectes Claude aux données publiques, et tu demandes : où est-ce qu'il y a le plus de voitures électriques ?",
+     "cap": "Tu connectes Claude aux données publiques, et tu demandes : où est-ce qu'il y a le plus de voitures électriques ?"
+    }
+   ]
+  },
+  {
+   "id": "nombre",
+   "sentences": [
+    {
+     "id": "nombre",
+     "voice": "Quarante secondes après, la France se lève. Et en tête, les Bouches-du-Rhône : presque cinquante-huit mille voitures !",
+     "cap": "Quarante secondes après, la France se lève. Et en tête, les Bouches-du-Rhône : presque cinquante-huit mille voitures !"
+    }
+   ]
+  },
+  {
+   "id": "attends",
+   "sentences": [
+    {
+     "id": "attends",
+     "voice": "Donc tu fais ta pub à Marseille ? Attends. Demande aussi la proportion, et tout change !",
+     "cap": "Donc tu fais ta pub à Marseille ? Attends. Demande aussi la proportion, et tout change !"
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "sentences": [
+    {
+     "id": "part",
+     "voice": "Premier, les Hauts-de-Seine : presque huit voitures sur cent. Et troisième, surprise : la Haute-Corse !",
+     "cap": "Premier, les Hauts-de-Seine : presque huit voitures sur cent. Et troisième, surprise : la Haute-Corse !"
+    }
+   ]
+  },
+  {
+   "id": "sept",
+   "sentences": [
+    {
+     "id": "sept",
+     "voice": "Sept départements sont dans les deux classements. C'est par là que tu commences.",
+     "cap": "Sept départements sont dans les deux classements. C'est par là que tu commences."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Et demande toujours la date du fichier. Ici, les chiffres datent du premier janvier.",
+     "cap": "Et demande toujours la date du fichier. Ici, les chiffres datent du premier janvier."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente CARTE, je t'envoie le système à copier-coller.",
+     "cap": "Commente CARTE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

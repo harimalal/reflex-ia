@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Demande un nombre au hasard à Claude : c’est sept !",
+     "cap": "Demande un nombre au hasard à Claude : c’est sept !"
+    }
+   ]
+  },
+  {
+   "id": "mur",
+   "sentences": [
+    {
+     "id": "mur",
+     "voice": "On a essayé trente fois, sur ses trois modèles. Trente fois, il a répondu sept !",
+     "cap": "On a essayé trente fois, sur ses trois modèles. Trente fois, il a répondu sept !"
+    }
+   ]
+  },
+  {
+   "id": "boutique",
+   "sentences": [
+    {
+     "id": "boutique",
+     "voice": "C'est drôle… sauf quand tu lui demandes un nom pour ta boutique de bougies.",
+     "cap": "C'est drôle… sauf quand tu lui demandes un nom pour ta boutique de bougies."
+    }
+   ]
+  },
+  {
+   "id": "ambre",
+   "sentences": [
+    {
+     "id": "ambre",
+     "voice": "Neuf fois sur dix, il propose le même : Lueur d'Ambre. À toi, et peut-être aussi à ta concurrente !",
+     "cap": "Neuf fois sur dix, il propose le même : Lueur d'Ambre. À toi, et peut-être aussi à ta concurrente !"
+    }
+   ]
+  },
+  {
+   "id": "cause",
+   "sentences": [
+    {
+     "id": "cause",
+     "voice": "Pourquoi ? Parce qu'il te donne la réponse la plus attendue, pas la plus originale.",
+     "cap": "Pourquoi ? Parce qu'il te donne la réponse la plus attendue, pas la plus originale."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Alors ajoute ça : écris les dix noms que tout le monde proposerait, et interdis-les.",
+     "cap": "Alors ajoute ça : écris les dix noms que tout le monde proposerait, et interdis-les."
+    }
+   ]
+  },
+  {
+   "id": "zero",
+   "sentences": [
+    {
+     "id": "zero",
+     "voice": "On a recommencé dix fois : plus une seule Lueur d'Ambre !",
+     "cap": "On a recommencé dix fois : plus une seule Lueur d'Ambre !"
+    }
+   ]
+  },
+  {
+   "id": "clientes",
+   "sentences": [
+    {
+     "id": "clientes",
+     "voice": "Et si tu lui dis qui sont tes clientes, des étudiantes qui révisent la nuit, il trouve : Encore une page. Là, ça raconte quelque chose !",
+     "cap": "Et si tu lui dis qui sont tes clientes, des étudiantes qui révisent la nuit, il trouve : Encore une page. Là, ça raconte quelque chose !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente SEPT, je t'envoie le système à copier-coller.",
+     "cap": "Commente SEPT, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}
