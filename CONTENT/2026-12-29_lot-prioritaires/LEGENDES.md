@@ -7,7 +7,7 @@ La phrase à ajouter : « Interdis les noms que tout le monde proposerait. Donne
 
 Commente SEPT, je t'envoie le système à copier-coller.
 
-Vrais essais sur Claude Opus, boutique inventée. Repose la question et certains noms reviennent : choisis, puis vérifie que le nom est libre.
+Vrais essais, boutique inventée ; les noms viennent de Claude Opus. Repose la question et certains noms reviennent : choisis, puis vérifie que le nom est libre.
 
 Autres premières lignes :
 1. Claude donne le même nom à tout le monde.
