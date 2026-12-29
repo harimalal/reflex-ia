@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "Un secret confié à ChatGPT ? Vérifie trois endroits !",
+  "entendu": "Un secret confié à ChatGPT ? Vérifie trois endroits.",
+  "similarite": 1.0,
+  "parole_s": 2.58,
+  "ok_texte": true
+ },
+ {
+  "id": "situation",
+  "scene": "situation",
+  "attendu": "Tu lui as parlé d'un client, d'un contrat, de tes chiffres. Tu supprimes la discussion, et tu te dis : c'est réglé.",
+  "entendu": "Tu lias par les un client, un contrat, des chiffres, tu supprimes la discussion et tu te dis, c'est réglé.",
+  "similarite": 0.94,
+  "parole_s": 4.69,
+  "ok_texte": true
+ },
+ {
+  "id": "attends",
+  "scene": "attends",
+  "attendu": "Sauf que non. Il reste trois casiers : deux à vider, un à attendre.",
+  "entendu": "Sauf que non. Il reste trois casiers. Deux à vider, un à attendre.",
+  "similarite": 1.0,
+  "parole_s": 4.36,
+  "ok_texte": true
+ },
+ {
+  "id": "memoire",
+  "scene": "memoire",
+  "attendu": "Le premier, c'est la mémoire. Ce qu'il a retenu peut rester ! Va dans Réglages, Personnalisation, et efface-le.",
+  "entendu": "Le premier, c'est la mémoire. Ce qu'il a retenu peut rester. Va dans réglages, personnalisation et efface-le.",
+  "similarite": 1.0,
+  "parole_s": 5.3,
+  "ok_texte": true
+ },
+ {
+  "id": "fichiers",
+  "scene": "fichiers",
+  "attendu": "Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part. Supprime-le aussi !",
+  "entendu": "Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part. Supprime-le aussi.",
+  "similarite": 1.0,
+  "parole_s": 4.65,
+  "ok_texte": true
+ },
+ {
+  "id": "liens",
+  "scene": "liens",
+  "attendu": "Et le troisième, personne n'y pense : même supprimée, la discussion peut rester trente jours chez OpenAI. Et là, tu ne peux qu'attendre !",
+  "entendu": "Et le troisième, personne n'y pense. Même supprimée, la discussion peut rester trente jours chez OpenAI. Et là, tu ne peux qu'attendre.",
+  "similarite": 1.0,
+  "parole_s": 6.3,
+  "ok_texte": true
+ },
+ {
+  "id": "temporaire",
+  "scene": "temporaire",
+  "attendu": "Donc la prochaine fois, enlève le nom avant d'écrire. Pas « Studio Volt », juste « mon client ».",
+  "entendu": "Donc la prochaine fois, enlève le nom avant d'écrire. Pas Studio Volt, juste mon client.",
+  "similarite": 1.0,
+  "parole_s": 5.14,
+  "ok_texte": true
+ },
+ {
+  "id": "piege",
+  "scene": "piege",
+  "attendu": "Ce que tu ne lui donnes pas, il n'en reste rien !",
+  "entendu": "Ce que tu ne lui donnes pas, il n'en reste rien.",
+  "similarite": 1.0,
+  "parole_s": 1.82,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente CASIER, je t'envoie le système à copier-coller.",
+  "entendu": "Commente casier, je t'envoie le système à copier-coller.",
+  "similarite": 1.0,
+  "parole_s": 2.23,
+  "ok_texte": true
+ }
+]

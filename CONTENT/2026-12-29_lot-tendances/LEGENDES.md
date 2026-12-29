@@ -141,7 +141,7 @@ L’autre façon : un seul assistant, et une fiche par tâche. 32 demandes en vr
 
 Commente FICHE, je t’envoie le système à copier-coller.
 
-Des fiches bien différentes ; des fiches qui se ressemblent seraient plus difficiles. Relis avant d’envoyer. L’idée vient d’une conférence d’Anthropic (AI Engineer Code, 2025).
+Des fiches bien différentes ; des fiches qui se ressemblent seraient plus difficiles. Relis avant d’envoyer. L’idée vient d’une présentation de deux membres d’Anthropic (AI Engineer Code, 2025).
 
 Autres premières lignes :
 1. Ton prix change ? Une correction, pas huit.

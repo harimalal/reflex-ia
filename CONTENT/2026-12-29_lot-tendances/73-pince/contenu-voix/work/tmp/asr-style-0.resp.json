@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude envoie tes clients chez ton concurrent",
+            "thoughtSignature": "Eq0GCqoGAVjVB3tTWmVqWCA+Ta9sQOiKgq7KWsokaaKsTGQEUuoUFeR6lo76YGBXcNJowWZ0IResx1FdL4e7rSoaD2FHASjDq+MOgmUVQ3N1rAeY6TtpG8dI0Vr5n8jDBe215Heu4f6lcINUeTDpKH5pky10IW/kq7RKkipdTped/OdEjUVpMqU7zXg3lbbcb/Q43JyOSItAwjpcAx1x/p+G2qC8Cz7AccAcUINLGl6tkJqLnC5sPxmPC2nOdpAtkb+SG/5XLPRXHI4RKlfrXxbCJTQIl/vD8bkcVbZsmnS8s/2rxhiZ8Ya6jCV3jd9p8k1qb73m3+VfXtrPBj+3G286Ad5jaesPDibYtziIKZ2Hov8VKPlhtdU4piAA+MZEueQYLufgAJWA3EqFJWDeJa+oadjYxVri8q3OHkZD8lEPO94cG0yxrieJ6MahPr6vWYuftzLipEtALKhK1oUkhfggnXaaUDcj1mXdDvSI9nZ1z+ywlJF1updLVjrsIlEapOtGsL05v4xDKnzYaGVOVLAdfvBXzH0r6AIa76oTakyAE58wZT/a1LNst014766VRBrStHaQ+ckP++thjZ5iviDMiDk1DJScvj5+OG71G4n2pHFcYGCRCBTu/kXp+idh4UN+07e8HoIHTUDjECHBETQGLk2gtbI6xQKLo+BZQzrLWuM+jFhht2fCjAhSjGkA3H+8PFBmeUrFKf8NJ54/m4sKejC6KIBlJb42Zd0ejbPJkVMPbBpbo1RvA2D1jYec+Ttxo6HipUyWkzYDHWyjm0u2OgFEF/mZryNLFs+u/0M9i09pQNUG2KXkNI76MBke/1dhXRAEUCdi+2a5RLTDDZkBXEHLBH9XBZGL0K/qmhVhkGxYAa6BVcebh4kDXM9SPLiMF/KLQn9hAXJgNf/1eJamB/bV1Yz4Q6ODxL0vZURse/sDzMA6NWrIIIqTIT+gUH64Kl7cBEfSPs3cR99wvQvi4olCu5uNzCsMAKWyN+zIiNesiv6TA79NJDcrU5usOO4SQQbHxp4K/w+/Xwtyo3CV7oIcChEU9yr7zxIDWTtqzEDqsCskhwwz295dgtM3"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 8,
+    "totalTokenCount": 245,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 140,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "wJ0za8fdC9GvytMP5-OXsQk"
+}

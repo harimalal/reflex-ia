@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude envoie tes clients chez ton concurrent",
+            "thoughtSignature": "EpcICpQIAVjVB3uvnoqSQ1irXKlm1WskkBGxGewJKRcrUBCGAUTSFyxx8QC76acjPFs6G9zNKFZv7FzZRXggJagPKFJXL/MKxxF0L9TMqd37PL3tNUJ4oArYbUCaREU8ohoYXYWXvAfSTzTMV4XCdVYHXtmsqp1Igzo5cD6p+i1YqBg3YQ4Prrdrw8E5l8R6Oh5DfMY/xe1jBMmlQnnZCRvNeceGPgSO2kh0UjIHyCjh3ntMO6M+hlkBY7N9s0BIKIfKtVrvzEawXS9qOe0xdsYUxcUgGrL8Kcg1oIQMaRS5JLAvSoU9XW6OQ+Mm3Ail7f+Z6FVxv963ISJZKXhlqRC3OW7xf3liWeu38GrkjwjdCjBW0WnDRRmYTpXV5h6RP5brcp+gxmeHnbL20ARsmNpVZBcXQotuotUbekI/ZO6ugTVyaj/2Fp5Bg0pa2dgnet8rUmMQ5XihTuCxE2vDYt9nDW+LFI1yVQ7RvyWqc6wHMudmZ04+I9OBrsAm7yC1H9NWktBgoRVKelq5k2UH38TPfm/AUcCNxCK2i7bXJfo6b2I2VRYykijPLBcKaoXRzGOswXyjiCJvUcHc2aNmUmcMJRWnkWNz3GmkxQ2AjB+RGpNb+J38Sxdil4BEWvUeJzWqYWqBrkYXgC+h7tDeIMjVrflblHhroy+uPAvcbssOXS7yMdFM61tYH4cihtdXyxWpWhkLS2ICQeayKDbI4iAaNj1NmjlHgP7MKetcj5hX0TIGJ//cX1tKm3o27vG8y8e7MeEjM+uIavCvDQ2IEEvPn/eWXvLshO1vP7C5tJQXWJV65mj65+Wa6JfkZkAH6aZPsaw0cdxPDqndIi6dEWy+A61sbWBhHhqN/KBxGo5QXKlzzZagOBVQk3ROv0r7msdpt9sgD0sSEWbJfDoJpdcJtN5h2+eQx0C4qJWu7QhIfJvfCiLcVm2TpHfZG2Lsa61UGkzUmE+fcTTcYIgb8BYbm2e7q3dCDNR6tDyjyPzFWJhI/BPws4L7ZGViN63BVz60uG7Wlvg1yt7RxdbV539IXdnn5upoKQurFEnIF24iN1ciGLuvXm41dWSVyrKZpZRmK77qvcEHVN91Bn/zpng1yTKeBYC/ookU2haBGUJ5mIS7NFlFjdpWkWvFB/mWtt7hVvQ/MAsCcx1R5rNI8DXd1crsE2ptlcd4xzL2bQvR1VMvRfZ0XJtf4JJ4wKkMlrBtBE4TrWvFN3BQ/LvA53z+AiTHJpACarvlfiKcWeRmmdve62X9Mb9mV7wjWHYLwzAGel/Jvi8+fDYkif5cAyFuA/AGaROJJZJNHKudI8AB3r0KMkP35m+0pKRuJ+R5/8P7TJjs05Rop4GWJBjsBBwx0p1JgG3WvajxtVJVv0mfBb43DIiIf6SI"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 119,
+    "candidatesTokenCount": 8,
+    "totalTokenCount": 355,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 44
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      }
+    ],
+    "thoughtsTokenCount": 228,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "qJ8za5LtGOT5ytMPsqXYqQk"
+}

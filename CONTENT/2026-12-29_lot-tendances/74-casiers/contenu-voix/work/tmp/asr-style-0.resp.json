@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Un secret confié à ChatGPT ? Vérifie trois endroits.",
+            "thoughtSignature": "EqkGCqYGAVjVB3sktgufLCTxs83YFeO0C4aXmlRcenB3ZUwewtecuo6yybH33kNsm2C8VaiapZBSZ36IDjbuhSd9c8v3hrRur8o6oQkYv6c5yBn8Elmaw0dIzkYdnByFCTVIGqCsLiVUUev0g67WXZ3g3G9TIDxUsi977Eno3MJWPZfPHgrkIQGg4dhOwnYVWYaEACunFw5ebwRmkud2ABkHnzhQRC9nHR2YziLVD59fBbD5knlj4HyCcQ22GNfdq61DeoE6W8Z1rvTbaKg9XwGL0VV0f4MaSb1j4aG49tLJMMkcsgykMIMIbCakWs5/2kq9Vp9O8N40TtKcLh0DGFa/QrpL5p5s0fXSw+Za0zZZHfFPZ/f0fGkq72wJvysdHdXjifR5CVRQzDCovRtCAsXcUJq31mNu9BYvegQBGdrqTUWMtISSD1/PiXw0loKI74x04zpN2MtCZ9akUtO6tPZjArUGjnqHLdE3ZAL0jnHKx1462k0+MHm282em/uzdANQv4vXRE7ppWa5TSVOcmpCA2bik3fyvp+uJ4Kq82jCEEv8BAeMlXfRS4FzkzR3JIgbNnjM/ni9IiFsPFm6qLBzY7HODCKvWGbqIBS6cPk8TL6fAo/z7zUfEben2hsJdDKvTiAPpcWqpqCo/Wy/qRWYp/5mmiZEVHg00QrngV6aPsKpEsv/XpYG5G+kcbnrejYH0P7aN1bi7uIYNnmQV3TK2uDr8JIXAqx+xvf+Fbp0kmO1I8dvsBYRAe42ckQq+14pMrhusz2maQrwFWuESAokUUnVk4kQWtkvHvvy1R5m4DpoODYaiYbaU8DHH9k8cm4MYDsXX29O2rhgA3O5+yr8iOkkM/hPpYFpaW4QrBckvFFOaP/aaJC8uCrdcYNStX8n4JoiWHaWjVsw7Ae9TjGIeuRlw7k+TKA6y016KGVAe6b7VfuwZbiseJOoWaxh6sZPhktAHKvkCKvxnQl0sf8LiJOX8ntF95IBQXx2ivrbrV2vAfuXLSl1tHzb1xALd6jFwkp5dFwyquwtNIHUIsDTFkPfqiWjw7Y8kFYzsHi5xUw9ifs29hxshYIk="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 277,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 169,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "ep4za9jILo_iytMP9O_amQI"
+}

@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Arrête de demander à Claude d'humaniser tes mails !",
+     "cap": "Arrête de demander à Claude d'humaniser tes mails !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Claude écrit un mail pour ta formation. Ça sent l'IA, alors tu lui dis : humanise !",
+     "cap": "Claude écrit un mail pour ta formation. Ça sent l'IA, alors tu lui dis : humanise !"
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "sentences": [
+    {
+     "id": "test",
+     "voice": "On a essayé douze fois. Douze fois, il commence par « Bonjour », et il vouvoie tes clients.",
+     "cap": "On a essayé douze fois. Douze fois, il commence par « Bonjour », et il vouvoie tes clients."
+    }
+   ]
+  },
+  {
+   "id": "cause",
+   "sentences": [
+    {
+     "id": "cause",
+     "voice": "Il écrit comme un humain, d'accord. Mais pas comme toi ! Normal, il ne t'a jamais lu.",
+     "cap": "Il écrit comme un humain, d'accord. Mais pas comme toi ! Normal, il ne t'a jamais lu."
+    }
+   ]
+  },
+  {
+   "id": "geste",
+   "sentences": [
+    {
+     "id": "geste",
+     "voice": "Donc colle-lui un vrai mail à toi, et dis-lui : copie ma façon d'écrire.",
+     "cap": "Donc colle-lui un vrai mail à toi, et dis-lui : copie ma façon d'écrire."
+    }
+   ]
+  },
+  {
+   "id": "mots",
+   "sentences": [
+    {
+     "id": "mots",
+     "voice": "Ensuite, donne-lui tes mots interdits : ravi, n'hésite pas, accompagner. Allez, dehors !",
+     "cap": "Ensuite, donne-lui tes mots interdits : ravi, n'hésite pas, accompagner. Allez, dehors !"
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "Et là, douze fois sur douze : « Salut, petit mot rapide ». Il a même repris ta signature !",
+     "cap": "Et là, douze fois sur douze : « Salut, petit mot rapide ». Il a même repris ta signature !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Relis quand même les dates et les prix. Et n'écris plus jamais « humanise » !",
+     "cap": "Relis quand même les dates et les prix. Et n'écris plus jamais « humanise » !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente STYLE, je t'envoie le système à copier-coller.",
+     "cap": "Commente STYLE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

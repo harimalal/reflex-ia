@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude refait toujours le même site. Regarde.",
+            "thoughtSignature": "EqwECqkEAVjVB3vkqdU1KteOQF94LhbZOKI1LnEfVdzJowmjkONEYnTzcr+WO8XYOYG76ElJ6Mi1Yg7mG5lUPtcF85i1IPCq5WCf9xQ9HDRIfOwqMV9caALKbtmdwu7VUL66Bfoag0nC7qZLfMV/53EJbnLgFyKL0Cax1l9pyxEJoBZ+ccuBXKCfNJXsZanZLp/IpKzFggoqDCoMGrLzdkP34CUlG0qShFO/L7n2wfJhepBctArpce7GvR77Xr4navV8qJCadjl4Xulr5N/XMBb3rz8G4Rp4k5hZnTLuEkDraugUQsFcu96ezVyTbxDWfcU/Ldu6Sn40nbWaFYK6ESIwowzcZDSksVqWcDUXk0Vv2nFuSA4qWJ/f614gCUHbRHVIiNvhnhN0i+unXH35o+Lf8iCqs5s9MhHlxTRwDe9cGboKTeUrYGgf1bpRGtgr7EVj/p8RX2X/j9s/6NokdgKWgq06LGD+RdSfau743to1h9F8XaJEuvC81QWYdazx0AudyNVf4qmrkoHUWiPnrs2pmo2qaZyM4dBr6pIWDXkJu3+HxFHAgbmcr0uqlrLdPNMIAEilxdv6PYsIb3LpQQUQ1HXnbgEvKEPXBKNz7JcYqtBh2+RUC8IFhsZuIp+9Cjjt+geir8IvncZ7OTCFwpZjobMKL6ugjXuGvez1Zgg9QkaCSzE67nXm3EGe56cGL3YHnWn1zjkbzMHb20fimoRvx1UxmX7zFWVIbvVs6Q=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 197,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 89,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "vp0za6u5L6ejo_UPjPTo2Ac"
+}

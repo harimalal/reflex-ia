@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Deux IA toutes seules, ça parle de quoi ?",
+     "cap": "Deux IA toutes seules, ça parle de quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Tu fais travailler une IA avec une autre ? Regarde bien ! Ici, elles cherchent un nom de newsletter.",
+     "cap": "Tu fais travailler une IA avec une autre ? Regarde bien ! Ici, elles cherchent un nom de newsletter."
+    }
+   ]
+  },
+  {
+   "id": "accord",
+   "sentences": [
+    {
+     "id": "accord",
+     "voice": "Elles se mettent d'accord en quelques messages. Super, non ?",
+     "cap": "Elles se mettent d'accord en quelques messages. Super, non ?"
+    }
+   ]
+  },
+  {
+   "id": "merci",
+   "sentences": [
+    {
+     "id": "merci",
+     "voice": "Sauf que personne ne leur a dit d'arrêter. Alors elles se remercient. Merci à toi ! Non, merci à toi !",
+     "cap": "Sauf que personne ne leur a dit d'arrêter. Alors elles se remercient. Merci à toi ! Non, merci à toi !"
+    }
+   ]
+  },
+  {
+   "id": "coupe",
+   "sentences": [
+    {
+     "id": "coupe",
+     "voice": "Vingt-quatre messages, et c'est nous qui avons coupé. Cinq essais, cinq fois pareil !",
+     "cap": "Vingt-quatre messages, et c'est nous qui avons coupé. Cinq essais, cinq fois pareil !"
+    }
+   ]
+  },
+  {
+   "id": "paie",
+   "sentences": [
+    {
+     "id": "paie",
+     "voice": "Le nom est trouvé, le travail est fini. Mais chaque message coûte, et ces politesses, c'est toi qui les paies !",
+     "cap": "Le nom est trouvé, le travail est fini. Mais chaque message coûte, et ces politesses, c'est toi qui les paies !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Le remède tient en une phrase : dès que vous êtes d'accord, écrivez FIN.",
+     "cap": "Le remède tient en une phrase : dès que vous êtes d'accord, écrivez FIN."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "On relance cinq fois. Trois messages, le nom est trouvé, et tout s'arrête !",
+     "cap": "On relance cinq fois. Trois messages, le nom est trouvé, et tout s'arrête !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Un piège : elles prennent la première idée venue. Donc demande dix noms avant de choisir.",
+     "cap": "Un piège : elles prennent la première idée venue. Donc demande dix noms avant de choisir."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente ARRÊT, je t'envoie le système à copier-coller.",
+     "cap": "Commente ARRÊT, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

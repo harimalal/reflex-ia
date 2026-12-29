@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Claude répond à côté ? Colle ces trois phrases !",
+     "cap": "Claude répond à côté ? Colle ces trois phrases !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Demande-lui une idée pour vendre plus en janvier. Il te sort plus de deux cents mots, valables pour n'importe qui.",
+     "cap": "Demande-lui une idée pour vendre plus en janvier. Il te sort plus de deux cents mots, valables pour n'importe qui."
+    }
+   ]
+  },
+  {
+   "id": "ou",
+   "sentences": [
+    {
+     "id": "ou",
+     "voice": "Va dans les réglages, et cherche la case Instructions. Mais elle est vide ! C'est ça, le problème.",
+     "cap": "Va dans les réglages, et cherche la case Instructions. Mais elle est vide ! C'est ça, le problème."
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "sentences": [
+    {
+     "id": "un",
+     "voice": "Première phrase : qui tu es. Je vends des cours de yoga en ligne, à des mamans débordées.",
+     "cap": "Première phrase : qui tu es. Je vends des cours de yoga en ligne, à des mamans débordées."
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "sentences": [
+    {
+     "id": "deux",
+     "voice": "Deuxième phrase : comment il répond. Moins de quatre-vingts mots, et une seule idée.",
+     "cap": "Deuxième phrase : comment il répond. Moins de quatre-vingts mots, et une seule idée."
+    }
+   ]
+  },
+  {
+   "id": "trois",
+   "sentences": [
+    {
+     "id": "trois",
+     "voice": "Et la troisième, c'est la plus forte : s'il te manque une info, demande-moi au lieu de deviner.",
+     "cap": "Et la troisième, c'est la plus forte : s'il te manque une info, demande-moi au lieu de deviner."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "Même question. Et là : un défi, cinq jours, dix minutes de yoga par jour. Trois fois plus court ! Et il te demande : as-tu déjà une liste e-mail ?",
+     "cap": "Même question. Et là : un défi, cinq jours, dix minutes de yoga par jour. Trois fois plus court ! Et il te demande : as-tu déjà une liste e-mail ?"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Et si ton activité change, change la phrase. Sinon, il conseille ton ancienne boîte !",
+     "cap": "Et si ton activité change, change la phrase. Sinon, il conseille ton ancienne boîte !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente RÉGLAGE, je t'envoie le système à copier-coller.",
+     "cap": "Commente RÉGLAGE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

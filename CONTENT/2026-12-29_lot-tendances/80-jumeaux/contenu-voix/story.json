@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Claude refait toujours le même site. Regarde !",
+     "cap": "Claude refait toujours le même site. Regarde !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "On a demandé dix fois la même page à Claude : une appli de rendez-vous pour coachs.",
+     "cap": "On a demandé dix fois la même page à Claude : une appli de rendez-vous pour coachs."
+    }
+   ]
+  },
+  {
+   "id": "jumeaux",
+   "sentences": [
+    {
+     "id": "jumeaux",
+     "voice": "Dix fois, le texte à gauche et l'agenda à droite. Et six fois, presque le même titre !",
+     "cap": "Dix fois, le texte à gauche et l'agenda à droite. Et six fois, presque le même titre !"
+    }
+   ]
+  },
+  {
+   "id": "violet",
+   "sentences": [
+    {
+     "id": "violet",
+     "voice": "Et le fameux violet des sites IA ? Zéro ! Maintenant, il fait surtout du vert.",
+     "cap": "Et le fameux violet des sites IA ? Zéro ! Maintenant, il fait surtout du vert."
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "sentences": [
+    {
+     "id": "relance",
+     "voice": "Pour en sortir, ajoute trois mots à ta demande : « comme si c'était ».",
+     "cap": "Pour en sortir, ajoute trois mots à ta demande : « comme si c'était »."
+    }
+   ]
+  },
+  {
+   "id": "univers",
+   "sentences": [
+    {
+     "id": "univers",
+     "voice": "Comme si c'était une affiche de concert. Un ticket de cinéma. La couverture d'un magazine !",
+     "cap": "Comme si c'était une affiche de concert. Un ticket de cinéma. La couverture d'un magazine !"
+    }
+   ]
+  },
+  {
+   "id": "morale",
+   "sentences": [
+    {
+     "id": "morale",
+     "voice": "C'est la même appli. Mais là, on se souvient de toi !",
+     "cap": "C'est la même appli. Mais là, on se souvient de toi !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Garde juste ton bouton bien visible. Beau, c'est bien. Mais il faut qu'on clique !",
+     "cap": "Garde juste ton bouton bien visible. Beau, c'est bien. Mais il faut qu'on clique !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente AFFICHE, je t'envoie le système à copier-coller.",
+     "cap": "Commente AFFICHE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

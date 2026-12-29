@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude écrit un mail pour ta formation. Ça sent l'IA, alors tu lui dis",
+            "thoughtSignature": "EvUJCvIJAVjVB3tdVFnIauZFg7oyB5LjKqQUoh0+nqCHeS7w8xpa479+avVvQUPtEt8p4wal4/Cx2e0myEA0Iu8/2bzoXIaQy+Az6NHxVh4DizIz4PR7ROXt73jjhDD4E+/auyBZJZ2RiG/AGudv2GmndEF3vwvaVm4igBa8IB7CwDb8UA/GzzYLvnNo+SxtL4jM94BCIWrpxf9mPeHBzDYmwE5SwTCBnmDav6oAHHTL/m7gqIJTJ+/ZS3ZWjPHg4AIDgo4BWuaBRS0rThXGkS8tWFa/1AipAh1YK7B3mPhDU1orxRuYil3XpQlWnGFYOfXumh3dqgBcw0q6CB8vho+lroJBfsKtuZCunGew8dHG/yDflOC//e0sRf3oOskjfbpjmvYJbciwZ5ksAfM+CknyvbR/68lTS4jAMjo5uPctQWL3cQ8vO2nNg+xPRnrkj0hkszp/bHQ+eKJS8/f7jTApLOlWZuF4bwVsRd2w64xj54OlWKn3Y3dNmf5tS92QPwsBWtcJat6gbN1XTQp5v0tC9ozW6IjLvs8Ff06ov55qKXtqcM/Cwb0EC6MrVp0kiWVBROV1cyVC+DAV0nusz5rg+g6f5K6SrZiihr4JkgYG3qlGOmvMePE7G+M/PL4cfJZd6hIEWB1SAie6nLESuKkaH2ZqWm5NgWIkd+VLetON4Vh46+XUvNlznALxRNaRR54TPqnC/c4prNmZN1BmlOb4JigpS00DUlGyOCk7hkIvOYLjEMT5+DBwUV2ulkGMTvT7P8CPXZwe6ryjAu3hAcpObRlzzkPXeNPjafNZAjZ+oamR1BVlqFVEfxaKWUUw+sQIJsj4epHUeTyoWRsxGKzAIC36B9YA/I+JacbVToU3+qwdzY1UDSbRelRap1v6/5Cfhechul0gBWbNQxLNiAVOiBbftcgJ5uCtLv0z/1MRvg8MvYYONTn1wDex4qix+I7tIAWOEysl9fX5x/RJUjlg/4/tmySXMeVgyDNXN8YW1RHyFJXXQ5bRiW0jUPJkpuEJ9UrSnci95khf16FuXrTdEoQZwFglhlD3hgEyB1m+xJn6SfDi7urc5m9LF0tPyuJbwDxdQ5rAjMjj11vk5NT06jpacBNM5U+6lbaPze1dL+0PMzepzw79xD4dk508ETxRGhFC1RZqAWf+9N2KDCQyd3l/gihF4k1ejwR0TdLTTWW+MsRl44NtZAR6chZj63hFZFRzf9DkKT+7EhQlxpH3hVTXbDsDXKlIJHFT8WCl2Q0UfSQG28s9C1Toh7mRitDT/H9goJhY+eFK6Bx4QRRnjjDMtMy2dQsyEEPyauVMXjlYRor3I4if0wpsTDAI4NTHHDLqwkd1kPRtf/SjGUkRjaJwhZDzm9jREJJ0gLrau9Si2QMA0V2eYkjNzufM3PsxDGfdCn47fhAEbsq4Ch5f8AKnarYlDs8Y14M9YFez8yG2EsvI9MS8t0KoRFna4bl0kGqXyF6jZlJ4FY8hUSiuMnhmwc6TITWMScSU6COrUrvx5XHJ5ZJyUU/i0g1vg3eXcJ/98RXb7TuFUnfaGt9nwi/PEjW1k8jgTEbN2yFw1GRKQDpysKvQgY/orDaBB/ekA2qQ+gdG0Wt6hfRd8nki9OMCqgBcH182S5K+uZrCKDphS+KXGfdPiSX5nPE4w3lflLAu8+ChSd52yVGurZDPrh37c9nw"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 157,
+    "candidatesTokenCount": 18,
+    "totalTokenCount": 473,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 91
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 298,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "hZ8za-P2BvPiytMP28Xo0Qc"
+}

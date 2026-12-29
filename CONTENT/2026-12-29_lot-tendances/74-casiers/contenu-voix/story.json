@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Un secret confié à ChatGPT ? Vérifie trois endroits !",
+     "cap": "Un secret confié à ChatGPT ? Vérifie trois endroits !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Tu lui as parlé d'un client, d'un contrat, de tes chiffres. Tu supprimes la discussion, et tu te dis : c'est réglé.",
+     "cap": "Tu lui as parlé d'un client, d'un contrat, de tes chiffres. Tu supprimes la discussion, et tu te dis : c'est réglé."
+    }
+   ]
+  },
+  {
+   "id": "attends",
+   "sentences": [
+    {
+     "id": "attends",
+     "voice": "Sauf que non. Il reste trois casiers : deux à vider, un à attendre.",
+     "cap": "Sauf que non. Il reste trois casiers : deux à vider, un à attendre."
+    }
+   ]
+  },
+  {
+   "id": "memoire",
+   "sentences": [
+    {
+     "id": "memoire",
+     "voice": "Le premier, c'est la mémoire. Ce qu'il a retenu peut rester ! Va dans Réglages, Personnalisation, et efface-le.",
+     "cap": "Le premier, c'est la mémoire. Ce qu'il a retenu peut rester ! Va dans Réglages, Personnalisation, et efface-le."
+    }
+   ]
+  },
+  {
+   "id": "fichiers",
+   "sentences": [
+    {
+     "id": "fichiers",
+     "voice": "Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part. Supprime-le aussi !",
+     "cap": "Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part. Supprime-le aussi !"
+    }
+   ]
+  },
+  {
+   "id": "liens",
+   "sentences": [
+    {
+     "id": "liens",
+     "voice": "Et le troisième, personne n'y pense : même supprimée, la discussion peut rester trente jours chez OpenAI. Et là, tu ne peux qu'attendre !",
+     "cap": "Et le troisième, personne n'y pense : même supprimée, la discussion peut rester trente jours chez OpenAI. Et là, tu ne peux qu'attendre !"
+    }
+   ]
+  },
+  {
+   "id": "temporaire",
+   "sentences": [
+    {
+     "id": "temporaire",
+     "voice": "Donc la prochaine fois, enlève le nom avant d'écrire. Pas « Studio Volt », juste « mon client ».",
+     "cap": "Donc la prochaine fois, enlève le nom avant d'écrire. Pas « Studio Volt », juste « mon client »."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Ce que tu ne lui donnes pas, il n'en reste rien !",
+     "cap": "Ce que tu ne lui donnes pas, il n'en reste rien !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente CASIER, je t'envoie le système à copier-coller.",
+     "cap": "Commente CASIER, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

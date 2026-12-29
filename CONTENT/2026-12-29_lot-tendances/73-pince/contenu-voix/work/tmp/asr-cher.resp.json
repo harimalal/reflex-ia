@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Le pire, ton sac était moins cher. Et même plus léger, mais ta page ne le disait pas.",
+            "thoughtSignature": "EpMICpAIAVjVB3tvUJ1QKdg+3sOzsEqXVxEiDRmPM5ICQTqM09XUgU85rTDiSKOnHFOM4jI38fAd05FwqP3YRKcwVdm6WHBkuoNxGQkjNNqLMOGwobAPqaZj7FfGM1SaNQOhN9CLjiwPkoSexAgAuX8fHZKJkLu2RTGBx/iuN4L6YdGhWJ/whdvTwlGFcqMZDOMpiKdAXI11IW5tu+DakLcy75JU5CLwiNLQ5mTOeAc4ho401ezGLq1tKUd5j3fk39QZXT2wsTIX2QjjA/Kgoh16hw8xtOCWPF2bPLh7UQ59Lr/vaU2mgcqbaRUZgy/Soi0CqrdbiTznyeDNki2grFhdnVSxQLhzimnDMTRemKe59yvksJNUxuj0WaTkE2p7iN9sxvIERLw/2WQIOUu/7I99MTV5Qm1dhz0beYbSBKfjsGglGAE6jT6V6ANI0oCJLCfEGBvbPG4rM3DwKW8E44CLjOfEA/knke1ivwvEGyojiLhT1YX97P6NK9Y5d6XOIA+U8xvh6epK4hj/xZq/I2ILb92Mb6cKKeUM0v4aZeFNDCpMPNdzDjBeyRVby3hkr1v6jnAbdrM3/fmBX4M9EfkJhroIrooHwsg1zK1PMAMIbkLdrdiSlSscuZV5eUqT9CQYyQKlfRXk+flcyqXR2DYp3u2nr82rJXvTccWNJaDC5R39Bt8H506GT1HHMx0FHB7/Fe5V4+SkvfbDLHwSiZeC2o60J5G3Oq3dlf2cZR+aKLjE4cTjEXFtMLvH5YfgIhBsqTc/Pmw2TW/SX1fZpeCec7AkSmUqyLVALbX7PNxGA4V+X6edtNKNXhDM1d9Zka2Bt49H8Oa34BrJ735FpRDy/jPC1fOruYchFuP1wfbhXfP1SnwYDXBLT4yVYz3jlEfzjsxO1i4Jwpix+pytOW+HhRejfajGLgz0IZciaRiVzd4Cubsuc/scNhy3dprakD4tqsVfLAGiTHi3txD5A1wsH+azWLIKpvPwlcRKgaMy+mlEgBWqf4bEFJNUAHlg26LdXc1MrW1lqFzMLRj9JtQIkwU3oyAyd9ZaSL8uq7Kn14aewQT0fKodtY7apdsx5MeUoWrscm+28gYh4mgIsKDs+VU3jo9/n94vXodBanELDbekfBvQ/P0Utqlv7gk8nqy0yKIakLQ8R70w/S4tvp3c3kj3zwxHpEazxPlLgNGytgHHZf0uzmyQrf9btIsjax+LAhzsBX0nXtpqLNGmLh4Iia2dvvlhCxzsv2r09+e1DVblkldiRoY+7pqYK24/AhbZYNmA2pnCoWeQptEnnOKRu+OVb/YcDVw3eZQLr8K1o4VvHIKkL5/KFtCQaqjB+rqNRjRQ/D8H8pvzK9ZTLxgxAob2Jai+cF4wzMg+18ZKnkc/Z5Q="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 206,
+    "candidatesTokenCount": 23,
+    "totalTokenCount": 468,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 131
+      }
+    ],
+    "thoughtsTokenCount": 239,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "tZ8za-S1G8zZytMP78zvmAs"
+}

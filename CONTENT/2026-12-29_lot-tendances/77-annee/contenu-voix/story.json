@@ -1,0 +1,91 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Planifie toute ton année avec Claude !",
+     "cap": "Planifie toute ton année avec Claude !"
+    }
+   ]
+  },
+  {
+   "id": "demande",
+   "sentences": [
+    {
+     "id": "demande",
+     "voice": "Il te fabrique une page. Et le plus utile, c'est ce qu'elle t'interdit ! Tu lui demandes tes trois objectifs, tes douze mois, trois tâches par jour, et l'argent.",
+     "cap": "Il te fabrique une page. Et le plus utile, c'est ce qu'elle t'interdit ! Tu lui demandes tes trois objectifs, tes douze mois, trois tâches par jour, et l'argent."
+    }
+   ]
+  },
+  {
+   "id": "objectifs",
+   "sentences": [
+    {
+     "id": "objectifs",
+     "voice": "Et voilà ta page. Tu coches, la barre avance.",
+     "cap": "Et voilà ta page. Tu coches, la barre avance."
+    }
+   ]
+  },
+  {
+   "id": "mois",
+   "sentences": [
+    {
+     "id": "mois",
+     "voice": "Tu cliques sur un mois, tu vois ses semaines.",
+     "cap": "Tu cliques sur un mois, tu vois ses semaines."
+    }
+   ]
+  },
+  {
+   "id": "argent",
+   "sentences": [
+    {
+     "id": "argent",
+     "voice": "À droite, l'argent : ce que tu avais prévu, et ce qui est vraiment rentré. Ici, il manque deux cent cinquante euros. Ça pique, mais tu le vois !",
+     "cap": "À droite, l'argent : ce que tu avais prévu, et ce qui est vraiment rentré. Ici, il manque deux cent cinquante euros. Ça pique, mais tu le vois !"
+    }
+   ]
+  },
+  {
+   "id": "secret",
+   "sentences": [
+    {
+     "id": "secret",
+     "voice": "Et ce qu'elle t'interdit ? Une quatrième tâche ! Il y a trois lignes par jour, et pas une de plus.",
+     "cap": "Et ce qu'elle t'interdit ? Une quatrième tâche ! Il y a trois lignes par jour, et pas une de plus."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Un seul piège : tout est gardé dans ton navigateur. Sur un autre ordinateur, ta page est vide. Donc ouvre-la toujours sur le même !",
+     "cap": "Un seul piège : tout est gardé dans ton navigateur. Sur un autre ordinateur, ta page est vide. Donc ouvre-la toujours sur le même !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente ANNÉE, je t'envoie le système à copier-coller.",
+     "cap": "Commente ANNÉE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

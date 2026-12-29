@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Huit agents IA ? Arrête, un seul suffit !",
+     "cap": "Huit agents IA ? Arrête, un seul suffit !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Même ceux qui fabriquent Claude le disent ! Un pour les relances, un pour les devis, un pour les posts… et tu te retrouves avec huit assistants.",
+     "cap": "Même ceux qui fabriquent Claude le disent ! Un pour les relances, un pour les devis, un pour les posts… et tu te retrouves avec huit assistants."
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Et le jour où ton prix change, tu dois le répéter huit fois !",
+     "cap": "Et le jour où ton prix change, tu dois le répéter huit fois !"
+    }
+   ]
+  },
+  {
+   "id": "idee",
+   "sentences": [
+    {
+     "id": "idee",
+     "voice": "Leur conseil : un seul assistant, avec des fiches de méthode.",
+     "cap": "Leur conseil : un seul assistant, avec des fiches de méthode."
+    }
+   ]
+  },
+  {
+   "id": "fiche",
+   "sentences": [
+    {
+     "id": "fiche",
+     "voice": "Une fiche, c'est tout bête. Relancer une facture : le montant, la date, et une seule question. Tu la ranges dans Claude, au rayon Skills.",
+     "cap": "Une fiche, c'est tout bête. Relancer une facture : le montant, la date, et une seule question. Tu la ranges dans Claude, au rayon Skills."
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "sentences": [
+    {
+     "id": "test",
+     "voice": "Mais est-ce qu'il ouvre la bonne ? On lui a donné huit fiches, et trente-deux demandes en vrac.",
+     "cap": "Mais est-ce qu'il ouvre la bonne ? On lui a donné huit fiches, et trente-deux demandes en vrac."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! Trente-deux sur trente-deux.",
+     "cap": "« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! Trente-deux sur trente-deux."
+    }
+   ]
+  },
+  {
+   "id": "morale",
+   "sentences": [
+    {
+     "id": "morale",
+     "voice": "Et ton prix ? Il est écrit une seule fois. Le devis de Paul le reprend tout seul : trois heures, trois cent trente euros. Relis quand même avant d'envoyer !",
+     "cap": "Et ton prix ? Il est écrit une seule fois. Le devis de Paul le reprend tout seul : trois heures, trois cent trente euros. Relis quand même avant d'envoyer !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente FICHE, je t'envoie le système à copier-coller.",
+     "cap": "Commente FICHE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

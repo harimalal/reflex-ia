@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "Claude envoie tes clients chez ton concurrent !",
+  "entendu": "Claude envoie tes clients chez ton concurrent",
+  "similarite": 1.0,
+  "parole_s": 1.75,
+  "ok_texte": true
+ },
+ {
+  "id": "situation",
+  "scene": "situation",
+  "attendu": "Une cliente lui demande : quel sac pour prendre l'avion avec mon ordinateur ?",
+  "entendu": "Une cliente lui demande : quel sac pour prendre l'avion avec mon ordinateur ?",
+  "similarite": 1.0,
+  "parole_s": 3.68,
+  "ok_texte": true
+ },
+ {
+  "id": "deux",
+  "scene": "deux",
+  "attendu": "Il lit deux pages. La tienne dit : qualité exceptionnelle, design unique. L'autre donne la taille, et la place pour l'ordinateur.",
+  "entendu": "Il lit deux pages. La tienne dit : qualité exceptionnelle, design unique. L'autre donne la taille et la place pour l'ordinateur.",
+  "similarite": 1.0,
+  "parole_s": 6.95,
+  "ok_texte": true
+ },
+ {
+  "id": "score",
+  "scene": "score",
+  "attendu": "On a essayé quarante fois. Et quarante fois, il a choisi l'autre !",
+  "entendu": "On a essayé quarante fois. Et quarante fois, il a choisi l'autre.",
+  "similarite": 1.0,
+  "parole_s": 4.05,
+  "ok_texte": true
+ },
+ {
+  "id": "cher",
+  "scene": "cher",
+  "attendu": "Le pire ? Ton sac était moins cher. Et même plus léger, mais ta page ne le disait pas !",
+  "entendu": "Le pire, ton sac était moins cher. Et même plus léger, mais ta page ne le disait pas.",
+  "similarite": 1.0,
+  "parole_s": 5.23,
+  "ok_texte": true
+ },
+ {
+  "id": "faits",
+  "scene": "faits",
+  "attendu": "Alors on a enlevé les compliments, et on a mis des faits : la taille, le poids, l'ordinateur qui rentre dedans.",
+  "entendu": "Alors on a enlevé les compliments et on a mis des faits. La taille, le poids, l'ordinateur qui rentre dedans.",
+  "similarite": 1.0,
+  "parole_s": 5.09,
+  "ok_texte": true
+ },
+ {
+  "id": "resultat",
+  "scene": "resultat",
+  "attendu": "Même question, quarante nouveaux essais. Cette fois, quarante fois, c'est toi !",
+  "entendu": "Même question, quarante nouveaux essais. Cette fois, quarante fois, c'est toi.",
+  "similarite": 1.0,
+  "parole_s": 3.57,
+  "ok_texte": true
+ },
+ {
+  "id": "piege",
+  "scene": "piege",
+  "attendu": "Mais n'écris que des choses vraies. Si l'ordinateur ne rentre pas, ta cliente te le renvoie !",
+  "entendu": "Mais n'écris que des choses vraies. Si l'ordinateur ne rentre pas, ta cliente te le renvoie.",
+  "similarite": 1.0,
+  "parole_s": 3.98,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente PAGE, je t'envoie le système à copier-coller.",
+  "entendu": "Comment page, je t'envoie le système à copier-coller.",
+  "similarite": 0.99,
+  "parole_s": 1.93,
+  "ok_texte": true
+ }
+]

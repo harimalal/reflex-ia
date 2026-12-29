@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Le pire, ton sac était moins cher et même plus léger.",
+            "thoughtSignature": "EskICsYIAVjVB3vzqgFDLH1SXkGAPg1hXRmio3/isxnl+wv5np1ffKq0STQG1ZcPvoYP5OHpKThZzxEXPW+8oQCbjJRDQB+rYTEfXNedXeYuBnMExbys6n0g3a7AO8qlubDmSlq939UnT763T1o81ZRU1J6x/eSqYiHPZcQwrVEbyNLFFmT0aiIIsC6NT2zjCN8sKOy/u/g9mptxdc6c/XNlHdLqfx96VwQjrH+jCFEW7saF2YBpkgJzAFDJu0wKH/AlV9R3oeDvMlQ/CUtWP20LqNvZ6aN58WUNcugkjCYdHrOPwc2qQOGQeapG7q2uxAVlFUfbkjNT6Plyxn6Zf4uMrLfnGwaF00KIgMKkgw/aCcA5giUNvHdLZfr993m8vEItkREt7Tvo5t9Ms7qymPvYUxzIPDMuI3RDx2vTq1yv5XOC4AIk8/C0DBhrrAzPgaAWdcjRt/Rc15jl/2Ky+NYBeFhWNDp/sYZWTlj48Zlbs9WC71BaxGL2oo+HC/5EJ+nfRaD5mLJUnPIl0N8xJb4xs26q5pPuS9ZpPUs9AYWXBNSIm2TxXabqUP+C4YJ5lhyD3MjmTK7tmgG0E7VYJEtjvWJ+MgvKFO0RoNyT5MTI/E8gVxOufrIA8DLn5lILSeEZ2eUEaqk8pE6R/LYaUemLnPRY7k4KnEZaRTGuhvKWc3hZm/6ELKJ6rzOUYoPUlGijHxl1cjXF7w1K+2o/zBU35hXt3a78BMlMZZ/llKft+C0VC6nOYMJkvMkzv1lCYtlpg56vgrU4HaJ/OStD7XFqQka4vneTQ5TrzK76tnMLZeSh1Kj2bh/YayVwXZ/EprkOL4nYgPDWsEEYq0A8Tv0zUkukq4aHTd+FBCpBrWdUihMee6VMNGBD0abJV5iQTCqWHHbmcwq9kqR9ZrYEzRxB7rCcrGGqRAxPo1nACCndbDZNGpJmXgr6rzlgR5DNScphs+En7Z5o9Lp5VC2bYUS9Zsy62EJ8NYi+4C2QH6PAGLgrQjwzrkfsWGBR309EVXJuLqHJY1AgMcxP1ZlGGmodLUd8W3MvyUit+U8cZ9miwtpQawsXcqIYGeU2bZrADbrUo0qaoBMPir8LI+yxrsKI8ghz9xxghlrisTV+/NeQpRWfrAXAXjPtwbHWPjCe1liRgHlDThfiO/q8uoZm8jGNpbzMcpSQ/lYqLOykS1/qv5K1sbcR6H719XHD1rI8jZIVjL76FRhSztazqZnawzK+Nmnn0btqKVtzduqQWBMpVunaOWjhYDRrjvjSOEW/tKZSwzYtk34xCFFPYXXBALIkWWfXBUHFVS6GlJECYl3/D0vr5mSyhRqS15V4OrfUKNHfvuPxmdP7VGonB0++4jPQuq8PsParn74LIBt+vi6z4r3VqnehY8pz8NtCP28cSS3dalcJ6SWSgGKqERegY3vpOcazTVip5yRM4OtC295ZNndCEuoTvvWm9kE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 153,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 412,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 87
+      }
+    ],
+    "thoughtsTokenCount": 246,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "iZ8za6CNEvn8wbUP3oam0Ag"
+}

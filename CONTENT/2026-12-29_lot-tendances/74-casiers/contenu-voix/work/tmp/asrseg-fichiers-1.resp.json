@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part. Supprime-le aussi. Et le troisième",
+            "thoughtSignature": "EpwLCpkLAVjVB3sSEYRkdE0QWQAkn6SB9r9CtYjC3TvDZNlq6V0WeN/zyzjAC9O0pGFyoMrhYCDGglm0U3leRP79LGl4md3zvXxw/mU9nvkDCWvINj+43EOlVRJGGqVw0GVF1QKwHukQ+IZkKvKwBXA3nMEPWvwRy84T+zqTAJ6G4ZzM21pNu0NyWtBCnLJ6VHsL2D6bFpdH4DeyTs/u9+WzR+mwBZoZDa/JTzOwgfrd0WivTnWGvbs2T6UmgKfgtx5qoX3jAoB3wtcazU8qIufx6bG3FOM/nHqpZ+Jte0a71qNiEFLfJ9OlLW9pbpekus3WxYss5LcXa5GPCYca7hiZScujrdoaF7mlvyP3Z7XgfvxQEs2MWIfgVFHfzQv/raIwYPObxwC40+UgAb62iCxRJo+iDb/qCj+A8TMYLmstIc5/zd8rocD/ZWNpS9IzK7M6kziFwX3YI0VR9QAs55jOzU9+3zYSNZnZMm+Ch2puB/tw3hytrCSJx0VD5xHvVGFzZXxxswVH2ys+QRIUybILtf1g6/CifQ7TnHtp4XWxciOXyAgJprJ3qMsAPFtT6n2wLRdKZ6uBwMc+JTMrDDDm47b5r5JytaGyFYqTgAcx2fbRBZBokW6gnIupePL+4z72NZo+W4aWJaoMhABVzh8X0NWl69+RXbMW1T4mIVwEBsE93yWmcwHDAT+UjnxfqaW7iARQJYVDPTb+U6eFlqJRsiFmu2ZAh5IIe1fHJ+1NsG1YeOURCMZ0DkLg1mynhRh/NxBoRrNZ8dcKNiYcMd6InBzXlup6KXPT8D3yMa68rZvoBJfKDa+yMUmCkq2MISrK9E34+Vumj7bCiTtkPi5lafJDqP9bnEoANUsdKHB7ri1WuJkCAdFs/lTjlaoZ17VzWh9H3/p/kQt48bcKjak2oOvEoJRHvxMKc0TiKx7INn/OgqZMAi0uBPJy0kgxEJqtkSOaKKMhzv48lQkPgEHHBFkdSJi1QVC1x8tjXrGJP0Rq9xEstrFqV9DlGhAyd11QX1Goo0BfnNOx9YjiSu1Hnc3zAEQ8mk8i9HDbzv8B5VeCJAWShycv9cd5zm+Msaa1In+1O2hyLAvh0LTnzE0FKAIIibgomp+JFi30tJ71T82iyjURYoP+clsMwX37YvOOgDNu36qQT6gMA8FO48GqENB211KMpv6cNn7Itw+mBBd0ohFproCphvRk30S5Y5OXp2DhZH88vM3QfcAiXTCFC5ymKS9AC/f2EHjLsLrYX77lA/uaOIn7tLXvJVyQEGxa9Ow/UUOTTDuacbKeEfo0jlehvBDSE6RMQhZRMxvviZJAW/C1I80eO3XB72aQTYYUAmx+/m9Zu0p5byRSJ56NGr1KAaMDcXLKpE2OoIxYK9t5+P7Bm2OLPITUQH21dIt+DmGeRiWmVyZhEfqLcYMJDY8rZ7hZN3jQCX8pgEC5FJJum2wglgf6jPFlBbJHcp+mne073j+Y3fVcatrtNbBXycdnZusUu1ajAvu5uDzrQRN4qR23THLkN/STOApoNcCfDqtvTv8Q7EHKZkUGXpMj5dGfmxdXnjfD799ztgWCEpcZfTlZHja+eso0TgWfUDOLzrliNSWWbfiL/mfuQn3Oym2AIZGmF+g0e/M2Q1F009iZqoSeRv0TgfAk1b3dEokkUSov9n6Pv8T9eG/iVjXjpVivBRNTblRlu93OLQA+rktSkv3CLOGyAakeGvVPGle87/K/U9iwn6GZ8yAKIzU1lZ1sTMob4TZndJqlsCiO1mEkzjclRgtAnhxT8mspORP+2LxRjHcT297eDT0rFUT2oytpeDzuFldZI8KRDtOXjXnLyYP2pKPBfe7Wrew+EbeZOQUKaksqPt0w+u4d9I3Kyar1xImJ8NEA+/Q0p2ychmcgIYv/jBcX9NsMG4A="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 212,
+    "candidatesTokenCount": 29,
+    "totalTokenCount": 650,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 146
+      }
+    ],
+    "thoughtsTokenCount": 409,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "i58za4exOrq9xdIPlI7OiAU"
+}

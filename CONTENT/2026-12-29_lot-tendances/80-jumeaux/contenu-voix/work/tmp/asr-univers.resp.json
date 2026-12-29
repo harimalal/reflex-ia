@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Comme si c'était une affiche de concert ! Un ticket de cinéma ! La couverture d'un magazine !",
+            "thoughtSignature": "EtYLCtMLAVjVB3u2MB6GSmeD8gcoKtiq+CS9eHZsFqBNsfCeieEyF3k67KEmwkbtZU/9pcYIPZpXHHeUu8gUMtXWl6rpIdDs2k8kxiBux53eatJe8zk77qtCNn+XFrNC52ddhBSH8BsIPWNcvNs0Kzg5em+WrqMCaPiEh98WQ8Yl50JtZe6uVFW6Wn6JfNm87q7qK7zgQ5Yf8M6bl0kuryBtZeGu7R4ELINzjIg3rxRSe1/W3eC10xgqib5CxY6BGjPKFKDLbBSwyVxhpZuvZIKfZ+LmijmJpPEARh1lRkfrbRuUoVjjKJKQXiX+LIpdV+p7RviLZ7t5rwYWg4CHlFDFfMqWSCiN/g1P2jBWMz8jjRNrj/SbKvnDgDgQ2QdrMk741Ek5RJ+GI49DkHg6Uu4/pNDdx9VbhADI6hN2zpnDmiwLYHxgUnD22/D+Epxfvfwq6jeq/X3hcZVywAVBLGKUP3/rpve9ZPVRnlY4Dqv1NhakIq1uSWmpRfq7VosXiWA7IXWupuuM4Hdmy2f6AHqklvFScaxK2gbiSkY2F+A++gt9BrD1gyR/k2NQukcUZL7MrgGez3Baqf0voDotvtG3voqhspsmFUJ23xZC6YBuYIXZwoZSJoEXKkVuA1qxs8o6PgXprOagajhxYKTAwwfRIQz7l36Z7n3yw+Lz7TO2mjQbm7gu78izNL6J+Ineh97U5rvCus6JNm9EbJ8XVSssAfMo0bhXZgq7QqWLc/EECsX9BCfNs8kfsI9vNLYUmLDQpY/EN7PwJDP1Cs62FWDpZwdYi+/b5cLh8JkOp7ktVdUKL3KqS/bSy3k9a2nSBsnfiFnjlOfULMCnYhUWxTSFaA51laWgOllJaOKI8wEWPYsyuT9o+52DOgXbDHpQ7J7Uh1z2gvWLaJkwqOtblHiMT7WX6gvVeEPvODpsvwtVx4XTUWNqLbCWPAM7DOvgtZYrVWP6+9/X0JslnNEeYiUKUIMPh3drmfW1kX5xiJX311QML//Qu3j5WL46us5u6lsb+cQWQPjfIaMQrOJHheA5IcoT4pcwRth8JBRj0OFcoLpnDPJ+9stMqd86nuVSH8VOYo3pixf2vCiZIwbZTO88//cVTGB6bHuXfoujEZkE1ytv+YTaBrp4wxZGrVAKn4PLktcarxP2K13aXPNE36EpEEKyeXIgWgPdIfZaY7yC+erRjHM58ESzlDNYofBjAmJcOnoYBLZRJympsh5tYJFAMpOxQnjCJDESMNahHZttCitT4raRLaai+GePLiEET/LRGhN2I95+69ONgoV3Ryl5vEVgXka8MvoP/LhHDozRIFE4XIHN8pK4Caj2LTaOleWFUqypmj6Bmw85XglVrDjdusbyHAaJHZGA3Zk9EqAS0KVyeyqjYTIFGXE0PUzvS8VhNgsvo0mUIFpuasA9Mnsxs2Ch4rKg6rYuQnhOLsIdKH+2W3WWfJs0Ia4VJaCwu1rPEo+i246+j7ko9l3GFpWrQjhrcCzmXIypnl7BMsrwhfxh4U3SDgG2PYnR5ASrkJwx4V1LduWxKBjakmikSMaMDKGI41/JpT/LSbLATPtRwZOJxcYgDQGj+FIyGdUW4/Ce2DqRVTSchsu9kQUo8gFM3PprgGERekNmgR1MyGt8lfV2lSw6CA1ahRy5BSSnRn6IDX3vFMHoO3Ic1UbW01WxDBP8LsuRvOYNVWyf2weC6q4D00gYlfEdpHOR3QRjA9zpp4Sqln/UxdG+L7wvbMIu0PG5FqII3U4cUyRkZ51rfo6Vn+idjPDPqMckQrCQoRmkEP7efAWN3QsmbStyIE24gvqbuTvtkCsHI+PxAGrix14cCgfDWIykWQd4oEPt+oz3snU4Rt3NDriJKothMjdWUlhMFtxgIcl61qyTnJcR/qFtXbxCybfEPR15KuLgTP3YnKsdjR9bBEPMKscep7xZZk47LX3q2aCxLOE1lP+VGbLSxme8C5fEJsmRKAiITHgfKlfiCYec"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 193,
+    "candidatesTokenCount": 22,
+    "totalTokenCount": 554,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 118
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      }
+    ],
+    "thoughtsTokenCount": 339,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "r58za8WxCviNytMPxbLP0AY"
+}

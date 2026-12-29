@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Arrête de demander à Claude d'humaniser tes mails !",
+            "thoughtSignature": "Eu8FCuwFAVjVB3vUJMcsmq6Fr0W+vK2rIcXPiGu3/0Y0HN5yR7Lc8oWKzGXnEe3Eo2nvlnyO4E0HY5oHZrtX84K7ryFe7PlSHkUaiN+7iVhFr/BCMtJjkG1ZNrOBBTVjTgjd04CBw7Ni8fe7ceQ1Jmx23/1EW1JTOmjRQKR3QS/tXDFU3jtxxLWoEvL1XB7rjrxqTgSVNyRox0FsqaeOn+SaBrttfADXIJzuivdq3K3j5u2LXJQSAiSbMde2sa7Ljf2KfSTwX4VH2608Cm1lC5nFpAr/9YqCj3auGLtgNjJX+aCkTnBD9dIwjVAl1MbkfSmrJWwNGXqO7TIwYXxlfOZbygRex2S7s+z4BFFZS2+//euL5TrmCm60//3FPJvTtqmsOp7GlExEJa5DF+hT5wmsyDQXtMKeSGzsMSjd3AIpgjjcGq924D2kcPtddN4xsqGEYWnlc7d2Hhx5+ieAg150/lgvXvPtDD9ak7dWrKALyx8zv7+VdVm1Kodx9ko8f+8gUWJYZdDzcHh+FtisC0liyQqXquG7V/BOjt9qyuUGQs6M9XWC0iE0F5XBmp7kzAhr1MhFCqCsb+/aC36zRk21WcqGO5+a3/rKfAL03DO2IWQcY1T1m5OzThbOgHJykqFJDycW7woZMfhg0zWdnXAVJ7NUzCShBX5UbIkR8D5smBEutY53C3llSc78pHCFmpQS/AJSkcnU/2Cqjqx4r+1T7uk2sjMONzwQhs0fzjEXlXX9E9xkHLc0evgNoQsy3HmUQLqyKtnkTj4oCNigEZxgBOtBHTnfzzFULinoBFvtQuFVzIxKHH22HA6MSNLJzu/xpHNnEITqMbAhSNg638Fx6yuGPNCfkkFOWT12EgzsSYshz6Eg/c018Rj4zbGiDtN+ldGRUs0Zc9SF5Bdlbdvkq7VhD2spu3pLxOiw0PMBRTBtbrJWZ0VcTrX2OADH9PN/b2m8//5hSBH7hzbOagGK19KCs705Y3KG5hqo9I26Qg=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 249,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 139,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "dZ8za4KOObnbytMPwJaFoQI"
+}

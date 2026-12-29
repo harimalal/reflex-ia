@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Claude envoie tes clients chez ton concurrent !",
+     "cap": "Claude envoie tes clients chez ton concurrent !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Une cliente lui demande : quel sac pour prendre l'avion avec mon ordinateur ?",
+     "cap": "Une cliente lui demande : quel sac pour prendre l'avion avec mon ordinateur ?"
+    }
+   ]
+  },
+  {
+   "id": "deux",
+   "sentences": [
+    {
+     "id": "deux",
+     "voice": "Il lit deux pages. La tienne dit : qualité exceptionnelle, design unique. L'autre donne la taille, et la place pour l'ordinateur.",
+     "cap": "Il lit deux pages. La tienne dit : qualité exceptionnelle, design unique. L'autre donne la taille, et la place pour l'ordinateur."
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "sentences": [
+    {
+     "id": "score",
+     "voice": "On a essayé quarante fois. Et quarante fois, il a choisi l'autre !",
+     "cap": "On a essayé quarante fois. Et quarante fois, il a choisi l'autre !"
+    }
+   ]
+  },
+  {
+   "id": "cher",
+   "sentences": [
+    {
+     "id": "cher",
+     "voice": "Le pire ? Ton sac était moins cher. Et même plus léger, mais ta page ne le disait pas !",
+     "cap": "Le pire ? Ton sac était moins cher. Et même plus léger, mais ta page ne le disait pas !"
+    }
+   ]
+  },
+  {
+   "id": "faits",
+   "sentences": [
+    {
+     "id": "faits",
+     "voice": "Alors on a enlevé les compliments, et on a mis des faits : la taille, le poids, l'ordinateur qui rentre dedans.",
+     "cap": "Alors on a enlevé les compliments, et on a mis des faits : la taille, le poids, l'ordinateur qui rentre dedans."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "Même question, quarante nouveaux essais. Cette fois, quarante fois, c'est toi !",
+     "cap": "Même question, quarante nouveaux essais. Cette fois, quarante fois, c'est toi !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Mais n'écris que des choses vraies. Si l'ordinateur ne rentre pas, ta cliente te le renvoie !",
+     "cap": "Mais n'écris que des choses vraies. Si l'ordinateur ne rentre pas, ta cliente te le renvoie !"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente PAGE, je t'envoie le système à copier-coller.",
+     "cap": "Commente PAGE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

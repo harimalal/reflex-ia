@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Ce que tu ne lui donnes pas, il n'en reste rien.",
+            "thoughtSignature": "EoIJCv8IAVjVB3sY9Dr9QnoCb05sAqRk6qCc25+V8ANm8hvjzSeg40FV4SNKkvA2v0v/P32BjKE5aUMnxx0jF1X+4Ekf9kyrA88rUN2VsyirpR9DYK2lLdQ9iR7GX7sdLalNsP/uwU+Wng/GPYGJ8qVa9hYpz9uCsUhtS0wb/sCnbmaZB7uDPrWgVi9/bx/v4jinMrOwCpKAxCLRSMgTtj7cVSjhhmStrMDej+I2H4BEMKifaXU8QVXUw2BxBq8ZED4Rk54ZSjclvLG3RsLJRJZnGYiTm89BVueKgsa4moLGQVytCcosfGp7koNCm7VU3E6OGKZfhLP/PBV7VDRAHgUOahxw81bk/grtpT1U3vxCGiUC3XuZdzI5w78tfgFZCDFNwWI4jN+hsr4bpOgD4/Lk+AfkzAcoE8J3JuKX4e1aNoEBBF/l2WLpFFODmtGPr4GLOynpsVqJDCgoC3HBVOQjnG1eC+RsosRAcaVRk4e5EBWhz6u8LUgpQj13lxsG65u5L8EkxEX8ApKYncWMyb2dZ4X0px3ht1MmbK01Gt8ztomH1yDJFrrT+uqF0tvYfCXJqXYa5SsteFrlxK/wPeTjKnfxueFKiYeUMGvX4WMP21IBCwYXb61CN10a06pO92FYHvgQ20N9iLLfSD5EYVu8+dd+TJGU4jgS0wA4omFvPRd6dfZ7BYjq4IU+hbNhi5aBcc6iluw23FeNNT7zvhnvXK8RQTfwIc0M/MTeWUt3MhDwmu7AmmtrTGnckQQz95d6reEldGD23C9mYqIrs3v/dhdeE/s3Egt/DArd3J8gMcjhBzX4ABgD2oqM2PNRQErGgZU2YLV+ckuMTOLM3N2pWLTX6u4xgE2fYm66i7DxBSidKLN3QnwyVjoNVZ+/I2403KGAGRtFfdPQULi/tcyqUoWs7X7n2Na3KCWe/egGTFUnKgpfv+FE0V9QE5LKsvIc7ML4KdMPco/eKqRPHlzZlUlsKwr2luSLJGqr+5fLtcNPp2VziDdwWl/8BtzI43XsMnr2tbL2pux+Sf633EnlvBZ979z0wAbaSz8K4HmQmCtTZ8HrasqoGZjvXgoA/ddeAujs1d1TVnOcb2zcfRjQzhCnKjXf2FOEX2kZaUNlmm7N5jgHGLKDZOYLIRu36PyoGw3asU5okR2zjaFjqfMmX9u2uzBxEcsgZ6IozGRd0eCBtOz1h681BB32oUux7cG9pcpu28kjUNoTcn8qrKq6S/PGyShVaDe7WeQdXTbzWkvNLQHu0EjFDMLBxUtG6W0QLlQKK30Ed0rAHRk8sZ4pfN9nDFY1cE0o9FlAdw7Dbl8zZbmOTaaxRJI6RLELWKJds00wRI8neCTpdcm5KowGSwul/K/TjiTMr+ltzo43kGma/XdZ0U2iWJaNUbcmVKh9FS1wvJwHj7jm0QvE5foSlApNXFY0ac81EFvfk7Uu7jIv8qsU+gXE0VSnHMv1C2FM/agNpfR8WcL08aSjqUEj1/kEM8Br42O9HKwO4FYCKCT1nuHouXaJ4Lo0MyqFYGg9+8o="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 121,
+    "candidatesTokenCount": 16,
+    "totalTokenCount": 447,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 46
+      }
+    ],
+    "thoughtsTokenCount": 310,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "0Z8za5fXB-unxdIPoefa4AY"
+}

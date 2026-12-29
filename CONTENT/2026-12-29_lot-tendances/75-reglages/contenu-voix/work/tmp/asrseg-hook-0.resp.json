@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude répond à côté. Colle ces trois phrases.",
+            "thoughtSignature": "Eu0ICuoIAVjVB3tN2fGapAsaPh7LvA1QPnxVVPVP4Of+aNWSx4D4wfA3OxF0yqeLpuICpgw50x+2apiNAlQOTlUcuUxSSJexIrM4F4OxpfAHHQYdAy/11qYTtkhvHMjXDZD1FZpdgR301jrqtQJW6GDBdhvpfPXmDwriPSySTTUZRVwKBTgf34x6OrH2Da/w5kC6mIeL+MdpJezpBJDhlvzHJv9k2cHie7FGIDnfHeDf/nW/BQF6k0a3uP2XV+ulgW0UctrUiG6B4wgGGwb+4m6lVkzv+BUqc7+4RYsYkMYKWwmL6zFYRDwlFI5UsPmQGdQSBAE+YUxHlgKadNm1k3YMePWC8HUQ929wLqmm6yItF1h/bqkAQRaJSBbAnXNV7GrD20gGfSuHd/aks4DBEHliHPBVd0Rx3svKrTTAz3RJomFY0laGNi8hBRUK0XtQAfXUZgFQ3TCB3ac4rT7u0oLsaJjgSOCtx5XmuD6Zz1p7hScsskWEML/+TWQleeTcVzAEjJC0OaY0EUXCLBBR1mdeaqX2QPDxpV4MsLjiW9Fs8tUazgAjg1eAx7EwSC676K1iqHhFxzOXduK0hpdfMKJ4RtOYHQJqhQFdWy9cyXQ07UP6NtBqw3YkaBdeGMdA4TdRe09L+v32st4qrDngboXxqNXFWPbEYl/AGcAU+vD2PVZ2M1z+ElWmJ700N591P6loz0uZr9tnOi1hScLokdYsrFsl6+PItGLP/eq58RWgePZi5V4cJtqgOd2oW3dE6ri7HOsSUolOmwAGlJ6wC3k/t/6n6w/AI88QaitgtmvYD6hft/2+jcuR2r2qhDpz+GT2tLwZGu5dCijrsANTRwuMD0SHpoIPcl703OE27eV4ilez4MLH6vl3359l/Npq7UUtrUBZhzguAJWAw3VkHpmkHRIP0++nZRT3Nw8wBRWCabeoIj+dWcia3PROnGYWKAAfy9yeAcuOA4lI5Fdx+p6n6d91JmKei0WWvi5b58WnH3pK9xz60/TbvQ0MNSIOhKGYAgvVy9poVjl8UOCIBzDc8AQh3tXoGk4EIrcOMAG5BGTqh1WGvyzqQrKEXCvyTKP98wHbkwoCHX+pEjaGYmKhCGVNvFOwiHUklDaS8WRQhrGquma344c9boGZLg8hssE7OW5028K6c2kKZaiCFTqSADg75zN05UMMxyffptXU77NeWXqppJ8e8vcKZD8MXO66Hp1/VA1xHF5G77kM1pzyT8C7Y3flDFdkPX1ZdUr5S/npZ/Mn15i4TkoMwK4Kh8CJXawg+4ygbnjPlTl4Tk2xHS4kc3Pn9dNUuLiHH24YE+D3RToY8jyuCPZpn0XmMHdN4hSMl+nEkvfn+LAkRMu0BYdxVNWlC5BU60rcb5tlymPO72w5ho8zYol0zEeTAjKIgqEZp3SNKkpXK4bp/egkO9xBMNqDcl73aWWmUjPYM43Ip12Um8DTmPRvW9Px5JjjLYA8xISN/22XyZ0xgNl2Yhbxd++2e98n0vyHBOE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 133,
+    "candidatesTokenCount": 10,
+    "totalTokenCount": 389,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 67
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 246,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "VZ8za4SqJKejo_UPrYnd0Ak"
+}

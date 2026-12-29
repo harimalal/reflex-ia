@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude envoie tes clients chez ton concurrent. Une cliente lui demande",
+            "thoughtSignature": "EtYLCtMLAVjVB3ugk3eG/7mcicHBlgHi/RL89Vh7Rc0J4KYkCjwRlwPBJx5EnQE+Pw78w6J2Yp2ZcukCp7XuBbtUdYO3gCbPMOkJjNRU0ZYQovv9FgWf/AWMlUVmuf6HHOrTNl+FjMzqdDvFaW5AWeix09i8GEML/gJZ+8QdLxpXMZzLfyduJGt/WYuU51YF7ZcUiepXHXHewH/Bp0yOSCPHVJiUIKljRUTsh66lsu3TdtP3UuyeJs6x1QGuKCgbl3R8nAQZU7SSLHQOmBQVNIiLqzWgJij4EQd5xy7+3Kg53Qww/uWSY1jKXdkihWeWOmLnENOF/w5R3xaLKIpKMmU7dXROULVt8M51/2h0ktIOk7wU/Y/vzajkXr5LQCDWGAR/ljmD6kgICuZXeIP7eiVEFSa4GfRVPB1+ZS+xnHPZh2f2Fv/5iILO1ZXCcXUJrmQUfGubv554YEvDl6yU2Apy0RNOPUgwsAGwPa+JBYgeOoSwGRss+9otx1uX8ZdqAw81c38GtIMZd+ZIgtyNwMU0CEVCcFD5GFqf/w2SbkhfguIVtUrzYQBUAqcmR8OALO8P7iQ0wnEvjP5YwfhEFypaU7hbKLsK1vDdIrFkkuzU1E0Mrbwb1j8psls+DL1TEJs/PsQnI4v2QdbCGQYsYNyhYDN4/SlJV712rKI1chR06mEtq2QTXFsnXJzWkh1p3sLbuEZaGQ3V1gdjFVrjf8oKF736vA2+3kA6lCjf3SZu1HW6KEhiNiZnerWiwlLFvaw+NuxIQMP8G3BfGIUIrdHSsCSELqryHBwfBQn8thAhrZvR2jApglJpAF+mlu79AdLa4LME9qrkbs4gLPkbKdKKhuPRkuhU4vF7YDsItPkhvZORjQJIJxSETzUK5FGk4k6jcy6ZvRDuOIp35JIXuG/seuHwH/OEXmSNnIdlfrmexx/r3yElysYCW3BeuHzFPb4lk0GexemiiZSKS0Eid7oaJ29mVrsoDEwEN0jOT508hF5N/OAd+RZJnVv4iq+d1Iq7I4Yu/m/EbQ0+P4vDLxrx8C8Ntm4CrOnhN0IsRlRJiQ5jLWs2cplwEUc7QVfWHtSy76+Q/D4Exm+GFHpTPRPGkeKllp6VL08t7W6v4dgoViQLqA1tojM+W884nnhARQF6M6D5pZyaSbY5Nduh2Ua8o2nHPxW77eE6JXGTC+ebo1v4E7hXAFEFynJwbtnCQnoDwGDcQ+gkjroJ1kByGiI8Kc4j3/SYoeSA10jAhDMnwJs6kVuRqBZQ4nqQj/ItxQRlVS0baOmw93BpG4EgAyCqz6GuQ1hjaMaNm+9juiVVHXv14F/BJZoOC2iLHjPBoVwM1Z9KRc5xISI028onGSs2z52DYZsZxZXUr9rxYQnNrLI9QqSWVB+S4MZXwpd4mv32y0IoQxG99MHdojOnvjIf0sW8w8wVwjQ1MCCxgVr1GA7oLvfMa4pUO27MV4NuqxYnlGFUXv5lfwSj7Fcm3nfHIhexQiCG0fWmvtsriDHGtxwD8Vph1uYAnd8QR6LHAeE7PoZhzvAHF7FTGV0KcQdBNDGFYx7AeCYgmDeT2tPTEyjtVvZFD5NY9GKNpKn2CFc55Gl6rWmFwWSObp0SsQRRv1f5J58MXwYlSixvvFCUFKI/QqZMq5NkXti8/qcF8pP768iJ0uXhZjXL1gA9bfzuSKcYicbjFaYNFYIMyeU0GFuw+hwWSj6sGH9B4gZ//bM02YxzI7Rzg9lcgEeim5ZhUtiqAKkuJNr3koAXmVOO75Lr+F7s188G/Z5jDBih0B97bIE7sewzRyemtbgM2oeOqrgZejEUNhxOSr9G8Iv4RPQav6cSl2JcIDu7pK8HWRJY7dNghKbuEv/+SqQznr4gq+vl6IJIykw0wjo5fR7vbscY/S9d8xFywij1lEdtnfWHmauFuLbJADEpAnO2G1jpHoICj5DlUTPvGy8ejqwopD2BtRB24Or87zlFcOlIoixQHd2byQzU"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 163,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 522,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 97
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 346,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "WJ8za9HOEKbb0_gP8dbK2AQ"
+}

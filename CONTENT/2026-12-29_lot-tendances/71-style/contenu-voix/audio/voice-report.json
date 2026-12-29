@@ -1,0 +1,83 @@
+[
+ {
+  "id": "hook",
+  "scene": "hook",
+  "attendu": "Arrête de demander à Claude d'humaniser tes mails !",
+  "entendu": "Arrête de demander à Claude d'humaniser tes mails",
+  "similarite": 1.0,
+  "parole_s": 2.66,
+  "ok_texte": true
+ },
+ {
+  "id": "situation",
+  "scene": "situation",
+  "attendu": "Claude écrit un mail pour ta formation. Ça sent l'IA, alors tu lui dis : humanise !",
+  "entendu": "Claude écrit un mail pour ta formation. Ça sent l'IA, alors tu lui dis : humanise !",
+  "similarite": 1.0,
+  "parole_s": 4.38,
+  "ok_texte": true
+ },
+ {
+  "id": "test",
+  "scene": "test",
+  "attendu": "On a essayé douze fois. Douze fois, il commence par « Bonjour », et il vouvoie tes clients.",
+  "entendu": "On a essayé douze fois. Douze fois, il commence par bonjour et il vouvoie tes clients.",
+  "similarite": 1.0,
+  "parole_s": 5.0,
+  "ok_texte": true
+ },
+ {
+  "id": "cause",
+  "scene": "cause",
+  "attendu": "Il écrit comme un humain, d'accord. Mais pas comme toi ! Normal, il ne t'a jamais lu.",
+  "entendu": "Il écrit comme un humain, d'accord, mais pas comme toi. Normal, il ne t'a jamais lu.",
+  "similarite": 1.0,
+  "parole_s": 3.4,
+  "ok_texte": true
+ },
+ {
+  "id": "geste",
+  "scene": "geste",
+  "attendu": "Donc colle-lui un vrai mail à toi, et dis-lui : copie ma façon d'écrire.",
+  "entendu": "Donc colle-lui un vrai mail à toi et dis-lui : « Copie ma façon d'écrire. »",
+  "similarite": 1.0,
+  "parole_s": 4.29,
+  "ok_texte": true
+ },
+ {
+  "id": "mots",
+  "scene": "mots",
+  "attendu": "Ensuite, donne-lui tes mots interdits : ravi, n'hésite pas, accompagner. Allez, dehors !",
+  "entendu": "Ensuite, donne-lui tes mots interdits. Ravi, n'hésite pas, accompagner. Allez, dehors !",
+  "similarite": 1.0,
+  "parole_s": 4.96,
+  "ok_texte": true
+ },
+ {
+  "id": "resultat",
+  "scene": "resultat",
+  "attendu": "Et là, douze fois sur douze : « Salut, petit mot rapide ». Il a même repris ta signature !",
+  "entendu": "Et là, douze fois sur douze, salut, petit mot rapide. Il a même repris ta signature !",
+  "similarite": 1.0,
+  "parole_s": 4.94,
+  "ok_texte": true
+ },
+ {
+  "id": "piege",
+  "scene": "piege",
+  "attendu": "Relis quand même les dates et les prix. Et n'écris plus jamais « humanise » !",
+  "entendu": "Relis quand même les dates et les prix. Et n'écris plus jamais humanise.",
+  "similarite": 1.0,
+  "parole_s": 4.37,
+  "ok_texte": true
+ },
+ {
+  "id": "fin",
+  "scene": "fin",
+  "attendu": "Commente STYLE, je t'envoie le système à copier-coller.",
+  "entendu": "Commente style, je t'envoie le système à copier-coller.",
+  "similarite": 1.0,
+  "parole_s": 2.17,
+  "ok_texte": true
+ }
+]

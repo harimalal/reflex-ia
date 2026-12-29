@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Une cliente lui demande : quel sac pour prendre l'avion avec mon ordinateur ?",
+            "thoughtSignature": "ErAJCq0JAVjVB3vJ86XVtrMDQROIF5GWL36OqhFl4uAw3N3AS7n+zgATRN48aWlc/2y3fqCoAa/ll+OCM66SyILVHmxk6SNXA8IEjtsyZRNNvkHUWeQ0KzHjAkDZ1BKFKQzaRtfW3ib+ZQ7LZNgEZgYl2aXabjj3l2nOgd8a+NtBRPHpeWpVAGKC4WX942hVxLzwX2/2Lg712SqkPLlqWQDlMfwXWWIOr2uwHaocK0V81Zx4cx93Dqr5yDTsNWT5uZPpb6Gsneux4fNXRPeKqwNdnMwTd5kF6+7orqQ7Lj+oRXNwgrqemeGjN1fbNeit2aNgMRCJhH02E+NeBnmY88yKnG2qNjQtII0i6GmlY2+42i6tDp1eIVxKMfpJjxDcDr6JoNWyXAUwgbjhnx5ZruxERLkbayoq8C9NKTB0ZTCqg8GlrEp522jQ0QbJ9x9kLHPGP9vaHAc/uRkiV7LZ7NLxbBcHSPMQ7CS9Z9XlmrDXYyKMAwONogA6nv8zk/vUX479mOgfCFL8EHteg/FaezK0QwA83x7g2l5iX6Tqsb9owXEbLxikNDbv34xIFA4EQuctapnz/ZgzIDBskxEkmw7H6OYZ2IlZur+4J7tfVTxEFz6u7dx6mNB30rs2pOQtJlwRSQFUGZ1mMaSON9a6q96Sa+MiF5crRn1m0d1kJY4HgThKkwqOTiaYVxSUuWJ2kuLqlnXXw4TV7A/fzTU7iSPjvWwozYtgYAA/ublSkhSD35KbGq3hR1phw4nl9utkvHaVp2syU7ayLjC801MlmS5lZPVqaHcgPNfwcK1k62WVYQQDi/rDQcuN/GbRgtMmmYhBSc/vfspYu7rLwr7mbjPHM5umPFM6oAia3ciWJp79hDZ3FgAPcesfLY5wzGLL+izmwIOmX4iwjO85BHQfs3nqSzb024PqaNHTiUmo2ExkxUBOmSB8QrLCmD1zMdmyXIUIfRAvsOMc+sOCHsUQw705p2tft2Z7JcaA0HARn7bacxdvE4h0V4lG5pi3ofcdElldt+l30DQLd31w5zzFLMXavmbHKy6Z7KOzta490Qzn+HxcKP3sHmGV1o3Pngk5dv75mSRehCoTCpk+JKWwuHQ3PSa4zU28eo0EEQtS7RnxNG33Hw0ChIwwl+nlvpsuVn3IMtIABXJxJkeE3+j1dZ6cASsqqrig2+jnY2/lCg5DlWa1WNBCLQPBYUCyLTCZO+ZJRSNW8z62zSO9ixNQn1YLrZjgRQ0hCt9G5bDsT+J2R3cWy+A8B7cqOl6mhk+ReFqkSc3nnqZp7Cj+X9tn3f5ZlLjhTx5GtFsgSNlZb8v90HqzagF/xJhgFq+WaS9TTMYqQP1rpwOo3pgJFktrONmNbyeVteu96vqnQB9oobhjA5uREmi3coh1r0Wk8KhLm563YRSHfiQwelwnZHrZFxzm9IO00fhark3ykVLcpjOKnk/XWdiyHYW5bcQEoNoZ1abLs35kYipC6VkbHAII4u//4ogG1HAel53ZBcUJ7YghpckewrtgbFstrxKyN+ixhvX0/i+bA/B0B77vSuv5z6dHVP3k9KOAT4wHJPy1Y+uEoGsmJnd8JXACLKnBkwj+bevI"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 180,
+    "candidatesTokenCount": 16,
+    "totalTokenCount": 436,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 114
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 240,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "W58za5HKIIz70_gPsbqewAU"
+}

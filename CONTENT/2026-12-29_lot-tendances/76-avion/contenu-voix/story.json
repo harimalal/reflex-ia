@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tes clients comprennent rien ? Dis ça à Claude !",
+     "cap": "Tes clients comprennent rien ? Dis ça à Claude !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Ta cliente doit relier son nom de domaine à sa boutique. Claude lui explique, avec des phrases qui montent à trente mots.",
+     "cap": "Ta cliente doit relier son nom de domaine à sa boutique. Claude lui explique, avec des phrases qui montent à trente mots."
+    }
+   ]
+  },
+  {
+   "id": "perdue",
+   "sentences": [
+    {
+     "id": "perdue",
+     "voice": "Elle lit, elle se perd, et elle t'appelle.",
+     "cap": "Elle lit, elle se perd, et elle t'appelle."
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Dans l'aviation, il y a une règle pour ça : vingt mots maximum par phrase, et une seule action à la fois.",
+     "cap": "Dans l'aviation, il y a une règle pour ça : vingt mots maximum par phrase, et une seule action à la fois."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Donc tu dis à Claude : réécris ça comme un manuel d'avion. Une action par phrase, vingt mots maximum.",
+     "cap": "Donc tu dis à Claude : réécris ça comme un manuel d'avion. Une action par phrase, vingt mots maximum."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "Ouvrez la rubrique Domaines. Notez les valeurs. Lancez la vérification. Et ça décolle !",
+     "cap": "Ouvrez la rubrique Domaines. Notez les valeurs. Lancez la vérification. Et ça décolle !"
+    }
+   ]
+  },
+  {
+   "id": "surprise",
+   "sentences": [
+    {
+     "id": "surprise",
+     "voice": "Douze essais, et plus une seule phrase trop longue. Mais surprise : le texte n'est pas plus court !",
+     "cap": "Douze essais, et plus une seule phrase trop longue. Mais surprise : le texte n'est pas plus court !"
+    }
+   ]
+  },
+  {
+   "id": "morale",
+   "sentences": [
+    {
+     "id": "morale",
+     "voice": "Il est juste plus facile à suivre. Teste les étapes toi-même, une fois, avant de l'envoyer.",
+     "cap": "Il est juste plus facile à suivre. Teste les étapes toi-même, une fois, avant de l'envoyer."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente AVION, je t'envoie le système à copier-coller.",
+     "cap": "Commente AVION, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

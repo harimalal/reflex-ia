@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "T'as déjà été méchant avec ton IA ? On a testé !",
+     "cap": "T'as déjà été méchant avec ton IA ? On a testé !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "On lui a posé les mêmes calculs sur quatre tons : poli, normal, sec, et carrément méchant.",
+     "cap": "On lui a posé les mêmes calculs sur quatre tons : poli, normal, sec, et carrément méchant."
+    }
+   ]
+  },
+  {
+   "id": "bouton",
+   "sentences": [
+    {
+     "id": "bouton",
+     "voice": "Trente essais par ton. On change juste le ton, et on compte les bonnes réponses.",
+     "cap": "Trente essais par ton. On change juste le ton, et on compte les bonnes réponses."
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "sentences": [
+    {
+     "id": "score",
+     "voice": "Poli : trente sur trente ! Méchant ? Trente sur trente aussi ! Et sec ? Vingt-neuf, autant dire pareil.",
+     "cap": "Poli : trente sur trente ! Méchant ? Trente sur trente aussi ! Et sec ? Vingt-neuf, autant dire pareil."
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "sentences": [
+    {
+     "id": "relance",
+     "voice": "Sur ces calculs, le ton ne change rien. Ce qui change tout, c'est la consigne !",
+     "cap": "Sur ces calculs, le ton ne change rien. Ce qui change tout, c'est la consigne !"
+    }
+   ]
+  },
+  {
+   "id": "objet",
+   "sentences": [
+    {
+     "id": "objet",
+     "voice": "Demande-lui l'objet d'un mail pour ta promo. Même avec « merci infiniment », il écrit cinquante-trois caractères. Trop long pour un téléphone !",
+     "cap": "Demande-lui l'objet d'un mail pour ta promo. Même avec « merci infiniment », il écrit cinquante-trois caractères. Trop long pour un téléphone !"
+    }
+   ]
+  },
+  {
+   "id": "limite",
+   "sentences": [
+    {
+     "id": "limite",
+     "voice": "Maintenant, ajoute : trente-cinq caractères maximum. Douze essais, et douze fois, ça rentre !",
+     "cap": "Maintenant, ajoute : trente-cinq caractères maximum. Douze essais, et douze fois, ça rentre !"
+    }
+   ]
+  },
+  {
+   "id": "morale",
+   "sentences": [
+    {
+     "id": "morale",
+     "voice": "Donc reste poli si tu veux. Mais surtout, donne-lui une limite : trente-cinq caractères, trois idées, cinq lignes.",
+     "cap": "Donc reste poli si tu veux. Mais surtout, donne-lui une limite : trente-cinq caractères, trois idées, cinq lignes."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente LIMITE, je t'envoie le système à copier-coller.",
+     "cap": "Commente LIMITE, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}
