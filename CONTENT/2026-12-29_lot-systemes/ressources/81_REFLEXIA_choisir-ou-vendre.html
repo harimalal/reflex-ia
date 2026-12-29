@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Où vendre ton coaching</title>
+<meta name="description" content="La consigne pour choisir ton outil de vente selon ton étape, avec les prix relevés.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Où vendre ton coaching</h1><p>Ne commence pas par le plus cher. <mark>Change d’outil quand une limite te bloque.</mark></p><h2>Le système à copier-coller</h2><p>Remplis les cases entre crochets, puis colle tout dans Claude :</p><div class="q"><p>Rôle : tu m'aides à choisir mon outil de vente, sans me pousser vers le plus cher.
+Contexte : je vends [mon offre] à [mes clientes]. J'ai [nombre] contacts, [nombre] offres, [nombre] ventes par mois. Budget : [montant] par mois.
+Mission : dis-moi l'outil le moins cher qui couvre mes besoins d'aujourd'hui, parmi Systeme.io, GoHighLevel, ClickFunnels et Kajabi.
+Format : l'outil, pourquoi, et la limite précise qui me fera en changer.
+Limites : n'invente aucun prix. Si tu n'es pas sûr d'un tarif, écris [À VÉRIFIER SUR LE SITE].</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Prix par mois relevés le 29 décembre 2026 sur des sites tiers, pas sur les pages officielles : Systeme.io gratuit (2 000 contacts, 3 tunnels, 1 formation), GoHighLevel 97 $, ClickFunnels 97 $, Kajabi 179 $ (143 $ payé à l’année).</li><li>Ouvre la page de prix de l’outil avant de payer.</li><li>Les notes (GoHighLevel 18/20, Systeme.io 15/20, ClickFunnels 14/20) viennent de la <a href="https://reflex-ia.com/blog/">grille de notre comparatif</a>.</li></ul><h3>Ce qu’on a testé</h3><p>Cette vidéo n’est pas un essai des outils : elle reprend la grille du comparatif Reflex IA et des prix relevés le 29 décembre 2026. La consigne ci-dessus n’a pas été testée telle quelle.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

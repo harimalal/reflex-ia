@@ -10,6 +10,13 @@ Comme la Blog Factory, elle adapte le contenu. En plus, elle adapte **le style e
 
 **Autonome de la phase 0 à la phase 6.** Hari ne valide ni les planches ni les textes : les portes et les notes le font. Il reçoit les vidéos finies avec leur note. Seuls arrêts permis : dépense autre que la voix Google, donnée privée, **publication** (toujours son accord ; dans Notion, « À valider », jamais « Validé »).
 
+## Niveau et sujets (Hari, 29/12/2026, à partir du n°81)
+- **Public** : solos du business en ligne (coaching, formation, e-commerce) qui veulent apprendre à utiliser l'IA, Claude Code et des outils.
+- **Sujets stratégiques, jamais de micro-tâches** : où vendre son offre, comment est facturée son automatisation, un système qui tourne chaque semaine. Trois familles par lot : classement tiré des grilles des comparatifs reflex-ia.com (prix revérifiés), format qui surperforme avec notre angle, méthode Claude Code très pratique.
+- **Prompts structurés** (rôle, contexte, mission, format, limites), jamais une phrase isolée.
+- **La vidéo donne le système** : on le voit se construire vite, en entier ; elle se garde et se partage même sans commenter. Dense : au moins trois choses apprises.
+- **Mot à commenter** : uniquement `SYSTÈME`, `PROMPT`, `SKILL`, `CODE` ou `REFLEXIA` (on les suit). Jamais un mot au hasard. Champ `mot` de `fiche.json`, bloqué par `factory.py`.
+
 ## Les phases
 Une porte rouge bloque la phase suivante : `F=.claude/skills/reel-factory/factory.py; python3 $F controle <lot> <phase>`.
 

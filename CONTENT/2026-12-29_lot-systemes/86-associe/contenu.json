@@ -1,0 +1,28 @@
+{
+ "voix": {
+  "hook": "Arrête de demander une stratégie à Claude !",
+  "avant": "Tu veux plus de clients ? Sinon, il te répond trois cents mots qui marchent pour tout le monde.",
+  "role": "Fais-en ton associé. Un rôle : stratège, qui ne dit pas oui à tout. Ton contexte : ce que tu vends.",
+  "mission": "La mission : pose-moi les cinq questions qui changent ta stratégie. La limite : aucun conseil avant mes réponses.",
+  "reponses": "Il demande tes ventes, ton prix, tes appels, ton temps. Tu réponds avec des chiffres.",
+  "levier": "Puis tu exiges un seul levier. Deux essais sur trois : signe plus d'appels, avant de poster plus.",
+  "honnete": "Mais surprise : trois fois sur trois, il dit que ton objectif ne tient pas comme ça !",
+  "piege": "Ce n'est pas une garantie. Regarde ton chiffre chaque vendredi.",
+  "fin": "Commente prompt, je t'envoie le système à copier-coller."
+ },
+ "sous": {
+  "hook": "Arrête de demander une stratégie à Claude !",
+  "avant": "Tu veux plus de clients ? Sinon, il te répond 300 mots qui marchent pour tout le monde.",
+  "role": "Fais-en ton associé. Un rôle : stratège, qui ne dit pas oui à tout. Ton contexte : ce que tu vends.",
+  "mission": "La mission : pose-moi les 5 questions qui changent ta stratégie. La limite : aucun conseil avant mes réponses.",
+  "reponses": "Il demande tes ventes, ton prix, tes appels, ton temps. Tu réponds avec des chiffres.",
+  "levier": "Puis tu exiges un seul levier. 2 essais sur 3 : signe plus d’appels, avant de poster plus.",
+  "honnete": "Mais surprise : 3 fois sur 3, il dit que ton objectif ne tient pas comme ça !",
+  "piege": "Ce n’est pas une garantie. Regarde ton chiffre chaque vendredi.",
+  "fin": "Commente PROMPT, je t’envoie le système à copier-coller."
+ },
+ "avant": {
+  "fin": 0.35
+ },
+ "fin": 1.3
+}

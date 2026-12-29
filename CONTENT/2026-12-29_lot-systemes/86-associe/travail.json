@@ -1,0 +1,62 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "vert",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Arrête de demander une stratégie à Claude !",
+   "cote": "d"
+  },
+  {
+   "debut": 3.1159999999999997,
+   "humeur": "negation",
+   "texte": "Tu veux plus de clients ? Sinon, il te répond 300 mots qui marchent pour tout le monde.",
+   "cote": "d"
+  },
+  {
+   "debut": 9.284,
+   "humeur": "etapes",
+   "texte": "Fais-en ton associé. Un rôle : stratège, qui ne dit pas oui à tout. Ton contexte : ce que tu vends.",
+   "cote": "d"
+  },
+  {
+   "debut": 15.694,
+   "humeur": "etapes",
+   "texte": "La mission : pose-moi les 5 questions qui changent ta stratégie. La limite : aucun conseil avant mes réponses.",
+   "cote": "d"
+  },
+  {
+   "debut": 22.952,
+   "humeur": "explication",
+   "texte": "Il demande tes ventes, ton prix, tes appels, ton temps. Tu réponds avec des chiffres.",
+   "cote": "g"
+  },
+  {
+   "debut": 28.514,
+   "humeur": "affirmation",
+   "texte": "Puis tu exiges un seul levier. 2 essais sur 3 : signe plus d’appels, avant de poster plus.",
+   "cote": "g"
+  },
+  {
+   "debut": 34.802,
+   "humeur": "accroche",
+   "texte": "Mais surprise : 3 fois sur 3, il dit que ton objectif ne tient pas comme ça !",
+   "cote": "g"
+  },
+  {
+   "debut": 40.364,
+   "humeur": "calme",
+   "texte": "Ce n’est pas une garantie. Regarde ton chiffre chaque vendredi.",
+   "cote": "g"
+  },
+  {
+   "debut": 44.782,
+   "humeur": "appel",
+   "texte": "Commente PROMPT, je t’envoie le système à copier-coller.",
+   "cote": "d"
+  }
+ ]
+}

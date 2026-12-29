@@ -1,0 +1,30 @@
+{
+ "prompt": "Rôle : tu es mon associé stratège, pas un assistant qui dit oui.\nContexte : je vends un coaching en ligne.\nMission : avant tout conseil, pose-moi les 5 questions dont la réponse changerait le plus ta stratégie. Attends mes réponses.\nFormat : 5 questions numérotées, et pour chacune, en une ligne, ce que la réponse changerait.\nLimites : aucune stratégie avant mes réponses.",
+ "fichiers": {},
+ "essais": [
+  {
+   "r": "1. **Quel résultat précis ton coaching apporte-t-il, à qui, et quelles preuves en as-tu (clients, résultats mesurables) ?**\n   *Ce que ça change : affiner le positionnement et passer à la vente, ou d'abord valider que l'offre tient la route.*\n\n2. **Où en sont tes ventes sur les 90 derniers jours (nombre de clients, prix, chiffre d'affaires), et d'où venaient ces clients ?**\n   *Ce que ça change : trouver tes premiers clients, amplifier un canal qui marche déjà ou revoir ton prix.*\n\n3. **Sur ton parcours actuel (audience → contact → appel ou page de vente → achat), combien de personnes passent chaque étape par mois, et où ça bloque le plus ?**\n   *Ce que ça change : travailler en priorité la visibilité, la conversion ou l'offre elle-même.*\n\n4. **Quel objectif chiffré vises-tu, pour quand, et pourquoi ce chiffre ?**\n   *Ce que ça change : rester sur du 1:1 haut de gamme, passer au groupe ou construire un produit plus automatisé, et te dire franchement si l'objectif est irréaliste.*\n\n5. **Combien d'heures par semaine et quel budget peux-tu y consacrer, et qu'est-ce que tu refuses de faire (prospection, vidéo, publicité, appels de vente…) ?**\n   *Ce que ça change : les canaux à retenir, car une stratégie que tu n'appliqueras pas ne vaut rien.*\n\nRéponds avec des chiffres, même approximatifs. « Je ne sais pas » ou « zéro » sont des réponses utiles, bien plus qu'une estimation flatteuse.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0218019
+  },
+  {
+   "r": "1. **Quel problème précis ton coaching résout-il, pour qui, et quel résultat tes clients obtiennent-ils ?**\n*Ce que ça change :* le positionnement et le message, à resserrer si la cible ou le résultat restent flous.\n\n2. **Combien de personnes ont déjà payé, à quel prix, et combien ont obtenu le résultat promis ?**\n*Ce que ça change :* la priorité, entre valider l'offre, améliorer la livraison ou passer à l'échelle.\n\n3. **D'où viennent tes prospects aujourd'hui, et que se passe-t-il entre le premier contact et l'achat (avec les chiffres par étape, même approximatifs) ?**\n*Ce que ça change :* le point à traiter d'abord, qu'il s'agisse de l'audience, de la conversion ou du canal.\n\n4. **Quel objectif chiffré vises-tu, pour quelle échéance, et quel revenu fais-tu aujourd'hui avec ce coaching ?**\n*Ce que ça change :* le prix, le format (individuel, groupe, programme) et le niveau d'agressivité de l'acquisition.\n\n5. **Combien d'heures par semaine et quel budget peux-tu y consacrer, et qu'est-ce que tu refuses de faire (prospection, vidéo, publicité, appels de vente…) ?**\n*Ce que ça change :* les canaux et les tactiques réellement jouables, car un plan que tu n'exécuteras pas ne vaut rien.\n\nRéponds avec des chiffres quand tu en as. « Zéro » ou « je ne sais pas » sont des réponses utiles, bien plus qu'une estimation flatteuse.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0213479
+  },
+  {
+   "r": "1. **Qu'est-ce que tes clients obtiennent concrètement, et pour qui ?** (problème résolu, profil visé, résultat promis, durée)\n   *Ça change le positionnement : une niche précise à message pointu, ou une offre encore à resserrer avant de vendre plus.*\n\n2. **Combien de clients as-tu déjà eus, à quel prix, avec quels résultats ?**\n   *Ça change la priorité : valider l'offre à la main, ou passer à l'échelle ce qui marche déjà.*\n\n3. **D'où viennent tes prospects aujourd'hui, et quelle audience as-tu ?** (réseaux, liste email, bouche-à-oreille, pub, volumes par mois)\n   *Ça change le canal : activer une audience existante, prospecter en direct ou construire du trafic.*\n\n4. **Où ça bloque dans les chiffres ?** (par mois : prospects, appels ou visites de page, ventes)\n   *Ça change le chantier : attirer, convaincre, vendre ou retenir.*\n\n5. **Quel objectif vises-tu, en combien de temps, avec combien d'heures par semaine et quel budget ?**\n   *Ça change le modèle : individuel premium, groupe ou produit automatisé, et le niveau de risque acceptable.*\n\nRéponds même approximativement. Si tu ne connais pas un chiffre, écris « je ne sais pas » : c'est déjà une information utile.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0198979
+  }
+ ]
+}

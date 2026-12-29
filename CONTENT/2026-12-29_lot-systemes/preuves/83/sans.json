@@ -1,0 +1,38 @@
+{
+ "prompt": "Sarah a fait un appel découverte avec moi il y a 5 jours et ne répond plus. Écris-moi le message de relance.",
+ "fichiers": {},
+ "essais": [
+  {
+   "r": "Bonjour Sarah,\n\nJ'espère que vous passez de belles fêtes. Je reviens vers vous après notre appel de la semaine dernière au sujet de **[son objectif ou problème principal]**.\n\nEst-ce toujours d'actualité pour vous ? Si oui, je vous propose **[prochaine étape : un point de 20 minutes, l'envoi d'une proposition…]** début janvier. Et si ce n'est pas le bon moment, dites-le-moi simplement, il n'y a aucun souci.\n\nBelle fin d'année,\n[Votre prénom]\n\nIl y a 5 jours, c'était autour du réveillon : son silence vient peut-être simplement des congés. Vous pouvez envoyer ce message maintenant, ou attendre le 5 janvier environ pour qu'il ne se perde pas (remplacez alors les vœux par « Belle année à vous »).\n\nSi vous vous tutoyez, ou si c'est pour un SMS ou LinkedIn, je peux l'adapter.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.024829
+  },
+  {
+   "r": "Voici une relance courte, sans pression :\n\n> Salut Sarah,\n>\n> Je repense à notre échange de la semaine dernière. Je sais que cette période de fin d'année est chargée, donc pas d'urgence.\n>\n> Est-ce que le sujet est toujours d'actualité pour toi ? Si oui, je te propose qu'on en reparle début janvier. Et si ce n'est pas le bon moment, tu peux me le dire simplement, aucun souci.\n>\n> Belle fin d'année,\n> [Ton prénom]\n\nSi tu peux me dire un point précis qu'elle a évoqué pendant l'appel (son objectif, son blocage), je l'ajouterai à la première phrase : la relance sera plus personnelle et aura plus de chances d'obtenir une réponse. Si vous vous vouvoyez, ou si tu lui avais promis un document ou une proposition, dis-le-moi et j'adapte.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.023579
+  },
+  {
+   "r": "**Message de relance :**\n\n> Bonjour Sarah,\n>\n> J'espère que vous passez de belles fêtes. Je reviens vers vous à la suite de notre appel découverte.\n>\n> Souhaitez-vous que nous poursuivions ? Si vous avez des questions ou des hésitations, je serai ravi d'y répondre. Et si ce n'est pas le bon moment, dites-le-moi simplement, je pourrai vous recontacter en janvier.\n>\n> Très belle fin d'année,\n> [Votre prénom]\n\nSi vous vous tutoyez, ou si vous êtes une femme (« je serai ravie »), ajustez en conséquence. Si vous avez un détail précis de l'appel (son objectif, son blocage principal), ajoutez-le après la première phrase : la relance sera bien plus personnelle.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.024329
+  },
+  {
+   "r": "**Objet (si c'est un e-mail) :** Suite à notre échange\n\n> Bonjour Sarah,\n>\n> Je reviens vers vous après notre appel de la semaine dernière. Où en êtes-vous de votre réflexion ?\n>\n> Si une question ou un point vous fait hésiter, dites-le-moi simplement, j'y répondrai avec plaisir. Et si ce n'est pas le bon moment, aucun souci : un mot de votre part me suffit.\n>\n> Belle journée,\n> [Ton prénom]\n\nSi vous vous tutoyez et que tu passes par SMS ou WhatsApp :\n\n> Salut Sarah, je reviens vers toi après notre appel. Tu en es où dans ta réflexion ? Si tu as une question ou un doute, dis-moi. Et si ce n'est pas le bon moment, aucun souci, tu peux me le dire aussi 🙂\n\nSi tu me donnes un détail de l'appel (son objectif, son blocage), je peux l'ajouter en première ligne. La relance sera plus personnelle et aura plus de chances d'obtenir une réponse.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0166785
+  }
+ ]
+}

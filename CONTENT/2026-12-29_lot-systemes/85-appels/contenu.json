@@ -1,0 +1,28 @@
+{
+ "voix": {
+  "hook": "Tes clients disent non ? Demande à Claude !",
+  "situation": "Vingt appels découverte sans vente. Mets une note par appel dans un dossier, avec ta page de vente.",
+  "role": "Puis donne à Claude Code une vraie consigne. Un rôle : mon analyste commercial. Une mission : lis tous les appels.",
+  "format": "Un format : chaque objection, comptée, avec une phrase exacte. Et une limite : n'invente rien.",
+  "resultat": "Tu crois que c'est le prix ? Sauf que dans notre exemple, neuf sur vingt bloquent sur le temps !",
+  "preuve": "Trois essais, trois fois neuf : le compte qu'on avait caché dedans.",
+  "page": "Mais le pire, c'est ta page : elle ne dit jamais combien d'heures ça demande.",
+  "piege": "Enlève les noms de tes clients avant. Et vérifie une citation toi-même.",
+  "fin": "Commente prompt, je t'envoie le système à copier-coller."
+ },
+ "sous": {
+  "hook": "Tes clients disent non ? Demande à Claude !",
+  "situation": "20 appels découverte sans vente. Mets une note par appel dans un dossier, avec ta page de vente.",
+  "role": "Puis donne à Claude Code une vraie consigne. Un rôle : mon analyste commercial. Une mission : lis tous les appels.",
+  "format": "Un format : chaque objection, comptée, avec une phrase exacte. Et une limite : n’invente rien.",
+  "resultat": "Tu crois que c’est le prix ? Sauf que dans notre exemple, 9 sur 20 bloquent sur le temps !",
+  "preuve": "3 essais, 3 fois 9 : le compte qu’on avait caché dedans.",
+  "page": "Mais le pire, c’est ta page : elle ne dit jamais combien d’heures ça demande.",
+  "piege": "Enlève les noms de tes clients avant. Et vérifie une citation toi-même.",
+  "fin": "Commente PROMPT, je t’envoie le système à copier-coller."
+ },
+ "avant": {
+  "fin": 0.35
+ },
+ "fin": 1.3
+}

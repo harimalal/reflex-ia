@@ -1,0 +1,40 @@
+{
+ "prompt": "Sarah a fait un appel découverte avec moi il y a 5 jours et ne répond plus. Écris-moi le message de relance.",
+ "fichiers": {
+  "CLAUDE.md": "# Mon activité\nJe suis coach en prise de parole en ligne. Je m'appelle Nora.\n## Mes clients\nDes indépendantes qui n'osent pas se montrer en vidéo.\n## Mon offre\n« Voix Claire » : 6 séances individuelles, 690 €, paiement en 3 fois possible. Prochaines places : 2 en janvier.\n## Comment j'écris\nJe tutoie. Phrases courtes. Une seule question à la fin.\nJamais : « n'hésite pas », « je me permets », « accompagnement sur mesure ».\n## Règles\nJamais de remise. Jamais de fausse urgence.\n"
+ },
+ "essais": [
+  {
+   "r": "Coucou Sarah,\n\nOn s'est parlé il y a quelques jours. Depuis, tu as peut-être eu le temps de laisser reposer.\n\nHésiter avant de se montrer en vidéo, c'est très courant. Tu n'as pas besoin de te sentir prête pour me répondre. Et si ce n'est pas pour toi ou pas pour maintenant, tu peux me le dire simplement.\n\nOù est-ce que tu en es dans ta réflexion ?\n\nNora",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0185599
+  },
+  {
+   "r": "Voici le message pour Sarah :\n\n> Coucou Sarah,\n>\n> Je repense à notre appel de l'autre jour. Oser se montrer en vidéo, ça remue. C'est normal de prendre un temps avant de se décider.\n>\n> Si des questions te trottent dans la tête, sur les 6 séances, le paiement ou autre chose, je suis là pour y répondre. Et si ce n'est pas le moment, tu peux me le dire simplement.\n>\n> Tu en es où dans ta réflexion ?\n>\n> Nora\n\nJe n'ai pas mentionné les 2 places de janvier, pour que la relance ne mette aucune pression. Si tu te souviens d'une chose précise que Sarah t'a dite pendant l'appel (un blocage, un projet de vidéo), donne-la-moi : je l'ajouterai au début pour rendre le message plus personnel.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0189099
+  },
+  {
+   "r": "Coucou Sarah,\n\nJe repense à notre échange de l'autre jour. Oser se montrer en vidéo, ça remue. C'est normal de prendre le temps.\n\nTu n'as rien à me prouver avant de commencer. Et si ce n'est pas le moment, tu peux me le dire simplement.\n\nOù en es-tu dans ta réflexion ?\n\nNora\n\n---\n\nSi tu as noté une phrase ou une peur qu'elle a exprimée pendant l'appel, envoie-la-moi. Je l'ajouterai au début : le message sera bien plus personnel.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0188999
+  },
+  {
+   "r": "Salut Sarah,\n\nJe repense à notre appel. Avec les fêtes, les messages passent vite à la trappe.\n\nSe montrer en vidéo, ça peut remuer. Tu as le droit de prendre ton temps. Et si ce n'est pas pour toi, tu peux me le dire simplement.\n\nOù en es-tu dans ta réflexion ?\n\nNora",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.0183959
+  }
+ ]
+}

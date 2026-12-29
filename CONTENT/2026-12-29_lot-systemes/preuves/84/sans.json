@@ -1,0 +1,32 @@
+{
+ "prompt": "Lis notes.txt.",
+ "fichiers": {
+  "notes.txt": "Appel découverte, mardi. Julie, photographe, vend des séances en ligne.\nElle veut 4 clients par mois, elle en a 1.\nBloque : elle n'ose pas annoncer ses prix, son site ne dit pas ce qu'elle fait.\nA déjà essayé la pub : 200 € pour rien.\nBudget : « pas plus de 800 € ». Temps : 3 h par semaine.\nDécide avec son compagnon. Veut démarrer en février.\n"
+ },
+ "essais": [
+  {
+   "r": "Ce sont les notes d'un appel découverte (mardi) avec Julie, photographe, qui vend des séances en ligne.\n\n- **Objectif :** passer de 1 à 4 clients par mois.\n- **Blocages :** elle n'ose pas annoncer ses prix, et son site ne dit pas ce qu'elle fait.\n- **Déjà essayé :** la publicité, 200 € sans résultat.\n- **Budget :** « pas plus de 800 € ».\n- **Temps disponible :** 3 h par semaine.\n- **Décision :** prise avec son compagnon.\n- **Démarrage souhaité :** février.\n\nJe peux en tirer une proposition commerciale, un plan d'action à 3 h par semaine ou un message de suivi, si vous le souhaitez.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 2,
+   "cout": 0.0259242
+  },
+  {
+   "r": "J'ai lu `notes.txt`. Ce sont les notes d'un appel découverte avec Julie, photographe, qui vend des séances en ligne.\n\n- **Objectif :** passer de 1 à 4 clients par mois.\n- **Blocages :** elle n'ose pas annoncer ses prix, et son site ne dit pas ce qu'elle fait.\n- **Déjà essayé :** la publicité, 200 € sans résultat.\n- **Contraintes :** « pas plus de 800 € » et 3 h par semaine.\n- **Décision et calendrier :** elle décide avec son compagnon et veut démarrer en février.\n\nQue voulez-vous que j'en fasse ? Je peux par exemple rédiger une proposition commerciale, un e-mail de suivi ou un plan d'action à 3 h par semaine.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 2,
+   "cout": 0.0263561
+  },
+  {
+   "r": "Voici ce que contient `notes.txt`, les notes d'un appel découverte tenu un mardi :\n\n- **Cliente :** Julie, photographe, qui vend des séances en ligne.\n- **Objectif :** passer de 1 à 4 clients par mois.\n- **Blocages :** elle n'ose pas annoncer ses prix, et son site ne dit pas ce qu'elle fait.\n- **Déjà essayé :** la publicité, 200 € sans résultat.\n- **Moyens :** « pas plus de 800 € » et 3 h par semaine.\n- **Décision :** prise avec son compagnon.\n- **Démarrage souhaité :** février.\n\nJe peux en tirer une proposition commerciale, un e-mail de suivi ou un plan d'action adapté à ses 3 h par semaine.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 2,
+   "cout": 0.0258199
+  }
+ ]
+}

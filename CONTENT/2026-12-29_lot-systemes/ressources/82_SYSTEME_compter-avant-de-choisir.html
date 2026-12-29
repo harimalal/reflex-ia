@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compte avant de choisir</title>
+<meta name="description" content="Le calcul à faire avant de choisir Zapier, Make ou n8n.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Compte avant de choisir</h1><p>Les trois outils ne comptent pas la même chose. <mark>Compare la facture, pas le chiffre.</mark></p><h2>Le système à copier-coller</h2><p>Remplis les cases entre crochets, puis colle tout dans Claude :</p><div class="q"><p>Voici mon automatisation, étape par étape : [ce qui la déclenche, puis chaque action].
+Elle tourne environ [nombre] fois par mois.
+
+Calcule ce que compteraient Zapier (actions réussies, déclencheur gratuit), Make (un crédit par module exécuté) et n8n (une exécution par scénario entier).
+Montre le calcul. N'invente aucun prix : dis-moi quelle ligne de chaque page de prix je dois lire.</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Règles de comptage relevées le 29 décembre 2026 sur des sites tiers : vérifie sur la page de l’outil.</li><li>Une tâche, un crédit et une exécution n’ont pas le même prix.</li><li>Make peut aussi compter des vérifications à vide.</li></ul><h3>Ce qu’on a testé</h3><p>Exemple calculé, pas mesuré : 1 paiement et 5 actions, 200 fois par mois. Zapier : 1 000 tâches. Make : environ 1 200 crédits. n8n : 200 exécutions.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

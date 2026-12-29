@@ -1,0 +1,62 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "marine",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Ton automatisation IA compte 6 fois plus !",
+   "cote": "d"
+  },
+  {
+   "debut": 3.1769999999999996,
+   "humeur": "explication",
+   "texte": "Une nouvelle cliente paie. 5 actions partent : contrat, facture, accès, mail de bienvenue, rappel. Le même travail partout ?",
+   "cote": "d"
+  },
+  {
+   "debut": 11.284,
+   "humeur": "explication",
+   "texte": "Disons 200 clientes par mois. Même système, 3 outils, 3 façons de compter.",
+   "cote": "d"
+  },
+  {
+   "debut": 17.088,
+   "humeur": "negation",
+   "texte": "Oui, mais pas le même compteur. Zapier compte chaque action réussie : 1 000 tâches.",
+   "cote": "d"
+  },
+  {
+   "debut": 22.528000000000002,
+   "humeur": "negation",
+   "texte": "Make compte chaque module, déclencheur compris : environ 1 200 crédits.",
+   "cote": "g"
+  },
+  {
+   "debut": 27.908,
+   "humeur": "affirmation",
+   "texte": "Et surprise : n8n compte le scénario entier. 200 exécutions !",
+   "cote": "g"
+  },
+  {
+   "debut": 32.439,
+   "humeur": "etapes",
+   "texte": "Avant de choisir, fais ce calcul : tes étapes, fois tes clients. Puis lis comment l’outil compte.",
+   "cote": "g"
+  },
+  {
+   "debut": 38.727999999999994,
+   "humeur": "calme",
+   "texte": "Une unité n’a pas le même prix partout. Compare la facture, pas le chiffre.",
+   "cote": "g"
+  },
+  {
+   "debut": 43.873,
+   "humeur": "appel",
+   "texte": "Commente SYSTÈME, je t’envoie le système à copier-coller.",
+   "cote": "d"
+  }
+ ]
+}

@@ -12,8 +12,9 @@ def total(n): return round(sum(C['notes'][k]*n.get(k,0)/10 for k in C['notes']),
 def p1(L,f):
     e=[];x=lit(f'{L}/{f}/fiche.json')
     if not x: return ['fiche.json absente']
-    for k in('sujet','reference','angle','type_angle','promesse','preuve','hook','moule','accroche_origine','hooks_ecartes','structure','format','pourquoi','limite','phrase_a_envoyer'):
+    for k in('sujet','reference','angle','type_angle','promesse','preuve','hook','moule','accroche_origine','hooks_ecartes','structure','format','pourquoi','limite','phrase_a_envoyer','mot'):
         if not x.get(k): e.append(f'fiche : « {k} » vide')
+    if x.get('mot') not in(None,'')+tuple(C['mots']): e.append('mot à commenter hors liste : '+', '.join(C['mots']))
     a=C['angles'].get(x.get('type_angle'))
     if not a: return e+['type_angle inconnu : '+', '.join(C['angles'])]
     if x['structure'] not in a['structure']: e.append(f"structure {x['structure']} hors de {a['structure']} pour l'angle {x['type_angle']}")
