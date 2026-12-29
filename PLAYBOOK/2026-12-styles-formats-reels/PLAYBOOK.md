@@ -2,7 +2,7 @@
 
 > Fabriqué par `PLAYBOOK/_atelier/generer.py` depuis `_atelier/contenu/2026-12-styles-formats-reels.py`. Pour corriger : modifier ce fichier, puis relancer.
 
-Toutes les vidéos produites entre le 27 novembre et le 28 décembre 2026, rangées par style, avec leurs planches. Pour chacun : quand le prendre, comment on l'a fait, ce que Hari en a dit. Clique une couverture pour lire la vidéo.
+Toutes les vidéos produites entre le 27 novembre et le 29 décembre 2026, rangées par style, avec leurs planches. Pour chacun : quand le prendre, comment on l'a fait, ce que Hari en a dit. Clique une couverture pour lire la vidéo.
 
 Version à regarder : `index.html` (galerie) · version à raconter : `SLIDES.html` · historique : `SESSION_LOG.md`.
 
@@ -22,12 +22,27 @@ On part du sujet, jamais de l'envie d'un effet. Un lot de trois vidéos ne conti
 | Une liste de visuels ou de mots | **Flat premium**, liste à gauche et visuel à droite | 32 s | n°33 |
 | Un vrai test raconté comme une enquête | **Papier découpé** (`video-papier`), seulement si le sujet l’appelle | 33 à 39 s | n°50 à 54 |
 | Un outil ou une tâche à montrer, avec le présentateur | **Écran filmé lumineux** (`CONTENT/2026-12-28_lot-presentateur/outils/plateau.js`) | 33 à 40 s | n°60 à 65 |
+| Une notion ou un test à expliquer, avec le présentateur | **Monde en 3D** (`CONTENT/2026-12-29_lot-prioritaires/outils/trois.js`) | 34 à 43 s | n°66 à 70 |
 | Un sujet qui mérite son propre monde | **Univers libre** (`video-libre`) | 38 à 42 s | n°55 à 59 |
 | Un sujet à résumer, sans voix | **Une page**, **schéma vivant**, **mécanismes**, **concept** | 8 à 15 s | planches des modèles |
 
-## Les dix-huit familles, du plus récent au plus ancien
+## Les dix-neuf familles, du plus récent au plus ancien
 
 Chaque famille montre ses vidéos, puis ses planches. Les vidéos sont allégées pour cette page ; les originaux en 1080×1920 sont dans `CONTENT/REELS_INSTAGRAM/`.
+
+### Mondes en 3D : le décor, c’est le sujet
+
+Cinq décors construits exprès, clairs et colorés, chacun tiré de son sujet : un plateau de jeu pour la réponse que tout le monde reçoit, un immeuble en coupe pour ce qui se passe sous la touche Entrée, une machine de test pour les codes secrets, un comptoir d’aéroport pour la conversation trop lourde, la carte de France pour les données publiques.
+
+Vidéos : [N°66 · Toujours 7](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-66.mp4) · [N°67 · Sous la touche Entrée](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-67.mp4) · [N°68 · Codes secrets testés](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-68.mp4) · [N°69 · Ton quota fait ses valises](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-69.mp4) · [N°70 · Où sont tes clients ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-70.mp4)
+
+Planches : [N°66 · plateau de jeu](../_atelier/img/p-2026-12-29-lot-prioritaires-66.webp) · [N°67 · immeuble en coupe](../_atelier/img/p-2026-12-29-lot-prioritaires-67.webp) · [N°68 · machine de test](../_atelier/img/p-2026-12-29-lot-prioritaires-68.webp) · [N°69 · comptoir d’aéroport](../_atelier/img/p-2026-12-29-lot-prioritaires-69.webp) · [N°70 · carte de France](../_atelier/img/p-2026-12-29-lot-prioritaires-70.webp)
+
+Demande de Hari : un concept visuel par vidéo, « adapté en fonction du sujet », car les écrans filmés se ressemblaient trop. Planches validées le 29/12.
+
+**À garder :** un objet qui bouge porte l’explication (le poids, la chute, l’aiguille) ; les chiffres viennent de vrais essais gardés dans `preuves/` ; aucune interface dans ces décors ; tout au-dessus de y = 1230.
+
+Dossiers : `CONTENT/2026-12-29_lot-prioritaires`
 
 ### Écran filmé, clair et lumineux, avec le présentateur
 
@@ -295,7 +310,7 @@ Dossiers : `CONTENT/2026-12-28_planche-presentateur`
 2. **Faire le vrai test** : donner la demande à Claude, garder l'entrée et la réponse dans `preuves/`.
 3. **Écrire l'accroche** : dix propositions, trois rivales, une retenue ; 2,5 s au plus.
 4. **Choisir le style** : avec le tableau ci-dessus, différent des six derniers reels.
-5. **Montrer une planche** : six à dix-huit images. **On s'arrête là tant que Hari n'a pas validé.**
+5. **Montrer une planche** : six à dix-neuf images. **On s'arrête là tant que Hari n'a pas validé.**
 6. **Écrire la voix** : skill `script-ami`, puis voix Sadachbia enjouée, sans musique.
 7. **Rendre le fond** : titres au-dessus de y = 1230, aucun sous-titre dedans.
 8. **Poser le présentateur** : skill `presentateur-reflexia` : lui et les sous-titres, en dernier.

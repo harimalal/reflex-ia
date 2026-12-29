@@ -18,3 +18,4 @@ Demande de Hari : un concept visuel par vidéo, au niveau des vidéos de référ
 - Avec chaque vidéo : légende (`LEGENDES.md`), page à envoyer (`ressources/`), index, registre, fiche Notion « À valider », ligne du cockpit, playbook des styles.
 - Dépenses : voix Google et transcriptions de contrôle. Aucun crédit vidIQ, Picsart ou ElevenLabs.
 - Point d'arrêt : validation de Hari, puis mise en ligne des pages de ressource avant toute publication.
+- Après relecture des rendus : sous-titres de la 69 réalignés sur la voix refaite (`outils/textes.py` gardait l'ancien texte), et le présentateur ne commence plus un sous-titre par une ponctuation. À faire à chaque lot : comparer `voice-report.json` et `travail.json` avant le rendu final.
