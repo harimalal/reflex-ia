@@ -5,6 +5,8 @@ description: Système agentique vidéo de Reflex IA. À utiliser dès que Hari d
 
 # Système agentique vidéo
 
+> **Depuis le 29/12/2026, passer par `reel-factory`** : elle pilote les phases, les notes et les révisions, et remplace la validation de la planche par Hari. Ce skill reste une boîte à outils.
+
 **Une thématique entre, plusieurs vidéos très différentes sortent.** Le sujet change le contenu, jamais le code.
 
 ## L'équipe

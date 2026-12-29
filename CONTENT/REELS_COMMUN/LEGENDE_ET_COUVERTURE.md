@@ -11,7 +11,8 @@ Ces deux livrables font partie de la génération vidéo, au même titre que la 
 - **Toujours livrer 3 premières lignes au choix** (une prudente, une cash, une basée sur un fait vérifié) ; une version longue seulement si Hari la demande.
 - Aucune affirmation chiffrée non sourcée (« la plupart des gens » = à adoucir ou à sourcer).
 
-## 2. Couverture : toujours créée, colorée, avec une phrase
+## 2. Couverture : toujours créée, avec une phrase
+> **Fonds colorés interdits (Hari, 29/12/2026, prioritaire sur tout ce qui suit)** : « Interdit les fonds colorés, prends les premiers fonds Reflex IA ». Fond pêche, rose et bleu très pâles et très flous (`CONTENT/2026-12-29_lot-tendances/outils/clair.css`). Le reste (un titre, une image, l'avatar, la zone sûre) ne change pas.
 > **Format en vigueur (Hari, 28/12/2026), prioritaire sur les points ci-dessous :** fond de couleur unie (un ton pour le mur, un plus foncé pour le sol), **un seul titre** (deux lignes, la seconde sur bande orange #D97757), **une seule image** qui montre le concept (l'objet ou le geste, pas une capture d'écran). Ni pastille Reflex IA, ni numéro, ni sous-titre. **Le style de l'image suit celui de la vidéo** : le papier découpé n'est pas le style par défaut (Hari, 28/12/2026 : « je ne valide pas le style papier coupé pour toutes mes vidéos »).
 > **Jamais coupé sur le mur (Hari, 28/12/2026)** : titre et sujet entiers dans le carré central, y = 420 à 1500, à 60 px des bords. Instagram coupe le haut et le bas (3:4 : y 240 à 1680 ; carré : y 420 à 1500). `CONTENT/2026-12-28_lot-presentateur/couvertures/couvertures.cjs` le vérifie seul.
 > **Avec le présentateur** : format des n°60 à 65, l'avatar, une fenêtre géante, un fond de couleur propre au sujet.

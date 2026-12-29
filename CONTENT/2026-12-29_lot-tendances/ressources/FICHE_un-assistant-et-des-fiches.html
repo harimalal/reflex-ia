@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un assistant et des fiches</title>
+<meta name="description" content="Le texte à coller dans Claude pour remplacer huit assistants par des fiches.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>Un assistant et des fiches</h1><p>Un seul assistant. <mark>Une fiche par tâche.</mark></p><h2>Le système à copier-coller</h2><p>Remplis les cases entre crochets, puis colle tout dans Claude :</p><div class="q"><p>Tu es l'assistant de ma petite entreprise.
+
+MES PRIX (une seule fois, ici) : [accompagnement : 110 € de l'heure].
+
+MES FICHES
+- Relancer une facture : le montant, la date, une seule question, jamais d'excuse.
+- Faire un devis : le résultat attendu, trois étapes, le prix, la date de fin.
+- Répondre à un avis : remercier, reprendre son mot exact, proposer une suite.
+- [Ta fiche] : [trois règles].
+
+À chaque demande : dis quelle fiche tu ouvres, puis fais le travail. Si aucune ne va, dis-le.
+
+Première demande : [Julie ne m'a toujours pas payé].</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Teste dix vraies demandes en vrac et vérifie la fiche annoncée.</li><li>Deux fiches se ressemblent ? Rassemble-les en une.</li><li>Relis toujours avant d’envoyer à un client.</li></ul><h3>Exemple du reel</h3><p>8 fiches, 32 demandes en vrac : la bonne fiche 32 fois sur 32, avec Opus et avec Haiku. Les fiches étaient bien différentes. Anthropic décrit cette idée sous le nom de <a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">Skills</a>.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

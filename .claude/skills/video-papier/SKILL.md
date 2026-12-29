@@ -15,7 +15,7 @@ Demande de Hari (27/12/2026) : « surprends-moi », style carton ou journal déc
 - **Orange #D97757 = ce que Claude trouve**, le titre et le mot à commenter. Rien d'autre.
 - Fiche Claude identique d'un film à l'autre, phrase tapée lettre par lettre.
 - Sous-titres tapés sur bandes, coupon final « Commente X », dernière image qui répond à la première.
-- Un fond coloré par film (vert d'eau, rose, bleu, jaune, lilas), une couleur de sol plus foncée.
+- **Suspendu depuis le 29/12/2026 : Hari interdit les fonds colorés, utiliser le fond clair d'origine** (`CONTENT/REELS_COMMUN/PILIERS_ET_STYLES.md`). Ancienne règle : un fond coloré par film (vert d'eau, rose, bleu, jaune, lilas), une couleur de sol plus foncée.
 
 ## La recette d'histoire
 1. **Une question ou une accusation** (2 s) : l'objet fautif s'enfuit déjà.

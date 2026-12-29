@@ -1,0 +1,72 @@
+---
+name: reel-factory
+description: Produit un ou plusieurs reels Reflex IA de bout en bout sans intervention de Hari, sur le modèle de la Blog Factory (phases, portes bloquantes, note sur 100, boucle de révision). À utiliser dès que Hari donne un sujet, une liste de sujets, ou dit « lance N vidéos », « produis », « lance la Reel Factory ». Choisit pour chaque sujet l'angle, la structure, le style et le format.
+---
+
+# Reel Factory
+
+Demande de Hari (29/12/2026) : « Prends mon système Blog Factory et construis Reel Factory sur le même fonctionnement, pour qu'à chaque nouveau sujet tu puisses tout lancer sans que j'aie à intervenir. »
+Comme la Blog Factory, elle adapte le contenu. En plus, elle adapte **le style et le format** au sujet.
+
+**Autonome de la phase 0 à la phase 6.** Hari ne valide ni les planches ni les textes : les portes et les notes le font. Il reçoit les vidéos finies avec leur note. Seuls arrêts permis : dépense autre que la voix Google, donnée privée, **publication** (toujours son accord ; dans Notion, « À valider », jamais « Validé »).
+
+## Les phases
+Une porte rouge bloque la phase suivante : `F=.claude/skills/reel-factory/factory.py; python3 $F controle <lot> <phase>`.
+
+| Phase | Ce qu'on fait | Avec quoi | Porte |
+|---|---|---|---|
+| **0. Sujet** | Sujet donné : le prendre tel quel. Sinon, prendre dans la veille ce qui surperforme. Pas déjà traité (`CONTENT/REELS_INSTAGRAM/INDEX.md`, `REELS_FILE/registre.json`) | `reel-veilleur`, `REELS_VEILLE/` | un sujet, une référence chiffrée |
+| **1. Angle et preuve** | Faire **le vrai test**, garder les réponses brutes dans `preuves/NN/`. Le test décide de l'angle, pas l'inverse. Puis structure et format par la table (`factory.py choix`) et trois accroches, une gardée | `hook-patterns`, `HOOKS_ET_STRUCTURES.md`, `HOOKS_RETENTION_2026.md` | 1 : `fiche.json` complète, structure et format permis pour cet angle, lot varié |
+| **2. Texte** | Écrire **selon la structure choisie**, comme à un ami | `script-ami` | 2 : `controle-script.py` sans erreur |
+| **3. Images** | Film calé sur le texte, planche avec le présentateur, regardée en grand | `video-libre`, `presentateur-reflexia`, moteurs ci-dessous | 3 : fond clair, planche à jour |
+| **4. Note et révision** | Un juge **qui n'a pas fait la vidéo** note ; on corrige ; on renote | agent `reel-critique`, grille ci-dessous | 4 : 80/100 au moins, aucun critère sous 7, aucun défaut bloquant |
+| **5. Production** | Voix enjouée, relecture mot à mot, rendu, contrôle, seconde note sur la vidéo finie | `video-moteur/voix.py`, `outils/produire.sh` | 5 : `controle-reel.sh` PASSE, fond clair vérifié sur la vidéo |
+| **6. Livraison** | Couverture, légende, page à envoyer, index, registre, playbook, Notion « À valider », commit, envoi à Hari | `reel-legende`, `LEGENDE_ET_COUVERTURE.md` | 6 : vidéo, couverture et légende présentes |
+
+## Phase 1 en détail : l'angle décide de tout
+1. Écrire l'angle en une phrase : « [ce que tu crois ou fais], alors que [ce que le test montre] ».
+2. Trouver son type dans la table. La table donne la structure et les formats permis.
+3. Choisir le format qui **montre le mécanisme** du sujet : une liste d'endroits = des casiers, un réglage = l'écran des réglages, une organisation = un schéma. L'écrire dans `pourquoi`.
+4. `fiche.json` :
+```json
+{"sujet":"", "reference":"@compte, vues, ×multiple", "angle":"", "type_angle":"liste", "promesse":"", "preuve":"preuves/74",
+ "hook":"", "hooks_ecartes":["… : raison","… : raison"], "structure":"D", "format":"concept-objet", "objet":"casiers",
+ "pourquoi":"", "limite":"ce que le test ne prouve pas", "phrase_a_envoyer":""}
+```
+
+## Varier sans forcer
+- Trois familles : **fenêtres et interfaces illustrées**, **écran filmé** (comme au téléphone, de trois quarts), **concept imagé** (un objet qui raconte). Dans un lot de dix : les trois présentes, concepts à 30 % au plus.
+- Jamais deux fois le même format dans un lot, jamais deux fois le même objet. Si deux sujets appellent le même format, changer l'angle du second, pas seulement ses couleurs.
+- Pas de mélange écran et décor dans une même vidéo.
+- **Fond unique, non négociable** : `clair.css` (pêche, rose, bleu très pâles et flous). Aucun fond coloré.
+- Titre noir, mot clé surligné en pêche ; présentateur en bas, sous-titres une ligne.
+
+Moteurs prêts : `CONTENT/2026-12-29_lot-tendances/outils/` — `mkc.sh` et `clair.js` (fenêtres ; `P.ecran()` = écran filmé), `mk.sh`, `trois.js` et `commun.js` (objets 3D sur fond clair), `planches/faire.sh`, `produire.sh`.
+
+## Phase 4 : la grille
+Chaque critère sur 10. Note = somme pondérée sur 100.
+
+| Critère | Poids | 10 quand… | Sous 7 quand… |
+|---|---|---|---|
+| `accroche` | 20 | sujet nommé et une seule chose à découvrir, comprise sans le son en 1 s | vague, ou dit déjà tout |
+| `comprehension` | 20 | les yeux fermés on suit ; sans le son aussi | il faut l'image pour comprendre la phrase, ou l'inverse |
+| `valeur` | 20 | un geste à refaire ce soir, avec un vrai résultat | conseil général, chiffre sans test |
+| `retention` | 15 | deux retournements, la réponse vers 60–85 %, la fin répond au début | on a tout compris à mi-chemin |
+| `image` | 15 | tout se lit, rien de coupé ni recouvert, ça bouge | texte caché, écran vide, plans identiques |
+| `style` | 10 | le format montre le mécanisme, et rien d'autre dans le lot n'y ressemble | décor plaqué |
+
+`notes.json`, un tour par ligne, jamais effacé :
+```json
+[{"tour":1,"juge":"reel-critique","notes":{"accroche":8,"comprehension":7,"valeur":9,"retention":7,"image":6,"style":8},"bloquants":["à 32 s le titre est caché"],"corrige":""}]
+```
+- Le juge reçoit la planche et le texte. Il ne reçoit ni la fiche ni les notes précédentes.
+- **Bloquant** quelle que soit la note : chiffre non prouvé, texte illisible ou coupé, fond coloré, donnée privée, exemple d'artisan ou de commerce local.
+- Corriger d'abord les bloquants, puis le critère le plus bas. Au 3e tour raté : revenir en phase 1, changer d'angle ou de format.
+- Ne jamais monter une note soi-même, ne jamais livrer sous le seuil sans le dire.
+
+## Terminé quand
+`python3 $F etat <lot>` montre les six portes vertes pour chaque vidéo, tout est commité et poussé, et Hari a reçu les vidéos avec un tableau : n°, sujet, angle, format, note de départ → note finale.
+Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laquelle et pourquoi.
+
+## Quand Hari refuse quelque chose
+Écrire la règle ici ou dans `choix.json`, et si possible dans `factory.py` pour qu'elle bloque toute seule. Un refus ne doit pas se produire deux fois.

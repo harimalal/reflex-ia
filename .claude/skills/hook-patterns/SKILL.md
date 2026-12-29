@@ -69,4 +69,4 @@ Fichiers de référence :
 
 ## Livrables obligatoires avec chaque reel
 - Légende courte, 1re phrase = hook, 3 premières lignes au choix.
-- Couverture colorée (jamais noire) avec une phrase et une illustration simple ; planche de 3–4 options. Détail : `CONTENT/REELS_COMMUN/LEGENDE_ET_COUVERTURE.md`.
+- Couverture sur le fond clair d'origine Reflex IA (jamais de fond coloré, jamais noire) avec une phrase et une illustration simple ; planche de 3–4 options. Détail : `CONTENT/REELS_COMMUN/LEGENDE_ET_COUVERTURE.md`.

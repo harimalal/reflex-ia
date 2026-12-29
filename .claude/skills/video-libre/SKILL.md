@@ -56,7 +56,7 @@ bash CONTENT/REELS_COMMUN/controle-reel.sh $D/film.mp4
 1. Le style **montre le mécanisme** du sujet : une file de gens pour des messages, un train sans conducteur pour une tâche sans responsable.
 2. Il n'a jamais servi (`CONTENT/REELS_FILE/registre.json`).
 3. Il a son propre mouvement, sa propre matière, son propre bruit. Changer les couleurs ne suffit pas.
-4. Fond coloré : ni tout blanc, ni tout noir.
+4. **Fond : celui des premiers reels Reflex IA, toujours** (Hari, 29/12/2026 : « interdit les fonds colorés »). Pêche, rose et bleu très pâles et très flous : `CONTENT/2026-12-29_lot-tendances/outils/clair.css` et `clair.js`, `mkc.sh` pour créer un film. La variété vient du **format**, un format différent par vidéo, choisi par la `reel-factory`, jamais de la couleur du fond.
 5. Des chiffres à l'échelle : 23 personnes = 23 silhouettes.
 
 ## Texte oral

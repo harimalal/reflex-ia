@@ -15,7 +15,7 @@ F={
 '72-poli':dict(polo='vert',cote='d',t=[
 ('hook','accroche',"Dire « s'il te plaît » à Claude, ça sert à rien ?",None),
 ('regle','explication',"On lui a posé les mêmes calculs sur quatre tons : poli, normal, sec, et carrément méchant.","On lui a posé les mêmes calculs sur 4 tons : poli, normal, sec, et carrément méchant."),
-('bouton','etapes',"Trente essais par ton. On tourne le bouton, et on compte les bonnes réponses.","30 essais par ton. On tourne le bouton, et on compte les bonnes réponses."),
+('bouton','etapes',"Trente essais par ton. On change juste le ton, et on compte les bonnes réponses.","30 essais par ton. On change juste le ton, et on compte les bonnes réponses."),
 ('score','affirmation',"Poli : trente sur trente ! Et méchant ? Trente sur trente aussi !","Poli : 30 sur 30 ! Et méchant ? 30 sur 30 aussi !"),
 ('relance','accroche',"Donc rien ne change ? Si. Il y a un truc qui change tout.",None),
 ('objet','negation',"Demande-lui l'objet d'un mail pour ta promo. Même avec « merci infiniment », il écrit cinquante-trois caractères. Trop long pour un téléphone !","Demande-lui l'objet d'un mail pour ta promo. Même avec « merci infiniment », il écrit 53 caractères. Trop long pour un téléphone !"),
@@ -36,9 +36,9 @@ F={
 ('attends','negation',"Sauf que non. Il reste trois casiers à ouvrir.","Sauf que non. Il reste 3 casiers à ouvrir."),
 ('memoire','etapes',"Le premier, c'est la mémoire. Ce qu'il a retenu sur toi peut rester, même sans la discussion.","Le 1er, c'est la mémoire. Ce qu'il a retenu sur toi peut rester, même sans la discussion."),
 ('fichiers','explication',"Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part !","Le 2e, c'est la bibliothèque. Ton contrat peut être rangé là, à part !"),
-('liens','etapes',"Et le troisième, on l'oublie toujours : les liens que tu as partagés. Va voir la liste, et supprime ceux qui traînent.","Et le 3e, on l'oublie toujours : les liens que tu as partagés. Va voir la liste, et supprime ceux qui traînent."),
+('liens','etapes',"Et le troisième, personne n'y pense : c'est la discussion elle-même. Chez toi, elle disparaît tout de suite. Chez OpenAI, ça peut prendre trente jours !","Et le 3e, personne n'y pense : c'est la discussion elle-même. Chez toi, elle disparaît tout de suite. Chez OpenAI, ça peut prendre 30 jours !"),
 ('temporaire','affirmation',"Et la prochaine fois ? Ouvre une discussion temporaire. Elle n'entre pas dans la mémoire.",None),
-('piege','calme',"Attention, elle peut quand même être gardée trente jours, par sécurité. Donc le nom du client, tu l'enlèves avant !","Attention, elle peut quand même être gardée 30 jours, par sécurité. Donc le nom du client, tu l'enlèves avant !"),CTA('CASIER')]),
+('piege','calme',"Mais attention, elle aussi peut être gardée trente jours. Donc le nom du client, tu l'enlèves avant !","Mais attention, elle aussi peut être gardée 30 jours. Donc le nom du client, tu l'enlèves avant !"),CTA('CASIER')]),
 '75-reglages':dict(polo='noir',cote='g',t=[
 ('hook','accroche',"Ton Claude est mal réglé. Trois phrases suffisent !","Ton Claude est mal réglé. 3 phrases suffisent !"),
 ('situation','negation',"Demande-lui une idée pour vendre plus en janvier. Il te sort plus de deux cents mots, valables pour n'importe qui.","Demande-lui une idée pour vendre plus en janvier. Il te sort plus de 200 mots, valables pour n'importe qui."),
