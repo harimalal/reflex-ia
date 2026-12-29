@@ -34,7 +34,7 @@ S=[
 (29,'Comprendre l’IA','Un seul mot faisait dérailler l’IA.','Comment elle découpe les mots, et pourquoi elle compte mal.','@intelligence.org',T+'intelligence.org/video/7698958258748329230','187 K','171x','Un mystère, puis son explication','Une presse qui découpe les mots en morceaux de couleur','10','Histoire à sourcer'),
 (30,'Comprendre l’IA','Et si l’IA coûtait plus cher demain ?','Trois réglages pour dépenser moins dès aujourd’hui.','@edhonour',I+'DgvkpADyDPY','376 K','10x','Une alerte, puis trois gestes','Un compteur électrique qui s’emballe, puis ralentit à chaque geste','22','Hausse annoncée par son auteur, pas un fait'),
 ]
-TOP={24:'La plus vue de la partie éducative. On joue avant de regarder la réponse.',23:'Un seul plan qui descend : aucune de nos vidéos ne ressemble à ça.',8:'Personne ne montre le vrai test. C’est notre valeur ajoutée.',6:'Un problème que chaque abonné à Claude connaît, une image évidente.',5:'Un sujet français, utile le jour même.'}
+TOP={24:'La plus vue de la partie éducative. On joue avant de regarder la réponse.',23:'Un seul plan qui descend : aucune de nos vidéos ne ressemble à ça.',8:'Un vrai test, au lieu d’une liste de plus : c’est notre valeur ajoutée.',6:'Un problème que chaque abonné à Claude connaît, une image évidente.',5:'Un sujet français, utile le jour même.'}
 assert len(S)==30 and len({s[9] for s in S})==30
 e=html.escape
 def carte(s):
