@@ -42,15 +42,15 @@ F={
 ('total','affirmation',"Au total, c'est Leonardo qui gagne : dix-sept sur vingt.","Au total, c’est Leonardo qui gagne : 17 sur 20."),
 ('cas','calme',"Du texte dans l'image ? Ideogram. Une pub ? Firefly, pensé pour les droits.",None),CTA]),
 '91-reunions':dict(polo='noir',cote='g',t=[
-('hook','accroche',"Tes notes d'appel par l'IA : le top !",None),
-('crit','explication',"Précision, connexions, fonctions, prix : plus la forme est grande, mieux c'est.",None),
-('otter','negation',"Otter, le pionnier. Mais une plainte l'accuse d'entraîner son IA sur tes appels.",None),
-('granola','negation',"Granola : pas de robot dans ta visio. Mais aucun lien avec ton fichier clients.",None),
-('fellow','explication',"Fellow prépare l'ordre du jour et suit les actions. Mais il est moins précis.",None),
-('top','accroche',"Et les deux meilleurs ont la même note : dix-huit sur vingt !","Et les 2 meilleurs ont la même note : 18 sur 20 !"),
-('fathom','affirmation',"Fathom : précis, et gratuit sans limite. Mais moins de connexions.",None),
-('fireflies','explication',"Fireflies remplit ton fichier clients. Mais son gratuit est limité.",None),
-('choix','calme',"Seul ? Fathom. Tu vends au téléphone ? Fireflies. Et préviens avant d'enregistrer.",None),CTA]),
+('hook','accroche',"Tes notes de réunion par l'IA : le classement !",None),
+('crit','explication',"Huit outils, notés sur quatre critères : précision, connexions, fonctions, prix.","8 outils, notés sur 4 critères : précision, connexions, fonctions, prix."),
+('otter','negation',"Tout en bas, Otter, le pionnier. Mais une plainte l'accuse d'entraîner son IA sur tes appels.",None),
+('granola','negation',"Granola : aucun robot dans ta visio. Mais aucun lien avec ton fichier clients.",None),
+('fellow','explication',"Fellow, la pépite : il prépare l'ordre du jour et suit les actions. Mais il est moins précis.",None),
+('top','accroche',"Et tout en haut, deux outils à égalité : dix-huit sur vingt !","Et tout en haut, 2 outils à égalité : 18 sur 20 !"),
+('fathom','affirmation',"Fathom : précis, et gratuit sans limite. Mais il se branche à moins d'outils.",None),
+('fireflies','explication',"Fireflies remplit tout seul ton fichier clients. Mais son gratuit est limité.",None),
+('choix','calme',"Tu bosses seul ? Fathom. Tu vends au téléphone ? Fireflies. Et préviens avant d'enregistrer.",None),CTA]),
 }
 if __name__=='__main__':
     for f,c in F.items():
