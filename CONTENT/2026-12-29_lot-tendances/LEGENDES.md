@@ -78,14 +78,14 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #chatgpt
 
 # N°75 · RÉGLAGE
-Trois phrases à mettre dans Claude ce soir.
+Claude répond à côté ? Colle ces trois phrases ce soir.
 
 1. Qui tu es et qui tu aides.
 2. Moins de 80 mots, une seule idée.
 3. « S’il te manque une info, demande-moi au lieu de deviner. »
 
 Où : réglages, case Instructions.
-Chez nous : 272 mots avant, 59 après.
+Sur trois questions : 270 mots en moyenne avant, 60 après.
 
 Commente RÉGLAGE, je t’envoie le système à copier-coller.
 
