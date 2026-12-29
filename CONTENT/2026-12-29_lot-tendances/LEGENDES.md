@@ -99,7 +99,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #productivite
 
 # N°76 · AVION
-Une astuce bizarre contre les pavés de l’IA : les manuels d’avion.
+Une astuce bizarre quand l’IA écrit des phrases trop longues : la règle des manuels d’avion.
 
 La règle : 20 mots maximum par phrase, une seule action à la fois.
 
@@ -137,11 +137,11 @@ Arrête d’empiler les agents IA. Même ceux qui fabriquent Claude le conseille
 
 Huit assistants, c’est huit endroits où corriger ton prix.
 
-L’autre façon : un seul assistant, et une fiche par tâche. 32 demandes en vrac, 8 fiches : la bonne fiche 32 fois sur 32.
+L’autre façon : un seul assistant, et une fiche par tâche. 32 demandes en vrac, 8 fiches : la bonne fiche 32 fois sur 32. Et ton prix, écrit une seule fois : le devis le reprend tout seul (3 essais sur 3).
 
 Commente FICHE, je t’envoie le système à copier-coller.
 
-Des fiches bien différentes ; des fiches qui se ressemblent seraient plus difficiles. Relis avant d’envoyer.
+Des fiches bien différentes ; des fiches qui se ressemblent seraient plus difficiles. Relis avant d’envoyer. L’idée vient d’une conférence d’Anthropic (AI Engineer Code, 2025).
 
 Autres premières lignes :
 1. Ton prix change ? Une correction, pas huit.

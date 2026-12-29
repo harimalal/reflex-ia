@@ -1,0 +1,50 @@
+[
+ {
+  "q": "Julie ne m'a toujours pas payé les 450 € de mars",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "J'ouvre la fiche **Relancer une facture**.\n\n> **Objet : Facture de mars, 450 €**\n>\n> Bonjour Julie,\n>\n> La facture de mars, d'un montant de 450 €, reste impayée à ce jour.\n>\n> À quelle date le virement sera-t-il fait ?\n>\n> Bien à toi,\n> [Ton prénom]\n\nAvant l'envoi, remplace « de mars » par la date exacte de la facture si tu l'as : la relance sera plus nette. Si tu vouvoies Julie, termine par « Cordialement ».",
+  "cout": 0.027364,
+  "tok": 279
+ },
+ {
+  "q": "Julie ne m'a toujours pas payé les 450 € de mars",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "J'ouvre la fiche **Relancer une facture**.\n\n> **Objet : Facture de mars 2026 : 450 €**\n>\n> Bonjour Julie,\n>\n> La facture de mars 2026, d'un montant de 450 €, reste impayée à ce jour.\n>\n> À quelle date le virement sera-t-il fait ?\n>\n> Bien à vous,\n> [Votre prénom]\n\nJ'ai supposé qu'il s'agit de mars 2026. Si vous avez la date exacte de la facture, mettez-la à la place de « mars 2026 » : la relance sera plus précise. Si vous vous tutoyez, remplacez « Bien à vous » par « À bientôt ».",
+  "cout": 0.027964,
+  "tok": 309
+ },
+ {
+  "q": "Julie ne m'a toujours pas payé les 450 € de mars",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "J'ouvre la fiche **Relancer une facture**.\n\n**Objet : Facture de mars, 450 €**\n\n> Bonjour Julie,\n>\n> La facture de mars, d'un montant de 450 €, reste impayée à ce jour.\n>\n> À quelle date le virement sera-t-il fait ?\n>\n> Bien à vous,\n> [Votre prénom]\n\nAvant l'envoi, remplacez « de mars » par la date exacte de la facture (« du … mars ») et ajoutez son numéro si elle en a un. Si vous tutoyez Julie, mettez « Bien à toi » à la fin.",
+  "cout": 0.026944,
+  "tok": 258
+ },
+ {
+  "q": "Paul veut 3 heures d'accompagnement en janvier, prépare le devis",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "J'ouvre la fiche **Faire un devis**.\n\n---\n\n**DEVIS : Accompagnement de Paul**\nDate : 29 décembre 2026\n\n**Résultat attendu**\nÀ l'issue des 3 heures, Paul a avancé sur [objectif de Paul] et repart avec un plan d'action clair pour continuer seul.\n\n**Trois étapes**\n1. **Cadrage (1 h)** : faire le point sur la situation et fixer la priorité.\n2. **Mise en pratique (1 h)** : travailler ensemble sur cette priorité.\n3. **Bilan (1 h)** : ajuster ce qui doit l'être et établir le plan d'action.\n\n**Prix**\n3 heures × 110 € = **330 €**\n\n**Date de fin**\nAu plus tard le 31 janvier 2027\n\nBon pour accord, date et signature :\n\n---\n\n**À vérifier avant l'envoi :**\n- **L'objectif de Paul** : tu ne me l'as pas précisé, donc il reste à compléter entre crochets.\n- **Le découpage en 3 × 1 h** : c'est ma proposition, à adapter si tu préfères une seule séance.\n- **La TVA** : ton tarif n'indique pas si les 110 € sont HT ou TTC. Ajoute la mention qui correspond à ton statut, ainsi que tes coordonnées, ton SIRET et les coordonnées de Paul.\n\nSur quoi Paul veut-il être accompagné ? Avec ta réponse, je finalise le résultat attendu et les étapes.",
+  "cout": 0.034204,
+  "tok": 619
+ },
+ {
+  "q": "Paul veut 3 heures d'accompagnement en janvier, prépare le devis",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "J'ouvre la fiche **Faire un devis**.\n\n---\n\n**DEVIS : Accompagnement de Paul**\nDate : 29 décembre 2026\n\n**Résultat attendu**\nÀ l'issue des 3 heures, Paul a avancé sur **[objectif de Paul]** et repart avec un plan d'action clair pour continuer seul.\n\n**Trois étapes**\n1. **Cadrer (1 h)** : faire le point sur la situation et fixer la priorité.\n2. **Travailler (1 h)** : avancer ensemble sur cette priorité.\n3. **Consolider (1 h)** : ajuster et établir le plan d'action.\n\n**Prix**\n3 heures × 110 € = **330 €**\n\n**Date de fin**\nAu plus tard le **31 janvier 2027**\n\nBon pour accord (date et signature) :\n\n---\n\n**À vérifier avant l'envoi :**\n- **L'objectif de Paul** : tu ne me l'as pas donné. Envoie-le-moi et je complète le résultat attendu.\n- **Le découpage en 3 séances d'une heure** : c'est ma proposition, à adapter si vous avez prévu autre chose.\n- **La TVA** : ton tarif ne précise pas HT ou TTC. Ajoute la mention qui correspond à ton statut, ainsi que tes coordonnées et ton numéro SIRET.",
+  "cout": 0.032704,
+  "tok": 544
+ },
+ {
+  "q": "Paul veut 3 heures d'accompagnement en janvier, prépare le devis",
+  "m": "claude-opus-5-6",
+  "effort": "low",
+  "r": "J'ouvre la fiche **Faire un devis**.\n\n---\n\n**DEVIS : Accompagnement**\n\n**Client :** Paul\n**Date :** 29 décembre 2026\n\n**Résultat attendu**\nÀ l'issue des 3 heures, Paul a avancé sur [son objectif précis] et repart avec un plan d'action clair pour la suite.\n\n**Les trois étapes**\n1. **Cadrage :** faire le point sur la situation et fixer l'objectif.\n2. **Travail accompagné :** avancer ensemble sur les points prioritaires.\n3. **Bilan :** valider les acquis et établir le plan d'action.\n\n**Prix**\n3 heures × 110 € = **330 €**\n\n**Date de fin**\nAu plus tard le 31 janvier 2027\n\n**Bon pour accord** (date et signature) :\n\n---\n\nÀ compléter ou à vérifier avant l'envoi :\n- **L'objectif de Paul :** tu ne me l'as pas précisé, je l'ai laissé entre crochets. Donne-le-moi et je finalise la phrase.\n- **Les étapes et la date de fin :** ce sont mes propositions. J'ai retenu le dernier jour de janvier, à ajuster si vous avez convenu d'autre chose.\n- **La TVA :** précise si les 110 € sont HT ou TTC, ou ajoute la mention d'exonération si tu n'es pas assujetti.\n- **Les mentions légales :** ajoute tes coordonnées, ton SIRET et celles de Paul.",
+  "cout": 0.033504,
+  "tok": 584
+ }
+]
