@@ -46,9 +46,9 @@ On n'invente pas une accroche. On prend celle de la vidéo qui a surperformé **
 | Arrête de [demande courante] à [outil] | ×866, ×138, ×114 | Arrête de demander à Claude d'humaniser tes mails ! |
 | Si tu as [geste risqué], vérifie ces N endroits | ×2506 | Un secret confié à ChatGPT ? Vérifie 3 endroits ! |
 | La question simple que tout le monde se pose | ×5275 | 2 IA toutes seules, ça parle de quoi ? |
-| L'astuce bizarre venue d'un autre monde | ×1677 | Une astuce bizarre contre les pavés de l'IA ! |
+| L'astuce bizarre venue d'un autre monde | ×1677 | Tes clients comprennent rien ? Dis ça à Claude ! |
 | [Gros résultat] au même endroit avec [outil], objet fini à l'image | ×652 | Planifie toute ton année avec Claude ! |
-| Contre-pied appuyé par ceux qui fabriquent l'outil | ×398, ×270 | Arrête d'empiler les agents IA ! (puis : « même ceux qui fabriquent Claude le disent ») |
+| Contre-pied appuyé par ceux qui fabriquent l'outil | ×398, ×270 | Huit agents IA ? Arrête, un seul suffit ! (puis : « même ceux qui fabriquent Claude le disent ») |
 | [Outil connu] fait [chose] à ton entreprise | ×249 | Claude envoie tes clients chez ton concurrent ! |
 | N choses à régler dans [outil] avant [date] | ×186 | 3 phrases à mettre dans Claude, ce soir ! |
 | La question sur un geste que tu as déjà fait, puis le test | ×132 | T'as déjà été méchant avec ton IA ? On a testé ! |
