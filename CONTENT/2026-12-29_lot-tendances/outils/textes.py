@@ -59,12 +59,12 @@ F={
 ('morale','calme',"Il est juste plus facile à suivre. Teste les étapes toi-même, une fois, avant de l'envoyer.",None),CTA('AVION')]),
 '77-annee':dict(polo='vert',cote='g',t=[
 ('hook','accroche',"Planifie toute ton année avec Claude !",None),
-('demande','explication',"Il te fabrique une page. Et le plus utile, c'est ce qu'elle t'interdit ! Tu lui demandes tes trois objectifs, tes douze mois, trois tâches par jour, et l'argent.","Il te fabrique une page. Et le plus utile, c'est ce qu'elle t'interdit ! Tu lui demandes tes 3 objectifs, tes 12 mois, 3 tâches par jour, et l'argent."),
+('demande','explication',"Il te fabrique une page. Et le plus utile, c'est ce qu'elle t'interdit ! Tu lui demandes trois objectifs, douze mois, trois tâches par jour, et l'argent.","Il te fabrique une page. Et le plus utile, c'est ce qu'elle t'interdit ! Tu lui demandes 3 objectifs, 12 mois, 3 tâches par jour, et l'argent."),
 ('objectifs','etapes',"Et voilà ta page. Tu coches, la barre avance.",None),
 ('mois','etapes',"Tu cliques sur un mois, tu vois ses semaines.",None),
 ('argent','negation',"À droite, l'argent : ce que tu avais prévu, et ce qui est vraiment rentré. Ici, il manque deux cent cinquante euros. Ça pique, mais tu le vois !","À droite, l'argent : ce que tu avais prévu, et ce qui est vraiment rentré. Ici, il manque 250 €. Ça pique, mais tu le vois !"),
 ('secret','accroche',"Et ce qu'elle t'interdit ? Une quatrième tâche ! Il y a trois lignes par jour, et pas une de plus.","Et ce qu'elle t'interdit ? Une 4e tâche ! Il y a 3 lignes par jour, et pas une de plus."),
-('piege','calme',"Un seul piège : tout est gardé dans ton navigateur. Sur un autre ordinateur, ta page est vide. Donc ouvre-la toujours sur le même !",None),CTA('ANNÉE')]),
+('piege','calme',"Un seul piège : tout est gardé dans ton navigateur. Sur un autre ordinateur, tes coches ont disparu. Donc ouvre-la toujours sur le même !",None),CTA('ANNÉE')]),
 '78-fiches':dict(polo='marine',cote='d',t=[
 ('hook','accroche',"Huit agents IA ? Arrête, un seul suffit !","8 agents IA ? Arrête, un seul suffit !"),
 ('situation','explication',"Même ceux qui fabriquent Claude le disent ! Un pour les relances, un pour les devis, un pour les posts… et tu te retrouves avec huit assistants.","Même ceux qui fabriquent Claude le disent ! Un pour les relances, un pour les devis, un pour les posts… et tu te retrouves avec 8 assistants."),
