@@ -9,9 +9,9 @@ F={
 ('boutique','explication',"C'est drôle… sauf quand tu lui demandes un nom pour ta boutique de bougies.",None),
 ('ambre','negation',"Neuf fois sur dix, il propose le même : Lueur d'Ambre. À toi, et peut-être aussi à ta concurrente !","9 fois sur 10, il propose le même : Lueur d'Ambre. À toi, et peut-être aussi à ta concurrente !"),
 ('cause','calme',"Pourquoi ? Parce qu'il te donne la réponse la plus attendue, pas la plus originale.",None),
-('phrase','etapes',"Alors ajoute ça : écris les dix noms que tout le monde proposerait, et interdis-les.","Alors ajoute ça : écris les 10 noms que tout le monde proposerait, et interdis-les."),
-('zero','affirmation',"On a recommencé dix fois : plus une seule Lueur d'Ambre !","On a recommencé 10 fois : plus une seule Lueur d'Ambre !"),
-('clientes','explication',"Et si tu lui dis qui sont tes clientes, des étudiantes qui révisent la nuit, il trouve : Encore une page. Là, ça raconte quelque chose !",None),CTA('SEPT')]),
+('phrase','etapes',"Alors ajoute ça : interdis les noms que tout le monde proposerait. Et donne-m'en dix, jolis, où on devine la bougie.","Alors ajoute ça : interdis les noms que tout le monde proposerait. Et donne-m'en 10, jolis, où on devine la bougie."),
+('zero','affirmation',"Et là, dix noms, tous différents : Cire de Novembre, Mèche de Lin… Plus une seule Lueur d'Ambre !","Et là, 10 noms, tous différents : Cire de Novembre, Mèche de Lin… Plus une seule Lueur d'Ambre !"),
+('clientes','explication',"Et si tu lui dis qui sont tes clientes, des étudiantes qui révisent la nuit, il trouve : La Mèche Studieuse. Là, c'est ta boutique !",None),CTA('SEPT')]),
 '67-entree':dict(polo='bordeaux',cote='g',t=[
 ('hook','accroche',"Tu appuies sur Entrée. Il se passe quoi, là-dessous ?",None),
 ('coupe','etapes',"D'abord, ta phrase tombe, et elle est coupée en petits morceaux.",None),

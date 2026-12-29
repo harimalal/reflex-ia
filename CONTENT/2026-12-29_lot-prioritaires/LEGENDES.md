@@ -3,11 +3,11 @@ Demande un nombre au hasard à Claude : c'est 7.
 
 Trente essais, trois modèles, trente fois 7. Drôle, sauf quand tu lui demandes un nom pour ta boutique : 9 fois sur 10, il nous a proposé « Lueur d'Ambre ». Il te donne la réponse la plus attendue.
 
-La phrase à ajouter : « Écris les dix noms que tout le monde proposerait, et interdis-les. »
+La phrase à ajouter : « Interdis les noms que tout le monde proposerait. Donne-m'en dix, jolis et sans jeu de mots, où on devine la bougie. » Et là : Cire de Novembre, Mèche de Lin, La Chambre aux Cires…
 
 Commente SEPT, je t'envoie le système à copier-coller.
 
-Vrais essais, boutique inventée. Sans tes clientes dans la demande, il s'est encore répété : « Panne de Secteur » 7 fois sur 10. C'est pour ça qu'il faut dire pour qui.
+Vrais essais sur Claude Opus, boutique inventée. Repose la question et certains noms reviennent : choisis, puis vérifie que le nom est libre.
 
 Autres premières lignes :
 1. Claude donne le même nom à tout le monde.
