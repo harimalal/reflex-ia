@@ -30,9 +30,31 @@ Une porte rouge bloque la phase suivante : `F=.claude/skills/reel-factory/factor
 4. `fiche.json` :
 ```json
 {"sujet":"", "reference":"@compte, vues, ×multiple", "angle":"", "type_angle":"liste", "promesse":"", "preuve":"preuves/74",
- "hook":"", "hooks_ecartes":["… : raison","… : raison"], "structure":"D", "format":"concept-objet", "objet":"casiers",
+ "hook":"", "moule":"", "accroche_origine":"@compte ×N : ce que disent la voix, l'écran et l'image", "hooks_ecartes":["… : raison","… : raison"], "structure":"D", "format":"concept-objet", "objet":"casiers",
  "pourquoi":"", "limite":"ce que le test ne prouve pas", "phrase_a_envoyer":""}
 ```
+
+## L'accroche : reprendre un moule prouvé (retour de Hari, 29/12/2026 : « les hooks sont faibles et on ne comprend pas le sens »)
+On n'invente pas une accroche. On prend celle de la vidéo qui a surperformé **sur ce sujet**, on garde sa mécanique (jamais son texte mot pour mot), on y met notre test.
+1. Noter `accroche_origine` : ce que la vidéo de référence dit, écrit et montre dans les 3 premières secondes, avec son multiple. Sans elle, choisir un des moules ci-dessous. La mécanique va dans `moule`.
+2. **L'outil ou le sujet est nommé dans la première phrase** (Claude, ChatGPT, IA). Pas de formule à deviner (« il en reste », « des jumeaux », « un manuel d'avion » : refusées).
+3. Même promesse aux trois endroits : voix, titre à l'écran, première image.
+4. **Test des deux secondes**, par le juge, avant tout le reste : il ne reçoit que la première image et la première phrase, et dit de quoi parle la vidéo et ce qu'il va y gagner. S'il se trompe ou hésite, l'accroche est refusée.
+
+| Moule | Preuve | Notre exemple |
+|---|---|---|
+| Arrête de [demande courante] à [outil] | ×866, ×138, ×114 | Arrête de demander à Claude d'humaniser tes mails ! |
+| Si tu as [geste risqué], vérifie ces N endroits | ×2506 | Un secret confié à ChatGPT ? Vérifie 3 endroits ! |
+| La question simple que tout le monde se pose | ×5275 | 2 IA toutes seules, ça parle de quoi ? |
+| L'astuce bizarre venue d'un autre monde | ×1677 | Une astuce bizarre contre les pavés de l'IA ! |
+| [Gros résultat] au même endroit avec [outil], objet fini à l'image | ×652 | Planifie toute ton année avec Claude ! |
+| Contre-pied appuyé par ceux qui fabriquent l'outil | ×398, ×270 | Arrête d'empiler les agents IA ! (puis : « même ceux qui fabriquent Claude le disent ») |
+| [Outil connu] fait [chose] à ton entreprise | ×249 | Claude envoie tes clients chez ton concurrent ! |
+| N choses à régler dans [outil] avant [date] | ×186 | 3 phrases à mettre dans Claude, ce soir ! |
+| La question sur un geste que tu as déjà fait, puis le test | ×132 | T'as déjà été méchant avec ton IA ? On a testé ! |
+| Le défaut de l'outil montré en vrai, puis la sortie | ×105 | Claude refait toujours le même site. Regarde ! |
+
+« × » : vues comparées à l'habitude du compte, vidIQ, 29/12/2026. Un moule a servi une fois dans un lot : prendre un autre pour le sujet suivant.
 
 ## Varier sans forcer
 - Trois familles : **fenêtres et interfaces illustrées**, **écran filmé** (comme au téléphone, de trois quarts), **concept imagé** (un objet qui raconte). Dans un lot de dix : les trois présentes, concepts à 30 % au plus.

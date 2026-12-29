@@ -1,0 +1,22 @@
+{
+ "sujet": "Son année 2027 sur une page",
+ "reference": "@gabstaketwo, 71 700 vues, ×652",
+ "angle": "Tu prends un agenda rempli de listes, alors qu'une page qui interdit la 4e tâche suffit",
+ "type_angle": "demo",
+ "promesse": "Une page à ouvrir chaque matin",
+ "preuve": "preuves/77",
+ "hook": "Planifie toute ton année avec Claude !",
+ "hooks_ecartes": [
+  "Ton année 2027, sur une seule page ! : refusée par Hari le 29/12, sens pas clair en deux secondes",
+  "Jette ton agenda : trop agressif",
+  "Claude fait ton planning : vague"
+ ],
+ "structure": "S6",
+ "format": "ecran-filme-page",
+ "objet": null,
+ "pourquoi": "La page existe : on la filme et on clique dedans",
+ "limite": "Données d'exemple ; la page reste dans le navigateur",
+ "phrase_a_envoyer": "3 tâches par jour, et pas une de plus.",
+ "moule": "[Gros résultat] au même endroit avec [outil], l'objet fini à l'écran",
+ "accroche_origine": "@gabstaketwo ×652 : planifier tout 2027 au même endroit avec Claude, le planning visible dès la première image"
+}

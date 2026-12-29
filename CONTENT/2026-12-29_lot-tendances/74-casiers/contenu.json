@@ -1,24 +1,24 @@
 {
  "voix": {
-  "hook": "Tu effaces une discussion ChatGPT ? Il en reste !",
+  "hook": "Un secret confié à ChatGPT ? Vérifie trois endroits !",
   "situation": "Tu lui as parlé d'un client, d'un contrat, de tes chiffres. Tu supprimes la discussion, et tu te dis : c'est réglé.",
   "attends": "Sauf que non. Il reste trois casiers à ouvrir.",
-  "memoire": "Le premier, c'est la mémoire. Ce qu'il a retenu sur toi peut rester, même sans la discussion.",
-  "fichiers": "Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part !",
-  "liens": "Et le troisième, on l'oublie toujours : les liens que tu as partagés. Va voir la liste, et supprime ceux qui traînent.",
-  "temporaire": "Et la prochaine fois ? Ouvre une discussion temporaire. Elle n'entre pas dans la mémoire.",
-  "piege": "Attention, elle peut quand même être gardée trente jours, par sécurité. Donc le nom du client, tu l'enlèves avant !",
+  "memoire": "Le premier, c'est la mémoire. Ce qu'il a retenu peut rester ! Va dans Réglages, Personnalisation, et efface-le.",
+  "fichiers": "Le deuxième, c'est la bibliothèque. Ton contrat peut être rangé là, à part. Supprime-le aussi !",
+  "liens": "Et le troisième, personne n'y pense : c'est la discussion elle-même. Chez OpenAI, elle peut rester trente jours. Et là, tu ne peux qu'attendre !",
+  "temporaire": "Donc la prochaine fois, enlève le nom avant d'écrire. Pas « Studio Volt », juste « mon client ».",
+  "piege": "Ce que tu ne lui donnes pas, il n'en reste rien !",
   "fin": "Commente CASIER, je t'envoie le système à copier-coller."
  },
  "sous": {
-  "hook": "Tu effaces une discussion ChatGPT ? Il en reste !",
+  "hook": "Un secret confié à ChatGPT ? Vérifie 3 endroits !",
   "situation": "Tu lui as parlé d’un client, d’un contrat, de tes chiffres. Tu supprimes la discussion, et tu te dis : c’est réglé.",
   "attends": "Sauf que non. Il reste 3 casiers à ouvrir.",
-  "memoire": "Le 1er, c’est la mémoire. Ce qu’il a retenu sur toi peut rester, même sans la discussion.",
-  "fichiers": "Le 2e, c’est la bibliothèque. Ton contrat peut être rangé là, à part !",
-  "liens": "Et le 3e, on l’oublie toujours : les liens que tu as partagés. Va voir la liste, et supprime ceux qui traînent.",
-  "temporaire": "Et la prochaine fois ? Ouvre une discussion temporaire. Elle n’entre pas dans la mémoire.",
-  "piege": "Attention, elle peut quand même être gardée 30 jours, par sécurité. Donc le nom du client, tu l’enlèves avant !",
+  "memoire": "Le 1er, c’est la mémoire. Ce qu’il a retenu peut rester ! Va dans Réglages, Personnalisation, et efface-le.",
+  "fichiers": "Le 2e, c’est la bibliothèque. Ton contrat peut être rangé là, à part. Supprime-le aussi !",
+  "liens": "Et le 3e, personne n’y pense : c’est la discussion elle-même. Chez OpenAI, elle peut rester 30 jours. Et là, tu ne peux qu’attendre !",
+  "temporaire": "Donc la prochaine fois, enlève le nom avant d’écrire. Pas « Studio Volt », juste « mon client ».",
+  "piege": "Ce que tu ne lui donnes pas, il n’en reste rien !",
   "fin": "Commente CASIER, je t’envoie le système à copier-coller."
  },
  "avant": {

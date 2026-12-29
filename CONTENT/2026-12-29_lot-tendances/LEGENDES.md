@@ -1,5 +1,5 @@
 # N°71 · STYLE
-« Humanise ce texte » : arrête, ça ne marche pas.
+Arrête de demander à Claude d’humaniser tes mails. On a testé, ça ne change presque rien.
 
 On a essayé 12 fois. 12 fois : « Bonjour », et il vouvoie tes clients. Il écrit comme un humain, mais il ne t’a jamais lu.
 
@@ -22,7 +22,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #copywriting
 
 # N°72 · LIMITE
-« S’il te plaît » à Claude : est-ce que ça sert ?
+Être méchant avec l’IA, est-ce que ça marche ? On a testé.
 
 120 calculs sur quatre tons. Poli : 30 sur 30. Méchant : 30 sur 30 aussi.
 
@@ -40,7 +40,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #emailmarketing
 
 # N°73 · PAGE
-L’IA conseille ton concurrent, à cause de ta page.
+Claude envoie tes clients chez ton concurrent. Et c’est souvent à cause de ta page.
 
 « Qualité exceptionnelle, design unique » : choisie 0 fois sur 40. On enlève les compliments, on met la taille, le poids et l’ordinateur qui rentre dedans : 40 fois sur 40.
 
@@ -58,13 +58,13 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #ecommerce
 
 # N°74 · CASIER
-Tu effaces une discussion ChatGPT ? Il en reste.
+Tu as confié un secret à ChatGPT ? Vérifie ces trois endroits.
 
 1. La mémoire : ce qu’il a retenu sur toi.
 2. La bibliothèque : les fichiers que tu as envoyés.
 3. La discussion elle-même : chez OpenAI, la suppression peut prendre 30 jours.
 
-La prochaine fois : une discussion temporaire, et pas de nom de client.
+La prochaine fois : écris « mon client », jamais son nom.
 
 Commente CASIER, je t’envoie le système à copier-coller.
 
@@ -78,7 +78,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #chatgpt
 
 # N°75 · RÉGLAGE
-Ton Claude est mal réglé : trois phrases suffisent.
+Trois phrases à mettre dans Claude ce soir.
 
 1. Qui tu es et qui tu aides.
 2. Moins de 80 mots, une seule idée.
@@ -99,7 +99,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #productivite
 
 # N°76 · AVION
-Claude t’écrit des pavés ? Demande un manuel d’avion.
+Une astuce bizarre contre les pavés de l’IA : les manuels d’avion.
 
 La règle : 20 mots maximum par phrase, une seule action à la fois.
 
@@ -117,7 +117,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #serviceclient
 
 # N°77 · ANNÉE
-Ton année 2027 sur une seule page, faite par Claude.
+Planifie toute ton année 2027 avec Claude, sur une seule page.
 
 Trois objectifs avec une barre qui avance. Douze mois à ouvrir. L’argent prévu et l’argent rentré. Et trois tâches par jour, pas une de plus.
 
@@ -133,7 +133,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #organisation
 
 # N°78 · FICHE
-Arrête de créer un agent par tâche.
+Arrête d’empiler les agents IA. Même ceux qui fabriquent Claude le conseillent.
 
 Huit assistants, c’est huit endroits où corriger ton prix.
 
@@ -151,7 +151,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #automatisation
 
 # N°79 · ARRÊT
-On a laissé deux IA discuter seules.
+Deux IA toutes seules, ça parle de quoi ? On a testé.
 
 Leur mission : trouver un nom de newsletter. D’accord en quelques messages… puis « merci à toi », « non, merci à toi ». 24 messages, et c’est nous qui avons coupé. 5 fois sur 5.
 
@@ -169,7 +169,7 @@ Autres premières lignes :
 #claude #intelligenceartificielle #entrepreneur #iapratique #agentsia
 
 # N°80 · AFFICHE
-Ton site fait avec l’IA a des jumeaux.
+Claude refait toujours le même site. On lui a demandé dix fois.
 
 Dix fois la même demande à Claude : dix fois le texte à gauche et l’agenda à droite, six fois presque le même titre. Et le violet ? Zéro.
 

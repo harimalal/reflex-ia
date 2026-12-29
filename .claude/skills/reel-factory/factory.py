@@ -12,7 +12,7 @@ def total(n): return round(sum(C['notes'][k]*n.get(k,0)/10 for k in C['notes']),
 def p1(L,f):
     e=[];x=lit(f'{L}/{f}/fiche.json')
     if not x: return ['fiche.json absente']
-    for k in('sujet','reference','angle','type_angle','promesse','preuve','hook','hooks_ecartes','structure','format','pourquoi','limite','phrase_a_envoyer'):
+    for k in('sujet','reference','angle','type_angle','promesse','preuve','hook','moule','accroche_origine','hooks_ecartes','structure','format','pourquoi','limite','phrase_a_envoyer'):
         if not x.get(k): e.append(f'fiche : « {k} » vide')
     a=C['angles'].get(x.get('type_angle'))
     if not a: return e+['type_angle inconnu : '+', '.join(C['angles'])]
@@ -20,6 +20,9 @@ def p1(L,f):
     if x['format'] not in a['formats']: e.append(f"format {x['format']} hors de {a['formats']} pour l'angle {x['type_angle']}")
     p=os.path.join(L,x.get('preuve') or '?')
     if not os.path.exists(p) or (os.path.isdir(p) and not os.listdir(p)): e.append('preuve introuvable : '+p)
+    h=x.get('hook') or ''
+    if not re.search(r'\bIA\b|Claude|ChatGPT|Gemini|agent',h): e.append("accroche : l'outil ou le sujet n'est pas nommé (« IA », « Claude », « ChatGPT »…)")
+    if len(re.split(r'(?<=[!?.])\s',h)[0].split())>14: e.append('accroche : première phrase de plus de 14 mots')
     if len(x.get('hooks_ecartes') or [])<2: e.append('il faut deux accroches rivales écartées, avec la raison')
     return e
 def lot(L):
@@ -65,7 +68,10 @@ def p5(L,f):
             if min(r)<170 or max(r)-min(r)>70: e.append(f'fond trop coloré ou sombre à {t} s : {tuple(r)}');break
     return e
 def p6(L,f):
-    n=f.split('-')[0];R=os.path.join(L,'../REELS_INSTAGRAM');return [x+' absent' for x in(f'reel-instagram-reflexia-{n}.mp4',f'couverture-reel-instagram-reflexia-{n}.png',f'legende-reel-instagram-reflexia-{n}.md') if not os.path.exists(f'{R}/{x}')]
+    n=f.split('-')[0];R=os.path.join(L,'../REELS_INSTAGRAM');e=[x+' absent' for x in(f'reel-instagram-reflexia-{n}.mp4',f'couverture-reel-instagram-reflexia-{n}.png') if not os.path.exists(f'{R}/{x}')]
+    g=f'{L}/LEGENDES.md'
+    if not os.path.exists(g) or f'N°{n} ' not in open(g).read(): e.append('légende absente de LEGENDES.md')
+    return e
 P={'1':p1,'2':p2,'3':p3,'4':p4,'5':p5,'6':p6}
 if __name__=='__main__':
     a=sys.argv[1:]
