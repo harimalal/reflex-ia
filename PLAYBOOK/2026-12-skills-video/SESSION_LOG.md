@@ -9,6 +9,7 @@
 | 26/12 | Orchestrateur, moteur commun, neuf modèles, écran-démo, écran de biais | Écran de biais : style préféré pour les fonctions de Claude |
 | 27/12 | `video-papier`, `video-libre` | Papier découpé non retenu par défaut |
 | 28/12 | `script-ami`, `presentateur-reflexia` | Validés |
+| 29/12 | `reel-factory` : phases, portes, note sur 100 | En service, premier lot n°71 à 80 |
 
 ## Erreurs et corrections
 

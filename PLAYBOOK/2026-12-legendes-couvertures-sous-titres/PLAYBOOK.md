@@ -106,12 +106,12 @@ Autres premières lignes :
 
 ## La couverture
 
-La règle actuelle de Hari : « un fond coloré uni, un titre, une image représentative montrant le concept ».
+Règle du 29 décembre : le fond clair Reflex IA (pêche, rose, bleu très pâles), un titre, une image qui montre le concept. Les fonds colorés sont interdits.
 
-1. **Un fond uni** : une couleur franche, deux tons au plus. Jamais noir.
-2. **Un titre en deux lignes** : la deuxième sur une bande orange #D97757.
+1. **Le fond clair** : pêche, rose et bleu très pâles, flous. Jamais coloré, jamais noir.
+2. **Un titre en deux lignes** : la deuxième surlignée en pêche.
 3. **Une seule image** : elle montre le concept : un téléphone qu'on rate, une facture gonflée d'excuses.
-4. **Garder les bords libres** : tout entre y = 300 et y = 1620 : la grille du profil recadre en 3:4.
+4. **Garder les bords libres** : le titre entre y = 420 et y = 1500, marges de 60 px : la grille du profil recadre.
 5. **Vérifier en tout petit** : 300 px de large. Si le titre ne se lit pas, on recommence.
 6. **Proposer trois ou quatre options** : sur une planche, dans le style de la vidéo.
 
@@ -127,11 +127,19 @@ La règle actuelle de Hari : « un fond coloré uni, un titre, une image représ
 
 De l'illustration chargée du 21 décembre à la couverture simple du 28.
 
+### Fond clair, un titre, la scène du film et le présentateur
+
+Couvertures : [N°71](../_atelier/img/c-71.webp) · [N°72](../_atelier/img/c-72.webp) · [N°73](../_atelier/img/c-73.webp) · [N°74](../_atelier/img/c-74.webp) · [N°75](../_atelier/img/c-75.webp) · [N°76](../_atelier/img/c-76.webp) · [N°77](../_atelier/img/c-77.webp) · [N°78](../_atelier/img/c-78.webp) · [N°79](../_atelier/img/c-79.webp) · [N°80](../_atelier/img/c-80.webp)
+
+**À garder :** c'est ce format qu'on reprend : `couvertures/couvertures.cjs` place l'image et vérifie que le titre tient dans le carré central.
+
+Dossiers : `CONTENT/2026-12-29_lot-tendances/couvertures`
+
 ### Un fond uni, un titre, une image
 
 Couvertures : [N°7, 7b, 27 et 28 refaites](../_atelier/img/p-2026-12-28-couvertures-papier-planche-couvertures.webp) · [N°50](../_atelier/img/c-50.webp) · [N°51](../_atelier/img/c-51.webp) · [N°52](../_atelier/img/c-52.webp) · [N°53](../_atelier/img/c-53.webp) · [N°54](../_atelier/img/c-54.webp) · [N°55](../_atelier/img/c-55.webp) · [N°56](../_atelier/img/c-56.webp) · [N°57](../_atelier/img/c-57.webp) · [N°58](../_atelier/img/c-58.webp) · [N°59](../_atelier/img/c-59.webp)
 
-**À garder :** c'est ce format qu'on reprend pour les prochaines.
+**À garder :** remplacé le 29 décembre : plus de fond coloré.
 
 Dossiers : `CONTENT/2026-12-28_couvertures-papier`, `CONTENT/REELS_COMMUN/LEGENDE_ET_COUVERTURE.md`
 

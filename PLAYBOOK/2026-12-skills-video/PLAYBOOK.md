@@ -43,6 +43,7 @@ Même moteur derrière neuf d'entre eux : `video-moteur`.
 | `video-camera-tableau` | une explication à défendre | n°40 |
 | `video-papier` | une enquête, une surprise | n°50 à 54 |
 | `video-libre` | un univers à inventer | n°55 à 59 |
+| `reel-factory` | un sujet donné, tout le reste se déroule seul jusqu’à la livraison | n°71 à 80 |
 | `video-camera-devant` | des oppositions, un top, avec une personne filmée | planche |
 | `video-ecran-agents` | la fabrication d’un livrable par une équipe | planche |
 | `video-une-page` | tout un sujet sur une page à enregistrer | planche |

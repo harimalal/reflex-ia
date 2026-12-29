@@ -22,13 +22,28 @@ On part du sujet, jamais de l'envie d'un effet. Un lot de trois vidéos ne conti
 | Une liste de visuels ou de mots | **Flat premium**, liste à gauche et visuel à droite | 32 s | n°33 |
 | Un vrai test raconté comme une enquête | **Papier découpé** (`video-papier`), seulement si le sujet l’appelle | 33 à 39 s | n°50 à 54 |
 | Un outil ou une tâche à montrer, avec le présentateur | **Écran filmé lumineux** (`CONTENT/2026-12-28_lot-presentateur/outils/plateau.js`) | 33 à 40 s | n°60 à 65 |
+| Un sujet qui marche déjà ailleurs, refait avec notre test | **Reel Factory** : fenêtre, écran filmé ou objet, sur le fond clair (`reel-factory`) | 35 à 45 s | n°71 à 80 |
 | Une notion ou un test à expliquer, avec le présentateur | **Monde en 3D** (`CONTENT/2026-12-29_lot-prioritaires/outils/trois.js`) | 34 à 43 s | n°66 à 70 |
 | Un sujet qui mérite son propre monde | **Univers libre** (`video-libre`) | 38 à 42 s | n°55 à 59 |
 | Un sujet à résumer, sans voix | **Une page**, **schéma vivant**, **mécanismes**, **concept** | 8 à 15 s | planches des modèles |
 
-## Les dix-neuf familles, du plus récent au plus ancien
+## Les vingt familles, du plus récent au plus ancien
 
 Chaque famille montre ses vidéos, puis ses planches. Les vidéos sont allégées pour cette page ; les originaux en 1080×1920 sont dans `CONTENT/REELS_INSTAGRAM/`.
+
+### Reel Factory : un sujet, un format, le même fond clair
+
+Dix sujets qui surperforment, chacun avec un vrai essai et un format choisi selon l’angle : avant/après, tableau, pince à peluches, casiers, réglages filmés, check-list, vraie page, schéma, match, galerie.
+
+Vidéos : [N°71 · Humanise](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-71.mp4) · [N°72 · Méchant avec l’IA](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-72.mp4) · [N°73 · Ton concurrent](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-73.mp4) · [N°74 · Trois endroits](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-74.mp4) · [N°75 · Trois phrases](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-75.mp4) · [N°76 · Manuel d’avion](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-76.mp4) · [N°77 · Ton année](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-77.mp4) · [N°78 · Un seul assistant](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-78.mp4) · [N°79 · Deux IA seules](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-79.mp4) · [N°80 · Le même site](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-80.mp4)
+
+Planches : [N°71](../_atelier/img/p-video-71.webp) · [N°72](../_atelier/img/p-video-72.webp) · [N°73](../_atelier/img/p-video-73.webp) · [N°74](../_atelier/img/p-video-74.webp) · [N°75](../_atelier/img/p-video-75.webp) · [N°76](../_atelier/img/p-video-76.webp) · [N°77](../_atelier/img/p-video-77.webp) · [N°78](../_atelier/img/p-video-78.webp) · [N°79](../_atelier/img/p-video-79.webp) · [N°80](../_atelier/img/p-video-80.webp)
+
+Première version refusée par Hari : fonds colorés. Deuxième retour : accroches faibles. Elles viennent maintenant de vidéos qui ont surperformé sur le même sujet.
+
+**À garder :** fond clair unique ; l’accroche reprend un moule prouvé et nomme l’outil ; un juge indépendant note chaque planche ; les mots prononcés sont relus par transcription.
+
+Dossiers : `CONTENT/2026-12-29_lot-tendances`, `.claude/skills/reel-factory`
 
 ### Mondes en 3D : le décor, c’est le sujet
 
