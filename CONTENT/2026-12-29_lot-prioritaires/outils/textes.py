@@ -36,9 +36,9 @@ F={
 ('douze','etapes',"On a posé douze petites questions à la suite. À la fin, il avait relu soixante et un mille morceaux de mots !","On a posé 12 petites questions à la suite. À la fin, il avait relu 61 000 morceaux de mots !"),
 ('groupe','accroche',"Ensuite, on a mis les douze questions dans un seul message. Tu sais combien ? Deux mille sept cents !","Ensuite, on a mis les 12 questions dans un seul message. Tu sais combien ? 2 700 !"),
 ('un','etapes',"Donc, premier réflexe : tu groupes tes questions.",None),
-('deux','explication',"Deuxième réflexe : nouveau sujet, nouvelle discussion. Sinon, tu traînes tes vieux messages pour rien.",None),
+('deux','explication',"Deuxième réflexe : tu changes de sujet ? Nouvelle discussion. Sinon, tu traînes tes vieux messages pour rien.",None),
 ('doute','calme',"Mais tu vas perdre tout ce qu'il sait ? Non !",None),
-('trois','affirmation',"Avant de partir, demande-lui : résume tout en cinq lignes. Tu colles ça dans la nouvelle discussion, et tu voyages léger.","Avant de partir, demande-lui : résume tout en 5 lignes. Tu colles ça dans la nouvelle discussion, et tu voyages léger."),CTA('VALISE')]),
+('trois','affirmation',"Avant de partir, tu lui demandes : « Résume tout en cinq lignes. » Tu colles ça dans la nouvelle discussion, et tu voyages léger.","Avant de partir, tu lui demandes : « Résume tout en 5 lignes. » Tu colles ça dans la nouvelle discussion, et tu voyages léger."),CTA('VALISE')]),
 '70-carte':dict(polo='anthracite',cote='d',t=[
 ('hook','accroche',"L'État a ouvert ses données. Branche Claude dessus !",None),
 ('situation','explication',"Imagine : tu vends en ligne des accessoires pour voitures électriques. Tu fais ta pub où ?",None),
