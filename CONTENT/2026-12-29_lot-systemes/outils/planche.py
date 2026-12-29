@@ -14,4 +14,4 @@ d=json.load(open(f'{D}/{f}/travail.json'));d['fond']=T+'/f.mp4';d['voix']=f'{D}/
 sp.run([sys.executable,R+'/presentateur-reflexia/scripts/presentateur.py',T+'/t.json',T+'/v','--images',*map(str,ts)],check=True,stdout=sp.DEVNULL)
 c=(len(ts)+1)//2;l=400;h=711;O=Image.new('RGB',(c*(l+16)+16,2*(h+16)+16),'white')
 for i in range(len(ts)): O.paste(Image.open(f'{T}/v/v{i}.png').convert('RGB').resize((l,h)),(16+i%c*(l+16),16+i//c*(h+16)))
-O.save(sortie,quality=90);print(sortie)
+O.save(sortie,quality=90);print(sortie);__import__("shutil").rmtree(T,ignore_errors=True)

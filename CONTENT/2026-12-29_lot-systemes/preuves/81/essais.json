@@ -1,0 +1,30 @@
+{
+ "prompt": "Rôle : tu m'aides à choisir mon outil de vente, sans me pousser vers le plus cher.\nContexte : je vends un coaching à des indépendantes. J'ai 120 contacts, 1 offre, 2 ventes par mois. Budget : 30 € par mois.\nPrix relevés : Systeme.io gratuit jusqu'à 2 000 contacts, 3 tunnels, 1 formation. GoHighLevel 97 $ par mois. ClickFunnels 97 $ par mois. Kajabi 179 $ par mois.\nMission : dis-moi l'outil le moins cher qui couvre mes besoins d'aujourd'hui.\nFormat : l'outil, pourquoi en 2 lignes, et la limite précise qui me fera en changer.\nLimites : n'invente aucun prix ni aucune fonction.",
+ "fichiers": {},
+ "essais": [
+  {
+   "r": "**Outil : Systeme.io, offre gratuite (0 €).**\n\n**Pourquoi :** tes 120 contacts et ton offre unique tiennent largement dans 2 000 contacts, 3 tunnels et 1 formation.\nLes trois autres coûtent 97 à 179 $ par mois, au-delà de ton budget de 30 €.\n\n**Limite qui te fera changer :** dépasser **2 000 contacts**, ou avoir besoin d'un **4e tunnel** ou d'une **2e formation**. Le premier des trois atteint déclenche la réévaluation, qui peut simplement mener à une offre payante de Systeme.io (prix à vérifier).",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.016548
+  },
+  {
+   "r": "**Outil : Systeme.io, offre gratuite (0 € sur vos 30 € par mois).**\n\n**Pourquoi :** vos 120 contacts et votre offre unique tiennent largement dans les 2 000 contacts, 3 tunnels et 1 formation relevés.\nLes trois autres (97 $, 97 $ et 179 $ par mois) semblent nettement au-dessus de votre budget de 30 €.\n\n**Limite qui vous fera changer d'offre ou d'outil :** le **2 001ᵉ contact**, le **4ᵉ tunnel** ou la **2ᵉ formation**. Vos 2 ventes par mois ne déclenchent aucun de ces seuils d'après vos relevés.\n\nÀ vérifier avant de vous lancer, car vos relevés ne le disent pas : si l'offre gratuite couvre bien ce dont votre coaching a besoin au quotidien (par exemple encaissement, envoi d'e-mails ou prise de rendez-vous).",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.017112
+  },
+  {
+   "r": "**Outil : Systeme.io, offre gratuite (0 € par mois).**\n\n**Pourquoi :** tes 120 contacts et ton offre unique tiennent largement dans 2 000 contacts, 3 tunnels et 1 formation. Les autres prix relevés sont de 97 $ à 179 $ par mois, à comparer à ton budget de 30 €.\n\n**Limite qui te fera changer d'offre ou d'outil :** le besoin d'un 2 001e contact, d'un 4e tunnel ou d'une 2e formation. Regarde alors d'abord les offres payantes de Systeme.io, dont je n'ai pas les prix ici, avant de changer d'outil.\n\nÀ vérifier avant de t'installer : tes relevés ne disent rien sur l'encaissement, l'envoi d'e-mails ou la prise de rendez-vous. Si ton coaching en a besoin, teste-les dans le compte gratuit.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.01664
+  }
+ ]
+}

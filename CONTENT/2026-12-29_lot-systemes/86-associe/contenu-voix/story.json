@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Arrête de demander une stratégie à Claude !",
+     "cap": "Arrête de demander une stratégie à Claude !"
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "sentences": [
+    {
+     "id": "avant",
+     "voice": "Tu demandes plus de ventes ? Trois cents mots génériques, et les questions seulement à la fin.",
+     "cap": "Tu demandes plus de ventes ? Trois cents mots génériques, et les questions seulement à la fin."
+    }
+   ]
+  },
+  {
+   "id": "role",
+   "sentences": [
+    {
+     "id": "role",
+     "voice": "Fais-en ton associé. Un rôle : stratège, qui ne dit pas oui à tout. Ton contexte : ce que tu vends.",
+     "cap": "Fais-en ton associé. Un rôle : stratège, qui ne dit pas oui à tout. Ton contexte : ce que tu vends."
+    }
+   ]
+  },
+  {
+   "id": "mission",
+   "sentences": [
+    {
+     "id": "mission",
+     "voice": "La mission : pose-moi les cinq questions qui changent ta stratégie, et dis pourquoi. La limite : aucune stratégie avant mes réponses.",
+     "cap": "La mission : pose-moi les cinq questions qui changent ta stratégie, et dis pourquoi. La limite : aucune stratégie avant mes réponses."
+    }
+   ]
+  },
+  {
+   "id": "reponses",
+   "sentences": [
+    {
+     "id": "reponses",
+     "voice": "Tu réponds avec des chiffres. Ici : huit appels, deux ventes par mois, et j'en veux cinq.",
+     "cap": "Tu réponds avec des chiffres. Ici : huit appels, deux ventes par mois, et j'en veux cinq."
+    }
+   ]
+  },
+  {
+   "id": "levier",
+   "sentences": [
+    {
+     "id": "levier",
+     "voice": "Puis envoie : un seul levier, un plan sur quatre semaines. Deux essais sur trois : signe mieux tes appels, avant de poster plus.",
+     "cap": "Puis envoie : un seul levier, un plan sur quatre semaines. Deux essais sur trois : signe mieux tes appels, avant de poster plus."
+    }
+   ]
+  },
+  {
+   "id": "honnete",
+   "sentences": [
+    {
+     "id": "honnete",
+     "voice": "Et là, surprise : il refuse mon objectif ! Trois fois sur trois, cinq ventes comme ça, ça ne tient pas.",
+     "cap": "Et là, surprise : il refuse mon objectif ! Trois fois sur trois, cinq ventes comme ça, ça ne tient pas."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Ce n'est pas une garantie. Regarde ton chiffre chaque vendredi.",
+     "cap": "Ce n'est pas une garantie. Regarde ton chiffre chaque vendredi."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente prompt, je t'envoie le système à copier-coller.",
+     "cap": "Commente prompt, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

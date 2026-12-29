@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Ton automatisation IA compte une fois, ou six ?",
+     "cap": "Ton automatisation IA compte une fois, ou six ?"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Une nouvelle cliente paie. Cinq actions partent : contrat, facture, accès, mail écrit par l'IA, rappel. Le même travail partout ?",
+     "cap": "Une nouvelle cliente paie. Cinq actions partent : contrat, facture, accès, mail écrit par l'IA, rappel. Le même travail partout ?"
+    }
+   ]
+  },
+  {
+   "id": "volume",
+   "sentences": [
+    {
+     "id": "volume",
+     "voice": "Disons deux cents clientes par mois. Même système, trois outils, trois façons de compter.",
+     "cap": "Disons deux cents clientes par mois. Même système, trois outils, trois façons de compter."
+    }
+   ]
+  },
+  {
+   "id": "zapier",
+   "sentences": [
+    {
+     "id": "zapier",
+     "voice": "Zapier compte chaque action réussie : mille tâches.",
+     "cap": "Zapier compte chaque action réussie : mille tâches."
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "sentences": [
+    {
+     "id": "make",
+     "voice": "Make compte chaque module, déclencheur compris : au moins mille deux cents crédits.",
+     "cap": "Make compte chaque module, déclencheur compris : au moins mille deux cents crédits."
+    }
+   ]
+  },
+  {
+   "id": "n8n",
+   "sentences": [
+    {
+     "id": "n8n",
+     "voice": "Et surprise : n8n compte le scénario entier. Deux cents exécutions !",
+     "cap": "Et surprise : n8n compte le scénario entier. Deux cents exécutions !"
+    }
+   ]
+  },
+  {
+   "id": "formule",
+   "sentences": [
+    {
+     "id": "formule",
+     "voice": "Sauf que la facture dépend du palier. Zapier : le premier s'arrête à sept cent cinquante tâches. Make et n8n : le premier suffit.",
+     "cap": "Sauf que la facture dépend du palier. Zapier : le premier s'arrête à sept cent cinquante tâches. Make et n8n : le premier suffit."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Pour ton cas, donne à l'IA tes étapes, tes clients et les paliers. Elle te dit ce qui rentre.",
+     "cap": "Pour ton cas, donne à l'IA tes étapes, tes clients et les paliers. Elle te dit ce qui rentre."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente système, je t'envoie le système à copier-coller.",
+     "cap": "Commente système, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

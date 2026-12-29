@@ -1,0 +1,91 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "97 dollars par mois ? Demande à Claude !",
+     "cap": "97 dollars par mois ? Demande à Claude !"
+    }
+   ]
+  },
+  {
+   "id": "erreur",
+   "sentences": [
+    {
+     "id": "erreur",
+     "voice": "Donne-lui tes chiffres, les prix, ton budget. Et une limite : n'invente rien.",
+     "cap": "Donne-lui tes chiffres, les prix, ton budget. Et une limite : n'invente rien."
+    }
+   ]
+  },
+  {
+   "id": "ghl",
+   "sentences": [
+    {
+     "id": "ghl",
+     "voice": "Tu crois qu'il faut le mieux noté ? Notre comparatif note chaque outil sur vingt. Premier : GoHighLevel, quatre-vingt-dix-sept dollars par mois.",
+     "cap": "Tu crois qu'il faut le mieux noté ? Notre comparatif note chaque outil sur vingt. Premier : GoHighLevel, quatre-vingt-dix-sept dollars par mois."
+    }
+   ]
+  },
+  {
+   "id": "cf",
+   "sentences": [
+    {
+     "id": "cf",
+     "voice": "ClickFunnels, même prix. Kajabi, cent soixante-dix-neuf dollars.",
+     "cap": "ClickFunnels, même prix. Kajabi, cent soixante-dix-neuf dollars."
+    }
+   ]
+  },
+  {
+   "id": "systeme",
+   "sentences": [
+    {
+     "id": "systeme",
+     "voice": "Sauf que pour cent vingt contacts et trente euros de budget, Claude répond trois fois sur trois : Systeme point io. Zéro euro !",
+     "cap": "Sauf que pour cent vingt contacts et trente euros de budget, Claude répond trois fois sur trois : Systeme point io. Zéro euro !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Mais il dit aussi quand changer : au deux mille et unième contact, ou au quatrième tunnel.",
+     "cap": "Mais il dit aussi quand changer : au deux mille et unième contact, ou au quatrième tunnel."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Avant de payer, teste l'encaissement. Et revérifie les prix.",
+     "cap": "Avant de payer, teste l'encaissement. Et revérifie les prix."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Réflexia, je t'envoie le système à copier-coller.",
+     "cap": "Commente Réflexia, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

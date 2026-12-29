@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tes clients disent non ? Demande à Claude pourquoi !",
+     "cap": "Tes clients disent non ? Demande à Claude pourquoi !"
+    }
+   ]
+  },
+  {
+   "id": "situation",
+   "sentences": [
+    {
+     "id": "situation",
+     "voice": "Vingt appels découverte sans vente. Mets une note par appel dans un dossier, avec ta page de vente.",
+     "cap": "Vingt appels découverte sans vente. Mets une note par appel dans un dossier, avec ta page de vente."
+    }
+   ]
+  },
+  {
+   "id": "role",
+   "sentences": [
+    {
+     "id": "role",
+     "voice": "Puis donne à Claude Code une vraie consigne. Un rôle : mon analyste commercial. Une mission : lis tous les appels.",
+     "cap": "Puis donne à Claude Code une vraie consigne. Un rôle : mon analyste commercial. Une mission : lis tous les appels."
+    }
+   ]
+  },
+  {
+   "id": "format",
+   "sentences": [
+    {
+     "id": "format",
+     "voice": "Un format : chaque objection comptée, une phrase exacte, et trois changements sur ta page. Limite : n'invente rien.",
+     "cap": "Un format : chaque objection comptée, une phrase exacte, et trois changements sur ta page. Limite : n'invente rien."
+    }
+   ]
+  },
+  {
+   "id": "resultat",
+   "sentences": [
+    {
+     "id": "resultat",
+     "voice": "Tu crois que c'est le prix ? Sauf que dans notre exemple, neuf sur vingt parlent du temps !",
+     "cap": "Tu crois que c'est le prix ? Sauf que dans notre exemple, neuf sur vingt parlent du temps !"
+    }
+   ]
+  },
+  {
+   "id": "preuve",
+   "sentences": [
+    {
+     "id": "preuve",
+     "voice": "Trois essais sur trois : Claude trouve bien neuf notes sur le temps.",
+     "cap": "Trois essais sur trois : Claude trouve bien neuf notes sur le temps."
+    }
+   ]
+  },
+  {
+   "id": "page",
+   "sentences": [
+    {
+     "id": "page",
+     "voice": "Mais le pire, c'est ta page : elle ne dit jamais combien d'heures ça demande.",
+     "cap": "Mais le pire, c'est ta page : elle ne dit jamais combien d'heures ça demande."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Enlève les noms de tes clients avant. Et vérifie une citation toi-même.",
+     "cap": "Enlève les noms de tes clients avant. Et vérifie une citation toi-même."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente prompt, je t'envoie le système à copier-coller.",
+     "cap": "Commente prompt, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

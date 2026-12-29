@@ -1,0 +1,30 @@
+{
+ "prompt": "Voici mon automatisation : un paiement la déclenche, puis contrat, facture, accès, mail écrit par l'IA, rappel.\nElle tourne 200 fois par mois.\nCalcule ce que compteraient Zapier (actions réussies, déclencheur gratuit), Make (un crédit par module) et n8n (une exécution par scénario entier).\nMontre le calcul. N'invente aucun prix.\nPremiers paliers payants relevés : Zapier 750 tâches, Make 10 000 crédits, n8n 2 500 exécutions.\nPour chaque outil, dis si mon volume rentre dans ce premier palier.",
+ "fichiers": {},
+ "essais": [
+  {
+   "r": "| Outil | Calcul | Volume mensuel | Premier palier | Ça rentre ? |\n|---|---|---|---|---|\n| **Zapier** | 200 × 5 actions | **1 000 tâches** | 750 | **Non**, 250 de trop (133 % du palier) |\n| **Make** | 200 × 6 modules (déclencheur + 5) | **1 200 crédits** | 10 000 | **Oui** (12 %) |\n| **n8n** | 200 × 1 scénario | **200 exécutions** | 2 500 | **Oui** (8 %) |\n\nLes 5 actions comptées sont le contrat, la facture, l'accès, le mail écrit par l'IA et le rappel. Le calcul suppose une étape par action et aucun échec ni relance.\n\nAvec Zapier, le palier de 750 tâches couvre au maximum **150 paiements par mois** (750 ÷ 5).\n\n**Ce qui peut changer les chiffres**\n\n- **Rappel différé** (par exemple quelques jours plus tard) :\n  - Chez Zapier, l'étape d'attente (Delay) n'est normalement pas comptée, seul l'envoi l'est.\n  - Chez Make, il faudra probablement un second scénario, donc des crédits en plus pour le déclencher et retrouver les clients à relancer.\n  - Chez n8n, un nœud Wait garde une seule exécution. Un second workflow lancé pour chaque paiement donnerait 400 exécutions.\n- **Déclencheur Make** : le calcul suppose un webhook instantané. S'il interroge la source à intervalles réguliers, les vérifications consomment aussi des crédits. Toutes les 15 minutes, cela fait environ 2 880 en plus sur 30 jours, et le total reste sous 10 000.\n- **Étape IA** : j'ai compté une unité, comme les autres. Avec l'IA intégrée à la plateforme, le décompte peut être différent. Avec votre propre clé API, le fournisseur d'IA vous facture à part.\n\nJe n'ai pas revérifié les paliers ni les règles de décompte en ligne : les paliers sont ceux que vous avez relevés, et les précisions ci-dessus viennent de mes connaissances générales.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.019204000000000002
+  },
+  {
+   "r": "**Zapier dépasse son premier palier. Make et n8n y rentrent.**\n\nJ'ai compté 5 actions après le déclencheur (contrat, facture, accès, mail IA, rappel), à raison de 200 passages par mois, tous réussis. Je suppose aussi que les trois quotas sont mensuels.\n\n| Outil | Calcul | Volume mensuel | Premier palier | Rentre ? | Passages maximum |\n|---|---|---|---|---|---|\n| Zapier | 200 × 5 actions | **1 000 tâches** | 750 | **Non**, 250 de trop (133 %) | 150 |\n| Make | 200 × 6 modules (déclencheur compris) | **1 200 crédits** | 10 000 | **Oui** (12 %) | 1 666 |\n| n8n | 200 × 1 scénario | **200 exécutions** | 2 500 | **Oui** (8 %) | 2 500 |\n\n**Si « mail écrit par l'IA » fait deux étapes** (rédaction, puis envoi), Zapier monte à 1 200 tâches et Make à 1 400 crédits. n8n reste à 200, et les trois verdicts ne changent pas.\n\n**À vérifier dans votre scénario**\n- **Déclencheur Make :** s'il interroge l'outil de paiement à intervalles réguliers au lieu de recevoir un webhook, les vérifications à vide consomment aussi des crédits. Toutes les 15 minutes, cela fait jusqu'à environ 2 900 crédits par mois, et le total reste sous 10 000. Toutes les minutes, environ 43 000, et le palier est dépassé.\n- **IA sur Make :** avec le fournisseur d'IA intégré de Make, le module peut coûter plus d'un crédit. Mon calcul en compte un, selon votre règle.\n- **Rappel :** s'il demande un module d'attente séparé avant l'envoi, ajoutez 200 crédits sur Make.\n- **Tests et relances :** ils ne sont pas comptés ici et peuvent s'ajouter à la consommation.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.019274000000000003
+  },
+  {
+   "r": "**Hypothèse :** 1 déclencheur et 5 actions (contrat, facture, accès, mail IA, rappel), avec une seule action par étape.\n\n| Outil | Calcul mensuel | Premier palier payant | Ça rentre ? |\n|---|---|---|---|\n| **Zapier** | 200 × 5 actions = **1 000 tâches** | 750 tâches | **Non**, il manque 250 tâches |\n| **Make** | 200 × 6 modules = **1 200 crédits** | 10 000 crédits | **Oui** (12 % utilisés) |\n| **n8n** | 200 × 1 scénario = **200 exécutions** | 2 500 exécutions | **Oui** (8 % utilisés) |\n\nVolume maximal dans chaque palier, à structure identique :\n- **Zapier :** 750 ÷ 5 = 150 paiements\n- **Make :** 10 000 ÷ 6 = 1 666 paiements\n- **n8n :** 2 500 paiements\n\nJe considère que les quotas relevés sont mensuels. Ces unités ne se comparent pas directement entre elles, et sans les prix on ne peut pas dire quel outil est le moins cher.\n\n**Ce qui peut changer le résultat :**\n- **Mail IA en deux étapes** (rédaction puis envoi) : Zapier passe à 1 200 tâches, Make à 1 400 crédits, n8n reste à 200.\n- **Déclencheur Make par vérification périodique :** les vérifications sans paiement consomment aussi des crédits. Toutes les 15 minutes, cela fait jusqu'à 2 880 crédits sur 30 jours, donc environ 4 080 au total : ça rentre. Toutes les minutes, jusqu'à 43 200 : ça ne rentre plus. Un déclencheur instantané (webhook) évite ce problème.\n- **IA :** selon le module utilisé, elle peut coûter des crédits Make supplémentaires, ou être facturée à part par le fournisseur d'IA.\n- **Rappel différé :** un module d'attente peut compter différemment d'un outil à l'autre. Vérifiez-le si votre rappel part plusieurs jours après.\n- **Relances et tests :** ils peuvent aussi consommer du quota, et ne sont pas comptés ici.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.018914
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "prompt": "Résume mes notes d'appel : notes.txt.",
+ "fichiers": {
+  "notes.txt": "Appel découverte, mardi. Julie, photographe, vend des séances en ligne.\nElle veut 4 clients par mois, elle en a 1.\nBloque : elle n'ose pas annoncer ses prix, son site ne dit pas ce qu'elle fait.\nA déjà essayé la pub : 200 € pour rien.\nBudget : « pas plus de 800 € ». Temps : 3 h par semaine.\nDécide avec son compagnon. Veut démarrer en février.\n"
+ },
+ "essais": [
+  {
+   "r": "## Résumé de l'appel découverte (mardi)\n\n**Cliente :** Julie, photographe, vend des séances en ligne.\n\n**Objectif :** passer de 1 à 4 clients par mois.\n\n**Blocages**\n- Elle n'ose pas annoncer ses prix.\n- Son site ne dit pas ce qu'elle fait.\n\n**Déjà tenté :** de la publicité (200 € sans résultat).\n\n**Contraintes**\n- **Budget :** « pas plus de 800 € »\n- **Temps disponible :** 3 h par semaine\n\n**Décision :** prise avec son compagnon.\n\n**Démarrage souhaité :** février.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 2,
+   "cout": 0.0191798
+  },
+  {
+   "r": "**Résumé de l'appel découverte (mardi)**\n\n**Profil :** Julie, photographe, vend des séances en ligne.\n\n**Objectif :** passer de 1 à 4 clients par mois.\n\n**Blocages :**\n- Elle n'ose pas annoncer ses prix.\n- Son site ne dit pas ce qu'elle fait.\n\n**Déjà tenté :** de la publicité, 200 € sans résultat.\n\n**Contraintes :**\n- Budget : « pas plus de 800 € »\n- Temps disponible : 3 h par semaine\n\n**Décision et calendrier :** elle décide avec son compagnon et veut démarrer en février.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 2,
+   "cout": 0.0191798
+  },
+  {
+   "r": "**Résumé : appel découverte (mardi)**\n\n**Profil :** Julie, photographe, vend des séances en ligne.\n\n**Objectif :** passer de 1 à 4 clients par mois.\n\n**Blocages**\n- Elle n'ose pas annoncer ses prix.\n- Son site ne dit pas ce qu'elle fait.\n\n**Déjà tenté :** de la publicité (200 €), sans résultat.\n\n**Contraintes**\n- **Budget :** 800 € maximum.\n- **Temps :** 3 h par semaine.\n\n**Décision :** prise avec son compagnon.\n\n**Calendrier :** démarrage souhaité en février.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 2,
+   "cout": 0.019206
+  }
+ ]
+}

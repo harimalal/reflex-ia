@@ -1,13 +1,15 @@
 # N°81 · REFLEXIA
-Ton coaching, tu le vends avec quel outil IA ? Pas forcément le plus cher.
+97 $ par mois pour vendre ton coaching ? Demande d’abord à Claude.
 
-On a repris notre grille de 8 outils :
-1. Tu démarres : Systeme.io, 0 € jusqu’à 2 000 contacts.
-2. Tu gères des clients : GoHighLevel, 18/20 chez nous, 97 $ par mois.
-3. Tu enchaînes des offres après l’achat : ClickFunnels, 97 $.
-4. Cours et communauté : Kajabi, 179 $.
+Profil inventé : 120 contacts, 2 ventes par mois, 30 € de budget.
+Claude, 3 fois sur 3 : Systeme.io, 0 €.
 
-La règle : change d’outil quand une limite te bloque, pas avant.
+Et il dit quand changer :
+1. Au 2 001e contact.
+2. Au 4e tunnel.
+3. À la 2e formation.
+
+GoHighLevel est 1er de notre comparatif (18/20), mais à 97 $ par mois. Avant de payer quoi que ce soit, teste l’encaissement.
 
 Commente REFLEXIA, je t’envoie le système à copier-coller.
 
@@ -15,17 +17,17 @@ Prix par mois relevés le 29/12/2026 sur des sites tiers : vérifie-les avant de
 
 Autres premières lignes :
 1. 0 € ou 179 $ par mois ? Ça dépend de ton étape.
-2. Le 1er de notre grille n’est pas pour les débutants.
-3. 8 outils notés, 4 situations, 1 règle.
+2. Le mieux noté n’est pas forcément le tien.
+3. 120 contacts, 30 € de budget : quel outil ?
 
 #coachingenligne #intelligenceartificielle #entrepreneur #tunneldevente #solopreneur
 
 # N°82 · SYSTÈME
-Ton automatisation IA compte 6 fois plus ? La même, sur trois outils.
+Ton automatisation IA compte 1 fois ou 6 ? Ça dépend de l’outil.
 
 1 paiement, 5 actions, 200 clientes par mois :
 Zapier : 1 000 tâches (il compte les actions).
-Make : environ 1 200 crédits (il compte les modules).
+Make : au moins 1 200 crédits (il compte les modules).
 n8n : 200 exécutions (il compte le scénario).
 
 Une unité n’a pas le même prix : compare la facture, pas le chiffre.
@@ -95,7 +97,7 @@ Tes clients disent non ? Avant de baisser ton prix, demande à Claude de compter
 20 notes d’appel dans un dossier, ta page de vente, et une consigne :
 rôle, mission, format, limite.
 
-Dans notre exemple : le prix, 5. Le temps, 9 sur 20. Et la page ne disait pas combien d’heures ça demande.
+Dans notre exemple : le paiement, 4. Le temps, 9 sur 20. Et la page ne disait pas combien d’heures ça demande.
 
 Commente PROMPT, je t’envoie le système à copier-coller.
 

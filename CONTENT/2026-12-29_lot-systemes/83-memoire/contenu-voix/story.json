@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Claude Code ne te connaît pas ? Corrige ça !",
+     "cap": "Claude Code ne te connaît pas ? Corrige ça !"
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "sentences": [
+    {
+     "id": "avant",
+     "voice": "Demande-lui une relance pour Sarah. Il écrit : j'espère que vous passez de belles fêtes… signé, votre prénom !",
+     "cap": "Demande-lui une relance pour Sarah. Il écrit : j'espère que vous passez de belles fêtes… signé, votre prénom !"
+    }
+   ]
+  },
+  {
+   "id": "fichier",
+   "sentences": [
+    {
+     "id": "fichier",
+     "voice": "Sauf qu'un fichier d'une page règle ça : CLAUDE point md. Claude le lit à chaque début de session.",
+     "cap": "Sauf qu'un fichier d'une page règle ça : CLAUDE point md. Claude le lit à chaque début de session."
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "sentences": [
+    {
+     "id": "un",
+     "voice": "Mets-y cinq blocs. Un : ton métier. Deux : tes clients.",
+     "cap": "Mets-y cinq blocs. Un : ton métier. Deux : tes clients."
+    }
+   ]
+  },
+  {
+   "id": "trois",
+   "sentences": [
+    {
+     "id": "trois",
+     "voice": "Trois : ton offre et ton prix. Quatre : ta façon d'écrire. Cinq : ce qu'il n'a jamais le droit de faire.",
+     "cap": "Trois : ton offre et ton prix. Quatre : ta façon d'écrire. Cinq : ce qu'il n'a jamais le droit de faire."
+    }
+   ]
+  },
+  {
+   "id": "apres",
+   "sentences": [
+    {
+     "id": "apres",
+     "voice": "Même demande. Mais là, il tutoie, il signe Nora, et il parle de vidéo, ton métier !",
+     "cap": "Même demande. Mais là, il tutoie, il signe Nora, et il parle de vidéo, ton métier !"
+    }
+   ]
+  },
+  {
+   "id": "preuve",
+   "sentences": [
+    {
+     "id": "preuve",
+     "voice": "Quatre essais, quatre fois signé Nora. Sans le fichier, il ne l'a jamais signé.",
+     "cap": "Quatre essais, quatre fois signé Nora. Sans le fichier, il ne l'a jamais signé."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Garde-le court : moins de deux cents lignes. Et aucun mot de passe dedans.",
+     "cap": "Garde-le court : moins de deux cents lignes. Et aucun mot de passe dedans."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente code, je t'envoie le système à copier-coller.",
+     "cap": "Commente code, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

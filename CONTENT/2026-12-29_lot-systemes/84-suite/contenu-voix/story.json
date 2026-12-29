@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Appel fini. Claude écrit ta proposition ?",
+     "cap": "Appel fini. Claude écrit ta proposition ?"
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "sentences": [
+    {
+     "id": "avant",
+     "voice": "Tu demandes un résumé de tes notes. Tu as un résumé. Et après ? Rien de prêt !",
+     "cap": "Tu demandes un résumé de tes notes. Tu as un résumé. Et après ? Rien de prêt !"
+    }
+   ]
+  },
+  {
+   "id": "skill",
+   "sentences": [
+    {
+     "id": "skill",
+     "voice": "Sauf qu'avec un skill dans Claude Code, tout change. Une fiche de méthode, qu'il ouvre tout seul devant des notes d'appel.",
+     "cap": "Sauf qu'avec un skill dans Claude Code, tout change. Une fiche de méthode, qu'il ouvre tout seul devant des notes d'appel."
+    }
+   ]
+  },
+  {
+   "id": "un",
+   "sentences": [
+    {
+     "id": "un",
+     "voice": "Dedans, cinq étapes. Un : ce qu'elle veut. Deux : ce qui la bloque.",
+     "cap": "Dedans, cinq étapes. Un : ce qu'elle veut. Deux : ce qui la bloque."
+    }
+   ]
+  },
+  {
+   "id": "trois",
+   "sentences": [
+    {
+     "id": "trois",
+     "voice": "Trois : ta proposition, en une page. Quatre : trois relances, à deux, cinq et dix jours. Cinq : ce qu'il faut encore demander.",
+     "cap": "Trois : ta proposition, en une page. Quatre : trois relances, à deux, cinq et dix jours. Cinq : ce qu'il faut encore demander."
+    }
+   ]
+  },
+  {
+   "id": "apres",
+   "sentences": [
+    {
+     "id": "apres",
+     "voice": "Mêmes notes. Et là, tout sort : la proposition avec ton prix, sept cent cinquante euros, et les trois messages datés !",
+     "cap": "Mêmes notes. Et là, tout sort : la proposition avec ton prix, sept cent cinquante euros, et les trois messages datés !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Mais le plus important ? Écris : n'invente rien. Et les étapes, il les propose : relis-les.",
+     "cap": "Mais le plus important ? Écris : n'invente rien. Et les étapes, il les propose : relis-les."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Et c'est toi qui envoies. Relis le prix et les dates.",
+     "cap": "Et c'est toi qui envoies. Relis le prix et les dates."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente skill, je t'envoie le système à copier-coller.",
+     "cap": "Commente skill, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

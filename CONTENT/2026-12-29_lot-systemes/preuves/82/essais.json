@@ -1,0 +1,30 @@
+{
+ "prompt": "Voici mon automatisation : un paiement la déclenche, puis contrat, facture, accès, mail écrit par l'IA, rappel.\nElle tourne 200 fois par mois.\nCalcule ce que compteraient Zapier (actions réussies, déclencheur gratuit), Make (un crédit par module) et n8n (une exécution par scénario entier).\nMontre le calcul. N'invente aucun prix.",
+ "fichiers": {},
+ "essais": [
+  {
+   "r": "| Outil | Unité comptée | Calcul | Total par mois |\n|---|---|---|---|\n| **Zapier** | actions réussies, déclencheur gratuit | 5 actions × 200 | **1 000 tâches** |\n| **Make** | un crédit par module, déclencheur compris | (1 déclencheur + 5 modules) × 200 | **1 200 crédits** |\n| **n8n** | une exécution par scénario entier | 1 × 200 | **200 exécutions** |\n\nLes 5 actions sont le contrat, la facture, l'accès, le mail écrit par l'IA et le rappel. Les trois unités sont différentes : 200 exécutions ne veut pas dire que n8n coûte six fois moins cher que Make. Il faut comparer le prix de l'offre qui couvre chaque volume.\n\nLe calcul suppose que chaque paiement va jusqu'au bout, sans échec ni relance, et que chaque étape tient en une seule action.\n\n**Ce qui peut changer le total :**\n- **Mail IA :** si la rédaction et l'envoi sont deux étapes distinctes, on passe à 1 200 tâches Zapier et 1 400 crédits Make. n8n reste à 200.\n- **Rappel différé :** s'il part plusieurs jours plus tard depuis un second scénario, ce scénario a son propre décompte, à ajouter dans Make et n8n.\n- **Déclencheur Make :** s'il interroge le service de paiement à intervalles réguliers au lieu de recevoir un webhook, les vérifications sans nouveau paiement peuvent aussi consommer des crédits.\n- **Étape IA :** selon le fournisseur et la configuration, elle peut coûter plus d'une unité sur la plateforme ou être facturée à part par le fournisseur d'IA.\n\nJ'ai appliqué les règles de comptage de votre message, sans les vérifier dans les grilles actuelles des trois éditeurs.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.017622000000000002
+  },
+  {
+   "r": "**Hypothèse :** chaque élément après le paiement correspond à une seule étape : contrat, facture, accès, mail IA et rappel, soit **5 actions**, plus le déclencheur. Tous les passages réussissent.\n\n| Outil | Ce qui est compté | Calcul par mois | Total par mois |\n|---|---|---|---|\n| **Zapier** | actions réussies, déclencheur gratuit | 5 × 200 | **1 000 tâches** |\n| **Make** | tous les modules, déclencheur compris | (1 + 5) × 200 | **1 200 crédits** |\n| **n8n** | le scénario entier | 1 × 200 | **200 exécutions** |\n\nCes unités ne sont pas équivalentes : 200 exécutions n8n ne veut pas forcément dire 6 fois moins cher que 1 200 crédits Make. Il faut comparer le prix du forfait qui couvre chaque volume.\n\n**Ce qui peut changer les chiffres :**\n- **Étapes multiples :** chaque action ajoutée (par exemple générer le mail avec l'IA, puis l'envoyer séparément) ajoute 200 tâches Zapier et 200 crédits Make, mais aucune exécution n8n si elle reste dans le même workflow.\n- **Rappel différé :** s'il part plusieurs jours après, il peut falloir un second scénario, ou une attente. Cela peut modifier les trois totaux, selon le montage.\n- **Déclencheur Make :** s'il interroge régulièrement le service de paiement au lieu de recevoir un webhook, les vérifications sans nouveau paiement peuvent aussi consommer des crédits.\n- **IA :** j'ai appliqué votre règle d'un crédit par module. Certains modules IA peuvent facturer autrement, et l'usage du modèle d'IA peut être payé à part.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.015252000000000002
+  },
+  {
+   "r": "| Outil | Ce qui est compté | Calcul | Total par mois |\n|---|---|---|---|\n| **Zapier** | actions réussies, déclencheur gratuit | 5 actions × 200 | **1 000 tâches** |\n| **Make** | un crédit par module, déclencheur compris | 6 modules × 200 | **1 200 crédits** |\n| **n8n** | une exécution par scénario entier | 1 × 200 | **200 exécutions** |\n\nLes 5 actions sont : contrat, facture, accès, mail écrit par l'IA et rappel. Le 6e module chez Make est le déclencheur « paiement ».\n\nCes trois unités ne sont pas équivalentes : 200 exécutions n8n ne sont pas forcément moins chères que 1 000 tâches Zapier. Pour comparer les coûts, il faut mettre chaque volume en face du tarif actuel de l'outil.\n\n**Hypothèse :** chaque étape tient en une seule action, toutes réussissent, et il n'y a aucune relance.\n\n**Ce qui peut changer le total :**\n- **Mail en deux étapes** (l'IA rédige, puis un autre module envoie) : Zapier passe à **1 200**, Make à **1 400**, n8n reste à **200**.\n- **Rappel différé :** un simple module d'attente n'est pas compté ci-dessus. S'il occupe un module à part chez Make, ajoutez 200 crédits. Si le rappel est un scénario séparé, les totaux changent, y compris chez n8n.\n- **Déclencheur Make :** s'il interroge régulièrement le service de paiement au lieu de recevoir un webhook, les vérifications à vide peuvent aussi consommer des crédits.\n- **Module IA :** selon le fournisseur et la configuration, il peut coûter plus qu'un crédit ou une tâche. Vérifiez-le dans la documentation de l'outil, ainsi que la facturation éventuelle du modèle d'IA à part.",
+   "m": [
+    "claude-sonnet-5-6"
+   ],
+   "tours": 1,
+   "cout": 0.016438
+  }
+ ]
+}
