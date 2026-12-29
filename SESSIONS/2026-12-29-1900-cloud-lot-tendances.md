@@ -14,6 +14,12 @@
 - 80 : l'essai ne trouve plus de violet ; l'angle est devenu « tes jumeaux ».
 - Outils nouveaux dans `outils/` : `commun.js` (fonds, robots, panneaux, cadrage `recul`), `mk.sh` (créer un film), `vite.sh` (planche rapide sans présentateur).
 
+## Reprise : planches refusées, refaites
+- Hari : « Attention, interdit les fonds colorés. C'est horrible. Prends les premiers fonds Reflex IA. Et varie les styles de format, mets des formats classiques. »
+- Les dix films sont réécrits en HTML sur le fond des reels n°1 à 12 (`outils/clair.css`, `clair.js`, `mkc.sh`), un format par vidéo : avant/après, tableau, face-à-face, liste, tuto écran, texte annoté, vraie page, schéma, conversation, galerie. Les décors 3D restent dans l'historique (commit 04a3f5d).
+- Textes inchangés, sauf 72 (« on change juste le ton » au lieu de « on tourne le bouton »).
+- 76 : la phrase trop longue montrée est une vraie phrase du test ; 2 phrases de plus de 20 mots par texte en moyenne avant (12 sur 6 textes), 0 sur 12 textes après.
+- Règle « fonds colorés interdits » écrite dans CLAUDE.md, PILIERS_ET_STYLES, LEGENDE_ET_COUVERTURE et les skills video-libre, hook-patterns, video-papier.
+
 ## Point d'arrêt
-Attendre l'accord de Hari sur les planches. Ensuite : voix, rendus, critique, couvertures, légendes, ressources, Notion, cockpit, playbooks. Voix et vidéos non lancées.
-À soigner au rendu : 76, faire voler la banderole plus lentement dans l’accroche (elle sort du cadre à 1,6 s).
+Attendre l'accord de Hari sur les nouvelles planches. Ensuite : voix, rendus, critique, couvertures (sur fond clair aussi), légendes, ressources, Notion, cockpit, playbooks (dont la règle de couverture du playbook « légendes, couvertures, sous-titres »). Voix et vidéos non lancées.
