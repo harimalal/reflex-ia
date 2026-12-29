@@ -19,9 +19,9 @@ nav(P,'site/criteres.png',{a:S.crit-.05,b:S.otter+.15,cam:[[0,{cx:615,cy:640,z:.
 
 // ── OTTER : dernière ligne du tableau, puis l'alerte du comparatif ──
 const pl=q('otter','plainte');
-nav(P,tab,{a:S.otter-.1,b:pl+.2,cam:[[0,{cx:683,cy:657,z:.61}],[S.otter+.35,{cx:683,cy:1215,z:.86},.7]],hl:[[S.otter+.6,pl+.2,2,1131,1363,179]],fy:300});
-nav(P,'site/alerte.png',{a:pl-.15,b:S.granola+.15,z:12,cam:[[0,{cx:615,cy:711,z:.72}]],hl:[[pl+.2,S.granola,91,332,1047,759]],fy:345,titre:'Le comparatif · à éviter'});
-note(P,12,{k:'otter',a:S.otter+.9,b:S.granola,x:600,y:350});
+nav(P,tab,{h:640,a:S.otter-.1,b:pl+.2,cam:[[0,{cx:683,cy:657,z:.61}],[S.otter+.35,{cx:683,cy:1215,z:.86},.7]],hl:[[S.otter+.6,pl+.2,2,1131,1363,179]],fy:300});
+nav(P,'site/alerte.png',{h:640,a:pl-.15,b:S.granola+.15,z:12,cam:[[0,{cx:615,cy:711,z:.66}]],hl:[[pl+.2,S.granola,91,332,1047,759]],fy:330,titre:'Le comparatif · à éviter'});
+note(P,12,{k:'otter',a:S.otter+.9,b:S.granola,x:640,y:322});
 avis(P,{plus:'Le pionnier de la prise de notes',moins:'Une plainte : son IA entraînée sur tes appels',ap:q('otter','pionnier'),am:pl+.1,b:S.granola,y:958,pas:140});
 
 // ── GRANOLA : la même visio, mais aucune case robot ──
@@ -63,5 +63,6 @@ const tf=q('choix','Fathom'),tF=q('choix','Fireflies'),pr=q('choix','préviens')
 nav(P,'site/profils.png',{a:S.choix-.1,b:S.fin+.15,cam:[[0,{cx:615,cy:242,z:.78}],[tF-.35,{cx:615,cy:765,z:.78},.55]],hl:[[tf-.3,tF-.3,0,0,1230,485],[tF-.3,pr-.1,0,523,1230,485]],titre:'Le comparatif · ton profil',fy:300});
 son(pr,'pop',.5);P.add(`<div class="pil" style="font-size:46px;padding:24px 40px">⚠ Préviens avant d’enregistrer</div>`,{x:150,y:1000,w:780,a:pr,b:S.fin+.1,z:40,de:'z'});
 
-// ── FIN ──
+// ── FIN : le podium revient au-dessus du champ de commentaire ──
+podium(P,[['fireflies',18,1,0],['fathom',18,1,1],['fellow',16,3,2]],{a:S.fin+.1,b:99,y:960});
 P.fin(S,'REFLEXIA',1010);
