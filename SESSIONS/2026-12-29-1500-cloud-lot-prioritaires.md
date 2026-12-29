@@ -11,6 +11,10 @@ Demande de Hari : un concept visuel par vidéo, au niveau des vidéos de référ
 | 70 | Claude branché sur data.gouv.fr | France en relief, 96 départements réels | CARTE |
 
 - Tests réels : `CONTENT/2026-12-29_lot-prioritaires/preuves/`. Moteur 3D partagé : `outils/trois.js`.
-- État : planches avec présentateur, **en attente de l'accord de Hari**. Voix muette provisoire (`outils/provisoire.py`), aucun crédit dépensé.
-- Après accord : supprimer `tex/provisoire`, `tex/voix.wav` et `tex/sons.json`, lancer `voix.py`, puis `outils/produire.sh`.
-- À dire en légende : 66 = Opus se répète aussi sur « Panne de Secteur » ; 68 = résultats de Sonnet, 8 essais ; 69 = le cache allège le coût réel ; 70 = flottes et particuliers non distingués.
+- Planches validées par Hari (« Oui go »), puis voix Google et rendus des cinq vidéos.
+- Voix : 66, 67, 68, 70 en une prise ; 69 en quatre appels (consigne de ton lue à voix haute, puis deux passages avalés, réécrits en « Tu changes de sujet ? » et « tu lui demandes »).
+- Corrigé pendant la production : 67, mots qui se chevauchaient à l'étage 2 ; 68, verdicts plus tôt et modèle testé écrit à l'écran (« sur Claude Sonnet »), car sur Opus Ghost enlève bien les emojis ; légende du 66, « Panne de Secteur » sort 7 fois sur 10, pas 6.
+- Couvertures : même format que 60 à 65, décor du film derrière l'avatar (`couvertures/scenes.sh` puis `couvertures.cjs`).
+- Avec chaque vidéo : légende (`LEGENDES.md`), page à envoyer (`ressources/`), index, registre, fiche Notion « À valider », ligne du cockpit, playbook des styles.
+- Dépenses : voix Google et transcriptions de contrôle. Aucun crédit vidIQ, Picsart ou ElevenLabs.
+- Point d'arrêt : validation de Hari, puis mise en ligne des pages de ressource avant toute publication.
