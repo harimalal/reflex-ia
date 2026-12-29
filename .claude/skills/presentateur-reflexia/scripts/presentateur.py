@@ -168,7 +168,10 @@ def detourer(cote, src, im):
     _,l2,st,_=cv2.connectedComponentsWithStats((a>100).astype(np.uint8));a*=(l2==1+np.argmax(st[1:,4])).astype(np.uint8)
     a=cv2.GaussianBlur(cv2.erode(a,np.ones((3,3),np.uint8)),(0,0),.7)
     return np.dstack([im,a])
-POSES = preparer(sorted({(p, cote_a(t_ + .001)) for t_, p in PLAN}))
+CLES = {(p, cote_a(t_ + .001)) for t_, p in PLAN}
+# une pose peut durer après un changement de côté : la préparer aussi de l'autre côté
+CLES |= {([p for t_, p in PLAN if t_ <= d_][-1], c) for d_, c in COTE}
+POSES = preparer(sorted(CLES))
 S_ = 640 / 790; OY = 1285 - 165 * S_; OX = {'g': -12, 'd': W - int(IW * S_) + 12}
 yy,xx=np.mgrid[0:IH,0:IW].astype(np.float32)
 def lisse(v,a,b):u=np.clip((v-a)/(b-a),0,1);return u*u*(3-2*u)

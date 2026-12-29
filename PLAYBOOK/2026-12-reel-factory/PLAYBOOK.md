@@ -84,6 +84,15 @@ Quatre films corrigés après la note, un refait : d'où ce contrôle.
 - **Deux phrases** : dépassent 18 mots (n°73 et n°76).
 - **Titres** : la première ligne est haute : à vérifier sur téléphone.
 
+## Monter le niveau : des systèmes, pas des micro-tâches
+
+Le 29/12, six vidéos plus stratégiques. Vidéos finies notées de 63,5 à 73 : toutes sous 80, livrées avec leur note.
+
+- **Planche et vidéo finie** : ne se notent pas pareil : la 83 passe de 82,8 (planche) à 73 (vidéo). Les écrans figés 5 à 7 s ne se voient que sur la vidéo.
+- **Vidéo tronquée** : la 85 avait 21 s d'image pour 40 s de son, et le contrôle disait PASSE. Il compare maintenant les deux durées.
+- **Deux rendus en parallèle** : ne jamais effacer les dossiers temporaires d'un rendu qui tourne. Un disque plein vient des images de rendu dans /tmp.
+- **Contrôle des faits** : refait avant la livraison : une couverture disait « crédit » pour une exécution.
+
 ## Les phrases pour relancer
 
 **Un sujet**

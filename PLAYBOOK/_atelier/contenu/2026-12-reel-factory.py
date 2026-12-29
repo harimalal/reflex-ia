@@ -31,6 +31,11 @@ P = dict(
    ctitre='Où retrouver les contenus', controle=['Publication et textes : base Notion « Publications réseaux Reflex IA »', 'Livrables et artefacts : cockpit, projet Création de contenu', 'Fichiers : `CONTENT/REELS_INSTAGRAM/`']),
   dict(t='cles', id='ecarts', nav='À corriger', titre='Ce qui reste imparfait sur ce lot', items=[
     ('Accroche', "2,8 à 2,9 s sur les n°71, 74 et 75, pour 2,5 s visées. "), ('Appel final', "3,2 à 4 s, pour 3 s prévues : la phrase fixe est longue."), ('Deux phrases', "dépassent 18 mots (n°73 et n°76)."), ('Titres', "la première ligne est haute : à vérifier sur téléphone.")]),
+  dict(t='cles', id='systemes', nav='Lot 81 à 86', titre='Monter le niveau : des systèmes, pas des micro-tâches', intro="Le 29/12, six vidéos plus stratégiques. Vidéos finies notées de 63,5 à 73 : toutes sous 80, livrées avec leur note.", items=[
+    ('Planche et vidéo finie', "ne se notent pas pareil : la 83 passe de 82,8 (planche) à 73 (vidéo). Les écrans figés 5 à 7 s ne se voient que sur la vidéo."),
+    ('Vidéo tronquée', "la 85 avait 21 s d'image pour 40 s de son, et le contrôle disait PASSE. Il compare maintenant les deux durées."),
+    ('Deux rendus en parallèle', "ne jamais effacer les dossiers temporaires d'un rendu qui tourne. Un disque plein vient des images de rendu dans /tmp."),
+    ('Contrôle des faits', "refait avant la livraison : une couverture disait « crédit » pour une exécution.")]),
   dict(t='copier', id='copier', nav='À copier', titre='Les phrases pour relancer', items=[('Un sujet', "Lance la Reel Factory sur : [sujet]."), ('Un lot', "Lance 10 vidéos sur les sujets qui surperforment.\nVarie les angles et les formats. Fond clair seulement.\nAccroches reprises de vidéos qui ont marché.")])],
  pied="Sources : `.claude/skills/reel-factory/`, `CONTENT/2026-12-29_lot-tendances/` (fiches, preuves, notes), retours de Hari. 29 décembre 2026.",
  slides=[

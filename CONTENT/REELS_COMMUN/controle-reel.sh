@@ -11,6 +11,9 @@ frz=$(ffmpeg -v error -i "$f" -vf freezedetect=n=-60dB:d=1.5 -f null - 2>&1 | gr
 frz3=$(ffmpeg -v error -t 3 -i "$f" -vf freezedetect=n=-60dB:d=0.5 -f null - 2>&1 | grep -c freeze_start)
 echo "format $size | durée ${dur}s | volume ${lufs} LUFS | gels $frz (3 premières s : $frz3)"
 [ "$size" = "1080,1920" ] || { echo "ÉCHEC format"; ok=1; }
+# image et son de même longueur (29/12/2026 : un film sortait avec 21 s d'image pour 40 s de son)
+vdur=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of csv=p=0 "$f")
+awk -v v="$vdur" -v d="$dur" 'BEGIN{exit !(v+0 >= d-0.3)}' || { echo "ÉCHEC image arrêtée à ${vdur}s sur ${dur}s"; ok=1; }
 python3 -c "import sys; sys.exit(0 if float('$dur')<=90.0 else 1)" || { echo "ÉCHEC durée > 90 s"; ok=1; }
 python3 -c "import sys; sys.exit(0 if abs(float('$lufs')+14)<=0.5 else 1)" || { echo "ÉCHEC volume hors −14 ±0,5"; ok=1; }
 [ "$frz" = "0" ] && [ "$frz3" = "0" ] || { echo "ÉCHEC image figée"; ok=1; }
