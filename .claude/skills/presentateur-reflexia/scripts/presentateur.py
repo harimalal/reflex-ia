@@ -38,7 +38,8 @@ corps = lire('corps.png'); VISAGE = masque((448, 390), (112, 150), 4)
 # pour chaque avant-bras : (coude, main) en pixels de l'image 896x1200
 BRAS={'repos':[],'mi':[((822,1015),(420,885))],'index':[((788,1010),(730,470))],'paume':[((90,1030),(550,790))],
       'deux':[((835,1030),(740,550))],'pouce':[((100,1010),(565,805))],'mains':[((90,1010),(265,845)),((820,1010),(585,845))],'jointes':[((65,1010),(455,805)),((830,1010),(455,805))],
-      'ouvert':[((120,1000),(240,800)),((800,1000),(690,810))],'surprise':[((107,1040),(182,560)),((812,1040),(737,540))],'montre':[((746,842),(640,392))],'menton':[]}
+      'ouvert':[],'surprise':[((107,1040),(182,560)),((812,1040),(737,540))],'montre':[((746,842),(640,392))],'menton':[],
+      'trois':[((776,1010),(758,545))],'croise':[]}
 bouches = {b: lire(f'bouches/{b}.png') for b in ('ferme', 'petit', 'grand', 'rond', 'sourire')}
 MB = np.zeros((IH, IW), np.float32); cv2.fillPoly(MB, [np.array([(377, 438), (549, 438), (549, 500), (522, 540), (490, 556), (432, 556), (400, 540), (377, 500)], np.int32)], 1.); MB = cv2.GaussianBlur(MB, (0, 0), 2)[..., None]; clos = lire('yeux.png'); MY = np.maximum(masque((396, 350), (46, 30), 4), masque((527, 350), (46, 30), 4))
 MARGE = 40; BLANC = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (33, 33))
@@ -61,12 +62,13 @@ for k in range(len(rms)):   # silence prolongé : retour au sourire du modèle
 brut = np.clip(np.interp(np.arange(N), np.arange(len(rms)) * pas, rms) / ref, 0, 1.4)
 voix = np.convolve(brut, np.hanning(15) / np.hanning(15).sum(), 'same')
 # ---------- partition : une humeur par phrase -> gestes, côté, tête
-HUMEURS = {  # gestes de démonstration ou d'émotion (ils tournent), (inclinaison°, rotation px, sourcils px)
-    'accroche': (['paume', 'index', 'surprise', 'montre'], (4.5, 6, 9)), 'etapes': (['index', 'paume', 'montre', 'ouvert'], (-1, 7, 2)),
-    'explication': (['jointes', 'mains', 'ouvert', 'menton', 'paume'], (-4, 0, 2)), 'negation': (['jointes', 'ouvert', 'mains'], (-3, 0, 4)),
-    'affirmation': (['mains', 'paume', 'montre', 'ouvert'], (2, 0, 10)), 'calme': (['repos', 'menton', 'ouvert', 'paume'], (0, 4, 0)), 'appel': (['montre', 'pouce'], (3, 5, 6))}
-# Hari : pas de signes (trois doigts, poing, stop…), des gestes simples ; le geste suit le texte
-MOTS_GESTES = [(r'surprise|le pire', 'surprise'), (r'\b(2|deux|2e|deuxième)\b', 'deux'), (r'\?\s', 'menton')]
+HUMEURS = {  # gestes possibles (posés, droits, pédagogues), (inclinaison°, rotation px, sourcils px)
+    'accroche': (['paume', 'croise', 'index', 'ouvert'], (4.5, 6, 9)), 'etapes': (['index', 'ouvert', 'paume'], (-1, 7, 2)),
+    'explication': (['jointes', 'ouvert', 'croise', 'menton', 'paume'], (-4, 0, 2)), 'negation': (['croise', 'jointes', 'ouvert'], (-3, 0, 4)),
+    'affirmation': (['paume', 'ouvert', 'croise', 'jointes'], (2, 0, 10)), 'calme': (['repos', 'croise', 'menton', 'jointes'], (0, 4, 0)), 'appel': (['pouce'], (3, 5, 6))}
+TENUE = 5.0   # Hari : un changement de bras toutes les 5 à 6 secondes, jamais toutes les 1 à 2 secondes
+# les doigts suivent le chiffre du texte : un, deux ou trois
+CHIFFRES = [(r'\b(3|3e|trois|troisième)\b', 'trois'), (r'\b(2|2e|deux|deuxième)\b', 'deux'), (r'\b(1re?|1er|première?|premièrement)\b', 'index')]
 # visage par geste ou par humeur : (sourcil gauche, sourcil droit, froncement, ouverture des yeux, regard x, regard y)
 VISAGES = {'neutre': (0, 0, 0, 1, 0, 0), 'joie': (4, 4, 0, .9, 0, 0), 'surprise': (11, 11, 0, 1.18, 0, 0), 'doute': (10, -2, 1, 1, 0, 0),
            'reflexion': (9, 0, 0, 1, 5, -4), 'serieux': (-2, -2, 8, .93, 0, 0)}
@@ -77,15 +79,12 @@ def visage_de(humeur_, geste, texte):
     if humeur_ in ('affirmation', 'appel'): return 'joie'
     if texte.rstrip().endswith('?'): return 'doute'
     return {'accroche': 'surprise', 'explication': 'neutre'}.get(humeur_, 'neutre')
-def choisir(humeur, n, texte, servis, dernier, rang):
-    """n gestes pour une phrase : d'abord celui que le texte appelle, puis les moins utilisés depuis le début"""
+def chiffre(texte): return next((g for motif, g in CHIFFRES if re.search(motif, texte, re.I)), None)
+def choisir(humeur, texte, servis, dernier, rang):
+    """le geste le moins utilisé depuis le début ; la main au menton de préférence sur une question"""
     pool = HUMEURS[humeur][0]
-    if humeur == 'appel': return pool[-n:]
-    sortie = [g for motif, g in MOTS_GESTES if re.search(motif, texte, re.I) and not (humeur == 'accroche' and g == 'menton')][:1]
-    while len(sortie) < n:
-        libres = [g for g in pool if g not in sortie and g != (sortie[-1] if sortie else dernier)]
-        sortie.append(min(libres, key=lambda g: (servis.get(g, 0), (pool.index(g) - rang) % len(pool))))
-    return sortie
+    if '?' in texte and 'menton' in pool and dernier != 'menton': return 'menton'
+    return min([g for g in pool if g != dernier] or pool, key=lambda g: (servis.get(g, 0), (pool.index(g) - rang) % len(pool)))
 def silences():
     """débuts de phrase devinés (reprise après au moins 0,25 s de silence) si le travail ne les donne pas"""
     d = [0.0]; muet = 0
@@ -101,30 +100,36 @@ if not PHR:
     d = silences(); ordre = ['accroche', 'etapes', 'explication', 'affirmation']
     PHR = [{'debut': t, 'humeur': 'appel' if k == len(d) - 1 and k else ordre[k % len(ordre)]} for k, t in enumerate(d)]
     print('phrases devinées :', [(round(p['debut'], 2), p['humeur']) for p in PHR])
-PLAN = [(0, 'repos')]; SERVIS = {}; COTE = []; HUMEUR = [(0, 0, 0, 0)]
+PLAN = [(0, 'repos')]; CHANGE = 0; SERVIS = {}; COTE = []; HUMEUR = [(0, 0, 0, 0)]
 for k, p in enumerate(PHR):
     a = p['debut']; b = PHR[k + 1]['debut'] if k + 1 < len(PHR) else min(T, len(y) / sr)
     h = HUMEURS[p['humeur']][1]
     COTE.append((0 if k == 0 else a, p.get('cote') or 'gd'[(k // 2 + (k > 0)) % 2]))
     HUMEUR.append((a + .1, *h))
     if 'gestes' in p: liste = [(a + dt, g) for g, dt in p['gestes']]
-    else:
-        base = {'accroche': 2, 'etapes': 3, 'explication': 3, 'negation': 2, 'affirmation': 2, 'calme': 2, 'appel': 2}[p['humeur']]   # pas plus qu'avant : on varie, on n'agite pas
-        n = min(base, max(1, int((b - a) / 1.1))); liste = [(a + j * (b - a) / n, g) for j, g in enumerate(choisir(p['humeur'], n, p.get('texte', ''), SERVIS, PLAN[-1][1], k))]
+    else:   # on garde le geste tant que TENUE n'est pas écoulée ; seuls un chiffre et l'appel final le changent plus tôt
+        liste = []; actuel = PLAN[-1][1]; depuis = -TENUE if k == 0 else CHANGE
+        force = 'pouce' if p['humeur'] == 'appel' else chiffre(p.get('texte', ''))
+        for t_ in np.arange(a, max(a + .1, b - 1.5), .5):
+            if force and t_ == a and force != actuel and t_ - depuis >= 1.5: g = force
+            elif p['humeur'] != 'appel' and t_ - depuis >= TENUE: g = choisir(p['humeur'], p.get('texte', ''), SERVIS, actuel, k)
+            else: continue
+            liste.append((float(t_), g)); actuel = g; depuis = t_; SERVIS[g] = SERVIS.get(g, 0) + 1
     for t_, g in liste:
         if k == 0 and t_ < .12: t_ = .12
-        SERVIS[g] = SERVIS.get(g, 0) + 1
-        if g != PLAN[-1][1] and g in ('paume', 'index', 'deux', 'pouce', 'montre', 'menton') and (g != 'paume' or PLAN[-1][1] == 'repos'):
+        if 'gestes' in p: SERVIS[g] = SERVIS.get(g, 0) + 1
+        if g != PLAN[-1][1]: CHANGE = t_
+        if g != PLAN[-1][1] and g in ('paume', 'index', 'deux', 'trois', 'pouce', 'menton') and (g != 'paume' or PLAN[-1][1] == 'repos'):
             PLAN.append((t_, 'mi')); t_ += .11
         PLAN.append((t_, g))
 def humeur(t):
     k = max(j for j, p in enumerate(HUMEUR) if t >= p[0]); a = HUMEUR[max(0, k - 1)]; b = HUMEUR[k]; e = doux((t - b[0]) / .55)
     return [a[i] + (b[i] - a[i]) * e for i in (1, 2, 3)]
 REGARDS = [(0, VISAGES['neutre'])]
-for t_, g in PLAN[1:]:
-    if g == 'mi': continue
-    q = PHR[max([j for j, p in enumerate(PHR) if t_ >= p['debut'] - .01] or [0])]
+for t_ in sorted({t_ for t_, g in PLAN[1:] if g != 'mi'} | {p['debut'] + .12 for p in PHR}):
+    q = PHR[max([j for j, p in enumerate(PHR) if t_ >= p['debut'] - .01] or [0])]; g = [g for d_, g in PLAN if d_ <= t_ + .12 and g != 'mi'][-1]
     REGARDS.append((t_, VISAGES[visage_de(q['humeur'], g, q.get('texte', ''))]))
+print('gestes :', ' '.join(f'{d_:.1f}s {g}' for d_, g in PLAN if g != 'mi'))
 def regard_a(t):
     k = max(j for j, p in enumerate(REGARDS) if t >= p[0]); a = REGARDS[max(0, k - 1)][1]; b = REGARDS[k]; e = doux((t - b[0]) / .25)
     return [a[i] + (b[1][i] - a[i]) * e for i in range(6)]

@@ -44,14 +44,16 @@ python3 $K/presentateur.py travail.json sortie.mp4                    # puis la 
 | `humeur` | `accroche` · `etapes` · `explication` · `negation` (tête qui dit non) · `affirmation` · `calme` (mains parfois cachées) · `appel` (pouce, hochement) |
 | `cote`, `gestes` | facultatifs par phrase : `"g"`/`"d"` ; `[["index", 0], ["deux", 1.0]]` (pose, secondes après le début) |
 
-Poses : `repos mi index paume deux pouce mains jointes ouvert montre menton surprise`.
+Poses : `repos mi index paume deux pouce mains jointes ouvert montre menton surprise trois croise`.
 
 ## Gestes et visage (Hari, 29/12/2026)
-« Plus de variété, sans en faire trop. Pas de mouvement ou signe bizarre : des gestes de démonstration ou d'émotion, comme la main sur le menton, expression des yeux et des sourcils, simple. »
-- **Refusés** : doigts qui comptent jusqu'à trois, pince, poing, stop, doigt vers le bas. Ne pas les redessiner.
-- Les gestes tournent (le moins servi d'abord) ; leur nombre par phrase reste le même. Deux doigts seulement si le texte dit deux. Pas de main au menton sur l'accroche.
-- Visage (calculé, sans image en plus) : surprise, sourire des yeux, doute, réflexion, sérieux ; il change avec le geste.
-- `menton` : la main est protégée de la bouche animée (`MAIN_MENTON`) et la tête bouge peu. Voix : texte écrit avec `script-ami`, voix Sadachbia (`CONTENT/REELS_COMMUN/tts-sadachbia.py`), sans musique.
+**Le personnage** : charismatique, droit, viril, posé, très pédagogue et avenant. Aucun geste trop féminin.
+- **Un changement de bras toutes les 5 à 6 secondes** (`TENUE`), jamais toutes les 1 à 2 secondes (refusé). Seuls un chiffre et l'appel final changent le geste plus tôt.
+- **Les doigts suivent le texte** : un (`index`), deux, trois (`CHIFFRES`).
+- Rotation : main sur la poitrine, mains jointes, paumes ouvertes, bras croisés, main au menton, repos ; pouce pour l'appel.
+- `montre`, `surprise`, `mains` : gardés, mais hors rotation (à demander par `gestes` seulement). Refusés : poing, stop, pince, doigt vers le bas.
+- Visage (calculé) : surprise, sourire des yeux, doute, réflexion, sérieux ; il suit chaque phrase, même quand les bras ne bougent pas.
+- `menton` : la main est protégée de la bouche animée (`MAIN_MENTON`) et la tête bouge peu.
 
 ## Contrôle avant livraison
 1. La sortie dit « déformation : aucun repli » (sinon : doigts ou traits dédoublés).
