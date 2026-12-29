@@ -46,7 +46,7 @@ F={
 ('un','etapes',"Première phrase : qui tu es. Je vends des cours de yoga en ligne, à des mamans débordées.","1re phrase : qui tu es. Je vends des cours de yoga en ligne, à des mamans débordées."),
 ('deux','etapes',"Deuxième phrase : comment il répond. Moins de quatre-vingts mots, et une seule idée.","2e phrase : comment il répond. Moins de 80 mots, et une seule idée."),
 ('trois','accroche',"Et la troisième, c'est la plus forte : s'il te manque une info, demande-moi au lieu de deviner.","Et la 3e, c'est la plus forte : s'il te manque une info, demande-moi au lieu de deviner."),
-('resultat','affirmation',"Même question. Et là : un défi, cinq jours, dix minutes de yoga par jour. Trois fois plus court ! Et il te demande : as-tu déjà une liste e-mail ?","Même question. Et là : un défi, 5 jours, 10 minutes de yoga par jour. 3 fois plus court ! Et il te demande : as-tu déjà une liste e-mail ?"),
+('resultat','affirmation',"Même question. Et là : un défi, sept jours, dix minutes de yoga par jour. Trois fois plus court ! Et sa question est précise : as-tu déjà une liste e-mail ?","Même question. Et là : un défi, 7 jours, 10 minutes de yoga par jour. 3 fois plus court ! Et sa question est précise : as-tu déjà une liste e-mail ?"),
 ('piege','calme',"Et si ton activité change, change la phrase. Sinon, il conseille ton ancienne boîte !",None),CTA('RÉGLAGE')]),
 '76-avion':dict(polo='bordeaux',cote='d',t=[
 ('hook','accroche',"Tes clients comprennent rien ? Dis ça à Claude !",None),
@@ -55,7 +55,7 @@ F={
 ('regle','etapes',"Dans l'aviation, il y a une règle pour ça : vingt mots maximum par phrase, et une seule action à la fois.","Dans l'aviation, il y a une règle pour ça : 20 mots maximum par phrase, et une seule action à la fois."),
 ('phrase','etapes',"Donc tu dis à Claude : réécris ça comme un manuel d'avion. Une action par phrase, vingt mots maximum.","Donc tu dis à Claude : réécris ça comme un manuel d'avion. Une action par phrase, 20 mots maximum."),
 ('resultat','affirmation',"Ouvrez la rubrique Domaines. Notez les valeurs. Lancez la vérification. Et ça décolle !",None),
-('surprise','accroche',"Douze essais, et plus une seule phrase trop longue. Mais surprise : le texte n'est pas plus court !","12 essais, et plus une seule phrase trop longue. Mais surprise : le texte n'est pas plus court !"),
+('surprise','accroche',"Douze essais, et plus une seule phrase trop longue. Mais surprise : le texte est presque aussi long !","12 essais, et plus une seule phrase trop longue. Mais surprise : le texte est presque aussi long !"),
 ('morale','calme',"Il est juste plus facile à suivre. Teste les étapes toi-même, une fois, avant de l'envoyer.",None),CTA('AVION')]),
 '77-annee':dict(polo='vert',cote='g',t=[
 ('hook','accroche',"Planifie toute ton année avec Claude !",None),
@@ -71,9 +71,9 @@ F={
 ('prix','negation',"Et le jour où ton prix change, tu dois le répéter huit fois !","Et le jour où ton prix change, tu dois le répéter 8 fois !"),
 ('idee','affirmation',"Leur conseil : un seul assistant, avec des fiches de méthode.",None),
 ('fiche','etapes',"Une fiche, c'est tout bête. Relancer une facture : le montant, la date, et une seule question. Tu la ranges dans Claude, au rayon Skills.",None),
-('test','accroche',"Mais est-ce qu'il ouvre la bonne ? On lui a donné huit fiches, et trente-deux demandes en vrac.","Mais est-ce qu'il ouvre la bonne ? On lui a donné 8 fiches, et 32 demandes en vrac."),
-('resultat','affirmation',"« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! Trente-deux sur trente-deux.","« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! 32 sur 32."),
-('morale','calme',"Et ton prix ? Il est écrit une seule fois. Le devis de Paul le reprend tout seul : trois heures, trois cent trente euros. Relis quand même avant d'envoyer !","Et ton prix ? Il est écrit une seule fois. Le devis de Paul le reprend tout seul : 3 heures, 330 €. Relis quand même avant d'envoyer !"),CTA('FICHE')]),
+('test','accroche',"Mais est-ce qu'il ouvre la bonne ? On a rangé huit fiches, et envoyé trente-deux demandes en vrac.","Mais est-ce qu'il ouvre la bonne ? On a rangé 8 fiches, et envoyé 32 demandes en vrac."),
+('resultat','affirmation',"« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! Trente et une bonnes sur trente-deux. Et la dernière ? Il a demandé, au lieu de deviner.","« Julie ne m'a toujours pas payé. » Et hop, fiche relance ! 31 bonnes sur 32. Et la dernière ? Il a demandé, au lieu de deviner."),
+('morale','calme',"Et ton prix ? Une seule fois, dans tes instructions. Le devis de Paul le reprend tout seul : trois heures, trois cent trente euros. Relis avant d'envoyer !","Et ton prix ? Une seule fois, dans tes instructions. Le devis de Paul le reprend tout seul : 3 heures, 330 €. Relis avant d'envoyer !"),CTA('FICHE')]),
 '79-match':dict(polo='noir',cote='g',t=[
 ('hook','accroche',"Deux IA toutes seules, ça parle de quoi ?","2 IA toutes seules, ça parle de quoi ?"),
 ('situation','explication',"Tu fais travailler une IA avec une autre ? Regarde bien ! Ici, elles cherchent un nom de newsletter.",None),

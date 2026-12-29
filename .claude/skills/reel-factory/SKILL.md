@@ -20,8 +20,15 @@ Une porte rouge bloque la phase suivante : `F=.claude/skills/reel-factory/factor
 | **2. Texte** | Écrire **selon la structure choisie**, comme à un ami | `script-ami` | 2 : `controle-script.py` sans erreur |
 | **3. Images** | Film calé sur le texte, planche avec le présentateur, regardée en grand | `video-libre`, `presentateur-reflexia`, moteurs ci-dessous | 3 : fond clair, planche à jour |
 | **4. Note et révision** | Un juge **qui n'a pas fait la vidéo** note ; on corrige ; on renote | agent `reel-critique`, grille ci-dessous | 4 : 80/100 au moins, aucun critère sous 7, aucun défaut bloquant |
-| **5. Production** | Voix enjouée, relecture mot à mot, rendu, contrôle, seconde note sur la vidéo finie | `video-moteur/voix.py`, `outils/produire.sh` | 5 : `controle-reel.sh` PASSE, fond clair vérifié sur la vidéo |
+| **5. Production** | Voix enjouée, relecture mot à mot, rendu, contrôle, contrôle des faits, seconde note sur la vidéo finie | `video-moteur/voix.py`, `outils/produire.sh` | 5 : `controle-reel.sh` PASSE, fond clair vérifié sur la vidéo |
 | **6. Livraison** | Couverture, légende, page à envoyer, index, registre, playbook, Notion « À valider », commit, envoi à Hari | `reel-legende`, `LEGENDE_ET_COUVERTURE.md` | 6 : vidéo, couverture et légende présentes |
+
+## Contrôle des faits (29/12/2026 : quatre films corrigés après la note, un refait parce qu'il montrait un écran faux)
+Un agent neuf compare chaque phrase dite, montrée et écrite (légende, page à envoyer) aux réponses brutes de `preuves/`, avant la voix si possible.
+1. **La phrase à copier est testée mot pour mot** : celle de l'écran, pas une version plus longue.
+2. Un avant/après vient du même essai. Un écran montré existe vraiment (page ouverte, pas supposée).
+3. Le test se fait là où la vidéo dit de le faire (fiches rangées dans Skills : essai avec de vraies fiches Skills).
+4. Pas plus d'une seconde sans visuel sous le titre : le vérifier avec `outils/revue.sh`. Copier `sons.py` dans chaque film.
 
 ## Phase 1 en détail : l'angle décide de tout
 1. Écrire l'angle en une phrase : « [ce que tu crois ou fais], alors que [ce que le test montre] ».

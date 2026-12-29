@@ -14,13 +14,15 @@ li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@medi
 </style></head><body><main><h1>Écrire comme un manuel d’avion</h1><p>Une phrase, une action. <mark>Vingt mots maximum.</mark></p><h2>Le système à copier-coller</h2><p>Remplis les cases entre crochets, puis colle tout dans Claude :</p><div class="q"><p>Réécris ce texte comme un manuel d'avion :
 
 - une action par phrase ;
-- 20 mots maximum par phrase ;
+- 20 mots maximum par phrase.
+
+Pour aller plus loin :
 - un seul mot pour chaque chose, toujours le même ;
 - la condition avant l'action : « Si l'écran est vide, rechargez la page. » ;
 - des étapes numérotées.
 
 Si une information manque, demande-la-moi au lieu de l'inventer.
 
-Le texte : [colle-le ici]</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Fais les étapes toi-même, une fois, dans l’ordre.</li><li>Demande à quelqu’un qui ne connaît pas l’outil de les suivre sans te parler.</li><li>Le texte ne sera pas plus court : il sera plus facile à suivre.</li></ul><h3>Exemple du reel</h3><p>Sur 12 textes, plus une seule phrase de plus de 20 mots, contre deux par texte au départ. Longueur : 392 mots contre 369. La règle vient du <a href="https://www.asd-ste100.org/">langage simplifié de l’aéronautique</a>, qui compte 20 mots par phrase dans une procédure.</p></main><script>
+Le texte : [colle-le ici]</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Fais les étapes toi-même, une fois, dans l’ordre.</li><li>Demande à quelqu’un qui ne connaît pas l’outil de les suivre sans te parler.</li><li>Le texte sera presque aussi long : il sera plus facile à suivre.</li></ul><h3>Exemple du reel</h3><p>Sur 12 textes, plus une seule phrase de plus de 20 mots, alors que chaque texte de départ en avait. Longueur : 334 mots contre 369. C’est la phrase courte du reel qui a été testée 12 fois. La règle vient du <a href="https://www.asd-ste100.org/">langage simplifié de l’aéronautique</a>, qui compte 20 mots par phrase dans une procédure.</p></main><script>
 document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
 </script>

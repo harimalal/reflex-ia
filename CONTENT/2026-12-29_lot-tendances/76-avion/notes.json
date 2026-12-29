@@ -72,5 +72,22 @@
   },
   "bloquants": [],
   "corrige": "Accroche et titre plus nets, avant et après sur la même étape"
+ },
+ {
+  "tour": 6,
+  "juge": "reel-critique",
+  "sur": "vidéo finie",
+  "notes": {
+   "accroche": 7,
+   "comprehension": 8,
+   "valeur": 7,
+   "retention": 7,
+   "image": 7,
+   "style": 8
+  },
+  "bloquants": [
+   "phrase montrée différente de la phrase testée ; avant/après tirés de deux textes"
+  ],
+  "corrige": "Test refait avec la phrase exacte (12 essais), même texte avant/après, avion qui traverse, compteur de mots"
  }
 ]

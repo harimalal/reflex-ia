@@ -1,5 +1,5 @@
 # N°71 · STYLE
-Arrête de demander à Claude d’humaniser tes mails. On a testé, ça ne change presque rien.
+Arrête de demander à Claude d’humaniser tes mails. On a testé : le mail change, mais il ne te ressemble toujours pas.
 
 On a essayé 12 fois. 12 fois : « Bonjour », et il vouvoie tes clients. Il écrit comme un humain, mais il ne t’a jamais lu.
 
@@ -48,7 +48,7 @@ Et notre sac était déjà le moins cher.
 
 Commente PAGE, je t’envoie le système à copier-coller.
 
-Deux boutiques inventées. La page réécrite annonçait aussi un sac un peu plus léger. Ça ne garantit pas d’être cité par ChatGPT ou Claude.
+Deux boutiques inventées. La page réécrite annonçait aussi un sac un peu plus léger et un retour gratuit. Ça ne garantit pas d’être cité par ChatGPT ou Claude.
 
 Autres premières lignes :
 1. 0 fois sur 40, puis 40 fois sur 40.
@@ -68,7 +68,7 @@ La prochaine fois : écris « mon client », jamais son nom.
 
 Commente CASIER, je t’envoie le système à copier-coller.
 
-Source : aide officielle d’OpenAI, décembre 2026. Il existe des exceptions légales et de sécurité.
+Un fichier ou un souvenir supprimé peut lui aussi rester jusqu’à 30 jours. Source : aide officielle d’OpenAI, décembre 2026. Il existe des exceptions légales et de sécurité.
 
 Autres premières lignes :
 1. Supprimer la discussion ne vide pas tout.
@@ -85,11 +85,11 @@ Claude répond à côté ? Colle ces trois phrases ce soir.
 3. « S’il te manque une info, demande-moi au lieu de deviner. »
 
 Où : réglages, case Instructions.
-Sur trois questions : 270 mots en moyenne avant, 60 après.
+Sur trois questions : 270 mots en moyenne avant, 78 après.
 
 Commente RÉGLAGE, je t’envoie le système à copier-coller.
 
-18 réponses comparées, pour une seule activité.
+18 réponses avant, 18 après, pour une seule activité.
 
 Autres premières lignes :
 1. Claude parle trop ? C’est un réglage.
@@ -103,7 +103,7 @@ Tes clients ne comprennent rien à tes explications ? Dis ça à Claude.
 
 « Réécris ça comme un manuel d’avion : une action par phrase, 20 mots maximum. »
 
-12 textes testés : plus une seule phrase trop longue. Et la surprise : le texte n’est pas plus court. Il est juste plus facile à suivre.
+12 textes testés : plus une seule phrase trop longue. Et la surprise : le texte est presque aussi long (334 mots contre 369). Il est juste plus facile à suivre.
 
 Commente AVION, je t’envoie le système à copier-coller.
 
@@ -137,7 +137,7 @@ Arrête d’empiler les agents IA. Même ceux qui fabriquent Claude le conseille
 
 Huit assistants, c’est huit endroits où corriger ton prix.
 
-L’autre façon : un seul assistant, et une fiche par tâche. 32 demandes en vrac, 8 fiches : la bonne fiche 32 fois sur 32. Et ton prix, écrit une seule fois : le devis le reprend tout seul (3 essais sur 3).
+L’autre façon : un seul assistant, et une fiche par tâche. 32 demandes en vrac, 8 fiches : la bonne 31 fois. Et la dernière ? Claude a demandé « un post ou ta newsletter ? » au lieu de deviner. Et ton prix, écrit une seule fois : le devis le reprend tout seul (3 essais sur 3).
 
 Commente FICHE, je t’envoie le système à copier-coller.
 
@@ -146,7 +146,7 @@ Des fiches bien différentes ; des fiches qui se ressemblent seraient plus diffi
 Autres premières lignes :
 1. Ton prix change ? Une correction, pas huit.
 2. Un seul assistant, huit fiches.
-3. 32 demandes en vrac, 32 bonnes fiches.
+3. 32 demandes en vrac, 31 bonnes fiches et une bonne question.
 
 #claude #intelligenceartificielle #entrepreneur #iapratique #automatisation
 

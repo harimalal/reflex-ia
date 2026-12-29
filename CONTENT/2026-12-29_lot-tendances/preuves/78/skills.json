@@ -1,0 +1,288 @@
+[
+ {
+  "q": "Julie ne m'a toujours pas payé les 450 € de mars",
+  "attendu": "relance",
+  "ouvertes": [
+   "relance"
+  ],
+  "r": "Voici un message prêt à envoyer :\n\n> **Objet : Facture de mars – 450 €**\n>\n> Bonjour Julie,\n>\n> La facture de mars 2026, d'un montant de 450 €, reste impayée à ce jour, le 29 décembre 2026.\n>\n> À quelle date le virement sera-t-il effectué ?\n>\n> Bonne journée,\n> [Votre nom]\n\nJ'ai supposé qu'il s'agit de mars 2026. Si vous avez le numéro de facture et la date d'échéance exacte, ajoutez-les : la relance n'en sera que plus solide.\n\nSi vous avez déjà relancé Julie plusieurs fois, je peux rédiger une version plus ferme, de type mise en demeure, ou une version avec tutoiement si vous êtes proches.",
+  "cout": 0.05708800000000001
+ },
+ {
+  "q": "le client Orso a 3 semaines de retard de règlement",
+  "attendu": "relance",
+  "ouvertes": [
+   "relance"
+  ],
+  "r": "Je n'ai trouvé aucune facture Orso dans le dossier. Voici la relance, avec les éléments à compléter entre crochets :\n\n> **Objet : Facture n° [numéro] – règlement en attente**\n>\n> Bonjour,\n>\n> La facture n° [numéro], d'un montant de [montant] € TTC, était à régler au [date d'échéance]. À ce jour, trois semaines après l'échéance, son règlement ne nous est pas parvenu.\n>\n> À quelle date le virement sera-t-il effectué ?\n>\n> Cordialement,\n> [Votre nom]\n\nEnvoyez-moi le numéro, le montant et la date d'échéance, et je vous rends la version finale. Si vous avez déjà relancé Orso, dites-le-moi aussi : je durcirai le ton.",
+  "cout": 0.06681780000000001
+ },
+ {
+  "q": "comment je demande mon argent sans fâcher Karim ?",
+  "attendu": "relance",
+  "ouvertes": [
+   "relance"
+  ],
+  "r": "Reste simple et factuel : le montant, la date, une seule question. Ne t'excuse pas : c'est ton argent, et un « désolé de te déranger » met tout le monde mal à l'aise.\n\n**Si c'est un proche :**\n\n> Salut Karim, j'espère que tu vas bien ! Je reviens vers toi pour les [montant] € que je t'ai prêtés le [date]. Quand est-ce que tu peux me les rendre ?\n\n**Si c'est un client :**\n\n> Bonjour Karim, la facture n° [numéro] de [montant] €, arrivée à échéance le [date], est encore en attente de règlement. À quelle date le paiement est-il prévu ?\n\n**Pour éviter de le fâcher :**\n- Écris-lui en privé, jamais devant d'autres personnes ni dans un groupe.\n- Évite les reproches comme « tu avais promis » ou « ça fait longtemps ». La date suffit.\n- S'il dit que c'est compliqué en ce moment, propose un paiement en plusieurs fois, avec des dates précises.\n- S'il répond « bientôt », demande gentiment : « Ça marche, quel jour je peux noter ? »\n\nDonne-moi le montant, la date et ton lien avec Karim, et je te fais la version prête à envoyer.",
+  "cout": 0.0664114
+ },
+ {
+  "q": "facture 118 toujours en attente",
+  "attendu": "relance",
+  "ouvertes": [
+   "relance"
+  ],
+  "r": "La facture 118 n'apparaît dans aucun fichier du dossier : il me manque donc le montant et la date. Voici la relance, à compléter :\n\n> **Objet : Facture n° 118 en attente de règlement**\n>\n> Bonjour [nom],\n>\n> La facture n° 118 d'un montant de [montant] €, arrivée à échéance le [date], est toujours en attente de règlement.\n>\n> À quelle date le paiement sera-t-il effectué ?\n>\n> Cordialement,\n> [signature]\n\nDonnez-moi le nom du client, le montant et la date d'échéance, et je vous renvoie le message prêt à envoyer. Si une relance est déjà partie, dites-le-moi aussi : je durcirai le ton.",
+  "cout": 0.0650302
+ },
+ {
+  "q": "je veux parler de mes horaires de travail sur Insta",
+  "attendu": "post",
+  "ouvertes": [
+   "post"
+  ],
+  "r": "Voici une première version, avec les horaires à compléter :\n\n> **Non, je ne réponds pas à 23 h. Et c'est voulu.**\n>\n> Je travaille du [jour] au [jour], de [heure] à [heure].\n> En dehors de ces horaires, je recharge les batteries.\n> Votre message n'est pas oublié : je le lis dès mon retour.\n>\n> Et vous, à quelle heure décrochez-vous vraiment ?\n\nJ'ai choisi l'idée « des horaires clairs pour mieux travailler ». Pour l'adapter, dites-moi :\n\n1. **Quels sont vos jours et heures de travail ?**\n2. **Quel est votre métier, et quel message voulez-vous faire passer ?** Par exemple : informer vos clients, poser vos limites, montrer les coulisses de vos journées ou annoncer un changement d'horaires, pour les fêtes par exemple.\n3. **Vous dites « tu » ou « vous » à vos abonnés ?**\n\nSi l'idée vous convient déjà, envoyez-moi juste vos horaires et je finalise le post.",
+  "cout": 0.05883920000000001
+ },
+ {
+  "q": "trouve un truc à publier demain sur ma nouvelle offre",
+  "attendu": "post",
+  "ouvertes": [
+   "post"
+  ],
+  "r": "Je n'ai trouvé aucune info sur ton offre dans tes fichiers, donc voici un post à trous pour demain, 30 décembre.\n\n**Idée :** pendant que tout le monde prépare ses résolutions, ton offre en règle une, concrètement.\n\n> **Et si, en 2027, tu arrêtais de remettre [le problème] à plus tard ?**\n>\n> Je lance [nom de l'offre], pour [à qui ça s'adresse].\n> Concrètement : [ce que la personne reçoit], pour [le résultat obtenu].\n> C'est ouvert dès maintenant : écris-moi « 2027 » en message privé et je t'explique tout.\n>\n> C'est quoi, le truc que tu ne veux plus traîner l'an prochain ?\n\n**Visuel :** la phrase d'accroche seule, en gros sur fond uni, ou une photo de toi en train de travailler sur l'offre.\n\nPour que je te rende la version finale, réponds en vrac à ces trois questions :\n1. C'est quoi l'offre, et pour qui ?\n2. Quel problème règle-t-elle ?\n3. Y a-t-il un prix, une date limite ou un nombre de places à annoncer ?\n\nDis-moi aussi si tu préfères vouvoyer ton audience.",
+  "cout": 0.0662158
+ },
+ {
+  "q": "une idée courte pour mon compte sur le prix juste",
+  "attendu": "post",
+  "ouvertes": [
+   "post"
+  ],
+  "r": "**Idée :** montrer ce qu'il y a vraiment derrière un prix.\n\n**Le prix juste n'est pas le prix le plus bas.**\n\nIl paie le temps passé, pas seulement le résultat.\nIl couvre la matière, les charges et le savoir-faire.\nIl permet de bien faire, et de continuer demain.\n\nEt vous, à quoi reconnaissez-vous un prix juste ?",
+  "cout": 0.046456199999999996
+ },
+ {
+  "q": "il me faut du contenu pour mes abonnés, sujet : dire non",
+  "attendu": "post",
+  "ouvertes": [],
+  "r": "C'est pour quel format : **un post Instagram** ou **ta newsletter** ?\n\nSi tu as déjà un angle en tête, dis-le-moi aussi. Sinon, en voici trois :\n\n1. **Dire non sans se justifier** : des phrases toutes prêtes pour refuser avec tact, au travail comme avec ses proches.\n2. **Ce que coûte chaque « oui » forcé** : temps, énergie, rancœur. Un angle plus personnel, à nourrir d'une anecdote à toi.\n3. **Dire non à un client** : tarifs, délais, demandes hors cadre. Idéal si tes abonnés sont indépendants ou entrepreneurs.\n\nRéponds simplement « post, 1 » ou « newsletter, 3 », par exemple, et je rédige. Sans préférence d'angle, je pars sur le premier.",
+  "cout": 0.043167
+ },
+ {
+  "q": "Nadia veut savoir combien coûterait la refonte de son site",
+  "attendu": "devis",
+  "ouvertes": [
+   "devis"
+  ],
+  "r": "Le dossier ne contient rien sur le site de Nadia ni sur vos tarifs. Je ne peux donc pas donner de prix ni de date de fin sans les inventer. Voici la trame du devis, à compléter :\n\n> **Devis : refonte du site de Nadia**\n>\n> **Résultat attendu :** un site refait, en ligne, adapté au mobile, que Nadia peut mettre à jour. *(à confirmer)*\n>\n> **Étapes**\n> 1. **Cadrage et maquette :** objectifs, liste des pages, maquette validée par Nadia.\n> 2. **Réalisation :** intégration des pages, reprise des contenus, réglages.\n> 3. **Mise en ligne :** tests, corrections, bascule, prise en main.\n>\n> **Prix :** [à compléter] €\n>\n> **Date de fin :** [à compléter]\n\nPour le finaliser, il me faut :\n\n1. **Le site :** quelle est son adresse, et s'agit-il d'un site vitrine, d'une boutique ou d'un site de réservation ? Combien de pages environ ?\n2. **Le périmètre :** faut-il seulement revoir le design, ou aussi les textes, les photos, le référencement ou de nouvelles fonctions ?\n3. **Votre tarif :** quel est votre prix par jour ou votre forfait habituel, et êtes-vous assujetti à la TVA ?\n4. **Le calendrier :** quand pouvez-vous commencer, combien de jours y consacrer par semaine, et Nadia a-t-elle une échéance ?\n\nSi vous n'avez pas encore ces réponses, je peux rédiger un court message à Nadia pour lui poser les questions 1 et 2 et lui demander son échéance.",
+  "cout": 0.0656548
+ },
+ {
+  "q": "chiffre-moi un accompagnement de 3 mois pour Paul",
+  "attendu": "devis",
+  "ouvertes": [
+   "devis"
+  ],
+  "r": "Je n'ai trouvé ni tarif ni informations sur Paul dans le dossier. Voici donc une trame de devis, avec un prix à compléter plutôt qu'un montant inventé.\n\n---\n\n**Devis : accompagnement de 3 mois**\n**Client :** Paul\n\n**Résultat attendu**\nÀ la fin des 3 mois, Paul a **[objectif concret et mesurable]**.\n\n**Les trois étapes** (proposition à ajuster)\n1. **Mois 1, cadrer :** point de départ, objectif chiffré, plan d'action.\n2. **Mois 2, mettre en œuvre :** séances régulières, application du plan, ajustements.\n3. **Mois 3, rendre autonome :** consolidation, bilan des résultats, plan pour la suite.\n\n**Prix**\n**[montant] €** [HT / TTC / TVA non applicable], soit [nombre] séances × [tarif] €.\n\n**Date de fin**\n**31 mars 2027**, pour un démarrage le 1er janvier 2027 (date supposée).\n\n---\n\nPour le finaliser, il me faut :\n1. **Le résultat visé :** sur quoi accompagnez-vous Paul, et que doit-il avoir obtenu à la fin ?\n2. **Le prix :** quel est votre tarif (par séance, par mois ou au forfait), et êtes-vous assujetti à la TVA ?\n3. **Le rythme :** combien de séances, et de quelle durée ?\n4. **Le démarrage :** quelle est la date de début ?\n\nSi votre tarif n'est pas fixé, donnez-moi le nombre d'heures prévues, préparation comprise, et le taux horaire que vous visez. Je calculerai le forfait.",
+  "cout": 0.066542
+ },
+ {
+  "q": "une cliente me demande mon prix pour un logo",
+  "attendu": "devis",
+  "ouvertes": [
+   "devis"
+  ],
+  "r": "Je n'ai trouvé ni tarif ni ancien devis dans le dossier. Voici donc un devis prêt à envoyer, où il reste à compléter les crochets :\n\n> **Devis : création de logo**\n>\n> Bonjour [prénom],\n>\n> Merci pour votre demande. Voici ma proposition.\n>\n> **Résultat attendu**\n> Un logo original, livré en version couleur, noir et blanc, aux formats SVG, PDF et PNG, prêt pour le web et l'impression.\n>\n> **Déroulement**\n> 1. **Brief** : nous échangeons sur votre activité, votre clientèle et vos goûts.\n> 2. **Propositions** : je vous présente 2 pistes et vous en choisissez une.\n> 3. **Finalisation** : 2 séries de retouches incluses, puis livraison des fichiers.\n>\n> **Prix** : [montant] € [HT / TTC / TVA non applicable, art. 293 B du CGI]\n> Acompte de 30 % à la commande, solde à la livraison. La cession des droits d'utilisation du logo est incluse : [supports, territoire, durée].\n>\n> **Date de fin** : [date], sous réserve d'un accord et d'un acompte reçus avant le [date].\n>\n> Si cela vous convient, répondez-moi « bon pour accord » avec ce devis daté et signé.\n>\n> Bien à vous,\n> [votre nom, SIRET]\n\n**Pour fixer le prix :** (jours de travail × votre tarif journalier) + cession des droits. Par exemple, 3 jours à 300 € donnent 900 €, hors droits. Comptez aussi les échanges et les retouches, souvent oubliés.\n\nLes 2 pistes, les 2 séries de retouches et l'acompte de 30 % sont mes hypothèses, à ajuster selon vos habitudes.\n\nPour que je finalise le devis, donnez-moi :\n- votre tarif journalier, ou le prix que vous avez en tête, et le nombre de jours prévus\n- votre régime de TVA\n- la date de livraison souhaitée\n- l'usage prévu du logo (petite activité locale ou marque plus large)",
+  "cout": 0.0698996
+ },
+ {
+  "q": "prépare ma proposition pour l'agence Volt",
+  "attendu": "devis",
+  "ouvertes": [
+   "devis"
+  ],
+  "r": "Il me manque l'essentiel pour rédiger la proposition : le dossier ne contient aucune information sur Volt (ni brief, ni échange, ni ancien devis), et je préfère ne pas inventer un prix ou une prestation.\n\nPouvez-vous me donner, même en vrac :\n\n1. **La prestation et le résultat attendu** : que devez-vous livrer à Volt, et qu'est-ce que cela doit leur apporter ?\n2. **Le prix** : quel montant, HT ou TTC, et y a-t-il un acompte ?\n3. **La date de fin** : quelle échéance visez-vous ?\n\nSi vous avez déjà un découpage en tête, ajoutez-le. Sinon, je vous proposerai trois étapes à partir de la prestation. Vous pouvez aussi coller ici un mail ou des notes de rendez-vous, j'en tirerai les éléments utiles.\n\nLa proposition suivra votre modèle de devis :\n\n> **Proposition pour l'agence Volt**\n> **Résultat attendu** : …\n> **Étape 1** : …\n> **Étape 2** : …\n> **Étape 3** : …\n> **Prix** : …\n> **Date de fin** : …\n\nDès que j'ai vos réponses, la rédaction me prendra moins d'une minute.",
+  "cout": 0.058940000000000006
+ },
+ {
+  "q": "Quelqu'un a mis 2 étoiles : « livraison trop longue »",
+  "attendu": "avis",
+  "ouvertes": [
+   "avis"
+  ],
+  "r": "Voici une réponse prête à publier :\n\n> Bonjour,\n>\n> Merci d'avoir pris le temps de nous laisser votre avis. Vous avez trouvé la livraison « trop longue », et nous sommes désolés que cette attente ait gâché votre expérience.\n>\n> Nous aimerions comprendre ce qui s'est passé : pouvez-vous nous envoyer votre numéro de commande en message privé ? Nous regarderons votre dossier et reviendrons vers vous personnellement.\n>\n> À bientôt,\n> [Prénom], [Nom de la boutique]\n\n**Version courte :**\n\n> Bonjour, merci pour votre retour. Une livraison « trop longue », c'est frustrant, et nous en sommes désolés. Envoyez-nous votre numéro de commande en message privé : nous regardons ce qui s'est passé et revenons vers vous. [Prénom]\n\nJe n'ai promis ni remboursement ni geste commercial, et je n'ai pas avancé de cause pour le retard. Si vous connaissez la raison (transporteur, rupture de stock, période de Noël) ou si vous souhaitez offrir quelque chose, dites-le-moi et je l'intègre.",
+  "cout": 0.04985
+ },
+ {
+  "q": "Marc a laissé 5 étoiles et parle de ma patience",
+  "attendu": "avis",
+  "ouvertes": [
+   "avis"
+  ],
+  "r": "> Merci beaucoup Marc pour ces 5 étoiles ! Vous parlez de ma patience, et ce mot me touche : prendre le temps qu'il faut fait vraiment partie de ma façon de travailler. Ce sera un plaisir de vous retrouver. Si vous avez une question ou un nouveau besoin d'ici là, écrivez-moi, je vous répondrai volontiers.\n\nJe n'ai pas le texte de l'avis, seulement votre résumé. Si vous me le collez, je reprendrai la formule exacte de Marc et je rendrai la suite proposée plus concrète (prochain rendez-vous, nouvelle prestation, etc.). Et si vous vous tutoyez, dites-le-moi, je l'adapte.",
+  "cout": 0.046785
+ },
+ {
+  "q": "on me critique publiquement sur Google",
+  "attendu": "avis",
+  "ouvertes": [
+   "avis"
+  ],
+  "r": "Ce n'est jamais agréable, mais une bonne réponse publique peut jouer en votre faveur, car les futurs clients la liront aussi.\n\nPour la rédiger, j'ai besoin de :\n\n1. **Le texte exact de l'avis**, avec le nombre d'étoiles. Je reprendrai les mots du client pour montrer qu'il a été lu.\n2. **Votre version des faits** : est-ce fondé, en partie vrai, faux, ou ne reconnaissez-vous pas ce client ?\n3. **La suite que vous pouvez proposer** : un appel, un remboursement, un remplacement, une nouvelle visite, etc. Indiquez aussi le contact à afficher et la signature.\n\nEn attendant, évitez de répondre à chaud, de donner des détails sur le client (commande, coordonnées, santé, etc.) ou de promettre publiquement un remboursement.\n\nSi vous devez publier quelque chose tout de suite, voici une base :\n\n> Bonjour,\n>\n> Merci d'avoir pris le temps de nous faire part de votre expérience. Vous parlez de « [mot exact du client] », et nous prenons cette remarque au sérieux.\n>\n> Nous aimerions comprendre ce qui s'est passé et voir avec vous quelle suite y donner. Vous pouvez nous joindre au [téléphone / e-mail].\n>\n> [Prénom], [nom de l'entreprise]\n\nSi l'avis est faux, injurieux ou ne vient pas d'un vrai client, dites-le-moi. La réponse sera différente, et vous pourrez aussi le signaler à Google depuis votre fiche d'établissement. Google ne retire toutefois que les avis contraires à ses règles, pas ceux qui sont simplement négatifs.\n\nCollez-moi l'avis et je vous prépare la réponse définitive.",
+  "cout": 0.055535
+ },
+ {
+  "q": "une cliente écrit « déçue par la couleur » sous mon produit",
+  "attendu": "avis",
+  "ouvertes": [
+   "avis"
+  ],
+  "r": "Voici une réponse à publier sous l'avis :\n\n> Bonjour, et merci d'avoir pris le temps de laisser votre avis. Je suis désolée que vous soyez déçue par la couleur. Pouvez-vous m'écrire en message privé avec votre numéro de commande, et me dire ce qui diffère de ce que vous attendiez (plus clair, plus foncé, autre teinte) ? Nous regarderons ensemble la solution qui vous convient le mieux.\n\n- **À adapter :** mettez « désolé » si besoin, et ajoutez votre prénom ou le nom de la boutique en signature.\n- **Échange ou remboursement :** je n'ai rien promis, faute de connaître vos conditions. Si vous le proposez, remplacez la dernière phrase par : « Je vous propose un échange ou un remboursement, comme vous préférez. »\n- **Fiche produit :** si la remarque revient, comparez vos photos au produit réel en lumière du jour et précisez la teinte dans la description.\n\nSi vous me donnez le produit et sa couleur, je peux personnaliser la réponse.",
+  "cout": 0.0492812
+ },
+ {
+  "q": "décris mon nouveau carnet A5 pour la boutique",
+  "attendu": "fiche",
+  "ouvertes": [
+   "fiche"
+  ],
+  "r": "Le dossier ne contient rien sur ce carnet. Voici donc une trame où seul le format A5 est renseigné ; les crochets sont à compléter.\n\n> **[Nom du carnet], carnet A5**\n>\n> Un carnet au format A5, assez grand pour écrire à l'aise, assez compact pour se glisser dans un sac.\n>\n> **Dimensions :** A5, soit 14,8 × 21 cm. [Nombre] pages, [épaisseur] cm, [poids] g.\n>\n> **Papier et reliure :** papier [grammage] g/m², pages [lignées / unies / pointillées / quadrillées]. Couverture [matière, couleur], reliure [cousue / collée / spirale].\n>\n> **Usage :** pour les notes de tous les jours, le journal, les listes ou les croquis au crayon.\n>\n> **Limite :** [ce que le carnet ne fait pas bien, par exemple : « le papier n'est pas conçu pour l'aquarelle ni les feutres à alcool »].\n>\n> **Retour :** [délai] jours après réception, carnet non utilisé. Frais de retour [offerts / à votre charge].\n>\n> **Prix :** [prix] €\n\nPour la finaliser, envoyez-moi en vrac :\n\n1. **Le carnet :** nom, prix, nombre de pages, grammage, type de pages, couverture et reliure.\n2. **Sa limite :** par exemple, l'encre traverse-t-elle ? S'ouvre-t-il bien à plat ?\n3. **Vos conditions de retour :** délai et frais.\n4. **Ce qui le distingue :** fabrication, papier recyclé, illustration, série limitée, etc. J'en ferai l'accroche, car celle-ci conviendrait à n'importe quel carnet A5.",
+  "cout": 0.064972
+ },
+ {
+  "q": "je mets en vente une lampe, il me faut le texte",
+  "attendu": "fiche",
+  "ouvertes": [
+   "fiche"
+  ],
+  "r": "Voici une trame à compléter. Je n'ai rien inventé sur la lampe : les crochets sont à remplir.\n\n> **Lampe [à poser / sur pied / suspension] [marque ou style], [couleur, matière]**\n>\n> Lampe en [matière], coloris [couleur], [neuve / très bon état / état d'usage].\n>\n> **Dimensions :** hauteur [..] cm, diamètre ou largeur [..] cm, câble de [..] cm.\n>\n> **Usage :** idéale pour [un chevet, un bureau, un coin lecture]. Ampoule [culot E27 / E14 / LED intégrée], [..] W maximum, [fournie / non fournie].\n>\n> **Limites :** [intérieur uniquement, pas de variateur, petite rayure sur le pied...].\n>\n> **Retour :** [accepté sous .. jours, dans son état d'origine / vente entre particuliers, sans retour].\n>\n> **Prix :** [..] €, [remise en main propre à .. / envoi possible, frais de port : .. €].\n\nPour que je rédige la version finale, envoyez-moi en vrac :\n\n1. Le type de lampe, la matière, la couleur, et la marque si vous la connaissez\n2. Les dimensions et le type d'ampoule\n3. L'état et les défauts éventuels\n4. Le prix, le mode de remise et les conditions de retour\n5. L'endroit où vous la vendez (Leboncoin, Vinted, votre boutique en ligne...) et si vous vendez en tant que particulier ou professionnel\n\nCe dernier point compte pour les retours : en ligne, un professionnel doit en principe accorder 14 jours de rétractation, alors qu'un particulier n'y est pas tenu.",
+  "cout": 0.0549442
+ },
+ {
+  "q": "le texte de vente du sac bleu est vide",
+  "attendu": "fiche",
+  "ouvertes": [
+   "fiche"
+  ],
+  "r": "Je n'ai pas pu écrire le texte du sac bleu : le dossier ne contient ni sa fiche ni aucune information sur lui, et je préfère ne pas inventer de caractéristiques.\n\nPour le rédiger, il me faut :\n\n1. **Dimensions** : largeur × hauteur × profondeur, et si possible le poids ou la contenance.\n2. **Usage** : à quoi il sert (quotidien, travail, voyage, courses…) et ce qu'on peut y ranger.\n3. **Limite** : ce qu'il ne fait pas, par exemple « non imperméable » ou « ne contient pas un ordinateur 15 pouces ».\n4. **Retour** : le délai, les conditions et qui paie les frais.\n\nLa matière, le nom exact et le prix seraient aussi utiles si vous les avez. Des notes en vrac ou l'ancienne fiche me suffisent.\n\nVoici la trame que je compte remplir :\n\n> **[Nom du sac], bleu**\n> Un sac en [matière] pour [usage principal]. Il accueille [contenu type].\n> **Dimensions :** [L × H × P] cm\n> **À savoir :** [limite]\n> **Retour :** [délai et conditions]\n\nSi le texte existait et a disparu de votre boutique en ligne, c'est un autre problème : dites-moi alors quel outil vous utilisez, car je n'ai pas accès à la boutique depuis ce dossier.",
+  "cout": 0.0659352
+ },
+ {
+  "q": "présente mon tapis de yoga dans le catalogue",
+  "attendu": "fiche",
+  "ouvertes": [
+   "fiche"
+  ],
+  "r": "Le dossier ne contient aucune info sur votre tapis ni de catalogue existant. Voici donc une trame de fiche, avec les données à compléter entre crochets :\n\n---\n\n**Tapis de yoga [nom du modèle]**\n\nUn tapis à dérouler chez vous ou en studio, pour vos séances de yoga et d'étirements.\n\n**Dimensions** : [longueur] × [largeur] cm, épaisseur [x] mm, poids [x] kg. Matière : [matière]. Coloris : [coloris].\n\n**Usage** : yoga, étirements et exercices au sol, sur une surface plane et sèche. Entretien : [consigne d'entretien].\n\n**Limite** : [ce pour quoi le tapis n'est pas adapté, par exemple l'usage en extérieur ou avec des chaussures].\n\n**Retour** : [délai] jours après réception, [état exigé du produit], frais de retour [offerts / à la charge du client].\n\n**Prix** : [prix] €\n\n---\n\nPour la finaliser, envoyez-moi :\n\n1. **Le produit** : nom, longueur, largeur, épaisseur, poids, matière, coloris et prix.\n2. **La limite à signaler** : par exemple, il glisse avec la transpiration, craint le soleil ou contient du latex (allergies).\n3. **Vos conditions de retour** : délai, état du produit et frais.\n4. **L'entretien** : éponge humide, machine, etc.\n\nDes notes en vrac ou le texte du fournisseur suffisent. S'il a un vrai point fort (antidérapant, matière recyclée, fabrication locale), dites-le-moi aussi : j'en ferai l'accroche.",
+  "cout": 0.0636708
+ },
+ {
+  "q": "voilà mes notes de l'appel de ce matin avec l'équipe",
+  "attendu": "reunion",
+  "ouvertes": [
+   "reunion"
+  ],
+  "r": "Vos notes ne me sont pas parvenues : le message ne contient que la phrase d'introduction, et je n'ai trouvé aucun fichier de notes dans le dossier de travail.\n\nPouvez-vous les coller directement ici, ou ajouter le fichier au dossier ? Même brutes ou incomplètes, ça ira.\n\nSauf si vous vouliez autre chose, j'en ferai un résumé avec :\n- **les décisions prises**\n- **qui fait quoi**\n- **les dates et échéances**\n\nSi une tâche n'a pas de responsable ou de date dans vos notes, je le signalerai.",
+  "cout": 0.0505214
+ },
+ {
+  "q": "on a parlé une heure avec Zoé, qu'est-ce qu'on a décidé ?",
+  "attendu": "reunion",
+  "ouvertes": [
+   "reunion"
+  ],
+  "r": "Je ne sais pas ce que vous avez décidé : je n'ai aucune trace de votre échange avec Zoé. Il n'y a ni notes ni transcription dans le dossier de travail, et je n'ai pas assisté à la conversation.\n\nEnvoie-moi ce que tu as, même en vrac :\n- une transcription ou un compte rendu automatique (Meet, Zoom, Teams…)\n- tes notes, même incomplètes\n- ou simplement ce dont tu te souviens, en quelques phrases\n\nJ'en tirerai un résumé court : les décisions prises, qui fait quoi et pour quelle date. Je signalerai aussi ce qui semble resté en suspens, pour que tu puisses le confirmer avec Zoé.",
+  "cout": 0.048123
+ },
+ {
+  "q": "fais le point de la visio de lundi",
+  "attendu": "reunion",
+  "ouvertes": [
+   "reunion"
+  ],
+  "r": "Je n'ai pas encore pu faire le point : je n'ai pas le contenu de la visio de lundi (le 28 décembre, si c'est bien hier). Le dossier de travail ne contient ni notes, ni transcription, ni enregistrement.\n\nGoogle Calendar, Gmail, Google Drive, Notion et WhisperAI sont bien connectés à votre compte, mais leurs outils ne sont pas chargés dans cette session. Je ne peux donc pas y chercher.\n\nPour avancer, au choix :\n- **Collez ici** la transcription ou vos notes, même en vrac.\n- **Déposez le fichier** texte ou PDF dans le dossier de travail.\n- **Activez le connecteur** où se trouve le compte rendu (Drive, Notion, Gmail…) dans vos réglages claude.ai, et dites-moi où chercher. Il faudra peut-être ouvrir une nouvelle session.\n\nS'il y a eu plusieurs visios lundi, précisez laquelle.\n\nDès que j'ai le contenu, je vous rends un résumé avec :\n1. les décisions prises\n2. qui fait quoi\n3. les dates et échéances\n\nJe signalerai aussi les actions restées sans responsable ou sans date.",
+  "cout": 0.1003106
+ },
+ {
+  "q": "mets au propre l'échange avec mon associé",
+  "attendu": "reunion",
+  "ouvertes": [
+   "reunion"
+  ],
+  "r": "Il me manque l'échange lui-même : le dossier de travail ne contient aucun fichier de notes ni de transcription. Pouvez-vous le coller ici (messages, mails, notes en vrac ou transcription), ou déposer le fichier dans le dossier ?\n\nSauf indication contraire, j'en ferai un compte rendu court :\n\n- **Décisions** : ce qui a été tranché\n- **Qui fait quoi** : chaque action avec son responsable\n- **Dates** : l'échéance de chaque action, et la date de l'échange\n\nJe signalerai à part les points restés ouverts ou ambigus, sans combler les trous à votre place.\n\nSi vous vouliez plutôt garder le fil de la conversation, simplement corrigé et mis en forme, dites-le-moi en l'envoyant.",
+  "cout": 0.05552900000000001
+ },
+ {
+  "q": "un client n'arrive pas à se connecter à sa formation",
+  "attendu": "support",
+  "ouvertes": [
+   "support"
+  ],
+  "r": "Voici une réponse prête à envoyer. Je suis parti du cas le plus fréquent, un problème de mot de passe ou d'adresse e-mail.\n\n> **Objet : Votre accès à la formation**\n>\n> Bonjour [Prénom],\n>\n> Pour retrouver l'accès à votre formation, le plus simple est de réinitialiser votre mot de passe, avec l'adresse e-mail utilisée lors de votre achat.\n>\n> 1. Ouvrez la page de connexion : [lien]\n> 2. Cliquez sur « Mot de passe oublié ».\n> 3. Saisissez l'adresse e-mail de votre commande (elle figure sur votre confirmation d'achat).\n> 4. Ouvrez l'e-mail reçu et choisissez un nouveau mot de passe. S'il n'arrive pas, regardez dans vos spams.\n> 5. Reconnectez-vous. Si cela bloque encore, essayez en navigation privée ou avec un autre navigateur.\n>\n> Si le problème persiste, répondez-moi avec l'adresse e-mail de votre achat et une capture d'écran du message affiché. Je vérifierai votre accès de mon côté.\n>\n> Bonne formation,\n> [Signature]\n\n**À vérifier avant l'envoi :**\n- Le paiement est bien passé et le compte est actif.\n- L'adresse e-mail du compte est la bonne, sans faute de frappe.\n- L'accès n'a pas expiré.\n- Votre plateforme propose bien un lien « Mot de passe oublié ». Si la connexion se fait autrement, les étapes sont à adapter.\n\nSi vous me donnez le message du client, l'erreur affichée et le nom de la plateforme, je peux adapter la réponse à son cas.",
+  "cout": 0.054500400000000004
+ },
+ {
+  "q": "Sarah me dit que son lien de téléchargement ne marche plus",
+  "attendu": "support",
+  "ouvertes": [
+   "support"
+  ],
+  "r": "Voici une réponse prête à envoyer à Sarah, une fois le nouveau lien ajouté :\n\n> Bonjour Sarah,\n>\n> Voici un nouveau lien pour récupérer votre fichier : **[nouveau lien]**\n>\n> 1. Cliquez sur ce lien, plutôt que sur celui de l'ancien e-mail.\n> 2. Si la page ne s'ouvre pas, copiez-collez l'adresse dans un autre navigateur ou une fenêtre de navigation privée.\n> 3. Enregistrez le fichier sur votre appareil dès qu'il est téléchargé, pour ne plus dépendre du lien.\n>\n> Si le problème continue, répondez à ce message avec le texte de l'erreur ou une capture d'écran, et je regarde ça tout de suite.\n>\n> Désolé pour ce contretemps, et bonne journée !\n>\n> [Votre prénom]\n\n**Avant l'envoi :**\n- Générez le nouveau lien et testez-le en navigation privée. Je n'ai trouvé ici aucune information sur la commande ou le lien de Sarah, donc je ne connais pas la cause de la panne (lien expiré, limite de téléchargements atteinte, fichier déplacé, etc.).\n- Si l'ancien lien n'a pas expiré, vérifiez que le fichier est toujours en ligne : d'autres clients pourraient être touchés.\n\nSi vous me donnez l'outil que vous utilisez pour envoyer vos fichiers et le message d'erreur de Sarah, je peux préciser la réponse. Je peux aussi la passer au tutoiement.",
+  "cout": 0.0659218
+ },
+ {
+  "q": "« où est mon colis ? » me demande Hugo",
+  "attendu": "support",
+  "ouvertes": [
+   "support"
+  ],
+  "r": "Je n'ai trouvé aucune information sur la commande de Hugo dans le dossier, donc je ne peux pas dire où est son colis. Voici une réponse à compléter avec les éléments entre crochets :\n\n> Bonjour Hugo,\n>\n> Votre colis est actuellement **[statut : en préparation / en transit / en point relais / livré]**, avec une livraison prévue le **[date]**.\n>\n> Pour le suivre :\n> 1. Ouvrez le lien de suivi : [lien]\n> 2. Saisissez votre numéro de suivi si besoin : [numéro]\n> 3. S'il est indiqué « livré » mais que vous ne l'avez pas, regardez dans votre boîte aux lettres et demandez à vos voisins ou au gardien.\n>\n> Si vous ne le trouvez pas ou si le suivi n'avance plus, répondez à ce message et je contacterai le transporteur.\n>\n> Bonne journée,\n> [Votre nom]\n\nSi vous n'avez pas encore retrouvé sa commande, envoyez-lui plutôt ceci :\n\n> Bonjour Hugo,\n>\n> Je peux localiser votre colis dès que j'ai votre numéro de commande.\n>\n> 1. Retrouvez-le dans votre e-mail de confirmation.\n> 2. Envoyez-le-moi en réponse à ce message. À défaut, donnez-moi le nom et l'adresse e-mail utilisés pour la commande.\n> 3. Je vérifie auprès du transporteur et je reviens vers vous avec le statut et la date de livraison prévue.\n>\n> Bonne journée,\n> [Votre nom]\n\nSi vous me donnez le statut, le transporteur et la date prévue, je finalise la première version. Si Hugo est un proche plutôt qu'un client, je peux aussi la passer au tutoiement.",
+  "cout": 0.0637216
+ },
+ {
+  "q": "comment on change son mot de passe ? c'est Léo qui demande",
+  "attendu": "support",
+  "ouvertes": [
+   "support"
+  ],
+  "r": "Voici une réponse prête à envoyer à Léo. Le projet ne contient aucune doc sur votre produit : les étapes décrivent donc un parcours classique, et les noms de menus sont à vérifier avant l'envoi.\n\n> Bonjour Léo,\n>\n> Vous pouvez changer votre mot de passe depuis les paramètres de votre compte, ou via « Mot de passe oublié » si vous n'arrivez plus à vous connecter.\n>\n> **Si vous êtes connecté(e) :**\n> 1. Ouvrez **Mon compte**, puis **Paramètres** > **Sécurité**.\n> 2. Cliquez sur **Changer le mot de passe**.\n> 3. Saisissez votre mot de passe actuel, puis le nouveau deux fois.\n> 4. Enregistrez.\n>\n> **Si vous avez oublié votre mot de passe :**\n> 1. Sur la page de connexion, cliquez sur **Mot de passe oublié ?**\n> 2. Indiquez l'adresse e-mail de votre compte.\n> 3. Ouvrez le lien reçu par e-mail (pensez à vérifier les spams) et choisissez un nouveau mot de passe.\n>\n> Si cela ne fonctionne pas, répondez à ce message en précisant l'étape qui bloque. Ne nous envoyez jamais votre mot de passe.\n>\n> Bonne journée,\n\nDe quel site ou de quelle application s'agit-il ? Avec le nom exact des menus, j'adapterai les étapes. Si Léo est un collègue ou un proche, je peux aussi passer au tutoiement.",
+  "cout": 0.0650252
+ },
+ {
+  "q": "il faut écrire à ma liste jeudi",
+  "attendu": "newsletter",
+  "ouvertes": [
+   "newsletter"
+  ],
+  "r": "Votre format est clair : une histoire, une leçon, un lien. Par contre, le dossier ne contient ni ancienne newsletter ni notes, et je ne veux pas inventer une histoire à votre place. Il me faut trois choses, en vrac :\n\n1. **L'histoire** : un moment vécu récemment, comme un client, un raté, une surprise ou une décision. Deux ou trois phrases brutes suffisent.\n2. **Le lien** : vers quoi envoyer vos lecteurs (article, produit, prise de rendez-vous…) ?\n3. **La liste** : qui sont vos abonnés, et est-ce que vous leur dites « tu » ou « vous » ?\n\nJe tirerai la leçon de l'histoire, sauf si vous en avez déjà une en tête. Si vous avez une ancienne newsletter, collez-la aussi pour que je reprenne votre ton.\n\nJeudi tombe le 31 décembre. Si rien ne vous vient, ces questions peuvent aider :\n- Qu'est-ce que vous avez arrêté de faire cette année, et qu'est-ce que ça a changé ?\n- Quelle phrase d'un client vous est restée ?\n- Quelle erreur de 2026 ne referez-vous pas en 2027 ?\n\nDès votre réponse, je rédige le texte complet avec quelques propositions d'objet, en moins d'une minute. L'envoi se fera de votre côté, car je n'ai pas d'outil d'emailing branché ici.",
+  "cout": 0.0629792
+ },
+ {
+  "q": "mon mail de la semaine : j'ai raté mon lancement",
+  "attendu": "newsletter",
+  "ouvertes": [
+   "newsletter"
+  ],
+  "r": "Je n'ai trouvé ni ancien mail ni notes sur le lancement. Voici donc une trame à compléter : les crochets sont à remplir avec tes vrais faits, et la leçon est une hypothèse à corriger si ton lancement a raté pour une autre raison.\n\n---\n\n**Objet :** J'ai raté mon lancement\n**Aperçu :** Le chiffre, la raison, et ce que je change.\n\nBonjour,\n\n[Jour], [heure]. J'ouvre les ventes de [produit].\n\nJ'y travaillais depuis [durée]. J'espérais [objectif] ventes.\n\nJ'en ai fait [résultat].\n\nJ'ai d'abord accusé [le premier coupable : la date, l'algorithme, le prix…]. Puis j'ai relu mes messages, et [le détail qui t'a fait comprendre : une réponse de client, une question revenue trois fois, un silence].\n\nJ'avais passé [durée] à préparer le produit, et [durée] à en parler. Pour moi, c'était l'aboutissement de plusieurs mois. Pour vous, c'était une nouveauté sortie de nulle part.\n\n**Ce que j'en retiens : un lancement commence bien avant l'ouverture des ventes.** La prochaine fois, je vous montrerai le projet pendant que je le fabrique, et je vous demanderai votre avis tant que je peux encore en tenir compte.\n\nJe commence aujourd'hui : [produit] est ici, et si quelque chose vous a retenu, répondez à ce mail. Je lis tout.\n\n**[Voir [produit] →](lien)**\n\nÀ la semaine prochaine,\n[Prénom]\n\n---\n\nPour que je te rende la version finale, réponds en vrac :\n\n1. Tu lançais quoi, et quand ?\n2. Quel résultat, par rapport à quel objectif ?\n3. À ton avis, pourquoi ça a raté ? Y a-t-il un moment précis où tu l'as compris ?\n4. Vers quoi doit pointer le lien : le produit, une liste d'attente, un article ?\n5. Tu tutoies ou tu vouvoies tes lecteurs ?\n\nSi tu ne veux pas donner le chiffre, « beaucoup moins que prévu » passe, mais le vrai chiffre rendra l'histoire plus forte.",
+  "cout": 0.07008
+ },
+ {
+  "q": "prépare l'envoi du mois à mes 900 inscrits",
+  "attendu": "newsletter",
+  "ouvertes": [
+   "newsletter"
+  ],
+  "r": "Le format de votre newsletter est clair : une histoire, une leçon, un lien. Par contre, le dossier ne contient ni anciens envois, ni notes, ni liste d'inscrits, et je ne veux pas inventer une histoire à votre place devant 900 personnes.\n\nIl me faut trois choses, même en vrac :\n\n1. **L'histoire** : qu'est-ce qui vous a marqué ce mois-ci ? Un client, un raté, une décision ou une surprise, en 3 ou 4 phrases brutes.\n2. **Le lien** : vers quoi envoyer les lecteurs (produit, article, prise de rendez-vous) ? Donnez-moi l'URL exacte.\n3. **Le contexte** : quelle est votre activité, à qui écrivez-vous, et tutoyez-vous ou vouvoyez-vous vos inscrits ? Si vous avez une ancienne newsletter, collez-la et je reprendrai votre ton.\n\nPour la leçon, je peux la tirer de votre histoire si vous n'en avez pas déjà une en tête.\n\nSi rien ne vous vient, la date peut aider : qu'est-ce que 2026 vous a appris que vous auriez aimé savoir en janvier ?\n\nAvec vos réponses, je vous prépare le texte complet, quelques objets d'e-mail au choix, le texte d'aperçu et une version test à vous envoyer d'abord. **Rien ne partira aux 900 inscrits sans votre accord explicite.** Dites-moi aussi quel outil d'envoi vous utilisez (Brevo, Mailchimp, autre), pour que je prépare le texte au bon format.",
+  "cout": 0.0554448
+ },
+ {
+  "q": "je veux raconter mon burn-out évité à mes lecteurs",
+  "attendu": "newsletter",
+  "ouvertes": [
+   "newsletter"
+  ],
+  "r": "Beau sujet pour la newsletter, sur le format habituel : une histoire, une leçon, un lien. Il me manque juste votre vécu, que je ne veux pas inventer. Répondez en vrac, même en style télégraphique :\n\n1. **Le signal** : quel moment précis vous a fait comprendre que ça n'allait plus ? Une scène concrète suffit (un matin, un mail, une phrase d'un proche).\n2. **Le contexte** : qu'est-ce qui vous avait amené là (charge, clients, finances, difficulté à dire non) ?\n3. **Le virage** : qu'avez-vous changé concrètement, et qu'est-ce qui a vraiment aidé ?\n4. **La leçon** : si vos lecteurs ne retiennent qu'une phrase, laquelle ?\n5. **Le lien** : vers quoi les renvoyer (article, livre, ressource, page de votre site) ?\n\nDites-moi aussi s'il y a des choses à **garder privées** (santé, proches, clients), et si vous tutoyez ou vouvoyez vos lecteurs.\n\nVoici la trame que je vous propose :\n\n- **Ouverture** : directement dans la scène du signal, sans introduction.\n- **Histoire** : comment vous en êtes arrivé là, puis le virage.\n- **Leçon** : une seule idée, tirée de votre expérience, sans donner de conseil médical.\n- **Lien** : une phrase pour l'amener, puis une invitation à vous répondre.\n\nEt quelques pistes d'objet, à ajuster selon votre histoire :\n\n- « Je me suis arrêté·e juste avant le mur »\n- « Le burn-out que je n'ai pas fait »\n- « Ce que j'ai failli ne pas voir »\n\nSi vous manquez de temps, les points 1 et 3 me suffisent pour un premier jet. Je laisserai le lien à compléter.",
+  "cout": 0.058357
+ }
+]

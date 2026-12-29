@@ -23,3 +23,11 @@
 
 ## Point d'arrêt
 Attendre l'accord de Hari sur les nouvelles planches. Ensuite : voix, rendus, critique, couvertures (sur fond clair aussi), légendes, ressources, Notion, cockpit, playbooks (dont la règle de couverture du playbook « légendes, couvertures, sous-titres »). Voix et vidéos non lancées.
+
+## Suite : fin du lot 71 à 80
+- **Reel Factory** (`.claude/skills/reel-factory/`) : phases, six portes, note sur 100 par un juge neuf, seuil 80.
+- **Accroches** : reprises de vidéos qui ont surperformé sur le même sujet, outil nommé dès la première phrase.
+- **Dépassement** : cinq films (72, 76, 77, 78, 79) ont eu plus de trois tours de note.
+- **Vidéos finies jugées** : 77 annonçait une page vide (faux), 76 montrait une phrase différente de la phrase testée, 78 laissait croire à un test dans Skills. Essais refaits (`preuves/75/exact.json`, `preuves/76/exact.json`, `preuves/78/skills.json`), voix et images refaites.
+- **Règle ajoutée** : contrôle des faits contre les réponses brutes, phrase à copier testée mot pour mot.
+- Rien n'est publié.
