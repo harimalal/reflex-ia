@@ -1,20 +1,25 @@
-P.titres([[0,S.crit,'Monter tes vidéos :|*quelle IA ?*'],[S.crit,S.reste,'Jugés sur|*4 critères*'],[S.reste,S.trois,'Hors podium|*mais utiles*'],[S.trois,S.deux,'3e : Descript|*15 sur 20*'],[S.deux,S.choix,'2 premiers|*16 sur 20*'],[S.choix,S.fin,'Tu es seul ?|*CapCut*'],[S.fin,99,'Commente|*REFLEXIA*']]);
-// marches du podium : hook, puis à partir de Descript
-const marche=(x,h,txt,c,a,b,k)=>P.add(`<div style="height:${h}px;border-radius:30px 30px 8px 8px;background:linear-gradient(180deg,${c},${c}CC);box-shadow:0 26px 40px -18px rgba(40,30,90,.45);display:grid;place-items:center;color:#fff;font:900 ${h>200?150:110}px Inter">${txt}</div>`,{x,y:780-h,w:300,ht:h,a,b,de:'y'});
-[[70,240,O],[390,240,O],[710,150,V]].forEach(([x,h,c],i)=>{marche(x,h,'?',c,-1,S.crit);marche(x,h,i<2?'1':'3',c,S.trois-.1,99)});
-['heygen','capcut','descript','runway','synthesia'].forEach((k,i)=>{const e=P.add(tuile(k,150,32),{x:[125,445,765,235,655][i],y:i<3?820:1010,w:190,a:-1,b:S.crit,de:'z'});e.ex=t=>({x:12*Math.sin(t*2.2+i),y:16*Math.cos(t*2+i*2),r:6*Math.sin(t*1.4+i)})});
-criteres(P,[['Le rendu','image nette, voix crédible'],['L’IA et les avatars','générer, doubler, animer'],['La facilité','monter sans être monteur'],['Le prix','ce que tu paies pour ce volume']],{a:S.crit+.05,b:S.reste,y:360,pas:170});
-const hr=[['runway','14',S.reste+.1],['synthesia','13',q('reste','Synthesia')],['invideo','12',q('reste','InVideo')],['pictory','12',q('reste','Pictory')],['lumen5','7',q('reste','Pictory')+.6]];
-hr.forEach(([k,n,a],i)=>{son(a,'tac',.4);P.add(`<div class="c" style="height:82px;display:flex;align-items:center;gap:24px;padding:0 30px;border-radius:26px">${logo(k,60)}<b style="font:800 42px Inter;letter-spacing:-.03em;flex:1">${OUTILS[k][0]}</b><b style="font:900 46px Inter">${n}/20</b></div>`,{x:60,y:340+i*92,w:960,a,b:S.trois,de:'d'})});
-fiche(P,'runway',{a:S.reste+.3,b:q('reste','Synthesia'),faire:'des plans façon cinéma à partir d’un texte',qui:'créateur de pubs avancé'});
-fiche(P,'synthesia',{a:q('reste','Synthesia'),b:q('reste','InVideo'),faire:'une formation en plusieurs langues, sans tourner',qui:'formation en ligne, équipes'});
-fiche(P,'invideo',{a:q('reste','InVideo'),b:S.trois,faire:'transformer un texte en vidéo (Pictory aussi)',qui:'un brouillon vidéo pressé'});
-const pl=(k,x,h,a,i)=>{const e=P.add(tuile(k,150,34),{x,y:780-h-200,w:190,a,z:12});jete(e,a,540-x-95,1000-(780-h-200),i)};
-pl('descript',765,150,S.trois+.2,1);pl('capcut',445,240,S.capcut,0);pl('heygen',125,240,S.heygen,3);
-fiche(P,'descript',{a:S.trois+.4,b:S.deux,note:'15/20',faire:'couper ta vidéo en effaçant des mots, nettoyer la voix',qui:'podcast et vidéos longues'});
-P.add(`<div class="c" style="padding:44px;text-align:center"><div class="n" style="font-size:190px;color:#D97757">16/20</div><p style="font:800 46px Inter">Deux outils, même note</p></div>`,{x:120,y:830,w:840,a:S.deux,b:S.capcut,de:'z'});
-fiche(P,'capcut',{a:S.capcut,b:S.heygen,note:'16/20',faire:'des vidéos verticales avec modèles et sous-titres en un clic',qui:'créateur seul sur les réseaux'});
-fiche(P,'heygen',{a:S.heygen,b:S.choix,note:'16/20',faire:'traduire ta vidéo : ta voix, tes lèvres synchronisées',qui:'marque en plusieurs langues',piege:'les quotas « illimités » changent'});
-pile(P,[['SEUL','CapCut, puis Descript pour le long format',S.choix,G],['LANGUES','HeyGen',S.choix+.5,V],['CINÉ','Runway',S.choix+.9,N]],{y:810,h:110,pas:126,b:S.fin});
-pile(P,[['SEUL','<b>CapCut</b>',S.fin,G],['LANGUES','<b>HeyGen</b>',S.fin+.15,V],['PODCAST','<b>Descript</b>',S.fin+.3,N]],{y:810,h:96,pas:108,bruit:'tac'});
-source(P,S.reste,S.fin,1228);P.fin(S,'REFLEXIA',1140);
+// 88 · podium, v2 : les logos en vrac → colonne → la colonne devient le banc « hors podium » ; le podium se retourne : deux premiers.
+P.titres([[0,S.crit,'Monter tes vidéos :|*quelle IA ?*'],[S.crit,S.reste,'8 outils,|*4 critères*'],[S.reste,S.trois,'Hors podium :|*Runway en tête*'],[S.trois,S.deux,'3e :|*Descript*'],[S.deux,S.capcut,'Surprise :|*deux premiers*'],[S.capcut,S.heygen,'CapCut :|*le gratuit*'],[S.heygen,S.choix,'HeyGen :|*les avatars*'],[S.choix,S.fin,'Seul sur les réseaux ?|*CapCut*'],[S.fin,99,'Commente|*REFLEXIA*']]);
+const O=['runway','synthesia','invideo','pictory','lumen5','heygen','capcut','descript'];
+const M=scene(P,{outils:O,vrac:[[230,470,-7,1.2],[640,430,6,1.25],[860,700,-4,1],[180,760,8,1.05],[520,700,-5,1],[760,980,6,1.1],[300,1060,-6,1],[560,1120,5,.95]],rail:{t:S.crit+.1,y0:420,pas:98}});
+criteres(P,[['Rendu','la qualité de l’image',q('crit','rendu')],['IA','avatars, voix, génération',q('crit','IA')],['Montage','couper, sous-titrer',q('crit','montage')],['Prix','ce que tu paies',q('crit','prix')]],{b:S.reste+.1,y:390});
+const CR=['Rendu','IA','Montage','Prix'];
+// le banc : les 5 hors podium restent dans la colonne, leur note apparaît dessous
+const banc=P.add(`<div style="font:800 26px Inter;color:${GRIS};text-align:center;letter-spacing:.02em">HORS<br>PODIUM</div>`,{x:940,y:328,w:120,a:S.reste+.3,b:S.choix,de:'o'});
+[['runway','14'],['synthesia','13'],['invideo','12'],['pictory','12'],['lumen5','7']].forEach(([k,n],j)=>{const i=O.indexOf(k),t=k=='runway'?S.trois-.4:S.reste+.6+j*.35;P.add(`<div style="font:900 30px Inter;color:${k=='lumen5'?GRIS:INK};text-align:center">${n}/20</div>`,{x:940,y:M.railY(i)+34,w:120,a:t,b:S.choix,de:'o',z:41});if(k!='runway')son(t,'tac',.3)});
+// le podium : 2e, 1er, 3e ; la marche de gauche monte quand on découvre l'égalité
+const BAS=810,H0={g:200,c:310,d:140},td=q('deux','2');
+const marche=(id,x,h0,h1)=>{const e=P.add(`<div style="height:100%;border-radius:26px 26px 8px 8px;background:#fff;border:2px solid #ECE9F8;box-shadow:0 30px 60px -20px rgba(50,40,110,.25);display:grid;place-items:start center;padding-top:22px"><b class="num" style="font:900 96px Inter;letter-spacing:-.05em;color:${GRIS}">?</b></div>`,{x,y:BAS-h0,w:240,ht:h0,a:S.reste-.15,b:S.choix+.2,de:'y',z:2});const nb=e.querySelector('.num');
+ e.ex=t=>{const u=h1?out(seg(t,td,td+.7)):0,h=mix(h0,h1||h0,u);e.style.height=h+'px';e.style.top=(BAS-h)+'px';nb.textContent=t<(id=='d'?S.trois+.6:td+.4)?'?':id=='d'?'3':'1';nb.style.color=nb.textContent=='?'?GRIS:id=='d'?INK:ACC;return{o:1-.7*seg(t,S.choix-.2,S.choix+.2)}};return e};
+marche('g',140,H0.g,H0.c);marche('c',390,H0.c);marche('d',640,H0.d);son(td+.1,'boum',.5);son(td+.5,'clochette',.4);
+const top=x=>BAS-H0.c-84,XG=260,XC=510,XD=760;
+// Runway : le meilleur hors podium, sa fiche puis retour au banc
+M.fiche('runway',{a:S.reste+.1,b:S.trois,note:14,crit:CR,vals:[5,4,2,3],fort:0,faible:3,plus:'Un rendu de cinéma',moins:'Des essais ratés qui coûtent'});
+M.fiche('descript',{a:S.trois,b:S.deux,note:15,crit:CR,vals:[4,3,5,3],fort:2,faible:1,plus:'Tu montes en effaçant du texte',moins:'Son IA est moins forte',place:[XD,BAS-H0.d-84]});
+const big=P.add(`<div class="c" style="padding:40px 40px 46px;text-align:center;border-radius:40px"><div class="n" style="font-size:180px;color:${ACC}">16/20</div><p style="font:800 48px Inter;letter-spacing:-.04em;color:${INK}">deux premiers à égalité</p></div>`,{x:130,y:870,w:720,a:td+.3,b:S.capcut,de:'z',z:20});
+M.fiche('capcut',{a:S.capcut,b:S.heygen,note:16,crit:CR,vals:[4,3,5,4],fort:3,faible:1,plus:'Gratuit et plein de modèles',moins:'Moins d’IA que HeyGen',place:[XG,top()]});
+M.fiche('heygen',{a:S.heygen,b:S.choix,note:16,crit:CR,vals:[5,5,3,3],fort:1,faible:2,plus:'Avatars doublés en plusieurs langues',moins:'Le montage est limité',place:[XC,top()]});
+source(P,S.reste,S.choix,828,'Notes sur 20 · comparatif Reflex IA, août 2026');
+M.recap([['capcut','Seul sur les réseaux'],['heygen','Plusieurs langues'],['descript','Podcast, vidéo longue'],['runway','Plans de cinéma']],{a:S.choix+.05,y:380,pas:132});
+['synthesia','invideo','pictory','lumen5'].forEach(k=>M.go(k,S.choix,{o:0,s:.3},0));
+P.fin(S,'REFLEXIA',960);

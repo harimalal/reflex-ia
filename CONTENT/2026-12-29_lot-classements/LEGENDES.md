@@ -33,7 +33,7 @@ Seul sur les réseaux ? CapCut.
 Plusieurs langues avec un avatar ? HeyGen.
 Podcast ? Descript : tu coupes en effaçant du texte.
 
-Piège : les quotas « illimités » de HeyGen peuvent changer sans prévenir.
+Chacun a sa faiblesse : CapCut a moins d’IA que HeyGen, HeyGen monte moins bien que CapCut.
 
 Commente REFLEXIA, je t’envoie le système à copier-coller.
 
@@ -47,13 +47,13 @@ Autres premières lignes :
 #montagevideo #intelligenceartificielle #createurdecontenu #reels #solopreneur
 
 # N°89 · REFLEXIA
-Automatiser avec l’IA : la carte de 11 outils, du plus simple au plus puissant.
+Zapier, Make ou n8n : lequel ? La carte de 11 outils, du plus simple au plus puissant.
 
 Très puissants, mais il faut coder : CrewAI, LangGraph.
 Le contrôle, un peu de technique : n8n, Flowise.
 Le plus simple : Zapier, mais la facture peut grimper.
 Sans code et équilibrés : Make, Gumloop.
-Le mieux noté : Dify, 19/20.
+Le mieux noté : Dify, 19/20 (mais 59 $ par mois en ligne).
 
 Tu ne codes pas ? Commence par Make.
 Tes données chez toi ? Dify ou n8n.
@@ -92,7 +92,7 @@ Autres premières lignes :
 #imageia #intelligenceartificielle #createurdecontenu #design #solopreneur
 
 # N°91 · REFLEXIA
-Tu prends encore des notes pendant tes appels ? L’IA le fait.
+Tes notes d’appel par l’IA : le top de 8 outils.
 
 En tête (18/20) : Fathom et Fireflies.
 Seul ? Fathom, gratuit sans limite.
@@ -101,6 +101,7 @@ Des réunions d’équipe ? Fellow suit les actions.
 Pas de robot dans la visio ? Granola.
 
 Attention : Otter fait face à une plainte collective sur l’usage des transcriptions.
+Granola : pas de robot, mais aucun lien avec ton fichier clients.
 
 Et préviens toujours avant d’enregistrer.
 

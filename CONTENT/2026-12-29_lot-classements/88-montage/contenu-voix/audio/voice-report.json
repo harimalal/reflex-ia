@@ -3,36 +3,36 @@
   "id": "hook",
   "scene": "hook",
   "attendu": "Monter tes vidéos : quelle IA ?",
-  "entendu": "Monter tes vidéos, quelle IA ?",
+  "entendu": "Monter tes vidéos ? Quelle IA ?",
   "similarite": 1.0,
-  "parole_s": 1.98,
+  "parole_s": 1.62,
   "ok_texte": true
  },
  {
   "id": "crit",
   "scene": "crit",
-  "attendu": "On note le rendu, les avatars, la facilité de montage et le prix.",
-  "entendu": "On note le rendu, les avatars, la facilité de montage et le prix.",
+  "attendu": "Huit outils, notés sur le rendu, l'IA, le montage et le prix.",
+  "entendu": "Huit outils notés sur le rendu, l'IA, le montage et le prix.",
   "similarite": 1.0,
-  "parole_s": 4.33,
+  "parole_s": 3.87,
   "ok_texte": true
  },
  {
   "id": "reste",
   "scene": "reste",
-  "attendu": "Hors podium : Runway pour les images de cinéma, Synthesia pour la formation, InVideo et Pictory pour partir d'un texte.",
-  "entendu": "Hors podium : Runway pour les images de cinéma, Synthesia pour la formation, InVideo et Pictory pour partir d'un texte.",
+  "attendu": "Cinq hors du podium. Le meilleur, Runway : un rendu de cinéma, mais des essais ratés qui coûtent.",
+  "entendu": "Cinq hors du podium. Le meilleur, Runway, un rendu de cinéma, mais des essais ratés qui coûtent.",
   "similarite": 1.0,
-  "parole_s": 7.29,
+  "parole_s": 7.14,
   "ok_texte": true
  },
  {
   "id": "trois",
   "scene": "trois",
-  "attendu": "Troisième : Descript. Tu montes ta vidéo en effaçant du texte. Parfait pour un podcast.",
-  "entendu": "Troisième : Descript. Tu montes ta vidéo en effaçant du texte. Parfait pour un podcast.",
-  "similarite": 1.0,
-  "parole_s": 5.19,
+  "attendu": "Troisième : Descript. Tu montes en effaçant du texte. Mais son IA est moins forte.",
+  "entendu": "Troisièmement, Descript. Tu montes en effaçant du texte, mais son IA est moins forte.",
+  "similarite": 0.97,
+  "parole_s": 5.18,
   "ok_texte": true
  },
  {
@@ -41,43 +41,43 @@
   "attendu": "Et surprise : il y a deux premiers !",
   "entendu": "Et surprise, il y a deux premiers.",
   "similarite": 1.0,
-  "parole_s": 2.12,
+  "parole_s": 2.04,
   "ok_texte": true
  },
  {
   "id": "capcut",
   "scene": "capcut",
-  "attendu": "CapCut, pour tes vidéos courtes, avec un gratuit généreux.",
-  "entendu": "CapCut pour tes vidéos courtes avec un plan gratuit généreux.",
-  "similarite": 0.96,
-  "parole_s": 2.63,
+  "attendu": "CapCut : gratuit et plein de modèles. Mais moins d'IA que HeyGen.",
+  "entendu": "CapCut, gratuit et plein de modèles. Mais moins d'IA que HeyGen.",
+  "similarite": 1.0,
+  "parole_s": 4.67,
   "ok_texte": true
  },
  {
   "id": "heygen",
   "scene": "heygen",
-  "attendu": "HeyGen, pour parler plusieurs langues avec un avatar. Sauf que ses quotas peuvent changer sans prévenir.",
-  "entendu": "HeyGen, pour parler plusieurs langues avec un avatar, sauf que ses quotas peuvent changer sans prévenir.",
+  "attendu": "HeyGen : des avatars doublés en plusieurs langues. Mais le montage est limité.",
+  "entendu": "HeyGen, des avatars doublés en plusieurs langues, mais le montage est limité.",
   "similarite": 1.0,
-  "parole_s": 4.89,
+  "parole_s": 4.61,
   "ok_texte": true
  },
  {
   "id": "choix",
   "scene": "choix",
-  "attendu": "Tu filmes et tu publies seul ? Commence par CapCut.",
-  "entendu": "Tu filmes et tu publies seul ? Commence par CapCut.",
+  "attendu": "Seul sur les réseaux ? Commence par CapCut.",
+  "entendu": "Seul sur les réseaux ? Commence par CapCut.",
   "similarite": 1.0,
-  "parole_s": 2.63,
+  "parole_s": 2.08,
   "ok_texte": true
  },
  {
   "id": "fin",
   "scene": "fin",
   "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
-  "entendu": "Commente reflexia, je t'envoie le système à copier-coller.",
+  "entendu": "Commente Reflexia, je t'envoie le système à copier-coller.",
   "similarite": 0.98,
-  "parole_s": 2.9,
+  "parole_s": 3.07,
   "ok_texte": true
  }
 ]

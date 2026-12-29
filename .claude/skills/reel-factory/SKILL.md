@@ -105,5 +105,15 @@ Chaque critère sur 10. Note = somme pondérée sur 100.
 `python3 $F etat <lot>` montre les six portes vertes pour chaque vidéo, tout est commité et poussé, et Hari a reçu les vidéos avec un tableau : n°, sujet, angle, format, note de départ → note finale.
 Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laquelle et pourquoi.
 
+## Classements d'outils (angle « classement », retour de Hari du 29/12/2026 : « des maquettes à 6/10 »)
+Moteur : `CONTENT/2026-12-29_lot-classements/outils/scene.js` (exemples : les films 87 à 91 dans `outils/films/`).
+- **Un seul plan continu, chaque logo est un objet qui voyage** : en vrac dès la 1re image, puis rangé en colonne à droite, puis la fiche, puis sa place dans le graphique, puis le récapitulatif. Jamais des logos posés dans des cases d'un plan à l'autre.
+- **Aéré et sobre** : encre, gris, une seule couleur d'accent (pêche). Pas de rangs ni de badges en couleurs vives ; seuls les logos gardent leurs couleurs.
+- **Chaque outil = une force et une faiblesse**, dites à l'oral (« X fait… Mais… ») et montrées en même temps : fiche avec les 4 critères de la grille en points (force en pêche, faiblesse en pointillé), un « + » et un « − ».
+- Les critères sont ceux de la grille du comparatif (pas le prix seul) ; chaque note et chaque phrase viennent de `preuves/NN/grille.txt`.
+- Ne jamais montrer une note avant de la révéler (égalité, podium) : places vides « ? » jusqu'à la phrase.
+- Fin : récapitulatif « ton cas → outil », les logos y viennent depuis le graphique.
+- Un visuel différent par vidéo du lot : tier list, podium, carte à deux axes, barres reclassées par critère, radar, échelle de notes.
+
 ## Quand Hari refuse quelque chose
 Écrire la règle ici ou dans `choix.json`, et si possible dans `factory.py` pour qu'elle bloque toute seule. Un refus ne doit pas se produire deux fois.

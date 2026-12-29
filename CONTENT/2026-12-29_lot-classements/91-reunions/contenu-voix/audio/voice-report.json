@@ -2,91 +2,91 @@
  {
   "id": "hook",
   "scene": "hook",
-  "attendu": "Tes notes d'appel ? Laisse l'IA faire !",
-  "entendu": "Des notes d'appel ? Laisse l'IA faire !",
-  "similarite": 0.97,
-  "parole_s": 1.95,
+  "attendu": "Tes notes d'appel par l'IA : le top !",
+  "entendu": "Tes notes d'appel par l'IA, le top cinq.",
+  "similarite": 0.93,
+  "parole_s": 1.86,
   "ok_texte": true
  },
  {
   "id": "crit",
   "scene": "crit",
-  "attendu": "Quatre branches : précision, connexions, fonctions et prix. Plus la forme est grande, mieux c'est.",
-  "entendu": "Quatre branches : précision, connexion, fonction et prix. Plus la forme est grande, mieux c'est.",
+  "attendu": "Précision, connexions, fonctions, prix : plus la forme est grande, mieux c'est.",
+  "entendu": "Précision, connexion, fonction, prix, plus la forme est grande, mieux c'est.",
   "similarite": 0.99,
-  "parole_s": 5.64,
-  "ok_texte": true
- },
- {
-  "id": "fathom",
-  "scene": "fathom",
-  "attendu": "Fathom : le meilleur gratuit, parfait si tu es seul.",
-  "entendu": "Fathom, le meilleur gratuit. Parfait si tu es seul.",
-  "similarite": 1.0,
-  "parole_s": 3.13,
-  "ok_texte": true
- },
- {
-  "id": "fireflies",
-  "scene": "fireflies",
-  "attendu": "Fireflies remplit ton fichier clients tout seul.",
-  "entendu": "Fireflies remplit ton fichier client tout seul.",
-  "similarite": 0.99,
-  "parole_s": 2.55,
-  "ok_texte": true
- },
- {
-  "id": "fellow",
-  "scene": "fellow",
-  "attendu": "Fellow prépare l'ordre du jour et suit les actions.",
-  "entendu": "Fellow prépare l'ordre du jour et suit les actions.",
-  "similarite": 1.0,
-  "parole_s": 2.52,
-  "ok_texte": true
- },
- {
-  "id": "granola",
-  "scene": "granola",
-  "attendu": "Granola : aucun robot dans l'appel. Mais pas de lien avec ton fichier clients.",
-  "entendu": "Granola, aucun robot dans l'appel, mais pas de lien avec ton fichier client.",
-  "similarite": 0.99,
-  "parole_s": 3.51,
+  "parole_s": 3.69,
   "ok_texte": true
  },
  {
   "id": "otter",
   "scene": "otter",
-  "attendu": "Sauf qu'Otter, lui, fait face à une plainte sur l'usage des transcriptions.",
-  "entendu": "Softcoter, lui, fait face à une plainte sur l'usage des transcriptions.",
-  "similarite": 0.93,
-  "parole_s": 3.27,
+  "attendu": "Otter, le pionnier. Mais il fait face à une plainte sur ses transcriptions.",
+  "entendu": "Otter, le pionnier, mais il fait face à une plainte sur ses transcriptions.",
+  "similarite": 1.0,
+  "parole_s": 3.71,
+  "ok_texte": true
+ },
+ {
+  "id": "granola",
+  "scene": "granola",
+  "attendu": "Granola : pas de robot dans ta visio. Mais aucun lien avec ton fichier clients.",
+  "entendu": "Granola, pas de robot dans ta visio, mais aucun lien avec ton fichier client.",
+  "similarite": 0.99,
+  "parole_s": 3.6,
+  "ok_texte": true
+ },
+ {
+  "id": "fellow",
+  "scene": "fellow",
+  "attendu": "Fellow prépare l'ordre du jour et suit les actions. Mais il est moins précis.",
+  "entendu": "Fello prépare l'ordre du jour et suit les actions, mais il est moins précis.",
+  "similarite": 0.99,
+  "parole_s": 3.41,
   "ok_texte": true
  },
  {
   "id": "top",
   "scene": "top",
-  "attendu": "Et en tête, à égalité : Fathom et Fireflies, dix-huit sur vingt !",
-  "entendu": "Et en tête, égalité, Fathom et Fireflies, dix-huit sur vingt.",
-  "similarite": 0.98,
-  "parole_s": 3.62,
+  "attendu": "Et tout en haut, deux à égalité : dix-huit sur vingt !",
+  "entendu": "Et tout en haut, deux à égalité : dix-huit sur vingt.",
+  "similarite": 1.0,
+  "parole_s": 2.97,
   "ok_texte": true
  },
  {
-  "id": "piege",
-  "scene": "piege",
-  "attendu": "Et préviens toujours avant d'enregistrer.",
-  "entendu": "Et préviens toujours avant d'enregistrer.",
+  "id": "fathom",
+  "scene": "fathom",
+  "attendu": "Fathom : précis, et gratuit sans limite. Mais moins de connexions.",
+  "entendu": "Fathom, précis et gratuit sans limite. Mais moins de connexions.",
   "similarite": 1.0,
-  "parole_s": 1.61,
+  "parole_s": 4.07,
+  "ok_texte": true
+ },
+ {
+  "id": "fireflies",
+  "scene": "fireflies",
+  "attendu": "Fireflies remplit ton fichier clients. Mais son gratuit est limité.",
+  "entendu": "Fireflies remplit ton fichier client. Mais son gratuit est limité.",
+  "similarite": 0.99,
+  "parole_s": 3.78,
+  "ok_texte": true
+ },
+ {
+  "id": "choix",
+  "scene": "choix",
+  "attendu": "Seul ? Fathom. Tu vends au téléphone ? Fireflies. Et préviens avant d'enregistrer.",
+  "entendu": "Seul, Fathom. Tu es au téléphone, Fireflies. Et préviens avant d'enregistrer.",
+  "similarite": 0.98,
+  "parole_s": 5.13,
   "ok_texte": true
  },
  {
   "id": "fin",
   "scene": "fin",
   "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
-  "entendu": "Commente Reflexia, je t'envoie le système à copier-coller.",
-  "similarite": 0.98,
-  "parole_s": 2.48,
+  "entendu": "Commente réflexia, je t'envoie le système à copier-coller.",
+  "similarite": 1.0,
+  "parole_s": 2.9,
   "ok_texte": true
  }
 ]

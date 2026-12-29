@@ -12,8 +12,8 @@
    "sentences": [
     {
      "id": "hook",
-     "voice": "Tes notes d'appel ? Laisse l'IA faire !",
-     "cap": "Tes notes d'appel ? Laisse l'IA faire !"
+     "voice": "Tes notes d'appel par l'IA : le top !",
+     "cap": "Tes notes d'appel par l'IA : le top !"
     }
    ]
   },
@@ -22,48 +22,8 @@
    "sentences": [
     {
      "id": "crit",
-     "voice": "Quatre branches : précision, connexions, fonctions et prix. Plus la forme est grande, mieux c'est.",
-     "cap": "Quatre branches : précision, connexions, fonctions et prix. Plus la forme est grande, mieux c'est."
-    }
-   ]
-  },
-  {
-   "id": "fathom",
-   "sentences": [
-    {
-     "id": "fathom",
-     "voice": "Fathom : le meilleur gratuit, parfait si tu es seul.",
-     "cap": "Fathom : le meilleur gratuit, parfait si tu es seul."
-    }
-   ]
-  },
-  {
-   "id": "fireflies",
-   "sentences": [
-    {
-     "id": "fireflies",
-     "voice": "Fireflies remplit ton fichier clients tout seul.",
-     "cap": "Fireflies remplit ton fichier clients tout seul."
-    }
-   ]
-  },
-  {
-   "id": "fellow",
-   "sentences": [
-    {
-     "id": "fellow",
-     "voice": "Fellow prépare l'ordre du jour et suit les actions.",
-     "cap": "Fellow prépare l'ordre du jour et suit les actions."
-    }
-   ]
-  },
-  {
-   "id": "granola",
-   "sentences": [
-    {
-     "id": "granola",
-     "voice": "Granola : aucun robot dans l'appel. Mais pas de lien avec ton fichier clients.",
-     "cap": "Granola : aucun robot dans l'appel. Mais pas de lien avec ton fichier clients."
+     "voice": "Précision, connexions, fonctions, prix : plus la forme est grande, mieux c'est.",
+     "cap": "Précision, connexions, fonctions, prix : plus la forme est grande, mieux c'est."
     }
    ]
   },
@@ -72,8 +32,28 @@
    "sentences": [
     {
      "id": "otter",
-     "voice": "Sauf qu'Otter, lui, fait face à une plainte sur l'usage des transcriptions.",
-     "cap": "Sauf qu'Otter, lui, fait face à une plainte sur l'usage des transcriptions."
+     "voice": "Otter, le pionnier. Mais il fait face à une plainte sur ses transcriptions.",
+     "cap": "Otter, le pionnier. Mais il fait face à une plainte sur ses transcriptions."
+    }
+   ]
+  },
+  {
+   "id": "granola",
+   "sentences": [
+    {
+     "id": "granola",
+     "voice": "Granola : pas de robot dans ta visio. Mais aucun lien avec ton fichier clients.",
+     "cap": "Granola : pas de robot dans ta visio. Mais aucun lien avec ton fichier clients."
+    }
+   ]
+  },
+  {
+   "id": "fellow",
+   "sentences": [
+    {
+     "id": "fellow",
+     "voice": "Fellow prépare l'ordre du jour et suit les actions. Mais il est moins précis.",
+     "cap": "Fellow prépare l'ordre du jour et suit les actions. Mais il est moins précis."
     }
    ]
   },
@@ -82,18 +62,38 @@
    "sentences": [
     {
      "id": "top",
-     "voice": "Et en tête, à égalité : Fathom et Fireflies, dix-huit sur vingt !",
-     "cap": "Et en tête, à égalité : Fathom et Fireflies, dix-huit sur vingt !"
+     "voice": "Et tout en haut, deux à égalité : dix-huit sur vingt !",
+     "cap": "Et tout en haut, deux à égalité : dix-huit sur vingt !"
     }
    ]
   },
   {
-   "id": "piege",
+   "id": "fathom",
    "sentences": [
     {
-     "id": "piege",
-     "voice": "Et préviens toujours avant d'enregistrer.",
-     "cap": "Et préviens toujours avant d'enregistrer."
+     "id": "fathom",
+     "voice": "Fathom : précis, et gratuit sans limite. Mais moins de connexions.",
+     "cap": "Fathom : précis, et gratuit sans limite. Mais moins de connexions."
+    }
+   ]
+  },
+  {
+   "id": "fireflies",
+   "sentences": [
+    {
+     "id": "fireflies",
+     "voice": "Fireflies remplit ton fichier clients. Mais son gratuit est limité.",
+     "cap": "Fireflies remplit ton fichier clients. Mais son gratuit est limité."
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Seul ? Fathom. Tu vends au téléphone ? Fireflies. Et préviens avant d'enregistrer.",
+     "cap": "Seul ? Fathom. Tu vends au téléphone ? Fireflies. Et préviens avant d'enregistrer."
     }
    ]
   },

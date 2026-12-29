@@ -12,8 +12,8 @@
    "sentences": [
     {
      "id": "hook",
-     "voice": "Automatiser avec l'IA : quel outil ?",
-     "cap": "Automatiser avec l'IA : quel outil ?"
+     "voice": "Zapier, Make ou n8n : lequel ?",
+     "cap": "Zapier, Make ou n8n : lequel ?"
     }
    ]
   },
@@ -22,8 +22,8 @@
    "sentences": [
     {
      "id": "axes",
-     "voice": "À droite, le plus simple. En haut, le plus puissant.",
-     "cap": "À droite, le plus simple. En haut, le plus puissant."
+     "voice": "Onze outils sur une carte. Plus c'est à droite, plus c'est simple. Plus c'est haut, plus c'est puissant.",
+     "cap": "Onze outils sur une carte. Plus c'est à droite, plus c'est simple. Plus c'est haut, plus c'est puissant."
     }
    ]
   },
@@ -32,18 +32,8 @@
    "sentences": [
     {
      "id": "code",
-     "voice": "En haut à gauche : CrewAI et LangGraph. Très puissants, mais il faut coder.",
-     "cap": "En haut à gauche : CrewAI et LangGraph. Très puissants, mais il faut coder."
-    }
-   ]
-  },
-  {
-   "id": "n8n",
-   "sentences": [
-    {
-     "id": "n8n",
-     "voice": "n8n et Flowise te donnent le contrôle. Prévois un peu de technique.",
-     "cap": "n8n et Flowise te donnent le contrôle. Prévois un peu de technique."
+     "voice": "Les plus puissants demandent de coder : CrewAI, LangGraph.",
+     "cap": "Les plus puissants demandent de coder : CrewAI, LangGraph."
     }
    ]
   },
@@ -52,8 +42,8 @@
    "sentences": [
     {
      "id": "zapier",
-     "voice": "Zapier est le plus simple. Sauf que la facture peut grimper vite.",
-     "cap": "Zapier est le plus simple. Sauf que la facture peut grimper vite."
+     "voice": "Tout à droite, Zapier, le plus simple. Mais tu paies chaque tâche.",
+     "cap": "Tout à droite, Zapier, le plus simple. Mais tu paies chaque tâche."
     }
    ]
   },
@@ -62,8 +52,18 @@
    "sentences": [
     {
      "id": "make",
-     "voice": "Make et Gumloop : sans code, et bien équilibrés.",
-     "cap": "Make et Gumloop : sans code, et bien équilibrés."
+     "voice": "Make, presque aussi simple, et moins cher. Mais moins puissant que n8n.",
+     "cap": "Make, presque aussi simple, et moins cher. Mais moins puissant que n8n."
+    }
+   ]
+  },
+  {
+   "id": "n8n",
+   "sentences": [
+    {
+     "id": "n8n",
+     "voice": "n8n, puissant et gratuit chez toi. Mais c'est toi qui gères le serveur.",
+     "cap": "n8n, puissant et gratuit chez toi. Mais c'est toi qui gères le serveur."
     }
    ]
   },
@@ -72,8 +72,8 @@
    "sentences": [
     {
      "id": "dify",
-     "voice": "Et le mieux noté ? Dify : dix-neuf sur vingt !",
-     "cap": "Et le mieux noté ? Dify : dix-neuf sur vingt !"
+     "voice": "Et le mieux noté ? Dify, dix-neuf sur vingt. Mais en ligne, c'est cinquante-neuf dollars par mois.",
+     "cap": "Et le mieux noté ? Dify, dix-neuf sur vingt. Mais en ligne, c'est cinquante-neuf dollars par mois."
     }
    ]
   },
@@ -82,8 +82,8 @@
    "sentences": [
     {
      "id": "choix",
-     "voice": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou n8n.",
-     "cap": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou n8n."
+     "voice": "Tu ne codes pas ? Commence par Make.",
+     "cap": "Tu ne codes pas ? Commence par Make."
     }
    ]
   },

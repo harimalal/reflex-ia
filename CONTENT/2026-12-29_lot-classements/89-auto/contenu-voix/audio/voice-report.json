@@ -2,73 +2,73 @@
  {
   "id": "hook",
   "scene": "hook",
-  "attendu": "Automatiser avec l'IA : quel outil ?",
-  "entendu": "Automatiser avec l'IA : quel outil ?",
-  "similarite": 1.0,
-  "parole_s": 2.17,
+  "attendu": "Zapier, Make ou n8n : lequel ?",
+  "entendu": "Zapier, Make ou n-huit-n, lequel ?",
+  "similarite": 0.87,
+  "parole_s": 2.62,
   "ok_texte": true
  },
  {
   "id": "axes",
   "scene": "axes",
-  "attendu": "À droite, le plus simple. En haut, le plus puissant.",
-  "entendu": "À droite, le plus simple. En haut, le plus puissant.",
+  "attendu": "Onze outils sur une carte. Plus c'est à droite, plus c'est simple. Plus c'est haut, plus c'est puissant.",
+  "entendu": "Onze outils sur une carte. Plus c'est à droite, plus c'est simple. Plus c'est haut, plus c'est puissant.",
   "similarite": 1.0,
-  "parole_s": 2.97,
+  "parole_s": 4.52,
   "ok_texte": true
  },
  {
   "id": "code",
   "scene": "code",
-  "attendu": "En haut à gauche : CrewAI et LangGraph. Très puissants, mais il faut coder.",
-  "entendu": "En haut à gauche, Crew AI et LangGraph, très puissants, mais faut coder.",
-  "similarite": 0.97,
-  "parole_s": 4.52,
-  "ok_texte": true
- },
- {
-  "id": "n8n",
-  "scene": "n8n",
-  "attendu": "n8n et Flowise te donnent le contrôle. Prévois un peu de technique.",
-  "entendu": "N huit N et Flowise te donnent le contrôle. Prévoir un peu de technique.",
-  "similarite": 0.93,
-  "parole_s": 4.08,
+  "attendu": "Les plus puissants demandent de coder : CrewAI, LangGraph.",
+  "entendu": "Les plus puissants demandent de coder. CrewAI, LangGraph.",
+  "similarite": 1.0,
+  "parole_s": 2.99,
   "ok_texte": true
  },
  {
   "id": "zapier",
   "scene": "zapier",
-  "attendu": "Zapier est le plus simple. Sauf que la facture peut grimper vite.",
-  "entendu": "Zapier est le plus simple, sauf que la facture peut grimper vite.",
-  "similarite": 1.0,
-  "parole_s": 2.5,
+  "attendu": "Tout à droite, Zapier, le plus simple. Mais tu paies chaque tâche.",
+  "entendu": "Tout à droite, Zapier, le plus simple, mais tu payes chaque tâche.",
+  "similarite": 0.98,
+  "parole_s": 3.74,
   "ok_texte": true
  },
  {
   "id": "make",
   "scene": "make",
-  "attendu": "Make et Gumloop : sans code, et bien équilibrés.",
-  "entendu": "Make et GameLoop, sans code et bien équilibrés.",
-  "similarite": 0.97,
-  "parole_s": 2.9,
+  "attendu": "Make, presque aussi simple, et moins cher. Mais moins puissant que n8n.",
+  "entendu": "Make, presque aussi simple et moins cher, mais moins puissant que N huit N.",
+  "similarite": 0.95,
+  "parole_s": 4.33,
+  "ok_texte": true
+ },
+ {
+  "id": "n8n",
+  "scene": "n8n",
+  "attendu": "n8n, puissant et gratuit chez toi. Mais c'est toi qui gères le serveur.",
+  "entendu": "Un huitième, puissant et gratuit chez toi, mais c'est toi qui gères le serveur.",
+  "similarite": 0.92,
+  "parole_s": 3.5,
   "ok_texte": true
  },
  {
   "id": "dify",
   "scene": "dify",
-  "attendu": "Et le mieux noté ? Dify : dix-neuf sur vingt !",
-  "entendu": "Et le mieux noté, Dify, dix-neuf sur vingt.",
-  "similarite": 1.0,
-  "parole_s": 3.14,
+  "attendu": "Et le mieux noté ? Dify, dix-neuf sur vingt. Mais en ligne, c'est cinquante-neuf dollars par mois.",
+  "entendu": "Et le milieu T ? Diffie. Dix-neuf sur vingt. Mais en ligne, c'est cinquante-neuf dollars par mois.",
+  "similarite": 0.95,
+  "parole_s": 5.22,
   "ok_texte": true
  },
  {
   "id": "choix",
   "scene": "choix",
-  "attendu": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou n8n.",
-  "entendu": "Tu ne codes pas ? Commence par Make. Tu veux garder tes données chez toi ? Dify ou N-huit-N ?",
-  "similarite": 0.96,
-  "parole_s": 5.14,
+  "attendu": "Tu ne codes pas ? Commence par Make.",
+  "entendu": "Tu ne codes pas ? Commence par Make.",
+  "similarite": 1.0,
+  "parole_s": 1.48,
   "ok_texte": true
  },
  {
@@ -77,7 +77,7 @@
   "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
   "entendu": "Comment ? Reflexia ? Je t'envoie le système à copier-coller.",
   "similarite": 0.97,
-  "parole_s": 2.77,
+  "parole_s": 2.29,
   "ok_texte": true
  }
 ]

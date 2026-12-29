@@ -4,7 +4,10 @@
  "asr_model": "gemini-3.5-flash",
  "une_prise": true,
  "tempo": null,
- "force_end": {},
+ "force_end": {
+  "bolt": 17.18,
+  "replit": 33.79
+ },
  "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
  "scenes": [
   {
@@ -22,28 +25,48 @@
    "sentences": [
     {
      "id": "crit",
-     "voice": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible.",
-     "cap": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible."
+     "voice": "Six outils, quatre critères : facile, puissant, exportable, et le prix.",
+     "cap": "Six outils, quatre critères : facile, puissant, exportable, et le prix."
     }
    ]
   },
   {
-   "id": "bas",
+   "id": "base44",
    "sentences": [
     {
-     "id": "bas",
-     "voice": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui.",
-     "cap": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui."
+     "id": "base44",
+     "voice": "Rang B. Base44 fait tout. Mais seule l'interface s'exporte.",
+     "cap": "Rang B. Base44 fait tout. Mais seule l'interface s'exporte."
     }
    ]
   },
   {
-   "id": "milieu",
+   "id": "bolt",
    "sentences": [
     {
-     "id": "milieu",
-     "voice": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient.",
-     "cap": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient."
+     "id": "bolt",
+     "voice": "Bolt sort une démo en quelques minutes. Mais il brûle vite tes jetons.",
+     "cap": "Bolt sort une démo en quelques minutes. Mais il brûle vite tes jetons."
+    }
+   ]
+  },
+  {
+   "id": "v0",
+   "sentences": [
+    {
+     "id": "v0",
+     "voice": "Rang A. v0, les plus belles interfaces. Mais moins simple pour débuter.",
+     "cap": "Rang A. v0, les plus belles interfaces. Mais moins simple pour débuter."
+    }
+   ]
+  },
+  {
+   "id": "emergent",
+   "sentences": [
+    {
+     "id": "emergent",
+     "voice": "Emergent gère les comptes et les paiements. Mais il a encore peu d'avis.",
+     "cap": "Emergent gère les comptes et les paiements. Mais il a encore peu d'avis."
     }
    ]
   },
@@ -62,8 +85,8 @@
    "sentences": [
     {
      "id": "replit",
-     "voice": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper.",
-     "cap": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper."
+     "voice": "Replit met ton projet en ligne vite. Mais sa facture n'a pas de plafond.",
+     "cap": "Replit met ton projet en ligne vite. Mais sa facture n'a pas de plafond."
     }
    ]
   },
@@ -72,8 +95,18 @@
    "sentences": [
     {
      "id": "lovable",
-     "voice": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple.",
-     "cap": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple."
+     "voice": "Lovable, le plus facile. Mais tes crédits fondent quand tu retouches.",
+     "cap": "Lovable, le plus facile. Mais tes crédits fondent quand tu retouches."
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Ton premier produit ? Commence par Lovable.",
+     "cap": "Ton premier produit ? Commence par Lovable."
     }
    ]
   },

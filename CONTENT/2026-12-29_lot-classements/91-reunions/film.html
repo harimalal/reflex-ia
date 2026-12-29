@@ -1,32 +1,35 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="clair.css"><style></style><body></body><script type="module">
-import {film,son,cl,mix,seg,io,out,inn,pose,rebond} from '/libre/libre.js';import {quand,secoue} from '/libre/dom.js';import {plan,win,tape,LOGO} from './clair.js';import {ligne,pile,gros,pil,V,O,G,R,N} from './kit.js';import {OUTILS,logo,tuile,fiche,criteres,source,jete} from './rank.js';let P;const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+import {film,son,cl,mix,seg,io,out,inn,pose,rebond} from '/libre/libre.js';import {quand,secoue} from '/libre/dom.js';import {plan,win,tape,LOGO} from './clair.js';import {ligne,pile,gros,pil,V,O,G,R,N} from './kit.js';import {OUTILS,logo,tuile} from './rank.js';import {scene,criteres,source,INK,GRIS,CLAIR,ACC,PECHE} from './scene.js';let P;const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 film({sous:false,async prepare(S,TT){const q=quand(S,TT);P=plan();
-P.titres([[0,S.crit,'Tes notes d’appel :|*laisse l’IA faire*'],[S.crit,S.fathom,'4 branches|*plus grand = mieux*'],[S.fathom,S.fireflies,'Seul ?|*Fathom*'],[S.fireflies,S.fellow,'Des ventes ?|*Fireflies*'],[S.fellow,S.granola,'Des réunions ?|*Fellow*'],[S.granola,S.otter,'Sans robot|*Granola*'],[S.otter,S.top,'Attention|*Otter*'],[S.top,S.piege,'En tête|*18 sur 20*'],[S.piege,S.fin,'Avant d’enregistrer|*préviens*'],[S.fin,99,'Commente|*REFLEXIA*']]);
-const C=[540,590],RR=185,AX=[[0,-1],[1,0],[0,1],[-1,0]];
-const pts=v=>v.map((n,i)=>`${C[0]+AX[i][0]*RR*n/5},${C[1]+AX[i][1]*RR*n/5}`).join(' ');
-const D={fathom:[5,4,4,5],fireflies:[4,5,5,4],fellow:[3,4,5,4],granola:[4,2,3,3],otter:[3,4,3,2],grain:[4,4,4,3],tldv:[4,4,4,3],meetgeek:[3,4,3,4]};
-const svg=P.add(`<svg width="1080" height="560" viewBox="0 320 1080 560" style="display:block">
-${[1,2,3,4,5].map(n=>`<polygon points="${pts([n,n,n,n])}" fill="${n==5?'#fff':'none'}" stroke="#D8D5EA" stroke-width="3"/>`).join('')}
-<path d="M${C[0]} ${C[1]-RR}V${C[1]+RR}M${C[0]-RR} ${C[1]}H${C[0]+RR}" stroke="#D8D5EA" stroke-width="3"/>
-<polygon class="f2" fill="none" stroke-width="7" stroke-dasharray="16 10"/><polygon class="f" stroke-width="9" stroke-linejoin="round" fill-opacity=".32"/>
-<g font-family="Inter" font-weight="900" font-size="38" fill="#0F1020"><text x="540" y="368" text-anchor="middle">PRÉCISION</text><text x="760" y="604">CONNEXIONS</text><text x="540" y="838" text-anchor="middle">FONCTIONS</text><text x="320" y="604" text-anchor="end">PRIX</text></g></svg>`,{x:0,y:320,w:1080,a:-1,de:'o'});
-const f=svg.querySelector('.f'),f2=svg.querySelector('.f2');
-const E=[[0,'meetgeek'],[.9,'otter'],[1.7,'fellow'],[2.5,'fathom'],[S.crit,'grain'],[S.fathom,'fathom'],[S.fireflies,'fireflies'],[S.fellow,'fellow'],[S.granola,'granola'],[S.otter,'otter'],[S.top,'fathom'],[S.piege,'fireflies']];
-svg.ex=t=>{let j=0;while(j<E.length-1&&t>=E[j+1][0])j++;const u=io(seg(t,E[j][0],E[j][0]+.6)),a=D[E[Math.max(0,j-1)][1]],b=D[E[j][1]],v=b.map((n,i)=>mix(j?a[i]:0,n,u)+.06*Math.sin(t*3+i*2));
- f.setAttribute('points',pts(v));const c=OUTILS[E[j][1]][1];f.setAttribute('fill',c);f.setAttribute('stroke',c);const deux=t>=S.top&&t<S.piege;f2.setAttribute('points',deux?pts(D.fireflies):'');f2.setAttribute('stroke',OUTILS.fireflies[1]);return{}};
-E.slice(4).forEach(([a])=>son(a,'souffle',.4));
-const tag=(k,a,b)=>P.add(tuile(k,130,32),{x:50,y:330,w:170,a,b,de:'z',z:12});
-['fathom','fireflies','fellow','granola','otter'].forEach((k,i,l)=>tag(k,S[k],S[l[i+1]]??S.top));
-['fathom','fireflies','fellow','granola','otter','grain','tldv','meetgeek'].forEach((k,i)=>{const e=P.add(tuile(k,100,26),{x:40+(i%4)*255,y:885+Math.floor(i/4)*165,w:140,a:-1,b:S.crit,de:'z'});e.ex=t=>({x:10*Math.sin(t*2.4+i),y:12*Math.cos(t*2.1+i*3),r:7*Math.sin(t*1.5+i)})});
-criteres(P,[['Précision <small style="font:600 34px Inter;color:#6A6B80">qui dit quoi</small>',''],['Connexions <small style="font:600 34px Inter;color:#6A6B80">vers tes outils</small>',''],['Fonctions <small style="font:600 34px Inter;color:#6A6B80">actions, extraits</small>',''],['Prix <small style="font:600 34px Inter;color:#6A6B80">ce que tu paies</small>','']],{a:S.crit+.3,b:S.fathom,y:862,pas:94});
-const Y={y:845};
-fiche(P,'fathom',{...Y,a:S.fathom,b:S.fireflies,note:'18/20',faire:'transcrire et résumer tes appels, gratuit sans limite',qui:'indépendant ou coach seul'});
-fiche(P,'fireflies',{...Y,a:S.fireflies,b:S.fellow,note:'18/20',faire:'ranger chaque appel dans HubSpot ou Pipedrive',qui:'équipe qui vend au téléphone'});
-fiche(P,'fellow',{...Y,a:S.fellow,b:S.granola,note:'16/20',faire:'préparer l’ordre du jour et suivre les actions',qui:'manager d’équipe'});
-fiche(P,'granola',{...Y,a:S.granola,b:S.otter,note:'12/20',faire:'prendre des notes sans robot dans la visio',qui:'qui refuse les robots en réunion',piege:'aucun lien avec ton fichier clients'});
-fiche(P,'otter',{...Y,a:S.otter,b:S.top,note:'12/20',faire:'garder une archive de tes appels',qui:'à éviter pour s’abonner aujourd’hui',piege:'plainte collective déposée en 2025'});
-pile(P,[['18','<b>Fathom</b> · <b>Fireflies</b>',S.top,G],['16','Fellow',S.top+.3,V],['15','Grain · tl;dv',S.top+.6,'#6A6B80'],['14','MeetGeek',S.top+.9,'#6A6B80']],{y:865,h:80,pas:90,b:S.piege});
-pil(P,'« Je peux enregistrer notre appel ? »',{y:940,a:S.piege+.2,b:S.fin},G);
-pile(P,[['SEUL','<b>Fathom</b>',S.fin,G],['VENTES','<b>Fireflies</b>',S.fin+.15,V]],{y:870,h:96,pas:108,bruit:'tac'});
-source(P,S.fathom,S.fin,1238);P.fin(S,'REFLEXIA',1105);
+// 91 · radar + échelle des notes, v2 : logos en vrac → colonne → le radar prend la forme de chaque outil → le logo monte sur l'échelle à sa note.
+P.titres([[0,S.crit,'Tes notes d’appel :|*le top IA*'],[S.crit,S.otter,'Plus c’est grand,|*mieux c’est*'],[S.otter,S.granola,'Otter :|*le pionnier*'],[S.granola,S.fellow,'Granola :|*sans robot*'],[S.fellow,S.top,'Fellow :|*le suivi*'],[S.top,S.fathom,'Tout en haut :|*18 sur 20*'],[S.fathom,S.fireflies,'Fathom :|*gratuit sans limite*'],[S.fireflies,S.choix,'Fireflies :|*ton fichier clients*'],[S.choix,S.fin,'Seul ? Fathom.|*Tu vends ? Fireflies*'],[S.fin,99,'Commente|*REFLEXIA*']]);
+const O=['fathom','fireflies','fellow','grain','tldv','meetgeek','granola','otter'];
+const M=scene(P,{outils:O,vrac:[[260,480,-7,1.25],[680,450,6,1.2],[880,720,-4,1],[190,790,7,1],[520,760,-5,1.05],[800,1000,6,1],[300,1080,-6,1.15],[600,1110,5,1.1]],rail:{t:S.hook+1.4,y0:390,pas:96,s:.52}});
+// le radar : 4 branches, une forme qui change d'outil en outil
+const CX=590,CY=585,RR=170,ang=[-90,0,90,180].map(a=>a*Math.PI/180),pt=(v,i)=>[CX+Math.cos(ang[i])*RR*v/5,CY+Math.sin(ang[i])*RR*v/5];
+const VK=[[S.crit,[1,1,1,1]],[q('crit','grande'),[5,5,5,5]],[S.otter,[3,4,3,2]],[S.granola,[4,2,3,3]],[S.fellow,[3,4,5,4]],[S.top,[0.6,.6,.6,.6]],[S.fathom,[5,4,4,5]],[S.fireflies,[4,5,5,4]]];
+const rad=P.add(`<svg width="1080" height="900" viewBox="0 0 1080 900" style="overflow:visible">${[1,2,3,4,5].map(r=>`<polygon points="${ang.map((a,i)=>pt(r,i).join(',')).join(' ')}" fill="none" stroke="#E4E2EE" stroke-width="3"/>`).join('')}${ang.map((a,i)=>`<line x1="${CX}" y1="${CY}" x2="${pt(5,i)[0]}" y2="${pt(5,i)[1]}" stroke="#E4E2EE" stroke-width="3"/>`).join('')}<polygon class="g" fill="none" stroke="${INK}" stroke-width="4" stroke-dasharray="12 10"/><polygon class="f" fill="rgba(217,119,87,.22)" stroke="${ACC}" stroke-width="6" stroke-linejoin="round"/></svg>`,{x:0,y:0,w:1080,a:S.crit,b:S.choix+.2,de:'o',z:2});
+const fp=rad.querySelector('.f'),gp=rad.querySelector('.g');
+rad.ex=t=>{let v=VK[0][1];for(const[t0,w]of VK){if(t<t0)break;const u=io(seg(t,t0,t0+.7));v=v.map((x,i)=>mix(x,w[i],u))}fp.setAttribute('points',v.map((x,i)=>pt(Math.max(x,.15),i).join(',')).join(' '));
+ gp.setAttribute('points',t>S.fireflies?[5,4,4,5].map((x,i)=>pt(x,i).join(',')).join(' '):'');gp.style.opacity=seg(t,S.fireflies+.3,S.fireflies+.8);return{o:1-.7*seg(t,S.choix-.2,S.choix+.2)}};
+VK.slice(1).forEach(([t])=>son(t+.1,'souffle',.3));
+const lab=(t,x,y,al='center')=>P.add(`<div style="font:900 32px Inter;color:${INK};letter-spacing:-.02em;text-align:${al}">${t}</div>`,{x,y,w:240,a:S.crit+.2,b:S.choix,de:'o',z:3});
+lab('Précision',CX-120,CY-RR-52);lab('Fonctions',CX-120,CY+RR+12);lab('Connexions',CX+RR+14,CY-20,'left');lab('Prix',CX-RR-254,CY-20,'right');
+P.add(`<div style="font:700 26px Inter;color:${GRIS};text-align:center">l’empreinte pointillée : Fathom</div>`,{x:CX-260,y:CY+RR+54,w:520,a:S.fireflies+.5,b:S.choix,de:'o',z:3});
+// l'échelle des notes, à gauche
+const EY=s=>360+(18-s)*66;
+P.add(`<div style="position:relative;height:${EY(12)-EY(18)+60}px"><i style="position:absolute;left:28px;top:20px;bottom:20px;width:4px;border-radius:2px;background:#E4E2EE"></i>${[18,17,16,15,14,13,12].map(s=>`<b style="position:absolute;left:-6px;top:${EY(s)-EY(18)+12}px;font:900 ${[18,16,12].includes(s)?34:24}px Inter;color:${[18,16,12].includes(s)?INK:'#C9C7D6'};width:24px;text-align:right">${s}</b>`).join('')}</div>`,{x:40,y:EY(18)-30,w:80,a:S.otter-.2,b:S.choix+.2,de:'g',z:2});
+const CR=['Précision','Connexions','Fonctions','Prix'],Lx=[150,285];
+M.fiche('otter',{a:S.otter,b:S.granola,note:12,crit:CR,vals:[3,4,3,2],faible:3,plus:'Le pionnier',moins:'Une plainte sur ses transcriptions',place:[Lx[0],EY(12),.5,1.4]});
+M.fiche('granola',{a:S.granola,b:S.fellow,note:12,crit:CR,vals:[4,2,3,3],fort:0,faible:1,plus:'Pas de robot dans ta visio',moins:'Aucun lien avec ton fichier clients',place:[Lx[1],EY(12),.5,1.4]});
+M.fiche('fellow',{a:S.fellow,b:S.top,note:16,crit:CR,vals:[3,4,5,4],fort:2,faible:0,plus:'Ordre du jour et suivi des actions',moins:'Moins précis',place:[Lx[0],EY(16),.5,1.4]});
+const t18=q('top','18');Lx.forEach((x,i)=>P.add(`<div style="width:70px;height:70px;border-radius:20px;border:4px dashed ${ACC};display:grid;place-items:center;font:900 40px Inter;color:${ACC}">?</div>`,{x:x-35,y:EY(18)-35,w:70,a:S.top+.3,b:i?S.fireflies+.6:S.fathom+.6,de:'z',z:3}));
+P.add(`<div class="c" style="padding:40px 40px 46px;text-align:center;border-radius:40px"><div class="n" style="font-size:180px;color:${ACC}">18/20</div><p style="font:800 48px Inter;letter-spacing:-.04em;color:${INK}">deux à égalité</p></div>`,{x:150,y:870,w:680,a:t18,b:S.fathom,de:'z',z:20});son(t18,'boum',.5);
+M.fiche('fathom',{a:S.fathom,b:S.fireflies,note:18,crit:CR,vals:[5,4,4,5],fort:0,faible:1,plus:'Précis, gratuit sans limite',moins:'Moins de connexions',place:[Lx[0],EY(18),.5,1.4]});
+M.fiche('fireflies',{a:S.fireflies,b:S.choix,note:18,crit:CR,vals:[4,5,5,4],fort:1,faible:3,plus:'Remplit ton fichier clients',moins:'Son gratuit est limité',place:[Lx[1],EY(18),.5,1.4]});
+M.recap([['fathom','Tu es seul'],['fireflies','Tu vends au téléphone'],['fellow','Réunions d’équipe'],['granola','Pas de robot']],{a:S.choix+.05,y:380,pas:132});
+['grain','tldv','meetgeek','otter'].forEach(k=>M.go(k,S.choix,{o:0,s:.3},0));
+const tp=q('choix','préviens');son(tp,'pop',.4);P.add(`<div class="pil" style="background:${INK}">⚠ Préviens avant d’enregistrer</div>`,{x:0,y:925,w:0,a:tp,b:S.fin,de:'z',z:30,s:'width:max-content;left:480px;translate:-50% 0'});
+P.add(`<div style="font:600 30px Inter;color:${GRIS};text-align:center">Notes sur 20 · comparatif Reflex IA, août 2026</div>`,{x:40,y:1180,w:880,a:S.otter,b:S.choix,de:'o',z:1});
+P.fin(S,'REFLEXIA',960);
 await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))},image(t){P.rendu(t)}});</script>

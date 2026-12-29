@@ -1,26 +1,36 @@
 {
  "voix": {
   "hook": "Ton appli, sans coder ? Le classement IA !",
-  "crit": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible.",
-  "bas": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui.",
-  "milieu": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient.",
+  "crit": "Six outils, quatre critères : facile, puissant, exportable, et le prix.",
+  "base44": "Rang B. Base44 fait tout. Mais seule l'interface s'exporte.",
+  "bolt": "Bolt sort une démo en quelques minutes. Mais il brûle vite tes jetons.",
+  "v0": "Rang A. v0, les plus belles interfaces. Mais moins simple pour débuter.",
+  "emergent": "Emergent gère les comptes et les paiements. Mais il a encore peu d'avis.",
   "haut": "Et tout en haut, deux à égalité : quinze sur vingt !",
-  "replit": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper.",
-  "lovable": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple.",
+  "replit": "Replit met ton projet en ligne vite. Mais sa facture n'a pas de plafond.",
+  "lovable": "Lovable, le plus facile. Mais tes crédits fondent quand tu retouches.",
+  "choix": "Ton premier produit ? Commence par Lovable.",
   "fin": "Commente Réflexia, je t'envoie le système à copier-coller."
  },
  "sous": {
   "hook": "Ton appli, sans coder ? Le classement IA !",
-  "crit": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible.",
-  "bas": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c’est pour montrer une idée aujourd’hui.",
-  "milieu": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient.",
+  "crit": "6 outils, 4 critères : facile, puissant, exportable, et le prix.",
+  "base44": "Rang B. Base44 fait tout. Mais seule l’interface s’exporte.",
+  "bolt": "Bolt sort une démo en quelques minutes. Mais il brûle vite tes jetons.",
+  "v0": "Rang A. v0, les plus belles interfaces. Mais moins simple pour débuter.",
+  "emergent": "Emergent gère les paiements. Mais il a encore peu d’avis.",
   "haut": "Et tout en haut, 2 à égalité : 15 sur 20 !",
-  "replit": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper.",
-  "lovable": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple.",
+  "replit": "Replit met ton projet en ligne vite. Mais sa facture n’a pas de plafond.",
+  "lovable": "Lovable, le plus facile. Mais tes crédits fondent quand tu retouches.",
+  "choix": "Ton premier produit ? Commence par Lovable.",
   "fin": "Commente REFLEXIA, je t’envoie le système à copier-coller."
  },
  "avant": {
   "fin": 0.35
  },
- "fin": 1.3
+ "fin": 1.3,
+ "force_end": {
+  "bolt": 17.18,
+  "replit": 33.79
+ }
 }

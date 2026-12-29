@@ -3,52 +3,70 @@
   "id": "hook",
   "scene": "hook",
   "attendu": "Ton appli, sans coder ? Le classement IA !",
-  "entendu": "Ton appli sans coder ? Le classement IA.",
+  "entendu": "Ton appli sans coder ? Le classement IA",
   "similarite": 1.0,
-  "parole_s": 2.19,
+  "parole_s": 2.68,
   "ok_texte": true
  },
  {
   "id": "crit",
   "scene": "crit",
-  "attendu": "Quatre critères : facile, puissant, libre de partir, et un prix prévisible.",
-  "entendu": "Quatre critères : facile, puissant, libre de partir et un prix prévisible.",
+  "attendu": "Six outils, quatre critères : facile, puissant, exportable, et le prix.",
+  "entendu": "Six outils, quatre critères : facile, puissant, exportable et le prix.",
   "similarite": 1.0,
-  "parole_s": 5.48,
+  "parole_s": 5.26,
   "ok_texte": true
  },
  {
-  "id": "bas",
-  "scene": "bas",
-  "attendu": "En bas : Base44 fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui.",
-  "entendu": "En bas, Base quarante-quatre fait tout, mais ta base de données reste chez lui. Bolt, c'est pour montrer une idée aujourd'hui.",
-  "similarite": 0.92,
-  "parole_s": 6.63,
+  "id": "base44",
+  "scene": "base44",
+  "attendu": "Rang B. Base44 fait tout. Mais seule l'interface s'exporte.",
+  "entendu": "remplacer. Base quarante-quatre fait tout, mais seule l'interface s'exporte.",
+  "similarite": 0.78,
+  "parole_s": 3.65,
+  "ok_texte": false
+ },
+ {
+  "id": "bolt",
+  "scene": "bolt",
+  "attendu": "Bolt sort une démo en quelques minutes. Mais il brûle vite tes jetons.",
+  "entendu": "Bolt sort une démo en quelques minutes, mais il brûle vite tes jetons.",
+  "similarite": 1.0,
+  "parole_s": 3.14,
   "ok_texte": true
  },
  {
-  "id": "milieu",
-  "scene": "milieu",
-  "attendu": "Au milieu : v0 pour de belles interfaces. Emergent pour une application avec des clients qui paient.",
-  "entendu": "au milieu, V zéro pour de belles interfaces. Émergeant, pour une application avec des clients qui paient.",
-  "similarite": 0.95,
-  "parole_s": 5.42,
+  "id": "v0",
+  "scene": "v0",
+  "attendu": "Rang A. v0, les plus belles interfaces. Mais moins simple pour débuter.",
+  "entendu": "Rang A, V zéro, les plus belles interfaces, mais moins simple pour débuter.",
+  "similarite": 0.96,
+  "parole_s": 4.41,
+  "ok_texte": true
+ },
+ {
+  "id": "emergent",
+  "scene": "emergent",
+  "attendu": "Emergent gère les comptes et les paiements. Mais il a encore peu d'avis.",
+  "entendu": "Émergeant gère les comptes et les paiements. Mais il a encore peu d'avis.",
+  "similarite": 0.98,
+  "parole_s": 2.84,
   "ok_texte": true
  },
  {
   "id": "haut",
   "scene": "haut",
   "attendu": "Et tout en haut, deux à égalité : quinze sur vingt !",
-  "entendu": "Et tout en haut, deux à égalité : quinze sur vingt.",
+  "entendu": "Et tout en haut. Deux à égalité. Quinze sur vingt.",
   "similarite": 1.0,
-  "parole_s": 2.98,
+  "parole_s": 2.7,
   "ok_texte": true
  },
  {
   "id": "replit",
   "scene": "replit",
-  "attendu": "Replit met ton projet en ligne vite. Sauf que la facture peut grimper.",
-  "entendu": "Replit met ton projet en ligne vite, sauf que la facture peut grimper.",
+  "attendu": "Replit met ton projet en ligne vite. Mais sa facture n'a pas de plafond.",
+  "entendu": "Replit met ton projet en ligne vite, mais sa facture n'a pas de plafond.",
   "similarite": 1.0,
   "parole_s": 3.35,
   "ok_texte": true
@@ -56,19 +74,28 @@
  {
   "id": "lovable",
   "scene": "lovable",
-  "attendu": "Et si tu ne codes pas du tout ? Prends Lovable, le plus simple.",
-  "entendu": "Et si tu ne codes pas du tout, prends Lovable, le plus simple.",
+  "attendu": "Lovable, le plus facile. Mais tes crédits fondent quand tu retouches.",
+  "entendu": "Lovable, le plus facile. Mais tes crédits fondent quand tu retouches.",
   "similarite": 1.0,
-  "parole_s": 3.25,
+  "parole_s": 3.3,
+  "ok_texte": true
+ },
+ {
+  "id": "choix",
+  "scene": "choix",
+  "attendu": "Ton premier produit ? Commence par Lovable.",
+  "entendu": "Ton premier produit ? Commence par Lovable.",
+  "similarite": 1.0,
+  "parole_s": 1.96,
   "ok_texte": true
  },
  {
   "id": "fin",
   "scene": "fin",
   "attendu": "Commente Réflexia, je t'envoie le système à copier-coller.",
-  "entendu": "Commente ReflexIA, je t'envoie le système à copier-coller.",
-  "similarite": 0.98,
-  "parole_s": 2.71,
+  "entendu": "Comment Reflexia ? Je t'envoie le système à copier-coller.",
+  "similarite": 0.97,
+  "parole_s": 2.66,
   "ok_texte": true
  }
 ]

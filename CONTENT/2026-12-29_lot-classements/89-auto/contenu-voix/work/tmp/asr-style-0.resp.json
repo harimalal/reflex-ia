@@ -4,8 +4,8 @@
       "content": {
         "parts": [
           {
-            "text": "Automatisé avec l'IA. Quel outil ?",
-            "thoughtSignature": "EswECskEAVjVB3tUkaGXEEYl6RX9ZpQ4nSmnuMXVT48ZerJ5X8JqB/Fx3KzBDvfapC4k04hsFFSU6JSUE6UGo0n9B4lcp1HtkkAPPMtYb0elRkhcIGRZwP2sqrh+UXWBtmMMmtyksyewXLfd538Px+ymIY2oNuAua6F4rCCS5YNGy6TRsqTD4LUgflsdx64OS6yhvmQ7QsUKVYD8HfqT+5iT6Z8hnFnMadZfWh3VKl44j/5RjMAV/2rwYmadzLUW9hjHE0Xg4QAebnDBekI/QDqnmjJNdqYIn/+HNiUBf2hOW4LEsfdtePPs2J70K3B/mo7NJjoqZ9ezyXX7ji9j+NXnblkwaXJDfDW3OltMjP4ifmY//WiLy2TFKugj4/Zr+XrZbeZBIcVG1WbGojwPc/dcZ0cKl5+kAJ7zGP+KnmE8o2ibtuhXbqX/ioj8IfKvYg6u113tLMv2btnEjR6jESfec7+Fk1xe3N5NpcHCnJWWIkUyaNY1PJXS/S/CtZyOmsUrRfUbWzRuxTwX7kh5ZgGLt+ArlFdY0F2WE0EbDs0Ly6ij9ayIEdPUqpewwDj0TK6mtP0oY5KqOSMO0LFsofO0GzY+Ex4BNqi7cz9Na8CTQBNEYGB/Fof9vKmVn4P9NoMBffYkHdzM9aZLEDMIJnqNB2JCY3E7HsnYVt1aDugjRGXY02E/4OGJJbPBmBIO2S1gfhsHHqI4kyWF/aG/nVVpCo9DX/t6n7lzl9batvkD9lSUcRCF4uQZ5K902VU39bfaFaA2EDFPgcsxvFJv"
+            "text": "Zapier, Make ou N8N ? Lequel ?",
+            "thoughtSignature": "EvUFCvIFAVjVB3t2wXNCV+AepyJVygH2V3eiaPBFYX7UvzyXfQLgnqxHxDHOIprWqYvY/sPacLK3+n6XVE9Dw+9BvAWHzlbztS7Q3QDkJ9yrvG5phV+h3rq7p+4N/iZEV6H09dYhPnysRJoi1lt7gWUjJVLeK1O4Lu4iShsvVPeCxmT6D6+cQ/GaYP+mdyWMnYfToT6eULoLQiOTMOiHNmsZuA4UGwfukRorbzC2c6JKop70WCs3oAVCZYBDdHLuIO20wFOoTxxJS9/TuSdU4RDw5VNeIZ/7Gx2eJgFc1qJ1/ZDFK0LZqCfi8+uwj4LKRzAHDtiQzBj27v6SdRECZYdx4uEbkgBWZAX/nU2BkGvuHSYwIaEPg9CQ+97GHXD/u7TMtHNsQSlT9SuiHpXKkKGMI1Tz2cwEHgUBv3Ci6oXJKT8sRCXGvS4pAYb0QBXkSMcYZuLX3TvO/7GIJPxy9Ph1R4PFjbHQrX4cWHRKwxKibyRjXW/dUdE3Qls/pJpRMahqdhBe2pmp1fOmQB26KcSI7JkkCHA5ysxV/yiAN/iHlFpl3fTVrYMyXA+kQWw4GDVRmYAc1s+nOJ4q5tM7SH8G1Rj2Rwu/hGE7pIkxH3tC+qncnaVx/bw3GHbUPNvkr+ZPxl1cY7f2kLl4pbtEhFhrY4u3Cz6Gpx8lKBaZAsW2TTUAN6fJu8itfZxEzEGaYwdEFDkyET0ZQ7uWqog0fxKdeBRhc409ulNQwgDhDmrIZmudzbqJFxZyjQJPsIgxIUgX5DAe1kb22gBVwyUzvh9b3rAgLjS4e3nzhWYPokZhA/phdem7ktXuijdLeVRxW7WiJaIOukp15tiNc21YetFvcOM+hUXsxK9EebejoWHlLyxY9l2BSZ+ADpuSnY7eiv1TZFZEgCDerzV1f7ezn/k2PfChGBqqDWJuB5iBnuBDKQFvMej0I6tQMxBn9nkrTEopTZYe9LKd890L97Z/VlBfzK7V8gcJQJDQXLb3bUUlf/SV+aHdlg=="
           }
         ],
         "role": "model"
@@ -16,21 +16,21 @@
   ],
   "usageMetadata": {
     "promptTokenCount": 97,
-    "candidatesTokenCount": 11,
-    "totalTokenCount": 230,
+    "candidatesTokenCount": 12,
+    "totalTokenCount": 330,
     "promptTokensDetails": [
-      {
-        "modality": "AUDIO",
-        "tokenCount": 75
-      },
       {
         "modality": "TEXT",
         "tokenCount": 22
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
       }
     ],
-    "thoughtsTokenCount": 122,
+    "thoughtsTokenCount": 221,
     "serviceTier": "standard"
   },
   "modelVersion": "gemini-3.6-flash",
-  "responseId": "LRg0a9PWAqejo_UPrYnd0Ak"
+  "responseId": "TyM0a_n5I-SswbUPocT6uAk"
 }

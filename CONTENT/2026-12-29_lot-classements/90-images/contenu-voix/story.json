@@ -12,8 +12,18 @@
    "sentences": [
     {
      "id": "hook",
-     "voice": "Quelle IA d'image ? Change de critère !",
-     "cap": "Quelle IA d'image ? Change de critère !"
+     "voice": "Quelle IA d'image ? Ça dépend du critère !",
+     "cap": "Quelle IA d'image ? Ça dépend du critère !"
+    }
+   ]
+  },
+  {
+   "id": "crit",
+   "sentences": [
+    {
+     "id": "crit",
+     "voice": "Neuf outils. À chaque critère, le gagnant change.",
+     "cap": "Neuf outils. À chaque critère, le gagnant change."
     }
    ]
   },
@@ -22,8 +32,8 @@
    "sentences": [
     {
      "id": "qualite",
-     "voice": "La qualité ? Midjourney passe devant : cinq sur cinq.",
-     "cap": "La qualité ? Midjourney passe devant : cinq sur cinq."
+     "voice": "La qualité ? Midjourney gagne. Mais pas d'essai gratuit.",
+     "cap": "La qualité ? Midjourney gagne. Mais pas d'essai gratuit."
     }
    ]
   },
@@ -32,8 +42,8 @@
    "sentences": [
     {
      "id": "controle",
-     "voice": "Le contrôle du résultat ? Leonardo, seul à cinq sur cinq.",
-     "cap": "Le contrôle du résultat ? Leonardo, seul à cinq sur cinq."
+     "voice": "Le contrôle ? Leonardo : tu lui apprends ton propre style.",
+     "cap": "Le contrôle ? Leonardo : tu lui apprends ton propre style."
     }
    ]
   },
@@ -42,8 +52,8 @@
    "sentences": [
     {
      "id": "poly",
-     "voice": "La variété ? Canva, Firefly et Freepik.",
-     "cap": "La variété ? Canva, Firefly et Freepik."
+     "voice": "La variété ? Canva, Firefly, Freepik. Mais Canva a la qualité la plus basse.",
+     "cap": "La variété ? Canva, Firefly, Freepik. Mais Canva a la qualité la plus basse."
     }
    ]
   },
@@ -62,28 +72,18 @@
    "sentences": [
     {
      "id": "total",
-     "voice": "Sauf qu'au total, c'est Leonardo qui gagne : dix-sept sur vingt.",
-     "cap": "Sauf qu'au total, c'est Leonardo qui gagne : dix-sept sur vingt."
+     "voice": "Au total, c'est Leonardo qui gagne : dix-sept sur vingt.",
+     "cap": "Au total, c'est Leonardo qui gagne : dix-sept sur vingt."
     }
    ]
   },
   {
-   "id": "texte",
+   "id": "cas",
    "sentences": [
     {
-     "id": "texte",
-     "voice": "Du texte lisible dans l'image ? Ideogram. Un logo que tu peux agrandir ? Recraft.",
-     "cap": "Du texte lisible dans l'image ? Ideogram. Un logo que tu peux agrandir ? Recraft."
-    }
-   ]
-  },
-  {
-   "id": "droits",
-   "sentences": [
-    {
-     "id": "droits",
-     "voice": "Pour une pub, vérifie les droits : Firefly est pensé pour ça.",
-     "cap": "Pour une pub, vérifie les droits : Firefly est pensé pour ça."
+     "id": "cas",
+     "voice": "Du texte dans l'image ? Ideogram. Une pub ? Firefly, pensé pour les droits.",
+     "cap": "Du texte dans l'image ? Ideogram. Une pub ? Firefly, pensé pour les droits."
     }
    ]
   },
