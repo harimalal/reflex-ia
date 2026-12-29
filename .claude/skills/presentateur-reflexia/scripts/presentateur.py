@@ -19,6 +19,7 @@ def lire(f):
     im = cv2.resize(im, (IW, IH), interpolation=cv2.INTER_AREA)
     if f.startswith('bouches/'): im = np.where(im.max(2, keepdims=True) * 0 + CADRE > 0, im, lire('poses/repos.png')).astype(np.uint8)
     if f == 'bouches/ferme.png': im = cv2.inpaint(im, PLIS_F, 4, cv2.INPAINT_TELEA)
+    if f == 'poses/menton.png': return cv2.inpaint(im, PLIS * (MAIN_MENTON[..., 0] == 0), 4, cv2.INPAINT_TELEA)
     return cv2.inpaint(im, PLIS, 4, cv2.INPAINT_TELEA) if f.startswith(('poses/', 'bouches/', 'corps')) else im
 # plis du sourire effacés (demande de Hari) : deux traits au-dessus de la barbe et un petit sur la joue ; la bouche remplace toute la moustache, sinon elle se voit en double
 PLIS = np.zeros((IH, IW), np.uint8)
@@ -27,6 +28,7 @@ for q in ([(405, 423), (391, 432), (379, 444), (372, 456), (371, 468)], [(520, 4
 PLIS_F = np.zeros((IH, IW), np.uint8)
 for q in ([(397, 445), (388, 451), (381, 457), (377, 465), (375, 482)], [(526, 440), (537, 446), (546, 456), (550, 466), (551, 482)]): cv2.polylines(PLIS_F, [np.array(q, np.int32)], False, 255, 6)
 CADRE = np.zeros((IH, IW, 1), np.uint8); CADRE[436:561, 373:553] = 1
+MAIN_MENTON = np.zeros((IH, IW, 1), np.float32); cv2.fillPoly(MAIN_MENTON, [np.array([(374, 548), (402, 538), (448, 560), (505, 568), (532, 534), (556, 528), (566, 560), (582, 650), (500, 710), (396, 700), (372, 580)], np.int32)], 1.)
 def masque(c, r, f):
     m = np.zeros((IH, IW), np.float32); cv2.ellipse(m, c, r, 0, 0, 360, 1, -1); return cv2.GaussianBlur(m, (0, 0), f)[..., None]
 def poser(a, b, m): return (b * m + a * (1 - m)).astype(np.uint8)
@@ -35,7 +37,8 @@ def aller(u): u = min(1, max(0, u)); c = 1.2; return 1 + (c + 1) * (u - 1) ** 3 
 corps = lire('corps.png'); VISAGE = masque((448, 390), (112, 150), 4)
 # pour chaque avant-bras : (coude, main) en pixels de l'image 896x1200
 BRAS={'repos':[],'mi':[((822,1015),(420,885))],'index':[((788,1010),(730,470))],'paume':[((90,1030),(550,790))],
-      'deux':[((835,1030),(740,550))],'pouce':[((100,1010),(565,805))],'mains':[((90,1010),(265,845)),((820,1010),(585,845))],'jointes':[((65,1010),(455,805)),((830,1010),(455,805))]}
+      'deux':[((835,1030),(740,550))],'pouce':[((100,1010),(565,805))],'mains':[((90,1010),(265,845)),((820,1010),(585,845))],'jointes':[((65,1010),(455,805)),((830,1010),(455,805))],
+      'ouvert':[((120,1000),(240,800)),((800,1000),(690,810))],'surprise':[((107,1040),(182,560)),((812,1040),(737,540))],'montre':[((746,842),(640,392))],'menton':[]}
 bouches = {b: lire(f'bouches/{b}.png') for b in ('ferme', 'petit', 'grand', 'rond', 'sourire')}
 MB = np.zeros((IH, IW), np.float32); cv2.fillPoly(MB, [np.array([(377, 438), (549, 438), (549, 500), (522, 540), (490, 556), (432, 556), (400, 540), (377, 500)], np.int32)], 1.); MB = cv2.GaussianBlur(MB, (0, 0), 2)[..., None]; clos = lire('yeux.png'); MY = np.maximum(masque((396, 350), (46, 30), 4), masque((527, 350), (46, 30), 4))
 MARGE = 40; BLANC = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (33, 33))
@@ -58,10 +61,31 @@ for k in range(len(rms)):   # silence prolongé : retour au sourire du modèle
 brut = np.clip(np.interp(np.arange(N), np.arange(len(rms)) * pas, rms) / ref, 0, 1.4)
 voix = np.convolve(brut, np.hanning(15) / np.hanning(15).sum(), 'same')
 # ---------- partition : une humeur par phrase -> gestes, côté, tête
-HUMEURS = {  # gestes enchaînés, (inclinaison°, rotation px, sourcils px)
-    'accroche': (['paume', 'index'], (4.5, 6, 9)), 'etapes': (['index', 'deux', 'paume'], (-1, 7, 2)),
-    'explication': (['jointes', 'mains', 'paume'], (-4, 0, 2)), 'negation': (['jointes', 'mains'], (-3, 0, 4)),
-    'affirmation': (['mains', 'paume'], (2, 0, 10)), 'calme': (['repos', 'paume'], (0, 4, 0)), 'appel': (['pouce'], (3, 5, 6))}
+HUMEURS = {  # gestes de démonstration ou d'émotion (ils tournent), (inclinaison°, rotation px, sourcils px)
+    'accroche': (['paume', 'index', 'surprise', 'montre'], (4.5, 6, 9)), 'etapes': (['index', 'paume', 'montre', 'ouvert'], (-1, 7, 2)),
+    'explication': (['jointes', 'mains', 'ouvert', 'menton', 'paume'], (-4, 0, 2)), 'negation': (['jointes', 'ouvert', 'mains'], (-3, 0, 4)),
+    'affirmation': (['mains', 'paume', 'montre', 'ouvert'], (2, 0, 10)), 'calme': (['repos', 'menton', 'ouvert', 'paume'], (0, 4, 0)), 'appel': (['montre', 'pouce'], (3, 5, 6))}
+# Hari : pas de signes (trois doigts, poing, stop…), des gestes simples ; le geste suit le texte
+MOTS_GESTES = [(r'surprise|le pire', 'surprise'), (r'\b(2|deux|2e|deuxième)\b', 'deux'), (r'\?\s', 'menton')]
+# visage par geste ou par humeur : (sourcil gauche, sourcil droit, froncement, ouverture des yeux, regard x, regard y)
+VISAGES = {'neutre': (0, 0, 0, 1, 0, 0), 'joie': (4, 4, 0, .9, 0, 0), 'surprise': (11, 11, 0, 1.18, 0, 0), 'doute': (10, -2, 1, 1, 0, 0),
+           'reflexion': (9, 0, 0, 1, 5, -4), 'serieux': (-2, -2, 8, .93, 0, 0)}
+def visage_de(humeur_, geste, texte):
+    if geste == 'surprise': return 'surprise'
+    if geste == 'menton': return 'reflexion'
+    if humeur_ == 'negation': return 'serieux'
+    if humeur_ in ('affirmation', 'appel'): return 'joie'
+    if texte.rstrip().endswith('?'): return 'doute'
+    return {'accroche': 'surprise', 'explication': 'neutre'}.get(humeur_, 'neutre')
+def choisir(humeur, n, texte, servis, dernier, rang):
+    """n gestes pour une phrase : d'abord celui que le texte appelle, puis les moins utilisés depuis le début"""
+    pool = HUMEURS[humeur][0]
+    if humeur == 'appel': return pool[-n:]
+    sortie = [g for motif, g in MOTS_GESTES if re.search(motif, texte, re.I) and not (humeur == 'accroche' and g == 'menton')][:1]
+    while len(sortie) < n:
+        libres = [g for g in pool if g not in sortie and g != (sortie[-1] if sortie else dernier)]
+        sortie.append(min(libres, key=lambda g: (servis.get(g, 0), (pool.index(g) - rang) % len(pool))))
+    return sortie
 def silences():
     """débuts de phrase devinés (reprise après au moins 0,25 s de silence) si le travail ne les donne pas"""
     d = [0.0]; muet = 0
@@ -77,23 +101,33 @@ if not PHR:
     d = silences(); ordre = ['accroche', 'etapes', 'explication', 'affirmation']
     PHR = [{'debut': t, 'humeur': 'appel' if k == len(d) - 1 and k else ordre[k % len(ordre)]} for k, t in enumerate(d)]
     print('phrases devinées :', [(round(p['debut'], 2), p['humeur']) for p in PHR])
-PLAN = [(0, 'repos')]; COTE = []; HUMEUR = [(0, 0, 0, 0)]
+PLAN = [(0, 'repos')]; SERVIS = {}; COTE = []; HUMEUR = [(0, 0, 0, 0)]
 for k, p in enumerate(PHR):
     a = p['debut']; b = PHR[k + 1]['debut'] if k + 1 < len(PHR) else min(T, len(y) / sr)
-    gestes, h = HUMEURS[p['humeur']]
+    h = HUMEURS[p['humeur']][1]
     COTE.append((0 if k == 0 else a, p.get('cote') or 'gd'[(k // 2 + (k > 0)) % 2]))
     HUMEUR.append((a + .1, *h))
     if 'gestes' in p: liste = [(a + dt, g) for g, dt in p['gestes']]
     else:
-        n = min(len(gestes), max(1, int((b - a) / 1.1))); liste = [(a + j * (b - a) / n, g) for j, g in enumerate(gestes[:n])]
+        base = {'accroche': 2, 'etapes': 3, 'explication': 3, 'negation': 2, 'affirmation': 2, 'calme': 2, 'appel': 2}[p['humeur']]   # pas plus qu'avant : on varie, on n'agite pas
+        n = min(base, max(1, int((b - a) / 1.1))); liste = [(a + j * (b - a) / n, g) for j, g in enumerate(choisir(p['humeur'], n, p.get('texte', ''), SERVIS, PLAN[-1][1], k))]
     for t_, g in liste:
         if k == 0 and t_ < .12: t_ = .12
-        if g != PLAN[-1][1] and g in ('paume', 'index', 'deux', 'pouce') and (g != 'paume' or PLAN[-1][1] == 'repos'):
+        SERVIS[g] = SERVIS.get(g, 0) + 1
+        if g != PLAN[-1][1] and g in ('paume', 'index', 'deux', 'pouce', 'montre', 'menton') and (g != 'paume' or PLAN[-1][1] == 'repos'):
             PLAN.append((t_, 'mi')); t_ += .11
         PLAN.append((t_, g))
 def humeur(t):
     k = max(j for j, p in enumerate(HUMEUR) if t >= p[0]); a = HUMEUR[max(0, k - 1)]; b = HUMEUR[k]; e = doux((t - b[0]) / .55)
     return [a[i] + (b[i] - a[i]) * e for i in (1, 2, 3)]
+REGARDS = [(0, VISAGES['neutre'])]
+for t_, g in PLAN[1:]:
+    if g == 'mi': continue
+    q = PHR[max([j for j, p in enumerate(PHR) if t_ >= p['debut'] - .01] or [0])]
+    REGARDS.append((t_, VISAGES[visage_de(q['humeur'], g, q.get('texte', ''))]))
+def regard_a(t):
+    k = max(j for j, p in enumerate(REGARDS) if t >= p[0]); a = REGARDS[max(0, k - 1)][1]; b = REGARDS[k]; e = doux((t - b[0]) / .25)
+    return [a[i] + (b[1][i] - a[i]) * e for i in range(6)]
 def cote_a(t): return [c for d_, c in COTE if t >= d_][-1]
 def phrase_a(t): return max([j for j, p in enumerate(PHR) if t >= p['debut']] or [0])
 hasard = random.Random(7); CLIGNE = [1.9]
@@ -113,7 +147,7 @@ def poser_logo(im, cote):
 def preparer(cles):
     srcs = []
     for nom, cote in cles:
-        s = poser(lire(f'poses/{nom}.png'), corps, VISAGE); srcs.append(cv2.flip(s, 1) if cote == 'd' else s)
+        s = poser(lire(f'poses/{nom}.png'), corps, VISAGE * (1 - MAIN_MENTON) if nom == 'menton' else VISAGE); srcs.append(cv2.flip(s, 1) if cote == 'd' else s)
     finis = dessiner(srcs, POLO, TMP)
     return {k: detourer(k[1], s, cv2.resize(f, (IW, IH), interpolation=cv2.INTER_AREA)) for k, s, f in zip(cles, srcs, finis)}
 def detourer(cote, src, im):
@@ -136,6 +170,15 @@ def lisse(v,a,b):u=np.clip((v-a)/(b-a),0,1);return u*u*(3-2*u)
 PT=(1-lisse(yy,560,665))*lisse(xx,245,315)*(1-lisse(xx,610,655))
 PF=np.exp(-(((xx-461)/92)**4+((yy-405)/128)**4))
 PS=np.exp(-(((xx-396)/52)**2+((yy-312)/20)**2))+np.exp(-(((xx-527)/52)**2+((yy-312)/20)**2))
+def bosse(cx,cy,rx,ry,p=2):return np.exp(-(np.abs((xx-cx)/rx)**p+np.abs((yy-cy)/ry)**p))
+YEUX=((396,351),(525,351))
+OEIL=[bosse(x,y,44,24,4) for x,y in YEUX]; PUPILLE=sum(bosse(x,y,15,12,4) for x,y in YEUX)
+PSg,PSd=bosse(396,312,52,20),bosse(527,312,52,20); INTERNE=bosse(424,314,26,18)+bosse(498,314,26,18)
+def mimique(img,expr):
+    """sourcils, ouverture des yeux et direction du regard"""
+    sg,sd,fronce,ouv,rx,ry=expr; mx=xx-rx*PUPILLE; my=yy-ry*PUPILLE+sg*PSg+sd*PSd-fronce*INTERNE
+    for (cx,cy),w in zip(YEUX,OEIL): my-=(yy-cy)*(1-1/ouv)*w
+    controle(mx,my,img[...,3],'visage');return cv2.remap(img,mx.astype(np.float32),my.astype(np.float32),cv2.INTER_CUBIC,borderMode=cv2.BORDER_CONSTANT)
 def tete(img,incl,tourne,hoche,sourcils):
     a=np.radians(incl)*PT;px,py=461,610
     dx=xx-tourne*PF-tourne*.35*PT;dy=yy-hoche*PT+sourcils*PS-hoche*.6*PF
@@ -156,7 +199,7 @@ def plier(img,nom,angles,monte):
         ds=np.hypot(xx-px-u*vx,yy-py-u*vy)
         w=(1-lisse(ds,110,340))*lisse(u,.0,.95)*(1-MICRO)
         ang=ang*min(1,200/np.hypot(vx,vy))           # plus le bras est long, moins il pivote
-        if nom=='mains':ang*=.4             # deux avant-bras proches : ils pivotent peu
+        if nom in ('mains','ouvert','surprise'):ang*=.4             # deux avant-bras proches : ils pivotent peu
         if nom=='jointes':ang=0            # mains jointes : elles montent ensemble, sans pivoter
         w=w*(1-TETE)
         a=np.radians(ang)*w;c,sn=np.cos(a),np.sin(a)
@@ -168,7 +211,7 @@ def plier(img,nom,angles,monte):
 def perso(i):
     t = i / FPS; cote = cote_a(t); k = max(j for j, p in enumerate(PLAN) if t >= p[0]); t0, nom = PLAN[k]
     base = POSES[(nom, cote)]; im = base[..., :3].copy(); al = base[..., 3]; v = voix[i]   # image dans le sens d'origine, retournée à la fin
-    im = poser(im, bouches[formes[min(len(formes) - 1, i // pas)]], MB)
+    im = poser(im, bouches[formes[min(len(formes) - 1, i // pas)]], MB * (1 - MAIN_MENTON) if nom == 'menton' else MB)
     for c in CLIGNE:
         n = i - int(c * FPS)
         if 0 <= n < 5: im = poser(im, clos, MY * (.55 if n in (0, 4) else 1))
@@ -178,11 +221,13 @@ def perso(i):
     angles = [1.1 * np.sin(t * 2.9 + 2.1 * n_) + .5 * np.sin(t * 5.1 + n_) + sg * 1.1 * (.6 - v) for n_, sg in enumerate(signe)]
     monte = [-9 * elan + 4 * v + 3 * np.sin(t * 3.3 + n_) for n_ in range(len(signe))]
     img = plier(img, nom, angles, monte)
+    img = mimique(img, regard_a(t))
     incl, tour, sour = humeur(t); j = phrase_a(t); u = t - PHR[j]['debut']; hum = PHR[j]['humeur']
     non = 10 * np.sin(u * 2 * np.pi * 1.7) * np.sin(np.pi * min(1, max(0, u / 1.2))) if hum == 'negation' else 0   # la tête dit non
     oui = 12 * np.sin(np.pi * min(1, max(0, (u - .1) / .45))) if hum in ('appel', 'affirmation') else 0            # hochement
-    img = tete(img, .65 * (incl + 1.4 * np.sin(t * 1.7) + .8 * np.sin(t * 2.9 + 1)), .55 * (tour + 5 * np.sin(t * 1.3)) + .75 * non,
-               4 * v + 2 * np.sin(t * 2.3) + oui, sour + 3 * v)
+    calme_ = .3 if nom == 'menton' else 1     # la main touche le menton : la tête bouge peu
+    img = tete(img, calme_ * .65 * (incl + 1.4 * np.sin(t * 1.7) + .8 * np.sin(t * 2.9 + 1)), calme_ * (.55 * (tour + 5 * np.sin(t * 1.3)) + .75 * non),
+               calme_ * (4 * v + 2 * np.sin(t * 2.3) + oui), sour + 3 * v)
     buste = img[..., :3].copy(); poser_logo(buste, cote); img = np.dstack([buste, img[..., 3]])
     img = cv2.copyMakeBorder(img, 0, 0, MARGE, MARGE, cv2.BORDER_CONSTANT)
     al = img[..., 3]; bl = cv2.GaussianBlur(cv2.dilate(al, BLANC), (0, 0), .9); a_ = al.astype(np.float32)[..., None] / 255
