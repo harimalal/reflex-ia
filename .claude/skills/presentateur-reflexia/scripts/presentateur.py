@@ -4,7 +4,7 @@
   python3 presentateur.py travail.json sortie.mp4                 vidéo complète
   python3 presentateur.py travail.json dossier --images 1 3 5.5   images de contrôle
 Format de travail.json : voir SKILL.md. Aucun appel payant : tout est calculé ici."""
-import atexit, cv2, numpy as np, sys, os, subprocess, wave, json, random, tempfile
+import atexit, cv2, numpy as np, re, sys, os, subprocess, wave, json, random, tempfile
 sys.dont_write_bytecode = True
 from PIL import Image, ImageDraw, ImageFont
 ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
@@ -195,10 +195,13 @@ STYLE = JOB.get('sous_titres', 'couleur'); assert STYLE in ('couleur', 'aucun'),
 JAUNE = (255, 212, 0)
 FST = ImageFont.truetype(os.path.join(ASSETS, 'police', 'work-sans-700.ttf'), 54); Y_ST = 1660; LARGE = 940
 parle = np.cumsum(np.repeat([1.0 if r >= ref * .14 else .05 for r in rms], pas)[:N])   # les silences n'avancent presque pas
+def en_mots(t):
+    """la ponctuation française reste collée à son mot (« demandes : »), jamais seule en début de ligne"""
+    return re.sub(r'«\s+', '«\u00a0', re.sub(r'\s+([:;!?»])', '\u00a0\\1', t.strip())).replace('\n', ' ').split(' ')
 def couper(phrase):
     """une phrase trop longue est coupée à la virgule la plus proche du milieu, sinon entre deux mots"""
     if FST.getlength(phrase) <= LARGE: return [phrase]
-    mots = phrase.split(); assert len(mots) > 1, f'mot trop long pour une ligne : {phrase}'
+    mots = en_mots(phrase); assert len(mots) > 1, f'mot trop long pour une ligne : {phrase}'
     milieu_ = lambda k: abs(len(' '.join(mots[:k])) - len(phrase) / 2)
     virgules = [k for k in range(1, len(mots)) if mots[k - 1][-1] in ',;:'
                 and max(FST.getlength(' '.join(mots[:k])), FST.getlength(' '.join(mots[k:]))) <= LARGE]
@@ -206,7 +209,7 @@ def couper(phrase):
     return couper(' '.join(mots[:k])) + couper(' '.join(mots[k:]))
 def lignes(texte):
     phrases = ['']
-    for mot in texte.split():
+    for mot in en_mots(texte):
         if phrases[-1] and phrases[-1][-1] in '.!?': phrases.append(mot)
         else: phrases[-1] = (phrases[-1] + ' ' + mot).strip()
     return [l for ph in phrases for l in couper(ph)]
