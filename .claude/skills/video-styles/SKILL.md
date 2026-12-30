@@ -62,6 +62,15 @@ let P;film({sous:false,async prepare(S,TT){const q=quand(S,TT),pa=q('prix','20 $
 | Une scène vide plus d'une seconde se remplit avec la conséquence, pas avec un décor | attente entre deux idées |
 | Fonds pâles, mats ; la couleur est dans les objets | fonds colorés refusés par Hari |
 | La fin répond au début, puis `appel` | fin plate |
+| Une étiquette montre **ce que le test a vraiment reçu**, mot pour mot (`preuves/`) | consignes affichées que l'IA n'avait jamais eues : note bloquante |
+| Un prix se dit et s'écrit avec **son volume** et une seule monnaie (« 13 000 mails : 0,50 $ contre 20 $ ») | on croyait que trier 20 mails coûtait 20 $ |
+| L'outil et la version sont **nommés** dès leur apparition (Haiku, Opus, Gemini Notebook) | « change le nom du modèle » sans dire lequel |
+| La première image dit le sujet sans le son ; plusieurs exemplaires promis = plusieurs à l'image avant 1 s | chronomètre seul, aucune des dix vidéos visible |
+| Voix, titre et image emploient les mêmes mots, « il » reste « il » | « Il ne remarque rien ? » écrit « Il ne dit rien ? » |
+| Une seule règle de décision par film | « 30 minutes » puis « jamais bloqué » se contredisaient |
+| L'élément dont on parle bat, grossit ou reçoit le curseur | petit numéro pâle, écran figé 2 s |
+| Le dernier mot du commentaire reste lisible jusqu'à la fin de la phrase | barre partie trop tôt |
+| La consigne ou la limite clé passe en dernier, pas une information annexe | le changement de nom coupait le fil à la fin |
 | Voix mal découpée (accord < 0,95) : `force_end` dans contenu.json, sans nouvel appel payant | mots coupés entre deux phrases |
 
 ## Ajouter un style

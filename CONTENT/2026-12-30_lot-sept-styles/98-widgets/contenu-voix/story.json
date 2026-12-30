@@ -42,8 +42,8 @@
    "sentences": [
     {
      "id": "agenda",
-     "voice": "Là, l'outil surveille ton agenda. Le rendez-vous se termine ? Il crée la facture, et il l'envoie.",
-     "cap": "Là, l'outil surveille ton agenda. Le rendez-vous se termine ? Il crée la facture, et il l'envoie."
+     "voice": "Là, l'outil surveille ton agenda. Le rendez-vous se termine ? Ton logiciel de facturation crée la facture, et l'outil l'envoie.",
+     "cap": "Là, l'outil surveille ton agenda. Le rendez-vous se termine ? Ton logiciel de facturation crée la facture, et l'outil l'envoie."
     }
    ]
   },
@@ -52,8 +52,8 @@
    "sentences": [
     {
      "id": "oubli",
-     "voice": "Sauf que ton client oublie de payer. Au bout de sept jours, une relance part. Puis à quinze, puis à trente.",
-     "cap": "Sauf que ton client oublie de payer. Au bout de sept jours, une relance part. Puis à quinze, puis à trente."
+     "voice": "Sauf que ton client oublie de payer. Au bout de sept jours de retard, une relance part. Puis à quinze, puis à trente.",
+     "cap": "Sauf que ton client oublie de payer. Au bout de sept jours de retard, une relance part. Puis à quinze, puis à trente."
     }
    ]
   },
@@ -92,8 +92,8 @@
    "sentences": [
     {
      "id": "garde",
-     "voice": "Mais garde ton logiciel de facturation : c'est lui qui met le bon numéro.",
-     "cap": "Mais garde ton logiciel de facturation : c'est lui qui met le bon numéro."
+     "voice": "Seule règle : garde ton logiciel de facturation, c'est lui qui met le bon numéro.",
+     "cap": "Seule règle : garde ton logiciel de facturation, c'est lui qui met le bon numéro."
     }
    ]
   },

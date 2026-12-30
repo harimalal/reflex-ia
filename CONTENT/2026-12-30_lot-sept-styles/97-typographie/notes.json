@@ -1,0 +1,27 @@
+[
+ {
+  "tour": 1,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 8,
+   "comprehension": 8,
+   "valeur": 7,
+   "retention": 7,
+   "image": 7,
+   "style": 8
+  },
+  "bloquants": [
+   "11,0 à 11,6 s : le dernier « E » blanc de « LIMITE ATTEINTE » sort de l'étiquette rouge et se perd sur le fond clair → élargir l'étiquette ou réduire le texte de 10 %"
+  ],
+  "defauts": [
+   "4,2 à 4,8 s : « 240 $ » touche les deux bords de l'écran, le $ est collé au bord droit → réduire de 12 à 15 %, garder 60 px de marge",
+   "11,6 à 33 s : « une seule question » (30 minutes par jour), puis un second critère différent (être bloqué ou non) ; à 40 minutes par jour sans blocage, les deux réponses se contredisent → présenter la semaine de test comme la façon de répondre, ou n'en garder qu'un",
+   "24,4 à 28 s : la boule bleue attend 3 s sans sens ; son saut par-dessus « 8 $ » (27,6 s) dure moins d'une demi-seconde et passe derrière un bandeau « LIMITE » qui mord sur « 20 $ » → bandeaux sur la seule ligne 8 $, saut plus tôt et plus long",
+   "24 à 27 s : la voix dit « l'offre du milieu », le nom « Go » n'apparaît qu'en petit → agrandir « Go », c'est ce que la personne cherchera",
+   "5,0 à 5,5 s : « GRATUIT » seul et un curseur, moitié d'écran vide, le mot « écrit » arrive après la voix → écrire « Il écrit » dès 5,0 s",
+   "14 s, 18 s, 28 s : la teinte du fond change (beige, vert pâle, pêche), très claire mais non unique → garder un seul fond clair Reflex IA",
+   "5,2 à 27 s : « GRATUIT », « 0 $ » et les titres sont dans les 220 px du haut, sous l'interface d'Instagram → descendre d'environ 80 px"
+  ],
+  "corrige": ""
+ }
+]

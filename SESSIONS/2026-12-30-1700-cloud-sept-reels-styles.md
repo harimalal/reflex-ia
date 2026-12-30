@@ -6,3 +6,5 @@
 - **Tests réels** (`preuves/`) : 103, 20 mails et un contrat, 4 essais par version ; 101, 12 mails, avec et sans skill. Les autres chiffres viennent de nos articles (`preuves/NN/faits.md`).
 - **Non mesuré** : la consigne « absent des sources » dans NotebookLM (conseil de l'article).
 - Pages à envoyer : `ressources/` (98, 101, 102). Elles ne sont pas en ligne : à mettre sur le site seulement avec l'accord de Hari.
+- **Contrôle** : juge indépendant, premier tour entre 71 et 78 sur 100, trois points bloquants. Textes, voix et images repris pour les sept films. Vrai skill installé et testé pour le n°101 : ouvert tout seul 6 fois sur 6. Écart de prix ×40 du n°103 vérifié deux fois.
+- **À décider par Hari** : mettre à jour l'article des modèles d'IA (il affiche encore les prix d'août) ; mettre les pages 98, 101, 102 en ligne.

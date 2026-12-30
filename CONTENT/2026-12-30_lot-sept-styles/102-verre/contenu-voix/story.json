@@ -5,9 +5,10 @@
  "une_prise": true,
  "tempo": null,
  "force_end": {
-  "audio": 17.15,
-  "phrase": 27.08,
-  "contrat": 30.67
+  "audio": 19.2,
+  "contrat": 23.03,
+  "trou": 27.62,
+  "phrase": 33.22
  },
  "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
  "scenes": [
@@ -26,8 +27,8 @@
    "sentences": [
     {
      "id": "depose",
-     "voice": "C'est NotebookLM, et c'est gratuit. Tu déposes ton document, et tu poses ta question.",
-     "cap": "C'est NotebookLM, et c'est gratuit. Tu déposes ton document, et tu poses ta question."
+     "voice": "C'est NotebookLM, renommé Gemini Notebook cet été, et c'est gratuit. Tu déposes ton document, et tu poses ta question.",
+     "cap": "C'est NotebookLM, renommé Gemini Notebook cet été, et c'est gratuit. Tu déposes ton document, et tu poses ta question."
     }
    ]
   },
@@ -52,26 +53,6 @@
    ]
   },
   {
-   "id": "trou",
-   "sentences": [
-    {
-     "id": "trou",
-     "voice": "Sauf qu'il peut se tromper : parfois, il bouche les trous avec ce qu'il a appris ailleurs.",
-     "cap": "Sauf qu'il peut se tromper : parfois, il bouche les trous avec ce qu'il a appris ailleurs."
-    }
-   ]
-  },
-  {
-   "id": "phrase",
-   "sentences": [
-    {
-     "id": "phrase",
-     "voice": "Alors, donne-lui cette consigne : si l'information n'est pas dans mes documents, écris : absent des sources.",
-     "cap": "Alors, donne-lui cette consigne : si l'information n'est pas dans mes documents, écris : absent des sources."
-    }
-   ]
-  },
-  {
    "id": "contrat",
    "sentences": [
     {
@@ -82,12 +63,22 @@
    ]
   },
   {
-   "id": "nom",
+   "id": "trou",
    "sentences": [
     {
-     "id": "nom",
-     "voice": "Et si tu ne le trouves pas, c'est normal : cet été, Google l'a renommé Gemini Notebook !",
-     "cap": "Et si tu ne le trouves pas, c'est normal : cet été, Google l'a renommé Gemini Notebook !"
+     "id": "trou",
+     "voice": "Et surtout, il peut se tromper : parfois, il bouche les trous avec ce qu'il a appris ailleurs.",
+     "cap": "Et surtout, il peut se tromper : parfois, il bouche les trous avec ce qu'il a appris ailleurs."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Alors, donne-lui cette consigne : si l'information n'est pas dans mes documents, écris : absent des sources.",
+     "cap": "Alors, donne-lui cette consigne : si l'information n'est pas dans mes documents, écris : absent des sources."
     }
    ]
   },

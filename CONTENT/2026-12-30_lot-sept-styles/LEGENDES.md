@@ -8,7 +8,7 @@ Moins de 30 minutes par jour ? Garde le gratuit.
 Plus de 30 minutes, ou besoin de la recherche approfondie ? Prends l’offre à 20 $.
 L’offre du milieu, à 8 $ ? Toujours des limites : saute-la.
 
-Tu hésites ? Pendant une semaine, note chaque fois qu’il te bloque. Jamais bloqué, jamais payé.
+Tu ne sais pas répondre ? Pendant une semaine, note chaque fois qu’il te bloque. Jamais bloqué, jamais payé.
 
 Commente CHATGPT, je t’envoie le comparatif complet.
 
@@ -25,14 +25,14 @@ Autres premières lignes :
 Avec l’outil Make, ta facture part toute seule. Et la relance s’arrête quand ton client a payé.
 
 Le montage :
-1. Ton rendez-vous se termine, la facture est créée et envoyée.
-2. Pas payé ? Une relance à 7 jours, puis à 15, puis à 30.
+1. Ton rendez-vous se termine : ton logiciel de facturation crée la facture, Make l’envoie.
+2. Pas payé ? Une relance après 7 jours de retard, puis 15, puis 30.
 3. Une case « payé » dans ton tableau. Cochée, plus aucune relance.
 
 La case est le détail qui change tout : relancer quelqu’un qui a déjà payé, c’est le pire.
 
 Le gratuit te donne 2 automatismes : un pour la facture, un pour la relance.
-Garde ton logiciel de facturation : c’est lui qui met le bon numéro.
+La règle : garde ton logiciel de facturation, c’est lui qui met le bon numéro.
 
 Commente SYSTÈME, je t’envoie le système à copier-coller.
 
@@ -53,18 +53,18 @@ Comment faire :
 2. Il repère les moments forts, découpe en vertical et met les sous-titres.
 3. Regarde chaque vidéo 30 secondes et jette les ratées : parfois, il coupe au milieu d’une phrase.
 
-L’astuce est au micro : annonce chaque idée avant d’en parler. L’IA trouvera plus de passages.
+L’astuce est au micro : annonce chaque idée avant d’en parler. L’IA repère mieux tes passages.
 
-Le gratuit suffit pour essayer. Télécharge vite : tes vidéos s’effacent au bout de 3 jours.
+Le gratuit suffit pour essayer, avec leur logo sur les vidéos. Télécharge vite : tes vidéos s’effacent au bout de 3 jours.
 
 Commente OPUS, je t’envoie le comparatif complet.
 
-8 à 12 vidéos par heure d’épisode selon notre article d’août 2026. Le résultat dépend de ton épisode, et le gratuit ajoute un filigrane.
+8 à 12 vidéos par heure d’épisode selon notre article d’août 2026. Le résultat dépend de ton épisode.
 
 Autres premières lignes :
 1. Ton podcast contient 10 vidéos. Tu n’en as sorti aucune.
 2. Le secret des bons extraits ? Il est au micro, pas au montage.
-3. 3 à 8 heures de montage, ou 30 secondes par vidéo.
+3. 3 à 8 heures de montage à la main. Et si tu gardais juste le tri ?
 
 #podcast #opusclip #creationdecontenu #reels #intelligenceartificielle
 
@@ -74,7 +74,7 @@ Autres premières lignes :
 Pour copier la tienne avec ElevenLabs :
 Enregistre-toi au calme, sans musique.
 La copie rapide marche dès 6 $ par mois. Pas besoin de l’offre à 22 $ pour commencer.
-Avec le gratuit, tu n’as pas le droit de vendre tes vidéos.
+Le gratuit ? Pas pour ton travail : tu n’as pas le droit de vendre tes vidéos.
 Fais écouter à un ami sans rien dire. Il ne remarque rien ? Publie.
 
 Mais 30 secondes de toi, tout le monde peut les prendre dans tes stories.
@@ -96,7 +96,7 @@ Prompt, skill, agent : tu confonds encore ?
 
 Un prompt, c’est une demande. Tu réexpliques tout à chaque fois.
 Un skill, c’est ta méthode, écrite une seule fois.
-Un agent, c’est un but : il enchaîne les étapes sans toi. Il peut coûter 100 fois plus cher.
+Un agent, c’est un but : il enchaîne les étapes sans toi. Il peut coûter jusqu’à 100 fois plus cher.
 
 On a demandé le même mail 12 fois à Claude :
 sans skill, 151 mots en moyenne et 4 ou 5 questions ;
@@ -108,11 +108,11 @@ Plusieurs étapes à enchaîner ? Un agent.
 
 Commente SKILL, je t’envoie le système à copier-coller.
 
-Un seul mail testé, avec une cliente inventée, 6 essais de chaque côté.
+Un seul mail testé, avec une cliente inventée, 6 essais de chaque côté. On a ensuite installé le skill pour de vrai : Claude l’a ouvert tout seul 6 fois sur 6. Le « jusqu’à 100 fois » vient des prix de notre article.
 
 Autres premières lignes :
 1. Tu réexpliques tout à ton IA à chaque fois ? Il te manque un skill.
-2. Un agent peut coûter 100 fois plus cher qu’une simple demande.
+2. Un agent peut coûter jusqu’à 100 fois plus cher qu’une simple demande.
 3. Le même mail, presque 2 fois plus court. Voici ce qu’on a changé.
 
 #claude #skill #agentia #intelligenceartificielle #productivite
@@ -120,7 +120,7 @@ Autres premières lignes :
 # N°102 · PROMPT
 Arrête de lire 100 pages : donne-les à cette IA.
 
-C’est NotebookLM, et c’est gratuit.
+C’est NotebookLM, renommé Gemini Notebook cet été, et c’est gratuit.
 Tu déposes ton document, tu poses ta question.
 À côté de la réponse, un petit numéro : tu cliques, tu vois le passage exact.
 Pas envie de lire ? Il en fait un podcast à 2 voix.
@@ -132,7 +132,7 @@ Et ne mets jamais un contrat client sur ton compte personnel.
 
 Commente PROMPT, je t’envoie le système à copier-coller.
 
-La consigne vient de notre article ; elle réduit le risque, elle ne le supprime pas. L’outil s’appelle Gemini Notebook depuis juillet 2026.
+La consigne vient de notre article ; elle réduit le risque, elle ne le supprime pas.
 
 Autres premières lignes :
 1. Tu ne trouves plus NotebookLM ? Il a changé de nom.
@@ -145,24 +145,24 @@ Autres premières lignes :
 Et si ton IA te coûtait 40 fois trop cher ?
 
 On a fait trier 20 mails à 2 versions de Claude, 4 fois chacune.
-La petite : 20 sur 20.
-La grosse : 20 sur 20.
-Le prix ? Quand la petite coûte 50 centimes, la grosse coûte 20 $.
+Haiku, la petite : 20 sur 20.
+Opus, la grosse : 20 sur 20.
+Le prix ? Sur 13 000 mails, 0,50 $ avec la petite, 20 $ avec la grosse.
 
 Alors on leur a donné un contrat plein de pièges. Les 2 les trouvent. La grosse propose aussi par quoi les remplacer.
 
-Trier, ranger : la petite.
-Signer, négocier : la grosse.
+Trier, ranger : Haiku.
+Signer, négocier : Opus, puis un professionnel relit.
 
 Ce soir, change le nom du modèle dans ton automatisme, puis refais l’essai avec tes propres mails.
 
 Commente CLAUDE, je t’envoie le comparatif complet.
 
-Notre test : 20 mails et un contrat inventés, 4 essais par version, prix du jour du test. Et un contrat se fait relire par un professionnel avant de signer.
+Notre test : 20 mails et un contrat inventés, 4 essais par version, coût ramené à 13 000 mails, prix de fin décembre 2026. Les prix de l’article datent d’août : la nouvelle petite version est devenue bien moins chère depuis.
 
 Autres premières lignes :
 1. 20 mails, 2 versions de Claude, le même score. Pas le même prix.
 2. Tu utilises la plus grosse IA pour trier tes mails ? Lis ça.
-3. 50 centimes ou 20 $ pour le même tri.
+3. 0,50 $ ou 20 $ pour trier les mêmes 13 000 mails.
 
 #claude #intelligenceartificielle #automatisation #entrepreneur #productivite

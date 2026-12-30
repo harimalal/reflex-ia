@@ -1,0 +1,27 @@
+[
+ {
+  "tour": 1,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 8,
+   "comprehension": 6,
+   "valeur": 7,
+   "retention": 8,
+   "image": 7,
+   "style": 9
+  },
+  "bloquants": [
+   "8,6 à 12,6 s : « 50 centimes » et « 20 $ » juste après « trier 20 mails », sans volume ; on comprend que trier 20 mails coûte 20 $. Le test a coûté 0,00077 $ contre 0,0306 $ (preuves/103/tri.json) ; 50 c et 20 $ correspondent à environ 650 tris, soit 13 000 mails → dire et écrire « pour 13 000 mails »"
+  ],
+  "defauts": [
+   "32,4 à 35,8 s : l'article envoyé affiche Haiku 4.5 à 1 $ / 5 $ et Opus 5 à 5 $ / 25 $, soit 5 fois et non 40 ; il démentira l'accroche → mettre l'article à jour avec les versions testées avant de publier",
+   "2,5 à 6 s : « la petite » et « la grosse » ne sont jamais nommées ; à 27 s on demande de changer « le nom du modèle » sans donner ce nom → écrire Haiku et Opus sous les logos et dans le menu",
+   "8,8 à 10,9 s : « 50 centimes » puis « 20 $ », « 50 c » à l'écran : deux monnaies possibles → « 0,50 $ » contre « 20 $ »",
+   "2,7 à 5,0 s : deux cartes de billes bleues sans étiquette, les logos arrivent vers 5 s → les poser dès 3 s ; rien ne dit qu'une bille est un mail",
+   "13,2 à 14 s : la feuille « Contrat » monte derrière le présentateur → la faire entrer par le haut ou le côté",
+   "16,8 à 18,8 s : trois clauses barrées et trois remplacements en 2 s, la dernière étiquette posée 0,7 s avant la sortie ; texte barré difficile à lire → deux exemples, barre plus fine",
+   "19 à 23,5 s : « Pour signer, prends la grosse » sans rappeler la relecture par un professionnel, écrite seulement en légende → petite ligne à l'écran"
+  ],
+  "corrige": ""
+ }
+]

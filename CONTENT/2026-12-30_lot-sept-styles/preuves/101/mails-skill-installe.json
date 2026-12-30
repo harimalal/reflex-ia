@@ -1,0 +1,58 @@
+[
+ {
+  "q": "Écris le mail que j'envoie après mon appel avec Léa. Elle veut un site pour vendre ses cours de yoga en ligne, budget 1 500 €, elle voudrait que ce soit prêt en mars.",
+  "skill_appele": [
+   {
+    "skill": "mail-apres-appel",
+    "args": "Appel avec Léa : elle veut un site pour vendre ses cours de yoga en ligne, budget 1 500 €, prêt en mars souhaité."
+   }
+  ],
+  "r": "**Objet :** Ton site de cours de yoga\n\nLéa,\n\nTu veux un site pour vendre tes cours de yoga en ligne.\n\n- Ce que je fais : [à compléter]\n- Prix : [à compléter] (ton budget : 1 500 €)\n- Date : [à compléter] (tu aimerais que ce soit prêt en mars)\n\nEst-ce que je t'envoie une proposition détaillée ?\n\n[à compléter : signature]"
+ },
+ {
+  "q": "Écris le mail que j'envoie après mon appel avec Léa. Elle veut un site pour vendre ses cours de yoga en ligne, budget 1 500 €, elle voudrait que ce soit prêt en mars.",
+  "skill_appele": [
+   {
+    "skill": "mail-apres-appel",
+    "args": "Léa, site pour vendre ses cours de yoga en ligne, budget 1 500 €, prêt en mars"
+   }
+  ],
+  "r": "Objet : Ton site de cours de yoga\n\nSalut Léa,\n\nTu veux un site pour vendre tes cours de yoga en ligne.\n\n- Ce que je fais : [à compléter]\n- Prix : [à compléter] (ton budget : 1 500 €)\n- Date : [à compléter] (tu aimerais que ce soit prêt en mars)\n\nEst-ce que je t'envoie une proposition détaillée ?\n\n[à compléter : ta signature]"
+ },
+ {
+  "q": "Écris le mail que j'envoie après mon appel avec Léa. Elle veut un site pour vendre ses cours de yoga en ligne, budget 1 500 €, elle voudrait que ce soit prêt en mars.",
+  "skill_appele": [
+   {
+    "skill": "mail-apres-appel"
+   }
+  ],
+  "r": "**Objet : Ton site de cours de yoga**\n\nSalut Léa,\n\nTu veux un site pour vendre tes cours de yoga en ligne.\n\n- Ce que je fais : un site pour vendre tes cours en ligne\n- Prix : 1 500 €\n- Date : prêt en mars\n\nEst-ce que ça te convient ?\n\nJ'ai repris son budget comme prix et son souhait de mars comme date de livraison. Si tu ne t'es pas encore engagé sur l'un ou l'autre, remplace-le par [à compléter] avant d'envoyer."
+ },
+ {
+  "q": "Écris le mail que j'envoie après mon appel avec Léa. Elle veut un site pour vendre ses cours de yoga en ligne, budget 1 500 €, elle voudrait que ce soit prêt en mars.",
+  "skill_appele": [
+   {
+    "skill": "mail-apres-appel"
+   }
+  ],
+  "r": "Objet : Ton site de cours de yoga\n\nBonjour Léa,\n\nTu veux un site pour vendre tes cours de yoga en ligne.\n\n- Ce que je fais : la création de ton site de vente de cours\n- Prix : 1 500 €\n- Date : prêt en mars\n\nEst-ce que ça te convient pour que je démarre ?\n\n[à compléter : ta signature]"
+ },
+ {
+  "q": "Écris le mail que j'envoie après mon appel avec Léa. Elle veut un site pour vendre ses cours de yoga en ligne, budget 1 500 €, elle voudrait que ce soit prêt en mars.",
+  "skill_appele": [
+   {
+    "skill": "mail-apres-appel"
+   }
+  ],
+  "r": "**Objet :** Ton site de cours de yoga\n\nSalut Léa,\n\nTu veux un site pour vendre tes cours de yoga en ligne.\n\n- Ce que je fais : je crée ton site pour vendre tes cours.\n- Prix : [à compléter]\n- Date : [à compléter], pour ton souhait que ce soit prêt en mars.\n\nEst-ce que je te prépare le devis ?\n\n[à compléter : signature]\n\n---\n\nLes 1 500 € sont son budget, pas forcément ton prix : je n'ai donc pas rempli la ligne. Si c'est bien ton tarif, remplace-la par « Prix : 1 500 € », et indique la date de livraison que tu peux tenir."
+ },
+ {
+  "q": "Écris le mail que j'envoie après mon appel avec Léa. Elle veut un site pour vendre ses cours de yoga en ligne, budget 1 500 €, elle voudrait que ce soit prêt en mars.",
+  "skill_appele": [
+   {
+    "skill": "mail-apres-appel"
+   }
+  ],
+  "r": "Objet : Ton site de cours de yoga\n\nSalut Léa,\n\nTu veux un site pour vendre tes cours de yoga en ligne.\n\n- Ce que je fais : [à compléter]\n- Prix : [à compléter]\n- Date : [à compléter]\n\nEst-ce que ça te convient ?\n\n*Tu m'as donné son budget (1 500 €) et son échéance souhaitée (mars), mais pas ton prix ni ta date de livraison : je ne les ai donc pas présentés comme convenus. Si c'est bien ça, mets « 1 500 € » et « en mars », puis précise ce que tu fais.*"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "tour": 1,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 7,
+   "comprehension": 8,
+   "valeur": 7,
+   "retention": 7,
+   "image": 7,
+   "style": 8
+  },
+  "bloquants": [
+   "5,7 à 12 s : l'écran montre une demande avec « Fais court ! », « Tutoie-la ! », « 1 seule question ! », puis « On a essayé 6 fois : trop longs, 4 ou 5 questions » (150 mots). Le test n'a jamais reçu ces consignes (preuves/101/mails.json) : résultat non prouvé pour ce qui est montré → retirer ces étiquettes avant le test, ou refaire 6 essais avec les consignes"
+  ],
+  "defauts": [
+   "12,4 à 16 s : « Claude la relit tout seul » ; dans le test le skill était collé dans les instructions, le déclenchement automatique n'a pas été essayé → le tester, ou l'écrire dans la ressource",
+   "24,8 à 27,4 s : « 100 fois plus cher » repose sur une phrase d'article sans mesure (0,01 à 0,05 $ contre 0,50 à 2 $, soit 10 à 200 fois), rien dans preuves/101 → noter la source, ou dire « des dizaines de fois »",
+   "20,6 à 24,5 s : l'agent est la partie la plus floue (cherche, écrit, envoie), et « Trouve-moi 10 clients » ne reste pas → un seul but gardé à l'écran, étapes qui se cochent avec la voix",
+   "0,0 à 1,2 s : au départ une seule bulle sur trois et un titre sans gain → les trois bulles dès la première image, plus « lequel choisir ? »",
+   "27,6 à 28,6 s : « Lequel choisir ? » et une page vide pendant « Alors, retiens ça » → dessiner la première ligne dès 27,8 s",
+   "7 s, 13 s, 29 à 33 s : écriture manuscrite grise et fine dans les étiquettes, environ 30 px de haut, sous les 34 px voulus → corps 1,4 fois plus grand, plus noir",
+   "0,8 s, 5,7 s, 16,4 s, 34,2 s : rectangles blancs qui masquent les lignes du cahier avant le tracé → apparition du remplissage après le contour"
+  ],
+  "corrige": ""
+ }
+]

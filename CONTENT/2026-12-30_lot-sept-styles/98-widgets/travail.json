@@ -1,0 +1,68 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "noir",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Avec l’outil Make, ta facture part toute seule !",
+   "cote": "g"
+  },
+  {
+   "debut": 2.215,
+   "humeur": "negation",
+   "texte": "D’habitude, ta mission est finie, et la facture part 3 semaines plus tard.",
+   "cote": "g"
+  },
+  {
+   "debut": 5.642,
+   "humeur": "explication",
+   "texte": "Devis, factures, relances : ça mange presque 5 heures par semaine !",
+   "cote": "g"
+  },
+  {
+   "debut": 9.072,
+   "humeur": "etapes",
+   "texte": "Là, l’outil surveille ton agenda. Le rendez-vous se termine ? Il crée la facture, et il l’envoie.",
+   "cote": "d"
+  },
+  {
+   "debut": 13.813,
+   "humeur": "explication",
+   "texte": "Sauf que ton client oublie de payer. Au bout de 7 jours, une relance part. Puis à 15, puis à 30.",
+   "cote": "d"
+  },
+  {
+   "debut": 18.732,
+   "humeur": "negation",
+   "texte": "Le pire, ce serait de relancer quelqu’un qui a déjà payé !",
+   "cote": "d"
+  },
+  {
+   "debut": 21.279,
+   "humeur": "affirmation",
+   "texte": "Donc, dans ton tableau, ajoute une case : payé. Elle est cochée ? La relance s’arrête.",
+   "cote": "g"
+  },
+  {
+   "debut": 25.239,
+   "humeur": "etapes",
+   "texte": "Le prix ? 0 € pour commencer : le gratuit te donne 2 automatismes, 1 pour la facture, 1 pour la relance.",
+   "cote": "g"
+  },
+  {
+   "debut": 30.494,
+   "humeur": "calme",
+   "texte": "Mais garde ton logiciel de facturation : c’est lui qui met le bon numéro.",
+   "cote": "g"
+  },
+  {
+   "debut": 33.606,
+   "humeur": "appel",
+   "texte": "Commente SYSTÈME, je t’envoie le système à copier-coller.",
+   "cote": "g"
+  }
+ ]
+}

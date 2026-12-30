@@ -1,0 +1,56 @@
+[
+ {
+  "m": "haiku",
+  "cout": 0.0007699,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3421,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 171,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "par_modele": {
+   "haiku": {
+    "inputTokens": 2,
+    "outputTokens": 171,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3421,
+    "costUSD": 0.0007699,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3421,
+    "costBasis": "list"
+   }
+  }
+ },
+ {
+  "m": "opus",
+  "cout": 0.030588,
+  "usage": {
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 3395,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 171,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "par_modele": {
+   "opus": {
+    "inputTokens": 2,
+    "outputTokens": 171,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 3395,
+    "costUSD": 0.030588,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 0,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 3395,
+    "costBasis": "list"
+   }
+  }
+ }
+]

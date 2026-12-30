@@ -1,0 +1,25 @@
+[
+ {
+  "tour": 1,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 8,
+   "comprehension": 8,
+   "valeur": 8,
+   "retention": 7,
+   "image": 7,
+   "style": 7
+  },
+  "bloquants": [],
+  "defauts": [
+   "8,0 à 9,9 s : le petit numéro, objet de la phrase, est un « 1 » lavande minuscule sur fond pâle, écran presque figé près de 2 s → l'agrandir, le faire battre, y amener le curseur",
+   "31,4 à 32,4 s : « Gemini Notebook » n'est lisible qu'une seconde, juste avant l'appel à commenter → le montrer dès « Google l'a renommé », le garder 2 s",
+   "2,5 à 7 s et 28 à 32 s : on dit « NotebookLM » au début, le nom réel seulement à la fin ; celui qui cherche ce soir ne le trouve pas → « NotebookLM, devenu Gemini Notebook » dès 3 s",
+   "6,5 à 11,8 s : « Quel est le délai ? » trop vague → « Combien de jours pour un retour ? »",
+   "12 à 16 s et 25 à 32 s : liste de fonctions et de mises en garde, le fil se perd après la consigne (24,5 s) → finir sur la consigne, passer le nom au début",
+   "8,2 à 11 s, 16 à 19 s, 25,9 à 27,2 s : gros disques corail et bleus derrière le titre surligné et les cartes ; décor sans lien avec le sujet, il pousse vers le fond coloré interdit → plus petits, plus pâles, jamais derrière le titre",
+   "32,4 à 35,7 s : la consigne est déjà donnée en entier à 24,5 s, commenter PROMPT n'apporte rien de visible → montrer « + la consigne complète et 3 questions »"
+  ],
+  "corrige": ""
+ }
+]
