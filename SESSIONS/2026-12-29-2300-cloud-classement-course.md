@@ -12,4 +12,5 @@
 - Film 92 (course) validé par Hari. Socle commun tiré dans `outils/course/` (`outils/nouveau.sh` prépare un film), logos officiels Fireflies, Fellow, Granola ajoutés.
 - Textes et voix prêts : 94 vidéo et 95 images (voix 95 : réécouter « apprend ton style » et « cinq pots »). 96 automatisation : texte seulement, voix à refaire. Lieux et mises en scène à revoir selon la nouvelle règle.
 - Réunions (93) : immeuble refusé, gardiens de but refusés (trop loin du sujet professionnel). Rien n'a été rendu en vidéo.
-- Dix concepts en images envoyés : `concepts-reunions/images/`. **En attente : le numéro choisi par Hari.** Ensuite seulement : texte, voix, film.
+- Dix concepts en images envoyés : `concepts-reunions/images/`. Hari a choisi le n°1 : « Lance l'entretien d'embauche mais encore plus stylisé ».
+- Film 93 `93-entretien/` : salle d'attente et bureau en maison de poupée (plans frontaux et symétriques, papier peint pâle, damier, plaques dorées), candidats en nœud papillon et gants, dossier tamponné vu du dessus. Texte et voix refaits, couverture `couvertures/couverture-93.png`, légende dans `LEGENDES.md`, page à envoyer `ressources/93_FATHOM_…`.

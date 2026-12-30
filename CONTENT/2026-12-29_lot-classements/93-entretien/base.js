@@ -5,15 +5,15 @@ export const PAL=['#FF4F8B','#FFC53D','#2F7BFF','#12A594','#D97757','#B9A6FF'];
 export function ciel(FO,nuages=true){return FO.map(([h,m,b])=>{const e=document.createElement('div');e.style.cssText=`position:absolute;inset:0;background:linear-gradient(${h} 0,${m} 480px,${b} 1000px)`;
   if(nuages)e.innerHTML=[[-120,250,620,150],[660,170,640,150],[180,470,760,150],[760,560,560,130]].map(([x,y,w,hh])=>`<i style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${hh}px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,0))"></i>`).join('');document.body.append(e);return e})}
 // K : ordre des places · NOTE : 4 notes par outil · DEF : {nom,logo,bas,fd,enc,blanc} · ET : [[début,fin]×4] · DEC : décalages {outil:{critère:[début,fin]}}
-export async function classement({S,TT,K,NOTE,DEF,FO,ET,DEC={},COUPS=null,voile='247,251,255',opt={}}){
+export async function classement({S,TT,K,NOTE,DEF,FO,ET,DEC={},voile='247,251,255',opt={}}){
   const P=plan(),RANG=[...K].sort((a,b)=>tot(b)-tot(a));function tot(k){return NOTE[k].reduce((a,b)=>a+b)}
   const fonds=ciel(FO,opt.nuages!==false);document.querySelectorAll('.halo').forEach(h=>h.style.display='none');
   const V=studio({fov:30,force:2.1,envI:.95,ombre:13,soleil:[7,15,9],haut:250,expo:1.06,...opt.studio});V.R.setClearColor(0,0);fonds.at(-1).after(V.R.domElement);
   const ve=document.createElement('div');ve.style.cssText=`position:absolute;left:0;top:0;width:1080px;height:400px;background:linear-gradient(rgba(${voile},.86) 0,rgba(${voile},.74) 270px,rgba(${voile},0))`;V.R.domElement.after(ve);
   // note à l'instant t, point par point : chaque point est un geste
-  const G=COUPS||{};if(!COUPS)for(const k of K){let z=0;const l=[];NOTE[k].forEach((n,i)=>{const[a,b]=DEC[k]?.[i]||ET[i];for(let j=0;j<n;j++)l.push([mix(a,b,j/n),mix(a,b,(j+1)/n),z+j,z+j+1]);z+=n});G[k]=l}
+  const G={};for(const k of K){let z=0;const l=[];NOTE[k].forEach((n,i)=>{const[a,b]=DEC[k]?.[i]||ET[i];for(let j=0;j<n;j++)l.push([mix(a,b,j/n),mix(a,b,(j+1)/n),z+j,z+j+1]);z+=n});G[k]=l}
   const gestes=(k)=>G[k],note=(k,t)=>{let z=0;for(const[a,b,z0,z1]of G[k]){if(t<a)break;z=mix(z0,z1,io(seg(t,a,b)))}return z},saut=(k,t)=>{for(const[a,b]of G[k])if(t>a&&t<b)return seg(t,a,b);return 0};
-  const C={};await Promise.all(K.map(async k=>{C[k]=await (opt.perso||coureur)({...DEF[k],logo:DEF[k].logo?`logos/${DEF[k].logo}`:null});V.S.add(C[k])}));
+  const C={};await Promise.all(K.map(async k=>{C[k]=await coureur({...DEF[k],logo:DEF[k].logo?`logos/${DEF[k].logo}`:null});V.S.add(C[k])}));
   // étiquettes + / −
   const pm=(s,x,a,b,y=1098)=>{const e=P.add(`<div class="ct"><span class="pm">${s==' '?'':`<em style="background:${s=='+'?'#0E9F6E':'#E5383B'}">${s=='+'?'+':'−'}</em>`}${x}</span></div>`,{x:0,y,w:1080,a,b,z:30});if(s!=' ')son(a,s=='+'?'clochette':'buzz',.3);return e};
   const TO=document.createElement('div');TO.style.cssText='position:absolute;left:28px;top:356px;z-index:20';document.body.append(TO);const LI={};for(const k of RANG){const d=DEF[k],e=document.createElement('div');e.className='ch';e.innerHTML=`<i style="${d.fd?`background:${d.fd}`:''}${d.logo?'':`background:${d.bas}22;color:#0F1020`}">${d.logo?`<img src="logos/${d.logo}" style="object-fit:contain;${d.blanc?'filter:brightness(0) invert(1);width:32px;height:32px':''}">`:d.nom.slice(0,2)}</i><b>0</b>`;TO.append(e);LI[k]=e}

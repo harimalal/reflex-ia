@@ -19,12 +19,12 @@ export async function coureur({nom,logo,fd='#fff',enc='#0F1020',bas,blanc=false}
   const A=new T.Vector3(),K=new T.Vector3(),C=new T.Vector3(),D=new T.Vector3(),UP=new T.Vector3(0,1,0);
   const tend=(m,a,b)=>{m.position.copy(a).add(b).multiplyScalar(.5);D.copy(b).sub(a).normalize();m.quaternion.setFromUnitVectors(UP,D)};
   // ph = tours de jambes, v = vitesse, o = réglages {y,saut,rx,rz,ry,sq,assis}
-  g.marche=(ph,v,{saut=0,rx=0,rz=0,sq=0,plie=0,t=0}={})=>{const e=Math.min(1,v/1.2),pas=.42*e+.1*Math.min(1,v/6),haut=.18*e+.16*Math.min(1,v/6);
+  g.marche=(ph,v,{saut=0,rx=0,rz=0,sq=0,plie=0,t=0,av=0,bal=0}={})=>{const e=Math.min(1,v/1.2),pas=.42*e+.1*Math.min(1,v/6),haut=.18*e+.16*Math.min(1,v/6);
     const bob=e*.07*Math.abs(Math.sin(ph*Math.PI*2))+(1-e)*.018*Math.sin(t*3),hy=HAN+bob-plie*.4+saut;
     corps.position.y=hy-.02;corps.rotation.set(rx+.05*Math.min(3,v)*.9,0,rz+e*.035*Math.sin(ph*Math.PI*2),'YXZ');corps.scale.set(1+sq*.5,1-sq,1+sq*.5);
     for(const j of jam){let u=(ph+(j.c>0?.5:0))%1;if(u<0)u+=1;let z,y,r=0;if(u<.5)(z=pas*(1-4*u),y=0);else{const w=(u-.5)*2;z=-pas+2*pas*(w*w*(3-2*w));y=haut*Math.sin(Math.PI*w);r=.75*e*Math.sin(Math.PI*2*w)*(w<.5?1:.6)}
       const air=Math.min(1,saut/.4);z=z*(1-air)+air*(j.c>0?.22:-.2);y+=saut*.92+air*.1;r+=air*.35;
-      j.p.position.set(j.c*.3,y,z);j.p.rotation.x=r;
+      if(av){z=av+bal*.16*Math.sin(t*5+j.c*1.4);y+=bal*.1*(1+Math.sin(t*5+j.c*1.4))}j.p.position.set(j.c*.3,y,z);j.p.rotation.x=r;
       A.set(j.c*.3,hy+.04,0);C.set(j.c*.3,y+.3,z-.05);D.copy(C).sub(A);let d=Math.min(D.length(),L1+L2-.005);const k=Math.sqrt(Math.max(0,L1*L1-d*d/4)),n=Math.hypot(D.y,D.z)||1;
       K.copy(A).addScaledVector(D,.5);K.z+=k*(-D.y/n);K.y+=k*(D.z/n);const a2=A.clone(),k2=K.clone();tend(j.h,a2,k2);tend(j.b,k2,C)}};
   g.corps=corps;return g}

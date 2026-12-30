@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Quelle IA embaucher pour tes réunions ?",
+     "cap": "Quelle IA embaucher pour tes réunions ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Cinq candidats, un seul poste. Et le pionnier va se faire recaler !",
+     "cap": "Cinq candidats, un seul poste. Et le pionnier va se faire recaler !"
+    }
+   ]
+  },
+  {
+   "id": "otter",
+   "sentences": [
+    {
+     "id": "otter",
+     "voice": "Otter, le pionnier ? Il a coupé ses minutes par cinq. Refusé !",
+     "cap": "Otter, le pionnier ? Il a coupé ses minutes par cinq. Refusé !"
+    }
+   ]
+  },
+  {
+   "id": "granola",
+   "sentences": [
+    {
+     "id": "granola",
+     "voice": "Granola est discret : aucun robot dans l'appel. Sauf que… il ne remplit pas ton fichier clients. Refusé !",
+     "cap": "Granola est discret : aucun robot dans l'appel. Sauf que… il ne remplit pas ton fichier clients. Refusé !"
+    }
+   ]
+  },
+  {
+   "id": "fellow",
+   "sentences": [
+    {
+     "id": "fellow",
+     "voice": "Fellow prépare la réunion, puis suit les actions après. Sept dollars par mois : on le garde en réserve !",
+     "cap": "Fellow prépare la réunion, puis suit les actions après. Sept dollars par mois : on le garde en réserve !"
+    }
+   ]
+  },
+  {
+   "id": "fireflies",
+   "sentences": [
+    {
+     "id": "fireflies",
+     "voice": "Fireflies, lui, remplit ton fichier clients tout seul. Dix-huit sur vingt : retenu !",
+     "cap": "Fireflies, lui, remplit ton fichier clients tout seul. Dix-huit sur vingt : retenu !"
+    }
+   ]
+  },
+  {
+   "id": "fathom",
+   "sentences": [
+    {
+     "id": "fathom",
+     "voice": "Sauf que… il reste un candidat. Fathom : dix-huit aussi, et gratuit, sans limite !",
+     "cap": "Sauf que… il reste un candidat. Fathom : dix-huit aussi, et gratuit, sans limite !"
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Alors, qui signe ? Tu travailles seul : Fathom. Tu vends par téléphone : Fireflies.",
+     "cap": "Alors, qui signe ? Tu travailles seul : Fathom. Tu vends par téléphone : Fireflies."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Enregistrer sans prévenir. Demande l'accord au début de l'appel.",
+     "cap": "Le piège ? Enregistrer sans prévenir. Demande l'accord au début de l'appel."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Fathom, je t'envoie le système à copier-coller.",
+     "cap": "Commente Fathom, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

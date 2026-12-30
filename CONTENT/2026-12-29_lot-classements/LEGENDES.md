@@ -115,3 +115,29 @@ Autres premières lignes :
 3. Ton appel, résumé tout seul.
 
 #coaching #intelligenceartificielle #productivite #entrepreneur #solopreneur
+
+# N°93 · FATHOM
+Quelle IA embaucher pour prendre tes notes de réunion ?
+
+5 candidats, 1 poste :
+❌ Otter (12/20) : ses minutes par mois sont passées de 6 000 à 1 200.
+❌ Granola (12/20) : aucun robot visible, mais aucun lien avec ton fichier clients.
+⏸ Fellow (16/20) : ordre du jour avant, notes pendant, actions suivies après. Dès 7 $ par mois.
+✅ Fireflies (18/20) : il remplit ton fichier clients.
+✅ Fathom (18/20) : transcriptions et résumés illimités, gratuitement.
+
+Tu travailles seul ? Fathom.
+Tu vends par téléphone ? Fireflies.
+
+Et demande toujours l’accord avant d’enregistrer.
+
+Commente FATHOM, je t’envoie le système à copier-coller.
+
+Notes de notre comparatif d’août 2026. Vérifie les prix avant de payer.
+
+Autres premières lignes :
+1. J’ai fait passer un entretien à 5 IA de réunion.
+2. Le pionnier des notes de réunion se fait recaler.
+3. Tu prends encore tes notes à la main ? Recrute.
+
+#reunion #intelligenceartificielle #productivite #entrepreneur #solopreneur
