@@ -98,15 +98,15 @@ F={
 ('piege','calme',"Le piège ? Payer un an d'avance. Prends d'abord un seul mois.","Le piège ? Payer 1 an d'avance. Prends d'abord 1 seul mois."),
 ('fin','appel',"Commente Leonardo, je t'envoie le comparatif complet.","Commente LEONARDO, je t'envoie le comparatif complet.")]),
 '96-tableau':dict(polo='noir',cote='d',t=[
-('hook','accroche',"Zapier, Méïke ou N huit N : lequel choisir ?","Zapier, Make ou n8n : lequel choisir ?"),
+('hook','accroche',"Zapier, Make ou N huit N : lequel choisir ?","Zapier, Make ou n8n : lequel choisir ?"),
 ('regle','etapes',"Quatre critères, notés sur cinq. Et le gagnant n'est aucun des trois !","4 critères, notés sur 5. Et le gagnant n'est aucun des 3 !"),
 ('simple','explication',"Le plus simple ? Zapier : cinq sur cinq. Un client paie, la facture part toute seule.","Le plus simple ? Zapier : 5 sur 5. Un client paie, la facture part toute seule."),
 ('puissance','affirmation',"Le plus puissant ? N huit N, avec plus de mille trois cents briques. Et un quatrième nom arrive : Dify !","Le plus puissant ? n8n, avec plus de 1300 briques. Et un 4e nom arrive : Dify !"),
 ('donnees','explication',"Tes données ? N huit N et Dify peuvent tourner sur ton propre serveur. Zapier, non.","Tes données ? n8n et Dify peuvent tourner sur ton propre serveur. Zapier, non."),
 ('prix','negation',"Sauf que… Zapier compte chaque tâche ! Certains racontent plus de mille dollars par mois !","Sauf que… Zapier compte chaque tâche ! Certains racontent plus de 1000 $ par mois !"),
-('make','calme',"Et Méïke ? Quatre partout. Le bon milieu, dès neuf dollars par mois.","Et Make ? 4 partout. Le bon milieu, dès 9 $ par mois."),
+('make','calme',"Et l'outil Make ? Quatre partout. Le bon milieu, dès neuf dollars par mois.","Et l'outil Make ? 4 partout. Le bon milieu, dès 9 $ par mois."),
 ('gagne','accroche',"Et le gagnant ? Dify ! Dix-neuf sur vingt, et gratuit sur ton serveur.","Et le gagnant ? Dify ! 19 sur 20, et gratuit sur ton serveur."),
-('choix','affirmation',"Alors, lequel ? Tu ne codes pas : Méïke. Tu as un serveur : Dify.","Alors, lequel ? Tu ne codes pas : Make. Tu as un serveur : Dify."),
+('choix','affirmation',"Alors, lequel ? Tu ne codes pas : choisis Make. Tu as un serveur : choisis Dify.","Alors, lequel ? Tu ne codes pas : choisis Make. Tu as un serveur : choisis Dify."),
 ('piege','calme',"Le piège ? Ne regarder que le premier prix. Compte tes tâches du mois avant de payer.","Le piège ? Ne regarder que le 1er prix. Compte tes tâches du mois avant de payer."),
 ('fin','appel',"Commente Dify, je t'envoie le comparatif complet.","Commente DIFY, je t'envoie le comparatif complet.")]),
 }
