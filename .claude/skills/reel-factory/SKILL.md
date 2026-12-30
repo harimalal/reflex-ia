@@ -115,6 +115,7 @@ Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laque
 5. **Styles validés le 30/12/2026** : typographie géante, cartes, tableau, duel, logo en studio 3D ; mais premières images notées « 5 sur 10, en rendu et en visual telling ». Niveau attendu : `styles-niveau2/images/`.
    - **La raison se voit, elle ne s'écrit pas** : la taille du chiffre (6 000 énorme, 1 200 minuscule), le ticket à 0 $, la phrase dite qui devient une fiche remplie, la ligne du duel qui avance du côté du gagnant.
    - **Une seule preuve par plan** ; dans un tableau, seule la colonne dont on parle est éclairée. Le gagnant reste caché au début (carte retournée).
+   - Validés par Hari le 30/12/2026. **Style cartes : modèle `93-cartes/film.html`** (éventail, carte gagnante face cachée, une carte au centre par outil, poses par clés dans `Q`, couverture `couvertures/couverture-93.cjs`). Un style différent pour chaque classement suivant.
    - **Matière** : logos en relief 3D sur tuile brillante, ombres, reflets sur l'en-tête des cartes seulement (jamais sur un texte).
 
 **Refusés** : graphiques et jauges, logos rangés en colonne puis posés dans des cases, captures du site zoomées (films 87 à 91, « pauvre et ennuyeux »). Ne pas reprendre `outils/scene.js` ni `v4.js`.

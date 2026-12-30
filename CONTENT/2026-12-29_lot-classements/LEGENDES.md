@@ -117,14 +117,14 @@ Autres premières lignes :
 #coaching #intelligenceartificielle #productivite #entrepreneur #solopreneur
 
 # N°93 · FATHOM
-Quelle IA embaucher pour prendre tes notes de réunion ?
+Quelle IA garder pour tes réunions ? Une seule est gratuite, sans limite.
 
-5 candidats, 1 poste :
-❌ Otter (12/20) : ses minutes par mois sont passées de 6 000 à 1 200.
-❌ Granola (12/20) : aucun robot visible, mais aucun lien avec ton fichier clients.
-⏸ Fellow (16/20) : ordre du jour avant, notes pendant, actions suivies après. Dès 7 $ par mois.
-✅ Fireflies (18/20) : il remplit ton fichier clients.
-✅ Fathom (18/20) : transcriptions et résumés illimités, gratuitement.
+5 cartes, notées sur 20 :
+Otter, 12 : ses minutes par mois sont passées de 6 000 à 1 200.
+Granola, 12 : aucun robot visible dans l’appel, mais aucun lien avec ton fichier clients.
+Fellow, 16 : ordre du jour avant, notes pendant, actions suivies après. Dès 7 $ par mois.
+Fireflies, 18 : il range tes appels dans ton fichier clients.
+Fathom, 18 : transcriptions et résumés illimités, gratuitement.
 
 Tu travailles seul ? Fathom.
 Tu vends par téléphone ? Fireflies.
@@ -133,11 +133,11 @@ Et demande toujours l’accord avant d’enregistrer.
 
 Commente FATHOM, je t’envoie le système à copier-coller.
 
-Notes de notre comparatif d’août 2026. Vérifie les prix avant de payer.
+Notes de notre comparatif d’août 2026. Vérifie les prix avant de payer. L’appel avec Léa est un exemple inventé.
 
 Autres premières lignes :
-1. J’ai fait passer un entretien à 5 IA de réunion.
-2. Le pionnier des notes de réunion se fait recaler.
-3. Tu prends encore tes notes à la main ? Recrute.
+1. 5 IA prennent tes notes de réunion. Une seule est gratuite, sans limite.
+2. Otter a coupé ses minutes par 5. Voici qui prend sa place.
+3. Tu prends encore tes notes de réunion à la main ? Garde cette carte.
 
 #reunion #intelligenceartificielle #productivite #entrepreneur #solopreneur
