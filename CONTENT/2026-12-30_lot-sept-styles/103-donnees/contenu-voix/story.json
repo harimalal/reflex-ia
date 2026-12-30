@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Et si ton IA te coûtait quarante fois trop cher ?",
+     "cap": "Et si ton IA te coûtait quarante fois trop cher ?"
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "sentences": [
+    {
+     "id": "test",
+     "voice": "On a fait trier vingt mails à deux versions de Claude : la petite, et la grosse.",
+     "cap": "On a fait trier vingt mails à deux versions de Claude : la petite, et la grosse."
+    }
+   ]
+  },
+  {
+   "id": "egal",
+   "sentences": [
+    {
+     "id": "egal",
+     "voice": "Résultat : vingt sur vingt, pour les deux !",
+     "cap": "Résultat : vingt sur vingt, pour les deux !"
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Sauf que quand la petite te coûte cinquante centimes, la grosse te coûte vingt dollars !",
+     "cap": "Sauf que quand la petite te coûte cinquante centimes, la grosse te coûte vingt dollars !"
+    }
+   ]
+  },
+  {
+   "id": "contrat",
+   "sentences": [
+    {
+     "id": "contrat",
+     "voice": "Alors, la grosse ne sert à rien ? On leur a donné un contrat plein de pièges.",
+     "cap": "Alors, la grosse ne sert à rien ? On leur a donné un contrat plein de pièges."
+    }
+   ]
+  },
+  {
+   "id": "mieux",
+   "sentences": [
+    {
+     "id": "mieux",
+     "voice": "Les deux trouvent les pièges. Mais la grosse te dit aussi par quoi les remplacer.",
+     "cap": "Les deux trouvent les pièges. Mais la grosse te dit aussi par quoi les remplacer."
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Donc, pour trier et ranger, prends la petite. Pour signer ou négocier, prends la grosse.",
+     "cap": "Donc, pour trier et ranger, prends la petite. Pour signer ou négocier, prends la grosse."
+    }
+   ]
+  },
+  {
+   "id": "geste",
+   "sentences": [
+    {
+     "id": "geste",
+     "voice": "Ce soir, ouvre ton automatisme, celui qui trie tes mails, et change juste le nom du modèle.",
+     "cap": "Ce soir, ouvre ton automatisme, celui qui trie tes mails, et change juste le nom du modèle."
+    }
+   ]
+  },
+  {
+   "id": "verif",
+   "sentences": [
+    {
+     "id": "verif",
+     "voice": "Refais l'essai avec tes propres mails. C'est pareil ? Tu gardes la petite !",
+     "cap": "Refais l'essai avec tes propres mails. C'est pareil ? Tu gardes la petite !"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "cta",
+     "voice": "Commente CLAUDE, je t'envoie le comparatif complet.",
+     "cap": "Commente CLAUDE, je t'envoie le comparatif complet."
+    }
+   ]
+  }
+ ]
+}

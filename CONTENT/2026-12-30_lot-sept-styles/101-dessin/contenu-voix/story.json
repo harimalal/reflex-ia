@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Prompt, skill, agent : tu confonds encore ?",
+     "cap": "Prompt, skill, agent : tu confonds encore ?"
+    }
+   ]
+  },
+  {
+   "id": "prompt",
+   "sentences": [
+    {
+     "id": "prompt",
+     "voice": "Un prompt, c'est une demande. Tu veux un mail après ton appel client ? Tu expliques tout, à chaque fois.",
+     "cap": "Un prompt, c'est une demande. Tu veux un mail après ton appel client ? Tu expliques tout, à chaque fois."
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "sentences": [
+    {
+     "id": "test",
+     "voice": "On a essayé six fois avec Claude : six mails trop longs, avec quatre ou cinq questions dedans.",
+     "cap": "On a essayé six fois avec Claude : six mails trop longs, avec quatre ou cinq questions dedans."
+    }
+   ]
+  },
+  {
+   "id": "skill",
+   "sentences": [
+    {
+     "id": "skill",
+     "voice": "Un skill, c'est ta méthode, écrite une seule fois. Claude la relit tout seul.",
+     "cap": "Un skill, c'est ta méthode, écrite une seule fois. Claude la relit tout seul."
+    }
+   ]
+  },
+  {
+   "id": "mieux",
+   "sentences": [
+    {
+     "id": "mieux",
+     "voice": "Même demande, six fois : des mails presque deux fois plus courts, et une seule question !",
+     "cap": "Même demande, six fois : des mails presque deux fois plus courts, et une seule question !"
+    }
+   ]
+  },
+  {
+   "id": "agent",
+   "sentences": [
+    {
+     "id": "agent",
+     "voice": "Et l'agent ? Tu lui donnes un but, et il enchaîne les étapes sans toi.",
+     "cap": "Et l'agent ? Tu lui donnes un but, et il enchaîne les étapes sans toi."
+    }
+   ]
+  },
+  {
+   "id": "cher",
+   "sentences": [
+    {
+     "id": "cher",
+     "voice": "Sauf qu'il peut coûter cent fois plus cher qu'une simple demande !",
+     "cap": "Sauf qu'il peut coûter cent fois plus cher qu'une simple demande !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Alors, retiens ça. Une seule fois ? Un prompt. Toutes les semaines ? Un skill. Plusieurs étapes à enchaîner ? Un agent.",
+     "cap": "Alors, retiens ça. Une seule fois ? Un prompt. Toutes les semaines ? Un skill. Plusieurs étapes à enchaîner ? Un agent."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "cta",
+     "voice": "Commente SKILL, je t'envoie le système à copier-coller.",
+     "cap": "Commente SKILL, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

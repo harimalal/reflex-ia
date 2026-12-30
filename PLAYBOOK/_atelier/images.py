@@ -27,7 +27,7 @@ def planche_video(n, col=6, nb=12):
             im = Image.open(f'{T}/i.png').convert('RGB'); x, y = 10 + i % col * 270, 10 + i // col * 490
             S.paste(im, (x, y)); dr.text((x + 4, y + 466), f'{t:.1f} s', fill=(60, 56, 90))
     S.save(dst, quality=68, method=5)
-for n in '1 2 3 4 5 6 7 7b 8 9 10 11 12 13 14 15 16 17 18 19 20 27 27-noncodeurs 28 40 41 42 43 50 51 52 53 54 59 71 72 73 74 75 76 77 78 79 80 93 94 95 96'.split(): planche_video(n)
+for n in '1 2 3 4 5 6 7 7b 8 9 10 11 12 13 14 15 16 17 18 19 20 27 27-noncodeurs 28 40 41 42 43 50 51 52 53 54 59 71 72 73 74 75 76 77 78 79 80 93 94 95 96 97 98 99 100 101 102 103'.split(): planche_video(n)
 # planches du dépôt
 INTERDIT = ('carousel-factory-v7', 'claude-partout', 'niveaux-claude', 'video-captures')   # anciennes versions montrant des projets privés
 liste = {}

@@ -78,6 +78,8 @@ On n'invente pas une accroche. On prend celle de la vidéo qui a surperformé **
 - Titre noir, mot clé surligné en pêche ; présentateur en bas, sous-titres une ligne.
 - **Gestes du présentateur (validé par Hari le 29/12/2026)** : posé, droit, viril, pédagogue ; un changement de bras toutes les 5 à 6 s ; les doigts suivent les chiffres (1, 2, 3). Automatique dans `presentateur.py` : écrire les nombres dans `phrases[].texte`, détail dans `presentateur-reflexia`.
 
+- **Les 7 styles animés gardés par Hari (30/12/2026)** : typographie, widgets, boucle, collage, dessin, verre, données. Moteur, table de choix et films modèles : skill `video-styles`. Leur fond suit la même règle : très pâle, mat ; `factory.py` le vérifie.
+
 Moteurs prêts : `CONTENT/2026-12-29_lot-tendances/outils/` — `mkc.sh` et `clair.js` (fenêtres ; `P.ecran()` = écran filmé), `mk.sh`, `trois.js` et `commun.js` (objets 3D sur fond clair), `planches/faire.sh`, `produire.sh`.
 
 ## Phase 4 : la grille

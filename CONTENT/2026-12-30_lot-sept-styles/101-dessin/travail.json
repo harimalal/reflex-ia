@@ -1,0 +1,62 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "vert",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Prompt, skill, agent : tu confonds encore ?",
+   "cote": "d"
+  },
+  {
+   "debut": 2.637,
+   "humeur": "explication",
+   "texte": "Un prompt, c’est une demande. Tu veux un mail après ton appel client ? Tu expliques tout, à chaque fois.",
+   "cote": "d"
+  },
+  {
+   "debut": 7.23,
+   "humeur": "negation",
+   "texte": "On a essayé 6 fois avec Claude : 6 mails trop longs, avec 4 ou 5 questions dedans.",
+   "cote": "d"
+  },
+  {
+   "debut": 11.87,
+   "humeur": "etapes",
+   "texte": "Un skill, c’est ta méthode, écrite une seule fois. Claude la relit tout seul.",
+   "cote": "g"
+  },
+  {
+   "debut": 16.28,
+   "humeur": "affirmation",
+   "texte": "Même demande, 6 fois : des mails presque 2 fois plus courts, et 1 seule question !",
+   "cote": "g"
+  },
+  {
+   "debut": 20.794,
+   "humeur": "explication",
+   "texte": "Et l’agent ? Tu lui donnes un but, et il enchaîne les étapes sans toi.",
+   "cote": "g"
+  },
+  {
+   "debut": 24.315,
+   "humeur": "negation",
+   "texte": "Sauf qu’il peut coûter 100 fois plus cher qu’une simple demande !",
+   "cote": "d"
+  },
+  {
+   "debut": 27.459,
+   "humeur": "etapes",
+   "texte": "Alors, retiens ça. 1 seule fois ? Un prompt. Toutes les semaines ? Un skill. Plusieurs étapes à enchaîner ? Un agent.",
+   "cote": "d"
+  },
+  {
+   "debut": 33.8,
+   "humeur": "appel",
+   "texte": "Commente SKILL, je t’envoie le système à copier-coller.",
+   "cote": "d"
+  }
+ ]
+}

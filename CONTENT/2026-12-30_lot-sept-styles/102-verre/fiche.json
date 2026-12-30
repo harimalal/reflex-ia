@@ -1,0 +1,21 @@
+{
+ "sujet": "Interroger un document de 100 pages avec NotebookLM",
+ "reference": "article /blog/notebooklm-gemini-notebook-avis-prix-limites-2026/",
+ "angle": "Tu fais confiance à la réponse, alors qu’une consigne l’oblige à avouer ce qui manque",
+ "type_angle": "tuto",
+ "structure": "S4",
+ "format": "verre",
+ "promesse": "Interroger 100 pages et vérifier la réponse",
+ "moule": "Arrête de [demande courante] à [outil]",
+ "hooks_ecartes": [
+  "NotebookLM a changé de nom : intéresse ceux qui l’ont déjà",
+  "Google peut lire à ta place : flou"
+ ],
+ "pourquoi": "le verre laisse voir le document derrière la réponse : c’est exactement ce que fait le petit numéro",
+ "limite": "La consigne vient de notre article ; nous ne l’avons pas mesurée dans NotebookLM",
+ "phrase_a_envoyer": "Si l'information n'est pas dans mes documents, écris : absent des sources.",
+ "mot": "PROMPT",
+ "preuve": "preuves/102",
+ "hook": "Arrête de lire 100 pages : donne-les à cette IA !",
+ "accroche_origine": "moule de la table Reel Factory, pas de vidéo de référence relevée pour ce sujet"
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La consigne « absent des sources »</title>
+<meta name="description" content="La consigne à donner à NotebookLM pour qu’il dise quand il ne sait pas.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>La consigne « absent des sources »</h1><p>Une phrase, à coller avant ta question. <mark>S’il ne trouve pas, il doit te le dire.</mark></p><h2>La consigne courte</h2><p>Celle de la vidéo :</p><div class="q"><p>Si l’information n’est pas dans mes documents, écris : absent des sources.</p><button type="button">Copier</button></div><h2>La consigne complète</h2><p>Pour une vraie synthèse :</p><div class="q"><p>Tu analyses uniquement les documents de ce carnet. Réponds en cinq points maximum, chacun avec sa citation. Si l’information ne figure pas dans les sources, écris « absent des sources » au lieu de supposer. Signale toute contradiction entre deux documents.</p><button type="button">Copier</button></div><h2>Trois questions pour commencer</h2><p></p><div class="q"><p>Quelles sont les 5 décisions à retenir, avec leur page ?
+
+Quels chiffres se contredisent d’un document à l’autre ?
+
+Qu’est-ce qui manque dans ces documents pour décider ?</p><button type="button">Copier</button></div><h2>Vérifie</h2><ul><li>Clique sur le petit numéro dès qu’il y a un chiffre, une date ou un engagement.</li><li>Pas de contrat client ni de donnée privée sur un compte personnel.</li><li>Tu ne trouves pas NotebookLM ? Il s’appelle Gemini Notebook depuis juillet 2026.</li></ul><h3>D’où ça vient</h3><p>Consigne recommandée dans <a href="https://reflex-ia.com/blog/notebooklm-gemini-notebook-avis-prix-limites-2026/">notre article sur NotebookLM</a>. Elle réduit le risque d’invention, elle ne le supprime pas : nous ne l’avons pas mesurée dans l’outil.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

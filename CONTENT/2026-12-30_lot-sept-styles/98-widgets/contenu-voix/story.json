@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Avec l'outil Make, ta facture part toute seule !",
+     "cap": "Avec l'outil Make, ta facture part toute seule !"
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "sentences": [
+    {
+     "id": "avant",
+     "voice": "D'habitude, ta mission est finie, et la facture part trois semaines plus tard.",
+     "cap": "D'habitude, ta mission est finie, et la facture part trois semaines plus tard."
+    }
+   ]
+  },
+  {
+   "id": "cout",
+   "sentences": [
+    {
+     "id": "cout",
+     "voice": "Devis, factures, relances : ça mange presque cinq heures par semaine !",
+     "cap": "Devis, factures, relances : ça mange presque cinq heures par semaine !"
+    }
+   ]
+  },
+  {
+   "id": "agenda",
+   "sentences": [
+    {
+     "id": "agenda",
+     "voice": "Là, l'outil surveille ton agenda. Le rendez-vous se termine ? Il crée la facture, et il l'envoie.",
+     "cap": "Là, l'outil surveille ton agenda. Le rendez-vous se termine ? Il crée la facture, et il l'envoie."
+    }
+   ]
+  },
+  {
+   "id": "oubli",
+   "sentences": [
+    {
+     "id": "oubli",
+     "voice": "Sauf que ton client oublie de payer. Au bout de sept jours, une relance part. Puis à quinze, puis à trente.",
+     "cap": "Sauf que ton client oublie de payer. Au bout de sept jours, une relance part. Puis à quinze, puis à trente."
+    }
+   ]
+  },
+  {
+   "id": "pire",
+   "sentences": [
+    {
+     "id": "pire",
+     "voice": "Le pire, ce serait de relancer quelqu'un qui a déjà payé !",
+     "cap": "Le pire, ce serait de relancer quelqu'un qui a déjà payé !"
+    }
+   ]
+  },
+  {
+   "id": "case",
+   "sentences": [
+    {
+     "id": "case",
+     "voice": "Donc, dans ton tableau, ajoute une case : payé. Elle est cochée ? La relance s'arrête.",
+     "cap": "Donc, dans ton tableau, ajoute une case : payé. Elle est cochée ? La relance s'arrête."
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Le prix ? Zéro pour commencer : le gratuit te donne deux automatismes, un pour la facture, un pour la relance.",
+     "cap": "Le prix ? Zéro pour commencer : le gratuit te donne deux automatismes, un pour la facture, un pour la relance."
+    }
+   ]
+  },
+  {
+   "id": "garde",
+   "sentences": [
+    {
+     "id": "garde",
+     "voice": "Mais garde ton logiciel de facturation : c'est lui qui met le bon numéro.",
+     "cap": "Mais garde ton logiciel de facturation : c'est lui qui met le bon numéro."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "cta",
+     "voice": "Commente SYSTÈME, je t'envoie le système à copier-coller.",
+     "cap": "Commente SYSTÈME, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

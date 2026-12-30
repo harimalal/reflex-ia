@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Trente secondes d'audio, et une IA copie ta voix !",
+     "cap": "Trente secondes d'audio, et une IA copie ta voix !"
+    }
+   ]
+  },
+  {
+   "id": "parle",
+   "sentences": [
+    {
+     "id": "parle",
+     "voice": "Tu t'enregistres au calme, sans musique, et tu donnes le fichier à ElevenLabs.",
+     "cap": "Tu t'enregistres au calme, sans musique, et tu donnes le fichier à ElevenLabs."
+    }
+   ]
+  },
+  {
+   "id": "ecrit",
+   "sentences": [
+    {
+     "id": "ecrit",
+     "voice": "Après, tu écris ton texte, et c'est ta voix qui le lit. Plus besoin de micro !",
+     "cap": "Après, tu écris ton texte, et c'est ta voix qui le lit. Plus besoin de micro !"
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Mais ne prends pas l'offre à vingt-deux dollars : la copie rapide marche dès six dollars par mois.",
+     "cap": "Mais ne prends pas l'offre à vingt-deux dollars : la copie rapide marche dès six dollars par mois."
+    }
+   ]
+  },
+  {
+   "id": "gratuit",
+   "sentences": [
+    {
+     "id": "gratuit",
+     "voice": "Et le gratuit, alors ? Avec lui, tu n'as pas le droit de vendre tes vidéos.",
+     "cap": "Et le gratuit, alors ? Avec lui, tu n'as pas le droit de vendre tes vidéos."
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "sentences": [
+    {
+     "id": "test",
+     "voice": "Pour savoir si c'est bon, fais écouter à un ami, sans rien lui dire. Il ne remarque rien ? Publie.",
+     "cap": "Pour savoir si c'est bon, fais écouter à un ami, sans rien lui dire. Il ne remarque rien ? Publie."
+    }
+   ]
+  },
+  {
+   "id": "pire",
+   "sentences": [
+    {
+     "id": "pire",
+     "voice": "Le pire, c'est que trente secondes de toi, tout le monde peut les prendre : tes stories, tes vocaux…",
+     "cap": "Le pire, c'est que trente secondes de toi, tout le monde peut les prendre : tes stories, tes vocaux…"
+    }
+   ]
+  },
+  {
+   "id": "mot",
+   "sentences": [
+    {
+     "id": "mot",
+     "voice": "Alors, choisis un mot secret avec tes proches. Ta voix réclame de l'argent, sans le mot secret ? Ils raccrochent !",
+     "cap": "Alors, choisis un mot secret avec tes proches. Ta voix réclame de l'argent, sans le mot secret ? Ils raccrochent !"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "cta",
+     "voice": "Commente VOIX, je t'envoie le comparatif complet.",
+     "cap": "Commente VOIX, je t'envoie le comparatif complet."
+    }
+   ]
+  }
+ ]
+}

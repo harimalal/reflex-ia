@@ -22,7 +22,7 @@ def p1(L,f):
     p=os.path.join(L,x.get('preuve') or '?')
     if not os.path.exists(p) or (os.path.isdir(p) and not os.listdir(p)): e.append('preuve introuvable : '+p)
     h=x.get('hook') or ''
-    if not re.search(r'\bIA\b|Claude|ChatGPT|Gemini|agent',h): e.append("accroche : l'outil ou le sujet n'est pas nommé (« IA », « Claude », « ChatGPT »…)")
+    if not re.search(r'\bIA\b|Claude|ChatGPT|Gemini|agent|\bMake\b|NotebookLM',h): e.append("accroche : l'outil ou le sujet n'est pas nommé (« IA », « Claude », « ChatGPT »…)")
     if len(re.split(r'(?<=[!?.])\s',h)[0].split())>14: e.append('accroche : première phrase de plus de 14 mots')
     if len(x.get('hooks_ecartes') or [])<2: e.append('il faut deux accroches rivales écartées, avec la raison')
     return e
@@ -44,7 +44,11 @@ def p2(L,f):
 def p3(L,f):
     e=[];h=f'{L}/{f}/film.html';p=f'{L}/planches/{f}.jpg'
     if not os.path.exists(h): return ['film.html absent']
-    if 'clair.css' not in open(h).read(): e.append("fond : clair.css absent (fonds colorés interdits)")
+    H=open(h).read();pales=re.findall(r"fond\(([^)]*)\)",H)  # skill video-styles : fond(centre, milieu, bord), tous très pâles
+    if 'clair.css' not in H and not re.search(r'video-styles|/o/kit\.js',H): e.append("fond : clair.css ou video-styles absent (fonds colorés interdits)")
+    for v in re.findall(r'#([0-9A-Fa-f]{3,6})',' '.join(pales)):
+        v=v if len(v)==6 else ''.join(x*2 for x in v);t=[int(v[i:i+2],16) for i in(0,2,4)]
+        if min(t)<205 or max(t)-min(t)>45: e.append(f'fond trop coloré : #{v}')
     bruits=set(re.findall(r"son\([^;]*?,'([a-z]+)',\.?\d",open(h).read()));dispo=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../video-libre/son.py')).read()+(open(f'{L}/{f}/sons.py').read() if os.path.exists(f'{L}/{f}/sons.py') else '')
     manque=[b for b in bruits if f'def {b}(' not in dispo and f"'{b}'" not in dispo]
     if manque: e.append('bruits introuvables (copier sons.py dans le film) : '+', '.join(manque))

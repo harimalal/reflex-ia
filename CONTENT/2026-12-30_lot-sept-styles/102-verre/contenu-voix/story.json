@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {
+  "audio": 17.15,
+  "phrase": 27.08,
+  "contrat": 30.67
+ },
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Arrête de lire cent pages : donne-les à cette IA !",
+     "cap": "Arrête de lire cent pages : donne-les à cette IA !"
+    }
+   ]
+  },
+  {
+   "id": "depose",
+   "sentences": [
+    {
+     "id": "depose",
+     "voice": "C'est NotebookLM, et c'est gratuit. Tu déposes ton document, et tu poses ta question.",
+     "cap": "C'est NotebookLM, et c'est gratuit. Tu déposes ton document, et tu poses ta question."
+    }
+   ]
+  },
+  {
+   "id": "cite",
+   "sentences": [
+    {
+     "id": "cite",
+     "voice": "À côté de la réponse, un petit numéro. Tu cliques, et tu vois le passage exact !",
+     "cap": "À côté de la réponse, un petit numéro. Tu cliques, et tu vois le passage exact !"
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "sentences": [
+    {
+     "id": "audio",
+     "voice": "Pas envie de lire ? Il en fait un podcast : deux voix en discutent pendant que tu marches.",
+     "cap": "Pas envie de lire ? Il en fait un podcast : deux voix en discutent pendant que tu marches."
+    }
+   ]
+  },
+  {
+   "id": "trou",
+   "sentences": [
+    {
+     "id": "trou",
+     "voice": "Sauf qu'il peut se tromper : parfois, il bouche les trous avec ce qu'il a appris ailleurs.",
+     "cap": "Sauf qu'il peut se tromper : parfois, il bouche les trous avec ce qu'il a appris ailleurs."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "sentences": [
+    {
+     "id": "phrase",
+     "voice": "Alors, donne-lui cette consigne : si l'information n'est pas dans mes documents, écris : absent des sources.",
+     "cap": "Alors, donne-lui cette consigne : si l'information n'est pas dans mes documents, écris : absent des sources."
+    }
+   ]
+  },
+  {
+   "id": "contrat",
+   "sentences": [
+    {
+     "id": "contrat",
+     "voice": "Mais un contrat client, ne le mets jamais sur ton compte personnel !",
+     "cap": "Mais un contrat client, ne le mets jamais sur ton compte personnel !"
+    }
+   ]
+  },
+  {
+   "id": "nom",
+   "sentences": [
+    {
+     "id": "nom",
+     "voice": "Et si tu ne le trouves pas, c'est normal : cet été, Google l'a renommé Gemini Notebook !",
+     "cap": "Et si tu ne le trouves pas, c'est normal : cet été, Google l'a renommé Gemini Notebook !"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "cta",
+     "voice": "Commente PROMPT, je t'envoie le système à copier-coller.",
+     "cap": "Commente PROMPT, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

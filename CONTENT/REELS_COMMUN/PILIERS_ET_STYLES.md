@@ -16,6 +16,8 @@
 - Le papier découpé est un style parmi d'autres, jamais celui par défaut.
 - La planche est jugée par la note de la Reel Factory (80/100 au moins), plus par Hari (29/12/2026 : « sans que j'aie à intervenir »).
 
+- **Sept styles animés gardés par Hari (30/12/2026, « on garde tout »)** : typographie, petits écrans façon téléphone, boucle parfaite, collage photo, dessin à la main, verre dépoli, données animées. Lequel pour quel sujet : skill `video-styles`.
+
 ## Fond et formats (Hari, 29/12/2026)
 « Interdit les fonds colorés. C'est horrible. Prends les premiers fonds Reflex IA. Et varie les styles de format. » Puis : « Je te parle du fond seulement. »
 - **Un seul fond** : pêche, rose et bleu très pâles et très flous (reel n°21, capture envoyée par Hari). Titre Inter noir, mot clé surligné en pêche. Code : `CONTENT/2026-12-29_lot-tendances/outils/clair.css`.

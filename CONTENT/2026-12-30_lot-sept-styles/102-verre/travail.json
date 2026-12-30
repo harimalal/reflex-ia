@@ -1,0 +1,62 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "bordeaux",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Arrête de lire 100 pages : donne-les à cette IA !",
+   "cote": "g"
+  },
+  {
+   "debut": 2.707,
+   "humeur": "etapes",
+   "texte": "C’est NotebookLM, et c’est gratuit. Tu déposes ton document, et tu poses ta question.",
+   "cote": "g"
+  },
+  {
+   "debut": 7.852,
+   "humeur": "affirmation",
+   "texte": "À côté de la réponse, un petit numéro. Tu cliques, et tu vois le passage exact !",
+   "cote": "g"
+  },
+  {
+   "debut": 11.852,
+   "humeur": "explication",
+   "texte": "Pas envie de lire ? Il en fait un podcast : 2 voix en discutent pendant que tu marches.",
+   "cote": "d"
+  },
+  {
+   "debut": 15.933,
+   "humeur": "negation",
+   "texte": "Sauf qu’il peut se tromper : parfois, il bouche les trous avec ce qu’il a appris ailleurs.",
+   "cote": "d"
+  },
+  {
+   "debut": 19.772,
+   "humeur": "etapes",
+   "texte": "Alors, donne-lui cette consigne : si l’information n’est pas dans mes documents, écris : absent des sources.",
+   "cote": "d"
+  },
+  {
+   "debut": 24.769,
+   "humeur": "negation",
+   "texte": "Mais un contrat client, ne le mets jamais sur ton compte personnel !",
+   "cote": "g"
+  },
+  {
+   "debut": 27.735,
+   "humeur": "calme",
+   "texte": "Et si tu ne le trouves pas, c’est normal : cet été, Google l’a renommé Gemini Notebook !",
+   "cote": "g"
+  },
+  {
+   "debut": 32.477,
+   "humeur": "appel",
+   "texte": "Commente PROMPT, je t’envoie le système à copier-coller.",
+   "cote": "g"
+  }
+ ]
+}
