@@ -23,5 +23,26 @@
    "0,8 s, 5,7 s, 16,4 s, 34,2 s : rectangles blancs qui masquent les lignes du cahier avant le tracé → apparition du remplissage après le contour"
   ],
   "corrige": ""
+ },
+ {
+  "tour": 2,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 7.5,
+   "comprehension": 8.5,
+   "valeur": 8,
+   "retention": 7.5,
+   "image": 7.5,
+   "style": 8.5
+  },
+  "bloquants": [],
+  "defauts": [
+   "à 0-2,5 s : trois mots de métier et aucun gain annoncé ; qui ne connaît pas « skill » passe → garder le titre, remplacer « Lequel choisir ? » par « Des mails 2 fois plus courts »",
+   "à 8-12,5 s et 17,5-21 s : le vrai essai existe (mail à Léa) mais l'écran ne montre que des traits gris → écrire la première phrase et la seule question du vrai mail",
+   "à 3-5,3 s : page presque vide, un bonhomme assis, pendant plus de 2 s → faire arriver la bulle « Le mail pour Léa » dès « une demande »",
+   "à 13-16,5 s : les trois lignes de la méthode passent vite puis disparaissent dans le dossier, et on ne dit pas où l'écrire → les garder 1 s de plus et dire où créer le skill dans Claude",
+   "à 3-7,8 s et 24-27 s : le titre « Prompt = une demande » frôle le bord droit ; « Jusqu'à 100 fois plus cher », l'idée forte, a le plus petit titre → deux lignes chacun, même corps"
+  ],
+  "corrige": "panneau d’ouverture = le gain (150 → 80 mots), vraies questions du test montrées, bulle « Léa » plus tôt, méthode lisible plus longtemps"
  }
 ]

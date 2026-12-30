@@ -160,7 +160,8 @@ if CFG.get('une_prise'):
             sim = difflib.SequenceMatcher(None, norm(SENTS[k]['voice']), norm(h)).ratio() - .02 * i
             if sim > bs: bs, best = sim, c
         fe = CFG.get('force_end', {}).get(SENTS[k]['id'])   # correction manuelle d'une frontière (instant de fin de phrase, repéré aux silences)
-        if fe is not None: best = min(sil, key=lambda c: abs(c[0] - fe)); bs = 1.0
+        if isinstance(fe, list): best = tuple(fe); bs = 1.0   # [fin, reprise] : pause trop courte pour être détectée
+        elif fe is not None: best = min(sil, key=lambda c: abs(c[0] - fe)); bs = 1.0
         bounds += [best[0], best[1]]; start = best[1]
         print('frontière %-3s %.2f s (accord %.2f)' % (SENTS[k]['id'], best[0], bs), flush=True)
     bounds.append(tot)

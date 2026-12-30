@@ -51,7 +51,7 @@ Dans ton podcast, une IA trouve 10 vidéos. À la main, compte 3 à 8 heures de 
 Comment faire :
 1. Dépose l’épisode dans Opus Clip.
 2. Il repère les moments forts, découpe en vertical et met les sous-titres.
-3. Regarde chaque vidéo 30 secondes et jette les ratées : parfois, il coupe au milieu d’une phrase.
+3. Regarde chaque vidéo 30 secondes. La première et la dernière phrase sont entières ? Tu gardes. Sinon, tu jettes : parfois, il coupe au milieu d’une phrase.
 
 L’astuce est au micro : annonce chaque idée avant d’en parler. L’IA repère mieux tes passages.
 
@@ -74,7 +74,7 @@ Autres premières lignes :
 Pour copier la tienne avec ElevenLabs :
 Enregistre-toi au calme, sans musique.
 La copie rapide marche dès 6 $ par mois. Pas besoin de l’offre à 22 $ pour commencer.
-Le gratuit ? Pas pour ton travail : tu n’as pas le droit de vendre tes vidéos.
+Le gratuit ? Tu essaies l’outil, mais sans la copie de ta voix, et tu n’as pas le droit de vendre tes vidéos.
 Fais écouter à un ami sans rien dire. Il ne remarque rien ? Publie.
 
 Mais 30 secondes de toi, tout le monde peut les prendre dans tes stories.
@@ -147,7 +147,7 @@ Et si ton IA te coûtait 40 fois trop cher ?
 On a fait trier 20 mails à 2 versions de Claude, 4 fois chacune.
 Haiku, la petite : 20 sur 20.
 Opus, la grosse : 20 sur 20.
-Le prix ? Sur 13 000 mails, 0,50 $ avec la petite, 20 $ avec la grosse.
+Le prix, si tu paies à l’usage ? Sur 13 000 mails, 0,50 $ avec la petite, 20 $ avec la grosse.
 
 Alors on leur a donné un contrat plein de pièges. Les 2 les trouvent. La grosse propose aussi par quoi les remplacer.
 

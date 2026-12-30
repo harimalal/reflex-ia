@@ -72,7 +72,13 @@ let P;film({sous:false,async prepare(S,TT){const q=quand(S,TT),pa=q('prix','20 $
 | L'élément dont on parle bat, grossit ou reçoit le curseur | petit numéro pâle, écran figé 2 s |
 | Le dernier mot du commentaire reste lisible jusqu'à la fin de la phrase | barre partie trop tôt |
 | La consigne ou la limite clé passe en dernier, pas une information annexe | le changement de nom coupait le fil à la fin |
-| Voix mal découpée (accord < 0,95) : `force_end` dans contenu.json, sans nouvel appel payant | mots coupés entre deux phrases |
+| Voix mal découpée (accord < 0,95) : `force_end` dans contenu.json (`{"pire": [27.5, 27.63]}` = fin, reprise ; ou une seule seconde), sans nouvel appel payant | mots coupés entre deux phrases |
+| Un conseil se donne avec sa **règle** (« la première et la dernière phrase sont entières ? garde ») | « jette les ratées », sans dire lesquelles |
+| Le premier réglage ou le premier geste de ce soir se voit à l'écran | on sait ce que fait l'outil, pas par où commencer |
+| Plus de 1,5 s sans mouvement est un défaut : l'objet flotte, défile ou s'allume sur chaque mot | écrans figés notés sous 7 |
+| Un résultat non mesuré se dit au futur ou au devoir (« il doit te le dire »), jamais en vert comme une preuve | consigne prise pour un test réussi |
+| Un prix d'IA précise « si tu paies à l'usage » | faux pour un abonnement |
+| La page envoyée contient ce que la vidéo montre (mêmes chiffres, mêmes phrases) | article envoyé avec d'autres prix |
 
 ## Ajouter un style
 Maquette muette de 8 s, montrée à Hari. Validée : un film complet, copié dans `modeles/<style>/`, un aperçu, une ligne dans la table et dans `reel-factory/choix.json`. Un style refusé s'écrit ici avec sa raison.

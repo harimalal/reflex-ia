@@ -4,7 +4,19 @@
  "asr_model": "gemini-3.5-flash",
  "une_prise": true,
  "tempo": null,
- "force_end": {},
+ "force_end": {
+  "hook": 2.06,
+  "parle": 5.73,
+  "ecrit": 9.54,
+  "prix": 14.19,
+  "gratuit": 18.29,
+  "test": 23.59,
+  "pire": [
+   27.5,
+   27.63
+  ],
+  "mot": 32.61
+ },
  "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
  "scenes": [
   {
@@ -42,8 +54,8 @@
    "sentences": [
     {
      "id": "prix",
-     "voice": "Le prix ? La copie rapide marche dès six dollars par mois. Ne commence pas par l'offre à vingt-deux !",
-     "cap": "Le prix ? La copie rapide marche dès six dollars par mois. Ne commence pas par l'offre à vingt-deux !"
+     "voice": "Le prix ? La copie de ta voix commence à six dollars par mois. Pas besoin de l'offre à vingt-deux !",
+     "cap": "Le prix ? La copie de ta voix commence à six dollars par mois. Pas besoin de l'offre à vingt-deux !"
     }
    ]
   },
@@ -52,8 +64,8 @@
    "sentences": [
     {
      "id": "gratuit",
-     "voice": "Et le gratuit, alors ? Pas pour ton travail : tu n'as pas le droit de vendre tes vidéos.",
-     "cap": "Et le gratuit, alors ? Pas pour ton travail : tu n'as pas le droit de vendre tes vidéos."
+     "voice": "Et le gratuit, alors ? Tu essaies l'outil, mais tu n'as pas le droit de vendre tes vidéos.",
+     "cap": "Et le gratuit, alors ? Tu essaies l'outil, mais tu n'as pas le droit de vendre tes vidéos."
     }
    ]
   },
@@ -72,8 +84,8 @@
    "sentences": [
     {
      "id": "pire",
-     "voice": "Le pire, c'est que trente secondes de toi, tout le monde peut les prendre : tes stories, tes vocaux…",
-     "cap": "Le pire, c'est que trente secondes de toi, tout le monde peut les prendre : tes stories, tes vocaux…"
+     "voice": "Sauf que tes trente secondes, tout le monde peut les prendre : tes stories, tes vocaux…",
+     "cap": "Sauf que tes trente secondes, tout le monde peut les prendre : tes stories, tes vocaux…"
     }
    ]
   },

@@ -21,5 +21,27 @@
    "32,4 à 35,7 s : la consigne est déjà donnée en entier à 24,5 s, commenter PROMPT n'apporte rien de visible → montrer « + la consigne complète et 3 questions »"
   ],
   "corrige": ""
+ },
+ {
+  "tour": 2,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 8,
+   "comprehension": 8,
+   "valeur": 8,
+   "retention": 7.5,
+   "image": 7.5,
+   "style": 7
+  },
+  "bloquants": [],
+  "defauts": [
+   "à 29-30 s : la réponse verte « absent des sources » apparaît comme un résultat obtenu, alors que vos preuves disent que la consigne n'a pas été mesurée dans l'outil → faire l'essai et montrer la vraie réponse, ou présenter cela comme la réponse demandée",
+   "à 0-2,6 s : l'écran dit « l'IA » sans nommer l'outil, qui n'arrive qu'à 2,7 s, tout de suite avec un second nom → afficher « NotebookLM » sur la pile dès la première seconde",
+   "à 16,6-17,8 s : prairie vert pâle sur toute la moitié basse, seul plan qui quitte le fond clair ; les pieds du marcheur touchent la tête du présentateur → sol réduit à une bande, personnage remonté de 80 px",
+   "à 18-20,8 s : mise en garde sur le contrat entre le podcast et l'erreur, sans dire pourquoi ni quoi faire à la place, avec deux doigts levés sans raison → donner la raison en quelques mots, pose neutre",
+   "toute la vidéo : les bulles de couleur et le verre décorent, elles n'expliquent rien, sauf la loupe à 12,6 s → faire de la vitre ce qui sépare « tes documents » et « le reste du web »",
+   "à 5 s, 8-13 s et 24 s : mots collés dans les petits textes (« cetété », « Délaipourunretour ? ») → rétablir l'espace entre les mots"
+  ],
+  "corrige": "NotebookLM dès le titre, « il doit te le dire » au lieu d’un faux résultat, « données privées », deux volets de verre : ton document / appris ailleurs, prairie réduite"
  }
 ]

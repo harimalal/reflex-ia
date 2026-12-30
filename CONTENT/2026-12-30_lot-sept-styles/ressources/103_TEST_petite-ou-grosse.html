@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Petite ou grosse version de Claude : notre test</title>
+<meta name="description" content="Notre test des deux versions de Claude sur 20 mails et un contrat, avec les prix et les deux demandes à copier.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:14px 0}th,td{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid #151a3333;vertical-align:top}th{font-family:system-ui,sans-serif;font-size:15px}</style></head><body><main><h1>Petite ou grosse version de Claude ?</h1><p>On a donné le même travail aux deux. <mark>Pour trier, la petite suffit. Pour négocier, la grosse aide vraiment.</mark></p>
+<h2>Quelle version pour quelle tâche</h2><div class="t"><table><tr><th>Tâche</th><th>Version</th><th>Pourquoi</th></tr>
+<tr><td>Trier, ranger, étiqueter</td><td>Haiku, la petite</td><td>20 sur 20, comme la grosse, pour 40 fois moins cher</td></tr>
+<tr><td>Repérer les pièges d’un contrat</td><td>Les deux</td><td>Chacune les a trouvés, aux 4 essais</td></tr>
+<tr><td>Savoir quoi mettre à la place</td><td>Opus, la grosse</td><td>Elle écrit les phrases de remplacement sans qu’on les demande</td></tr></table></div>
+<h2>Les coûts mesurés</h2><div class="t"><table><tr><th></th><th>Haiku</th><th>Opus</th></tr><tr><td>Trier 20 mails, une fois</td><td>0,0008 $</td><td>0,031 $</td></tr><tr><td>Trier 13 000 mails</td><td>0,50 $</td><td>20 $</td></tr><tr><td>Note du tri, 4 essais</td><td>20 sur 20</td><td>20 sur 20</td></tr></table></div>
+<p>Ça compte si tu paies à l’usage : automatisme dans Make ou n8n, application, clé d’API. Avec un abonnement mensuel, tu ne paies pas chaque mail.</p>
+<h2>Ce soir : fais l’essai</h2><ul><li>Ouvre l’automatisme qui trie tes mails et repère la ligne « modèle ».</li><li>Choisis le nom qui contient « haiku ». Note l’ancien, pour pouvoir revenir en arrière.</li><li>Prends 20 vrais mails déjà triés par toi, retire les noms et les données privées, puis lance la demande ci-dessous.</li><li>Même résultat que toi ? Garde la petite. Deux erreurs ou plus ? Reviens à l’ancien réglage.</li></ul>
+<h3>La demande de tri</h3><div class="q"><p>Trie ces mails. Pour chacun, un seul mot : CLIENT (un prospect qui veut acheter), SUPPORT (un client qui a un souci), FACTURE (facture, reçu, relevé) ou POUBELLE. Réponds avec une ligne par mail, « numéro. MOT », rien d’autre.
+
+[colle tes mails, numérotés]</p><button type="button">Copier</button></div>
+<h3>La demande pour un contrat</h3><div class="q"><p>Je suis freelance, c’est moi le prestataire. Relis ce contrat et liste tous les points dangereux pour moi, une ligne chacun, avec le numéro d’article.
+
+[colle le contrat, sans les noms]</p><button type="button">Copier</button></div>
+<h2>Ce que la grosse a proposé</h2><ul><li>Retouches illimitées : « deux séries de retouches incluses, le reste sur devis ».</li><li>Payé après validation, sans délai : « validation réputée acquise 10 jours après la livraison, sauf réserves écrites ».</li><li>Droits cédés à la signature : « cession après paiement intégral ».</li></ul><p>Elle recommande aussi de faire relire le contrat par un avocat. Fais-le avant de signer.</p>
+<h3>D’où ça vient</h3><p>Notre test, fin décembre 2026 : 20 mails et un contrat inventés, 4 essais par version. C’est un petit test : tes mails peuvent donner autre chose. Le coût des 13 000 mails est calculé à partir de celui des 20.</p><p>Pour comparer Claude, ChatGPT et Gemini : <a href="https://reflex-ia.com/blog/comparatif-llm-2026-benchmarks-cout-contexte-usage/">notre comparatif complet</a>. Ses prix datent d’août 2026 : l’écart entre les deux versions de Claude était alors plus petit.</p>
+</main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>
