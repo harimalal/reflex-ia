@@ -11,49 +11,71 @@
    "cote": "d"
   },
   {
-   "debut": 2.986,
+   "debut": 3.33,
    "humeur": "negation",
    "texte": "À la main, c’est 3 à 8 heures de montage. Donc tu ne le fais jamais.",
    "cote": "d"
   },
   {
-   "debut": 6.205,
+   "debut": 6.351,
    "humeur": "etapes",
    "texte": "Là, tu déposes l’épisode dans Opus Clip. Il écoute tout, et il repère les moments forts.",
-   "cote": "d"
+   "cote": "d",
+   "gestes": [
+    [
+     "index",
+     0
+    ]
+   ]
   },
   {
-   "debut": 11.592,
+   "debut": 11.137,
    "humeur": "affirmation",
    "texte": "Il les découpe en vertical, avec les sous-titres.",
    "cote": "g"
   },
   {
-   "debut": 14.085,
+   "debut": 13.229,
    "humeur": "negation",
    "texte": "C’est prêt ? Pas encore : parfois, il coupe au milieu d’une phrase !",
    "cote": "g"
   },
   {
-   "debut": 17.454,
+   "debut": 16.716,
    "humeur": "etapes",
-   "texte": "Alors tu regardes chaque vidéo, 30 secondes, et tu jettes les ratées.",
-   "cote": "g"
+   "texte": "Alors tu regardes chaque vidéo, 30 secondes. La première et la dernière phrase sont entières ? Tu gardes. Sinon, tu jettes !",
+   "cote": "g",
+   "gestes": [
+    [
+     "index",
+     0.3
+    ],
+    [
+     "ouvert",
+     5
+    ]
+   ]
   },
   {
-   "debut": 20.937,
+   "debut": 23.596,
    "humeur": "explication",
    "texte": "Et l’astuce, elle est au micro : annonce chaque idée avant d’en parler. L’IA repère mieux tes passages.",
    "cote": "d"
   },
   {
-   "debut": 26.862,
+   "debut": 28.959,
    "humeur": "calme",
    "texte": "Pour essayer, c’est gratuit, avec leur logo dessus. Mais télécharge vite : tes vidéos s’effacent au bout de 3 jours !",
-   "cote": "d"
+   "cote": "d",
+   "gestes": [
+    [
+     "paume",
+     0
+    ]
+   ]
   },
   {
-   "debut": 32.258,
+   "debut": 34.419,
    "humeur": "appel",
    "texte": "Commente OPUS, je t’envoie le comparatif complet.",
    "cote": "d"

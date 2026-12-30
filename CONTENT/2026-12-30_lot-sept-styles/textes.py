@@ -24,7 +24,7 @@ C('CHATGPT')]),
 ('prix','etapes',"Le prix ? Zéro pour commencer : le gratuit te donne deux automatismes, un pour la facture, un pour la relance.","Le prix ? 0 € pour commencer : le gratuit te donne 2 automatismes, 1 pour la facture, 1 pour la relance."),
 ('garde','calme',"Seule règle : garde ton logiciel de facturation, c'est lui qui met le bon numéro.",None),
 C('SYSTÈME',S)]),
-'99-boucle':dict(polo='anthracite',cote='d',fin=.75,gestes={'coupe':[['index',0]],'prix':[['paume',0]]},t=[
+'99-boucle':dict(polo='anthracite',cote='d',fin=.75,gestes={'coupe':[['index',0]],'prix':[['paume',0]],'tri':[['index',.3],['ouvert',5]]},t=[
 ('hook','accroche',"Dans ton podcast, une IA trouve dix vidéos !","Dans ton podcast, une IA trouve 10 vidéos !"),
 ('main','negation',"À la main, c'est trois à huit heures de montage. Donc tu ne le fais jamais.","À la main, c'est 3 à 8 heures de montage. Donc tu ne le fais jamais."),
 ('coupe','etapes',"Là, tu déposes l'épisode dans Opus Clip. Il écoute tout, et il repère les moments forts.",None),
@@ -34,7 +34,7 @@ C('SYSTÈME',S)]),
 ('astuce','explication',"Et l'astuce, elle est au micro : annonce chaque idée avant d'en parler. L'IA repère mieux tes passages.",None),
 ('prix','calme',"Pour essayer, c'est gratuit, avec leur logo dessus. Mais télécharge vite : tes vidéos s'effacent au bout de trois jours !","Pour essayer, c'est gratuit, avec leur logo dessus. Mais télécharge vite : tes vidéos s'effacent au bout de 3 jours !"),
 C('OPUS')]),
-'100-collage':dict(polo='marine',cote='d',t=[
+'100-collage':dict(polo='marine',cote='d',gestes={'test':[['index',.8]]},t=[
 ('hook','accroche',"Trente secondes d'audio, et une IA copie ta voix !","30 secondes d'audio, et une IA copie ta voix !"),
 ('parle','etapes',"Tu t'enregistres au calme, sans musique, et tu donnes le fichier à ElevenLabs.",None),
 ('ecrit','affirmation',"Après, tu écris ton texte, et c'est ta voix qui le lit. Plus besoin de micro !",None),

@@ -56,7 +56,7 @@ Poses : `repos mi index paume deux pouce mains jointes ouvert montre menton surp
 - `menton` : la main est protégée de la bouche animée (`MAIN_MENTON`) et la tête bouge peu.
 
 ## Contrôle avant livraison
-1. La sortie dit « déformation : aucun repli » (sinon : doigts ou traits dédoublés).
+1. La sortie dit « déformation : aucun repli » (sinon : doigts ou traits dédoublés). « À CORRIGER {'mi'} » = un bras qui se lève pile au début d'une phrase : décaler ce geste de 0,3 à 0,8 s dans `gestes` (`[["index", 0.8]]`) et refaire le présentateur seul ; l'instant fautif se trouve avec `--images`, un passage de bras à la fois.
 2. Images de contrôle regardées : sous-titres sur une ligne, synchrones ; aucun autre texte caché, bas du buste hors champ, cinq doigts.
 3. **Logo figé** : couronne à la hauteur du bouton du milieu, à l'aplomb de la pointe du col, jamais déplacé d'une pose à l'autre. Une main qui passe est devant lui (accepté par Hari).
 4. **Bouche** : une seule moustache, aucun trait de pli au-dessus de la barbe (`PLIS` et `CADRE` dans `presentateur.py`).
