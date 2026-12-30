@@ -20,9 +20,10 @@ Hari, 30/12/2026 : « on garde tout et tu en fais des reels entiers ». Chaque s
 Dans un lot : un style par film. Deux films voisins n'ont ni le même style, ni le même polo.
 
 ## Fabriquer un lot
-Un lot est un dossier `CONTENT/<date>_lot-<nom>/` avec `textes.py` (copier celui de `CONTENT/2026-12-30_lot-sept-styles/`) et un dossier par film.
+Un lot est un dossier `CONTENT/<date>_lot-<nom>/` avec `textes.py` et un dossier par film. Dans `textes.py`, effacer les sept textes d'exemple et écrire les siens.
 ```bash
 cd CONTENT/<lot>; A="bash ../../.claude/skills/video-styles/moteur/atelier.sh ."
+$A nouveau 110-stripe typographie            # copie le film modèle du style (et textes.py la première fois)
 $A textes                                   # textes.py → contenu.json, bruits, lien o/ vers le moteur
 python3 -I ../../.claude/skills/script-ami/controle-script.py <film>/contenu.json   # AVANT la voix
 python3 -I ../../.claude/skills/video-moteur/voix.py <film>/contenu.json            # 1 appel payant par film
