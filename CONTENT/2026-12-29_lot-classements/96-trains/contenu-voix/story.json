@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Zapier, Make ou n8n : lequel choisir ?",
+     "cap": "Zapier, Make ou n8n : lequel choisir ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Un point, un wagon. Et aucun des trois ne gagne !",
+     "cap": "Un point, un wagon. Et aucun des trois ne gagne !"
+    }
+   ]
+  },
+  {
+   "id": "simple",
+   "sentences": [
+    {
+     "id": "simple",
+     "voice": "Le plus simple d'abord : Zapier prend la tête, à égalité avec Lindy !",
+     "cap": "Le plus simple d'abord : Zapier prend la tête, à égalité avec Lindy !"
+    }
+   ]
+  },
+  {
+   "id": "puissance",
+   "sentences": [
+    {
+     "id": "puissance",
+     "voice": "La puissance, ensuite. Et là, un inconnu rattrape Zapier : Dify !",
+     "cap": "La puissance, ensuite. Et là, un inconnu rattrape Zapier : Dify !"
+    }
+   ]
+  },
+  {
+   "id": "donnees",
+   "sentences": [
+    {
+     "id": "donnees",
+     "voice": "Sauf que… où vont tes données ? n8n et Dify tournent sur ton propre serveur. Zapier, non.",
+     "cap": "Sauf que… où vont tes données ? n8n et Dify tournent sur ton propre serveur. Zapier, non."
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Reste le prix. Zapier compte chaque tâche : certains ont payé plus de mille dollars par mois !",
+     "cap": "Reste le prix. Zapier compte chaque tâche : certains ont payé plus de mille dollars par mois !"
+    }
+   ]
+  },
+  {
+   "id": "lindy",
+   "sentences": [
+    {
+     "id": "lindy",
+     "voice": "Et Lindy ? Un client raconte cinq cent cinquante dollars de dépassement !",
+     "cap": "Et Lindy ? Un client raconte cinq cent cinquante dollars de dépassement !"
+    }
+   ]
+  },
+  {
+   "id": "gagne",
+   "sentences": [
+    {
+     "id": "gagne",
+     "voice": "Dify, lui, est gratuit sur ton serveur. Dix-neuf sur vingt : il gagne !",
+     "cap": "Dify, lui, est gratuit sur ton serveur. Dix-neuf sur vingt : il gagne !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Il faut gérer un serveur. Tu ne codes pas ? Prends Make, dès neuf dollars.",
+     "cap": "Le piège ? Il faut gérer un serveur. Tu ne codes pas ? Prends Make, dès neuf dollars."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Dify, je t'envoie le système à copier-coller.",
+     "cap": "Commente Dify, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Quelle IA pour tes notes de réunion ?",
+     "cap": "Quelle IA pour tes notes de réunion ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Un point, un étage. Et le pionnier finit tout en bas !",
+     "cap": "Un point, un étage. Et le pionnier finit tout en bas !"
+    }
+   ]
+  },
+  {
+   "id": "precis",
+   "sentences": [
+    {
+     "id": "precis",
+     "voice": "La précision d'abord. Fathom part devant !",
+     "cap": "La précision d'abord. Fathom part devant !"
+    }
+   ]
+  },
+  {
+   "id": "liens",
+   "sentences": [
+    {
+     "id": "liens",
+     "voice": "Ensuite, les outils reliés. Granola cale : aucun lien avec ton fichier clients.",
+     "cap": "Ensuite, les outils reliés. Granola cale : aucun lien avec ton fichier clients."
+    }
+   ]
+  },
+  {
+   "id": "fonctions",
+   "sentences": [
+    {
+     "id": "fonctions",
+     "voice": "Les fonctions ? Fireflies mesure même qui parle le plus. Il passe devant !",
+     "cap": "Les fonctions ? Fireflies mesure même qui parle le plus. Il passe devant !"
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Sauf que… il reste le prix. Otter, le pionnier, a coupé ses minutes par cinq. Il reste coincé !",
+     "cap": "Sauf que… il reste le prix. Otter, le pionnier, a coupé ses minutes par cinq. Il reste coincé !"
+    }
+   ]
+  },
+  {
+   "id": "egal",
+   "sentences": [
+    {
+     "id": "egal",
+     "voice": "Et Fathom ? Gratuit, sans limite. Dix-huit partout !",
+     "cap": "Et Fathom ? Gratuit, sans limite. Dix-huit partout !"
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Alors, lequel ? Tu travailles seul : Fathom. Tu vends par téléphone : Fireflies.",
+     "cap": "Alors, lequel ? Tu travailles seul : Fathom. Tu vends par téléphone : Fireflies."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Enregistrer sans prévenir. Demande l'accord au début de l'appel.",
+     "cap": "Le piège ? Enregistrer sans prévenir. Demande l'accord au début de l'appel."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Fathom, je t'envoie le système à copier-coller.",
+     "cap": "Commente Fathom, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

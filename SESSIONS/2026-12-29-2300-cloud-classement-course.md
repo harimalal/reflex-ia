@@ -7,3 +7,9 @@
 **Retour de Hari en cours de route** : « le fond ne va pas avec le concept, essaye autre chose ». Le dégradé pastel est remplacé par un stade (`stade.js`) : ciel qui va du matin au soir, piste, pelouse, public qui saute aux moments forts.
 
 **Reste** : avis de Hari. Rien n'est publié. À faire seulement après son accord : couverture, légende, page à envoyer pour LOVABLE, Notion.
+
+## Suite du 30/12/2026
+- Film 92 (course) validé par Hari. Socle commun tiré dans `outils/course/` (`outils/nouveau.sh` prépare un film), logos officiels Fireflies, Fellow, Granola ajoutés.
+- Textes et voix prêts : 94 vidéo et 95 images (voix 95 : réécouter « apprend ton style » et « cinq pots »). 96 automatisation : texte seulement, voix à refaire. Lieux et mises en scène à revoir selon la nouvelle règle.
+- Réunions (93) : immeuble refusé, gardiens de but refusés (trop loin du sujet professionnel). Rien n'a été rendu en vidéo.
+- Dix concepts en images envoyés : `concepts-reunions/images/`. **En attente : le numéro choisi par Hari.** Ensuite seulement : texte, voix, film.

@@ -1,0 +1,92 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="clair.css"><link rel="stylesheet" href="course.css"><body></body>
+<script type="importmap">{"imports":{"three":"/papier/lib/three.module.js"}}</script>
+<script type="module">
+// Quelle IA pour tes notes de réunion ? Les ballons = ce qui se dit en réunion. Chaque outil garde son but : un arrêt, un point (la note sur 5 = arrêts sur 5 tirs).
+import {film,son,cl,mix,seg,io,out,inn,pose,rebond,alea} from '/libre/libre.js';import {secoue,quand} from '/libre/dom.js';
+import {T,mat,lum,verre,boite,mot,toile,rond} from './trois.js';import {classement} from './base.js';import {gardien} from './gardien.js';import {stade} from './stade.js';
+let B;const E=4.7,LB=3.9,HB=3.35,K=['granola','fathom','fireflies','fellow','otter'],X=k=>(K.indexOf(k)-2)*E;
+const NOTE={fathom:[5,4,4,5],fireflies:[4,5,5,4],fellow:[3,4,5,4],granola:[4,2,3,3],otter:[3,4,3,2]};
+const DEF={fathom:{nom:'Fathom',bas:'#4C6FE8'},fireflies:{nom:'Fireflies',logo:'fireflies.svg',bas:'#D6257F'},fellow:{nom:'Fellow',logo:'fellow.svg',bas:'#6A5BB0'},granola:{nom:'Granola',logo:'granola.svg',bas:'#8FB02C'},otter:{nom:'Otter',logo:'otter.svg',bas:'#FF8A3D'}};
+film({sous:false,async prepare(S,TT){const q=quand(S,TT);
+const t1=S.precis,t2=S.liens,t3=S.fonctions,t4=S.prix,cale=q('liens','Granola'),part=q('fonctions','Fireflies'),otc=q('prix','a coupé'),cq=q('prix','par 5'),dixh=q('egal','18')+.12,pie=S.piege,dem=q('piege','Demande');
+// ── Les tirs : 5 par critère et par outil ──
+const al=alea(17),TI=[],G={},fen=(k,i)=>[[t1+.25,t2-.2],[t2+.05,cale-.05],k=='fireflies'?[part-.1,S.fonctions_f+.05]:[t3+.05,part+.6],k=='otter'?[cq-.1,S.egal-.05]:k=='fathom'?[S.egal+.15,dixh]:[t4+.75,otc+.1]][i];
+for(const k of K){let z=0;G[k]=[];NOTE[k].forEach((n,i)=>{const[a,b]=fen(k,i),R=[0,1,2,3,4],rate=new Set(k=='otter'&&i==3?[1,2,4]:[[],[3],[1,3],[1,2,4]][5-n]||[]);R.forEach(j=>{const tc=mix(a,b,(j+1)/5)-(k=='fathom'&&i==3?0:.04*K.indexOf(k)%.1),ok=!rate.has(j),c=(j+K.indexOf(k)+i)%2?1:-1;TI.push({k,tc,ok,dx:c*(.75+.75*al()),dy:.6+2.0*al(),r:al(),i,j});if(ok){G[k].push([tc-.05,tc+.05,z,z+1]);z++}})})}
+for(const[k,tc]of[['fireflies',.42],['fathom',.85],['fellow',1.15],['granola',1.3],['fireflies',1.55],['fathom',1.95],['otter',q('regle','craquer')+.1]])TI.push({k,tc,ok:k!='otter',dx:(K.indexOf(k)%2?1:-1)*1.35,dy:k=='fireflies'?2.5:1.7,r:al(),i:-1});
+TI.sort((a,b)=>a.tc-b.tc);
+B=await classement({S,TT,K,NOTE,DEF,COUPS:G,voile:'249,252,255',FO:[['#BFE0FC','#E1F1FD','#FDEFE4'],['#B5DBFC','#DCEEFD','#F4F9FE'],['#B9E3F2','#DDF2F6','#F5FBF8'],['#CDD8FB','#EAE8FB','#FDEDEC'],['#D4DFF8','#FCE8D2','#FFDDB8']],opt:{perso:gardien,studio:{ombre:15,force:2.1}}});
+const {P,V,SC,C,note,pm,carte}=B,ST=stade(SC,{fond:78,fz:-8,cx:27});SC.fog=new T.Fog('#EAF4FB',50,150);
+// lignes du terrain
+const bl=lum('#ffffff'),li=(w,h,x,z)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),bl);m.rotation.x=-Math.PI/2;m.position.set(x,-.17,z);SC.add(m)};li(60,.16,0,.05);li(60,.16,0,8.5);for(let i=0;i<6;i++)li(.16,8.4,(i-2.5)*E,4.3);
+// ── Buts et filets qui se gonflent ──
+const po=mat('#ffffff',{r:.22}),but={};for(const k of K){const g=new T.Group(),cy=(l,x,y,z,rz=0,rx=0,r=.09)=>{const m=new T.Mesh(new T.CylinderGeometry(r,r,l,16),po);m.position.set(x,y,z);m.rotation.set(rx,0,rz);m.castShadow=true;g.add(m)};cy(HB+.2,-LB/2,HB/2-.1,0);cy(HB+.2,LB/2,HB/2-.1,0);cy(LB+.18,0,HB,0,Math.PI/2);for(const s of[-1,1])cy(1.7,s*LB/2,HB-.03,-.85,0,Math.PI/2,.045);
+ const nx=20,ny=16,pt=[];for(let i=0;i<=nx;i++)for(let j=0;j<ny;j++)pt.push([i,j,i,j+1]);for(let j=0;j<=ny;j++)for(let i=0;i<nx;i++)pt.push([i,j,i+1,j]);const pos=new Float32Array(pt.length*6),ge=new T.BufferGeometry();ge.setAttribute('position',new T.BufferAttribute(pos,3));const L=new T.LineSegments(ge,new T.LineBasicMaterial({color:'#ffffff',transparent:true,opacity:.95}));L.frustumCulled=false;g.add(L);
+ const fd=new T.Mesh(new T.PlaneGeometry(LB,HB),verre('#7F9CC0',.2));fd.position.set(0,HB/2-.15,-1.75);g.add(fd);
+ g.filet=(bx,by,f)=>{const v=(i,j,o)=>{const x=(i/nx-.5)*LB,y=j/ny*HB-.18,e=Math.exp(-((x-bx)**2+(y-by)**2)*1.1);pos[o]=x;pos[o+1]=y;pos[o+2]=-1.7-f*e};pt.forEach(([a,b,c,d],n)=>{v(a,b,n*6);v(c,d,n*6+3)});ge.attributes.position.needsUpdate=true};g.filet(0,1,0);
+ g.position.x=X(k);SC.add(g);but[k]=g}
+// ── Ballon ──
+const tb=(()=>{const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d'),I=x.createImageData(512,256),f=(1+Math.sqrt(5))/2,Q=[];for(const a of[-1,1])for(const b of[-f,f])Q.push([0,a,b],[a,b,0],[b,0,a]);const n=Math.hypot(1,f);for(let j=0;j<256;j++)for(let i=0;i<512;i++){const u=i/512*Math.PI*2,v=j/256*Math.PI,d=[Math.sin(v)*Math.cos(u),Math.cos(v),Math.sin(v)*Math.sin(u)];let m=0;for(const p of Q)m=Math.max(m,(d[0]*p[0]+d[1]*p[1]+d[2]*p[2])/n);const o=(j*512+i)*4,s=m>.925?[43,46,66]:m>.915?[150,152,170]:[255,255,255];I.data.set([...s,255],o)}x.putImageData(I,0,0);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t})();
+const mb=new T.MeshPhysicalMaterial({map:tb,roughness:.35,clearcoat:.5}),gb=new T.SphereGeometry(.36,36,24);TI.forEach(b=>{b.m=new T.Mesh(gb,mb);b.m.castShadow=true;b.m.visible=false;SC.add(b.m)});
+const INFO=['Budget','Mardi 14 h','Devis','Relance','Contrat'].map(x=>{const m=carte(x,'#0F1020','#ffffff',{t:.36,h:.62,e:.12});SC.add(m);return m});
+// Granola : un partenaire qui n'existe pas
+const vide=new T.Group();{const r=new T.Mesh(new T.RingGeometry(1.05,1.2,64),bl);r.rotation.x=-Math.PI/2;vide.add(r);const c=carte('Fichier clients','#0F1020','#ffffff',{t:.42,h:.78});c.position.set(0,2.35,0);vide.add(c);vide.c=c;const s=mot('?',{t:1.5,police:'Inter',poids:900,c:'#E5383B',ppu:200});s.position.y=1.15;vide.add(s)}SC.add(vide);const relance=new T.Mesh(gb,mb);relance.castShadow=true;SC.add(relance);
+// Otter : le panneau du quatrième arbitre
+const pan=new T.Group();{const b=boite(3.5,1.75,.26,mat('#1A1C26',{r:.35}),{r:.2,b:.06});pan.add(b);const a=mot('6 000',{t:.72,police:'Inter',poids:900,c:'#FF6B6B',ppu:200}),c=mot('1 200',{t:.72,police:'Inter',poids:900,c:'#57E39A',ppu:200}),m=mot('minutes par mois',{t:.26,police:'Inter',poids:800,c:'#ffffff',ppu:220});a.position.set(-.84,.22,.15);c.position.set(.84,.22,.15);m.position.set(0,-.5,.15);pan.add(a,c,m);const f=mot('→',{t:.5,police:'Inter',poids:900,c:'#fff',ppu:200});f.position.set(0,.2,.15);pan.add(f);pan.c=c;pan.f=f}SC.add(pan);
+// Le piège : carton jaune
+const jaune=boite(1.75,2.45,.12,mat('#FFD23F',{r:.35}),{r:.2,b:.04});SC.add(jaune);
+// ── Caméra ──
+const plans=[
+ [0,0,t=>{const u=io(seg(t,.35,1.75));return[[mix(1.2,-3,u),mix(1.1,3.2,u),mix(11.5,26,u)],[mix(-.6,-.5,u),mix(1.75,2.0,u),0]]}],
+ [q('regle','Et le'),.45,t=>[[X('otter')-4.2,1.6,13],[X('otter')-.5,1.75,0]]],
+ [t1-.25,.55,t=>{const u=io(seg(t,t1,t2));return[[mix(9,-6,u),4.6,30],[mix(4.2,-3.4,u),1.2,0]]}],
+ [q('precis','Fathom')-.1,.45,t=>[[X('fathom')-2.4,1.6,14.5],[X('fathom')-.25,1.55,0]]],
+ [t2-.1,.55,t=>{const u=io(seg(t,t2,cale));return[[mix(10,-9,u),5,30],[mix(4,-4,u),1.2,0]]}],
+ [cale-.2,.5,t=>[[X('granola')+3.4,3.3,17.5],[X('granola')+.75,1.7,1.2]]],
+ [t3-.05,.5,t=>{const u=seg(t,t3,part);return[[mix(-7,-1,u),4.4,28],[mix(-4,0,u),1.2,0]]}],
+ [part-.2,.45,t=>[[X('fireflies')+mix(3,-2.2,seg(t,part,t4)),1.6,mix(15,13.8,seg(t,part,t4))],[X('fireflies'),1.62,0]]],
+ [t4-.05,.55,t=>{const u=io(seg(t,t4,otc));return[[mix(-8,8,u),4.6,30],[mix(-4,3.4,u),1.2,0]]}],
+ [otc-.2,.5,t=>[[X('otter')-3.4,2.2,17.5],[X('otter')-.5,2.05,0]]],
+ [S.egal-.1,.5,t=>{const u=seg(t,S.egal,dixh);return[[X('fathom')+mix(3.2,3.6,u),mix(2.2,2,u),mix(17,18.5,u)],[mix(X('fathom')+.2,-E/2,io(u)),1.7,0]]}],
+ [dixh+.6,.7,t=>[[-E/2+1.6-.6*(t-dixh),1.9,23],[-E/2,1.95,0]]],
+ [S.choix-.1,.5,t=>{const u=io(seg(t,q('choix','Tu vends')-.25,q('choix','Tu vends')+.25)),x=mix(X('fathom'),X('fireflies'),u);return[[x+mix(-2.6,2.6,u),1.9,12.5],[x,1.5,0]]}],
+ [pie-.05,.55,t=>{const u=io(seg(t,dem-.3,dem+.3));return[[-E/2+1.6,2.2,mix(17,20,u)],[-E/2,mix(2.3,1.15,u),0]]}],
+ [S.fin-.1,.6,t=>[[-E/2+1.6*Math.sin(t*.8),2.4,21],[-E/2,1.25,0]]]];
+// ── Textes ──
+P.titres([[0,q('regle','Et le'),'Quelle IA pour tes|*notes de réunion ?*'],[q('regle','Et le'),t1-.1,'Le pionnier|*va craquer*'],[t1-.1,q('precis','Fathom'),'1. La *précision*'],[q('precis','Fathom'),t2,'Fathom *arrête tout*'],[t2,cale,'2. Les *outils reliés*'],[cale,t3,'Granola relance|*vers personne*'],[t3,part,'3. Les *fonctions*'],[part,t4,'Fireflies :|*5 arrêts sur 5*'],[t4,otc,'4. Le *prix*'],[otc,S.egal,'Otter : minutes|*coupées par 5*'],[S.egal,dixh,'Et *Fathom* ?'],[dixh,S.choix,'*18 partout*'],[S.choix,q('choix','Tu vends'),'Tu travailles seul :|*Fathom*'],[q('choix','Tu vends'),pie,'Tu vends au tél. :|*Fireflies*'],[pie,dem,'*Carton jaune* :|enregistrer sans prévenir'],[dem,S.fin,'Demande *l’accord*'],[S.fin,99,'Commente|*FATHOM*']]);
+pm(' ','1 ballon = 1 info de ta réunion',.75,q('regle','Et le')-.05,1110);
+pm('+','5 infos sur 5, zéro oubli',q('precis','Fathom')+.35,t2-.05,1120);
+pm('−','Aucun lien avec le fichier clients',cale+1.1,t3-.05,1120);
+pm('+','Il compte le temps de parole',part+.7,t4-.05,1120);
+pm('−','3 buts encaissés',cq+.9,S.egal-.05,1120);
+pm('+','Gratuit, sans limite',q('egal','Gratuit'),dixh-.05,1120);
+pm('+','Fathom : gratuit à vie',q('choix','Tu travailles')+.3,q('choix','Tu vends')-.1,1120);
+pm('+','Il remplit ton fichier clients',q('choix','Tu vends')+.4,pie-.05,1120);
+P.add('<div class="c fe" style="text-align:left"><b>À dire au début :</b><p style="display:block;font-size:50px;line-height:1.28"><span>« J’enregistre l’appel pour prendre mes notes. Ça te va ? »</span></p></div>',{x:110,y:880,w:860,a:dem+.05,b:S.fin-.05,z:25});
+B.source();P.fin(S,'FATHOM',1060);
+// ── Sons ──
+for(const b of TI){son(Math.max(0,b.tc-.36),'tac',.22,X(b.k)/14);son(b.tc,b.ok?'pop':'boum',b.ok?.42:.3,X(b.k)/14)}son(q('regle','craquer'),'boum',.5);son(cale+.25,'tac',.6);son(cale+1.1,'buzz',.35);son(cq,'clic',1);son(dixh,'clic',1);son(dixh+.04,'clochette',.6);son(pie+.1,'buzz',.5);son(pie+.12,'pop',.5);
+const VOL=.44,PG=new T.Vector3(),env=(t,a)=>io(seg(t,a-.3,a-.02))*(1-io(seg(t,a+.16,a+.44)));
+P.anim=t=>{const {live,eclair,photo,confettis,camera,fondus}=B,tr=t;const ge=t>dixh&&t<dixh+.55;if(ge)t=dixh;fondus(tr,[0,t2,t3,t4,S.egal]);camera(plans,tr,0,.07*TI.reduce((m,b)=>m+(b.ok?0:secoue(t,b.tc,1,.3)),0));
+ for(const k of K){const g=C[k],n=K.indexOf(k);let x=0,y=0,rz=0,sL=[-1.25,1.55+.08*Math.sin(t*7+n),.55],sR=[1.25,1.55+.08*Math.sin(t*7+n+1),.55],s={t:t+n,plie:.28+.1*Math.sin(t*8+n)},w=0,best=null;
+  for(const b of TI){if(b.k!=k||t<b.tc-.3||t>b.tc+.44)continue;const e=env(t,b.tc);if(e>w){w=e;best=b}}
+  if(best){const b=best,d=b.ok?b.dx:-b.dx*.75,h=b.ok?b.dy:1.1,c=Math.sign(d);x=w*d*.55;rz=-c*w*(.35+.5*Math.min(1,Math.abs(d)/1.5));y=w*Math.max(0,h-1.35)*.62;s.plie*=1-w;s.saut=.18*w}
+  const jo=t>dixh+.55&&(k=='fathom'||k=='fireflies')?1:0;if(jo){const f=1-seg(t,S.choix-.3,S.choix);s.saut=.8*Math.abs(Math.sin((t-dixh)*5+n))*f+(t>S.fin?.4*Math.abs(Math.sin((t-S.fin)*4.6+n)):0);sL=[-.95,2.9+s.saut,.3];sR=[.95,2.9+s.saut,.3];if(t>S.choix&&t<S.fin){sL=[-1.2,1.35,.45];sR=[1.15,2.75+.12*Math.sin(t*9),.35]}s.plie=0}
+  if(k=='granola'&&t>cale-.1&&t<t3){const u=seg(t,cale+.02,cale+.3),v=seg(t,cale+.3,cale+.9);sR=[mix(1.0,1.5,u),mix(2.5,1.4,u),mix(-.2,1.3,u)];sL=[-1.2,1.2,.4];s.plie=.1;if(v>0){sL=[-1.25,mix(1.3,2.0,v),.6];sR=[1.25,mix(1.4,2.0,v),.6]}}
+  g.position.set(X(k)+x,y-.17,.35);g.rotation.set(0,k=='granola'&&t>cale&&t<t3?.3:0,rz);g.marche(0,0,s);
+  if(best&&best.ok){g.updateMatrixWorld();PG.set(X(k)+best.dx,best.dy,.55);g.worldToLocal(PG);const u=w,f=(a,s)=>a.map((v,i)=>mix(v,[PG.x+s*.24,PG.y-.25,PG.z][i],u));sL=f(sL,-1);sR=f(sR,1)}
+  const pet=k=='otter'?mix(1,.36,pose(seg(t,cq-.05,cq+.3))):1;g.gants(sL,sR,pet*1.08);
+  let F=0,bx=0,by=1;for(const b of TI)if(b.k==k&&!b.ok&&t>b.tc+.05&&t<b.tc+.9){const u=t-b.tc-.05;F=1.0*Math.exp(-u*3.6)*Math.cos(u*13);bx=b.dx;by=b.dy}but[k].filet(bx,by,F)}
+ // ballons
+ for(const b of TI){const w=t-b.tc,m=b.m;m.visible=w>-VOL&&w<.75;if(!m.visible)continue;const X0=X(b.k);m.scale.setScalar(1);if(w<0){const u=1+w/VOL;m.position.set(X0+mix(b.dx*.3+(b.r-.5)*2,b.dx,u),mix(.2,b.dy,u)+1.0*Math.sin(Math.PI*u)*.5,mix(15,.75,u))}
+  else if(b.ok){const c=Math.sign(b.dx);m.position.set(X0+b.dx+c*w*3.2,b.dy+3.6*w-7*w*w,.8+w*7);m.scale.setScalar(1-seg(w,.5,.75))}
+  else{const u=Math.min(1,w/.1),v=Math.max(0,w-.1);m.position.set(X0+b.dx,Math.max(.2,b.dy-7*v*v),mix(.75,-1.5,u)-.7*Math.sin(Math.min(1,v/.2)*Math.PI)*(v<.2)+v*.5)}m.rotation.set(-t*14+b.r*9,b.r*6,0)}
+ // les infos portées par les premiers ballons
+ {const L=TI.filter(b=>b.i==-1&&b.ok);INFO.forEach((m,i)=>{const b=L[i],w=t-b.tc;m.visible=w>-VOL*.8&&w<.6&&t<t1;if(!m.visible)return;m.position.copy(b.m.position);m.position.y+=.62;m.position.z+=.1;m.scale.setScalar(Math.max(.01,b.m.scale.x)*.95)})}
+ // relance de Granola : le ballon part et roule, personne ne l'attend
+ {const u=pose(seg(t,cale-.05,cale+.4))*(1-seg(t,t3-.1,t3+.15)),x=X('granola');vide.visible=u>.01;vide.scale.setScalar(Math.max(.01,u));vide.position.set(x+2.35,-.16,3.4);const w=t-cale-.3;relance.visible=t>cale-.05&&t<t3;if(relance.visible){if(w<0){const v=seg(t,cale,cale+.3);relance.position.set(x+mix(1.05,1.55,v)*.98,mix(2.6,1.3,v),mix(.3,1.9,v))}else relance.position.set(x+1.55+.8*Math.min(w,1.4)*1.0+w*.35,Math.max(.2,1.3-2.2*w+.0),1.9+w*2.6);relance.rotation.x=w*8}}
+ {const u=pose(seg(t,otc-.1,otc+.25))*(1-seg(t,S.egal-.15,S.egal+.05)),v=pose(seg(t,cq-.08,cq+.2));pan.visible=u>.01;pan.scale.setScalar(Math.max(.01,u*1.0));pan.position.set(X('otter')-.45,4.35,.6);pan.rotation.x=-.05;pan.c.visible=pan.f.visible=v>.01;pan.c.scale.setScalar(Math.max(.01,v))}
+ {const u=pose(seg(t,pie+.05,pie+.4))*(1-seg(t,dem-.1,dem+.15));jaune.visible=u>.01;jaune.scale.setScalar(Math.max(.01,u));jaune.position.set(-E/2,2.9+.06*Math.sin(t*4),2.6);jaune.rotation.set(0,.35*Math.sin(t*2.4),-.12+.05*Math.sin(t*3))}
+ live(tr,...(t<t2?[t1-.25,q('precis','Fathom')-.1]:t<t3?[t2+.05,cale-.3]:t<t4?[t3,part-.3]:[t4+.1,otc-.3]),dixh);photo(ge);eclair(tr,[[dixh,.35]]);confettis(tr,dixh+.6,[-E/2,2,0],pie);
+ const joie=Math.max(.12,...[[0,1.6],[q('precis','Fathom'),1.6],[part+.4,2],[dixh+.55,3],[S.fin,3]].map(([a,d])=>t>=a?.9*(1-seg(t,a+d*.6,a+d)):0));ST.anime(t,V.cam,joie,0);V.rendu()};
+await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))},image(t){B.P.rendu(t)}});
+</script>

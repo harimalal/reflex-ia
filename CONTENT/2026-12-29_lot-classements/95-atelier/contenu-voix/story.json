@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Quelle IA pour créer tes images ?",
+     "cap": "Quelle IA pour créer tes images ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Un pot de peinture par point. Et la plus belle va perdre !",
+     "cap": "Un pot de peinture par point. Et la plus belle va perdre !"
+    }
+   ]
+  },
+  {
+   "id": "qualite",
+   "sentences": [
+    {
+     "id": "qualite",
+     "voice": "La qualité d'abord : Midjourney domine. Et Canva est tout en bas !",
+     "cap": "La qualité d'abord : Midjourney domine. Et Canva est tout en bas !"
+    }
+   ]
+  },
+  {
+   "id": "controle",
+   "sentences": [
+    {
+     "id": "controle",
+     "voice": "Le contrôle, ensuite. Leonardo apprend ton style, et rattrape Midjourney !",
+     "cap": "Le contrôle, ensuite. Leonardo apprend ton style, et rattrape Midjourney !"
+    }
+   ]
+  },
+  {
+   "id": "variete",
+   "sentences": [
+    {
+     "id": "variete",
+     "voice": "La variété ? Canva et Firefly prennent cinq pots d'un coup. Trois à égalité en tête !",
+     "cap": "La variété ? Canva et Firefly prennent cinq pots d'un coup. Trois à égalité en tête !"
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Sauf que… il reste le prix. Midjourney n'a aucun essai gratuit. Sa pile s'arrête !",
+     "cap": "Sauf que… il reste le prix. Midjourney n'a aucun essai gratuit. Sa pile s'arrête !"
+    }
+   ]
+  },
+  {
+   "id": "canva",
+   "sentences": [
+    {
+     "id": "canva",
+     "voice": "Et Canva, parti dernier, finit à un point de Midjourney !",
+     "cap": "Et Canva, parti dernier, finit à un point de Midjourney !"
+    }
+   ]
+  },
+  {
+   "id": "gagne",
+   "sentences": [
+    {
+     "id": "gagne",
+     "voice": "Leonardo t'offre cent cinquante jetons par jour. Dix-sept : il gagne !",
+     "cap": "Leonardo t'offre cent cinquante jetons par jour. Dix-sept : il gagne !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Les droits. Pour une pub, prends Firefly : il a appris sur des images sous licence.",
+     "cap": "Le piège ? Les droits. Pour une pub, prends Firefly : il a appris sur des images sous licence."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Leonardo, je t'envoie le système à copier-coller.",
+     "cap": "Commente Leonardo, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

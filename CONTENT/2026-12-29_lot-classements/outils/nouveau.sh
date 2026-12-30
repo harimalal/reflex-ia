@@ -1,0 +1,3 @@
+#!/bin/bash
+# Prépare un film de classement : bash outils/nouveau.sh 93-etages logo1.svg logo2.png …
+cd "$(dirname "$0")/.."; f=$1; shift; mkdir -p $f/logos; cp outils/course/* $f/; cp 92-course/.gitignore $f/; for l in "$@"; do cp outils/logos/$l $f/logos/; done

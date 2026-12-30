@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Quelle IA pour faire tes vidéos ?",
+     "cap": "Quelle IA pour faire tes vidéos ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Un point, une marche. Et le favori va se faire rattraper !",
+     "cap": "Un point, une marche. Et le favori va se faire rattraper !"
+    }
+   ]
+  },
+  {
+   "id": "rendu",
+   "sentences": [
+    {
+     "id": "rendu",
+     "voice": "La beauté d'abord : HeyGen et Runway filent devant !",
+     "cap": "La beauté d'abord : HeyGen et Runway filent devant !"
+    }
+   ]
+  },
+  {
+   "id": "ia",
+   "sentences": [
+    {
+     "id": "ia",
+     "voice": "L'IA, ensuite. HeyGen te fait parler en cent soixante-quinze langues. Il s'envole !",
+     "cap": "L'IA, ensuite. HeyGen te fait parler en cent soixante-quinze langues. Il s'envole !"
+    }
+   ]
+  },
+  {
+   "id": "montage",
+   "sentences": [
+    {
+     "id": "montage",
+     "voice": "Sauf que… il faut monter. Descript ? Tu effaces un mot, la vidéo se coupe. Il remonte, avec CapCut !",
+     "cap": "Sauf que… il faut monter. Descript ? Tu effaces un mot, la vidéo se coupe. Il remonte, avec CapCut !"
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Reste le prix. Runway glisse : chaque vidéo ratée te coûte de l'argent. Et Synthesia ? Mille dollars pour ton avatar !",
+     "cap": "Reste le prix. Runway glisse : chaque vidéo ratée te coûte de l'argent. Et Synthesia ? Mille dollars pour ton avatar !"
+    }
+   ]
+  },
+  {
+   "id": "egal",
+   "sentences": [
+    {
+     "id": "egal",
+     "voice": "CapCut, lui, a un gratuit généreux. Égalité, seize à seize !",
+     "cap": "CapCut, lui, a un gratuit généreux. Égalité, seize à seize !"
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Alors, lequel ? Tu montes toi-même : CapCut. Un avatar parle à ta place : HeyGen.",
+     "cap": "Alors, lequel ? Tu montes toi-même : CapCut. Un avatar parle à ta place : HeyGen."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Payer trop vite. Les deux ont un gratuit : fais la même vidéo sur chacun.",
+     "cap": "Le piège ? Payer trop vite. Les deux ont un gratuit : fais la même vidéo sur chacun."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente CapCut, je t'envoie le système à copier-coller.",
+     "cap": "Commente CapCut, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

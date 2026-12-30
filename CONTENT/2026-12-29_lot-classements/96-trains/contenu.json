@@ -1,0 +1,30 @@
+{
+ "voix": {
+  "hook": "Zapier, Make ou n8n : lequel choisir ?",
+  "regle": "Un point, un wagon. Et aucun des trois ne gagne !",
+  "simple": "Le plus simple d'abord : Zapier prend la tête, à égalité avec Lindy !",
+  "puissance": "La puissance, ensuite. Et là, un inconnu rattrape Zapier : Dify !",
+  "donnees": "Sauf que… où vont tes données ? n8n et Dify tournent sur ton propre serveur. Zapier, non.",
+  "prix": "Reste le prix. Zapier compte chaque tâche : certains ont payé plus de mille dollars par mois !",
+  "lindy": "Et Lindy ? Un client raconte cinq cent cinquante dollars de dépassement !",
+  "gagne": "Dify, lui, est gratuit sur ton serveur. Dix-neuf sur vingt : il gagne !",
+  "piege": "Le piège ? Il faut gérer un serveur. Tu ne codes pas ? Prends Make, dès neuf dollars.",
+  "fin": "Commente Dify, je t'envoie le système à copier-coller."
+ },
+ "sous": {
+  "hook": "Zapier, Make ou n8n : lequel choisir ?",
+  "regle": "1 point, 1 wagon. Et aucun des 3 ne gagne !",
+  "simple": "Le plus simple d’abord : Zapier prend la tête, à égalité avec Lindy !",
+  "puissance": "La puissance, ensuite. Et là, un inconnu rattrape Zapier : Dify !",
+  "donnees": "Sauf que… où vont tes données ? n8n et Dify tournent sur ton propre serveur. Zapier, non.",
+  "prix": "Reste le prix. Zapier compte chaque tâche : certains ont payé plus de 1000 $ par mois !",
+  "lindy": "Et Lindy ? Un client raconte 550 $ de dépassement !",
+  "gagne": "Dify, lui, est gratuit sur ton serveur. 19 sur 20 : il gagne !",
+  "piege": "Le piège ? Il faut gérer un serveur. Tu ne codes pas ? Prends Make, dès 9 $.",
+  "fin": "Commente DIFY, je t’envoie le système à copier-coller."
+ },
+ "avant": {
+  "fin": 0.35
+ },
+ "fin": 1.3
+}
