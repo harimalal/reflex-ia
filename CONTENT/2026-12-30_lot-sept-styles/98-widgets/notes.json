@@ -64,5 +64,24 @@
    "de 42 à 45,6 s : la fin réaffiche le téléphone à 17:00 sans rien de neuf ; à 45 s c'est le film le plus long du lot → raccourcir, et finir sur la notification « Payé, 850 € » pour répondre au début"
   ],
   "corrige": "logo Make dès la première image, facture envoyée à 0,7 s, jour de relance en gros, « Aucun numéro sauté », cartes qui bougent"
+ },
+ {
+  "tour": 4,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 9,
+   "comprehension": 9,
+   "valeur": 8.5,
+   "retention": 8,
+   "image": 8.5,
+   "style": 9
+  },
+  "bloquants": [],
+  "defauts": [
+   "de 42,4 à 45,6 s : la fin réaffiche le téléphone à 17:00 avec un grand écran vide, sans réponse au début → y poser la notification « Payé, 850 € » sous le mot à commenter",
+   "de 23,3 à 24,1 s : les relances « jour 15 » et « jour 30 » arrivent presque ensemble et le tout part à 24,3 s ; c'est lisible maintenant, mais trop court pour lire les trois → faire entrer « jour 15 » dès que le compteur atteint 15",
+   "de 0 à 0,7 s : le logo Make est là mais sans son nom, un débutant ne le reconnaît pas → écrire « Make » sous le logo"
+  ],
+  "corrige": "après la note : « Facture payée, relances arrêtées » sur l'écran de fin"
  }
 ]

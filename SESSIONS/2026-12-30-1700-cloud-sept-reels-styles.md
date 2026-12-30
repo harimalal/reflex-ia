@@ -10,3 +10,6 @@
 - **À décider par Hari** : mettre à jour l'article des modèles d'IA (il affiche encore les prix d'août) ; mettre les pages 98, 101, 102, 103 en ligne.
 - **Tours 2 et 3** : deux autres juges, sans les notes d'avant. Tour 2 entre 77 et 81, tour 3 entre 80 et 86, aucun point bloquant. Chaque tour a donné des corrections (voix 99, 100 et 103 refaites au tour 2, images seulement au tour 3). Notes complètes dans `notes.json` de chaque film.
 - **Présentateur** : alerte « À CORRIGER {'mi'} » résolue sur 99 et 100 en décalant l'index de 0,3 à 0,8 s ; règle ajoutée au skill.
+- **Tour 4** (même juge que le tour 3, versions corrigées) : 97 = 84,75 · 98 = 86,75 · 99 = 84,25 · 100 = 86,75 · 101 = 83 · 102 = 83,25 · 103 = 84,75. Quatre derniers détails repris après cette note (97, 98, 99, 102), non renotés.
+- Notion : fiches 97 à 103 créées en « À valider ». Rien n'est publié.
+- **À vérifier sur un vrai téléphone** : haut des titres et sous-titres du bas sont proches des boutons d'Instagram.
