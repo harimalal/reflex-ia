@@ -18,3 +18,6 @@
 - Hari valide les styles 1, 2, 3, 4 et 7, mais juge le rendu et la narration visuelle à 5 sur 10. Refaits en trois moments chacun : `styles-niveau2/images/`. Notes et prix recomptés dans l'article. **En attente : son avis sur ce niveau, avant toute voix ou vidéo.**
 - Niveau validé : « Je valide, lance la vidéo réunions avec les cartes ». Film `93-cartes/` : texte et voix refaits sans allégorie, couverture et légende au style cartes. L'entretien d'embauche (`93-entretien/`) est abandonné.
 - Film 93 cartes rendu et envoyé (45,5 s, contrôle PASSE, −14 LUFS). **En attente : verdict de Hari**, puis index, registre, Notion « À valider », et les trois autres classements (vidéo : studio 3D ; images : typographie géante ; automatisation : tableau ou duel).
+- Film 93 validé (« Voilà en blanc et je valide ») : logo Fathom officiel sur blanc, appel « je t'envoie le comparatif complet », rendu final PASSE (43,3 s).
+- Trois autres classements lancés, un style chacun : 94 vidéo en studio 3D, 95 images en typographie géante, 96 automatisation en tableau vivant. Textes, voix, films, couvertures (`couvertures/couvertures-94-96.cjs`) et légendes faits.
+- Voix : « Make » écrit tel quel est prononcé « mec » ; l'écrire « Méïke » dans la colonne voix (le sous-titre garde Make). La clé Google passe maintenant à curl par l'entrée standard, plus dans la ligne de commande.
