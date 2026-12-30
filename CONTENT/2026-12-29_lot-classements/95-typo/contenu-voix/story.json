@@ -1,0 +1,113 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {
+  "leonardo": 35.97
+ },
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "La meilleure IA d'images ? Pas Midjourney !",
+     "cap": "La meilleure IA d'images ? Pas Midjourney !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Elle fait pourtant les plus belles images. Alors, qui passe devant ?",
+     "cap": "Elle fait pourtant les plus belles images. Alors, qui passe devant ?"
+    }
+   ]
+  },
+  {
+   "id": "ideogram",
+   "sentences": [
+    {
+     "id": "ideogram",
+     "voice": "Cinquième, Ideogram. Il écrit des mots lisibles, directement dans ton image.",
+     "cap": "Cinquième, Ideogram. Il écrit des mots lisibles, directement dans ton image."
+    }
+   ]
+  },
+  {
+   "id": "recraft",
+   "sentences": [
+    {
+     "id": "recraft",
+     "voice": "Quatrième, Recraft. Ton logo reste net, même agrandi sur une affiche !",
+     "cap": "Quatrième, Recraft. Ton logo reste net, même agrandi sur une affiche !"
+    }
+   ]
+  },
+  {
+   "id": "midjourney",
+   "sentences": [
+    {
+     "id": "midjourney",
+     "voice": "Troisième, Midjourney. La plus belle ! Sauf que… aucun essai gratuit. Tu paies avant de voir !",
+     "cap": "Troisième, Midjourney. La plus belle ! Sauf que… aucun essai gratuit. Tu paies avant de voir !"
+    }
+   ]
+  },
+  {
+   "id": "firefly",
+   "sentences": [
+    {
+     "id": "firefly",
+     "voice": "Deuxième, Firefly. Il a appris sur des images sous licence : c'est le plus sûr pour tes pubs.",
+     "cap": "Deuxième, Firefly. Il a appris sur des images sous licence : c'est le plus sûr pour tes pubs."
+    }
+   ]
+  },
+  {
+   "id": "leonardo",
+   "sentences": [
+    {
+     "id": "leonardo",
+     "voice": "Et la première ? Leonardo ! Il apprend ton style, et t'offre cent cinquante jetons par jour.",
+     "cap": "Et la première ? Leonardo ! Il apprend ton style, et t'offre cent cinquante jetons par jour."
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Alors, laquelle ? Pour tester : Leonardo. Pour une pub : Firefly. Pour faire beau : Midjourney.",
+     "cap": "Alors, laquelle ? Pour tester : Leonardo. Pour une pub : Firefly. Pour faire beau : Midjourney."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Payer un an d'avance. Prends d'abord un seul mois.",
+     "cap": "Le piège ? Payer un an d'avance. Prends d'abord un seul mois."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Leonardo, je t'envoie le comparatif complet.",
+     "cap": "Commente Leonardo, je t'envoie le comparatif complet."
+    }
+   ]
+  }
+ ]
+}

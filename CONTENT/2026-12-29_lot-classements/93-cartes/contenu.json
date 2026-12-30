@@ -9,7 +9,7 @@
   "fathom": "Et la carte cachée ? C'est Fathom ! Dix-huit aussi. Mais lui, il est gratuit, sans limite !",
   "choix": "Alors, lequel ? Tu travailles seul : Fathom. Tu vends par téléphone : Fireflies.",
   "piege": "Le piège ? Enregistrer sans prévenir. Demande l'accord au début de l'appel.",
-  "fin": "Commente Fathom, je t'envoie le système à copier-coller."
+  "fin": "Commente Fathom, je t'envoie le comparatif complet."
  },
  "sous": {
   "hook": "Quelle IA garder pour tes réunions ?",
@@ -21,10 +21,13 @@
   "fathom": "Et la carte cachée ? C’est Fathom ! 18 aussi. Mais lui, il est gratuit, sans limite !",
   "choix": "Alors, lequel ? Tu travailles seul : Fathom. Tu vends par téléphone : Fireflies.",
   "piege": "Le piège ? Enregistrer sans prévenir. Demande l’accord au début de l’appel.",
-  "fin": "Commente FATHOM, je t’envoie le système à copier-coller."
+  "fin": "Commente FATHOM, je t’envoie le comparatif complet."
  },
  "avant": {
   "fin": 0.35
  },
- "fin": 1.3
+ "fin": 1.3,
+ "force_end": {
+  "piege": 45.6
+ }
 }

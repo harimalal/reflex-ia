@@ -1,0 +1,121 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Zapier, Méïke ou N huit N : lequel choisir ?",
+     "cap": "Zapier, Méïke ou N huit N : lequel choisir ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Quatre critères, notés sur cinq. Et le gagnant n'est aucun des trois !",
+     "cap": "Quatre critères, notés sur cinq. Et le gagnant n'est aucun des trois !"
+    }
+   ]
+  },
+  {
+   "id": "simple",
+   "sentences": [
+    {
+     "id": "simple",
+     "voice": "Le plus simple ? Zapier : cinq sur cinq. Un client paie, la facture part toute seule.",
+     "cap": "Le plus simple ? Zapier : cinq sur cinq. Un client paie, la facture part toute seule."
+    }
+   ]
+  },
+  {
+   "id": "puissance",
+   "sentences": [
+    {
+     "id": "puissance",
+     "voice": "Le plus puissant ? N huit N, avec plus de mille trois cents briques. Et un quatrième nom arrive : Dify !",
+     "cap": "Le plus puissant ? N huit N, avec plus de mille trois cents briques. Et un quatrième nom arrive : Dify !"
+    }
+   ]
+  },
+  {
+   "id": "donnees",
+   "sentences": [
+    {
+     "id": "donnees",
+     "voice": "Tes données ? N huit N et Dify peuvent tourner sur ton propre serveur. Zapier, non.",
+     "cap": "Tes données ? N huit N et Dify peuvent tourner sur ton propre serveur. Zapier, non."
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "Sauf que… Zapier compte chaque tâche ! Certains racontent plus de mille dollars par mois !",
+     "cap": "Sauf que… Zapier compte chaque tâche ! Certains racontent plus de mille dollars par mois !"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "sentences": [
+    {
+     "id": "make",
+     "voice": "Et Méïke ? Quatre partout. Le bon milieu, dès neuf dollars par mois.",
+     "cap": "Et Méïke ? Quatre partout. Le bon milieu, dès neuf dollars par mois."
+    }
+   ]
+  },
+  {
+   "id": "gagne",
+   "sentences": [
+    {
+     "id": "gagne",
+     "voice": "Et le gagnant ? Dify ! Dix-neuf sur vingt, et gratuit sur ton serveur.",
+     "cap": "Et le gagnant ? Dify ! Dix-neuf sur vingt, et gratuit sur ton serveur."
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Alors, lequel ? Tu ne codes pas : Méïke. Tu as un serveur : Dify.",
+     "cap": "Alors, lequel ? Tu ne codes pas : Méïke. Tu as un serveur : Dify."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Ne regarder que le premier prix. Compte tes tâches du mois avant de payer.",
+     "cap": "Le piège ? Ne regarder que le premier prix. Compte tes tâches du mois avant de payer."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente Dify, je t'envoie le comparatif complet.",
+     "cap": "Commente Dify, je t'envoie le comparatif complet."
+    }
+   ]
+  }
+ ]
+}

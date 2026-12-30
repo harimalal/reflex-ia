@@ -118,6 +118,9 @@ Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laque
    - Validés par Hari le 30/12/2026. **Style cartes : modèle `93-cartes/film.html`** (éventail, carte gagnante face cachée, une carte au centre par outil, poses par clés dans `Q`, couverture `couvertures/couverture-93.cjs`). Un style différent pour chaque classement suivant.
    - **Matière** : logos en relief 3D sur tuile brillante, ombres, reflets sur l'en-tête des cartes seulement (jamais sur un texte).
 
+**Appel à l'action des classements (Hari, 30/12/2026)** : « Commente [OUTIL GAGNANT], je t'envoie le comparatif complet. » On envoie l'article du site. Même phrase dans la légende ; titre de fin : « Reçois le comparatif complet ».
+**Styles déjà pris, un seul par vidéo** : cartes (93, validé), studio 3D (94), typographie géante (95), tableau vivant (96).
+
 **Refusés** : graphiques et jauges, logos rangés en colonne puis posés dans des cases, captures du site zoomées (films 87 à 91, « pauvre et ennuyeux »). Ne pas reprendre `outils/scene.js` ni `v4.js`.
 Exemple validé par Hari le 29/12/2026 (« Je valide, lance les prochains classements avec ce format plus ou moins classique ») : `CONTENT/2026-12-29_lot-classements/92-course/` (course 3D, `film.html` + `coureur.js`).
 - **Chercher l'histoire dans les notes par critère** : qui mène au début, qui tombe, qui revient. Choisir le comparatif où l'ordre change, pas un sujet au hasard.

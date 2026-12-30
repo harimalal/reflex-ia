@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Quelle IA pour faire tes vidéos ?",
+     "cap": "Quelle IA pour faire tes vidéos ?"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Cinq outils, notés sur vingt. Et les deux premiers finissent à égalité !",
+     "cap": "Cinq outils, notés sur vingt. Et les deux premiers finissent à égalité !"
+    }
+   ]
+  },
+  {
+   "id": "synthesia",
+   "sentences": [
+    {
+     "id": "synthesia",
+     "voice": "Cinquième, Synthesia. Un avatar parle à ta place. Mais ton propre avatar ? Mille dollars !",
+     "cap": "Cinquième, Synthesia. Un avatar parle à ta place. Mais ton propre avatar ? Mille dollars !"
+    }
+   ]
+  },
+  {
+   "id": "runway",
+   "sentences": [
+    {
+     "id": "runway",
+     "voice": "Quatrième, Runway. Des images de cinéma ! Sauf que… une vidéo ratée te coûte quand même des crédits.",
+     "cap": "Quatrième, Runway. Des images de cinéma ! Sauf que… une vidéo ratée te coûte quand même des crédits."
+    }
+   ]
+  },
+  {
+   "id": "descript",
+   "sentences": [
+    {
+     "id": "descript",
+     "voice": "Troisième, Descript. Tu effaces une phrase du texte, et la vidéo se coupe toute seule !",
+     "cap": "Troisième, Descript. Tu effaces une phrase du texte, et la vidéo se coupe toute seule !"
+    }
+   ]
+  },
+  {
+   "id": "heygen",
+   "sentences": [
+    {
+     "id": "heygen",
+     "voice": "Premier : HeyGen ! Tu parles une fois, il te traduit en cent soixante-quinze langues.",
+     "cap": "Premier : HeyGen ! Tu parles une fois, il te traduit en cent soixante-quinze langues."
+    }
+   ]
+  },
+  {
+   "id": "capcut",
+   "sentences": [
+    {
+     "id": "capcut",
+     "voice": "Et premier aussi : CapCut ! Il monte tes vidéos verticales, avec un gratuit généreux.",
+     "cap": "Et premier aussi : CapCut ! Il monte tes vidéos verticales, avec un gratuit généreux."
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Alors, lequel ? Tu montes toi-même : CapCut. Tu veux un avatar : HeyGen.",
+     "cap": "Alors, lequel ? Tu montes toi-même : CapCut. Tu veux un avatar : HeyGen."
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Payer trop vite. Les deux ont un gratuit : fais la même vidéo sur chacun.",
+     "cap": "Le piège ? Payer trop vite. Les deux ont un gratuit : fais la même vidéo sur chacun."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Commente CapCut, je t'envoie le comparatif complet.",
+     "cap": "Commente CapCut, je t'envoie le comparatif complet."
+    }
+   ]
+  }
+ ]
+}

@@ -38,8 +38,8 @@ def call(model, body, name):
             wait = 7.0 - (time.time() - LAST_TTS[0])
             if wait > 0: time.sleep(wait)
             LAST_TTS[0] = time.time()
-        r = subprocess.run(['curl', '-sS', '--max-time', '120', '-X', 'POST', '-H', 'x-goog-api-key: ' + KEY, '-H', 'Content-Type: application/json',
-                            '--data', '@' + req, BASE + model + ':generateContent', '-o', out], capture_output=True)
+        r = subprocess.run(['curl', '-sS', '--max-time', '120', '-X', 'POST', '-K', '-', '-H', 'Content-Type: application/json',
+                            '--data', '@' + req, BASE + model + ':generateContent', '-o', out], capture_output=True, input=('header = "x-goog-api-key: %s"\n' % KEY).encode())
         if r.returncode != 0 and attempt < 4:   # coupure réseau : on réessaie (la clé n'est jamais affichée)
             time.sleep(5 * (attempt + 1)); continue
         if r.returncode != 0: sys.exit('réseau : appel impossible après 5 essais (curl %d)' % r.returncode)

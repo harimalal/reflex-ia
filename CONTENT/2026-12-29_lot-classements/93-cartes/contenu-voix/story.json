@@ -4,7 +4,9 @@
  "asr_model": "gemini-3.5-flash",
  "une_prise": true,
  "tempo": null,
- "force_end": {},
+ "force_end": {
+  "piege": 45.6
+ },
  "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
  "scenes": [
   {
@@ -102,8 +104,8 @@
    "sentences": [
     {
      "id": "fin",
-     "voice": "Commente Fathom, je t'envoie le système à copier-coller.",
-     "cap": "Commente Fathom, je t'envoie le système à copier-coller."
+     "voice": "Commente Fathom, je t'envoie le comparatif complet.",
+     "cap": "Commente Fathom, je t'envoie le comparatif complet."
     }
    ]
   }

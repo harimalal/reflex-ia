@@ -6,7 +6,7 @@ K=list(V);err=[];avis=[];est=lambda k:len(V[k])/CPS
 if 2.5<est(K[0])<=3: avis.append(f'accroche de ≈ {est(K[0]):.1f} s : viser 2,5')
 if est(K[0])>3: err.append(f'accroche trop longue : ≈ {est(K[0]):.1f} s (viser 2,5)')
 if not re.search(r"\b(tu|ton|ta|tes|toi)\b|\bt['’]",V[K[0]],re.I): avis.append('accroche sans « tu »')
-if not re.fullmatch(r"Commente [^ ,]+, je t['’]envoie le système à copier-coller\.",V[K[-1]]): err.append('appel : « Commente MOT, je t’envoie le système à copier-coller. »')
+if not re.fullmatch(r"Commente [^ ,]+, je t['’]envoie (le système à copier-coller|le comparatif complet)\.",V[K[-1]]): err.append('appel : « Commente MOT, je t’envoie le système à copier-coller. » (classement : « … le comparatif complet. »)')
 for a,b in zip(K,K[1:]):
     if a in D and b in D and est(a)>D[b]-D[a]+.35: avis.append(f'{a} : ≈ {est(a):.1f} s pour {D[b]-D[a]:.1f} s de place')
 if tot and D.get(K[-1]) and D[K[-1]]+est(K[-1])>tot: err.append('l’appel dépasse la fin')

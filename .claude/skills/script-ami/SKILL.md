@@ -31,7 +31,7 @@ S'il manque la 2 ou la 4, le sujet n'est pas prêt : chercher ou tester, ne rien
 | 15–22 s | **Relance** | une question ou un doute qui rouvre la boucle | Mais du coup, est-ce que ton mail devient trop sec ? |
 | 22–29 s | **Réponse, avec surprise** | le résultat, chiffré | Pas du tout ! Il est presque deux fois plus court… |
 | 29–35 s | **Piège ou geste** | ce qu'il faut vérifier | Un seul piège : vérifie que l'argent n'est pas déjà arrivé ! |
-| fin, ≤ 3 s | **Appel** | toujours la même phrase | Commente PAYÉ, je t'envoie le système à copier-coller. |
+| fin, ≤ 3 s | **Appel** | toujours la même phrase ; **classement ou comparatif : « Commente [OUTIL], je t'envoie le comparatif complet. »** (Hari, 30/12/2026), et on envoie l'article du site | Commente PAYÉ, je t'envoie le système à copier-coller. |
 
 Trois variantes qui ont servi :
 - **L'enquête** (n°50, 53, 56) : fausse piste, autre fausse piste, vraie cause.
