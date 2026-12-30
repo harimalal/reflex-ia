@@ -27,9 +27,23 @@ On part du sujet, jamais de l'envie d'un effet. Un lot de trois vidéos ne conti
 | Un sujet qui mérite son propre monde | **Univers libre** (`video-libre`) | 38 à 42 s | n°55 à 59 |
 | Un sujet à résumer, sans voix | **Une page**, **schéma vivant**, **mécanismes**, **concept** | 8 à 15 s | planches des modèles |
 
-## Les vingt familles, du plus récent au plus ancien
+## Les vingt et une familles, du plus récent au plus ancien
 
 Chaque famille montre ses vidéos, puis ses planches. Les vidéos sont allégées pour cette page ; les originaux en 1080×1920 sont dans `CONTENT/REELS_INSTAGRAM/`.
+
+### Classements : un style de rendu par vidéo, aucune allégorie
+
+Le comparatif du site devient un classement. La raison d'une place se voit : la facture part toute seule, l'avatar parle, le chiffre grimpe. Une preuve par plan, de l'air, peu de couleurs.
+
+Vidéos : [N°93 · Réunions, cartes à jouer](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-93.mp4) · [N°94 · IA vidéo, studio 3D](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-94.mp4) · [N°95 · IA d’images, typographie géante](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-95.mp4) · [N°96 · Automatisation, tableau](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-96.mp4)
+
+Planches : [N°93](../_atelier/img/p-video-93.webp) · [N°94](../_atelier/img/p-video-94.webp) · [N°95](../_atelier/img/p-video-95.webp) · [N°96](../_atelier/img/p-video-96.webp)
+
+Refusés avant : course, eau, entretien d'embauche. Hari : « arrête les allégories, fais juste des styles différents ».
+
+**À garder :** notes et prix pris dans l'article ; vrais logos ; fin : « Commente [OUTIL], je t'envoie le comparatif complet ».
+
+Dossiers : `CONTENT/2026-12-29_lot-classements`
 
 ### Reel Factory : un sujet, un format, le même fond clair
 
@@ -347,6 +361,7 @@ Chaque règle vient d'une vidéo ou d'une planche écartée.
 
 | Refusé | Ce qu’on fait maintenant |
 |---|---|
+| Classements en allégorie (course, eau, entretien d’embauche) | Classement classique, seul le style de rendu change |
 | Idées belles mais abstraites (tricot, contrat-paysage, feuilles 3D) | Un cas pratique : un moment précis, l’outil ouvert, la phrase exacte |
 | Exemples de commerce, chantier, artisans | Business en ligne : e-commerce, coaching, formation, solo, startup |
 | Le même écran répété (n°36 v1) | Une mise en scène par idée |
@@ -376,4 +391,4 @@ Planche de 12 à 18 images d'abord.
 ```
 
 ---
-Sources : `CONTENT/REELS_INSTAGRAM/INDEX.md`, `CONTENT/REELS_FILE/registre.json`, historique git, retours de Hari. Durées mesurées sur les fichiers. Mise à jour du 28 décembre 2026.
+Sources : `CONTENT/REELS_INSTAGRAM/INDEX.md`, `CONTENT/REELS_FILE/registre.json`, historique git, retours de Hari. Durées mesurées sur les fichiers. Mise à jour du 30 décembre 2026.

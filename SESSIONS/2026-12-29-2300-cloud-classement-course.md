@@ -21,3 +21,5 @@
 - Film 93 validé (« Voilà en blanc et je valide ») : logo Fathom officiel sur blanc, appel « je t'envoie le comparatif complet », rendu final PASSE (43,3 s).
 - Trois autres classements lancés, un style chacun : 94 vidéo en studio 3D, 95 images en typographie géante, 96 automatisation en tableau vivant. Textes, voix, films, couvertures (`couvertures/couvertures-94-96.cjs`) et légendes faits.
 - Voix : « Make » est prononcé « mec », même réécrit « Méïke » ; l'entourer de mots qui lèvent le doute (« l'outil Make », « choisis Make »). La clé Google passe maintenant à curl par l'entrée standard, plus dans la ligne de commande.
+- Films 94 (44,4 s), 95 (47,5 s) et 96 (45,9 s) rendus, regardés image par image, contrôle PASSE, envoyés à Hari avec leurs couvertures. Corrigé après le premier rendu du 95 : « chaque jour » passait derrière la tête du présentateur (le contrôle automatique ne le voit pas : toujours regarder la vidéo finie).
+- Copies finales dans `CONTENT/REELS_INSTAGRAM/` (93 à 96), index, registre et playbook à jour. **En attente : verdict de Hari sur 94, 95, 96.** Rien n'est publié. Reste pour le 92 : légende, couverture, page LOVABLE.
