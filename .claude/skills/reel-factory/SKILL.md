@@ -113,7 +113,7 @@ Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laque
 3. **Dix images avant toute vidéo** : dix concepts, formats et finitions différents, vrai présentateur dessus, une image chacun. Hari choisit un numéro ; ni voix ni rendu avant. Modèle : `CONTENT/2026-12-29_lot-classements/concepts-reunions/` (planche en moins d'une minute).
 
 **Refusés** : graphiques et jauges, logos rangés en colonne puis posés dans des cases, captures du site zoomées (films 87 à 91, « pauvre et ennuyeux »). Ne pas reprendre `outils/scene.js` ni `v4.js`.
- Validé par Hari le 29/12/2026 (« Je valide, lance les prochains classements avec ce format plus ou moins classique »)html` + `coureur.js`).
+Exemple validé par Hari le 29/12/2026 (« Je valide, lance les prochains classements avec ce format plus ou moins classique ») : `CONTENT/2026-12-29_lot-classements/92-course/` (course 3D, `film.html` + `coureur.js`).
 - **Chercher l'histoire dans les notes par critère** : qui mène au début, qui tombe, qui revient. Choisir le comparatif où l'ordre change, pas un sujet au hasard.
 - **Un seul monde pour tout le film, où la note est un geste physique** (la distance parcourue, à l'échelle). Le classement en direct bouge avec lui.
 - **Le fond est le lieu de l'histoire**, jamais un dégradé abstrait (Hari, 29/12/2026 : « le fond ne va pas avec le concept »). Une course = un stade : ciel, piste, pelouse, public (`stade.js`). Tons clairs et mats, public éclairci, pour que les logos dominent.
