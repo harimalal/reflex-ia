@@ -112,6 +112,10 @@ Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laque
 2. **La variété vient du style de rendu**, pas d'une histoire : papier découpé, écran filmé, typographie géante, cartes, tableau, duel, tableau blanc, dessin plat, logo 3D en studio, mosaïque, notes de téléphone, habillage télé. Images de référence : `CONTENT/2026-12-29_lot-classements/styles-classement/images/`.
 3. **Partir du comparatif** : les fonctions indispensables de ce type d'outil et qui les remplit vraiment.
 4. **Images avant toute vidéo** : Hari choisit un numéro ; ni voix ni rendu avant.
+5. **Styles validés le 30/12/2026** : typographie géante, cartes, tableau, duel, logo en studio 3D ; mais premières images notées « 5 sur 10, en rendu et en visual telling ». Niveau attendu : `styles-niveau2/images/`.
+   - **La raison se voit, elle ne s'écrit pas** : la taille du chiffre (6 000 énorme, 1 200 minuscule), le ticket à 0 $, la phrase dite qui devient une fiche remplie, la ligne du duel qui avance du côté du gagnant.
+   - **Une seule preuve par plan** ; dans un tableau, seule la colonne dont on parle est éclairée. Le gagnant reste caché au début (carte retournée).
+   - **Matière** : logos en relief 3D sur tuile brillante, ombres, reflets sur l'en-tête des cartes seulement (jamais sur un texte).
 
 **Refusés** : graphiques et jauges, logos rangés en colonne puis posés dans des cases, captures du site zoomées (films 87 à 91, « pauvre et ennuyeux »). Ne pas reprendre `outils/scene.js` ni `v4.js`.
 Exemple validé par Hari le 29/12/2026 (« Je valide, lance les prochains classements avec ce format plus ou moins classique ») : `CONTENT/2026-12-29_lot-classements/92-course/` (course 3D, `film.html` + `coureur.js`).
