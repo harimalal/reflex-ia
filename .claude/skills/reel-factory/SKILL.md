@@ -107,10 +107,11 @@ Une vidéo bloquée n'arrête pas les autres : la livrer plus tard et dire laque
 
 ## Classements d'outils (consigne de Hari, 29/12/2026 : mélanger la recette du n°26 et celle du papier)
 
-**Avant de produire un nouveau classement (retour de Hari, 30/12/2026, deux concepts refusés : immeuble à ascenseurs « nul », gardiens de but trop loin du sujet)**
-1. **Le ton suit le sujet** : un outil professionnel (réunions, facturation, CRM) appelle un traitement professionnel. La course ne se décline pas en un autre sport.
-2. **Partir du comparatif** : relever les fonctions indispensables de ce type d'outil et qui les remplit vraiment, puis chercher l'image. Notes de réunion : sortir les décisions (Fathom), remplir le fichier clients (Fireflies), suivre les actions avant et après (Fellow), rester discret (Granola), rester gratuit (Fathom ; Otter 6 000 → 1 200 min).
-3. **Dix images avant toute vidéo** : dix concepts, formats et finitions différents, vrai présentateur dessus, une image chacun. Hari choisit un numéro ; ni voix ni rendu avant. Premier choix : l'entretien d'embauche, « encore plus stylisé » → `93-entretien/` (décor symétrique, accessoires qui montrent chaque critère, dossier tamponné) ; pièces réutilisables dans `candidat.js` et `bureau.js`. Modèle : `CONTENT/2026-12-29_lot-classements/concepts-reunions/` (planche en moins d'une minute).
+**RÈGLE EN VIGUEUR (Hari, 30/12/2026 : « C nul, fais classique maintenant, arrête les allégories… fais juste des styles différents ») : elle prime sur tout ce qui suit.**
+1. **Aucune allégorie dans un classement** : pas de course, d'immeuble, de match ni d'entretien d'embauche. On montre les outils, leur place et la raison, directement. Refusés : immeuble, gardiens de but, entretien d'embauche (`93-entretien/`, jamais livré).
+2. **La variété vient du style de rendu**, pas d'une histoire : papier découpé, écran filmé, typographie géante, cartes, tableau, duel, tableau blanc, dessin plat, logo 3D en studio, mosaïque, notes de téléphone, habillage télé. Images de référence : `CONTENT/2026-12-29_lot-classements/styles-classement/images/`.
+3. **Partir du comparatif** : les fonctions indispensables de ce type d'outil et qui les remplit vraiment.
+4. **Images avant toute vidéo** : Hari choisit un numéro ; ni voix ni rendu avant.
 
 **Refusés** : graphiques et jauges, logos rangés en colonne puis posés dans des cases, captures du site zoomées (films 87 à 91, « pauvre et ennuyeux »). Ne pas reprendre `outils/scene.js` ni `v4.js`.
 Exemple validé par Hari le 29/12/2026 (« Je valide, lance les prochains classements avec ce format plus ou moins classique ») : `CONTENT/2026-12-29_lot-classements/92-course/` (course 3D, `film.html` + `coureur.js`).

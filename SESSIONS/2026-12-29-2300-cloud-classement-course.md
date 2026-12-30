@@ -14,3 +14,4 @@
 - Réunions (93) : immeuble refusé, gardiens de but refusés (trop loin du sujet professionnel). Rien n'a été rendu en vidéo.
 - Dix concepts en images envoyés : `concepts-reunions/images/`. Hari a choisi le n°1 : « Lance l'entretien d'embauche mais encore plus stylisé ».
 - Film 93 `93-entretien/` : salle d'attente et bureau en maison de poupée (plans frontaux et symétriques, papier peint pâle, damier, plaques dorées), candidats en nœud papillon et gants, dossier tamponné vu du dessus. Texte et voix refaits, couverture `couvertures/couverture-93.png`, légende dans `LEGENDES.md`, page à envoyer `ressources/93_FATHOM_…`.
+- Entretien d'embauche refusé (« C nul, fais classique, arrête les allégories ») : rendu annulé. Dix styles classiques envoyés, même classement partout : `styles-classement/images/`. **En attente : le ou les numéros choisis par Hari.**
