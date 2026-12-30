@@ -79,6 +79,10 @@ let P;film({sous:false,async prepare(S,TT){const q=quand(S,TT),pa=q('prix','20 $
 | Un résultat non mesuré se dit au futur ou au devoir (« il doit te le dire »), jamais en vert comme une preuve | consigne prise pour un test réussi |
 | Un prix d'IA précise « si tu paies à l'usage » | faux pour un abonnement |
 | La page envoyée contient ce que la vidéo montre (mêmes chiffres, mêmes phrases) | article envoyé avec d'autres prix |
+| Un tri montre **pourquoi** : ce qu'on garde et ce qu'on jette ne se ressemblent pas ; un objet jeté ne revient jamais | vidéos jetées identiques aux gardées, puis revues au téléchargement |
+| Une comparaison porte ses noms sous chaque côté, dès la première image et à chaque retour | une bille contre 40, sans dire de quoi |
+| Un compteur à l'écran s'arrête sur le vrai chiffre, sinon il n'affiche pas de chiffre | « message 20 » puis « limite », alors que la preuve dit 40 |
+| Un tableau de choix pose toutes ses questions d'entrée ; la voix n'allume que les réponses | page aux deux tiers vide, règle entière visible une seconde |
 
 ## Ajouter un style
 Maquette muette de 8 s, montrée à Hari. Validée : un film complet, copié dans `modeles/<style>/`, un aperçu, une ligne dans la table et dans `reel-factory/choix.json`. Un style refusé s'écrit ici avec sa raison.

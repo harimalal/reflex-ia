@@ -43,5 +43,26 @@
    "à 5 s, 8-13 s et 24 s : mots collés dans les petits textes (« cetété », « Délaipourunretour ? ») → rétablir l'espace entre les mots"
   ],
   "corrige": "NotebookLM dès le titre, « il doit te le dire » au lieu d’un faux résultat, « données privées », deux volets de verre : ton document / appris ailleurs, prairie réduite"
+ },
+ {
+  "tour": 3,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 9,
+   "comprehension": 8.5,
+   "valeur": 7.5,
+   "retention": 7.5,
+   "image": 8.5,
+   "style": 7.5
+  },
+  "bloquants": [],
+  "defauts": [
+   "de 25 à 30 s : on donne la consigne mais on ne montre jamais la réponse qu'elle change ; « Il doit te le dire » reste une promesse → reprendre la carte « Garantie : 2 ans » et la faire devenir « Garantie : absent des sources »",
+   "à 18-20,6 s : l'avertissement sur le contrat client coupe le fil entre le podcast et l'erreur possible, sans dire pourquoi c'est risqué → le déplacer juste avant la fin, ou le laisser dans la légende",
+   "de 21 à 24,5 s : « Et surtout, il peut se tromper » s'appuie sur trois petites cartes à lire en même temps (« Garantie : rien », « Appris ailleurs », « 2 ans ») ; la carte rouge file vite d'un cadre à l'autre → ne garder que la réponse et « Pas dans ton document ! »",
+   "à 30-33 s : la fin propose « la consigne complète » et « 3 questions », sans revenir aux 100 pages du début → finir sur la pile de 100 pages devenue une seule réponse vérifiée",
+   "tout le film : les bulles colorées floues et les cartes de verre décorent plus qu'elles n'expliquent, sauf la loupe à 12-13 s → utiliser la transparence pour montrer le document derrière la réponse"
+  ],
+  "corrige": "réponse attendue montrée : « Garantie : absent des sources », titre « Il doit te le dire »"
  }
 ]

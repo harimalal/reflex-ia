@@ -43,5 +43,26 @@
    "à 1-2,4 s, 14-16 s, 23-31 s : mots collés dans les petits textes (« Sitede Léa », « Siteweb », « Petitrappel ») → rétablir l'espace entre les mots"
   ],
   "corrige": "17:15 au lieu de 17:01, réglage de départ affiché, « Facture » s’allume sur « 2 automatismes », factures qui défilent, trois rappels séparés"
+ },
+ {
+  "tour": 3,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 8.5,
+   "comprehension": 9,
+   "valeur": 8.5,
+   "retention": 8,
+   "image": 8,
+   "style": 9
+  },
+  "bloquants": [],
+  "defauts": [
+   "de 0 à 1,6 s : l'écran ne montre que « Mission terminée », la preuve de la promesse (« Facture envoyée ») n'arrive qu'à 1,7 s, et Make n'est nommé que dans le sous-titre → faire tomber la notification « Facture envoyée » vers 0,6 s et mettre le logo Make sur la première image",
+   "à 23,4-24,1 s : les trois relances arrivent en moins d'une seconde ; « jour 7 », « jour 15 », « jour 30 » sont écrits en tout petit (moins de 34 px) dans le coin, alors que c'est l'information de la phrase → mettre le jour en gros à gauche de chaque notification",
+   "de 40,7 à 41,9 s : tout le haut de l'image est figé (1,17 s mesurée) sur « n°847 / Aucun trou » → faire tomber une facture de plus ou décaler l'arrivée du badge vert",
+   "à 41,2 s : derrière la carte n°847 dépasse un bout du mot « Facture » coupé en deux, ça ressemble à un bug, et « Aucun trou » n'est pas expliqué → vider les cartes du dessous et écrire « Aucun numéro sauté »",
+   "de 42 à 45,6 s : la fin réaffiche le téléphone à 17:00 sans rien de neuf ; à 45 s c'est le film le plus long du lot → raccourcir, et finir sur la notification « Payé, 850 € » pour répondre au début"
+  ],
+  "corrige": "logo Make dès la première image, facture envoyée à 0,7 s, jour de relance en gros, « Aucun numéro sauté », cartes qui bougent"
  }
 ]

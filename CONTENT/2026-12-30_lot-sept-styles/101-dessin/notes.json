@@ -44,5 +44,26 @@
    "à 3-7,8 s et 24-27 s : le titre « Prompt = une demande » frôle le bord droit ; « Jusqu'à 100 fois plus cher », l'idée forte, a le plus petit titre → deux lignes chacun, même corps"
   ],
   "corrige": "panneau d’ouverture = le gain (150 → 80 mots), vraies questions du test montrées, bulle « Léa » plus tôt, méthode lisible plus longtemps"
+ },
+ {
+  "tour": 3,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 7.5,
+   "comprehension": 8.5,
+   "valeur": 8.5,
+   "retention": 7.5,
+   "image": 8.5,
+   "style": 9
+  },
+  "bloquants": [],
+  "defauts": [
+   "de 0 à 2,7 s : l'accroche demande de comprendre trois mots de jargon ; le vrai bénéfice « Tes mails : 150 → 80 mots » est en petit en bas, avec une flèche minuscule, et la voix n'en parle pas → en faire le titre, avec une grosse flèche, et dire « Tes mails sont deux fois trop longs ? »",
+   "de 27,3 à 29,4 s : la page « Lequel choisir ? » ne montre que « 1 seule fois », les deux tiers sont vides, et la règle entière n'est visible qu'une seconde environ vers 32 s, trop court pour une capture → poser les trois lignes en gris dès le début, allumer chaque réponse quand elle est dite, et tenir la page complète",
+   "de 21,4 à 23,6 s : l'exemple de l'agent (« trouve-moi 10 clients », cherche, écrit, envoie) change de sujet par rapport au mail pour Léa ; on ne peut pas comparer les trois → garder Léa : un prompt écrit son mail, le skill l'écrit à ta façon, l'agent l'écrit, l'envoie et relance",
+   "de 12,8 à 16,8 s : on voit la fiche entrer dans un dossier « SKILL », mais pas comment on le crée ni où → ajouter une ligne « Claude, réglages, Skills » au moment où la fiche se range",
+   "à 33-36 s : l'écran dit « Le skill à copier-coller », la voix et le sous-titre disent « le système à copier-coller » → le même mot partout : « le skill »"
+  ],
+  "corrige": "« 150 → 80 mots » agrandi, trois lignes de choix posées dès le début, « Le système à copier-coller »"
  }
 ]
