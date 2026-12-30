@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Prompt, skill, agent : tu confonds ?",
+     "cap": "Prompt, skill, agent : tu confonds ?"
+    }
+   ]
+  },
+  {
+   "id": "prompt",
+   "sentences": [
+    {
+     "id": "prompt",
+     "voice": "Un prompt, c'est une demande. Et tu la retapes à chaque fois !",
+     "cap": "Un prompt, c'est une demande. Et tu la retapes à chaque fois !"
+    }
+   ]
+  },
+  {
+   "id": "skill",
+   "sentences": [
+    {
+     "id": "skill",
+     "voice": "Un skill, c'est ta méthode, rangée une fois. Claude la relit tout seul.",
+     "cap": "Un skill, c'est ta méthode, rangée une fois. Claude la relit tout seul."
+    }
+   ]
+  },
+  {
+   "id": "agent",
+   "sentences": [
+    {
+     "id": "agent",
+     "voice": "Un agent, lui, enchaîne les étapes sans toi.",
+     "cap": "Un agent, lui, enchaîne les étapes sans toi."
+    }
+   ]
+  },
+  {
+   "id": "choix",
+   "sentences": [
+    {
+     "id": "choix",
+     "voice": "Tu le refais chaque semaine ? Alors, crée un skill !",
+     "cap": "Tu le refais chaque semaine ? Alors, crée un skill !"
+    }
+   ]
+  }
+ ]
+}

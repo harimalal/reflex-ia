@@ -1,0 +1,38 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "bordeaux",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Tu paies ChatGPT 20 $ par mois ?",
+   "cote": "d"
+  },
+  {
+   "debut": 2.03,
+   "humeur": "negation",
+   "texte": "Sur 1 an, ça fait 240 $ !",
+   "cote": "d"
+  },
+  {
+   "debut": 4.259,
+   "humeur": "etapes",
+   "texte": "Alors, une seule question. Tu l’ouvres plus de 30 minutes par jour ?",
+   "cote": "g"
+  },
+  {
+   "debut": 7.378,
+   "humeur": "calme",
+   "texte": "Non ? Garde le gratuit.",
+   "cote": "g"
+  },
+  {
+   "debut": 8.911,
+   "humeur": "affirmation",
+   "texte": "Oui ? Là, ça vaut le coup !",
+   "cote": "d"
+  }
+ ]
+}

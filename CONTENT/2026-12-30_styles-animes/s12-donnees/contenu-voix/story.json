@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Le même travail, par deux IA : cinquante dollars, ou vingt-huit centimes !",
+     "cap": "Le même travail, par deux IA : cinquante dollars, ou vingt-huit centimes !"
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "sentences": [
+    {
+     "id": "prix",
+     "voice": "C'est le prix d'un million de tokens, les bouts de mots que l'IA écrit.",
+     "cap": "C'est le prix d'un million de tokens, les bouts de mots que l'IA écrit."
+    }
+   ]
+  },
+  {
+   "id": "ecart",
+   "sentences": [
+    {
+     "id": "ecart",
+     "voice": "Cent soixante-dix-huit fois moins cher ! Regarde l'écart.",
+     "cap": "Cent soixante-dix-huit fois moins cher ! Regarde l'écart."
+    }
+   ]
+  },
+  {
+   "id": "petit",
+   "sentences": [
+    {
+     "id": "petit",
+     "voice": "Pour trier tes e-mails, la petite suffit.",
+     "cap": "Pour trier tes e-mails, la petite suffit."
+    }
+   ]
+  },
+  {
+   "id": "grand",
+   "sentences": [
+    {
+     "id": "grand",
+     "voice": "Pour ton contrat, prends la grande.",
+     "cap": "Pour ton contrat, prends la grande."
+    }
+   ]
+  }
+ ]
+}

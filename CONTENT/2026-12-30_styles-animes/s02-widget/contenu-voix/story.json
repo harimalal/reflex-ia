@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Dix-sept heures, ta mission est finie. Et ta facture ?",
+     "cap": "Dix-sept heures, ta mission est finie. Et ta facture ?"
+    }
+   ]
+  },
+  {
+   "id": "avant",
+   "sentences": [
+    {
+     "id": "avant",
+     "voice": "D'habitude, elle part trois semaines plus tard.",
+     "cap": "D'habitude, elle part trois semaines plus tard."
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "sentences": [
+    {
+     "id": "make",
+     "voice": "Cette fois, l'outil Make voit la fin du rendez-vous dans ton agenda.",
+     "cap": "Cette fois, l'outil Make voit la fin du rendez-vous dans ton agenda."
+    }
+   ]
+  },
+  {
+   "id": "part",
+   "sentences": [
+    {
+     "id": "part",
+     "voice": "Il crée la facture, et il l'envoie. Tu n'as rien touché !",
+     "cap": "Il crée la facture, et il l'envoie. Tu n'as rien touché !"
+    }
+   ]
+  },
+  {
+   "id": "relance",
+   "sentences": [
+    {
+     "id": "relance",
+     "voice": "Et si le client oublie ? La relance part aussi !",
+     "cap": "Et si le client oublie ? La relance part aussi !"
+    }
+   ]
+  }
+ ]
+}

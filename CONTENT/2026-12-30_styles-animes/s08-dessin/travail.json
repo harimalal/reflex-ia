@@ -1,0 +1,38 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "vert",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Prompt, skill, agent : tu confonds ?",
+   "cote": "d"
+  },
+  {
+   "debut": 2.528,
+   "humeur": "explication",
+   "texte": "Un prompt, c’est une demande. Et tu la retapes à chaque fois !",
+   "cote": "d"
+  },
+  {
+   "debut": 5.88,
+   "humeur": "affirmation",
+   "texte": "Un skill, c’est ta méthode, rangée une fois. Claude la relit tout seul.",
+   "cote": "g"
+  },
+  {
+   "debut": 10.322,
+   "humeur": "explication",
+   "texte": "Un agent, lui, enchaîne les étapes sans toi.",
+   "cote": "g"
+  },
+  {
+   "debut": 12.788,
+   "humeur": "calme",
+   "texte": "Tu le refais chaque semaine ? Alors, crée un skill !",
+   "cote": "d"
+  }
+ ]
+}

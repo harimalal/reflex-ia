@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Cent pages à lire, et pas le temps ?",
+     "cap": "Cent pages à lire, et pas le temps ?"
+    }
+   ]
+  },
+  {
+   "id": "depose",
+   "sentences": [
+    {
+     "id": "depose",
+     "voice": "Dépose ton document dans NotebookLM.",
+     "cap": "Dépose ton document dans NotebookLM."
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "sentences": [
+    {
+     "id": "audio",
+     "voice": "Il en fait un podcast : deux voix en discutent pour toi !",
+     "cap": "Il en fait un podcast : deux voix en discutent pour toi !"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "sentences": [
+    {
+     "id": "question",
+     "voice": "Un doute ? Pose ta question. Il te montre le passage exact.",
+     "cap": "Un doute ? Pose ta question. Il te montre le passage exact."
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "sentences": [
+    {
+     "id": "fin",
+     "voice": "Et toi, tu as tout compris en marchant.",
+     "cap": "Et toi, tu as tout compris en marchant."
+    }
+   ]
+  }
+ ]
+}

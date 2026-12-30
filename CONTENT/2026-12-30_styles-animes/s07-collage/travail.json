@@ -1,0 +1,38 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "marine",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "30 secondes. C’est tout ce qu’il faut pour copier ta voix !",
+   "cote": "d"
+  },
+  {
+   "debut": 3.009,
+   "humeur": "etapes",
+   "texte": "Tu lis un petit texte, au calme.",
+   "cote": "d"
+  },
+  {
+   "debut": 4.659,
+   "humeur": "explication",
+   "texte": "L’IA t’écoute, et elle apprend ton timbre.",
+   "cote": "g"
+  },
+  {
+   "debut": 6.775,
+   "humeur": "affirmation",
+   "texte": "Après, tu écris… et ta voix parle, sans micro !",
+   "cote": "g"
+  },
+  {
+   "debut": 9.608,
+   "humeur": "negation",
+   "texte": "Une seule règle : ta voix à toi. Jamais celle d’un autre.",
+   "cote": "d"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "noir",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "17 h, ta mission est finie. Et ta facture ?",
+   "cote": "g"
+  },
+  {
+   "debut": 2.716,
+   "humeur": "negation",
+   "texte": "D’habitude, elle part 3 semaines plus tard.",
+   "cote": "g"
+  },
+  {
+   "debut": 4.075,
+   "humeur": "explication",
+   "texte": "Cette fois, l’outil Make voit la fin du rendez-vous dans ton agenda.",
+   "cote": "d"
+  },
+  {
+   "debut": 6.903,
+   "humeur": "affirmation",
+   "texte": "Il crée la facture, et il l’envoie. Tu n’as rien touché !",
+   "cote": "d"
+  },
+  {
+   "debut": 10.223,
+   "humeur": "accroche",
+   "texte": "Et si le client oublie ? La relance part aussi !",
+   "cote": "g"
+  }
+ ]
+}

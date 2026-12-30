@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Un podcast d'une heure, c'est dix vidéos qui dorment !",
+     "cap": "Un podcast d'une heure, c'est dix vidéos qui dorment !"
+    }
+   ]
+  },
+  {
+   "id": "coupe",
+   "sentences": [
+    {
+     "id": "coupe",
+     "voice": "L'IA écoute tout, et repère les meilleurs moments.",
+     "cap": "L'IA écoute tout, et repère les meilleurs moments."
+    }
+   ]
+  },
+  {
+   "id": "clips",
+   "sentences": [
+    {
+     "id": "clips",
+     "voice": "Elle les découpe en vertical, avec les sous-titres.",
+     "cap": "Elle les découpe en vertical, avec les sous-titres."
+    }
+   ]
+  },
+  {
+   "id": "poste",
+   "sentences": [
+    {
+     "id": "poste",
+     "voice": "Toi, tu choisis, et tu publies.",
+     "cap": "Toi, tu choisis, et tu publies."
+    }
+   ]
+  },
+  {
+   "id": "boucle",
+   "sentences": [
+    {
+     "id": "boucle",
+     "voice": "Et ceux qui accrochent ? Ils vont tous écouter…",
+     "cap": "Et ceux qui accrochent ? Ils vont tous écouter…"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "bordeaux",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "100 pages à lire, et pas le temps ?",
+   "cote": "g"
+  },
+  {
+   "debut": 1.532,
+   "humeur": "etapes",
+   "texte": "Dépose ton document dans NotebookLM.",
+   "cote": "g"
+  },
+  {
+   "debut": 3.496,
+   "humeur": "affirmation",
+   "texte": "Il en fait un podcast : 2 voix en discutent pour toi !",
+   "cote": "d",
+   "gestes": [
+    [
+     "deux",
+     1.35
+    ]
+   ]
+  },
+  {
+   "debut": 6.439,
+   "humeur": "explication",
+   "texte": "Un doute ? Pose ta question. Il te montre le passage exact.",
+   "cote": "d"
+  },
+  {
+   "debut": 9.304,
+   "humeur": "calme",
+   "texte": "Et toi, tu as tout compris en marchant.",
+   "cote": "g"
+  }
+ ]
+}

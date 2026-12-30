@@ -1,0 +1,38 @@
+{
+ "voix": "tex/voix.wav",
+ "fond": "fond.mp4",
+ "polo": "anthracite",
+ "sous_titres": "couleur",
+ "phrases": [
+  {
+   "debut": 0.0,
+   "humeur": "accroche",
+   "texte": "Le même travail, par 2 IA : 50 $, ou 28 centimes !",
+   "cote": "d"
+  },
+  {
+   "debut": 4.838,
+   "humeur": "explication",
+   "texte": "C’est le prix d’1 million de tokens, les bouts de mots que l’IA écrit.",
+   "cote": "d"
+  },
+  {
+   "debut": 8.12,
+   "humeur": "negation",
+   "texte": "178 fois moins cher ! Regarde l’écart.",
+   "cote": "g"
+  },
+  {
+   "debut": 11.638,
+   "humeur": "etapes",
+   "texte": "Pour trier tes mails, la petite suffit.",
+   "cote": "g"
+  },
+  {
+   "debut": 13.498,
+   "humeur": "affirmation",
+   "texte": "Pour ton contrat, prends la grande.",
+   "cote": "d"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Trente secondes. C'est tout ce qu'il faut pour copier ta voix !",
+     "cap": "Trente secondes. C'est tout ce qu'il faut pour copier ta voix !"
+    }
+   ]
+  },
+  {
+   "id": "parle",
+   "sentences": [
+    {
+     "id": "parle",
+     "voice": "Tu lis un petit texte, au calme.",
+     "cap": "Tu lis un petit texte, au calme."
+    }
+   ]
+  },
+  {
+   "id": "copie",
+   "sentences": [
+    {
+     "id": "copie",
+     "voice": "L'IA t'écoute, et elle apprend ton timbre.",
+     "cap": "L'IA t'écoute, et elle apprend ton timbre."
+    }
+   ]
+  },
+  {
+   "id": "ecrit",
+   "sentences": [
+    {
+     "id": "ecrit",
+     "voice": "Après, tu écris… et ta voix parle, sans micro !",
+     "cap": "Après, tu écris… et ta voix parle, sans micro !"
+    }
+   ]
+  },
+  {
+   "id": "regle",
+   "sentences": [
+    {
+     "id": "regle",
+     "voice": "Une seule règle : ta voix à toi. Jamais celle d'un autre.",
+     "cap": "Une seule règle : ta voix à toi. Jamais celle d'un autre."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Tu paies ChatGPT vingt dollars par mois ?",
+     "cap": "Tu paies ChatGPT vingt dollars par mois ?"
+    }
+   ]
+  },
+  {
+   "id": "an",
+   "sentences": [
+    {
+     "id": "an",
+     "voice": "Sur un an, ça fait deux cent quarante dollars !",
+     "cap": "Sur un an, ça fait deux cent quarante dollars !"
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "sentences": [
+    {
+     "id": "test",
+     "voice": "Alors, une seule question. Tu l'ouvres plus de trente minutes par jour ?",
+     "cap": "Alors, une seule question. Tu l'ouvres plus de trente minutes par jour ?"
+    }
+   ]
+  },
+  {
+   "id": "non",
+   "sentences": [
+    {
+     "id": "non",
+     "voice": "Non ? Garde le gratuit.",
+     "cap": "Non ? Garde le gratuit."
+    }
+   ]
+  },
+  {
+   "id": "oui",
+   "sentences": [
+    {
+     "id": "oui",
+     "voice": "Oui ? Là, ça vaut le coup !",
+     "cap": "Oui ? Là, ça vaut le coup !"
+    }
+   ]
+  }
+ ]
+}

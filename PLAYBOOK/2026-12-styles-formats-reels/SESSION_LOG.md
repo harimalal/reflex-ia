@@ -33,6 +33,8 @@
 - Les v8 des n°21 et 22 traitent le même sujet en 35 s au lieu de 60 à 66 s.
 - Le dessin en code a battu les images générées sur le n°33.
 - Un style ne devient un modèle que s’il marche sur deux sujets sans rapport.
+- 30/12 : sept styles essayés en mini-films de 11 à 16 s (typographie, widgets, boucle, collage photo, dessin, verre, données), dans `CONTENT/2026-12-30_styles-animes/`. Chaque scène a son propre écran. En attente du choix de Hari.
+- Regarder les images avec le présentateur : le contrôle ne voit pas ce que sa tête cache.
 
 ## Coût et temps
 
