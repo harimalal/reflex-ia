@@ -27,9 +27,23 @@ On part du sujet, jamais de l'envie d'un effet. Un lot de trois vidéos ne conti
 | Un sujet qui mérite son propre monde | **Univers libre** (`video-libre`) | 38 à 42 s | n°55 à 59 |
 | Un sujet à résumer, sans voix | **Une page**, **schéma vivant**, **mécanismes**, **concept** | 8 à 15 s | planches des modèles |
 
-## Les vingt et une familles, du plus récent au plus ancien
+## Les vingt-deux familles, du plus récent au plus ancien
 
 Chaque famille montre ses vidéos, puis ses planches. Les vidéos sont allégées pour cette page ; les originaux en 1080×1920 sont dans `CONTENT/REELS_INSTAGRAM/`.
+
+### Les 7 styles animés, un reel complet chacun
+
+Mots géants, petits écrans façon téléphone, boucle sans coupe, collage de photos découpées, cahier dessiné à la main, verre dépoli, billes de données. Le style vient de la forme du sujet : une décision en mots, un automatisme en petits écrans, un test en points.
+
+Vidéos : [N°97 · ChatGPT : payer ou pas ? (typographie)](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-97.mp4) · [N°98 · Facture automatique (petits écrans)](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-98.mp4) · [N°99 · 1 podcast, 10 vidéos (boucle)](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-99.mp4) · [N°100 · Copier ta voix (collage)](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-100.mp4) · [N°101 · Prompt, skill, agent (dessin)](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-101.mp4) · [N°102 · 100 pages, NotebookLM (verre)](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-102.mp4) · [N°103 · 40 fois trop cher ? (données)](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-103.mp4)
+
+Planches : [N°97](../_atelier/img/p-video-97.webp) · [N°98](../_atelier/img/p-video-98.webp) · [N°99](../_atelier/img/p-video-99.webp) · [N°100](../_atelier/img/p-video-100.webp) · [N°101](../_atelier/img/p-video-101.webp) · [N°102](../_atelier/img/p-video-102.webp) · [N°103](../_atelier/img/p-video-103.webp)
+
+Hari, après les mini-films : « on garde tout ». Moteur, table de choix et films modèles : skill `video-styles`.
+
+**À garder :** le visuel arrive un peu avant le mot, jamais après ; première image déjà pleine ; rien sous y = 1230.
+
+Dossiers : `CONTENT/2026-12-30_lot-sept-styles`, `CONTENT/2026-12-30_styles-animes`
 
 ### Classements : un style de rendu par vidéo, aucune allégorie
 

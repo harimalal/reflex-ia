@@ -43,6 +43,7 @@ Même moteur derrière neuf d'entre eux : `video-moteur`.
 | `video-camera-tableau` | une explication à défendre | n°40 |
 | `video-papier` | une enquête, une surprise | n°50 à 54 |
 | `video-libre` | un univers à inventer | n°55 à 59 |
+| `video-styles` | une décision, un automatisme, une matière qui se transforme, un sujet humain, une définition, un document, un test chiffré : un style pour chacun | n°97 à 103 |
 | `reel-factory` | un sujet donné, tout le reste se déroule seul jusqu’à la livraison | n°71 à 80 |
 | `video-camera-devant` | des oppositions, un top, avec une personne filmée | planche |
 | `video-ecran-agents` | la fabrication d’un livrable par une équipe | planche |
@@ -162,6 +163,7 @@ Ne touche pas aux images.
 | 27/12 | `video-papier`, `video-libre` | « surprends-moi » |
 | 28/12 | `script-ami` | « on comprend rien de quoi on parle » |
 | 28/12 | `presentateur-reflexia` | « un petit personnage qui parle en bas » |
+| 30/12 | `video-styles` | « on garde tout », après sept mini-films |
 
 ---
-Sources : `.claude/skills/`, `.claude/agents/`, dates de l'historique git, retours de Hari. Mise à jour du 28 décembre 2026.
+Sources : `.claude/skills/`, `.claude/agents/`, dates de l'historique git, retours de Hari. Mise à jour du 30 décembre 2026.
