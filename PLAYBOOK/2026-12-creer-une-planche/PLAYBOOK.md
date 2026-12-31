@@ -12,7 +12,7 @@ Version à regarder : `index.html` (galerie) · version à raconter : `SLIDES.ht
 - **Voir ce que verra le spectateur** : les images sortent du même code que la vidéo : ce n'est pas un croquis, c'est le vrai rendu arrêté sur image.
 - **Comparer sans se perdre** : tout est côte à côte et numéroté. Hari répond « 4 oui, 7 non ».
 
-## Six planches, six questions
+## Sept planches, sept questions
 
 On ne montre pas la même planche selon ce qu'on veut faire trancher.
 
@@ -21,6 +21,7 @@ On ne montre pas la même planche selon ce qu'on veut faire trancher.
 | **Planche de sujets** | Quels sujets, dans quels styles ? | 1 image par sujet, 6 au plus | sujets A à F |
 | **Planche de styles** | Quel univers visuel ? | 6 images par style | formats A à D |
 | **Planche d’ouvertures** | Est-ce que les 6 premières secondes accrochent ? | 9 images, de 0 à 6 s | n°26 v6 |
+| **Planche en trois moments** | Est-ce que l’image raconte, sans texte ? | 3 images par style : début, preuve, fin | classements n°93 à 96 |
 | **Planche de film** | Est-ce qu’on comprend l’histoire ? | 12 à 18 images | n°55 à 59 |
 | **Planche de lot** | Est-ce que les vidéos du lot sont assez différentes ? | une ligne par vidéo | n°40 à 42 |
 | **Planche de couvertures** | Laquelle donne envie de cliquer ? | 3 à 4 options, plus le recadrage 3:4 et la miniature 300 px | n°31, 33, 34 |
@@ -92,6 +93,28 @@ ffmpeg -i film.mp4 -vf "fps=12/$D,scale=260:-2,tile=6x2:padding=10" \
 ## Les planches, et ce qu’elles ont fait décider
 
 Clique pour agrandir. Les planches de chaque reel sont aussi dans le playbook « Styles et formats des reels ».
+
+### Douze styles sur une planche
+
+Même présentateur, même cadre, douze rendus. Hari a répondu par des numéros : 1, 2, 3, 7, 8, 11, 12.
+
+Planches : [Les 12 styles](../_atelier/img/p-2026-12-30-planche-styles-planche-styles.webp)
+
+« On s'en fout de la véracité, je veux juste une maquette » : une planche de styles peut utiliser des chiffres d'exemple.
+
+**À garder :** une planche de styles compare des styles, rien d'autre.
+
+Dossiers : `CONTENT/2026-12-30_planche-styles`
+
+### Classements : dix styles, puis cinq en trois moments
+
+Dix images du même classement, cinq numéros validés, mais notés « 5 sur 10, en rendu et en visual telling ». Trois moments par style ont montré l'histoire qu'une seule image cachait.
+
+Planches : [Dix styles classiques](../_atelier/img/cl-10-styles.webp) · [1 · typographie géante](../_atelier/img/cl-n2-1-typo-geante.webp) · [2 · cartes, validé](../_atelier/img/cl-n2-2-cartes.webp) · [3 · tableau](../_atelier/img/cl-n2-3-tableau.webp) · [4 · duel](../_atelier/img/cl-n2-4-duel.webp) · [7 · studio 3D](../_atelier/img/cl-n2-7-studio-3d.webp)
+
+**À garder :** une image pour choisir un style, trois pour juger un récit : le début, la preuve, la fin.
+
+Dossiers : `CONTENT/2026-12-29_lot-classements`
 
 ### Sujets A à F, avec le présentateur
 
@@ -183,4 +206,4 @@ Lance A, B et D.
 ```
 
 ---
-Sources : `CONTENT/2026-12-28_planche-presentateur/planche.py`, `CONTENT/2026-12-26_lot-creatif-educatif/BRIEF.md`, `CONTENT/2026-12-27_lot-cinq-styles/COMMUN.md`, retours de Hari. Mise à jour du 28 décembre 2026.
+Sources : `CONTENT/2026-12-28_planche-presentateur/planche.py`, `CONTENT/2026-12-26_lot-creatif-educatif/BRIEF.md`, `CONTENT/2026-12-27_lot-cinq-styles/COMMUN.md`, retours de Hari. Mise à jour du 31 décembre 2026.

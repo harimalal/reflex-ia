@@ -10,6 +10,7 @@
 | 27/12 | `video-papier`, `video-libre` | Papier découpé non retenu par défaut |
 | 28/12 | `script-ami`, `presentateur-reflexia` | Validés |
 | 29/12 | `reel-factory` : phases, portes, note sur 100 | En service, premier lot n°71 à 80 |
+| 30/12 | `video-styles` : sept styles, un film modèle chacun | En service, lot n°97 à 103 ; copié dans `appmee` |
 
 ## Erreurs et corrections
 

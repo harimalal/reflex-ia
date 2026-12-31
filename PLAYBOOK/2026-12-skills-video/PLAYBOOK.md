@@ -44,7 +44,7 @@ Même moteur derrière neuf d'entre eux : `video-moteur`.
 | `video-papier` | une enquête, une surprise | n°50 à 54 |
 | `video-libre` | un univers à inventer | n°55 à 59 |
 | `video-styles` | une décision, un automatisme, une matière qui se transforme, un sujet humain, une définition, un document, un test chiffré : un style pour chacun | n°97 à 103 |
-| `reel-factory` | un sujet donné, tout le reste se déroule seul jusqu’à la livraison | n°71 à 80 |
+| `reel-factory` | un sujet donné, tout le reste se déroule seul jusqu’à la livraison | n°71 à 86, 93 à 103 |
 | `video-camera-devant` | des oppositions, un top, avec une personne filmée | planche |
 | `video-ecran-agents` | la fabrication d’un livrable par une équipe | planche |
 | `video-une-page` | tout un sujet sur une page à enregistrer | planche |
@@ -63,11 +63,21 @@ Planches : [Feuille de route, une page, schéma vivant](../_atelier/img/p-2026-1
 
 Dossiers : `.claude/skills/video-agentique`, `.claude/skills/video-moteur`
 
+### video-styles : un skill, sept rendus
+
+Né de « on garde tout ». Un film modèle complet par style, une table pour choisir, un moteur commun. Sa table de défauts a grossi à chaque tour de juge.
+
+Vidéos : [Typographie](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-97.mp4) · [Petits écrans](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-98.mp4) · [Boucle](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-99.mp4) · [Collage](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-100.mp4) · [Dessin](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-101.mp4) · [Verre](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-102.mp4) · [Données](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-103.mp4)
+
+Détail : playbook « Les sept styles animés ».
+
+Dossiers : `.claude/skills/video-styles`
+
 ### Un exemple par skill
 
 Vidéos : [video-ecran-biais](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-43.mp4) · [video-ecran-demo](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-45.mp4) · [video-feuille-de-route](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-42.mp4) · [video-camera-tableau](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-40.mp4) · [video-papier](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-53.mp4) · [video-libre](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-55.mp4)
 
-### Les deux derniers skills
+### Les deux skills de la voix et du personnage
 
 `script-ami` réécrit la voix, `presentateur-reflexia` pose le personnage et ses sous-titres.
 
@@ -163,7 +173,8 @@ Ne touche pas aux images.
 | 27/12 | `video-papier`, `video-libre` | « surprends-moi » |
 | 28/12 | `script-ami` | « on comprend rien de quoi on parle » |
 | 28/12 | `presentateur-reflexia` | « un petit personnage qui parle en bas » |
+| 29/12 | `reel-factory` | « que tu puisses tout lancer sans que j’aie à intervenir » |
 | 30/12 | `video-styles` | « on garde tout », après sept mini-films |
 
 ---
-Sources : `.claude/skills/`, `.claude/agents/`, dates de l'historique git, retours de Hari. Mise à jour du 30 décembre 2026.
+Sources : `.claude/skills/`, `.claude/agents/`, dates de l'historique git, retours de Hari. Mise à jour du 31 décembre 2026.

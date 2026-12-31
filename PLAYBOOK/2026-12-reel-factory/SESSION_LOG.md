@@ -7,6 +7,9 @@
 | 29/12 | Skill `reel-factory` : phases, portes, note | En service |
 | 29/12 | Accroches reprises de vidéos qui surperforment | Demande de Hari |
 | 29/12 | Reels n°71 à 80, contrôle des faits, Notion et cockpit | 6 sur 10 à 80 ou plus |
+| 29/12 | Reels n°81 à 86, des systèmes | 63,5 à 73, livrés avec leur note |
+| 30/12 | Classements n°93 à 96 | N°93 validé, les autres en attente |
+| 30/12 | Reels n°97 à 103, quatre tours de juge | 83 à 86,75, verdict de Hari attendu |
 
 ## Erreurs et corrections
 
@@ -22,6 +25,8 @@
 ## Ce qu’on a appris
 
 - Le test décide de l’angle, pas l’inverse.
+- La planche et la vidéo finie ne se notent pas pareil : juger la vidéo finie.
+- Un juge neuf à chaque tour, ou presque, trouve d’autres défauts.
 
 ## Coût et temps
 
@@ -29,7 +34,7 @@ Voix Google seulement. Jetons non mesurés.
 
 ## Point d’arrêt
 
-Lot 71 à 80 livré, rien de publié.
+Lots 71 à 86 et 93 à 103 livrés, rien de publié.
 
 ## Suite
 

@@ -6,6 +6,8 @@ Un playbook = ce qu'on a fait, comment, ce qui a été refusé, et comment le re
 |---|---|
 | `2026-12-styles-formats-reels/` | Toutes les vidéos et leurs planches, rangées par style ; quel format pour quel sujet |
 | `2026-12-reel-factory/` | Produire des reels sans intervention : accroches, phases, notes, contrôle des faits |
+| `2026-12-sept-styles-animes/` | Sept styles de motion design, de la maquette au reel fini (n°97 à 103) ; quel style pour quel sujet, ce que le juge corrige |
+| `2026-12-classements/` | Transformer un comparatif du site en reel de classement (n°92 à 96) ; refus, styles validés, méthode |
 | `2026-12-creer-une-planche/` | Fabriquer une planche et la faire valider avant toute vidéo |
 | `2026-12-skills-video/` | Les skills et agents vidéo, leur ordre, comment en créer un |
 | `2026-12-legendes-couvertures-sous-titres/` | Légende, couverture, sous-titres, ressource promise |

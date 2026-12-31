@@ -2,7 +2,7 @@
 
 > Fabriqué par `PLAYBOOK/_atelier/generer.py` depuis `_atelier/contenu/2026-12-styles-formats-reels.py`. Pour corriger : modifier ce fichier, puis relancer.
 
-Toutes les vidéos produites entre le 27 novembre et le 29 décembre 2026, rangées par style, avec leurs planches. Pour chacun : quand le prendre, comment on l'a fait, ce que Hari en a dit. Clique une couverture pour lire la vidéo.
+Toutes les vidéos produites entre le 27 novembre et le 30 décembre 2026, rangées par style, avec leurs planches. Pour chacun : quand le prendre, comment on l'a fait, ce que Hari en a dit. Clique une couverture pour lire la vidéo.
 
 Version à regarder : `index.html` (galerie) · version à raconter : `SLIDES.html` · historique : `SESSION_LOG.md`.
 
@@ -27,7 +27,7 @@ On part du sujet, jamais de l'envie d'un effet. Un lot de trois vidéos ne conti
 | Un sujet qui mérite son propre monde | **Univers libre** (`video-libre`) | 38 à 42 s | n°55 à 59 |
 | Un sujet à résumer, sans voix | **Une page**, **schéma vivant**, **mécanismes**, **concept** | 8 à 15 s | planches des modèles |
 
-## Les vingt-deux familles, du plus récent au plus ancien
+## Les vingt-quatre familles, du plus récent au plus ancien
 
 Chaque famille montre ses vidéos, puis ses planches. Les vidéos sont allégées pour cette page ; les originaux en 1080×1920 sont dans `CONTENT/REELS_INSTAGRAM/`.
 
@@ -58,6 +58,20 @@ Refusés avant : course, eau, entretien d'embauche. Hari : « arrête les allég
 **À garder :** notes et prix pris dans l'article ; vrais logos ; fin : « Commente [OUTIL], je t'envoie le comparatif complet ».
 
 Dossiers : `CONTENT/2026-12-29_lot-classements`
+
+### Des systèmes plutôt que des micro-tâches
+
+Six sujets plus stratégiques : où vendre, comment compter, un fichier qui te connaît, l'après-appel, les vraies objections, un associé stratège.
+
+Vidéos : [N°81 · 97 dollars par mois ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-81.mp4) · [N°82 · Une fois, ou six ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-82.mp4) · [N°83 · Claude Code ne te connaît pas](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-83.mp4) · [N°84 · Appel fini](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-84.mp4) · [N°85 · Tes clients disent non ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-85.mp4) · [N°86 · Arrête de demander une stratégie](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-86.mp4)
+
+Planches : [N°81](../_atelier/img/p-video-81.webp) · [N°82](../_atelier/img/p-video-82.webp) · [N°83](../_atelier/img/p-video-83.webp) · [N°84](../_atelier/img/p-video-84.webp) · [N°85](../_atelier/img/p-video-85.webp) · [N°86](../_atelier/img/p-video-86.webp)
+
+Notes des vidéos finies : 63,5 à 73. Toutes sous le seuil de 80, livrées avec leur note.
+
+**À garder :** un écran figé cinq secondes ne se voit que sur la vidéo finie : c'est elle qu'on note.
+
+Dossiers : `CONTENT/2026-12-29_lot-systemes`
 
 ### Reel Factory : un sujet, un format, le même fond clair
 
@@ -405,4 +419,4 @@ Planche de 12 à 18 images d'abord.
 ```
 
 ---
-Sources : `CONTENT/REELS_INSTAGRAM/INDEX.md`, `CONTENT/REELS_FILE/registre.json`, historique git, retours de Hari. Durées mesurées sur les fichiers. Mise à jour du 30 décembre 2026.
+Sources : `CONTENT/REELS_INSTAGRAM/INDEX.md`, `CONTENT/REELS_FILE/registre.json`, historique git, retours de Hari. Durées mesurées sur les fichiers. Mise à jour du 31 décembre 2026.

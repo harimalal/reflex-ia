@@ -127,9 +127,19 @@ Règle du 29 décembre : le fond clair Reflex IA (pêche, rose, bleu très pâle
 
 De l'illustration chargée du 21 décembre à la couverture simple du 28.
 
+### La couverture reprend le style du film
+
+Même recette (fond clair, un titre, le présentateur), mais l'image est dans le style de la vidéo : carte, studio, collage, cahier.
+
+Couvertures : [N°93](../_atelier/img/c-93.webp) · [N°94](../_atelier/img/c-94.webp) · [N°95](../_atelier/img/c-95.webp) · [N°96](../_atelier/img/c-96.webp) · [N°97](../_atelier/img/c-97.webp) · [N°98](../_atelier/img/c-98.webp) · [N°99](../_atelier/img/c-99.webp) · [N°100](../_atelier/img/c-100.webp) · [N°101](../_atelier/img/c-101.webp) · [N°102](../_atelier/img/c-102.webp) · [N°103](../_atelier/img/c-103.webp)
+
+**À garder :** on doit deviner le style avant de cliquer.
+
+Dossiers : `CONTENT/2026-12-29_lot-classements/couvertures`, `CONTENT/2026-12-30_lot-sept-styles/couvertures`
+
 ### Fond clair, un titre, la scène du film et le présentateur
 
-Couvertures : [N°71](../_atelier/img/c-71.webp) · [N°72](../_atelier/img/c-72.webp) · [N°73](../_atelier/img/c-73.webp) · [N°74](../_atelier/img/c-74.webp) · [N°75](../_atelier/img/c-75.webp) · [N°76](../_atelier/img/c-76.webp) · [N°77](../_atelier/img/c-77.webp) · [N°78](../_atelier/img/c-78.webp) · [N°79](../_atelier/img/c-79.webp) · [N°80](../_atelier/img/c-80.webp)
+Couvertures : [N°71](../_atelier/img/c-71.webp) · [N°72](../_atelier/img/c-72.webp) · [N°73](../_atelier/img/c-73.webp) · [N°74](../_atelier/img/c-74.webp) · [N°75](../_atelier/img/c-75.webp) · [N°76](../_atelier/img/c-76.webp) · [N°77](../_atelier/img/c-77.webp) · [N°78](../_atelier/img/c-78.webp) · [N°79](../_atelier/img/c-79.webp) · [N°80](../_atelier/img/c-80.webp) · [N°81](../_atelier/img/c-81.webp) · [N°82](../_atelier/img/c-82.webp) · [N°83](../_atelier/img/c-83.webp) · [N°84](../_atelier/img/c-84.webp) · [N°85](../_atelier/img/c-85.webp) · [N°86](../_atelier/img/c-86.webp)
 
 **À garder :** c'est ce format qu'on reprend : `couvertures/couvertures.cjs` place l'image et vérifie que le titre tient dans le carré central.
 
@@ -184,6 +194,8 @@ La page envoyée commence par un seul bloc à coller dans Claude : étapes numé
 | DÉPART | n°57 | Qui fait quoi après la réunion |
 | PAYÉ | n°58 | La relance qui ne s’excuse pas |
 | SCANNER | n°59 | Ce que tu enlèves avant de coller |
+| [OUTIL GAGNANT] | classements n°93 à 96, et n°97, 99, 100, 103 | le comparatif complet du site : « je t’envoie le comparatif complet » |
+| SYSTÈME, SKILL, PROMPT | n°98, 101, 102 | une page à copier-coller, pas encore en ligne |
 
 ## Les demandes à redire
 
@@ -205,4 +217,4 @@ Montre-les aussi recadrées en 3:4 et en 300 px.
 ```
 
 ---
-Sources : `CONTENT/REELS_COMMUN/LEGENDE_ET_COUVERTURE.md`, fichiers `LEGENDES.md` des lots, skill `presentateur-reflexia`, retours de Hari. Mise à jour du 28 décembre 2026.
+Sources : `CONTENT/REELS_COMMUN/LEGENDE_ET_COUVERTURE.md`, fichiers `LEGENDES.md` des lots, skill `presentateur-reflexia`, retours de Hari. Mise à jour du 31 décembre 2026.

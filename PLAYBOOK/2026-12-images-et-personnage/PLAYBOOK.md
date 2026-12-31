@@ -128,6 +128,16 @@ Tout est calculé sur la machine, à partir du fichier de voix.
 
 ## Les autres images des vidéos
 
+### Le collage photo
+
+Bouche, oreille, micro, papier déchiré : quatre objets par image générée, sur fond uni, puis un script les découpe et les passe en noir et blanc.
+
+Résultat : [N°100](../_atelier/img/p-video-100.webp) · [Le mini-film d’essai](../_atelier/img/mf-s07-collage.webp)
+
+**À garder :** des objets et des morceaux d'image, jamais une vraie personne. ≈ 0,034 $ la feuille de quatre objets.
+
+Dossiers : `.claude/skills/video-styles/moteur`
+
 ### La troupe en papier
 
 On demande une photo de studio des années 1950 sur fond vert uni, puis un script retire le vert, passe l'image en trame d'encre et ajoute un bord blanc.
@@ -177,4 +187,4 @@ Quand je valide, génère les poses et les bouches à partir de cette image, pui
 ```
 
 ---
-Sources : scripts de `CONTENT/PERSONNAGES/presentateur/`, skill `presentateur-reflexia`, heures de l'historique git, retours de Hari. Les photos de référence ne sont ni montrées ni stockées. Mise à jour du 28 décembre 2026.
+Sources : scripts de `CONTENT/PERSONNAGES/presentateur/`, skill `presentateur-reflexia`, heures de l'historique git, retours de Hari. Les photos de référence ne sont ni montrées ni stockées. Mise à jour du 31 décembre 2026.

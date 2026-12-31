@@ -2,7 +2,7 @@
 
 > Fabriqué par `PLAYBOOK/_atelier/generer.py` depuis `_atelier/contenu/2026-12-reel-factory.py`. Pour corriger : modifier ce fichier, puis relancer.
 
-La façon dont les reels n°71 à 80 ont été faits, le 29 décembre 2026 : ce qui a marché, ce qui a été refusé, et comment relancer un lot avec une phrase.
+La façon dont les reels n°71 à 80 ont été faits, le 29 décembre 2026, et ce que les lots suivants (n°81 à 103) ont changé : ce qui a marché, ce qui a été refusé, et comment relancer un lot avec une phrase.
 
 Version à regarder : `index.html` (galerie) · version à raconter : `SLIDES.html` · historique : `SESSION_LOG.md`.
 
@@ -93,6 +93,29 @@ Le 29/12, six vidéos plus stratégiques. Vidéos finies notées de 63,5 à 73 :
 - **Deux rendus en parallèle** : ne jamais effacer les dossiers temporaires d'un rendu qui tourne. Un disque plein vient des images de rendu dans /tmp.
 - **Contrôle des faits** : refait avant la livraison : une couverture disait « crédit » pour une exécution.
 
+## Les six vidéos du lot 81 à 86
+
+### N°81 à 86
+
+Notes des vidéos finies : 70,5 · 63,5 · 73 · 71 · 69,8 · 71. Leurs pages à envoyer ne sont pas encore en ligne.
+
+Vidéos : [N°81 · 97 dollars par mois ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-81.mp4) · [N°82 · Une fois, ou six ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-82.mp4) · [N°83 · Claude Code ne te connaît pas](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-83.mp4) · [N°84 · Appel fini](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-84.mp4) · [N°85 · Tes clients disent non ?](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-85.mp4) · [N°86 · Arrête de demander une stratégie](../../CONTENT/REELS_INSTAGRAM/reel-instagram-reflexia-86.mp4)
+
+Planches : [N°81](../_atelier/img/p-video-81.webp) · [N°82](../_atelier/img/p-video-82.webp) · [N°83](../_atelier/img/p-video-83.webp) · [N°84](../_atelier/img/p-video-84.webp) · [N°85](../_atelier/img/p-video-85.webp) · [N°86](../_atelier/img/p-video-86.webp)
+
+Dossiers : `CONTENT/2026-12-29_lot-systemes`
+
+## Quatre tours de juge : ce que ça change
+
+Dernier lot, sept styles animés. Au premier tour, aucune vidéo ne passait 80 ; au quatrième, les sept. Détail dans le playbook « Les sept styles animés ».
+
+| Tour | Notes | Ce qu’on corrige à ce moment-là |
+|---|---|---|
+| 1 | 71,5 à 78 | les défauts bloquants : texte coupé, consigne jamais testée, prix sans volume |
+| 2 | 77 à 80,75 | la règle qui manque : quoi garder, par quoi commencer |
+| 3 | 79,75 à 85,75 | les images seulement : écrans figés, mots partis trop tôt |
+| 4 | 83 à 86,75 | des détails, corrigés sans renoter |
+
 ## Les phrases pour relancer
 
 **Un sujet**
@@ -110,4 +133,4 @@ Accroches reprises de vidéos qui ont marché.
 ```
 
 ---
-Sources : `.claude/skills/reel-factory/`, `CONTENT/2026-12-29_lot-tendances/` (fiches, preuves, notes), retours de Hari. 29 décembre 2026.
+Sources : `.claude/skills/reel-factory/`, `CONTENT/2026-12-29_lot-tendances/` (fiches, preuves, notes), `CONTENT/2026-12-29_lot-systemes/`, `CONTENT/2026-12-30_lot-sept-styles/`, retours de Hari. Mise à jour du 31 décembre 2026.

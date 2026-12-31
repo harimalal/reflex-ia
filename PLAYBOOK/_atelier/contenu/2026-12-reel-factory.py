@@ -1,8 +1,8 @@
 P = dict(
  nom='La Reel Factory', h1='Tu donnes un sujet, la vidéo sort <mark>notée</mark>.',
- recherche="Playbook Reflex IA : Reel Factory, produire des reels sans intervention, accroches reprises de vidéos qui surperforment, phases, portes, note sur 100, contrôle des faits, légendes, reels 71 à 80.",
- lead="La façon dont les reels n°71 à 80 ont été faits, le 29 décembre 2026 : ce qui a marché, ce qui a été refusé, et comment relancer un lot avec une phrase.",
- totaux=[('10', 'vidéos produites (n°71 à 80)'), ('6', 'portes à passer par vidéo'), ('6 sur 10', 'à 80 sur 100 ou plus'), ('0', 'publication sans ton accord')],
+ recherche="Playbook Reflex IA : Reel Factory, produire des reels sans intervention, accroches reprises de vidéos qui surperforment, phases, portes, note sur 100, contrôle des faits, légendes, reels 71 à 103.",
+ lead="La façon dont les reels n°71 à 80 ont été faits, le 29 décembre 2026, et ce que les lots suivants (n°81 à 103) ont changé : ce qui a marché, ce qui a été refusé, et comment relancer un lot avec une phrase.",
+ totaux=[('10', 'vidéos dans le premier lot (n°71 à 80)'), ('6', 'portes à passer par vidéo'), ('7 sur 7', 'au-dessus de 80 au dernier lot (n°97 à 103)'), ('0', 'publication sans ton accord')],
  blocs=[
   dict(t='etapes', id='chaine', nav='La chaîne', titre='Les sept phases', intro="Le skill `reel-factory` déroule tout. Une porte rouge bloque la phase suivante.", etapes=[
     ('0. Sujet', "donné par toi, ou pris dans ce qui surperforme."),
@@ -36,17 +36,25 @@ P = dict(
     ('Vidéo tronquée', "la 85 avait 21 s d'image pour 40 s de son, et le contrôle disait PASSE. Il compare maintenant les deux durées."),
     ('Deux rendus en parallèle', "ne jamais effacer les dossiers temporaires d'un rendu qui tourne. Un disque plein vient des images de rendu dans /tmp."),
     ('Contrôle des faits', "refait avant la livraison : une couverture disait « crédit » pour une exécution.")]),
+  dict(t='cartes', id='videos-81', nav='Vidéos 81 à 86', titre='Les six vidéos du lot 81 à 86', cartes=[
+    dict(titre='N°81 à 86', src='Notes des vidéos finies : 70,5 · 63,5 · 73 · 71 · 69,8 · 71. Leurs pages à envoyer ne sont pas encore en ligne.', chips=[('6', 'vidéos'), ('40 à 44 s', '')], videos=[('81', 'N°81 · 97 dollars par mois ?'), ('82', 'N°82 · Une fois, ou six ?'), ('83', 'N°83 · Claude Code ne te connaît pas'), ('84', 'N°84 · Appel fini'), ('85', 'N°85 · Tes clients disent non ?'), ('86', 'N°86 · Arrête de demander une stratégie')], images=[('p-video-'+n, 'N°'+n) for n in ('81', '82', '83', '84', '85', '86')], dossier=['CONTENT/2026-12-29_lot-systemes'])]),
+  dict(t='table', id='tours', nav='Lot 97 à 103', titre='Quatre tours de juge : ce que ça change', intro="Dernier lot, sept styles animés. Au premier tour, aucune vidéo ne passait 80 ; au quatrième, les sept. Détail dans le playbook « Les sept styles animés ».", tetes=['Tour', 'Notes', 'Ce qu’on corrige à ce moment-là'], lignes=[
+    ['1', '71,5 à 78', 'les défauts bloquants : texte coupé, consigne jamais testée, prix sans volume'],
+    ['2', '77 à 80,75', 'la règle qui manque : quoi garder, par quoi commencer'],
+    ['3', '79,75 à 85,75', 'les images seulement : écrans figés, mots partis trop tôt'],
+    ['4', '83 à 86,75', 'des détails, corrigés sans renoter']], gagne=[3]),
   dict(t='copier', id='copier', nav='À copier', titre='Les phrases pour relancer', items=[('Un sujet', "Lance la Reel Factory sur : [sujet]."), ('Un lot', "Lance 10 vidéos sur les sujets qui surperforment.\nVarie les angles et les formats. Fond clair seulement.\nAccroches reprises de vidéos qui ont marché.")])],
- pied="Sources : `.claude/skills/reel-factory/`, `CONTENT/2026-12-29_lot-tendances/` (fiches, preuves, notes), retours de Hari. 29 décembre 2026.",
+ pied="Sources : `.claude/skills/reel-factory/`, `CONTENT/2026-12-29_lot-tendances/` (fiches, preuves, notes), `CONTENT/2026-12-29_lot-systemes/`, `CONTENT/2026-12-30_lot-sept-styles/`, retours de Hari. Mise à jour du 31 décembre 2026.",
  slides=[
   dict(c='title-slide dark', sur='Playbook · la Reel Factory', h='Dix vidéos, et personne pour valider les planches', vo="C'est la note qui décide. Mais elle a failli laisser passer des choses fausses.", loop='Lesquelles ?'),
   dict(sur='La demande', h='« Que tu puisses tout lancer sans que j’aie à intervenir »', loop='Restait à savoir qui dit non.'),
   dict(c='dark', sur='La méthode', h='Six portes, un juge qui n’a pas fait la vidéo', cases=[('Prouver', 'Le vrai test d’abord.'), ('Écrire', 'Comme à un ami.'), ('Noter', '80 sur 100, aucun critère sous 7.'), ('Vérifier', 'Chaque phrase contre les preuves.')], loop='Premier refus : les accroches.'),
   dict(sur='Le grain de sable', h='Des accroches qu’on ne comprenait pas', vo="Des formules à deviner. La correction : reprendre le moule d'une vidéo qui a marché, et nommer l'outil tout de suite.", loop='Deuxième surprise : les faits.'),
   dict(c='dark', sur='Le contrôle des faits', h='Une belle vidéo peut montrer un écran qui n’existe pas', vo="Quatre films corrigés, un refait. Depuis, la phrase montrée est testée mot pour mot.", loop='Et le résultat ?'),
-  dict(sur='Les chiffres', h='Six vidéos sur dix au-dessus du seuil', stats=[('10', 'vidéos'), ('85', 'meilleure note'), ('74,5', 'plus basse'), ('0', 'publiée')], loop='Et toi, là-dedans ?'),
+  dict(sur='Les chiffres', h='Six vidéos sur dix au-dessus du seuil', stats=[('10', 'vidéos'), ('85', 'meilleure note'), ('74,5', 'plus basse'), ('0', 'publiée')], loop='Et le lot d’après ? Pire.'),
+  dict(c='dark', sur='La suite', h='Zéro sur six, puis sept sur sept', cases=[('N°81 à 86', 'Aucune au-dessus de 80 une fois la vidéo finie.'), ('Le changement', 'On juge la vidéo finie, plusieurs fois, avec un regard neuf.'), ('N°97 à 103', 'De 71,5 au premier tour à 83 au moins au quatrième.')], loop='Et toi, là-dedans ?'),
   dict(c='title-slide dark', sur='Et maintenant', h='Un sujet, une phrase, puis tu valides la publication', vo="Dans Notion, passe en « Validé » seulement ce que tu veux voir partir.", loop='Prochain épisode : la mise en ligne.')],
- journal=dict(fait=[('29/12', 'Skill `reel-factory` : phases, portes, note', 'En service'), ('29/12', 'Accroches reprises de vidéos qui surperforment', 'Demande de Hari'), ('29/12', 'Reels n°71 à 80, contrôle des faits, Notion et cockpit', '6 sur 10 à 80 ou plus')],
+ journal=dict(fait=[('29/12', 'Skill `reel-factory` : phases, portes, note', 'En service'), ('29/12', 'Accroches reprises de vidéos qui surperforment', 'Demande de Hari'), ('29/12', 'Reels n°71 à 80, contrôle des faits, Notion et cockpit', '6 sur 10 à 80 ou plus'), ('29/12', 'Reels n°81 à 86, des systèmes', '63,5 à 73, livrés avec leur note'), ('30/12', 'Classements n°93 à 96', 'N°93 validé, les autres en attente'), ('30/12', 'Reels n°97 à 103, quatre tours de juge', '83 à 86,75, verdict de Hari attendu')],
   erreurs=['Accroches à deviner → moule prouvé et outil nommé.', 'Faits faux à l’écran → contrôle des faits avant la voix.', 'Plus de trois tours de note sur cinq vidéos → tester la preuve avant de fabriquer.'],
   decisions=['Hari ne valide plus les planches ; la publication reste soumise à son accord.', 'Fond clair seulement, format différent par vidéo.'],
-  appris=['Le test décide de l’angle, pas l’inverse.'], cout='Voix Google seulement. Jetons non mesurés.', arret='Lot 71 à 80 livré, rien de publié.', suite=['Mettre en ligne les pages à envoyer avant de publier.', 'Viser 2,5 s d’accroche et raccourcir l’appel.']))
+  appris=['Le test décide de l’angle, pas l’inverse.', 'La planche et la vidéo finie ne se notent pas pareil : juger la vidéo finie.', 'Un juge neuf à chaque tour, ou presque, trouve d’autres défauts.'], cout='Voix Google seulement. Jetons non mesurés.', arret='Lots 71 à 86 et 93 à 103 livrés, rien de publié.', suite=['Mettre en ligne les pages à envoyer avant de publier.', 'Viser 2,5 s d’accroche et raccourcir l’appel.']))
