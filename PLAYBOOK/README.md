@@ -24,6 +24,8 @@ Dans chaque dossier vidéo : `index.html` (galerie à regarder), `PLAYBOOK.md` (
 3. `python3 PLAYBOOK/_atelier/generer.py`
 
 ## En ligne (pages privées)
+- Les sept styles animés : https://claude.ai/artifact/3vrUWmk67h6v4HKixexxXg
+- Les classements d'outils : https://claude.ai/artifact/A3c8rKe7KrH4zpaNkpLB4f
 - Styles et formats : https://claude.ai/artifact/VNfgpRpd4DchpPjBgbnnGL
 - Créer une planche : https://claude.ai/artifact/NrX5V6vC3kNYr4LhF2M6xp
 - Skills vidéo : https://claude.ai/artifact/5T7nVQEdA8p2stQeyjxhdX
