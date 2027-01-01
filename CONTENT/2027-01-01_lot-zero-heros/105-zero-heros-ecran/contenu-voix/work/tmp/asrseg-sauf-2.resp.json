@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Sauf qu'en quatre mois, j'ai vingt-trois articles. C'est lent. Alors j'ai écrit ma méthode une seule fois,",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 177,
+    "candidatesTokenCount": 33,
+    "totalTokenCount": 649,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 111
+      }
+    ],
+    "thoughtsTokenCount": 439,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "dxE3a_XNL6uKytMPlbmIEQ"
+}

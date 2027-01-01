@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude a écrit cent trente-deux articles pour moi.",
+            "thoughtSignature": "Es0GCsoGAVjVB3uBj8IUGCnqyUOyT0ZeSsHzgdw5rXoUf43YuSKVRNCEnQkalimu1CdV48EAdEdjZKcq4d6p0D9V3yFHxfFrZqiT0+l85gRQBgVci5Bn6LtIXJQ1BTjsFd5l5eOTuAxwBJX3At0x0zGd5uivPzt9CZhPoOs71gggywsA2N0mh76OywvFk9yCr21CM/rY87jveVWCaPwGiWieU8Z9d8YauGqVRkyYG+ZCbpCzyK2jhc71OyWe7ED2NrjzeilkK/UUQfQHHe1uLtPzvq2twbR+sH65sUGgRzOWDbMD3UH+IeWQMUX4oQYIBQFDV4VSs1ExNZmoo5FSc78jJCa12FYtbCrVJ1TK/RmMQWPpKfBE4jcs8dhA7Nf3a7LXkNKMZqnxW+RyaUc8smTe1LLMhRiPaLaHJF6JK0N+r9inu3HD0/0roFtbTZyIRCof04Dt0UMa7S04yCGXwCF8nAnwXdz85N/c6pzw/4a+19EOQcEH7I32Oi02xEH2l9luZOqUSmxO9/z/+fNjDu1jvtPP4YXz0n/yTfdG+oDYXt9WCk26sOfN5M1RegJm+5+SnvjSZ5YtvwjvAf1XTLIJgpW+8iP+bwo7spZgGaDfAx3dpcmQSQmq6op8mJlYQw/184hhBA6D0T/bb4dklepL5d+ErsFLcCm2Se9EKw+J913KmyMCyHFyqrWVZgeoc5ywDdQNmabtQXN8EzNRGTXqOyfOuseM7/D+4og/c7D1qUIIL7gqc7rQHr00bOzJegIOEMCcmII4ho6PM6IPutJDfG7rqextcjX/e5MhmMtH6rHxLnAKL5QLh+It8V1TRXKXMB/YSuedHOI+ATyuJbuz9K9nWvehHVM4M2uY9NHQ99r5/TdDtFn6EBjnzbQ2BFYkw1JBXK9v5qbU7OiTBJPFU8uWdiq8zprVzQoLkuo9CYvyAmu3F8OaE33H6HVDPym2xrgDtFQzl1ckRmIF9mQUwQ701VcGTXw+PYCLSGnjWOQUE0jIFx5qK2lQ7zdD6ZRMwdoZ+DUiQvSRzdaNvopQ4GnVT/LWQU8+WYHpuxxkRt1Rwxio8P4VZWEhkRlql05mB2P8AaK4E1PnQ1GcSby8ZAjbazTuKe+IpL5kZAM="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 126,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 316,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 60
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 179,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "YBE3a4e-GtSuxdIP4uSXsAE"
+}

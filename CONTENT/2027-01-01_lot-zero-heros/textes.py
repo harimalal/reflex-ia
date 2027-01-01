@@ -12,3 +12,7 @@ F={
 ('geste','etapes',"Ce soir, fais pareil pour ta newsletter : écris une fois le rôle, le contexte, la mission, le format et les limites. Puis colle-le dans un projet Claude, sans Claude Code.",None),
 ('cta','appel',"Commente SYSTÈME, je t'envoie le système à copier-coller.",None)]),
 }
+# N°105 : même texte et même voix que le 104, en écran filmé (vrais écrans des livrables).
+_t=list(F['104-zero-heros']['t']);_i=[k for k,*_ in _t].index('videos')+1
+_t.insert(_i,('tout','affirmation',"Et tout le reste : six carrousels, onze playbooks, cinquante-neuf pages à envoyer, onze agents, et un cockpit qui suit quatre cent onze livrables !","Et tout le reste : 6 carrousels, 11 playbooks, 59 pages à envoyer, 11 agents, et un cockpit qui suit 411 livrables !"))
+F['105-zero-heros-ecran']=dict(F['104-zero-heros'],polo='marine',cote='g',t=_t)

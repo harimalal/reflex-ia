@@ -17,6 +17,7 @@
 - Faits faux à l’écran → contrôle des faits avant la voix.
 - Plus de trois tours de note sur cinq vidéos → tester la preuve avant de fabriquer.
 - N°104 (histoire de Hari, « de zéro à héros ») : 64,5 → 64 → 69 → 69 en quatre tours, accroche 6/10. Une histoire personnelle promet « un seul fichier » mais en montre deux (règles à part) → une seule pièce du début à la fin, et le geste du spectateur montré jusqu’au résultat.
+- N°105 (même histoire en écran filmé) : 66 → 69,5 → 66. Un juge note un bilan comme une promesse : chaque chiffre dit doit se compter à l’écran (vraie liste, total dans le titre de la fenêtre), le titre suit la voix chiffre par chiffre, une réponse de preuve fait au moins 38 px.
 
 ## Décisions
 

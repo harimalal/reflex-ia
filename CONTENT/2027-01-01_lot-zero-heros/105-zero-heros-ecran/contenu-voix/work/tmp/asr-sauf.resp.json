@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Sauf qu'en quatre mois, j'ai vingt-trois articles. C'est lent.",
+            "thoughtSignature": "EvUJCvIJAVjVB3sRRKLtKkB4PokKp+ufc+QrWJorQoYDoYUPchYssv0EwqtN/vSTDbP6chYPAa8wwFgIRyz4dY64xkfzitpSwSx8n9oJeQLLvDjekhIAWfyLhKKHS7rrdOVuR0IBjuXBb4yPCbK6FEONcpVTW64Tj9iFJbyRBvkizWRFaS74ZRSgzLqWDuW9fQFKoNTiXmA8jPN2zj22OAyN9Z3wRLgqpl4X8+75LUmt0ZRJ4qTLSj0Sz74QwZcJNbvJzZkzgSqRYWSQgltNTtn5M1uW1SAvIAz/krbtQVcy0l4BeAWDjs7j1kEI3z2OZeQiBhltDskb4Q+24Mp6657puogkBGFb77myD0KuOQv29u06vQc7c2YJI9pdATiLBB6+n+q59oDGS+Nd81BzMQrrbxistTS7ng87cqoKycCxQYlR79FXsF/wIIMrGOAnRLLLa5ZwbPC9CPmFWioGEp1CbmBSvcTFuOQLJrLLs/PIowQq+G4iVVFUni+g7Fa8aBM4ODiJqIY9GDQlpFeAd3FDEp6gvmAG0EON5fKLyFdlKihlr6+yJdm4pnVv3GXIR8Ji90yMlMcFPrfGwHvO5VrDqT90AqaIY3WWZAlZktIGu8lBFKCSaylJjGEAdoGCPsXztdjwvO4LAk1FOpItaRNwHKAOztFwmMJgUUy/VBW5KAPDsvQP1biMD7tBWEY3TSdNlW69PX1scIAlwAIrMLZDwJByEhaCLqqWvxpFZu/G8TydFBZOy3tSLY8YAlJN03OOpnjKRonGyc9ycn0LkUFl3c4hiG6US+qo65sgpTi/PA4g38PCuerbTAHwmTFwQ6OkEZJCAoW9OEko9nLQ6wlDTRwyFVZ/Z8JpSN6wIGmppchMsMlOKlHYW3zAZNTf/C8fEibX9QX4wAfW1ejjjIHLH8is+DA9nMnRD3ptuvXfcUX9ZxjwMSXWecsEpd3w+LBFlosw8K2HnPo0E73xvtWx4BR8tme653arlv+YUfuHTmENXWzoVoJVwCOOJ7CGf/mUuVOoQBDXTDJ16lvfN/ywkmbnySaOs1Awrmin/tnGAhqEH5/haXKmCsP2Xe9LNP0RQYHCTlOQP+cSQZELrQKRd/ocaoT6qqLTxUuyIaZeYJMwS+4DicNzKjZRt6TdXqL46HPlE19KsM/j9lRoam175XpQvqYsR4I+8nq3M+mw5ayie0+h8bMUrDeS/HNxWqQ4kJ5nR+FZBAiCNWxgWwpoltWXyB0C1ZV/LpbU9wtMgXSPKymVrFEcLK+DjXX3YMVTGJCtfQpAcEJqo3/IARAYB2p7JU4VvjVyWGz7aEHF0ue96Mo8GKRwKMvekZRd2Y2gff5JPWPUz30np3EmMvxKUD7zWiyxvm9vkBfqANTEarrI4QLQW5gr52vEJ06/beIkHqahZigSDLelBuT/h9JdfQxUKDTWAZbCXX/5MHj93TNTz3Gf71FFwOTe7Kr86tHGsAKAVRMu8gaOjSphQr4H3UR23X1KwKU4kwcUUOj0yFOGvMjUipK1i4y41DFJSOC6fQHxYIQ4THXHuS4Qv6LQt0ogiWNhJNJ2TzvyDHCvH7oqyMhv75+MLFWq8TUrq2cB7WTsuKGXJcWZR9Lqdn0jaEk87oV/hOqfpO3u310h8ZPuHDatu1Y+w80ztAMBqfwMD9DuegVtyYXyLjaa7q+SkIqNa8c+"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 139,
+    "candidatesTokenCount": 22,
+    "totalTokenCount": 541,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 64
+      }
+    ],
+    "thoughtsTokenCount": 380,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "xRE3a76BJdy6iLMP-qeeoAM"
+}

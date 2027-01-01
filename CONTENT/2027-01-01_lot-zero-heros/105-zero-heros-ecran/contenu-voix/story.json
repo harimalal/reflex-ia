@@ -1,0 +1,111 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Sadachbia",
+ "asr_model": "gemini-3.5-flash",
+ "une_prise": true,
+ "tempo": null,
+ "force_end": {},
+ "style": "Dis ce texte de façon très enjouée, pleine d'énergie, avec le sourire dans la voix et un rythme vif : ",
+ "scenes": [
+  {
+   "id": "hook",
+   "sentences": [
+    {
+     "id": "hook",
+     "voice": "Claude a écrit cent trente-deux articles pour moi !",
+     "cap": "Claude a écrit cent trente-deux articles pour moi !"
+    }
+   ]
+  },
+  {
+   "id": "avril",
+   "sentences": [
+    {
+     "id": "avril",
+     "voice": "Le secret ? Un seul fichier. Le huit avril, je ne sais pas coder, et j'ai un seul article.",
+     "cap": "Le secret ? Un seul fichier. Le huit avril, je ne sais pas coder, et j'ai un seul article."
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "sentences": [
+    {
+     "id": "code",
+     "voice": "J'apprends Claude Code : je décris mon site, il le code, et il le met en ligne.",
+     "cap": "J'apprends Claude Code : je décris mon site, il le code, et il le met en ligne."
+    }
+   ]
+  },
+  {
+   "id": "sauf",
+   "sentences": [
+    {
+     "id": "sauf",
+     "voice": "Sauf qu'en quatre mois, j'ai vingt-trois articles. C'est lent.",
+     "cap": "Sauf qu'en quatre mois, j'ai vingt-trois articles. C'est lent."
+    }
+   ]
+  },
+  {
+   "id": "skill",
+   "sentences": [
+    {
+     "id": "skill",
+     "voice": "Alors j'écris ma méthode une seule fois, dans un fichier : un skill. Claude le relit à chaque article. Trois mois après : cent neuf articles !",
+     "cap": "Alors j'écris ma méthode une seule fois, dans un fichier : un skill. Claude le relit à chaque article. Trois mois après : cent neuf articles !"
+    }
+   ]
+  },
+  {
+   "id": "videos",
+   "sentences": [
+    {
+     "id": "videos",
+     "voice": "Puis un skill pour chaque tâche, même mes vidéos : quatre-vingt-seize depuis fin novembre.",
+     "cap": "Puis un skill pour chaque tâche, même mes vidéos : quatre-vingt-seize depuis fin novembre."
+    }
+   ]
+  },
+  {
+   "id": "tout",
+   "sentences": [
+    {
+     "id": "tout",
+     "voice": "Et tout le reste : six carrousels, onze playbooks, cinquante-neuf pages à envoyer, onze agents, et un cockpit qui suit quatre cent onze livrables !",
+     "cap": "Et tout le reste : six carrousels, onze playbooks, cinquante-neuf pages à envoyer, onze agents, et un cockpit qui suit quatre cent onze livrables !"
+    }
+   ]
+  },
+  {
+   "id": "piege",
+   "sentences": [
+    {
+     "id": "piege",
+     "voice": "Le piège ? Claude publie deux fois le même comparatif d'outils ! Alors j'ajoute une règle à mes consignes : jamais deux fois les mêmes outils.",
+     "cap": "Le piège ? Claude publie deux fois le même comparatif d'outils ! Alors j'ajoute une règle à mes consignes : jamais deux fois les mêmes outils."
+    }
+   ]
+  },
+  {
+   "id": "geste",
+   "sentences": [
+    {
+     "id": "geste",
+     "voice": "Ce soir, fais pareil pour ta newsletter : écris une fois le rôle, le contexte, la mission, le format et les limites. Puis colle-le dans un projet Claude, sans Claude Code.",
+     "cap": "Ce soir, fais pareil pour ta newsletter : écris une fois le rôle, le contexte, la mission, le format et les limites. Puis colle-le dans un projet Claude, sans Claude Code."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sentences": [
+    {
+     "id": "cta",
+     "voice": "Commente SYSTÈME, je t'envoie le système à copier-coller.",
+     "cap": "Commente SYSTÈME, je t'envoie le système à copier-coller."
+    }
+   ]
+  }
+ ]
+}

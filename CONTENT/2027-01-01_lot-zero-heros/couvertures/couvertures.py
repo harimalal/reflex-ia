@@ -20,4 +20,4 @@ def une(n,dy,larg=600,x=500,bas=190):
     av=Image.open(f'{D}/avatars/{n}.png').convert('RGBA');av=av.resize((larg,round(larg*av.height/av.width)),Image.LANCZOS)
     p=(x,H-av.height+bas);om=Image.new('RGBA',(W,H),(0,0,0,0));om.paste((40,34,80,85),(p[0],p[1]+20),av.split()[3]);om=om.filter(ImageFilter.GaussianBlur(20))
     o=o.convert('RGBA');o.alpha_composite(om);t=Image.new('RGBA',(W,H),(0,0,0,0));t.paste(av,p);o.alpha_composite(t);o.convert('RGB').save(f'{D}/couverture-{n}.png')
-for n,dy in {104:300}.items(): une(n,dy)
+for n,dy in {104:300,105:230}.items(): une(n,dy)

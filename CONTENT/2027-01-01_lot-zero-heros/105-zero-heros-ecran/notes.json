@@ -1,0 +1,59 @@
+[
+ {
+  "tour": 1,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 7,
+   "comprehension": 7,
+   "valeur": 6,
+   "retention": 6,
+   "image": 6,
+   "style": 8
+  },
+  "bloquants": [
+   "31,8 s cockpit 411 mais barres = 328",
+   "59 pages dites jamais montrées",
+   "46,5-51 s texte Objet recouvert",
+   "41-51 s recette ≈ 23 px illisible",
+   "30,6 s noms des autres projets (liste permise par Hari)"
+  ],
+  "corrige": "cockpit 411 (autres projets 83), fenêtre « 59 pages », recette en 36 px, réponse remontée, titres descendus, 132 fixe au début"
+ },
+ {
+  "tour": 2,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 7,
+   "comprehension": 7,
+   "valeur": 7,
+   "retention": 7,
+   "image": 6,
+   "style": 8
+  },
+  "bloquants": [
+   "48-51 s réponse newsletter ≈ 20 px",
+   "24-28 s 96 vidéos / 11 playbooks / 59 pages sans compte visible",
+   "31,8 s barre Reflex IA 54 contre 132 articles",
+   "6,2 s titre d'article coupé à droite"
+  ],
+  "corrige": "réponse newsletter en 38 px (consigne rétrécie), listes réelles : 11 dossiers PLAYBOOK, 59 fichiers ressources, cockpit sans chiffre par projet, commande terminal exacte (cut | sort | uniq -c), titres descendus (y≈215), règle du piège en gros avec les mots de la voix"
+ },
+ {
+  "tour": 3,
+  "juge": "reel-critique",
+  "notes": {
+   "accroche": 7,
+   "comprehension": 6,
+   "valeur": 7,
+   "retention": 6,
+   "image": 6,
+   "style": 8
+  },
+  "bloquants": [
+   "26-31 s titre 411 pendant 6/11/59/11",
+   "24,5 s et 28,6 s totaux non lisibles dans les fenêtres",
+   "47,5 s et 6,2 s pastilles dans la marge droite"
+  ],
+  "corrige": "3e tour raté : angle et format imposés par Hari, livré sous le seuil en le disant"
+ }
+]

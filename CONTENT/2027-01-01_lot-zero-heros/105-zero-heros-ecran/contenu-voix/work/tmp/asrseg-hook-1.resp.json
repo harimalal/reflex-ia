@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude a écrit cent trente-deux articles pour moi. Le secret",
+            "thoughtSignature": "Ep0LCpoLAVjVB3sAqn9ip1QyBdGtfoOfDu8QHFHcFsl6hB6C8+DASGlYaH/tz5VJUHdTYawCOh7Px582syFdcbiRkOLa5PpSijpR8iT8gMVl6hxQI+EhQFuAo4XTyt20OPjWyav06rdG9cSP3tYZkqfheIXJLPwvj23fTTbPEffaH6hTjNQpiWUJwk1qO1SipjXurT+5ttCBng9JI5zATKbwEiahM6Kx1iTOJWwYrwvVaLP909MU+l0vTlvtr7aBBEpNEipYxUFFG6nD5tNT7TkGRJs6NNNenemZ9uGCI+ZmO6f6t87i75cNEuHUYaa3R5+OAIFFTqxJ7n4tlieerMJxRDmmUubFpbxjjH0dFgbEV6oMjEvupeGJrDxPyZy7n4Ci94xrJ1um9+0N7y6787KsSM4ZOjXVEaJVA7N5yZghNnuBz4HmJzG6cmOh/Nw6H/TsQBP4Ts9nksA2tos6FK14G4NaO3b4Xki3ab9fIk9tAECT2wsi1jQq36/lzJNW4VpOUFxyxr941xHoDFq9U7FBPzhhxHgxNhulGllXY6dFCZ3FKjsL/8W6fBTGDMLWK07ogQRZidFQoq61bkEdhNGykXilBtsrJI7B8Q3k1NwfievjHwiGhUp1v8+08aqDXcVexO+U3oiJ/uZfEv4yuU1vlZ3bcuIRwdpe7df6mLuxUvNrtpR4y5q2Nv2jhGriscL7CyP5YJ8HXJOg7nx817VyoXNLfZfy9sJLRkKvtekYwDFKSaQmD5ttZizAN8RyDEZ4ZUijYAHtlSavm8Uk3Vi1Xg4dw7/Pa4dL560QdPf8SaVDRbB++tRIUzNoEueRcnb+4Kt21CTnbZLAWjK6ldaNrS5emkESntdgzPJ9DrnTkpkspYImUiF5GQLsc+cwxCGiaxJxAmcArIy2gBqYT3xXIaLrPTVWR8m1+ffr0FBClEiOujq1ohI9rFNNgnCrYtEEBZ3LkhniNKerdOAvq1g8afX53lrDu8R9BaVSzxbkLNvFXYmXP4A2hM4T6Y04kq2Dkk+TDfKWb4+8iLKZVMU7kKwsTaWcXPwnyzuy9/PRNpEfQ6mWS8GL/4IDslVPqT3XQIDIkUJfLJvxu2udF9uqKTPzwEMxqW+zf1TU04qBwkv/KAGwyn1oRp3J/JyCdTubJ63yUWTVSo23urH1dihSLB2hUXzsj+jaMFQZeqehIHEMpQRuQeDpvmAMmGYKCge6WpvaFm96jD9oxfPwh8B/89dZCAU9EO6F9gI+izay/Hlg5nCN1rpJOtPWMAm1TkDKQYHiKZKjCsdgwRsnYqS9FpHbaOt7Vm/3PGQMTF2ORCwi+Kn8snWL4/WW1M3CfmX7G2eDeWsS/OPbezg66vwTaJNTkwz6Q6+WcPoNsUFO8I9z35ELdR4Pxo1fqEFC3ffgCPp7SanSVLTrJmmX4dQ13SUUIA6vgbdjnPc2PlzhGRFU+SDJ0MfUijBNK/jAwPibo5aSr/NnRcA+mKI+Jb3+9RlFiBu6PKziaSBjBM4nUNErA7wrK1Jyq5LY50/Cik83KdBHlVOoXs+hoj4k96Zzs1ZfmzeBA11HndgiNWJqxXL2vScxOHdw2BWgK5s5jfVijAkJQgwqvUJUE91eLTRQYpkwrQxBM4NRMPNuxeLdh0ABNEu9xk98/zg6fbfx6B+IiYsZKo0HhceX1Fcf2dnqyVATcHMbzFCHdumlmV/01XMF4od/RP2K6GaWOE71z7/tPINe3Ih7l9nMmtE5QrIxDfeAR9l5Ubhf0LNvnABRPWdESqJ8U/BFPQS/iH+i7geoOlZCqKU/hmPjUPurDVaxbaL7a8f/hyDWD+SrNVEVKfYCTfll+tDCNAcw3afGw/aOnMl9pdtmOSJBq3eepDlrh9HcFgO3bFOg4vDhE6RTAPgO3tirlu2eCiF5o5oH"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 152,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 498,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 86
+      }
+    ],
+    "thoughtsTokenCount": 333,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "YhE3a5T_NKnCxdIPi7TtwQo"
+}
