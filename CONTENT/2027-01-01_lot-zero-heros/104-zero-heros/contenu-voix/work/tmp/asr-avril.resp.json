@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Le secret ? Un seul fichier. Le huit avril, je ne sais pas coder. Et j'ai un seul article.",
+            "thoughtSignature": "EsoLCscLAVjVB3sV6UtYEljERfqwAq0DD6opgRgI7bMOpYVDmmfwVtNABLhIZeeLVqqPBGM4+htWIClNlDLSjB3a9EJawbb4JO3/iDewoHCb3yP/xcIPAjeC+jnHCYWQGu2ULfCI7dbSrvaM1tdXQL/Id1P3wZ9eFd0ZhBY2wFOWQvAvwO+rgkkK0XT3fSjU1W+yU0Z9j+ex9NYowGAOUWqXTXPTZs+45nhDW3mi0Q4GHcXTF6GuAOXfS9ohdS0uRqs1Hj+7Hb35kdRwQCitKMC/dmEfyyBpMYaZaqf1ugmSMQRr4aQjghhKR4dd3iKnm0q4CAZqLL/FTva0/TjKtrBg4ILEXJY0aWFCpNysG1Nkl9Ui78oKs0EeqpjkU7O19qW02T+v17fRgMW4i7fN6OABMGSor8y9rtfA23zO4dkVGNewJzizo9T20R6hbxykDsNyFS8rfyiGZfJpjKuoE/l+XiYzWVDDTPToMrTZ/78XUTQesGUDCfCPBJHLQcZb6hz6wd9oFhwTeFSFQdbb7ghn9q/vnYtQ503ft6lVBLIC1+wMZ4w8umFfU13xXjV+2f7byluqJWL3IXW4rLG98xQuMk9U2jiKSz6KEoYGrZPHhOztOl0UyztOfIP5BIW0pRPYfNGhCCpjrx2D0aOMnllt4sKbdtXbrdNzWD/TC/+iBBQFkuHmAwekkZQV3suebbRorhG3EW/FFIuMPekri57V8K26gc6gxWxbW3zZbB17gkq9Al57E/8ZzGUsJTq6UQzq69srF4VmPzxaBldId79dmf4tJ3Q4d0R3LTVVQ/lRmI2UUTXF5ZHSNn5AaaWjAsC3ABvR7B5csbSzWxbvBRSq7ib17pUjvv1NxvgkvSc91ay8dSH1SxNhaBOlNwBPKvcwc5IkiJWgY9PTDk/BRn9UjX9iyCYRNCDkXmLAM4kaBnP7sPFy2my68hgwIqvZb4AuEhlS2pLaJXouzayISzfWzlg4W5jYqLydRpl+nyH6K1PuUpT5judFMMwoWF61M9kA5KAdj+dXBZNFsgp1oDyh4UOS4Aa8duINgv8DTVHKjaZ3Z8r98r1/LnpQkD8CRLT8vEBIUeTaG/jXmaiYsw52C4+k0ba3vGZy+UaBfJjKHF+Ekvh/hUzThscDeQsB2331HyBpSvh5ALJy0NZonBflkeJkiF4Us2Ppwcw9+rJvWfs5g3WiVHGFXTeEqlS7GoT2Rw12JJIR1bRCH8KNWvve4zYKxrNe7FhBHXAy9hJswQBkuLef+iaQOkP9gfmIuNZ6saxz/6+9udZzepaWrzQfY5NuAbXFkM3+tFG09lSTg9gwqJEvvVWvbIqmYvnEcgu0ymsXOVHBv5ltEbjfR1x3Wa0eDd7QWj0/fIAJXraJ83z4Ea2lUn+11NMCkrFxxwDZBG5wldSsgjLVlQrh+lc/xcd1lDviA0162C6outXWhcCLd3oIvp92sJFlvmbaiplov/QW7J+bzGRz4pWUWg9/hiSjJHjz3LYNkwSblnMjnV/IK3aBXfxt8g52vk+6DuXo2KyTT6u6I15O7PwUeF75lcqhyLT9NFOjnpBaEZZmCYPxp8SK07325D/OvdxXcfT0I7g2tfl4ffDYwVM3j8NNUoae8XZvkzt2GxWrCerdWzDHZ8pkD+RIwMUQpQwLTFzZoDMCZRXLMDCOcqsWqE03puHSmxZpPNTN8BsBBj3fAncGGSUP6ABKREAlKwAkmdEADViak6uK25IBS5sh+jQCg6DX5SnticBPX6BmmMI8n1RtJFriRcOyD+ZghYpqKd1xRg5SDwL7x9xixiLofBPtBln3OVXlnKtmNVZC3yDJbrN8UHjF1T9Pqe2DB2/+7P0cAKvJ7UCtATAqePivEVe0JoKXmiDz+vzboO8ai6AgMZDPr2YDomy2FpRWVtsbuC2ObHxifitV0zhqMblRL8BJozpsiBeoK9ZZCDuh/IMJleGdAw4CJ9lrWX6a"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 195,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 639,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 120
+      }
+    ],
+    "thoughtsTokenCount": 419,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "LQU3a6eyD_vNytMP8JP96As"
+}

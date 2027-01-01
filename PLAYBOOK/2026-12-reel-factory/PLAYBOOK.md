@@ -133,4 +133,4 @@ Accroches reprises de vidéos qui ont marché.
 ```
 
 ---
-Sources : `.claude/skills/reel-factory/`, `CONTENT/2026-12-29_lot-tendances/` (fiches, preuves, notes), `CONTENT/2026-12-29_lot-systemes/`, `CONTENT/2026-12-30_lot-sept-styles/`, retours de Hari. Mise à jour du 31 décembre 2026.
+Sources : `.claude/skills/reel-factory/`, `CONTENT/2026-12-29_lot-tendances/` (fiches, preuves, notes), `CONTENT/2026-12-29_lot-systemes/`, `CONTENT/2026-12-30_lot-sept-styles/`, retours de Hari. Mise à jour du 1er janvier 2027.

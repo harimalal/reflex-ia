@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude a écrit 132 articles pour moi. Le secret",
+            "thoughtSignature": "EqsECqgEAVjVB3tYgHcfGwgR0vmM19Ifx5MIKKta6LsThVGQG9zk/3INOukpahF21gUhOoMSwlTZbtRT+bQskHR2H03U9CVGVZ1OQJ2qx1lDmydqW1K0TMPdl0pgmZJ2CmzA1LoIEzhuCWEv/YgymPGEL2iIKaseJENaOWZ6Mjv+o/Uc+L1Pkj4TRHh1YxguCuoOO+RLT907UQOtwleEiu7sfaxJUCYl/QBypv/XBpl2RU5gpUWhygBavFFSLPpcMjNphcDAWwG8v13VhRi4hx/VgwUjrm3OxhpcBNUuCnO6/buBQ9EIpN3Rdos6LBk3IgvdJhRYJ88gQGN5JDmgNCXSGrLkNxAe1jfoJOagQOpJjgw9c/42E0yNUh8zghOrgDoghM3CKYaWj59skQjvSzZ3XldhlKknW4Nj46RY9BJdWGx0qYrOPs6cnthTwhYb3/gznv5tGTRA9XZuOoAQhgtU+d2MqUgpvI9YI337yHQrTQZChvCPj4zETYeyT0KVaHu3BAwQLb1ak0r7ff5oWLLk4QX752vOIJa5mKxQYRkV9ULKcnOXuNWMcDcinbAcXAD0FQofJbOBUDcHaPbLbo/rZagYCq92TCfPJupNzbD2PtXA5yR7HOpSA3qg0q3mSHphNVX7uS9nTQ0pgUlo8aXcD7OeByTHnnAvpS2dUeiwwNDj98EukKd6uFHwFmIuqHMY6jkVePgDDUC5g0387IT8uDuhyNm3Dh3OJABN"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 97,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 208,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 75
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 22
+      }
+    ],
+    "thoughtsTokenCount": 98,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "wAQ3a9rIOuO2xdIP8-DF2AQ"
+}

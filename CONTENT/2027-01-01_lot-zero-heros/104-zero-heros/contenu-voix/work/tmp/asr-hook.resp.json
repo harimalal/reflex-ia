@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude a écrit cent trente-deux articles pour moi.",
+            "thoughtSignature": "Er4HCrsHAVjVB3ut2dcD+9Lcm358e+400kzfVz/qTvHXKQbV0lYwJpuUeOguCK3Fq67O+TGa2hMaaMgGvhSThlz+fZU7cXf7NF/f76/D6QptICEtuCCKSWi94uUb2gz6O5YA/PPlV+9gnAxHlMsrz+iIhqzL+1Bc8I2qvClsIidjIhhaD7oNtWQez0GZqVMKLnPWw/dcgfE9snOEpLOaxJAn5QNDkAEh+T1Z8jX51Ic4n/3VoU3xIDDrnSNxeW9ZP3HA2Pq+PwrqYtf2El/uzF+cGKS4lWYwKGPKWQd6biMyWoZxV9KglXcSrX+kw5kjDT/l1Wv/3Xyv+5BVPP9gK5q4eUueCC6RTddMWaAUbd02DBfuHj8GHY73GfCQbu7xg5CXC+3/4QRGAq4zrtKiH7pkbSy4Z7MpBX4NT5cMaYJy1UIDLez9IE0XunaDgIT9P/3hCa0N1T+JU5P35ZBpQxucKX+JxCz/gyr/SSKyW6X7spuoYci5W3cOYpJDiES1H0JlALFrYoTdYKPA0oE2llfYCGFXn8lynfVztwDbjhJ5nph3eoYjIvpm9jII27ioYZkyt9XyoPeP/aQcOEzhMExgl+fIqjZX45JYPdoP++8Gccbbw50+5lJ4JTIpFmQdyEp2WXjDOGed8MT+dAf/ju2GDaQtLD5FD5MJ2PKXpmg8cXh8gTX3ZOhKdzf1odCQKWxNHvk2gQblP5ptfIejN1gv/k12tx5MHuijRwXlXc2XRTSWDvKWMTuWgL5M2whRut6vwjMTQI/K+1IfgDEztdhMQA/6YUrrrKE2Wj3pO2Ek59mzUYcF8Ryx8aOsA13tWxhS17p2oSbQT+T9UDrz0d0l9AiS64kj8zd+fzBFpHV6m7BtUvRzYiRl8EvI+JmhD0JDvo+8WHkx6a67pPQrzIdXSA2fr0RTvNsU2C6XfzlvPICB7m22ICi1UJ3YKgc+WPw8vRdYJyGDswaRHiKgScLXtjwJQyNjHy5xs5VcpTr6WalpUe0sbmWc+wGiPPZmnTf2AvDJ18pzbxUiVJOtA3Rt/K04t+vlcX1brrZdlMTtCokSWGkZX7mmq9GVLBSmOvhRfnhcHdVMigSny+/dYsU9YjQhZHeKydZlghY2/QLo7jyEtdaIXP8QR4Mnnv6B9ux2ZFQvZOlbuHOTU9n+FCj+ABKLGsRgZVsqROz93gkrjsxOqUEQO8EU/TU05VIecz4NWmhfhfOwhE9ktbSs3OaVnV0UE/zr4IxgDrmYJBDofOZqpyEeaIXQQ4cOBLlr9Q=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 128,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 352,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 75
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 53
+      }
+    ],
+    "thoughtsTokenCount": 213,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "KgU3a525N4rS0_gPw-72uAs"
+}

@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude a écrit cent trente-deux articles pour moi. Le secret ?",
+            "thoughtSignature": "EqoJCqcJAVjVB3uP3omS8/+hezkPoR/1xhY4T7SUPnGw3f41nKCi4GjGpL9o9rfnfJ7aQATZKtsNWXXa+VzY5ZiFIg0WSbzK7rzCemi6+GYck+CjnLwNFRSU53rSh8RilDzM5EuYDBfCaECeyweDEajEtvQ0n+JdiNU+4UxhdYMABsuVZ0YFF61F3fpk1gg1DRdq/Tt/FqnPG/q8C8tOrCKNtTTyRzo+7QXhr77FOPlM1/sVZjRpSK4ntumN/IN156TtCG/lZDAKdVgjvRAPxUFaIbKHhCBtFKPYqdW0TJD+KfRGf7Lq+lzKvH+SGrq12KDBfZzIn97paEaj8ZkZEmsFGDfoKaggMBPQOIZrV9BG9PqaEm4zNbPsc/bcy7cZzH8LUxiELk5LJNW57v84hmXPZjmAFrI/4c5moKJrH1W3MdUsEz5ilcWu8iQ9XVf0/ePrfmpnujhmZkfgw1zKfX1uukuh/u8G2NtAaf373OgB0XUYcksvM9tlpcIG0Euwhz/zb4geDlOi6rBR1+H9Z/sjMrm9B8MWuMfR+jqDwZ+qcpT0FUHCosORo85lW/r+H+JYYX1CqAmq0ROrMWliJ7ceiFtGm9ryIqucLdzGF8K7BLvqh2HJT674wClCygVE92JcmB+42r6N/yijIH00aSni3kzKbZ0V3LDYsuJuh45RBohE25JPBVbvGcX+/EGte0afxqlFO2mZ1ifZ05bdBQxH4yzY9vswrtqPR4hk1zO78zqi9JRdaOPRSQbiCsctxN8JGzpWTWUcXqZk3u5At3oPRQC9+YRl1MDxrfnkWGExXB5oaUFDiP2JmkAiLohtLqG1QcpOk8WQk+sRb/Lv9mwjo4B53ZNQBLtKZv2szn3uf+BOpqZh9oFH9CaDboxoQN45YNKEWzY5R/lLi96zBVv4dDv8b55oi4k+x/gePSAsSyHVhg+WM+BGUtX73Er6FwWp4iDwAfMCCCVuQtcvhdbWnMmarRA1H8TJNBaLFdwvzexxDWRFHSE4/jWoRYG8CP/+i3IKWx1qXEqupVa/vNuu2Mcvf2NJiILkJdGVksm+lqV9wRqRWakxcKjx8onMbERZhXiE2Qm1qAgEOZaLGCluSyoTwcDjiwX7iKDIxevvviOY8pT+JsrcHZj0ygwA0HCIEe7hZVu9eHkqrJajtOr58xZn6GhsWHja9NWFpIpMCSpNm0NLeqID0jh9MtRoyNPcjtNzAZ/vdjyThbEGIELWhrnQwwqab9mohRBQoR2qW0G/X3RAzgFQ/ukvQ4jAejuj3tEW7Qizdg6dQD8W2CnLz7AKkTb4rOa/TLqj452sTFDw1CLislXiNSdeG7OsZ6N29g0QBnb+EYPFpiH3QgWlYBqN6rXWeQT9AIwtKD0jSLEz4paYEHzB0ISX5Q9hhaBT6ZCsn2DHFusb3pXBoIY8lwSPfkgdAeYsJJWKA6Sb9r1vrzug50jkSBwxCAUNJ9sLGVuS0XzfIjSdVaaSIH88JIekkmOzftiSanuDnOgV4FFq2/wgMgKbCJXEgElNyKzFuMt9eqacqPVwSrB+jogTlJczcUppn2bp2x2RiMst3tSyeHhyInsaINMJ"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 144,
+    "candidatesTokenCount": 13,
+    "totalTokenCount": 442,
+    "promptTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 78
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      }
+    ],
+    "thoughtsTokenCount": 285,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "wwQ3a8uqBfLM0_gPirCVkAo"
+}

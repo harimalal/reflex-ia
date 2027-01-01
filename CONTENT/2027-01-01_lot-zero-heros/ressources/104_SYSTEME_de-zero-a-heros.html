@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>De zéro à héros : mes paliers, dans l’ordre</title>
+<meta name="description" content="Le chemin réel, daté, et le fichier à copier pour ton premier palier.">
+<style>
+:root{--papier:#fbfaf5;--encre:#151a33;--bleu:#1b2f9e;--fluo:#ffe92e;--gris:#575d78}
+*{box-sizing:border-box}body{margin:0;background:var(--papier);color:var(--encre);font:18px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:auto;padding:44px 20px 80px}h1,h2{line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,8vw,60px);font-weight:900;margin:0 0 16px;letter-spacing:-.015em}h2{font-size:clamp(25px,5vw,33px);margin:52px 0 10px}h3{font-size:20px;margin:30px 0 8px}
+mark{background:linear-gradient(transparent 8%,var(--fluo) 8% 90%,transparent 90%);color:inherit;padding:0 .12em}
+.q{display:flex;gap:16px;align-items:center;justify-content:space-between;border-bottom:1px solid #151a3333;padding:14px 0}.q p{margin:0;white-space:pre-line}
+button{font:700 15px system-ui,sans-serif;flex:none;min-width:92px;background:var(--bleu);color:#fff;border:0;border-radius:8px;padding:11px 14px;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--fluo);outline-offset:2px}
+li{margin:9px 0}a{color:var(--bleu)}small{color:var(--gris);font-size:15px}@media(max-width:480px){.q{align-items:flex-start;flex-direction:column;gap:8px}}
+</style></head><body><main><h1>De zéro à héros : mes paliers, dans l’ordre</h1>
+<p>Sans savoir coder au départ, à peu près 2 heures par jour. <mark>Chaque palier a ouvert le suivant.</mark> En bas : le fichier à copier pour ton premier palier, ce soir.</p>
+<h2>Les paliers, datés</h2><ol>
+<li><b>8 avril 2026 : un premier article.</b> Un seul.</li>
+<li><b>Claude Code.</b> Je décris mon site, il écrit le code et il le met en ligne.</li>
+<li><b>1er août 2026 : ma méthode d’article écrite une fois, dans un fichier (un skill).</b> D’avril à juillet : 23 articles. D’août à octobre : 109.</li>
+<li><b>Des applis.</b> Une appli de factures, un portail de coaching, et mon tableau de bord qui suit tous mes projets.</li>
+<li><b>Depuis fin novembre 2026 : 96 vidéos</b>, faites avec des skills vidéo : mes méthodes de vidéo, écrites une fois.</li></ol>
+<h2>Le piège</h2><p>En août 2026, l’IA a publié deux fois le même comparatif, à 8 jours d’écart : deux pages sur les mêmes outils, qui se font concurrence. J’ai ajouté une règle dans mon fichier de consignes. Depuis, le site refuse de publier une page qui reprend 80 % ou plus des outils d’une autre.</p>
+<p>La leçon : <mark>une erreur vue une fois devient une ligne écrite.</mark></p>
+<h2>Le système à copier-coller</h2><h3>1. Ta méthode, en un fichier</h3><p>Prends la tâche que tu refais chaque semaine (ta newsletter, ton post, ton mail de relance). Remplis ces cinq parties une seule fois :</p>
+<div class="q"><p>---
+name: ma-methode
+description: à utiliser quand je demande [ta tâche de la semaine]
+---
+Rôle : tu es [qui fait ce travail, et pour qui].
+Contexte : [ton offre, ton public, ce qu’il sait déjà].
+Mission : [ce que tu veux à la fin, en une phrase].
+Format : [la longueur, le plan, le ton, un exemple réussi].
+Limites : [ce qu’il ne faut jamais faire]. N’invente rien : si une info manque, écris [à compléter].</p><button type="button">Copier</button></div>
+<h3>Exemple rempli : la newsletter du lundi</h3><div class="q"><p>Rôle : tu écris ma newsletter du lundi, pour mes clientes.
+Contexte : je suis coach ; mes clientes débutent et lisent sur leur téléphone.
+Mission : 1 conseil à appliquer cette semaine, raconté avec 1 histoire vraie que je te donne.
+Format : 300 mots, 3 parties (l’histoire, le conseil, la question de fin), ton simple.
+Limites : jamais 2 fois le même conseil (garde la liste des anciens), pas de jargon, pas de promesse chiffrée. N’invente rien : si une info manque, écris [à compléter].</p><button type="button">Copier</button></div>
+<h3>2. Tes règles, une par erreur</h3><p>Garde un second fichier, et ajoute une ligne chaque fois que l’IA se trompe :</p>
+<div class="q"><p>Règles apprises (une par erreur, avec la date)
+- [date] : [l’erreur vue] → [ce qu’il faut faire à la place].</p><button type="button">Copier</button></div>
+<h3>Où le mettre</h3><ul><li>Avec Claude Code : un fichier SKILL.md dans un dossier .claude/skills/ma-methode/, et tes règles dans CLAUDE.md.</li><li>Sans Claude Code : colle les deux dans les instructions d’un projet Claude, ou au début de ta conversation.</li></ul>
+<h3>D’où viennent les chiffres</h3><p>Comptés dans mes propres fichiers le 1er janvier 2027 : les dates des 132 articles du site, la date de création du skill, les vidéos terminées, et le journal de mes projets. L’écart 23 → 109 suit le skill, mais la publication automatique de 2 articles par jour y est aussi pour beaucoup. <a href="https://reflex-ia.com/blog/prompts-vs-skills-vs-agents-ia-2026/">Prompt, skill ou agent : notre article</a>.</p></main><script>
+document.querySelectorAll('.q button').forEach(b=>b.onclick=async()=>{const p=b.previousElementSibling;try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){const s=getSelection();s.selectAllChildren(p);b.textContent='Sélectionné'}setTimeout(()=>b.textContent='Copier',1600)})
+</script>

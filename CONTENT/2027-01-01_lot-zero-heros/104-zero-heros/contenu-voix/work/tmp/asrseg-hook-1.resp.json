@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Claude a écrit cent trente-deux articles pour moi.",
+            "thoughtSignature": "EpAJCo0JAVjVB3vGGUH1vWcw2OLKGRvVn83WH+tJuhz/v282RNCB6eFUcQYxKRjhJmlxoERLnIwRDUyvvzdGs4CpKOmEm9Ie9+ILy48EeBzMKrVZ78pt/kgtb3cMvikm4PjjAoK5RAvA3uT1TId5/3PVSbg7rIvUQ18ei3iPXwjPfYQtEMdo66pO9zk3QNhdJGe7SWKzGaeeseJRuNDCv+05jLHDQT9CyOYl/q22oEHa5BYzDSXnlAKesgFsytyE27dBR6SlLPALAkJH83MUh4rmJ4WiE6dKeoWD8pgN5xCuBAXdE1WUTxsGNStDncmF0wk/7I0CSPz0YN2XfPyhFNO0A5zwQoBRiDqX0zGXbfz99q0se099NlYZFWJFvqbpKowKm18Nk06C/kZxqcG9T9y4sye/V5LFo4XkaohCFR2e7OMGSYlA3oxXFYm0mnd7I3TQtR4w41rGi9AKmjA+QPxz1wf6rQIRfdjGuviDdlVAMKOcycvnvxmThP2m4ZQV87DnIE0WA34BlbIryPRHbl59DZ7NQQ2yqeR7SSd01gN8Qih4y6dikkOBVaGSsw/xnAowFesyRI3UffyKqMg9EmqlO90jcFLgzuZrXX7Pt+NmDRFKxzBlwhmksCvViCoiUFgdhIb87AmdLHMu97Kz2va23huG8BLNpYMAlwi6RtZQAs2D04rhDdvWu71mHUA029Ee2nD2VpP8LLz7sU/zdo9cReFHp6/DVIt3AfHvtBwf1a53F41fWw2ofkzb/QQ/DbxEt+F60lCWDLPE+PXsVa/4ROPunEW6ybRfnw5ORh34Y44Mo1ZC0wZMRW2xmi41NmgikekSJaZEUVuMmwQLF+RRMqWZy7HiNu9eXf9h3cf4l7bkKK6YOagCK6qsB7rAo+8f4/MwNW5i4gpCbKR4xg9XSCmdDaz0oONiF+F4hBOH+aRmOkl3W2133AfTj3vsJ+jkL8iY2lG/l3Ohb/M3WUyLPj11kNFFCsczuJ0HtJPqiySF2lDJwIlKznKny8MsDhYrS4Ws6G+e1sTnqCi7CLEycS31O/KFKDSNvNh1bfLP77ic9B6QV60BFjUy79kJiepuQVBd7+W+VMNq0cdWGuLG9EqggEUixxsl0E+UasgGR0yhBuSi/DFBduxEvdEztyU+zjSevTBVBfzPGLm4vDpGEVom/PCqZOP9qLY2lpF1DOLA8MkYHBqi9d4KKsDzCYybkcfGfKuErOutCY5kAvSZYznHo8/41nBtDRAuMRBh7VVJD2Tq10itpZrt5fuaqE6Aq3Mp+vqDw0tRrrVot4MJP7xwndFMt7+aDNVAcK1eue2qZzguAiF5Pji8wRpPqVHeIMHv3rCIsL5Q5wT7LGwVrF4NTKCOo/rj3FlUrgu3hzdKClpj7D1JTlyyv3THSxNgAkeaq8ee2h1p31ISAp6iGUiMmlmFl/12bo9RJwZ8mjg32P/pdtZQLbhP1s/UbuN4ZvCnsEhk1LQVChdrZLqlO5skRBefjPXXam370xwvbM4ox6K9BlGL1ZOnyOK1vVI8K3m+UFJNK1XxVEBuAdOhDQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 120,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 397,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 66
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 54
+      }
+    ],
+    "thoughtsTokenCount": 266,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "xgQ3a6zaCIXR0_gPhvSI-Qs"
+}
