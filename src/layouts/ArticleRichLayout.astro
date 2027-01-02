@@ -1,5 +1,5 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
 import { extractKeywords } from '../lib/keywords';
@@ -28,6 +28,22 @@ const canonicalUrl = withTrailingSlash(
     : derivedUrl
 );
 const accentColor = accent ?? '#6C5CE7';
+
+// Maillage interne : chaque article reçoit au moins 3 liens depuis d'autres articles.
+// Boucle sur les articles du même usage (les 3 suivants), complétée par 2 articles
+// partageant un outil.
+const slugOf = (p: CollectionEntry<'blog'>) => p.data.permalink ?? p.slug;
+const allPosts = (await getCollection('blog')).sort(
+  (a, b) => a.data.date.valueOf() - b.data.date.valueOf() || a.id.localeCompare(b.id),
+);
+const group = allPosts.filter(p => p.data.usage === post.data.usage);
+const pos = group.findIndex(p => p.id === post.id);
+const ring = [1, 2, 3].map(i => group[(pos + i) % group.length]).filter(p => p.id !== post.id);
+const sharedTools = allPosts
+  .filter(p => p.id !== post.id && p.data.outils?.some(o => post.data.outils?.includes(o)))
+  .reverse()
+  .slice(0, 2);
+const related = [...new Map([...ring, ...sharedTools].map(p => [p.id, p])).values()];
 
 const dateFormatted = new Intl.DateTimeFormat('fr-FR', {
   day: 'numeric', month: 'long', year: 'numeric'
@@ -135,6 +151,16 @@ const breadcrumbJsonLd = {
       <div class="rich-wrapper" style={`--accent: ${accentColor};`}>
         <slot />
       </div>
+      {related.length > 0 && (
+        <nav class="related-posts" aria-label="À lire aussi">
+          <h2>À lire aussi</h2>
+          <ul>
+            {related.map(p => (
+              <li><a href={`/blog/${slugOf(p)}/`}>{p.data.title}</a></li>
+            ))}
+          </ul>
+        </nav>
+      )}
       {author === 'Hari Malala' && (
         <div class="author-box">
           <div class="author-box-avatar" aria-hidden="true">HM</div>
@@ -160,6 +186,17 @@ const breadcrumbJsonLd = {
     margin: 0 !important;
     border-bottom: none !important;
   }
+
+  .related-posts {
+    margin: 48px 0 24px;
+    padding: 24px;
+    border: 1px solid rgba(128, 128, 128, 0.25);
+    border-radius: 12px;
+  }
+  .related-posts h2 { margin: 0 0 12px; font-size: 20px; }
+  .related-posts ul { margin: 0; padding-left: 18px; }
+  .related-posts li { margin: 8px 0; }
+  .related-posts a { text-decoration: underline; }
 
   .article-breadcrumb {
     display: flex;
